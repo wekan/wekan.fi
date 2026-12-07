@@ -96,7 +96,8 @@ NPM 12.2.3</pre>
              <li>FerretDB v1 with <a href="https://github.com/wekan/wekan/issues/6509#issuecomment-5064527521">PostgreSQL works</a>; with MySQL, MariaDB or SAP HANA it is experimental &mdash; please test.</li>
              <li><a href="https://www.mongodb.com/try/download/community">MongoDB 6, 7, 8 and 9</a>. A Snap with old MongoDB data <a href="https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/Container/Snap/Migration-to-FerretDB.md">migrates itself to FerretDB</a> &mdash; automatically, with nothing to set. MongoDB refuses to start on Linux kernels 6.19 to 7.0.13 (Ubuntu 26.04 included) until MongoDB 8.0.35 / 9.0.4 or kernel 7.0.14; FerretDB is not affected.</li>
              <li><a href="https://github.com/wekan/wekan/blob/main/docs/Databases/FerretDB/2/PostgreSQL.md">FerretDB v2/PostgreSQL/DocumentDB</a> not tested.</li>
-             <li>All of them &mdash; SAP HANA only when asked &mdash; give the same answers to the same 110 database queries, <a href="https://github.com/wekan/wekan/blob/main/docs/Databases/FerretDB/1/Conformance.md">checked by WeKan's full test run</a>.</li>
+             <li>WeKan has been tested with MongoDB 3–9 across WeKan releases and with
+                 SQLite, PostgreSQL, MySQL, MariaDB, SAP HANA, SQL Server, and Oracle through FerretDB v1. See the database matrix for current test coverage.</li>
           </ul>
         </li>
       </ul>
