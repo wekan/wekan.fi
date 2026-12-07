@@ -34,4 +34,6 @@
 <p><a href="https://github.com/wekan/wekan/commit/214b20e7ad">Source fix and regression coverage</a></p>
 <h2>Follow-up fix (2026-11-14)</h2>
 <p>The card deletion route, <code>DELETE /api/boards/:boardId/lists/:listId/cards/:cardId</code>, asked only the list named in the URL. It found the card by board alone, removed its checklists, checklist items, comments and attachments, and then removed the card by board and list. So a member a list refused could name a list they may write, and the card in the refused list lost its children while the card stayed and the reply was 200. The card now has to be in the named list, its own list is asked as well, and that refusal is recorded as <code>authz.list-locked</code>. tests/restWriteRoutes404.test.cjs runs both cases and requires the list check before anything is removed. <a href="https://github.com/wekan/wekan/commit/d4c0d3e882">Fix</a>.</p>
+<h2>Follow-up fix (2026-12-07)</h2>
+<p>The December 7 follow-up extends list role restrictions to checklist rule actions and to comment creation by rules, editing and deletion. <a href="https://github.com/wekan/wekan/security/advisories/GHSA-9c85-c4h7-hfvm">Advisory</a> · <a href="https://github.com/wekan/wekan/commit/5effdbdf84837d59b9cba209eaa929951a9052fd">Source fix</a>.</p>
 </div></body></html>
