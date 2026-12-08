@@ -107,8 +107,13 @@ class RiskAudit(unittest.TestCase):
         reporter = 'https://github.com/tsurutanmen'
         advisory = 'https://github.com/wekan/wekan/security/advisories/GHSA-4734-8vrg-8j3w'
         commit = 'https://github.com/wekan/wekan/commit/214b20e7ad'
-        for name, urls in [('hall-of-fame/listlockbleed/index.html', [reporter, advisory, commit]),
-                           ('hall-of-fame/index.html', [reporter, advisory])]:
+        follow_up = ['https://github.com/waterxx666',
+                     'https://github.com/wekan/wekan/commit/5effdbdf84837d59b9cba209eaa929951a9052fd',
+                     'https://github.com/wekan/wekan/commit/6ae0b60e18a151ecfdd65dbc2c76ecbd80104cf1',
+                     'https://github.com/wekan/wekan/security/advisories/GHSA-9c85-c4h7-hfvm']
+        for name, urls in [('hall-of-fame/listlockbleed/index.html',
+                            [reporter, advisory, commit, *follow_up]),
+                           ('hall-of-fame/index.html', [reporter, advisory, *follow_up])]:
             page = self.root/name
             page.parent.mkdir(parents=True, exist_ok=True)
             for url in urls:
@@ -129,10 +134,16 @@ class RiskAudit(unittest.TestCase):
                     with self.assertRaisesRegex(ValueError, 'new URL'):
                         r.inspect(self.root, self.policy)
             page.unlink()
+        page = self.root/'hall-of-fame/listlockbleed/index.html'
+        page.parent.mkdir(parents=True, exist_ok=True)
+        page.write_text('<a href="'+follow_up[-1]+'?report=1">Unreviewed</a>')
+        with self.assertRaisesRegex(ValueError, 'new URL'):
+            r.inspect(self.root, self.policy)
+        page.unlink()
         # The new page's links are not allowed on an unrelated page.
         page = self.root/'hall-of-fame/createbleed/index.html'
         page.parent.mkdir(parents=True, exist_ok=True)
-        page.write_text('<a href="'+commit+'">Elsewhere</a>')
+        page.write_text('<a href="'+follow_up[0]+'">Elsewhere</a>')
         with self.assertRaisesRegex(ValueError, 'createbleed/index.html: new URL'):
             r.inspect(self.root, self.policy)
     def test_listlockbulkbleed_links_are_exact_and_page_scoped(self):
