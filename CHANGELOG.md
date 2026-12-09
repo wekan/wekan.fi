@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Docs and Install: list the FerretDB v1 database versions that passed
+  live WeKan checks and link to the test coverage. Thanks to xet7.
+
 - Deploy: the v13.34 deploy (run 45882142858) uploaded its Pages artifact,
   github-pages-1, and half a second later deploy-pages found 0 artifacts by
   that name and failed: GitHub's artifact list had not caught up with the
