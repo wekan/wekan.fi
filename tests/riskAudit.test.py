@@ -363,6 +363,28 @@ class RiskAudit(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'hash'):r.inspect(self.root,self.policy)
         with self.assertRaisesRegex(ValueError,'hash'):r.artifact(self.file,self.policy)
 
+    def test_public_code_database_link_is_exact_and_page_scoped(self):
+        policy = json.loads((ROOT/'releases/risk-baseline.json').read_text())
+        self.policy['allowUrlPatternsByFile'] = policy['allowUrlPatternsByFile']
+        name = 'standard-for-public-code/index.html'
+        url = 'https://github.com/wekan/wekan/blob/main/docs/Databases/Supported.md'
+        self.assertIn(f'href="{url}"', (ROOT/name).read_text())
+        page = self.root/name
+        page.parent.mkdir()
+        page.write_text(f'<a href="{url}">Database support</a>')
+        r.inspect(self.root, self.policy)
+
+        for unreviewed in [url + '?report=1', url.replace('Supported.md', 'Other.md')]:
+            with self.subTest(url=unreviewed):
+                page.write_text(f'<a href="{unreviewed}">Database support</a>')
+                with self.assertRaisesRegex(ValueError, 'standard-for-public-code/index.html: new URL'):
+                    r.inspect(self.root, self.policy)
+
+        page.unlink()
+        (self.root/'other.html').write_text(f'<a href="{url}">Database support</a>')
+        with self.assertRaisesRegex(ValueError, 'other.html: new URL'):
+            r.inspect(self.root, self.policy)
+
     def test_current_site_passes_the_release_indicator_gate(self):
         policy = json.loads((ROOT/'releases/risk-baseline.json').read_text())
         r.inspect(ROOT, policy)

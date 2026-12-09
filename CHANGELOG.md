@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Deploy: allow the exact WeKan database support link on the Standard for
+  Public Code page so the source audit passes. Thanks to xet7.
+
 - Docs and Install: add the verified SAP HANA Express release to the
   WeKan database support list. Thanks to xet7.
 
