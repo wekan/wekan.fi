@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Docs and Install: add the verified SAP HANA Express release to the
+  WeKan database support list. Thanks to xet7.
+
 - Docs and Install: list the FerretDB v1 database versions that passed
   live WeKan checks and link to the test coverage. Thanks to xet7.
 
