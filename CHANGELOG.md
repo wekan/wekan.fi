@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Docs and Install: list the tested Turso Database, DuckDB and libSQL Server
+  configurations. Thanks to xet7.
+
 - Deploy: allow the exact WeKan database support link on the Standard for
   Public Code page so the source audit passes. Thanks to xet7.
 
