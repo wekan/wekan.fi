@@ -273,3 +273,8 @@ all advisories have already been fixed.
 
 Icon/name audit: [Audit-Icons.md](Audit-Icons.md). Renamed from Audit.md on
 2026-09-14; star counts are unchanged by this icon update.
+
+## December 12, 2026
+
+| SamlBrowserBleed | thicccat688 | GHSA-p9wj-h32w-7qv9 | 4 |
+| ListReactionBleed | khanwhlee | GHSA-vcr5-cx5m-rwr9 | 5 |

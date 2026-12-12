@@ -1,5 +1,11 @@
 # Upcoming wekan.fi release
 
+- Hall of Fame: add the SAML browser binding and ListLock comment reaction
+  advisories fixed in WeKan v13.52. Thanks to thicccat688, khanwhlee and xet7.
+
+- Deploy: allow the exact build cancellation status URL in the source audit.
+  Thanks to xet7.
+
 - Hall of Fame: document upstream unzipper advisory CVE-2026-59972 and the
   patched version used by vendored ExcelJS. Thanks to moizxsec, dependabot
   and xet7.

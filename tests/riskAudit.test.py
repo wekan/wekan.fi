@@ -39,6 +39,23 @@ class RiskAudit(unittest.TestCase):
             self.file.write_text('fetch("'+url+'")')
             with self.assertRaisesRegex(ValueError, 'new URL'): r.inspect(self.root, self.policy)
 
+    def test_cancellation_run_link_is_limited_to_the_status_script(self):
+        policy = json.loads((ROOT/'releases/risk-baseline.json').read_text())
+        script = self.root/'releases/stop-builds.sh'
+        script.parent.mkdir()
+        original = (ROOT/'releases/stop-builds.sh').read_text()
+        self.file.write_text('')
+        script.write_text(original)
+        r.inspect(self.root, policy)
+
+        self.file.write_text(original)
+        with self.assertRaisesRegex(ValueError, 'main.js: new URL origin'):
+            r.inspect(self.root, policy)
+        self.file.write_text('')
+        script.write_text(original.replace('/actions/runs/', '/issues/'))
+        with self.assertRaisesRegex(ValueError, 'releases/stop-builds.sh: new URL origin'):
+            r.inspect(self.root, policy)
+
     def test_api_pages_allow_only_an_exact_version_redoc_bundle(self):
         # The API docs are rendered with @redocly/cli@latest, so each release's
         # page pins whichever Redoc it ships (v3.0.1, then v3.1.0). The

@@ -11006,10 +11006,29 @@
     }
   },
   "allowUrlPatternsByFile": {
+    "releases/stop-builds.sh": [
+      "https://github\\.com/\\$repo/actions/runs/\\$id"
+    ],
+    "hall-of-fame/listreactionbleed/index.html": [
+      "https://github\\.com/khanwhlee",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-vcr5\\-cx5m\\-rwr9",
+      "https://github\\.com/wekan/wekan/commit/1136682b581f75dd634216f180bb2609a1834a9a"
+    ],
+    "hall-of-fame/samlbrowserbleed/index.html": [
+      "https://github\\.com/thicccat688",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-p9wj\\-h32w\\-7qv9",
+      "https://github\\.com/wekan/wekan/commit/2da2e8e2a298cc4330077d378f6f6c00ed95e01d"
+    ],
     "hall-of-fame/fieldbleed/index.html": [
       "https://github\\.com/wekan/wekan/commit/0afb1336db"
     ],
     "hall-of-fame/index.html": [
+      "https://github\\.com/thicccat688",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-p9wj\\-h32w\\-7qv9",
+      "https://github\\.com/wekan/wekan/commit/2da2e8e2a298cc4330077d378f6f6c00ed95e01d",
+      "https://github\\.com/khanwhlee",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-vcr5\\-cx5m\\-rwr9",
+      "https://github\\.com/wekan/wekan/commit/1136682b581f75dd634216f180bb2609a1834a9a",
       "https://github\\.com/esbrito81",
       "https://github\\.com/kta1kri",
       "https://github\\.com/Hama1cco",

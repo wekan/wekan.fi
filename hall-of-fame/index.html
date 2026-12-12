@@ -91,6 +91,26 @@
         <th width="19%">Vulnerabilities</th>
       </tr>
 <tr>
+<td valign="top">No CVE assigned</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="SamlBrowserBleed"><i class="fa fa-key" aria-hidden="true"></i> <i class="fa fa-window-maximize" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b><a href="samlbrowserbleed/">SamlBrowserBleed</a></b></td>
+<td valign="top">2026-12-12</td>
+<td class="by" valign="top"><b><a href="https://github.com/thicccat688">thicccat688</a></b></td>
+<td class="stars" valign="top"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><details><summary>Process</summary><p>Coordinated disclosure through <a href="https://github.com/wekan/wekan/security/advisories/GHSA-p9wj-h32w-7qv9">GHSA-p9wj-h32w-7qv9</a> · <a href="https://github.com/wekan/wekan/commit/2da2e8e2a298cc4330077d378f6f6c00ed95e01d">Source fix</a>. Fixed by xet7.</p></details></td>
+<td valign="top"><details><summary>Details</summary><p>SAML sign-in credentials now require a verifier held by the browser that initiated login. The check applies to both popup and redirect sign-in.</p><p>High severity. Fixed in WeKan v13.52.</p><p><a href="samlbrowserbleed/">More details</a></p></details></td>
+</tr>
+<tr>
+<td valign="top">No CVE assigned</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="ListReactionBleed"><i class="fa fa-comment" aria-hidden="true"></i> <i class="fa fa-lock" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b><a href="listreactionbleed/">ListReactionBleed</a></b></td>
+<td valign="top">2026-12-12</td>
+<td class="by" valign="top"><b><a href="https://github.com/khanwhlee">khanwhlee</a></b></td>
+<td class="stars" valign="top"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><details><summary>Process</summary><p>Coordinated disclosure through <a href="https://github.com/wekan/wekan/security/advisories/GHSA-vcr5-cx5m-rwr9">GHSA-vcr5-cx5m-rwr9</a> · <a href="https://github.com/wekan/wekan/commit/1136682b581f75dd634216f180bb2609a1834a9a">Source fix</a>. Fixed by xet7.</p></details></td>
+<td valign="top"><details><summary>Details</summary><p>Adding or removing a comment reaction now requires comment permission on the card’s current list, including any per-list role exception.</p><p>Medium (CWE-862) severity. Fixed in WeKan v13.52.</p><p><a href="listreactionbleed/">More details</a></p></details></td>
+</tr>
+<tr>
 <td valign="top">CVE requested</td>
 <td class="icon" valign="top"><h2><span role="img" aria-label="ListLockMoveBleed"><i class="fa fa-list" aria-hidden="true"></i> <i class="fa fa-lock" aria-hidden="true"></i> <i class="fa fa-exchange" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b><a href="listlockmovebleed/">ListLockMoveBleed</a></b></td>

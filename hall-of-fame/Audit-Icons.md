@@ -242,3 +242,8 @@ the vulnerability shows the same icons with the local stylesheet linked.
 
 Star counts are recorded in [Audit-Stars.md](Audit-Stars.md); only the stars
 listed there changed in this audit. Live browser rendering was not tested.
+
+## December 12, 2026
+
+| SamlBrowserBleed | `fa-key`, `fa-window-maximize` | Browser-held SAML verifier |
+| ListReactionBleed | `fa-comment`, `fa-lock` | Per-list reaction permissions |
