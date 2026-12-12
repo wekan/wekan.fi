@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Hall of Fame: document upstream unzipper advisory CVE-2026-59972 and the
+  patched version used by vendored ExcelJS. Thanks to moizxsec, dependabot
+  and xet7.
+
 - Docs and Install: list the tested Turso Database, DuckDB and libSQL Server
   configurations. Thanks to xet7.
 

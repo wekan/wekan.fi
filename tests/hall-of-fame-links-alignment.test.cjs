@@ -34,7 +34,15 @@ test('every Vulnerability name links to its own page with a relative URL', () =>
     assert.ok(page.toLowerCase().includes(m[2].toLowerCase()), `${m[1]}/ is not the page of ${m[2]}`);
     linked.add(m[1]);
   }
-  // ...and every page is reached from a row.
+  const upstream = /<h2>Upstream dependency advisories<\/h2>\s*<ul>([\s\S]*?)<\/ul>/.exec(index);
+  assert.ok(upstream, 'the index lists upstream dependency advisories');
+  for (const [, dir, cve] of upstream[1].matchAll(/href="(cve-\d{4}-\d+)\/">(CVE-\d{4}-\d+)<\/a>/g)) {
+    assert.equal(dir, cve.toLowerCase());
+    const page = fs.readFileSync(path.join(root, dir, 'index.html'), 'utf8');
+    assert.ok(page.includes(`<h1>${cve}</h1>`));
+    linked.add(dir);
+  }
+  // Every page is reached from the table or the upstream advisory list.
   assert.deepEqual(dirs.filter(d => !linked.has(d)), []);
 });
 
