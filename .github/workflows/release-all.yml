@@ -11,6 +11,10 @@ permissions:
   deployments: read
   pages: write
   id-token: write
+concurrency:
+  group: wekan.fi-full-release-${{ inputs.version || github.ref }}
+  cancel-in-progress: true
+
 jobs:
   deploy:
     uses: ./.github/workflows/static.yml
