@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Docs and Install: list Amazon DocumentDB 8.0 as a FerretDB v1 proxy
+  option and link to its setup and verification status. Thanks to xet7.
+
 - Hall of Fame: add the SAML browser binding and ListLock comment reaction
   advisories fixed in WeKan v13.52. Thanks to thicccat688, khanwhlee and xet7.
 
