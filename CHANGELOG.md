@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Docs and Install: list Azure Cosmos DB for MongoDB (RU), with a link to
+  the direct connection example and validation status. Thanks to xet7.
+
 - Docs and Install: list Amazon DocumentDB 8.0 as a FerretDB v1 proxy
   option and link to its setup and verification status. Thanks to xet7.
 
