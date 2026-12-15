@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Document ListLockSelectionBleed in the Hall of Fame. Thanks to stilwel and xet7.
+
 - Docs and Install: list Azure Cosmos DB for MongoDB (RU), with a link to
   the direct connection example and validation status. Thanks to xet7.
 
