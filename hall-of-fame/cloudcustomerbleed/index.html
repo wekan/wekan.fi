@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / CloudCustomerBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>CloudCustomerBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">No CVE assigned</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="CloudCustomerBleed"><i class="fa fa-cloud" aria-hidden="true"></i> <i class="fa fa-lock" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b><a href="./">CloudCustomerBleed</a></b></td>
+<td valign="top">2026-12-15</td>
+<td class="by" valign="top"><b><a href="https://github.com/a1barad1">a1barad1</a></b></td>
+<td class="stars" valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><p>Reported through <a href="https://github.com/wekan/wekan/security/advisories/GHSA-r7rm-7pr6-hfjv">GHSA-r7rm-7pr6-hfjv</a> with a reproduction and a suggested fix.</p></td>
+<td valign="top"><p>Cloud Panel could match local users to customers on the strength of a username or unverified email.</p><p>Moderate severity. Fix prepared for the upcoming release.</p></td>
+</tr>
+</table>
+<h2>How the fix works</h2>
+<p>Local accounts now need a verified customer or billing email. A shadow account can access only its original domain while that domain uses its own database and still lists the customer.</p>
+<h2>Detection</h2>
+<p>Admin Panel / Problems records direct requests for another customer’s domain.</p>
+<h2>Verification</h2>
+<p>Regression tests are in <code>tests/cloudPanelAccess.test.cjs</code>.</p>
+</div></body></html>

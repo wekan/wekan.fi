@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Document CloudCustomerBleed, OidcInviteBleed and ShopInsertBleed in the
+  Hall of Fame. Thanks to a1barad1 and xet7.
+
 - Document ListLockSelectionBleed in the Hall of Fame. Thanks to stilwel and xet7.
 
 - Docs and Install: list Azure Cosmos DB for MongoDB (RU), with a link to
