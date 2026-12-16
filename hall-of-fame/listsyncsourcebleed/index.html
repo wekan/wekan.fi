@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / ListSyncSourceBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>ListSyncSourceBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">No CVE assigned</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="ListSyncSourceBleed"><i class="fa fa-refresh" aria-hidden="true"></i> <i class="fa fa-lock" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b><a href="./">ListSyncSourceBleed</a></b></td>
+<td valign="top">2026-12-16</td>
+<td class="by" valign="top"><b><a href="https://github.com/Subhan1794">Subhan1794</a></b></td>
+<td class="stars" valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><p>Reported through <a href="https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h">GHSA-7m6p-v2vj-r39h</a> with a reproduction and a suggested fix.</p></td>
+<td valign="top"><p>An assigned-only member could replace or clear the Sync source and credentials for an entire list.</p><p>Moderate severity. Fix prepared for the upcoming release.</p></td>
+</tr>
+</table>
+<h2>How the fix works</h2>
+<p>The server requires full-list write access before taking the Sync lease, after acquiring it and again before committing changes. Manual Sync keeps its existing card scope.</p>
+<h2>Detection</h2>
+<p>The same dialog supports ordinary manual Sync, so a refused configuration change does not trigger an alert.</p>
+<h2>Verification</h2>
+<p>Regression tests are in <code>tests/voteAndListSyncAccess.test.cjs</code>.</p>
+</div></body></html>

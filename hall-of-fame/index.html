@@ -92,6 +92,38 @@
       </tr>
 <tr>
 <td valign="top">No CVE assigned</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="ListSyncSourceBleed"><i class="fa fa-refresh" aria-hidden="true"></i> <i class="fa fa-lock" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b><a href="listsyncsourcebleed/">ListSyncSourceBleed</a></b></td>
+<td valign="top">2026-12-16</td>
+<td class="by" valign="top"><b><a href="https://github.com/Subhan1794">Subhan1794</a></b></td>
+<td class="stars" valign="top"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><details><summary>Process</summary>
+
+<p>Reported through <a href="https://github.com/wekan/wekan/security/advisories/GHSA-7m6p-v2vj-r39h">GHSA-7m6p-v2vj-r39h</a> with a reproduction and a suggested fix.</p>
+</details></td>
+<td valign="top"><details><summary>Details</summary>
+
+<p>An assigned-only member could replace or clear the Sync source and credentials for an entire list.</p><ul><li>Moderate severity. Fix prepared for the upcoming release.</li><li><a href="listsyncsourcebleed/">More details</a></li></ul>
+</details></td>
+</tr>
+<tr>
+<td valign="top">No CVE assigned</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="VoteScopeBleed"><i class="fa fa-check-square-o" aria-hidden="true"></i> <i class="fa fa-lock" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b><a href="votescopebleed/">VoteScopeBleed</a></b></td>
+<td valign="top">2026-12-16</td>
+<td class="by" valign="top"><b><a href="https://github.com/Subhan1794">Subhan1794</a></b></td>
+<td class="stars" valign="top"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><details><summary>Process</summary>
+
+<p>Reported through <a href="https://github.com/wekan/wekan/security/advisories/GHSA-4c76-w5pg-2qjj">GHSA-4c76-w5pg-2qjj</a> with a reproduction and a suggested fix.</p>
+</details></td>
+<td valign="top"><details><summary>Details</summary>
+
+<p>Card votes and Planning Poker accepted changes after voting ended and on cards outside a member’s assignment.</p><ul><li>Moderate severity. Fix prepared for the upcoming release.</li><li><a href="votescopebleed/">More details</a></li></ul>
+</details></td>
+</tr>
+<tr>
+<td valign="top">No CVE assigned</td>
 <td class="icon" valign="top"><h2><span role="img" aria-label="CloudCustomerBleed"><i class="fa fa-cloud" aria-hidden="true"></i> <i class="fa fa-lock" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b><a href="cloudcustomerbleed/">CloudCustomerBleed</a></b></td>
 <td valign="top">2026-12-15</td>
@@ -348,7 +380,7 @@ Reported privately by crypto-nidh through GitHub Security Advisory GHSA-7w85-38p
 </details></td>
 </tr>
 <tr>
-<td valign="top">CVE requested</td>
+<td valign="top">CVE-2026-136622</td>
 <td class="icon" valign="top"><h2><span role="img" aria-label="CrossBoardExportBleed"><i class="fa fa-download" aria-hidden="true"></i> <i class="fa fa-check-square-o" aria-hidden="true"></i> <i class="fa fa-user-secret" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b><a href="crossboardexportbleed/">CrossBoardExportBleed</a></b></td>
 <td valign="top">2026-11-01</td>
@@ -360,7 +392,7 @@ Reported privately by crypto-nidh through GitHub Security Advisory GHSA-7w85-38p
 </details></td>
 <td valign="top"><details><summary>Details</summary>
 
-<p>A board export scoped with <code>?checklistId=</code> streamed a checklist of another board - a private one too - with its items and its creator. The streaming CSV/TSV export ignored Disable all export and Anonymize export users, and so did the Excel, PDF, chart, calendar and external-format exports.</p><ul><li>CWE-639 and CWE-863. Moderate severity. CVE requested. Fix prepared for the Upcoming release.</li><li><a href="crossboardexportbleed/">More details</a></li></ul>
+<p>A board export scoped with <code>?checklistId=</code> streamed a checklist of another board - a private one too - with its items and its creator. The streaming CSV/TSV export ignored Disable all export and Anonymize export users, and so did the Excel, PDF, chart, calendar and external-format exports.</p><ul><li>CWE-639 and CWE-863. Moderate severity. CVE-2026-136622. Fix prepared for the Upcoming release.</li><li><a href="crossboardexportbleed/">More details</a></li></ul>
 </details></td>
 </tr>
 <tr>

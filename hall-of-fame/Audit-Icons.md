@@ -247,3 +247,8 @@ listed there changed in this audit. Live browser rendering was not tested.
 
 | SamlBrowserBleed | `fa-key`, `fa-window-maximize` | Browser-held SAML verifier |
 | ListReactionBleed | `fa-comment`, `fa-lock` | Per-list reaction permissions |
+
+## December 16, 2026
+
+| ListSyncSourceBleed | `fa-refresh`, `fa-lock` | An assigned-only member could replace or clear the Sync source and credentials for an entire list. |
+| VoteScopeBleed | `fa-check-square-o`, `fa-lock` | Card votes and Planning Poker accepted changes after voting ended and on cards outside a member’s assignment. |
