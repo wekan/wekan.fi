@@ -282,5 +282,10 @@ Icon/name audit: [Audit-Icons.md](Audit-Icons.md). Renamed from Audit.md on
 ## December 16, 2026
 
 | ListDeleteBleed | Subhan1794 | GHSA-jw3p-pffx-r44m | 5 |
+| CloudCustomerBleed | a1barad1 | GHSA-r7rm-7pr6-hfjv | 5 |
+| OidcInviteBleed | a1barad1 | GHSA-wvjg-94fp-mw4g | 5 |
+| ShopInsertBleed | a1barad1 | GHSA-v3v2-wh4q-7pf2 | 5 |
+| ListLockSelectionBleed | stilwel | GHSA-4f4j-9q5g-3fgg | 5 |
+| DomainProofBleed | Subhan1794 | GHSA-mprq-vg65-wjvw | 5 |
 | ListSyncSourceBleed | Subhan1794 | GHSA-7m6p-v2vj-r39h | 5 |
 | VoteScopeBleed | Subhan1794 | GHSA-4c76-w5pg-2qjj | 5 |

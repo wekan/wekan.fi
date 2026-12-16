@@ -251,5 +251,10 @@ listed there changed in this audit. Live browser rendering was not tested.
 ## December 16, 2026
 
 | ListDeleteBleed | `fa-trash`, `fa-lock` | Assigned-only members could delete or restore a list and affect cards outside their assignments. |
+| CloudCustomerBleed | `fa-cloud`, `fa-lock` | Cloud Panel could match local users to customers on the strength of a username or unverified email. |
+| OidcInviteBleed | `fa-sign-in`, `fa-lock` | An unsuccessful first OIDC login could leave an account on an invitation-only instance. |
+| ShopInsertBleed | `fa-shopping-cart`, `fa-lock` | Client-supplied Shop settings could direct orders to a different board without its administrator’s consent. |
+| ListLockSelectionBleed | `fa-list`, `fa-lock`, `fa-object-group` | A member could move a locked list or a swimlane containing its cards despite a list rule denying writes to their role. |
+| DomainProofBleed | `fa-envelope`, `fa-lock` | An unverified email address could grant access to private boards shared with its domain and automatic membership in organizations. |
 | ListSyncSourceBleed | `fa-refresh`, `fa-lock` | An assigned-only member could replace or clear the Sync source and credentials for an entire list. |
 | VoteScopeBleed | `fa-check-square-o`, `fa-lock` | Card votes and Planning Poker accepted changes after voting ended and on cards outside a member’s assignment. |

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / DomainProofBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>DomainProofBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">No CVE assigned</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="DomainProofBleed"><i class="fa fa-envelope" aria-hidden="true"></i> <i class="fa fa-lock" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b><a href="./">DomainProofBleed</a></b></td>
+<td valign="top">2026-12-16</td>
+<td class="by" valign="top"><b><a href="https://github.com/Subhan1794">Subhan1794</a></b></td>
+<td class="stars" valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><p>Reported through <a href="https://github.com/wekan/wekan/security/advisories/GHSA-mprq-vg65-wjvw">GHSA-mprq-vg65-wjvw</a> with a code review and a suggested fix.</p></td>
+<td valign="top"><p>An unverified email address could grant access to private boards shared with its domain and automatic membership in organizations.</p><p>Moderate severity. Fix prepared for the upcoming release.</p></td>
+</tr>
+</table>
+<h2>How the fix works</h2>
+<p>WeKan checks each address separately. Only verified addresses count for board sharing and automatic organization membership at signup. Administrators should review existing memberships in organizations that used this setting.</p>
+<h2>Detection</h2>
+<p>Ordinary signups and board listings can include unverified addresses, so filtering them does not trigger an alert.</p>
+<h2>Verification</h2>
+<p>Regression tests are in <code>tests/verifiedDomainAccess.test.cjs</code>.</p>
+</div></body></html>
