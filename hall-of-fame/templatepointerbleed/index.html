@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / TemplatePointerBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>TemplatePointerBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">No CVE assigned</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="TemplatePointerBleed"><i class="fa fa-clone" aria-hidden="true"></i> <i class="fa fa-lock" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b><a href="./">TemplatePointerBleed</a></b></td>
+<td valign="top">2026-12-16</td>
+<td class="by" valign="top"><b><a href="https://github.com/Subhan1794">Subhan1794</a></b></td>
+<td class="stars" valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><p>Reported through <a href="https://github.com/wekan/wekan/security/advisories/GHSA-f3jc-rx74-57pg">GHSA-f3jc-rx74-57pg</a> with a local reproduction and a suggested fix.</p></td>
+<td valign="top"><p>A profile reference could redirect template saves to a private board the user did not administer.</p><p>Moderate severity. Fix prepared for the upcoming release.</p></td>
+</tr>
+</table>
+<h2>How the fix works</h2>
+<p>WeKan manages template references on the server. It checks that the caller administers a live template container and that the destination swimlane belongs to it before saving a template.</p>
+<h2>Detection</h2>
+<p>Admin Panel → Problems records blocked attempts to change template references directly.</p>
+<h2>Verification</h2>
+<p>Regression tests are in <code>tests/templatePointer.test.cjs</code>.</p>
+</div></body></html>

@@ -255,6 +255,7 @@ listed there changed in this audit. Live browser rendering was not tested.
 | OidcInviteBleed | `fa-sign-in`, `fa-lock` | An unsuccessful first OIDC login could leave an account on an invitation-only instance. |
 | ShopInsertBleed | `fa-shopping-cart`, `fa-lock` | Client-supplied Shop settings could direct orders to a different board without its administrator’s consent. |
 | ListLockSelectionBleed | `fa-list`, `fa-lock`, `fa-object-group` | A member could move a locked list or a swimlane containing its cards despite a list rule denying writes to their role. |
+| TemplatePointerBleed | `fa-clone`, `fa-lock` | A profile reference could redirect template saves to a private board the user did not administer. |
 | DomainProofBleed | `fa-envelope`, `fa-lock` | An unverified email address could grant access to private boards shared with its domain and automatic membership in organizations. |
 | ListSyncSourceBleed | `fa-refresh`, `fa-lock` | An assigned-only member could replace or clear the Sync source and credentials for an entire list. |
 | VoteScopeBleed | `fa-check-square-o`, `fa-lock` | Card votes and Planning Poker accepted changes after voting ended and on cards outside a member’s assignment. |
