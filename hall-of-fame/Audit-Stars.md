@@ -281,5 +281,6 @@ Icon/name audit: [Audit-Icons.md](Audit-Icons.md). Renamed from Audit.md on
 
 ## December 16, 2026
 
+| ListDeleteBleed | Subhan1794 | GHSA-jw3p-pffx-r44m | 5 |
 | ListSyncSourceBleed | Subhan1794 | GHSA-7m6p-v2vj-r39h | 5 |
 | VoteScopeBleed | Subhan1794 | GHSA-4c76-w5pg-2qjj | 5 |

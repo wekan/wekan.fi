@@ -250,5 +250,6 @@ listed there changed in this audit. Live browser rendering was not tested.
 
 ## December 16, 2026
 
+| ListDeleteBleed | `fa-trash`, `fa-lock` | Assigned-only members could delete or restore a list and affect cards outside their assignments. |
 | ListSyncSourceBleed | `fa-refresh`, `fa-lock` | An assigned-only member could replace or clear the Sync source and credentials for an entire list. |
 | VoteScopeBleed | `fa-check-square-o`, `fa-lock` | Card votes and Planning Poker accepted changes after voting ended and on cards outside a member’s assignment. |
