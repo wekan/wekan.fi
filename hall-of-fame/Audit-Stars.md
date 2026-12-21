@@ -71,6 +71,7 @@ because they are missing from the public catalogue.
 
 | Entry | Date | Previous | Current | GHSA evidence | Reason / remaining review |
 | --- | --- | ---: | ---: | --- | --- |
+| DependencyBleed | 2026-12-21 | - | 3 | [GHSA-pg8p-qfrv-x4qg](https://github.com/wekan/wekan/security/advisories/GHSA-pg8p-qfrv-x4qg) | Triage report with stored-CSS proof and an explicit suggested fix (hex-color and icon allowlists); it is not yet a published GHSA, so it remains at 3 until publication. |
 | BounceBleed | 2026-11-22 | - | 5 | [GHSA-7w85-38ph-c96v](https://github.com/wekan/wekan/security/advisories/GHSA-7w85-38ph-c96v) | GHSA with a source-to-sink trace, a proof of concept and a suggested fix, validated against the current code; also filed as GHSA-2wcc-f289-3r95 and GHSA-735h-p955-fwxp, one award. |
 | CloudPanelBleed | 2026-11-22 | - | 3 | No matched published advisory | No GHSA; found and fixed by xet7, code review/patch contribution (not a researcher advisory). |
 | ListLockMoveBleed | 2026-11-22 | - | 5 | [GHSA-394w-8q99-q4qx](https://github.com/wekan/wekan/security/advisories/GHSA-394w-8q99-q4qx) | GHSA with the affected lines, an end-to-end proof of concept against the official v13.27 bundle and an explicit suggested fix (ask assertSwimlaneListsNotRefused in the REST swimlane move, and extend tests/listLockStructure.test.cjs to it); the 500 on every REST swimlane move it noticed was fixed with it. |

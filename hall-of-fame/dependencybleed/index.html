@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / DependencyBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>DependencyBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">No CVE assigned</td>
+<td valign="top"><h2><span role="img" aria-label="DependencyBleed"><i class="fa fa-link" aria-hidden="true"></i> <i class="fa fa-code" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b>DependencyBleed</b></td>
+<td valign="top">2026-12-21</td>
+<td valign="top"><b><a href="https://github.com/a1barad1">a1barad1</a></b></td>
+<td valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top">Reported through <a href="https://github.com/wekan/wekan/security/advisories/GHSA-pg8p-qfrv-x4qg">GHSA-pg8p-qfrv-x4qg</a> with a reproduction and a suggested fix.</td>
+<td valign="top"><p>An authenticated board member could store arbitrary dependency badge colors or icon names and pass them into badge, line and SVG rendering.</p><p>Low severity (CWE-79). WeKan now normalizes dependency presentation at the shared model boundary, accepts only six-digit hex colors and the curated Font Awesome icon choices, and records rejected values in Admin Panel → Problems.</p></td>
+</tr>
+</table>
+<h2 class="hof">Details</h2>
+<p>The dependency data model stored <code>color</code> and <code>icon</code> values supplied by DDP, REST and import paths. Invalid values could be emitted into inline styles and Font Awesome class attributes in minicard badges and dependency overlays.</p>
+<h2>Fix</h2>
+<p>All dependency normalization now falls back to the default color and icon unless the value is a six-digit hex color or is present in the curated dependency icon list. The same canonicalization is used for Board Dependencies, My Dependencies and JSON/SVG imports. REST updates also write normalized presentation values instead of raw request bodies.</p>
+<h2>Detection</h2>
+<p>Invalid dependency colors or icons are summarized as DependencyBleed in Admin Panel → Problems. The guard does not block an account and does not log ordinary valid dependency use.</p>
+<h2>Verification</h2>
+<p>Positive tests accept valid hex colors and offered icons. Negative tests reject CSS expressions, markup, malformed hex values and unknown icon names; source guards verify DDP, REST and import paths cannot persist raw presentation values.</p>
+</div></body></html>
