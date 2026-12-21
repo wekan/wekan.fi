@@ -11060,6 +11060,7 @@
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-f246\\-3x88\\-w3w3",
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-9qg3\\-jfch\\-jwqv",
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-p9qq\\-frc9\\-qfhm",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-68q2\\-mh52\\-cjg7",
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-jp39\\-3pf7\\-q5ww",
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-h2g5\\-h8g8\\-grxf",
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-v368\\-jwmq\\-53h8",
@@ -11420,7 +11421,13 @@
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-x6fh\\-wrr5\\-3426"
     ],
     "hall-of-fame/invitationboardbleed/index.html": [
-      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-p9qq\\-frc9\\-qfhm"
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-p9qq\\-frc9\\-qfhm",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-68q2\\-mh52\\-cjg7",
+      "https://github\\.com/wekan/wekan/commit/af9362126",
+      "https://github\\.com/wekan/wekan/commit/c0ceeff89b5"
+    ],
+    "hall-of-fame/dependencybleed/index.html": [
+      "https://github\\.com/a1barad1"
     ],
     "hall-of-fame/inviteprofilebleed/index.html": [
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-h2g5\\-h8g8\\-grxf"

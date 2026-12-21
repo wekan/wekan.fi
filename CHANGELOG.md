@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Deploy: restore exact page-scoped GitHub links for DependencyBleed and
+  InvitationBoardBleed in the source audit. tests/riskAudit.test.py verifies
+  these links are allowed only on their reviewed pages. Thanks to xet7.
+
 - Document CloudCustomerBleed, OidcInviteBleed and ShopInsertBleed in the
   Hall of Fame. Thanks to a1barad1 and xet7.
 
