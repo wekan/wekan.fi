@@ -450,6 +450,47 @@ class RiskAudit(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'new URL'):
                     r.inspect(self.root, self.policy)
 
+    def test_dependencybleed_and_invitationboard_followup_links_are_page_scoped(self):
+        policy = json.loads((ROOT/'releases/risk-baseline.json').read_text())
+        self.policy['allowUrlPatternsByFile'] = policy['allowUrlPatternsByFile']
+        cases = [
+            ('hall-of-fame/dependencybleed/index.html',
+             ['https://github.com/a1barad1']),
+            ('hall-of-fame/index.html',
+             ['https://github.com/wekan/wekan/security/advisories/GHSA-68q2-mh52-cjg7']),
+            ('hall-of-fame/invitationboardbleed/index.html',
+             ['https://github.com/wekan/wekan/security/advisories/GHSA-p9qq-frc9-qfhm',
+              'https://github.com/wekan/wekan/security/advisories/GHSA-68q2-mh52-cjg7',
+              'https://github.com/wekan/wekan/commit/af9362126',
+              'https://github.com/wekan/wekan/commit/c0ceeff89b5']),
+        ]
+        for name, urls in cases:
+            with self.subTest(page=name):
+                source = ROOT/name
+                for url in urls:
+                    self.assertIn(f'href="{url}"', source.read_text())
+                page = self.root/name
+                page.parent.mkdir(parents=True, exist_ok=True)
+                page.write_text('\n'.join('<a href="'+url+'">Reference</a>' for url in urls))
+                r.inspect(self.root, self.policy)
+                for url in urls:
+                    with self.subTest(url=url):
+                        self.file.write_text('fetch("'+url+'")')
+                        with self.assertRaisesRegex(ValueError, 'main.js: new URL'):
+                            r.inspect(self.root, self.policy)
+                self.file.write_text('console.log("local diagnostics");')
+                for url in [urls[0]+'?report=1', urls[0]+'0']:
+                    with self.subTest(unreviewed=url):
+                        page.write_text('<a href="'+url+'">Unreviewed</a>')
+                        with self.assertRaisesRegex(ValueError, 'new URL'):
+                            r.inspect(self.root, self.policy)
+                page.unlink()
+        other_page = self.root/'hall-of-fame/unreviewed/index.html'
+        other_page.parent.mkdir(parents=True, exist_ok=True)
+        other_page.write_text('<a href="https://github.com/a1barad1">Unreviewed</a>')
+        with self.assertRaisesRegex(ValueError, 'unreviewed/index.html: new URL'):
+            r.inspect(self.root, self.policy)
+
     def test_baselined_keyword_is_not_blanket_for_new_occurrences(self):
         self.file.write_text('/* TelemetryClient compatibility */')
         self.policy['files']=r.collect(self.root,self.policy)
