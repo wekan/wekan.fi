@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Add assigned CVEs for ImportPlacementBleed, FollowBleed and TransitBleed.
+  Show advisory identifiers in the left column on the remaining Hall of Fame
+  detail pages. Thanks to xet7.
+
 - Add 57 missing GHSA identifiers to the Hall of Fame's first column and
   align the detail pages with the published advisories. Include CVE-2026-52891
   for the avatar regression documented under WebhookBleed. Thanks to xet7.

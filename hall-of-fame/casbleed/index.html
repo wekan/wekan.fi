@@ -56,6 +56,13 @@
         </td>
       </tr>
 
+      <tr>
+        <td valign="top"><a href="https://github.com/wekan/wekan/security/advisories/GHSA-5797-pjx8-9h6m">GHSA-5797-pjx8-9h6m</a> CVE requested</td>
+        <td valign="top"><b><a href="#account-merge">CasAccountMergeBleed</a></b></td>
+        <td valign="top">2026-08-25</td>
+        <td class="by" valign="top"><b><a href="https://github.com/Char0n1507">Char0n1507</a></b>, <b><a href="https://github.com/crypto-nidh">crypto-nidh</a></b> and <b><a href="https://github.com/xet7">xet7</a></b></td>
+        <td>A matching CAS username could take over an existing account without merge consent.</td>
+      </tr>
     </table>
   </div>
 
@@ -65,7 +72,7 @@
   <div class="hof">
     <h2 class="hof">Details</h2>
 
-    <h3>CasAccountMergeBleed — implicit matching-username account takeover (CWE-287, CWE-863)</h3>
+    <h3 id="account-merge">CasAccountMergeBleed — implicit matching-username account takeover (CWE-287, CWE-863)</h3>
     <p>
       <a href="https://github.com/wekan/wekan/security/advisories/GHSA-5797-pjx8-9h6m">GHSA-5797-pjx8-9h6m</a> (CVE requested),
       reported by <a href="https://github.com/Char0n1507">Char0n1507</a> and

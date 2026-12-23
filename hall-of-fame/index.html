@@ -78,7 +78,7 @@
 
     <table border="1" margin="0" padding="10px" width="100%">
       <tr>
-        <th width="6%">CVE</th>
+        <th width="6%">CVE / GHSA</th>
         <th width="6%" class="icon">Icon</th>
         <th width="12%">Vulnerability name</th>
         <th width="8%">Date</th>
@@ -463,7 +463,7 @@ Reported privately by crypto-nidh through GitHub Security Advisory GHSA-7w85-38p
 </details></td>
 </tr>
 <tr>
-<td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-pm7j-752h-qfvj">GHSA-pm7j-752h-qfvj</a></td>
+<td valign="top">CVE-2026-145163<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-pm7j-752h-qfvj">GHSA-pm7j-752h-qfvj</a></td>
 <td class="icon" valign="top"><h2><span role="img" aria-label="ImportPlacementBleed"><i class="fa fa-file-archive-o" aria-hidden="true"></i> <i class="fa fa-columns" aria-hidden="true"></i> <i class="fa fa-random" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b><a href="importplacementbleed/">ImportPlacementBleed</a></b></td>
 <td valign="top">2026-10-29</td>
@@ -475,7 +475,7 @@ Reported privately by crypto-nidh through GitHub Security Advisory GHSA-7w85-38p
 </details></td>
 <td valign="top"><details><summary>Details</summary>
 
-<p>The scoped importer - <code>POST /api/import/zip</code> and the <code>importScoped</code> method - checked write access on the board it imported into, and nothing else. The <code>listId</code>, <code>swimlaneId</code> and <code>cardId</code> beside it, where the imported cards land, were written onto the new cards as given, and a <code>cardId</code> was looked up with no board at all. A writer of one board could create cards on it whose list and swimlane were another board's, and the answer told whether a card id existed on a board they cannot see.</p><p>The list, swimlane and card are now looked up on the board being imported into, before anything is written; an id of another board is refused (400 over REST), as the REST card create refuses it. An attempt is shown in Admin Panel / Problems.</p><p>CWE-639. Moderate severity: integrity of another board's placement; no data of the other board is read. CVE requested through <a href="https://github.com/wekan/wekan/security/advisories/GHSA-pm7j-752h-qfvj">GHSA-pm7j-752h-qfvj</a>. Affected v12.68 and earlier; fixed in v12.69.</p><p><a href="importplacementbleed/">Fix and verification</a></p>
+<p>The scoped importer - <code>POST /api/import/zip</code> and the <code>importScoped</code> method - checked write access on the board it imported into, and nothing else. The <code>listId</code>, <code>swimlaneId</code> and <code>cardId</code> beside it, where the imported cards land, were written onto the new cards as given, and a <code>cardId</code> was looked up with no board at all. A writer of one board could create cards on it whose list and swimlane were another board's, and the answer told whether a card id existed on a board they cannot see.</p><p>The list, swimlane and card are now looked up on the board being imported into, before anything is written; an id of another board is refused (400 over REST), as the REST card create refuses it. An attempt is shown in Admin Panel / Problems.</p><p>CWE-639. Moderate severity: integrity of another board's placement; no data of the other board is read. CVE-2026-145163 assigned to <a href="https://github.com/wekan/wekan/security/advisories/GHSA-pm7j-752h-qfvj">GHSA-pm7j-752h-qfvj</a>. Affected v12.68 and earlier; fixed in v12.69.</p><p><a href="importplacementbleed/">Fix and verification</a></p>
 </details></td>
 </tr>
 <tr>
@@ -2245,7 +2245,7 @@ Found and fixed during the sibling authentication audit; reproduced with locally
 
       <tr>
         <td valign="top">
-          <a href="https://github.com/wekan/wekan/security/advisories/GHSA-j9p2-jm73-p549">GHSA-j9p2-jm73-p549</a> CVE requested
+          CVE-2026-158999<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-j9p2-jm73-p549">GHSA-j9p2-jm73-p549</a>
           <br /> <br />
         </td>
         <td class="icon" valign="top"><h2><span class="vulnerability-icons" role="img" aria-label="FollowBleed"><i class="fa fa-upload" style="color: black;" aria-hidden="true"></i> <i class="fa fa-share" style="color: black;" aria-hidden="true"></i> <i class="fa fa-server" style="color: black;" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span> </h2></td>
@@ -2282,7 +2282,7 @@ Found and fixed during the sibling authentication audit; reproduced with locally
 
       <tr>
         <td valign="top">
-          <a href="https://github.com/wekan/wekan/security/advisories/GHSA-c5xr-mg26-vq5w">GHSA-c5xr-mg26-vq5w</a> CVE requested
+          CVE-2026-159000<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-c5xr-mg26-vq5w">GHSA-c5xr-mg26-vq5w</a>
           <br /> <br />
         </td>
         <td class="icon" valign="top"><h2><span class="vulnerability-icons" role="img" aria-label="TransitBleed"><i class="fa fa-globe" style="color: black;" aria-hidden="true"></i> <i class="fa fa-exchange" style="color: black;" aria-hidden="true"></i> <i class="fa fa-server" style="color: black;" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span> </h2></td>

@@ -20,14 +20,12 @@ const rowOf = html => {
 for (const [file, star] of [['index.html', 'GoldStar.png'], ['importplacementbleed/index.html', '../GoldStar.png']]) {
   const html = fs.readFileSync(path.join(root, file), 'utf8');
   const cells = rowOf(html);
-  // No CVE yet: one has been requested through the GHSA, as for every GHSA, and
-  // the cell says so until GitHub assigns it.
-  assert.equal(cells[0], `<td valign="top">CVE requested<br><a href="${URL}">${GHSA}</a></td>`, file);
+  assert.equal(cells[0], `<td valign="top">CVE-2026-145163<br><a href="${URL}">${GHSA}</a></td>`, file);
   assert.equal(cells[3], '<td valign="top">2026-10-29</td>', file);
   assert.equal(cells[4], '<td class="by" valign="top"><b><a href="https://github.com/zachariah-mithani">zachariah-mithani</a></b></td>', file);
   assert.equal(cells[5].split(star).length - 1, 5, `${file}: GHSA with a suggested fix is 5 stars`);
   assert.ok(cells[6].includes(`through GitHub Security Advisory <a href="${URL}">${GHSA}</a>, with details, a proof of concept and a suggested fix`), file);
-  assert.ok(cells[7].includes(`CVE requested through <a href="${URL}">${GHSA}</a>`), file);
+  assert.ok(cells[7].includes(`CVE-2026-145163 assigned to <a href="${URL}">${GHSA}</a>`), file);
   assert.match(cells[7], /fixed in v12\.69/, file);
   // Negative: it reads as the GHSA report it is - no email, no "awaited", no
   // three-star wording, and not the unreleased "Upcoming" text.
