@@ -12,13 +12,13 @@
 <table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
 <th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
 <tr>
-<td valign="top">No CVE assigned</td>
+<td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-pg8p-qfrv-x4qg">GHSA-pg8p-qfrv-x4qg</a></td>
 <td valign="top"><h2><span role="img" aria-label="DependencyBleed"><i class="fa fa-link" aria-hidden="true"></i> <i class="fa fa-code" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b>DependencyBleed</b></td>
 <td valign="top">2026-12-21</td>
 <td valign="top"><b><a href="https://github.com/a1barad1">a1barad1</a></b></td>
 <td valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
-<td valign="top">Reported with a reproduction and a suggested fix; public GHSA publication is awaited.</td>
+<td valign="top">Reported with a reproduction and a suggested fix through <a href="https://github.com/wekan/wekan/security/advisories/GHSA-pg8p-qfrv-x4qg">GHSA-pg8p-qfrv-x4qg</a>.</td>
 <td valign="top"><p>An authenticated board member could store arbitrary dependency badge colors or icon names and pass them into badge, line and SVG rendering.</p><p>Low severity (CWE-79). WeKan now normalizes dependency presentation at the shared model boundary, accepts only six-digit hex colors and the curated Font Awesome icon choices, and records rejected values in Admin Panel → Problems.</p></td>
 </tr>
 </table>

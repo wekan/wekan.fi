@@ -8,7 +8,7 @@ const rows = index.match(/<tr>[\s\S]*?<\/tr>/g).filter(row => row.includes('<b><
 assert.equal(rows.length, 1);
 const cells = rows[0].match(/<td\b[^>]*>[\s\S]*?<\/td>/g);
 assert.equal(cells.length, 8);
-assert.equal(cells[0], '<td valign="top">-</td>');
+assert.equal(cells[0], '<td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-rmcq-68x2-3g5j">GHSA-rmcq-68x2-3g5j</a></td>');
 assert.match(cells[1], /fa-tint" style="color: red;"/);
 assert.equal(cells[3], '<td valign="top">2026-10-02</td>');
 // Preserve the original credit and acknowledge the independent GHSA reporter.

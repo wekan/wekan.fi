@@ -11006,6 +11006,9 @@
     }
   },
   "allowUrlPatternsByFile": {
+    "hall-of-fame/webhookbleed/index.html": [
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-35j7\\-h385\\-2q9g"
+    ],
     "releases/stop-builds.sh": [
       "https://github\\.com/\\$repo/actions/runs/\\$id"
     ],
@@ -11023,6 +11026,18 @@
       "https://github\\.com/wekan/wekan/commit/0afb1336db"
     ],
     "hall-of-fame/index.html": [
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-35j7\\-h385\\-2q9g",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-m87f\\-f43w\\-hwmc",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-m8gh\\-2h78\\-f57x",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-mc7c\\-cv99\\-64h7",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-w3qg\\-pf27\\-g68r",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-5q84\\-p3vr\\-f3xv",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-rmcq\\-68x2\\-3g5j",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-966m\\-4qgp\\-j8w4",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-7w85\\-38ph\\-c96v",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-735h\\-p955\\-fwxp",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-2wcc\\-f289\\-3r95",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-pg8p\\-qfrv\\-x4qg",
       "https://github\\.com/thicccat688",
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-p9wj\\-h32w\\-7qv9",
       "https://github\\.com/wekan/wekan/commit/2da2e8e2a298cc4330077d378f6f6c00ed95e01d",
@@ -11112,6 +11127,7 @@
       "https://github\\.com/wekan/wekan/commit/1f368e9c7c"
     ],
     "hall-of-fame/ldapbindbleed/index.html": [
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-m87f\\-f43w\\-hwmc",
       "https://github\\.com/kta1kri",
       "https://github\\.com/wekan/wekan/blob/main/docs/Security/Authentication-Boundary-Audit-2026-09-27\\.md",
       "https://github\\.com/wekan/wekan/commit/679a8b349"
@@ -11134,6 +11150,7 @@
       "https://github\\.com/wekan/wekan/blob/main/docs/Databases/FerretDB/1/Conformance\\.md"
     ],
     "hall-of-fame/adminfieldbleed/index.html": [
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-m8gh\\-2h78\\-f57x",
       "https://github\\.com/Hama1cco",
       "https://github\\.com/wekan/wekan/commit/89a65ee7c",
       "https://github\\.com/wekan/wekan/blob/main/docs/Security/Admin-Only-Custom-Fields-2026-09-28\\.md"
@@ -11194,6 +11211,7 @@
       "https://github\\.com/wekan/wekan/commit/d3095fefd6"
     ],
     "hall-of-fame/zipbombbleed/index.html": [
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-rmcq\\-68x2\\-3g5j",
       "https://github\\.com/xet7",
       "https://github\\.com/wekan/wekan/commit/e7ed71ee2e",
       "https://github\\.com/alham\\-rizvi"
@@ -11320,6 +11338,7 @@
       "https://github\\.com/wekan/wekan/commit/6d3b27aeb6"
     ],
     "hall-of-fame/samlsubjectbleed/index.html": [
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-966m\\-4qgp\\-j8w4",
       "https://github\\.com/alham\\-rizvi",
       "https://github\\.com/wekan/wekan/blob/main/docs/Features/Login-Page/SAML\\.md",
       "https://github\\.com/wekan/wekan/commit/c0c6aa5414fd9fa28cef07ea89908670c424e2e9"
@@ -11427,6 +11446,7 @@
       "https://github\\.com/wekan/wekan/commit/c0ceeff89b5"
     ],
     "hall-of-fame/dependencybleed/index.html": [
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-pg8p\\-qfrv\\-x4qg",
       "https://github\\.com/a1barad1"
     ],
     "hall-of-fame/inviteprofilebleed/index.html": [

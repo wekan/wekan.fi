@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Add 57 missing GHSA identifiers to the Hall of Fame's first column and
+  align the detail pages with the published advisories. Include CVE-2026-52891
+  for the avatar regression documented under WebhookBleed. Thanks to xet7.
+
 - Deploy: restore exact page-scoped GitHub links for DependencyBleed and
   InvitationBoardBleed in the source audit. tests/riskAudit.test.py verifies
   these links are allowed only on their reviewed pages. Thanks to xet7.

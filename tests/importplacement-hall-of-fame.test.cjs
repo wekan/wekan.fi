@@ -22,7 +22,7 @@ for (const [file, star] of [['index.html', 'GoldStar.png'], ['importplacementble
   const cells = rowOf(html);
   // No CVE yet: one has been requested through the GHSA, as for every GHSA, and
   // the cell says so until GitHub assigns it.
-  assert.equal(cells[0], '<td valign="top">CVE requested</td>', file);
+  assert.equal(cells[0], `<td valign="top">CVE requested<br><a href="${URL}">${GHSA}</a></td>`, file);
   assert.equal(cells[3], '<td valign="top">2026-10-29</td>', file);
   assert.equal(cells[4], '<td class="by" valign="top"><b><a href="https://github.com/zachariah-mithani">zachariah-mithani</a></b></td>', file);
   assert.equal(cells[5].split(star).length - 1, 5, `${file}: GHSA with a suggested fix is 5 stars`);
