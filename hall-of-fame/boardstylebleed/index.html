@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / BoardStyleBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>BoardStyleBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">Pending disclosure</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="BoardStyleBleed"><i class="fa fa-picture-o" aria-hidden="true"></i> <i class="fa fa-code" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b>BoardStyleBleed</b></td>
+<td valign="top">2026-12-24</td>
+<td class="by" valign="top"><b><a href="https://github.com/Morro888">Morro888</a></b></td>
+<td class="stars" valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><p>Morro888 submitted a private security advisory with a reproduction and a suggested fix.</p></td>
+<td valign="top"><p>A stored background URL could change the layout of the board list and public board tiles.</p></td>
+</tr>
+</table>
+<h2 class="hof">Details</h2>
+<p>Low severity (CWE-79). A stored background URL could change the layout of the board list and public board tiles.</p>
+<h2>Fix</h2>
+<p>Both views validate the URL and keep it inside a single quoted CSS string.</p>
+<h2>Detection</h2>
+<p>Rendering a stored URL does not identify its author, so viewing a board creates no security event.</p>
+<h2>Verification</h2>
+<p>Tests cover attachment paths, web URLs and rejected CSS delimiters.</p>
+</div></body></html>

@@ -74,6 +74,10 @@ Star methodology: [Audit-Stars.md](Audit-Stars.md).
 | CursorBleed | `fa-database`, `fa-search`, `fa-eye` | database + search + eye | 2 |
 | CustomFieldBleed | `fa-table`, `fa-pencil`, `fa-unlock` | table + pencil + unlock | 2 |
 | DUEBleed | `fa-calendar`, `fa-user`, `fa-eye` | calendar + user + eye | 2 |
+| BoardStyleBleed | `fa-picture-o`, `fa-code` | picture-o + code | 2 |
+| ListDestinationBleed | `fa-list`, `fa-arrow-right` | list + arrow-right | 2 |
+| AssignedDeleteBleed | `fa-user`, `fa-trash` | user + trash | 2 |
+| GroupGrantBleed | `fa-users`, `fa-minus-circle` | users + minus-circle | 2 |
 | SamlReturnBleed | `fa-key`, `fa-reply` | key + reply | 2 |
 | PeopleBleed | `fa-users`, `fa-filter` | users + filter | 2 |
 | DependencyBleed | `fa-link`, `fa-code` | link + code | 2 |
