@@ -431,6 +431,32 @@ class RiskAudit(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'new URL'):
                     r.inspect(self.root, self.policy)
 
+    def test_people_and_saml_reporters_are_limited_to_their_own_pages_and_index(self):
+        policy = json.loads((ROOT/'releases/risk-baseline.json').read_text())
+        self.policy['allowUrlPatternsByFile'] = policy['allowUrlPatternsByFile']
+        for name, reporter, other in [('peoplebleed', 'cybervuln2077', 'kinetics-security'),
+                                      ('samlreturnbleed', 'kinetics-security', 'cybervuln2077')]:
+            url = 'https://github.com/' + reporter
+            for rel in ['hall-of-fame/index.html', f'hall-of-fame/{name}/index.html']:
+                with self.subTest(page=rel, reporter=reporter):
+                    self.assertIn(f'href="{url}"', (ROOT/rel).read_text())
+                    page = self.root/rel
+                    page.parent.mkdir(parents=True, exist_ok=True)
+                    page.write_text(f'<a href="{url}">Reporter</a>')
+                    r.inspect(self.root, self.policy)
+                    rejected = [url + '?report=1', url + '0', url + '/other']
+                    if page.parent.name == name:
+                        rejected.append('https://github.com/' + other)
+                    for link in rejected:
+                        page.write_text(f'<a href="{link}">Unexpected</a>')
+                        with self.assertRaisesRegex(ValueError, 'new URL'):
+                            r.inspect(self.root, self.policy)
+                    page.unlink()
+            self.file.write_text(f'fetch("{url}")')
+            with self.assertRaisesRegex(ValueError, 'main.js: new URL'):
+                r.inspect(self.root, self.policy)
+            self.file.write_text('')
+
     def test_dependencybleed_and_invitationboard_followup_links_are_page_scoped(self):
         policy = json.loads((ROOT/'releases/risk-baseline.json').read_text())
         self.policy['allowUrlPatternsByFile'] = policy['allowUrlPatternsByFile']

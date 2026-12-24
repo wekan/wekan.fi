@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Fix the Pages audit for the PeopleBleed and SamlReturnBleed reporter
+  links. Allow each exact GitHub profile on the Hall of Fame index and
+  its own report page. Thanks to xet7.
+
 - Add SamlReturnBleed to the Hall of Fame and its icon and star audits.
   Thanks to kinetics-security and xet7 !
 
