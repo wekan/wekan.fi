@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add SamlReturnBleed to the Hall of Fame and its icon and star audits.
+  Thanks to kinetics-security and xet7 !
+
 - Add PeopleBleed to the Hall of Fame and its icon and star audits.
   Thanks to cybervuln2077 and xet7 !
 

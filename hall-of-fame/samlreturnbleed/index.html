@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / SamlReturnBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>SamlReturnBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">Pending disclosure</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="SamlReturnBleed"><i class="fa fa-key" aria-hidden="true"></i> <i class="fa fa-reply" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b>SamlReturnBleed</b></td>
+<td valign="top">2026-12-24</td>
+<td class="by" valign="top"><b><a href="https://github.com/kinetics-security">kinetics-security</a></b></td>
+<td class="stars" valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><p>kinetics-security submitted a private security advisory with a reproduction and a suggested fix.</p></td>
+<td valign="top"><p>SAML sign-in needed an additional check that the initiating browser also received the validated sign-in response.</p></td>
+</tr>
+</table>
+<h2 class="hof">Details</h2>
+<p>High severity (CWE-384). This report identified a remaining session fixation risk after the <a href="../samlbrowserbleed/">SamlBrowserBleed</a> fix. It affects deployments that use SAML sign-in.</p>
+<h2>Fix</h2>
+<p>WeKan checks both the initiating tab's verifier and a one-time secret issued after response validation. The same rule applies to the redirect and popup flows.</p>
+<h2>Detection</h2>
+<p>Admin Panel → Problems summarizes rejected exchanges with missing or mismatched return secrets under SamlReturnBleed. The event contains neither credential.</p>
+<h2>Verification</h2>
+<p>Regression tests cover missing and mismatched proofs, concurrent sign-ins, expiration and single use.</p>
+</div></body></html>

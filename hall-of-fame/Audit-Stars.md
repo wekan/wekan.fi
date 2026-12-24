@@ -72,6 +72,7 @@ because they are missing from the public catalogue.
 
 | Entry | Date | Previous | Current | GHSA evidence | Reason / remaining review |
 | --- | --- | ---: | ---: | --- | --- |
+| SamlReturnBleed | 2026-12-24 | - | 5 | Private security advisory | Reproduction and suggested fix submitted through GitHub. |
 | PeopleBleed | 2026-12-24 | - | 5 | Private security advisory | Reproduction and suggested fix submitted through GitHub. |
 | DependencyBleed | 2026-12-21 | - | 3 | Unpublished GHSA submission | Triage report with stored-CSS proof and an explicit suggested fix (hex-color and icon allowlists); it is not yet public, so it remains at 3 until publication. |
 | BounceBleed | 2026-11-22 | - | 5 | [GHSA-7w85-38ph-c96v](https://github.com/wekan/wekan/security/advisories/GHSA-7w85-38ph-c96v) | GHSA with a source-to-sink trace, a proof of concept and a suggested fix, validated against the current code; also filed as GHSA-2wcc-f289-3r95 and GHSA-735h-p955-fwxp, one award. |
