@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add PeopleBleed to the Hall of Fame and its icon and star audits.
+  Thanks to cybervuln2077 and xet7 !
+
 - Add assigned CVEs for ImportPlacementBleed, FollowBleed and TransitBleed.
   Show advisory identifiers in the left column on the remaining Hall of Fame
   detail pages. Thanks to xet7.

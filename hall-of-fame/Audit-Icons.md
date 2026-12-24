@@ -74,6 +74,7 @@ Star methodology: [Audit-Stars.md](Audit-Stars.md).
 | CursorBleed | `fa-database`, `fa-search`, `fa-eye` | database + search + eye | 2 |
 | CustomFieldBleed | `fa-table`, `fa-pencil`, `fa-unlock` | table + pencil + unlock | 2 |
 | DUEBleed | `fa-calendar`, `fa-user`, `fa-eye` | calendar + user + eye | 2 |
+| PeopleBleed | `fa-users`, `fa-filter` | users + filter | 2 |
 | DependencyBleed | `fa-link`, `fa-code` | link + code | 2 |
 | DirectoryGroupBleed | `fa-users` | users | 2 |
 | DirectoryInfoBleed | `fa-address-book`, `fa-sign-in` | address book + sign in | 2 |
