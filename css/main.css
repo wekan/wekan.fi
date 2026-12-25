@@ -6,7 +6,7 @@ body {
 }
 
 .left {
-  text-align: left;
+  text-align: start;
 }
 
 a {
@@ -95,7 +95,7 @@ nav a {
 
 .action-buttons .button .version-number {
   display: inline-block;
-  margin-left: 4px;
+  margin-inline-start: 4px;
   font-size: 0.7em;
 }
 
@@ -133,7 +133,7 @@ nav a {
 
 .hof table {
   border-collapse: collapse;
-  margin-left: 5%;
+  margin-inline-start: 5%;
   width: 90%;
   color: #000;
   background-color: #fff;
@@ -183,7 +183,7 @@ tr:hover {background-color: #ddd;}
 .hof th {
     padding-top: 12px;
     padding-bottom: 12px;
-    text-align: left;
+    text-align: start;
     background-color: #4CAF50;
     color: white;
 }
@@ -191,21 +191,21 @@ tr:hover {background-color: #ddd;}
 /* Hall of Fame: every page under hall-of-fame/ has <body class="hall-of-fame">.
    What is above the CVE table - the trophy, the buttons, the title and the
    introduction - stays centered like the rest of the site; the table and
-   everything below it is left aligned, with each cell's content at its top.
+   everything below it is aligned to the reading start, with each cell's content at its top.
    Spelled out rather than inherited: body's text-align: center reaches table
    cells only in standards mode, so the 31 pages with <!DOCTYPE html>
    (ImportPlacementBleed among them) had centered cells and the others did not.
-   A page with no table is left aligned from below its title. */
+   A page with no table is aligned to the reading start from below its title. */
 body.hall-of-fame table,
 body.hall-of-fame table ~ *,
 body.hall-of-fame > .hof ~ *,
 body.hall-of-fame .hof:not(:has(table)) > h1 ~ * {
-  text-align: left;
+  text-align: start;
 }
 
 body.hall-of-fame th,
 body.hall-of-fame td {
-  text-align: left;
+  text-align: start;
   vertical-align: top;
 }
 

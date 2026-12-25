@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Mirror navigation, columns, lists and tables for right-to-left WeKan
+  locales while keeping code left-to-right. Thanks to xet7.
+
 - Build and test every branch push. Queue consecutive main builds and
   publish their successful artifacts to GitHub Pages. Thanks to xet7.
 

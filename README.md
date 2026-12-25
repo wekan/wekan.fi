@@ -34,7 +34,11 @@ supported non-English preference. Missing entries and failed requests leave
 the original text in place. Code, link destinations and form values stay
 unchanged. The versioned Redoc archive and blog redirect are independent.
 
-WeKan's `imports/i18n/data/` is the source for every translation, including
+When the selected locale has WeKan's RTL flag, the browser sets the document
+direction to right-to-left after loading its dictionary. The navigation,
+columns, lists and tables follow that direction. Code remains left-to-right.
+
+WeKan's `imports/i18n/data/` and `imports/i18n/docs/` supply translations, including
 the website-only `wekan-fi-*` keys. Edit and commit translations in WeKan.
 Release All copies the complete catalogs to `i18n/data/` and regenerates
 `i18n/locales.json` from WeKan's language registry before publishing the

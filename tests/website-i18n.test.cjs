@@ -9,6 +9,8 @@ const script = new vm.Script(read('i18n/translate.js'));
 
 async function render(languages, fetchResult, pathname = '/', texts) {
   const requests = [];
+  const root = {lang: 'en'};
+  const code = {hasAttribute: () => false};
   const label = {
     closest: () => null,
     getAttribute(name) { return name === 'title' ? 'Cards' : null; },
@@ -24,8 +26,9 @@ async function render(languages, fetchResult, pathname = '/', texts) {
     navigator: {languages, language: 'fi-FI'},
     NodeFilter: {SHOW_TEXT: 4},
     document: {
+      documentElement: root,
       createTreeWalker: () => ({nextNode: () => nodes[i++]}),
-      querySelectorAll: () => [label],
+      querySelectorAll: selector => selector.startsWith('pre,') ? [code] : [label],
     },
     fetch: async url => {
       requests.push(url);
@@ -33,7 +36,7 @@ async function render(languages, fetchResult, pathname = '/', texts) {
       return {ok: true, json: () => JSON.parse(read(url.slice(1)))};
     },
   });
-  return {requests, nodes, label};
+  return {requests, nodes, label, root, code};
 }
 
 test('the site and a nested guide are English before JavaScript runs', () => {
@@ -63,7 +66,7 @@ test('regional catalogs, browser fallback and RTL metadata', async () => {
   assert.equal((await render(['ja'])).nodes[4].data, 'インストール');
   assert.equal((await render(['sw'])).nodes[4].data, 'Sakinisha');
   const {nodes} = await render(['ar']);
-  assert.equal(nodes[0].parentElement.dir, 'rtl');
+  assert.equal(nodes[0].parentElement.lang, 'ar');
   assert.equal(nodes[5].parentElement.dir, undefined);
 });
 
@@ -100,4 +103,20 @@ test('documentation uses page-specific meanings, shared headings and English cod
     const page = await render([locale], null, cards, ['How to import', 'Status']);
     assert.equal(page.nodes[0].data, heading);
   }
+});
+
+test('the document follows the WeKan RTL flag while code stays left-to-right', async () => {
+  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
+  for (const [tag, [, rtl]] of Object.entries(locales)) {
+    if (!rtl) continue;
+    const {root, code} = await render([tag]);
+    assert.deepEqual(root, {lang: tag, dir: 'rtl'}, tag);
+    assert.equal(code.dir, 'ltr', tag);
+  }
+  assert.equal((await render(['ar-SA'])).root.dir, 'rtl');
+  for (const result of [await render(['en', 'ar']), await render(['fi', 'ar']),
+    await render(['he'], () => ({ok: false}))]) {
+    assert.equal(result.root.dir, undefined);
+  }
+  assert.doesNotMatch(read('docs/index.html'), /<html[^>]+dir="rtl"/);
 });

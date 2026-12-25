@@ -60,7 +60,7 @@ test('every Hall of Fame page has the hall-of-fame body class the alignment hang
   }
 });
 
-test('css: the table and what is below it are left aligned, each cell top aligned', () => {
+test('css: the table and what is below it follow the reading direction, each cell top aligned', () => {
   const css = fs.readFileSync(path.join(site, 'css/main.css'), 'utf8');
   const block = sel => {
     const at = css.indexOf(sel);
@@ -69,15 +69,15 @@ test('css: the table and what is below it are left aligned, each cell top aligne
   };
   for (const sel of ['body.hall-of-fame table,', 'body.hall-of-fame table ~ *,',
     'body.hall-of-fame > .hof ~ *,', 'body.hall-of-fame .hof:not(:has(table)) > h1 ~ *']) {
-    assert.match(block(sel), /text-align: left;/, sel);
+    assert.match(block(sel), /text-align: start;/, sel);
   }
   const cells = block('body.hall-of-fame th,');
   assert.match(cells, /body\.hall-of-fame td \{/);
-  assert.match(cells, /text-align: left;/);
+  assert.match(cells, /text-align: start;/);
   assert.match(cells, /vertical-align: top;/);
   // Negative: what is above the table keeps the site's centering - no rule
   // left-aligns the whole Hall of Fame body or every .hof descendant.
-  assert.doesNotMatch(css, /body\.hall-of-fame\s*\{[^}]*text-align: left/);
+  assert.doesNotMatch(css, /body\.hall-of-fame\s*\{[^}]*text-align: start/);
   assert.doesNotMatch(css, /body\.hall-of-fame \.hof\s*(?:,|\{)/);
 });
 

@@ -27,6 +27,15 @@
     return; // Offline or invalid catalog. Keep the original page intact.
   }
 
+  // Mirror the whole layout only after the selected catalog has loaded.
+  if (rtl) {
+    document.documentElement.dir = 'rtl';
+    document.documentElement.lang = tag;
+    for (const element of document.querySelectorAll('pre,code,kbd,samp,input[type="url"],input[type="email"]')) {
+      if (!element.hasAttribute('dir')) element.dir = 'ltr';
+    }
+  }
+
   const page = globalThis.location?.pathname?.replace(/index\.html$/, '');
   const docs = page?.startsWith('/docs/') ? dictionary.__docs : undefined;
   const sources = [docs?.[page], docs?.['*'], dictionary].filter(Boolean);
@@ -49,12 +58,7 @@
     const value = translate(node.data);
     if (!value) continue;
     node.data = value;
-    // Most pages mix translated labels with English documentation. Keep
-    // language and writing direction local to translated elements.
-    if (!parent.childElementCount) {
-      parent.lang = tag;
-      if (rtl) parent.dir = 'rtl';
-    }
+    if (!parent.childElementCount) parent.lang = tag;
   }
   for (const element of document.querySelectorAll('[title],[alt],[aria-label],[placeholder]')) {
     if (element.closest(skip)) continue;
