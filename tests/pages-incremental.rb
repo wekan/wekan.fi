@@ -1,0 +1,34 @@
+# Exercise the real builder in a small standalone site, without the API archive.
+require "tmpdir"
+require "fileutils"
+require "open3"
+
+root = File.expand_path("..", __dir__)
+Dir.mktmpdir("pages-test-") do |dir|
+  Dir.chdir(dir) do
+    FileUtils.cp(%w[Gemfile.lock _config.yml CNAME LICENSE].map { |f| File.join(root, f) }, ".")
+    FileUtils.cp_r(File.join(root, "_layouts"), ".")
+    FileUtils.mkdir_p(%w[api blog css donated featured font-awesome hall-of-fame standard-for-public-code store docs/Group])
+    File.write("docs/index.md", "---\ntitle: Docs\n---\n\n## Overview\n")
+    File.write("docs/README.md", "[Guide](Group/Guide.md#test)")
+    file = "docs/Group/Guide.md"
+    File.write(file, "# Test\n\nOriginal")
+    build = lambda do |count, pages|
+      output, status = Open3.capture2e(RbConfig.ruby, File.join(root, "releases/build-pages.rb"))
+      abort output unless status.success? && output.include?("Converted #{count} Markdown files, rendered #{pages} pages,")
+    end
+    build.call(3, 3)
+    build.call(0, 0)
+    File.write(file, "# Test\n\nUpdated")
+    build.call(1, 1)
+    abort "Stale page" unless File.read("_site/docs/Group/Guide/index.html").include?("Updated")
+    abort "Missing link" unless File.read("_site/docs/index.html").include?("/docs/Group/Guide/#test")
+    File.rename(file, "docs/Group/Renamed.md")
+    build.call(1, 3)
+    abort "Deleted page retained" if File.exist?("_site/docs/Group/Guide")
+    abort "Stale index" unless File.read("_site/docs/Group/index.html").include?("/docs/Group/Renamed/")
+    File.open("_layouts/default.html", "a") { |f| f.puts "<!-- updated -->" }
+    build.call(0, 3)
+  end
+end
+puts "Incremental builds, updated navigation, deleted URLs and layout changes passed."

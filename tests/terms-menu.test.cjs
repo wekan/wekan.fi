@@ -6,11 +6,12 @@ const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 
-const root = path.resolve(__dirname, '..');
+const root = path.resolve(__dirname, '..', '_site');
 const read = rel => fs.readFileSync(path.join(root, rel), 'utf8');
 function pages(dir = '.') {
   const out = [];
   for (const e of fs.readdirSync(path.join(root, dir), { withFileTypes: true })) {
+    if (dir === 'docs' && e.isDirectory()) continue; // Imported guides have their own tests.
     if (e.name === '.git' || e.name === 'node_modules') continue;
     const rel = path.join(dir, e.name);
     if (e.isDirectory()) out.push(...pages(rel));
@@ -83,7 +84,7 @@ assert.doesNotMatch(terms, /<div class="footer">/);
 // the text is all still there
 for (const heading of ['1. Overview and Open Source License', '2. Services and Commercial Support', '3. User Responsibilities',
   '4. Disclaimer of Warranties', '5. Limitation of Liability', '6. Privacy Policy', '7. Changes to Terms', '8. Contact Information']) {
-  assert.ok(terms.includes(`<h2>${heading}</h2>`), `${heading} is missing`);
+  assert.ok(terms.includes(`>${heading}</h2>`), `${heading} is missing`);
 }
 assert.match(terms, /<strong>Last updated:<\/strong> November 2026/);
 // the name is written WeKan everywhere on the page, in text and comments, never Wekan or WEKAN
@@ -95,7 +96,7 @@ assert.ok((visible.match(/\bWeKan\b/g) || []).length >= 8, 'WeKan appears in the
 // relative, not https://wekan.fi/terms/: the release audit flags every new absolute URL in a page, and the
 // menu links are relative too
 assert.match(read('docs/index.html'), /href="\.\.\/terms\/">Terms of Service<\/a>\n\s*<a class="btn btn-link" href="https:\/\/wekan\.fi\/privacy\/">/);
-assert.match(read('saas/index.html'), /<h2>Terms of Service<\/h2>\s*<p><a class="btn btn-link" href="\.\.\/terms\/">Terms of Service<\/a><\/p>[\s\S]*<h2>Privacy Policy<\/h2>/);
+assert.match(read('saas/index.html'), /<h2[^>]*>Terms of Service<\/h2>\s*<p><a href="\.\.\/terms\/" class="btn btn-link">Terms of Service<\/a><\/p>[\s\S]*<h2[^>]*>Privacy Policy<\/h2>/);
 assert.match(read('app/index.html'), /href="\.\.\/terms\/">Terms of Service<\/a><\/p>\n\s*<p><a href="https:\/\/wekan\.fi\/privacy">/);
 // and no page carries an absolute /terms/ URL that the audit would have to be told about
 for (const page of pages()) assert.doesNotMatch(read(page), /https:\/\/wekan\.fi\/terms/, `${page}: absolute Terms URL`);

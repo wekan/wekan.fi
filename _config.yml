@@ -1,0 +1,7 @@
+markdown: kramdown
+disable_disk_cache: true
+kramdown:
+  input: GFM
+  hard_wrap: false
+  syntax_highlighter: null
+  smart_quotes: ["apos", "apos", "quot", "quot"]

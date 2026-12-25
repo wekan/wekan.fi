@@ -8,10 +8,11 @@ const fs = require('node:fs');
 const path = require('node:path');
 const assert = require('node:assert/strict');
 
-const root = path.resolve(__dirname, '..');
+const root = path.resolve(__dirname, '..', '_site');
 function pages(dir = '.') {
   const out = [];
   for (const e of fs.readdirSync(path.join(root, dir), { withFileTypes: true })) {
+    if (dir === 'docs' && e.isDirectory()) continue; // Imported guides have their own tests.
     if (e.name === '.git' || e.name === 'node_modules') continue;
     const rel = path.join(dir, e.name);
     if (e.isDirectory()) out.push(...pages(rel));
@@ -40,7 +41,7 @@ let checked = 0;
 for (const page of pages()) {
   const html = fs.readFileSync(path.join(root, page), 'utf8');
   checked += 1;
-  const text = visibleText(html);
+  const text = visibleText(page === 'docs/index.html' ? html.split('<!-- WeKan README -->')[0] : html);
   for (const re of [CAP, LOW]) {
     for (const m of text.matchAll(re)) found.push(`${page}: "${text.slice(Math.max(0, m.index - 25), m.index + 30).replace(/\s+/g, ' ')}"`);
   }

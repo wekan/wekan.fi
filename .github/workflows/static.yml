@@ -48,11 +48,30 @@ jobs:
           echo "deploy=$deploy" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@v5
         if: steps.plan.outputs.deploy == 'true'
+      - uses: ruby/setup-ruby@v1
+        if: steps.plan.outputs.deploy == 'true'
+        with:
+          ruby-version: '4.0'
+          bundler-cache: true
+      - uses: actions/cache@v4
+        if: steps.plan.outputs.deploy == 'true'
+        with:
+          path: .pages-cache
+          key: pages-v1-${{ github.sha }}
+          restore-keys: |
+            pages-v1-
+      - name: Build Markdown pages and check navigation
+        if: steps.plan.outputs.deploy == 'true'
+        run: |
+          bundle exec ruby releases/build-pages.rb
+          bundle exec ruby tests/pages.rb
+          bundle exec ruby tests/pages-incremental.rb
+          node tests/terms-menu.test.cjs
       - uses: actions/upload-pages-artifact@v3
         if: steps.plan.outputs.deploy == 'true'
         with:
           name: github-pages-${{ github.run_attempt }}
-          path: '.'
+          path: _site
       # The artifact list is read half a second after the upload finalized,
       # and GitHub can still answer "Found 0 artifact(s)" (run 45882142858,
       # v13.34: uploaded as github-pages-1, then "No artifacts named

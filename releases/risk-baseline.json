@@ -9041,7 +9041,7 @@
       ],
       "keywords": {}
     },
-    "app/index.html": {
+    "app/index.md": {
       "sha256": "7f53a06ac84f8bfa685fa05267e81557f18041d006b910660bce57bd16e19e18",
       "urls": [
         "https://boards.wekan.team",
@@ -9073,7 +9073,7 @@
       ],
       "keywords": {}
     },
-    "awards/index.html": {
+    "awards/index.md": {
       "sha256": "845ff6555899a07b7382470e9d2086b537761cc229b7dacfebd438572b1fed91",
       "urls": [
         "https://github.com/wekan/wekan",
@@ -9106,7 +9106,7 @@
       "urls": [],
       "keywords": {}
     },
-    "commercial-support/index.html": {
+    "commercial-support/index.md": {
       "sha256": "f6402173148c628a589eb1d7132b96357144a7a0d071c6f7fbc729d57947cf01",
       "urls": [
         "https://blog.wekan.fi/2020/06/maximum-transparency/",
@@ -10657,7 +10657,7 @@
       ],
       "keywords": {}
     },
-    "index.html": {
+    "index.md": {
       "sha256": "c3bae7d0c9d00d71571593e200a00b837e2a6ebd6507f09824aaeb1dd72054e9",
       "urls": [
         "http://www.w3.org/2000/svg",
@@ -10675,7 +10675,7 @@
       ],
       "keywords": {}
     },
-    "install/index.html": {
+    "install/index.md": {
       "sha256": "2b0a33a7ee2559e981f171fdd6d478639fda87a43b3d4c2abbeb75bfbe74a4ba",
       "urls": [
         "http://YOUR-IP-ADDRESS",
@@ -10729,7 +10729,7 @@
       ],
       "keywords": {}
     },
-    "privacy/index.html": {
+    "privacy/index.md": {
       "sha256": "244700a35f79325bd620cca46e3ce07cbfd1413a4a9c22d298cc0673ef0acc21",
       "urls": [
         "https://github.com/wekan/wekan",
@@ -10759,7 +10759,7 @@
       "urls": [],
       "keywords": {}
     },
-    "saas/index.html": {
+    "saas/index.md": {
       "sha256": "d0168ffb58b5e5b34692508b657c543fb24b758e566a5796d4241a3da9d7387b",
       "urls": [
         "https://app.transifex.com/wekan/wekan",
@@ -10795,7 +10795,7 @@
       ],
       "keywords": {}
     },
-    "sponsor/index.html": {
+    "sponsor/index.md": {
       "sha256": "841b43c64c6cf6352161787c38c1960b63c6c30acda1da4be7ead6976f5b9709",
       "urls": [
         "https://github.com/wekan/wekan",
@@ -10805,7 +10805,7 @@
       ],
       "keywords": {}
     },
-    "sponsors/index.html": {
+    "sponsors/index.md": {
       "sha256": "4dc355932276dea4787827a212cc9439b6c8a575c554d7e7c62babfe2b4a57ee",
       "urls": [
         "https://about.gitlab.com/solutions/open-source/",
@@ -10927,7 +10927,7 @@
       ],
       "keywords": {}
     },
-    "status/index.html": {
+    "status/index.md": {
       "sha256": "dffdc58c6782e37c01da011313e5c22bb47c54d114817698323b04cd62866e0c",
       "urls": [
         "https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license",
@@ -10954,7 +10954,7 @@
       ],
       "keywords": {}
     },
-    "success/index.html": {
+    "success/index.md": {
       "sha256": "494a81562d4c1ef309efbfab6bf446e749c258250bca73a2218a0125c11d54e4",
       "urls": [
         "https://apps.sandstorm.org/app/m86q05rdvj14yvn78ghaxynqz7u2svw6rnttptxx49g1785cdv1h",
@@ -10971,7 +10971,7 @@
       ],
       "keywords": {}
     },
-    "upgrade/index.html": {
+    "upgrade/index.md": {
       "sha256": "3691ba2c4f9ef994244c9d7abe44896f9db90ba04df3ac4b7521d6cfde1ee74f",
       "urls": [
         "https://github.com/sandstorm-org/tempest",
@@ -11168,7 +11168,7 @@
       "https://github\\.com/wekan/wekan/commit/c3caf87a1",
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-f246\\-3x88\\-w3w3"
     ],
-    "install/index.html": [
+    "install/index.md": [
       "https://nodejs\\.org/dist/v26\\.\\d+\\.\\d+/",
       "https://unofficial-builds\\.nodejs\\.org/download/release/v26\\.\\d+\\.\\d+/",
       "https://github\\.com/wekan/wekan/blob/main/docs/Databases/Supported\\.md",
@@ -11371,7 +11371,7 @@
     "standard-for-public-code/index.html": [
       "https://github\\.com/wekan/wekan/blob/main/docs/Databases/Supported\\.md"
     ],
-    "upgrade/index.html": [
+    "upgrade/index.md": [
       "https://github\\.com/wekan/wekan/blob/main/docs/Databases/Supported\\.md",
       "https://github\\.com/wekan/wekan/tree/main/docs/Platforms/FOSS/Container/Sandstorm"
     ],

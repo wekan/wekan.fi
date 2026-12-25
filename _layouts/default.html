@@ -1,0 +1,86 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>{{ title | escape }}</title>
+
+    <link rel="icon" href="{{ up }}wekan-favicon.png">
+    <link rel="shortcut icon" href="{{ up }}wekan-favicon.png">
+    <link rel="apple-touch-icon" href="{{ up }}wekan-favicon.png">
+    <link rel="mask-icon" href="{{ up }}wekan-150.svg">
+    <link rel="alternate" type="application/atom+xml" title="RSS Feed for WeKan ChangeLog" href="https://github.com/wekan/wekan/releases.atom" />
+
+
+    <!-- Bootstrap framework -->
+    <link rel="stylesheet" href="{{ up }}css/bootstrap.min.css" />
+
+
+    <!-- Use same styles as WeKan board -->
+    <style>
+        body {
+            font: 16px Roboto,Poppins,Helvetica Neue,Arial,Helvetica,sans-serif;
+            background: #dedede;
+        }
+
+        p {
+            font: 14px Roboto,Poppins,Helvetica Neue,Arial,Helvetica,sans-serif;
+        }
+
+        .wekan-light-blue {
+            background: #2980b9;
+        }
+
+        .wekan-dark-blue {
+            background: #2573a7;
+        }
+
+        .wekan-grey {
+            background: #dedede;
+        }
+
+
+    </style>
+    {% if docs %}<link rel="stylesheet" href="/css/docs.css">{% endif %}
+</head>
+<body>
+
+<a name="home"></a>
+<div class="container-fluid wekan-dark-blue">
+    <header class="container mb-auto site-header py-1">
+        <div class="row">
+            <div class="col-lg-6 col-sm-12">
+                <div class="mb-3 mt-3">
+                    <a class="navbar-brand" href="/"><img src="/wekan-logo.png" alt="WeKan ®" height="100px" border="1" />&nbsp;</a>
+                </div>
+            </div>
+            <div class="col-lg-6 col-sm-12 text-end">
+{{ menu }}
+            </div>
+        </div>
+    </header>
+</div>
+
+{% unless home %}<div class="container-fluid bg-white">
+    <div class="container px-4 py-5">{% endunless %}
+{{ content }}
+{% unless home %}    </div>
+</div>{% endunless %}
+
+<div class="container-fluid wekan-dark-blue">
+    <div class="container px-4 py-5">
+        <div class="row">
+            <div class="col-12 text-white">
+                <a href="https://wekan.fi/WeKan-Trademark.pdf" class="text-white">Registered trademark in Finland</a>.
+                Other countries usually honor trademarks of one country.
+                <a href="/docs/FAQ/Hall-of-Shame/" class="text-white">Hall of Shame of fake non-WeKan companies</a>.
+                <br /><br />
+                WeKan is MIT License (MIT)
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>

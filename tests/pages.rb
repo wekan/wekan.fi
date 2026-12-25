@@ -1,0 +1,35 @@
+# Integration checks on the actual Pages artifact, including Linux path case.
+require "nokogiri"
+require "set"
+require "uri"
+
+files = Dir["_site/**/*"].select { |path| File.file?(path) }.to_set
+abort "Source leaked into Pages" if files.any? { |file| file.start_with?("_site/docs/") && file.end_with?(".md") }
+pages = files.grep(%r{\A_site/docs/(?:.*/)?index.html\z})
+abort "Incomplete documentation" if pages.size < Dir["docs/**/*.md"].size - 1
+pages.each do |path|
+  page = Nokogiri::HTML5(File.read(path))
+  abort "Missing theme on #{path}" unless page.at_css("header [aria-current]")&.text == "Docs" &&
+    page.at_css('link[href$="css/bootstrap.min.css"]') && page.at_css("article > nav.docs-index")
+  page.css('a[href^="/docs/"], img[src^="/docs/"]').each do |node|
+    url = (node["href"] || node["src"]).split(/[?#]/).first
+    file = "_site" + URI::DEFAULT_PARSER.unescape(url)
+    file += "index.html" if file.end_with?("/")
+    abort "#{path} links to missing #{file}" unless files.include?(file)
+  end
+end
+
+def check(path, *needles)
+  html = File.read("_site/#{path}index.html")
+  needles.each { |needle| abort "#{path} missing #{needle}" unless html.include?(needle) }
+end
+
+check("docs/", 'href="/docs/Features/Features/"', 'id="spreadsheet-vs-kanban"', 'src="/docs/wekan-logo.svg"')
+check("docs/Features/Features/", 'href="/docs/Features/Board-Sidebar/Board-Settings/"', 'href="#shared-topics"', "<table>")
+check("docs/Features/Cards/Subtasks/", "A subtask is a card", 'src="/docs/Features/Cards/Subtasks/subtask-workaround-part1.png"', 'href="/docs/Features/Cards/Subtasks/files/"')
+check("docs/Features/Cards/Subtasks/files/", 'href="/docs/Features/Cards/Subtasks/subtask-workaround-part1.png"')
+check("install/", '<pre id="version-info">WeKan ', '<span class="version-number">')
+check("commercial-support/", "paypal.HostedButtons", "paypal.com/sdk/js")
+check("hall-of-fame/", "Hall of Fame")
+check("api/", "WeKan API")
+puts "Checked #{pages.size} documentation pages and local links."

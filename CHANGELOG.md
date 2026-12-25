@@ -1,5 +1,10 @@
 # Upcoming wekan.fi release
 
+- Build the main website and English WeKan guides from Markdown in
+  GitHub Actions. Reuse unchanged pages and publish the complete site
+  with the existing theme, menu indexes and directory URLs under
+  [Docs](https://wekan.fi/docs/). Thanks to xet7.
+
 - Fix the Pages audit for the PeopleBleed and SamlReturnBleed reporter
   links. Allow each exact GitHub profile on the Hall of Fame index and
   its own report page. Thanks to xet7.

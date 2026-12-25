@@ -13,7 +13,7 @@ from pathlib import Path
 import re
 import sys
 
-SKIP = {'.git', '.tools', '_tools', '_patches', '_build', '.build', 'node_modules',
+SKIP = {'_site', '.pages-cache', '.jekyll-cache', '.bundle', '.git', '.tools', '_tools', '_patches', '_build', '.build', 'node_modules',
         '__pycache__', 'out', 'dist', 'coverage', 'test', 'tests', '__tests__',
         'fixtures', '__fixtures__', 'testdata', 'docs', 'old-CHANGELOG'}
 EXTENSIONS = {'.js', '.mjs', '.cjs', '.ts', '.tsx', '.jsx', '.go', '.py', '.sh',
@@ -42,7 +42,7 @@ def collect(root, policy):
     excluded = policy.get('exclude', [])
     def visit(path):
         rel = path.relative_to(root).as_posix()
-        if any(rel == x or rel.startswith(x + '/') for x in excluded):
+        if rel == 'vendor/bundle' or any(rel == x or rel.startswith(x + '/') for x in excluded):
             return
         if path.is_symlink():
             # Never follow links outside the inspected tree.
@@ -51,7 +51,7 @@ def collect(root, policy):
             for child in sorted(path.iterdir()):
                 if child.name not in SKIP or (path != root and child.name in {'out', 'dist', '_build', '.build'}):
                     visit(child)
-        elif path.is_file() and (path.suffix in EXTENSIONS or path.name in {
+        elif path.is_file() and (path.suffix in EXTENSIONS or path.name == 'index.md' or path.name in {
                 'go.mod', 'go.sum', 'go.work', 'Cargo.toml', 'Cargo.lock',
                 'requirements.txt', '.npmrc', 'packages', 'versions', 'release'}):
             if path.name.endswith(('_test.go', '.test.js', '.test.ts', '.spec.ts')):
