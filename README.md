@@ -69,6 +69,9 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory _site
 ```
 
 Open <http://127.0.0.1:8000/docs/>. The builder replaces `_site/` each run.
+Each branch push builds and checks the website at the pushed tip. Only
+`main` publishes to GitHub Pages. Consecutive main builds share a queue.
+
 GitHub Actions restores `.pages-cache/` across commits and uploads only
 `_site/` to Pages. The cache stores Markdown conversions and finished pages
 separately. A source change invalidates its conversion. Changes to the

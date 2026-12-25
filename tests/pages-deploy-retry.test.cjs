@@ -34,3 +34,19 @@ test('negative: the retry cannot hide a failed deploy, and a good deploy is not 
   assert.match(retry, /steps\.plan\.outputs\.deploy == 'true'/, 'no deploy when the plan skips it');
   assert.match(wf, /url: \$\{\{ steps\.deployment\.outputs\.page_url \|\| steps\.deployment_retry\.outputs\.page_url \}\}/);
 });
+
+test('all branch pushes build and only successful main builds can publish', () => {
+  const [before, deploy] = wf.split('\n  deploy:\n');
+  assert.match(before, /push:\n    branches: \['\*\*'\]/);
+  assert.doesNotMatch(before, /paths(-ignore)?:|pages: write|contents: write/);
+  assert.match(before, /queue: max/);
+  assert.match(before, /build:[\s\S]*bundle exec ruby releases\/build-pages.rb/);
+  assert.match(before, /upload-pages-artifact@v\d+\n +if: github.ref == 'refs\/heads\/main'/);
+  assert.match(deploy, /needs: build\n +if: github.ref == 'refs\/heads\/main'/);
+  assert.match(deploy, /name: github-pages/);
+});
+
+test('retrying only the deploy job reuses the successful build artifact', () => {
+  assert.ok(wf.includes('artifact: ${{ env.PAGES_ARTIFACT }}'));
+  assert.ok(wf.includes('PAGES_ARTIFACT: ${{ needs.build.outputs.artifact }}'));
+});

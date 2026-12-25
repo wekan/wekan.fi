@@ -1,7 +1,7 @@
 name: Deploy static content to Pages
 on:
   push:
-    branches: [main]
+    branches: ['**']
   workflow_dispatch:
   workflow_call:
     inputs:
@@ -12,23 +12,65 @@ on:
         type: boolean
         default: false
 permissions:
-  contents: write
-  deployments: read
-  pages: write
-  id-token: write
+  contents: read
+# Keep consecutive main builds in order. Other branches build independently.
 concurrency:
-  group: pages
-  cancel-in-progress: false
+  group: ${{ github.ref == 'refs/heads/main' && 'pages' || github.run_id }}
+  queue: max
 jobs:
+  build:
+    env:
+      PAGES_ARTIFACT: github-pages-${{ github.run_attempt }}
+    outputs:
+      artifact: ${{ env.PAGES_ARTIFACT }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check dependency risk indicators
+        run: python3 releases/remote-release.py --audit
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '4.0'
+          bundler-cache: true
+      - uses: actions/cache@v4
+        with:
+          path: .pages-cache
+          key: pages-v1-${{ github.sha }}
+          restore-keys: |
+            pages-v1-
+      - name: Build Markdown pages and check navigation
+        run: |
+          bundle exec ruby releases/build-pages.rb
+          bundle exec ruby tests/pages.rb
+          bundle exec ruby tests/pages-incremental.rb
+          node tests/terms-menu.test.cjs
+          node --test tests/website-i18n.test.cjs tests/pages-deploy-retry.test.cjs
+      - uses: actions/upload-pages-artifact@v3
+        if: github.ref == 'refs/heads/main'
+        with:
+          name: ${{ env.PAGES_ARTIFACT }}
+          path: _site
+
   deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    env:
+      PAGES_ARTIFACT: ${{ needs.build.outputs.artifact }}
+    permissions:
+      contents: write
+      deployments: read
+      pages: write
+      id-token: write
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url || steps.deployment_retry.outputs.page_url }}
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check dependency risk indicators
-        run: python3 releases/remote-release.py --audit
+        with:
+          persist-credentials: false
       - name: Check whether this commit is already deployed
         id: plan
         env:
@@ -48,31 +90,6 @@ jobs:
           echo "deploy=$deploy" >> "$GITHUB_OUTPUT"
       - uses: actions/configure-pages@v5
         if: steps.plan.outputs.deploy == 'true'
-      - uses: ruby/setup-ruby@v1
-        if: steps.plan.outputs.deploy == 'true'
-        with:
-          ruby-version: '4.0'
-          bundler-cache: true
-      - uses: actions/cache@v4
-        if: steps.plan.outputs.deploy == 'true'
-        with:
-          path: .pages-cache
-          key: pages-v1-${{ github.sha }}
-          restore-keys: |
-            pages-v1-
-      - name: Build Markdown pages and check navigation
-        if: steps.plan.outputs.deploy == 'true'
-        run: |
-          bundle exec ruby releases/build-pages.rb
-          bundle exec ruby tests/pages.rb
-          bundle exec ruby tests/pages-incremental.rb
-          node tests/terms-menu.test.cjs
-          node --test tests/website-i18n.test.cjs
-      - uses: actions/upload-pages-artifact@v3
-        if: steps.plan.outputs.deploy == 'true'
-        with:
-          name: github-pages-${{ github.run_attempt }}
-          path: _site
       # The artifact list is read half a second after the upload finalized,
       # and GitHub can still answer "Found 0 artifact(s)" (run 45882142858,
       # v13.34: uploaded as github-pages-1, then "No artifacts named
@@ -83,7 +100,7 @@ jobs:
         id: deployment
         continue-on-error: true
         with:
-          artifact_name: github-pages-${{ github.run_attempt }}
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
       - name: Wait for the artifact to be listed
         if: steps.plan.outputs.deploy == 'true' && steps.deployment.outcome == 'failure'
         run: sleep 60
@@ -91,7 +108,7 @@ jobs:
         if: steps.plan.outputs.deploy == 'true' && steps.deployment.outcome == 'failure'
         id: deployment_retry
         with:
-          artifact_name: github-pages-${{ github.run_attempt }}
+          artifact_name: ${{ env.PAGES_ARTIFACT }}
       - name: Record completed website release
         if: inputs.version != ''
         env:

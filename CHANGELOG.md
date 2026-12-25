@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Build and test every branch push. Queue consecutive main builds and
+  publish their successful artifacts to GitHub Pages. Thanks to xet7.
+
 - Translate recurring guide headings, import and export instructions and
   Finnish documentation using page-specific meanings from WeKan. Thanks to xet7.
 
