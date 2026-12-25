@@ -123,7 +123,7 @@ python3 api.py removerule BOARDID RULEID
 ```
 
 See [Features / Rules](../Rules/README.md) for the full list of trigger
-`activityType`s and action `actionType`s, scheduled rules, buttons, the visual
+`activityType` values and action `actionType` values, scheduled rules, buttons, the visual
 Workflow view, and Trello/Jira import.
 
 ## Pictures

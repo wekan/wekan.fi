@@ -144,3 +144,51 @@ test('feature index exposes each sidebar term as a separate translated link', as
     }
   }
 });
+
+test('IFTTT instructions, table entries and titles follow the browser language', async () => {
+  const page = '/docs/Features/Rules/IFTTT/';
+  const html = read(page.slice(1) + 'index.html');
+  const title = 'IFTTT / Rules (Automation)';
+  const example = 'Rule 1: When a card is added to the board -> Add label yellow';
+  const labels = [title, title + ' · WeKan Docs', 'add a rule', example, 'add a rule'];
+  assert.ok(html.includes('<title>' + labels[1] + '</title>'));
+  assert.ok(html.includes('<td>add a rule</td>'));
+  assert.ok(html.includes('alt="Navigation menu for the rule dialog"'));
+  for (const [locale, add] of [['fi-FI', 'Lisää sääntö'], ['sv', 'Lägg till en regel'],
+    ['fr', 'Ajouter une règle'], ['de', 'Regel hinzufügen'], ['es', 'Añadir una regla']]) {
+    const {nodes} = await render([locale], null, page + 'index.html', labels);
+    assert.notEqual(nodes[0].data, title);
+    assert.ok(nodes[1].data.startsWith(nodes[0].data + ' · '));
+    assert.equal(nodes[2].data, add);
+    assert.notEqual(nodes[3].data, example);
+    assert.equal(nodes[4].data, 'add a rule');
+  }
+  const other = await render(['fi'], null, '/docs/Features/Rules/', [example, 'Rules · WeKan Docs', 'code']);
+  assert.equal(other.nodes[0].data, example);
+  assert.equal(other.nodes[1].data, 'Säännöt · WeKanin ohjeet');
+});
+
+test('compound guide headings reuse existing labels while leaving unknown paths and code intact', async () => {
+  const labels = ['Features / Rules', 'IFTTT / Rules (Automation)', 'Rules / Unknown', 'Rules / Cards'];
+  const fetch = () => ({ok: true, json: () => ({
+    Features: 'Ominaisuudet', Rules: 'Säännöt', Automation: 'Automaatio', Cards: 'Kortit',
+  })});
+  const result = await render(['fi'], fetch, '/docs/Features/', labels);
+  assert.deepEqual(result.nodes.map(n => n.data), [
+    'Ominaisuudet / Säännöt', 'IFTTT / Säännöt (Automaatio)', 'Rules / Unknown', 'Rules / Cards',
+  ]);
+  assert.deepEqual((await render(['fi'], fetch, '/', labels)).nodes.map(n => n.data), labels);
+});
+
+test('all non-English browser catalogs can label the IFTTT guide', async () => {
+  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
+  const checked = new Set();
+  const heading = 'IFTTT / Rules (Automation)';
+  for (const [tag, [name]] of Object.entries(locales)) {
+    if (/^en(?:[-_]|$)/.test(name) || checked.has(name)) continue;
+    const {nodes} = await render([tag], null, '/docs/Features/Rules/IFTTT/', [heading, 'code']);
+    assert.notEqual(nodes[0].data, heading, tag);
+    checked.add(name);
+  }
+  assert.ok(checked.size > 0);
+});
