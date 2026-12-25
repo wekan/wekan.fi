@@ -22,7 +22,7 @@ makes the move on the server:
 
 ```
 sudo snap run wekan-ondra.database-backup
-curl -fsSLO https://raw.githubusercontent.com/wekan/wekan/main/docs/Platforms/FOSS/Container/Snap/migrate-wekan-ondra-to-wekan.sh
+curl -fsSLO https://raw.githubusercontent.com/wekan/wekan.fi/main/docs/Platforms/FOSS/Container/Snap/migrate-wekan-ondra-to-wekan.sh
 sudo bash migrate-wekan-ondra-to-wekan.sh --dry-run
 sudo bash migrate-wekan-ondra-to-wekan.sh
 ```
