@@ -2,7 +2,13 @@
 .documentation p, .documentation li { font-size: 1rem; line-height: 1.6; }
 .documentation img, .documentation video { max-width: 100%; height: auto; }
 .documentation pre { background: #f3f6f8; padding: 1rem; }
-.documentation table { display: block; overflow-x: auto; margin-bottom: 1rem; }
+/* Let whole words set column minimums. Only the table scrolls on narrow screens. */
+.documentation table {
+  display: block;
+  overflow-x: auto;
+  overflow-wrap: normal;
+  margin-bottom: 1rem;
+}
 .documentation th, .documentation td { padding: .5rem; border: 1px solid #dedede; }
 .documentation :is(h1, h2, h3) { margin-top: 1.5rem; }
 .docs-index { font-size: .925rem; line-height: 1.6; }

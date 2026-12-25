@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Size documentation table columns to fit whole words and keep wide
+  tables scrollable on small screens. Thanks to xet7.
+
 - Place Sponsor immediately after Sponsors in the site menu. Thanks to xet7.
 
 - Let header links use the full space beside the logo so they wrap onto
