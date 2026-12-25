@@ -1,6 +1,6 @@
 [Unit]
 Description=WeKan kanban board
-Documentation=https://github.com/wekan/wekan/tree/main/docs
+Documentation=https://wekan.fi/docs/
 After=network-online.target
 Wants=network-online.target
 
