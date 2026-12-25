@@ -10,14 +10,11 @@ and maintenance page retain their standalone HTML.
 
 ## Documentation
 
-The documentation at [/docs/](https://wekan.fi/docs/) combines the website's
-`docs/index.md` overview with the English WeKan documentation snapshot.
-Update the guides in the WeKan repository first. From this checkout run
-`python3 releases/sync-docs.py /path/to/wekan` and review the diff. The path
-defaults to the enclosing WeKan checkout under the usual companion layout.
-The sync replaces Markdown and media in the mirrored subdirectories and
-removes obsolete copies. Keep website downloads and the overview at the
-top level of `docs/`.
+Edit the English guides directly in this repository under `docs/`. The
+[documentation home](https://wekan.fi/docs/) combines `docs/index.md` and
+`docs/README.md`. WeKan release automation updates the Windows offline
+guide here alongside the installation page. Keep downloads and the
+overview at the top level of `docs/`.
 
 Each README becomes its directory's index. Each guide gets a directory
 with its own index.html, so `docs/Features/Cards/Subtasks.md` becomes
@@ -25,7 +22,7 @@ with its own index.html, so `docs/Features/Cards/Subtasks.md` becomes
 goes under `files/`. Missing directory indexes, breadcrumbs and page
 contents are generated from the tree. The **Features by menu** link opens
 WeKan's own menu guide. Relative links are resolved before publishing.
-Files outside the snapshot link back to the WeKan repository.
+Scripts and configuration link to their source on GitHub.
 
 ## Browser translations
 

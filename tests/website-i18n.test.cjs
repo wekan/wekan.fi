@@ -48,19 +48,22 @@ test('the site and a nested guide are English before JavaScript runs', () => {
 test('one Finnish dictionary translates complete labels and keeps unknown English and code', async () => {
   const {requests, nodes, label} = await render(['xx', 'fi-FI', 'fr']);
   assert.deepEqual(requests, ['/i18n/fi.json']);
-  assert.deepEqual(nodes.map(n => n.data), [' Koti\n', 'Taulut', 'Listat', 'Kortit', 'Install', 'Home page', 'Status']);
+  assert.deepEqual(nodes.map(n => n.data), [' Koti\n', 'Taulut', 'Listat', 'Kortit', 'Asenna', 'Home page', 'Status']);
   assert.equal(label.title, 'Kortit');
   assert.equal(nodes[0].parentElement.lang, 'fi');
-  assert.equal(nodes[4].parentElement.lang, undefined);
+  assert.equal(nodes[5].parentElement.lang, undefined);
 });
 
 test('regional catalogs, browser fallback and RTL metadata', async () => {
   assert.deepEqual((await render(['PT_br'])).requests, ['/i18n/pt-BR.json']);
   assert.deepEqual((await render(['zh-SG'])).requests, ['/i18n/zh_SG.json']);
   assert.deepEqual((await render([])).requests, ['/i18n/fi.json']);
+  assert.equal((await render(['pt-BR'])).nodes[4].data, 'Instalar');
+  assert.equal((await render(['ja'])).nodes[4].data, 'インストール');
+  assert.equal((await render(['sw'])).nodes[4].data, 'Sakinisha');
   const {nodes} = await render(['ar']);
   assert.equal(nodes[0].parentElement.dir, 'rtl');
-  assert.equal(nodes[4].parentElement.dir, undefined);
+  assert.equal(nodes[5].parentElement.dir, undefined);
 });
 
 test('English preference, unknown locales, failed requests and empty values preserve English', async () => {
