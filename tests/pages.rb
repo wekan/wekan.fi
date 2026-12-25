@@ -13,7 +13,13 @@ pages.each do |path|
   abort "Missing theme on #{path}" unless page.at_css("header [aria-current]")&.text == "Docs" &&
     page.at_css('link[href$="css/bootstrap.min.css"]') && page.at_css("article > nav.docs-index")
   tree = page.at_css(".docs-menu > nav") or abort "Missing tree on #{path}"
-  links = tree.css("a")
+  abort "Duplicate menu above article on #{path}" if page.at_css("article > nav.docs-index ul, article > nav.docs-index details")
+  headings = page.css("article h1[id], article h2[id], article h3[id]")
+  if headings.size > 1
+    sections = tree.css(".docs-sections a").map { |link| link["href"] }
+    abort "Missing sidebar sections on #{path}" unless sections == headings.map { |heading| "#" + heading["id"] }
+  end
+  links = tree.css('a[href^="/docs/"]')
   urls = links.map { |link| URI::DEFAULT_PARSER.unescape(link["href"]) }
   abort "Incomplete or duplicate tree on #{path}" unless urls.size == routes.size && urls.to_set == routes
   current = tree.css('a[aria-current="page"]')

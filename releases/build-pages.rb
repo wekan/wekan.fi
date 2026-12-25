@@ -109,25 +109,26 @@ def destination(url, file, targets)
   target + suffix.to_s
 end
 
-# Use the same routes as the article index, including generated directory pages.
-def tree_item(path, current, children)
+# Include generated directory pages and nest section links under the active guide.
+def tree_item(path, current, children, sections)
   name = path == "docs" ? "Docs" : label(path).gsub(/\bwekan\b/i, "WeKan")
   active = path == current ? ' aria-current="page"' : ""
   anchor = %(<a href="/#{CGI.escapeHTML(path)}/"#{active}>#{CGI.escapeHTML(name)}</a>)
   branches = children.fetch(path, [])
-  return anchor if branches.empty?
+  outline = path == current ? sections : ""
+  return anchor + outline if branches.empty?
 
   items = branches.sort_by(&:downcase).map do |child|
-    "<li>#{tree_item(child, current, children)}</li>"
+    "<li>#{tree_item(child, current, children, sections)}</li>"
   end
   list = "<ul>#{items.join}</ul>"
-  return anchor + list if path == "docs"
+  return anchor + outline + list if path == "docs"
 
   expanded = path == current || current.start_with?("#{path}/")
-  %(<details#{expanded ? " open" : ""}><summary>#{anchor}</summary>#{list}</details>)
+  %(<details#{expanded ? " open" : ""}><summary>#{anchor}</summary>#{outline}#{list}</details>)
 end
 
-def navigation(path, children, headings)
+def breadcrumbs(path)
   crumbs = []
   parts = path.split("/")
   parts.each_index do |i|
@@ -135,16 +136,14 @@ def navigation(path, children, headings)
     crumbs << link("/#{parent}/", i.zero? ? "Docs" : label(parent))
   end
   crumbs << link("/docs/Features/Features/", "Features by menu") unless path == "docs/Features/Features"
-  nav = %(<nav aria-label="Documentation" class="docs-index">#{crumbs.join(" / ")})
-  unless children.empty?
-    items = children.sort_by(&:downcase).map { |child| "<li>#{link("/#{child}/", label(child))}</li>" }
-    nav << "<ul>#{items.join}</ul>"
-  end
-  if headings.size > 1
-    items = headings.map { |h| "<li>#{link("#" + h['id'], h.text.strip.gsub(/\bWekan\b/, "WeKan"))}</li>" }
-    nav << "<details><summary>On this page</summary><ul>#{items.join}</ul></details>"
-  end
-  nav + "</nav>"
+  %(<nav aria-label="Documentation" class="docs-index">#{crumbs.join(" / ")}</nav>)
+end
+
+def page_sections(headings)
+  return "" if headings.size < 2
+
+  items = headings.map { |h| "<li>#{link("#" + h['id'], h.text.strip.gsub(/\bWekan\b/, "WeKan"))}</li>" }
+  %(<details class="docs-sections"><summary>On this page</summary><ul>#{items.join}</ul></details>)
 end
 
 # Cache the Markdown and layout stages separately. Re-resolve links and navigation against today's
@@ -234,7 +233,7 @@ paths.each do |path|
     fragment = Nokogiri::HTML5.fragment(landing + "<!-- WeKan README -->" + fragment.to_html)
   end
   title = path == "docs" ? "WeKan documentation" : (fragment.at_css("h1")&.text || label(path))
-  nav = navigation(path, children[path], fragment.css("h1[id], h2[id], h3[id]"))
+  sections = page_sections(fragment.css("h1[id], h2[id], h3[id]"))
   intro = path != "docs" && fragment.at_css("h1") ? "" : "<h1>#{CGI.escapeHTML(title)}</h1>"
   if path == "docs/API"
     # Release All maintains the current version on the archive landing page.
@@ -244,11 +243,16 @@ paths.each do |path|
     abort "Missing API archive for #{tag}" unless File.file?("api/#{tag}/index.html")
     intro += "<h2>#{link("/api/#{tag}/", tag)}</h2>"
   end
-  content = nav + intro + fragment.to_html
+  # A generated directory still needs content of its own when the menu is closed.
+  unless file
+    items = children[path].sort_by(&:downcase).map { |child| "<li>#{link("/#{child}/", label(child))}</li>" }
+    intro += "<ul>#{items.join}</ul>"
+  end
+  content = breadcrumbs(path) + intro + fragment.to_html
   body = <<~HTML
     <details class="docs-menu" open>
       <summary>Documentation</summary>
-      <nav aria-label="Docs">#{tree_item("docs", path, children)}</nav>
+      <nav aria-label="Docs">#{tree_item("docs", path, children, sections)}</nav>
     </details>
     <article class="documentation">#{content}</article>
   HTML
