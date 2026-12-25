@@ -120,3 +120,27 @@ test('the document follows the WeKan RTL flag while code stays left-to-right', a
   }
   assert.doesNotMatch(read('docs/index.html'), /<html[^>]+dir="rtl"/);
 });
+
+test('feature index exposes each sidebar term as a separate translated link', async () => {
+  const page = '/docs/Features/Features/';
+  const html = read(page.slice(1) + 'index.html');
+  const row = html.split('\n').find(line => line.includes('>Right Sidebar</a>'));
+  const links = Array.from(row.matchAll(/<a href="([^"]+)">([^<]+)<\/a>/g));
+  const terms = links.map(match => match[2]);
+  assert.deepEqual(terms, ['Right Sidebar', 'members', 'labels', 'filter', 'archive', 'keyboard shortcuts']);
+  assert.equal(links[1][1], '/docs/Features/Board-Sidebar/Members/');
+  const {nodes} = await render(['fi-FI'], null, page, [...terms, 'Members', 'and', 'Tests:', 'members']);
+  assert.deepEqual(nodes.map(node => node.data), [
+    'Oikea sivupalkki', 'Jäsenet', 'Tunnisteet', 'Suodatus', 'Arkisto',
+    'Pikanäppäimet', 'Jäsenet', 'ja', 'Testit:', 'members',
+  ]);
+  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
+  const catalogs = new Set(Object.values(locales).map(([name]) => name));
+  for (const name of catalogs) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const label of [...terms.slice(1), 'Members', 'and']) {
+      assert.ok(dictionary[label]?.trim(), name + ' missing ' + label);
+    }
+  }
+});

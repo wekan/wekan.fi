@@ -25,23 +25,29 @@ def build_translations(output)
   english.each do |key, value|
     text = value.gsub(/[[:space:]]+/, " ").strip
     next unless text.match?(/[a-z]{2}/i)
-    # Isolated conjunctions and prepositions next to inline links are often
-    # fragments of English prose, not the app controls with the same spelling.
-    next if text.match?(/\A(?:and|of|or|on|at|with|for|by|in|to|is|from|as|if|do|an|the)\z/i)
+    # Leave ambiguous prepositions alone. The lowercase conjunctions between
+    # linked labels have their own translations in the WeKan catalog.
+    next if text.match?(/\A(?:of|on|at|with|for|by|in|to|is|from|as|if|do|an|the)\z/i)
     next if text.match?(%r{__\S+__|%(?:\d+\$)?[a-zA-Z]|</?\w|\Ahttps?://})
     candidates[text.downcase] << key
   end
   # Resolve duplicate English labels consistently, preferring "lists" to a
   # context-specific key such as "board-view-lists".
   matches = {}
+  variants = Hash.new { |hash, text| hash[text] = Set.new }
   pages = Dir["#{output}/index.html", "#{output}/*/index.html", "#{output}/docs/**/index.html"]
   (pages | standalone).each do |path|
     doc = Nokogiri::HTML5(File.read(path))
     doc.css("script, style, pre, code, kbd, samp, textarea, svg, noscript, template, [translate=no]").remove
     doc.xpath("//text()|//@alt|//@title|//@aria-label|//@placeholder").each do |node|
       text = node.text.gsub(/[[:space:]]+/, " ").strip
-      next if text.empty? || matches.key?(text)
-      keys = candidates.fetch(text.downcase, nil)
+      next if text.empty?
+      folded = text.downcase
+      next unless variants[folded].add?(text)
+      next if %w[and or].include?(folded) && text != folded
+      keys = candidates.fetch(folded, nil)
+      # A trailing colon is often outside the label in the app catalog.
+      keys ||= candidates.fetch(folded.delete_suffix(":"), nil) if text.end_with?(":")
       next unless keys
       matches[text] = keys.sort_by do |key|
         [english[key] == text ? 0 : 1, key == text.downcase.tr(" ", "-") ? 0 : 1, key.length]
@@ -59,11 +65,26 @@ def build_translations(output)
         next unless value.is_a?(String) && !value.strip.empty? && value != english[key]
         next if value.match?(%r{</?\w|__\S+__|%(?:\d+\$)?[a-zA-Z]})
         dictionary[text] = value
+        if text.end_with?(":") && !english[key].end_with?(":") && !value.end_with?(":", "：")
+          dictionary[text] += ":"
+        end
         break
       end
     end
     guide = "i18n/docs/#{name}.json"
-    dictionary["__docs"] = JSON.parse(File.read(guide)) if File.file?(guide)
+    if File.file?(guide)
+      dictionary["__docs"] = JSON.parse(File.read(guide))
+      # Match capitalization for shared multiword documentation labels. Never
+      # choose between conflicting translations or replace an exact match.
+      if (entries = dictionary["__docs"]["*"])
+        entries.group_by { |text, _| text.downcase }.each do |folded, pairs|
+          next unless folded.include?(" ")
+          values = pairs.map(&:last).uniq
+          next unless values.one?
+          variants.fetch(folded, []).each { |text| entries[text] ||= values.first }
+        end
+      end
+    end
     File.write("#{output}/i18n/#{name}.json", JSON.generate(dictionary))
   end
 end

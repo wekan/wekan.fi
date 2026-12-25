@@ -19,7 +19,7 @@ visibility depends on your role, the board and the site's settings.
 | Member menu / Workload and capacity, Budget and billing | Professional services: [Workload](Workload/README.md) and [Budget and billing](Billing/README.md) |
 | Cloud Panel Domain / Cloud Panel | [Cloud Panel](Admin-Panel/Cloud-Panel.md): customer domains, their databases, CloudFlare, Caddy, invoices and chat |
 | Board header / Board View | [Board header](Board-Header/README.md): search and every Board View, with the template that draws it |
-| Right sidebar | [Right Sidebar](Board-Sidebar/README.md): members, labels, filter, archive and shortcuts |
+| Right sidebar | [Right Sidebar](Board-Sidebar/README.md): [members](Board-Sidebar/Members/README.md), [labels](Board-Sidebar/Labels/README.md), [filter](Board-Sidebar/Filter/README.md), [archive](Board-Sidebar/Archive/README.md) and [keyboard shortcuts](Keyboard-Shortcuts/README.md) |
 | Right sidebar / Board Settings | [Board Settings](Board-Sidebar/Board-Settings/README.md): board appearance, views, dates, lists, cards, import/export and archive |
 | Right sidebar / Board Settings / Rules | [Rules](Rules/README.md): automation, blocks and bots |
 | Swimlane header and menu | [Swimlanes](Swimlanes/README.md) |

@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Link sidebar items separately so each label, including Members, uses its
+  WeKan translation. Match shared guide headings across capitalization
+  changes and translate labels followed by a colon. Thanks to xet7.
+
 - Mirror navigation, columns, lists and tables for right-to-left WeKan
   locales while keeping code left-to-right. Thanks to xet7.
 
