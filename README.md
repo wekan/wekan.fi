@@ -27,6 +27,29 @@ contents are generated from the tree. The **Features by menu** link opens
 WeKan's own menu guide. Relative links are resolved before publishing.
 Files outside the snapshot link back to the WeKan repository.
 
+## Browser translations
+
+Every published page starts in English. On the main site, in the docs and
+on standalone reports, the deferred script checks the browser's preferred
+languages in order. It tries a regional or script tag before the base
+language and stops at English. It requests one local dictionary for a
+supported non-English preference. Missing entries and failed requests leave
+the original text in place. Code, link destinations and form values stay
+unchanged. The versioned Redoc archive and blog redirect are independent.
+
+Keep the full WeKan catalogs under `i18n/data/`. After editing the website,
+build it and run `bundle exec ruby releases/sync-i18n.rb --add-english`
+from this directory. This appends new website strings and documentation
+menu labels to the enclosing WeKan checkout's `imports/i18n/data/en.i18n.json`.
+Review those additions in WeKan. Imported articles and advisories can reuse
+existing translations without copying their full text into the app catalog.
+
+To refresh just the snapshot and language metadata, run
+`bundle exec ruby releases/sync-i18n.rb`. Either command accepts a path to
+the WeKan checkout. Review any new URL examples in the catalogs against
+the website's path-specific release audit. Rebuild to refresh the compact
+dictionaries. Only these dictionaries and the script go into `_site/i18n/`.
+
 ## Build and test
 
 With Ruby 4.0, Bundler and Node.js installed, run from the website root
@@ -36,6 +59,7 @@ bundle install
 bundle exec ruby releases/build-pages.rb
 bundle exec ruby tests/pages.rb
 bundle exec ruby tests/pages-incremental.rb
+node --test tests/website-i18n.test.cjs
 node tests/terms-menu.test.cjs
 node tests/brand-spelling.test.cjs
 python3 -m http.server 8000 --bind 127.0.0.1 --directory _site

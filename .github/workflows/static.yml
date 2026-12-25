@@ -67,6 +67,7 @@ jobs:
           bundle exec ruby tests/pages.rb
           bundle exec ruby tests/pages-incremental.rb
           node tests/terms-menu.test.cjs
+          node --test tests/website-i18n.test.cjs
       - uses: actions/upload-pages-artifact@v3
         if: steps.plan.outputs.deploy == 'true'
         with:

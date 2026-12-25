@@ -93,7 +93,12 @@ def inspect(root, policy):
         for keyword, count in entry['keywords'].items():
             if count > old.get('keywords', {}).get(keyword, 0):
                 findings.append(name + ': new suspicious keyword ' + keyword)
+        # Localized examples and help links belong only to their source catalogs.
+        scoped_urls = {url for glob, urls in policy.get('allowUrlsByPath', {}).items()
+                       if path_glob_matches(glob, name) for url in urls}
         for url in entry['urls']:
+            if url in scoped_urls:
+                continue
             allowed = any(re.fullmatch(pattern, url) for pattern in
                           policy.get('allowUrlPatternsByFile', {}).get(name, []))
             # A page that is written anew every release (api/v13.10/index.html)

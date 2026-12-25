@@ -1,0 +1,67 @@
+# Produce small, same-origin dictionaries from the checked-in WeKan snapshot.
+# The static HTML stays English even if a translation changes.
+require "json"
+require "nokogiri"
+require "fileutils"
+require "set"
+
+def build_translations(output)
+  locales = JSON.parse(File.read("i18n/locales.json"))
+  script = File.read("js/translate.js").sub("/* generated locales */ {}") { JSON.generate(locales) }
+  FileUtils.mkdir_p("#{output}/i18n")
+  File.write("#{output}/i18n/translate.js", script)
+
+  # Standalone publications don't use the shared Markdown layout. Leave the
+  # versioned, externally generated Redoc archive completely untouched.
+  standalone = Dir["#{output}/hall-of-fame/**/index.html", "#{output}/standard-for-public-code/index.html",
+                   "#{output}/maintenance-index.html", "#{output}/api/index.html"]
+  standalone.each do |path|
+    html = File.read(path).sub(%r{</head>}i, %(<script defer src="/i18n/translate.js"></script>\n</head>))
+    File.write(path, html)
+  end
+
+  english = JSON.parse(File.read("i18n/data/en.i18n.json"))
+  candidates = Hash.new { |hash, text| hash[text] = [] }
+  english.each do |key, value|
+    text = value.gsub(/[[:space:]]+/, " ").strip
+    next unless text.match?(/[a-z]{2}/i)
+    # Isolated conjunctions and prepositions next to inline links are often
+    # fragments of English prose, not the app controls with the same spelling.
+    next if text.match?(/\A(?:and|of|or|on|at|with|for|by|in|to|is|from|as|if|do|an|the)\z/i)
+    next if text.match?(%r{__\S+__|%(?:\d+\$)?[a-zA-Z]|</?\w|\Ahttps?://})
+    candidates[text.downcase] << key
+  end
+  # Resolve duplicate English labels consistently, preferring "lists" to a
+  # context-specific key such as "board-view-lists".
+  matches = {}
+  pages = Dir["#{output}/index.html", "#{output}/*/index.html", "#{output}/docs/**/index.html"]
+  (pages | standalone).each do |path|
+    doc = Nokogiri::HTML5(File.read(path))
+    doc.css("script, style, pre, code, kbd, samp, textarea, svg, noscript, template, [translate=no]").remove
+    doc.xpath("//text()|//@alt|//@title|//@aria-label|//@placeholder").each do |node|
+      text = node.text.gsub(/[[:space:]]+/, " ").strip
+      next if text.empty? || matches.key?(text)
+      keys = candidates.fetch(text.downcase, nil)
+      next unless keys
+      matches[text] = keys.sort_by do |key|
+        [english[key] == text ? 0 : 1, key == text.downcase.tr(" ", "-") ? 0 : 1, key.length]
+      end
+    end
+  end
+
+  locales.values.map(&:first).uniq.each do |name|
+    next if name.match?(/\Aen(?:[-_]|$)/)
+    catalog = JSON.parse(File.read("i18n/data/#{name}.i18n.json"))
+    dictionary = {}
+    matches.each do |text, keys|
+      keys.each do |key|
+        value = catalog[key]
+        next unless value.is_a?(String) && !value.strip.empty? && value != english[key]
+        next if value.match?(%r{</?\w|__\S+__|%(?:\d+\$)?[a-zA-Z]})
+        dictionary[text] = value
+        break
+      end
+    end
+    File.write("#{output}/i18n/#{name}.json", JSON.generate(dictionary))
+  end
+end

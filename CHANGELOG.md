@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Use the browser's preferred language for matching WeKan labels on
+  the website and docs. Pages keep their English text when JavaScript
+  is off or a translation is missing. Thanks to xet7.
+
 - Build the main website and English WeKan guides from Markdown in
   GitHub Actions. Reuse unchanged pages and publish the complete site
   with the existing theme, menu indexes and directory URLs under

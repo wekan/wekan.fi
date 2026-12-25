@@ -8,6 +8,11 @@ Dir.mktmpdir("pages-test-") do |dir|
   Dir.chdir(dir) do
     FileUtils.cp(%w[Gemfile.lock _config.yml CNAME LICENSE].map { |f| File.join(root, f) }, ".")
     FileUtils.cp_r(File.join(root, "_layouts"), ".")
+    FileUtils.cp_r(File.join(root, "js"), ".")
+    FileUtils.mkdir_p("i18n/data")
+    File.write("i18n/locales.json", '{"fi":["fi",false]}')
+    File.write("i18n/data/en.i18n.json", '{"home":"Home"}')
+    File.write("i18n/data/fi.i18n.json", '{"home":"Koti"}')
     FileUtils.mkdir_p(%w[api blog css donated featured font-awesome hall-of-fame standard-for-public-code store docs/Group])
     File.write("docs/index.md", "---\ntitle: Docs\n---\n\n## Overview\n")
     File.write("docs/README.md", "[Guide](Group/Guide.md#test)")
@@ -19,6 +24,9 @@ Dir.mktmpdir("pages-test-") do |dir|
     end
     build.call(3, 3)
     build.call(0, 0)
+    File.write("i18n/data/fi.i18n.json", '{"home":"Etusivu"}')
+    build.call(0, 0)
+    abort "Stale translation" unless File.read("_site/i18n/fi.json").include?("Etusivu")
     File.write(file, "# Test\n\nUpdated")
     build.call(1, 1)
     abort "Stale page" unless File.read("_site/docs/Group/Guide/index.html").include?("Updated")

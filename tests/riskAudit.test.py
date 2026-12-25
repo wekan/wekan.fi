@@ -19,6 +19,22 @@ class RiskAudit(unittest.TestCase):
         self.file.write_text('console.log("local diagnostics"); fetch("https://service.example/api");')
         self.policy={'roots':['.'],'initialized':True,'files':r.collect(self.root,{'roots':['.']})}
     def tearDown(self):self.tmp.cleanup()
+    def test_translation_links_are_scoped_to_catalog_files(self):
+        baseline = json.loads((ROOT/'releases/risk-baseline.json').read_text())
+        self.policy['allowUrlsByPath'] = baseline['allowUrlsByPath']
+        page = self.root/'i18n/data/fi.i18n.json'
+        page.parent.mkdir(parents=True)
+        url = baseline['allowUrlsByPath']['i18n/data/*.i18n.json'][0]
+        page.write_text(json.dumps({'example': url}))
+        r.inspect(self.root, self.policy)
+        page.write_text(json.dumps({'example': url + '/different'}))
+        with self.assertRaisesRegex(ValueError, 'new URL'):
+            r.inspect(self.root, self.policy)
+        page.unlink()
+        self.file.write_text(url)
+        with self.assertRaisesRegex(ValueError, 'new URL'):
+            r.inspect(self.root, self.policy)
+
     def test_ordinary_hash_changes_and_local_logging_do_not_block(self):
         self.file.write_text('console.log("more local diagnostics"); fetch("https://service.example/api");')
         r.inspect(self.root,self.policy)

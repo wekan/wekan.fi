@@ -1,5 +1,6 @@
 # Run from the website root with bundle exec ruby releases/build-pages.rb
 require "jekyll"
+require_relative "build-i18n"
 require "nokogiri"
 require "digest"
 require "set"
@@ -215,4 +216,5 @@ paths.each do |path|
   write_page.call(path, "#{title} · WeKan Docs", %(<article class="documentation">#{content}</article>))
 end
 FileUtils.rm_f(Dir["#{CACHE}/*.html"].reject { |file| used.include?(file) })
+build_translations(OUTPUT)
 puts "Converted #{converted} Markdown files, rendered #{assembled} pages, assembled #{paths.size} docs pages."
