@@ -110,7 +110,7 @@ a reproduction. This table preserves the failing assertions as follow-up work.
 
 See [implementation findings](Menu-Implementation-Audit.md) for repaired defects,
 source-inventory limits and import/export format gaps. The existing browser
-harness is documented in [test setup](../Security/Sandboxes/Linux/README.md).
+harness is documented in [test setup](https://github.com/wekan/wekan/blob/main/releases/Sandboxes/Linux/README.md).
 
 ## Login protocol follow-up
 

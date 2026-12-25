@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Move the [development sandboxes](https://github.com/wekan/wekan/tree/main/releases/Sandboxes)
+  and setup instructions into the WeKan checkout. Thanks to xet7.
+
 - Show the latest API reference directly below the heading on
   [API documentation](https://wekan.fi/docs/API/). Both API entry
   points use the version published by Release All. Thanks to xet7.

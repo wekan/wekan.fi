@@ -740,7 +740,7 @@ first — please report privately, not as a public issue.
             that dumps every open and closed alert for review.</td></tr>
     <tr><td><b>Development sandbox</b></td>
         <td>The editor used to develop WeKan runs Flatpak-sandboxed;
-            <a href="https://wekan.fi/docs/Security/Sandboxes/">how it is set up</a>
+            <a href="https://github.com/wekan/wekan/tree/main/releases/Sandboxes">how it is set up</a>
             is documented.</td></tr>
   </tbody>
 </table>

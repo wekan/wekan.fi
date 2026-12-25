@@ -7,7 +7,7 @@ offline, diffed between runs, and handed to a reviewer (human or assistant) in
 one piece.
 
 It exists because the VSCode Flatpak sandbox
-(`docs/Security/Sandboxes/vscode/`) has neither `gh` nor network access to
+(`releases/Sandboxes/Linux/`) has neither `gh` nor network access to
 `api.github.com`. The maintainer runs this script on the host, then points the
 assistant at the output directory.
 

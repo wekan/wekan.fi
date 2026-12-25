@@ -19,7 +19,7 @@ fixes work: the current, unpatched application passes those tests too.
 
 Followed the root [AGENTS.md](https://github.com/wekan/wekan/blob/main/AGENTS.md), the relevant test/build functions
 in [build.sh](https://github.com/wekan/wekan/blob/main/build.sh), and the
-[sandbox instructions](../Sandboxes/Linux/README.md). In particular:
+[sandbox instructions](https://github.com/wekan/wekan/blob/main/releases/Sandboxes/Linux/README.md). In particular:
 
 - Read actual source, including callers, templates, model mutations, global
   accessibility transformations and existing tests; did not treat the report as

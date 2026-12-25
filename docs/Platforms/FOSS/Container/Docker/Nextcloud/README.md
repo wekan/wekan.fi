@@ -306,7 +306,7 @@ The native acceptance runner uses real Nextcloud, its matching bundled AppAPI,
 HaRP (HAProxy and the Python agent), Chromium, WeKan and FerretDB SQLite. Runtime
 files, databases, browser downloads and test credentials stay in `.tools/`; each
 run writes logs and failure traces under `.tools/log/nextcloud-tests/<datetime>/`.
-The sandbox setup follows [the Linux toolchain instructions](../../../../../Security/Sandboxes/Linux/README.md).
+The sandbox setup follows [the Linux toolchain instructions](https://github.com/wekan/wekan/blob/main/releases/Sandboxes/Linux/README.md).
 
 On Linux x86_64 with Python 3.12+, a C compiler, make, curl, git and OpenSSL,
 install the Dockerfile-selected Node.js under `.tools` first,
