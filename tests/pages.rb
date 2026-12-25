@@ -33,3 +33,12 @@ check("commercial-support/", "paypal.HostedButtons", "paypal.com/sdk/js")
 check("hall-of-fame/", "Hall of Fame")
 check("api/", "WeKan API")
 puts "Checked #{pages.size} documentation pages and local links."
+
+# The API menu is generated from a directory without its own Markdown file.
+current = Nokogiri::HTML5(File.read("_site/api/index.html")).at_css("h2 a")
+api = Nokogiri::HTML5(File.read("_site/docs/API/index.html"))
+guide = api.at_css("article > h1 + h2 a")
+abort "API link must follow the API title" unless api.at_css("article > h1")&.text == "API" &&
+  guide && guide.text == current.text && guide["href"] == "/api/#{current['href']}"
+abort "Missing versioned API reference" unless files.include?("_site#{guide['href']}index.html") &&
+  files.include?("_site#{guide['href']}wekan.yml")

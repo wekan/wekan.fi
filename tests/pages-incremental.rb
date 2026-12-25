@@ -1,4 +1,4 @@
-# Exercise the real builder in a small standalone site, without the API archive.
+# Exercise the real builder in a small standalone site, with a miniature API archive.
 require "tmpdir"
 require "fileutils"
 require "open3"
@@ -37,6 +37,18 @@ Dir.mktmpdir("pages-test-") do |dir|
     abort "Stale index" unless File.read("_site/docs/Group/index.html").include?("/docs/Group/Renamed/")
     File.open("_layouts/default.html", "a") { |f| f.puts "<!-- updated -->" }
     build.call(0, 3)
+
+    FileUtils.mkdir_p("docs/API")
+    File.write("docs/API/Cards.md", "# Cards")
+    %w[v9.57 v13.90].each_with_index do |version, i|
+      FileUtils.mkdir_p("api/#{version}")
+      File.write("api/#{version}/index.html", "API")
+      File.write("api/index.html", %(<h2><a href="#{version}/">#{version}</a></h2>))
+      # Changing only the API landing link updates one generated page.
+      build.call(i.zero? ? 1 : 0, i.zero? ? 3 : 1)
+      api = File.read("_site/docs/API/index.html")
+      abort "Stale API reference" unless api.include?(%(<h1>API</h1><h2><a href="/api/#{version}/">#{version}</a>))
+    end
   end
 end
 puts "Incremental builds, updated navigation, deleted URLs and layout changes passed."

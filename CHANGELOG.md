@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Show the latest API reference directly below the heading on
+  [API documentation](https://wekan.fi/docs/API/). Both API entry
+  points use the version published by Release All. Thanks to xet7.
+
 - Maintain documentation and examples directly here. The release job
   updates Windows download links alongside the install page. Check the
   new documentation URLs on the specific pages that link to them,

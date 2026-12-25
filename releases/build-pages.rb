@@ -218,6 +218,14 @@ paths.each do |path|
   title = path == "docs" ? "WeKan documentation" : (fragment.at_css("h1")&.text || label(path))
   nav = navigation(path, children[path], fragment.css("h1[id], h2[id], h3[id]"))
   intro = path != "docs" && fragment.at_css("h1") ? "" : "<h1>#{CGI.escapeHTML(title)}</h1>"
+  if path == "docs/API"
+    # Release All maintains the current version on the archive landing page.
+    api = Nokogiri::HTML5(File.read("api/index.html")).at_css("h2 a")
+    tag = api&.text
+    abort "Invalid current API link" unless tag&.match?(/\Av\d+(?:\.\d+){1,2}\z/) && api["href"] == "#{tag}/"
+    abort "Missing API archive for #{tag}" unless File.file?("api/#{tag}/index.html")
+    intro += "<h2>#{link("/api/#{tag}/", tag)}</h2>"
+  end
   content = nav + intro + fragment.to_html
   write_page.call(path, "#{title} · WeKan Docs", %(<article class="documentation">#{content}</article>))
 end
