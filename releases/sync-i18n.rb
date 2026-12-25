@@ -1,7 +1,5 @@
 # Run after building the English site. Only --add-english edits the WeKan checkout.
-require "fileutils"
 require "json"
-require "nokogiri"
 require "digest"
 require "set"
 
@@ -12,6 +10,7 @@ source = File.join(data, "en.i18n.json")
 english = JSON.parse(File.read(source))
 
 if add
+  require "nokogiri"
   abort "Build the website first" unless File.file?("_site/docs/index.html")
   known = english.values.map { |s| s.gsub(/[[:space:]]+/, " ").strip.downcase }.to_set
   added = {}
@@ -49,23 +48,5 @@ if add
   puts "Added #{added.size} English website strings"
 end
 
-FileUtils.mkdir_p("i18n/data")
-files = Dir[File.join(data, "*.i18n.json")].sort
-files.each { |file| FileUtils.cp(file, "i18n/data") }
-stale = Dir["i18n/data/*.i18n.json"] - files.map { |file| "i18n/data/#{File.basename(file)}" }
-FileUtils.rm_f(stale)
-puts "Copied #{files.size} catalogs"
-
-# Use WeKan's actual loader filenames (e.g. ca@valencia and zh_SG).
-registry = File.read(File.join(root, "imports/i18n/languages.js"))
-loaders = registry.scan(/"([^"]+)": \(\) => import\("\.\/data\/([^"]+)\.i18n\.json"\)/).to_h
-metadata = JSON.parse(registry[/const languageMetadata = (\[.*?\n\]);/m, 1].sub(/,\s*\]\z/, "]"))
-locales = {}
-metadata.each do |key, code, tag, _, rtl|
-  name = loaders.fetch(key)
-  abort "Missing #{name} catalog" unless File.file?("i18n/data/#{name}.i18n.json")
-  # Prefer the hyphenated registration when both spellings exist.
-  [key, tag].each { |id| locales[id.tr("_", "-").downcase] ||= [name, rtl] }
-  locales[code] ||= [name, rtl] if metadata.count { |entry| entry[1] == code } == 1
-end
-File.write("i18n/locales.json", JSON.pretty_generate(locales.sort.to_h) + "\n")
+# Use the same one-way export as WeKan Release All.
+exec("python3", File.join(root, "releases/translations/sync-website.py"), Dir.pwd)

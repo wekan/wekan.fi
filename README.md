@@ -34,7 +34,13 @@ supported non-English preference. Missing entries and failed requests leave
 the original text in place. Code, link destinations and form values stay
 unchanged. The versioned Redoc archive and blog redirect are independent.
 
-Keep the full WeKan catalogs under `i18n/data/`. After editing the website,
+WeKan's `imports/i18n/data/` is the source for every translation, including
+the website-only `wekan-fi-*` keys. Edit and commit translations in WeKan.
+Release All copies the complete catalogs to `i18n/data/` and regenerates
+`i18n/locales.json` from WeKan's language registry before publishing the
+website. Local edits to these generated files are overwritten.
+
+After editing English page content,
 build it and run `bundle exec ruby releases/sync-i18n.rb --add-english`
 from this directory. This appends new website strings and documentation
 menu labels to the enclosing WeKan checkout's `imports/i18n/data/en.i18n.json`.
@@ -49,7 +55,7 @@ dictionaries. Only these dictionaries and the script go into `_site/i18n/`.
 
 ## Build and test
 
-With Ruby 4.0, Bundler and Node.js installed, run from the website root
+With Python 3, Ruby 4.0, Bundler and Node.js installed, run from the website root
 
 ```sh
 bundle install
