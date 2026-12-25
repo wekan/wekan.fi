@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Place Sponsor immediately after Sponsors in the site menu. Thanks to xet7.
+
 - Let header links use the full space beside the logo so they wrap onto
   fewer lines. Thanks to xet7.
 

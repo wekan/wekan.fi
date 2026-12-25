@@ -43,6 +43,9 @@ for (const page of pages()) {
   const at = menu.findIndex(a => /Privacy Policy/.test(a));
   if (at < 0) continue;
   withPrivacy += 1;
+  const labels = menu.map(a => textOf(a).trim());
+  const sponsors = labels.indexOf('Sponsors');
+  assert.ok(sponsors >= 0 && labels[sponsors + 1] === 'Sponsor', `${page}: Sponsor must follow Sponsors`);
   const up = page === 'index.html' ? '' : '../';
   assert.ok(at > 0, `${page}: Privacy Policy cannot be the first item`);
   const before = menu[at - 1];
@@ -77,7 +80,7 @@ const tmenu = menuOf(terms);
 const items = tmenu.map(a => textOf(a).trim());
 assert.deepEqual(items.slice(items.indexOf('Terms of Service')), ['Terms of Service', 'Privacy Policy', 'Blog']);
 assert.match(tmenu[items.indexOf('Terms of Service')], /aria-current="page" href="\."><b>Terms of Service<\/b>/, 'Terms is the current page');
-assert.equal(items.slice(0, 13).join(','), 'Home,Status,Docs,Install,Upgrade,SaaS,App,Sponsors,Awards,Success,FLOSS Developers Only,Private Paid Commercial Support,Sponsor');
+assert.equal(items.slice(0, 13).join(','), 'Home,Status,Docs,Install,Upgrade,SaaS,App,Sponsors,Sponsor,Awards,Success,FLOSS Developers Only,Private Paid Commercial Support');
 // negative: the old stand-alone page's own styles are gone
 assert.doesNotMatch(terms, /max-width: 800px/);
 assert.doesNotMatch(terms, /<div class="footer">/);

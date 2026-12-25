@@ -12,8 +12,8 @@ GITHUB = "https://github.com/wekan/wekan"
 MENU = {
   "" => "Home", "status" => "Status", "docs" => "Docs", "install" => "Install",
   "upgrade" => "Upgrade", "saas" => "SaaS", "app" => "App", "sponsors" => "Sponsors",
-  "awards" => "Awards", "success" => "Success", GITHUB => "FLOSS Developers Only",
-  "commercial-support" => "Private Paid Commercial Support", "sponsor" => "Sponsor",
+  "sponsor" => "Sponsor", "awards" => "Awards", "success" => "Success",
+  GITHUB => "FLOSS Developers Only", "commercial-support" => "Private Paid Commercial Support",
   "terms" => "Terms of Service", "privacy" => "Privacy Policy", "blog" => "Blog"
 }
 
