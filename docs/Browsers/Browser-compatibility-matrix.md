@@ -5,6 +5,12 @@ git clone https://github.com/wekan/wekan.wiki
 ```
 There edit Browser-compatibility-matrix.md and attach it with .txt extension or in .zip file to https://github.com/wekan/wekan/issues
 
+## Ladybird based
+
+- BSD-2-Clause license
+- Website: https://ladybird.org
+- Repo: https://github.com/LadybirdBrowser/ladybird
+
 ## Webkit based
 
 Browser | [PWA](PWA.md) | Mobile | Desktop | OS
@@ -77,12 +83,6 @@ Browser | [PWA](PWA.md) | Mobile | Desktop | OS
 ------- | ----| ------ | ------- | -------
 [Chawan](https://chawan.net) | No | No | Yes | Linux/BSD. [Release 0.2.0](https://chawan.net/news/chawan-0-2-0.html), [HN](https://news.ycombinator.com/item?id=44293260)
 Elinks | No | No | Yes | Win/Mac/Linux/BSD/DOS TUI.
-
-## Ladybird based, not yet compatible with WeKan
-
-- BSD-2-Clause license
-- Website: https://ladybird.org
-- Repo: https://github.com/LadybirdBrowser/ladybird
 
 ## Other ways to create Mobile App with Meteor
 
