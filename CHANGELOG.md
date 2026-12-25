@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Update all 234 non-English catalogs from WeKan, including documentation
+  links, installation guides and personal API token labels. Thanks to xet7.
+
 - Refresh website translations from [WeKan’s catalogs](https://github.com/wekan/wekan/tree/main/imports/i18n/data)
   during Release All. Pages keep English text when a translation is missing
   or JavaScript is disabled. Thanks to xet7.
