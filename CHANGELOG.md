@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Let header links use the full space beside the logo so they wrap onto
+  fewer lines. Thanks to xet7.
+
 - Show all documentation pages in a folding sidebar that opens to the
   current guide and collapses above the article on small screens. Keep
   the folding section list between the breadcrumbs and the page title.

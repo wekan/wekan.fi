@@ -28,8 +28,6 @@
             font: 14px Roboto,Poppins,Helvetica Neue,Arial,Helvetica,sans-serif;
         }
 
-        .site-menu { text-align: end; }
-
         /* Bootstrap's LTR build puts list indentation on the left. */
         :where(html[dir="rtl"]) :is(ul, ol) {
             padding-left: 0;
@@ -63,13 +61,13 @@
 <a name="home"></a>
 <div class="container-fluid wekan-dark-blue">
     <header class="container mb-auto site-header py-1">
-        <div class="row">
-            <div class="col-lg-6 col-sm-12">
+        <div class="row align-items-center">
+            <div class="col-md-auto">
                 <div class="mb-3 mt-3">
-                    <a class="navbar-brand" href="/"><img src="/wekan-logo.png" alt="WeKan ®" height="100px" border="1" />&nbsp;</a>
+                    <a class="navbar-brand" href="/"><img src="/wekan-logo.png" alt="WeKan ®" height="100px" border="1" /></a>
                 </div>
             </div>
-            <div class="col-lg-6 col-sm-12 site-menu">
+            <div class="col-md site-menu">
 {{ menu }}
             </div>
         </div>
