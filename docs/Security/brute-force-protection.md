@@ -30,28 +30,13 @@ WeKan includes a robust brute force login protection system that helps prevent u
 
 ### Managing Locked Users
 
-The **Locked Users** tab in the Admin Panel shows all currently locked users with:
-- Username
-- Email address
-- Number of failed attempts
-- Remaining lock time
+1. Open **Admin Panel → People → People**.
+2. In **Show**, choose **Locked Users Only**.
+3. Select the red lock in the **Status** column to unlock one account,
+   or choose **Unlock All** and confirm to release all locks.
 
-#### Unlocking Users
+## Read more
 
-There are two ways to unlock users:
-
-1. **Individual Unlock**: Click the red lock icon next to a specific user to unlock them
-2. **Unlock All**: Click the "Unlock All" button to unlock all currently locked users at once
-
-### User Filtering
-
-In the **People** section of the Admin Panel, you can filter users by lock status:
-
-1. Use the dropdown menu to select "Locked Users Only"
-2. This will show only users who are currently locked out due to failed login attempts
-
-## Security Recommendations
-
-- Use the default settings as a starting point and adjust based on your security requirements
-- Consider increasing the lockout period for high-security environments
-- Regularly check the locked users list to identify potential attack patterns
+- [Settings and defaults](../Features/Admin-Panel/People/Locked-Users.md)
+- [Sign-in behavior](../Features/Login-Page/Accounts-Lockout.md)
+- [Account controls](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.js)

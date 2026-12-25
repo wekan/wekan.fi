@@ -68,7 +68,7 @@
 .docs-menu:dir(rtl) details[open] > summary::before { transform: rotate(-45deg); }
 .docs-menu a {
   display: block;
-  padding: .45rem .5rem;
+  padding: .35rem .5rem;
   color: #174e73;
   text-decoration: none;
   border-radius: .3rem;
@@ -98,3 +98,19 @@
   .docs-menu[open] { position: sticky; top: 1rem; }
   .docs-menu nav { max-height: calc(100vh - 6rem); }
 }
+
+.docs-archive > summary {
+  padding-block: .5rem;
+  color: #174e73;
+  font-weight: bold;
+  cursor: pointer;
+}
+.docs-menu .docs-archive { border-top: 1px solid #c6dce9; margin-top: .35rem; }
+.docs-reference {
+  margin-block-start: 2rem;
+  padding: .85rem 1rem;
+  border-inline-start: .25rem solid #2980b9;
+  background: #f3f6f8;
+}
+.docs-reference > summary { cursor: pointer; color: #174e73; font-weight: bold; }
+.docs-reference[open] > summary { margin-bottom: 1rem; }

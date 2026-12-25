@@ -16,6 +16,7 @@ pages.each do |path|
   abort "Duplicate menu above article on #{path}" if page.at_css("article > nav.docs-index ul, article > nav.docs-index details")
   abort "Section links in sidebar on #{path}" if tree.at_css(".docs-sections")
   headings = page.css("article h1[id], article h2[id], article h3[id]")
+  headings = headings.reject { |h| h.ancestors.any? { |node| node["class"] == "docs-reference" } }
   if headings.size > 1
     sections = page.css("article > nav.docs-index + details.docs-sections a").map { |link| link["href"] }
     abort "Missing article sections on #{path}" unless sections == headings.map { |heading| "#" + heading["id"] }
@@ -28,10 +29,12 @@ pages.each do |path|
   abort "Wrong current page on #{path}" unless current.size == 1 && current.first["href"] == route
   parents = current.first.ancestors("details").reject { |node| node["class"] == "docs-menu" }
   expanded = tree.css("details[open] > summary > a").map { |link| link["href"] }
-  expected = routes.select { |url| url != "/docs/" && route.start_with?(url) && url != route }
+  crumbs = page.css("article > nav.docs-index a").map { |link| link["href"] }
+  expected = crumbs.take_while { |url| url != route }.drop(1)
   expected << route if current.first.parent.name == "summary"
   abort "Wrong branches expanded on #{path}" unless expanded.sort == expected.sort &&
     parents.all? { |node| node.key?("open") }
+  abort "Unrelated archive open on #{path}" if tree.css(".docs-archive[open]").any? { |archive| !parents.include?(archive) }
   tree.remove
   page.css('a[href^="/docs/"], img[src^="/docs/"]').each do |node|
     url = (node["href"] || node["src"]).split(/[?#]/).first
@@ -40,6 +43,30 @@ pages.each do |path|
     abort "#{path} links to missing #{file}" unless files.include?(file)
   end
 end
+
+# The menu groups related guides without moving their published URLs.
+tree = Nokogiri::HTML5(File.read("_site/docs/index.html")).at_css(".docs-menu")
+{
+  "/docs/Security/" => ["Features/Admin-Panel/Problems/Security-Report", "Features/Login-Page"],
+  "/docs/Features/Accessibility/" => ["Features/Member-Settings/Change-Font", "Features/Keyboard-Shortcuts"],
+  "/docs/Features/Notifications/" => ["Features/Member-Settings/Notifications", "Features/Board-Sidebar/Board-Settings/Notifications"]
+}.each do |parent, children|
+  group = tree.at_css(%(summary > a[href="#{parent}"])).parent.parent
+  children.each do |child|
+    entry = group.at_css(%(a[href="/docs/#{child}/"]))
+    abort "Misplaced #{child}" unless entry && entry.ancestors(".docs-archive").empty?
+  end
+end
+%w[Security/PerUserDataAudit2025-12-23 Features/Accessibility/Audit Features/Translations/Audit].each do |report|
+  archive = tree.at_css(%(a[href="/docs/#{report}/"])).ancestors(".docs-archive").first
+  abort "Missing archive for #{report}" unless archive && !archive.key?("open") &&
+    archive.at_css("summary").text == "Old status reports" && !archive.parent.next_element
+end
+guide = Nokogiri::HTML5(File.read("_site/docs/Features/Accessibility/index.html")).at_css("article")
+reference = guide.element_children.last
+abort "Misplaced guide details" unless reference["class"] == "docs-reference" && !reference.key?("open") &&
+  reference.at_css("#read-more") && reference.at_css("#how-it-works-in-wekan") &&
+  guide.at_css("#how-to-use-it")&.parent == guide && !reference.at_css("#how-to-use-it")
 
 def check(path, *needles)
   html = File.read("_site/#{path}index.html")

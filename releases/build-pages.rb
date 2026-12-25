@@ -1,6 +1,7 @@
 # Run from the website root with bundle exec ruby releases/build-pages.rb
 require "jekyll"
 require_relative "build-i18n"
+require_relative "docs-menu"
 require "nokogiri"
 require "digest"
 require "set"
@@ -34,7 +35,7 @@ def link(url, label)
 end
 
 def label(path)
-  File.basename(path).tr("-", " ")
+  MENU_LABELS.fetch(path) { File.basename(path).tr("-", " ") }
 end
 
 # Mirror the menu directories. A guide and a folder may share a name
@@ -61,6 +62,7 @@ routes.values.each do |path|
   end
 end
 paths = (routes.values | children.keys).sort
+trails = menu_trails(paths, children)
 targets = {}
 paths.each { |path| targets[path.downcase] = "/#{path}/" }
 routes.each { |file, path| targets[file.downcase] = "/#{path}/" }
@@ -131,31 +133,41 @@ def table_breaks(fragment)
   end
 end
 
+# Keep instructions and configuration visible. Move complete reference sections
+# with their original anchors, including any subsections, after the guide.
+REFERENCE = ["Read more", "How the numbers are calculated", "How it works in WeKan",
+             "Commits", "See also", "Related files", "In WeKan code", "Implementation details"].freeze
+
+def fold_reference(fragment)
+  details = Nokogiri::XML::Node.new("details", fragment.document)
+  details["class"] = "docs-reference"
+  details.inner_html = "<summary>Technical details and links</summary>"
+  moving = false
+  fragment.children.each do |node|
+    moving = node.name == "h2" && REFERENCE.include?(node.text.strip) if %w[h1 h2].include?(node.name)
+    details.add_child(node) if moving
+  end
+  fragment.add_child(details) if details.element_children.size > 1
+end
+
 # Include generated directory pages in the documentation tree.
-def tree_item(path, current, children)
+def tree_item(path, trail, children)
   name = path == "docs" ? "Docs" : label(path).gsub(/\bwekan\b/i, "WeKan")
-  active = path == current ? ' aria-current="page"' : ""
+  active = path == trail.last ? ' aria-current="page"' : ""
   anchor = %(<a href="/#{CGI.escapeHTML(path)}/"#{active}>#{CGI.escapeHTML(name)}</a>)
   branches = children.fetch(path, [])
   return anchor if branches.empty?
 
-  items = branches.sort_by(&:downcase).map do |child|
-    "<li>#{tree_item(child, current, children)}</li>"
-  end
-  list = "<ul>#{items.join}</ul>"
+  list = branch_list(path, branches, trail) { |child| tree_item(child, trail, children) }
   return anchor + list if path == "docs"
 
-  expanded = path == current || current.start_with?("#{path}/")
+  expanded = trail.include?(path)
   %(<details#{expanded ? " open" : ""}><summary>#{anchor}</summary>#{list}</details>)
 end
 
-def breadcrumbs(path)
-  crumbs = []
-  parts = path.split("/")
-  parts.each_index do |i|
-    parent = parts.take(i + 1).join("/")
-    crumbs << link("/#{parent}/", i.zero? ? "Docs" : label(parent))
-  end
+def breadcrumbs(trail)
+  path = trail.last
+  crumbs = trail.map { |parent| link("/#{parent}/", parent == "docs" ? "Docs" : label(parent)) }
   crumbs << link("/docs/Features/Features/", "Features by menu") unless path == "docs/Features/Features"
   %(<nav aria-label="Documentation" class="docs-index">#{crumbs.join(" / ")}</nav>)
 end
@@ -232,6 +244,7 @@ end
 
 by_path = routes.invert
 paths.each do |path|
+  trail = trails.fetch(path)
   file = by_path[path]
   source = file ? render.call(file, File.read(file)) : ""
   fragment = Nokogiri::HTML5.fragment(source, max_tree_depth: 512)
@@ -255,7 +268,9 @@ paths.each do |path|
   end
   title = path == "docs" ? "WeKan documentation" : (fragment.at_css("h1")&.text || label(path))
   table_breaks(fragment)
-  sections = page_sections(fragment.css("h1[id], h2[id], h3[id]"))
+  fold_reference(fragment) if file && path != "docs"
+  headings = fragment.css("h1[id], h2[id], h3[id]").reject { |h| h.ancestors.any? { |node| node["class"] == "docs-reference" } }
+  sections = page_sections(headings)
   intro = path != "docs" && fragment.at_css("h1") ? "" : "<h1>#{CGI.escapeHTML(title)}</h1>"
   if path == "docs/API"
     # Release All maintains the current version on the archive landing page.
@@ -267,14 +282,13 @@ paths.each do |path|
   end
   # A generated directory still needs content of its own when the menu is closed.
   unless file
-    items = children[path].sort_by(&:downcase).map { |child| "<li>#{link("/#{child}/", label(child))}</li>" }
-    intro += "<ul>#{items.join}</ul>"
+    intro += branch_list(path, children[path], trail) { |child| link("/#{child}/", label(child)) }
   end
-  content = breadcrumbs(path) + sections + intro + fragment.to_html
+  content = breadcrumbs(trail) + sections + intro + fragment.to_html
   body = <<~HTML
     <details class="docs-menu" open>
       <summary>Documentation</summary>
-      <nav aria-label="Docs">#{tree_item("docs", path, children)}</nav>
+      <nav aria-label="Docs">#{tree_item("docs", trail, children)}</nav>
     </details>
     <article class="documentation">#{content}</article>
   HTML

@@ -53,7 +53,7 @@
 
 
     </style>
-    {% if docs %}<link rel="stylesheet" href="{{ up }}css/docs.css?v=3">{% endif %}
+    {% if docs %}<link rel="stylesheet" href="{{ up }}css/docs.css?v=5">{% endif %}
     <script defer src="/i18n/translate.js"></script>
 </head>
 <body>
@@ -95,6 +95,18 @@
     }
     menu.addEventListener('toggle', revealPage);
     window.addEventListener('load', revealPage);
+
+    // Bookmarks can point into a folded reference section.
+    function showReference() {
+        const target = document.querySelector(':target');
+        const reference = target?.closest('.docs-reference');
+        if (reference && !reference.open) {
+            reference.open = true;
+            target.scrollIntoView();
+        }
+    }
+    window.addEventListener('hashchange', showReference);
+    showReference();
 </script>
 {% endif %}
 {% unless home %}    </div>

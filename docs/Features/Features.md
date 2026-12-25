@@ -43,7 +43,7 @@ menus of their own: each page says where in the menus the feature is used.
 
 | Topic | Guides |
 | --- | --- |
-| Accessibility | [Accessibility](Accessibility/README.md), [improvements](Accessibility/Accessibility-Improvements.md) |
+| Accessibility | [Accessibility](Accessibility/README.md) |
 | Keyboard | [Keyboard shortcuts](Keyboard-Shortcuts/README.md) |
 | Editor | [Markdown editor](Editor/Markdown-Editor.md), [Markdown](Editor/Markdown/README.md), [multiline](Editor/Multiline.md), [numbered text](Editor/Numbered-text.md), [emoji](Editor/Emoji.md), [LaTeX](Editor/LaTeX.md), [RTL](Editor/RTL/README.md), [Mermaid (removed)](Editor/Mermaid-Diagram.md), [Python tools](Editor/Python.md) |
 | Dependencies | [Red Strings](Editor/RedStrings/README.md), [Board and My Dependencies](Editor/RedStrings/Board-And-My-Dependencies.md) |

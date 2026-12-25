@@ -6,7 +6,14 @@ is an environment variable on every platform (Snap: `sudo snap set wekan
 `start-wekan.bat`, the Helm chart's `values.yaml`), and the ones marked
 **Admin Panel** can also be set there, where the value wins over the variable.
 
-## Signing in
+For sign-in controls, open **Admin Panel → People → Login**. Configure
+failed attempts under **People → Locked Users**. Review blocked events
+under **Problems → Security Report**. Expand the reference below for
+environment variables, Snap keys and defaults.
+
+## How it works in WeKan
+
+### Signing in
 
 | Setting | Snap key | Default | What it does |
 | --- | --- | --- | --- |
@@ -28,7 +35,7 @@ is an environment variable on every platform (Snap: `sudo snap set wekan
 Each member can turn on two-factor authentication for themselves in Member
 Settings, whatever `REQUIRE_2FA` says, and can add passkeys.
 
-## HTTP
+### HTTP
 
 | Setting | Snap key | Default | What it does |
 | --- | --- | --- | --- |
@@ -43,7 +50,7 @@ PATCH or DELETE that logs in only with the cookie must come from WeKan's own
 pages. A refused request appears in Admin Panel / Problems as
 `csrf.cross-site-cookie`.
 
-## Attachments
+### Attachments
 
 - **Admin Panel / Attachments / S3 / Server-side encryption**: SSE-S3 or SSE-KMS
   for every attachment, avatar and backup written to S3.
@@ -53,7 +60,7 @@ pages. A refused request appears in Admin Panel / Problems as
   `ATTACHMENTS_UPLOAD_EXTERNAL_PROGRAM` (a virus scanner, `{file}` is the
   upload) limit and check what can be uploaded; the same exist for avatars.
 
-## Watching
+### Watching
 
 - **Admin Panel / Problems** - attacks WeKan refused, summarised: what, how
   often, since when, from whom.

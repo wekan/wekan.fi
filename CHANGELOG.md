@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Group related guides by topic and put old status reports last in each
+  section. Keep existing URLs and fold technical references below the
+  instructions. Thanks to xet7.
+
 - Wrap long table URLs and code identifiers at separators. Translate menu
   paths and browser compatibility labels, including the Finnish guide. Thanks to xet7.
 

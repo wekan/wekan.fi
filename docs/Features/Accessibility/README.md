@@ -2,11 +2,10 @@
 
 ## What it is
 
-WeKan aims to be usable with a keyboard and with assistive technologies such as
-screen readers, following the WCAG 2.2 AA guidelines: visible focus, a skip
-link, landmarks, named controls, keyboard reordering and right-to-left support
-on every page. An admin can also publish the site's own accessibility
-statement at `/accessibility`.
+Keyboard navigation and screen reader support work without setup.
+Use **Member Settings → Font** or browser zoom to enlarge text.
+The layout follows the window width and the selected language sets
+the reading direction.
 
 ## Read more
 
@@ -15,9 +14,7 @@ statement at `/accessibility`.
 - [WCAG 2.2 quick reference](https://www.w3.org/WAI/WCAG22/quickref/), the
   [ARIA Authoring Practices Guide](https://www.w3.org/WAI/ARIA/apg/) and
   [axe-core](https://github.com/dequelabs/axe-core), the checker the audit uses.
-- WeKan pages: [Accessibility audit](Audit.md),
-  [Accessibility improvements](Accessibility-Improvements.md),
-  [Keyboard shortcuts](../Keyboard-Shortcuts/README.md),
+- WeKan pages: [Keyboard shortcuts](../Keyboard-Shortcuts/README.md),
   [RTL](../Editor/RTL/README.md), and
   [Admin Panel / Settings / Accessibility](Admin-Panel-Settings.md), the setting
   that publishes the accessibility statement.
@@ -29,13 +26,17 @@ statement at `/accessibility`.
 1. Open **Admin Panel / Settings / Accessibility**.
 2. Tick **Accessibility page enabled**.
 3. Fill in **Accessibility title** and **Accessibility content** (Markdown).
+   If the editor is empty, choose **Start from WeKan's draft** and fill in
+   the marked sections, including known limitations and a contact for feedback.
 4. Click **Save**. The page is at `/accessibility`, linked from the board
    sidebar's universal-access icon.
 
 **Use WeKan without a mouse.** Press `Tab` from the top of a page: the first
 stop is **Skip to main content**. Use the hidden **Move card up / down** and
 **Move list left / right** buttons to reorder without dragging, and `?` for
-the keyboard shortcuts.
+the keyboard shortcuts. Use the board sidebar to turn shortcuts on or off.
+When you have edit permission, focus a list or swimlane title and press
+`Enter` to edit it. Press `Escape` to close the editor.
 
 ## How the numbers are calculated
 
@@ -62,32 +63,7 @@ pages with axe against the WCAG 2.0, 2.1 and 2.2 A and AA rules - 2.2 adds
 keyboard focus is never hidden behind the header or a popup (2.4.11).
 Moving cards, lists and swimlanes has a menu besides dragging (2.5.7).
 
-This page describes:
-
-1. The **admin-configurable Accessibility info page** (Admin Panel / Settings / Accessibility).
-2. The **built-in accessibility features** that apply to every page.
-
-### Admin Panel / Settings / Accessibility
-
-Admins can publish a custom Accessibility statement / information page.
-
-- Open **Admin Panel / Settings / Accessibility**.
-- Enable **Accessibility page enabled**.
-- Fill in:
-  - **Accessibility title** — heading shown at the top of the page.
-  - **Accessibility content** — body text (supports the same Markdown formatting
-    as the rest of WeKan).
-- Click **Save**.
-
-When enabled:
-
-- A link to the page appears in the board **sidebar** (the universal-access icon,
-  shown only when the page is enabled).
-- The page is available at the `/accessibility` URL.
-- If the page is not yet filled in, visitors see an
-  "accessibility info not added yet" message.
-
-The data is stored in the `accessibilitySettings` collection with the fields
+The accessibility statement is stored in the `accessibilitySettings` collection with the fields
 `enabled`, `title` and `body`. Editing requires admin permission.
 
 ### Built-in accessibility features
