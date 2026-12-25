@@ -85,6 +85,18 @@ def build_translations(output)
         end
       end
     end
+    # These short labels describe the mobile and desktop columns only here.
+    # Prefer the guide's wording over the corresponding WeKan mode labels.
+    if catalog["mobile-mode"] && catalog["desktop-mode"]
+      scopes = dictionary["__docs"] ||= {}
+      matrix = scopes["/docs/Browsers/Browser-compatibility-matrix/"] ||= {}
+      { "Browser" => "wekan-fi-browsers", "Mobile" => "mobile-mode", "Desktop" => "desktop-mode" }.each do |label, key|
+        matrix[label] ||= scopes.dig("*", label) || dictionary[label] || catalog[key] if catalog[key]
+      end
+      %w[Android iOS].product(%w[Yes Newest]).each do |system, status|
+        matrix["#{system} #{status}"] ||= "#{system}: #{dictionary[status]}" if dictionary[status]
+      end
+    end
     File.write("#{output}/i18n/#{name}.json", JSON.generate(dictionary))
   end
 end

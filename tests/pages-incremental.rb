@@ -17,12 +17,18 @@ Dir.mktmpdir("pages-test-") do |dir|
     File.write("docs/index.md", "---\ntitle: Docs\n---\n\n## Overview\n")
     File.write("docs/README.md", "[Guide](Group/Guide.md#test)")
     file = "docs/Group/Guide.md"
-    File.write(file, "# Test\n\nOriginal")
+    url = "https://example.org/path/with/a/long/address"
+    code = "models/longExampleIdentifier.js"
+    File.write(file, "# Test\n\nOriginal\n\nURL | Code\n--- | ---\n#{url} | `#{code}`\n")
     build = lambda do |count, pages|
       output, status = Open3.capture2e(RbConfig.ruby, File.join(root, "releases/build-pages.rb"))
       abort output unless status.success? && output.include?("Converted #{count} Markdown files, rendered #{pages} pages,")
     end
     build.call(3, 3)
+    require "nokogiri"
+    table = Nokogiri::HTML5(File.read("_site/docs/Group/Guide/index.html")).at_css("table")
+    abort "Bad table wrapping" unless table.at_css("span[translate=no] wbr") && table.at_css("code wbr") &&
+      table.css("td").map(&:text) == [url, code] && !table.at_css("th wbr")
     build.call(0, 0)
     File.write("i18n/data/fi.i18n.json", '{"home":"Etusivu"}')
     build.call(0, 0)

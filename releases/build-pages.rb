@@ -109,6 +109,28 @@ def destination(url, file, targets)
   target + suffix.to_s
 end
 
+# Break long addresses and identifiers at natural boundaries without changing
+# copied text, link destinations or the words used for translation.
+def table_breaks(fragment)
+  fragment.css("table").each do |table|
+    table.xpath(".//text()").each do |node|
+      text = node.text
+      next if text.length < 24
+      url = text.match?(%r{\Ahttps?://\S+\z})
+      if url
+        parts = text.split(%r{(?<=[./?&])(?=[[:alnum:]])})
+      elsif node.parent.name == "code" && !text.match?(/\s/)
+        parts = text.split(%r{(?<=[./_-])|(?<=[a-z])(?=[A-Z])})
+      else
+        next
+      end
+      next if parts.size < 2
+      html = parts.map { |part| CGI.escapeHTML(part) }.join("<wbr>")
+      node.replace(url ? %(<span translate="no">#{html}</span>) : html)
+    end
+  end
+end
+
 # Include generated directory pages in the documentation tree.
 def tree_item(path, current, children)
   name = path == "docs" ? "Docs" : label(path).gsub(/\bwekan\b/i, "WeKan")
@@ -232,6 +254,7 @@ paths.each do |path|
     fragment = Nokogiri::HTML5.fragment(landing + "<!-- WeKan README -->" + fragment.to_html)
   end
   title = path == "docs" ? "WeKan documentation" : (fragment.at_css("h1")&.text || label(path))
+  table_breaks(fragment)
   sections = page_sections(fragment.css("h1[id], h2[id], h3[id]"))
   intro = path != "docs" && fragment.at_css("h1") ? "" : "<h1>#{CGI.escapeHTML(title)}</h1>"
   if path == "docs/API"

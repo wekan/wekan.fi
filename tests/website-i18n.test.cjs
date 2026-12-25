@@ -192,3 +192,21 @@ test('all non-English browser catalogs can label the IFTTT guide', async () => {
   }
   assert.ok(checked.size > 0);
 });
+
+test('documentation translates complete arrow paths, preserving unknown paths', async () => {
+  const input = ['Board Settings → Export', 'Board Settings → Unlisted', 'code'];
+  const {nodes} = await render(['fi'], null, '/docs/', input);
+  assert.notEqual(nodes[0].data, input[0]);
+  assert.equal(nodes[1].data, input[1]);
+});
+
+test('browser matrix keeps page-specific Finnish labels and uses local mode labels elsewhere', async () => {
+  const page = '/docs/Browsers/Browser-compatibility-matrix/';
+  const labels = ['Browser', 'Mobile', 'Desktop', 'Android Newest', 'Android Yes', 'code'];
+  const {nodes} = await render(['fi'], null, page, labels);
+  assert.deepEqual(nodes.map(n => n.data), ['Selain', 'Mobiililaitteet', 'Tietokoneet', 'Android, uusin versio', 'Android: Kyllä', 'code']);
+  for (const file of fs.readdirSync('_site/i18n').filter(f => f.endsWith('.json'))) {
+    const matrix = JSON.parse(read('i18n/' + file)).__docs[page];
+    for (const label of labels.slice(0, -1)) assert.ok(matrix[label]?.trim(), file + ' ' + label);
+  }
+});

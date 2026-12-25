@@ -62,11 +62,12 @@
     const suffix = ' · WeKan Docs';
     const title = key.endsWith(suffix);
     const label = title ? key.slice(0, -suffix.length) : key;
-    if (!title && !label.includes(' / ') && !label.endsWith(')')) return;
+    const separator = label.includes(' → ') ? ' → ' : ' / ';
+    if (!title && !label.includes(separator) && !label.endsWith(')')) return;
     let value = heading(label);
-    if (!value && label.includes(' / ')) {
-      const parts = label.split(' / ').map(part => /^[A-Z]{2,}$/.test(part) ? part : heading(part));
-      if (parts.every(Boolean)) value = parts.join(' / ');
+    if (!value && label.includes(separator)) {
+      const parts = label.split(separator).map(part => /^[A-Z]{2,}$/.test(part) ? part : heading(part));
+      if (parts.every(Boolean)) value = parts.join(separator);
     }
     if (!title) return value;
     return (value || label) + ' · ' + (lookup('WeKan Docs') || 'WeKan ' + (lookup('Docs') || 'Docs'));

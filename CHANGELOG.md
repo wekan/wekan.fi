@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Wrap long table URLs and code identifiers at separators. Translate menu
+  paths and browser compatibility labels, including the Finnish guide. Thanks to xet7.
+
 - Size documentation table columns to fit whole words and keep wide
   tables scrollable on small screens. Thanks to xet7.
 
