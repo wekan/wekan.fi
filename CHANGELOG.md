@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate recurring guide headings, import and export instructions and
+  Finnish documentation using page-specific meanings from WeKan. Thanks to xet7.
+
 - Update all 234 non-English catalogs from WeKan, including documentation
   links, installation guides and personal API token labels. Thanks to xet7.
 

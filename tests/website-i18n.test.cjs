@@ -7,19 +7,20 @@ const vm = require('node:vm');
 const read = file => fs.readFileSync('_site/' + file, 'utf8');
 const script = new vm.Script(read('i18n/translate.js'));
 
-async function render(languages, fetchResult) {
+async function render(languages, fetchResult, pathname = '/', texts) {
   const requests = [];
   const label = {
     closest: () => null,
     getAttribute(name) { return name === 'title' ? 'Cards' : null; },
     setAttribute(name, value) { this[name] = value; },
   };
-  const nodes = [' Home\n', 'Boards', 'Lists', 'Cards', 'Install', 'Home page', 'Status'].map(data => ({
+  const nodes = (texts || [' Home\n', 'Boards', 'Lists', 'Cards', 'Install', 'Home page', 'Status']).map(data => ({
     data, parentElement: {closest: () => null, childElementCount: 0},
   }));
   nodes.at(-1).parentElement.closest = skip => skip.includes('code');
   let i = 0;
   await script.runInNewContext({
+    location: {pathname},
     navigator: {languages, language: 'fi-FI'},
     NodeFilter: {SHOW_TEXT: 4},
     document: {
@@ -79,5 +80,24 @@ test('English preference, unknown locales, failed requests and empty values pres
     const {nodes} = await render(['fi'], failure);
     assert.equal(nodes[0].data, ' Home\n');
     assert.equal(nodes[3].data, 'Cards');
+  }
+});
+
+test('documentation uses page-specific meanings, shared headings and English code', async () => {
+  const texts = ['Press', 'WIP Limits', 'What it is', 'How to use it', 'How to use it'];
+  const {nodes, requests} = await render(['fi'], null, '/docs/index.html', texts);
+  assert.deepEqual(requests, ['/i18n/fi.json']);
+  assert.deepEqual(nodes.map(n => n.data), [
+    'Lehdistölle', 'Keskeneräisen työn rajat (WIP)', 'Mistä on kyse', 'Käyttöohje', 'How to use it',
+  ]);
+  const cards = '/docs/Features/Cards/';
+  assert.match(read('docs/Features/Cards/index.html'), /A card is one task or item/);
+  const nested = await render(['fi'], null, cards, texts);
+  assert.notEqual(nested.nodes[0].data, 'Lehdistölle');
+  assert.equal(nested.nodes[1].data, nodes[1].data);
+  assert.notEqual((await render(['fi'], null, '/', texts)).nodes[0].data, 'Lehdistölle');
+  for (const [locale, heading] of [['de', 'Importieren'], ['es', 'Cómo importar'], ['ja', 'インポート方法']]) {
+    const page = await render([locale], null, cards, ['How to import', 'Status']);
+    assert.equal(page.nodes[0].data, heading);
   }
 });

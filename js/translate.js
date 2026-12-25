@@ -27,10 +27,15 @@
     return; // Offline or invalid catalog. Keep the original page intact.
   }
 
+  const page = globalThis.location?.pathname?.replace(/index\.html$/, '');
+  const docs = page?.startsWith('/docs/') ? dictionary.__docs : undefined;
+  const sources = [docs?.[page], docs?.['*'], dictionary].filter(Boolean);
+
   function translate(original) {
     const key = original.trim().replace(/\s+/gu, ' ');
-    if (!key || !Object.hasOwn(dictionary, key)) return;
-    const value = dictionary[key];
+    if (!key) return;
+    const source = sources.find(entries => Object.hasOwn(entries, key));
+    const value = source?.[key];
     if (typeof value !== 'string' || !value.trim() || value === key) return;
     return original.slice(0, original.length - original.trimStart().length) +
       value + original.slice(original.trimEnd().length);

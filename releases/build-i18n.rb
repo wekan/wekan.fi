@@ -62,6 +62,8 @@ def build_translations(output)
         break
       end
     end
+    guide = "i18n/docs/#{name}.json"
+    dictionary["__docs"] = JSON.parse(File.read(guide)) if File.file?(guide)
     File.write("#{output}/i18n/#{name}.json", JSON.generate(dictionary))
   end
 end
