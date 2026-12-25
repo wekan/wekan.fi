@@ -1,8 +1,8 @@
 # Upcoming wekan.fi release
 
 - Show all documentation pages in a folding sidebar that opens to the
-  current guide and collapses above the article on small screens. Move
-  section links into the tree and keep only breadcrumbs above the guide.
+  current guide and collapses above the article on small screens. Keep
+  the folding section list between the breadcrumbs and the page title.
   Thanks to xet7.
 
 - Document OidcEmailBleed and link four newly published board security

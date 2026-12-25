@@ -14,10 +14,11 @@ pages.each do |path|
     page.at_css('link[href$="css/bootstrap.min.css"]') && page.at_css("article > nav.docs-index")
   tree = page.at_css(".docs-menu > nav") or abort "Missing tree on #{path}"
   abort "Duplicate menu above article on #{path}" if page.at_css("article > nav.docs-index ul, article > nav.docs-index details")
+  abort "Section links in sidebar on #{path}" if tree.at_css(".docs-sections")
   headings = page.css("article h1[id], article h2[id], article h3[id]")
   if headings.size > 1
-    sections = tree.css(".docs-sections a").map { |link| link["href"] }
-    abort "Missing sidebar sections on #{path}" unless sections == headings.map { |heading| "#" + heading["id"] }
+    sections = page.css("article > nav.docs-index + details.docs-sections a").map { |link| link["href"] }
+    abort "Missing article sections on #{path}" unless sections == headings.map { |heading| "#" + heading["id"] }
   end
   links = tree.css('a[href^="/docs/"]')
   urls = links.map { |link| URI::DEFAULT_PARSER.unescape(link["href"]) }
@@ -45,6 +46,9 @@ def check(path, *needles)
   needles.each { |needle| abort "#{path} missing #{needle}" unless html.include?(needle) }
 end
 
+abort "Misplaced section menu" unless Nokogiri::HTML5(File.read("_site/docs/index.html")).at_css(
+  "article > nav.docs-index + details.docs-sections + h1"
+)
 check("docs/", 'href="/docs/Features/Features/"', 'id="spreadsheet-vs-kanban"', 'src="/docs/wekan-logo.svg"')
 check("docs/Features/Features/", 'href="/docs/Features/Board-Sidebar/Board-Settings/"', 'href="#shared-topics"', "<table>")
 check("docs/Features/Cards/Subtasks/", "A subtask is a card", 'src="/docs/Features/Cards/Subtasks/subtask-workaround-part1.png"', 'href="/docs/Features/Cards/Subtasks/files/"')

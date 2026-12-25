@@ -6,8 +6,9 @@
 .documentation th, .documentation td { padding: .5rem; border: 1px solid #dedede; }
 .documentation :is(h1, h2, h3) { margin-top: 1.5rem; }
 .docs-index { font-size: .925rem; line-height: 1.6; }
-.docs-sections > summary { padding-block: .45rem; font-weight: bold; }
-.docs-menu .docs-sections li > a { margin-inline-start: .25rem; }
+.docs-sections > summary { padding-block: .45rem; font-weight: bold; color: #2573a7; cursor: pointer; }
+.docs-sections ul { columns: 16rem; padding-inline-start: 1.5rem; }
+.docs-sections li { break-inside: avoid; }
 
 .docs-layout {
   margin-inline: auto;

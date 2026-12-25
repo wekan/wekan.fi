@@ -109,23 +109,22 @@ def destination(url, file, targets)
   target + suffix.to_s
 end
 
-# Include generated directory pages and nest section links under the active guide.
-def tree_item(path, current, children, sections)
+# Include generated directory pages in the documentation tree.
+def tree_item(path, current, children)
   name = path == "docs" ? "Docs" : label(path).gsub(/\bwekan\b/i, "WeKan")
   active = path == current ? ' aria-current="page"' : ""
   anchor = %(<a href="/#{CGI.escapeHTML(path)}/"#{active}>#{CGI.escapeHTML(name)}</a>)
   branches = children.fetch(path, [])
-  outline = path == current ? sections : ""
-  return anchor + outline if branches.empty?
+  return anchor if branches.empty?
 
   items = branches.sort_by(&:downcase).map do |child|
-    "<li>#{tree_item(child, current, children, sections)}</li>"
+    "<li>#{tree_item(child, current, children)}</li>"
   end
   list = "<ul>#{items.join}</ul>"
-  return anchor + outline + list if path == "docs"
+  return anchor + list if path == "docs"
 
   expanded = path == current || current.start_with?("#{path}/")
-  %(<details#{expanded ? " open" : ""}><summary>#{anchor}</summary>#{outline}#{list}</details>)
+  %(<details#{expanded ? " open" : ""}><summary>#{anchor}</summary>#{list}</details>)
 end
 
 def breadcrumbs(path)
@@ -248,11 +247,11 @@ paths.each do |path|
     items = children[path].sort_by(&:downcase).map { |child| "<li>#{link("/#{child}/", label(child))}</li>" }
     intro += "<ul>#{items.join}</ul>"
   end
-  content = breadcrumbs(path) + intro + fragment.to_html
+  content = breadcrumbs(path) + sections + intro + fragment.to_html
   body = <<~HTML
     <details class="docs-menu" open>
       <summary>Documentation</summary>
-      <nav aria-label="Docs">#{tree_item("docs", path, children, sections)}</nav>
+      <nav aria-label="Docs">#{tree_item("docs", path, children)}</nav>
     </details>
     <article class="documentation">#{content}</article>
   HTML
