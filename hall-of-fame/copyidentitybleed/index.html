@@ -35,5 +35,5 @@
 <h2>Board copy</h2>
 <p>The board copy method merged every caller-supplied property onto the source board before copying, and the copy loads lists, cards and their children by that board's identifier. Passing another board's identifier duplicated a private board the caller was not a member of. Properties outside title, sort, type, without-cards and card selection are now refused and summarized as CopyIdentityBleed in Admin Panel → Problems; the REST copy route accepts only a string title. Unit, source-scan and Chromium regressions cover the refusal, the Problems record and malformed input.</p>
 <p><a href="https://github.com/wekan/wekan/commit/94931c7ab">Board copy fix and regression tests</a></p>
-<p><a href="https://github.com/wekan/wekan/blob/main/docs/Security/Card-Copy-Boundary-2026-09-29.md">Boundary review and verification scope</a></p>
+<p><a href="https://wekan.fi/docs/Security/Card-Copy-Boundary-2026-09-29/">Boundary review and verification scope</a></p>
 </div></body></html>

@@ -67,6 +67,11 @@ routes.each { |file, path| targets[file.downcase] = "/#{path}/" }
 assets = {}
 Dir["docs/**/*"].each do |file|
   next unless File.file?(file) && !file.end_with?(".md")
+  # Keep executable examples and configuration in the source repository.
+  unless File.dirname(file) == "docs" || file.match?(/\.(png|jpe?g|svg|gif|webm|ods|tsv|pdf)$/i)
+    targets[file.downcase] = "#{GITHUB}.fi/blob/main/#{file}"
+    next
+  end
   parent = File.dirname(file)
   directory = targets.fetch(parent.downcase, "/#{parent}/")
   assets[file] = targets[file.downcase] = directory + File.basename(file)
@@ -96,6 +101,9 @@ def destination(url, file, targets)
   target = targets[key.downcase]
   if !target && File.basename(key, ".md") == File.basename(File.dirname(key))
     target = targets[File.dirname(key).downcase]
+  end
+  if !target && key.start_with?("docs/") && File.directory?(key)
+    target = "#{GITHUB}.fi/tree/main/#{key}"
   end
   target ||= "#{GITHUB}/blob/main/#{key}"
   target + suffix.to_s
@@ -176,9 +184,7 @@ landing = nil
 Dir["index.md", "*/index.md"].each do |file|
   _, metadata, source = File.read(file).split(/^---\s*$\n?/, 3)
   title = YAML.safe_load(metadata).fetch("title")
-  content = render.call(file, source).gsub(%r{href="(https://github.com/wekan/wekan/(?:blob|tree)/main/docs/[^"]+)"}) do
-    %(href="#{destination(Regexp.last_match(1), file, targets)}")
-  end
+  content = render.call(file, source)
   if file == "docs/index.md"
     landing = content
     next
@@ -194,7 +200,7 @@ paths.each do |path|
   fragment.css("a[href], img[src], video[src], source[src]").each do |node|
     attr = node.name == "a" ? "href" : "src"
     url = node[attr]
-    if url.start_with?("https://wekan.fi/")
+    if url.start_with?("https://wekan.fi/") && !url.start_with?("https://wekan.fi/docs/")
       old_path = url.delete_prefix("https://wekan.fi/").downcase
       node[attr] = legacy[old_path] || legacy[File.basename(old_path)] || url
     else

@@ -79,7 +79,7 @@ MongoDB wire protocol on port 27019 (one at a time, they share the port):<br>
 `sudo snap run wekan.maintenance on`<br>
 `sudo snap run wekan.maintenance off`
 
-[More upgrade info](https://github.com/wekan/wekan/blob/main/docs/Backup/Backup.md)
+[More upgrade info](https://wekan.fi/docs/Backup/Backup/)
 
 {::nomarkdown}
 </td>
@@ -101,7 +101,7 @@ MongoDB wire protocol on port 27019 (one at a time, they share the port):<br>
 
     Bitnami MongoDB Docker images do not exist anymore.
     <a href="https://github.com/wekan/charts/issues/45">MongoDump/MongoRestore to groundhog2k MongoDB images</a><br /><br />
-    <a href="https://github.com/wekan/wekan/blob/main/docs/Backup/Backup.md">Manual upgrade info</a>
+    <a href="https://wekan.fi/docs/Backup/Backup/">Manual upgrade info</a>
 {:/nomarkdown}
 
 ### General Upgrade Steps
@@ -110,7 +110,7 @@ With these steps, attachments and avatars are visible.
 
 {::nomarkdown}
 <ol>
-            <li><b>Production Setup</b>, for 14k or more users: <a href="https://github.com/wekan/wekan/tree/main/docs/Platforms/FOSS/Container/Docker/Meteor3">Docker amd64/arm64</a> where is
+            <li><b>Production Setup</b>, for 14k or more users: <a href="https://wekan.fi/docs/Platforms/FOSS/Container/Docker/Meteor3/">Docker amd64/arm64</a> where is
                 <code>METEOR_REACTIVITY_ORDER=oplog,polling</code> with other settings mentioned at
                 <a href="https://raw.githubusercontent.com/wekan/wekan/refs/heads/main/docker-compose.yml">docker-compose.yml</a> and
                 <a href="https://wekan.fi/docs/">Docs</a>
@@ -119,16 +119,16 @@ With these steps, attachments and avatars are visible.
                 that may need <code>sudo snap set wekan mongodb-port='27019'</code>.
                 Other settings similar like above Docker.
             </li>
-            <li>For <a href="https://github.com/wekan/wekan/blob/main/docs/Platforms/Propietary/OS/Windows/Offline.md">Windows</a>:
+            <li>For <a href="https://wekan.fi/docs/Platforms/Propietary/OS/Windows/Offline/">Windows</a>:
                 <code>METEOR_REACTIVITY_ORDER=polling</code> and
-                <a href="https://github.com/wekan/wekan/tree/main/docs/Platforms/FOSS/Container/Docker/Meteor3/restore">these Docker settings</a>
+                <a href="https://wekan.fi/docs/Platforms/FOSS/Container/Docker/Meteor3/restore/">these Docker settings</a>
                 (NOT experimental changeStreams and NOT oplog) and others similar like above Docker.
             </li>
-            <li>(or MongoDB alternative, experimental <a href="https://github.com/wekan/wekan/blob/main/docs/Databases/FerretDB/2/PostgreSQL.md">FerretDB 2/PostgreSQL</a>,
+            <li>(or MongoDB alternative, experimental <a href="https://wekan.fi/docs/Databases/FerretDB/2/PostgreSQL/">FerretDB 2/PostgreSQL</a>,
                 see <a href="https://github.com/wekan/wekan/issues/6425">issue 6425</a>)
             </li>
-            <li>mongodump <a href="https://github.com/wekan/wekan/blob/main/docs/Backup/Backup.md#backup-wekan-snap-to-directory-dump">MongoDB 3.x</a>) or any other MongoDB version</li>
-            <li>mongorestore to MongoDB 6, 7, 8 or 9 (<a href="https://github.com/wekan/wekan/blob/main/docs/Databases/Supported.md">supported databases</a>)</li>
+            <li>mongodump <a href="https://wekan.fi/docs/Backup/Backup/#backup-wekan-snap-to-directory-dump">MongoDB 3.x</a>) or any other MongoDB version</li>
+            <li>mongorestore to MongoDB 6, 7, 8 or 9 (<a href="https://wekan.fi/docs/Databases/Supported/">supported databases</a>)</li>
             <li>If there is WRITABLE_PATH/ files attachments avatars, copy from /var/snap/wekan/common/files or /data/files to newest WeKan directory</li>
             <li>Admin Panel/Attachments/Default Storage: Filesystem</li>
             <li>Admin Panel/Attachments/Move Attachments from MongoDB CollectionFS to Filesystem</li>
@@ -138,7 +138,7 @@ With these steps, attachments and avatars are visible.
         </td>
       </tr>
       <tr>
-       <td valign="top"><a href="https://github.com/wekan/wekan/tree/main/docs/Platforms/FOSS/Container/Docker/UCS">UCS</a></td>
+       <td valign="top"><a href="https://wekan.fi/docs/Platforms/FOSS/Container/Docker/UCS/">UCS</a></td>
        <td valign="top">
           <img src="../hall-of-fame/GoldStar.png" width="30px" height="auto" />
           <img src="../hall-of-fame/GoldStar.png" width="30px" height="auto" />
@@ -166,8 +166,8 @@ With these steps, attachments and avatars are visible.
         <td valign="top">Newest</td>
         <td valign="top">
           Newest WeKan available</a><br /><br />
-          <a href="https://github.com/wekan/wekan/blob/main/docs/Backup/Backup.md">1. Backup Sandstorm</a><br /><br />
-          <a href="https://github.com/wekan/wekan/tree/main/docs/Platforms/FOSS/Container/Sandstorm">2. Upgrade Sandstorm WeKan</a>
+          <a href="https://wekan.fi/docs/Backup/Backup/">1. Backup Sandstorm</a><br /><br />
+          <a href="https://wekan.fi/docs/Platforms/FOSS/Container/Sandstorm/">2. Upgrade Sandstorm WeKan</a>
           <br /><br />
         </td>
       </tr>
@@ -188,7 +188,7 @@ With these steps, attachments and avatars are visible.
         </td>
       </tr>
       <tr>
-       <td valign="top"><a href="https://github.com/wekan/wekan/tree/main/docs/Platforms/FOSS/Container/Docker/Friend">Friend</a></td>
+       <td valign="top"><a href="https://wekan.fi/docs/Platforms/FOSS/Container/Docker/Friend/">Friend</a></td>
        <td valign="top">
           <img src="../hall-of-fame/GoldStar.png" width="30px" height="auto" />
        </td>
@@ -200,7 +200,7 @@ With these steps, attachments and avatars are visible.
         </td>
       </tr>
       <tr>
-       <td valign="top"><a href="https://github.com/wekan/wekan/tree/main/docs/Databases/ToroDB/PostgreSQL">ToroDB</a></td>
+       <td valign="top"><a href="https://wekan.fi/docs/Databases/ToroDB/PostgreSQL/">ToroDB</a></td>
        <td valign="top">
           <img src="../hall-of-fame/GoldStar.png" width="30px" height="auto" />
        </td>

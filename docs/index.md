@@ -5,8 +5,8 @@ title: "Docs of WeKan ® — Open-Source kanban"
 ## Docs
 
 {::nomarkdown}
-<a class="btn btn-link" href="https://github.com/wekan/wekan/tree/main/docs">Docs</a>
-<a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/Platforms/Webserver/Scaling.md">Scaling</a>
+<a class="btn btn-link" href="https://wekan.fi/docs/">Docs</a>
+<a class="btn btn-link" href="https://wekan.fi/docs/Platforms/Webserver/Scaling/">Scaling</a>
 {:/nomarkdown}
 
 ## Translations
@@ -20,9 +20,9 @@ title: "Docs of WeKan ® — Open-Source kanban"
 
 {::nomarkdown}
 <a class="btn btn-link" href="https://wekan.fi/api/">API docs</a>
-<a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/API/New-card-with-Python3-and-REST-API.md">API</a>
+<a class="btn btn-link" href="https://wekan.fi/docs/API/New-card-with-Python3-and-REST-API/">API</a>
 <a class="btn btn-link" href="https://raw.githubusercontent.com/wekan/wekan/refs/heads/main/api.py">API Python client download</a>
-<a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/API/REST-API.md#example-call---as-json">API Login</a>
+<a class="btn btn-link" href="https://wekan.fi/docs/API/REST-API/#example-call---as-json">API Login</a>
 {:/nomarkdown}
 
 ## YouTube video
@@ -71,7 +71,7 @@ A short summary of what WeKan has. Everything below is in the current
 release — see the
 [ChangeLog](https://github.com/wekan/wekan/blob/main/CHANGELOG.md)
 for when each part arrived, and the
-[feature docs](https://github.com/wekan/wekan/blob/main/docs/Features/Features.md),
+[feature docs](https://wekan.fi/docs/Features/Features/),
 which follow WeKan's menus.
 
 {::nomarkdown}
@@ -83,238 +83,238 @@ which follow WeKan's menus.
   <tbody>
     <tr><td><b>Board views</b></td>
         <td>Under six headings of the <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/README.md">Board
+            href="https://wekan.fi/docs/Features/Board-Header/">Board
             View menu</a>: <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Swimlanes/Swimlanes.md">Swimlanes</a>,
+            href="https://wekan.fi/docs/Features/Swimlanes/">Swimlanes</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Lists/Lists.md">Lists</a>,
+            href="https://wekan.fi/docs/Features/Lists/">Lists</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Table-View.md">Table</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Table-View/">Table</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Group-By-Assignee.md">Group
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Group-By-Assignee/">Group
             by Assignee</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Bigboard.md">Bigboard</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Bigboard/">Bigboard</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Map-View.md">Map</a>
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Map-View/">Map</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Column-Sets.md">Column
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Column-Sets/">Column
             sets</a>; <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Calendar.md">Calendar</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Calendar/">Calendar</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Calendar-Mode.md">Calendar
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Calendar-Mode/">Calendar
             Mode</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Multi-Board-Calendar.md">Multi-board
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Multi-Board-Calendar/">Multi-board
             Calendar</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Time-View.md">Time</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Time-View/">Time</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Timeline-View.md">Timeline</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Timeline-View/">Timeline</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Gantt.md">Gantt
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Gantt/">Gantt
             (three engines)</a> and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Roadmap.md">Roadmap</a>;
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Roadmap/">Roadmap</a>;
             the Scrum, Kanban flow and overview charts below; and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Email-View.md">Email</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Email-View/">Email</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Chat-View.md">Chat</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Chat-View/">Chat</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Version-Control-View.md">Version
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Version-Control-View/">Version
             Control</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Website/Website.md">Website</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Website/">Website</a>
             - the board as a website - and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Shop.md">Shop</a>
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Shop/">Shop</a>
             - the products on the cards as a web shop, with a cart, checkout with
             the payment methods of Budget and billing, and orders as cards; a
             public board can show the Website or the Shop at its own address
             instead of the kanban - each <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Board-View.md">shown,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Board-View/">shown,
             hidden and ordered per board</a>.</td></tr>
     <tr><td><b>Charts and reports</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Burndown-and-Velocity-Chart.md">Burndown</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Burndown-and-Velocity-Chart/">Burndown</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Burndown-and-Velocity-Chart.md">Burnup</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Burndown-and-Velocity-Chart/">Burnup</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Board-Report-Charts.md">Cumulative
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Board-Report-Charts/">Cumulative
             Flow</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Flow-Analytics.md">Control
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Flow-Analytics/">Control
             Chart</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Board-Report-Charts.md">Cycle
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Board-Report-Charts/">Cycle
             Time</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Board-Report-Charts.md">Lead
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Board-Report-Charts/">Lead
             Time</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Board-Report-Charts.md">Flow
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Board-Report-Charts/">Flow
             Efficiency</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Board-Report-Charts.md">Throughput</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Board-Report-Charts/">Throughput</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Board-Report-Charts.md">WIP
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Board-Report-Charts/">WIP
             Run</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Flow-Analytics.md">Aging
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Flow-Analytics/">Aging
             WIP</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Flow-Analytics.md">Blocker
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Flow-Analytics/">Blocker
             Analysis</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Flow-Analytics.md">Monte
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Flow-Analytics/">Monte
             Carlo forecasts</a> and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Flow-Analytics.md">Process
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Flow-Analytics/">Process
             Behavior (XmR)</a>, and twelve <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Board-Reports.md">reports</a>
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Board-Reports/">reports</a>
             - Created vs. Resolved, Net Flow, Time in List, Average Age, Throughput
             Run, Due Date Performance, Release Burndown, Epic Progress, Workload,
             Distribution, Dependency Map and Activity Heatmap - each <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/PDF/PDF.md">exportable
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/PDF/">exportable
             as PDF</a> and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/Excel.md">Excel</a>.</td></tr>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/">Excel</a>.</td></tr>
     <tr><td><b>Scrum</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Scrum/Product-Backlog.md">Product
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Scrum/Product-Backlog/">Product
             Backlog</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Scrum/Sprints.md">Sprints</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Scrum/Sprints/">Sprints</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports.md">sprint
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/">sprint
             reports</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Charts/Burndown-and-Velocity-Chart.md">velocity</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Charts/Burndown-and-Velocity-Chart/">velocity</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Board-Views/Roadmap.md">roadmap</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Board-Views/Roadmap/">roadmap</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Planning-Poker.md">planning
+            href="https://wekan.fi/docs/Features/Cards/Planning-Poker/">planning
             poker</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Scrum-Settings.md">Definition
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Scrum-Settings/">Definition
             of Ready and Done</a>, a <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Scrum-Meetings.md">daily
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Scrum-Meetings/">daily
             standup timer and a retrospective board</a>.</td></tr>
     <tr><td><b>Kanban flow</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Flow-Fields.md">Flow
+            href="https://wekan.fi/docs/Features/Cards/Flow-Fields/">Flow
             fields</a> Blocked, Class of service, MoSCoW priority and WSJF score; <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Lists/Flow-Policies.md">list
+            href="https://wekan.fi/docs/Features/Lists/Flow-Policies/">list
             policies</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Lists/Flow-Policies.md">a
+            href="https://wekan.fi/docs/Features/Lists/Flow-Policies/">a
             commitment point</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Lists/WipLimit/WipLimit.md">a
+            href="https://wekan.fi/docs/Features/Lists/WipLimit/">a
             WIP limit per person</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Lists/WipLimit/WIP-Limit-Groups.md">WIP
+            href="https://wekan.fi/docs/Features/Lists/WipLimit/WIP-Limit-Groups/">WIP
             limit groups</a>, and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Lists/Flow-Policies.md">lists
+            href="https://wekan.fi/docs/Features/Lists/Flow-Policies/">lists
             split into Doing and Done</a>. Each is hidden until <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/List.md">a
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/List/">a
             board turns it on</a>, and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/Features.md">the
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/Features/">the
             Admin Panel can hide it everywhere</a>.</td></tr>
     <tr><td><b>Cards</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Cards.md">Description</a>,
+            href="https://wekan.fi/docs/Features/Cards/">Description</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Labels/Labels-Milestone-Due-Date.md">labels</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Labels/Labels-Milestone-Due-Date/">labels</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Card-Fields.md">members</a>,
+            href="https://wekan.fi/docs/Features/Cards/Card-Fields/">members</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Card-Fields.md">assignees</a>,
+            href="https://wekan.fi/docs/Features/Cards/Card-Fields/">assignees</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Requested-Assigned-By.md">requester
+            href="https://wekan.fi/docs/Features/Cards/Requested-Assigned-By/">requester
             and assigner</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Dates/Due-Date.md">received
+            href="https://wekan.fi/docs/Features/Cards/Dates/Due-Date/">received
             / start / due / end dates</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Checklists.md">checklists</a>,
+            href="https://wekan.fi/docs/Features/Cards/Checklists/">checklists</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Subtasks.md">subtasks</a>,
+            href="https://wekan.fi/docs/Features/Cards/Subtasks/">subtasks</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/CustomFields/CustomFields.md">custom
+            href="https://wekan.fi/docs/Features/Cards/CustomFields/">custom
             fields</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Attachments/Attachments.md">attachments</a>
+            href="https://wekan.fi/docs/Features/Cards/Attachments/">attachments</a>
             with PDF and Office previews and a slideshow that reads only what is on
             the screen, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Comment-Replies-And-Editing-Restriction.md">comments
+            href="https://wekan.fi/docs/Features/Cards/Comment-Replies-And-Editing-Restriction/">comments
             and replies</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/History/README.md">activity
+            href="https://wekan.fi/docs/Features/History/">activity
             history</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Set-Color.md">card
+            href="https://wekan.fi/docs/Features/Cards/Set-Color/">card
             colour</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Stickers/Stickers.md">stickers</a>,
+            href="https://wekan.fi/docs/Features/Cards/Stickers/">stickers</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Locations/Locations.md">location</a>,
+            href="https://wekan.fi/docs/Features/Cards/Locations/">location</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Cards.md">voting</a>,
+            href="https://wekan.fi/docs/Features/Cards/">voting</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Editor/RedStrings/README.md">card-to-card
+            href="https://wekan.fi/docs/Features/Editor/RedStrings/">card-to-card
             dependencies</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Copy-Card.md">copy</a>
+            href="https://wekan.fi/docs/Features/Cards/Copy-Card/">copy</a>
             / <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Move-Card.md">move</a>
+            href="https://wekan.fi/docs/Features/Cards/Move-Card/">move</a>
             / <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Linked-Cards.md">link</a>,
+            href="https://wekan.fi/docs/Features/Cards/Linked-Cards/">link</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/All-Boards/Templates.md">card
+            href="https://wekan.fi/docs/Features/All-Boards/Templates/">card
             templates</a> and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Archive/Archive-and-Delete.md">archive</a>.
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Archive/Archive-and-Delete/">archive</a>.
             The opened card <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Card-Details-Width.md">remembers
+            href="https://wekan.fi/docs/Features/Cards/Card-Details-Width/">remembers
             the width</a> each user drags it to.</td></tr>
     <tr><td><b>Lists and swimlanes</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Lists/Lists.md">Collapse
+            href="https://wekan.fi/docs/Features/Lists/">Collapse
             a list</a> or <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Swimlanes/Swimlanes.md">a
+            href="https://wekan.fi/docs/Features/Swimlanes/">a
             swimlane</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/List.md">drag
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/List/">drag
             to set list width</a> and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Swimlane.md">swimlane
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Swimlane/">swimlane
             height</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Lists/Lists.md">cards-per-list
+            href="https://wekan.fi/docs/Features/Lists/">cards-per-list
             counter and sum of a custom number field in the list header</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Lists/WipLimit/WipLimit.md">work-in-progress
+            href="https://wekan.fi/docs/Features/Lists/WipLimit/">work-in-progress
             limits</a>, and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Sort-Cards.md">sorting</a>.</td></tr>
+            href="https://wekan.fi/docs/Features/Board-Header/Sort-Cards/">sorting</a>.</td></tr>
     <tr><td><b>Help button</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Help-Button.md">A
+            href="https://wekan.fi/docs/Features/Help-Button/">A
             ? at every feature place</a> - board views, the sidebar, Board and Member
             Settings, card sections and Admin Panel panes - shows What is it? and
             How it works? in your own language.</td></tr>
     <tr><td><b>Multi-selection</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Multi-Selection.md">Copy,
+            href="https://wekan.fi/docs/Features/Multi-Selection/">Copy,
             move or recolour many selected cards at once</a>; <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/DragDrop/Drag-Drop.md">drag-and-drop
+            href="https://wekan.fi/docs/Features/DragDrop/Drag-Drop/">drag-and-drop
             reorder</a> of boards, swimlanes, lists, cards and checklists.</td></tr>
     <tr><td><b>Search and filter</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Filter/README.md">Per-board
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Filter/">Per-board
             filter, advanced filter</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Sort-Cards.md">sorting</a>,
+            href="https://wekan.fi/docs/Features/Board-Header/Sort-Cards/">sorting</a>,
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Search.md">global
+            href="https://wekan.fi/docs/Features/Board-Header/Search/">global
             search across all your boards</a> - also <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Cards/Attachments/Attachment-Search-And-Integrity.md">inside
+            href="https://wekan.fi/docs/Features/Cards/Attachments/Attachment-Search-And-Integrity/">inside
             attachments</a>, whose content is checked against its SHA-256 when it is
             read; <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Pages/My-Cards-Due-Attachments.md">My
+            href="https://wekan.fi/docs/Features/Pages/My-Cards-Due-Attachments/">My
             Cards, Due Cards and My Attachments</a>.</td></tr>
     <tr><td><b>Automation</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Rules/Rules/Rules.md">Rules</a>
+            href="https://wekan.fi/docs/Features/Rules/Rules/">Rules</a>
             as trigger &rarr; action, shown as lists, workflows or <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Rules/Rules/Blocks.md">blocks</a>;
+            href="https://wekan.fi/docs/Features/Rules/Rules/Blocks/">blocks</a>;
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Rules/Rules/Rules.md">board
+            href="https://wekan.fi/docs/Features/Rules/Rules/">board
             buttons that run a rule</a>; <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Rules/Rules.md">import
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Rules/">import
             of n8n, Node-RED and Trello Butler rules</a>; <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/Global-Webhooks.md">global</a>
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/Global-Webhooks/">global</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Outgoing-Webhooks/Webhook-data.md">per-board
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Outgoing-Webhooks/Webhook-data/">per-board
             outgoing webhooks</a>.</td></tr>
     <tr><td><b>Roles</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Members/Roles.md">Nine
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Members/Roles/">Nine
             per-board roles</a>: admin, normal, normal-assigned-only, no-comments,
             comment-only, comment-assigned-only, worker, read-only and
             read-assigned-only.</td></tr>
     <tr><td><b>Professional services</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Workload/Workload.md">Workload
+            href="https://wekan.fi/docs/Features/Workload/">Workload
             and capacity</a>: each person's hours against their working time across
             boards, absences, public holidays, allocations and placeholders for roles,
             billable utilization against a target, and skills with who could do the work.
-            <a href="https://github.com/wekan/wekan/blob/main/docs/Features/Billing/Billing.md">Budget
+            <a href="https://wekan.fi/docs/Features/Billing/">Budget
             and billing</a>: rates and cost rates, budget against cost, forecast and margin,
             time by day and its approval, expenses, fixed fees and monthly retainers, quotes,
             and invoices of a period with VAT, payments and credit notes - as PDF, SVG,
@@ -323,7 +323,7 @@ which follow WeKan's menus.
     <tr><td><b>Cloud Panel</b></td>
         <td>For hosting many customer domains, in a WeKan container of its own started
             with <code>CLOUD=&lt;its domain&gt;</code> - and nowhere else: the <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Cloud-Panel.md">Cloud
+            href="https://wekan.fi/docs/Features/Admin-Panel/Cloud-Panel/">Cloud
             Panel</a>, Admin Panel / Cloud for its Cloud Admins (its site administrators),
             keeps each domain with its own WeKan and MongoDB, or sharing one WeKan, and
             merges many WeKans into one; it writes the CloudFlare DNS records and the Caddy
@@ -333,7 +333,7 @@ which follow WeKan's menus.
             its database. No REST API at that address.</td></tr>
     <tr><td><b>Admin Panel allowed addresses</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Admin-Panel-Allowed-Addresses.md">Allowed
+            href="https://wekan.fi/docs/Features/Admin-Panel/Admin-Panel-Allowed-Addresses/">Allowed
             addresses</a> in Admin Panel / Settings / Privacy and security: the IPv4 and IPv6
             addresses and CIDR ranges the Admin Panel and the admin REST API can be used
             from. From any other address a site administrator is a member like any other,
@@ -343,279 +343,279 @@ which follow WeKan's menus.
             included.</td></tr>
     <tr><td><b>Organizations and teams</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Login-Page/Multitenancy.md">Multi-tenancy</a>,
+            href="https://wekan.fi/docs/Features/Login-Page/Multitenancy/">Multi-tenancy</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/All-Boards/Workspaces.md">workspaces</a>,
+            href="https://wekan.fi/docs/Features/All-Boards/Workspaces/">workspaces</a>,
             and boards limited to members of the same <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Organizations.md">organization</a>
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Organizations/">organization</a>
             or <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Teams.md">team</a>.</td></tr>
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Teams/">team</a>.</td></tr>
     <tr><td><b>Import</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/External-Tools.md">85
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/External-Tools/">85
             sources</a>, listed under headings, a company's products under its name:
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/WeKan/WeKan.md">WeKan
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/WeKan/">WeKan
             JSON and .zip</a>; <b>37signals</b> <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Basecamp/Basecamp.md">Basecamp</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Basecamp/">Basecamp</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Fizzy/Fizzy.md">Fizzy</a>;
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Fizzy/">Fizzy</a>;
             <b>Atlassian</b> <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Trello/Trello.md">Trello</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Trello/trello/">Trello</a>
             (JSON and .zip) and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Jira/Jira.md">Jira</a>;
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Jira/">Jira</a>;
             <b>Google</b> <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Google-Takeout/Google-Takeout.md">Takeout</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Google-Takeout/">Takeout</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Google-Tasks/Google-Tasks.md">Tasks</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Google-Tasks/">Tasks</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Google-Keep/Google-Keep.md">Keep</a>;
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Google-Keep/">Keep</a>;
             <b>Microsoft</b> <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/Excel.md">Excel</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/">Excel</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/GitHub/GitHub.md">GitHub</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/GitHub/">GitHub</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Planner/Microsoft-Planner.md">Planner</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Planner/">Planner</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-To-Do/Microsoft-To-Do.md">To
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-To-Do/">To
             Do</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Azure-DevOps/Azure-DevOps.md">Azure
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Azure-DevOps/">Azure
             DevOps Boards</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Lists/Microsoft-Lists.md">Lists</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Lists/">Lists</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Project/Microsoft-Project.md">Project</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Project/">Project</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Outlook/Microsoft-Outlook.md">Outlook</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Outlook/">Outlook</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Teams/Microsoft-Teams.md">Teams</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Teams/">Teams</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-OneNote/Microsoft-OneNote.md">OneNote</a>;
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-OneNote/">OneNote</a>;
             <b>Sandstorm</b> <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Sandstorm/Sandstorm.md">grain
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Sandstorm/">grain
             backups of twelve apps</a>, an old Sandstorm WeKan grain among them;
             Kanban and project tools such as <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Kanboard/Kanboard.md">Kanboard</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Kanboard/">Kanboard</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Nextcloud-Deck/Nextcloud-Deck.md">Nextcloud
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Nextcloud-Deck/">Nextcloud
             Deck</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/OpenProject/OpenProject.md">OpenProject</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/OpenProject/">OpenProject</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/Asana.md">Asana</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/">Asana</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Taiga/Taiga.md">Taiga</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Taiga/">Taiga</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Wrike/Wrike.md">Wrike</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Wrike/">Wrike</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/monday-com/monday-com.md">monday.com</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/monday-com/">monday.com</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Notion/Notion.md">Notion</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Notion/">Notion</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Plane/Plane.md">Plane</a>;
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Plane/">Plane</a>;
             issue trackers <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/GitLab/GitLab.md">GitLab</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/GitLab/">GitLab</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Gitea/Gitea.md">Gitea</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Gitea/">Gitea</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Forgejo/Forgejo.md">Forgejo</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Forgejo/">Forgejo</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Linear/Linear.md">Linear</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Linear/">Linear</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Redmine/Redmine.md">Redmine</a>;
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Redmine/">Redmine</a>;
             task apps such as <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Todoist/Todoist.md">Todoist</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Todoist/">Todoist</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/TickTick/TickTick.md">TickTick</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/TickTick/">TickTick</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/Vikunja.md">Vikunja</a>;
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/">Vikunja</a>;
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/CSV/CSV.md">CSV
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/CSV/">CSV
             / TSV</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Markdown/Markdown.md">Markdown</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Markdown/">Markdown</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/OPML/OPML.md">outlines</a>;
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/OPML/">outlines</a>;
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Mail/Mail.md">mail</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Mail/">mail</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/iCalendar/iCalendar.md">calendars</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/iCalendar/">calendars</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Evernote/Evernote.md">Evernote</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Evernote/">Evernote</a>
             and chats from <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Slack/Slack.md">Slack</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Slack/">Slack</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Mattermost/Mattermost.md">Mattermost</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Mattermost/">Mattermost</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Rocket-Chat/Rocket-Chat.md">Rocket.Chat</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Rocket-Chat/">Rocket.Chat</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Telegram/Telegram.md">Telegram</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Telegram/">Telegram</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/WhatsApp/WhatsApp.md">WhatsApp</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/WhatsApp/">WhatsApp</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Discord/Discord.md">Discord</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Discord/">Discord</a>,
             with their files; and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Website/Website.md"><b>Website</b></a>:
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Website/"><b>Website</b></a>:
             WordPress (and Squarespace, Wix and others that export its file), the
             WordPress REST API, Ghost, Blogger, Hugo, Jekyll, Eleventy and Astro,
             HTML sites, Medium and Substack, pages and posts with their images.
             Several services are fetched from their API with your token. Many boards
             import at once, an app's whole export can become a board per project,
             large files are streamed to disk within its free space, and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Format-Coverage.md">imported
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Format-Coverage/">imported
             members are mapped to real accounts</a>.</td></tr>
     <tr><td><b>Export</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/WeKan/WeKan.md">JSON
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/WeKan/">JSON
             with or without attachments</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/PDF/PDF.md">PDF</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/PDF/">PDF</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/Excel.md">Excel</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/">Excel</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/HTML/HTML.md">HTML</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/HTML/">HTML</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/CSV/CSV.md">CSV,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/CSV/">CSV,
             TSV</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/iCalendar/iCalendar.md">iCal</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/iCalendar/">iCal</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Dependencies/Dependencies.md">card
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Dependencies/">card
             dependencies as JSON or SVG</a>, and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/External-Tools.md">the
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/External-Tools/">the
             formats of some sixty other tools</a> under the same headings - among
             them a <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Trello/Trello.md">Trello
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Trello/trello/">Trello
             .zip with attachments</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Jira/Jira.md">Jira</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Jira/">Jira</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Fizzy/Fizzy.md">Fizzy</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Fizzy/">Fizzy</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Planner/Microsoft-Planner.md">Microsoft
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Planner/">Microsoft
             Planner</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Azure-DevOps/Azure-DevOps.md">Azure
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Azure-DevOps/">Azure
             DevOps Boards</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Lists/Microsoft-Lists.md">Lists</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Lists/">Lists</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Project/Microsoft-Project.md">Project</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Project/">Project</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Outlook/Microsoft-Outlook.md">Outlook</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Outlook/">Outlook</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Teams/Microsoft-Teams.md">Teams</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-Teams/">Teams</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-OneNote/Microsoft-OneNote.md">OneNote</a>,
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Microsoft-OneNote/">OneNote</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Sandstorm/Sandstorm.md">Sandstorm
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Sandstorm/">Sandstorm
             grain backups of nine apps</a> that Sandstorm restores, and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Website/Website.md">websites</a>
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Website/">websites</a>
             - WordPress, Ghost, Blogger, a Hugo / Jekyll / Eleventy / Astro site,
             and the published HTML site itself, ready for any web server; <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Import-Export/README.md">one
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Import-Export/">one
             board or all boards at once</a>. Every export is written a page of cards
             at a time, and most are read back by the tool's own import.</td></tr>
     <tr><td><b>File storage</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Attachments/README.md">Attachments
+            href="https://wekan.fi/docs/Features/Admin-Panel/Attachments/">Attachments
             and avatars on filesystem, GridFS, S3 / MinIO, Azure Blob Storage or
             Google Cloud Storage</a>; move them between storages, and repair files
             whose recorded location no longer matches; <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Attachments/Backup.md">scheduled
+            href="https://wekan.fi/docs/Features/Admin-Panel/Attachments/Backup/">scheduled
             and continuous backups</a>.</td></tr>
     <tr><td><b>Sign-in</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Login-Page/README.md">Password</a>,
+            href="https://wekan.fi/docs/Features/Login-Page/">Password</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Login-Page/Passwordless.md">passwordless</a>,
+            href="https://wekan.fi/docs/Features/Login-Page/Passwordless/">passwordless</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Login-Page/Two-Factor-Authentication.md">two-factor
+            href="https://wekan.fi/docs/Features/Login-Page/Two-Factor-Authentication/">two-factor
             authentication</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Login-Page/LDAP.md">LDAP</a>,
+            href="https://wekan.fi/docs/Features/Login-Page/LDAP/">LDAP</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Login-Page/SAML.md">SAML</a>,
+            href="https://wekan.fi/docs/Features/Login-Page/SAML/">SAML</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Login-Page/CAS.md">CAS</a>,
+            href="https://wekan.fi/docs/Features/Login-Page/CAS/">CAS</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Login-Page/OAuth2.md">OIDC
+            href="https://wekan.fi/docs/Features/Login-Page/OAuth2/">OIDC
             / OAuth2</a> and Sandstorm; <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Member-Settings/Invite-People.md">invitation
+            href="https://wekan.fi/docs/Features/Member-Settings/Invite-People/">invitation
             codes</a>; <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Login.md">switches
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Login/">switches
             for self-registration and forgot-password</a>.</td></tr>
     <tr><td><b>Admin Panel</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Admin-Panel.md">Four
+            href="https://wekan.fi/docs/Features/Admin-Panel/">Four
             sections</a>. <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/README.md"><b>Settings</b></a>
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/"><b>Settings</b></a>
             - <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/Version.md">version</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/Version/">version</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/Features.md">features</a>
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/Features/">features</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/Feature-Profiles.md">feature
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/Feature-Profiles/">feature
             profiles</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/Appearance.md">appearance</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/Appearance/">appearance</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/Announcement.md">announcement</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/Announcement/">announcement</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Accessibility/README.md">accessibility</a>,
+            href="https://wekan.fi/docs/Features/Accessibility/">accessibility</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/Translation.md">translation</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/Translation/">translation</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/PWA.md">PWA</a>
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/PWA/">PWA</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/Global-Webhooks.md">global
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/Global-Webhooks/">global
             webhooks</a>, which <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/Turn-Off-All-Webhooks.md">can
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/Turn-Off-All-Webhooks/">can
             all be turned off at once</a>: hidden everywhere, nothing sent, none added or
             changed, the saved ones kept. <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/README.md"><b>People</b></a>
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/"><b>People</b></a>
             - <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Login.md">login</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Login/">login</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/E-mail.md">e-mail</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/E-mail/">e-mail</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Notifications.md">notifications</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Notifications/">notifications</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Domains.md">domains</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Domains/">domains</a>,
             the Cloud Panel, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Organizations.md">organizations</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Organizations/">organizations</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Teams.md">teams</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Teams/">teams</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/People.md">users</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/">users</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Locked-Users.md">locked
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Locked-Users/">locked
             users</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Roles.md">roles</a>
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Roles/">roles</a>
             and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Shared-Templates.md">shared
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Shared-Templates/">shared
             templates</a>. <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Attachments/README.md"><b>Attachments</b></a>
+            href="https://wekan.fi/docs/Features/Admin-Panel/Attachments/"><b>Attachments</b></a>
             - <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Attachments/Backup.md">backup</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/Attachments/Backup/">backup</a>,
             the storage backends and moving files between them. <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Problems/README.md"><b>Problems</b></a>
+            href="https://wekan.fi/docs/Features/Admin-Panel/Problems/"><b>Problems</b></a>
             - instance health, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Problems/Security-Report.md">attempted
+            href="https://wekan.fi/docs/Features/Admin-Panel/Problems/Security-Report/">attempted
             attacks by Hall of Fame name</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Problems/Speed.md">speed</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/Problems/Speed/">speed</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Problems/Tests.md">tests</a>,
+            href="https://wekan.fi/docs/Features/Admin-Panel/Problems/Tests/">tests</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Problems/Webhooks.md">every
+            href="https://wekan.fi/docs/Features/Admin-Panel/Problems/Webhooks/">every
             webhook, its board and the user who added it</a> and the report tables.</td></tr>
     <tr><td><b>Notifications</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Watch.md">Watch,
+            href="https://wekan.fi/docs/Features/Board-Header/Watch/">Watch,
             track or mute a board</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Member-Settings/Notifications.md">a
+            href="https://wekan.fi/docs/Features/Member-Settings/Notifications/">a
             notifications drawer</a>, and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Notifications/Notification-Delivery.md">e-mail</a>,
+            href="https://wekan.fi/docs/Features/Notifications/Notification-Delivery/">e-mail</a>,
             with overrides by <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Notifications.md">the
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Notifications/">the
             Admin Panel</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Notifications.md">the
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Notifications/">the
             board</a> and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Member-Settings/Notifications.md">the
+            href="https://wekan.fi/docs/Features/Member-Settings/Notifications/">the
             member</a>.</td></tr>
     <tr><td><b>Databases</b></td>
         <td>FerretDB v1 with embedded SQLite is the default. Versions that passed the
-            <a href="https://github.com/wekan/wekan/blob/main/docs/Databases/Supported.md">WeKan database checks</a>:
+            <a href="https://wekan.fi/docs/Databases/Supported/">WeKan database checks</a>:
             <ul>
             <li>SQLite: 3.54.1 (embedded).</li>
             <li>PostgreSQL: 14, 15, 16, 17, 18, 19.0.</li>
@@ -636,18 +636,18 @@ which follow WeKan's menus.
             </ul>
             The SAP HANA Express Docker test is opt-in. Direct MongoDB 6, 7, 8 and 9 and
             FerretDB v2 with PostgreSQL 17/DocumentDB passed separate checks.
-            <a href="https://github.com/wekan/wekan/blob/main/docs/Databases/Supported.md">Amazon DocumentDB 8.0</a>
+            <a href="https://wekan.fi/docs/Databases/Supported/">Amazon DocumentDB 8.0</a>
             is an external FerretDB v1 proxy option.
-            <a href="https://github.com/wekan/wekan/blob/main/docs/Databases/Supported.md">Azure Cosmos DB for MongoDB (RU)</a>
+            <a href="https://wekan.fi/docs/Databases/Supported/">Azure Cosmos DB for MongoDB (RU)</a>
             has a direct connection example with polling. Live WeKan validation remains open for both.</td></tr>
     <tr><td><b>Platforms</b></td>
         <td>Docker, Kubernetes, Snap, AppImage, Windows / Mac / Linux bundles,
             Sandstorm and from source; <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Settings/PWA.md">installable
+            href="https://wekan.fi/docs/Features/Admin-Panel/Settings/PWA/">installable
             as a PWA</a>, with separate phone and desktop layouts.</td></tr>
     <tr><td><b>Languages</b></td>
         <td>English plus <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Translations/README.md">245
+            href="https://wekan.fi/docs/Features/Translations/">245
             translations</a>, maintained at <a
             href="https://explore.transifex.com/wekan/wekan/">Transifex</a>.</td></tr>
     <tr><td><b>API</b></td>
@@ -656,19 +656,19 @@ which follow WeKan's menus.
             client</a>.</td></tr>
     <tr><td><b>Look and feel</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Change-Color.md">Board
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Change-Color/">Board
             colours</a> and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Theme/README.md">themes</a>,
+            href="https://wekan.fi/docs/Features/Theme/">themes</a>,
             <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Board-Settings/Background-Image.md">background
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Board-Settings/Background-Image/">background
             images</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Member-Settings/Change-Font.md">fonts</a>,
+            href="https://wekan.fi/docs/Features/Member-Settings/Change-Font/">fonts</a>,
             interface density, zoom, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/DragDrop/Drag-Drop.md">drag
+            href="https://wekan.fi/docs/Features/DragDrop/Drag-Drop/">drag
             handles</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Member-Settings/Date/README.md">date
+            href="https://wekan.fi/docs/Features/Member-Settings/Date/">date
             and calendar formats</a>, and <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Editor/RTL/README.md">right-to-left
+            href="https://wekan.fi/docs/Features/Editor/RTL/">right-to-left
             languages</a>.</td></tr>
   </tbody>
 </table>
@@ -696,26 +696,26 @@ first — please report privately, not as a public issue.
   <tbody>
     <tr><td><b>Access control</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Sidebar/Members/Roles.md">Nine
+            href="https://wekan.fi/docs/Features/Board-Sidebar/Members/Roles/">Nine
             per-board roles</a>, <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Board-Header/Visibility.md">private
+            href="https://wekan.fi/docs/Features/Board-Header/Visibility/">private
             and public boards</a>, and two options — one in <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Organizations.md">Admin
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Organizations/">Admin
             Panel / People / Organizations</a>, one in / <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Teams.md">Teams</a>
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Teams/">Teams</a>
             — to allow board members only from the same organization, or team, as
             whoever adds them.</td></tr>
     <tr><td><b>Sign-in protection</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Login-Page/Accounts-Lockout.md">Account
+            href="https://wekan.fi/docs/Features/Login-Page/Accounts-Lockout/">Account
             lockout</a> after repeated failed attempts (<a
-            href="https://github.com/wekan/wekan/blob/main/docs/Security/brute-force-protection.md">brute-force
+            href="https://wekan.fi/docs/Security/brute-force-protection/">brute-force
             protection</a>), and a guard that stops a stale local password from
             being used for an account that signs in through <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Login-Page/LDAP.md">LDAP</a>.</td></tr>
+            href="https://wekan.fi/docs/Features/Login-Page/LDAP/">LDAP</a>.</td></tr>
     <tr><td><b>Registration control</b></td>
         <td>At <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/People/Login.md">Admin
+            href="https://wekan.fi/docs/Features/Admin-Panel/People/Login/">Admin
             Panel / People / Login</a>: turn off self-registration (WeKan is then
             invite-only), forgot-password, username change and self delete of an
             account.</td></tr>
@@ -725,9 +725,9 @@ first — please report privately, not as a public issue.
             linked text.</td></tr>
     <tr><td><b>Logging</b></td>
         <td><a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Problems/Security-Report.md">A
+            href="https://wekan.fi/docs/Features/Admin-Panel/Problems/Security-Report/">A
             security log</a> and an event log, both <a
-            href="https://github.com/wekan/wekan/blob/main/docs/Features/Admin-Panel/Problems/README.md">readable
+            href="https://wekan.fi/docs/Features/Admin-Panel/Problems/">readable
             in the Admin Panel</a>.</td></tr>
     <tr><td><b>Responsible disclosure</b></td>
         <td>48 named vulnerabilities are fixed and credited in the
@@ -736,11 +736,11 @@ first — please report privately, not as a public issue.
     <tr><td><b>Automated scanning</b></td>
         <td>GitHub CodeQL code scanning, Dependabot alerts and secret scanning,
             with a
-            <a href="https://github.com/wekan/wekan/tree/main/docs/Security/gh">script</a>
+            <a href="https://wekan.fi/docs/Security/gh/">script</a>
             that dumps every open and closed alert for review.</td></tr>
     <tr><td><b>Development sandbox</b></td>
         <td>The editor used to develop WeKan runs Flatpak-sandboxed;
-            <a href="https://github.com/wekan/wekan/tree/main/docs/Security/Sandboxes">how it is set up</a>
+            <a href="https://wekan.fi/docs/Security/Sandboxes/">how it is set up</a>
             is documented.</td></tr>
   </tbody>
 </table>

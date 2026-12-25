@@ -18,10 +18,10 @@ NPM 12.2.3</pre>
           <a href="https://nodejs.org/dist/latest-v26.x/">official</a> and
           <a href="https://unofficial-builds.nodejs.org/download/release/v26.15.1/">unofficial</a>
         </li>
-        <li><a href="https://github.com/wekan/wekan/blob/main/docs/Databases/Supported.md">Databases</a>:
+        <li><a href="https://wekan.fi/docs/Databases/Supported/">Databases</a>:
            <ul>
              <li><a href="https://github.com/wekan/FerretDB/releases">FerretDB v1</a> with SQLite, the default on <b>every platform</b> &mdash; bundle, Docker, Snap and Kubernetes. No database server needed.</li>
-             <li>FerretDB v1 versions that passed the <a href="https://github.com/wekan/wekan/blob/main/docs/Databases/Supported.md">WeKan database checks</a>:
+             <li>FerretDB v1 versions that passed the <a href="https://wekan.fi/docs/Databases/Supported/">WeKan database checks</a>:
                  <ul>
                     <li>SQLite: 3.54.1 (embedded).</li>
                     <li>PostgreSQL: 14, 15, 16, 17, 18, 19.0.</li>
@@ -42,10 +42,10 @@ NPM 12.2.3</pre>
                  </ul>
                  The SAP HANA Express Docker test is opt-in.
              </li>
-             <li><a href="https://github.com/wekan/wekan/blob/main/docs/Databases/Supported.md">Amazon DocumentDB 8.0</a> is available through FerretDB v1 proxy mode with a Compose example. Live WeKan validation remains open.</li>
-             <li><a href="https://github.com/wekan/wekan/blob/main/docs/Databases/Supported.md">Azure Cosmos DB for MongoDB (RU)</a> has a direct connection example with polling. Live WeKan validation is pending.</li>
-             <li><a href="https://www.mongodb.com/try/download/community">MongoDB 6, 7, 8 and 9</a>. A Snap with old MongoDB data <a href="https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/Container/Snap/Migration-to-FerretDB.md">migrates itself to FerretDB</a> &mdash; automatically, with nothing to set. MongoDB refuses to start on Linux kernels 6.19 to 7.0.13 (Ubuntu 26.04 included) until MongoDB 8.0.35 / 9.0.4 or kernel 7.0.14; FerretDB is not affected.</li>
-             <li><a href="https://github.com/wekan/wekan/blob/main/docs/Databases/FerretDB/2/PostgreSQL.md">FerretDB v2 with PostgreSQL 17/DocumentDB</a> passed a separate database quick check.</li>
+             <li><a href="https://wekan.fi/docs/Databases/Supported/">Amazon DocumentDB 8.0</a> is available through FerretDB v1 proxy mode with a Compose example. Live WeKan validation remains open.</li>
+             <li><a href="https://wekan.fi/docs/Databases/Supported/">Azure Cosmos DB for MongoDB (RU)</a> has a direct connection example with polling. Live WeKan validation is pending.</li>
+             <li><a href="https://www.mongodb.com/try/download/community">MongoDB 6, 7, 8 and 9</a>. A Snap with old MongoDB data <a href="https://wekan.fi/docs/Platforms/FOSS/Container/Snap/Migration-to-FerretDB/">migrates itself to FerretDB</a> &mdash; automatically, with nothing to set. MongoDB refuses to start on Linux kernels 6.19 to 7.0.13 (Ubuntu 26.04 included) until MongoDB 8.0.35 / 9.0.4 or kernel 7.0.14; FerretDB is not affected.</li>
+             <li><a href="https://wekan.fi/docs/Databases/FerretDB/2/PostgreSQL/">FerretDB v2 with PostgreSQL 17/DocumentDB</a> passed a separate database quick check.</li>
           </ul>
         </li>
       </ul>
@@ -77,7 +77,7 @@ Fixing other platforms In Progress.
 
 ## Requirements
 
-At least [Daily Backups](https://github.com/wekan/wekan/blob/main/docs/Backup/Backup.md). **Bugs, updates, users deleting list or card, harddrive full, harddrive crash etc can destroy your data. There is no undo yet.**
+At least [Daily Backups](https://wekan.fi/docs/Backup/Backup/). **Bugs, updates, users deleting list or card, harddrive full, harddrive crash etc can destroy your data. There is no undo yet.**
 
 Backup this Snap directory, when WeKan and its database are not running:
 
@@ -92,7 +92,7 @@ Backup this Snap directory, when WeKan and its database are not running:
 
 **Only newest WeKan is supported**. Old versions are buggy and vulnerable.
 If you use Standalone WeKan on public Internet, it's better use
-[Snap x64 automatic updates](https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/Container/Snap/Install.md) and
+[Snap x64 automatic updates](https://wekan.fi/docs/Platforms/FOSS/Container/Snap/Install/) and
 restore from backup when needed, than to leave old vulnerable manually updated WeKan running.
 You can revert to previous snap version with:
 
@@ -139,7 +139,7 @@ sudo snap set wekan port='80'
 ```
 
 If using manual snap package, with
-[Parallel Snap](https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/Container/Snap/Many-Snaps-on-LXC.md)
+[Parallel Snap](https://wekan.fi/docs/Platforms/FOSS/Container/Snap/Many-Snaps-on-LXC/)
 that has name wekan_other:
 
 ```
@@ -160,11 +160,11 @@ People/People, and set your logo at Settings/Visibility, etc.
 #### SSL/TLS
 
 If WeKan is at public Internet, you can add SSL/TLS for example with
-[Caddy](https://github.com/wekan/wekan/tree/main/docs/Platforms/Webserver)
+[Caddy](https://wekan.fi/docs/Platforms/Webserver/)
 
 #### Windows
 
-[On-Premise](https://github.com/wekan/wekan/blob/main/docs/Platforms/Propietary/OS/Windows/Offline.md)
+[On-Premise](https://wekan.fi/docs/Platforms/Propietary/OS/Windows/Offline/)
 
 #### Docker Windows/Mac/Linux
 
@@ -200,7 +200,7 @@ Then use webbrowser at http://YOUR-IP-ADDRESS
 <a class="btn btn-link" href="https://github.com/wekan/wekan/issues/3874#issuecomment-867526249">Upgrading Docker</a>
 <a class="btn btn-link" href="https://github.com/wekan/wekan/tree/main/">Docker amd64</a>
 <a class="btn btn-link" href="https://github.com/wekan/wekan/tree/main/">OpenShift</a>
-<a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/Databases/FerretDB/2/PostgreSQL.md">FerretDB2/PostgreSQL</a>
+<a class="btn btn-link" href="https://wekan.fi/docs/Databases/FerretDB/2/PostgreSQL/">FerretDB2/PostgreSQL</a>
 <br />
 <br />
 {:/nomarkdown}
@@ -208,11 +208,11 @@ Then use webbrowser at http://YOUR-IP-ADDRESS
 #### Snap
 
 {::nomarkdown}
-<a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/Container/Snap/Install.md">Snap x64 automatic updates</a>
-<a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/Container/Snap/Many-Snaps-on-LXC.md">Many Snaps on LXC</a>
-<a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/Container/Snap/Ubuntu-Core.md">Ubuntu Core</a>
+<a class="btn btn-link" href="https://wekan.fi/docs/Platforms/FOSS/Container/Snap/Install/">Snap x64 automatic updates</a>
+<a class="btn btn-link" href="https://wekan.fi/docs/Platforms/FOSS/Container/Snap/Many-Snaps-on-LXC/">Many Snaps on LXC</a>
+<a class="btn btn-link" href="https://wekan.fi/docs/Platforms/FOSS/Container/Snap/Ubuntu-Core/">Ubuntu Core</a>
 <a class="btn btn-link" href="https://github.com/wekan/wekan/tree/main/">Snap Chromebook</a>
-<a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/Container/Snap/CentOS-7.md">CentOS 7 and RHEL7 and newer</a>
+<a class="btn btn-link" href="https://wekan.fi/docs/Platforms/FOSS/Container/Snap/CentOS-7/">CentOS 7 and RHEL7 and newer</a>
 <br />
 <br />
 {:/nomarkdown}
@@ -220,13 +220,13 @@ Then use webbrowser at http://YOUR-IP-ADDRESS
 #### Without container/VM
 
 {::nomarkdown}
-<a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/HW/RaspberryPi/Raspberry-Pi.md">Bash/Service x64/arm64/s390x/ppc64el</a>
-            <a class="btn btn-link" style="color: red;" href="https://github.com/wekan/wekan/blob/main/docs/Platforms/Propietary/OS/Windows/Offline.md">On-Premise LAN, Windows and other CPU/OS</a>
+<a class="btn btn-link" href="https://wekan.fi/docs/Platforms/FOSS/HW/RaspberryPi/Raspberry-Pi/">Bash/Service x64/arm64/s390x/ppc64el</a>
+            <a class="btn btn-link" style="color: red;" href="https://wekan.fi/docs/Platforms/Propietary/OS/Windows/Offline/">On-Premise LAN, Windows and other CPU/OS</a>
             <a class="btn btn-link" href="https://github.com/wekan/wekan/tree/main/">Mac</a>
-	    <a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/OS/FreeBSD.md">FreeBSD</a>
-            <a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/OS/SmartOS.md">SmartOS</a>
+	    <a class="btn btn-link" href="https://wekan.fi/docs/Platforms/FOSS/OS/FreeBSD/">FreeBSD</a>
+            <a class="btn btn-link" href="https://wekan.fi/docs/Platforms/FOSS/OS/SmartOS/">SmartOS</a>
             <a class="btn btn-link" href="https://github.com/wekan/wekan/tree/main/">Qnap NAS</a>
-            <a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/Platforms/FOSS/OS/Android.md">Server for Android</a>
+            <a class="btn btn-link" href="https://wekan.fi/docs/Platforms/FOSS/OS/Android/">Server for Android</a>
             <br />
             <br />
 {:/nomarkdown}
@@ -246,9 +246,9 @@ Then use webbrowser at http://YOUR-IP-ADDRESS
 ### Client: Javascript enabled mobile or desktop webbrowser
 
 {::nomarkdown}
-<a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/Browsers/PWA.md">Creating Mobile and Desktop App icons of your On-Premise WeKan Server</a>
+<a class="btn btn-link" href="https://wekan.fi/docs/Browsers/PWA/">Creating Mobile and Desktop App icons of your On-Premise WeKan Server</a>
     <a class="btn btn-link" href="/docs/Features/DragDrop/Touch-Screen-support/">Enable All Touch Screen Support</a>
-    <a class="btn btn-link" href="https://github.com/wekan/wekan/blob/main/docs/Browsers/Browser-compatibility-matrix.md">Compatible webbrowsers</a>
+    <a class="btn btn-link" href="https://wekan.fi/docs/Browsers/Browser-compatibility-matrix/">Compatible webbrowsers</a>
 
 </div>
 {:/nomarkdown}

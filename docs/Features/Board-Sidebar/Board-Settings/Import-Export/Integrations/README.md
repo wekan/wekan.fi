@@ -17,7 +17,7 @@ below with the page that describes them.
 
 ### Current
 
-* [PostgreSQL](https://github.com/wekan/wekan/tree/main/docs/Databases/ToroDB/PostgreSQL)
+* [PostgreSQL](https://wekan.fi/docs/Databases/ToroDB/PostgreSQL/)
 * [Webhooks](../../Outgoing-Webhooks/Webhook-data.md), works by showing board activities with [Slack](https://slack.com/), [Rocket.chat](https://rocket.chat/) and others that supports Webhooks.
 * [Gogs Integration](https://github.com/wekan/wekan-gogs) as separate project.
 

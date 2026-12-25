@@ -367,7 +367,7 @@ class RiskAudit(unittest.TestCase):
                 'https://github.com/alham-rizvi',
                 # 16a7c73 moved the page's link, and its allowlist entry, to the
                 # menu-based docs place Login-Page/; this list followed later.
-                'https://github.com/wekan/wekan/blob/main/docs/Features/Login-Page/SAML.md',
+                'https://wekan.fi/docs/Features/Login-Page/SAML/',
                 'https://github.com/wekan/wekan/commit/c0c6aa5414fd9fa28cef07ea89908670c424e2e9'],
             'zipbombbleed': ['https://github.com/alham-rizvi'],
         }
@@ -400,7 +400,7 @@ class RiskAudit(unittest.TestCase):
         policy = json.loads((ROOT/'releases/risk-baseline.json').read_text())
         self.policy['allowUrlPatternsByFile'] = policy['allowUrlPatternsByFile']
         name = 'standard-for-public-code/index.html'
-        url = 'https://github.com/wekan/wekan/blob/main/docs/Databases/Supported.md'
+        url = 'https://wekan.fi/docs/Databases/Supported/'
         self.assertIn(f'href="{url}"', (ROOT/name).read_text())
         page = self.root/name
         page.parent.mkdir()
@@ -429,7 +429,7 @@ class RiskAudit(unittest.TestCase):
         page.parent.mkdir(parents=True)
         urls = ['https://github.com/kta1kri',
                 'https://github.com/wekan/wekan/commit/679a8b349',
-                'https://github.com/wekan/wekan/blob/main/docs/Security/Authentication-Boundary-Audit-2026-09-27.md']
+                'https://wekan.fi/docs/Security/Authentication-Boundary-Audit-2026-09-27/']
         page.write_text('\n'.join('<a href="'+url+'">Reference</a>' for url in urls))
         r.inspect(self.root, self.policy)
         for url in urls:

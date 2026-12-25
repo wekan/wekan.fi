@@ -35,7 +35,7 @@ WeKan Free App (above URL and above Apps) with Normal User only permission and
 maintainer of WeKan xet7 at WeKan Cloud at servers located [at Finland](https://wekan.fi/saas).
 For WeKan SaaS and [self-hosted WeKan Server](https://wekan.fi/install),
 you can create your own app icon like this:
-[Create your own app icon](https://github.com/wekan/wekan/blob/main/docs/Browsers/PWA.md).
+[Create your own app icon](https://wekan.fi/docs/Browsers/PWA/).
 Full WeKan Server Source Code for all Platforms is Open Source with MIT license at
 <https://github.com/wekan/wekan> .
 All known [Security Issues](https://github.com/wekan/wekan/blob/main/SECURITY.md) have been already fixed.
@@ -67,11 +67,11 @@ c) Ubuntu Touch: At **OpenStore** install **WeKan**, with **Morph browser** logi
 
 d) Windows: At **MS Store** install **WeKan**, with **WeKan** click **Login with Google**.
 
-e) Desktop browsers based on Safari/Firefox/Chromium: Login at [boards.wekan.team](https://boards.wekan.team). [Compatible Webbrowsers](https://github.com/wekan/wekan/blob/main/docs/Browsers/Browser-compatibility-matrix.md).
+e) Desktop browsers based on Safari/Firefox/Chromium: Login at [boards.wekan.team](https://boards.wekan.team). [Compatible Webbrowsers](https://wekan.fi/docs/Browsers/Browser-compatibility-matrix/).
 
 f) Password: Write email address and password, and click **Sign In** at bottom.
 
-g) Your own WeKan server URL: [Create your own app icon](https://github.com/wekan/wekan/blob/main/docs/Browsers/PWA.md)
+g) Your own WeKan server URL: [Create your own app icon](https://wekan.fi/docs/Browsers/PWA/)
 
 ## Pwabuilder.com based apps at various app stores
 {: class="fw-bold"}
@@ -106,7 +106,7 @@ App tested at Fairphone 4 with Ubuntu 20.04 based Ubuntu Touch.
 ## Compatible Webbrowsers
 {: class="fw-bold"}
 
-<https://github.com/wekan/wekan/blob/main/docs/Browsers/Browser-compatibility-matrix.md>
+<https://wekan.fi/docs/Browsers/Browser-compatibility-matrix/>
 
 ## Upgrading to Android SDK 34
 {: class="fw-bold"}
@@ -114,7 +114,7 @@ App tested at Fairphone 4 with Ubuntu 20.04 based Ubuntu Touch.
 <https://www.youtube.com/watch?v=DbarW15E058> that was mentioned at
 <https://github.com/pwa-builder/PWABuilder/issues/4766#issuecomment-2229867608>
 
-<https://github.com/wekan/wekan/blob/main/docs/Browsers/PWA.md#fullscreen-android-app-with-caddy-and-wekan-server>
+<https://wekan.fi/docs/Browsers/PWA/#fullscreen-android-app-with-caddy-and-wekan-server>
 
 <https://forums.meteor.com/t/play-store-rejecting-apps-built-with-latest-meteor-android-sdk-34/62028>
 
