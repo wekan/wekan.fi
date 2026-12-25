@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Document OidcEmailBleed and link four newly published board security
+  advisories in the Hall of Fame. Thanks to inanna-malick, Morro888 and xet7.
+
 - Translate the Rules and IFTTT guides, including image descriptions and
   API tables. Reuse translated labels in documentation titles, menu paths
   and headings with parenthetical terms. Thanks to xet7.

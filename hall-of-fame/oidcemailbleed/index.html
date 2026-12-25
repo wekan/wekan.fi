@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / OidcEmailBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>OidcEmailBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">Pending disclosure</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="OidcEmailBleed"><i class="fa fa-sign-in" aria-hidden="true"></i> <i class="fa fa-envelope" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b>OidcEmailBleed</b></td>
+<td valign="top">2026-12-25</td>
+<td class="by" valign="top"><b><a href="https://github.com/inanna-malick">inanna-malick</a></b></td>
+<td class="stars" valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><p>inanna-malick submitted a private security advisory with a reproduction and a suggested fix.</p></td>
+<td valign="top"><p>OIDC profile updates could mark an email address as verified without confirmation from the provider.</p></td>
+</tr>
+</table>
+<h2 class="hof">Details</h2>
+<p>Moderate severity. This affected installations with <code>PROPAGATE_OIDC_DATA</code> enabled. Review previously synchronized addresses if you used this setting.</p>
+<h2>Fix</h2>
+<p>WeKan matches addresses regardless of case, preserves existing verification and requires the provider to confirm a new verification.</p>
+<h2>Detection</h2>
+<p>Providers can legitimately omit verification, so these logins create no security alert.</p>
+<h2>Verification</h2>
+<p><code>tests/oidcLoginStateIsolation.test.cjs</code> covers new, primary and secondary email addresses.</p>
+</div></body></html>

@@ -72,10 +72,11 @@ because they are missing from the public catalogue.
 
 | Entry | Date | Previous | Current | GHSA evidence | Reason / remaining review |
 | --- | --- | ---: | ---: | --- | --- |
-| BoardStyleBleed | 2026-12-24 | - | 5 | Private security advisory | Morro888 supplied a reproduction and suggested a fix. |
-| ListDestinationBleed | 2026-12-24 | - | 5 | Private security advisory | Morro888 supplied a reproduction and suggested a fix. |
-| AssignedDeleteBleed | 2026-12-24 | - | 5 | Private security advisory | Morro888 supplied a reproduction and suggested a fix. |
-| GroupGrantBleed | 2026-12-24 | - | 5 | Private security advisory | Morro888 supplied a reproduction and suggested a fix. |
+| OidcEmailBleed | 2026-12-25 | - | 5 | Private security advisory | inanna-malick supplied a reproduction and suggested a fix. |
+| BoardStyleBleed | 2026-12-24 | - | 5 | [GHSA-pc68-2r2v-27fc](https://github.com/wekan/wekan/security/advisories/GHSA-pc68-2r2v-27fc) | Morro888 supplied a reproduction and suggested a fix. |
+| ListDestinationBleed | 2026-12-24 | - | 5 | [GHSA-6jhf-fjpw-gg2f](https://github.com/wekan/wekan/security/advisories/GHSA-6jhf-fjpw-gg2f) | Morro888 supplied a reproduction and suggested a fix. |
+| AssignedDeleteBleed | 2026-12-24 | - | 5 | [GHSA-qcp3-rhf2-6x36](https://github.com/wekan/wekan/security/advisories/GHSA-qcp3-rhf2-6x36) | Morro888 supplied a reproduction and suggested a fix. |
+| GroupGrantBleed | 2026-12-24 | - | 5 | [GHSA-frwv-gfq6-f28m](https://github.com/wekan/wekan/security/advisories/GHSA-frwv-gfq6-f28m) | Morro888 supplied a reproduction and suggested a fix. |
 | SamlReturnBleed | 2026-12-24 | - | 5 | [GHSA-789p-2xfm-5r48](https://github.com/wekan/wekan/security/advisories/GHSA-789p-2xfm-5r48) | Reproduction and suggested fix submitted through GitHub. |
 | PeopleBleed | 2026-12-24 | - | 5 | [GHSA-x2jm-323r-5crj](https://github.com/wekan/wekan/security/advisories/GHSA-x2jm-323r-5crj) | Reproduction and suggested fix submitted through GitHub. |
 | DependencyBleed | 2026-12-21 | - | 3 | Unpublished GHSA submission | Triage report with stored-CSS proof and an explicit suggested fix (hex-color and icon allowlists); it is not yet public, so it remains at 3 until publication. |
