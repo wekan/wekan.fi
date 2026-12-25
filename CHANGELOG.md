@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Refresh website translations from [WeKan’s catalogs](https://github.com/wekan/wekan/tree/main/imports/i18n/data)
+  during Release All. Pages keep English text when a translation is missing
+  or JavaScript is disabled. Thanks to xet7.
+
 - Move the [development sandboxes](https://github.com/wekan/wekan/tree/main/releases/Sandboxes)
   and setup instructions into the WeKan checkout. Thanks to xet7.
 
