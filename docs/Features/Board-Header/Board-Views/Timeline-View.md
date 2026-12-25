@@ -49,7 +49,7 @@ refuses is reported ("Your board role is not allowed to do that").
 ## How the numbers are calculated
 
 - **Moments on the line**
-  ([client/components/boards/timelineView.js](../../../../client/components/boards/timelineView.js)):
+  ([client/components/boards/timelineView.js](https://github.com/wekan/wekan/blob/main/client/components/boards/timelineView.js)):
   **Now** and up to **50** moments taken from the board's activity. The
   distinct times of the board's activities are sorted; when there are more than
   50, every `(count / 50)`-th one is taken, from the oldest on, so the line
@@ -58,7 +58,7 @@ refuses is reported ("Your board role is not allowed to do that").
 - **The past is rebuilt** by undoing the board's activities from now back to
   that moment, newest first, for each card that is on the board now and not
   archived
-  ([models/lib/boardTimeline.js](../../../../models/lib/boardTimeline.js)
+  ([models/lib/boardTimeline.js](https://github.com/wekan/wekan/blob/main/models/lib/boardTimeline.js)
   `reconstructBoardStateAt`): a card created after the moment is not shown;
   title and description changes, due date changes, moves between lists and
   swimlanes, archiving and restoring, members, assignees and labels are
@@ -69,14 +69,14 @@ refuses is reported ("Your board role is not allowed to do that").
 ## How it works in WeKan
 
 - **View**:
-  [client/components/boards/timelineView.jade](../../../../client/components/boards/timelineView.jade),
-  [.js](../../../../client/components/boards/timelineView.js) and
-  [.css](../../../../client/components/boards/timelineView.css). It subscribes
+  [client/components/boards/timelineView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/timelineView.jade),
+  [.js](https://github.com/wekan/wekan/blob/main/client/components/boards/timelineView.js) and
+  [.css](https://github.com/wekan/wekan/blob/main/client/components/boards/timelineView.css). It subscribes
   to the board's `activities` with a limit of 1 000 000, because the rebuild
   needs the whole history, not the recent page the sidebar shows, and it does
   so whatever the board's "show activities" setting is.
 - **Pure module**:
-  [models/lib/boardTimeline.js](../../../../models/lib/boardTimeline.js)
+  [models/lib/boardTimeline.js](https://github.com/wekan/wekan/blob/main/models/lib/boardTimeline.js)
   (`reconstructBoardStateAt`). It never touches the database and never writes
   or deletes an activity.
 - **Restore**: `restoreCardFromTimeline` calls the card's `setTitle`,
@@ -86,13 +86,13 @@ refuses is reported ("Your board role is not allowed to do that").
 - **Titles** use the shared title viewer
   ([Board-view titles](Title-Rendering.md)).
 - **Menu and feature switch**: `board-view-timeline` in
-  [models/lib/boardViewSettings.js](../../../../models/lib/boardViewSettings.js),
+  [models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js),
   feature `views-time` in
-  [models/lib/instanceFeatures.js](../../../../models/lib/instanceFeatures.js).
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js).
 - **Tests**:
-  [tests/boardTimeline.test.cjs](../../../../tests/boardTimeline.test.cjs),
-  [tests/boardTimelineRestore.test.cjs](../../../../tests/boardTimelineRestore.test.cjs),
-  [tests/boardViewTitleViewer.test.cjs](../../../../tests/boardViewTitleViewer.test.cjs).
+  [tests/boardTimeline.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardTimeline.test.cjs),
+  [tests/boardTimelineRestore.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardTimelineRestore.test.cjs),
+  [tests/boardViewTitleViewer.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewTitleViewer.test.cjs).
 
 ## Commits
 

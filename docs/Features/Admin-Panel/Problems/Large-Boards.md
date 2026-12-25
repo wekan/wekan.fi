@@ -60,15 +60,15 @@ with these settings:
   `CARDS_LOADING_LAZY_THRESHOLD` (default 500); 500 cards or fewer load as
   `all`. `0` makes every `auto` board lazy; an invalid or negative value is the
   default (`effectiveBoardCardsMode` and `cardsLoadingLazyThreshold` in
-  [models/lib/cardsLoading.js](../../../../models/lib/cardsLoading.js)).
+  [models/lib/cardsLoading.js](https://github.com/wekan/wekan/blob/main/models/lib/cardsLoading.js)).
 - **Window:** 10 cards per list and swimlane at first, and 10 more each time
   the list is scrolled to its end while it has more cards
   (`InfiniteScrollIter` in
-  [client/components/lists/listBody.js](../../../../client/components/lists/listBody.js)).
+  [client/components/lists/listBody.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.js)).
 - **Counts** that cover more than the window, such as list totals, WIP limits
   and the board's Status, are counted on the server (the
   `boardListCardCount` publication, read by
-  [client/lib/lazyCards.js](../../../../client/lib/lazyCards.js)).
+  [client/lib/lazyCards.js](https://github.com/wekan/wekan/blob/main/client/lib/lazyCards.js)).
 - **Downloads:** a `Range` request gets `206 Partial Content` with only the
   bytes asked for.
 - **The measurements** below are wall-clock times and sizes measured on one
@@ -99,10 +99,10 @@ keys, plus every field of the cards that are on screen. It does not keep a copy
 of every card in the list.
 
 The board publication is
-[server/publications/boards.js](../../../../server/publications/boards.js), the
+[server/publications/boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js), the
 windows are
-[server/publications/cardsWindow.js](../../../../server/publications/cardsWindow.js),
-and [server/cards-loading.js](../../../../server/cards-loading.js) passes the
+[server/publications/cardsWindow.js](https://github.com/wekan/wekan/blob/main/server/publications/cardsWindow.js),
+and [server/cards-loading.js](https://github.com/wekan/wekan/blob/main/server/cards-loading.js) passes the
 mode to the browser as `Meteor.settings.public.cardsLoading`.
 
 **Attachments are streamed**
@@ -138,10 +138,10 @@ card's details were destroyed. The board open was slow because FerretDB read
 and decoded whole collections for attachment lookups and for counts. Both are
 fixed; see the CHANGELOGs of WeKan and of the FerretDB fork.
 
-Tests: [tests/cardsLoading.test.cjs](../../../../tests/cardsLoading.test.cjs),
-[tests/listCardWindow.test.cjs](../../../../tests/listCardWindow.test.cjs),
-[tests/playwright/specs/large-board-lazy-loading.e2e.js](../../../../tests/playwright/specs/large-board-lazy-loading.e2e.js)
-and [tests/playwright/specs/large-board-card-open.e2e.js](../../../../tests/playwright/specs/large-board-card-open.e2e.js).
+Tests: [tests/cardsLoading.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardsLoading.test.cjs),
+[tests/listCardWindow.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listCardWindow.test.cjs),
+[tests/playwright/specs/large-board-lazy-loading.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/large-board-lazy-loading.e2e.js)
+and [tests/playwright/specs/large-board-card-open.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/large-board-card-open.e2e.js).
 
 ## Commits
 

@@ -40,7 +40,7 @@ The same works when renaming the title in the opened card.
 
 ## How the numbers are calculated
 
-From [models/lib/titleDueDate.js](../../../../models/lib/titleDueDate.js):
+From [models/lib/titleDueDate.js](https://github.com/wekan/wekan/blob/main/models/lib/titleDueDate.js):
 
 - Without a time the due date gets the due date picker's default time,
   **17:00** (`DEFAULT_HOUR`).
@@ -96,20 +96,20 @@ works in every language.
 
 Both are on by default (`allowsDueFromTitleOnMinicard`,
 `allowsDueFromTitleOnCard` on the board,
-[models/lib/cardSettingsRows.js](../../../../models/lib/cardSettingsRows.js)).
+[models/lib/cardSettingsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsRows.js)).
 A site admin hides it everywhere from Admin Panel / Settings / Features / Card
 fields. See [Helpers that need no AI](../../Assistants/README.md).
 
 ### Implementation
 
-[models/lib/titleDueDate.js](../../../../models/lib/titleDueDate.js) (pure, no
+[models/lib/titleDueDate.js](https://github.com/wekan/wekan/blob/main/models/lib/titleDueDate.js) (pure, no
 Meteor: `parseTitleDueDate(title, { locale, now })` returns `{ title, dueAt,
 matched }` or `null`), used through
-[client/components/forms/titleDueHint.js](../../../../client/components/forms/titleDueHint.js)
+[client/components/forms/titleDueHint.js](https://github.com/wekan/wekan/blob/main/client/components/forms/titleDueHint.js)
 (`dueFromTitle`: the board flag, the hint and its ×) by
-[client/components/lists/listBody.js](../../../../client/components/lists/listBody.js)
+[client/components/lists/listBody.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.js)
 (add card) and
-[client/components/cards/cardDetails.js](../../../../client/components/cards/cardDetails.js)
+[client/components/cards/cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js)
 (title edit). Tests: `tests/titleDueDate.test.cjs` and
 `tests/playwright/specs/assist-due-from-title.e2e.js`.
 

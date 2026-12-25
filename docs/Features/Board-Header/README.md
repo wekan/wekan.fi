@@ -68,7 +68,7 @@ in the menu at all.
 
 The board header itself counts nothing. The Board View menu has one entry per
 row of `BOARD_VIEWS` in
-[models/lib/boardViewSettings.js](../../../models/lib/boardViewSettings.js) - 53
+[models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js) - 53
 views today - in 6 groups (`BOARD_VIEW_GROUPS`). The menu lists the views
 ordered by group first and, inside a group, by the board's own order
 (`groupedBoardViews`), leaving out views hidden for the board's visibility or
@@ -79,30 +79,30 @@ its own page, linked in the table below.
 ## How it works in WeKan
 
 - The chooser is drawn from `BOARD_VIEWS` in
-  [models/lib/boardViewSettings.js](../../../models/lib/boardViewSettings.js)
+  [models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js)
   (`boardChangeViewPopup` in
-  [client/components/boards/boardHeader.jade](../../../client/components/boards/boardHeader.jade),
+  [client/components/boards/boardHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardHeader.jade),
   entries from `boardViewMenuEntries`), and
-  [client/components/boards/boardBody.jade](../../../client/components/boards/boardBody.jade)
+  [client/components/boards/boardBody.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardBody.jade)
   renders the chosen view.
 - The view button is `boardViewMenu`, and the board's controls are
   `boardHeaderButtons`; both are included in the first header bar
-  ([client/components/main/header.jade](../../../client/components/main/header.jade)).
+  ([client/components/main/header.jade](https://github.com/wekan/wekan/blob/main/client/components/main/header.jade)).
   Their handlers are in
-  [client/components/boards/boardHeader.js](../../../client/components/boards/boardHeader.js).
+  [client/components/boards/boardHeader.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardHeader.js).
 - Choosing a view calls `Utils.setBoardView()`
-  ([client/lib/utils.js](../../../client/lib/utils.js)). Signed in, the choice is
+  ([client/lib/utils.js](https://github.com/wekan/wekan/blob/main/client/lib/utils.js)). Signed in, the choice is
   saved per board on your profile through the `setBoardView` method; signed
   out, it is kept in the browser's `localStorage` (`boardView`).
   `Utils.boardView()` then resolves the view to draw with `resolveBoardView`:
   your choice when the board offers it, otherwise the board's default for its
   visibility, otherwise Swimlanes.
-- Tests: [tests/boardViewSettings.test.cjs](../../../tests/boardViewSettings.test.cjs)
+- Tests: [tests/boardViewSettings.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewSettings.test.cjs)
   (checks that the table below has one row per view, naming a template that
   exists and that `boardBody.jade` renders, and that each row links a guide that
-  exists), [tests/boardViewMenu.test.cjs](../../../tests/boardViewMenu.test.cjs),
-  [tests/boardViewPerBoard.test.cjs](../../../tests/boardViewPerBoard.test.cjs)
-  and [tests/headerBars.test.cjs](../../../tests/headerBars.test.cjs).
+  exists), [tests/boardViewMenu.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewMenu.test.cjs),
+  [tests/boardViewPerBoard.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewPerBoard.test.cjs)
+  and [tests/headerBars.test.cjs](https://github.com/wekan/wekan/blob/main/tests/headerBars.test.cjs).
 
 ### Board View menu
 

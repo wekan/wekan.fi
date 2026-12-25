@@ -12,7 +12,7 @@ https://www.youtube.com/watch?v=ke-mbnZM3zE
 - Translated to 70+ languages https://explore.transifex.com/wekan/wekan/
 - Used in most countries of the world https://snapcraft.io/wekan
 - Biggest user have about 30k users, using many pods at Kubernetes
-- Changelog [CHANGELOG.md](../../CHANGELOG.md)
+- Changelog [CHANGELOG.md](https://github.com/wekan/wekan/blob/main/CHANGELOG.md)
 - Commercial Support at https://wekan.fi/commercial-support/ . Currently looking who could sponsor more of maintenance and development.
 
 ## How much effort to create Meteor WeKan, in COCOMO model
@@ -84,7 +84,7 @@ https://www.youtube.com/watch?v=ke-mbnZM3zE
   - Use more ReactiveCache than MiniMongo
 - Optimizing and Debugging Meteor, reducing size, links to WeKan dependencies [Debugging](../DeveloperDocs/Debugging.md)
 - Custom OIDC/OAuth2 login
-  - Repo [wekan-oidc](../../packages/wekan-oidc)
+  - Repo [wekan-oidc](https://github.com/wekan/wekan/tree/main/packages/wekan-oidc)
   - Features:
     - At Admin Panel, you can change text of login page button `Login with OIDC`
     - Auth0 [OAuth2](../Features/Login-Page/OAuth2.md#auth0) . This did take about half year to implement by xet7, was not available anywhere else for Meteor.
@@ -101,7 +101,7 @@ https://www.youtube.com/watch?v=ke-mbnZM3zE
   - LDAP AD Simple Auth [LDAP AD Simple Auth](../Features/Login-Page/LDAP-AD-Simple-Auth.md)
 - Default board for users https://github.com/wekan/wekan/pull/5098
 - Brute Force Accounts Lockout [Accounts Lockout](../Features/Login-Page/Accounts-Lockout.md)
-- Markdown, Emoji, MathML, sanitizing [template-integration.js](../../packages/markdown/src/template-integration.js)
+- Markdown, Emoji, MathML, sanitizing [template-integration.js](https://github.com/wekan/wekan/blob/main/packages/markdown/src/template-integration.js)
 - Many security fixes from Responsible Disclosure https://wekan.fi/hall-of-fame/
 
 ## Upcoming Features

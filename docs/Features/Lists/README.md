@@ -111,13 +111,13 @@ menu](README.md).
 
 ### How the numbers are calculated
 
-From [client/components/lists/listHeader.js](../../../client/components/lists/listHeader.js):
+From [client/components/lists/listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js):
 
 - **Card count** in the header (*n Cards*, *1 Card*): the list's non-archived
   cards; in Swimlanes view only those of the swimlane row the header is drawn
   in. With lazy card loading the server's count for the same selector is used
   instead of the loaded cards
-  ([client/lib/lazyCards.js](../../../client/lib/lazyCards.js)).
+  ([client/lib/lazyCards.js](https://github.com/wekan/wekan/blob/main/client/lib/lazyCards.js)).
 - **When the count is shown**: only when you set **Show cards count if list
   contains more than** in your member settings; it is shown when the list's
   whole card count is **at least** that number (`count >= limit`).
@@ -128,30 +128,30 @@ From [client/components/lists/listHeader.js](../../../client/components/lists/li
   numbers are skipped. Its tooltip adds `min–max, count/total`: the smallest
   and largest value, how many cards have a value and how many cards there
   are. A date field with the same setting shows the earliest–latest range
-  instead ([models/lib/customFieldsSum.js](../../../models/lib/customFieldsSum.js)).
+  instead ([models/lib/customFieldsSum.js](https://github.com/wekan/wekan/blob/main/models/lib/customFieldsSum.js)).
 - **List width**: 220 px by default, 200 px at the least
-  ([models/lib/listWidth.js](../../../models/lib/listWidth.js)).
+  ([models/lib/listWidth.js](https://github.com/wekan/wekan/blob/main/models/lib/listWidth.js)).
 
 ### How it works in WeKan
 
-- The list document is in [models/lists.js](../../../models/lists.js) (`title`,
+- The list document is in [models/lists.js](https://github.com/wekan/wekan/blob/main/models/lists.js) (`title`,
   `boardId`, `swimlaneId`, `sort`, `color`, `wipLimit`, `archived`, ...); the
-  server methods are in [server/models/lists.js](../../../server/models/lists.js).
+  server methods are in [server/models/lists.js](https://github.com/wekan/wekan/blob/main/server/models/lists.js).
 - The header, its menu and popups are
-  [client/components/lists/listHeader.jade](../../../client/components/lists/listHeader.jade)
-  and [listHeader.js](../../../client/components/lists/listHeader.js); the
-  list body is [listBody.js](../../../client/components/lists/listBody.js).
-- Multiline titles: [models/lib/multilineTitles.js](../../../models/lib/multilineTitles.js)
-  via [client/components/forms/multilineTitleChoice.jade](../../../client/components/forms/multilineTitleChoice.jade).
+  [client/components/lists/listHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.jade)
+  and [listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js); the
+  list body is [listBody.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.js).
+- Multiline titles: [models/lib/multilineTitles.js](https://github.com/wekan/wekan/blob/main/models/lib/multilineTitles.js)
+  via [client/components/forms/multilineTitleChoice.jade](https://github.com/wekan/wekan/blob/main/client/components/forms/multilineTitleChoice.jade).
 - Collapse state: `Utils.getListCollapseState` / `setListCollapseState` in
-  [client/lib/utils.js](../../../client/lib/utils.js), saved per user by the
-  `setListCollapsedState` method ([server/models/users.js](../../../server/models/users.js)).
-- Tests: [tests/multilineTitles.test.cjs](../../../tests/multilineTitles.test.cjs),
-  [tests/listCollapsePerSwimlane.test.cjs](../../../tests/listCollapsePerSwimlane.test.cjs),
-  [tests/listCollapseCaretPosition.test.cjs](../../../tests/listCollapseCaretPosition.test.cjs),
-  [tests/customFieldsSum.test.cjs](../../../tests/customFieldsSum.test.cjs),
-  [tests/listWidthDefaults.test.cjs](../../../tests/listWidthDefaults.test.cjs),
-  [tests/playwright/specs/76-list-collapse-refresh.e2e.js](../../../tests/playwright/specs/76-list-collapse-refresh.e2e.js).
+  [client/lib/utils.js](https://github.com/wekan/wekan/blob/main/client/lib/utils.js), saved per user by the
+  `setListCollapsedState` method ([server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)).
+- Tests: [tests/multilineTitles.test.cjs](https://github.com/wekan/wekan/blob/main/tests/multilineTitles.test.cjs),
+  [tests/listCollapsePerSwimlane.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listCollapsePerSwimlane.test.cjs),
+  [tests/listCollapseCaretPosition.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listCollapseCaretPosition.test.cjs),
+  [tests/customFieldsSum.test.cjs](https://github.com/wekan/wekan/blob/main/tests/customFieldsSum.test.cjs),
+  [tests/listWidthDefaults.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listWidthDefaults.test.cjs),
+  [tests/playwright/specs/76-list-collapse-refresh.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/76-list-collapse-refresh.e2e.js).
 
 Related:
 

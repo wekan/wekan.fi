@@ -33,16 +33,16 @@ when none of them is supported.
 - **Matching** ignores case and `-`/`_`, maps standard tags to legacy ones
   (`vep`, `vec`, `vls`, `war`, `es-419`, `be-BY`, `uz-Arab`/`uz-Latn`, `yue`,
   `wuu`, `zh-MO`), and drops trailing subtags one at a time
-  ([imports/i18n/browserLanguage.js](../../../imports/i18n/browserLanguage.js)).
+  ([imports/i18n/browserLanguage.js](https://github.com/wekan/wekan/blob/main/imports/i18n/browserLanguage.js)).
 
 ## How it works in WeKan
 
-Files: [imports/i18n/languages.js](../../../imports/i18n/languages.js) (the
-registry), [imports/i18n/browserLanguage.js](../../../imports/i18n/browserLanguage.js)
+Files: [imports/i18n/languages.js](https://github.com/wekan/wekan/blob/main/imports/i18n/languages.js) (the
+registry), [imports/i18n/browserLanguage.js](https://github.com/wekan/wekan/blob/main/imports/i18n/browserLanguage.js)
 (the browser fallback), `languageFlag()` in
-[client/components/users/userHeader.js](../../../client/components/users/userHeader.js)
-(the flags). Tests: [tests/browserLanguageFallback.test.cjs](../../../tests/browserLanguageFallback.test.cjs)
-and [tests/playwright/specs/50-language-popup.e2e.js](../../../tests/playwright/specs/50-language-popup.e2e.js).
+[client/components/users/userHeader.js](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.js)
+(the flags). Tests: [tests/browserLanguageFallback.test.cjs](https://github.com/wekan/wekan/blob/main/tests/browserLanguageFallback.test.cjs)
+and [tests/playwright/specs/50-language-popup.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/50-language-popup.e2e.js).
 
 All 245 registered locales are listed by their native language names. Each
 translation file must be reachable through its registered loader or alias.

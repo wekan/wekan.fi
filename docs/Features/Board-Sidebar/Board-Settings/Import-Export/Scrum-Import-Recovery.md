@@ -30,7 +30,7 @@ import is refused while this command holds the board's claim.
 ## How to use it
 
 Each task below has its own commands, run with
-[releases/recover-scrum-import.cjs](../../../../../releases/recover-scrum-import.cjs).
+[releases/recover-scrum-import.cjs](https://github.com/wekan/wekan/blob/main/releases/recover-scrum-import.cjs).
 
 ### Inspect without changing the database
 
@@ -143,7 +143,7 @@ with its original destination IDs; it does not count, sample or time anything.
 ## How it works in WeKan
 
 The command is
-[releases/recover-scrum-import.cjs](../../../../../releases/recover-scrum-import.cjs).
+[releases/recover-scrum-import.cjs](https://github.com/wekan/wekan/blob/main/releases/recover-scrum-import.cjs).
 It reads the board's private Scrum write plan and checkpoint, checks the whole
 plan before writing (missing, foreign or changed targets refuse it), and either
 continues it (`--apply`) or undoes it (`--rollback --apply`); `--offline` is

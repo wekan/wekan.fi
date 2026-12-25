@@ -226,7 +226,7 @@ Source: [OAuth2 Pull Request](https://github.com/wekan/wekan/pull/1578)
 
 #### Docker
 
-The `OAUTH2_*` lines, commented out, in [docker-compose.yml](../../../docker-compose.yml).
+The `OAUTH2_*` lines, commented out, in [docker-compose.yml](https://github.com/wekan/wekan/blob/main/docker-compose.yml).
 
 #### Snap
 
@@ -524,38 +524,38 @@ See LLNG doc for more details
 
 ## How it works in WeKan
 
-- [packages/wekan-oidc/oidc_server.js](../../../packages/wekan-oidc/oidc_server.js) -
+- [packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js) -
   the token exchange (standard, Oracle OIM's Basic header, or a signed JWT
   client secret for Apple), the user info (or the access token's claims for
   ADFS and B2C), the claim maps, `email_verified`, the avatar, and the group,
   organization and team propagation with `PROPAGATE_OIDC_DATA`. Those
   propagation methods refuse any call from a client connection
   (GHSA-cv95-8h7c-2ffq).
-- [packages/wekan-oidc/oidc_client.js](../../../packages/wekan-oidc/oidc_client.js) -
+- [packages/wekan-oidc/oidc_client.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_client.js) -
   `Meteor.loginWithOidc` in the browser, popup or redirect.
-- [packages/wekan-oidc/endpoint.js](../../../packages/wekan-oidc/endpoint.js),
-  [emailDomainPolicy.js](../../../packages/wekan-oidc/emailDomainPolicy.js),
-  [oauth2ClientSecretJwt.js](../../../packages/wekan-oidc/oauth2ClientSecretJwt.js) -
+- [packages/wekan-oidc/endpoint.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/endpoint.js),
+  [emailDomainPolicy.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/emailDomainPolicy.js),
+  [oauth2ClientSecretJwt.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oauth2ClientSecretJwt.js) -
   endpoint joining, the email domain rule, the JWT client secret.
-- [server/authentication.js](../../../server/authentication.js) -
+- [server/authentication.js](https://github.com/wekan/wekan/blob/main/server/authentication.js) -
   `reconfigureOidc` writes the `oidc` service configuration from the settings
   in effect, or removes it when OAuth2 is off.
-- [server/models/users.js](../../../server/models/users.js) -
+- [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js) -
   `Accounts.onCreateUser`: matches an existing account by email only, links it
   only with `OAUTH2_MERGE_EXISTING_USERS=true` and a verified email
   (GHSA-mp7g-hj5q-gxhq), otherwise refuses with `oidc-email-already-in-use`;
   refuses unknown users when `OAUTH2_AUTO_REGISTRATION=false`; joins
   `OAUTH2_DEFAULT_ORGANIZATION`; sets admin from `OAUTH2_ADMIN_GROUPS`.
-- Tests: [tests/oidcEndpoint.test.cjs](../../../tests/oidcEndpoint.test.cjs),
-  [tests/oidcBleed.test.cjs](../../../tests/oidcBleed.test.cjs),
-  [tests/oidcEmailDomainPolicy.test.cjs](../../../tests/oidcEmailDomainPolicy.test.cjs),
-  [tests/oidcProfileMerge.test.cjs](../../../tests/oidcProfileMerge.test.cjs),
-  [tests/oidcNullUserinfo.test.cjs](../../../tests/oidcNullUserinfo.test.cjs),
-  [tests/oidcLoginStateIsolation.test.cjs](../../../tests/oidcLoginStateIsolation.test.cjs),
-  [tests/oauth2LoginStyle.test.cjs](../../../tests/oauth2LoginStyle.test.cjs),
-  [tests/oauth2ClientSecretJwt.test.cjs](../../../tests/oauth2ClientSecretJwt.test.cjs),
-  [tests/oauthDefaultOrganization.test.cjs](../../../tests/oauthDefaultOrganization.test.cjs),
-  [tests/oauth2RocketChatSamlChainDocs.test.cjs](../../../tests/oauth2RocketChatSamlChainDocs.test.cjs).
+- Tests: [tests/oidcEndpoint.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcEndpoint.test.cjs),
+  [tests/oidcBleed.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcBleed.test.cjs),
+  [tests/oidcEmailDomainPolicy.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcEmailDomainPolicy.test.cjs),
+  [tests/oidcProfileMerge.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcProfileMerge.test.cjs),
+  [tests/oidcNullUserinfo.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcNullUserinfo.test.cjs),
+  [tests/oidcLoginStateIsolation.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcLoginStateIsolation.test.cjs),
+  [tests/oauth2LoginStyle.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauth2LoginStyle.test.cjs),
+  [tests/oauth2ClientSecretJwt.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauth2ClientSecretJwt.test.cjs),
+  [tests/oauthDefaultOrganization.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauthDefaultOrganization.test.cjs),
+  [tests/oauth2RocketChatSamlChainDocs.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauth2RocketChatSamlChainDocs.test.cjs).
 
 ## Commits
 

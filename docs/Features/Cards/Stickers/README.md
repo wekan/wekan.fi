@@ -68,7 +68,7 @@ or `round` (computer), or left out.
 
 ## How the numbers are calculated
 
-The picker has 136 stickers ([models/metadata/stickers.js](../../../../models/metadata/stickers.js),
+The picker has 136 stickers ([models/metadata/stickers.js](https://github.com/wekan/wekan/blob/main/models/metadata/stickers.js),
 `STICKER_PICKER`):
 
 - 34 plain icons (`STICKER_ICONS`);
@@ -83,28 +83,28 @@ same icon can be on a card both plain and highlighted. Each added sticker gets
 ## How it works in WeKan
 
 - The card's `stickers` array of `{ icon, name?, highlight?, position }` in
-  [models/cards.js](../../../../models/cards.js), with `getStickers`,
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js), with `getStickers`,
   `hasSticker`, `addSticker`, `removeSticker`, `removeStickerAt` and
   `toggleSticker`; all write the real card of a linked card.
-- [models/metadata/stickers.js](../../../../models/metadata/stickers.js) - the
+- [models/metadata/stickers.js](https://github.com/wekan/wekan/blob/main/models/metadata/stickers.js) - the
   icon set, the Trello mapping (`trelloStickerToFa`, `trelloStickerHighlight`,
   `TRELLO_STICKER_PACK_NAME`) and `STICKER_PICKER`, shared by the Trello
   importer and the picker.
 - The picker is `cardStickersPopup` in
-  [client/components/cards/cardStickers.jade](../../../../client/components/cards/cardStickers.jade)
-  and [cardStickers.js](../../../../client/components/cards/cardStickers.js);
+  [client/components/cards/cardStickers.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardStickers.jade)
+  and [cardStickers.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardStickers.js);
   the section is in
-  [cardDetails.jade](../../../../client/components/cards/cardDetails.jade) and
+  [cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade) and
   the minicard badge in
-  [minicard.jade](../../../../client/components/cards/minicard.jade). The
+  [minicard.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/minicard.jade). The
   underline and ring are CSS (`sticker-underline`, `sticker-round`) in
-  [cardDetails.css](../../../../client/components/cards/cardDetails.css).
+  [cardDetails.css](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.css).
 - REST: the `stickers` branch of the card edit endpoint in
-  [server/models/cards.js](../../../../server/models/cards.js); the client
-  command is `setcardstickers` in [api.py](../../../../api.py).
-- Tests: [tests/stickers.test.js](../../../../tests/stickers.test.js),
-  [tests/stickers.packs.test.js](../../../../tests/stickers.packs.test.js) and
-  [tests/cards.stickers.test.js](../../../../tests/cards.stickers.test.js).
+  [server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js); the client
+  command is `setcardstickers` in [api.py](https://github.com/wekan/wekan/blob/main/api.py).
+- Tests: [tests/stickers.test.js](https://github.com/wekan/wekan/blob/main/tests/stickers.test.js),
+  [tests/stickers.packs.test.js](https://github.com/wekan/wekan/blob/main/tests/stickers.packs.test.js) and
+  [tests/cards.stickers.test.js](https://github.com/wekan/wekan/blob/main/tests/cards.stickers.test.js).
 
 ## Related
 

@@ -92,10 +92,10 @@ existing version 1 field; `legacyPreset` is reserved for that implementation.
 
 - **A provider's id**: lowercase letters and digits separated by dots or
   hyphens, starting with a letter, at most 128 characters
-  ([client/lib/filterProviders.js](../../../../client/lib/filterProviders.js));
+  ([client/lib/filterProviders.js](https://github.com/wekan/wekan/blob/main/client/lib/filterProviders.js));
   `version` is a positive whole number.
 - **A saved combination**
-  ([models/lib/filterPresetState.js](../../../../models/lib/filterPresetState.js)):
+  ([models/lib/filterPresetState.js](https://github.com/wekan/wekan/blob/main/models/lib/filterPresetState.js)):
   at most 65,536 characters of JSON, at most 100 providers, and at most 20
   nesting levels in one provider's value. Combinations with extensions are
   saved as version 2.
@@ -110,14 +110,14 @@ prototype-related object keys are rejected. Saved choices remain private to
 their owner and board, using the existing saved-filter access checks.
 
 The registry is `Filter.providers` in
-[client/lib/filterProviders.js](../../../../client/lib/filterProviders.js),
-used by [client/lib/filter.js](../../../../client/lib/filter.js); the saved
+[client/lib/filterProviders.js](https://github.com/wekan/wekan/blob/main/client/lib/filterProviders.js),
+used by [client/lib/filter.js](https://github.com/wekan/wekan/blob/main/client/lib/filter.js); the saved
 state is checked by
-[models/lib/filterPresetState.js](../../../../models/lib/filterPresetState.js)
-and stored by [server/filterPresets.js](../../../../server/filterPresets.js).
-[server/lib/publishBoardMatches.js](../../../../server/lib/publishBoardMatches.js)
+[models/lib/filterPresetState.js](https://github.com/wekan/wekan/blob/main/models/lib/filterPresetState.js)
+and stored by [server/filterPresets.js](https://github.com/wekan/wekan/blob/main/server/filterPresets.js).
+[server/lib/publishBoardMatches.js](https://github.com/wekan/wekan/blob/main/server/lib/publishBoardMatches.js)
 is the shared server side for filters that need a join. Pinned by
-[tests/filterProviders.test.cjs](../../../../tests/filterProviders.test.cjs).
+[tests/filterProviders.test.cjs](https://github.com/wekan/wekan/blob/main/tests/filterProviders.test.cjs).
 
 ## Commits
 

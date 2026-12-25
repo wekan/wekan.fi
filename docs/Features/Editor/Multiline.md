@@ -50,7 +50,7 @@ existing default-template or starred-board flow.
 
 ## How the numbers are calculated
 
-From [models/lib/multilineTitles.js](../../../models/lib/multilineTitles.js):
+From [models/lib/multilineTitles.js](https://github.com/wekan/wekan/blob/main/models/lib/multilineTitles.js):
 
 - **Lines.** The text is split at `\r\n`, `\r` or `\n`; each line is trimmed and
   empty lines are dropped (`splitTitleLines()`), so the number of items is the
@@ -65,11 +65,11 @@ From [models/lib/multilineTitles.js](../../../models/lib/multilineTitles.js):
 ## How it works in WeKan
 
 - The radio group is the `multilineTitleChoice` template in
-  [client/components/forms/multilineTitleChoice.jade](../../../client/components/forms/multilineTitleChoice.jade)
+  [client/components/forms/multilineTitleChoice.jade](https://github.com/wekan/wekan/blob/main/client/components/forms/multilineTitleChoice.jade)
   (`add-many-lines-as`, and `many-items` for "Many ..."), included by every
   new-item form.
 - The forms create the items one after another with the sort values above.
-- Tests: [tests/multilineTitles.test.cjs](../../../tests/multilineTitles.test.cjs).
+- Tests: [tests/multilineTitles.test.cjs](https://github.com/wekan/wekan/blob/main/tests/multilineTitles.test.cjs).
 
 ## Commits
 

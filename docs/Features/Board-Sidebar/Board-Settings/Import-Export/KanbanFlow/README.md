@@ -92,17 +92,17 @@ The limits and conversions of this format, from its own code:
 
 - At most 20,000 tasks. More stops the import with an error.
   (`MAX_KANBANFLOW_FETCH_TASKS` in
-  [models/lib/apiImport/kanbanflow.js](../../../../../../models/lib/apiImport/kanbanflow.js#L16))
+  [models/lib/apiImport/kanbanflow.js](https://github.com/wekan/wekan/blob/main/models/lib/apiImport/kanbanflow.js#L16))
 - Comments are one request per task, for the first 5,000 tasks only.
   (`MAX_KANBANFLOW_COMMENT_TASKS` in
-  [models/lib/apiImport/kanbanflow.js](../../../../../../models/lib/apiImport/kanbanflow.js#L17))
+  [models/lib/apiImport/kanbanflow.js](https://github.com/wekan/wekan/blob/main/models/lib/apiImport/kanbanflow.js#L17))
 - Tasks are fetched 100 per request. (`PAGE_SIZE` in
-  [models/lib/apiImport/kanbanflow.js](../../../../../../models/lib/apiImport/kanbanflow.js#L18))
+  [models/lib/apiImport/kanbanflow.js](https://github.com/wekan/wekan/blob/main/models/lib/apiImport/kanbanflow.js#L18))
 - Comments are fetched with 4 requests at a time. (`COMMENT_CONCURRENCY` in
-  [models/lib/apiImport/kanbanflow.js](../../../../../../models/lib/apiImport/kanbanflow.js#L20))
+  [models/lib/apiImport/kanbanflow.js](https://github.com/wekan/wekan/blob/main/models/lib/apiImport/kanbanflow.js#L20))
 - At most 20,000 tasks. More stops the import with an error.
   (`MAX_KANBANFLOW_TASKS` in
-  [models/lib/kanbanflowApiFormat.js](../../../../../../models/lib/kanbanflowApiFormat.js#L34))
+  [models/lib/kanbanflowApiFormat.js](https://github.com/wekan/wekan/blob/main/models/lib/kanbanflowApiFormat.js#L34))
 
 The numbers every import has, this one included:
 
@@ -110,55 +110,55 @@ The numbers every import has, this one included:
   ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the
   file. A record is an item of a top-level array, a line of a text file, or the
   items of all top-level arrays of an object added together
-  ([models/lib/importDeadline.js](../../../../../../models/lib/importDeadline.js),
-  [models/import.js](../../../../../../models/import.js)).
+  ([models/lib/importDeadline.js](https://github.com/wekan/wekan/blob/main/models/lib/importDeadline.js),
+  [models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js)).
 - **Many boards at once**: at most 500 files and 200 MB together
   (`MAX_MANY_FILES`, `MAX_MANY_BYTES` in
-  [models/lib/importManyFiles.js](../../../../../../models/lib/importManyFiles.js)).
+  [models/lib/importManyFiles.js](https://github.com/wekan/wekan/blob/main/models/lib/importManyFiles.js)).
 - **One board per project**: at most 200 boards from one file
   (`MAX_SPLIT_BOARDS` in
-  [models/lib/importSplit.js](../../../../../../models/lib/importSplit.js)).
+  [models/lib/importSplit.js](https://github.com/wekan/wekan/blob/main/models/lib/importSplit.js)).
 - **The loss report** counts what was not imported and the warnings, and lists
   the first 20 of them, each cut to 200 characters, then "and N more"
-  ([models/lib/importLossReport.js](../../../../../../models/lib/importLossReport.js)).
+  ([models/lib/importLossReport.js](https://github.com/wekan/wekan/blob/main/models/lib/importLossReport.js)).
 - **Every document** passes the one import and export boundary: at most 40
   levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one
   string
-  ([models/lib/importExportBoundary.js](../../../../../../models/lib/importExportBoundary.js)).
+  ([models/lib/importExportBoundary.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportBoundary.js)).
 - **Reading from the service's API**: each request may take 30 seconds and
   answer at most 32 MB, with no redirects followed
-  ([server/lib/apiImportRequest.js](../../../../../../server/lib/apiImportRequest.js));
+  ([server/lib/apiImportRequest.js](https://github.com/wekan/wekan/blob/main/server/lib/apiImportRequest.js));
   each text field read is cut to 4,096 characters
-  ([models/lib/apiImportServices.js](../../../../../../models/lib/apiImportServices.js)).
+  ([models/lib/apiImportServices.js](https://github.com/wekan/wekan/blob/main/models/lib/apiImportServices.js)).
 
 ## How it works in WeKan
 
 An import is sent to the `importBoard` Meteor method in
-[models/import.js](../../../../../../models/import.js). It checks the types of
+[models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js). It checks the types of
 every argument first, refuses a caller who is not logged in (and records that
 attempt in Admin Panel → Problems), stops when Admin Panel has turned import off
-([models/lib/importExportSecurity.js](../../../../../../models/lib/importExportSecurity.js)),
+([models/lib/importExportSecurity.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportSecurity.js)),
 and asks
-[server/lib/boardCreationGuard.js](../../../../../../server/lib/boardCreationGuard.js)
+[server/lib/boardCreationGuard.js](https://github.com/wekan/wekan/blob/main/server/lib/boardCreationGuard.js)
 whether this user may create a board; an import into the current board replaces
 it only for a board admin. The import sources and their file types are described
 once, in
-[models/lib/importSources.js](../../../../../../models/lib/importSources.js).
+[models/lib/importSources.js](https://github.com/wekan/wekan/blob/main/models/lib/importSources.js).
 
 The file is read by this format's parser into one Kanboard-shaped board
 (`EXTERNAL_PARSERS` in
-[models/lib/externalParsers.js](../../../../../../models/lib/externalParsers.js)),
-which [models/kanboardCreator.js](../../../../../../models/kanboardCreator.js)
+[models/lib/externalParsers.js](https://github.com/wekan/wekan/blob/main/models/lib/externalParsers.js)),
+which [models/kanboardCreator.js](https://github.com/wekan/wekan/blob/main/models/kanboardCreator.js)
 writes as a WeKan board: the Boards, Swimlanes, Lists, Cards, Checklists,
 ChecklistItems, CardComments and Attachments collections.
 
 This format's own code:
-[models/lib/apiImport/kanbanflow.js](../../../../../../models/lib/apiImport/kanbanflow.js),
-[models/lib/kanbanflowApiFormat.js](../../../../../../models/lib/kanbanflowApiFormat.js),
-[releases/live-tests/kanbanflow-import.mjs](../../../../../../releases/live-tests/kanbanflow-import.mjs).
+[models/lib/apiImport/kanbanflow.js](https://github.com/wekan/wekan/blob/main/models/lib/apiImport/kanbanflow.js),
+[models/lib/kanbanflowApiFormat.js](https://github.com/wekan/wekan/blob/main/models/lib/kanbanflowApiFormat.js),
+[releases/live-tests/kanbanflow-import.mjs](https://github.com/wekan/wekan/blob/main/releases/live-tests/kanbanflow-import.mjs).
 
 The tests that pin it:
-[tests/kanbanflowApiImport.test.cjs](../../../../../../tests/kanbanflowApiImport.test.cjs).
+[tests/kanbanflowApiImport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/kanbanflowApiImport.test.cjs).
 
 The details of the format, what is kept and how it is tested are below.
 

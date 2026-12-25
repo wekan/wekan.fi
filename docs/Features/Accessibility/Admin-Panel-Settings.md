@@ -53,22 +53,22 @@ defaults **Accessibility title** and **Accessibility content**.
 ## How it works in WeKan
 
 - **Collection** `accessibilitySettings`
-  ([models/accessibilitySettings.js](../../../models/accessibilitySettings.js)):
+  ([models/accessibilitySettings.js](https://github.com/wekan/wekan/blob/main/models/accessibilitySettings.js)):
   `enabled`, `title`, `body`, `createdAt`, `modifiedAt`.
 - **Admin pane**: template `accessibilitySettings` in
-  [settingBody.jade](../../../client/components/settings/settingBody.jade),
-  handlers in [settingBody.js](../../../client/components/settings/settingBody.js).
+  [settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade),
+  handlers in [settingBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.js).
 - **Permission**: only a site administrator may update the document
-  ([server/permissions/accessibilitySettings.js](../../../server/permissions/accessibilitySettings.js));
-  the [publication](../../../server/publications/accessibilitySettings.js)
+  ([server/permissions/accessibilitySettings.js](https://github.com/wekan/wekan/blob/main/server/permissions/accessibilitySettings.js));
+  the [publication](https://github.com/wekan/wekan/blob/main/server/publications/accessibilitySettings.js)
   sends it to every client, because the page is for everyone.
-- **The page**: [client/components/main/accessibility.jade](../../../client/components/main/accessibility.jade)
-  and [accessibility.js](../../../client/components/main/accessibility.js),
-  routed at `/accessibility` in [config/router.js](../../../config/router.js);
+- **The page**: [client/components/main/accessibility.jade](https://github.com/wekan/wekan/blob/main/client/components/main/accessibility.jade)
+  and [accessibility.js](https://github.com/wekan/wekan/blob/main/client/components/main/accessibility.js),
+  routed at `/accessibility` in [config/router.js](https://github.com/wekan/wekan/blob/main/config/router.js);
   its title in the header bar comes from `accessibilityPageTitle()` in
-  [client/lib/pageTitleSources.js](../../../client/lib/pageTitleSources.js).
+  [client/lib/pageTitleSources.js](https://github.com/wekan/wekan/blob/main/client/lib/pageTitleSources.js).
   It is shown only to a signed-in user.
-- **Sidebar link**: [client/components/sidebar/sidebar.jade](../../../client/components/sidebar/sidebar.jade).
+- **Sidebar link**: [client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade).
 
 ## Commits
 

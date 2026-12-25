@@ -63,7 +63,7 @@ screen, and a width in pixels is too wide on one and too narrow on the other.
 
 ## How the numbers are calculated
 
-From [models/lib/cardDetailsWidth.js](../../../models/lib/cardDetailsWidth.js),
+From [models/lib/cardDetailsWidth.js](https://github.com/wekan/wekan/blob/main/models/lib/cardDetailsWidth.js),
 in this order:
 
 1. **The width you dragged to**: rounded to whole pixels and kept between
@@ -83,32 +83,32 @@ the inline-end side (`HANDLE_PX`, `onResizeHandle`).
 
 ## How it works in WeKan
 
-- [models/lib/cardDetailsWidth.js](../../../models/lib/cardDetailsWidth.js)
+- [models/lib/cardDetailsWidth.js](https://github.com/wekan/wekan/blob/main/models/lib/cardDetailsWidth.js)
   (pure, no Meteor or DOM) decides the width: `clampUserWidth`,
   `clampDefaultPercent`, `cardDetailsWidthCss`, `onResizeHandle`,
   `widthChanged`.
-- [client/lib/cardDetailsWidthMemory.js](../../../client/lib/cardDetailsWidthMemory.js)
+- [client/lib/cardDetailsWidthMemory.js](https://github.com/wekan/wekan/blob/main/client/lib/cardDetailsWidthMemory.js)
   sets the CSS custom property `--wekan-card-details-width` on the page,
   notices a drag or a double-click of the resize corner, and saves the width:
   with the `setCardDetailsWidth` method for a signed-in user
   (`profile.cardDetailsWidth`, written in
-  [server/models/users.js](../../../server/models/users.js)), otherwise in
+  [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)), otherwise in
   the cookie `wekan-card-details-width`
-  ([models/users.js](../../../models/users.js)
+  ([models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js)
   `Users.setPublicCardDetailsWidth`). **Reset width** saves `null`, which forgets it.
-- [client/components/cards/cardDetails.css](../../../client/components/cards/cardDetails.css)
+- [client/components/cards/cardDetails.css](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.css)
   reads the property for the floating window and the card opened as a popup.
 - The default is the setting `cardDetailsDefaultWidthPercent`
-  ([models/settings.js](../../../models/settings.js)), edited in
-  [client/components/settings/settingBody.jade](../../../client/components/settings/settingBody.jade)
+  ([models/settings.js](https://github.com/wekan/wekan/blob/main/models/settings.js)), edited in
+  [client/components/settings/settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade)
   and published in
-  [server/publications/settings.js](../../../server/publications/settings.js).
+  [server/publications/settings.js](https://github.com/wekan/wekan/blob/main/server/publications/settings.js).
 - **Reset width** is in the card menu in
-  [client/components/cards/cardDetails.jade](../../../client/components/cards/cardDetails.jade),
+  [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade),
   shown only when there is a width to forget.
-- Tests: [tests/cardDetailsWidth.test.cjs](../../../tests/cardDetailsWidth.test.cjs)
+- Tests: [tests/cardDetailsWidth.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardDetailsWidth.test.cjs)
   for the rules, and
-  [tests/playwright/specs/card-details-width.e2e.js](../../../tests/playwright/specs/card-details-width.e2e.js),
+  [tests/playwright/specs/card-details-width.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/card-details-width.e2e.js),
   which drags the corner in a browser.
 
 ## Commits

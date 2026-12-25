@@ -31,7 +31,7 @@ sent to, and only when it comes from their own address.
 
 ## How the numbers are calculated
 
-From [server/lib/inboundEmailReplyToken.js](../../../server/lib/inboundEmailReplyToken.js):
+From [server/lib/inboundEmailReplyToken.js](https://github.com/wekan/wekan/blob/main/server/lib/inboundEmailReplyToken.js):
 
 - **Expiry:** the last valid day, counted in days since 1970-01-01 and written
   in base 36, is the send date plus `INBOUND_EMAIL_REPLY_DAYS` (1 to 365,
@@ -43,12 +43,12 @@ From [server/lib/inboundEmailReplyToken.js](../../../server/lib/inboundEmailRepl
 
 ## How it works in WeKan
 
-Files: [server/routes/inboundEmail.js](../../../server/routes/inboundEmail.js)
-(the endpoint), [server/lib/inboundEmailReplyToken.js](../../../server/lib/inboundEmailReplyToken.js),
-[server/lib/inboundEmailQuoteStrip.js](../../../server/lib/inboundEmailQuoteStrip.js).
-Tests: [tests/inboundEmailReplyToken.test.cjs](../../../tests/inboundEmailReplyToken.test.cjs),
-[tests/inboundEmailQuoteStrip.test.cjs](../../../tests/inboundEmailQuoteStrip.test.cjs),
-[tests/inboundEmailUserMatch.test.cjs](../../../tests/inboundEmailUserMatch.test.cjs).
+Files: [server/routes/inboundEmail.js](https://github.com/wekan/wekan/blob/main/server/routes/inboundEmail.js)
+(the endpoint), [server/lib/inboundEmailReplyToken.js](https://github.com/wekan/wekan/blob/main/server/lib/inboundEmailReplyToken.js),
+[server/lib/inboundEmailQuoteStrip.js](https://github.com/wekan/wekan/blob/main/server/lib/inboundEmailQuoteStrip.js).
+Tests: [tests/inboundEmailReplyToken.test.cjs](https://github.com/wekan/wekan/blob/main/tests/inboundEmailReplyToken.test.cjs),
+[tests/inboundEmailQuoteStrip.test.cjs](https://github.com/wekan/wekan/blob/main/tests/inboundEmailQuoteStrip.test.cjs),
+[tests/inboundEmailUserMatch.test.cjs](https://github.com/wekan/wekan/blob/main/tests/inboundEmailUserMatch.test.cjs).
 
 Reply to a WeKan notification email, and the reply becomes a comment on the
 card it was about — the same experience Trello and GitHub offer.

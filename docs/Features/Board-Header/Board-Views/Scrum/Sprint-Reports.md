@@ -43,7 +43,7 @@ estimate changes do not rewrite finished results.
 
 ## How the numbers are calculated
 
-From [models/lib/scrumReports.js](../../../../../models/lib/scrumReports.js):
+From [models/lib/scrumReports.js](https://github.com/wekan/wekan/blob/main/models/lib/scrumReports.js):
 
 - **Committed** = the cards of the sprint's start snapshot.
 - **Completed** = the cards marked done in the close snapshot (done under the
@@ -70,13 +70,13 @@ From [models/lib/scrumReports.js](../../../../../models/lib/scrumReports.js):
   completion policy and partial flag
   (`reportChartGroups`); sprints without both snapshots are left out.
 - **Daily observations**
-  ([models/lib/scrumDailyHistory.js](../../../../../models/lib/scrumDailyHistory.js)):
+  ([models/lib/scrumDailyHistory.js](https://github.com/wekan/wekan/blob/main/models/lib/scrumDailyHistory.js)):
   a server job runs every 15 minutes and records the first observation of each
-  UTC day for every active sprint ([server/scrumDailySnapshots.js](../../../../../server/scrumDailySnapshots.js),
-  [server/lib/scrumDailyCapture.js](../../../../../server/lib/scrumDailyCapture.js)).
+  UTC day for every active sprint ([server/scrumDailySnapshots.js](https://github.com/wekan/wekan/blob/main/server/scrumDailySnapshots.js),
+  [server/lib/scrumDailyCapture.js](https://github.com/wekan/wekan/blob/main/server/lib/scrumDailyCapture.js)).
   Each shows scope, remaining and completed totals. The latest 366 are shown.
 - **Scope and burndown, change by change**
-  ([models/lib/scrumScopeReplay.js](../../../../../models/lib/scrumScopeReplay.js)):
+  ([models/lib/scrumScopeReplay.js](https://github.com/wekan/wekan/blob/main/models/lib/scrumScopeReplay.js)):
   the board's History since the sprint started is replayed, one row for each
   change to the sprint's cards, estimates or completed work. At most 20,000
   History rows are read; beyond that the replay is marked incomplete. When the
@@ -155,23 +155,23 @@ the existing permission-filtered report data and export actions.
 
 ### Files and tests
 
-- View: [client/components/boards/scrum/scrumView.jade](../../../../../client/components/boards/scrum/scrumView.jade)
-  (`scrumReportTable`), [scrumDailyHistory.jade](../../../../../client/components/boards/scrum/scrumDailyHistory.jade)
-  and [scrumScopeHistory.jade](../../../../../client/components/boards/scrum/scrumScopeHistory.jade).
+- View: [client/components/boards/scrum/scrumView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/scrum/scrumView.jade)
+  (`scrumReportTable`), [scrumDailyHistory.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/scrum/scrumDailyHistory.jade)
+  and [scrumScopeHistory.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/scrum/scrumScopeHistory.jade).
 - Server: `scrum.getBoardData`, `scrum.getDailyHistory` and
-  `scrum.getScopeHistory` in [server/scrum.js](../../../../../server/scrum.js);
-  exports through [server/lib/scrumChartData.js](../../../../../server/lib/scrumChartData.js);
-  snapshot rows in [server/lib/scrumSnapshotStore.js](../../../../../server/lib/scrumSnapshotStore.js);
-  collections `ScrumSprints` ([models/scrumSprints.js](../../../../../models/scrumSprints.js))
-  and `ScrumDailySnapshots` ([models/scrumDailySnapshots.js](../../../../../models/scrumDailySnapshots.js)).
-- Tests: [tests/scrumReports.test.cjs](../../../../../tests/scrumReports.test.cjs),
-  [tests/scrumDailyChart.test.cjs](../../../../../tests/scrumDailyChart.test.cjs),
-  [tests/scrumScopeReplay.test.cjs](../../../../../tests/scrumScopeReplay.test.cjs),
-  [tests/scrumSnapshotRows.test.cjs](../../../../../tests/scrumSnapshotRows.test.cjs),
-  [tests/integration/scrumDailySnapshots.test.cjs](../../../../../tests/integration/scrumDailySnapshots.test.cjs)
-  and the UI specs [scrum-chart-scope.e2e.js](../../../../../tests/playwright/specs/scrum-chart-scope.e2e.js),
-  [scrum-daily-history.e2e.js](../../../../../tests/playwright/specs/scrum-daily-history.e2e.js)
-  and [scrum-scope-history.e2e.js](../../../../../tests/playwright/specs/scrum-scope-history.e2e.js).
+  `scrum.getScopeHistory` in [server/scrum.js](https://github.com/wekan/wekan/blob/main/server/scrum.js);
+  exports through [server/lib/scrumChartData.js](https://github.com/wekan/wekan/blob/main/server/lib/scrumChartData.js);
+  snapshot rows in [server/lib/scrumSnapshotStore.js](https://github.com/wekan/wekan/blob/main/server/lib/scrumSnapshotStore.js);
+  collections `ScrumSprints` ([models/scrumSprints.js](https://github.com/wekan/wekan/blob/main/models/scrumSprints.js))
+  and `ScrumDailySnapshots` ([models/scrumDailySnapshots.js](https://github.com/wekan/wekan/blob/main/models/scrumDailySnapshots.js)).
+- Tests: [tests/scrumReports.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumReports.test.cjs),
+  [tests/scrumDailyChart.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumDailyChart.test.cjs),
+  [tests/scrumScopeReplay.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumScopeReplay.test.cjs),
+  [tests/scrumSnapshotRows.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumSnapshotRows.test.cjs),
+  [tests/integration/scrumDailySnapshots.test.cjs](https://github.com/wekan/wekan/blob/main/tests/integration/scrumDailySnapshots.test.cjs)
+  and the UI specs [scrum-chart-scope.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum-chart-scope.e2e.js),
+  [scrum-daily-history.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum-daily-history.e2e.js)
+  and [scrum-scope-history.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum-scope-history.e2e.js).
 
 ## Commits
 

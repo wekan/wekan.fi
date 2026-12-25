@@ -63,18 +63,18 @@ To be continued
 - **Attachments**: by default the JSON export carries every attachment as
   base64; `?attachments=false` (`json-no-attachments` in the export menu)
   leaves them out, so a very large board's structure can still be exported
-  (#5870, [models/export.js](../../../../../../models/export.js)).
+  (#5870, [models/export.js](https://github.com/wekan/wekan/blob/main/models/export.js)).
 - **Import size**: a WeKan board document read from a `.zip` may be at most
-  256 MB ([models/importZip.js](../../../../../../models/importZip.js)); the
+  256 MB ([models/importZip.js](https://github.com/wekan/wekan/blob/main/models/importZip.js)); the
   import's deadline is that of every import (see [WeKan](README.md)).
 
 ## How it works in WeKan
 
 The export is `GET /api/boards/:boardId/export` in
-[models/export.js](../../../../../../models/export.js); the import page sends
+[models/export.js](https://github.com/wekan/wekan/blob/main/models/export.js); the import page sends
 the pasted JSON to the `importBoard` method in
-[models/import.js](../../../../../../models/import.js), and
-[models/wekanCreator.js](../../../../../../models/wekanCreator.js) creates the
+[models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js), and
+[models/wekanCreator.js](https://github.com/wekan/wekan/blob/main/models/wekanCreator.js) creates the
 board from it.
 
 ## Commits

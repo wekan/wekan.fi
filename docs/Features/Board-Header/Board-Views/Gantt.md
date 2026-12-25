@@ -130,7 +130,7 @@ instead of only clicking a date icon.
 ## How the numbers are calculated
 
 **Table-style Gantt**
-([client/components/gantt/gantt.js](../../../../client/components/gantt/gantt.js)):
+([client/components/gantt/gantt.js](https://github.com/wekan/wekan/blob/main/client/components/gantt/gantt.js)):
 
 - **Weeks.** For every card date (Received, Start, Due, End) the ISO 8601 week
   is computed: the date is moved to the Thursday of its week, and the week
@@ -146,8 +146,8 @@ instead of only clicking a date icon.
   Today's column and Saturdays and Sundays get their own highlight.
 
 **Frappe Gantt and DHTMLX Gantt**
-([client/components/gantt/frappeGantt.js](../../../../client/components/gantt/frappeGantt.js),
-[client/components/gantt/dhtmlxGantt.js](../../../../client/components/gantt/dhtmlxGantt.js)):
+([client/components/gantt/frappeGantt.js](https://github.com/wekan/wekan/blob/main/client/components/gantt/frappeGantt.js),
+[client/components/gantt/dhtmlxGantt.js](https://github.com/wekan/wekan/blob/main/client/components/gantt/dhtmlxGantt.js)):
 
 - **Bar start** = the card's Start, or its Received when it has no Start. A
   card with neither is left out.
@@ -163,15 +163,15 @@ instead of only clicking a date icon.
 - **Checklist items**: an item with a due date on a card that is not archived
   is a one-day bar ending on its due date, done (100 %) when the item is
   finished; DHTMLX draws them purple (`#8e44ad`)
-  ([models/lib/checklistItemSchedule.js](../../../../models/lib/checklistItemSchedule.js)).
+  ([models/lib/checklistItemSchedule.js](https://github.com/wekan/wekan/blob/main/models/lib/checklistItemSchedule.js)).
 - **Frappe sizes**: bar height 30 px, header heights 45 px and 30 px, each
   multiplied by the member's font size setting so the 150 % preset still fits.
 - **Dragging** writes the start edge to Start (or Received, when the bar
   started from Received) and the end edge to Due (or End, when the bar ended
   on End). A checklist item's bar writes only that item's due date.
 
-**Export** ([server/lib/boardChartData.js](../../../../server/lib/boardChartData.js)
-`'gantt'`, [models/lib/chartExportRows.js](../../../../models/lib/chartExportRows.js)):
+**Export** ([server/lib/boardChartData.js](https://github.com/wekan/wekan/blob/main/server/lib/boardChartData.js)
+`'gantt'`, [models/lib/chartExportRows.js](https://github.com/wekan/wekan/blob/main/models/lib/chartExportRows.js)):
 one row per card of the board that has a Start, Due or End date or a creation
 date, sorted by Start (or creation date when there is no Start), with the
 columns Card, Start, Due and End; an empty date is written as `-`.
@@ -179,17 +179,17 @@ columns Card, Start, Due and End; an empty date is written as `-`.
 ## How it works in WeKan
 
 - **Views.** `client/components/gantt/`:
-  [gantt.jade](../../../../client/components/gantt/gantt.jade) and
-  [gantt.js](../../../../client/components/gantt/gantt.js) (table-style,
+  [gantt.jade](https://github.com/wekan/wekan/blob/main/client/components/gantt/gantt.jade) and
+  [gantt.js](https://github.com/wekan/wekan/blob/main/client/components/gantt/gantt.js) (table-style,
   date icons open the card's own Received/Start/Due/End date popups),
-  [ganttCard.js](../../../../client/components/gantt/ganttCard.js) (the card
+  [ganttCard.js](https://github.com/wekan/wekan/blob/main/client/components/gantt/ganttCard.js) (the card
   opened above the chart),
-  [frappeGantt.jade](../../../../client/components/gantt/frappeGantt.jade) /
-  [frappeGantt.js](../../../../client/components/gantt/frappeGantt.js) and
-  [dhtmlxGantt.jade](../../../../client/components/gantt/dhtmlxGantt.jade) /
-  [dhtmlxGantt.js](../../../../client/components/gantt/dhtmlxGantt.js).
+  [frappeGantt.jade](https://github.com/wekan/wekan/blob/main/client/components/gantt/frappeGantt.jade) /
+  [frappeGantt.js](https://github.com/wekan/wekan/blob/main/client/components/gantt/frappeGantt.js) and
+  [dhtmlxGantt.jade](https://github.com/wekan/wekan/blob/main/client/components/gantt/dhtmlxGantt.jade) /
+  [dhtmlxGantt.js](https://github.com/wekan/wekan/blob/main/client/components/gantt/dhtmlxGantt.js).
 - **Libraries.** `frappe-gantt` and `dhtmlx-gantt` are npm dependencies in
-  [package.json](../../../../package.json), loaded with a dynamic `import()`
+  [package.json](https://github.com/wekan/wekan/blob/main/package.json), loaded with a dynamic `import()`
   only when the view opens. frappe-gantt's CSS is vendored into
   `frappeGanttLib.css`, because its package exports no CSS subpath.
   `dhtmlx-gantt` is a JavaScript **singleton**, so switching away from this
@@ -200,23 +200,23 @@ columns Card, Start, Due and End; an empty date is written as `-`.
   item's `setDue`. Write access is checked with
   `Utils.currentUserCan('write', board)`.
 - **Translations.** Month and weekday names come from
-  [client/lib/ganttLocale.js](../../../../client/lib/ganttLocale.js); Frappe's
+  [client/lib/ganttLocale.js](https://github.com/wekan/wekan/blob/main/client/lib/ganttLocale.js); Frappe's
   own "Today" and "Mode" texts are re-translated by an observer. A member's
   non-Gregorian calendar system is used for the date labels.
 - **Titles** are rendered by the shared title viewer, see
   [Board-view titles](Title-Rendering.md).
 - **Menu and feature switch.**
-  [models/lib/boardViewSettings.js](../../../../models/lib/boardViewSettings.js)
+  [models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js)
   (`board-view-gantt`, `board-view-gantt-frappe`, `board-view-gantt-dhtmlx`)
-  and [models/lib/instanceFeatures.js](../../../../models/lib/instanceFeatures.js)
+  and [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js)
   (`views-gantt`).
 - **Tests.**
-  [tests/ganttDateVisibility.test.cjs](../../../../tests/ganttDateVisibility.test.cjs),
-  [tests/ganttLocale.test.cjs](../../../../tests/ganttLocale.test.cjs),
-  [tests/frappeChromeObserver.test.cjs](../../../../tests/frappeChromeObserver.test.cjs),
-  [tests/checklistItemSchedule.test.cjs](../../../../tests/checklistItemSchedule.test.cjs),
-  [tests/chartExportPopup.test.cjs](../../../../tests/chartExportPopup.test.cjs),
-  [tests/boardViewMenu.test.cjs](../../../../tests/boardViewMenu.test.cjs).
+  [tests/ganttDateVisibility.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ganttDateVisibility.test.cjs),
+  [tests/ganttLocale.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ganttLocale.test.cjs),
+  [tests/frappeChromeObserver.test.cjs](https://github.com/wekan/wekan/blob/main/tests/frappeChromeObserver.test.cjs),
+  [tests/checklistItemSchedule.test.cjs](https://github.com/wekan/wekan/blob/main/tests/checklistItemSchedule.test.cjs),
+  [tests/chartExportPopup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/chartExportPopup.test.cjs),
+  [tests/boardViewMenu.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewMenu.test.cjs).
 
 ## Old WeKan Gantt GPL
 

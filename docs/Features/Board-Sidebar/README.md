@@ -21,7 +21,7 @@ describe each part.
 
 1. Open a board and click the hamburger at the end of your username in the
    header bar (`js-toggle-page-sidebar` in
-   [client/components/main/header.js](../../../client/components/main/header.js)).
+   [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js)).
    On a board it toggles the board's own sidebar, which opens with the
    members, the labels, **Enable vertical scrollbars** and, for a board admin,
    **Activities**.
@@ -40,9 +40,9 @@ See the pages above for the rest.
 ## How it works in WeKan
 
 The sidebar is the `sidebar` template and its main view `homeSidebar` in
-[client/components/sidebar/sidebar.jade](../../../client/components/sidebar/sidebar.jade),
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade),
 with its code in
-[client/components/sidebar/sidebar.js](../../../client/components/sidebar/sidebar.js).
+[client/components/sidebar/sidebar.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.js).
 Its width is dragged at its left edge: at least 280 pixels (`MIN_SIDEBAR_WIDTH`)
 and at most 900 pixels or the window width less 80 pixels, whichever is
 smaller; it is saved in the user's profile, or in the browser's localStorage

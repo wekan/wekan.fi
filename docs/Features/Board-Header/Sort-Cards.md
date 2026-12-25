@@ -68,25 +68,25 @@ entry sorts the cards inside each list and closes the popup.
   with the same value always come in the same order. A card with no due date
   has no `dueAt`, which MongoDB orders before every date.
 - **Vote score** = number of positive votes minus number of negative votes
-  (`voteScore` in [models/lib/voteSortCards.js](../../../models/lib/voteSortCards.js)).
+  (`voteScore` in [models/lib/voteSortCards.js](https://github.com/wekan/wekan/blob/main/models/lib/voteSortCards.js)).
   Cards are sorted by that score, highest first.
 - **Label rank** = the smallest position, in the board's label list, of any of
   the card's labels; a card with none of the board's labels gets infinity and
-  goes last (`labelRank` in [models/lib/labelOrder.js](../../../models/lib/labelOrder.js)).
+  goes last (`labelRank` in [models/lib/labelOrder.js](https://github.com/wekan/wekan/blob/main/models/lib/labelOrder.js)).
 - **Ties.** In both display orders cards with an equal score or rank keep their
   manual order, because the cards are first read in their manual `sort` order
   and then sorted stably.
 - **Which cards.** The sort applies to the cards of a list that are loaded; on a
   board that loads cards lazily, that is the list's current window, which grows
   as you scroll (`cardsWithLimit()` in
-  [client/components/lists/listBody.js](../../../client/components/lists/listBody.js)).
+  [client/components/lists/listBody.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.js)).
 
 ## How it works in WeKan
 
 - The button, its **X** and the popup are in
-  [client/components/boards/boardHeader.jade](../../../client/components/boards/boardHeader.jade)
+  [client/components/boards/boardHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardHeader.jade)
   (`boardHeaderButtons`, `cardsSortPopup`); their handlers are in
-  [client/components/boards/boardHeader.js](../../../client/components/boards/boardHeader.js).
+  [client/components/boards/boardHeader.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardHeader.js).
   `setCardsSortBy()` writes the Session value and `localStorage`, and the
   `boardHeaderButtons` template restores it after a reload (#5886).
 - **Sort by votes** and **Label order** are display orders computed in
@@ -96,11 +96,11 @@ entry sorts the cards inside each list and closes the popup.
   is not a stored field (#3050, #2040).
 - **Remove sort** clears the stored value, and the cards return to their manual
   (dragged) order.
-- Tests: [tests/voteSortCards.test.cjs](../../../tests/voteSortCards.test.cjs),
-  [tests/labelOrder.test.cjs](../../../tests/labelOrder.test.cjs),
-  [tests/sortCardsByTitle.test.cjs](../../../tests/sortCardsByTitle.test.cjs),
-  [tests/headerBars.test.cjs](../../../tests/headerBars.test.cjs) and the browser
-  spec [tests/playwright/specs/36-fixed-bug-regressions.e2e.js](../../../tests/playwright/specs/36-fixed-bug-regressions.e2e.js)
+- Tests: [tests/voteSortCards.test.cjs](https://github.com/wekan/wekan/blob/main/tests/voteSortCards.test.cjs),
+  [tests/labelOrder.test.cjs](https://github.com/wekan/wekan/blob/main/tests/labelOrder.test.cjs),
+  [tests/sortCardsByTitle.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sortCardsByTitle.test.cjs),
+  [tests/headerBars.test.cjs](https://github.com/wekan/wekan/blob/main/tests/headerBars.test.cjs) and the browser
+  spec [tests/playwright/specs/36-fixed-bug-regressions.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/36-fixed-bug-regressions.e2e.js)
   (the sort is remembered after a reload, #5886).
 
 ## Related

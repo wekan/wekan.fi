@@ -38,14 +38,14 @@ followed by letters, digits, `.` or `-` (`/\B@([\w.-]*)$/`).
 ## How it works in WeKan
 
 - The `editor`, `viewer` and `inlineViewer` templates are
-  [client/components/main/editor.jade](../../../client/components/main/editor.jade)
-  and [editor.js](../../../client/components/main/editor.js); the
+  [client/components/main/editor.jade](https://github.com/wekan/wekan/blob/main/client/components/main/editor.jade)
+  and [editor.js](https://github.com/wekan/wekan/blob/main/client/components/main/editor.js); the
   description and comment forms include `+editor`.
 - Rendering is the `markdown` package,
-  [packages/markdown/src/template-integration.js](../../../packages/markdown/src/template-integration.js)
+  [packages/markdown/src/template-integration.js](https://github.com/wekan/wekan/blob/main/packages/markdown/src/template-integration.js)
   (markdown-it with `html`, `linkify` and `breaks` on, emoji, math, task lists),
   and its output is cleaned by
-  [packages/markdown/src/secureDOMPurify.js](../../../packages/markdown/src/secureDOMPurify.js).
+  [packages/markdown/src/secureDOMPurify.js](https://github.com/wekan/wekan/blob/main/packages/markdown/src/secureDOMPurify.js).
 - Notification email formatting is independent of the text editor. Default
   notification bodies use the shared HTML-escaping formatter;
   administrator-defined email body templates retain their existing behavior.

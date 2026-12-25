@@ -61,11 +61,11 @@ network.
 - **Hashes:** `{emailMd5}` is the 32-hex-digit MD5 and `{emailSha256}` the
   64-hex-digit SHA-256 of the first e-mail address, after `trim()` and
   `toLowerCase()`; both are empty when the user has no e-mail address
-  ([models/lib/defaultAvatarUrl.js](../../../models/lib/defaultAvatarUrl.js)).
+  ([models/lib/defaultAvatarUrl.js](https://github.com/wekan/wekan/blob/main/models/lib/defaultAvatarUrl.js)).
 - **Cache: one day.** The redirect is a `302` with
   `Cache-Control: private, max-age=86400` (86400 seconds = 24 hours), because
   the target follows the username and e-mail, which rarely change
-  ([server/defaultAvatar.js](../../../server/defaultAvatar.js)).
+  ([server/defaultAvatar.js](https://github.com/wekan/wekan/blob/main/server/defaultAvatar.js)).
 - **User id check:** the route answers only an id of 1 to 64 letters, digits,
   `_` or `-`; anything else, an unknown user or an unusable template gives
   `404`.
@@ -73,22 +73,22 @@ network.
 ## How it works in WeKan
 
 - **Route:** `GET /avatar-default/:userId` in
-  [server/defaultAvatar.js](../../../server/defaultAvatar.js) reads the user's
+  [server/defaultAvatar.js](https://github.com/wekan/wekan/blob/main/server/defaultAvatar.js) reads the user's
   `username` and `emails`, builds the target with `defaultAvatarUrl()` and
   redirects there with `Referrer-Policy: no-referrer`, so the image server does
   not learn which WeKan page asked. It also publishes
   `Meteor.settings.public.defaultAvatar` (true when the variable is set).
 - **Template:** `defaultAvatarUrl(template, user)` in
-  [models/lib/defaultAvatarUrl.js](../../../models/lib/defaultAvatarUrl.js)
+  [models/lib/defaultAvatarUrl.js](https://github.com/wekan/wekan/blob/main/models/lib/defaultAvatarUrl.js)
   returns `null` for a template that is not `http:` or `https:`.
 - **Client:** the avatar component asks this route only when the user's
   `profile.avatarUrl` is empty
-  ([client/components/users/userAvatar.js](../../../client/components/users/userAvatar.js)),
+  ([client/components/users/userAvatar.js](https://github.com/wekan/wekan/blob/main/client/components/users/userAvatar.js)),
   and falls back to initials when the image fails to load.
 - **Snap:** the key `default-avatar-url` in `snap-src/bin/config`.
-- **Tests:** [tests/defaultAvatarUrl.test.cjs](../../../tests/defaultAvatarUrl.test.cjs)
+- **Tests:** [tests/defaultAvatarUrl.test.cjs](https://github.com/wekan/wekan/blob/main/tests/defaultAvatarUrl.test.cjs)
   and the browser test
-  [tests/playwright/specs/default-avatar.e2e.js](../../../tests/playwright/specs/default-avatar.e2e.js).
+  [tests/playwright/specs/default-avatar.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/default-avatar.e2e.js).
 
 ## Commits
 

@@ -64,7 +64,7 @@ There is also a DDP method pair (`api.board.uploadBackground` /
 - **Upload size**: an upload is limited by the Admin Panel's API upload limit
   for attachments; a JSON body is also refused above 96 MB
   (`HARD_MAX_API_UPLOAD_BODY_BYTES` in
-  [server/routes/attachmentApi.js](../../../../server/routes/attachmentApi.js)),
+  [server/routes/attachmentApi.js](https://github.com/wekan/wekan/blob/main/server/routes/attachmentApi.js)),
   and a download above the API download limit is refused.
 - There are no other numbers: a board has one active background, and any
   number of uploaded ones.
@@ -76,21 +76,21 @@ set, no `meta.cardId`, `meta.source` `board-background`) in the current
 **Admin Panel / Attachments / Default Storage** backend, the same storage as
 card attachments. The popup is `boardChangeBackgroundImagePopup`, with
 `boardBackgroundUpload` and `boardBackgroundList`, in
-[client/components/sidebar/sidebar.jade](../../../../client/components/sidebar/sidebar.jade).
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade).
 The list is published by `boardBackgrounds` in
-[server/publications/backgrounds.js](../../../../server/publications/backgrounds.js)
+[server/publications/backgrounds.js](https://github.com/wekan/wekan/blob/main/server/publications/backgrounds.js)
 to members and to readers of a board they may read. **Background Image URL**
-calls `setBackgroundImageURL` in [models/boards.js](../../../../models/boards.js)
+calls `setBackgroundImageURL` in [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)
 (board admins and site admins). Deleting calls `removeBoardBackground` in
-[server/boardBackgrounds.js](../../../../server/boardBackgrounds.js): a board
+[server/boardBackgrounds.js](https://github.com/wekan/wekan/blob/main/server/boardBackgrounds.js): a board
 admin or site admin only, it clears the board's active background when it was
 that one, and soft-deletes the attachment, so the board's history can restore
 it. The REST routes are in
-[server/routes/attachmentApi.js](../../../../server/routes/attachmentApi.js)
+[server/routes/attachmentApi.js](https://github.com/wekan/wekan/blob/main/server/routes/attachmentApi.js)
 and the DDP methods in
-[server/attachmentApi.js](../../../../server/attachmentApi.js); a refused
+[server/attachmentApi.js](https://github.com/wekan/wekan/blob/main/server/attachmentApi.js); a refused
 download is recorded in Admin Panel → Problems. Which background a board shows
-is decided by [models/lib/boardBackground.js](../../../../models/lib/boardBackground.js).
+is decided by [models/lib/boardBackground.js](https://github.com/wekan/wekan/blob/main/models/lib/boardBackground.js).
 
 ## Commits
 

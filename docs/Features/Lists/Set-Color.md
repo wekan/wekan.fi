@@ -58,9 +58,9 @@ Changing a list's colour is not one of the writes a
 ## How the numbers are calculated
 
 - The palette has 26 named colours (`ALLOWED_COLORS` in
-  [config/const.js](../../../config/const.js), copied to `LIST_COLORS`).
+  [config/const.js](https://github.com/wekan/wekan/blob/main/config/const.js), copied to `LIST_COLORS`).
 - A custom colour must be a 6-digit hex value `#rrggbb` (`isHexColor` in
-  [models/lib/contrastColor.js](../../../models/lib/contrastColor.js)); the
+  [models/lib/contrastColor.js](https://github.com/wekan/wekan/blob/main/models/lib/contrastColor.js)); the
   same module picks the readable text colour for it.
 - The colour a card is shown in (`effectiveCardColor`): the card's own colour
   when it has one; otherwise the list's colour when the checkbox is on and the
@@ -69,15 +69,15 @@ Changing a list's colour is not one of the writes a
 ## How it works in WeKan
 
 - Popup: `setListColorPopup` in
-  [client/components/lists/listHeader.jade](../../../client/components/lists/listHeader.jade);
+  [client/components/lists/listHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.jade);
   its helpers and events (`setColor`, `setCardsUseListColor`) in
-  [listHeader.js](../../../client/components/lists/listHeader.js).
+  [listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js).
 - Model: `normalizeListColor` and `setColor` in
-  [models/lists.js](../../../models/lists.js); fields `color` and
+  [models/lists.js](https://github.com/wekan/wekan/blob/main/models/lists.js); fields `color` and
   `cardsUseListColor`.
-- Card display colour: [models/lib/cardDisplayColor.js](../../../models/lib/cardDisplayColor.js).
-- Tests: [tests/cardDisplayColor.test.cjs](../../../tests/cardDisplayColor.test.cjs),
-  [server/lib/tests/listColor.tests.js](../../../server/lib/tests/listColor.tests.js).
+- Card display colour: [models/lib/cardDisplayColor.js](https://github.com/wekan/wekan/blob/main/models/lib/cardDisplayColor.js).
+- Tests: [tests/cardDisplayColor.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardDisplayColor.test.cjs),
+  [server/lib/tests/listColor.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/listColor.tests.js).
 
 ## Commits
 

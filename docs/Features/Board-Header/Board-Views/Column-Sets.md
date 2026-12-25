@@ -55,7 +55,7 @@ placed for that set.
 
 ## How the numbers are calculated
 
-All in [models/lib/columnSets.js](../../../../models/lib/columnSets.js):
+All in [models/lib/columnSets.js](https://github.com/wekan/wekan/blob/main/models/lib/columnSets.js):
 
 - **The number in a column's header** is how many cards are in that column of
   the shown set, **Not placed** included.
@@ -74,12 +74,12 @@ All in [models/lib/columnSets.js](../../../../models/lib/columnSets.js):
 ## How it works in WeKan
 
 - **Data**: the board keeps `columnSets`: `[{ _id, name, columns: [{ _id,
-  title, color }] }]` ([models/boards.js](../../../../models/boards.js)); a card
+  title, color }] }]` ([models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)); a card
   keeps which column it is in for each set in `columnSetValues`:
-  `{ setId: columnId }` ([models/cards.js](../../../../models/cards.js)). Lists,
+  `{ setId: columnId }` ([models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js)). Lists,
   swimlanes, labels and members are not touched.
 - **Client**:
-  [client/components/boards/columnSetsView.jade](../../../../client/components/boards/columnSetsView.jade),
+  [client/components/boards/columnSetsView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/columnSetsView.jade),
   `.js` and `.css`. Adding and removing sets and columns writes the board's
   `columnSets` with `Boards.update`; dropping a card writes the card with
   `Cards.update` and the modifier from `placeModifier()`, which sets
@@ -90,11 +90,11 @@ All in [models/lib/columnSets.js](../../../../models/lib/columnSets.js):
   draws the admin forms only for a board admin and makes cards draggable only
   with write access.
 - **Import and export**: the fields travel with a WeKan JSON export and import
-  ([models/lib/wekanBoardFields.js](../../../../models/lib/wekanBoardFields.js),
-  [models/lib/wekanCardFields.js](../../../../models/lib/wekanCardFields.js)).
+  ([models/lib/wekanBoardFields.js](https://github.com/wekan/wekan/blob/main/models/lib/wekanBoardFields.js),
+  [models/lib/wekanCardFields.js](https://github.com/wekan/wekan/blob/main/models/lib/wekanCardFields.js)).
 - **Turning it off**: a site admin can hide the view in Admin Panel / Settings /
   Features (`views-column-sets`).
-- **Tests**: [tests/columnSets.test.cjs](../../../../tests/columnSets.test.cjs).
+- **Tests**: [tests/columnSets.test.cjs](https://github.com/wekan/wekan/blob/main/tests/columnSets.test.cjs).
 
 ## Commits
 

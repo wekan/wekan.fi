@@ -43,20 +43,20 @@ A device counts as a touch screen when `navigator.maxTouchPoints > 0`
 (`Utils.isTouchScreen()`). When you have never chosen, handles are on for a touch
 screen and off for a mouse; your own choice wins on every device
 (`resolveShowDragHandles()` in
-[models/lib/dragHandles.js](../../../models/lib/dragHandles.js)).
+[models/lib/dragHandles.js](https://github.com/wekan/wekan/blob/main/models/lib/dragHandles.js)).
 
 ## How it works in WeKan
 
-- `Utils.showDragHandles()` in [client/lib/utils.js](../../../client/lib/utils.js)
+- `Utils.showDragHandles()` in [client/lib/utils.js](https://github.com/wekan/wekan/blob/main/client/lib/utils.js)
   combines your saved choice (`profile.showDesktopDragHandles`, or localStorage
   when not logged in) with whether the device is a touch screen.
 - The toggles are `js-toggle-desktop-drag-handles` in
-  [client/components/main/header.jade](../../../client/components/main/header.jade)
-  and [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade).
-- [client/lib/dragDropTouch.js](../../../client/lib/dragDropTouch.js) turns a
+  [client/components/main/header.jade](https://github.com/wekan/wekan/blob/main/client/components/main/header.jade)
+  and [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade).
+- [client/lib/dragDropTouch.js](https://github.com/wekan/wekan/blob/main/client/lib/dragDropTouch.js) turns a
   long press into an HTML5 drag, for board icons.
-- Tests: [tests/dragHandles.test.cjs](../../../tests/dragHandles.test.cjs),
-  [tests/dragDropTouch.test.cjs](../../../tests/dragDropTouch.test.cjs).
+- Tests: [tests/dragHandles.test.cjs](https://github.com/wekan/wekan/blob/main/tests/dragHandles.test.cjs),
+  [tests/dragDropTouch.test.cjs](https://github.com/wekan/wekan/blob/main/tests/dragDropTouch.test.cjs).
 
 ## Commits
 

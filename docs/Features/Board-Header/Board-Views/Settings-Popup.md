@@ -41,7 +41,7 @@ Its position is independent of document scrolling and the sidebar opener.
 ## How the numbers are calculated
 
 - **Where it opens** (`boardViewSettingsPopup` in
-  [client/lib/popupOffset.js](../../../../client/lib/popupOffset.js)): its width
+  [client/lib/popupOffset.js](https://github.com/wekan/wekan/blob/main/client/lib/popupOffset.js)): its width
   is the smaller of 900 px and 90 % of the window width, it is centred
   horizontally (`left = (window width - width) / 2`), its top is 12 px, and its
   height is at most the window height minus 24 px.
@@ -49,7 +49,7 @@ Its position is independent of document scrolling and the sidebar opener.
   mobile mode, it is placed at the top left corner and fills the screen, like
   every popup.
 - **Dragging** (`pointermove .header` in
-  [client/components/main/popup.js](../../../../client/components/main/popup.js)):
+  [client/components/main/popup.js](https://github.com/wekan/wekan/blob/main/client/components/main/popup.js)):
   the new position is the start position plus how far the pointer moved, then
   clamped so the visible box stays at least 12 px inside every edge of the
   window. The size used is the panel's size at that moment, so a panel that has
@@ -66,27 +66,27 @@ Its position is independent of document scrolling and the sidebar opener.
 
 - The popup is opened from the Board Settings sidebar with
   `Popup.open('boardViewSettings', { titleKey: 'board-view' })` in
-  [client/components/sidebar/sidebar.js](../../../../client/components/sidebar/sidebar.js);
+  [client/components/sidebar/sidebar.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.js);
   its rows come from the same `boardViewSettings` table as the Board View menu.
 - `boardViewSettingsPopup` is one of the `MOVABLE_POPUPS` in
-  [client/components/main/popup.js](../../../../client/components/main/popup.js):
+  [client/components/main/popup.js](https://github.com/wekan/wekan/blob/main/client/components/main/popup.js):
   popups that may grow past the window while open, and are kept inside it. The
   title-bar drag ignores a press that is not the main button, a press on a link,
   button, input or select inside the header, and, with drag handles on, a press
   anywhere but the handle. A maximized popup is not dragged.
 - The grip is `button.js-date-popup-resize` in
-  [client/components/main/popup.tpl.jade](../../../../client/components/main/popup.tpl.jade),
+  [client/components/main/popup.tpl.jade](https://github.com/wekan/wekan/blob/main/client/components/main/popup.tpl.jade),
   shared with the other resizable popups. A pointer is followed only while it is
   the same pointer that pressed (`pointerId`), so a second finger or pointer
   does not resize.
 - Tests: geometry and pointer-handler regressions pass, including wrong-pointer
   and interactive-header exclusions:
-  [tests/popupOffset.test.cjs](../../../../tests/popupOffset.test.cjs),
-  [tests/popupMoveMaximize.test.cjs](../../../../tests/popupMoveMaximize.test.cjs),
-  [tests/calendarPopupResize.test.cjs](../../../../tests/calendarPopupResize.test.cjs)
-  and [tests/boardViewSettings.test.cjs](../../../../tests/boardViewSettings.test.cjs).
+  [tests/popupOffset.test.cjs](https://github.com/wekan/wekan/blob/main/tests/popupOffset.test.cjs),
+  [tests/popupMoveMaximize.test.cjs](https://github.com/wekan/wekan/blob/main/tests/popupMoveMaximize.test.cjs),
+  [tests/calendarPopupResize.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarPopupResize.test.cjs)
+  and [tests/boardViewSettings.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewSettings.test.cjs).
   The browser regression is
-  [tests/playwright/specs/board-view-settings-popup.e2e.js](../../../../tests/playwright/specs/board-view-settings-popup.e2e.js);
+  [tests/playwright/specs/board-view-settings-popup.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/board-view-settings-popup.e2e.js);
   it was syntax-checked when this page was first written, with live browser
   execution then pending.
 

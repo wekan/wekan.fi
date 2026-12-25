@@ -88,9 +88,9 @@ limits every import has.
 ## How it works in WeKan
 
 The Trello JSON is read by
-[models/trelloCreator.js](../../../../../../../models/trelloCreator.js), with the
+[models/trelloCreator.js](https://github.com/wekan/wekan/blob/main/models/trelloCreator.js), with the
 member mapping step in
-[client/components/import/trelloMembersMapper.js](../../../../../../../client/components/import/trelloMembersMapper.js);
+[client/components/import/trelloMembersMapper.js](https://github.com/wekan/wekan/blob/main/client/components/import/trelloMembersMapper.js);
 details on the [Trello](../README.md) page.
 
 ## Commits

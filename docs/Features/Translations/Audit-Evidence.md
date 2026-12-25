@@ -21418,7 +21418,7 @@ Audit date: **2026-09-12**. Last updated: **2026-09-14**.
 
 **Resumed at the maintainer’s request on 2026-09-13.** Reviewing and repairing the remaining local findings, beginning with Klingon. All **361** originally flagged Klingon findings are repaired. The broader check of **829** German-identical values is reviewed: **829** repaired, including the mistaken German `cron` retention corrected to the actual tool name **Cron**. Restored and unflagged translations still need validation.
 
-Fixed: wrong-language text, terminology, warnings, placeholders and JSON/calendar/search formatting. [Correction records](../../../releases/translations/audited-corrections.json) contain **18,140** exact before/after values, including unflagged repairs.
+Fixed: wrong-language text, terminology, warnings, placeholders and JSON/calendar/search formatting. [Correction records](https://github.com/wekan/wekan/blob/main/releases/translations/audited-corrections.json) contain **18,140** exact before/after values, including unflagged repairs.
 
 Latest translation fix: **2026-09-14**, local commit `ab4da5ab2` — repaired Esperanto watch-notification semantics and search Enter-key wording. Retained 61 correct role, shortcut, warning and configuration values unchanged. All **18,140** correction records pass structural verification; **308** original findings remain pending across **17** locales. The **3,199** restored values, unflagged values, provenance-affected records and earlier low-confidence wording still need validation. Live browser verification was not run; no translations were pushed.
 
@@ -24611,7 +24611,7 @@ French prose in the first 25 pending entries. Review `009fa7dde` independently
 cross-checks calendar, user and click components in native Moroccan sources.
 Full phrases, warnings and invalidated Tuareg records remain open; no pending
 finding was accepted from component evidence.
- The records in the [correction ledger](../../../releases/translations/audited-corrections.json)
+ The records in the [correction ledger](https://github.com/wekan/wekan/blob/main/releases/translations/audited-corrections.json)
 contain **18,708** exact before/after values, including unflagged repairs.
 [Detailed evidence](Audit-Evidence.md) retains categorized findings,
 source references, confidence limits and archived progress notes.

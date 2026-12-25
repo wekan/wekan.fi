@@ -43,7 +43,7 @@ Both username and email should be mapped to email.
 
 Oracle OIM has no numbers of its own. Its default is off
 (`ORACLE_OIM_ENABLED` is `false` in
-[models/lib/authConfigCatalog.js](../../../models/lib/authConfigCatalog.js)).
+[models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js)).
 
 ## How it works in WeKan
 
@@ -54,7 +54,7 @@ Here is a summary of code and changes by anonymous Wekan contributors and xet7:
 - In the getToken function, OIM expects a POST request that contains
   OAUTH2_CLIENT_ID and OAUTH2_SECRET in its header. That is
   `getTokenOracleOim` in
-  [packages/wekan-oidc/oidc_server.js](../../../packages/wekan-oidc/oidc_server.js):
+  [packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js):
   the client id and secret go base64-encoded in an `Authorization: Basic`
   header.
 - A custom "scope" value first needed an edit of app.js; since a later commit
@@ -65,7 +65,7 @@ Here is a summary of code and changes by anonymous Wekan contributors and xet7:
   email should be mapped to email.
 - It was tested that with these changes, this works well.
 
-[server/authentication.js](../../../server/authentication.js)
+[server/authentication.js](https://github.com/wekan/wekan/blob/main/server/authentication.js)
 (`reconfigureOidc`) writes the `oidc` service configuration when either
 `ORACLE_OIM_ENABLED` or `OAUTH2_ENABLED` is true.
 

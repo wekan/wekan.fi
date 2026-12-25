@@ -32,7 +32,7 @@ that change the board, because starring changes only your own profile.
 
 - The header's bookmarks dropdown shows at most **5** starred lists
   (`DROPDOWN_ITEMS_PER_TYPE` in
-  [client/components/main/header.js](../../../client/components/main/header.js)),
+  [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js)),
   the most recently starred first: `profile.starredLists` is kept in the order
   the lists were starred and read in reverse. A list that no longer exists or
   that you cannot see is skipped.
@@ -42,18 +42,18 @@ that change the board, because starring changes only your own profile.
 
 - The star is per user: the list's id is added to or removed from your
   `profile.starredLists` by the `toggleListStar` server method
-  ([server/models/users.js](../../../server/models/users.js)), with
+  ([server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)), with
   `$addToSet` / `$pull`. Nobody else sees it, and the list is not changed.
 - The menu entry is `a.js-star-list-item` in
-  [client/components/lists/listHeader.jade](../../../client/components/lists/listHeader.jade);
-  `isListItemStarred` in [listHeader.js](../../../client/components/lists/listHeader.js)
+  [client/components/lists/listHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.jade);
+  `isListItemStarred` in [listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js)
   asks `user.hasStarredList`.
 - The list document also has an older, board-wide `starred` field
   (`list.star()` in `models/lists.js`); the menu entry does not use it.
 - The dropdown and page: `starredItemsByType` in
-  [client/components/main/header.js](../../../client/components/main/header.js),
-  [client/components/main/starredItems.js](../../../client/components/main/starredItems.js).
-- Tests: [tests/starredItems.test.cjs](../../../tests/starredItems.test.cjs).
+  [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js),
+  [client/components/main/starredItems.js](https://github.com/wekan/wekan/blob/main/client/components/main/starredItems.js).
+- Tests: [tests/starredItems.test.cjs](https://github.com/wekan/wekan/blob/main/tests/starredItems.test.cjs).
 
 ## Commits
 

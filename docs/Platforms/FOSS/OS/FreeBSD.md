@@ -10,7 +10,7 @@ Old disappeared info [this comment](https://github.com/wekan/wekan/issues/1155#i
 [#2662](https://github.com/wekan/wekan/issues/2662). The FreeBSD bundle,
 `wekan-<version>-freebsd-x64.zip` from the
 [releases](https://github.com/wekan/wekan/releases), carries an rc.d script,
-`bundle/rc.d/wekan` ([source](../../../../releases/bsd/rc.d/wekan)). It runs the
+`bundle/rc.d/wekan` ([source](https://github.com/wekan/wekan/blob/main/releases/bsd/rc.d/wekan)). It runs the
 bundle's own `start-wekan.sh` - the bundled Node.js and FerretDB on SQLite, no
 other database - under `daemon(8)` as an unprivileged user:
 

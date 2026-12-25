@@ -55,23 +55,23 @@ shows the text as written.
 ## How it works in WeKan
 
 - **Page:** the template `support` in
-  [client/components/main/support.jade](../../../client/components/main/support.jade)
-  and [support.js](../../../client/components/main/support.js) (helpers
+  [client/components/main/support.jade](https://github.com/wekan/wekan/blob/main/client/components/main/support.jade)
+  and [support.js](https://github.com/wekan/wekan/blob/main/client/components/main/support.js) (helpers
   `isSupportEnabled`, `isSupportPublic`, `supportContent`).
 - **Route:** `/support` (name `support`) in
-  [config/router.js](../../../config/router.js), without a sign-in guard.
+  [config/router.js](https://github.com/wekan/wekan/blob/main/config/router.js), without a sign-in guard.
 - **Settings:** `supportPageEnabled`, `supportPagePublic`, `supportTitle` and
   `supportPageText` of the settings document, edited in
-  [client/components/settings/settingBody.jade](../../../client/components/settings/settingBody.jade)
+  [client/components/settings/settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade)
   and published by
-  [server/publications/settings.js](../../../server/publications/settings.js),
+  [server/publications/settings.js](https://github.com/wekan/wekan/blob/main/server/publications/settings.js),
   which leaves the text out for a signed-out visitor of a page that is not
   public.
 - **Menu entry:** shown by the helper `isSupportPageEnabled` in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade).
-- **Tests:** [tests/supportPageSignedOut.test.cjs](../../../tests/supportPageSignedOut.test.cjs)
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade).
+- **Tests:** [tests/supportPageSignedOut.test.cjs](https://github.com/wekan/wekan/blob/main/tests/supportPageSignedOut.test.cjs)
   and the browser test
-  [tests/playwright/specs/support-page-signed-out.e2e.js](../../../tests/playwright/specs/support-page-signed-out.e2e.js).
+  [tests/playwright/specs/support-page-signed-out.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/support-page-signed-out.e2e.js).
 
 ## Commits
 

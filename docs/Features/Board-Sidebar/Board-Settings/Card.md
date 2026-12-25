@@ -88,7 +88,7 @@ text**, which is stored on their own profile.
 ## How the numbers are calculated
 
 - **The two panes' widths**
-  ([models/lib/cardSettingsSplit.js](../../../../models/lib/cardSettingsSplit.js)):
+  ([models/lib/cardSettingsSplit.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsSplit.js)):
   what is kept is the Minicard pane's share of the width, a fraction, kept per
   user; the Card pane takes the rest. They start half and half (0.5), and a
   double-click on the splitter goes back to that. Neither pane is narrower than
@@ -97,7 +97,7 @@ text**, which is stored on their own profile.
   narrow and End as wide as allowed.
 - **A dropped row** goes right after the row now above it in the side's whole
   order, or right before the row below it at the top (`moveKey` in
-  [models/lib/cardFieldOrder.js](../../../../models/lib/cardFieldOrder.js)).
+  [models/lib/cardFieldOrder.js](https://github.com/wekan/wekan/blob/main/models/lib/cardFieldOrder.js)).
 - **Defaults**: every helper that needs no AI is on except the minicard's
   forecast, which shows the 85 % date; the four flow fields are off until
   turned on.

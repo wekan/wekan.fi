@@ -66,8 +66,8 @@ The drawing popup works as before when the whiteboard is hidden; only the
 ## How the numbers are calculated
 
 The whiteboard has no counts of its own; its limits and defaults are
-([models/lib/cardDrawing.js](../../../models/lib/cardDrawing.js),
-[server/methods/whiteboard.js](../../../server/methods/whiteboard.js)):
+([models/lib/cardDrawing.js](https://github.com/wekan/wekan/blob/main/models/lib/cardDrawing.js),
+[server/methods/whiteboard.js](https://github.com/wekan/wekan/blob/main/server/methods/whiteboard.js)):
 
 - **Tools:** the card drawing's and Red Strings' own: the seven colours
   (`#000000`, `#e53935`, `#1e88e5`, `#43a047`, `#fb8c00`, `#8e24aa`,
@@ -85,10 +85,10 @@ The whiteboard has no counts of its own; its limits and defaults are
 
 ## How it works in WeKan
 
-- [models/lib/cardDrawing.js](../../../models/lib/cardDrawing.js) - pure: the
+- [models/lib/cardDrawing.js](https://github.com/wekan/wekan/blob/main/models/lib/cardDrawing.js) - pure: the
   strokes, now with their author (`whiteboardStroke`, `lastStrokeOf`,
   `MAX_STROKES`).
-- [server/methods/whiteboard.js](../../../server/methods/whiteboard.js) - the
+- [server/methods/whiteboard.js](https://github.com/wekan/wekan/blob/main/server/methods/whiteboard.js) - the
   methods `cards.whiteboardAddStroke`, `cards.whiteboardUndo`,
   `cards.whiteboardClear` and `cards.whiteboardSetPicture`. Each finds the
   drawing in the card's `drawings` array, checks the edit right with
@@ -100,15 +100,15 @@ The whiteboard has no counts of its own; its limits and defaults are
 - The card's own publication carries every line to everyone, so nothing else
   has to be running.
 - Drawn by `cardWhiteboard` in
-  [client/components/cards/whiteboard.jade](../../../client/components/cards/whiteboard.jade)
-  and [whiteboard.js](../../../client/components/cards/whiteboard.js); the
+  [client/components/cards/whiteboard.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/whiteboard.jade)
+  and [whiteboard.js](https://github.com/wekan/wekan/blob/main/client/components/cards/whiteboard.js); the
   **Open as whiteboard** button is in `cardDrawingPopup` in
-  [cardDetails.jade](../../../client/components/cards/cardDetails.jade), its
-  handler in [cardDrawing.js](../../../client/components/cards/cardDrawing.js).
+  [cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade), its
+  handler in [cardDrawing.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDrawing.js).
   The Board Settings / Card row is `whiteboard` in
-  [models/lib/cardSettingsRows.js](../../../models/lib/cardSettingsRows.js).
-- Tests: [tests/whiteboard.test.cjs](../../../tests/whiteboard.test.cjs) and
-  [tests/playwright/specs/whiteboard.e2e.js](../../../tests/playwright/specs/whiteboard.e2e.js),
+  [models/lib/cardSettingsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsRows.js).
+- Tests: [tests/whiteboard.test.cjs](https://github.com/wekan/wekan/blob/main/tests/whiteboard.test.cjs) and
+  [tests/playwright/specs/whiteboard.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/whiteboard.e2e.js),
   which draws with two browsers at once.
 
 ## Commits

@@ -45,25 +45,25 @@ change your e-mail address; an administrator can still change it.
 ## How the numbers are calculated
 
 - **A code lives 10 minutes** (`SESSION_MS = 10 * 60 * 1000` in
-  [models/lib/sqrl.js](../../../models/lib/sqrl.js)); after that the popup says
+  [models/lib/sqrl.js](https://github.com/wekan/wekan/blob/main/models/lib/sqrl.js)); after that the popup says
   it expired.
 - **The popup polls every two seconds** until the SQRL client has answered
-  ([server/sqrl.js](../../../server/sqrl.js)).
+  ([server/sqrl.js](https://github.com/wekan/wekan/blob/main/server/sqrl.js)).
 - Further limits of the protocol are in
   [Login Page / SQRL](../Login-Page/SQRL.md#how-the-numbers-are-calculated).
 
 ## How it works in WeKan
 
 - **Popup:** `sqrlPopup` in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade);
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade);
   it calls `sqrlMine` and `sqrlRemoveMine`
-  ([server/sqrl.js](../../../server/sqrl.js)) and adds through
-  [client/lib/sqrl.js](../../../client/lib/sqrl.js). The menu entry is shown by
+  ([server/sqrl.js](https://github.com/wekan/wekan/blob/main/server/sqrl.js)) and adds through
+  [client/lib/sqrl.js](https://github.com/wekan/wekan/blob/main/client/lib/sqrl.js). The menu entry is shown by
   the helper `sqrlOffered`.
 - **Server:** the SQRL client posts signed requests to `/sqrl`; the page polls
   until the session is answered. The hardlock check `sqrlHardlocked()` is what
   `setEmail` asks before an e-mail change.
-- **Tests:** [tests/sqrl.test.cjs](../../../tests/sqrl.test.cjs).
+- **Tests:** [tests/sqrl.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sqrl.test.cjs).
 
 ## Commits
 

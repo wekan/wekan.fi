@@ -83,18 +83,18 @@ pinned in `package.json`.
 
 Files:
 
-- [models/lib/sqrl.js](../../../models/lib/sqrl.js) - pure: the protocol
+- [models/lib/sqrl.js](https://github.com/wekan/wekan/blob/main/models/lib/sqrl.js) - pure: the protocol
   (name=value encoding, nuts, TIF bits, request handling with injected store
   and verifier).
-- [server/sqrl.js](../../../server/sqrl.js) - the `/sqrl` endpoint, the
+- [server/sqrl.js](https://github.com/wekan/wekan/blob/main/server/sqrl.js) - the `/sqrl` endpoint, the
   sessions, Ed25519 checks with Node.js `crypto`, the login handler and the
   `validateLoginAttempt` that enforces `sqrlonly`.
-- [client/lib/sqrl.js](../../../client/lib/sqrl.js) - the sign-in page's
+- [client/lib/sqrl.js](https://github.com/wekan/wekan/blob/main/client/lib/sqrl.js) - the sign-in page's
   polling; the Member Settings popup is `sqrlPopup` in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade);
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade);
   the switch is in
-  [client/components/settings/settingBody.jade](../../../client/components/settings/settingBody.jade).
-- Test: [tests/sqrl.test.cjs](../../../tests/sqrl.test.cjs).
+  [client/components/settings/settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade).
+- Test: [tests/sqrl.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sqrl.test.cjs).
 
 ## Locking the account to SQRL
 

@@ -70,7 +70,7 @@ Email, an environment-variable-only or REST API feature) has no ?.
 
 ## How it works in WeKan
 
-**The data** is one pure module, [models/lib/featureHelp.js](../../models/lib/featureHelp.js):
+**The data** is one pure module, [models/lib/featureHelp.js](https://github.com/wekan/wekan/blob/main/models/lib/featureHelp.js):
 
 | Name | What it holds |
 | --- | --- |
@@ -81,7 +81,7 @@ Email, an environment-variable-only or REST API feature) has no ?.
 | `CARD_SECTION_HELP` | the card's sections (`cardSectionHeader`'s `section`) -> their help |
 | `PANE_HELP` | Admin Panel route -> menu entry id -> its help; the Cloud Panel and All Boards routes have one help each |
 
-**The component** is [client/components/main/featureHelp.jade](../../client/components/main/featureHelp.jade)
+**The component** is [client/components/main/featureHelp.jade](https://github.com/wekan/wekan/blob/main/client/components/main/featureHelp.jade)
 (`featureHelp` and `featureHelpPopup`), `.js` and `.css`. A template draws
 `+featureHelp(id='workload')`; an id that is not in `FEATURES` draws nothing,
 which is what lets a shared header pass whatever is open in it:

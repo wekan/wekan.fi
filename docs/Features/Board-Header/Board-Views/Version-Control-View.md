@@ -207,7 +207,7 @@ refuses them anyway.
 
 ## How the numbers are calculated
 
-From [models/lib/versionControlView.js](../../../../models/lib/versionControlView.js)
+From [models/lib/versionControlView.js](https://github.com/wekan/wekan/blob/main/models/lib/versionControlView.js)
 unless named otherwise:
 
 - **State**: an issue is **closed** when its card is archived; otherwise, for
@@ -232,11 +232,11 @@ unless named otherwise:
   it is required and at most 1 000 characters; the description is at most
   65 536 characters; at most 50 labels.
 - **Files of an imported issue**: at most 50 per issue
-  ([models/lib/issueAttachments.js](../../../../models/lib/issueAttachments.js)
+  ([models/lib/issueAttachments.js](https://github.com/wekan/wekan/blob/main/models/lib/issueAttachments.js)
   `MAX_ATTACHMENTS_PER_ISSUE`).
-- **Sync** ([models/lib/listSyncIssueDetails.js](../../../../models/lib/listSyncIssueDetails.js)):
+- **Sync** ([models/lib/listSyncIssueDetails.js](https://github.com/wekan/wekan/blob/main/models/lib/listSyncIssueDetails.js)):
   at most 100 file downloads a run (`MAX_DOWNLOADS_PER_RUN`), runs every
-  15 minutes ([server/listSync.js](../../../../server/listSync.js)). The wait
+  15 minutes ([server/listSync.js](https://github.com/wekan/wekan/blob/main/server/listSync.js)). The wait
   after a rate limit (HTTP 403 or 429) is the `Retry-After` seconds, or the
   time until `x-ratelimit-reset` / `RateLimit-Reset`, or 60 seconds for a bare
   429; it is waited out once when it is under a minute.
@@ -246,7 +246,7 @@ unless named otherwise:
 - **Reading** needs nothing new: the cards, labels, comments and attachments
   are the board's own, already published to whoever can see the board.
 - **Writing**: only two writes need the server, in
-  [server/versionControlView.js](../../../../server/versionControlView.js):
+  [server/versionControlView.js](https://github.com/wekan/wekan/blob/main/server/versionControlView.js):
   `vcsCreateIssue` (a card in the board's open list, for a board member with
   write access) and `vcsSetIssueState` (Close / Reopen: the card moves to the
   closed or open list, for those who may edit that card). Both write through
@@ -254,11 +254,11 @@ unless named otherwise:
   History tab can undo them like any other move. A board with no *Closed* or
   *Open* list gets one, made last.
 - **Menu and feature switch**: `board-view-version-control` in
-  [models/lib/boardViewSettings.js](../../../../models/lib/boardViewSettings.js),
+  [models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js),
   feature `views-version-control` in
-  [models/lib/instanceFeatures.js](../../../../models/lib/instanceFeatures.js).
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js).
 - **Browser test**:
-  [tests/playwright/specs/version-control-attachments.e2e.js](../../../../tests/playwright/specs/version-control-attachments.e2e.js).
+  [tests/playwright/specs/version-control-attachments.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/version-control-attachments.e2e.js).
 
 ### Files
 

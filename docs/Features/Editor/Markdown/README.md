@@ -69,17 +69,17 @@ other v0.28+ features, you need Wekan v2.61+. That port is no longer used.
 Now:
 
 - The `markdown` package in this repository,
-  [packages/markdown/src/template-integration.js](../../../../packages/markdown/src/template-integration.js),
+  [packages/markdown/src/template-integration.js](https://github.com/wekan/wekan/blob/main/packages/markdown/src/template-integration.js),
   sets up markdown-it with `html`, `linkify` and `breaks` on, the emoji and math
   plugins, a task-list rule, and highlight.js for fenced code blocks.
   markdown-it's own `~~strikethrough~~` works because the sanitizer keeps the
   `s`, `del` and `strike` tags.
 - Every result is cleaned by
-  [packages/markdown/src/secureDOMPurify.js](../../../../packages/markdown/src/secureDOMPurify.js);
+  [packages/markdown/src/secureDOMPurify.js](https://github.com/wekan/wekan/blob/main/packages/markdown/src/secureDOMPurify.js);
   only the URL schemes an administrator lists are linked.
-- Tests: [tests/markdownTaskListCheckbox.test.cjs](../../../../tests/markdownTaskListCheckbox.test.cjs),
-  [tests/markdownSanitizerHooks.test.cjs](../../../../tests/markdownSanitizerHooks.test.cjs),
-  [tests/markdownCustomUrlSchemes.test.cjs](../../../../tests/markdownCustomUrlSchemes.test.cjs).
+- Tests: [tests/markdownTaskListCheckbox.test.cjs](https://github.com/wekan/wekan/blob/main/tests/markdownTaskListCheckbox.test.cjs),
+  [tests/markdownSanitizerHooks.test.cjs](https://github.com/wekan/wekan/blob/main/tests/markdownSanitizerHooks.test.cjs),
+  [tests/markdownCustomUrlSchemes.test.cjs](https://github.com/wekan/wekan/blob/main/tests/markdownCustomUrlSchemes.test.cjs).
 
 ## Commits
 

@@ -121,7 +121,7 @@ and open the shop. An exported and imported board does not carry the shop.
   to its own.
 - **A line** is the price × the quantity; a quantity is a whole number from 1
   to 999, and a cart has at most 100 lines (`LIMITS` in
-  [models/lib/shop.js](../../../../models/lib/shop.js)).
+  [models/lib/shop.js](https://github.com/wekan/wekan/blob/main/models/lib/shop.js)).
 - **VAT**, when set: with **Prices include VAT** the total is the sum of the
   lines and the VAT in it is `round(sum × p / (100 + p))`, the net the rest;
   without it the VAT is `round(net × p / 100)` added to the net, as an invoice
@@ -153,25 +153,25 @@ told the price changed.
 ## How it works in WeKan
 
 - **The view**: `shopView` in
-  [client/components/boards/shopView.jade](../../../../client/components/boards/shopView.jade)
-  and [shopView.js](../../../../client/components/boards/shopView.js); it reads
+  [client/components/boards/shopView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/shopView.jade)
+  and [shopView.js](https://github.com/wekan/wekan/blob/main/client/components/boards/shopView.js); it reads
   the board's published cards, lists, custom fields and attachments, so it
   works for a visitor of a public board too. A card's text is drawn escaped,
   its description through the Markdown viewer; only the payment QR code and
   barcode - SVG of their modules, made in the browser by
-  [client/lib/paymentCodeSvg.js](../../../../client/lib/paymentCodeSvg.js),
+  [client/lib/paymentCodeSvg.js](https://github.com/wekan/wekan/blob/main/client/lib/paymentCodeSvg.js),
   shared with Budget and billing - are drawn as markup. The cart is in
   `localStorage` (`wekan-shop-cart-<boardId>`).
-- **The rules**: [models/lib/shop.js](../../../../models/lib/shop.js) - products,
+- **The rules**: [models/lib/shop.js](https://github.com/wekan/wekan/blob/main/models/lib/shop.js) - products,
   categories, the cart, totals, the checkout gate, the buyer's details, the
   order card, and the public view - is loaded by the browser, the server and
   the tests alike.
 - **The view's place**: `board-view-shop` in `BOARD_VIEWS`
-  ([models/lib/boardViewSettings.js](../../../../models/lib/boardViewSettings.js)),
+  ([models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js)),
   shown and ordered per board in [Board View](../../Board-Sidebar/Board-Settings/Board-View.md),
   and the Admin Panel / Settings / Features entry **Shop view** (`views-shop`
   in `models/lib/instanceFeatures.js`).
-- **The server**: [server/shop.js](../../../../server/shop.js) - the methods
+- **The server**: [server/shop.js](https://github.com/wekan/wekan/blob/main/server/shop.js) - the methods
   `shopSetSettings`, `shopOrderTargets` and `shopPlaceOrder`. Settings are
   stored on the board as `shopSettings`; only an active admin of the board
   saves them, through that method, and a client write of `shopSettings` is
@@ -180,13 +180,13 @@ told the price changed.
   method the shop does not offer, and for a board the caller can not read; it
   is written only on a private board, in the name of the admin who chose the
   Orders list, while they are still its admin.
-- **The invoice**: [server/lib/shopInvoice.js](../../../../server/lib/shopInvoice.js)
+- **The invoice**: [server/lib/shopInvoice.js](https://github.com/wekan/wekan/blob/main/server/lib/shopInvoice.js)
   writes the order into Budget and billing's own `billingInvoices` with its
   numbering, issuer profile and payment terms, when `shopPlaceOrder` finds
   Budget and billing on for the shop's owner and the owner still an admin of
   the shop's board. It is made before the order card, and an order that fails
   after it removes it again, with the stock it took.
-- **The confirmation email**: [server/lib/shopEmail.js](../../../../server/lib/shopEmail.js)
+- **The confirmation email**: [server/lib/shopEmail.js](https://github.com/wekan/wekan/blob/main/server/lib/shopEmail.js)
   sends it after the order is stored, through Meteor's `Email` - so Admin
   Panel / E-mail / Bounces takes out a stopped address and the SMTP limits
   hold. It is not sent when this WeKan sends no email (no `MAIL_URL`), when
@@ -201,7 +201,7 @@ told the price changed.
   attached: the mail code has no inline images; the reference and the account
   lines pay the same. A send that fails is recorded in Admin Panel →
   Problems → Email and never fails the order.
-- **A copy of the board**: `copy()` in [models/boards.js](../../../../models/boards.js),
+- **A copy of the board**: `copy()` in [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js),
   which the copyBoard method, `POST /api/boards/:boardId/copy` and the board
   templates use, resets `shopSettings` through `copiedShopSettings` in
   `models/lib/shop.js`; a WeKan import leaves `shopSettings` out
@@ -211,7 +211,7 @@ told the price changed.
   optional phone number, delivery address and message - nothing else is
   asked. They are written only into the order card on the private orders
   board. The `shopOrders` collection
-  ([models/shopOrders.js](../../../../models/shopOrders.js)) numbers the orders
+  ([models/shopOrders.js](https://github.com/wekan/wekan/blob/main/models/shopOrders.js)) numbers the orders
   and keeps, per order, its number, reference, totals, payment method and
   card - no name, address or contact detail.
 - **Admin Panel → Problems**: refusals that no screen produces are recorded -
@@ -220,12 +220,12 @@ told the price changed.
   (an order the shop does not take; *detected*: a cart line carrying a price)
   and `dos.shop-orders` (more orders in an hour than a shop takes), in
   `models/lib/securityCategories.js`.
-- **Tests**: [tests/shop.test.cjs](../../../../tests/shop.test.cjs) (products,
+- **Tests**: [tests/shop.test.cjs](https://github.com/wekan/wekan/blob/main/tests/shop.test.cjs) (products,
   prices, totals, the cart, tampering, payment methods, the gate, escaping,
   the public view, the server's enforcement),
-  [server/lib/tests/shop.tests.js](../../../../server/lib/tests/shop.tests.js)
+  [server/lib/tests/shop.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/shop.tests.js)
   (the methods against a database) and
-  [tests/playwright/specs/shop-view.e2e.js](../../../../tests/playwright/specs/shop-view.e2e.js)
+  [tests/playwright/specs/shop-view.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/shop-view.e2e.js)
   (a shop opened, a product bought, the order card and its invoice found, and
   a public board showing the shop to a visitor). They also pin the invoice
   (none while Budget and billing is off; the same reference as the card), the

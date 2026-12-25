@@ -1,5 +1,5 @@
 ## Testers to ping with new Wekan Edge release
-- All those whose issues were fixed [at ChangeLog](../../CHANGELOG.md)
+- All those whose issues were fixed [at ChangeLog](https://github.com/wekan/wekan/blob/main/CHANGELOG.md)
 - @saschafoerster
 
 Those should reply to new issue that has name `Test Edge Wekan (version-number-here)` at https://github.com/wekan/wekan/issues .
@@ -14,7 +14,7 @@ https://github.com/wekan/wekan/issues/2811
 
 ## What usually happens when Wekan gets broken
 
-1. There is many new issues about some same new feature or bug. Yes, also when some notices new feature that is already [at ChangeLog](../../CHANGELOG.md), they add issue about it, usually asking "Can this feature be turned off or made optional?". This is usually if new feature changes some old workflow radically.
+1. There is many new issues about some same new feature or bug. Yes, also when some notices new feature that is already [at ChangeLog](https://github.com/wekan/wekan/blob/main/CHANGELOG.md), they add issue about it, usually asking "Can this feature be turned off or made optional?". This is usually if new feature changes some old workflow radically.
 2. Many do tag @xet7 that are you aware of the issue.
 3. Someone yells at IRC that "this is too much, it's time to fork Wekan". Well, that's because he gets yelled at by all users of Wekan at his company.
 4. xet7 does not have time to answer those, he just fixes the issue - usually at the same day, makes new release, closes all related issues with last comment "Please try Wekan (version-number-here)".
@@ -23,7 +23,7 @@ https://github.com/wekan/wekan/issues/2811
 
 ## ChangeLog
 
-[CHANGELOG.md](../../CHANGELOG.md)
+[CHANGELOG.md](https://github.com/wekan/wekan/blob/main/CHANGELOG.md)
 
 ## Backup before testing. And backup daily in production.
 

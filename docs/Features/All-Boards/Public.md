@@ -25,7 +25,7 @@ Clicking a row opens the board. It changes nothing.
 ## How the numbers are calculated
 
 - **Rows per page**: `TABLE_PAGE_ROWS_PER_PAGE`, **10**
-  ([models/lib/tablePage.js](../../../models/lib/tablePage.js)). The
+  ([models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js)). The
   publication accepts 1 to 100 per page and clamps anything else into that
   range (`Math.max(1, Math.min(Math.floor(limit) || 10, 100))`).
 - **Page *n*** skips `(n - 1) × 10` boards.

@@ -53,7 +53,7 @@ See [flow policies](../../Lists/Flow-Policies.md).
 
 ## How the numbers are calculated
 
-- **List width** ([models/lib/listWidth.js](../../../../models/lib/listWidth.js)):
+- **List width** ([models/lib/listWidth.js](https://github.com/wekan/wekan/blob/main/models/lib/listWidth.js)):
   every list is 220 pixels wide by default (`DEFAULT_LIST_WIDTH`), and a width
   set by resizing must be at least 200 pixels (`MIN_LIST_WIDTH`); an invalid
   stored width falls back to the default. With **Same width for all lists** on,
@@ -61,7 +61,7 @@ See [flow policies](../../Lists/Flow-Policies.md).
   220), which dragging any list's resize handle changes; otherwise a list uses
   its shared width, or the viewer's own width when personal list widths are on.
 - **WIP limit per person**
-  ([models/lib/boardFlowPolicies.js](../../../../models/lib/boardFlowPolicies.js)):
+  ([models/lib/boardFlowPolicies.js](https://github.com/wekan/wekan/blob/main/models/lib/boardFlowPolicies.js)):
   a whole number from 1 to 99, or none. A person's count is the number of the
   board's open cards they hold: a card's assignees, or its members when nobody
   is assigned; a card counts as open when it is not archived, not marked done
@@ -74,10 +74,10 @@ See [flow policies](../../Lists/Flow-Policies.md).
 ## How it works in WeKan
 
 The popup is `boardListSettingsPopup` in
-[client/components/sidebar/sidebar.jade](../../../../client/components/sidebar/sidebar.jade),
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade),
 with the flow rows in `boardFlowListSettings`
-([client/components/lists/listFlowPolicies.jade](../../../../client/components/lists/listFlowPolicies.jade)).
-The switches call board methods in [models/boards.js](../../../../models/boards.js):
+([client/components/lists/listFlowPolicies.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listFlowPolicies.jade)).
+The switches call board methods in [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js):
 `setListWidthResizeLocked`, `setSameWidthForAllLists`,
 `setAllowsListPolicies`, `setAllowsSplitLists`, `setCommitmentListId` and
 `setPersonWipLimit`, stored as `listWidthResizeLocked`,
@@ -86,12 +86,12 @@ The switches call board methods in [models/boards.js](../../../../models/boards.
 rule allows these to a board admin; `sameWidthForAllListsValue` alone may be
 changed by any member with write access, by dragging. The width is resolved by
 `resolveListWidth` in
-[models/lib/listWidth.js](../../../../models/lib/listWidth.js) and applied in
-[client/components/lists/list.js](../../../../client/components/lists/list.js).
-Tests: [tests/listWidthDefaults.test.cjs](../../../../tests/listWidthDefaults.test.cjs),
-[tests/fixedListWidthShared.test.cjs](../../../../tests/fixedListWidthShared.test.cjs),
-[tests/boardFlowPolicies.test.cjs](../../../../tests/boardFlowPolicies.test.cjs)
-and [tests/boardDragging.test.cjs](../../../../tests/boardDragging.test.cjs).
+[models/lib/listWidth.js](https://github.com/wekan/wekan/blob/main/models/lib/listWidth.js) and applied in
+[client/components/lists/list.js](https://github.com/wekan/wekan/blob/main/client/components/lists/list.js).
+Tests: [tests/listWidthDefaults.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listWidthDefaults.test.cjs),
+[tests/fixedListWidthShared.test.cjs](https://github.com/wekan/wekan/blob/main/tests/fixedListWidthShared.test.cjs),
+[tests/boardFlowPolicies.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardFlowPolicies.test.cjs)
+and [tests/boardDragging.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardDragging.test.cjs).
 
 ## Commits
 

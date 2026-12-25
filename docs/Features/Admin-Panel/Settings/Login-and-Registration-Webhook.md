@@ -68,21 +68,21 @@ What it does:
 
 ## How it works in WeKan
 
-- **Pure rules**: [models/lib/accountWebhook.js](../../../../models/lib/accountWebhook.js) -
+- **Pure rules**: [models/lib/accountWebhook.js](https://github.com/wekan/wekan/blob/main/models/lib/accountWebhook.js) -
   `cleanAccountWebhook()` (what is stored), `sends()` (whether an event is
   sent) and `accountWebhookPayload()` (what is in the message; the extra fields
   are `email`, `ip`, `fullname`, `authMethod`).
-- **Server**: [server/accountWebhook.js](../../../../server/accountWebhook.js)
+- **Server**: [server/accountWebhook.js](https://github.com/wekan/wekan/blob/main/server/accountWebhook.js)
   sends on `Accounts.onLogin` and after a user is inserted, with
   `Meteor.defer` so the login never waits, through `webhookFetch()` in
-  [server/sandstormEgress.js](../../../../server/sandstormEgress.js). The
+  [server/sandstormEgress.js](https://github.com/wekan/wekan/blob/main/server/sandstormEgress.js). The
   site-admin-only methods `getAccountWebhook` and `saveAccountWebhook` read and
   write `accountWebhook` on the settings document; it is not in the settings
   publication.
 - **Pane**: the `.account-webhook` block of template `webhookSettings` in
-  [settingBody.jade](../../../../client/components/settings/settingBody.jade),
-  handlers in [settingBody.js](../../../../client/components/settings/settingBody.js).
-- **Tests**: [tests/accountWebhook.test.cjs](../../../../tests/accountWebhook.test.cjs).
+  [settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade),
+  handlers in [settingBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.js).
+- **Tests**: [tests/accountWebhook.test.cjs](https://github.com/wekan/wekan/blob/main/tests/accountWebhook.test.cjs).
 
 ## Commits
 

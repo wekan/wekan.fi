@@ -60,13 +60,13 @@ pane; the old `/information` URL redirects to Settings.
 ## How the numbers are calculated
 
 All values come from the site-admin-only method `getStatistics` in
-[server/statistics.js](../../../../server/statistics.js), read once when the
+[server/statistics.js](https://github.com/wekan/wekan/blob/main/server/statistics.js), read once when the
 pane opens:
 
 - **Versions**: WeKan from `package.json` (`v` removed), Meteor from
   `Meteor.release` (`METEOR@` removed), Node from `process.version`.
 - **Package**: `detectPackaging()` in
-  [models/lib/platformPackaging.js](../../../../models/lib/platformPackaging.js),
+  [models/lib/platformPackaging.js](https://github.com/wekan/wekan/blob/main/models/lib/platformPackaging.js),
   most specific first: `WEKAN_PACKAGING` when set, then Sandstorm, then `Snap`
   when `SNAP` or `SNAP_NAME` is set, then `Docker` when `/.dockerenv` or
   `/run/.containerenv` exists, else `bundle.zip`.
@@ -92,7 +92,7 @@ pane opens:
   driver's client, so an admin can see that it is not growing all the time.
 - **Check Version**: fetches `https://wekan.fi/version.txt` with a 10-second
   timeout. `parseVersionManifest()` in
-  [models/lib/versionCheck.js](../../../../models/lib/versionCheck.js) accepts
+  [models/lib/versionCheck.js](https://github.com/wekan/wekan/blob/main/models/lib/versionCheck.js) accepts
   it only if it is at most 1024 characters and exactly five lines,
   `WeKan`, `FerretDB`, `Meteor`, `Node`, `NPM`, each followed by a version.
 
@@ -103,19 +103,19 @@ to prevent side-channel attacks.
 ## How it works in WeKan
 
 - **Pane**: template `statistics` in
-  [client/components/settings/informationBody.jade](../../../../client/components/settings/informationBody.jade)
-  and [informationBody.js](../../../../client/components/settings/informationBody.js),
-  rendered by [settingBody.jade](../../../../client/components/settings/settingBody.jade)
+  [client/components/settings/informationBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/informationBody.jade)
+  and [informationBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/informationBody.js),
+  rendered by [settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade)
   when the `version` slug is open. `defaultSlug: 'version'` in
-  [models/lib/adminUrls.js](../../../../models/lib/adminUrls.js) makes it the
+  [models/lib/adminUrls.js](https://github.com/wekan/wekan/blob/main/models/lib/adminUrls.js) makes it the
   pane that opens first.
 - **Server**: methods `getStatistics` and `checkNewestVersions` in
-  [server/statistics.js](../../../../server/statistics.js); both answer only a
+  [server/statistics.js](https://github.com/wekan/wekan/blob/main/server/statistics.js); both answer only a
   site administrator.
-- **Redirect**: `/information` in [config/router.js](../../../../config/router.js).
-- **Tests**: [tests/versionPaneCategories.test.cjs](../../../../tests/versionPaneCategories.test.cjs),
-  [tests/versionCheck.test.cjs](../../../../tests/versionCheck.test.cjs) and
-  [tests/platformPackaging.test.cjs](../../../../tests/platformPackaging.test.cjs).
+- **Redirect**: `/information` in [config/router.js](https://github.com/wekan/wekan/blob/main/config/router.js).
+- **Tests**: [tests/versionPaneCategories.test.cjs](https://github.com/wekan/wekan/blob/main/tests/versionPaneCategories.test.cjs),
+  [tests/versionCheck.test.cjs](https://github.com/wekan/wekan/blob/main/tests/versionCheck.test.cjs) and
+  [tests/platformPackaging.test.cjs](https://github.com/wekan/wekan/blob/main/tests/platformPackaging.test.cjs).
 
 ## Commits
 

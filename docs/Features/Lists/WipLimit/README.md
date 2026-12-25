@@ -47,9 +47,9 @@ WIP limit.* and nothing is saved.
 
 ## How the numbers are calculated
 
-From [client/components/lists/listHeader.js](../../../../client/components/lists/listHeader.js),
-[client/components/lists/listBody.js](../../../../client/components/lists/listBody.js)
-and [server/models/lists.js](../../../../server/models/lists.js):
+From [client/components/lists/listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js),
+[client/components/lists/listBody.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.js)
+and [server/models/lists.js](https://github.com/wekan/wekan/blob/main/server/models/lists.js):
 
 - **Count**: all of the list's non-archived cards, over every swimlane, and
   not only the cards a filter shows; with lazy card loading the server's
@@ -68,29 +68,29 @@ and [server/models/lists.js](../../../../server/models/lists.js):
   to the count as well.
 - **Restoring from the Archive**: a hard limit blocks restoring a card into
   the list once `count >= limit`; a soft one never blocks
-  ([models/lib/wipRestore.js](../../../../models/lib/wipRestore.js)). WeKan
+  ([models/lib/wipRestore.js](https://github.com/wekan/wekan/blob/main/models/lib/wipRestore.js)). WeKan
   then asks for another list.
 - **WIP chart**: the board's WIP run chart sums the enabled limits of the
   lists between the first and the last as its limit line
-  ([server/lib/boardChartData.js](../../../../server/lib/boardChartData.js)).
+  ([server/lib/boardChartData.js](https://github.com/wekan/wekan/blob/main/server/lib/boardChartData.js)).
 
 ## How it works in WeKan
 
 - Fields: `wipLimit.value` (default 1), `wipLimit.enabled` (default false),
   `wipLimit.soft` (default false) on the list
-  ([models/lists.js](../../../../models/lists.js), `getWipLimit`,
+  ([models/lists.js](https://github.com/wekan/wekan/blob/main/models/lists.js), `getWipLimit`,
   `setWipLimit`, `toggleWipLimit`, `toggleSoftLimit`).
 - Methods `applyWipLimit`, `enableWipLimit` and `enableSoftLimit` in
-  [server/models/lists.js](../../../../server/models/lists.js) require a
+  [server/models/lists.js](https://github.com/wekan/wekan/blob/main/server/models/lists.js) require a
   signed-in board admin; a plain client update of `wipLimit` by anybody else
-  is denied ([server/permissions/lists.js](../../../../server/permissions/lists.js)).
+  is denied ([server/permissions/lists.js](https://github.com/wekan/wekan/blob/main/server/permissions/lists.js)).
 - The popups `setWipLimitPopup` and `wipLimitErrorPopup` are in
-  [client/components/lists/listHeader.jade](../../../../client/components/lists/listHeader.jade).
-- Tests: [tests/wipLimitPopup.test.cjs](../../../../tests/wipLimitPopup.test.cjs),
-  [tests/wipLimitAdminOnly.test.cjs](../../../../tests/wipLimitAdminOnly.test.cjs),
-  [tests/listWipBleed.test.cjs](../../../../tests/listWipBleed.test.cjs),
-  [tests/wipRestore.test.cjs](../../../../tests/wipRestore.test.cjs),
-  [tests/playwright/specs/restore-wip-limit.e2e.js](../../../../tests/playwright/specs/restore-wip-limit.e2e.js).
+  [client/components/lists/listHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.jade).
+- Tests: [tests/wipLimitPopup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/wipLimitPopup.test.cjs),
+  [tests/wipLimitAdminOnly.test.cjs](https://github.com/wekan/wekan/blob/main/tests/wipLimitAdminOnly.test.cjs),
+  [tests/listWipBleed.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listWipBleed.test.cjs),
+  [tests/wipRestore.test.cjs](https://github.com/wekan/wekan/blob/main/tests/wipRestore.test.cjs),
+  [tests/playwright/specs/restore-wip-limit.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/restore-wip-limit.e2e.js).
 
 ## Commits
 

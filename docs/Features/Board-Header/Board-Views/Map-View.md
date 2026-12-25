@@ -47,7 +47,7 @@ A failed upload shows a translated error under the button.
 
 ## How the numbers are calculated
 
-From [models/lib/boardMap.js](../../../../models/lib/boardMap.js):
+From [models/lib/boardMap.js](https://github.com/wekan/wekan/blob/main/models/lib/boardMap.js):
 
 - A place is stored on the card as a percentage of the image's width and height
   (`mapX`, `mapY`), so it stays right when the image is shown at another size.
@@ -68,30 +68,30 @@ From [models/lib/boardMap.js](../../../../models/lib/boardMap.js):
 ## How it works in WeKan
 
 - **View**:
-  [client/components/boards/mapView.jade](../../../../client/components/boards/mapView.jade),
-  [.js](../../../../client/components/boards/mapView.js) and
-  [.css](../../../../client/components/boards/mapView.css). The view is marked
+  [client/components/boards/mapView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/mapView.jade),
+  [.js](https://github.com/wekan/wekan/blob/main/client/components/boards/mapView.js) and
+  [.css](https://github.com/wekan/wekan/blob/main/client/components/boards/mapView.css). The view is marked
   `nodragscroll`, so the board's drag-to-scroll does not cancel a drag onto
   the map.
-- **Pure module**: [models/lib/boardMap.js](../../../../models/lib/boardMap.js)
+- **Pure module**: [models/lib/boardMap.js](https://github.com/wekan/wekan/blob/main/models/lib/boardMap.js)
   (`clampPercent`, `percentFromPoint`, `isPlaced`, `mapMarker`), with no
   Meteor code.
 - **Data**: the image is a board-level attachment (`meta.source` `board-map`),
   uploaded the way board backgrounds are; its id is the board's
   `mapImageAttachmentId`, set and removed with `setMapImage()` in
-  [models/boards.js](../../../../models/boards.js). A card's place is written
+  [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js). A card's place is written
   with `setMapPosition()` and removed with `clearMapPosition()` in
-  [models/cards.js](../../../../models/cards.js).
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js).
 - **Permissions**: the upload and remove buttons are shown to board admins;
   **Not on the map**, dragging and placing are offered when
   `Utils.canModifyBoard()` allows it, and the writes go through the board's
   and card's own update rules like any other change.
 - **Menu and feature switch**: `board-view-map` in
-  [models/lib/boardViewSettings.js](../../../../models/lib/boardViewSettings.js),
+  [models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js),
   feature `views-map` in
-  [models/lib/instanceFeatures.js](../../../../models/lib/instanceFeatures.js).
-- **Tests**: [tests/boardMap.test.cjs](../../../../tests/boardMap.test.cjs),
-  [tests/playwright/specs/map-view.e2e.js](../../../../tests/playwright/specs/map-view.e2e.js).
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js).
+- **Tests**: [tests/boardMap.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardMap.test.cjs),
+  [tests/playwright/specs/map-view.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/map-view.e2e.js).
 
 ## Commits
 

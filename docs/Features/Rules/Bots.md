@@ -67,15 +67,15 @@ public view.
 - The header line **N running · M waiting for you** (`bots-summary`) counts
   this board's runs whose status is `running`, and those whose status is
   `awaiting_input` (`runningCount`, `waitingCount` in
-  [client/components/rules/rulesBots.js](../../../client/components/rules/rulesBots.js)).
+  [client/components/rules/rulesBots.js](https://github.com/wekan/wekan/blob/main/client/components/rules/rulesBots.js)).
 - A run keeps its **last 50 events** (`MAX_EVENTS`); a text is cut at 4,000
   characters (`MAX_TEXT`), a tool name and an option at 200, a question at
   1,000, and at most 8 answer options are kept (`MAX_OPTIONS`), all in
-  [models/lib/botRuns.js](../../../models/lib/botRuns.js).
+  [models/lib/botRuns.js](https://github.com/wekan/wekan/blob/main/models/lib/botRuns.js).
 - `tokens` and `costUsd` must be finite numbers from 0 to 10^12; they are
   shown as reported (e.g. `$0.12`), not computed by WeKan.
 - A dispatch carries at most the card's **last 20 comments**; a reply is cut
-  at 65,536 characters ([server/bots.js](../../../server/bots.js)).
+  at 65,536 characters ([server/bots.js](https://github.com/wekan/wekan/blob/main/server/bots.js)).
 - The Bots view is sent at most the **300 most recently updated runs** of the
   board (`botRuns` publication).
 

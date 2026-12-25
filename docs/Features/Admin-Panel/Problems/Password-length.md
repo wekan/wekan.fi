@@ -89,7 +89,7 @@ The search box matches the username and the addresses.
 - **Minimum password length** - `PASSWORD_MIN_LENGTH`, default 8. A value that
   is not a whole number of at least 1 keeps the default; a larger value than
   256 is cut to 256 (`passwordPolicyConfig` in
-  [models/lib/passwordPolicy.js](../../../../models/lib/passwordPolicy.js)).
+  [models/lib/passwordPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/passwordPolicy.js)).
 - **Length** is counted in characters (Unicode code points), as a person counts
   them, not in bytes. A password is too short when that count is less than the
   minimum.
@@ -101,11 +101,11 @@ The search box matches the username and the addresses.
   login** is set once; **Last login** and the addresses are the latest one's.
   Signing in with a short password again after a change clears **Fixed**
   (`shortLoginUpdate` in
-  [models/lib/shortPasswordLogins.js](../../../../models/lib/shortPasswordLogins.js)).
+  [models/lib/shortPasswordLogins.js](https://github.com/wekan/wekan/blob/main/models/lib/shortPasswordLogins.js)).
 - **Filters** - **Too short password** is the rows with no fixed date,
   **Fixed to long enough password** the rows with one, **All** both.
 - 25 rows a page (`PER_PAGE` in
-  [client/components/settings/passwordLengthReport.js](../../../../client/components/settings/passwordLengthReport.js)).
+  [client/components/settings/passwordLengthReport.js](https://github.com/wekan/wekan/blob/main/client/components/settings/passwordLengthReport.js)).
 
 ## How it works in WeKan
 

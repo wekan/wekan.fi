@@ -40,7 +40,7 @@ Nothing in this pane deletes or changes a row.
 ## How the numbers are calculated
 
 - **Rows per page:** 10 (`TABLE_PAGE_ROWS_PER_PAGE` in
-  [models/lib/tablePage.js](../../../../models/lib/tablePage.js)). The page is
+  [models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js)). The page is
   fetched from the server with `limit` = 10 and `skip` = (page - 1) × 10,
   sorted by `createdAt` descending.
 - **Total:** `getImpersonationReportCount(searchTerm)` counts every row that
@@ -49,12 +49,12 @@ Nothing in this pane deletes or changes a row.
   exists resolves to the last real page.
 - **REST token reasons** are kept up to 500 characters
   (`reason.slice(0, 500)` in
-  [server/models/users.js](../../../../server/models/users.js)).
+  [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)).
 
 ## How it works in WeKan
 
 The rows are the `impersonatedUsers` collection
-([models/impersonatedUsers.js](../../../../models/impersonatedUsers.js)). A row
+([models/impersonatedUsers.js](https://github.com/wekan/wekan/blob/main/models/impersonatedUsers.js)). A row
 is written when:
 
 | Reason | Written when |
@@ -64,15 +64,15 @@ is written when:
 | `restCreateToken: <reason>` | an administrator creates a login token for another user through the REST API; the reason is required and kept, up to 500 characters |
 | `exportJSON`, `exportJSONattachment`, `exportExcel`, `exportExcelCard`, `exportCardPDF`, or the export type | a board, card or attachment is exported while impersonating, with the board it was exported from |
 
-The export rows are written by [models/export.js](../../../../models/export.js),
-[models/exportExcel.js](../../../../models/exportExcel.js),
-[models/exportExcelCard.js](../../../../models/exportExcelCard.js) and
-[models/exportPDF.js](../../../../models/exportPDF.js); the other two by
-[server/models/users.js](../../../../server/models/users.js).
+The export rows are written by [models/export.js](https://github.com/wekan/wekan/blob/main/models/export.js),
+[models/exportExcel.js](https://github.com/wekan/wekan/blob/main/models/exportExcel.js),
+[models/exportExcelCard.js](https://github.com/wekan/wekan/blob/main/models/exportExcelCard.js) and
+[models/exportPDF.js](https://github.com/wekan/wekan/blob/main/models/exportPDF.js); the other two by
+[server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js).
 
 The table is the shared [table page](../../Table.md), fetched one page
 at a time from the server
-([server/publications/impersonationReport.js](../../../../server/publications/impersonationReport.js):
+([server/publications/impersonationReport.js](https://github.com/wekan/wekan/blob/main/server/publications/impersonationReport.js):
 the `impersonationReport` publication and the `getImpersonationReportCount`
 method). The publication publishes the page by hand (fetch, `added`, `ready`)
 rather than returning a live limited cursor, which would hang on FerretDB. It
@@ -88,17 +88,17 @@ user, so the names can be shown and clicked:
 | Reason | one of the reasons above |
 
 The search box applies when Enter is pressed
-([client/components/settings/adminProblems.js](../../../../client/components/settings/adminProblems.js)).
+([client/components/settings/adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js)).
 It matches, case-insensitively and literally (regex characters escaped), the
 admin, user, board and attachment ids and the reason
-([models/lib/impersonationReportQuery.js](../../../../models/lib/impersonationReportQuery.js)) -
+([models/lib/impersonationReportQuery.js](https://github.com/wekan/wekan/blob/main/models/lib/impersonationReportQuery.js)) -
 ids, not user names.
 
-Tests: [server/lib/tests/impersonationReportQuery.tests.js](../../../../server/lib/tests/impersonationReportQuery.tests.js),
-[tests/adminPageRows.test.cjs](../../../../tests/adminPageRows.test.cjs) and the
+Tests: [server/lib/tests/impersonationReportQuery.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/impersonationReportQuery.tests.js),
+[tests/adminPageRows.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminPageRows.test.cjs) and the
 browser tests
-[tests/playwright/specs/38-impersonation.e2e.js](../../../../tests/playwright/specs/38-impersonation.e2e.js)
-and [tests/playwright/specs/admin-impersonation-avatar.e2e.js](../../../../tests/playwright/specs/admin-impersonation-avatar.e2e.js).
+[tests/playwright/specs/38-impersonation.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/38-impersonation.e2e.js)
+and [tests/playwright/specs/admin-impersonation-avatar.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/admin-impersonation-avatar.e2e.js).
 
 ## Commits
 

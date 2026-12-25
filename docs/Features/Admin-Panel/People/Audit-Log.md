@@ -75,8 +75,8 @@ redacted.
 
 ## How the numbers are calculated
 
-From [server/adminAudit.js](../../../../server/adminAudit.js) and
-[models/lib/adminAudit.js](../../../../models/lib/adminAudit.js):
+From [server/adminAudit.js](https://github.com/wekan/wekan/blob/main/server/adminAudit.js) and
+[models/lib/adminAudit.js](https://github.com/wekan/wekan/blob/main/models/lib/adminAudit.js):
 
 - **Rows per page**: 50 (`PER_PAGE`), sorted by time, newest first.
 - **Page**: at least 1; **pages** is the total divided by 50, rounded up.
@@ -100,7 +100,7 @@ admin and active flags, removing a user, impersonation, unlocking), to
 organizations and teams, to login and site settings, to attachment storage,
 and backups, restores and data repairs. An administrator editing cards is a
 member editing cards and is not recorded. The list of actions is
-`AUDITED_METHODS` in [models/lib/adminAudit.js](../../../../models/lib/adminAudit.js).
+`AUDITED_METHODS` in [models/lib/adminAudit.js](https://github.com/wekan/wekan/blob/main/models/lib/adminAudit.js).
 
 The Admin Panel's switches that are saved straight from the browser - Settings
 / Appearance and Features, Announcement, Accessibility, Translation, Locked
@@ -113,7 +113,7 @@ A password or a secret is never recorded: values under a credential-named key,
 the arguments that are a password by position and a password inside a URL are
 shown as `[redacted]`.
 
-- [server/adminAudit.js](../../../../server/adminAudit.js) wraps each audited
+- [server/adminAudit.js](https://github.com/wekan/wekan/blob/main/server/adminAudit.js) wraps each audited
   Meteor method at startup (and again after the other startup hooks). The
   wrapper looks up the caller BEFORE the call, so removing one's own admin
   rights is recorded too. Only a caller whose `isAdmin` is `true` is
@@ -124,10 +124,10 @@ shown as `[redacted]`.
   `ip`, with an index on `at`.
 - The `adminAuditLogPage` method serves one page; it refuses anybody who is not
   an active site administrator (`error-notAuthorized`).
-- The pane is [client/components/settings/adminAuditLog.jade](../../../../client/components/settings/adminAuditLog.jade)
-  and [adminAuditLog.js](../../../../client/components/settings/adminAuditLog.js),
-  shown from [peopleBody.jade](../../../../client/components/settings/peopleBody.jade).
-- Pinned by [tests/adminAudit.test.cjs](../../../../tests/adminAudit.test.cjs).
+- The pane is [client/components/settings/adminAuditLog.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/adminAuditLog.jade)
+  and [adminAuditLog.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminAuditLog.js),
+  shown from [peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade).
+- Pinned by [tests/adminAudit.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminAudit.test.cjs).
 
 ## Commits
 

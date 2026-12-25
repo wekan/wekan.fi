@@ -159,7 +159,7 @@ The limits and conversions of this format, from its own code:
 
 - At most 50,000 blocks. More stops the import with an error.
   (`MAX_FOCALBOARD_BLOCKS` in
-  [models/lib/focalboardFormat.js](../../../../../../models/lib/focalboardFormat.js#L35))
+  [models/lib/focalboardFormat.js](https://github.com/wekan/wekan/blob/main/models/lib/focalboardFormat.js#L35))
 
 The numbers every import has, this one included:
 
@@ -167,62 +167,62 @@ The numbers every import has, this one included:
   ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the
   file. A record is an item of a top-level array, a line of a text file, or the
   items of all top-level arrays of an object added together
-  ([models/lib/importDeadline.js](../../../../../../models/lib/importDeadline.js),
-  [models/import.js](../../../../../../models/import.js)).
+  ([models/lib/importDeadline.js](https://github.com/wekan/wekan/blob/main/models/lib/importDeadline.js),
+  [models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js)).
 - **Many boards at once**: at most 500 files and 200 MB together
   (`MAX_MANY_FILES`, `MAX_MANY_BYTES` in
-  [models/lib/importManyFiles.js](../../../../../../models/lib/importManyFiles.js)).
+  [models/lib/importManyFiles.js](https://github.com/wekan/wekan/blob/main/models/lib/importManyFiles.js)).
 - **One board per project**: at most 200 boards from one file
   (`MAX_SPLIT_BOARDS` in
-  [models/lib/importSplit.js](../../../../../../models/lib/importSplit.js)).
+  [models/lib/importSplit.js](https://github.com/wekan/wekan/blob/main/models/lib/importSplit.js)).
 - **The loss report** counts what was not imported and the warnings, and lists
   the first 20 of them, each cut to 200 characters, then "and N more"
-  ([models/lib/importLossReport.js](../../../../../../models/lib/importLossReport.js)).
+  ([models/lib/importLossReport.js](https://github.com/wekan/wekan/blob/main/models/lib/importLossReport.js)).
 - **Every document** passes the one import and export boundary: at most 40
   levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one
   string
-  ([models/lib/importExportBoundary.js](../../../../../../models/lib/importExportBoundary.js)).
+  ([models/lib/importExportBoundary.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportBoundary.js)).
 
 ## How it works in WeKan
 
 An import is sent to the `importBoard` Meteor method in
-[models/import.js](../../../../../../models/import.js). It checks the types of
+[models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js). It checks the types of
 every argument first, refuses a caller who is not logged in (and records that
 attempt in Admin Panel → Problems), stops when Admin Panel has turned import off
-([models/lib/importExportSecurity.js](../../../../../../models/lib/importExportSecurity.js)),
+([models/lib/importExportSecurity.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportSecurity.js)),
 and asks
-[server/lib/boardCreationGuard.js](../../../../../../server/lib/boardCreationGuard.js)
+[server/lib/boardCreationGuard.js](https://github.com/wekan/wekan/blob/main/server/lib/boardCreationGuard.js)
 whether this user may create a board; an import into the current board replaces
 it only for a board admin. The import sources and their file types are described
 once, in
-[models/lib/importSources.js](../../../../../../models/lib/importSources.js).
+[models/lib/importSources.js](https://github.com/wekan/wekan/blob/main/models/lib/importSources.js).
 
 The file is read by this format's parser into one Kanboard-shaped board
 (`EXTERNAL_PARSERS` in
-[models/lib/externalParsers.js](../../../../../../models/lib/externalParsers.js)),
-which [models/kanboardCreator.js](../../../../../../models/kanboardCreator.js)
+[models/lib/externalParsers.js](https://github.com/wekan/wekan/blob/main/models/lib/externalParsers.js)),
+which [models/kanboardCreator.js](https://github.com/wekan/wekan/blob/main/models/kanboardCreator.js)
 writes as a WeKan board: the Boards, Swimlanes, Lists, Cards, Checklists,
 ChecklistItems, CardComments and Attachments collections.
 
 An export is a GET route of the REST API, the ones listed under REST API above:
 a board's export is served by
-[models/export.js](../../../../../../models/export.js)
+[models/export.js](https://github.com/wekan/wekan/blob/main/models/export.js)
 (`/api/boards/:boardId/export/<format>` for the formats of other tools) or by
 this format's own code below, and all boards at once by
 `/api/export-all-boards/<format>`
-([server/routes/exportAllBoards.js](../../../../../../server/routes/exportAllBoards.js)).
+([server/routes/exportAllBoards.js](https://github.com/wekan/wekan/blob/main/server/routes/exportAllBoards.js)).
 They stop first when Admin Panel has turned export off, need a logged-in user,
 and export only a board that user may see; a member who sees only the cards
 assigned to them gets no board-wide export
-([models/lib/exportAccess.js](../../../../../../models/lib/exportAccess.js)).
+([models/lib/exportAccess.js](https://github.com/wekan/wekan/blob/main/models/lib/exportAccess.js)).
 
 This format's own code:
-[models/lib/focalboardFormat.js](../../../../../../models/lib/focalboardFormat.js).
+[models/lib/focalboardFormat.js](https://github.com/wekan/wekan/blob/main/models/lib/focalboardFormat.js).
 
 The tests that pin it:
-[tests/externalExportRoundTrip.test.cjs](../../../../../../tests/externalExportRoundTrip.test.cjs),
-[tests/focalboard.test.cjs](../../../../../../tests/focalboard.test.cjs),
-[tests/playwright/specs/import-export-format-audit.e2e.js](../../../../../../tests/playwright/specs/import-export-format-audit.e2e.js).
+[tests/externalExportRoundTrip.test.cjs](https://github.com/wekan/wekan/blob/main/tests/externalExportRoundTrip.test.cjs),
+[tests/focalboard.test.cjs](https://github.com/wekan/wekan/blob/main/tests/focalboard.test.cjs),
+[tests/playwright/specs/import-export-format-audit.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/import-export-format-audit.e2e.js).
 
 The details of the format, what is kept and how it is tested are below.
 

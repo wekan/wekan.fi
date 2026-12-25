@@ -55,14 +55,14 @@ code as plain text.
 
 Opened-card activities and the right sidebar share the same activity template
 (`activities` and `activity` in
-[client/components/activities/activities.jade](../../../../client/components/activities/activities.jade),
+[client/components/activities/activities.jade](https://github.com/wekan/wekan/blob/main/client/components/activities/activities.jade),
 included with `mode="card"`, `mode="board"` and the linked-card and
 linked-board modes). Activity titles, checklist text, labels, custom-field
 values, comment excerpts, source names and attachment names use the existing
 Markdown/emoji viewer: `activityValue()` in
-[client/components/activities/activities.js](../../../../client/components/activities/activities.js)
+[client/components/activities/activities.js](https://github.com/wekan/wekan/blob/main/client/components/activities/activities.js)
 returns `titleViewerHtml()` from
-[client/lib/titleViewer.js](../../../../client/lib/titleViewer.js). HTML allowed
+[client/lib/titleViewer.js](https://github.com/wekan/wekan/blob/main/client/lib/titleViewer.js). HTML allowed
 by the existing sanitizer is rendered with the same restrictions as other viewer
 fields. No new HTML tags or URL schemes are permitted.
 
@@ -81,13 +81,13 @@ rich title contains its own link, activity navigation is shown beside it to
 avoid nested anchors (`linkedActivityValue()`).
 
 **Tests.** Focused activity-link, viewer, source-URL and Jade compilation checks
-pass: [tests/activityViewer.test.cjs](../../../../tests/activityViewer.test.cjs)
+pass: [tests/activityViewer.test.cjs](https://github.com/wekan/wekan/blob/main/tests/activityViewer.test.cjs)
 (both feeds use the shared viewer, rich links keep allowed HTML without nested
 anchors, malformed script end tags are removed by the real sanitizer, message
 values are substituted with the real formatter) and
-[tests/activityCardLink.test.cjs](../../../../tests/activityCardLink.test.cjs).
+[tests/activityCardLink.test.cjs](https://github.com/wekan/wekan/blob/main/tests/activityCardLink.test.cjs).
 Browser regressions in
-[tests/playwright/specs/activity-viewer.e2e.js](../../../../tests/playwright/specs/activity-viewer.e2e.js)
+[tests/playwright/specs/activity-viewer.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/activity-viewer.e2e.js)
 cover both feeds, permitted HTML, unsafe event attributes and all three display
 modes. They were syntax-checked when this page was written; live execution was
 pending.

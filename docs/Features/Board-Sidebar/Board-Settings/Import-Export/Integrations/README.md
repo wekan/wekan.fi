@@ -93,10 +93,10 @@ own page.
 ## How it works in WeKan
 
 Each integration is described on its own page above. Webhooks are the
-`Integrations` collection ([models/integrations.js](../../../../../../models/integrations.js));
+`Integrations` collection ([models/integrations.js](https://github.com/wekan/wekan/blob/main/models/integrations.js));
 imports and exports are listed in
-[models/lib/importSources.js](../../../../../../models/lib/importSources.js)
-and [client/components/boards/exportScope.js](../../../../../../client/components/boards/exportScope.js).
+[models/lib/importSources.js](https://github.com/wekan/wekan/blob/main/models/lib/importSources.js)
+and [client/components/boards/exportScope.js](https://github.com/wekan/wekan/blob/main/client/components/boards/exportScope.js).
 
 ## Commits
 

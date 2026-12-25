@@ -114,27 +114,27 @@ and form-encoded coordinates are turned into numbers.
 ## How it works in WeKan
 
 - The card's `locations` array of `{ _id, name, address, latitude?,
-  longitude? }` in [models/cards.js](../../../../models/cards.js), with
+  longitude? }` in [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js), with
   `getLocations`, `addLocation`, `updateLocation` and `removeLocation`. The
   legacy flat `locationName` / `locationAddress` / `locationLatitude` /
   `locationLongitude` fields (a Trello import) are shown as one entry and moved
   into `locations` on the first change (`_migrateLegacyLocation`).
 - The section and the `cardLocationsPopup` are in
-  [client/components/cards/cardDetails.jade](../../../../client/components/cards/cardDetails.jade);
+  [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade);
   `parseMapLink` and the popup's events are in
-  [cardDetails.js](../../../../client/components/cards/cardDetails.js).
-- [models/lib/mapLink.js](../../../../models/lib/mapLink.js) - `mapLinkFor` and
+  [cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js).
+- [models/lib/mapLink.js](https://github.com/wekan/wekan/blob/main/models/lib/mapLink.js) - `mapLinkFor` and
   the `GCJ` datum conversions; the chooser is `mapProviderSelect` in
-  [client/components/main/mapProvider.jade](../../../../client/components/main/mapProvider.jade),
+  [client/components/main/mapProvider.jade](https://github.com/wekan/wekan/blob/main/client/components/main/mapProvider.jade),
   saved by the `setMapProvider` method in
-  [server/models/users.js](../../../../server/models/users.js) to
+  [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js) to
   `profile.mapProvider`, which accepts only the eleven providers.
 - REST: the `locations` branch of the card edit endpoint in
-  [server/models/cards.js](../../../../server/models/cards.js); the client
-  command is `setcardlocations` in [api.py](../../../../api.py).
-- Tests: [tests/cardLocationRemoval.test.cjs](../../../../tests/cardLocationRemoval.test.cjs),
-  [tests/trelloImport.maplink.test.js](../../../../tests/trelloImport.maplink.test.js)
-  and [tests/tablePageMapPopup.test.cjs](../../../../tests/tablePageMapPopup.test.cjs).
+  [server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js); the client
+  command is `setcardlocations` in [api.py](https://github.com/wekan/wekan/blob/main/api.py).
+- Tests: [tests/cardLocationRemoval.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardLocationRemoval.test.cjs),
+  [tests/trelloImport.maplink.test.js](https://github.com/wekan/wekan/blob/main/tests/trelloImport.maplink.test.js)
+  and [tests/tablePageMapPopup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tablePageMapPopup.test.cjs).
 
 ## Related
 

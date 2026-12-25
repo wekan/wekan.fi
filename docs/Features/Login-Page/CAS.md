@@ -49,20 +49,20 @@ the popup, and a redirect login could not finish at all).
 ## How the numbers are calculated
 
 CAS has no numbers that it computes. Its fixed values, set in
-[server/authentication.js](../../../server/authentication.js)
+[server/authentication.js](https://github.com/wekan/wekan/blob/main/server/authentication.js)
 `reconfigureCas()`, are CAS protocol version `3.0` and, for the popup style, a
 810 × 610 pixel window.
 
 ## How it works in WeKan
 
-- WeKan clientside code: [client/components/main/layouts.js](../../../client/components/main/layouts.js)
+- WeKan clientside code: [client/components/main/layouts.js](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.js)
   calls `Meteor.loginWithCas()` when the chosen method is `cas`, and
-  [packages/wekan-accounts-cas/cas_client.js](../../../packages/wekan-accounts-cas/cas_client.js)
+  [packages/wekan-accounts-cas/cas_client.js](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-cas/cas_client.js)
   sends the browser to the CAS login URL.
-- WeKan serverside code: [server/authentication.js](../../../server/authentication.js)
+- WeKan serverside code: [server/authentication.js](https://github.com/wekan/wekan/blob/main/server/authentication.js)
   `reconfigureCas()` writes the `cas` service configuration from the settings
   (re-run when they change in the Admin Panel), and
-  [packages/wekan-accounts-cas/cas_server.js](../../../packages/wekan-accounts-cas/cas_server.js)
+  [packages/wekan-accounts-cas/cas_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-cas/cas_server.js)
   validates the ticket and creates or finds the user.
 - Only the browser that started a login may finish it: the server sets a
   `wekan_cas_state` cookie, and a callback whose cookie does not match the
@@ -71,15 +71,15 @@ CAS has no numbers that it computes. Its fixed values, set in
 - An existing non-CAS account with the same username is not taken over unless
   `CAS_MERGE_EXISTING_USERS=true` (`cas.account-conflict`); an
   `allowedLdapGroups` value in `cas` of `METEOR_SETTINGS` limits CAS logins to members of those groups
-  ([packages/wekan-accounts-cas/groupPolicy.js](../../../packages/wekan-accounts-cas/groupPolicy.js),
+  ([packages/wekan-accounts-cas/groupPolicy.js](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-cas/groupPolicy.js),
   `cas.group-denied`).
 - The original CAS settings came in with
   [the CAS settings commit](https://github.com/wekan/wekan/commit/214c86cc22f4c721a79ec0a4a4f3bbd90d673f93).
-- Tests: [tests/casStateBinding.test.cjs](../../../tests/casStateBinding.test.cjs),
-  [tests/casGroupBoundary.test.cjs](../../../tests/casGroupBoundary.test.cjs),
-  [tests/casFirstLogin.test.cjs](../../../tests/casFirstLogin.test.cjs),
-  [tests/casUrlParsing.test.cjs](../../../tests/casUrlParsing.test.cjs),
-  [tests/oauth2LoginStyle.test.cjs](../../../tests/oauth2LoginStyle.test.cjs).
+- Tests: [tests/casStateBinding.test.cjs](https://github.com/wekan/wekan/blob/main/tests/casStateBinding.test.cjs),
+  [tests/casGroupBoundary.test.cjs](https://github.com/wekan/wekan/blob/main/tests/casGroupBoundary.test.cjs),
+  [tests/casFirstLogin.test.cjs](https://github.com/wekan/wekan/blob/main/tests/casFirstLogin.test.cjs),
+  [tests/casUrlParsing.test.cjs](https://github.com/wekan/wekan/blob/main/tests/casUrlParsing.test.cjs),
+  [tests/oauth2LoginStyle.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauth2LoginStyle.test.cjs).
 
 ## Integration tests
 

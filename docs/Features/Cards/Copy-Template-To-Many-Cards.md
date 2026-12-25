@@ -73,21 +73,21 @@ copying entries to them (`cardMenuWrites`), and they are not a **Worker**.
 ## How it works in WeKan
 
 - **Client**: `Template.copyManyCardsPopup` in
-  [client/components/cards/cardDetails.js](../../../client/components/cards/cardDetails.js)
+  [client/components/cards/cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js)
   parses the text with `JSON.parse`, then for each object calls `copyCard` and
   `card.move()` one after another.
 - **Server**: the `copyCard` method in
-  [server/models/cards.js](../../../server/models/cards.js) - the same checks as
+  [server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js) - the same checks as
   [Copy Card](Copy-Card.md); `cardWithCopyOverrides` in
-  [models/lib/cardCopyOverrides.js](../../../models/lib/cardCopyOverrides.js)
+  [models/lib/cardCopyOverrides.js](https://github.com/wekan/wekan/blob/main/models/lib/cardCopyOverrides.js)
   allows only `title` and `description`. The copy itself is `copy()` in
-  [models/cards.js](../../../models/cards.js): attachments, checklists, comments
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js): attachments, checklists, comments
   and subtasks are copied too.
-- **Tests**: [tests/cardCopyOverrides.test.cjs](../../../tests/cardCopyOverrides.test.cjs),
-  [tests/authBleedCopyMethods.test.cjs](../../../tests/authBleedCopyMethods.test.cjs),
-  [tests/sharedFormTemplates.test.cjs](../../../tests/sharedFormTemplates.test.cjs)
+- **Tests**: [tests/cardCopyOverrides.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardCopyOverrides.test.cjs),
+  [tests/authBleedCopyMethods.test.cjs](https://github.com/wekan/wekan/blob/main/tests/authBleedCopyMethods.test.cjs),
+  [tests/sharedFormTemplates.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sharedFormTemplates.test.cjs)
   (the shared destination picker) and
-  [tests/cardActionsOrder.test.cjs](../../../tests/cardActionsOrder.test.cjs)
+  [tests/cardActionsOrder.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardActionsOrder.test.cjs)
   (its place in the menu).
 
 ## Commits

@@ -162,47 +162,47 @@ member's "leave my name out" does.
 The numbers every outgoing webhook has:
 
 - **Timeout**: one request may take 30 seconds (`totalTimeoutMs: 30000` in
-  [server/notifications/outgoing.js](../../../../../server/notifications/outgoing.js)).
+  [server/notifications/outgoing.js](https://github.com/wekan/wekan/blob/main/server/notifications/outgoing.js)).
   A 2xx answer is success.
 - **At once or queued**: a webhook with the built-in delivery settings is
   POSTed at once. One whose delivery groups or schedules its notifications
   goes through the durable queue
-  ([server/lib/webhookOutbox.js](../../../../../server/lib/webhookOutbox.js)),
+  ([server/lib/webhookOutbox.js](https://github.com/wekan/wekan/blob/main/server/lib/webhookOutbox.js)),
   scanned every 5 seconds: at most 100 jobs a pass, a body of at most 1 MB,
   and a failed job is tried again after `min(60 minutes, 30 seconds x
   2^(attempts - 1))` - 30 s, 1 min, 2 min, 4 min ... - up to 10 attempts.
 - **Internal destinations**: Admin Panel can list at most 50 hosts on WeKan's
   own network that webhooks may reach
-  ([models/lib/internalWebhookHosts.js](../../../../../models/lib/internalWebhookHosts.js)).
+  ([models/lib/internalWebhookHosts.js](https://github.com/wekan/wekan/blob/main/models/lib/internalWebhookHosts.js)).
 
 ## How it works in WeKan
 
 The body is built by `buildWebhookBody` in
-[models/lib/webhookPayload.js](../../../../../models/lib/webhookPayload.js), whose
+[models/lib/webhookPayload.js](https://github.com/wekan/wekan/blob/main/models/lib/webhookPayload.js), whose
 groups are `WEBHOOK_PAYLOAD_GROUPS`; the member's choice to leave their name
 out is `hideIdentityFields`, and the delivery settings are resolved by
-[models/lib/notificationDelivery.js](../../../../../models/lib/notificationDelivery.js).
+[models/lib/notificationDelivery.js](https://github.com/wekan/wekan/blob/main/models/lib/notificationDelivery.js).
 Pinned by
-[tests/webhookPayloadSettings.test.cjs](../../../../../tests/webhookPayloadSettings.test.cjs),
+[tests/webhookPayloadSettings.test.cjs](https://github.com/wekan/wekan/blob/main/tests/webhookPayloadSettings.test.cjs),
 which also checks that this page names every property and setting.
 
 A webhook is a document of the `Integrations` collection
-([models/integrations.js](../../../../../models/integrations.js)): the board it
+([models/integrations.js](https://github.com/wekan/wekan/blob/main/models/integrations.js)): the board it
 belongs to (`_global` for Admin Panel → Settings → Global Webhooks), its type
 (Outgoing Webhooks, or Two-Way Webhooks whose answer can change the board), its
 name, URL, optional token and the activities it sends. Only a board admin or a
 site admin may add, change or remove one, and it cannot be moved to another
-board ([server/permissions/integrations.js](../../../../../server/permissions/integrations.js)).
+board ([server/permissions/integrations.js](https://github.com/wekan/wekan/blob/main/server/permissions/integrations.js)).
 When a board activity happens,
-[server/notifications/outgoing.js](../../../../../server/notifications/outgoing.js)
-builds the JSON body ([models/lib/webhookPayload.js](../../../../../models/lib/webhookPayload.js),
+[server/notifications/outgoing.js](https://github.com/wekan/wekan/blob/main/server/notifications/outgoing.js)
+builds the JSON body ([models/lib/webhookPayload.js](https://github.com/wekan/wekan/blob/main/models/lib/webhookPayload.js),
 described in [Webhook data](Webhook-data.md))
 and POSTs it through the outgoing request guard
-([server/lib/ssrfGuard.js](../../../../../server/lib/ssrfGuard.js)), which
+([server/lib/ssrfGuard.js](https://github.com/wekan/wekan/blob/main/server/lib/ssrfGuard.js)), which
 refuses private, loopback and link-local addresses unless Admin Panel lists
 them, and trusts `WEBHOOK_TLS_CA_CERT` for TLS. The webhooks are set in
 `outgoingWebhooksPopup` in
-[client/components/sidebar/sidebar.jade](../../../../../client/components/sidebar/sidebar.jade).
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade).
 
 The events and their bodies, one example each:
 

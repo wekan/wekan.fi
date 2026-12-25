@@ -8,7 +8,7 @@ are Compose files in [coollabsio/coolify](https://github.com/coollabsio/coolify)
 ## The template
 
 [`templates/compose/wekan.yaml`](templates/compose/wekan.yaml) is the file to add, and
-[meta/icons/wekan-150.svg](../../../../../../meta/icons/wekan-150.svg) is copied to
+[meta/icons/wekan-150.svg](https://github.com/wekan/wekan/blob/main/meta/icons/wekan-150.svg) is copied to
 `public/svgs/wekan.svg`.
 
 - The comment header is what Coolify's generator reads: `documentation`, `slogan`,

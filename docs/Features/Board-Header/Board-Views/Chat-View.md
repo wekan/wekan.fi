@@ -84,13 +84,13 @@ Drops that mean nothing, such as a card onto a swimlane, are refused.
 ## How the numbers are calculated
 
 - **Pane widths** (`cleanChatLayout`, `resizePane` in
-  [models/lib/chatView.js](../../../../models/lib/chatView.js)): Channels starts
+  [models/lib/chatView.js](https://github.com/wekan/wekan/blob/main/models/lib/chatView.js)): Channels starts
   at 280 px and Chat at 380 px; the Card pane takes the rest. A width is rounded
   to a whole pixel and kept between 160 and 1200 px (`MIN_WIDTH`, `MAX_WIDTH`).
   Dragging a border by *dx* pixels widens Channels by *dx* and Chat by *-dx*
   (the other way round in right-to-left). One arrow key press is 16 px.
 - **Message count** of a card = the number of its comments
-  (`commentTotals` in [server/chatView.js](../../../../server/chatView.js)).
+  (`commentTotals` in [server/chatView.js](https://github.com/wekan/wekan/blob/main/server/chatView.js)).
 - **Unread** = the comments by **other** people written after you last opened
   that card; all of them when you have never opened it (your
   `profile.cardLastViews`). A list's, swimlane's, board's and workspace's
@@ -125,9 +125,9 @@ Drops that mean nothing, such as a card onto a swimlane, are refused.
   writing a comment on the card, so the comment permissions apply.
 - **Saving the layout**: `setChatViewLayout` stores only the known keys, cleaned
   by `cleanChatLayout`, on `profile.chatViewLayout`.
-- **Tests**: [tests/chatView.test.cjs](../../../../tests/chatView.test.cjs) and
+- **Tests**: [tests/chatView.test.cjs](https://github.com/wekan/wekan/blob/main/tests/chatView.test.cjs) and
   the browser spec
-  [tests/playwright/specs/email-chat-views.e2e.js](../../../../tests/playwright/specs/email-chat-views.e2e.js).
+  [tests/playwright/specs/email-chat-views.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/email-chat-views.e2e.js).
 
 ## Commits
 

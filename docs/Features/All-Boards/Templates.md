@@ -132,7 +132,7 @@ user's "shared template boards" is every card of type `cardType-linkedBoard`
 that is not archived, in the Board Templates swimlane of that user's Templates
 board (`profile.templatesBoardId`, `profile.boardTemplatesSwimlaneId`), sorted
 by `sort` (`adminSharedTemplates` in
-[server/models/users.js](../../../server/models/users.js)). A user with zero
+[server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)). A user with zero
 such cards is left out. The count beside **Templates** in the All Boards left
 menu is explained in [All Boards](README.md#how-the-numbers-are-calculated).
 
@@ -166,24 +166,24 @@ An admin-only Meteor method, `adminSharedTemplates`, returns one row per
 qualifying user with their `orgs`, `teams`, email `domains` and the list of their
 shared template boards (resolved from the linked-board cards in the Board
 Templates swimlane). The grouping by scope is done client-side
-([client/components/settings/peopleBody.js](../../../client/components/settings/peopleBody.js)),
+([client/components/settings/peopleBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.js)),
 so toggling the scope checkboxes re-groups the same data without re-querying.
 
 The method requires the caller to be an administrator
 (`Meteor.Error('not-authorized')` otherwise).
 
 Covered by the e2e suite
-[`tests/playwright/specs/26-shared-templates.e2e.js`](../../../tests/playwright/specs/26-shared-templates.e2e.js).
+[`tests/playwright/specs/26-shared-templates.e2e.js`](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/26-shared-templates.e2e.js).
 
 ### Save as Template
 
-`saveBoardAsTemplate` ([server/publications/boards.js](../../../server/publications/boards.js))
+`saveBoardAsTemplate` ([server/publications/boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js))
 refuses a caller who is not an admin of the board (`not-authorized`) and a
 board that already is a template (`already-a-template`). It copies the board
 with `type: 'template-board'`, makes the copy `private`, and adds a linked-board
 card for it to the Board Templates swimlane. The menu entry is
 `js-save-board-as-template` in
-[client/components/sidebar/sidebar.jade](../../../client/components/sidebar/sidebar.jade).
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade).
 
 ### If you get "Board not Found" after archieving Template Board
 

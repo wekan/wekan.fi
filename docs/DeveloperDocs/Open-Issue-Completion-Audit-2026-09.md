@@ -20,9 +20,9 @@ branch; no GitHub issues were edited by this audit.
 
 The visibility popup reads administrator-provided private/public descriptions and falls back to translated defaults when blank.
 
-Source: [`imports/i18n/lib/visibilityDesc.js`](../../imports/i18n/lib/visibilityDesc.js), [`client/components/boards/boardHeader.js`](../../client/components/boards/boardHeader.js), [`client/components/settings/settingBody.js`](../../client/components/settings/settingBody.js).
+Source: [`imports/i18n/lib/visibilityDesc.js`](https://github.com/wekan/wekan/blob/main/imports/i18n/lib/visibilityDesc.js), [`client/components/boards/boardHeader.js`](https://github.com/wekan/wekan/blob/main/client/components/boards/boardHeader.js), [`client/components/settings/settingBody.js`](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.js).
 
-Regression suites: [`visibilityDesc`](../../tests/visibilityDesc.test.cjs).
+Regression suites: [`visibilityDesc`](https://github.com/wekan/wekan/blob/main/tests/visibilityDesc.test.cjs).
 
 The first listed regression suite entered the repository in [5323fdbce](https://github.com/wekan/wekan/commit/5323fdbce); the present source was rechecked, rather than assuming that old coverage still proves the current behavior.
 
@@ -30,9 +30,9 @@ The first listed regression suite entered the repository in [5323fdbce](https://
 
 Board card-field ordering is stored on the board and applied by the card-detail renderer, including partial and older saved orders.
 
-Source: [`models/lib/cardFieldOrder.js`](../../models/lib/cardFieldOrder.js), [`client/components/cards/cardDetails.js`](../../client/components/cards/cardDetails.js).
+Source: [`models/lib/cardFieldOrder.js`](https://github.com/wekan/wekan/blob/main/models/lib/cardFieldOrder.js), [`client/components/cards/cardDetails.js`](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js).
 
-Regression suites: [`cardFieldOrder`](../../tests/cardFieldOrder.test.cjs), [`cardFieldOrderLayout`](../../tests/cardFieldOrderLayout.test.cjs), [`cardFieldOrderDefaultIsPreFeatureOrder`](../../tests/cardFieldOrderDefaultIsPreFeatureOrder.test.cjs).
+Regression suites: [`cardFieldOrder`](https://github.com/wekan/wekan/blob/main/tests/cardFieldOrder.test.cjs), [`cardFieldOrderLayout`](https://github.com/wekan/wekan/blob/main/tests/cardFieldOrderLayout.test.cjs), [`cardFieldOrderDefaultIsPreFeatureOrder`](https://github.com/wekan/wekan/blob/main/tests/cardFieldOrderDefaultIsPreFeatureOrder.test.cjs).
 
 The first listed regression suite entered the repository in [131514d61](https://github.com/wekan/wekan/commit/131514d61); the present source was rechecked, rather than assuming that old coverage still proves the current behavior.
 
@@ -40,9 +40,9 @@ The first listed regression suite entered the repository in [131514d61](https://
 
 The parent fetches all subtasks, marks archived ones completed and offers a Hide completed switch.
 
-Source: [`models/cards.js`](../../models/cards.js), [`client/components/cards/subtasks.js`](../../client/components/cards/subtasks.js), [`client/components/cards/subtasks.jade`](../../client/components/cards/subtasks.jade).
+Source: [`models/cards.js`](https://github.com/wekan/wekan/blob/main/models/cards.js), [`client/components/cards/subtasks.js`](https://github.com/wekan/wekan/blob/main/client/components/cards/subtasks.js), [`client/components/cards/subtasks.jade`](https://github.com/wekan/wekan/blob/main/client/components/cards/subtasks.jade).
 
-Regression suites: [`subtaskArchivedVisibility3409`](../../tests/subtaskArchivedVisibility3409.test.cjs).
+Regression suites: [`subtaskArchivedVisibility3409`](https://github.com/wekan/wekan/blob/main/tests/subtaskArchivedVisibility3409.test.cjs).
 
 The first listed regression suite entered the repository in [4de77a4a5](https://github.com/wekan/wekan/commit/4de77a4a5); the present source was rechecked, rather than assuming that old coverage still proves the current behavior.
 
@@ -50,9 +50,9 @@ The first listed regression suite entered the repository in [4de77a4a5](https://
 
 The cover helper resolves the linked source card before reading its cover ID; missing or inaccessible source cards produce no cover.
 
-Source: [`models/lib/linkedCardCover.js`](../../models/lib/linkedCardCover.js), [`models/cards.js`](../../models/cards.js).
+Source: [`models/lib/linkedCardCover.js`](https://github.com/wekan/wekan/blob/main/models/lib/linkedCardCover.js), [`models/cards.js`](https://github.com/wekan/wekan/blob/main/models/cards.js).
 
-Regression suites: [`linkedCardCover`](../../tests/linkedCardCover.test.cjs).
+Regression suites: [`linkedCardCover`](https://github.com/wekan/wekan/blob/main/tests/linkedCardCover.test.cjs).
 
 The first listed regression suite entered the repository in [9ef7f4a07](https://github.com/wekan/wekan/commit/9ef7f4a07); the present source was rechecked, rather than assuming that old coverage still proves the current behavior.
 
@@ -60,9 +60,9 @@ The first listed regression suite entered the repository in [9ef7f4a07](https://
 
 The conversion calls addSubtaskCard and records linkedCardId on the original checklist item, retaining the link instead of deleting the item.
 
-Source: [`client/components/cards/checklists.js`](../../client/components/cards/checklists.js), [`models/checklistItems.js`](../../models/checklistItems.js), [`server/models/cards.js`](../../server/models/cards.js).
+Source: [`client/components/cards/checklists.js`](https://github.com/wekan/wekan/blob/main/client/components/cards/checklists.js), [`models/checklistItems.js`](https://github.com/wekan/wekan/blob/main/models/checklistItems.js), [`server/models/cards.js`](https://github.com/wekan/wekan/blob/main/server/models/cards.js).
 
-Regression suites: [`checklistItemToSubtask`](../../tests/checklistItemToSubtask.test.cjs).
+Regression suites: [`checklistItemToSubtask`](https://github.com/wekan/wekan/blob/main/tests/checklistItemToSubtask.test.cjs).
 
 The first listed regression suite entered the repository in [0a9277ce0](https://github.com/wekan/wekan/commit/0a9277ce0); the present source was rechecked, rather than assuming that old coverage still proves the current behavior.
 
@@ -70,9 +70,9 @@ The first listed regression suite entered the repository in [0a9277ce0](https://
 
 Comment drafts save during input and flush when the form is destroyed; successful submission clears the draft. Description draft saving and clearing are also present. These are local drafts, not collaborative editing.
 
-Source: [`client/components/activities/comments.js`](../../client/components/activities/comments.js), [`client/components/cards/cardDetails.js`](../../client/components/cards/cardDetails.js), [`client/lib/unsavedEdits.js`](../../client/lib/unsavedEdits.js).
+Source: [`client/components/activities/comments.js`](https://github.com/wekan/wekan/blob/main/client/components/activities/comments.js), [`client/components/cards/cardDetails.js`](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js), [`client/lib/unsavedEdits.js`](https://github.com/wekan/wekan/blob/main/client/lib/unsavedEdits.js).
 
-Regression suites: [`commentDraft`](../../tests/commentDraft.test.cjs), [`cardDescriptionDraft`](../../tests/cardDescriptionDraft.test.cjs).
+Regression suites: [`commentDraft`](https://github.com/wekan/wekan/blob/main/tests/commentDraft.test.cjs), [`cardDescriptionDraft`](https://github.com/wekan/wekan/blob/main/tests/cardDescriptionDraft.test.cjs).
 
 The first listed regression suite entered the repository in [794346e39](https://github.com/wekan/wekan/commit/794346e39); the present source was rechecked, rather than assuming that old coverage still proves the current behavior.
 
@@ -80,9 +80,9 @@ The first listed regression suite entered the repository in [794346e39](https://
 
 The subtask badge displays completed/total counts. Archived subtasks count toward both completion and the unchanged total, addressing the follow-up comment.
 
-Source: [`client/components/cards/minicard.jade`](../../client/components/cards/minicard.jade), [`models/cards.js`](../../models/cards.js).
+Source: [`client/components/cards/minicard.jade`](https://github.com/wekan/wekan/blob/main/client/components/cards/minicard.jade), [`models/cards.js`](https://github.com/wekan/wekan/blob/main/models/cards.js).
 
-Regression suites: [`subtaskCompletionCounter4050`](../../tests/subtaskCompletionCounter4050.test.cjs).
+Regression suites: [`subtaskCompletionCounter4050`](https://github.com/wekan/wekan/blob/main/tests/subtaskCompletionCounter4050.test.cjs).
 
 The first listed regression suite entered the repository in [2bc82f9ff](https://github.com/wekan/wekan/commit/2bc82f9ff); the present source was rechecked, rather than assuming that old coverage still proves the current behavior.
 
@@ -90,9 +90,9 @@ The first listed regression suite entered the repository in [2bc82f9ff](https://
 
 Clicking an archived minicard opens the shared full card-details popup, with Restore available. The implementation uses the existing popup rather than a separate right-to-left panel.
 
-Source: [`client/components/sidebar/sidebarArchives.js`](../../client/components/sidebar/sidebarArchives.js), [`client/components/cards/cardDetails.jade`](../../client/components/cards/cardDetails.jade).
+Source: [`client/components/sidebar/sidebarArchives.js`](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarArchives.js), [`client/components/cards/cardDetails.jade`](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade).
 
-Regression suites: [`archiveSidebarFullCardDetails`](../../tests/archiveSidebarFullCardDetails.test.cjs).
+Regression suites: [`archiveSidebarFullCardDetails`](https://github.com/wekan/wekan/blob/main/tests/archiveSidebarFullCardDetails.test.cjs).
 
 The first listed regression suite entered the repository in [5c77c86bb](https://github.com/wekan/wekan/commit/5c77c86bb); the present source was rechecked, rather than assuming that old coverage still proves the current behavior.
 
@@ -100,9 +100,9 @@ The first listed regression suite entered the repository in [5c77c86bb](https://
 
 Rules can be enabled/disabled without deleting their triggers/actions. The follow-up request for editing is covered by rules.updateRule and its existing UI. Both mutations require board-admin access.
 
-Source: [`models/rules.js`](../../models/rules.js), [`server/rulesButton.js`](../../server/rulesButton.js), [`client/components/rules/rulesList.js`](../../client/components/rules/rulesList.js).
+Source: [`models/rules.js`](https://github.com/wekan/wekan/blob/main/models/rules.js), [`server/rulesButton.js`](https://github.com/wekan/wekan/blob/main/server/rulesButton.js), [`client/components/rules/rulesList.js`](https://github.com/wekan/wekan/blob/main/client/components/rules/rulesList.js).
 
-Regression suites: [`ruleEnabledToggle`](../../tests/ruleEnabledToggle.test.cjs), [`ruleUpdateInPlace`](../../tests/ruleUpdateInPlace.test.cjs).
+Regression suites: [`ruleEnabledToggle`](https://github.com/wekan/wekan/blob/main/tests/ruleEnabledToggle.test.cjs), [`ruleUpdateInPlace`](https://github.com/wekan/wekan/blob/main/tests/ruleUpdateInPlace.test.cjs).
 
 The first listed regression suite entered the repository in [952679f9c](https://github.com/wekan/wekan/commit/952679f9c); the present source was rechecked, rather than assuming that old coverage still proves the current behavior.
 
@@ -110,9 +110,9 @@ The first listed regression suite entered the repository in [952679f9c](https://
 
 The standalone accounts package provides login, assertion-consumer routes and credential handling, with environment/Admin Panel configuration and a login button. Provider-specific organization mapping is not claimed.
 
-Source: [`packages/wekan-accounts-saml/saml_server.js`](../../packages/wekan-accounts-saml/saml_server.js), [`packages/wekan-accounts-saml/saml_client.js`](../../packages/wekan-accounts-saml/saml_client.js), [`server/saml.js`](../../server/saml.js).
+Source: [`packages/wekan-accounts-saml/saml_server.js`](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-saml/saml_server.js), [`packages/wekan-accounts-saml/saml_client.js`](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-saml/saml_client.js), [`server/saml.js`](https://github.com/wekan/wekan/blob/main/server/saml.js).
 
-Regression suites: [`samlLogin`](../../tests/samlLogin.test.cjs), [`samlRoutes`](../../tests/samlRoutes.test.cjs), [`samlConfig`](../../tests/samlConfig.test.cjs).
+Regression suites: [`samlLogin`](https://github.com/wekan/wekan/blob/main/tests/samlLogin.test.cjs), [`samlRoutes`](https://github.com/wekan/wekan/blob/main/tests/samlRoutes.test.cjs), [`samlConfig`](https://github.com/wekan/wekan/blob/main/tests/samlConfig.test.cjs).
 
 The first listed regression suite entered the repository in [84c714001](https://github.com/wekan/wekan/commit/84c714001); the present source was rechecked, rather than assuming that old coverage still proves the current behavior.
 

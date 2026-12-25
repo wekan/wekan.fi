@@ -60,12 +60,12 @@ themselves are not affected.
 
 ## How the numbers are calculated
 
-All in [models/lib/ruleSuggestions.js](../../../models/lib/ruleSuggestions.js):
+All in [models/lib/ruleSuggestions.js](https://github.com/wekan/wekan/blob/main/models/lib/ruleSuggestions.js):
 
 - **30 days** (`DAYS`): only activities with `createdAt` in the last
   30 × 24 × 60 × 60 × 1000 ms are read, newest first, at most 20,000
   (`MAX_ACTIVITIES` in
-  [server/methods/ruleSuggestions.js](../../../server/methods/ruleSuggestions.js)).
+  [server/methods/ruleSuggestions.js](https://github.com/wekan/wekan/blob/main/server/methods/ruleSuggestions.js)).
 - **Two minutes** (`WINDOW_MS` = 2 × 60 × 1000 ms): the activities are grouped
   by card and person and sorted by time; every trigger activity is paired with
   each later allowed action of the same card and person no more than two
@@ -91,12 +91,12 @@ All in [models/lib/ruleSuggestions.js](../../../models/lib/ruleSuggestions.js):
   `profile.dismissedRuleSuggestions.<boardId>`.
 - **Create rule** goes through `rules.createRule`, unchanged.
 - Drawn by `ruleSuggestions` in
-  [client/components/rules/ruleSuggestions.jade](../../../client/components/rules/ruleSuggestions.jade),
+  [client/components/rules/ruleSuggestions.jade](https://github.com/wekan/wekan/blob/main/client/components/rules/ruleSuggestions.jade),
   placed by `rulesMain` in
-  [client/components/rules/rulesMain.jade](../../../client/components/rules/rulesMain.jade)
+  [client/components/rules/rulesMain.jade](https://github.com/wekan/wekan/blob/main/client/components/rules/rulesMain.jade)
   above `rulesList`, so it shows only in the list view.
-- Tests: [tests/ruleSuggestions.test.cjs](../../../tests/ruleSuggestions.test.cjs)
-  and [tests/rulesWorkflowViewToggle.test.cjs](../../../tests/rulesWorkflowViewToggle.test.cjs).
+- Tests: [tests/ruleSuggestions.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ruleSuggestions.test.cjs)
+  and [tests/rulesWorkflowViewToggle.test.cjs](https://github.com/wekan/wekan/blob/main/tests/rulesWorkflowViewToggle.test.cjs).
 
 ## Commits
 

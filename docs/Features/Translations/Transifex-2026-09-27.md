@@ -13,7 +13,7 @@ Some fallbacks may result from local merge rejection, not Transifex itself.
 ## Completed repair
 
 487 locale/key pairs in 57 locales are corrected. The
-[exact correction inventory](../../../releases/translations/transifex-review-2026-09-27.json)
+[exact correction inventory](https://github.com/wekan/wekan/blob/main/releases/translations/transifex-review-2026-09-27.json)
 contains 488 fingerprints: the Tamazight SMTP port label has two rejected
 spellings. The normal pull repair ledger contains the same records, so another
 download of an exact bad value is repaired without replacing a newer value.

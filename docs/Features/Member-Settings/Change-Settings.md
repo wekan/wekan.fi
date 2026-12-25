@@ -93,15 +93,15 @@ stay. If you use the keyboard to move through WeKan, leave it on.
 - **Show cards count if list contains more than** (`profile.showCardsCountAt`):
   a whole number, at least -1. **Save** parses the field with `parseInt`; an
   empty, non-numeric or smaller value is saved as -1
-  ([client/components/users/userHeader.js](../../../client/components/users/userHeader.js)).
+  ([client/components/users/userHeader.js](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.js)).
   A list header shows its count when the number is 0 or more and the list's
   card count is **greater than or equal to** it (`showCardsCountForList()` in
-  [client/components/lists/listHeader.js](../../../client/components/lists/listHeader.js)) -
+  [client/components/lists/listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js)) -
   so despite the label, a list with exactly that many cards shows it too. -1,
   or never saving a number, shows no count.
 - **Drag handles default:** a member who never chose gets handles on a touch
   screen and none with a mouse (`resolveShowDragHandles()` in
-  [models/lib/dragHandles.js](../../../models/lib/dragHandles.js)); a choice
+  [models/lib/dragHandles.js](https://github.com/wekan/wekan/blob/main/models/lib/dragHandles.js)); a choice
   is stored as an explicit `true` or `false`, so it sticks on both.
 - The other switches have no numbers: each is a true/false field of the
   profile, off unless set (the focus outline is stored as the exception,
@@ -110,12 +110,12 @@ stay. If you use the keyboard to move through WeKan, leave it on.
 ## How it works in WeKan
 
 - **Popup:** `changeSettingsPopup` in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade),
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade),
   helpers and events in
-  [userHeader.js](../../../client/components/users/userHeader.js), styled by its
+  [userHeader.js](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.js), styled by its
   own class `change-settings-list` (`userForm.css`,
   [#6835](https://github.com/wekan/wekan/issues/6835)).
-- **Methods** in [server/models/users.js](../../../server/models/users.js),
+- **Methods** in [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js),
   each saving one profile field for the signed-in user:
   `toggleDesktopDragHandles` (`profile.showDesktopDragHandles`),
   `toggleUnreadChanges` (`profile.unreadChangesSince`, the time it was turned
@@ -131,29 +131,29 @@ stay. If you use the keyboard to move through WeKan, leave it on.
   (`profile.showCardsCountAt`). A signed-out visitor's drag-handle choice and
   card count are kept in `localStorage` instead.
 - **New card titles:** the title is parsed by `quickAddTitleParts()` in
-  [models/lib/quickAddCardLabel.js](../../../models/lib/quickAddCardLabel.js).
+  [models/lib/quickAddCardLabel.js](https://github.com/wekan/wekan/blob/main/models/lib/quickAddCardLabel.js).
 - **Add card form:** `addCard` in
-  [client/components/lists/listBody.js](../../../client/components/lists/listBody.js)
+  [client/components/lists/listBody.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.js)
   closes the form after its last title.
-- **Focus outline:** [client/components/main/uiFont.js](../../../client/components/main/uiFont.js)
+- **Focus outline:** [client/components/main/uiFont.js](https://github.com/wekan/wekan/blob/main/client/components/main/uiFont.js)
   puts the class `has-hide-focus-outline` on `<body>` and
-  [client/components/main/layouts.css](../../../client/components/main/layouts.css)
+  [client/components/main/layouts.css](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.css)
   turns it into no ring.
-- **Tests:** [tests/titleBracketLabel6810.test.cjs](../../../tests/titleBracketLabel6810.test.cjs),
-  [tests/keepAddCardFormOpen6827.test.cjs](../../../tests/keepAddCardFormOpen6827.test.cjs),
-  [tests/hideFocusOutline6755.test.cjs](../../../tests/hideFocusOutline6755.test.cjs),
-  [tests/unreadChanges.test.cjs](../../../tests/unreadChanges.test.cjs),
-  [tests/openManyCardsAtOnce.test.cjs](../../../tests/openManyCardsAtOnce.test.cjs),
-  [tests/checklistDingSound.test.cjs](../../../tests/checklistDingSound.test.cjs),
-  [tests/cardDescriptionRescue.test.cjs](../../../tests/cardDescriptionRescue.test.cjs),
-  [tests/dragHandles.test.cjs](../../../tests/dragHandles.test.cjs),
-  [tests/cardsCountSwimlaneScope.test.cjs](../../../tests/cardsCountSwimlaneScope.test.cjs),
+- **Tests:** [tests/titleBracketLabel6810.test.cjs](https://github.com/wekan/wekan/blob/main/tests/titleBracketLabel6810.test.cjs),
+  [tests/keepAddCardFormOpen6827.test.cjs](https://github.com/wekan/wekan/blob/main/tests/keepAddCardFormOpen6827.test.cjs),
+  [tests/hideFocusOutline6755.test.cjs](https://github.com/wekan/wekan/blob/main/tests/hideFocusOutline6755.test.cjs),
+  [tests/unreadChanges.test.cjs](https://github.com/wekan/wekan/blob/main/tests/unreadChanges.test.cjs),
+  [tests/openManyCardsAtOnce.test.cjs](https://github.com/wekan/wekan/blob/main/tests/openManyCardsAtOnce.test.cjs),
+  [tests/checklistDingSound.test.cjs](https://github.com/wekan/wekan/blob/main/tests/checklistDingSound.test.cjs),
+  [tests/cardDescriptionRescue.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardDescriptionRescue.test.cjs),
+  [tests/dragHandles.test.cjs](https://github.com/wekan/wekan/blob/main/tests/dragHandles.test.cjs),
+  [tests/cardsCountSwimlaneScope.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardsCountSwimlaneScope.test.cjs),
   and the browser tests
-  [title-bracket-label-6810.e2e.js](../../../tests/playwright/specs/title-bracket-label-6810.e2e.js),
-  [keep-add-card-form-open-6827.e2e.js](../../../tests/playwright/specs/keep-add-card-form-open-6827.e2e.js),
-  [hide-focus-outline-6755.e2e.js](../../../tests/playwright/specs/hide-focus-outline-6755.e2e.js),
-  [change-settings-popup-6835.e2e.js](../../../tests/playwright/specs/change-settings-popup-6835.e2e.js)
-  and [card-description-rescue.e2e.js](../../../tests/playwright/specs/card-description-rescue.e2e.js).
+  [title-bracket-label-6810.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/title-bracket-label-6810.e2e.js),
+  [keep-add-card-form-open-6827.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/keep-add-card-form-open-6827.e2e.js),
+  [hide-focus-outline-6755.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/hide-focus-outline-6755.e2e.js),
+  [change-settings-popup-6835.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/change-settings-popup-6835.e2e.js)
+  and [card-description-rescue.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/card-description-rescue.e2e.js).
 
 ## Commits
 

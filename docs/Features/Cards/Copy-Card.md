@@ -65,22 +65,22 @@ A user to whom the menu offers its moving and copying entries (helper
 ## How it works in WeKan
 
 - **Client**: `Template.copyCardPopup` in
-  [client/components/cards/cardDetails.js](../../../client/components/cards/cardDetails.js)
+  [client/components/cards/cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js)
   calls the `copyCard` method, then moves the copy with `card.move()`. The popup
   uses the shared `cardDestinationPicker` template and the
   `BoardSwimlaneListCardDialog`
-  ([client/lib/dialogWithBoardSwimlaneListCard.js](../../../client/lib/dialogWithBoardSwimlaneListCard.js));
+  ([client/lib/dialogWithBoardSwimlaneListCard.js](https://github.com/wekan/wekan/blob/main/client/lib/dialogWithBoardSwimlaneListCard.js));
   the remembered destination is `profile.moveAndCopyDialog` of the user.
 - **Server checks**: the copy is made by the `copyCard` method
-  ([server/models/cards.js](../../../server/models/cards.js)). It refuses when
+  ([server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js)). It refuses when
   you are not signed in (recorded in Admin Panel → Problems as AuthBleed), not a
   member of the source board, an assigned-only member copying a card not
   assigned to you, without write access to the destination board, or when the
   destination list's [permission](../Lists/List-Permissions.md) refuses your
   role. Only `title` and `description` may be overridden
-  ([models/lib/cardCopyOverrides.js](../../../models/lib/cardCopyOverrides.js));
+  ([models/lib/cardCopyOverrides.js](https://github.com/wekan/wekan/blob/main/models/lib/cardCopyOverrides.js));
   any other field in the request is refused and recorded.
-- **What is copied** (`copy()` in [models/cards.js](../../../models/cards.js)):
+- **What is copied** (`copy()` in [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js)):
   the card's fields, attachments (and the cover, pointed at the copied
   attachment), checklists, comments, and the subtasks the copier may copy, with
   their checklists. Links to external Sync sources are not copied, so the copy
@@ -88,11 +88,11 @@ A user to whom the menu offers its moving and copying entries (helper
   the destination board. On another board, labels are matched by name; a named
   label that is missing there is created when you are an admin of that board.
   Only values of custom fields that belong to the destination board are kept.
-- **Tests**: [tests/authBleedCopyMethods.test.cjs](../../../tests/authBleedCopyMethods.test.cjs),
-  [tests/cardCopyOverrides.test.cjs](../../../tests/cardCopyOverrides.test.cjs),
-  [tests/cardCopyRuntimeCache.test.cjs](../../../tests/cardCopyRuntimeCache.test.cjs),
-  [tests/moveCopyRemembersDestination6901.test.cjs](../../../tests/moveCopyRemembersDestination6901.test.cjs),
-  [tests/destinationCards6917.test.cjs](../../../tests/destinationCards6917.test.cjs),
+- **Tests**: [tests/authBleedCopyMethods.test.cjs](https://github.com/wekan/wekan/blob/main/tests/authBleedCopyMethods.test.cjs),
+  [tests/cardCopyOverrides.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardCopyOverrides.test.cjs),
+  [tests/cardCopyRuntimeCache.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardCopyRuntimeCache.test.cjs),
+  [tests/moveCopyRemembersDestination6901.test.cjs](https://github.com/wekan/wekan/blob/main/tests/moveCopyRemembersDestination6901.test.cjs),
+  [tests/destinationCards6917.test.cjs](https://github.com/wekan/wekan/blob/main/tests/destinationCards6917.test.cjs),
   and the Playwright specs `card-copy-boundary.e2e.js`,
   `card-copy-destination.e2e.js`, `move-copy-remembers-destination-6901.e2e.js`
   and `move-copy-keyboard-shortcut-6904.e2e.js`.

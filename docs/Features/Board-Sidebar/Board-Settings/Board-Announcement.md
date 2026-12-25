@@ -33,7 +33,7 @@ while the announcement is enabled and not empty. The **X** hides it for you.
 
 - **Length**: the text is trimmed and may then be at most 2,000 characters
   (`MAX_BOARD_ANNOUNCEMENT` in
-  [models/lib/boardAnnouncement.js](../../../../models/lib/boardAnnouncement.js));
+  [models/lib/boardAnnouncement.js](https://github.com/wekan/wekan/blob/main/models/lib/boardAnnouncement.js));
   a longer one is refused. Empty text saves the announcement as not enabled.
 - **Version**: the time it was last saved (`updatedAt`). A member who closed it
   does not see it again until the version changes; every save sets a new
@@ -43,17 +43,17 @@ while the announcement is enabled and not empty. The **X** hides it for you.
 ## How it works in WeKan
 
 The popup is `boardAnnouncementPopup` in
-[client/components/boards/boardAnnouncement.jade](../../../../client/components/boards/boardAnnouncement.jade).
+[client/components/boards/boardAnnouncement.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardAnnouncement.jade).
 **Save** stores `announcement: { enabled, body, updatedAt }` on the board
 (`cleanBoardAnnouncement()` in
-[models/lib/boardAnnouncement.js](../../../../models/lib/boardAnnouncement.js))
+[models/lib/boardAnnouncement.js](https://github.com/wekan/wekan/blob/main/models/lib/boardAnnouncement.js))
 through `Boards.updateAsync`, which the server allows for a board admin. The
 bar is shown by `showBoardAnnouncement()`: enabled, not empty, and not
 dismissed at this version. The **X** calls the `dismissBoardAnnouncement`
-method in [models/users.js](../../../../models/users.js), which checks the
+method in [models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js), which checks the
 user may see the board and records in the user's profile
 (`profile.dismissedBoardAnnouncements`) the version they dismissed. Pinned by
-[tests/boardAnnouncement.test.cjs](../../../../tests/boardAnnouncement.test.cjs).
+[tests/boardAnnouncement.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardAnnouncement.test.cjs).
 
 ## Commits
 

@@ -72,7 +72,7 @@ API access enabled. If the services run on loopback, set
 `API_IMPORT_ALLOWED_PRIVATE_HOSTS=127.0.0.1` and
 `LIST_SYNC_ALLOWED_PRIVATE_HOSTS=127.0.0.1` on this test server only.
 
-The optional [Playwright spec](../../../../../tests/playwright/specs/self-hosted-import.e2e.js)
+The optional [Playwright spec](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/self-hosted-import.e2e.js)
 reads `BULK_FIXTURES/<service>.json` on the test machine. Keep these files
 private and outside version control. Provide the API form fields and an
 `ids` array of two project or board IDs as strings. Give each a card.

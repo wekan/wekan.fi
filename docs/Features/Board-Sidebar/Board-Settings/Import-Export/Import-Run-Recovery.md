@@ -61,7 +61,7 @@ be restored from the Archive.
 
 - **Heartbeat**: a running import renews `touchedAt` every 30 seconds
   (`HEARTBEAT_MS`, `DEFAULT_STALE_MS` and `RETENTION_MS` in
-  [server/lib/importRuns.js](../../../../../server/lib/importRuns.js)).
+  [server/lib/importRuns.js](https://github.com/wekan/wekan/blob/main/server/lib/importRuns.js)).
 - **Interrupted**: a `running` run whose heartbeat is older than
   `WEKAN_IMPORT_RUN_STALE_MS` (default 10 minutes, at least 1 minute), or a
   failed run that had created its board. The scan runs at startup and then
@@ -72,14 +72,14 @@ be restored from the Archive.
   (`LIST_LIMIT`).
 - **The import's deadline**: `WEKAN_IMPORT_TIMEOUT_MS` (default 120,000 ms)
   plus 500 ms for each record of the file
-  ([models/lib/importDeadline.js](../../../../../models/lib/importDeadline.js)).
+  ([models/lib/importDeadline.js](https://github.com/wekan/wekan/blob/main/models/lib/importDeadline.js)).
 
 ## How it works in WeKan
 
-Code: [server/lib/importRuns.js](../../../../../server/lib/importRuns.js) (Meteor-free core), [server/importRuns.js](../../../../../server/importRuns.js)
-(collection, scan, methods), [models/lib/importPipeline.js](../../../../../models/lib/importPipeline.js)
-(`plannedBoardFields`), [models/import.js](../../../../../models/import.js). Tests: [tests/importRuns.test.cjs](../../../../../tests/importRuns.test.cjs),
-[tests/playwright/specs/import-run-recovery.e2e.js](../../../../../tests/playwright/specs/import-run-recovery.e2e.js).
+Code: [server/lib/importRuns.js](https://github.com/wekan/wekan/blob/main/server/lib/importRuns.js) (Meteor-free core), [server/importRuns.js](https://github.com/wekan/wekan/blob/main/server/importRuns.js)
+(collection, scan, methods), [models/lib/importPipeline.js](https://github.com/wekan/wekan/blob/main/models/lib/importPipeline.js)
+(`plannedBoardFields`), [models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js). Tests: [tests/importRuns.test.cjs](https://github.com/wekan/wekan/blob/main/tests/importRuns.test.cjs),
+[tests/playwright/specs/import-run-recovery.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/import-run-recovery.e2e.js).
 
 ### The run record
 

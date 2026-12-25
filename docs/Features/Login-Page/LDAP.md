@@ -30,7 +30,7 @@ users and groups, also by a background sync while nobody logs in.
 - [LDAP issues](https://github.com/wekan/wekan-ldap/issues)
 - [Univention LDAP related issues](https://github.com/wekan/univention/issues)
 - [Teams/Organizations feature related LDAP plans](https://github.com/wekan/wekan/issues/802). Needs info from LDAP experts to describe how LDAP works.
-- [Wekan LDAP code](../../../packages/wekan-ldap)
+- [Wekan LDAP code](https://github.com/wekan/wekan/tree/main/packages/wekan-ldap)
 - WeKan: [LDAP AD Simple Auth](LDAP-AD-Simple-Auth.md),
   [Admin Panel / People / Login](../Admin-Panel/People/Login.md),
   [Organizations](../Admin-Panel/People/Organizations.md),
@@ -208,7 +208,7 @@ sudo snap set wekan ldap-username-field='uid'
 ### Docker
 
 LDAP login works now by using this docker-compose.yml file:
-[docker-compose.yml](../../../docker-compose.yml) (the `edge`
+[docker-compose.yml](https://github.com/wekan/wekan/blob/main/docker-compose.yml) (the `edge`
 branch address this page used to link no longer exists), adding ROOT_URL, LDAP settings etc to that file.
 
 Using this docker-compose:
@@ -537,7 +537,7 @@ networks:
 ## How the numbers are calculated
 
 - **Background sync interval**
-  ([packages/wekan-ldap/server/syncSchedule.js](../../../packages/wekan-ldap/server/syncSchedule.js)):
+  ([packages/wekan-ldap/server/syncSchedule.js](https://github.com/wekan/wekan/blob/main/packages/wekan-ldap/server/syncSchedule.js)):
   unset means at minute 0 of every hour. A number is milliseconds (3600000 =
   hourly). An interval below one minute logs a warning, because it re-syncs
   the whole directory that often. An interval over 1.5 days is rounded to
@@ -550,7 +550,7 @@ networks:
   are milliseconds (the examples use 10000 = 10 seconds).
 - **Paged search**: with `LDAP_SEARCH_PAGE_SIZE` greater than 0 the directory
   is read in pages of that many entries; a paged search without a size uses
-  250 ([packages/wekan-ldap/server/ldap.js](../../../packages/wekan-ldap/server/ldap.js)).
+  250 ([packages/wekan-ldap/server/ldap.js](https://github.com/wekan/wekan/blob/main/packages/wekan-ldap/server/ldap.js)).
   `LDAP_SEARCH_SIZE_LIMIT`, when set, caps the entries one search returns.
 - **Ports**: LDAPS (`LDAP_ENCRYPTION=true`) is normally 636, plain and
   STARTTLS normally 389.
@@ -563,21 +563,21 @@ networks:
 
 ## How it works in WeKan
 
-- [packages/wekan-ldap](../../../packages/wekan-ldap) is the LDAP login:
-  [server/loginHandler.js](../../../packages/wekan-ldap/server/loginHandler.js)
-  handles `Meteor.loginWithLDAP`, [server/ldap.js](../../../packages/wekan-ldap/server/ldap.js)
-  binds and searches with ldapts, [server/sync.js](../../../packages/wekan-ldap/server/sync.js)
+- [packages/wekan-ldap](https://github.com/wekan/wekan/tree/main/packages/wekan-ldap) is the LDAP login:
+  [server/loginHandler.js](https://github.com/wekan/wekan/blob/main/packages/wekan-ldap/server/loginHandler.js)
+  handles `Meteor.loginWithLDAP`, [server/ldap.js](https://github.com/wekan/wekan/blob/main/packages/wekan-ldap/server/ldap.js)
+  binds and searches with ldapts, [server/sync.js](https://github.com/wekan/wekan/blob/main/packages/wekan-ldap/server/sync.js)
   creates and updates the WeKan user and runs the background sync,
-  [server/testConnection.js](../../../packages/wekan-ldap/server/testConnection.js)
+  [server/testConnection.js](https://github.com/wekan/wekan/blob/main/packages/wekan-ldap/server/testConnection.js)
   is the `ldap_test_connection` method and
-  [server/syncUser.js](../../../packages/wekan-ldap/server/syncUser.js) the
+  [server/syncUser.js](https://github.com/wekan/wekan/blob/main/packages/wekan-ldap/server/syncUser.js) the
   `ldap_sync_now` method, both for admins only.
 - Every `LDAP_*` setting is read through `authEnv()`: the Admin Panel value
   first, then the environment variable
-  ([server/lib/authConfig.js](../../../server/lib/authConfig.js), section
-  `ldap` of [models/lib/authConfigCatalog.js](../../../models/lib/authConfigCatalog.js)).
+  ([server/lib/authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js), section
+  `ldap` of [models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js)).
   The bind password is never sent to the browser.
-- [server/ldapGroupSync.js](../../../server/ldapGroupSync.js)
+- [server/ldapGroupSync.js](https://github.com/wekan/wekan/blob/main/server/ldapGroupSync.js)
   (`setUserOrgsTeamsFromLdap`) mirrors LDAP groups into the user's
   Organizations and Teams.
 - Refused attempts (empty credentials, a user outside the allowed groups,
@@ -751,22 +751,22 @@ appear in Admin Panel / Problems as `ldap.group-denied`
 
 ### Tests
 
-[tests/ldapAuthenticationBoundary.test.cjs](../../../tests/ldapAuthenticationBoundary.test.cjs),
-[tests/ldapBackgroundSync.test.cjs](../../../tests/ldapBackgroundSync.test.cjs),
-[tests/ldapSyncSchedule.test.cjs](../../../tests/ldapSyncSchedule.test.cjs),
-[tests/ldapEncryptionSetting.test.cjs](../../../tests/ldapEncryptionSetting.test.cjs),
-[tests/ldapRejectUnauthorizedDefault.test.cjs](../../../tests/ldapRejectUnauthorizedDefault.test.cjs),
-[tests/ldapNestedGroups.test.cjs](../../../tests/ldapNestedGroups.test.cjs),
-[tests/ldapGroupBaseDn.test.cjs](../../../tests/ldapGroupBaseDn.test.cjs),
-[tests/ldapGroupAllowlist.test.cjs](../../../tests/ldapGroupAllowlist.test.cjs),
-[tests/ldapAdminGroups.test.cjs](../../../tests/ldapAdminGroups.test.cjs),
-[tests/ldapAccountBinding.test.cjs](../../../tests/ldapAccountBinding.test.cjs),
-[tests/ldapConnectionRelease.test.cjs](../../../tests/ldapConnectionRelease.test.cjs),
-[tests/ldapSyncNow.test.cjs](../../../tests/ldapSyncNow.test.cjs),
-[tests/ldapTestConnectionProbe.test.cjs](../../../tests/ldapTestConnectionProbe.test.cjs),
-[tests/ldapAdminOverrideSecurity.test.cjs](../../../tests/ldapAdminOverrideSecurity.test.cjs),
-[tests/playwright/specs/30-ldap-orgs-teams.e2e.js](../../../tests/playwright/specs/30-ldap-orgs-teams.e2e.js),
-[tests/playwright/specs/ldap-login-form.e2e.js](../../../tests/playwright/specs/ldap-login-form.e2e.js).
+[tests/ldapAuthenticationBoundary.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapAuthenticationBoundary.test.cjs),
+[tests/ldapBackgroundSync.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapBackgroundSync.test.cjs),
+[tests/ldapSyncSchedule.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapSyncSchedule.test.cjs),
+[tests/ldapEncryptionSetting.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapEncryptionSetting.test.cjs),
+[tests/ldapRejectUnauthorizedDefault.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapRejectUnauthorizedDefault.test.cjs),
+[tests/ldapNestedGroups.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapNestedGroups.test.cjs),
+[tests/ldapGroupBaseDn.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapGroupBaseDn.test.cjs),
+[tests/ldapGroupAllowlist.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapGroupAllowlist.test.cjs),
+[tests/ldapAdminGroups.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapAdminGroups.test.cjs),
+[tests/ldapAccountBinding.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapAccountBinding.test.cjs),
+[tests/ldapConnectionRelease.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapConnectionRelease.test.cjs),
+[tests/ldapSyncNow.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapSyncNow.test.cjs),
+[tests/ldapTestConnectionProbe.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapTestConnectionProbe.test.cjs),
+[tests/ldapAdminOverrideSecurity.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapAdminOverrideSecurity.test.cjs),
+[tests/playwright/specs/30-ldap-orgs-teams.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/30-ldap-orgs-teams.e2e.js),
+[tests/playwright/specs/ldap-login-form.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/ldap-login-form.e2e.js).
 
 ## Integration tests
 

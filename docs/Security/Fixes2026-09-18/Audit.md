@@ -17,8 +17,8 @@ fixes work: the current, unpatched application passes those tests too.
 
 ## Method and test results
 
-Followed the root [AGENTS.md](../../../AGENTS.md), the relevant test/build functions
-in [build.sh](../../../build.sh), and the
+Followed the root [AGENTS.md](https://github.com/wekan/wekan/blob/main/AGENTS.md), the relevant test/build functions
+in [build.sh](https://github.com/wekan/wekan/blob/main/build.sh), and the
 [sandbox instructions](../Sandboxes/Linux/README.md). In particular:
 
 - Read actual source, including callers, templates, model mutations, global
@@ -142,7 +142,7 @@ to revise this hunk is its malformed selector and unintended widening of scope.
 
 ### Accessibility findings
 
-The global [accessibility transform](../../../client/lib/accessibility.js) already
+The global [accessibility transform](https://github.com/wekan/wekan/blob/main/client/lib/accessibility.js) already
 adds `href="#"` to anchors and copies anchor/icon titles to accessible names.
 It does not make arbitrary `div` controls or untitled navigation icons keyboard
 operable. This distinction changes the scope of A08.

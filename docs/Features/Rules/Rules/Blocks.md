@@ -61,12 +61,12 @@ never used, and no script or XML from a workspace is executed.
 
 The view has no numbers of its own. Its limits: a workspace must hold exactly
 **one** connected trigger and **one** action to save
-([models/lib/rulesBlocks.js](../../../../models/lib/rulesBlocks.js)); a rule's
+([models/lib/rulesBlocks.js](https://github.com/wekan/wekan/blob/main/models/lib/rulesBlocks.js)); a rule's
 extra triggers and actions (at most ten of each, `MAX_EXTRA_RULE_PARTS`) are
 edited in Rule details. The installed Blockly is 13.4.0
-([package.json](../../../../package.json)); the translation test requires a
+([package.json](https://github.com/wekan/wekan/blob/main/package.json)); the translation test requires a
 WeKan key for every one of its catalog messages (701 now,
-[tests/blocklyTranslations.test.cjs](../../../../tests/blocklyTranslations.test.cjs)).
+[tests/blocklyTranslations.test.cjs](https://github.com/wekan/wekan/blob/main/tests/blocklyTranslations.test.cjs)).
 
 ## How it works in WeKan
 
@@ -96,18 +96,18 @@ Actions as the authoritative data, and keep the existing automation engine.
 
 ### Files
 
-- [client/components/rules/rulesBlocks.jade](../../../../client/components/rules/rulesBlocks.jade)
-  and `.js` - the view; [client/components/rules/blocks/editor.js](../../../../client/components/rules/blocks/editor.js)
+- [client/components/rules/rulesBlocks.jade](https://github.com/wekan/wekan/blob/main/client/components/rules/rulesBlocks.jade)
+  and `.js` - the view; [client/components/rules/blocks/editor.js](https://github.com/wekan/wekan/blob/main/client/components/rules/blocks/editor.js)
   - the lazily loaded Blockly editor and the adapter between blocks and rule
   documents.
 - `rules.createRule` and `rules.updateRule` - the server methods that save.
-- Tests: [tests/rulesBlocks.test.cjs](../../../../tests/rulesBlocks.test.cjs),
-  [tests/blocklyTranslations.test.cjs](../../../../tests/blocklyTranslations.test.cjs),
+- Tests: [tests/rulesBlocks.test.cjs](https://github.com/wekan/wekan/blob/main/tests/rulesBlocks.test.cjs),
+  [tests/blocklyTranslations.test.cjs](https://github.com/wekan/wekan/blob/main/tests/blocklyTranslations.test.cjs),
   and the browser tests
-  [rules-blocks.e2e.js](../../../../tests/playwright/specs/rules-blocks.e2e.js),
-  [rules-history.e2e.js](../../../../tests/playwright/specs/rules-history.e2e.js)
+  [rules-blocks.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/rules-blocks.e2e.js),
+  [rules-history.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/rules-history.e2e.js)
   and
-  [rules-visibility.e2e.js](../../../../tests/playwright/specs/rules-visibility.e2e.js).
+  [rules-visibility.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/rules-visibility.e2e.js).
 
 ### Scope
 
@@ -115,7 +115,7 @@ When this view was added the engine supported one trigger and one action per
 rule. Since 2026-09-29 a rule may also have up to ten more triggers (any of
 them fires it) and ten more actions (run in order), added in **Rule details**
 with **Add another trigger** / **Add another action**
-([models/lib/ruleParts.js](../../../../models/lib/ruleParts.js)). The Blocks
+([models/lib/ruleParts.js](https://github.com/wekan/wekan/blob/main/models/lib/ruleParts.js)). The Blocks
 view still connects and saves the rule's own trigger and action pair. This
 view does not introduce multi-action chains, new condition semantics, loops, executable
 scripts, or Jira/ScriptRunner imports. Trigger filters remain part of the
@@ -189,8 +189,8 @@ coverage, not native-speaker verification; specialist terminology still needs
 review. Chromium coverage exercises Gujarati block dragging,
 field editing, saving and context menus. The editor
 remains available; remaining languages and native terminology review were
-tracked under TODO Later in [the changelog](../../../../CHANGELOG-big.md), which
-moved to [TODO.md](../../../../TODO.md) on 2026-11-18; that file has no
+tracked under TODO Later in [the changelog](https://github.com/wekan/wekan/blob/main/CHANGELOG-big.md), which
+moved to [TODO.md](https://github.com/wekan/wekan/blob/main/TODO.md) on 2026-11-18; that file has no
 Blockly entry now.
 Message coverage and placeholder checks do not imply complete translation.
 

@@ -370,12 +370,12 @@ true or false
 
 | File | Purpose |
 |------|---------|
-| [models/swimlanes.js](../../../models/swimlanes.js) | Swimlane model with height field |
-| [models/lists.js](../../../models/lists.js) | List model with width field |
-| [models/cards.js](../../../models/cards.js) | Card model with position tracking |
-| [models/checklists.js](../../../models/checklists.js) | Checklist model |
-| [models/checklistItems.js](../../../models/checklistItems.js) | ChecklistItem model |
-| [models/users.js](../../../models/users.js) | User model with per-user settings |
+| [models/swimlanes.js](https://github.com/wekan/wekan/blob/main/models/swimlanes.js) | Swimlane model with height field |
+| [models/lists.js](https://github.com/wekan/wekan/blob/main/models/lists.js) | List model with width field |
+| [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js) | Card model with position tracking |
+| [models/checklists.js](https://github.com/wekan/wekan/blob/main/models/checklists.js) | Checklist model |
+| [models/checklistItems.js](https://github.com/wekan/wekan/blob/main/models/checklistItems.js) | ChecklistItem model |
+| [models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js) | User model with per-user settings |
 
 ---
 

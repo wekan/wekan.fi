@@ -75,8 +75,8 @@ Japanese, Thai and the like - are cut into letter pairs instead, since one
 - **Percent** shown is the score rounded to a whole number.
 - **Order**: closest first; equal scores by title.
 - **How many**: at most 3 in the add-card form, 5 in the opened card.
-- **Limits** ([server/methods/similarCards.js](../../../server/methods/similarCards.js),
-  [models/lib/similarCards.js](../../../models/lib/similarCards.js)): a title
+- **Limits** ([server/methods/similarCards.js](https://github.com/wekan/wekan/blob/main/server/methods/similarCards.js),
+  [models/lib/similarCards.js](https://github.com/wekan/wekan/blob/main/models/lib/similarCards.js)): a title
   needs at least 3 characters; a typed title is cut at 500 characters and a
   description at 2,000; at most the 5,000 most recently modified cards of the
   board are compared; the form waits 400 ms after the last key before asking;
@@ -88,26 +88,26 @@ board, and an assigned-only member is shown only the cards assigned to them.
 
 ## How it works in WeKan
 
-- [models/lib/similarCards.js](../../../models/lib/similarCards.js) - pure, no
+- [models/lib/similarCards.js](https://github.com/wekan/wekan/blob/main/models/lib/similarCards.js) - pure, no
   Meteor: `normalizeText`, `trigrams`, `dice` and `rankSimilarCards`, with the
   thresholds `SIMILAR` (0.5), `DUPLICATE` (0.8) and `TITLE_WEIGHT` (2).
-- [server/methods/similarCards.js](../../../server/methods/similarCards.js) -
+- [server/methods/similarCards.js](https://github.com/wekan/wekan/blob/main/server/methods/similarCards.js) -
   the method `cards.similar(boardId, { title | cardId })`. It checks through
-  `boardForCardHelper` ([server/lib/assistGate.js](../../../server/lib/assistGate.js))
+  `boardForCardHelper` ([server/lib/assistGate.js](https://github.com/wekan/wekan/blob/main/server/lib/assistGate.js))
   that the caller may read the board, that the board's flag
   (`allowsSimilarCardsOnMinicard` for the form, `allowsSimilarCardsOnCard` for
   the section) is not off and that the Admin Panel card field `similarCards`
   is on; it narrows the cards with `assignedOnlyCardScope`
-  ([models/lib/boardCardScope.js](../../../models/lib/boardCardScope.js)) and
+  ([models/lib/boardCardScope.js](https://github.com/wekan/wekan/blob/main/models/lib/boardCardScope.js)) and
   returns `{ _id, title, listTitle, percent, duplicate }` rows.
-- [client/components/cards/similarCards.js](../../../client/components/cards/similarCards.js)
-  and [similarCards.jade](../../../client/components/cards/similarCards.jade) -
+- [client/components/cards/similarCards.js](https://github.com/wekan/wekan/blob/main/client/components/cards/similarCards.js)
+  and [similarCards.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/similarCards.jade) -
   `similarCardsHint` (the add-card form, used from
-  [client/components/lists/listBody.jade](../../../client/components/lists/listBody.jade))
+  [client/components/lists/listBody.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.jade))
   and `cardSimilarCardsSection` (the opened card, asked again when its title or
   description changes).
-- Tests: [tests/similarCards.test.cjs](../../../tests/similarCards.test.cjs)
-  and [tests/playwright/specs/assist-similar-cards.e2e.js](../../../tests/playwright/specs/assist-similar-cards.e2e.js).
+- Tests: [tests/similarCards.test.cjs](https://github.com/wekan/wekan/blob/main/tests/similarCards.test.cjs)
+  and [tests/playwright/specs/assist-similar-cards.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/assist-similar-cards.e2e.js).
 
 ## Commits
 

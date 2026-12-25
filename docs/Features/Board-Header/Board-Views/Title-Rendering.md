@@ -66,25 +66,25 @@ are off by default.
 
 - **The shared viewer**: the `+viewer` template, used directly in the board
   views' Jade templates (for example
-  [roadmapView.jade](../../../../client/components/boards/roadmapView.jade),
-  [timelineView.jade](../../../../client/components/boards/timelineView.jade),
-  [groupByAssigneeView.jade](../../../../client/components/boards/groupByAssigneeView.jade)).
+  [roadmapView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/roadmapView.jade),
+  [timelineView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/timelineView.jade),
+  [groupByAssigneeView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/groupByAssigneeView.jade)).
 - **Third-party charts** do not mount Blaze templates, so
-  [client/lib/titleViewer.js](../../../../client/lib/titleViewer.js) renders
+  [client/lib/titleViewer.js](https://github.com/wekan/wekan/blob/main/client/lib/titleViewer.js) renders
   the same viewer to HTML (`titleViewerHtml`, through
-  [client/lib/titleViewer.jade](../../../../client/lib/titleViewer.jade)
+  [client/lib/titleViewer.jade](https://github.com/wekan/wekan/blob/main/client/lib/titleViewer.jade)
   `chartTitleViewer`). For SVG labels, `titleViewerText` keeps only the
   rendered text and emoji, and `titleViewerSvgText` escapes `& < > " '`,
   because Frappe Gantt inserts the label as HTML. Reading the current settings
   inside the chart's own computation is what makes a chart redraw when a
   security setting changes.
 - **Settings**: `render-links-as-plain-text` and `always-show-code-as-text`
-  in [client/components/settings/adminProblems.jade](../../../../client/components/settings/adminProblems.jade).
+  in [client/components/settings/adminProblems.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.jade).
 - **Tests**:
-  [tests/boardViewTitleViewer.test.cjs](../../../../tests/boardViewTitleViewer.test.cjs),
-  [tests/activityViewer.test.cjs](../../../../tests/activityViewer.test.cjs),
-  [tests/boardChartsAfterFlushContext.test.cjs](../../../../tests/boardChartsAfterFlushContext.test.cjs),
-  [tests/playwright/specs/board-view-titles.e2e.js](../../../../tests/playwright/specs/board-view-titles.e2e.js).
+  [tests/boardViewTitleViewer.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewTitleViewer.test.cjs),
+  [tests/activityViewer.test.cjs](https://github.com/wekan/wekan/blob/main/tests/activityViewer.test.cjs),
+  [tests/boardChartsAfterFlushContext.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardChartsAfterFlushContext.test.cjs),
+  [tests/playwright/specs/board-view-titles.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/board-view-titles.e2e.js).
 
 ## Verification
 

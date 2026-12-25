@@ -59,13 +59,13 @@ wins over the environment variable and applies to the next login.
 ## How the numbers are calculated
 
 ADFS has no numbers of its own. It uses the OAuth2 login's ones
-([packages/wekan-oidc/oidc_server.js](../../../packages/wekan-oidc/oidc_server.js)):
+([packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js)):
 the session expiry is `now + 1000 * expires_in` milliseconds, and a token
 response with no usable `expires_in` counts as 3600 seconds (one hour).
 
 ## How it works in WeKan
 
-- [packages/wekan-oidc/oidc_server.js](../../../packages/wekan-oidc/oidc_server.js)
+- [packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js)
   registers the `oidc` OAuth service. When `OAUTH2_ADFS_ENABLED` (or
   `OAUTH2_B2C_ENABLED`) is `true`, it does not call the userinfo endpoint:
   `getTokenContent()` base64-decodes the middle part of the access token (or
@@ -77,12 +77,12 @@ response with no usable `expires_in` counts as 3600 seconds (one hour).
   `services.oidc` data and profile.
 - Every setting is read per login through `authEnv()`, which takes the
   Admin Panel value first and the environment variable second
-  ([server/lib/authConfig.js](../../../server/lib/authConfig.js), catalog in
-  [models/lib/authConfigCatalog.js](../../../models/lib/authConfigCatalog.js),
+  ([server/lib/authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js), catalog in
+  [models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js),
   section `oidc`, field `adfsEnabled`).
-- Tests: [tests/oidcNullUserinfo.test.cjs](../../../tests/oidcNullUserinfo.test.cjs)
-  (an undecodable ADFS/B2C token), [tests/oidcEndpoint.test.cjs](../../../tests/oidcEndpoint.test.cjs),
-  [tests/authConfigCatalog.test.cjs](../../../tests/authConfigCatalog.test.cjs).
+- Tests: [tests/oidcNullUserinfo.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcNullUserinfo.test.cjs)
+  (an undecodable ADFS/B2C token), [tests/oidcEndpoint.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcEndpoint.test.cjs),
+  [tests/authConfigCatalog.test.cjs](https://github.com/wekan/wekan/blob/main/tests/authConfigCatalog.test.cjs).
 
 ## Commits
 

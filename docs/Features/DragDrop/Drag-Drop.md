@@ -28,7 +28,7 @@ The mobile, All Boards, board and search-result cases are described below.
 ## How the numbers are calculated
 
 A dropped item gets a new `sort` number between its new neighbours
-(`calculateIndexData()` in [client/lib/utils.js](../../../client/lib/utils.js)):
+(`calculateIndexData()` in [client/lib/utils.js](https://github.com/wekan/wekan/blob/main/client/lib/utils.js)):
 
 - into an empty list: `0`, then `1`, `2`, ... for several items;
 - before the first item: a whole number just below the next item's `sort` when
@@ -40,7 +40,7 @@ A dropped item gets a new `sort` number between its new neighbours
   evenly.
 
 Whether handles show is `resolveShowDragHandles(preference, isTouchScreen)` in
-[models/lib/dragHandles.js](../../../models/lib/dragHandles.js): on when the
+[models/lib/dragHandles.js](https://github.com/wekan/wekan/blob/main/models/lib/dragHandles.js): on when the
 user turned them on, off when they turned them off, and when never chosen, on
 for a touch screen and off for a mouse.
 
@@ -48,15 +48,15 @@ for a touch screen and off for a mouse.
 
 Swimlanes, lists, minicards, checklists and checklist items are jQuery UI
 sortables (`.sortable()` in
-[client/components/swimlanes/swimlanes.js](../../../client/components/swimlanes/swimlanes.js),
-[client/components/lists/list.js](../../../client/components/lists/list.js),
-[client/components/cards/checklists.js](../../../client/components/cards/checklists.js),
-with shared options in [client/lib/sortableOptions.js](../../../client/lib/sortableOptions.js));
+[client/components/swimlanes/swimlanes.js](https://github.com/wekan/wekan/blob/main/client/components/swimlanes/swimlanes.js),
+[client/components/lists/list.js](https://github.com/wekan/wekan/blob/main/client/components/lists/list.js),
+[client/components/cards/checklists.js](https://github.com/wekan/wekan/blob/main/client/components/cards/checklists.js),
+with shared options in [client/lib/sortableOptions.js](https://github.com/wekan/wekan/blob/main/client/lib/sortableOptions.js));
 board icons on All Boards use HTML5 drag and drop, which
-[client/lib/dragDropTouch.js](../../../client/lib/dragDropTouch.js) starts
+[client/lib/dragDropTouch.js](https://github.com/wekan/wekan/blob/main/client/lib/dragDropTouch.js) starts
 from a long press on a touch screen. The server checks the role of every move.
-Tests include [tests/dragHandles.test.cjs](../../../tests/dragHandles.test.cjs)
-and [tests/dragDropTouch.test.cjs](../../../tests/dragDropTouch.test.cjs).
+Tests include [tests/dragHandles.test.cjs](https://github.com/wekan/wekan/blob/main/tests/dragHandles.test.cjs)
+and [tests/dragDropTouch.test.cjs](https://github.com/wekan/wekan/blob/main/tests/dragDropTouch.test.cjs).
 
 ### Roles
 

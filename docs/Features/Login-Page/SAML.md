@@ -235,23 +235,23 @@ installation's certificate, account mapping or IdP configuration.
 The maintained implementation is in `packages/wekan-accounts-saml/`;
 configuration is in `server/saml.js` and `models/lib/samlConfig.js`.
 
-- [packages/wekan-accounts-saml/saml_server.js](../../../packages/wekan-accounts-saml/saml_server.js) -
+- [packages/wekan-accounts-saml/saml_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-saml/saml_server.js) -
   the `/_saml/authorize`, `/_saml/validate/<provider>`, `/_saml/logout/<provider>`
   and `/_saml/config/<provider>` routes, the node-saml instance and the login
-  handler; [identity.js](../../../packages/wekan-accounts-saml/identity.js) -
+  handler; [identity.js](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-saml/identity.js) -
   the subject binding and account linking;
-  [responseReplay.js](../../../packages/wekan-accounts-saml/responseReplay.js) -
+  [responseReplay.js](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-saml/responseReplay.js) -
   the replay guard.
-- [models/lib/samlConfig.js](../../../models/lib/samlConfig.js) - the settings,
+- [models/lib/samlConfig.js](https://github.com/wekan/wekan/blob/main/models/lib/samlConfig.js) - the settings,
   profiles and the refusal of a configuration requiring no signature;
-  [server/saml.js](../../../server/saml.js) applies them.
-- Tests: [tests/samlConfig.test.cjs](../../../tests/samlConfig.test.cjs),
-  [tests/samlIdpProfile.test.cjs](../../../tests/samlIdpProfile.test.cjs),
-  [tests/samlIdentityBinding.test.cjs](../../../tests/samlIdentityBinding.test.cjs),
-  [tests/samlLogin.test.cjs](../../../tests/samlLogin.test.cjs),
-  [tests/samlPopupErrors.test.cjs](../../../tests/samlPopupErrors.test.cjs),
-  [tests/samlReplayBoundary.test.cjs](../../../tests/samlReplayBoundary.test.cjs),
-  [tests/samlRoutes.test.cjs](../../../tests/samlRoutes.test.cjs).
+  [server/saml.js](https://github.com/wekan/wekan/blob/main/server/saml.js) applies them.
+- Tests: [tests/samlConfig.test.cjs](https://github.com/wekan/wekan/blob/main/tests/samlConfig.test.cjs),
+  [tests/samlIdpProfile.test.cjs](https://github.com/wekan/wekan/blob/main/tests/samlIdpProfile.test.cjs),
+  [tests/samlIdentityBinding.test.cjs](https://github.com/wekan/wekan/blob/main/tests/samlIdentityBinding.test.cjs),
+  [tests/samlLogin.test.cjs](https://github.com/wekan/wekan/blob/main/tests/samlLogin.test.cjs),
+  [tests/samlPopupErrors.test.cjs](https://github.com/wekan/wekan/blob/main/tests/samlPopupErrors.test.cjs),
+  [tests/samlReplayBoundary.test.cjs](https://github.com/wekan/wekan/blob/main/tests/samlReplayBoundary.test.cjs),
+  [tests/samlRoutes.test.cjs](https://github.com/wekan/wekan/blob/main/tests/samlRoutes.test.cjs).
 
 ### Sign-in does not finish (popup or redirect)
 

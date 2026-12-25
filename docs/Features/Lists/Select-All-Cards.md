@@ -43,14 +43,14 @@ count in Multi-Selection is the earlier selection plus these cards.
 ## How it works in WeKan
 
 - The entry is `a.js-select-cards` in
-  [client/components/lists/listHeader.jade](../../../client/components/lists/listHeader.jade),
+  [client/components/lists/listHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.jade),
   shown when `cards.length` is non-zero; the handler
   `'click .js-select-cards'` is in
-  [client/components/lists/listHeader.js](../../../client/components/lists/listHeader.js).
+  [client/components/lists/listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js).
 - The selection itself is
-  [client/lib/multiSelection.js](../../../client/lib/multiSelection.js); it is
+  [client/lib/multiSelection.js](https://github.com/wekan/wekan/blob/main/client/lib/multiSelection.js); it is
   client-side state, nothing is written to the database.
-- Test: [tests/listArchiveAllCards3383.test.cjs](../../../tests/listArchiveAllCards3383.test.cjs)
+- Test: [tests/listArchiveAllCards3383.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listArchiveAllCards3383.test.cjs)
   pins that Archive all cards scopes its cards exactly like this entry.
 
 ## Commits

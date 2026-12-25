@@ -129,26 +129,26 @@ people into teams.
 ### How the numbers are calculated
 
 - **Rows per page**: 10, `TABLE_PAGE_ROWS_PER_PAGE` in
-  [models/lib/tablePage.js](../../../../models/lib/tablePage.js); the server
+  [models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js); the server
   sorts by creation date, newest first, and sends only that page.
 - **The number of people is**: the count of all users matching the search and
   the filters (`getUsersCollectionCount`), not only the visible page.
 - **Last active**: the time of the user's last login or of the last heartbeat
   of an open WeKan tab. A tab sends a heartbeat every 2 minutes
-  ([client/lastActiveHeartbeat.js](../../../../client/lastActiveHeartbeat.js)),
+  ([client/lastActiveHeartbeat.js](https://github.com/wekan/wekan/blob/main/client/lastActiveHeartbeat.js)),
   and the green dot "currently online" is shown when that time is at most 5
   minutes ago (`ONLINE_THRESHOLD_MS` in
-  [models/lib/lastActive.js](../../../../models/lib/lastActive.js)).
+  [models/lib/lastActive.js](https://github.com/wekan/wekan/blob/main/models/lib/lastActive.js)).
 - **Location**: for each country, the sum of the login counts of the user's
   tallied login addresses located in it; unknown (`XX`), Tor (`T1`) and
   malformed country codes are left out, and a country's rows are sorted by
-  count, most first ([models/lib/loginTally.js](../../../../models/lib/loginTally.js)).
+  count, most first ([models/lib/loginTally.js](https://github.com/wekan/wekan/blob/main/models/lib/loginTally.js)).
   At most 200 users are asked for at once. A login address is kept until
   `LOGIN_ADDRESS_RETENTION_DAYS` (default 365, 0 = for good) after its last
   use, then removed from the account and the address reports once a day
-  ([models/lib/loginAddressRetention.js](../../../../models/lib/loginAddressRetention.js)).
+  ([models/lib/loginAddressRetention.js](https://github.com/wekan/wekan/blob/main/models/lib/loginAddressRetention.js)).
 - **Status (locked)**: locked while any source address of the account has an
-  unlock time in the future ([models/lib/accountLockout.js](../../../../models/lib/accountLockout.js));
+  unlock time in the future ([models/lib/accountLockout.js](https://github.com/wekan/wekan/blob/main/models/lib/accountLockout.js));
   the **Locked Users Only** filter uses the newest unlock time stored for
   display (`services.accounts-lockout.lockedUntil`).
 
@@ -160,13 +160,13 @@ header, so a first user can always be created. A deactivated user's row is
 struck through and cannot be selected.
 
 - The pane is `peopleGeneral` and `peopleRow` in
-  [peopleBody.jade](../../../../client/components/settings/peopleBody.jade),
-  built by [peopleBody.js](../../../../client/components/settings/peopleBody.js)
+  [peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade),
+  built by [peopleBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.js)
   on the shared table page.
 - The rows come from the `people` publication
-  ([server/publications/people.js](../../../../server/publications/people.js))
+  ([server/publications/people.js](https://github.com/wekan/wekan/blob/main/server/publications/people.js))
   and `getPeoplePageIds`; the countries from `peopleLoginLocations`
-  ([server/methods/loginOffices.js](../../../../server/methods/loginOffices.js)).
+  ([server/methods/loginOffices.js](https://github.com/wekan/wekan/blob/main/server/methods/loginOffices.js)).
 - Every change goes through an admin-checked method - `setCreateUser`,
   `editUser`, `setPassword`, `setUsername`, `setEmailVerified`, `setInitials`,
   `adminSetAvatarUrl`, `removeUser`, `anonymizeUser`, `impersonate`,
@@ -175,15 +175,15 @@ struck through and cannot be selected.
 - A per-tenant Organization admin sees this pane too, but only the members of
   the Organizations they administer, can never grant the site-wide Admin flag
   and can never manage a site admin
-  ([models/lib/tenantAdmin.js](../../../../models/lib/tenantAdmin.js)).
-- Pinned by [tests/lastActive.test.cjs](../../../../tests/lastActive.test.cjs),
-  [tests/lockoutPerSourceAddress.test.cjs](../../../../tests/lockoutPerSourceAddress.test.cjs),
-  [tests/peopleTeamFilter.test.cjs](../../../../tests/peopleTeamFilter.test.cjs),
-  [tests/tablePage.test.cjs](../../../../tests/tablePage.test.cjs),
-  [tests/tenantAdmin.test.cjs](../../../../tests/tenantAdmin.test.cjs)
+  ([models/lib/tenantAdmin.js](https://github.com/wekan/wekan/blob/main/models/lib/tenantAdmin.js)).
+- Pinned by [tests/lastActive.test.cjs](https://github.com/wekan/wekan/blob/main/tests/lastActive.test.cjs),
+  [tests/lockoutPerSourceAddress.test.cjs](https://github.com/wekan/wekan/blob/main/tests/lockoutPerSourceAddress.test.cjs),
+  [tests/peopleTeamFilter.test.cjs](https://github.com/wekan/wekan/blob/main/tests/peopleTeamFilter.test.cjs),
+  [tests/tablePage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tablePage.test.cjs),
+  [tests/tenantAdmin.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tenantAdmin.test.cjs)
   and the browser tests
-  [05-admin-users.e2e.js](../../../../tests/playwright/specs/05-admin-users.e2e.js)
-  and [admin-impersonation-avatar.e2e.js](../../../../tests/playwright/specs/admin-impersonation-avatar.e2e.js).
+  [05-admin-users.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/05-admin-users.e2e.js)
+  and [admin-impersonation-avatar.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/admin-impersonation-avatar.e2e.js).
 
 ## Commits
 

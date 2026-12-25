@@ -69,12 +69,12 @@ release in **Release**, fill in **Name**, goal, **Start**, **End**,
 
 ## How the numbers are calculated
 
-- **Release totals** ([models/lib/scrumReports.js](../../../../../models/lib/scrumReports.js)
+- **Release totals** ([models/lib/scrumReports.js](https://github.com/wekan/wekan/blob/main/models/lib/scrumReports.js)
   `releaseReports`): for each release, **Cards in this release** and
   **Completed** (done under the board's completion policy), each as a card
   count, a sum of known estimates and a count of unknown estimates. Archived
   cards are not counted; a card counts in each of its releases.
-- **Estimates** ([models/lib/scrum.js](../../../../../models/lib/scrum.js)
+- **Estimates** ([models/lib/scrum.js](https://github.com/wekan/wekan/blob/main/models/lib/scrum.js)
   `getCardEstimate`): the Planning Poker estimate or the chosen custom field's
   number; a missing, negative or non-numeric value is unknown.
 - **Start and close snapshots** (`sprintSnapshot`): every card of the sprint
@@ -229,31 +229,31 @@ claim they are finished.
 
 ### Files and tests
 
-- View: [client/components/boards/scrum/scrumView.jade](../../../../../client/components/boards/scrum/scrumView.jade)
-  and [scrumView.js](../../../../../client/components/boards/scrum/scrumView.js);
-  the optional fields: [scrumFields.jade](../../../../../client/components/boards/scrum/scrumFields.jade).
-- Server methods in [server/scrum.js](../../../../../server/scrum.js):
+- View: [client/components/boards/scrum/scrumView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/scrum/scrumView.jade)
+  and [scrumView.js](https://github.com/wekan/wekan/blob/main/client/components/boards/scrum/scrumView.js);
+  the optional fields: [scrumFields.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/scrum/scrumFields.jade).
+- Server methods in [server/scrum.js](https://github.com/wekan/wekan/blob/main/server/scrum.js):
   `scrum.configure`, `scrum.saveSprint`, `scrum.saveRelease`,
   `scrum.saveEvent`, `scrum.startSprint`, `scrum.closeSprint`,
   `scrum.cancelSprint`, and `scrum.updateCard` / `updateList` /
   `updateSwimlane`; background jobs in
-  [server/lib/scrumBatchJobs.js](../../../../../server/lib/scrumBatchJobs.js) and
-  the rollover in [server/lib/scrumRolloverStore.js](../../../../../server/lib/scrumRolloverStore.js).
-- Collections: [models/scrumSprints.js](../../../../../models/scrumSprints.js),
-  [models/scrumReleases.js](../../../../../models/scrumReleases.js) and
-  [models/scrumEvents.js](../../../../../models/scrumEvents.js); validation in
-  [models/lib/scrum.js](../../../../../models/lib/scrum.js).
-- Tests: [tests/scrumDomain.test.cjs](../../../../../tests/scrumDomain.test.cjs),
-  [tests/scrumMethods.test.cjs](../../../../../tests/scrumMethods.test.cjs),
-  [tests/scrumHistory.test.cjs](../../../../../tests/scrumHistory.test.cjs),
-  [tests/scrumRolloverLease.test.cjs](../../../../../tests/scrumRolloverLease.test.cjs),
-  [tests/scrumCopy.test.cjs](../../../../../tests/scrumCopy.test.cjs),
-  [tests/scrumTransfer.test.cjs](../../../../../tests/scrumTransfer.test.cjs) and
-  the UI specs [scrum.e2e.js](../../../../../tests/playwright/specs/scrum.e2e.js),
-  [scrum-close-recovery.e2e.js](../../../../../tests/playwright/specs/scrum-close-recovery.e2e.js),
-  [scrum-history.e2e.js](../../../../../tests/playwright/specs/scrum-history.e2e.js),
-  [scrum-board-copy.e2e.js](../../../../../tests/playwright/specs/scrum-board-copy.e2e.js)
-  and [scrum-card-copy.e2e.js](../../../../../tests/playwright/specs/scrum-card-copy.e2e.js).
+  [server/lib/scrumBatchJobs.js](https://github.com/wekan/wekan/blob/main/server/lib/scrumBatchJobs.js) and
+  the rollover in [server/lib/scrumRolloverStore.js](https://github.com/wekan/wekan/blob/main/server/lib/scrumRolloverStore.js).
+- Collections: [models/scrumSprints.js](https://github.com/wekan/wekan/blob/main/models/scrumSprints.js),
+  [models/scrumReleases.js](https://github.com/wekan/wekan/blob/main/models/scrumReleases.js) and
+  [models/scrumEvents.js](https://github.com/wekan/wekan/blob/main/models/scrumEvents.js); validation in
+  [models/lib/scrum.js](https://github.com/wekan/wekan/blob/main/models/lib/scrum.js).
+- Tests: [tests/scrumDomain.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumDomain.test.cjs),
+  [tests/scrumMethods.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumMethods.test.cjs),
+  [tests/scrumHistory.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumHistory.test.cjs),
+  [tests/scrumRolloverLease.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumRolloverLease.test.cjs),
+  [tests/scrumCopy.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumCopy.test.cjs),
+  [tests/scrumTransfer.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumTransfer.test.cjs) and
+  the UI specs [scrum.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum.e2e.js),
+  [scrum-close-recovery.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum-close-recovery.e2e.js),
+  [scrum-history.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum-history.e2e.js),
+  [scrum-board-copy.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum-board-copy.e2e.js)
+  and [scrum-card-copy.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum-card-copy.e2e.js).
 
 ## Commits
 

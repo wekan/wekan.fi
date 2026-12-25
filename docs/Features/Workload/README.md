@@ -116,7 +116,7 @@ people are chosen. A person allocated must be an active member of that board.
 
 ## How the numbers are calculated
 
-All in [models/lib/workload.js](../../../models/lib/workload.js):
+All in [models/lib/workload.js](https://github.com/wekan/wekan/blob/main/models/lib/workload.js):
 
 - **Hours a person has on a day** = hours per week × work percent / 100 /
   number of working days, and 0 on a day that is not a working day, a public
@@ -141,7 +141,7 @@ All in [models/lib/workload.js](../../../models/lib/workload.js):
   percent is 1-100, a headcount 1-100, a skill level 1-5 (3 when not given; a
   placeholder's lowest level 1 when not given), at most 30 skills a person.
 - **Report limits**: 1-26 weeks (`MAX_WEEKS`); at most 500 boards, 500 people,
-  20,000 cards and 100,000 time entries ([server/workload.js](../../../server/workload.js));
+  20,000 cards and 100,000 time entries ([server/workload.js](https://github.com/wekan/wekan/blob/main/server/workload.js));
   beyond that the page says *Too much to show at once*. Hours are rounded to
   two decimals.
 
@@ -178,7 +178,7 @@ All in [models/lib/workload.js](../../../models/lib/workload.js):
 | `tests/workload.test.cjs` | the rules; `tests/workloadAccess.test.cjs` who may do what |
 
 The browser tests are
-[tests/playwright/specs/workload-capacity.e2e.js](../../../tests/playwright/specs/workload-capacity.e2e.js).
+[tests/playwright/specs/workload-capacity.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/workload-capacity.e2e.js).
 
 ## Commits
 

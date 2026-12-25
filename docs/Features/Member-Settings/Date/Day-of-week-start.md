@@ -29,10 +29,10 @@ See [Date settings](README.md) and [Calendar systems](Calendar-Systems.md).
 - The setting is a day index **0 to 6**: 0 = Sunday, 1 = Monday ...
   6 = Saturday, stored as `profile.startDayOfWeek`.
 - **Default 1 (Monday):** `getStartDayOfWeek()` in
-  [models/users.js](../../../../models/users.js) returns 1 when the field is
+  [models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js) returns 1 when the field is
   unset.
 - `toFullCalendarFirstDay()` in
-  [client/lib/calendarFirstDay.js](../../../../client/lib/calendarFirstDay.js)
+  [client/lib/calendarFirstDay.js](https://github.com/wekan/wekan/blob/main/client/lib/calendarFirstDay.js)
   passes a whole number 0..6 (also a numeric string) through unchanged, turns a
   day name such as `"sunday"` into its index, and turns anything else into 1,
   so a bad value can never break the calendar.
@@ -43,20 +43,20 @@ See [Date settings](README.md) and [Calendar systems](Calendar-Systems.md).
 
 - **Control:** the `#start-day-of-week` select of `dateFormatEditor` (member
   scope) in
-  [client/components/forms/dateFormatSettings.jade](../../../../client/components/forms/dateFormatSettings.jade);
+  [client/components/forms/dateFormatSettings.jade](https://github.com/wekan/wekan/blob/main/client/components/forms/dateFormatSettings.jade);
   **Save** in
-  [dateFormatSettings.js](../../../../client/components/forms/dateFormatSettings.js)
+  [dateFormatSettings.js](https://github.com/wekan/wekan/blob/main/client/components/forms/dateFormatSettings.js)
   calls `changeStartDayOfWeek(startDay)`. A signed-out visitor's choice is kept
   in `localStorage`.
 - **Method:** `changeStartDayOfWeek` in
-  [server/models/users.js](../../../../server/models/users.js) checks the value
+  [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js) checks the value
   is a number and that a user is signed in, then `setStartDayOfWeek()` saves it.
 - **Used by:** the board Calendar view (FullCalendar `firstDay`), the month
   grids of the date picker
-  ([imports/lib/calendarMonth.js](../../../../imports/lib/calendarMonth.js)) and
+  ([imports/lib/calendarMonth.js](https://github.com/wekan/wekan/blob/main/imports/lib/calendarMonth.js)) and
   the due-week filters.
-- **Tests:** [tests/weekStart.test.cjs](../../../../tests/weekStart.test.cjs) and
-  [tests/calendarMonthWeekAlignment.test.cjs](../../../../tests/calendarMonthWeekAlignment.test.cjs).
+- **Tests:** [tests/weekStart.test.cjs](https://github.com/wekan/wekan/blob/main/tests/weekStart.test.cjs) and
+  [tests/calendarMonthWeekAlignment.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarMonthWeekAlignment.test.cjs).
 
 ## Commits
 

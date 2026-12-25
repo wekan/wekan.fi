@@ -76,7 +76,7 @@ Rules, LDAP group sync, list sync).
 
 ## How the numbers are calculated
 
-From [models/lib/cardRecurrenceSchedule.js](../../../models/lib/cardRecurrenceSchedule.js):
+From [models/lib/cardRecurrenceSchedule.js](https://github.com/wekan/wekan/blob/main/models/lib/cardRecurrenceSchedule.js):
 
 - The next occurrence is due at the card's last recurrence
   (`lastRecurrenceAt`), or its creation date (`createdAt`) the first time,
@@ -94,12 +94,12 @@ From [models/lib/cardRecurrenceSchedule.js](../../../models/lib/cardRecurrenceSc
 ## How it works in WeKan
 
 1. Set a card's recurrence interval from the popup above.
-2. Once an hour, [server/cardRecurrenceSchedule.js](../../../server/cardRecurrenceSchedule.js)
+2. Once an hour, [server/cardRecurrenceSchedule.js](https://github.com/wekan/wekan/blob/main/server/cardRecurrenceSchedule.js)
    (the `wekan-card-recurrence` `SyncedCron` job) scans every card with a
    recurrence interval set that is not archived, and checks whether it is due
    (`isCardRecurrenceDue()` and `selectCardsDueForRecurrence()` in
    `models/lib/cardRecurrenceSchedule.js`). An index on `recurrenceInterval`
-   ([server/models/cards.js](../../../server/models/cards.js))
+   ([server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js))
    keeps that scan from reading every card.
 3. For each due card, `createCardRecurrence()` creates a brand-new card in
    the same board, swimlane and list, carrying over the title, description,
@@ -124,9 +124,9 @@ rule (every two weeks, yearly, weekdays, a count or an end) stays in the
 import loss report. The exports write the recurrence back, and the WeKan JSON
 import keeps `recurrenceInterval`.
 
-Tests: [tests/cardRecurrenceSchedule.test.cjs](../../../tests/cardRecurrenceSchedule.test.cjs),
-[tests/recurrenceIndex.test.cjs](../../../tests/recurrenceIndex.test.cjs) and
-[tests/recurrenceMap.test.cjs](../../../tests/recurrenceMap.test.cjs).
+Tests: [tests/cardRecurrenceSchedule.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardRecurrenceSchedule.test.cjs),
+[tests/recurrenceIndex.test.cjs](https://github.com/wekan/wekan/blob/main/tests/recurrenceIndex.test.cjs) and
+[tests/recurrenceMap.test.cjs](https://github.com/wekan/wekan/blob/main/tests/recurrenceMap.test.cjs).
 
 ## Related
 

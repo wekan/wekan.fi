@@ -62,7 +62,7 @@ link to the card the line came from.
 
 ## How the numbers are calculated
 
-From [models/lib/actionItems.js](../../../models/lib/actionItems.js):
+From [models/lib/actionItems.js](https://github.com/wekan/wekan/blob/main/models/lib/actionItems.js):
 
 - At most **50** action items are taken from one text (`MAX_ITEMS`); the rest
   are ignored.
@@ -72,34 +72,34 @@ From [models/lib/actionItems.js](../../../models/lib/actionItems.js):
   items.
 - New cards get `sort` values one below the list's current first card, then
   one below that, so they land above every existing card in the order written
-  ([client/components/cards/fromText.js](../../../client/components/cards/fromText.js)).
+  ([client/components/cards/fromText.js](https://github.com/wekan/wekan/blob/main/client/components/cards/fromText.js)).
   Each gets the board's next card number.
 
 ## How it works in WeKan
 
-- [models/lib/actionItems.js](../../../models/lib/actionItems.js) is pure:
+- [models/lib/actionItems.js](https://github.com/wekan/wekan/blob/main/models/lib/actionItems.js) is pure:
   `actionItems(text, usernames)` returns `[{ title, username }]`. A line is
   an action item when it starts (after an optional `-`, `*` or `+` bullet)
   with `TODO:` (any case), with an empty task box `[ ]`, or with an
   `@username`. A leading mention becomes the member only when the username
   is in `usernames`, the board's active members.
-- [client/components/cards/fromText.js](../../../client/components/cards/fromText.js)
-  and [fromText.jade](../../../client/components/cards/fromText.jade): the
+- [client/components/cards/fromText.js](https://github.com/wekan/wekan/blob/main/client/components/cards/fromText.js)
+  and [fromText.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/fromText.jade): the
   `actionItemsOf` helper (a comment, a card's description, or a menu's card;
   the real card of a linked card), the `actionItemsPopup` preview and its
   **Create**, which inserts each card with `Cards.insertAsync` through the
   same rules the card's own forms use.
-- [client/components/activities/comments.jade](../../../client/components/activities/comments.jade) /
-  [comments.js](../../../client/components/activities/comments.js) draw the
+- [client/components/activities/comments.jade](https://github.com/wekan/wekan/blob/main/client/components/activities/comments.jade) /
+  [comments.js](https://github.com/wekan/wekan/blob/main/client/components/activities/comments.js) draw the
   comment's entry, and
-  [client/components/cards/cardDetails.jade](../../../client/components/cards/cardDetails.jade) /
-  [cardDetails.js](../../../client/components/cards/cardDetails.js) the card
+  [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade) /
+  [cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js) the card
   menu's.
 - The board flag is `allowsActionItemsOnCard`, on by default
-  ([models/lib/cardSettingsRows.js](../../../models/lib/cardSettingsRows.js),
+  ([models/lib/cardSettingsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsRows.js),
   row `actionItems`), and the Admin Panel overlay is
-  [models/lib/cardFieldVisibility.js](../../../models/lib/cardFieldVisibility.js).
-- Tests: [tests/actionItems.test.cjs](../../../tests/actionItems.test.cjs).
+  [models/lib/cardFieldVisibility.js](https://github.com/wekan/wekan/blob/main/models/lib/cardFieldVisibility.js).
+- Tests: [tests/actionItems.test.cjs](https://github.com/wekan/wekan/blob/main/tests/actionItems.test.cjs).
 
 ## Commits
 

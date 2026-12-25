@@ -56,8 +56,8 @@ different data. Choose the method and verify its restore before relying on it.
 
 ## How the numbers are calculated
 
-From [models/lib/backupPaths.js](../../../../models/lib/backupPaths.js) and
-[models/lib/backupRuns.js](../../../../models/lib/backupRuns.js):
+From [models/lib/backupPaths.js](https://github.com/wekan/wekan/blob/main/models/lib/backupPaths.js) and
+[models/lib/backupRuns.js](https://github.com/wekan/wekan/blob/main/models/lib/backupRuns.js):
 
 - **Schedule time** - `HH:MM`, 00:00 to 23:59, default 04:00. Weekly defaults to
   Sunday. **Day of the month** is 1 to 28, so every month has that day.
@@ -75,31 +75,31 @@ From [models/lib/backupPaths.js](../../../../models/lib/backupPaths.js) and
 
 ## How it works in WeKan
 
-- **Client:** [client/components/settings/attachments.jade](../../../../client/components/settings/attachments.jade)
+- **Client:** [client/components/settings/attachments.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/attachments.jade)
   and `attachments.js` beside it.
-- **Server methods:** [server/methods/backup.js](../../../../server/methods/backup.js) -
+- **Server methods:** [server/methods/backup.js](https://github.com/wekan/wekan/blob/main/server/methods/backup.js) -
   backup, list and restore, the `BackupSettings` schedule document
   (`_id: 'schedule'`) and the synced-cron job "WeKan Scheduled Backup". Site
   admins only for the whole instance; an Organization admin only for the
   Organizations they administer.
-- **Whole-instance archive:** [server/lib/fullBackup.js](../../../../server/lib/fullBackup.js),
+- **Whole-instance archive:** [server/lib/fullBackup.js](https://github.com/wekan/wekan/blob/main/server/lib/fullBackup.js),
   a versioned BSON/file-stream format with a manifest of payload hashes.
-- **Organization archive:** [models/lib/tenantBackup.js](../../../../models/lib/tenantBackup.js),
+- **Organization archive:** [models/lib/tenantBackup.js](https://github.com/wekan/wekan/blob/main/models/lib/tenantBackup.js),
   which decides the collections and the ownership guard on restore.
 - **Run history:** the `BackupRuns` collection, written by
-  [server/lib/backupRuns.js](../../../../server/lib/backupRuns.js); pruning by
-  [server/lib/backupPrune.js](../../../../server/lib/backupPrune.js).
+  [server/lib/backupRuns.js](https://github.com/wekan/wekan/blob/main/server/lib/backupRuns.js); pruning by
+  [server/lib/backupPrune.js](https://github.com/wekan/wekan/blob/main/server/lib/backupPrune.js).
 - **Archive paths and ZipBleed guard:** `safeEntryPath` and
   `symlinkOnRestorePath` in `models/lib/backupPaths.js`.
-- **Tests:** [tests/backupPaths.test.cjs](../../../../tests/backupPaths.test.cjs),
-  [tests/backupRuns.test.cjs](../../../../tests/backupRuns.test.cjs),
-  [tests/backupCron.test.cjs](../../../../tests/backupCron.test.cjs),
-  [tests/backupValidation.test.cjs](../../../../tests/backupValidation.test.cjs),
-  [tests/tenantBackup.test.cjs](../../../../tests/tenantBackup.test.cjs),
-  [tests/zipbleed.test.cjs](../../../../tests/zipbleed.test.cjs),
-  [tests/backupRestoreSymlink.test.cjs](../../../../tests/backupRestoreSymlink.test.cjs)
+- **Tests:** [tests/backupPaths.test.cjs](https://github.com/wekan/wekan/blob/main/tests/backupPaths.test.cjs),
+  [tests/backupRuns.test.cjs](https://github.com/wekan/wekan/blob/main/tests/backupRuns.test.cjs),
+  [tests/backupCron.test.cjs](https://github.com/wekan/wekan/blob/main/tests/backupCron.test.cjs),
+  [tests/backupValidation.test.cjs](https://github.com/wekan/wekan/blob/main/tests/backupValidation.test.cjs),
+  [tests/tenantBackup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tenantBackup.test.cjs),
+  [tests/zipbleed.test.cjs](https://github.com/wekan/wekan/blob/main/tests/zipbleed.test.cjs),
+  [tests/backupRestoreSymlink.test.cjs](https://github.com/wekan/wekan/blob/main/tests/backupRestoreSymlink.test.cjs)
   and the browser spec
-  [tests/playwright/specs/admin-full-backup.e2e.js](../../../../tests/playwright/specs/admin-full-backup.e2e.js).
+  [tests/playwright/specs/admin-full-backup.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/admin-full-backup.e2e.js).
 
 ## Commits
 

@@ -47,7 +47,7 @@ The label is deleted from your profile. The boards are not changed.
 ## How the numbers are calculated
 
 From `boardFacets()` in
-[models/lib/allBoardsFacets.js](../../../models/lib/allBoardsFacets.js):
+[models/lib/allBoardsFacets.js](https://github.com/wekan/wekan/blob/main/models/lib/allBoardsFacets.js):
 
 - **First character** - one group per first character of the trimmed board
   title, taken as one whole letter or emoji and upper-cased, so "apple" and
@@ -60,7 +60,7 @@ From `boardFacets()` in
   boards you see now. A label with count 0 is not shown.
 
 The boards counted are the same ones All Boards lists (`visibleAllBoards()` in
-[server/allBoardsFacets.js](../../../server/allBoardsFacets.js)): not archived,
+[server/allBoardsFacets.js](https://github.com/wekan/wekan/blob/main/server/allBoardsFacets.js)): not archived,
 of type `board`, not an internal helper board, not hidden by you, and visible
 to you through membership, an organization, a team or an email domain. Public
 boards you are not a member of are not counted.
@@ -112,14 +112,14 @@ A click on a group turns it into a selector with `facetSelector()`: a
 case-insensitive title regex anchored at the first character, an `$elemMatch`
 on the active `orgs.orgId` / `teams.teamId`, or `_id: { $in: ids }` for a
 label. The page adds that selector to its board query
-([client/components/boards/boardsList.js](../../../client/components/boards/boardsList.js)).
+([client/components/boards/boardsList.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardsList.js)).
 
 | File | What it does |
 | --- | --- |
-| [models/lib/allBoardsFacets.js](../../../models/lib/allBoardsFacets.js) | Pure: `firstCharacter`, `boardFacets`, `facetSelector`, `cleanLabel`, `applyBoardLabel`. |
-| [server/allBoardsFacets.js](../../../server/allBoardsFacets.js) | The methods `allBoardsFacets`, `applyBoardLabel`, `removeBoardLabel`, and `visibleAllBoards()`. |
-| [client/components/boards/boardsList.jade](../../../client/components/boards/boardsList.jade) | The facet bar and the Apply label form. |
-| [tests/allBoardsFacets.test.cjs](../../../tests/allBoardsFacets.test.cjs) | The grouping, the counts, the selectors and the label rules. |
+| [models/lib/allBoardsFacets.js](https://github.com/wekan/wekan/blob/main/models/lib/allBoardsFacets.js) | Pure: `firstCharacter`, `boardFacets`, `facetSelector`, `cleanLabel`, `applyBoardLabel`. |
+| [server/allBoardsFacets.js](https://github.com/wekan/wekan/blob/main/server/allBoardsFacets.js) | The methods `allBoardsFacets`, `applyBoardLabel`, `removeBoardLabel`, and `visibleAllBoards()`. |
+| [client/components/boards/boardsList.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardsList.jade) | The facet bar and the Apply label form. |
+| [tests/allBoardsFacets.test.cjs](https://github.com/wekan/wekan/blob/main/tests/allBoardsFacets.test.cjs) | The grouping, the counts, the selectors and the label rules. |
 
 ### Related
 

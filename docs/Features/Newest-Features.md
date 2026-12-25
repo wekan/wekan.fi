@@ -1,7 +1,7 @@
 # Newest features
 
 This guide follows the current menus and the
-[changelog](../../CHANGELOG.md). The November 2026 features are in the
+[changelog](https://github.com/wekan/wekan/blob/main/CHANGELOG.md). The November 2026 features are in the
 **Upcoming** release until it is published; check your installed release
 before expecting the newest UI. For all menus, use [Features](Features.md).
 

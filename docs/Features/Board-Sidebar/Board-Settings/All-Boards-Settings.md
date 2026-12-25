@@ -42,15 +42,15 @@ The two administrator switches are in the **All Boards: Hide** group of
 ## How the numbers are calculated
 
 - **Card aging** (`agingClass` in
-  [client/components/cards/minicard.js](../../../../client/components/cards/minicard.js)):
+  [client/components/cards/minicard.js](https://github.com/wekan/wekan/blob/main/client/components/cards/minicard.js)):
   a card's age is the days since its last activity (`dateLastActivity`, or when
   it was modified or created). At or past the third tier (default 28 days) the
   minicard is drawn at 40% opacity, at or past the second (default 14) at 60%,
   at or past the first (default 7) at 85%
-  ([client/components/cards/minicard.css](../../../../client/components/cards/minicard.css));
+  ([client/components/cards/minicard.css](https://github.com/wekan/wekan/blob/main/client/components/cards/minicard.css));
   hovering shows it at full opacity. Each tier field takes a number of at
   least 1.
-- **Auto-archive** ([models/lib/autoArchive.js](../../../../models/lib/autoArchive.js)):
+- **Auto-archive** ([models/lib/autoArchive.js](https://github.com/wekan/wekan/blob/main/models/lib/autoArchive.js)):
   the number of days is a whole number from 1 to 3650; anything else turns it
   off. Every hour, a card of a board with the setting on is archived when its
   last activity is older than that many days; templates, archived boards and
@@ -61,17 +61,17 @@ The two administrator switches are in the **All Boards: Hide** group of
 ## How it works in WeKan
 
 The popup is `boardInfoOnMyBoardsPopup` in
-[client/components/sidebar/sidebar.jade](../../../../client/components/sidebar/sidebar.jade),
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade),
 with its helpers and events in
-[client/components/sidebar/sidebar.js](../../../../client/components/sidebar/sidebar.js).
-The rows call board methods in [models/boards.js](../../../../models/boards.js)
+[client/components/sidebar/sidebar.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.js).
+The rows call board methods in [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)
 (`setCardAging`, `setCardAgingDays`, `setAutoArchiveInactiveDays`,
 `setAllowsBoardMemberList` and the others), stored in the fields of the table
 above. The hourly job is
-[server/autoArchiveCards.js](../../../../server/autoArchiveCards.js), on the
+[server/autoArchiveCards.js](https://github.com/wekan/wekan/blob/main/server/autoArchiveCards.js), on the
 shared cron, and its rules are the pure module
-[models/lib/autoArchive.js](../../../../models/lib/autoArchive.js), pinned by
-[tests/autoArchive.test.cjs](../../../../tests/autoArchive.test.cjs).
+[models/lib/autoArchive.js](https://github.com/wekan/wekan/blob/main/models/lib/autoArchive.js), pinned by
+[tests/autoArchive.test.cjs](https://github.com/wekan/wekan/blob/main/tests/autoArchive.test.cjs).
 
 The entry was commented out for a while because of the *Bug Board icons random
 dance* (#4214), a reactive re-render loop on All Boards; the board tiles now

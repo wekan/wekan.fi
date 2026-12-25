@@ -93,8 +93,8 @@ Edit custom fields popup, its pencil does the same.
 ## How the numbers are calculated
 
 - **Sum at top of list** (`sumCustomFieldValues` and `numberFieldStats` in
-  [models/lib/customFieldsSum.js](../../../../models/lib/customFieldsSum.js),
-  shown by [client/components/lists/listHeader.js](../../../../client/components/lists/listHeader.js)):
+  [models/lib/customFieldsSum.js](https://github.com/wekan/wekan/blob/main/models/lib/customFieldsSum.js),
+  shown by [client/components/lists/listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js)):
   for every Number field with **Show sum of fields at top of list**, the
   values on the list's cards that are not archived (per swimlane when the
   list is shown in swimlanes) are added up and shown as **∑ N**. Only Number
@@ -113,7 +113,7 @@ Edit custom fields popup, its pencil does the same.
 - **String Template** regular expressions: the pattern is at most 200
   characters and the value at most 10,000, and on the server it runs with a
   50 ms time limit
-  ([models/lib/customFieldStringTemplate.js](../../../../models/lib/customFieldStringTemplate.js),
+  ([models/lib/customFieldStringTemplate.js](https://github.com/wekan/wekan/blob/main/models/lib/customFieldStringTemplate.js),
   `server/lib/boundedRegex.js`).
 - **Display order**: a new field's `sort` is the number of fields the board
   already has, so it goes last ([Admin only and display order](Custom-Field-Admin-Only-And-Order.md)).
@@ -121,24 +121,24 @@ Edit custom fields popup, its pencil does the same.
 ## How it works in WeKan
 
 - Definitions are the `customFields` collection
-  ([models/customFields.js](../../../../models/customFields.js)): `boardIds`,
+  ([models/customFields.js](https://github.com/wekan/wekan/blob/main/models/customFields.js)): `boardIds`,
   `name`, `type`, `settings` (`currencyCode`, `dropdownItems`,
   `stringtemplateFormat`, `stringtemplateSeparator`), `showOnCard`,
   `automaticallyOnCard`, `alwaysOnCard`, `showLabelOnMiniCard`, `cardKinds`,
   `showSumAtTopOfList`, `readOnly`, `adminOnly` and `sort`. Its REST API and
   server hooks are in
-  [server/models/customFields.js](../../../../server/models/customFields.js);
+  [server/models/customFields.js](https://github.com/wekan/wekan/blob/main/server/models/customFields.js);
   every writing REST handler needs board write access.
 - A card's values are `cards.customFields`, a list of `{ _id, value }`;
-  [models/lib/customFieldsWD.js](../../../../models/lib/customFieldsWD.js)
+  [models/lib/customFieldsWD.js](https://github.com/wekan/wekan/blob/main/models/lib/customFieldsWD.js)
   joins them with the definitions of the card's current board, in display
   order, and skips values whose definition is not on that board.
 - The edit form is `createCustomFieldPopup` in
-  [client/components/sidebar/sidebarCustomFields.jade](../../../../client/components/sidebar/sidebarCustomFields.jade);
+  [client/components/sidebar/sidebarCustomFields.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarCustomFields.jade);
   Card Settings' Custom Fields section is
-  [models/lib/cardSettingsCustomFields.js](../../../../models/lib/cardSettingsCustomFields.js);
+  [models/lib/cardSettingsCustomFields.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsCustomFields.js);
   the card's popup and value editors are
-  [client/components/cards/cardCustomFields.jade](../../../../client/components/cards/cardCustomFields.jade).
+  [client/components/cards/cardCustomFields.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardCustomFields.jade).
 - Tests: `tests/customFieldsWD.test.cjs`, `tests/customFieldsSum.test.cjs`,
   `tests/customFieldStringTemplate.test.cjs`,
   `tests/cardSettingsCustomFields.test.cjs`,

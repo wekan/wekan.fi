@@ -56,20 +56,20 @@ field in the sidebar - so Search looks and behaves the same everywhere.
   (0 before the first step). The next step from N is
   `((N - 1 + direction + M) % M) + 1`, so it wraps round
   (`step()` in
-  [client/components/sidebar/sidebarSearches.js](../../../client/components/sidebar/sidebarSearches.js)).
+  [client/components/sidebar/sidebarSearches.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarSearches.js)).
 - **Order of the results**: newest card and newest list first
   (`sort: { createdAt: -1 }` in `searchCards` and `searchLists`,
-  [models/boards.js](../../../models/boards.js)).
+  [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)).
 - **Limits**: the term is trimmed; an empty term searches nothing. The server
   search of comments, checklists and attachments
-  ([server/publications/boardTextMatches.js](../../../server/publications/boardTextMatches.js))
+  ([server/publications/boardTextMatches.js](https://github.com/wekan/wekan/blob/main/server/publications/boardTextMatches.js))
   refuses a term longer than 512 characters and reads the board's cards in
-  batches of 250 ([server/lib/boardTextSearch.js](../../../server/lib/boardTextSearch.js)).
+  batches of 250 ([server/lib/boardTextSearch.js](https://github.com/wekan/wekan/blob/main/server/lib/boardTextSearch.js)).
 - **A number** typed as the term (a comma accepted as the decimal separator)
   also matches number and currency custom fields by value, and a card key such
   as `KEY-7` matches the card with that number on a board whose key is `KEY`
   (`buildCardSearchOr` in
-  [models/lib/cardSearch.js](../../../models/lib/cardSearch.js)).
+  [models/lib/cardSearch.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSearch.js)).
 
 ## How it works in WeKan
 
@@ -94,7 +94,7 @@ own handler:
 
 Whether a click opens or closes is decided by the pure
 `sidebarViewButtonAction()` in
-[models/lib/sidebarViewButton.js](../../../models/lib/sidebarViewButton.js).
+[models/lib/sidebarViewButton.js](https://github.com/wekan/wekan/blob/main/models/lib/sidebarViewButton.js).
 Search always toggles; Filter stays open while a filter is on.
 
 ### Why a button and not a field

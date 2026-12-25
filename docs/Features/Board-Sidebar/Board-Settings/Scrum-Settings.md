@@ -27,11 +27,11 @@ Settings entry opens it there.
    opens that view's **Scrum settings** section
    (`Session.set('scrumOpenSettings', true)` and
    `Utils.setBoardView('board-view-sprints')` in
-   [client/components/sidebar/sidebar.js](../../../../client/components/sidebar/sidebar.js)).
+   [client/components/sidebar/sidebar.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.js)).
 3. Fill in the fields below and click **Save**.
 
 The section is `details.scrum-settings` in
-[client/components/boards/scrum/scrumView.jade](../../../../client/components/boards/scrum/scrumView.jade),
+[client/components/boards/scrum/scrumView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/scrum/scrumView.jade),
 drawn when the server says the user is a board admin (`canAdmin`):
 
 | Field | What it sets |
@@ -60,7 +60,7 @@ card number and title, and unmatched cards are listed and left unchanged.
 ## How the numbers are calculated
 
 From `DEFAULT_SCRUM_SETTINGS` and `normalizeScrumSettings` in
-[models/lib/scrum.js](../../../../models/lib/scrum.js):
+[models/lib/scrum.js](https://github.com/wekan/wekan/blob/main/models/lib/scrum.js):
 
 - **Defaults**: Scrum planning off, estimates from planning poker in `points`,
   a card done when it is marked complete, working days Monday to Friday, daily
@@ -74,7 +74,7 @@ From `DEFAULT_SCRUM_SETTINGS` and `normalizeScrumSettings` in
 
 ## How it works in WeKan
 
-**Save** calls `scrum.configure` ([server/scrum.js](../../../../server/scrum.js)), which checks again that
+**Save** calls `scrum.configure` ([server/scrum.js](https://github.com/wekan/wekan/blob/main/server/scrum.js)), which checks again that
 the caller is a board admin and stores the settings in the board's `scrum`
 field with a revision number; a save based on an older revision is refused as a
 conflict. The estimate source, estimate field, estimate unit and completion
@@ -82,11 +82,11 @@ policy cannot be changed while a sprint is active.
 
 The import is `scrum.importIntoBoard` in the same file, also for board admins
 only. Each save is recorded in the board's history (`recordScrumChange`). The
-validation is [models/lib/scrum.js](../../../../models/lib/scrum.js) and the
+validation is [models/lib/scrum.js](https://github.com/wekan/wekan/blob/main/models/lib/scrum.js) and the
 methods are
-[server/scrum.js](../../../../server/scrum.js), pinned by
-[tests/scrumDomain.test.cjs](../../../../tests/scrumDomain.test.cjs) and
-[tests/scrumMethods.test.cjs](../../../../tests/scrumMethods.test.cjs).
+[server/scrum.js](https://github.com/wekan/wekan/blob/main/server/scrum.js), pinned by
+[tests/scrumDomain.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumDomain.test.cjs) and
+[tests/scrumMethods.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumMethods.test.cjs).
 
 ## Commits
 

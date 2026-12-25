@@ -50,31 +50,31 @@ has
 ## How the numbers are calculated
 
 - **Page size: 50.** The page asks for 50 entries at a time (`PAGE = 50` in
-  [client/components/main/activityFeed.js](../../../client/components/main/activityFeed.js)).
+  [client/components/main/activityFeed.js](https://github.com/wekan/wekan/blob/main/client/components/main/activityFeed.js)).
   **Show older** asks for the next 50 created before the oldest one shown, and
   is offered only while a page came back full (exactly 50 entries).
 - **Server limit: 1 to 100, default 50.** `cleanLimit()` in
-  [models/lib/activityFeed.js](../../../models/lib/activityFeed.js) rounds the
+  [models/lib/activityFeed.js](https://github.com/wekan/wekan/blob/main/models/lib/activityFeed.js) rounds the
   requested limit down and clamps it to 1..100; a missing or non-numeric limit
   becomes 50.
 - **Three times as many read as shown.** The server reads `limit * 3` newest
   activities of your boards, drops the ones you may not see (cards not assigned
   to you on an assigned-only board), and returns the first `limit` of what is
-  left ([server/activityFeed.js](../../../server/activityFeed.js)).
+  left ([server/activityFeed.js](https://github.com/wekan/wekan/blob/main/server/activityFeed.js)).
 - **Rate limit: 20 calls per 10 seconds** per connection for the method
   `allBoardsActivityFeed` (`DDPRateLimiter` rule in `server/activityFeed.js`).
 
 ## How it works in WeKan
 
 - **Page:** the template `activityFeed` in
-  [client/components/main/activityFeed.jade](../../../client/components/main/activityFeed.jade),
-  [activityFeed.js](../../../client/components/main/activityFeed.js) and
-  [activityFeed.css](../../../client/components/main/activityFeed.css), routed
-  as `activity-feed` (`/activity`) in [config/router.js](../../../config/router.js).
+  [client/components/main/activityFeed.jade](https://github.com/wekan/wekan/blob/main/client/components/main/activityFeed.jade),
+  [activityFeed.js](https://github.com/wekan/wekan/blob/main/client/components/main/activityFeed.js) and
+  [activityFeed.css](https://github.com/wekan/wekan/blob/main/client/components/main/activityFeed.css), routed
+  as `activity-feed` (`/activity`) in [config/router.js](https://github.com/wekan/wekan/blob/main/config/router.js).
   The menu entry is in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade).
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade).
 - **Method:** `allBoardsActivityFeed({ limit, before })` in
-  [server/activityFeed.js](../../../server/activityFeed.js). It refuses a caller
+  [server/activityFeed.js](https://github.com/wekan/wekan/blob/main/server/activityFeed.js). It refuses a caller
   who is not signed in, returns nothing when `disableActivities` or
   `hideBoardActivitiesOnAllBoards` is set, takes the boards from
   `visibleAllBoards()` (the same list as All Boards), and reads the
@@ -82,15 +82,15 @@ has
   renamed titles are read - never a field's value. Cards, lists, swimlanes,
   checklists, checklist items, comments and users are then looked up once per
   page to fill in the sentence.
-- **Pure rules:** [models/lib/activityFeed.js](../../../models/lib/activityFeed.js)
+- **Pure rules:** [models/lib/activityFeed.js](https://github.com/wekan/wekan/blob/main/models/lib/activityFeed.js)
   builds each entry (`feedEntry()`), its sentence (`activitySentenceKey()`,
   `feedParams()`), applies the assigned-only filter (`visibleActivities()`)
   and the limit (`cleanLimit()`). The assigned-only rule is
   `isAssignedOnlyMember()` of `models/lib/boardCardScope.js`: such a member
   sees activities only of cards that list them as an assignee.
-- **Tests:** [tests/activityFeed.test.cjs](../../../tests/activityFeed.test.cjs)
+- **Tests:** [tests/activityFeed.test.cjs](https://github.com/wekan/wekan/blob/main/tests/activityFeed.test.cjs)
   and the browser test
-  [tests/playwright/specs/activity-feed-sentences.e2e.js](../../../tests/playwright/specs/activity-feed-sentences.e2e.js).
+  [tests/playwright/specs/activity-feed-sentences.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/activity-feed-sentences.e2e.js).
 
 ## Commits
 

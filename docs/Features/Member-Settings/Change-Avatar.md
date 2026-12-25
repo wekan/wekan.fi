@@ -62,8 +62,8 @@ Administrators can change another user's avatar from
 ## How the numbers are calculated
 
 - **Maximum size: 72000 bytes by default.** `avatarsUploadSize` starts at 72000
-  in [models/avatars.js](../../../models/avatars.js) and
-  [models/avatars.server.js](../../../models/avatars.server.js);
+  in [models/avatars.js](https://github.com/wekan/wekan/blob/main/models/avatars.js) and
+  [models/avatars.server.js](https://github.com/wekan/wekan/blob/main/models/avatars.server.js);
   `AVATARS_UPLOAD_MAX_SIZE` replaces it when it parses to a whole number above
   0. A file is accepted before upload only when `file.size <= avatarsUploadSize`
   and its type starts with `image/`; otherwise the error *avatar-too-big* names
@@ -74,31 +74,31 @@ Administrators can change another user's avatar from
   file against the list and the size again after upload.
 - The popup shows the two values exactly as the server publishes them
   (`Meteor.settings.public.avatarsUploadMaxSize` and `avatarsUploadMimeTypes`,
-  set in [server/max-size.js](../../../server/max-size.js)).
+  set in [server/max-size.js](https://github.com/wekan/wekan/blob/main/server/max-size.js)).
 
 ## How it works in WeKan
 
 - **Popup:** `changeAvatarPopup` (and `deleteAvatarPopup`) in
-  [client/components/users/userAvatar.jade](../../../client/components/users/userAvatar.jade)
-  and [userAvatar.js](../../../client/components/users/userAvatar.js). Picking
+  [client/components/users/userAvatar.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userAvatar.jade)
+  and [userAvatar.js](https://github.com/wekan/wekan/blob/main/client/components/users/userAvatar.js). Picking
   a row calls the method `setAvatarUrl`; the upload button is hidden when
   `isAvatarUploadBlocked` (in
-  [server/models/attachmentStorageSettings.js](../../../server/models/attachmentStorageSettings.js))
+  [server/models/attachmentStorageSettings.js](https://github.com/wekan/wekan/blob/main/server/models/attachmentStorageSettings.js))
   returns true, which reads `limitSettings.avatarsUploadBlocked`.
 - **Storage:** the `avatars` files collection (ostrio:files) of
-  [models/avatars.js](../../../models/avatars.js) and
-  [models/avatars.server.js](../../../models/avatars.server.js); files are kept
+  [models/avatars.js](https://github.com/wekan/wekan/blob/main/models/avatars.js) and
+  [models/avatars.server.js](https://github.com/wekan/wekan/blob/main/models/avatars.server.js); files are kept
   under `WRITABLE_PATH/files/avatars` (or GridFS / S3 by the storage strategy).
   The URL in use is `profile.avatarUrl` of the user.
 - **Permissions:** only `setAvatarUrl` may change `profile.avatarUrl`; a direct
   client write that it would refuse is denied and recorded in Admin Panel /
   Problems (`server/permissions/users.js`, `server/models/users.js`).
-- **Tests:** [tests/changeAvatarPopup.test.cjs](../../../tests/changeAvatarPopup.test.cjs),
-  [tests/avatarUrlSafety.test.cjs](../../../tests/avatarUrlSafety.test.cjs),
-  [tests/avatarUrlDirectWrite.test.cjs](../../../tests/avatarUrlDirectWrite.test.cjs),
-  [tests/avatarPersistence6656.test.cjs](../../../tests/avatarPersistence6656.test.cjs)
+- **Tests:** [tests/changeAvatarPopup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/changeAvatarPopup.test.cjs),
+  [tests/avatarUrlSafety.test.cjs](https://github.com/wekan/wekan/blob/main/tests/avatarUrlSafety.test.cjs),
+  [tests/avatarUrlDirectWrite.test.cjs](https://github.com/wekan/wekan/blob/main/tests/avatarUrlDirectWrite.test.cjs),
+  [tests/avatarPersistence6656.test.cjs](https://github.com/wekan/wekan/blob/main/tests/avatarPersistence6656.test.cjs)
   and the browser test
-  [tests/playwright/specs/29-card-settings-avatar.e2e.js](../../../tests/playwright/specs/29-card-settings-avatar.e2e.js).
+  [tests/playwright/specs/29-card-settings-avatar.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/29-card-settings-avatar.e2e.js).
 
 ## Commits
 

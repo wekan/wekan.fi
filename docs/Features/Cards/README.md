@@ -58,7 +58,7 @@ separate tab.
 
 Card menu (☰ in the opened card's header, **Card Actions**), in menu order
 (`cardDetailsActionsPopup` in
-[client/components/cards/cardDetails.jade](../../../client/components/cards/cardDetails.jade)).
+[client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade)).
 The entries are grouped under the headings **Move and copy**, **Watch**,
 **Appearance**, **Share and history** and **Archive**. Who sees which entry
 is on each page.
@@ -259,12 +259,12 @@ not the optional labels, members or More options fields.
 
 ### How the numbers are calculated
 
-- **Card aging** ([client/components/cards/minicard.js](../../../client/components/cards/minicard.js)
+- **Card aging** ([client/components/cards/minicard.js](https://github.com/wekan/wekan/blob/main/client/components/cards/minicard.js)
   `agingClass`): the idle days are `(now - last activity) / 1 day`, where the
   last activity is the card's `dateLastActivity`, else `modifiedAt`, else
   `createdAt`. At or past the third threshold (default 28) the minicard is
   faded to 40 % opacity, at or past the second (default 14) to 60 %, at or
-  past the first (default 7) to 85 % ([client/components/cards/minicard.css](../../../client/components/cards/minicard.css)
+  past the first (default 7) to 85 % ([client/components/cards/minicard.css](https://github.com/wekan/wekan/blob/main/client/components/cards/minicard.css)
   `.minicard-aging-1` ... `-3`). The inputs accept whole days of 1 or more.
 - **Create cards from multiple lines**: one card per nonempty line, in the
   pasted order.
@@ -273,38 +273,38 @@ not the optional labels, members or More options fields.
 ### How it works in WeKan
 
 - **Complete checkbox**: the card's `dueComplete` field
-  ([models/cards.js](../../../models/cards.js) `setDueComplete`), toggled by
+  ([models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js) `setDueComplete`), toggled by
   `js-toggle-card-complete` in
-  [client/components/cards/minicard.jade](../../../client/components/cards/minicard.jade)
+  [client/components/cards/minicard.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/minicard.jade)
   and `js-toggle-due-complete` in
-  [client/components/cards/cardDetails.jade](../../../client/components/cards/cardDetails.jade).
+  [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade).
   Whether it is drawn is the board's `allowsDueComplete` (opened card) and
   `allowsDueCompleteOnMinicard` (minicard), both `false` by default
-  ([models/boards.js](../../../models/boards.js)).
+  ([models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)).
 - **Card aging**: the board's `cardAging`, `cardAgingDays1`,
-  `cardAgingDays2` and `cardAgingDays3` ([models/boards.js](../../../models/boards.js)
+  `cardAgingDays2` and `cardAgingDays3` ([models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)
   `setCardAging`, `setCardAgingDays`), edited in `boardInfoOnMyBoardsPopup`
-  ([client/components/sidebar/sidebar.jade](../../../client/components/sidebar/sidebar.jade),
-  [sidebar.js](../../../client/components/sidebar/sidebar.js)) and over the
+  ([client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade),
+  [sidebar.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.js)) and over the
   REST API's `cardSettings` endpoints
-  ([server/models/boards.js](../../../server/models/boards.js)).
+  ([server/models/boards.js](https://github.com/wekan/wekan/blob/main/server/models/boards.js)).
 - **Moving to another board**: the card's comments, reactions, text notes,
   checklists, checklist items and attachments carry their board id; the move
   re-points them, and the schema upgrade step `card-children-boardid` in
-  [server/lib/schemaUpgradeSteps.js](../../../server/lib/schemaUpgradeSteps.js)
+  [server/lib/schemaUpgradeSteps.js](https://github.com/wekan/wekan/blob/main/server/lib/schemaUpgradeSteps.js)
   repairs rows left behind.
 - **Unsaved new-card titles**: the add-card composer in
-  [client/components/lists/listBody.js](../../../client/components/lists/listBody.js)
+  [client/components/lists/listBody.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.js)
   keeps the draft in the user's private draft storage.
-- Tests: [tests/cardChildrenFollowMove.test.cjs](../../../tests/cardChildrenFollowMove.test.cjs),
-  [tests/multilineTitles.test.cjs](../../../tests/multilineTitles.test.cjs),
-  [tests/newCardTitleDraft.test.cjs](../../../tests/newCardTitleDraft.test.cjs),
-  [tests/restApiNewFeatureRoutes.test.cjs](../../../tests/restApiNewFeatureRoutes.test.cjs)
+- Tests: [tests/cardChildrenFollowMove.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardChildrenFollowMove.test.cjs),
+  [tests/multilineTitles.test.cjs](https://github.com/wekan/wekan/blob/main/tests/multilineTitles.test.cjs),
+  [tests/newCardTitleDraft.test.cjs](https://github.com/wekan/wekan/blob/main/tests/newCardTitleDraft.test.cjs),
+  [tests/restApiNewFeatureRoutes.test.cjs](https://github.com/wekan/wekan/blob/main/tests/restApiNewFeatureRoutes.test.cjs)
   (card aging over the REST API), and the browser specs
-  [tests/playwright/specs/22-card-features.e2e.js](../../../tests/playwright/specs/22-card-features.e2e.js),
-  [multiline-titles.e2e.js](../../../tests/playwright/specs/multiline-titles.e2e.js),
-  [new-card-title-draft.e2e.js](../../../tests/playwright/specs/new-card-title-draft.e2e.js)
-  and [issue-6793-comments-follow-card-move.e2e.js](../../../tests/playwright/specs/issue-6793-comments-follow-card-move.e2e.js).
+  [tests/playwright/specs/22-card-features.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/22-card-features.e2e.js),
+  [multiline-titles.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/multiline-titles.e2e.js),
+  [new-card-title-draft.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/new-card-title-draft.e2e.js)
+  and [issue-6793-comments-follow-card-move.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/issue-6793-comments-follow-card-move.e2e.js).
 
 ### Related
 

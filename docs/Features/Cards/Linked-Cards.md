@@ -60,29 +60,29 @@ card's.
 - **Data**: a linked card is a card document with `type: 'cardType-linkedCard'`
   and `linkedId` = the source card's id. It owns only its placement (board,
   swimlane, list, sort); `getRealCard()` and `getRealId()` in
-  [models/cards.js](../../../models/cards.js) make every displayed field and
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js) make every displayed field and
   every edit go to the source. A whole-board link is `cardType-linkedBoard`.
 - **Creating one**: the Link popup (`Template.linkCardPopup` in
-  [client/components/lists/listBody.js](../../../client/components/lists/listBody.js))
+  [client/components/lists/listBody.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.js))
   calls the `createLinkedCard` method, whose `createLinkedCardFor` in
-  [server/models/cards.js](../../../server/models/cards.js) checks write access
+  [server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js) checks write access
   to both boards, the assigned-only scope and the list permission, and refuses
   a source that is archived, already a link, or a template. The card menu's
   Link to board uses `link()` in `models/cards.js`, guarded by
   `denyUnauthorizedCardLink` in
-  [server/permissions/cards.js](../../../server/permissions/cards.js).
-- **Editing**: [server/lib/linkedCardPermission.js](../../../server/lib/linkedCardPermission.js)
+  [server/permissions/cards.js](https://github.com/wekan/wekan/blob/main/server/permissions/cards.js).
+- **Editing**: [server/lib/linkedCardPermission.js](https://github.com/wekan/wekan/blob/main/server/lib/linkedCardPermission.js)
   (`canEditCardOrLinkedCard`) decides edits through a link, with the source's
-  role as a ceiling ([models/lib/linkedWritePolicy.js](../../../models/lib/linkedWritePolicy.js)).
+  role as a ceiling ([models/lib/linkedWritePolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/linkedWritePolicy.js)).
 - **Deleting**: a card that a linked card points to cannot be deleted until the
   linked card is ([More](More.md)).
-- Tests: [tests/createLinkedCardMethod.test.cjs](../../../tests/createLinkedCardMethod.test.cjs),
-  [tests/linkedWritePolicy.test.cjs](../../../tests/linkedWritePolicy.test.cjs),
-  [tests/linkedCardEditingParity.test.cjs](../../../tests/linkedCardEditingParity.test.cjs),
-  [tests/linkedCardFieldParity.test.cjs](../../../tests/linkedCardFieldParity.test.cjs),
-  [tests/linkedCardMembers.test.cjs](../../../tests/linkedCardMembers.test.cjs),
-  [tests/linkedCardTitle.test.cjs](../../../tests/linkedCardTitle.test.cjs),
-  [tests/linkCardPopup.test.js](../../../tests/linkCardPopup.test.js) and the
+- Tests: [tests/createLinkedCardMethod.test.cjs](https://github.com/wekan/wekan/blob/main/tests/createLinkedCardMethod.test.cjs),
+  [tests/linkedWritePolicy.test.cjs](https://github.com/wekan/wekan/blob/main/tests/linkedWritePolicy.test.cjs),
+  [tests/linkedCardEditingParity.test.cjs](https://github.com/wekan/wekan/blob/main/tests/linkedCardEditingParity.test.cjs),
+  [tests/linkedCardFieldParity.test.cjs](https://github.com/wekan/wekan/blob/main/tests/linkedCardFieldParity.test.cjs),
+  [tests/linkedCardMembers.test.cjs](https://github.com/wekan/wekan/blob/main/tests/linkedCardMembers.test.cjs),
+  [tests/linkedCardTitle.test.cjs](https://github.com/wekan/wekan/blob/main/tests/linkedCardTitle.test.cjs),
+  [tests/linkCardPopup.test.js](https://github.com/wekan/wekan/blob/main/tests/linkCardPopup.test.js) and the
   Playwright specs `same-board-linked-cards.e2e.js`,
   `74-linked-write-policy.e2e.js` and `75-linked-card-same-tab.e2e.js`.
 

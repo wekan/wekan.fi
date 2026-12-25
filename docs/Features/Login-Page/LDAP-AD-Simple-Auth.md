@@ -37,7 +37,7 @@ with a service account and a full distinguished name. When it is enabled,
 
 **Docker**
 
-Uncomment settings lines this way at [docker-compose.yml](../../../docker-compose.yml) to enable:
+Uncomment settings lines this way at [docker-compose.yml](https://github.com/wekan/wekan/blob/main/docker-compose.yml) to enable:
 ```
       #-----------------------------------------------------------------
       # ==== LDAP AD Simple Auth ====
@@ -115,8 +115,8 @@ sudo snap unset wekan-gantt-gpl ldap-default-domain
 ## How the numbers are calculated
 
 There are no numbers; the two values WeKan builds are strings
-([packages/wekan-ldap/server/ldap.js](../../../packages/wekan-ldap/server/ldap.js),
-[packages/wekan-ldap/server/sync.js](../../../packages/wekan-ldap/server/sync.js)):
+([packages/wekan-ldap/server/ldap.js](https://github.com/wekan/wekan/blob/main/packages/wekan-ldap/server/ldap.js),
+[packages/wekan-ldap/server/sync.js](https://github.com/wekan/wekan/blob/main/packages/wekan-ldap/server/sync.js)):
 
 - **Bind name**: with AD Simple Auth it is `<login name>@<LDAP_DEFAULT_DOMAIN>`;
   without it, `<LDAP_USER_AUTHENTICATION_FIELD>=<escaped login name>,<LDAP_BASEDN>`.
@@ -128,15 +128,15 @@ There are no numbers; the two values WeKan builds are strings
 ## How it works in WeKan
 
 - `bindUserIfNecessary()` in
-  [packages/wekan-ldap/server/ldap.js](../../../packages/wekan-ldap/server/ldap.js)
+  [packages/wekan-ldap/server/ldap.js](https://github.com/wekan/wekan/blob/main/packages/wekan-ldap/server/ldap.js)
   does the user bind only when `LDAP_USER_AUTHENTICATION` is on. It refuses
   empty credentials first, and requires `LDAP_BASEDN` unless
   `LDAP_AD_SIMPLE_AUTH` is on.
 - The settings are fields `adSimpleAuth`, `userAuthentication`,
   `userAuthenticationField` and `defaultDomain` of section `ldap` in
-  [models/lib/authConfigCatalog.js](../../../models/lib/authConfigCatalog.js).
-- Tests: [tests/ldapAuthenticationBoundary.test.cjs](../../../tests/ldapAuthenticationBoundary.test.cjs),
-  [tests/ldapEmailFieldmap.test.cjs](../../../tests/ldapEmailFieldmap.test.cjs).
+  [models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js).
+- Tests: [tests/ldapAuthenticationBoundary.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapAuthenticationBoundary.test.cjs),
+  [tests/ldapEmailFieldmap.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapEmailFieldmap.test.cjs).
 
 ## Commits
 

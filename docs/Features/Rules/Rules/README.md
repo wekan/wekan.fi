@@ -105,10 +105,10 @@ the [REST API](#rest-api).
 
 - **Scheduled triggers** are checked by one server cron job **every minute**
   (`wekan-scheduled-rules`, `parser.text('every 1 minute')` in
-  [server/scheduledRules.js](../../../../server/scheduledRules.js)). A trigger
+  [server/scheduledRules.js](https://github.com/wekan/wekan/blob/main/server/scheduledRules.js)). A trigger
   with a time (`atTime`, `HH:MM`, server local time) runs in the minute that
   matches, at most once per minute (`lastRunKey` is the date and minute). A
-  cron trigger is matched in UTC ([models/lib/cronSchedule.js](../../../../models/lib/cronSchedule.js)).
+  cron trigger is matched in UTC ([models/lib/cronSchedule.js](https://github.com/wekan/wekan/blob/main/models/lib/cronSchedule.js)).
 - **Calendar schedules**: *every weekday* is Monday to Friday; *every week* is
   the chosen weekday; *every month* the chosen day of the month; *once* the
   chosen date.
@@ -119,48 +119,48 @@ the [REST API](#rest-api).
 - **Due date**: *set* matches any card with the date; *approaching* matches
   a date in the future no more than N × 24 hours away; *overdue* matches a date
   at least N × 24 hours in the past
-  ([models/lib/scheduledDueFilter.js](../../../../models/lib/scheduledDueFilter.js)).
+  ([models/lib/scheduledDueFilter.js](https://github.com/wekan/wekan/blob/main/models/lib/scheduledDueFilter.js)).
   The trigger can watch the start date instead of the due date.
 - **Rule parts**: at most 10 extra triggers and 10 extra actions per rule
-  (`MAX_EXTRA_RULE_PARTS` in [models/lib/ruleParts.js](../../../../models/lib/ruleParts.js)).
+  (`MAX_EXTRA_RULE_PARTS` in [models/lib/ruleParts.js](https://github.com/wekan/wekan/blob/main/models/lib/ruleParts.js)).
 - **Rules started by rules** stop at a depth of 5 (`MAX_RULE_DEPTH` in
-  [server/rulesHelper.js](../../../../server/rulesHelper.js)); the refusal is
+  [server/rulesHelper.js](https://github.com/wekan/wekan/blob/main/server/rulesHelper.js)); the refusal is
   recorded in Admin Panel → Problems.
 - **Rule e-mails**: at most 100 attachments and 8 MiB of raw file data per
   message (`MAX_ATTACHMENTS`, `MAX_ATTACHMENT_BYTES` in
-  [server/lib/ruleEmailAttachments.js](../../../../server/lib/ruleEmailAttachments.js));
+  [server/lib/ruleEmailAttachments.js](https://github.com/wekan/wekan/blob/main/server/lib/ruleEmailAttachments.js));
   the attachment manifest at most 256 KiB
-  ([server/lib/ruleCardAttachments.js](../../../../server/lib/ruleCardAttachments.js));
+  ([server/lib/ruleCardAttachments.js](https://github.com/wekan/wekan/blob/main/server/lib/ruleCardAttachments.js));
   the card's discussion, its Details and a linked board's discussion at most
   768 KiB of rendered text each, and a linked board's discussion at most 1,000
   comment rows
-  ([server/lib/ruleBoardDiscussion.js](../../../../server/lib/ruleBoardDiscussion.js)).
+  ([server/lib/ruleBoardDiscussion.js](https://github.com/wekan/wekan/blob/main/server/lib/ruleBoardDiscussion.js)).
 - **Relative date action**: "+N" minutes, hours, days, weeks or months from
   the moment the rule runs.
 
 ## How it works in WeKan
 
-- **Collections**: `Rules` ([models/rules.js](../../../../models/rules.js)),
+- **Collections**: `Rules` ([models/rules.js](https://github.com/wekan/wekan/blob/main/models/rules.js)),
   `Triggers` and `Actions`; a rule keeps `triggerId`/`actionId` and the optional
   `extraTriggerIds`/`extraActionIds`.
 - **Running**: `RulesHelper` in
-  [server/rulesHelper.js](../../../../server/rulesHelper.js) matches each new
+  [server/rulesHelper.js](https://github.com/wekan/wekan/blob/main/server/rulesHelper.js) matches each new
   activity against the board's own triggers and performs the actions; a
   disabled rule never fires. Scheduled rules are
-  [server/scheduledRules.js](../../../../server/scheduledRules.js); they act as
+  [server/scheduledRules.js](https://github.com/wekan/wekan/blob/main/server/scheduledRules.js); they act as
   the board's admin.
-- **Page**: [client/components/rules/rulesMain.jade](../../../../client/components/rules/rulesMain.jade)
+- **Page**: [client/components/rules/rulesMain.jade](https://github.com/wekan/wekan/blob/main/client/components/rules/rulesMain.jade)
   and its views (`rulesList`, `rulesWorkflow`, `rulesBots`, `rulesBlocks`,
   `rulesImportExport`, `ruleDetails`).
 - **Permissions**: the methods that change rules check for a board admin, and
   an action that targets another board needs write access to it; read-only
-  display is decided by [models/lib/rulesReadOnly.js](../../../../models/lib/rulesReadOnly.js).
+  display is decided by [models/lib/rulesReadOnly.js](https://github.com/wekan/wekan/blob/main/models/lib/rulesReadOnly.js).
 - **Tests**: many `tests/rule*.test.cjs` suites, e.g.
-  [tests/ruleSuggestions.test.cjs](../../../../tests/ruleSuggestions.test.cjs)
-  and [tests/rulesBlocks.test.cjs](../../../../tests/rulesBlocks.test.cjs), and
-  the browser tests [20-rules.e2e.js](../../../../tests/playwright/specs/20-rules.e2e.js),
-  [44-rules.e2e.js](../../../../tests/playwright/specs/44-rules.e2e.js) and
-  [rules-history.e2e.js](../../../../tests/playwright/specs/rules-history.e2e.js).
+  [tests/ruleSuggestions.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ruleSuggestions.test.cjs)
+  and [tests/rulesBlocks.test.cjs](https://github.com/wekan/wekan/blob/main/tests/rulesBlocks.test.cjs), and
+  the browser tests [20-rules.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/20-rules.e2e.js),
+  [44-rules.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/44-rules.e2e.js) and
+  [rules-history.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/rules-history.e2e.js).
 
 ### Triggers
 
@@ -491,7 +491,7 @@ become board labels**, and assignees become card members. An optional
 
 ### REST API
 
-Manage rules over REST (see also [`api.py`](../../../../api.py)
+Manage rules over REST (see also [`api.py`](https://github.com/wekan/wekan/blob/main/api.py)
 `addrule` / `editrule` / `removerule` / `listrules` / `getrule`):
 
 | Method | Path | Purpose |

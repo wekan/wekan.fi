@@ -41,8 +41,8 @@ they did:
 
 ## How the numbers are calculated
 
-From [models/lib/boardSummary.js](../../../models/lib/boardSummary.js) and
-[server/methods/boardSummary.js](../../../server/methods/boardSummary.js):
+From [models/lib/boardSummary.js](https://github.com/wekan/wekan/blob/main/models/lib/boardSummary.js) and
+[server/methods/boardSummary.js](https://github.com/wekan/wekan/blob/main/server/methods/boardSummary.js):
 
 - **The period.** Last day is `now - 24 * 60 * 60 * 1000` ms, last week
   `now - 7 * 24 * 60 * 60 * 1000` ms (`PERIODS`, `sinceFor()`); a row counts when
@@ -73,20 +73,20 @@ From [models/lib/boardSummary.js](../../../models/lib/boardSummary.js) and
   above), with `summaryMarkdown()` for Copy as text.
 - The method `boards.summary` in `server/methods/boardSummary.js` checks the
   argument, the feature (`featureOnFor(userId, 'board-summary')` in
-  [server/lib/assistGate.js](../../../server/lib/assistGate.js)) and that the
+  [server/lib/assistGate.js](https://github.com/wekan/wekan/blob/main/server/lib/assistGate.js)) and that the
   caller can read the board (`canReadBoard`); for an assigned-only member it
   reads only the cards assigned to them (`assignedOnlyCardScope`). The summary
   is built from the board's activities, the same records the activity feed
   shows, so it shows nothing a member of the board could not see there, and
   cards the reader may not see are left out.
 - Drawn by `boardSummarySidebar` in
-  [client/components/sidebar/sidebarSummary.jade](../../../client/components/sidebar/sidebarSummary.jade)
-  and [sidebarSummary.js](../../../client/components/sidebar/sidebarSummary.js);
+  [client/components/sidebar/sidebarSummary.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarSummary.jade)
+  and [sidebarSummary.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarSummary.js);
   the menu entry is `js-open-board-summary` in
-  [client/components/sidebar/sidebar.jade](../../../client/components/sidebar/sidebar.jade),
+  [client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade),
   shown only when `allowFeature 'board-summary'`.
-- Tests: [tests/boardSummary.test.cjs](../../../tests/boardSummary.test.cjs)
-  and [tests/playwright/specs/assist-board-summary.e2e.js](../../../tests/playwright/specs/assist-board-summary.e2e.js).
+- Tests: [tests/boardSummary.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardSummary.test.cjs)
+  and [tests/playwright/specs/assist-board-summary.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/assist-board-summary.e2e.js).
 
 ## Commits
 

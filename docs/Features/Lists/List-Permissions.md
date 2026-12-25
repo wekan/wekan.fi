@@ -83,7 +83,7 @@ that may not write the board; that stays a board-level permission.
 ## How the numbers are calculated
 
 This feature has no numbers of its own. Its rules are a decision order
-([models/lib/listPermissions.js](../../../models/lib/listPermissions.js),
+([models/lib/listPermissions.js](https://github.com/wekan/wekan/blob/main/models/lib/listPermissions.js),
 `listCan`):
 
 1. A user with no board role, or a removed member, has no exception.
@@ -99,21 +99,21 @@ saved, and only true/false values for `write` and `comment` are kept.
 ## How it works in WeKan
 
 - `models/lib/listPermissions.js` decides (`listCan`); pure, tested by
-  [tests/listPermissions.test.cjs](../../../tests/listPermissions.test.cjs).
-- [server/listPermissions.js](../../../server/listPermissions.js) applies it to
+  [tests/listPermissions.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listPermissions.test.cjs).
+- [server/listPermissions.js](https://github.com/wekan/wekan/blob/main/server/listPermissions.js) applies it to
   card and comment writes and has the `lists.setRoleExceptions` method (board
   admins and site admins only); a direct client write of `list.roleExceptions`
   is refused and recorded in Admin Panel → Problems.
-- [server/lib/listPermissionGate.js](../../../server/lib/listPermissionGate.js)
+- [server/lib/listPermissionGate.js](https://github.com/wekan/wekan/blob/main/server/lib/listPermissionGate.js)
   is shared by the methods, the Scrum view and the REST API.
-- The popup is [client/components/lists/listPermissions.jade](../../../client/components/lists/listPermissions.jade)
-  and [listPermissions.js](../../../client/components/lists/listPermissions.js);
+- The popup is [client/components/lists/listPermissions.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listPermissions.jade)
+  and [listPermissions.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listPermissions.js);
   the exceptions are stored in `list.roleExceptions`.
-- More tests: [server/lib/tests/listPermissions.tests.js](../../../server/lib/tests/listPermissions.tests.js),
-  [tests/playwright/specs/list-lock-bulk.e2e.js](../../../tests/playwright/specs/list-lock-bulk.e2e.js),
-  [list-lock-checklists.e2e.js](../../../tests/playwright/specs/list-lock-checklists.e2e.js),
-  [list-lock-attachments.e2e.js](../../../tests/playwright/specs/list-lock-attachments.e2e.js),
-  [list-lock-move.e2e.js](../../../tests/playwright/specs/list-lock-move.e2e.js) (the REST swimlane move, GHSA-394w-8q99-q4qx).
+- More tests: [server/lib/tests/listPermissions.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/listPermissions.tests.js),
+  [tests/playwright/specs/list-lock-bulk.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/list-lock-bulk.e2e.js),
+  [list-lock-checklists.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/list-lock-checklists.e2e.js),
+  [list-lock-attachments.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/list-lock-attachments.e2e.js),
+  [list-lock-move.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/list-lock-move.e2e.js) (the REST swimlane move, GHSA-394w-8q99-q4qx).
 
 ## Commits
 

@@ -119,25 +119,25 @@ board's setting points at a board that no longer exists.
 ## How the numbers are calculated
 
 - **Heading count "done/total"** (`subtaskDoneCountLabel` in
-  [models/lib/subtaskDone.js](../../../models/lib/subtaskDone.js)): *total*
+  [models/lib/subtaskDone.js](https://github.com/wekan/wekan/blob/main/models/lib/subtaskDone.js)): *total*
   is every subtask of the card you can read, archived ones included; *done*
   is those marked complete (`dueComplete`) or archived. With no subtasks the
   heading shows no count.
 - **Minicard badge "M/N"** (`subtasksFinishedCount` / `allSubtasksCount` in
-  [models/cards.js](../../../models/cards.js)): the same rule,
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js)): the same rule,
   `{ $or: [{ archived: true }, { dueComplete: true }] }` over all subtasks.
 - **Status**: the subtask's list title; on another board `Board / List`
   (`subtaskStatusLabel` in
-  [client/components/cards/subtaskStatusHelpers.js](../../../client/components/cards/subtaskStatusHelpers.js)).
+  [client/components/cards/subtaskStatusHelpers.js](https://github.com/wekan/wekan/blob/main/client/components/cards/subtaskStatusHelpers.js)).
 - **Add Existing Card as Subtask** offers at most 50 cards, in board order,
   matching the search case-insensitively.
-- **Landing list** ([models/lib/subtaskLandingList.js](../../../models/lib/subtaskLandingList.js)):
+- **Landing list** ([models/lib/subtaskLandingList.js](https://github.com/wekan/wekan/blob/main/models/lib/subtaskLandingList.js)):
   1. the main board's choice, when it is a live list of the deposit board;
   2. the deposit board's own choice, when it is a live list of it;
   3. none set there: a new **Queue** list, stored as its choice;
   4. its choice is gone, archived or on another board: its first live list,
      or a new **Queue** list that is not stored.
-- **Landing swimlane** ([models/lib/subtaskLandingSwimlane.js](../../../models/lib/subtaskLandingSwimlane.js)):
+- **Landing swimlane** ([models/lib/subtaskLandingSwimlane.js](https://github.com/wekan/wekan/blob/main/models/lib/subtaskLandingSwimlane.js)):
   the main board's choice, else the deposit board's, else the deposit board's
   swimlane with the parent card's swimlane title, else its default swimlane.
 - **Position**: a new subtask goes to the end of its landing list, with sort
@@ -147,40 +147,40 @@ board's setting points at a board that no longer exists.
 ## How it works in WeKan
 
 - A subtask is a card whose `parentId` (and, for several parents,
-  `parentIds`) names its parent ([models/lib/cardParents.js](../../../models/lib/cardParents.js)).
+  `parentIds`) names its parent ([models/lib/cardParents.js](https://github.com/wekan/wekan/blob/main/models/lib/cardParents.js)).
   The board fields `subtasksDefaultBoardId`, `subtasksDefaultListId`,
   `subtasksDefaultSwimlaneId`, `allowsSubtasks` and `presentParentTask` hold
-  the Subtasks Settings ([models/boards.js](../../../models/boards.js)).
+  the Subtasks Settings ([models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)).
 - **Creation** is server-side: `addSubtaskCard(parentCardId, title,
-  inheritLabels)` in [server/models/cards.js](../../../server/models/cards.js)
+  inheritLabels)` in [server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js)
   checks the author may edit the parent card, resolves (and creates once) the
   deposit board with `getDefaultSubtasksBoardAsync`, checks the author may
   write it (`canWriteSubtaskDeposit`,
-  [server/lib/subtaskDepositAccess.js](../../../server/lib/subtaskDepositAccess.js);
+  [server/lib/subtaskDepositAccess.js](https://github.com/wekan/wekan/blob/main/server/lib/subtaskDepositAccess.js);
   a refusal is recorded in Admin Panel / Problems), checks the landing list's
   permissions, and applies the deposit board's automatic custom fields.
-- **Ticking done**: [server/lib/subtaskDoneMethod.js](../../../server/lib/subtaskDoneMethod.js)
+- **Ticking done**: [server/lib/subtaskDoneMethod.js](https://github.com/wekan/wekan/blob/main/server/lib/subtaskDoneMethod.js)
   with the pure rules `isSubtaskDone` and `subtaskDoneDenial` of
-  [models/lib/subtaskDone.js](../../../models/lib/subtaskDone.js).
-- **Client**: [client/components/cards/subtasks.jade](../../../client/components/cards/subtasks.jade)
-  and [subtasks.js](../../../client/components/cards/subtasks.js) (the
+  [models/lib/subtaskDone.js](https://github.com/wekan/wekan/blob/main/models/lib/subtaskDone.js).
+- **Client**: [client/components/cards/subtasks.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/subtasks.jade)
+  and [subtasks.js](https://github.com/wekan/wekan/blob/main/client/components/cards/subtasks.js) (the
   section, the add forms, Subtask Actions), the heading and its hamburger
   `cardSubtasksMenuPopup` in
-  [cardDetails.jade](../../../client/components/cards/cardDetails.jade), and
+  [cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade), and
   `boardSubtaskSettingsBody` in
-  [client/components/sidebar/sidebar.jade](../../../client/components/sidebar/sidebar.jade).
-- Tests: [tests/subtaskDone4693.test.cjs](../../../tests/subtaskDone4693.test.cjs),
-  [tests/subtaskLandingList.test.cjs](../../../tests/subtaskLandingList.test.cjs),
-  [tests/subtaskLandingSwimlane.test.cjs](../../../tests/subtaskLandingSwimlane.test.cjs),
-  [tests/subtaskInheritLabels2184.test.cjs](../../../tests/subtaskInheritLabels2184.test.cjs),
-  [tests/crossBoardSubtasks.test.cjs](../../../tests/crossBoardSubtasks.test.cjs),
-  [tests/subtasksDefaultBoard.test.cjs](../../../tests/subtasksDefaultBoard.test.cjs),
-  [tests/subtaskDepositSecurity.test.cjs](../../../tests/subtaskDepositSecurity.test.cjs),
-  [tests/subtaskViewNavigation.test.cjs](../../../tests/subtaskViewNavigation.test.cjs),
-  [server/lib/tests/subtaskCreation.tests.js](../../../server/lib/tests/subtaskCreation.tests.js),
-  [server/lib/tests/subtaskDone.tests.js](../../../server/lib/tests/subtaskDone.tests.js),
-  [tests/playwright/specs/subtask-done-4693.e2e.js](../../../tests/playwright/specs/subtask-done-4693.e2e.js)
-  and [tests/playwright/specs/subtask-landing-list.e2e.js](../../../tests/playwright/specs/subtask-landing-list.e2e.js).
+  [client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade).
+- Tests: [tests/subtaskDone4693.test.cjs](https://github.com/wekan/wekan/blob/main/tests/subtaskDone4693.test.cjs),
+  [tests/subtaskLandingList.test.cjs](https://github.com/wekan/wekan/blob/main/tests/subtaskLandingList.test.cjs),
+  [tests/subtaskLandingSwimlane.test.cjs](https://github.com/wekan/wekan/blob/main/tests/subtaskLandingSwimlane.test.cjs),
+  [tests/subtaskInheritLabels2184.test.cjs](https://github.com/wekan/wekan/blob/main/tests/subtaskInheritLabels2184.test.cjs),
+  [tests/crossBoardSubtasks.test.cjs](https://github.com/wekan/wekan/blob/main/tests/crossBoardSubtasks.test.cjs),
+  [tests/subtasksDefaultBoard.test.cjs](https://github.com/wekan/wekan/blob/main/tests/subtasksDefaultBoard.test.cjs),
+  [tests/subtaskDepositSecurity.test.cjs](https://github.com/wekan/wekan/blob/main/tests/subtaskDepositSecurity.test.cjs),
+  [tests/subtaskViewNavigation.test.cjs](https://github.com/wekan/wekan/blob/main/tests/subtaskViewNavigation.test.cjs),
+  [server/lib/tests/subtaskCreation.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/subtaskCreation.tests.js),
+  [server/lib/tests/subtaskDone.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/subtaskDone.tests.js),
+  [tests/playwright/specs/subtask-done-4693.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/subtask-done-4693.e2e.js)
+  and [tests/playwright/specs/subtask-landing-list.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/subtask-landing-list.e2e.js).
 
 ### Subtask fixes
 

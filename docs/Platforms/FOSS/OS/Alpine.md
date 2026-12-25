@@ -9,7 +9,7 @@ Every release therefore also has, for x64 and arm64:
 | `wekan-<version>-linux-x64-musl.zip`, `wekan-<version>-linux-arm64-musl.zip` | the Linux bundle rebuilt for musl, with FerretDB - start it with `bundle/start-wekan.sh`, like the ordinary bundle |
 | `WeKan-<version>-x86_64-musl.AppImage`, `WeKan-<version>-aarch64-musl.AppImage` | the same as an AppImage |
 | `wekan-<version>-bun-linux-x64-musl-single-file`, `...-arm64-musl-...` | one executable on Bun; bring your own MongoDB-compatible database ([Single file](../../Single-File.md#bun-single-files)) |
-| `wekan-<version>-bun-linux-x64-musl.zip`, `...-arm64-musl.zip` | the Bun bundle ([Bun](../../../../releases/bun/README.md)) |
+| `wekan-<version>-bun-linux-x64-musl.zip`, `...-arm64-musl.zip` | the Bun bundle ([Bun](https://github.com/wekan/wekan/blob/main/releases/bun/README.md)) |
 
 On Alpine, an AppImage needs FUSE (`apk add fuse`), or runs without it with
 `APPIMAGE_EXTRACT_AND_RUN=1 ./WeKan-<version>-x86_64-musl.AppImage`.

@@ -47,7 +47,7 @@ The pane is read-only.
 
 ## How it works in WeKan
 
-- [server/publications/cards.js](../../../../server/publications/cards.js) -
+- [server/publications/cards.js](https://github.com/wekan/wekan/blob/main/server/publications/cards.js) -
   the `cardsReport` publication and the `getCardsReportCount` method, both
   admin-only. Only the six fields the table draws are sent (`title`, `boardId`,
   `listId`, `swimlaneId`, `members`, `assignees`), not whole card documents,
@@ -55,13 +55,13 @@ The pane is read-only.
   user fields (never the current user's, \#6919). The page is published
   manually (no live cursor, which hangs on FerretDB's oplog) and named with
   `publishReportPage`.
-- [client/components/settings/adminProblems.js](../../../../client/components/settings/adminProblems.js) -
+- [client/components/settings/adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js) -
   the `report-cards` column spec in `REPORT_TABLES`, drawn by the shared
   [table page](../../Table.md).
-- Tests: [tests/adminPageRows.test.cjs](../../../../tests/adminPageRows.test.cjs),
-  [tests/paginationIndexes.test.cjs](../../../../tests/paginationIndexes.test.cjs)
+- Tests: [tests/adminPageRows.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminPageRows.test.cjs),
+  [tests/paginationIndexes.test.cjs](https://github.com/wekan/wekan/blob/main/tests/paginationIndexes.test.cjs)
   (the index-backed sort) and
-  [tests/tablePage.test.cjs](../../../../tests/tablePage.test.cjs).
+  [tests/tablePage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tablePage.test.cjs).
 
 ## Commits
 

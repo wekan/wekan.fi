@@ -69,7 +69,7 @@ on the copy to open its shop.
 The prices, totals, VAT, stock and order numbers are described in
 [Shop: How the numbers are calculated](../../Board-Header/Board-Views/Shop.md#how-the-numbers-are-calculated).
 The limits of the settings themselves (`LIMITS` in
-[models/lib/shop.js](../../../../models/lib/shop.js)): a title of 200
+[models/lib/shop.js](https://github.com/wekan/wekan/blob/main/models/lib/shop.js)): a title of 200
 characters, an introduction of 5,000, a terms link of 2,000, at most 20
 payment methods, at most 500 lists or labels ticked, VAT 0 to 100 percent to
 two decimals.
@@ -77,21 +77,21 @@ two decimals.
 ## How it works in WeKan
 
 The popup is `boardShopSettingsPopup` in
-[client/components/boards/shopView.jade](../../../../client/components/boards/shopView.jade),
+[client/components/boards/shopView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/shopView.jade),
 opened from `boardMenuPopup` in
-[client/components/sidebar/sidebar.jade](../../../../client/components/sidebar/sidebar.jade)
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade)
 for board admins while Admin Panel / Settings / Features keeps **Shop view**
 on. It saves through `shopSetSettings` in
-[server/shop.js](../../../../server/shop.js), which refuses anybody but an
+[server/shop.js](https://github.com/wekan/wekan/blob/main/server/shop.js), which refuses anybody but an
 active admin of the board (recorded in Admin Panel → Problems as
 `authz.shop-settings`), checks the settings with `normalizeShopSettings` and
 `checkShopSettingsAgainstBoard` in
-[models/lib/shop.js](../../../../models/lib/shop.js) - the payment methods
+[models/lib/shop.js](https://github.com/wekan/wekan/blob/main/models/lib/shop.js) - the payment methods
 with Budget and billing's `normalizePaymentMethod` - and stores them on the
 board as `shopSettings`, with who saved them. The Orders list choices come
 from `shopOrderTargets`: the private boards the user administers. Tests:
-[tests/shop.test.cjs](../../../../tests/shop.test.cjs) and
-[server/lib/tests/shop.tests.js](../../../../server/lib/tests/shop.tests.js).
+[tests/shop.test.cjs](https://github.com/wekan/wekan/blob/main/tests/shop.test.cjs) and
+[server/lib/tests/shop.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/shop.tests.js).
 
 ## Commits
 

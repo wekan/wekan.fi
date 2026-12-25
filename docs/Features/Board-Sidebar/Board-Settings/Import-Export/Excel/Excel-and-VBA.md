@@ -123,12 +123,12 @@ it answers (`tokenExpires`).
 ## How it works in WeKan
 
 An `.xlsx` import is read on the server and goes through the same engine as
-the CSV/TSV import ([models/csvCreator.js](../../../../../../models/csvCreator.js));
+the CSV/TSV import ([models/csvCreator.js](https://github.com/wekan/wekan/blob/main/models/csvCreator.js));
 the Excel export is
-[models/server/ExporterExcelBoard.js](../../../../../../models/server/ExporterExcelBoard.js).
+[models/server/ExporterExcelBoard.js](https://github.com/wekan/wekan/blob/main/models/server/ExporterExcelBoard.js).
 The REST API's login is `POST /users/login`, and a card is changed with
 `PUT /api/boards/:boardId/lists/:listId/cards/:cardId`
-([server/models/cards.js](../../../../../../server/models/cards.js)).
+([server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js)).
 
 ## Commits
  - [Import a board from an Excel .xlsx workbook (in a batch of import, export and rules features)](https://github.com/wekan/wekan/commit/f0bce67a3bf301c21ded3eb97e84a3be0010290f)

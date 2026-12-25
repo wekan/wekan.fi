@@ -63,34 +63,34 @@ The same Star entry exists in the [list menu](../Lists/Star.md) and the
 - **Watch** is on or off: a card has the simple watch interface, so the only
   level is *watching* (boards have three, watching / tracking / muted).
 - **Bookmarks dropdown:** at most 5 starred cards (`DROPDOWN_ITEMS_PER_TYPE`
-  in [client/components/main/header.js](../../../client/components/main/header.js)),
+  in [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js)),
   the most recently starred first - `$addToSet` appends, so the id list is
   read in reverse. The **Starred** page lists all of them in the same order.
 
 ## How it works in WeKan
 
 - **Watch:** cards are `simpleWatchable` in
-  [models/watchable.js](../../../models/watchable.js): a `watchers` array of
+  [models/watchable.js](https://github.com/wekan/wekan/blob/main/models/watchable.js): a `watchers` array of
   user ids, `findWatcher` and `setWatcher` (`$addToSet` / `$pull`). The menu
   entry's handler in
-  [client/components/cards/cardDetails.js](../../../client/components/cards/cardDetails.js)
+  [client/components/cards/cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js)
   calls `watch('card', realCardId, 'watching' | null)`.
-  [server/notifications/watch.js](../../../server/notifications/watch.js)
+  [server/notifications/watch.js](https://github.com/wekan/wekan/blob/main/server/notifications/watch.js)
   refuses it when Disable watch is on, checks that the user may see the board
   (membership, organisation, team, email domain or a public / semi-open
   board) and that an assigned-only member watches only a card assigned to
   them; such an attempt is recorded in Admin Panel / Problems
   (`authz.assigned`).
 - **Star:** `toggleCardStar` in
-  [server/models/users.js](../../../server/models/users.js) `$addToSet`s or
+  [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js) `$addToSet`s or
   `$pull`s the card id in the caller's `profile.starredCards`. The dropdown and
   the Starred page read it through `starredItemsByType` in
-  [client/components/main/header.js](../../../client/components/main/header.js)
-  and [client/components/main/starredItems.js](../../../client/components/main/starredItems.js).
+  [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js)
+  and [client/components/main/starredItems.js](https://github.com/wekan/wekan/blob/main/client/components/main/starredItems.js).
 - Both entries are in `cardDetailsActionsPopup` in
-  [client/components/cards/cardDetails.jade](../../../client/components/cards/cardDetails.jade).
-- Tests: [tests/starredItems.test.cjs](../../../tests/starredItems.test.cjs)
-  and [tests/boardWatchSilent.test.cjs](../../../tests/boardWatchSilent.test.cjs).
+  [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade).
+- Tests: [tests/starredItems.test.cjs](https://github.com/wekan/wekan/blob/main/tests/starredItems.test.cjs)
+  and [tests/boardWatchSilent.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardWatchSilent.test.cjs).
 
 ## Commits
 

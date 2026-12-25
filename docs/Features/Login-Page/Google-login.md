@@ -68,25 +68,25 @@ Google auth account and set that to Google auth user as BoardAdmin.
 Google login has no numbers of its own. The OAuth2 login's session expiry is
 `now + 1000 * expires_in` milliseconds, 3600 seconds when the token response
 has none
-([packages/wekan-oidc/oidc_server.js](../../../packages/wekan-oidc/oidc_server.js)).
+([packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js)).
 
 ## How it works in WeKan
 
 - The endpoints here are absolute URLs, so they are used as written instead of
   being joined to `OAUTH2_SERVER_URL`
-  ([packages/wekan-oidc/endpoint.js](../../../packages/wekan-oidc/endpoint.js)).
+  ([packages/wekan-oidc/endpoint.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/endpoint.js)).
 - `OAUTH2_ID_MAP=sub` keeps Google's stable account id as the identity;
   username and email both come from the `email` claim.
-- [models/lib/loginOriginMismatch.js](../../../models/lib/loginOriginMismatch.js)
+- [models/lib/loginOriginMismatch.js](https://github.com/wekan/wekan/blob/main/models/lib/loginOriginMismatch.js)
   compares the page's origin with `ROOT_URL`'s; when they differ and a
   provider login is offered, the sign-in page shows the
   `login-origin-mismatch` message with both addresses
-  ([client/components/main/layouts.jade](../../../client/components/main/layouts.jade)).
+  ([client/components/main/layouts.jade](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.jade)).
 - After coming back from Google, the user is sent to All Boards rather than
   left on the sign-in route (#6512).
-- Tests: [tests/loginOriginMismatch.test.cjs](../../../tests/loginOriginMismatch.test.cjs),
-  [tests/oauth2LoginStyle.test.cjs](../../../tests/oauth2LoginStyle.test.cjs),
-  [tests/playwright/specs/login-origin-mismatch.e2e.js](../../../tests/playwright/specs/login-origin-mismatch.e2e.js).
+- Tests: [tests/loginOriginMismatch.test.cjs](https://github.com/wekan/wekan/blob/main/tests/loginOriginMismatch.test.cjs),
+  [tests/oauth2LoginStyle.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauth2LoginStyle.test.cjs),
+  [tests/playwright/specs/login-origin-mismatch.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/login-origin-mismatch.e2e.js).
 
 ## Commits
 

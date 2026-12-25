@@ -44,24 +44,24 @@ There are no numbers. The copy takes the same parts the popup lists
 checklists, comments, attachments, scrum settings), all ticked by default; a
 part whose parent is not copied is not copied either (cards need lists, lists
 need swimlanes) - `BOARD_COPY_FIELDS` and `normalizeBoardCopyOptions()` in
-[models/lib/boardCopyOptions.js](../../../models/lib/boardCopyOptions.js).
+[models/lib/boardCopyOptions.js](https://github.com/wekan/wekan/blob/main/models/lib/boardCopyOptions.js).
 
 ## How it works in WeKan
 
 - The sidebar and its selection actions are
-  [client/components/boards/allBoardsSidebar.jade](../../../client/components/boards/allBoardsSidebar.jade)
-  and [allBoardsSidebar.js](../../../client/components/boards/allBoardsSidebar.js):
+  [client/components/boards/allBoardsSidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/allBoardsSidebar.jade)
+  and [allBoardsSidebar.js](https://github.com/wekan/wekan/blob/main/client/components/boards/allBoardsSidebar.js):
   **Duplicate Board** opens `duplicateSelectedBoardsPopup`, which calls the
   `copyBoard` method once per selected board; **Move Board to Archive** calls
   `archiveBoard` for each.
 - The archive with its permanent delete is
-  [client/components/boards/boardArchive.js](../../../client/components/boards/boardArchive.js);
+  [client/components/boards/boardArchive.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardArchive.js);
   the server checks the administrator, the setting, the archived state and the
   whole selection before removing anything (see
   [Boards in Archive](../All-Boards/Archive.md)).
-- Tests: [tests/boardCopyOptions.test.cjs](../../../tests/boardCopyOptions.test.cjs),
-  [tests/boardCopyDefaults.test.cjs](../../../tests/boardCopyDefaults.test.cjs),
-  [tests/cloneBoardWithoutCards.test.cjs](../../../tests/cloneBoardWithoutCards.test.cjs).
+- Tests: [tests/boardCopyOptions.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardCopyOptions.test.cjs),
+  [tests/boardCopyDefaults.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardCopyDefaults.test.cjs),
+  [tests/cloneBoardWithoutCards.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cloneBoardWithoutCards.test.cjs).
 
 ## Commits
 

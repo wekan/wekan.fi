@@ -74,12 +74,12 @@ https://github.com/wekan/wekan/issues/4518#issuecomment-1133763518
 ## How the numbers are calculated
 
 - **245 languages:** the entries of `languageMetadata` in
-  [imports/i18n/languages.js](../../../imports/i18n/languages.js); each loads
+  [imports/i18n/languages.js](https://github.com/wekan/wekan/blob/main/imports/i18n/languages.js); each loads
   its own `imports/i18n/data/<tag>.i18n.json` only when it is chosen.
 - **Columns:** the popup fills the whole window and lays the languages out in
   as many columns as fit, each at least 280px wide (or the full width on a
   narrow screen): `repeat(auto-fill, minmax(min(100%, 280px), 1fr))` in
-  [client/components/main/popup.css](../../../client/components/main/popup.css).
+  [client/components/main/popup.css](https://github.com/wekan/wekan/blob/main/client/components/main/popup.css).
 - In the script output above, `matchedCount` is how many user documents the
   filter `{}` found (all 20) and `modifiedCount` how many actually changed (the
   5 that did not have `en-GB` yet).
@@ -87,23 +87,23 @@ https://github.com/wekan/wekan/issues/4518#issuecomment-1133763518
 ## How it works in WeKan
 
 - **Popup:** `changeLanguagePopup` in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade);
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade);
   clicking a language (`click .js-set-language` in
-  [userHeader.js](../../../client/components/users/userHeader.js)) calls the
+  [userHeader.js](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.js)) calls the
   method `setLanguage` and switches the page with `TAPi18n.setLanguage()`.
 - **Method:** `setLanguage(language)` in
-  [server/models/users.js](../../../server/models/users.js) refuses a caller who
+  [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js) refuses a caller who
   is not signed in and a language `TAPi18n.isLanguageSupported()` does not know,
   then saves `profile.language`.
 - **Browser fallback:** with no saved language, the browser's ordered
   languages are matched against the registry, with `_` and `@` treated as `-`
   (`normalizeLanguageTag()` in
-  [imports/i18n/browserLanguage.js](../../../imports/i18n/browserLanguage.js)),
+  [imports/i18n/browserLanguage.js](https://github.com/wekan/wekan/blob/main/imports/i18n/browserLanguage.js)),
   so for example `ca@valencia` resolves to Valencian.
-- **Tests:** [tests/browserLanguageFallback.test.cjs](../../../tests/browserLanguageFallback.test.cjs),
-  [tests/changeLanguageColumns.test.cjs](../../../tests/changeLanguageColumns.test.cjs),
-  [tests/newLanguageWiring.test.cjs](../../../tests/newLanguageWiring.test.cjs)
-  and [tests/i18nLazyLoading.test.cjs](../../../tests/i18nLazyLoading.test.cjs).
+- **Tests:** [tests/browserLanguageFallback.test.cjs](https://github.com/wekan/wekan/blob/main/tests/browserLanguageFallback.test.cjs),
+  [tests/changeLanguageColumns.test.cjs](https://github.com/wekan/wekan/blob/main/tests/changeLanguageColumns.test.cjs),
+  [tests/newLanguageWiring.test.cjs](https://github.com/wekan/wekan/blob/main/tests/newLanguageWiring.test.cjs)
+  and [tests/i18nLazyLoading.test.cjs](https://github.com/wekan/wekan/blob/main/tests/i18nLazyLoading.test.cjs).
 
 ## Commits
 

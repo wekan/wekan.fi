@@ -86,14 +86,14 @@ reaches your board.
 ## How the numbers are calculated
 
 - **Rows per page**: 10 (`TABLE_PAGE_ROWS_PER_PAGE` in
-  [models/lib/tablePage.js](../../../../models/lib/tablePage.js)). Page *p* skips
+  [models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js)). Page *p* skips
   `(p - 1) × 10` rows; the number of pages is `ceil(total / 10)`, at least 1, and
   a page past the last is shown as the last.
 - **Total** = the number of cards matching the folder and the search
-  (`emailViewCount` in [server/emailView.js](../../../../server/emailView.js)).
+  (`emailViewCount` in [server/emailView.js](https://github.com/wekan/wekan/blob/main/server/emailView.js)).
 - **Order**: newest first by `createdAt`, then by `_id`.
 - **Folders** (`emailFolderSelector` in
-  [models/lib/emailView.js](../../../../models/lib/emailView.js)), always only
+  [models/lib/emailView.js](https://github.com/wekan/wekan/blob/main/models/lib/emailView.js)), always only
   cards of this board that are not archived:
   - **Inbox**: cards in the Inbox list that did not go out from this view;
   - **Sent**: cards with `email.direction` `out`;
@@ -112,7 +112,7 @@ reaches your board.
   characters (`MAX_TEXT`).
 - **Send limit**: 50 emails per member in any 60 minutes, counted on a sliding
   window (`createRateLimiter` in
-  [models/lib/emailToCard.js](../../../../models/lib/emailToCard.js)); the limit is
+  [models/lib/emailToCard.js](https://github.com/wekan/wekan/blob/main/models/lib/emailToCard.js)); the limit is
   read at every send from the Admin Panel, then from the
   `EMAIL_VIEW_SENDS_PER_HOUR` environment variable (default 50, at most
   100000).
@@ -147,9 +147,9 @@ reaches your board.
   the Admin Panel's security settings.
 - **Turning it off**: a site admin can hide the view in Admin Panel / Settings /
   Features (`views-email`).
-- **Tests**: [tests/emailView.test.cjs](../../../../tests/emailView.test.cjs) and
+- **Tests**: [tests/emailView.test.cjs](https://github.com/wekan/wekan/blob/main/tests/emailView.test.cjs) and
   the browser spec
-  [tests/playwright/specs/email-chat-views.e2e.js](../../../../tests/playwright/specs/email-chat-views.e2e.js).
+  [tests/playwright/specs/email-chat-views.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/email-chat-views.e2e.js).
 
 ## Commits
 

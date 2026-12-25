@@ -1,7 +1,7 @@
 ## About AVX
 
 If CPU does not have AVX, Snap Candidate Meteor 2 WeKan now uses qemu-user to run MongoDB, using Qemu AVX support.
-This was added at [WeKan v7.93](../../../CHANGELOG.md#v793-2025-07-18-wekan--release).
+This was added at [WeKan v7.93](https://github.com/wekan/wekan/blob/main/CHANGELOG.md#v793-2025-07-18-wekan--release).
 
 ## What is not Cross-Platform
 
@@ -46,7 +46,7 @@ This was added at [WeKan v7.93](../../../CHANGELOG.md#v793-2025-07-18-wekan--rel
 
 ## Future
 
-- Will this happen? With what tech? See [FUTURE.md](../../../FUTURE.md)
+- Will this happen? With what tech? See [FUTURE.md](https://github.com/wekan/wekan/blob/main/FUTURE.md)
 - You can comment at https://github.com/wekan/wekan/issues/4578
 - You can help by sending PR to any prototype repo mentioned below
 

@@ -46,7 +46,7 @@ Time view. The reports these feed are in [Flow analytics](Flow-Analytics.md).
 ## How the numbers are calculated
 
 - **Time adjustments by author** (`timeAdjustments` in
-  [models/lib/timeHistory.js](../../../../../models/lib/timeHistory.js)): each
+  [models/lib/timeHistory.js](https://github.com/wekan/wekan/blob/main/models/lib/timeHistory.js)): each
   universal History row that changed `spentTime` is one adjustment of
   `hours = new value − old value` (a missing value counts as 0); rows that
   change nothing are skipped, and negative values are corrections. Each
@@ -54,7 +54,7 @@ Time view. The reports these feed are in [Flow analytics](Flow-Analytics.md).
   the biggest total first. A restore is counted once, for the person who
   restored it.
 - The existing card and assignee totals of the Time view sum each card's
-  `spentTime` ([models/lib/chartCalculations.js](../../../../../models/lib/chartCalculations.js)
+  `spentTime` ([models/lib/chartCalculations.js](https://github.com/wekan/wekan/blob/main/models/lib/chartCalculations.js)
   `computeTimeByGroup`, `computeTimeByCard`).
 - A move reason is trimmed and kept up to 1,000 characters.
 
@@ -117,17 +117,17 @@ aggregation operators requiring a FerretDB implementation.
 ### Files and tests
 
 - The reason is stored as `lastMoveReason` on the card and the setting as
-  `askForMoveReason` on the board ([models/cards.js](../../../../../models/cards.js),
-  [models/boards.js](../../../../../models/boards.js)); the dialog is
-  `moveCardPopup` in [client/components/cards/cardDetails.jade](../../../../../client/components/cards/cardDetails.jade)
-  and the setting is in [client/components/sidebar/sidebar.jade](../../../../../client/components/sidebar/sidebar.jade).
+  `askForMoveReason` on the board ([models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js),
+  [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)); the dialog is
+  `moveCardPopup` in [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade)
+  and the setting is in [client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade).
 - One position History row per move: `positionChange` in
-  [models/lib/timeHistory.js](../../../../../models/lib/timeHistory.js); the
+  [models/lib/timeHistory.js](https://github.com/wekan/wekan/blob/main/models/lib/timeHistory.js); the
   Time view reads the adjustments through
-  [server/lib/boardChartData.js](../../../../../server/lib/boardChartData.js).
-- Tests: [tests/timeHistory.test.cjs](../../../../../tests/timeHistory.test.cjs),
-  [tests/timeViewReportAndExport.test.cjs](../../../../../tests/timeViewReportAndExport.test.cjs)
-  and the UI spec [tests/playwright/specs/time-history.e2e.js](../../../../../tests/playwright/specs/time-history.e2e.js).
+  [server/lib/boardChartData.js](https://github.com/wekan/wekan/blob/main/server/lib/boardChartData.js).
+- Tests: [tests/timeHistory.test.cjs](https://github.com/wekan/wekan/blob/main/tests/timeHistory.test.cjs),
+  [tests/timeViewReportAndExport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/timeViewReportAndExport.test.cjs)
+  and the UI spec [tests/playwright/specs/time-history.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/time-history.e2e.js).
 
 ## Commits
 

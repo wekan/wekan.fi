@@ -70,7 +70,7 @@ buttons appear. Each asks for confirmation and then logs you out.
 
 - **Full Name at most 256 characters, Initials at most 20:** `setOwnProfile`
   refuses longer values with *invalid-profile*
-  ([server/models/users.js](../../../server/models/users.js)).
+  ([server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)).
 - **Placeholder:** `deleted-user-` followed by 8 random lower-case characters
   (`Random.id(8).toLowerCase()` in `anonymizeUser`).
 - **Last administrator:** an administrator deleting another account cannot
@@ -82,11 +82,11 @@ buttons appear. Each asks for confirmation and then logs you out.
 ## How it works in WeKan
 
 - **Popup:** `editProfilePopup`, `userDeletePopup` and `userAnonymizePopup` in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade)
-  and [userHeader.js](../../../client/components/users/userHeader.js). Save calls
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade)
+  and [userHeader.js](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.js). Save calls
   `setOwnProfile(fullname, initials)`, then `setUsernameAndEmail`,
   `setUsername` or `setEmail` for what changed.
-- **Methods** in [server/models/users.js](../../../server/models/users.js):
+- **Methods** in [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js):
   - `setUsername` / `setEmail` - an administrator changes anybody's; a member
     their own when `accounts-allowUserNameChange` /
     `accounts-allowEmailChange` is on. `setEmail` also refuses a
@@ -97,14 +97,14 @@ buttons appear. Each asks for confirmation and then logs you out.
     needs an administrator.
   - `anonymizeUser` - the decision is `decideAnonymize()` and the update
     `buildAnonymizeUpdate()` in
-    [models/lib/userAnonymization.js](../../../models/lib/userAnonymization.js);
+    [models/lib/userAnonymization.js](https://github.com/wekan/wekan/blob/main/models/lib/userAnonymization.js);
     it sets `loginDisabled` and keeps every board, card, comment and activity
     reference pointing at the same user id.
-- **Tests:** [tests/selfUsernameChange.test.cjs](../../../tests/selfUsernameChange.test.cjs),
-  [tests/userAnonymization.test.cjs](../../../tests/userAnonymization.test.cjs),
-  [tests/profileEmailMissing.test.cjs](../../../tests/profileEmailMissing.test.cjs)
+- **Tests:** [tests/selfUsernameChange.test.cjs](https://github.com/wekan/wekan/blob/main/tests/selfUsernameChange.test.cjs),
+  [tests/userAnonymization.test.cjs](https://github.com/wekan/wekan/blob/main/tests/userAnonymization.test.cjs),
+  [tests/profileEmailMissing.test.cjs](https://github.com/wekan/wekan/blob/main/tests/profileEmailMissing.test.cjs)
   and the browser test
-  [tests/playwright/specs/45-profile-email.e2e.js](../../../tests/playwright/specs/45-profile-email.e2e.js).
+  [tests/playwright/specs/45-profile-email.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/45-profile-email.e2e.js).
 
 ## Commits
 

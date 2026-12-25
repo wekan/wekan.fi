@@ -67,7 +67,7 @@ for anyone to inspect and audit for security vulnerabilities. This makes it
 less likely that there are hidden security holes that could be exploited by
 attackers.
 
-See [more about security](../../SECURITY.md) and the
+See [more about security](https://github.com/wekan/wekan/blob/main/SECURITY.md) and the
 [CVE Hall of Fame](https://wekan.fi/hall-of-fame).
 
 ### Trello Attachments Downloader

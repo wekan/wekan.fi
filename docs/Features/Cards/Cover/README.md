@@ -41,7 +41,7 @@ cover image from minicard**. The attachment stays on the card.
 
 - **Count of attachments:** the number of the card's attachments
   (`attachments.length` in
-  [client/components/cards/minicard.jade](../../../../client/components/cards/minicard.jade)),
+  [client/components/cards/minicard.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/minicard.jade)),
   drawn only when it is more than 0.
 - **Cover:** one per card, the attachment whose id is the card's `coverId`.
   It is drawn from the attachment's thumbnail (`attachmentPreviewUrl`), at
@@ -51,22 +51,22 @@ cover image from minicard**. The attachment stays on the card.
 ## How it works in WeKan
 
 - The card's `coverId` field; `setCover(id)` and `unsetCover()` in
-  [models/cards.js](../../../../models/cards.js) write the real card of a
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js) write the real card of a
   linked card.
-- [client/components/cards/attachments.js](../../../../client/components/cards/attachments.js) -
+- [client/components/cards/attachments.js](https://github.com/wekan/wekan/blob/main/client/components/cards/attachments.js) -
   an uploaded or pasted image calls `card.setCover`; the
   `attachmentActionsPopup` in
-  [attachments.jade](../../../../client/components/cards/attachments.jade)
+  [attachments.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/attachments.jade)
   offers Add / Remove cover for image attachments only.
-- [models/lib/linkedCardCover.js](../../../../models/lib/linkedCardCover.js) -
+- [models/lib/linkedCardCover.js](https://github.com/wekan/wekan/blob/main/models/lib/linkedCardCover.js) -
   `resolveCoverId`: a linked card shows the cover of the card it links to
   ([#5666](https://github.com/wekan/wekan/issues/5666)).
 - The board flags `allowsCoverAttachmentOnMinicard`,
   `allowsCoverAttachmentOnCard` and `allowsBadgeAttachmentOnMinicard` in
-  [models/boards.js](../../../../models/boards.js); the rows `cover` and
+  [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js); the rows `cover` and
   `attachmentCount` in
-  [models/lib/cardSettingsRows.js](../../../../models/lib/cardSettingsRows.js).
-- Tests: [tests/linkedCardCover.test.cjs](../../../../tests/linkedCardCover.test.cjs).
+  [models/lib/cardSettingsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsRows.js).
+- Tests: [tests/linkedCardCover.test.cjs](https://github.com/wekan/wekan/blob/main/tests/linkedCardCover.test.cjs).
 
 ## Description
 

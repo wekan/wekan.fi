@@ -40,11 +40,11 @@ The details of each level, and which parts of an email are used, follow below.
 
 ## How the numbers are calculated
 
-From [server/emailToCard.js](../../../server/emailToCard.js),
-[server/lib/imapInbound.js](../../../server/lib/imapInbound.js),
-[server/lib/inboundEmailRequest.js](../../../server/lib/inboundEmailRequest.js),
-[server/lib/inboundBoardAddress.js](../../../server/lib/inboundBoardAddress.js)
-and [models/lib/emailToCard.js](../../../models/lib/emailToCard.js):
+From [server/emailToCard.js](https://github.com/wekan/wekan/blob/main/server/emailToCard.js),
+[server/lib/imapInbound.js](https://github.com/wekan/wekan/blob/main/server/lib/imapInbound.js),
+[server/lib/inboundEmailRequest.js](https://github.com/wekan/wekan/blob/main/server/lib/inboundEmailRequest.js),
+[server/lib/inboundBoardAddress.js](https://github.com/wekan/wekan/blob/main/server/lib/inboundBoardAddress.js)
+and [models/lib/emailToCard.js](https://github.com/wekan/wekan/blob/main/models/lib/emailToCard.js):
 
 - **Token:** 22 random characters, about 131 bits.
 - **Rate:** 60 cards per address per hour by default
@@ -62,8 +62,8 @@ and [models/lib/emailToCard.js](../../../models/lib/emailToCard.js):
 
 ## How it works in WeKan
 
-Tests: [tests/emailToCard.test.cjs](../../../tests/emailToCard.test.cjs),
-[tests/inboundEmailQuoteStrip.test.cjs](../../../tests/inboundEmailQuoteStrip.test.cjs).
+Tests: [tests/emailToCard.test.cjs](https://github.com/wekan/wekan/blob/main/tests/emailToCard.test.cjs),
+[tests/inboundEmailQuoteStrip.test.cjs](https://github.com/wekan/wekan/blob/main/tests/inboundEmailQuoteStrip.test.cjs).
 
 Send an email to your personal board address and it becomes a card on that
 board, the way Trello's email-to-board works ([#794](https://github.com/wekan/wekan/issues/794),

@@ -199,26 +199,26 @@ Optionally you can would like to [disable all Snap automatic updates](https://gi
 Azure login has no numbers of its own. The OAuth2 login's session expiry is
 `now + 1000 * expires_in` milliseconds, 3600 seconds when the token response
 has no `expires_in`
-([packages/wekan-oidc/oidc_server.js](../../../../packages/wekan-oidc/oidc_server.js)).
+([packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js)).
 The ports above (465 for SMTPS, 3001 for WeKan behind Caddy) are this
 example's choices, not WeKan defaults.
 
 ## How it works in WeKan
 
 - Azure uses the generic OIDC login:
-  [packages/wekan-oidc/oidc_client.js](../../../../packages/wekan-oidc/oidc_client.js)
+  [packages/wekan-oidc/oidc_client.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_client.js)
   sends the browser to `OAUTH2_SERVER_URL` + `OAUTH2_AUTH_ENDPOINT`;
-  [packages/wekan-oidc/oidc_server.js](../../../../packages/wekan-oidc/oidc_server.js)
+  [packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js)
   exchanges the code at the token endpoint and reads the claims from
   `OAUTH2_USERINFO_ENDPOINT`. An absolute userinfo URL such as
   `https://graph.microsoft.com/oidc/userinfo` is used as written; a relative
   one is joined to the server URL
-  ([packages/wekan-oidc/endpoint.js](../../../../packages/wekan-oidc/endpoint.js)).
+  ([packages/wekan-oidc/endpoint.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/endpoint.js)).
 - The settings are section `oidc` of
-  [models/lib/authConfigCatalog.js](../../../../models/lib/authConfigCatalog.js),
+  [models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js),
   resolved per login (Admin Panel value first, then the environment).
-- Tests: [tests/oidcEndpoint.test.cjs](../../../../tests/oidcEndpoint.test.cjs),
-  [tests/oauth2LoginStyle.test.cjs](../../../../tests/oauth2LoginStyle.test.cjs).
+- Tests: [tests/oidcEndpoint.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcEndpoint.test.cjs),
+  [tests/oauth2LoginStyle.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauth2LoginStyle.test.cjs).
 
 ### If Azure Active Directory login does not work
 

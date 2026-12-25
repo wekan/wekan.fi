@@ -165,7 +165,7 @@ The limits and conversions of this format, from its own code:
 
 - The board document read from a WeKan .zip: at most 256 MB.
   (`MAX_IMPORT_DOCUMENT_BYTES` in
-  [models/importZip.js](../../../../../../models/importZip.js#L13))
+  [models/importZip.js](https://github.com/wekan/wekan/blob/main/models/importZip.js#L13))
 
 The numbers every import has, this one included:
 
@@ -173,64 +173,64 @@ The numbers every import has, this one included:
   ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the
   file. A record is an item of a top-level array, a line of a text file, or the
   items of all top-level arrays of an object added together
-  ([models/lib/importDeadline.js](../../../../../../models/lib/importDeadline.js),
-  [models/import.js](../../../../../../models/import.js)).
+  ([models/lib/importDeadline.js](https://github.com/wekan/wekan/blob/main/models/lib/importDeadline.js),
+  [models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js)).
 - **Many boards at once**: at most 500 files and 200 MB together
   (`MAX_MANY_FILES`, `MAX_MANY_BYTES` in
-  [models/lib/importManyFiles.js](../../../../../../models/lib/importManyFiles.js)).
+  [models/lib/importManyFiles.js](https://github.com/wekan/wekan/blob/main/models/lib/importManyFiles.js)).
 - **The loss report** counts what was not imported and the warnings, and lists
   the first 20 of them, each cut to 200 characters, then "and N more"
-  ([models/lib/importLossReport.js](../../../../../../models/lib/importLossReport.js)).
+  ([models/lib/importLossReport.js](https://github.com/wekan/wekan/blob/main/models/lib/importLossReport.js)).
 - **Every document** passes the one import and export boundary: at most 40
   levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one
   string
-  ([models/lib/importExportBoundary.js](../../../../../../models/lib/importExportBoundary.js)).
+  ([models/lib/importExportBoundary.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportBoundary.js)).
 
 ## How it works in WeKan
 
 An import is sent to the `importBoard` Meteor method in
-[models/import.js](../../../../../../models/import.js). It checks the types of
+[models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js). It checks the types of
 every argument first, refuses a caller who is not logged in (and records that
 attempt in Admin Panel → Problems), stops when Admin Panel has turned import off
-([models/lib/importExportSecurity.js](../../../../../../models/lib/importExportSecurity.js)),
+([models/lib/importExportSecurity.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportSecurity.js)),
 and asks
-[server/lib/boardCreationGuard.js](../../../../../../server/lib/boardCreationGuard.js)
+[server/lib/boardCreationGuard.js](https://github.com/wekan/wekan/blob/main/server/lib/boardCreationGuard.js)
 whether this user may create a board; an import into the current board replaces
 it only for a board admin. The import sources and their file types are described
 once, in
-[models/lib/importSources.js](../../../../../../models/lib/importSources.js).
+[models/lib/importSources.js](https://github.com/wekan/wekan/blob/main/models/lib/importSources.js).
 
 An export is a GET route of the REST API, the ones listed under REST API above:
 a board's export is served by
-[models/export.js](../../../../../../models/export.js)
+[models/export.js](https://github.com/wekan/wekan/blob/main/models/export.js)
 (`/api/boards/:boardId/export/<format>` for the formats of other tools) or by
 this format's own code below, and all boards at once by
 `/api/export-all-boards/<format>`
-([server/routes/exportAllBoards.js](../../../../../../server/routes/exportAllBoards.js)).
+([server/routes/exportAllBoards.js](https://github.com/wekan/wekan/blob/main/server/routes/exportAllBoards.js)).
 They stop first when Admin Panel has turned export off, need a logged-in user,
 and export only a board that user may see; a member who sees only the cards
 assigned to them gets no board-wide export
-([models/lib/exportAccess.js](../../../../../../models/lib/exportAccess.js)).
+([models/lib/exportAccess.js](https://github.com/wekan/wekan/blob/main/models/lib/exportAccess.js)).
 
 This format's own code:
-[client/components/import/wekanMembersMapper.js](../../../../../../client/components/import/wekanMembersMapper.js),
-[models/importZip.js](../../../../../../models/importZip.js),
-[models/lib/wekanBoardFields.js](../../../../../../models/lib/wekanBoardFields.js),
-[models/lib/wekanCardFields.js](../../../../../../models/lib/wekanCardFields.js),
-[models/lib/wekanRecordFields.js](../../../../../../models/lib/wekanRecordFields.js),
-[models/server/ExporterZip.js](../../../../../../models/server/ExporterZip.js),
-[models/server/scopedImporter.js](../../../../../../models/server/scopedImporter.js),
-[server/lib/importAttachmentStream.js](../../../../../../server/lib/importAttachmentStream.js).
+[client/components/import/wekanMembersMapper.js](https://github.com/wekan/wekan/blob/main/client/components/import/wekanMembersMapper.js),
+[models/importZip.js](https://github.com/wekan/wekan/blob/main/models/importZip.js),
+[models/lib/wekanBoardFields.js](https://github.com/wekan/wekan/blob/main/models/lib/wekanBoardFields.js),
+[models/lib/wekanCardFields.js](https://github.com/wekan/wekan/blob/main/models/lib/wekanCardFields.js),
+[models/lib/wekanRecordFields.js](https://github.com/wekan/wekan/blob/main/models/lib/wekanRecordFields.js),
+[models/server/ExporterZip.js](https://github.com/wekan/wekan/blob/main/models/server/ExporterZip.js),
+[models/server/scopedImporter.js](https://github.com/wekan/wekan/blob/main/models/server/scopedImporter.js),
+[server/lib/importAttachmentStream.js](https://github.com/wekan/wekan/blob/main/server/lib/importAttachmentStream.js).
 
 The tests that pin it:
-[tests/boardExportScope.test.cjs](../../../../../../tests/boardExportScope.test.cjs),
-[tests/boardJsonStream.test.cjs](../../../../../../tests/boardJsonStream.test.cjs),
-[tests/exportZipArchiverApi.test.cjs](../../../../../../tests/exportZipArchiverApi.test.cjs),
-[tests/exporterBackpressure.test.cjs](../../../../../../tests/exporterBackpressure.test.cjs),
-[tests/scopedImport.test.cjs](../../../../../../tests/scopedImport.test.cjs),
-[tests/wekanCardFields.test.cjs](../../../../../../tests/wekanCardFields.test.cjs),
-[tests/wekanCreator.import.test.js](../../../../../../tests/wekanCreator.import.test.js),
-[tests/wekanCreator.inconsistent.test.js](../../../../../../tests/wekanCreator.inconsistent.test.js).
+[tests/boardExportScope.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardExportScope.test.cjs),
+[tests/boardJsonStream.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardJsonStream.test.cjs),
+[tests/exportZipArchiverApi.test.cjs](https://github.com/wekan/wekan/blob/main/tests/exportZipArchiverApi.test.cjs),
+[tests/exporterBackpressure.test.cjs](https://github.com/wekan/wekan/blob/main/tests/exporterBackpressure.test.cjs),
+[tests/scopedImport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scopedImport.test.cjs),
+[tests/wekanCardFields.test.cjs](https://github.com/wekan/wekan/blob/main/tests/wekanCardFields.test.cjs),
+[tests/wekanCreator.import.test.js](https://github.com/wekan/wekan/blob/main/tests/wekanCreator.import.test.js),
+[tests/wekanCreator.inconsistent.test.js](https://github.com/wekan/wekan/blob/main/tests/wekanCreator.inconsistent.test.js).
 
 The details of the format, what is kept and how it is tested are below.
 

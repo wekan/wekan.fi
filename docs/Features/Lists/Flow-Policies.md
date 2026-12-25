@@ -3,7 +3,7 @@
 ## What it is
 
 Kanban practices for a board's lists, offline and with no AI
-([models/lib/boardFlowPolicies.js](../../../models/lib/boardFlowPolicies.js)).
+([models/lib/boardFlowPolicies.js](https://github.com/wekan/wekan/blob/main/models/lib/boardFlowPolicies.js)).
 They are taken from the Kanban Guide's practices *make policies explicit* and
 *limit work in progress*: each list can say when a card may come in and when
 it is done there, the board can mark where work is committed to, a list can
@@ -68,7 +68,7 @@ profiles can hide them for some users only.
 
 ## How the numbers are calculated
 
-From [models/lib/boardFlowPolicies.js](../../../models/lib/boardFlowPolicies.js):
+From [models/lib/boardFlowPolicies.js](https://github.com/wekan/wekan/blob/main/models/lib/boardFlowPolicies.js):
 
 - **Policy length**: at most 2000 characters (`MAX_POLICY`) after line endings
   are normalised and the text trimmed; the popup's textarea has
@@ -97,21 +97,21 @@ the card for editing. Fill the fields and retry the move.
 
 ## How it works in WeKan
 
-- Pure rules: [models/lib/boardFlowPolicies.js](../../../models/lib/boardFlowPolicies.js)
+- Pure rules: [models/lib/boardFlowPolicies.js](https://github.com/wekan/wekan/blob/main/models/lib/boardFlowPolicies.js)
   (`normalizePolicy`, `normalizePersonWipLimit`, `peopleOf`,
   `openCardsPerPerson`, `overPersonWip`, `isCommitted`, `isSplitDone`,
   `splitCounts`).
-- Fields: `list.policy`, `list.split` ([models/lists.js](../../../models/lists.js));
+- Fields: `list.policy`, `list.split` ([models/lists.js](https://github.com/wekan/wekan/blob/main/models/lists.js));
   `board.allowsListPolicies`, `board.allowsSplitLists`,
   `board.commitmentListId`, `board.personWipLimit`
-  ([models/boards.js](../../../models/boards.js)); `card.flow.splitDoneListId`,
+  ([models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)); `card.flow.splitDoneListId`,
   set by the `setCardFlow` method.
-- UI: [client/components/lists/listFlowPolicies.jade](../../../client/components/lists/listFlowPolicies.jade)
-  and [listFlowPolicies.js](../../../client/components/lists/listFlowPolicies.js)
+- UI: [client/components/lists/listFlowPolicies.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listFlowPolicies.jade)
+  and [listFlowPolicies.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listFlowPolicies.js)
   (Board Settings / List rows, header marks, the policy popup, the opened
   card's warnings, the minicard toggle); the list menu entries are in
-  [client/components/lists/listHeader.jade](../../../client/components/lists/listHeader.jade).
-- Instance features: [models/lib/instanceFeatures.js](../../../models/lib/instanceFeatures.js)
+  [client/components/lists/listHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.jade).
+- Instance features: [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js)
   (`list-policies`, `commitment-point`, `person-wip-limit`, `split-lists`).
 
 ### Definition of Ready
@@ -120,12 +120,12 @@ Beside the Definition of Done, the **Scrum settings** have a **Definition of
 Ready**: when a backlog item may be taken into a sprint. Both are shown to
 every member in the Scrum views once written, and nothing is drawn while they
 are empty; Admin Panel / Features / Scrum views hides them with the views
-([models/lib/scrum.js](../../../models/lib/scrum.js),
-[client/components/boards/scrum/scrumView.jade](../../../client/components/boards/scrum/scrumView.jade)).
+([models/lib/scrum.js](https://github.com/wekan/wekan/blob/main/models/lib/scrum.js),
+[client/components/boards/scrum/scrumView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/scrum/scrumView.jade)).
 
-Tests: [tests/boardFlowPolicies.test.cjs](../../../tests/boardFlowPolicies.test.cjs),
-[tests/playwright/specs/list-flow-policies.e2e.js](../../../tests/playwright/specs/list-flow-policies.e2e.js),
-[tests/playwright/specs/scrum-definition-of-ready.e2e.js](../../../tests/playwright/specs/scrum-definition-of-ready.e2e.js).
+Tests: [tests/boardFlowPolicies.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardFlowPolicies.test.cjs),
+[tests/playwright/specs/list-flow-policies.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/list-flow-policies.e2e.js),
+[tests/playwright/specs/scrum-definition-of-ready.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum-definition-of-ready.e2e.js).
 
 ## Commits
 

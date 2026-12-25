@@ -58,19 +58,19 @@ What happens afterwards:
 ## How the numbers are calculated
 
 - A name is trimmed and may be at most **100** characters (`NAME_MAX` in
-  [models/lib/sharedLabels.js](../../../../models/lib/sharedLabels.js)).
+  [models/lib/sharedLabels.js](https://github.com/wekan/wekan/blob/main/models/lib/sharedLabels.js)).
 - A board's copy of a shared label gets a new 6-character label id.
 - An organization or team catalog is offered only while that organization or
   team is active on the board (`isActive` is not `false`).
 
 ## How it works in WeKan
 
-- **Rules** (pure): [models/lib/sharedLabels.js](../../../../models/lib/sharedLabels.js) -
+- **Rules** (pure): [models/lib/sharedLabels.js](https://github.com/wekan/wekan/blob/main/models/lib/sharedLabels.js) -
   `availableOn()` (may this board use it), `offeredTo()` (the ones the board
   does not have yet), `boardCopyOf()` (the board label, with `sharedLabelId`)
   and `cleanSharedLabel()` (what may be saved: scope `instance`, `org` or
   `team`, a scope id for the last two, an allowed colour).
-- **Server**: [server/sharedLabels.js](../../../../server/sharedLabels.js) -
+- **Server**: [server/sharedLabels.js](https://github.com/wekan/wekan/blob/main/server/sharedLabels.js) -
   the catalog collection; the `sharedLabels` publication (everything to a site
   admin, otherwise the instance catalog and the user's own organizations' and
   teams'); `sharedLabels.save` and `sharedLabels.remove` (site admin only;
@@ -78,13 +78,13 @@ What happens afterwards:
   the copies stay as the boards' own labels); and `boards.useSharedLabel`
   (a board member with write access, for a label available on that board; the
   copy is added once).
-- **Card popup**: [client/components/cards/labels.jade](../../../../client/components/cards/labels.jade)
+- **Card popup**: [client/components/cards/labels.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/labels.jade)
   and `labels.js`.
-- **Admin Panel**: [client/components/settings/sharedLabelsSettings.jade](../../../../client/components/settings/sharedLabelsSettings.jade)
+- **Admin Panel**: [client/components/settings/sharedLabelsSettings.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/sharedLabelsSettings.jade)
   and `sharedLabelsSettings.js`.
-- **Tests**: [tests/sharedLabels.test.cjs](../../../../tests/sharedLabels.test.cjs)
+- **Tests**: [tests/sharedLabels.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sharedLabels.test.cjs)
   and the runtime suite
-  [server/lib/tests/sharedLabels.tests.js](../../../../server/lib/tests/sharedLabels.tests.js).
+  [server/lib/tests/sharedLabels.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/sharedLabels.tests.js).
 
 ## Commits
 

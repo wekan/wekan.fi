@@ -54,14 +54,14 @@ Everything a role may do *inside* a board is described in
 
 - **Default**, when nothing has been saved: only **Board Admin** and
   **Normal** may invite (`INVITE_TO_BOARD_ROLES_DEFAULT` in
-  [models/inviteToBoardRolesSettings.js](../../../../models/inviteToBoardRolesSettings.js)).
+  [models/inviteToBoardRolesSettings.js](https://github.com/wekan/wekan/blob/main/models/inviteToBoardRolesSettings.js)).
 - **Roles**: nine built-in roles, plus any custom roles.
 - **Role name**: at most 60 characters.
 - **Create and edit** brings **Move cards** with it in a custom role, as in
   every built-in role: moving a card is writing it.
 - The Roles Status values come from one capability table,
   `ROLE_CAPABILITIES` in
-  [models/lib/boardRoleCapabilities.js](../../../../models/lib/boardRoleCapabilities.js),
+  [models/lib/boardRoleCapabilities.js](https://github.com/wekan/wekan/blob/main/models/lib/boardRoleCapabilities.js),
   the same table the server's permission checks read, so the pane cannot show
   a permission that is not enforced. **Invite to board** is Yes when the role
   is ticked above.
@@ -71,7 +71,7 @@ Everything a role may do *inside* a board is described in
 - The invite choice is one document, `inviteToBoardRoles`, of the
   `inviteToBoardRolesSettings` collection, with the list `allowedRoles`.
 - Every invite path asks `canInviteToBoard` in
-  [models/lib/invitationBoardPermission.js](../../../../models/lib/invitationBoardPermission.js):
+  [models/lib/invitationBoardPermission.js](https://github.com/wekan/wekan/blob/main/models/lib/invitationBoardPermission.js):
   a site admin (`isAdmin`) may always invite; otherwise the member's role on
   that board must be in `allowedRoles`, and a custom role uses its own
   **Invite to board** setting. A refused e-mail invitation (`sendInvitation`)
@@ -79,16 +79,16 @@ Everything a role may do *inside* a board is described in
 - A custom role cannot be a board admin: **Board settings** (`manageBoard`)
   stays with the built-in Board Admin role, because a board must always keep
   one. Custom roles are the `customBoardRoles` collection
-  ([models/customBoardRoles.js](../../../../models/customBoardRoles.js)),
+  ([models/customBoardRoles.js](https://github.com/wekan/wekan/blob/main/models/customBoardRoles.js)),
   saved with `customBoardRoles.save` and removed with `customBoardRoles.remove`;
   a member who has one carries `customRoleId`.
 - The pane is `rolesGeneral` in
-  [peopleBody.jade](../../../../client/components/settings/peopleBody.jade);
+  [peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade);
   the Roles Status table is the shared table page.
-- Pinned by [tests/boardRoles.test.cjs](../../../../tests/boardRoles.test.cjs),
-  [tests/customBoardRoles.test.cjs](../../../../tests/customBoardRoles.test.cjs),
-  [server/lib/tests/customBoardRoles.tests.js](../../../../server/lib/tests/customBoardRoles.tests.js)
-  and [tests/invitationBoardPermission.test.cjs](../../../../tests/invitationBoardPermission.test.cjs).
+- Pinned by [tests/boardRoles.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardRoles.test.cjs),
+  [tests/customBoardRoles.test.cjs](https://github.com/wekan/wekan/blob/main/tests/customBoardRoles.test.cjs),
+  [server/lib/tests/customBoardRoles.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/customBoardRoles.tests.js)
+  and [tests/invitationBoardPermission.test.cjs](https://github.com/wekan/wekan/blob/main/tests/invitationBoardPermission.test.cjs).
 
 ## Commits
 

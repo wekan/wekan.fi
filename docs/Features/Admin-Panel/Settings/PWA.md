@@ -49,7 +49,7 @@ All Boards moved to [Appearance](Appearance.md); what is left is:
 ## How the numbers are calculated
 
 - At most **100** custom meta tags are written into a page (`MAX_TAGS` in
-  [models/lib/customHeadMetaTags.js](../../../../models/lib/customHeadMetaTags.js));
+  [models/lib/customHeadMetaTags.js](https://github.com/wekan/wekan/blob/main/models/lib/customHeadMetaTags.js));
   the rest are dropped.
 - Every switch is off by default. When a custom file is off or empty, the
   default file is served instead.
@@ -57,15 +57,15 @@ All Boards moved to [Appearance](Appearance.md); what is left is:
 ## How it works in WeKan
 
 - **Fields** on the settings document
-  ([models/settings.js](../../../../models/settings.js)): `customHeadEnabled`,
+  ([models/settings.js](https://github.com/wekan/wekan/blob/main/models/settings.js)): `customHeadEnabled`,
   `customHeadMetaTags`, `customHeadLinkTags`, `customManifestEnabled`,
   `customManifestContent`, `customAssetLinksEnabled`,
   `customAssetLinksContent`. The pane is template `pwaSettings` in
-  [settingBody.jade](../../../../client/components/settings/settingBody.jade)
+  [settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade)
   with its handlers in
-  [settingBody.js](../../../../client/components/settings/settingBody.js),
+  [settingBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.js),
   which validate and re-indent the JSON before saving.
-- **The head**: [server/lib/customHeadRender.js](../../../../server/lib/customHeadRender.js)
+- **The head**: [server/lib/customHeadRender.js](https://github.com/wekan/wekan/blob/main/server/lib/customHeadRender.js)
   adds to every page the `<title>` (the product name, from
   [Appearance](Appearance.md)), a responsive viewport tag and the LibreJS link,
   and then, when custom head tags are on:
@@ -77,13 +77,13 @@ All Boards moved to [Appearance](Appearance.md); what is left is:
     manifest is on;
   - `<link rel="manifest" href="/site.webmanifest">` when the custom manifest is
     on.
-- **The files**: [server/routes/customHeadAssets.js](../../../../server/routes/customHeadAssets.js)
+- **The files**: [server/routes/customHeadAssets.js](https://github.com/wekan/wekan/blob/main/server/routes/customHeadAssets.js)
   serves `/site.webmanifest` (the custom one only when **both** custom head tags
   and the custom manifest are on, otherwise `public/site.webmanifest.default`)
   and `/.well-known/assetlinks.json` and `/well-known/assetlinks.json` (the
   custom one when on, otherwise `public/.well-known/assetlinks.json.default`).
-- **Tests**: [tests/customHeadMetaTags.test.cjs](../../../../tests/customHeadMetaTags.test.cjs)
-  and [tests/customAssetLinksRoute.test.cjs](../../../../tests/customAssetLinksRoute.test.cjs).
+- **Tests**: [tests/customHeadMetaTags.test.cjs](https://github.com/wekan/wekan/blob/main/tests/customHeadMetaTags.test.cjs)
+  and [tests/customAssetLinksRoute.test.cjs](https://github.com/wekan/wekan/blob/main/tests/customAssetLinksRoute.test.cjs).
 
 ## Commits
 

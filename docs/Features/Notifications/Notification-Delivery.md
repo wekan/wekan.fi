@@ -46,8 +46,8 @@ sets their own.
 
 ## How the numbers are calculated
 
-From [models/lib/notificationDelivery.js](../../../models/lib/notificationDelivery.js)
-and [server/notifications/emailQueue.js](../../../server/notifications/emailQueue.js):
+From [models/lib/notificationDelivery.js](https://github.com/wekan/wekan/blob/main/models/lib/notificationDelivery.js)
+and [server/notifications/emailQueue.js](https://github.com/wekan/wekan/blob/main/server/notifications/emailQueue.js):
 
 - **The immediate e-mail delay** is `EMAIL_NOTIFICATION_TIMEOUT` milliseconds
   when it is a positive number, otherwise 30 000 ms (30 s).

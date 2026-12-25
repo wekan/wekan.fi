@@ -68,7 +68,7 @@ changes.
 ## How the numbers are calculated
 
 - **Which cards** (selectors in
-  [models/lib/calendarFilter.js](../../../../models/lib/calendarFilter.js),
+  [models/lib/calendarFilter.js](https://github.com/wekan/wekan/blob/main/models/lib/calendarFilter.js),
   combined with the Filter): cards of this board that are not archived and
   - for the bar: whose start and end overlap the shown range - the start is
     before the range and the end in it, the start in it and the end after it,
@@ -85,7 +85,7 @@ changes.
   Settings, Monday by default or when the setting is not a valid day
   (`toFullCalendarFirstDay`). The **week numbers** are counted from that same
   first day (`weekNumberCalculation` in
-  [models/lib/calendarBaseOptions.js](../../../../models/lib/calendarBaseOptions.js),
+  [models/lib/calendarBaseOptions.js](https://github.com/wekan/wekan/blob/main/models/lib/calendarBaseOptions.js),
   #4946), so the number matches how the week is laid out.
 - **Business hours**: Monday to Friday, 8:00 to 18:00, are shaded as working
   time.
@@ -95,38 +95,38 @@ changes.
 ## How it works in WeKan
 
 - **Template**: `calendarView` in
-  [client/components/boards/boardBody.jade](../../../../client/components/boards/boardBody.jade),
+  [client/components/boards/boardBody.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardBody.jade),
   styles in
-  [client/components/boards/calendarView.css](../../../../client/components/boards/calendarView.css).
+  [client/components/boards/calendarView.css](https://github.com/wekan/wekan/blob/main/client/components/boards/calendarView.css).
 - **Options and events**: `calendarOptions` in
-  [client/components/boards/boardBody.js](../../../../client/components/boards/boardBody.js)
+  [client/components/boards/boardBody.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardBody.js)
   adds to the shared `calendarBaseOptions()` (also used by Multi Board Calendar):
   `editable`, `selectable`, `navLinks`, `businessHours`, and the `events()`,
   `eventDrop` (calls `card.setDue()`), `eventResize` (calls `card.setEnd()`) and
   `select` (the Create card dialog) callbacks. The cards come from
   `cardsInInterval`, `cardsReceivedInBetween`, `cardsDueInBetween` and
-  `cardsEndInBetween` in [models/boards.js](../../../../models/boards.js);
+  `cardsEndInBetween` in [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js);
   dated checklist items from `datedChecklistItems()` in
-  [models/lib/checklistItemSchedule.js](../../../../models/lib/checklistItemSchedule.js)
+  [models/lib/checklistItemSchedule.js](https://github.com/wekan/wekan/blob/main/models/lib/checklistItemSchedule.js)
   (their entries cannot be dragged).
 - **Creating a card** calls the `createCardWithDueDate` method in
-  [server/models/cards.js](../../../../server/models/cards.js), which requires a
+  [server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js), which requires a
   signed-in board member with write access and a list of that board that does
   not refuse the member's role a new card.
 - **Turning it off**: a site admin can hide the calendar views in Admin Panel /
   Settings / Features (**Calendar views**); a board admin can hide it for a
   board in [Board Settings / Board View](../../Board-Sidebar/Board-Settings/Board-View.md).
-- **Tests**: [tests/calendarFilter.test.cjs](../../../../tests/calendarFilter.test.cjs),
-  [tests/calendarBaseOptions.test.cjs](../../../../tests/calendarBaseOptions.test.cjs),
-  [tests/calendarToolbarLayout.test.cjs](../../../../tests/calendarToolbarLayout.test.cjs),
-  [tests/calendarTodayMarker.test.cjs](../../../../tests/calendarTodayMarker.test.cjs),
-  [tests/calendarMonthWeekAlignment.test.cjs](../../../../tests/calendarMonthWeekAlignment.test.cjs),
-  [tests/calendarDateDisplay.test.cjs](../../../../tests/calendarDateDisplay.test.cjs),
+- **Tests**: [tests/calendarFilter.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarFilter.test.cjs),
+  [tests/calendarBaseOptions.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarBaseOptions.test.cjs),
+  [tests/calendarToolbarLayout.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarToolbarLayout.test.cjs),
+  [tests/calendarTodayMarker.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarTodayMarker.test.cjs),
+  [tests/calendarMonthWeekAlignment.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarMonthWeekAlignment.test.cjs),
+  [tests/calendarDateDisplay.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarDateDisplay.test.cjs),
   and the browser specs
-  [tests/playwright/specs/issue-calendar-filter.e2e.js](../../../../tests/playwright/specs/issue-calendar-filter.e2e.js),
-  [tests/playwright/specs/calendar-today-marker.e2e.js](../../../../tests/playwright/specs/calendar-today-marker.e2e.js)
+  [tests/playwright/specs/issue-calendar-filter.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/issue-calendar-filter.e2e.js),
+  [tests/playwright/specs/calendar-today-marker.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/calendar-today-marker.e2e.js)
   and
-  [tests/playwright/specs/44-calendar-date-display.e2e.js](../../../../tests/playwright/specs/44-calendar-date-display.e2e.js).
+  [tests/playwright/specs/44-calendar-date-display.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/44-calendar-date-display.e2e.js).
 
 More about the design:
 

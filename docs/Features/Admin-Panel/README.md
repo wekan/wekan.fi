@@ -152,23 +152,23 @@ says how its counts, limits and defaults are computed.
 
 ## How it works in WeKan
 
-- **Tabs and panes:** [models/lib/adminUrls.js](../../../models/lib/adminUrls.js)
+- **Tabs and panes:** [models/lib/adminUrls.js](https://github.com/wekan/wekan/blob/main/models/lib/adminUrls.js)
   maps every pane's URL slug to its pane id and title, and
-  [config/router.js](../../../config/router.js) builds the four
+  [config/router.js](https://github.com/wekan/wekan/blob/main/config/router.js) builds the four
   `/admin/<tab>/:pane` routes from it ([Admin Panel URLs](Admin-Panel-URLs.md)).
 - **The tab bar:** `adminPanelTabs` in
-  [client/components/settings/settingHeader.jade](../../../client/components/settings/settingHeader.jade);
+  [client/components/settings/settingHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingHeader.jade);
   Settings and Problems are shown only to a site administrator.
-- **The member-menu link:** [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade)
+- **The member-menu link:** [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade)
   sends a site administrator to Settings and an Organization administrator to
   People.
 - **Organization administrators:** which panes they keep is decided by
-  [models/lib/tenantAdmin.js](../../../models/lib/tenantAdmin.js).
-- **Tests:** [tests/adminPanelDocsMatchMenu.test.cjs](../../../tests/adminPanelDocsMatchMenu.test.cjs)
+  [models/lib/tenantAdmin.js](https://github.com/wekan/wekan/blob/main/models/lib/tenantAdmin.js).
+- **Tests:** [tests/adminPanelDocsMatchMenu.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminPanelDocsMatchMenu.test.cjs)
   keeps this folder in step with the menu,
-  [tests/adminPanelStructure.test.cjs](../../../tests/adminPanelStructure.test.cjs)
+  [tests/adminPanelStructure.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminPanelStructure.test.cjs)
   the tabs and their pages, and
-  [tests/adminUrls.test.cjs](../../../tests/adminUrls.test.cjs) the URLs.
+  [tests/adminUrls.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminUrls.test.cjs) the URLs.
 
 ## Related
 

@@ -49,7 +49,7 @@ board in the board menu, **Board announcement**.
 
 The only number is the announcement **version**, computed by
 `announcementVersion()` in
-[models/announcements.js](../../../../models/announcements.js):
+[models/announcements.js](https://github.com/wekan/wekan/blob/main/models/announcements.js):
 
 - the string `<_id> <title> <body>` is hashed with djb2 (start at 5381, then
   `hash = hash * 33 + charCode` for each character, kept to 32 bits);
@@ -64,29 +64,29 @@ other defaults; the switch is off by default.
 ## How it works in WeKan
 
 - **Collection** `announcements`, schema in
-  [models/announcements.js](../../../../models/announcements.js): `enabled`
+  [models/announcements.js](https://github.com/wekan/wekan/blob/main/models/announcements.js): `enabled`
   (default `false`), `title`, `body`, `sort`, `createdAt`, `modifiedAt`. One
   document is used.
 - **Admin pane**: template `announcementSettings` in
-  [client/components/settings/settingBody.jade](../../../../client/components/settings/settingBody.jade),
+  [client/components/settings/settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade),
   handlers in
-  [settingBody.js](../../../../client/components/settings/settingBody.js) write
+  [settingBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.js) write
   `enabled` and `body` with a client update.
-- **Permission**: [server/permissions/announcements.js](../../../../server/permissions/announcements.js)
+- **Permission**: [server/permissions/announcements.js](https://github.com/wekan/wekan/blob/main/server/permissions/announcements.js)
   lets only a site administrator (`user.isAdmin`) update it. The
-  [publication](../../../../server/publications/announcements.js)
+  [publication](https://github.com/wekan/wekan/blob/main/server/publications/announcements.js)
   `announcements` sends it to every client.
 - **Who sees it**: `showAnnouncementToUser()` in the same model file - a
   signed-in user on a page without a board, or a member of the board that is
   open; nobody signed out (#1281, #6854). The banner itself is in
-  [client/components/main/header.jade](../../../../client/components/main/header.jade).
+  [client/components/main/header.jade](https://github.com/wekan/wekan/blob/main/client/components/main/header.jade).
 - **Dismissal**: the close button in
-  [header.js](../../../../client/components/main/header.js) calls the method
-  `dismissAnnouncement` in [models/users.js](../../../../models/users.js),
+  [header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js) calls the method
+  `dismissAnnouncement` in [models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js),
   which computes the version **on the server** from the current announcement
   and stores it, so a client cannot dismiss a future version in advance.
-- **Tests**: [server/lib/tests/announcementDismiss.tests.js](../../../../server/lib/tests/announcementDismiss.tests.js)
-  and [tests/announcementAudience.test.cjs](../../../../tests/announcementAudience.test.cjs).
+- **Tests**: [server/lib/tests/announcementDismiss.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/announcementDismiss.tests.js)
+  and [tests/announcementAudience.test.cjs](https://github.com/wekan/wekan/blob/main/tests/announcementAudience.test.cjs).
 
 ## Commits
 

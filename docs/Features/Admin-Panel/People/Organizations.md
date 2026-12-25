@@ -57,13 +57,13 @@ domains, branding and administrators.
 ## How the numbers are calculated
 
 - **Rows per page**: 10, the shared table page's `TABLE_PAGE_ROWS_PER_PAGE`
-  ([models/lib/tablePage.js](../../../../models/lib/tablePage.js)); the total
+  ([models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js)); the total
   is the number of Organizations matching the search, counted on the server.
 - **Automatically add users with the domain name**: a new user is added to
   every Organization whose domain is EXACTLY the domain of their e-mail
   address, compared case-insensitively; a leading `@` in the field is ignored
   and a subdomain does not match
-  ([models/lib/orgAutoAddByDomain.js](../../../../models/lib/orgAutoAddByDomain.js)).
+  ([models/lib/orgAutoAddByDomain.js](https://github.com/wekan/wekan/blob/main/models/lib/orgAutoAddByDomain.js)).
 - **Propagate Members To Boards** reports how many boards were updated and
   how many members added; existing members are never removed or changed.
 - The board-member restriction is a yes/no test, not a count: see below.
@@ -83,7 +83,7 @@ an Organization or a Team is enough — which is exactly what the single "same
 Organization or Team" setting it replaces did, and what an existing install is
 migrated to on first start. Ticking only one is the narrower choice that was not
 expressible before. The decision is `canAddUserToBoard` in
-[server/lib/orgTeamRestriction.js](../../../../server/lib/orgTeamRestriction.js).
+[server/lib/orgTeamRestriction.js](https://github.com/wekan/wekan/blob/main/server/lib/orgTeamRestriction.js).
 
 ### The table
 
@@ -103,7 +103,7 @@ switches:
   (`LDAP_SYNC_ORGANIZATIONS`). The LDAP sync sets it on the Organizations it
   creates or manages, and such an Organization's members are shown read-only in
   its All Boards tab, because WeKan reads directory groups and never writes
-  them back ([models/lib/groupMembers.js](../../../../models/lib/groupMembers.js)).
+  them back ([models/lib/groupMembers.js](https://github.com/wekan/wekan/blob/main/models/lib/groupMembers.js)).
 
 Each header of those three carries a select-all / unselect-all pair, and each row has
 **Edit** and a ⋯ menu. The **New** link is the first column's header — it is there
@@ -158,31 +158,31 @@ A site admin may appoint them anywhere; an Organization's own admin may appoint 
 inside their Organization, which is what lets a tenant run itself. Someone who is not a
 member of the Organization cannot be appointed. The flag is `isAdmin` on the user's own
 entry in `user.orgs`; the rules are
-[models/lib/tenantAdmin.js](../../../../models/lib/tenantAdmin.js), asked again by every
+[models/lib/tenantAdmin.js](https://github.com/wekan/wekan/blob/main/models/lib/tenantAdmin.js), asked again by every
 method and publication on the server. (The Settings pane was called Visibility; it is
 Appearance now.)
 
 ### Files and tests
 
-- Collection `org` ([models/org.js](../../../../models/org.js)), methods in
-  [server/models/org.js](../../../../server/models/org.js) (each checks that the
+- Collection `org` ([models/org.js](https://github.com/wekan/wekan/blob/main/models/org.js)), methods in
+  [server/models/org.js](https://github.com/wekan/wekan/blob/main/server/models/org.js) (each checks that the
   caller is an admin), propagation in
-  [server/propagateOrgTeamMembers.js](../../../../server/propagateOrgTeamMembers.js),
-  LDAP group sync in [server/ldapGroupSync.js](../../../../server/ldapGroupSync.js),
-  tenant methods in [server/methods/tenant.js](../../../../server/methods/tenant.js).
+  [server/propagateOrgTeamMembers.js](https://github.com/wekan/wekan/blob/main/server/propagateOrgTeamMembers.js),
+  LDAP group sync in [server/ldapGroupSync.js](https://github.com/wekan/wekan/blob/main/server/ldapGroupSync.js),
+  tenant methods in [server/methods/tenant.js](https://github.com/wekan/wekan/blob/main/server/methods/tenant.js).
 - The pane is `orgGeneral`, `orgRow`, `editOrgPopup`, `orgAdminsPopup` and
   `settingsOrgPopup` in
-  [peopleBody.jade](../../../../client/components/settings/peopleBody.jade).
-- Pinned by [server/lib/tests/orgTeamRestriction.tests.js](../../../../server/lib/tests/orgTeamRestriction.tests.js),
-  [tests/propagateMembers.test.cjs](../../../../tests/propagateMembers.test.cjs),
-  [tests/orgAutoAddByDomain.test.cjs](../../../../tests/orgAutoAddByDomain.test.cjs),
-  [tests/groupMembers.test.cjs](../../../../tests/groupMembers.test.cjs),
-  [tests/tenantAdmin.test.cjs](../../../../tests/tenantAdmin.test.cjs),
-  [tests/tenants.test.cjs](../../../../tests/tenants.test.cjs),
-  [tests/tenantHostApproval.test.cjs](../../../../tests/tenantHostApproval.test.cjs)
+  [peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade).
+- Pinned by [server/lib/tests/orgTeamRestriction.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/orgTeamRestriction.tests.js),
+  [tests/propagateMembers.test.cjs](https://github.com/wekan/wekan/blob/main/tests/propagateMembers.test.cjs),
+  [tests/orgAutoAddByDomain.test.cjs](https://github.com/wekan/wekan/blob/main/tests/orgAutoAddByDomain.test.cjs),
+  [tests/groupMembers.test.cjs](https://github.com/wekan/wekan/blob/main/tests/groupMembers.test.cjs),
+  [tests/tenantAdmin.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tenantAdmin.test.cjs),
+  [tests/tenants.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tenants.test.cjs),
+  [tests/tenantHostApproval.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tenantHostApproval.test.cjs)
   and the browser tests
-  [32-org-team-feature-toggles.e2e.js](../../../../tests/playwright/specs/32-org-team-feature-toggles.e2e.js)
-  and [30-ldap-orgs-teams.e2e.js](../../../../tests/playwright/specs/30-ldap-orgs-teams.e2e.js).
+  [32-org-team-feature-toggles.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/32-org-team-feature-toggles.e2e.js)
+  and [30-ldap-orgs-teams.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/30-ldap-orgs-teams.e2e.js).
 
 ## Commits
 

@@ -1,4 +1,4 @@
-# [Big Picture Roadmap](../../../../../FUTURE.md): Import/Export/Sync with WeKan
+# [Big Picture Roadmap](https://github.com/wekan/wekan/blob/main/FUTURE.md): Import/Export/Sync with WeKan
 
 ## What it is
 
@@ -13,7 +13,7 @@ implemented, the historical issues and the wishes.
 
 - [Wikipedia: Data synchronization](https://en.wikipedia.org/wiki/Data_synchronization)
 - [Wikipedia: Jira (software)](https://en.wikipedia.org/wiki/Jira_(software))
-- [Big Picture Roadmap](../../../../../FUTURE.md)
+- [Big Picture Roadmap](https://github.com/wekan/wekan/blob/main/FUTURE.md)
 - [Import / Export with other tools](External-Tools.md)
 - [Format coverage](Format-Coverage.md)
 
@@ -2464,7 +2464,7 @@ representation or a calculated field with an error. Set `WEKAN_LIVE_OPENPROJECT_
 (the numeric project ID), then run
 `node releases/live-tests/run.mjs openproject-custom-field-objects`.
 The check reads the workspace and runs import, JSON round-trip, and Sync
-planning locally. The [calculation recovery check](../../../../../releases/live-tests/README.md#openproject-calculation-recovery)
+planning locally. The [calculation recovery check](https://github.com/wekan/wekan/blob/main/releases/live-tests/README.md#openproject-calculation-recovery)
 can compare the same work package before and after a correction. In the
 running app, compare the field's ID and value
 with the JSON on the imported card. Export the card as OpenProject JSON and re-import it into a
@@ -2707,11 +2707,11 @@ its source before it is used; that was not checked here.
 
 ## How the numbers are calculated
 
-- **Schedule** ([server/listSync.js](../../../../../server/listSync.js)): the
+- **Schedule** ([server/listSync.js](https://github.com/wekan/wekan/blob/main/server/listSync.js)): the
   synced lists are scanned every 15 minutes; Sync operations interrupted by a
   restart are replayed every minute; stale credentials are cleaned up every
   hour.
-- **Fetching** ([server/lib/listSyncFetch.js](../../../../../server/lib/listSyncFetch.js)):
+- **Fetching** ([server/lib/listSyncFetch.js](https://github.com/wekan/wekan/blob/main/server/lib/listSyncFetch.js)):
   one request may take 20 seconds and answer at most 32 MB; a run reads at most
   1,000 pages and 100,000 items. A rate-limited answer is waited out once when
   the source frees up within 60 seconds; a longer wait ends the run, and the
@@ -2720,18 +2720,18 @@ its source before it is used; that was not checked here.
 ## How it works in WeKan
 
 The list's settings are `Lists.syncSource`
-([models/lists.js](../../../../../models/lists.js)); the credential is kept
+([models/lists.js](https://github.com/wekan/wekan/blob/main/models/lists.js)); the credential is kept
 server-only in `ListSyncCredentials`
-([models/listSyncCredentials.js](../../../../../models/listSyncCredentials.js)),
+([models/listSyncCredentials.js](https://github.com/wekan/wekan/blob/main/models/listSyncCredentials.js)),
 which has no publication. The methods are in
-[server/methods/listSync.js](../../../../../server/methods/listSync.js), the
-scheduled job in [server/listSync.js](../../../../../server/listSync.js), the
-fetch in [server/lib/listSyncFetch.js](../../../../../server/lib/listSyncFetch.js)
+[server/methods/listSync.js](https://github.com/wekan/wekan/blob/main/server/methods/listSync.js), the
+scheduled job in [server/listSync.js](https://github.com/wekan/wekan/blob/main/server/listSync.js), the
+fetch in [server/lib/listSyncFetch.js](https://github.com/wekan/wekan/blob/main/server/lib/listSyncFetch.js)
 and the reconciliation in the pure
-[models/lib/listSyncReconcile.js](../../../../../models/lib/listSyncReconcile.js),
-pinned by [tests/listSyncReconcile.test.cjs](../../../../../tests/listSyncReconcile.test.cjs)
+[models/lib/listSyncReconcile.js](https://github.com/wekan/wekan/blob/main/models/lib/listSyncReconcile.js),
+pinned by [tests/listSyncReconcile.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listSyncReconcile.test.cjs)
 and the popup by
-[tests/listSyncUiWiring.test.cjs](../../../../../tests/listSyncUiWiring.test.cjs).
+[tests/listSyncUiWiring.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listSyncUiWiring.test.cjs).
 The details are in the List sync section above.
 
 ### Implemented formats and completeness work

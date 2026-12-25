@@ -61,23 +61,23 @@ title stays on the card, a rule made from a suggestion stays a rule.
 Each helper computes its own numbers (thresholds, scores, periods), and each is
 explained on that helper's page. For example, similar cards count as similar
 from a Dice score of `0.5` and as possible duplicates from `0.8`, with the
-title weighted twice ([models/lib/similarCards.js](../../../models/lib/similarCards.js)).
+title weighted twice ([models/lib/similarCards.js](https://github.com/wekan/wekan/blob/main/models/lib/similarCards.js)).
 This overview page has no numbers of its own.
 
 ## How it works in WeKan
 
 - Every helper is a pure module in `models/lib/` with its own test in `tests/`:
-  [titleDueDate.js](../../../models/lib/titleDueDate.js),
-  [similarCards.js](../../../models/lib/similarCards.js),
-  [ruleSuggestions.js](../../../models/lib/ruleSuggestions.js),
-  [boardSummary.js](../../../models/lib/boardSummary.js),
-  [sinceLastVisit.js](../../../models/lib/sinceLastVisit.js),
-  [cardRisk.js](../../../models/lib/cardRisk.js),
-  [memberSuggestions.js](../../../models/lib/memberSuggestions.js),
-  [cardForecast.js](../../../models/lib/cardForecast.js),
-  [actionItems.js](../../../models/lib/actionItems.js) and
-  [searchPhrases.js](../../../models/lib/searchPhrases.js).
-- [server/lib/assistGate.js](../../../server/lib/assistGate.js) is the server
+  [titleDueDate.js](https://github.com/wekan/wekan/blob/main/models/lib/titleDueDate.js),
+  [similarCards.js](https://github.com/wekan/wekan/blob/main/models/lib/similarCards.js),
+  [ruleSuggestions.js](https://github.com/wekan/wekan/blob/main/models/lib/ruleSuggestions.js),
+  [boardSummary.js](https://github.com/wekan/wekan/blob/main/models/lib/boardSummary.js),
+  [sinceLastVisit.js](https://github.com/wekan/wekan/blob/main/models/lib/sinceLastVisit.js),
+  [cardRisk.js](https://github.com/wekan/wekan/blob/main/models/lib/cardRisk.js),
+  [memberSuggestions.js](https://github.com/wekan/wekan/blob/main/models/lib/memberSuggestions.js),
+  [cardForecast.js](https://github.com/wekan/wekan/blob/main/models/lib/cardForecast.js),
+  [actionItems.js](https://github.com/wekan/wekan/blob/main/models/lib/actionItems.js) and
+  [searchPhrases.js](https://github.com/wekan/wekan/blob/main/models/lib/searchPhrases.js).
+- [server/lib/assistGate.js](https://github.com/wekan/wekan/blob/main/server/lib/assistGate.js) is the server
   half of hiding them: `boardForCardHelper()` answers only for a board the user
   may read whose Board Settings / Card flag is not `false` and whose Admin Panel
   card field tick is on; `featureOnFor()` checks an Admin Panel feature for the

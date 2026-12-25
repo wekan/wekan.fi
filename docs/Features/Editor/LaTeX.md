@@ -40,11 +40,11 @@ Math is rendered with [Temml](https://temml.org), which converts LaTeX to
 **native [MathML](https://developer.mozilla.org/docs/Web/MathML)**. Modern
 browsers display MathML themselves, so no heavy client-side math engine is
 shipped in the bundle (`renderMath()` in
-[packages/markdown/src/template-integration.js](../../../packages/markdown/src/template-integration.js)).
+[packages/markdown/src/template-integration.js](https://github.com/wekan/wekan/blob/main/packages/markdown/src/template-integration.js)).
 The markdown ↔ math bridge is
 [markdown-it-math](https://www.npmjs.com/package/markdown-it-math), and the
 generated MathML is allow-listed in WeKan's DOMPurify sanitizer (`MATHML_TAGS` in
-[packages/markdown/src/secureDOMPurify.js](../../../packages/markdown/src/secureDOMPurify.js))
+[packages/markdown/src/secureDOMPurify.js](https://github.com/wekan/wekan/blob/main/packages/markdown/src/secureDOMPurify.js))
 so it is not stripped.
 
 Earlier WeKan versions used `markdown-it-mathjax3` (which bundled all of MathJax

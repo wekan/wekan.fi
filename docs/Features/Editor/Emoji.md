@@ -32,7 +32,7 @@ names in `lib/data/full.mjs` of the installed markdown-it-emoji).
 ## How it works in WeKan
 
 `markdownItEmoji.full` is loaded with `Markdown.use(emojiPlugin)` in
-[packages/markdown/src/template-integration.js](../../../packages/markdown/src/template-integration.js),
+[packages/markdown/src/template-integration.js](https://github.com/wekan/wekan/blob/main/packages/markdown/src/template-integration.js),
 so every renderer that uses the `markdown` package shows emoji.
 
 ### About markdown changes

@@ -78,7 +78,7 @@ Gantt chart.
 ## How the numbers are calculated
 
 - **Rows** (`computeCardsByCustomFieldGroup` in
-  [models/lib/chartCalculations.js](../../../../models/lib/chartCalculations.js)):
+  [models/lib/chartCalculations.js](https://github.com/wekan/wekan/blob/main/models/lib/chartCalculations.js)):
   each card counts under exactly one row, the value of the chosen field
   (a dropdown shows its option's name). Rows are sorted alphabetically by
   their value (`localeCompare`), with **No value** last.
@@ -94,11 +94,11 @@ Gantt chart.
 ## How it works in WeKan
 
 - **View**:
-  [client/components/boards/roadmapView.jade](../../../../client/components/boards/roadmapView.jade),
-  [.js](../../../../client/components/boards/roadmapView.js) and
-  [.css](../../../../client/components/boards/roadmapView.css). It imports
+  [client/components/boards/roadmapView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/roadmapView.jade),
+  [.js](https://github.com/wekan/wekan/blob/main/client/components/boards/roadmapView.js) and
+  [.css](https://github.com/wekan/wekan/blob/main/client/components/boards/roadmapView.css). It imports
   `loadGanttLib`, `cardsToTasks` and `popupDetailsHtml` from
-  [client/components/gantt/frappeGantt.js](../../../../client/components/gantt/frappeGantt.js),
+  [client/components/gantt/frappeGantt.js](https://github.com/wekan/wekan/blob/main/client/components/gantt/frappeGantt.js),
   so a row is drawn by the same code as the Frappe Gantt view, one chart per
   row.
 - **Data**: the board's cards from the browser's card collection; a card's
@@ -110,14 +110,14 @@ Gantt chart.
 - **Titles**: row headings and popups use the shared title viewer, and bar
   labels its plain text ([Board-view titles](Title-Rendering.md)).
 - **Menu and feature switch**: `board-view-roadmap` in
-  [models/lib/boardViewSettings.js](../../../../models/lib/boardViewSettings.js),
+  [models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js),
   feature `views-overview` in
-  [models/lib/instanceFeatures.js](../../../../models/lib/instanceFeatures.js).
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js).
 - **Tests**:
-  [tests/chartCalculations.test.cjs](../../../../tests/chartCalculations.test.cjs)
+  [tests/chartCalculations.test.cjs](https://github.com/wekan/wekan/blob/main/tests/chartCalculations.test.cjs)
   (the grouping),
-  [tests/boardViewTitleViewer.test.cjs](../../../../tests/boardViewTitleViewer.test.cjs),
-  [tests/boardViewMenu.test.cjs](../../../../tests/boardViewMenu.test.cjs).
+  [tests/boardViewTitleViewer.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewTitleViewer.test.cjs),
+  [tests/boardViewMenu.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewMenu.test.cjs).
 
 ## Commits
 

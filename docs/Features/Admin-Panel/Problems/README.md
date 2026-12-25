@@ -134,15 +134,15 @@ See the pages above: every pane's own page explains the numbers it shows.
 ## How it works in WeKan
 
 The tab is the `adminProblems` template
-([client/components/settings/adminProblems.jade](../../../../client/components/settings/adminProblems.jade),
-[client/components/settings/adminProblems.js](../../../../client/components/settings/adminProblems.js)):
+([client/components/settings/adminProblems.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.jade),
+[client/components/settings/adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js)):
 its left menu is the `PROBLEMS_MENU` data there, and its addresses are the
 `problems` entry of `ADMIN_PAGES` in
-[models/lib/adminUrls.js](../../../../models/lib/adminUrls.js), where the old
+[models/lib/adminUrls.js](https://github.com/wekan/wekan/blob/main/models/lib/adminUrls.js), where the old
 `/admin-reports` base and the moved Security, Delete and Notifications panes
 redirect. Anybody who is not `isAdmin` sees "not authorized". The tests
-[tests/adminPanelDocsMatchMenu.test.cjs](../../../../tests/adminPanelDocsMatchMenu.test.cjs)
-and [tests/problemsMenuOrder.test.cjs](../../../../tests/problemsMenuOrder.test.cjs)
+[tests/adminPanelDocsMatchMenu.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminPanelDocsMatchMenu.test.cjs)
+and [tests/problemsMenuOrder.test.cjs](https://github.com/wekan/wekan/blob/main/tests/problemsMenuOrder.test.cjs)
 keep this page and the menu in the same order.
 
 ### The Status overview (Problems → Summary)

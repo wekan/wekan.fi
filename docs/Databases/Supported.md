@@ -7,7 +7,7 @@ The default on every platform is FerretDB v1 with embedded SQLite.
 
 FerretDB v1.123.0 and later can proxy MongoDB wire traffic to an existing
 Amazon DocumentDB 8.0 cluster over TLS. Use the commented
-[Compose alternative](../../docker-compose.yml) with the AWS CA bundle,
+[Compose alternative](https://github.com/wekan/wekan/blob/main/docker-compose.yml) with the AWS CA bundle,
 DocumentDB credentials, and WeKan polling reactivity. Amazon DocumentDB
 does not expose the MongoDB oplog.
 
@@ -19,7 +19,7 @@ from the tested databases below.
 
 ## Azure Cosmos DB for MongoDB (RU)
 
-The [Compose example](../../docker-compose.yml) connects WeKan directly to
+The [Compose example](https://github.com/wekan/wekan/blob/main/docker-compose.yml) connects WeKan directly to
 an existing Cosmos DB for MongoDB account using the URI from the Azure
 portal. Use `WEKAN_REACTIVITY=polling` and leave `WEKAN_MONGO_OPLOG_URL`
 empty. Microsoft's change streams omit hard-delete events, so the example
@@ -72,7 +72,7 @@ December 9, 2026. Its Docker test remains opt-in. IBM Db2 and Informix have driv
 probes that failed write checks and have no storage handlers.
 
 See the [FerretDB v1 test menu and build requirements](https://github.com/wekan/FerretDB/blob/main-v1/docs/understanding-ferretdb.md#database-version-test-matrix)
-and the [Compose database profiles](../../docker-compose.yml).
+and the [Compose database profiles](https://github.com/wekan/wekan/blob/main/docker-compose.yml).
 
 ## Other database configurations
 
@@ -81,7 +81,7 @@ and the [Compose database profiles](../../docker-compose.yml).
 | FerretDB 2 + PostgreSQL 17/DocumentDB | Quick check passed | Separate FerretDB 2 comparison |
 | **MongoDB 9** | Works for the queries WeKan makes | Conformance catalogue (9.0.2) |
 | **MongoDB 8** | Works | Conformance catalogue (8.0.32); WeKan's Mocha tests and dev server run on Meteor's bundled MongoDB 8.0.29 |
-| **MongoDB 7** | Works | Conformance catalogue (7.0.43); [docker-compose.yml mongodb profile](../../docker-compose.yml) runs WeKan on it |
+| **MongoDB 7** | Works | Conformance catalogue (7.0.43); [docker-compose.yml mongodb profile](https://github.com/wekan/wekan/blob/main/docker-compose.yml) runs WeKan on it |
 | **MongoDB 6** | Works for the queries WeKan makes | Conformance catalogue (6.0.28) |
 | MongoDB 3.x – 5.x | Not tested with current WeKan | Use only to dump an old database, then restore it into a supported one |
 
@@ -91,7 +91,7 @@ WeKan ships. A Snap that still has MongoDB data reads it with MongoDB and
 
 ## The conformance catalogue
 
-[releases/db-conformance.sh](../../releases/db-conformance.sh) runs one catalogue
+[releases/db-conformance.sh](https://github.com/wekan/wekan/blob/main/releases/db-conformance.sh) runs one catalogue
 of 110 queries - operators, projection, sorting, paging, counting, aggregation,
 updates, indexes, capped collections - against the selected databases with images for the machine's CPU, and fails when any of them answers differently.
 EVERYTHING in `build.sh` and `build.bat` runs it. MongoDB 6, 7, 8 and 9 are

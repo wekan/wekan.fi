@@ -38,8 +38,8 @@ shows a warning in the Integrity category.
 
 ## How the numbers are calculated
 
-From [models/lib/attachmentContent.js](../../../../models/lib/attachmentContent.js)
-and [server/lib/attachmentContentIndex.js](../../../../server/lib/attachmentContentIndex.js):
+From [models/lib/attachmentContent.js](https://github.com/wekan/wekan/blob/main/models/lib/attachmentContent.js)
+and [server/lib/attachmentContentIndex.js](https://github.com/wekan/wekan/blob/main/server/lib/attachmentContentIndex.js):
 
 - The **hash** is the SHA-256 of the file's bytes, stored with the file's size
   in bytes and the time it was made. A hash is compared only when it is 64
@@ -81,7 +81,7 @@ find a card by the text in its attachments. Only live attachments count: a
 deleted one is found by nothing, and a match is checked against the
 attachment itself, so it must still be on that card. The search is done on
 the server (`attachmentTextCardIds`, used by
-[server/lib/boardTextSearch.js](../../../../server/lib/boardTextSearch.js));
+[server/lib/boardTextSearch.js](https://github.com/wekan/wekan/blob/main/server/lib/boardTextSearch.js));
 the search text is never sent to the browser.
 
 ### The check on every read
@@ -109,12 +109,12 @@ which walks the filesystem storage: this check works in every storage
 
 ### For developers
 
-[models/lib/attachmentContent.js](../../../../models/lib/attachmentContent.js)
+[models/lib/attachmentContent.js](https://github.com/wekan/wekan/blob/main/models/lib/attachmentContent.js)
 decides (pure, `tests/attachmentContent.test.cjs`);
-[server/lib/attachmentContentIndex.js](../../../../server/lib/attachmentContentIndex.js)
+[server/lib/attachmentContentIndex.js](https://github.com/wekan/wekan/blob/main/server/lib/attachmentContentIndex.js)
 reads, writes and warns (`hashingTap`, `indexAttachmentContent`,
 `afterWholeRead`); PDF and Office text comes from `indexDocumentText` in
-[server/lib/documentGif.js](../../../../server/lib/documentGif.js);
+[server/lib/documentGif.js](https://github.com/wekan/wekan/blob/main/server/lib/documentGif.js);
 `tests/playwright/specs/attachment-content-search.e2e.js` adds a file, finds it
 with Filter, Search and Search All Boards, changes it on disk and reads it.
 

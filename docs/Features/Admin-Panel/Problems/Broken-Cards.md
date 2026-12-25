@@ -57,9 +57,9 @@ Opening a board also repairs its own cards ([Repairs.md](Repairs.md)).
 - **What counts as broken**: a card whose `boardId`, `swimlaneId` or `listId`
   is missing or empty, or whose `type` is not one of the four card types WeKan
   shows (`cardType-card`, `cardType-linkedCard`, `cardType-linkedBoard`,
-  `template-card`; `CARD_TYPES` in [config/const.js](../../../../config/const.js)).
+  `template-card`; `CARD_TYPES` in [config/const.js](https://github.com/wekan/wekan/blob/main/config/const.js)).
   It is ONE definition, `brokenCardsSelector` of
-  [models/lib/brokenCardsRepair.js](../../../../models/lib/brokenCardsRepair.js),
+  [models/lib/brokenCardsRepair.js](https://github.com/wekan/wekan/blob/main/models/lib/brokenCardsRepair.js),
   used by this pane, by "Broken cards N" on [Summary](Summary.md) and by its
   repair, so the three always mean the same cards. Until 2026-11-24 the Summary
   counted and repaired only the missing ids: a card of an unknown type with all
@@ -68,14 +68,14 @@ Opening a board also repairs its own cards ([Repairs.md](Repairs.md)).
   and first swimlane by `sort` (a default one is created when the board has
   none), and a card of an unknown type gets the plain card type,
   `cardType-card`; a card with no board is counted as unfixable and left alone, never
-  deleted ([server/methods/repairBrokenCards.js](../../../../server/methods/repairBrokenCards.js)).
+  deleted ([server/methods/repairBrokenCards.js](https://github.com/wekan/wekan/blob/main/server/methods/repairBrokenCards.js)).
 - **Rows per page**: 10; **total** from `getBrokenCardsReportCount(search)`,
   pages = `max(1, ceil(total / 10))`, recounted only when the search changes.
 - **Order**: by board, then newest first (`{ boardId: 1, createdAt: -1 }`).
 
 ## How it works in WeKan
 
-- [server/publications/cards.js](../../../../server/publications/cards.js) -
+- [server/publications/cards.js](https://github.com/wekan/wekan/blob/main/server/publications/cards.js) -
   `BROKEN_CARDS_SELECTOR`, `brokenCardsQuery` (the selector `$and` an escaped
   title regex), the `brokenCardsReport` publication and the
   `getBrokenCardsReportCount` method. Both refuse anybody who is not a site
@@ -87,15 +87,15 @@ Opening a board also repairs its own cards ([Repairs.md](Repairs.md)).
 - The same selector serves the standalone `/broken-cards` page
   (`brokenCards` publication, `client/components/main/brokenCards.js`), so the
   two cannot disagree about what "broken" means.
-- [client/components/settings/adminProblems.js](../../../../client/components/settings/adminProblems.js) -
+- [client/components/settings/adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js) -
   the `report-broken` column spec in `REPORT_TABLES`.
-- [client/components/settings/problemsSummary.js](../../../../client/components/settings/problemsSummary.js)
-  and [server/methods/repairBrokenCards.js](../../../../server/methods/repairBrokenCards.js) -
+- [client/components/settings/problemsSummary.js](https://github.com/wekan/wekan/blob/main/client/components/settings/problemsSummary.js)
+  and [server/methods/repairBrokenCards.js](https://github.com/wekan/wekan/blob/main/server/methods/repairBrokenCards.js) -
   the Summary repair button and the admin-only `repairBrokenCards` method.
-- Tests: [server/lib/tests/brokenCardsRepair.tests.js](../../../../server/lib/tests/brokenCardsRepair.tests.js)
+- Tests: [server/lib/tests/brokenCardsRepair.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/brokenCardsRepair.tests.js)
   (the repair planner),
-  [tests/adminPageRows.test.cjs](../../../../tests/adminPageRows.test.cjs) (the
-  named page), [tests/tablePage.test.cjs](../../../../tests/tablePage.test.cjs).
+  [tests/adminPageRows.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminPageRows.test.cjs) (the
+  named page), [tests/tablePage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tablePage.test.cjs).
 
 ## Commits
 

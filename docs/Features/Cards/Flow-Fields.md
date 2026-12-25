@@ -4,7 +4,7 @@
 
 Four Kanban and Scrum practices other tools have, as fields of a card. They
 need no AI and no network, and are stored on the card (`card.flow`,
-[models/lib/cardFlow.js](../../../models/lib/cardFlow.js)). They say what stops
+[models/lib/cardFlow.js](https://github.com/wekan/wekan/blob/main/models/lib/cardFlow.js)). They say what stops
 a card, how urgently it is served, how much it is needed and which card gives
 the most value soonest.
 
@@ -61,7 +61,7 @@ is refused, so who blocked a card and when are always the server's.
 
 ## How the numbers are calculated
 
-From [models/lib/cardFlow.js](../../../models/lib/cardFlow.js):
+From [models/lib/cardFlow.js](https://github.com/wekan/wekan/blob/main/models/lib/cardFlow.js):
 
 - **WSJF score** = (business value + time criticality + risk reduction) / job
   size, rounded to one decimal (`wsjfScore`). Each part must be one of 1, 2, 3,
@@ -77,20 +77,20 @@ From [models/lib/cardFlow.js](../../../models/lib/cardFlow.js):
 
 ## How it works in WeKan
 
-- **Model** (pure): [models/lib/cardFlow.js](../../../models/lib/cardFlow.js) -
+- **Model** (pure): [models/lib/cardFlow.js](https://github.com/wekan/wekan/blob/main/models/lib/cardFlow.js) -
   the allowed values, `flowModifier` (turns a change into a Mongo modifier and
   refuses anything else), `expediteOverLimit` and `flowView` (what the card and
   minicard draw).
 - **Server**: `setCardFlow` in
-  [server/lib/cardFlowMethod.js](../../../server/lib/cardFlowMethod.js) resolves
+  [server/lib/cardFlowMethod.js](https://github.com/wekan/wekan/blob/main/server/lib/cardFlowMethod.js) resolves
   a linked card to its source, checks `canEditCardOrLinkedCard` and the
   assigned-only scope, applies the Expedite limit, and writes `flow`.
-- **Client**: [client/components/cards/cardFlow.jade](../../../client/components/cards/cardFlow.jade)
-  and [client/components/cards/cardFlow.js](../../../client/components/cards/cardFlow.js)
+- **Client**: [client/components/cards/cardFlow.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardFlow.jade)
+  and [client/components/cards/cardFlow.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardFlow.js)
   (the rows of the opened card), the minicard badges in
   `client/components/cards/minicard.jade`.
 - **Settings rows**: `blocked`, `classOfService`, `moscow` and `wsjf` in
-  [models/lib/cardSettingsRows.js](../../../models/lib/cardSettingsRows.js), board
+  [models/lib/cardSettingsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsRows.js), board
   fields `allowsBlockedOnCard`, `allowsBlockedOnMinicard` and the like, all
   `false` by default.
 - **Fields**: `flow.blocked`, `flow.blockedReason`, `flow.blockedAt`,

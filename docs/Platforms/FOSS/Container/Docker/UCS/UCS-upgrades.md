@@ -191,7 +191,7 @@ Do not approve the production release on the strength of the mocked tests alone.
 
 ### 4. Configure the standalone UCS publisher
 
-[ucs.yml](../../../../../../.github/workflows/ucs.yml) runs only when started separately
+[ucs.yml](https://github.com/wekan/wekan/blob/main/.github/workflows/ucs.yml) runs only when started separately
 with `workflow_dispatch`. Neither `release-all.yml` nor `release-all-missing.yml`
 invokes it. After the selected WeKan release and Docker image exist, a human
 maintainer starts it from GitHub Actions **Run workflow** or with:

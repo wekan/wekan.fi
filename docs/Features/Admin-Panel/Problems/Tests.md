@@ -53,8 +53,8 @@ start), or call the admin-only Meteor method `runSelfChecks`, which returns
 
 ## How the numbers are calculated
 
-From [server/lib/selfChecks.js](../../../../server/lib/selfChecks.js) and
-[models/lib/runtimeHealth.js](../../../../models/lib/runtimeHealth.js):
+From [server/lib/selfChecks.js](https://github.com/wekan/wekan/blob/main/server/lib/selfChecks.js) and
+[models/lib/runtimeHealth.js](https://github.com/wekan/wekan/blob/main/models/lib/runtimeHealth.js):
 
 | Number | How it is computed |
 | --- | --- |
@@ -72,7 +72,7 @@ From [server/lib/selfChecks.js](../../../../server/lib/selfChecks.js) and
 
 The `tests` stream of the `eventlog` collection, written by
 `server/lib/selfChecks.js` through
-[server/lib/testLog.js](../../../../server/lib/testLog.js). The checks run once,
+[server/lib/testLog.js](https://github.com/wekan/wekan/blob/main/server/lib/testLog.js). The checks run once,
 15 seconds after the server starts. Only a failure is recorded; a passing check
 writes nothing.
 
@@ -104,9 +104,9 @@ Acknowledge or clear the stream on [Summary](Summary.md). Rows older than
 
 ### Tests
 
-- [tests/runtimeHealth.test.cjs](../../../../tests/runtimeHealth.test.cjs) - the
+- [tests/runtimeHealth.test.cjs](https://github.com/wekan/wekan/blob/main/tests/runtimeHealth.test.cjs) - the
   heap and disk thresholds, including invalid statistics failing closed.
-- [tests/securityLog.test.cjs](../../../../tests/securityLog.test.cjs) - the
+- [tests/securityLog.test.cjs](https://github.com/wekan/wekan/blob/main/tests/securityLog.test.cjs) - the
   self-checks are loaded by the server and record through the tests logger.
 
 ## Related

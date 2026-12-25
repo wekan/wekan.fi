@@ -126,7 +126,7 @@ profiles.
 ## How the numbers are calculated
 
 - **At most 50 profiles** (`MAX_PROFILES` in
-  [models/lib/featureProfiles.js](../../../../models/lib/featureProfiles.js));
+  [models/lib/featureProfiles.js](https://github.com/wekan/wekan/blob/main/models/lib/featureProfiles.js));
   saving more is refused with `too-many-profiles`.
 - **A name** is trimmed and cut to **100** characters; it is required, and two
   names that differ only in case are refused (`profile-name-taken`).
@@ -159,17 +159,17 @@ profile.
   user. Clients may write only `username` and `profile.*` of their own user
   document, so a user cannot set or clear it.
 - Saved by the site-admin-only methods `getFeatureProfiles` and
-  `saveFeatureProfiles` ([server/methods/instanceFeatures.js](../../../../server/methods/instanceFeatures.js)), which resolve the
+  `saveFeatureProfiles` ([server/methods/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/server/methods/instanceFeatures.js)), which resolve the
   names to ids and report the ones that match nothing.
-- The decision is [models/lib/featureProfiles.js](../../../../models/lib/featureProfiles.js), used by `isFeatureAvailable` in
-  [models/lib/instanceFeatures.js](../../../../models/lib/instanceFeatures.js) - the same function every place that hides a
+- The decision is [models/lib/featureProfiles.js](https://github.com/wekan/wekan/blob/main/models/lib/featureProfiles.js), used by `isFeatureAvailable` in
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js) - the same function every place that hides a
   disabled feature already asks, on the client and on the server.
 - The pane is template `tableVisibilityModeSettings` with `part="profiles"` in
-  [settingBody.jade](../../../../client/components/settings/settingBody.jade);
+  [settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade);
   the member-menu note comes from `featureProfileNotice` in
-  [client/lib/instanceFeatures.js](../../../../client/lib/instanceFeatures.js).
-- Tests: [tests/featureProfiles.test.cjs](../../../../tests/featureProfiles.test.cjs),
-  [tests/playwright/specs/feature-profiles.e2e.js](../../../../tests/playwright/specs/feature-profiles.e2e.js).
+  [client/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/client/lib/instanceFeatures.js).
+- Tests: [tests/featureProfiles.test.cjs](https://github.com/wekan/wekan/blob/main/tests/featureProfiles.test.cjs),
+  [tests/playwright/specs/feature-profiles.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/feature-profiles.e2e.js).
 
 ### What a profile does not do
 

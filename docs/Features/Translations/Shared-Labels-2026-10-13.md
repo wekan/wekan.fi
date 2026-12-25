@@ -16,7 +16,7 @@ repairs remove language-name prefixes surrounding English and replace known
 wrong-language terminology. Every changed value was compared with a snapshot
 of the original catalogs; no other existing translation changed.
 
-The [reviewed key pairs](../../../tests/fixtures/shared-translation-labels.json)
+The [reviewed key pairs](https://github.com/wekan/wekan/blob/main/tests/fixtures/shared-translation-labels.json)
 exclude homonyms: a chart's Control is not the Control key; navigation Home is
 not the Home key; a date's End is not the End key; and the Clear theme is not a
 Clear action. Existing human wording need not match the donor wording when it

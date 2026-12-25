@@ -42,7 +42,7 @@ a **Sign in with Oidc** button, and the first login creates the WeKan account.
    sudo snap set wekan oauth2-request-permissions='openid email profile'
    ```
 
-   **Docker** ([docker-compose.yml](../../../docker-compose.yml))
+   **Docker** ([docker-compose.yml](https://github.com/wekan/wekan/blob/main/docker-compose.yml))
 
    ```
          - OAUTH2_ENABLED=true
@@ -78,10 +78,10 @@ the issue's log).
 ## How it works in WeKan
 
 It is the generic OIDC login:
-[packages/wekan-oidc/oidc_server.js](../../../packages/wekan-oidc/oidc_server.js)
+[packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js)
 exchanges the code at `OAUTH2_TOKEN_ENDPOINT`, reads `OAUTH2_USERINFO_ENDPOINT`,
 and maps the claims with the `OAUTH2_*_MAP` settings;
-[packages/wekan-oidc/endpoint.js](../../../packages/wekan-oidc/endpoint.js)
+[packages/wekan-oidc/endpoint.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/endpoint.js)
 joins each endpoint to `OAUTH2_SERVER_URL`.
 
 ## Commits

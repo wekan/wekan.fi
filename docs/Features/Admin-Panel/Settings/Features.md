@@ -140,7 +140,7 @@ own: every call is WeKan's REST API as the person signed in. See
 ## How the numbers are calculated
 
 - **Is a feature on?** (`isFeatureEnabled()` in
-  [models/lib/instanceFeatures.js](../../../../models/lib/instanceFeatures.js)):
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js)):
   an explicit decision saved here wins; with none, a feature is on - unless the
   approval policy is on and the feature was not in the catalog when the policy
   was turned on or the page was last saved (`featureKnownKeys`); then it waits.
@@ -151,38 +151,38 @@ own: every call is WeKan's REST API as the person signed in. See
 - **Pilot users**: the box is split on spaces, commas and semicolons, repeats
   are dropped, and at most **500** names are kept.
 - **Card fields**: one tick per field of Board Settings / Card - 68 at present,
-  from [models/lib/cardSettingsRows.js](../../../../models/lib/cardSettingsRows.js);
+  from [models/lib/cardSettingsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsRows.js);
   a field missing from `cardFieldStates` is shown.
 - **Optional APIs**: four, at `/api/compat/trello/1`,
   `/api/compat/jira/rest/api/2`, `/api/compat/github` and
-  `/api/compat/gitea/api/v1` ([models/lib/optionalApis.js](../../../../models/lib/optionalApis.js)).
+  `/api/compat/gitea/api/v1` ([models/lib/optionalApis.js](https://github.com/wekan/wekan/blob/main/models/lib/optionalApis.js)).
 
 ## How it works in WeKan
 
 - **Pane**: template `tableVisibilityModeSettings` with `part="features"` in
-  [settingBody.jade](../../../../client/components/settings/settingBody.jade),
-  handlers in [settingBody.js](../../../../client/components/settings/settingBody.js).
-- **Catalog and decisions**: [models/lib/instanceFeatures.js](../../../../models/lib/instanceFeatures.js) -
+  [settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade),
+  handlers in [settingBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.js).
+- **Catalog and decisions**: [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js) -
   the `FEATURES` list (each a group of board views or a helper), and
   `isFeatureEnabled`, `isFeatureAvailable` and `isBoardViewAvailable`, which
   every place that hides a disabled feature asks, on the client and the server.
   Stored on the settings document as `featureStates`, `featureApprovalRequired`,
   `featureKnownKeys` and `featurePreviewAdmins`; a pilot user has
   `featurePreview: true`, published only to that user.
-- **Card fields**: [models/lib/cardFieldVisibility.js](../../../../models/lib/cardFieldVisibility.js);
+- **Card fields**: [models/lib/cardFieldVisibility.js](https://github.com/wekan/wekan/blob/main/models/lib/cardFieldVisibility.js);
   stored as `cardFieldStates` (`{ field: true|false }`; a missing field is
   shown).
-- **Methods** in [server/methods/instanceFeatures.js](../../../../server/methods/instanceFeatures.js),
+- **Methods** in [server/methods/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/server/methods/instanceFeatures.js),
   site admin only: `saveInstanceFeatures` (features, policies, pilot users and
   card fields), `saveRulesReadOnlyForMembers` and `saveOptionalApis`;
-  `saveSqrlEnabled` in [server/sqrl.js](../../../../server/sqrl.js) and
-  `saveActivityPubEnabled` in [server/activityPub.js](../../../../server/activityPub.js).
-- **Tests**: [tests/instanceFeatures.test.cjs](../../../../tests/instanceFeatures.test.cjs),
-  [tests/cardFieldVisibility.test.cjs](../../../../tests/cardFieldVisibility.test.cjs),
-  [tests/optionalApis.test.cjs](../../../../tests/optionalApis.test.cjs),
-  [tests/rulesReadOnly.test.cjs](../../../../tests/rulesReadOnly.test.cjs),
-  [tests/sqrl.test.cjs](../../../../tests/sqrl.test.cjs) and
-  [tests/activityPub.test.cjs](../../../../tests/activityPub.test.cjs).
+  `saveSqrlEnabled` in [server/sqrl.js](https://github.com/wekan/wekan/blob/main/server/sqrl.js) and
+  `saveActivityPubEnabled` in [server/activityPub.js](https://github.com/wekan/wekan/blob/main/server/activityPub.js).
+- **Tests**: [tests/instanceFeatures.test.cjs](https://github.com/wekan/wekan/blob/main/tests/instanceFeatures.test.cjs),
+  [tests/cardFieldVisibility.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardFieldVisibility.test.cjs),
+  [tests/optionalApis.test.cjs](https://github.com/wekan/wekan/blob/main/tests/optionalApis.test.cjs),
+  [tests/rulesReadOnly.test.cjs](https://github.com/wekan/wekan/blob/main/tests/rulesReadOnly.test.cjs),
+  [tests/sqrl.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sqrl.test.cjs) and
+  [tests/activityPub.test.cjs](https://github.com/wekan/wekan/blob/main/tests/activityPub.test.cjs).
 
 ## Related
 

@@ -28,7 +28,7 @@ Wekan is distributed under the [MIT License], allowing anyone to easily work wit
 # <a name="General"></a>General
 
 * WeKan Features:
-  - [Features list at WeKan readme](../README.md)
+  - [Features list at WeKan readme](https://github.com/wekan/wekan/blob/main/README.md)
   - [Deep Dive Into WeKan](Design/Deep-Dive-Into-WeKan.md) (WeKan now runs on Meteor 3.x and Node.js 26.x)
 * [WeKan Roadmap kanban board](https://boards.wekan.team/b/D2SzJKZDS4Z48yeQH/wekan-open-source-kanban-board-with-mit-license) - board at Wekan demo
 * Future WeKan prototypes: [Multiverse WeKan Roadmap](Design/Multiverse/WeKan-Multiverse-Roadmap.md)
@@ -51,7 +51,7 @@ Wekan is distributed under the [MIT License], allowing anyone to easily work wit
 # <a name="Security"></a>Security
 
 * [Allow private boards only: Disable Public Boards](Features/Admin-Panel/Settings/Appearance.md)
-* [Security Disclosure and details of Security in Wekan](../SECURITY.md)
+* [Security Disclosure and details of Security in Wekan](https://github.com/wekan/wekan/blob/main/SECURITY.md)
 * [Password Hashing](./Features/Login-Page/Password-Hashing.md)
 * [Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing](Compliance/README.md), with the [official sources](Compliance/Sources.md)
 
@@ -246,7 +246,7 @@ Wekan is distributed under the [MIT License], allowing anyone to easily work wit
 * PHP Webhook receiver to WeKan API Python https://github.com/wekan/webhook/blob/main/public/index.php#L46
 * API clients
   * Python
-    * [api.py](../api.py)
+    * [api.py](https://github.com/wekan/wekan/blob/main/api.py)
     * https://github.com/wekan/wekan-python-api-client
     * https://github.com/wekan/python-wekan
     * Other Python features [Python](Features/Editor/Python.md)

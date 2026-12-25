@@ -58,8 +58,8 @@ and burndown change by change (see [Sprint Report and Velocity](../Scrum/Sprint-
 ## How the numbers are calculated
 
 From `computeBurndown` and `computeBurnup` in
-[models/lib/chartCalculations.js](../../../../../models/lib/chartCalculations.js),
-called by [server/lib/boardChartData.js](../../../../../server/lib/boardChartData.js):
+[models/lib/chartCalculations.js](https://github.com/wekan/wekan/blob/main/models/lib/chartCalculations.js),
+called by [server/lib/boardChartData.js](https://github.com/wekan/wekan/blob/main/server/lib/boardChartData.js):
 
 - A card is **completed** at its `endAt`, else at its `archivedAt`; a card with
   neither is not completed. Moving a card to a list named Done does not
@@ -74,7 +74,7 @@ called by [server/lib/boardChartData.js](../../../../../server/lib/boardChartDat
   0, rounded to two decimals.
 - **Burnup**: per day, **total** = cards created by the end of the day, and
   **completed** = cards completed by the end of the day.
-- **Velocity** ([models/lib/scrumReports.js](../../../../../models/lib/scrumReports.js)
+- **Velocity** ([models/lib/scrumReports.js](https://github.com/wekan/wekan/blob/main/models/lib/scrumReports.js)
   `velocityRows`): one row per closed sprint, oldest close first. **Committed**
   is the sprint's start snapshot and **Completed** the cards done in its close
   snapshot, each as a card count, a sum of known estimates and a count of
@@ -83,15 +83,15 @@ called by [server/lib/boardChartData.js](../../../../../server/lib/boardChartDat
 ## How it works in WeKan
 
 - The Burndown and Burnup views are `boardChartView` wrappers in
-  [client/components/boards/chartPlaceholderViews.jade](../../../../../client/components/boards/chartPlaceholderViews.jade),
-  drawn by [client/components/boards/charts/boardCharts.js](../../../../../client/components/boards/charts/boardCharts.js)
+  [client/components/boards/chartPlaceholderViews.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/chartPlaceholderViews.jade),
+  drawn by [client/components/boards/charts/boardCharts.js](https://github.com/wekan/wekan/blob/main/client/components/boards/charts/boardCharts.js)
   with Chart.js from the `boardChartData` method
-  ([server/publications/boards.js](../../../../../server/publications/boards.js)).
+  ([server/publications/boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js)).
 - Velocity is the Scrum view
-  ([client/components/boards/scrum/scrumView.jade](../../../../../client/components/boards/scrum/scrumView.jade))
+  ([client/components/boards/scrum/scrumView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/scrum/scrumView.jade))
   reading the sprint snapshots; see [Sprint Report and Velocity](../Scrum/Sprint-Reports.md).
-- Tests: [tests/chartCalculations.test.cjs](../../../../../tests/chartCalculations.test.cjs)
-  and [tests/scrumReports.test.cjs](../../../../../tests/scrumReports.test.cjs).
+- Tests: [tests/chartCalculations.test.cjs](https://github.com/wekan/wekan/blob/main/tests/chartCalculations.test.cjs)
+  and [tests/scrumReports.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumReports.test.cjs).
 
 ## Commits
 

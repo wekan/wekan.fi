@@ -54,7 +54,7 @@ Features ("Calendar views").
 
 ## How the numbers are calculated
 
-All in [models/lib/calendarMode.js](../../../../models/lib/calendarMode.js):
+All in [models/lib/calendarMode.js](https://github.com/wekan/wekan/blob/main/models/lib/calendarMode.js):
 
 - **The day of a card** is the local calendar day of its `dueAt`, as
   `YYYY-MM-DD` (`dayKey`); a card without a valid due date is not shown.
@@ -82,21 +82,21 @@ All in [models/lib/calendarMode.js](../../../../models/lib/calendarMode.js):
 `tests/playwright/specs/calendar-mode.e2e.js`.
 
 - **Template**: `calendarModeView` in
-  [client/components/boards/calendarModeView.jade](../../../../client/components/boards/calendarModeView.jade):
+  [client/components/boards/calendarModeView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/calendarModeView.jade):
   a toolbar, a `role="grid"` of weekday headers and weeks, and one link per
   card.
 - **Logic**:
-  [client/components/boards/calendarModeView.js](../../../../client/components/boards/calendarModeView.js)
+  [client/components/boards/calendarModeView.js](https://github.com/wekan/wekan/blob/main/client/components/boards/calendarModeView.js)
   keeps the shown day and the range in `ReactiveVar`s, stores the range in
   `localStorage` as `calendarModeRange`, and reads the cards once per render
   with `board.cardsDueInBetween()` (selector `cardsDueInBetweenSelector` in
-  [models/lib/calendarFilter.js](../../../../models/lib/calendarFilter.js),
+  [models/lib/calendarFilter.js](https://github.com/wekan/wekan/blob/main/models/lib/calendarFilter.js),
   combined with the active Filter).
 - **No writes**: the view changes no data; a click opens the card's own route,
   and the card opens beside the calendar.
-- **Tests**: [tests/calendarMode.test.cjs](../../../../tests/calendarMode.test.cjs),
-  [tests/calendarFilter.test.cjs](../../../../tests/calendarFilter.test.cjs) and
-  [tests/playwright/specs/calendar-mode.e2e.js](../../../../tests/playwright/specs/calendar-mode.e2e.js).
+- **Tests**: [tests/calendarMode.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarMode.test.cjs),
+  [tests/calendarFilter.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarFilter.test.cjs) and
+  [tests/playwright/specs/calendar-mode.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/calendar-mode.e2e.js).
 
 ## Commits
 

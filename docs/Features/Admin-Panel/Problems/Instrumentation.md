@@ -42,7 +42,7 @@ The page refreshes every five seconds.
 ## How the numbers are calculated
 
 Per operation, in
-[server/lib/instrumentationSummary.cjs](../../../../server/lib/instrumentationSummary.cjs):
+[server/lib/instrumentationSummary.cjs](https://github.com/wekan/wekan/blob/main/server/lib/instrumentationSummary.cjs):
 
 - **Calls** - +1 on each `method.start` or `publication.start`.
 - **Completed** - +1 on each `method.end` or `publication.ready`.
@@ -59,7 +59,7 @@ Per operation, in
 - Rows are sorted by calls, most first.
 
 Per area, in
-[models/lib/instrumentationAreas.js](../../../../models/lib/instrumentationAreas.js)
+[models/lib/instrumentationAreas.js](https://github.com/wekan/wekan/blob/main/models/lib/instrumentationAreas.js)
 (`summarizeByArea`):
 
 - Calls, completed and errors are the sums over the area's operations.
@@ -74,7 +74,7 @@ Per area, in
 
 ## How it works in WeKan
 
-- [server/methods/instrumentationReport.js](../../../../server/methods/instrumentationReport.js)
+- [server/methods/instrumentationReport.js](https://github.com/wekan/wekan/blob/main/server/methods/instrumentationReport.js)
   listens with `Instrumentation.on(type, ...)` for the nine event types and
   answers `getInstrumentationReport`, which refuses anybody who is not
   `isAdmin`.
@@ -84,19 +84,19 @@ Per area, in
   names). Arguments, results, error details, addresses, and user/connection IDs
   are never retained by this report.
 - The grouping is
-  [models/lib/instrumentationAreas.js](../../../../models/lib/instrumentationAreas.js):
+  [models/lib/instrumentationAreas.js](https://github.com/wekan/wekan/blob/main/models/lib/instrumentationAreas.js):
   an operation belongs to the first area whose name pattern matches it, so the
   specific areas come before the general ones. An operation that fits no area
   is under Other, and
-  [tests/instrumentationAreas.test.cjs](../../../../tests/instrumentationAreas.test.cjs)
+  [tests/instrumentationAreas.test.cjs](https://github.com/wekan/wekan/blob/main/tests/instrumentationAreas.test.cjs)
   keeps that to a handful of WeKan's own.
 - The page is the `instrumentationReport` template in
-  [client/components/settings/adminProblems.jade](../../../../client/components/settings/adminProblems.jade)
-  and [adminProblems.js](../../../../client/components/settings/adminProblems.js),
+  [client/components/settings/adminProblems.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.jade)
+  and [adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js),
   which calls the method every 5,000 ms.
-- Tests: [tests/instrumentationReport.test.cjs](../../../../tests/instrumentationReport.test.cjs),
-  [tests/instrumentationAreas.test.cjs](../../../../tests/instrumentationAreas.test.cjs)
-  and [tests/playwright/specs/admin-instrumentation.e2e.js](../../../../tests/playwright/specs/admin-instrumentation.e2e.js).
+- Tests: [tests/instrumentationReport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/instrumentationReport.test.cjs),
+  [tests/instrumentationAreas.test.cjs](https://github.com/wekan/wekan/blob/main/tests/instrumentationAreas.test.cjs)
+  and [tests/playwright/specs/admin-instrumentation.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/admin-instrumentation.e2e.js).
 
 ## Commits
 

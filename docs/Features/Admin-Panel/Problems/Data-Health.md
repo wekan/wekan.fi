@@ -87,7 +87,7 @@ reports omit field values and email addresses.
 
 - **Count** of a row: how many documents that check found (one per card, list,
   checklist item, ...), counted while streaming; up to **3 example ids** are kept
-  (`EXAMPLES` in [models/lib/dataHealth.js](../../../../models/lib/dataHealth.js)).
+  (`EXAMPLES` in [models/lib/dataHealth.js](https://github.com/wekan/wekan/blob/main/models/lib/dataHealth.js)).
 - **Last Run**: `<time of the last finished scan, UTC> - Checks with findings:
   found / checks`, where *checks* is the number of checks (31, `CHECKS.length`)
   and *found* the number of them whose count is above 0. Before the first scan it
@@ -175,12 +175,12 @@ and swimlane repairs are the startup upgrade steps of
 
 | File | What it does |
 | --- | --- |
-| [models/lib/dataHealth.js](../../../../models/lib/dataHealth.js) | the checks and repairs, plain Node |
-| [server/lib/dataHealthScan.js](../../../../server/lib/dataHealthScan.js) | the schedule, the claim, the status (`dataHealth` collection) |
-| [server/methods/dataHealth.js](../../../../server/methods/dataHealth.js) | the admin-only `dataHealthScanNow` and `repairDataHealth(checkId, confirmed)` methods |
-| [server/lib/schemaUpgradeSteps.js](../../../../server/lib/schemaUpgradeSteps.js) | the startup steps the card repairs run |
-| [client/components/settings/problemsSummary.js](../../../../client/components/settings/problemsSummary.js) and `.jade` | the Data health block and the Repair buttons on Summary |
-| [tests/dataHealth6818.test.cjs](../../../../tests/dataHealth6818.test.cjs) | the checks, the repairs, the confirm guard, "Never" |
+| [models/lib/dataHealth.js](https://github.com/wekan/wekan/blob/main/models/lib/dataHealth.js) | the checks and repairs, plain Node |
+| [server/lib/dataHealthScan.js](https://github.com/wekan/wekan/blob/main/server/lib/dataHealthScan.js) | the schedule, the claim, the status (`dataHealth` collection) |
+| [server/methods/dataHealth.js](https://github.com/wekan/wekan/blob/main/server/methods/dataHealth.js) | the admin-only `dataHealthScanNow` and `repairDataHealth(checkId, confirmed)` methods |
+| [server/lib/schemaUpgradeSteps.js](https://github.com/wekan/wekan/blob/main/server/lib/schemaUpgradeSteps.js) | the startup steps the card repairs run |
+| [client/components/settings/problemsSummary.js](https://github.com/wekan/wekan/blob/main/client/components/settings/problemsSummary.js) and `.jade` | the Data health block and the Repair buttons on Summary |
+| [tests/dataHealth6818.test.cjs](https://github.com/wekan/wekan/blob/main/tests/dataHealth6818.test.cjs) | the checks, the repairs, the confirm guard, "Never" |
 
 ## Commits
 

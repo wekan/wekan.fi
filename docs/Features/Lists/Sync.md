@@ -37,7 +37,7 @@ described step by step in
 ## How the numbers are calculated
 
 A background job checks every synced list every 15 minutes
-(`scanListSync` in [server/listSync.js](../../../server/listSync.js)); the
+(`scanListSync` in [server/listSync.js](https://github.com/wekan/wekan/blob/main/server/listSync.js)); the
 preview and report counts (created, updated, archived, omitted) are explained
 in [List sync](../Board-Sidebar/Board-Settings/Import-Export/Sync.md).
 
@@ -45,15 +45,15 @@ in [List sync](../Board-Sidebar/Board-Settings/Import-Export/Sync.md).
 
 - The popup is UI wiring only: the configuration, the Sync run and conflict
   resolution are server methods in
-  [server/methods/listSync.js](../../../server/methods/listSync.js)
+  [server/methods/listSync.js](https://github.com/wekan/wekan/blob/main/server/methods/listSync.js)
   (`setListSyncSource`, `hasListSyncCredential`, `previewListSync`,
   `syncListNow`, `listSyncRunReports`, `resolveListSyncConflict`), which make
   their own permission checks (board write access).
 - The credential field is write-only: it always starts empty, and only
   whether a credential is set is shown.
-- Tests: [tests/listSyncUiWiring.test.cjs](../../../tests/listSyncUiWiring.test.cjs)
+- Tests: [tests/listSyncUiWiring.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listSyncUiWiring.test.cjs)
   and the other `tests/listSync*.test.cjs` suites,
-  [tests/playwright/specs/list-sync-source.e2e.js](../../../tests/playwright/specs/list-sync-source.e2e.js).
+  [tests/playwright/specs/list-sync-source.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/list-sync-source.e2e.js).
 
 ## Commits
 

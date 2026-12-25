@@ -71,28 +71,28 @@ two Organizations claiming the same host is refused on save
 
 ## How it works in WeKan
 
-- [models/lib/tenants.js](../../../models/lib/tenants.js) - pure decisions:
+- [models/lib/tenants.js](https://github.com/wekan/wekan/blob/main/models/lib/tenants.js) - pure decisions:
   `normalizeHost`, `parseHostList` (the `orgDomains` field), `requestHost`
   (believes `X-Forwarded-Host` only with `MULTITENANCY_TRUST_PROXY_HOST`),
   `findTenantOrg`, `conflictingHosts`, `tenantRootUrl`.
-- [server/lib/tenantResolver.js](../../../server/lib/tenantResolver.js) - the
+- [server/lib/tenantResolver.js](https://github.com/wekan/wekan/blob/main/server/lib/tenantResolver.js) - the
   Meteor side: a host to Organization cache built from the `org` collection,
   used for HTTP requests and DDP connections, and the
   `WebApp.addRuntimeConfigHook` that rewrites `ROOT_URL` for a tenant host.
-- [models/lib/tenantAdmin.js](../../../models/lib/tenantAdmin.js) - what a
+- [models/lib/tenantAdmin.js](https://github.com/wekan/wekan/blob/main/models/lib/tenantAdmin.js) - what a
   per-tenant Global Admin may see and do (`peopleScopeSelector`,
   `orgScopeSelector`, the shorter Admin Panel menu).
-- [models/lib/tenantBackup.js](../../../models/lib/tenantBackup.js) - what a
+- [models/lib/tenantBackup.js](https://github.com/wekan/wekan/blob/main/models/lib/tenantBackup.js) - what a
   tenant backup contains (boards and what hangs off them, no accounts).
 - The Organization edit form is in
-  [client/components/settings/peopleBody.jade](../../../client/components/settings/peopleBody.jade)
+  [client/components/settings/peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade)
   (`js-orgDomains`).
-- Tests: [tests/tenants.test.cjs](../../../tests/tenants.test.cjs),
-  [tests/tenantAdmin.test.cjs](../../../tests/tenantAdmin.test.cjs),
-  [tests/tenantBackup.test.cjs](../../../tests/tenantBackup.test.cjs),
-  [tests/tenantHostApproval.test.cjs](../../../tests/tenantHostApproval.test.cjs),
-  [tests/tenantWiring.test.cjs](../../../tests/tenantWiring.test.cjs),
-  [tests/tenantbleed.test.cjs](../../../tests/tenantbleed.test.cjs).
+- Tests: [tests/tenants.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tenants.test.cjs),
+  [tests/tenantAdmin.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tenantAdmin.test.cjs),
+  [tests/tenantBackup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tenantBackup.test.cjs),
+  [tests/tenantHostApproval.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tenantHostApproval.test.cjs),
+  [tests/tenantWiring.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tenantWiring.test.cjs),
+  [tests/tenantbleed.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tenantbleed.test.cjs).
 
 ## Commits
 

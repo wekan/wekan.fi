@@ -33,19 +33,19 @@ error messages.
 
 - **Retries:** up to 12 attempts per cycle for a temporary failure, with
   increasing delays and jitter (`MAX_EMAIL_ATTEMPTS` in
-  [server/lib/emailRetryPolicy.js](../../../server/lib/emailRetryPolicy.js)).
+  [server/lib/emailRetryPolicy.js](https://github.com/wekan/wekan/blob/main/server/lib/emailRetryPolicy.js)).
 - **Shared capacity:** 4 delivery reservations across all processes, renewed
   every 15 s and expiring after 60 s
-  ([server/lib/emailSendSlots.js](../../../server/lib/emailSendSlots.js)).
+  ([server/lib/emailSendSlots.js](https://github.com/wekan/wekan/blob/main/server/lib/emailSendSlots.js)).
 - **Receipts:** detailed metadata kept 30 days (`EMAIL_RECEIPT_METADATA_DAYS`,
   1-3650); the sweep runs every 60 s (`EMAIL_RECEIPT_SWEEP_INTERVAL_MS`,
   1000-86400000) and handles at most 100 jobs and 100 control requests a pass
-  ([server/lib/emailReceiptRetention.js](../../../server/lib/emailReceiptRetention.js)).
+  ([server/lib/emailReceiptRetention.js](https://github.com/wekan/wekan/blob/main/server/lib/emailReceiptRetention.js)).
 - **Timeouts:** DNS, connection and greeting 30000 ms each, socket idle
   120000 ms, each settable from 1000 to 900000 ms; the whole send at most
   `MAIL_TOTAL_TIMEOUT_MS`, default 120000, 1000-300000 ms
-  ([server/lib/mailTransport.js](../../../server/lib/mailTransport.js),
-  [server/lib/smtpDeadline.js](../../../server/lib/smtpDeadline.js)).
+  ([server/lib/mailTransport.js](https://github.com/wekan/wekan/blob/main/server/lib/mailTransport.js),
+  [server/lib/smtpDeadline.js](https://github.com/wekan/wekan/blob/main/server/lib/smtpDeadline.js)).
 
 ## How it works in WeKan
 
@@ -180,7 +180,7 @@ The Admin Panel option is an explicit opt-in. Enabling and saving it makes the
 selected Admin Panel provider the outgoing transport; disabling it retains the
 existing `MAIL_URL` fallback.
 
-Older instructions referring to [Wekan v5.02](../../../CHANGELOG.md#v502-2021-03-02-wekan-release)
+Older instructions referring to [Wekan v5.02](https://github.com/wekan/wekan/blob/main/CHANGELOG.md#v502-2021-03-02-wekan-release)
 describe the environment-variable method, which remains supported.
 
 - For any errors like SSLv3 and STARTTLS, check [newest AWS SES info](#example-aws-ses) and use similar settings, other SSLv3/STARTTLS info could be outdated.
@@ -255,7 +255,7 @@ let info = transporter.sendMail({
 ```
 
 
-If with some code example sending email works, xet7 can add it to wekan, like in [Wekan v5.52](../../../CHANGELOG.md#v552-2021-08-26-wekan-release) xet7 added direct nodemailer usage for MAIL_SERVICE.
+If with some code example sending email works, xet7 can add it to wekan, like in [Wekan v5.52](https://github.com/wekan/wekan/blob/main/CHANGELOG.md#v552-2021-08-26-wekan-release) xet7 added direct nodemailer usage for MAIL_SERVICE.
 
 ### MAIL_SERVICE environment variables
 

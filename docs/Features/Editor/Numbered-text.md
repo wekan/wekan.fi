@@ -76,7 +76,7 @@ a list item and the `3` stays as written.
 
 List, swimlane and card titles and descriptions are rendered with the
 `viewer` template through markdown-it
-([packages/markdown/src/template-integration.js](../../../packages/markdown/src/template-integration.js)).
+([packages/markdown/src/template-integration.js](https://github.com/wekan/wekan/blob/main/packages/markdown/src/template-integration.js)).
 WeKan has no numbering code of its own.
 
 ## Commits

@@ -45,7 +45,7 @@ it was made with, never as moved.
 ## How the numbers are calculated
 
 There are no counts. "Moved" is decided by `hasMoved()` in
-[models/lib/originalPositions.js](../../../models/lib/originalPositions.js):
+[models/lib/originalPositions.js](https://github.com/wekan/wekan/blob/main/models/lib/originalPositions.js):
 an item has moved when both its first and current `sort` are numbers and
 differ; or, for a list or card, when its first and current swimlane ids are both
 set and differ; or, for a card, when its first and current list ids are both set
@@ -101,11 +101,11 @@ Until 2026-10-17 this was two templates nothing drew, with every string in
 English and raw ids instead of names, and a set of client helpers nothing
 called; they were replaced by the sidebar view.
 
-Files: [models/lib/originalPositions.js](../../../models/lib/originalPositions.js),
-[server/methods/positionHistory.js](../../../server/methods/positionHistory.js),
-[models/positionHistory.js](../../../models/positionHistory.js),
-[client/components/sidebar/sidebarOriginalPositions.jade](../../../client/components/sidebar/sidebarOriginalPositions.jade),
-[tests/originalPositions.test.cjs](../../../tests/originalPositions.test.cjs).
+Files: [models/lib/originalPositions.js](https://github.com/wekan/wekan/blob/main/models/lib/originalPositions.js),
+[server/methods/positionHistory.js](https://github.com/wekan/wekan/blob/main/server/methods/positionHistory.js),
+[models/positionHistory.js](https://github.com/wekan/wekan/blob/main/models/positionHistory.js),
+[client/components/sidebar/sidebarOriginalPositions.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarOriginalPositions.jade),
+[tests/originalPositions.test.cjs](https://github.com/wekan/wekan/blob/main/tests/originalPositions.test.cjs).
 
 ## Commits
 

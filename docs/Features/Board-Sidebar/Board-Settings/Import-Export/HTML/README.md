@@ -69,12 +69,12 @@ beyond those of the export it belongs to.
 ## How it works in WeKan
 
 This format's own code:
-[client/lib/exportHTML.js](../../../../../../client/lib/exportHTML.js).
+[client/lib/exportHTML.js](https://github.com/wekan/wekan/blob/main/client/lib/exportHTML.js).
 
 The tests that pin it:
-[tests/clientLazyLoading.test.cjs](../../../../../../tests/clientLazyLoading.test.cjs),
-[tests/exportBoardPopupOrder.test.cjs](../../../../../../tests/exportBoardPopupOrder.test.cjs),
-[tests/exportHTMLXss.test.cjs](../../../../../../tests/exportHTMLXss.test.cjs).
+[tests/clientLazyLoading.test.cjs](https://github.com/wekan/wekan/blob/main/tests/clientLazyLoading.test.cjs),
+[tests/exportBoardPopupOrder.test.cjs](https://github.com/wekan/wekan/blob/main/tests/exportBoardPopupOrder.test.cjs),
+[tests/exportHTMLXss.test.cjs](https://github.com/wekan/wekan/blob/main/tests/exportHTMLXss.test.cjs).
 
 The details of the format, what is kept and how it is tested are below.
 

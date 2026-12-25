@@ -62,7 +62,7 @@ Notifications; a board's settings never apply to it.
 ## How the numbers are calculated
 
 - **Internal destinations**: at most **50** hosts are kept (`MAX_HOSTS` in
-  [models/lib/internalWebhookHosts.js](../../../../models/lib/internalWebhookHosts.js));
+  [models/lib/internalWebhookHosts.js](https://github.com/wekan/wekan/blob/main/models/lib/internalWebhookHosts.js));
   entries are lower-cased and duplicates dropped; a port above 65535 is
   refused. An entry without a port allows the host on any port. Empty, the
   default, allows none.
@@ -72,33 +72,33 @@ Notifications; a board's settings never apply to it.
 ## How it works in WeKan
 
 - **Collection** `integrations`
-  ([models/integrations.js](../../../../models/integrations.js)): a global
+  ([models/integrations.js](https://github.com/wekan/wekan/blob/main/models/integrations.js)): a global
   webhook is an integration whose `boardId` is `_global`
   (`Integrations.Const.GLOBAL_WEBHOOK_ID`); the types are
   `outgoing-webhooks` and `bidirectional-webhooks`.
 - **Pane**: template `webhookSettings` in
-  [settingBody.jade](../../../../client/components/settings/settingBody.jade)
+  [settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade)
   renders `outgoingWebhooksPopup` from
-  [client/components/sidebar/sidebar.jade](../../../../client/components/sidebar/sidebar.jade)
-  and [sidebar.js](../../../../client/components/sidebar/sidebar.js), which use
+  [client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade)
+  and [sidebar.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.js), which use
   `_global` when no board is open.
 - **Permission and publication**: the `globalwebhooks` publication in
-  [server/publications/settings.js](../../../../server/publications/settings.js)
+  [server/publications/settings.js](https://github.com/wekan/wekan/blob/main/server/publications/settings.js)
   sends the global webhooks to site administrators only, without their tokens;
-  [server/permissions/integrations.js](../../../../server/permissions/integrations.js)
+  [server/permissions/integrations.js](https://github.com/wekan/wekan/blob/main/server/permissions/integrations.js)
   lets a site administrator or the board's admin change an integration.
-- **Sending**: [server/models/activities.js](../../../../server/models/activities.js)
+- **Sending**: [server/models/activities.js](https://github.com/wekan/wekan/blob/main/server/models/activities.js)
   picks the board's webhooks and the global ones for each activity;
-  [server/notifications/outgoing.js](../../../../server/notifications/outgoing.js)
+  [server/notifications/outgoing.js](https://github.com/wekan/wekan/blob/main/server/notifications/outgoing.js)
   sends them through the SSRF guard. Delivery choices are in
-  [server/methods/notificationDelivery.js](../../../../server/methods/notificationDelivery.js).
+  [server/methods/notificationDelivery.js](https://github.com/wekan/wekan/blob/main/server/methods/notificationDelivery.js).
 - **Internal destinations**: methods `getWebhookInternalHosts` and
   `saveWebhookInternalHosts` in
-  [server/webhookInternalHosts.js](../../../../server/webhookInternalHosts.js),
+  [server/webhookInternalHosts.js](https://github.com/wekan/wekan/blob/main/server/webhookInternalHosts.js),
   site-admin only and never published.
-- **Tests**: [server/lib/tests/webhookPreparation.tests.js](../../../../server/lib/tests/webhookPreparation.tests.js),
-  [server/lib/tests/notificationDelivery.tests.js](../../../../server/lib/tests/notificationDelivery.tests.js)
-  and [tests/internalWebhookHosts.test.cjs](../../../../tests/internalWebhookHosts.test.cjs).
+- **Tests**: [server/lib/tests/webhookPreparation.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/webhookPreparation.tests.js),
+  [server/lib/tests/notificationDelivery.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/notificationDelivery.tests.js)
+  and [tests/internalWebhookHosts.test.cjs](https://github.com/wekan/wekan/blob/main/tests/internalWebhookHosts.test.cjs).
 
 ## Commits
 

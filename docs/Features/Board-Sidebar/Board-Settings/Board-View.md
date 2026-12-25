@@ -218,7 +218,7 @@ view added to WeKan later appears at the end of an existing custom order.
 
 - **Views and groups**: the menu has 53 views in 6 groups (`BOARD_VIEWS` and
   `BOARD_VIEW_GROUPS` in
-  [models/lib/boardViewSettings.js](../../../../models/lib/boardViewSettings.js)).
+  [models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js)).
 - **Defaults**: every view is shown on both sides, and both sides open in
   Swimlanes (`board-view-swimlanes`), until a board admin changes them.
 - **Exactly one default per side**: a *Default* click sets that view and ticks

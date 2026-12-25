@@ -30,14 +30,14 @@ right changes.
 
 ## How the numbers are calculated
 
-From [models/lib/sinceLastVisit.js](../../../models/lib/sinceLastVisit.js):
+From [models/lib/sinceLastVisit.js](https://github.com/wekan/wekan/blob/main/models/lib/sinceLastVisit.js):
 
 - **What "last visit" is.** When you open a board, WeKan remembers the time on
   your user document (`profile.boardVisits`, one time per board). What this view
   lists is everything after the time remembered BEFORE the current visit, so it
   stays the same while you are on the board, and the next time you come back it
   starts from now. The visit is recorded once per board per page load
-  ([client/lib/boardVisits.js](../../../client/lib/boardVisits.js)), so
+  ([client/lib/boardVisits.js](https://github.com/wekan/wekan/blob/main/client/lib/boardVisits.js)), so
   switching between boards in the same tab does not reset it; reloading does.
 - **A board you have never opened** shows its last seven days
   (`FIRST_VISIT_DAYS = 7`).
@@ -59,19 +59,19 @@ From [models/lib/sinceLastVisit.js](../../../models/lib/sinceLastVisit.js):
 - `models/lib/sinceLastVisit.js` is pure: which activities, grouped by card,
   and `boardVisitsModifier()` for the `$set` that remembers a visit.
 - The methods `boards.markVisited` and `boards.sinceLastVisit` in
-  [server/methods/sinceLastVisit.js](../../../server/methods/sinceLastVisit.js)
+  [server/methods/sinceLastVisit.js](https://github.com/wekan/wekan/blob/main/server/methods/sinceLastVisit.js)
   read only a board the caller may read (`canReadBoard`); for an assigned-only
   member only their cards (`assignedOnlyCardScope`). `boards.sinceLastVisit`
   also checks the feature (`featureOnFor(userId, 'since-last-visit')`);
   `boards.markVisited` does not, which is why visits are kept while it is
   hidden.
-- [client/components/boards/boardBody.js](../../../client/components/boards/boardBody.js)
+- [client/components/boards/boardBody.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardBody.js)
   calls `markBoardVisited()` when a board opens; the count is loaded in
-  [client/components/sidebar/sidebar.js](../../../client/components/sidebar/sidebar.js),
+  [client/components/sidebar/sidebar.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.js),
   and the list is drawn by `sinceLastVisitSidebar` in
-  [client/components/sidebar/sidebarSinceLastVisit.jade](../../../client/components/sidebar/sidebarSinceLastVisit.jade).
-- Tests: [tests/sinceLastVisit.test.cjs](../../../tests/sinceLastVisit.test.cjs)
-  and [tests/playwright/specs/assist-since-last-visit.e2e.js](../../../tests/playwright/specs/assist-since-last-visit.e2e.js).
+  [client/components/sidebar/sidebarSinceLastVisit.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarSinceLastVisit.jade).
+- Tests: [tests/sinceLastVisit.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sinceLastVisit.test.cjs)
+  and [tests/playwright/specs/assist-since-last-visit.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/assist-since-last-visit.e2e.js).
 
 ## Commits
 

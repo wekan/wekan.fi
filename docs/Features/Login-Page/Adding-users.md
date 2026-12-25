@@ -76,23 +76,23 @@ there is one now.
 
 - **First user is admin**: when an account is created, WeKan checks whether
   any account exists already; the first one gets `isAdmin: true`
-  ([server/models/users.js](../../../server/models/users.js), `onCreateUser`).
+  ([server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js), `onCreateUser`).
   Only existence is checked, not a count of all users.
 - **Invitation code**: an invitation carries a 128-bit random code (22 or more
   base64url characters); a shorter, older code is refused at sign-up and
   replaced when the person is invited again
-  ([models/lib/invitationCodeEmail.js](../../../models/lib/invitationCodeEmail.js)).
+  ([models/lib/invitationCodeEmail.js](https://github.com/wekan/wekan/blob/main/models/lib/invitationCodeEmail.js)).
 - **Sign-up rate**: at most 10 sign-up attempts (`ATCreateUserServer`) per
   60 seconds per client address, a `DDPRateLimiter` rule in
-  [server/models/users.js](../../../server/models/users.js); a refusal is
-  recorded by [server/lib/authRateLimitDecision.js](../../../server/lib/authRateLimitDecision.js).
+  [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js); a refusal is
+  recorded by [server/lib/authRateLimitDecision.js](https://github.com/wekan/wekan/blob/main/server/lib/authRateLimitDecision.js).
 
 ## How it works in WeKan
 
 - The sign-in and sign-up forms are the useraccounts templates in
-  `userFormsLayout` ([client/components/main/layouts.jade](../../../client/components/main/layouts.jade));
+  `userFormsLayout` ([client/components/main/layouts.jade](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.jade));
   the routes `/sign-up`, `/sign-in`, `/forgot-password` are configured in
-  [config/accounts.js](../../../config/accounts.js). `/sign-up` is only
+  [config/accounts.js](https://github.com/wekan/wekan/blob/main/config/accounts.js). `/sign-up` is only
   configured while registration is allowed.
 - `disableRegistration` in the `settings` collection is the Self-Registration
   checkbox, stored inverted; the client asks `isDisableRegistration` and hides
@@ -104,12 +104,12 @@ there is one now.
   Problems.
 - The Invite People form sends `sendInvitation`, which checks that the admin
   may grant each chosen board before mailing the code.
-- Tests: [tests/signupFirstUser.test.cjs](../../../tests/signupFirstUser.test.cjs),
-  [tests/registrationInvitationCodeGuard.test.cjs](../../../tests/registrationInvitationCodeGuard.test.cjs),
-  [tests/restRegisterRespectsSetting.test.cjs](../../../tests/restRegisterRespectsSetting.test.cjs),
-  [tests/signupBleedDdp.test.cjs](../../../tests/signupBleedDdp.test.cjs),
-  [tests/playwright/specs/signup-bleed-ddp.e2e.js](../../../tests/playwright/specs/signup-bleed-ddp.e2e.js),
-  [tests/playwright/specs/password-min-length-signup-login.e2e.js](../../../tests/playwright/specs/password-min-length-signup-login.e2e.js).
+- Tests: [tests/signupFirstUser.test.cjs](https://github.com/wekan/wekan/blob/main/tests/signupFirstUser.test.cjs),
+  [tests/registrationInvitationCodeGuard.test.cjs](https://github.com/wekan/wekan/blob/main/tests/registrationInvitationCodeGuard.test.cjs),
+  [tests/restRegisterRespectsSetting.test.cjs](https://github.com/wekan/wekan/blob/main/tests/restRegisterRespectsSetting.test.cjs),
+  [tests/signupBleedDdp.test.cjs](https://github.com/wekan/wekan/blob/main/tests/signupBleedDdp.test.cjs),
+  [tests/playwright/specs/signup-bleed-ddp.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/signup-bleed-ddp.e2e.js),
+  [tests/playwright/specs/password-min-length-signup-login.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/password-min-length-signup-login.e2e.js).
 
 ## Commits
 

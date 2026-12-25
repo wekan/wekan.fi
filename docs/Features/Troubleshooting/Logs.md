@@ -53,7 +53,7 @@ ways (webhooks, exports) send WeKan's events somewhere else.
 **Enable more WeKan debug logs.**
 
 1. Snap: `sudo snap set wekan debug='true'` - but also notice that
-   [in WeKan v4.56 and newer most mongo logs go to `/dev/null` on Snap](../../../old-CHANGELOG/2020.md#v456-2020-11-30-wekan-release)
+   [in WeKan v4.56 and newer most mongo logs go to `/dev/null` on Snap](https://github.com/wekan/wekan/blob/main/old-CHANGELOG/2020.md#v456-2020-11-30-wekan-release)
    (Snap setting `mongo-log-destination`: `devnull`, `snapcommon` or `syslog`,
    default `devnull`).
 2. docker-compose.yml: `DEBUG=true`
@@ -98,10 +98,10 @@ profiling levels are `0` off, `1` slow operations only, `2` all operations.
 - Server code writes to standard output and standard error; Snap, Docker and
   systemd collect that. Extra lines are written where the code checks
   `process.env.DEBUG === 'true'`, for example
-  [server/initializeDirs.js](../../../server/initializeDirs.js) and
-  [server/header-login.js](../../../server/header-login.js).
+  [server/initializeDirs.js](https://github.com/wekan/wekan/blob/main/server/initializeDirs.js) and
+  [server/header-login.js](https://github.com/wekan/wekan/blob/main/server/header-login.js).
 - The Snap reads `debug` and `mongo-log-destination` through
-  [snap-src/bin/config](../../../snap-src/bin/config).
+  [snap-src/bin/config](https://github.com/wekan/wekan/blob/main/snap-src/bin/config).
 - Problems that WeKan detects itself (security, speed, database) are summarised
   in Admin Panel → Problems rather than only in the log.
 
@@ -112,7 +112,7 @@ profiling levels are `0` off, `1` slow operations only, `2` all operations.
 - Boards count, [pull request 3556](https://github.com/wekan/wekan/pull/3556):
   `GET /api/boards_count` answers the number of private and public boards; it
   needs an admin user (`Authentication.checkUserId` in
-  [server/models/boards.js](../../../server/models/boards.js)).
+  [server/models/boards.js](https://github.com/wekan/wekan/blob/main/server/models/boards.js)).
 - [Stats](../Stats.md)
 - [Issue 1001](https://github.com/wekan/wekan/issues/1001)
 

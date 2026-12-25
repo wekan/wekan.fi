@@ -71,7 +71,7 @@ fields and keeps its collapse state; format settings live in the menus above.
 ## How the numbers are calculated
 
 - **Six formats** (`DATE_FORMATS` in
-  [models/lib/dateFormatPolicy.js](../../../../models/lib/dateFormatPolicy.js)):
+  [models/lib/dateFormatPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/dateFormatPolicy.js)):
   `YYYY-MM-DD`, `DD-MM-YYYY`, `MM-DD-YYYY` and the same three with
   `-date-only` (no time).
 - **Which one applies** - `resolveDateFormat()` in the same file, first match
@@ -87,19 +87,19 @@ fields and keeps its collapse state; format settings live in the menus above.
 
 - **Popups:** `memberDateSettingsPopup` and the shared `dateFormatEditor`
   (scope `member`, `board` or global) in
-  [client/components/forms/dateFormatSettings.jade](../../../../client/components/forms/dateFormatSettings.jade)
-  and [dateFormatSettings.js](../../../../client/components/forms/dateFormatSettings.js).
+  [client/components/forms/dateFormatSettings.jade](https://github.com/wekan/wekan/blob/main/client/components/forms/dateFormatSettings.jade)
+  and [dateFormatSettings.js](https://github.com/wekan/wekan/blob/main/client/components/forms/dateFormatSettings.js).
   The menu entry is `js-member-date-settings` in
-  [client/components/users/userHeader.jade](../../../../client/components/users/userHeader.jade).
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade).
 - **Methods:** member Save calls `changeDateFormat(format, enabled)`,
   `changeStartDayOfWeek(startDay)` and `changeCalendarSystem(calendar)` in
-  [server/models/users.js](../../../../server/models/users.js); board Save
+  [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js); board Save
   calls `setBoardDateFormat(boardId, format, enabled)`.
-- **Resolution:** [models/lib/dateFormatPolicy.js](../../../../models/lib/dateFormatPolicy.js).
-- **Tests:** [tests/globalDateFormat.test.cjs](../../../../tests/globalDateFormat.test.cjs),
-  [tests/repairedDateFormatLabels.test.cjs](../../../../tests/repairedDateFormatLabels.test.cjs)
+- **Resolution:** [models/lib/dateFormatPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/dateFormatPolicy.js).
+- **Tests:** [tests/globalDateFormat.test.cjs](https://github.com/wekan/wekan/blob/main/tests/globalDateFormat.test.cjs),
+  [tests/repairedDateFormatLabels.test.cjs](https://github.com/wekan/wekan/blob/main/tests/repairedDateFormatLabels.test.cjs)
   and the browser test
-  [tests/playwright/specs/global-date-format.e2e.js](../../../../tests/playwright/specs/global-date-format.e2e.js).
+  [tests/playwright/specs/global-date-format.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/global-date-format.e2e.js).
 
 ## Commits
 

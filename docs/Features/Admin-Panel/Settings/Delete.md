@@ -45,29 +45,29 @@ or IPv6 address and available location; a board deletion records ids and titles.
 
 This pane has no numbers of its own. The only default is that the switch is off
 (`enablePermanentDelete: false` in
-[models/lib/featureFlags.js](../../../../models/lib/featureFlags.js)).
+[models/lib/featureFlags.js](https://github.com/wekan/wekan/blob/main/models/lib/featureFlags.js)).
 
 ## How it works in WeKan
 
 - **Field** `enablePermanentDelete` on the settings document. The pane is
   template `featuresDelete` in
-  [client/components/settings/adminProblems.jade](../../../../client/components/settings/adminProblems.jade);
+  [client/components/settings/adminProblems.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.jade);
   its tick calls the method `setPermanentDeleteEnabled` in
-  [server/models/settings.js](../../../../server/models/settings.js), which
+  [server/models/settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js), which
   refuses anyone but a site administrator and writes a
   `PERMANENT_DELETE_SETTING_CHANGED` Recovery event, Done or not, every time.
 - **The gate**: `canPurge(user, enablePermanentDelete)` in
-  [models/lib/softDelete.js](../../../../models/lib/softDelete.js) is true only
+  [models/lib/softDelete.js](https://github.com/wekan/wekan/blob/main/models/lib/softDelete.js) is true only
   for a site administrator while the switch is on. `lists.purge` in
-  [server/models/lists.js](../../../../server/models/lists.js) and
+  [server/models/lists.js](https://github.com/wekan/wekan/blob/main/server/models/lists.js) and
   `permanentlyDeleteArchivedBoards` in
-  [server/models/boards.js](../../../../server/models/boards.js) check it on
+  [server/models/boards.js](https://github.com/wekan/wekan/blob/main/server/models/boards.js) check it on
   the server, and refuse a board that is not archived.
 - **Soft delete** itself (`deletedAt`, `deletedBy`, `deleteBatchId`) is in the
   same `softDelete.js`.
-- **Tests**: [tests/softDelete.test.cjs](../../../../tests/softDelete.test.cjs),
-  [tests/archivedBoardPermanentDelete.test.cjs](../../../../tests/archivedBoardPermanentDelete.test.cjs)
-  and [tests/permanentDeleteRecoveryAudit.test.cjs](../../../../tests/permanentDeleteRecoveryAudit.test.cjs).
+- **Tests**: [tests/softDelete.test.cjs](https://github.com/wekan/wekan/blob/main/tests/softDelete.test.cjs),
+  [tests/archivedBoardPermanentDelete.test.cjs](https://github.com/wekan/wekan/blob/main/tests/archivedBoardPermanentDelete.test.cjs)
+  and [tests/permanentDeleteRecoveryAudit.test.cjs](https://github.com/wekan/wekan/blob/main/tests/permanentDeleteRecoveryAudit.test.cjs).
 
 ## Related
 

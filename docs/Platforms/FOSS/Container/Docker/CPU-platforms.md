@@ -13,7 +13,7 @@ The snap has the same page of its own:
 - **The image is assembled from the release bundles, not compiled per platform.**
   `Dockerfile` downloads `wekan-<version>-<arch>.zip` from the GitHub Release for
   the platform it is building, installs a Node.js resolved by
-  [`releases/resolve-node-source.sh`](../../../../../releases/resolve-node-source.sh)
+  [`releases/resolve-node-source.sh`](https://github.com/wekan/wekan/blob/main/releases/resolve-node-source.sh)
   — the same script the bundles and the snap use, so one architecture's image and
   bundle always carry the same Node.js from the same source — and runs the
   bundle. There is no per-platform compile in the image at all.
@@ -63,7 +63,7 @@ that far would already have failed.
 
 **The database column is a default, not a limit.** Every bundle carries a
 `ferretdb` binary, so FerretDB v1 runs on every platform; the default is decided
-by [`releases/ferretdb/wekan-entrypoint.mjs`](../../../../../releases/ferretdb/wekan-entrypoint.mjs)
+by [`releases/ferretdb/wekan-entrypoint.mjs`](https://github.com/wekan/wekan/blob/main/releases/ferretdb/wekan-entrypoint.mjs)
 from a `/build/.ferretdb-default` marker that every extra-architecture bundle
 carries and the amd64/arm64 bundles have removed. `WEKAN_DB=ferretdb` or
 `WEKAN_DB=mongodb` overrides it on any platform, and setting `MONGO_URL` on a
@@ -72,7 +72,7 @@ FerretDB-default platform points WeKan at that database instead.
 ## How the platform set is decided, on every release
 
 The `docker` job in
-[`.github/workflows/release-all.yml`](../../../../../.github/workflows/release-all.yml)
+[`.github/workflows/release-all.yml`](https://github.com/wekan/wekan/blob/main/.github/workflows/release-all.yml)
 does this before it builds anything:
 
 1. It holds two lists — `req="linux/amd64:linux-x64-musl linux/arm64:linux-arm64-musl"` and
@@ -201,7 +201,7 @@ push permission — and v10.88 did fail that way, an hour into an emulated build
 on a Quay repository the release had created itself and had no push rights on.
 
 The `-t` lines are commented out rather than deleted, and
-[`docker-variant.yml`](../../../../../.github/workflows/docker-variant.yml) still
+[`docker-variant.yml`](https://github.com/wekan/wekan/blob/main/.github/workflows/docker-variant.yml) still
 retags a variant by hand when somebody deliberately wants one: it rebuilds
 nothing (`docker buildx imagetools create` copies the manifest, so the digests
 are the release's own) and it is `workflow_dispatch` only.
@@ -230,6 +230,6 @@ Node.js for a platform, and the FerretDB image needs only one static binary.
 - [Which compose file, which database](README.md)
 - [FerretDB v1 and its backends](../../../../Databases/FerretDB/1/)
 - The platform list in code: the `docker` job of
-  [`release-all.yml`](../../../../../.github/workflows/release-all.yml), guarded by
+  [`release-all.yml`](https://github.com/wekan/wekan/blob/main/.github/workflows/release-all.yml), guarded by
   `tests/releaseDockerPlatforms.test.cjs`
 - Node.js per platform: [wekan/node-patches](https://github.com/wekan/node-patches)

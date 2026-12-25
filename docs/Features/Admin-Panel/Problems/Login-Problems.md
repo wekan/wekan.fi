@@ -65,7 +65,7 @@ attempt - and recording it never blocks the account that was tried.
 
 This feature has no numbers of its own: each check is a severity and an
 ok/not-ok flag, from
-[models/lib/loginProblems.js](../../../../models/lib/loginProblems.js):
+[models/lib/loginProblems.js](https://github.com/wekan/wekan/blob/main/models/lib/loginProblems.js):
 
 | Check | Severity | Failing when |
 | --- | --- | --- |
@@ -75,7 +75,7 @@ ok/not-ok flag, from
 | `sandstorm` | `info` | never; shown only under Sandstorm |
 
 Only the checks with `ok: false` become problems on the Summary page
-([models/lib/problemsOverview.js](../../../../models/lib/problemsOverview.js)),
+([models/lib/problemsOverview.js](https://github.com/wekan/wekan/blob/main/models/lib/problemsOverview.js)),
 so the LDAP and Sandstorm notes are seen only in the snap command's full
 checklist. WeKan cannot see whether `ROOT_URL` is the *right* address, only
 whether it is set.
@@ -89,21 +89,21 @@ while the user id has not landed yet. The gated-page text you normally see is
 the i18n key `error-notAuthorized`, not this raw reason.
 
 - `getLoginProblems` in
-  [server/lib/systemStatus.js](../../../../server/lib/systemStatus.js) builds
+  [server/lib/systemStatus.js](https://github.com/wekan/wekan/blob/main/server/lib/systemStatus.js) builds
   the snapshot: whether anything is in progress (text database migration, board
   repair, data recovery, attachment migration), `ROOT_URL`, `LDAP_ENABLE` and
   the Sandstorm variables, and passes it to `loginProblemChecks`.
 - The `systemStatusReport` method
-  ([server/methods/systemStatus.js](../../../../server/methods/systemStatus.js))
+  ([server/methods/systemStatus.js](https://github.com/wekan/wekan/blob/main/server/methods/systemStatus.js))
   feeds the Status part of
-  [client/components/settings/problemsSummary.jade](../../../../client/components/settings/problemsSummary.jade).
-- [snap-src/bin/wekan-problems.mjs](../../../../snap-src/bin/wekan-problems.mjs)
+  [client/components/settings/problemsSummary.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/problemsSummary.jade).
+- [snap-src/bin/wekan-problems.mjs](https://github.com/wekan/wekan/blob/main/snap-src/bin/wekan-problems.mjs)
   prints the same checklist as text, for admins with only server access.
 
 The `migration-in-progress` and `ROOT_URL` checks are decided by the pure,
 unit-tested `models/lib/loginProblems.js`, shared by the Admin Panel method and
 the snap command so both agree. Test:
-[tests/problemsStatus.test.cjs](../../../../tests/problemsStatus.test.cjs).
+[tests/problemsStatus.test.cjs](https://github.com/wekan/wekan/blob/main/tests/problemsStatus.test.cjs).
 
 ## Commits
 

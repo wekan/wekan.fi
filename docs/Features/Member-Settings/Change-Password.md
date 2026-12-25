@@ -48,8 +48,8 @@ Forgotten your current password? See
 
 ## How the numbers are calculated
 
-From [models/lib/passwordPolicy.js](../../../models/lib/passwordPolicy.js) and
-[config/accounts.js](../../../config/accounts.js):
+From [models/lib/passwordPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/passwordPolicy.js) and
+[config/accounts.js](https://github.com/wekan/wekan/blob/main/config/accounts.js):
 
 - **6 characters** - the form's own minimum (`minLength: 6` of the password
   fields) while the minimum is not enforced.
@@ -68,22 +68,22 @@ From [models/lib/passwordPolicy.js](../../../models/lib/passwordPolicy.js) and
 ## How it works in WeKan
 
 - **Popup:** `changePasswordPopup` in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade)
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade)
   renders `+atForm(state='changePwd')`.
-- **Policy:** [config/accounts.js](../../../config/accounts.js) reads the
+- **Policy:** [config/accounts.js](https://github.com/wekan/wekan/blob/main/config/accounts.js) reads the
   server's policy with the method `getPasswordPolicy` and sets the fields'
   minimum when it is enforced; the breached-password check runs before
   useraccounts sees the submit. The rules themselves are
   `passwordProblem()`, `isTooShort()` and `breachLookupDigest()` of
-  [models/lib/passwordPolicy.js](../../../models/lib/passwordPolicy.js).
+  [models/lib/passwordPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/passwordPolicy.js).
 - **After the change:** the server signs every session of the account out
   (`server/passwordChangeRequired.js`), and the `onSubmitHook` in
   `config/accounts.js` logs this browser out and goes to `atSignIn`.
-- **Tests:** [tests/passwordPolicy.test.cjs](../../../tests/passwordPolicy.test.cjs),
-  [tests/passwordChangeSessions.test.cjs](../../../tests/passwordChangeSessions.test.cjs),
-  [tests/passwordChangeRequired.test.cjs](../../../tests/passwordChangeRequired.test.cjs)
+- **Tests:** [tests/passwordPolicy.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passwordPolicy.test.cjs),
+  [tests/passwordChangeSessions.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passwordChangeSessions.test.cjs),
+  [tests/passwordChangeRequired.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passwordChangeRequired.test.cjs)
   and the browser test
-  [tests/playwright/specs/password-change-other-sessions.e2e.js](../../../tests/playwright/specs/password-change-other-sessions.e2e.js).
+  [tests/playwright/specs/password-change-other-sessions.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/password-change-other-sessions.e2e.js).
 
 ## Commits
 

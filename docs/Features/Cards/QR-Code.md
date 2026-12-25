@@ -42,7 +42,7 @@ board.
 
 ## How the numbers are calculated
 
-From [models/lib/qrCode.js](../../../models/lib/qrCode.js):
+From [models/lib/qrCode.js](https://github.com/wekan/wekan/blob/main/models/lib/qrCode.js):
 
 - **Version**: the smallest of versions 1-10 whose level-M byte capacity holds
   the address's UTF-8 bytes (`versionFor`). Capacity is the sum of the data
@@ -61,13 +61,13 @@ From [models/lib/qrCode.js](../../../models/lib/qrCode.js):
 ## How it works in WeKan
 
 - **Client**: `Template.cardQrCodePopup` in
-  [client/components/cards/cardDetails.js](../../../client/components/cards/cardDetails.js)
+  [client/components/cards/cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js)
   takes `card.absoluteUrl()`, calls `qrSvg`, and shows it as a
   `data:image/svg+xml` image. The SVG is the encoder's own markup, never the
   link's text.
-- **Encoder**: [models/lib/qrCode.js](../../../models/lib/qrCode.js), pure, with
+- **Encoder**: [models/lib/qrCode.js](https://github.com/wekan/wekan/blob/main/models/lib/qrCode.js), pure, with
   no dependency.
-- Tests: [tests/qrCode.test.cjs](../../../tests/qrCode.test.cjs) checks the
+- Tests: [tests/qrCode.test.cjs](https://github.com/wekan/wekan/blob/main/tests/qrCode.test.cjs) checks the
   encoder against qrcode-svg, the encoder Meteor's own accounts-2fa ships, and
   the popup's template.
 

@@ -79,11 +79,11 @@ addition to sharing with individual members, Organizations and Teams.
 ## How it works in WeKan
 
 Board members are the `members` array of the board
-([models/boards.js](../../../../models/boards.js)): each with `userId`,
+([models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)): each with `userId`,
 `isActive` and the role flags (`isAdmin`, `isNoComments`, `isCommentOnly`,
 `isWorker`, `isReadOnly` and the assigned-only flags), or a `customRoleId`.
 Every permission check asks the capability table in
-[models/lib/boardRoleCapabilities.js](../../../../models/lib/boardRoleCapabilities.js),
+[models/lib/boardRoleCapabilities.js](https://github.com/wekan/wekan/blob/main/models/lib/boardRoleCapabilities.js),
 described in [Board roles](Roles.md).
 
 ### Notify on assign

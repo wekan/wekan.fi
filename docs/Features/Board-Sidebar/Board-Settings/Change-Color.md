@@ -33,7 +33,7 @@ A board always has a colour, so this scope has no "Default theme" row.
 ## How the numbers are calculated
 
 The themes are in four categories
-([models/lib/themeCategories.js](../../../../models/lib/themeCategories.js)),
+([models/lib/themeCategories.js](https://github.com/wekan/wekan/blob/main/models/lib/themeCategories.js)),
 in this order: flat (9 themes), clear (6), dark (5) and special (5). A flat
 theme takes 1 custom colour and a clear theme 2 (`CUSTOM_COLOR_COUNT`); dark
 and special themes take none. Custom colours are stored only when there are
@@ -43,10 +43,10 @@ otherwise any earlier custom colours are removed.
 ## How it works in WeKan
 
 The entry opens `boardChangeColorPopup` in
-[client/components/sidebar/sidebar.jade](../../../../client/components/sidebar/sidebar.jade),
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade),
 which draws the shared colour picker, `themeColorPicker`, with
 `scope="board"`. A click calls `board.setColor()` in
-[models/boards.js](../../../../models/boards.js), which stores `color` and,
+[models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js), which stores `color` and,
 when they are valid for that category (`isValidCustomColors`),
 `customThemeColors` on the board.
 

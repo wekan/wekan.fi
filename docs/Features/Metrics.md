@@ -62,7 +62,7 @@ to Matomo as the user id.
 
 ## How the numbers are calculated
 
-All in [models/server/metrics.js](../../models/server/metrics.js), computed
+All in [models/server/metrics.js](https://github.com/wekan/wekan/blob/main/models/server/metrics.js), computed
 fresh on every request:
 
 | Metric | How it is computed |
@@ -80,13 +80,13 @@ fresh on every request:
 | `wekan_backup_overdue` | `1` when a scheduled backup has not succeeded within its period plus a two-hour grace: 1 day, 7 days or 31 days for daily, weekly and monthly schedules |
 
 The backup lines come from `backupMetricsLines()` and `backupHealth()` in
-[models/lib/backupRuns.js](../../models/lib/backupRuns.js); organization
+[models/lib/backupRuns.js](https://github.com/wekan/wekan/blob/main/models/lib/backupRuns.js); organization
 backups do not count. If reading the backup history fails, the endpoint writes
 `# backup metrics unavailable` and still returns the other metrics.
 
 ## How it works in WeKan
 
-- [models/server/metrics.js](../../models/server/metrics.js) registers
+- [models/server/metrics.js](https://github.com/wekan/wekan/blob/main/models/server/metrics.js) registers
   `WebApp.handlers.use('/metrics', ...)` at startup.
 - Access: `acceptedIpAddress()` compares the client address with the
   comma-separated `METRICS_ACCEPTED_IP_ADDRESS`; `accessToken()` reads a Bearer
@@ -101,22 +101,22 @@ backups do not count. If reading the backup history fails, the endpoint writes
   while the real connection is not from one, trips the
   `spoof.forwarded-header` canary (`server/lib/canary`), which shows in
   Admin Panel → Problems. An ordinary proxy header is not logged.
-- Matomo: [client/lib/utils.js](../../client/lib/utils.js) `manageMatomo()`,
-  called by the routes in [config/router.js](../../config/router.js),
+- Matomo: [client/lib/utils.js](https://github.com/wekan/wekan/blob/main/client/lib/utils.js) `manageMatomo()`,
+  called by the routes in [config/router.js](https://github.com/wekan/wekan/blob/main/config/router.js),
   subscribes to `matomoConfig`
-  ([server/publications/customUI.js](../../server/publications/customUI.js)),
+  ([server/publications/customUI.js](https://github.com/wekan/wekan/blob/main/server/publications/customUI.js)),
   and when the settings document has `matomoURL` and `matomoSiteId`,
   `setMatomo()` loads `<address>piwik.js` and pushes `trackPageView`. The
   environment variables are read by `getMatomoConf()` in
-  [server/models/settings.js](../../server/models/settings.js); in the current
+  [server/models/settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js); in the current
   code that function has no caller and nothing writes `matomoURL` into the
   settings document, so Matomo tracking may not start from the environment
   variables alone.
-- Tests: [tests/metricsAccessToken.test.cjs](../../tests/metricsAccessToken.test.cjs),
-  [tests/securityMeifukun.test.cjs](../../tests/securityMeifukun.test.cjs),
-  [tests/restartIsNotACrash.test.cjs](../../tests/restartIsNotACrash.test.cjs)
+- Tests: [tests/metricsAccessToken.test.cjs](https://github.com/wekan/wekan/blob/main/tests/metricsAccessToken.test.cjs),
+  [tests/securityMeifukun.test.cjs](https://github.com/wekan/wekan/blob/main/tests/securityMeifukun.test.cjs),
+  [tests/restartIsNotACrash.test.cjs](https://github.com/wekan/wekan/blob/main/tests/restartIsNotACrash.test.cjs)
   and the Matomo case in
-  [client/lib/tests/Utils.tests.js](../../client/lib/tests/Utils.tests.js).
+  [client/lib/tests/Utils.tests.js](https://github.com/wekan/wekan/blob/main/client/lib/tests/Utils.tests.js).
 
 ## Commits
 

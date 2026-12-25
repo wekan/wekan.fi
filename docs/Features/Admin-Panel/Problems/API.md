@@ -76,7 +76,7 @@ The table:
 - **Calls** is the number of finished requests (counted on the response's
   `finish` event) for one account and one route pattern, summed over every flush
   into the row (`count` in the `eventlog` row,
-  [models/lib/apiUsage.js](../../../../models/lib/apiUsage.js)).
+  [models/lib/apiUsage.js](https://github.com/wekan/wekan/blob/main/models/lib/apiUsage.js)).
 - **First called** / **Last called** are the earliest and the latest request
   time folded into the row (`firstAt` and `at`), shown as
   `YYYY-MM-DD HH:MM:SS`.
@@ -84,13 +84,13 @@ The table:
   same row arrives, its address replaces the stored one.
 - **Sort**: by Calls, busiest first, with Last called as the tie-break
   (`{ count: -1, at: -1 }` in `eventLogPage`,
-  [models/eventLog.js](../../../../models/eventLog.js)) - a usage report's
+  [models/eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js)) - a usage report's
   question is *what is used most*, where a problem report's is *what happened
   last*.
 - **Flush interval**: counts are written every 10 seconds
   (`WEKAN_API_USAGE_FLUSH_MS`, default `10000`), or at once when 200 distinct
   (account, endpoint) rows are waiting (`FLUSH_AT_ROWS`,
-  [server/lib/apiUsageLog.js](../../../../server/lib/apiUsageLog.js)). Up to
+  [server/lib/apiUsageLog.js](https://github.com/wekan/wekan/blob/main/server/lib/apiUsageLog.js)). Up to
   that many seconds of counts are lost if the process stops between flushes.
 - **Cap**: at most 500 distinct (account, endpoint) pairs are held between
   flushes (`MAX_TRACKED`). Past the cap the rest are counted in an overflow
@@ -131,15 +131,15 @@ on this page: this report decides nothing, and nothing is protected by it.
 
 | | |
 | --- | --- |
-| [models/lib/apiUsage.js](../../../../models/lib/apiUsage.js) | the naming and the accumulator — no Meteor, so it is tested as arithmetic |
-| [server/lib/apiUsageLog.js](../../../../server/lib/apiUsageLog.js) | the middleware and the flush |
-| [server/apiMiddleware.js](../../../../server/apiMiddleware.js) | where it is installed, in front of every route, and the `WITH_API` gate |
-| [server/lib/eventLogFold.js](../../../../server/lib/eventLogFold.js) | the shared fold that writes the `api` stream of the `eventlog` collection |
-| [models/lib/eventLogSummary.js](../../../../models/lib/eventLogSummary.js) | the `api` / `apiUserId` identity fields |
-| [models/eventLog.js](../../../../models/eventLog.js) | the admin-only `eventLogPage` / `eventLogCount` methods, the search and the sort |
-| [client/components/settings/adminProblems.js](../../../../client/components/settings/adminProblems.js) | `API_COLUMNS`, the menu entry `report-api` |
-| [models/lib/addressReportColumns.js](../../../../models/lib/addressReportColumns.js) | the four address and location columns |
-| [tests/apiUsageReport.test.cjs](../../../../tests/apiUsageReport.test.cjs) | the guards |
+| [models/lib/apiUsage.js](https://github.com/wekan/wekan/blob/main/models/lib/apiUsage.js) | the naming and the accumulator — no Meteor, so it is tested as arithmetic |
+| [server/lib/apiUsageLog.js](https://github.com/wekan/wekan/blob/main/server/lib/apiUsageLog.js) | the middleware and the flush |
+| [server/apiMiddleware.js](https://github.com/wekan/wekan/blob/main/server/apiMiddleware.js) | where it is installed, in front of every route, and the `WITH_API` gate |
+| [server/lib/eventLogFold.js](https://github.com/wekan/wekan/blob/main/server/lib/eventLogFold.js) | the shared fold that writes the `api` stream of the `eventlog` collection |
+| [models/lib/eventLogSummary.js](https://github.com/wekan/wekan/blob/main/models/lib/eventLogSummary.js) | the `api` / `apiUserId` identity fields |
+| [models/eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js) | the admin-only `eventLogPage` / `eventLogCount` methods, the search and the sort |
+| [client/components/settings/adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js) | `API_COLUMNS`, the menu entry `report-api` |
+| [models/lib/addressReportColumns.js](https://github.com/wekan/wekan/blob/main/models/lib/addressReportColumns.js) | the four address and location columns |
+| [tests/apiUsageReport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/apiUsageReport.test.cjs) | the guards |
 
 Counting hooks the middleware chain rather than the routes, so **a route cannot
 be added without being counted** — there is nothing per route to forget. The

@@ -42,13 +42,13 @@ cards deleted with it come back.
 - **Which change is undone.** The newest of your rows on this board that is not
   a checkpoint and not undone; redo takes the row with the newest `undoneAt`
   (`pickUndo` / `pickRedo` in
-  [models/lib/undoRedoSelection.js](../../../models/lib/undoRedoSelection.js)).
+  [models/lib/undoRedoSelection.js](https://github.com/wekan/wekan/blob/main/models/lib/undoRedoSelection.js)).
   The server looks at your latest 50 such rows.
 - **Retention of the old position history.** `userPositionHistory` keeps the
   newest 1000 non-checkpoint rows per user and board; the cleanup runs daily at
   4:15 am when the CPU is quiet (it waits up to 55 minutes for that), unless
   `Meteor.settings.public.enableHistoryCleanup` is `false`
-  ([server/models/userPositionHistory.js](../../../server/models/userPositionHistory.js)).
+  ([server/models/userPositionHistory.js](https://github.com/wekan/wekan/blob/main/server/models/userPositionHistory.js)).
 - The confirmation has no threshold: it is asked for every list move to a
   different swimlane when `Utils.isMiniScreen()` or
   `Utils.isTouchScreenOrShowDesktopDragHandles()` is true.

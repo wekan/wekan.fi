@@ -41,15 +41,15 @@ the raw `createdAt` value.
 ## How it works in WeKan
 
 - The popup is `listMorePopup` in
-  [client/components/lists/listHeader.jade](../../../client/components/lists/listHeader.jade),
+  [client/components/lists/listHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.jade),
   opened by `'click .js-more'` in
-  [client/components/lists/listHeader.js](../../../client/components/lists/listHeader.js).
+  [client/components/lists/listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js).
 - The address comes from `list.absoluteUrl()`, built by
-  [models/lib/boardItemUrl.js](../../../models/lib/boardItemUrl.js). Before
+  [models/lib/boardItemUrl.js](https://github.com/wekan/wekan/blob/main/models/lib/boardItemUrl.js). Before
   #6459 the box used a helper that did not exist (always empty), and then a
   card's address (nothing for an empty list).
-- Tests: [tests/boardItemLinks.test.cjs](../../../tests/boardItemLinks.test.cjs),
-  [tests/listSwimlaneLinkRootUrlIssue1089.test.cjs](../../../tests/listSwimlaneLinkRootUrlIssue1089.test.cjs).
+- Tests: [tests/boardItemLinks.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardItemLinks.test.cjs),
+  [tests/listSwimlaneLinkRootUrlIssue1089.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listSwimlaneLinkRootUrlIssue1089.test.cjs).
 
 ## Commits
 

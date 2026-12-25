@@ -39,8 +39,8 @@ member for themselves in Member Settings, each with a third choice,
 
 ## How the numbers are calculated
 
-From [models/lib/notificationSettings.js](../../../../models/lib/notificationSettings.js)
-and [models/lib/notificationDelivery.js](../../../../models/lib/notificationDelivery.js):
+From [models/lib/notificationSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/notificationSettings.js)
+and [models/lib/notificationDelivery.js](https://github.com/wekan/wekan/blob/main/models/lib/notificationDelivery.js):
 
 - **Which level wins**: the member's own setting, if it is Yes or No; else the
   board's, if it is Yes or No; else this Admin Panel default; and when nothing
@@ -50,7 +50,7 @@ and [models/lib/notificationDelivery.js](../../../../models/lib/notificationDeli
     notifications combined into one e-mail, sent at once - "at once" meaning
     after `EMAIL_NOTIFICATION_TIMEOUT` milliseconds, 30000 (30 seconds) when
     unset or not a positive number
-    ([server/notifications/emailQueue.js](../../../../server/notifications/emailQueue.js));
+    ([server/notifications/emailQueue.js](https://github.com/wekan/wekan/blob/main/server/notifications/emailQueue.js));
   - tray: the classic layout, every entry on its own, at once;
   - webhooks: the text and the standard fields, every notification its own
     POST, at once.
@@ -60,25 +60,25 @@ and [models/lib/notificationDelivery.js](../../../../models/lib/notificationDeli
 ## How it works in WeKan
 
 - The same popup renders at all three levels (`notificationSettingsPopup`,
-  [client/components/settings/notificationSettingsPopup.jade](../../../../client/components/settings/notificationSettingsPopup.jade));
+  [client/components/settings/notificationSettingsPopup.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/notificationSettingsPopup.jade));
   this is the `scope="admin"` case, which is why it offers only Yes/No rather
   than a third "use the default" choice - there is no level above it to fall
   back to.
 - The Yes/No is saved by `setAdminNotifyDefault` in
-  [server/models/settings.js](../../../../server/models/settings.js), which is
+  [server/models/settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js), which is
   site-admin only and accepts only the services `tray` and `email`. It writes
   `notifyDefaultTray` or `notifyDefaultEmail` of the `settings` document. The
   board override is `board.notifyOverride`, the member's
   `profile.notifyOverride`.
 - The delivery forms are `notificationDeliverySettings`
-  ([notificationDeliverySettings.jade](../../../../client/components/settings/notificationDeliverySettings.jade)),
+  ([notificationDeliverySettings.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/notificationDeliverySettings.jade)),
   saved through `setNotificationDelivery`, which checks the caller's role and
   the value.
 - The change of the admin default is recorded in the [Audit log](Audit-Log.md).
-- Pinned by [tests/notificationSettingsResolution.test.cjs](../../../../tests/notificationSettingsResolution.test.cjs),
-  [tests/notificationSettingsScope.test.cjs](../../../../tests/notificationSettingsScope.test.cjs),
-  [tests/notificationDelivery.test.cjs](../../../../tests/notificationDelivery.test.cjs)
-  and [server/lib/tests/notificationDelivery.tests.js](../../../../server/lib/tests/notificationDelivery.tests.js).
+- Pinned by [tests/notificationSettingsResolution.test.cjs](https://github.com/wekan/wekan/blob/main/tests/notificationSettingsResolution.test.cjs),
+  [tests/notificationSettingsScope.test.cjs](https://github.com/wekan/wekan/blob/main/tests/notificationSettingsScope.test.cjs),
+  [tests/notificationDelivery.test.cjs](https://github.com/wekan/wekan/blob/main/tests/notificationDelivery.test.cjs)
+  and [server/lib/tests/notificationDelivery.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/notificationDelivery.tests.js).
 
 ## Commits
 

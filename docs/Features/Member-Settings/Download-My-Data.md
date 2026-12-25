@@ -62,13 +62,13 @@ Every such download is recorded in Admin Panel / People / Audit log as
 
 ## How it works in WeKan
 
-- [models/lib/personalDataExport.js](../../../models/lib/personalDataExport.js)
+- [models/lib/personalDataExport.js](https://github.com/wekan/wekan/blob/main/models/lib/personalDataExport.js)
   plans the export from the inventory and removes secrets (pure).
-- [server/lib/personalDataExport.js](../../../server/lib/personalDataExport.js)
+- [server/lib/personalDataExport.js](https://github.com/wekan/wekan/blob/main/server/lib/personalDataExport.js)
   runs the plan against the database.
-- [server/routes/personalDataExport.js](../../../server/routes/personalDataExport.js)
+- [server/routes/personalDataExport.js](https://github.com/wekan/wekan/blob/main/server/routes/personalDataExport.js)
   serves `GET /api/user/export`; who may download whose is
-  [models/lib/personalDataExportAccess.js](../../../models/lib/personalDataExportAccess.js).
-- Tested by [tests/personalDataExport.test.cjs](../../../tests/personalDataExport.test.cjs).
+  [models/lib/personalDataExportAccess.js](https://github.com/wekan/wekan/blob/main/models/lib/personalDataExportAccess.js).
+- Tested by [tests/personalDataExport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/personalDataExport.test.cjs).
 
 ## Commits

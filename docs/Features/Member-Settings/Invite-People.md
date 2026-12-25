@@ -57,12 +57,12 @@ Administrators can also invite from the box in Admin Panel / People / Login.
 
 - **The invitation code** is 16 random bytes from Node's `crypto.randomBytes`,
   written as base64url: 22 characters (`generateInvitationCode()` in
-  [server/models/settings.js](../../../server/models/settings.js)). The
+  [server/models/settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js)). The
   sign-up form's Invitation Code field needs at least 6 characters
   (`config/accounts.js`).
 - **Valid addresses:** the browser splits the text at newlines and commas,
   trims each part and keeps those that match an e-mail pattern
-  ([client/components/users/userHeader.js](../../../client/components/users/userHeader.js));
+  ([client/components/users/userHeader.js](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.js));
   the server checks each again with `SimpleSchema.RegEx.Email`.
 - **Domain match:** a plain `endsWith()` of each of your addresses against the
   configured domain.
@@ -70,23 +70,23 @@ Administrators can also invite from the box in Admin Panel / People / Login.
 ## How it works in WeKan
 
 - **Popup:** `invitePeoplePopup` in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade);
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade);
   the menu entry is shown by the helper `isSameDomainNameSettingValue`
   (registration disabled, `mailDomainName` set, one of your addresses ending
   with it).
 - **Method:** `sendInvitation` in
-  [server/models/settings.js](../../../server/models/settings.js) validates
+  [server/models/settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js) validates
   the whole grant before it changes a code or sends any mail, then for each
   address inserts or refreshes an `InvitationCodes` document
   (`{ code, email, valid: true, boardsToBeInvited }`) and sends the e-mail.
 - **Board rule:** `canInviteToBoard()` in
-  [models/lib/invitationBoardPermission.js](../../../models/lib/invitationBoardPermission.js).
-- **Tests:** [tests/adminInvitePeopleFeedback.test.cjs](../../../tests/adminInvitePeopleFeedback.test.cjs),
-  [tests/inviteNewUserByEmail.test.cjs](../../../tests/inviteNewUserByEmail.test.cjs),
-  [tests/inviteEmailLanguage.test.cjs](../../../tests/inviteEmailLanguage.test.cjs),
-  [tests/invitationProfileGuard.test.cjs](../../../tests/invitationProfileGuard.test.cjs)
+  [models/lib/invitationBoardPermission.js](https://github.com/wekan/wekan/blob/main/models/lib/invitationBoardPermission.js).
+- **Tests:** [tests/adminInvitePeopleFeedback.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminInvitePeopleFeedback.test.cjs),
+  [tests/inviteNewUserByEmail.test.cjs](https://github.com/wekan/wekan/blob/main/tests/inviteNewUserByEmail.test.cjs),
+  [tests/inviteEmailLanguage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/inviteEmailLanguage.test.cjs),
+  [tests/invitationProfileGuard.test.cjs](https://github.com/wekan/wekan/blob/main/tests/invitationProfileGuard.test.cjs)
   and the browser test
-  [tests/playwright/specs/72-invitation-profile.e2e.js](../../../tests/playwright/specs/72-invitation-profile.e2e.js).
+  [tests/playwright/specs/72-invitation-profile.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/72-invitation-profile.e2e.js).
 
 ## Commits
 

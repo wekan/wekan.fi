@@ -117,17 +117,17 @@ If something goes wrong, the sign-in page says "Windows sign-in failed". Set
 
 Files:
 
-- [models/lib/windowsSso.js](../../../models/lib/windowsSso.js) - pure: the
+- [models/lib/windowsSso.js](https://github.com/wekan/wekan/blob/main/models/lib/windowsSso.js) - pure: the
   allowed domains, machine accounts, which member a Windows account is
   (`resolveMember`), where node-expose-sspi is looked for.
-- [server/windowsSso.js](../../../server/windowsSso.js) - the `/sso/windows`
+- [server/windowsSso.js](https://github.com/wekan/wekan/blob/main/server/windowsSso.js) - the `/sso/windows`
   route, the `windowsSsoTokens` collection and the `windowsSso` login handler.
 - The sign-in page signs in with the token in
-  [client/components/main/layouts.js](../../../client/components/main/layouts.js).
+  [client/components/main/layouts.js](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.js).
 - The settings are `windowsSso` in
-  [models/lib/authConfigCatalog.js](../../../models/lib/authConfigCatalog.js),
+  [models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js),
   listed for `start-wekan.bat` only.
-- Test: [tests/windowsSso.test.cjs](../../../tests/windowsSso.test.cjs).
+- Test: [tests/windowsSso.test.cjs](https://github.com/wekan/wekan/blob/main/tests/windowsSso.test.cjs).
 
 ## Commits
 

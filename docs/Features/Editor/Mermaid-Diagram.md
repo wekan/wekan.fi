@@ -28,7 +28,7 @@ There are no numbers; the feature is removed.
 ## How it works in WeKan
 
 The plugin import and `Markdown.use(markdownItMermaid, ...)` are commented out
-in [packages/markdown/src/template-integration.js](../../../packages/markdown/src/template-integration.js),
+in [packages/markdown/src/template-integration.js](https://github.com/wekan/wekan/blob/main/packages/markdown/src/template-integration.js),
 so nothing renders Mermaid.
 
 ### DOES NOT WORK ANYMORE

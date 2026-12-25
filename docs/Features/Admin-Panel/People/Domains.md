@@ -31,8 +31,8 @@ and is the quickest way to spot an unexpected domain.
 ## How the numbers are calculated
 
 From `getDomainsWithUserCountsPage` in
-[server/models/users.js](../../../../server/models/users.js) and
-[models/lib/domainTablePage.js](../../../../models/lib/domainTablePage.js):
+[server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js) and
+[models/lib/domainTablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/domainTablePage.js):
 
 - **A user's domain**: the text after the LAST `@` of the user's FIRST e-mail
   address, trimmed and lower-cased. A user without an address, or without an
@@ -52,17 +52,17 @@ From `getDomainsWithUserCountsPage` in
 ## How it works in WeKan
 
 - The pane is the `domainGeneral` template in
-  [peopleBody.jade](../../../../client/components/settings/peopleBody.jade),
+  [peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade),
   drawn by the shared table page; its data comes from the
   `getDomainsWithUserCountsPage` method, called from
-  [peopleBody.js](../../../../client/components/settings/peopleBody.js).
+  [peopleBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.js).
 - The method is for site administrators only (`isAdmin`); anybody else gets
   `not-authorized`. It reads the `emails` of every user, groups them by
   domain and hands the rows to `paginateDomains`, a pure function that
   filters, sorts and returns one page plus the total.
 - Nothing is stored: the table is computed on every request.
-- Pinned by [tests/domainTablePage.test.cjs](../../../../tests/domainTablePage.test.cjs)
-  and [tests/tablePage.test.cjs](../../../../tests/tablePage.test.cjs), which
+- Pinned by [tests/domainTablePage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/domainTablePage.test.cjs)
+  and [tests/tablePage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tablePage.test.cjs), which
   keeps the 10 rows per page the same as the shared table page.
 
 ## Commits

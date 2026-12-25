@@ -125,15 +125,15 @@ See [Problems / Migrations](../Problems/Migrations.md).
 - **Limits** - each size limit is stored in bytes; the unit beside it (GB, MB or
   bytes) only converts what is shown: 1 MB = 1024 × 1024 bytes and
   1 GB = 1024 × 1024 × 1024 bytes
-  ([client/components/settings/attachments.js](../../../../client/components/settings/attachments.js)).
+  ([client/components/settings/attachments.js](https://github.com/wekan/wekan/blob/main/client/components/settings/attachments.js)).
   0 means no limit of its own. A new settings document takes its starting
   values from `ATTACHMENTS_UPLOAD_MAX_SIZE`, `ATTACHMENT_API_MAX_UPLOAD_BYTES`
   and `ATTACHMENT_API_MAX_DOWNLOAD_BYTES`, else 0
-  ([server/models/attachmentStorageSettings.js](../../../../server/models/attachmentStorageSettings.js)).
+  ([server/models/attachmentStorageSettings.js](https://github.com/wekan/wekan/blob/main/server/models/attachmentStorageSettings.js)).
 - **Retention** - from
-  [models/lib/attachmentRetention.js](../../../../models/lib/attachmentRetention.js)
+  [models/lib/attachmentRetention.js](https://github.com/wekan/wekan/blob/main/models/lib/attachmentRetention.js)
   and the form's fields in
-  [models/lib/authConfigCatalog.js](../../../../models/lib/authConfigCatalog.js):
+  [models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js):
   - *Delete after* (`ATTACHMENTS_RETENTION_DAYS`) and *Purge deleted after*
     (`ATTACHMENTS_PURGE_DELETED_AFTER_DAYS`) are whole days from 1 to 36500;
     anything else is 0, which is off. An attachment is expired when it was
@@ -156,38 +156,38 @@ See [Problems / Migrations](../Problems/Migrations.md).
 
 ## How it works in WeKan
 
-- **Client:** [client/components/settings/attachments.jade](../../../../client/components/settings/attachments.jade)
-  and [attachments.js](../../../../client/components/settings/attachments.js):
+- **Client:** [client/components/settings/attachments.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/attachments.jade)
+  and [attachments.js](https://github.com/wekan/wekan/blob/main/client/components/settings/attachments.js):
   `attachmentsMenu()` builds the left menu, drops the Sandstorm-hidden panes
-  ([models/lib/sandstormSlim.js](../../../../models/lib/sandstormSlim.js)) and,
+  ([models/lib/sandstormSlim.js](https://github.com/wekan/wekan/blob/main/models/lib/sandstormSlim.js)) and,
   for an Organization admin, keeps only Backup
   (`tenantAdminAttachmentsMenu` in
-  [models/lib/tenantAdmin.js](../../../../models/lib/tenantAdmin.js)).
+  [models/lib/tenantAdmin.js](https://github.com/wekan/wekan/blob/main/models/lib/tenantAdmin.js)).
 - **Settings document:** `AttachmentStorageSettings`
-  ([models/attachmentStorageSettings.js](../../../../models/attachmentStorageSettings.js),
-  [server/models/attachmentStorageSettings.js](../../../../server/models/attachmentStorageSettings.js)) -
+  ([models/attachmentStorageSettings.js](https://github.com/wekan/wekan/blob/main/models/attachmentStorageSettings.js),
+  [server/models/attachmentStorageSettings.js](https://github.com/wekan/wekan/blob/main/server/models/attachmentStorageSettings.js)) -
   default storage, `limitSettings`, the backends' read/write switches and
   their settings; secrets are kept when the field is left blank.
-- **Backends:** [models/lib/fileStoreStrategy.js](../../../../models/lib/fileStoreStrategy.js)
-  (filesystem and GridFS), [models/lib/cloudStorage.js](../../../../models/lib/cloudStorage.js)
-  (S3, Azure, GCS) and [server/lib/webdavAdapter.js](../../../../server/lib/webdavAdapter.js).
-- **Move attachment:** [server/attachmentBulkMove.js](../../../../server/attachmentBulkMove.js).
-- **Retention:** the nightly job [server/attachmentRetention.js](../../../../server/attachmentRetention.js).
-- **Backup:** [server/methods/backup.js](../../../../server/methods/backup.js);
-  continuous backup: [server/continuousBackup.js](../../../../server/continuousBackup.js).
-- **Database migration:** [server/methods/migrateTextDatabase.js](../../../../server/methods/migrateTextDatabase.js).
-- **URLs:** the slugs are in [models/lib/adminUrls.js](../../../../models/lib/adminUrls.js),
-  and [tests/adminPanelDocsMatchMenu.test.cjs](../../../../tests/adminPanelDocsMatchMenu.test.cjs)
+- **Backends:** [models/lib/fileStoreStrategy.js](https://github.com/wekan/wekan/blob/main/models/lib/fileStoreStrategy.js)
+  (filesystem and GridFS), [models/lib/cloudStorage.js](https://github.com/wekan/wekan/blob/main/models/lib/cloudStorage.js)
+  (S3, Azure, GCS) and [server/lib/webdavAdapter.js](https://github.com/wekan/wekan/blob/main/server/lib/webdavAdapter.js).
+- **Move attachment:** [server/attachmentBulkMove.js](https://github.com/wekan/wekan/blob/main/server/attachmentBulkMove.js).
+- **Retention:** the nightly job [server/attachmentRetention.js](https://github.com/wekan/wekan/blob/main/server/attachmentRetention.js).
+- **Backup:** [server/methods/backup.js](https://github.com/wekan/wekan/blob/main/server/methods/backup.js);
+  continuous backup: [server/continuousBackup.js](https://github.com/wekan/wekan/blob/main/server/continuousBackup.js).
+- **Database migration:** [server/methods/migrateTextDatabase.js](https://github.com/wekan/wekan/blob/main/server/methods/migrateTextDatabase.js).
+- **URLs:** the slugs are in [models/lib/adminUrls.js](https://github.com/wekan/wekan/blob/main/models/lib/adminUrls.js),
+  and [tests/adminPanelDocsMatchMenu.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminPanelDocsMatchMenu.test.cjs)
   checks the table at the end of this page against it.
-- **Tests:** [tests/attachmentRetention.test.cjs](../../../../tests/attachmentRetention.test.cjs),
-  [tests/webdavStorage.test.cjs](../../../../tests/webdavStorage.test.cjs),
-  [tests/attachmentStoragePath.test.cjs](../../../../tests/attachmentStoragePath.test.cjs),
-  [tests/tenantBackup.test.cjs](../../../../tests/tenantBackup.test.cjs),
-  [tests/continuousBackup.test.cjs](../../../../tests/continuousBackup.test.cjs)
+- **Tests:** [tests/attachmentRetention.test.cjs](https://github.com/wekan/wekan/blob/main/tests/attachmentRetention.test.cjs),
+  [tests/webdavStorage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/webdavStorage.test.cjs),
+  [tests/attachmentStoragePath.test.cjs](https://github.com/wekan/wekan/blob/main/tests/attachmentStoragePath.test.cjs),
+  [tests/tenantBackup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tenantBackup.test.cjs),
+  [tests/continuousBackup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/continuousBackup.test.cjs)
   and the browser specs
-  [admin-attachment-retention.e2e.js](../../../../tests/playwright/specs/admin-attachment-retention.e2e.js),
-  [admin-continuous-backup.e2e.js](../../../../tests/playwright/specs/admin-continuous-backup.e2e.js)
-  and [admin-full-backup.e2e.js](../../../../tests/playwright/specs/admin-full-backup.e2e.js).
+  [admin-attachment-retention.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/admin-attachment-retention.e2e.js),
+  [admin-continuous-backup.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/admin-continuous-backup.e2e.js)
+  and [admin-full-backup.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/admin-full-backup.e2e.js).
 
 ## Sandstorm — removed from the menu
 

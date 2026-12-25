@@ -3,7 +3,7 @@
 ## What it is
 
 Two helpers in the board menu, offline and with no AI
-([models/lib/scrumMeetings.js](../../../../models/lib/scrumMeetings.js)): a
+([models/lib/scrumMeetings.js](https://github.com/wekan/wekan/blob/main/models/lib/scrumMeetings.js)): a
 **Daily standup** timer that gives each member of the board the same timebox,
 and **Retrospective board**, which makes a new board with the lists of a
 Start / Stop / Continue retrospective. Every member of the board sees them,
@@ -54,7 +54,7 @@ usual way.
 
 ## How the numbers are calculated
 
-From [models/lib/scrumMeetings.js](../../../../models/lib/scrumMeetings.js):
+From [models/lib/scrumMeetings.js](https://github.com/wekan/wekan/blob/main/models/lib/scrumMeetings.js):
 
 - **Minutes per person**: 2 by default, from 1 to 15; a value outside is
   rounded to a whole number and moved into that range, and a value that is not
@@ -71,17 +71,17 @@ From [models/lib/scrumMeetings.js](../../../../models/lib/scrumMeetings.js):
 ## How it works in WeKan
 
 The menu entries are in `boardMenuPopup` in
-[client/components/sidebar/sidebar.jade](../../../../client/components/sidebar/sidebar.jade),
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade),
 shown by `showsStandupTimer` and `showsRetrospectiveBoard`, which follow the
 board's Scrum settings and the Admin Panel features. The timer popup is
-[client/components/sidebar/scrumMeetings.jade](../../../../client/components/sidebar/scrumMeetings.jade);
-[client/components/sidebar/scrumMeetings.js](../../../../client/components/sidebar/scrumMeetings.js)
+[client/components/sidebar/scrumMeetings.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/scrumMeetings.jade);
+[client/components/sidebar/scrumMeetings.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/scrumMeetings.js)
 runs it in the browser and makes the retrospective board with the
 `createBoardWithInitialSwimlanes` method (the same "who may create boards"
 check as Add Board), then adds its four lists.
 
-Tests: [tests/scrumMeetings.test.cjs](../../../../tests/scrumMeetings.test.cjs),
-[tests/playwright/specs/scrum-meetings.e2e.js](../../../../tests/playwright/specs/scrum-meetings.e2e.js).
+Tests: [tests/scrumMeetings.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumMeetings.test.cjs),
+[tests/playwright/specs/scrum-meetings.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum-meetings.e2e.js).
 
 ## Commits
 

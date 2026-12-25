@@ -94,7 +94,7 @@ form (`createBoardForm`), where it sets the new board's visibility.
 Visibility has no numbers of its own. It has three values (`private`,
 `instance`, `public`) and two administrator switches that limit them. Whether a
 board can be read without being a member is `readableWithoutMembership()` in
-[models/lib/boardPermission.js](../../../models/lib/boardPermission.js): a
+[models/lib/boardPermission.js](https://github.com/wekan/wekan/blob/main/models/lib/boardPermission.js): a
 `public` board always, an `instance` board only for a signed-in user, a
 `private` board never.
 
@@ -102,27 +102,27 @@ board can be read without being a member is `readableWithoutMembership()` in
 
 - **Templates**: `boardHeaderButtons`, `boardVisibilityList` and
   `boardChangeVisibilityPopup` in
-  [client/components/boards/boardHeader.jade](../../../client/components/boards/boardHeader.jade);
+  [client/components/boards/boardHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardHeader.jade);
   helpers and handlers (`notAllowPrivateVisibilityOnly`, `privateDesc`,
   `publicDesc`, `instanceEditingOffered`, `notDisplayThisBoard`) in
-  [client/components/boards/boardHeader.js](../../../client/components/boards/boardHeader.js).
+  [client/components/boards/boardHeader.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardHeader.js).
   The administrator's texts are chosen by
-  [imports/i18n/lib/visibilityDesc.js](../../../imports/i18n/lib/visibilityDesc.js).
+  [imports/i18n/lib/visibilityDesc.js](https://github.com/wekan/wekan/blob/main/imports/i18n/lib/visibilityDesc.js).
 - **Data**: the board's `permission` field and `allowsInstanceEditing`
-  ([models/boards.js](../../../models/boards.js), `setVisibility()`); the
+  ([models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js), `setVisibility()`); the
   administrator switches are documents of `TableVisibilityModeSettings`,
   subscribed as `tableVisibilityModeSettings`.
 - **Permissions**: the update is allowed only for a board admin by `Boards.allow`
-  in [server/permissions/boards.js](../../../server/permissions/boards.js). The
+  in [server/permissions/boards.js](https://github.com/wekan/wekan/blob/main/server/permissions/boards.js). The
   same visibility rule is used by the publications and by the
   [Watch](Watch.md) method, through
-  [models/lib/boardVisibilitySelectors.js](../../../models/lib/boardVisibilitySelectors.js).
-- **Tests**: [tests/boardVisibility.test.cjs](../../../tests/boardVisibility.test.cjs),
-  [tests/visibilityDesc.test.cjs](../../../tests/visibilityDesc.test.cjs),
-  [tests/instanceEditing.test.cjs](../../../tests/instanceEditing.test.cjs),
-  [tests/boardsVisibilitySettings.test.cjs](../../../tests/boardsVisibilitySettings.test.cjs)
+  [models/lib/boardVisibilitySelectors.js](https://github.com/wekan/wekan/blob/main/models/lib/boardVisibilitySelectors.js).
+- **Tests**: [tests/boardVisibility.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardVisibility.test.cjs),
+  [tests/visibilityDesc.test.cjs](https://github.com/wekan/wekan/blob/main/tests/visibilityDesc.test.cjs),
+  [tests/instanceEditing.test.cjs](https://github.com/wekan/wekan/blob/main/tests/instanceEditing.test.cjs),
+  [tests/boardsVisibilitySettings.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardsVisibilitySettings.test.cjs)
   and the browser spec
-  [tests/playwright/specs/instance-board-visibility.e2e.js](../../../tests/playwright/specs/instance-board-visibility.e2e.js).
+  [tests/playwright/specs/instance-board-visibility.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/instance-board-visibility.e2e.js).
 
 ## Related
 

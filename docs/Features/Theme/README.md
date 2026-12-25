@@ -39,7 +39,7 @@ design.
 
 ## How the numbers are calculated
 
-From [models/lib/themeCategories.js](../../../models/lib/themeCategories.js):
+From [models/lib/themeCategories.js](https://github.com/wekan/wekan/blob/main/models/lib/themeCategories.js):
 
 - 25 themes: 9 flat, 6 clear, 5 dark, 5 special; the union must equal
   `ALLOWED_BOARD_COLORS` in `config/const.js`.

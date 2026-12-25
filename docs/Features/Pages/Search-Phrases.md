@@ -62,10 +62,10 @@ operators keep working.
 ## How the numbers are calculated
 
 The numbers are the fixed values in the phrase table of
-[models/lib/searchPhrases.js](../../../models/lib/searchPhrases.js): **due
+[models/lib/searchPhrases.js](https://github.com/wekan/wekan/blob/main/models/lib/searchPhrases.js): **due
 this week** is `due:7`, **changed this week** is `modified:7` and **created
 today** is `created:1`. The search turns them into dates in
-[config/query-classes.js](../../../config/query-classes.js):
+[config/query-classes.js](https://github.com/wekan/wekan/blob/main/config/query-classes.js):
 
 - `due:N` finds cards whose due date is before the date of today + 1 +
   (N + 1) days, so `due:7` also includes overdue cards;
@@ -81,17 +81,17 @@ operator that two phrases produce is written once.
 
 ## How it works in WeKan
 
-- [models/lib/searchPhrases.js](../../../models/lib/searchPhrases.js) is pure
+- [models/lib/searchPhrases.js](https://github.com/wekan/wekan/blob/main/models/lib/searchPhrases.js) is pure
   (no Meteor): `PHRASES` is the table, `hasOperator()` detects a query that
   already contains `name:value`, and `rewriteSearchPhrases(text, { translate,
   username })` returns `{ query, matched }`.
-- [client/components/main/globalSearch.js](../../../client/components/main/globalSearch.js)
+- [client/components/main/globalSearch.js](https://github.com/wekan/wekan/blob/main/client/components/main/globalSearch.js)
   calls it only while `allowFeature('search-phrases')` is true, runs the
   rewritten query and keeps it in `phrasedQuery` for the **Searching for:**
   line (`search-phrases-searching`).
 - The feature is the `search-phrases` entry of
-  [models/lib/instanceFeatures.js](../../../models/lib/instanceFeatures.js).
-- Tests: [tests/searchPhrases.test.cjs](../../../tests/searchPhrases.test.cjs).
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js).
+- Tests: [tests/searchPhrases.test.cjs](https://github.com/wekan/wekan/blob/main/tests/searchPhrases.test.cjs).
 
 ## Commits
 

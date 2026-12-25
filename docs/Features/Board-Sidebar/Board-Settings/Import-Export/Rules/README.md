@@ -176,32 +176,32 @@ The limits and conversions of this format, from its own code:
 
 - A Wrike workflow or status name is at most 128 characters; a repeated name is
   cut to make room for its " (2)". (`MAX_WRIKE_NAME` in
-  [models/lib/wrikeWorkflow.js](../../../../../../models/lib/wrikeWorkflow.js#L47))
+  [models/lib/wrikeWorkflow.js](https://github.com/wekan/wekan/blob/main/models/lib/wrikeWorkflow.js#L47))
 
 ## How it works in WeKan
 
 An export is a GET route of the REST API, the ones listed under REST API above:
 a board's export is served by
-[models/export.js](../../../../../../models/export.js)
+[models/export.js](https://github.com/wekan/wekan/blob/main/models/export.js)
 (`/api/boards/:boardId/export/<format>` for the formats of other tools) or by
 this format's own code below, and all boards at once by
 `/api/export-all-boards/<format>`
-([server/routes/exportAllBoards.js](../../../../../../server/routes/exportAllBoards.js)).
+([server/routes/exportAllBoards.js](https://github.com/wekan/wekan/blob/main/server/routes/exportAllBoards.js)).
 They stop first when Admin Panel has turned export off, need a logged-in user,
 and export only a board that user may see; a member who sees only the cards
 assigned to them gets no board-wide export
-([models/lib/exportAccess.js](../../../../../../models/lib/exportAccess.js)).
+([models/lib/exportAccess.js](https://github.com/wekan/wekan/blob/main/models/lib/exportAccess.js)).
 
 This format's own code:
-[client/components/rules/rulesImportExport.jade](../../../../../../client/components/rules/rulesImportExport.jade),
-[client/components/rules/rulesImportExport.js](../../../../../../client/components/rules/rulesImportExport.js),
-[models/lib/wrikeWorkflow.js](../../../../../../models/lib/wrikeWorkflow.js),
-[server/rulesButton.js](../../../../../../server/rulesButton.js).
+[client/components/rules/rulesImportExport.jade](https://github.com/wekan/wekan/blob/main/client/components/rules/rulesImportExport.jade),
+[client/components/rules/rulesImportExport.js](https://github.com/wekan/wekan/blob/main/client/components/rules/rulesImportExport.js),
+[models/lib/wrikeWorkflow.js](https://github.com/wekan/wekan/blob/main/models/lib/wrikeWorkflow.js),
+[server/rulesButton.js](https://github.com/wekan/wekan/blob/main/server/rulesButton.js).
 
 The tests that pin it:
-[tests/playwright/specs/20-rules.e2e.js](../../../../../../tests/playwright/specs/20-rules.e2e.js),
-[tests/rulesJsonExportImportRoundTrip.test.cjs](../../../../../../tests/rulesJsonExportImportRoundTrip.test.cjs),
-[tests/wrikeWorkflow.test.cjs](../../../../../../tests/wrikeWorkflow.test.cjs).
+[tests/playwright/specs/20-rules.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/20-rules.e2e.js),
+[tests/rulesJsonExportImportRoundTrip.test.cjs](https://github.com/wekan/wekan/blob/main/tests/rulesJsonExportImportRoundTrip.test.cjs),
+[tests/wrikeWorkflow.test.cjs](https://github.com/wekan/wekan/blob/main/tests/wrikeWorkflow.test.cjs).
 
 The details of the format, what is kept and how it is tested are below.
 

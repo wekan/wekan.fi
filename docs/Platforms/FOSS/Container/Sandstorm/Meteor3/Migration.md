@@ -105,7 +105,7 @@ Start from the 0.6.0 base, then:
   that has it, the full `ferretdb-amd64` until one does; the same asset `release-all.yml`
   embeds, chosen by `releases/ferretdb-asset.sh`).
 - **Add** `migrate-mongo3-to-ferretdb.mjs` — copy verbatim from
-  [`snap-src/bin/migrate-mongo3-to-ferretdb.mjs`](../../../../../../snap-src/bin/migrate-mongo3-to-ferretdb.mjs);
+  [`snap-src/bin/migrate-mongo3-to-ferretdb.mjs`](https://github.com/wekan/wekan/blob/main/snap-src/bin/migrate-mongo3-to-ferretdb.mjs);
   it is entirely env/path‑driven and needs no changes.
 - The **importer** (Stage 2) resolves its `mongodb`/`bson` from the WeKan bundle via
   `NODE_PATH=<bundle>/programs/server/node_modules` (the modern driver, separate process from
@@ -129,15 +129,15 @@ either: it implements only `POST http://http-bridge/session/<id>/claim` and Bear
 HTTP APIs (sandstorm `src/sandstorm/bridge-proxy.c++`); the "Cap'n Proto APIs without Cap'n
 Proto" its CHANGELOG mentions were never built.
 
-- [`imports/sandstorm/bridgeClient.mjs`](../../../../../../imports/sandstorm/bridgeClient.mjs)
+- [`imports/sandstorm/bridgeClient.mjs`](https://github.com/wekan/wekan/blob/main/imports/sandstorm/bridgeClient.mjs)
   makes those calls — `getSessionContext`, `activity`, `getSavedIdentity`, `claimRequest`,
   `getProfile`, `getIdentityId`, `saveIdentity` — and `sandstorm.js` loads it on first use.
-- It uses [`@wekanteam/capnp-es`](../../../../../../npm-packages/capnp-es/README.md), WeKan's fork
+- It uses [`@wekanteam/capnp-es`](https://github.com/wekan/wekan/blob/main/npm-packages/capnp-es/README.md), WeKan's fork
   of the pure-JavaScript capnp-es, which adds what the bridge needs and upstream's RPC lacked:
   Resolve (with Disembargo), Release, tail calls and Unimplemented.
 - The schema classes in `imports/sandstorm/capnp/*.mjs` are generated from Sandstorm's own
-  `.capnp` files by [`releases/sandstorm-capnp-schemas.sh`](../../../../../../releases/sandstorm-capnp-schemas.sh).
-- [`tests/sandstormCapnpRpc.test.cjs`](../../../../../../tests/sandstormCapnpRpc.test.cjs) runs
+  `.capnp` files by [`releases/sandstorm-capnp-schemas.sh`](https://github.com/wekan/wekan/blob/main/releases/sandstorm-capnp-schemas.sh).
+- [`tests/sandstormCapnpRpc.test.cjs`](https://github.com/wekan/wekan/blob/main/tests/sandstormCapnpRpc.test.cjs) runs
   it against the reference C++ RPC implementation with Sandstorm's schemas
   (`tests/fixtures/capnp-rpc/mock-bridge.c++`; `releases/sandstorm-capnp-schemas.sh --mock`).
 
@@ -146,17 +146,17 @@ Proto" its CHANGELOG mentions were never built.
 ## 5. `start.js` (rewritten launcher)
 
 The canonical launcher is committed at
-[`sandstorm-src/start.js`](../../../../../../sandstorm-src/start.js); the spk build copies it into
+[`sandstorm-src/start.js`](https://github.com/wekan/wekan/blob/main/sandstorm-src/start.js); the spk build copies it into
 `meteor-spk.deps/start.js`. It is a CJS launcher, started by
-[`sandstorm-src/start-memory.js`](../../../../../../sandstorm-src/start-memory.js), which the
+[`sandstorm-src/start-memory.js`](https://github.com/wekan/wekan/blob/main/sandstorm-src/start-memory.js), which the
 pkgdef runs as `... node start-memory.js` to give it a memory-derived V8 heap first.
 On first launch it runs the migration chain for whatever the grain holds —
 **niscu (2.x) → MongoDB 3.0** (Stage 1, the preserved legacy path, for very old grains) then
 **MongoDB 3.0 → FerretDB** (Stage 2) — then runs WeKan on FerretDB. Fresh grains and
 already-migrated grains skip straight to running on FerretDB.
 Migration logic is a re‑pathed port of the snap's
-[`migration-control`](../../../../../../snap-src/bin/migration-control) +
-[`migrate-mongo3-to-ferretdb.mjs`](../../../../../../snap-src/bin/migrate-mongo3-to-ferretdb.mjs).
+[`migration-control`](https://github.com/wekan/wekan/blob/main/snap-src/bin/migration-control) +
+[`migrate-mongo3-to-ferretdb.mjs`](https://github.com/wekan/wekan/blob/main/snap-src/bin/migrate-mongo3-to-ferretdb.mjs).
 All app-payload paths resolve from `__dirname` (the grain mount root), and it waits for
 mongod 3.0 to answer a ping before running the importer. Abridged shape:
 
@@ -280,14 +280,14 @@ at the end of `run()`.
 
 ## 7. Admin Panel / Attachments / **Sandstorm** (new, `isSandstorm` only)
 
-**Implemented** — server: [`server/methods/sandstormMigration.js`](../../../../../../server/methods/sandstormMigration.js);
-client: the **Sandstorm** tab in [`client/components/settings/attachments.jade`](../../../../../../client/components/settings/attachments.jade) /
-[`.js`](../../../../../../client/components/settings/attachments.js); strings in
-[`imports/i18n/data/en.i18n.json`](../../../../../../imports/i18n/data/en.i18n.json). The importer
+**Implemented** — server: [`server/methods/sandstormMigration.js`](https://github.com/wekan/wekan/blob/main/server/methods/sandstormMigration.js);
+client: the **Sandstorm** tab in [`client/components/settings/attachments.jade`](https://github.com/wekan/wekan/blob/main/client/components/settings/attachments.jade) /
+[`.js`](https://github.com/wekan/wekan/blob/main/client/components/settings/attachments.js); strings in
+[`imports/i18n/data/en.i18n.json`](https://github.com/wekan/wekan/blob/main/imports/i18n/data/en.i18n.json). The importer
 writes `migration-status.json` (STATUS_FILE) that the panel reads.
 
 When `isSandstorm === true` (`Meteor.settings.public.sandstorm`, see
-[models/settings.js](../../../../../../models/settings.js#L19)), a new **Sandstorm** section appears
+[models/settings.js](https://github.com/wekan/wekan/blob/main/models/settings.js#L19)), a new **Sandstorm** section appears
 in Admin Panel / Attachments (next to Backup), showing:
 
 1. **Migration status** — Success / Pending / Failed + timestamp and per‑collection / file
@@ -302,7 +302,7 @@ in Admin Panel / Attachments (next to Backup), showing:
 ### Server methods
 
 New file `server/methods/sandstormMigration.js` (server‑only; admin‑gated exactly like
-[`server/methods/backup.js`](../../../../../../server/methods/backup.js) via `ReactiveCache.getCurrentUser()` + `isAdmin`):
+[`server/methods/backup.js`](https://github.com/wekan/wekan/blob/main/server/methods/backup.js) via `ReactiveCache.getCurrentUser()` + `isAdmin`):
 
 ```js
 const OLD_MONGO = '/var/wiredTigerDb';
@@ -353,7 +353,7 @@ Meteor.methods({
 
 ### Client
 
-New tab in [client/components/settings/attachments.{jade,js}](../../../../../../client/components/settings/attachments.js),
+New tab in [client/components/settings/attachments.{jade,js}](https://github.com/wekan/wekan/blob/main/client/components/settings/attachments.js),
 rendered only when `isSandstorm`. Poll `sandstormMigrationStatus` (like the Backup tab polls
 `backupStatus`), render the status + a human‑readable size (`filesize`), and a
 **Delete raw MongoDB files** button behind a confirm dialog that calls `sandstormDeleteRawMongo`
@@ -365,7 +365,7 @@ and refreshes.
 
 ---
 
-## 8. pkgdef / env changes ([sandstorm-pkgdef.capnp](../../../../../../sandstorm-pkgdef.capnp))
+## 8. pkgdef / env changes ([sandstorm-pkgdef.capnp](https://github.com/wekan/wekan/blob/main/sandstorm-pkgdef.capnp))
 
 - `WRITABLE_PATH`: `/var/wekan-uploads` → **`/var/files`**.
 - Do **not** set `MONGO_URL` in `environ` (start.js sets it to the FerretDB port).
@@ -379,18 +379,18 @@ and refreshes.
 
 ---
 
-## 9. Build / CI ([.github/workflows/sandstorm.yml](../../../../../../.github/workflows/sandstorm.yml))
+## 9. Build / CI ([.github/workflows/sandstorm.yml](https://github.com/wekan/wekan/blob/main/.github/workflows/sandstorm.yml))
 
 - **Base = upstream meteor‑spk 0.6.0**, downloaded from `https://dl.sandstorm.org/meteor-spk-0.6.0.tar.xz`.
   It already contains `bin/mongod` (3.0.7), `bin/niscud` (2.x) and the old `node_modules` the
   niscu→3.0 stage needs. **Nothing is needed from the old `projects.7z`** (it only holds
   0.4.1/0.5.0/0.5.1, and its swapped node is ancient — we install Node 26 anyway). The dead
   `releases.wekan.team/dev/meteor-spk/projects.7z` fetch is removed.
-- The assembly script ([`sandstorm-src/build-deps.sh`](../../../../../../sandstorm-src/build-deps.sh))
+- The assembly script ([`sandstorm-src/build-deps.sh`](https://github.com/wekan/wekan/blob/main/sandstorm-src/build-deps.sh))
   modernizes `meteor-spk.deps`: swap in Node 26, add `ferretdb-amd64` (per-arch asset from the wekan/FerretDB release), add
   `migratemongo/{bin,lib}` (`mongoexport` + `mongo` + old libs), copy
-  [`sandstorm-src/start.js`](../../../../../../sandstorm-src/start.js) → `meteor-spk.deps/start.js`
-  and [`snap-src/bin/migrate-mongo3-to-ferretdb.mjs`](../../../../../../snap-src/bin/migrate-mongo3-to-ferretdb.mjs)
+  [`sandstorm-src/start.js`](https://github.com/wekan/wekan/blob/main/sandstorm-src/start.js) → `meteor-spk.deps/start.js`
+  and [`snap-src/bin/migrate-mongo3-to-ferretdb.mjs`](https://github.com/wekan/wekan/blob/main/snap-src/bin/migrate-mongo3-to-ferretdb.mjs)
   → `meteor-spk.deps/`, **keep `niscud`**, and regenerate the lib tree with `gather-deps` on ubuntu‑24.04.
 - Fetch the extra binaries (Node 26, `ferretdb-amd64`, migratemongo CLIs) from **GitHub release
   assets** — `releases.wekan.team` no longer exists, so any required build files live on GitHub

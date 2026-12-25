@@ -58,9 +58,9 @@ restore history, move storage, or reset an integrity baseline.
 ## How the numbers are calculated
 
 The limits are `LIMITS` in
-[server/lib/fileStatusAudit.js](../../../../server/lib/fileStatusAudit.js) and
+[server/lib/fileStatusAudit.js](https://github.com/wekan/wekan/blob/main/server/lib/fileStatusAudit.js) and
 the constants in
-[server/methods/fileStatusAudit.js](../../../../server/methods/fileStatusAudit.js):
+[server/methods/fileStatusAudit.js](https://github.com/wekan/wekan/blob/main/server/methods/fileStatusAudit.js):
 
 | Limit | Value |
 | --- | --- |
@@ -91,20 +91,20 @@ the constants in
 
 ## How it works in WeKan
 
-- [server/methods/fileStatusAudit.js](../../../../server/methods/fileStatusAudit.js)
+- [server/methods/fileStatusAudit.js](https://github.com/wekan/wekan/blob/main/server/methods/fileStatusAudit.js)
   has the methods `startFileStatusAudit(mode)` (`all`, `types` or
   `inventory`), `getFileStatusAudit` and `cancelFileStatusAudit`. Each checks
   that the caller `isAdmin`. A start while a scan runs returns the running one;
   a start within 30 seconds of the last one is refused (`scan-cooldown`).
-- [server/lib/fileStatusAudit.js](../../../../server/lib/fileStatusAudit.js)
+- [server/lib/fileStatusAudit.js](https://github.com/wekan/wekan/blob/main/server/lib/fileStatusAudit.js)
   does the read-only inventory (`auditFiles`).
 - Content types are detected with `file-type` and then the shared
   [native and portable libmagic detector](../../../DeveloperDocs/File-type-detection.md)
-  ([models/lib/mimeDetection.js](../../../../models/lib/mimeDetection.js)),
+  ([models/lib/mimeDetection.js](https://github.com/wekan/wekan/blob/main/models/lib/mimeDetection.js)),
   including the bundled engine/database when the system `file` command is
   missing.
 - The buttons are the `fileStatusAudit` template in
-  [client/components/settings/adminProblems.jade](../../../../client/components/settings/adminProblems.jade),
+  [client/components/settings/adminProblems.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.jade),
   shown on the `report-files`, `report-integrity` and `report-recovery` panes.
 
 **Checks and evidence.** The report identifies missing names, extensions, MIME
@@ -163,11 +163,11 @@ read-only comparison does not replace it. No scan can reconstruct evidence
 that was never saved or recover bytes absent from accessible storage/backups.
 
 **Tests.**
-[tests/fileStatusAudit.test.cjs](../../../../tests/fileStatusAudit.test.cjs),
-[tests/fileStatusAuditMethods.test.cjs](../../../../tests/fileStatusAuditMethods.test.cjs),
-[tests/portableMimeDetection.test.cjs](../../../../tests/portableMimeDetection.test.cjs)
+[tests/fileStatusAudit.test.cjs](https://github.com/wekan/wekan/blob/main/tests/fileStatusAudit.test.cjs),
+[tests/fileStatusAuditMethods.test.cjs](https://github.com/wekan/wekan/blob/main/tests/fileStatusAuditMethods.test.cjs),
+[tests/portableMimeDetection.test.cjs](https://github.com/wekan/wekan/blob/main/tests/portableMimeDetection.test.cjs)
 and the browser test
-[tests/playwright/specs/file-status-audit.e2e.js](../../../../tests/playwright/specs/file-status-audit.e2e.js).
+[tests/playwright/specs/file-status-audit.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/file-status-audit.e2e.js).
 
 ## Verification
 

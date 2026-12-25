@@ -86,7 +86,7 @@ field and board layers are display only on purpose. Which is which, and why:
 This map has one number of its own: the **N** in the member menu's
 "Your feature profile `__name__` hides `__count__` features". It is the length of
 the profile's `hidden` list (`featureProfileNotice` in
-[models/lib/featureProfiles.js](../../../models/lib/featureProfiles.js)); no
+[models/lib/featureProfiles.js](https://github.com/wekan/wekan/blob/main/models/lib/featureProfiles.js)); no
 notice is shown when the user has no profile or it hides nothing. Which profile
 applies is decided in a fixed order: the profile assigned to the user, else the
 first profile that names one of their teams, else the first that names one of
@@ -96,33 +96,33 @@ profiles) are on that layer's own page.
 ## How it works in WeKan
 
 - **Instance features** -
-  [models/lib/instanceFeatures.js](../../../models/lib/instanceFeatures.js):
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js):
   `isFeatureEnabled` (an explicit on/off wins; with no decision a feature is on,
   unless approval of new features is required), `canPreviewFeatures` (pilot users
   with `featurePreview`, and site admins when `featurePreviewAdmins` is on), and
   `isFeatureAvailable`, which first asks the feature profile and then returns
   enabled-or-preview. `isBoardViewAvailable` maps a board view to its feature.
 - **Feature profiles** -
-  [models/lib/featureProfiles.js](../../../models/lib/featureProfiles.js):
+  [models/lib/featureProfiles.js](https://github.com/wekan/wekan/blob/main/models/lib/featureProfiles.js):
   `profileForUser`, `hiddenByProfile` and `featureProfileNotice`; the notice is
-  drawn in [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade).
+  drawn in [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade).
 - **Card fields** -
-  [models/lib/cardFieldVisibility.js](../../../models/lib/cardFieldVisibility.js).
+  [models/lib/cardFieldVisibility.js](https://github.com/wekan/wekan/blob/main/models/lib/cardFieldVisibility.js).
 - **Board roles** -
-  [models/lib/boardRoleCapabilities.js](../../../models/lib/boardRoleCapabilities.js)
+  [models/lib/boardRoleCapabilities.js](https://github.com/wekan/wekan/blob/main/models/lib/boardRoleCapabilities.js)
   (`memberRoleOf`, `memberCan`): one capability table for every role.
 - **List exceptions** -
-  [models/lib/listPermissions.js](../../../models/lib/listPermissions.js):
+  [models/lib/listPermissions.js](https://github.com/wekan/wekan/blob/main/models/lib/listPermissions.js):
   `listCan` takes the list's `roleExceptions[<role>]` for `write` or `comment`
   (a card move counts as `write`) and otherwise falls back to `memberCan`. A
   board admin has no exception; a non-member on an `instance` or `public` board
   is the `signed-in` role.
-- **Tests:** [tests/adminPanelStructure.test.cjs](../../../tests/adminPanelStructure.test.cjs)
+- **Tests:** [tests/adminPanelStructure.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminPanelStructure.test.cjs)
   checks this page links the Features, Feature profiles, Members and List
   permissions pages; the rules themselves are pinned by
-  [tests/listPermissions.test.cjs](../../../tests/listPermissions.test.cjs),
-  [tests/featureProfiles.test.cjs](../../../tests/featureProfiles.test.cjs) and
-  [tests/instanceFeatures.test.cjs](../../../tests/instanceFeatures.test.cjs).
+  [tests/listPermissions.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listPermissions.test.cjs),
+  [tests/featureProfiles.test.cjs](https://github.com/wekan/wekan/blob/main/tests/featureProfiles.test.cjs) and
+  [tests/instanceFeatures.test.cjs](https://github.com/wekan/wekan/blob/main/tests/instanceFeatures.test.cjs).
 
 ## Commits
 

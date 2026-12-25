@@ -10,7 +10,7 @@ source. Both Unix and Windows delegate to per-destination scripts. Their shared 
 issue/release metadata, attachments, binaries and source archives under
 `.tools/mirror`, preserving removed and replaced files with timestamped old names.
 
-See [the mirror design and operating instructions](../../releases/mirror.md)
+See [the mirror design and operating instructions](https://github.com/wekan/wekan/blob/main/releases/mirror.md)
 for preview/apply commands, the file layout, restart behavior, credentials,
 API support and verification limits. Organization settings persist in
 `.tools/mirror/organizations.json`; archives use

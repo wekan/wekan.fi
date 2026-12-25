@@ -102,50 +102,50 @@ between the selected lane and its neighbor. Board write permissions still apply.
 ### How the numbers are calculated
 
 - **Sort position of new swimlanes.** `titleSortIndexes(previous, next, count)`
-  in [models/lib/multilineTitles.js](../../../models/lib/multilineTitles.js)
+  in [models/lib/multilineTitles.js](https://github.com/wekan/wekan/blob/main/models/lib/multilineTitles.js)
   reserves `count` positions between the neighbouring lanes: between two lanes
   it spaces them evenly, `previous + (next - previous) * (i + 1) / (count + 1)`;
   after the last lane it uses `previous + i + 1`; before the first,
   `next - count + i`; on an empty board `0, 1, 2, ...`. The neighbours are the
   selected lane and the one after it (Below) or before it (Above)
   (`swimlaneAddPopup` submit in
-  [client/components/swimlanes/swimlaneHeader.js](../../../client/components/swimlanes/swimlaneHeader.js)).
+  [client/components/swimlanes/swimlaneHeader.js](https://github.com/wekan/wekan/blob/main/client/components/swimlanes/swimlaneHeader.js)).
 - **Many Swimlanes** creates one swimlane per nonempty line; blank lines are
   skipped (`splitTitleLines`).
 - **Height.** Dragging the resize handle clamps the height to 100-2000 pixels
   (`minHeight`, `maxHeight` in
-  [client/components/swimlanes/swimlanes.js](../../../client/components/swimlanes/swimlanes.js)),
+  [client/components/swimlanes/swimlanes.js](https://github.com/wekan/wekan/blob/main/client/components/swimlanes/swimlanes.js)),
   starting from the lane's current CSS height (300 when it cannot be read).
   The schema's `height` field accepts `-1` (automatic height, the default) or
-  50-2000 pixels ([models/swimlanes.js](../../../models/swimlanes.js)).
+  50-2000 pixels ([models/swimlanes.js](https://github.com/wekan/wekan/blob/main/models/swimlanes.js)).
 
 ### How it works in WeKan
 
-- **Collection**: `Swimlanes` in [models/swimlanes.js](../../../models/swimlanes.js),
+- **Collection**: `Swimlanes` in [models/swimlanes.js](https://github.com/wekan/wekan/blob/main/models/swimlanes.js),
   with `title`, `boardId`, `sort`, `color`, `type` (`swimlane` or
   `template-swimlane`) and `height`. Cards carry a `swimlaneId`.
 - **Header and menu**:
-  [client/components/swimlanes/swimlaneHeader.jade](../../../client/components/swimlanes/swimlaneHeader.jade)
+  [client/components/swimlanes/swimlaneHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/swimlanes/swimlaneHeader.jade)
   and `.js`. The collapse caret, ☰ menu, **+** and drag handle are drawn only
   for a board member who is not Comment only, Read only, Read assigned only or
   Worker. Select Color, Copy, Move and Archive are shown only to a board admin,
   and Copy, Move and Archive not on a template container.
 - **Lanes, drag and resize**:
-  [client/components/swimlanes/swimlanes.js](../../../client/components/swimlanes/swimlanes.js).
+  [client/components/swimlanes/swimlanes.js](https://github.com/wekan/wekan/blob/main/client/components/swimlanes/swimlanes.js).
   The final height is saved per user with the `applySwimlaneHeightToStorage`
-  method ([server/models/users.js](../../../server/models/users.js)), or in the
+  method ([server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)), or in the
   browser's `localStorage` for a visitor who is not logged in. The handle is
   hidden while the board's swimlane-height lock is on
   (`getSwimlaneHeightResizeLocked`).
 - **Collapsed state** is per user, in `profile.collapsedSwimlanes`
-  ([models/users.js](../../../models/users.js)).
-- **Tests**: [tests/swimlanePlacement.test.cjs](../../../tests/swimlanePlacement.test.cjs),
-  [tests/multilineTitles.test.cjs](../../../tests/multilineTitles.test.cjs),
-  [tests/swimlaneSort.test.cjs](../../../tests/swimlaneSort.test.cjs),
-  [tests/listSwimlaneResizeLock.test.cjs](../../../tests/listSwimlaneResizeLock.test.cjs),
-  [tests/defaultSwimlane.test.cjs](../../../tests/defaultSwimlane.test.cjs)
+  ([models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js)).
+- **Tests**: [tests/swimlanePlacement.test.cjs](https://github.com/wekan/wekan/blob/main/tests/swimlanePlacement.test.cjs),
+  [tests/multilineTitles.test.cjs](https://github.com/wekan/wekan/blob/main/tests/multilineTitles.test.cjs),
+  [tests/swimlaneSort.test.cjs](https://github.com/wekan/wekan/blob/main/tests/swimlaneSort.test.cjs),
+  [tests/listSwimlaneResizeLock.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listSwimlaneResizeLock.test.cjs),
+  [tests/defaultSwimlane.test.cjs](https://github.com/wekan/wekan/blob/main/tests/defaultSwimlane.test.cjs)
   and the browser test
-  [tests/playwright/specs/13-swimlanes.e2e.js](../../../tests/playwright/specs/13-swimlanes.e2e.js).
+  [tests/playwright/specs/13-swimlanes.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/13-swimlanes.e2e.js).
 
 ## Commits
 

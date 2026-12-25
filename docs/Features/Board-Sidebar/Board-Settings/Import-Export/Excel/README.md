@@ -137,15 +137,15 @@ The limits and conversions of this format, from its own code:
 
 - A list name given in the column mapping may be at most 255 characters; a
   longer one makes the mapping invalid. (`MAX_LIST_NAME` in
-  [models/lib/csvImportMapping.js](../../../../../../models/lib/csvImportMapping.js#L73))
+  [models/lib/csvImportMapping.js](https://github.com/wekan/wekan/blob/main/models/lib/csvImportMapping.js#L73))
 - The column mapping accepts at most 10,000 columns. (`MAX_COLUMNS` in
-  [models/lib/csvImportMapping.js](../../../../../../models/lib/csvImportMapping.js#L74))
+  [models/lib/csvImportMapping.js](https://github.com/wekan/wekan/blob/main/models/lib/csvImportMapping.js#L74))
 - The header row read for the column mapping has at most 10,000 cells.
   (`MAX_HEADER_CELLS` in
-  [server/methods/csvImportMapping.js](../../../../../../server/methods/csvImportMapping.js#L15))
+  [server/methods/csvImportMapping.js](https://github.com/wekan/wekan/blob/main/server/methods/csvImportMapping.js#L15))
 - The column mapping step shows the first 3 data rows of the file as samples.
   (`SAMPLE_ROWS` in
-  [server/methods/csvImportMapping.js](../../../../../../server/methods/csvImportMapping.js#L16))
+  [server/methods/csvImportMapping.js](https://github.com/wekan/wekan/blob/main/server/methods/csvImportMapping.js#L16))
 
 The numbers every import has, this one included:
 
@@ -153,70 +153,70 @@ The numbers every import has, this one included:
   ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the
   file. A record is an item of a top-level array, a line of a text file, or the
   items of all top-level arrays of an object added together
-  ([models/lib/importDeadline.js](../../../../../../models/lib/importDeadline.js),
-  [models/import.js](../../../../../../models/import.js)).
+  ([models/lib/importDeadline.js](https://github.com/wekan/wekan/blob/main/models/lib/importDeadline.js),
+  [models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js)).
 - **Many boards at once**: at most 500 files and 200 MB together
   (`MAX_MANY_FILES`, `MAX_MANY_BYTES` in
-  [models/lib/importManyFiles.js](../../../../../../models/lib/importManyFiles.js)).
+  [models/lib/importManyFiles.js](https://github.com/wekan/wekan/blob/main/models/lib/importManyFiles.js)).
 - **The loss report** counts what was not imported and the warnings, and lists
   the first 20 of them, each cut to 200 characters, then "and N more"
-  ([models/lib/importLossReport.js](../../../../../../models/lib/importLossReport.js)).
+  ([models/lib/importLossReport.js](https://github.com/wekan/wekan/blob/main/models/lib/importLossReport.js)).
 - **Every document** passes the one import and export boundary: at most 40
   levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one
   string
-  ([models/lib/importExportBoundary.js](../../../../../../models/lib/importExportBoundary.js)).
+  ([models/lib/importExportBoundary.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportBoundary.js)).
 
 ## How it works in WeKan
 
 An import is sent to the `importBoard` Meteor method in
-[models/import.js](../../../../../../models/import.js). It checks the types of
+[models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js). It checks the types of
 every argument first, refuses a caller who is not logged in (and records that
 attempt in Admin Panel → Problems), stops when Admin Panel has turned import off
-([models/lib/importExportSecurity.js](../../../../../../models/lib/importExportSecurity.js)),
+([models/lib/importExportSecurity.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportSecurity.js)),
 and asks
-[server/lib/boardCreationGuard.js](../../../../../../server/lib/boardCreationGuard.js)
+[server/lib/boardCreationGuard.js](https://github.com/wekan/wekan/blob/main/server/lib/boardCreationGuard.js)
 whether this user may create a board; an import into the current board replaces
 it only for a board admin. The import sources and their file types are described
 once, in
-[models/lib/importSources.js](../../../../../../models/lib/importSources.js).
+[models/lib/importSources.js](https://github.com/wekan/wekan/blob/main/models/lib/importSources.js).
 
 An export is a GET route of the REST API, the ones listed under REST API above:
 a board's export is served by
-[models/export.js](../../../../../../models/export.js)
+[models/export.js](https://github.com/wekan/wekan/blob/main/models/export.js)
 (`/api/boards/:boardId/export/<format>` for the formats of other tools) or by
 this format's own code below, and all boards at once by
 `/api/export-all-boards/<format>`
-([server/routes/exportAllBoards.js](../../../../../../server/routes/exportAllBoards.js)).
+([server/routes/exportAllBoards.js](https://github.com/wekan/wekan/blob/main/server/routes/exportAllBoards.js)).
 They stop first when Admin Panel has turned export off, need a logged-in user,
 and export only a board that user may see; a member who sees only the cards
 assigned to them gets no board-wide export
-([models/lib/exportAccess.js](../../../../../../models/lib/exportAccess.js)).
+([models/lib/exportAccess.js](https://github.com/wekan/wekan/blob/main/models/lib/exportAccess.js)).
 
 This format's own code:
-[client/components/boards/exportScope.jade](../../../../../../client/components/boards/exportScope.jade),
-[client/components/import/csvMapping.js](../../../../../../client/components/import/csvMapping.js),
-[models/csvCreator.js](../../../../../../models/csvCreator.js),
-[models/exportExcel.js](../../../../../../models/exportExcel.js),
-[models/exportExcelCard.js](../../../../../../models/exportExcelCard.js),
-[models/lib/cardDocument.js](../../../../../../models/lib/cardDocument.js),
-[models/lib/cardExportDocument.js](../../../../../../models/lib/cardExportDocument.js),
-[models/lib/csvImportMapping.js](../../../../../../models/lib/csvImportMapping.js),
-[models/server/ExporterExcel.js](../../../../../../models/server/ExporterExcel.js),
-[models/server/ExporterExcelBoard.js](../../../../../../models/server/ExporterExcelBoard.js),
-[models/server/ExporterExcelCard.js](../../../../../../models/server/ExporterExcelCard.js),
-[models/server/createWorkbook.js](../../../../../../models/server/createWorkbook.js),
-[models/server/renderCardDocumentExcel.js](../../../../../../models/server/renderCardDocumentExcel.js),
-[server/lib/excelBoardWorkbook.js](../../../../../../server/lib/excelBoardWorkbook.js),
-[server/methods/csvImportMapping.js](../../../../../../server/methods/csvImportMapping.js).
+[client/components/boards/exportScope.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/exportScope.jade),
+[client/components/import/csvMapping.js](https://github.com/wekan/wekan/blob/main/client/components/import/csvMapping.js),
+[models/csvCreator.js](https://github.com/wekan/wekan/blob/main/models/csvCreator.js),
+[models/exportExcel.js](https://github.com/wekan/wekan/blob/main/models/exportExcel.js),
+[models/exportExcelCard.js](https://github.com/wekan/wekan/blob/main/models/exportExcelCard.js),
+[models/lib/cardDocument.js](https://github.com/wekan/wekan/blob/main/models/lib/cardDocument.js),
+[models/lib/cardExportDocument.js](https://github.com/wekan/wekan/blob/main/models/lib/cardExportDocument.js),
+[models/lib/csvImportMapping.js](https://github.com/wekan/wekan/blob/main/models/lib/csvImportMapping.js),
+[models/server/ExporterExcel.js](https://github.com/wekan/wekan/blob/main/models/server/ExporterExcel.js),
+[models/server/ExporterExcelBoard.js](https://github.com/wekan/wekan/blob/main/models/server/ExporterExcelBoard.js),
+[models/server/ExporterExcelCard.js](https://github.com/wekan/wekan/blob/main/models/server/ExporterExcelCard.js),
+[models/server/createWorkbook.js](https://github.com/wekan/wekan/blob/main/models/server/createWorkbook.js),
+[models/server/renderCardDocumentExcel.js](https://github.com/wekan/wekan/blob/main/models/server/renderCardDocumentExcel.js),
+[server/lib/excelBoardWorkbook.js](https://github.com/wekan/wekan/blob/main/server/lib/excelBoardWorkbook.js),
+[server/methods/csvImportMapping.js](https://github.com/wekan/wekan/blob/main/server/methods/csvImportMapping.js).
 
 The tests that pin it:
-[tests/csvImportMapping.test.cjs](../../../../../../tests/csvImportMapping.test.cjs),
-[tests/excelExport.test.cjs](../../../../../../tests/excelExport.test.cjs),
-[tests/exportExcelCardContainment.test.cjs](../../../../../../tests/exportExcelCardContainment.test.cjs),
-[tests/playwright/specs/25-excel-pdf.e2e.js](../../../../../../tests/playwright/specs/25-excel-pdf.e2e.js),
-[tests/playwright/specs/export-access.e2e.js](../../../../../../tests/playwright/specs/export-access.e2e.js),
-[tests/playwright/specs/import-export-format-audit.e2e.js](../../../../../../tests/playwright/specs/import-export-format-audit.e2e.js),
-[tests/xlsxTabColorCssInjection.test.cjs](../../../../../../tests/xlsxTabColorCssInjection.test.cjs).
+[tests/csvImportMapping.test.cjs](https://github.com/wekan/wekan/blob/main/tests/csvImportMapping.test.cjs),
+[tests/excelExport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/excelExport.test.cjs),
+[tests/exportExcelCardContainment.test.cjs](https://github.com/wekan/wekan/blob/main/tests/exportExcelCardContainment.test.cjs),
+[tests/playwright/specs/25-excel-pdf.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/25-excel-pdf.e2e.js),
+[tests/playwright/specs/export-access.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/export-access.e2e.js),
+[tests/playwright/specs/import-export-format-audit.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/import-export-format-audit.e2e.js),
+[tests/xlsxTabColorCssInjection.test.cjs](https://github.com/wekan/wekan/blob/main/tests/xlsxTabColorCssInjection.test.cjs).
 
 The details of the format, what is kept and how it is tested are below.
 

@@ -73,24 +73,24 @@ explicitly enables the Admin Panel transport.
 ## How the numbers are calculated
 
 - **Email service choices**: 87 - `SMTP` plus the 86 Nodemailer services in
-  [models/lib/mailServices.js](../../../../models/lib/mailServices.js).
+  [models/lib/mailServices.js](https://github.com/wekan/wekan/blob/main/models/lib/mailServices.js).
 - **SMTP Port**: free text; the placeholder suggests `587`.
 - **Bounce threshold**: a whole number from 1 to 100 per category - how many
   bounces of that kind before the action is taken (see
   [Bounces](../../Email/Bounces.md)).
 - The invite domain is not a number: it is an `endsWith` test of each of the
   inviter's addresses (`isNonAdminAllowedToSendMail` in
-  [server/models/settings.js](../../../../server/models/settings.js)).
+  [server/models/settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js)).
 
 ## How it works in WeKan
 
 - The pane is the `email` template in
-  [client/components/settings/settingBody.jade](../../../../client/components/settings/settingBody.jade)
+  [client/components/settings/settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade)
   (it moved to People from Settings; Blaze templates are global, so it is
   still defined there) and is drawn by
-  [peopleBody.jade](../../../../client/components/settings/peopleBody.jade).
+  [peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade).
 - `saveAdminMailSettings` in
-  [server/models/settings.js](../../../../server/models/settings.js) is
+  [server/models/settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js) is
   admin-only. It checks the service against the list, requires a host for
   SMTP and a From address when the transport is enabled, stores each
   service's configuration under `mailServer.configurations.<service>` and its
@@ -105,13 +105,13 @@ explicitly enables the Admin Panel transport.
   Sandstorm.
 - Every save is recorded in the [Audit log](Audit-Log.md)
   (`saveAdminMailSettings`, `saveEmailBounceSettings`).
-- Pinned by [tests/adminMailSettings.test.cjs](../../../../tests/adminMailSettings.test.cjs),
-  [tests/smtpDeadline.test.cjs](../../../../tests/smtpDeadline.test.cjs),
-  [tests/emailBounce.test.cjs](../../../../tests/emailBounce.test.cjs),
-  [tests/emailTemplatesCustomization.test.cjs](../../../../tests/emailTemplatesCustomization.test.cjs),
-  [tests/loginEmailPanesMoved.test.cjs](../../../../tests/loginEmailPanesMoved.test.cjs)
+- Pinned by [tests/adminMailSettings.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminMailSettings.test.cjs),
+  [tests/smtpDeadline.test.cjs](https://github.com/wekan/wekan/blob/main/tests/smtpDeadline.test.cjs),
+  [tests/emailBounce.test.cjs](https://github.com/wekan/wekan/blob/main/tests/emailBounce.test.cjs),
+  [tests/emailTemplatesCustomization.test.cjs](https://github.com/wekan/wekan/blob/main/tests/emailTemplatesCustomization.test.cjs),
+  [tests/loginEmailPanesMoved.test.cjs](https://github.com/wekan/wekan/blob/main/tests/loginEmailPanesMoved.test.cjs)
   and the browser test
-  [tests/playwright/specs/46-admin-email-services.e2e.js](../../../../tests/playwright/specs/46-admin-email-services.e2e.js).
+  [tests/playwright/specs/46-admin-email-services.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/46-admin-email-services.e2e.js).
 
 ## Commits
 

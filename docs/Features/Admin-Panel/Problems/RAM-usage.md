@@ -100,7 +100,7 @@ one shape, one event-stream mechanism, and one report template.
 
 #### Measurement — system-wide, includes FerretDB
 
-[server/lib/ramMonitor.js](../../../../server/lib/ramMonitor.js) samples on an
+[server/lib/ramMonitor.js](https://github.com/wekan/wekan/blob/main/server/lib/ramMonitor.js) samples on an
 interval (`WEKAN_RAM_SAMPLE_INTERVAL_MS`, default 5s):
 
 - **RAM**: on Linux, `MemTotal` and `MemAvailable` from `/proc/meminfo`; used RAM% =
@@ -119,7 +119,7 @@ interval (`WEKAN_RAM_SAMPLE_INTERVAL_MS`, default 5s):
 #### Start/end only — `models/lib/ramHighTracker.js`
 
 A pure, unit-tested state machine
-([models/lib/ramHighTracker.js](../../../../models/lib/ramHighTracker.js),
+([models/lib/ramHighTracker.js](https://github.com/wekan/wekan/blob/main/models/lib/ramHighTracker.js),
 identical shape to `cpuHighTracker.js`) turns the sample stream into just two
 events per episode, with **hysteresis** to prevent flapping:
 
@@ -141,10 +141,10 @@ the two started it: `(RAM >= 90%)` or `(swap >= 25% with RAM >= 80%)`.
 
 Episodes are written to the `eventLog` collection on the **`ram`** stream (a
 `securityCategories`-style stream alongside `cpu`) through
-[server/lib/ramLog.js](../../../../server/lib/ramLog.js) and
-[server/lib/resourceLog.js](../../../../server/lib/resourceLog.js), and shown by the
+[server/lib/ramLog.js](https://github.com/wekan/wekan/blob/main/server/lib/ramLog.js) and
+[server/lib/resourceLog.js](https://github.com/wekan/wekan/blob/main/server/lib/resourceLog.js), and shown by the
 `eventStreamReport` template in
-[client/components/settings/adminProblems.jade](../../../../client/components/settings/adminProblems.jade)
+[client/components/settings/adminProblems.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.jade)
 (paginated, searchable, read-only). Two rows per episode:
 
 - **start** (`detected`): `high RAM usage started (RAM >= 90%): RAM 7.4/8.0 GB (92%),
@@ -165,7 +165,7 @@ a new problem.
 Above the rows, a live line (`ramCurrentStatus`) shows the current RAM use
 (percentage and used / total GB) and swap when the machine has any, refreshed every
 5 seconds by the admin-only `problemDetailReport('ram')` method in
-[server/methods/systemStatus.js](../../../../server/methods/systemStatus.js), which
+[server/methods/systemStatus.js](https://github.com/wekan/wekan/blob/main/server/methods/systemStatus.js), which
 returns `getCurrentMemory()`. The menu entry and the page title use the existing
 `memory-usage` translation ("Memory usage"), so every language already has them.
 
@@ -195,13 +195,13 @@ returns `getCurrentMemory()`. The menu entry and the page title use the existing
 
 ### 5. Tests
 
-- [tests/ramHighTracker.test.cjs](../../../../tests/ramHighTracker.test.cjs) -
+- [tests/ramHighTracker.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ramHighTracker.test.cjs) -
   `/proc/meminfo` parsing, the used percentages and the start/end hysteresis,
   including swap without RAM pressure.
-- [tests/resourceMonitorsWiring.test.cjs](../../../../tests/resourceMonitorsWiring.test.cjs) -
+- [tests/resourceMonitorsWiring.test.cjs](https://github.com/wekan/wekan/blob/main/tests/resourceMonitorsWiring.test.cjs) -
   the monitor is loaded, the pane and menu entry exist, the labels are
   translated, and one recorder is shared by CPU, RAM and Disk.
-- [tests/resourceStreamNames.test.cjs](../../../../tests/resourceStreamNames.test.cjs) -
+- [tests/resourceStreamNames.test.cjs](https://github.com/wekan/wekan/blob/main/tests/resourceStreamNames.test.cjs) -
   the rows are named `HighRamUsage`, not like a vulnerability.
 
 ## Commits

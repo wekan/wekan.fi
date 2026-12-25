@@ -65,10 +65,10 @@ off in Admin Panel / Settings / Features.* instead of the forms.
 - **Off by default**: a WeKan that never had the switch sends webhooks as
   before. Only `webhooksDisabled: true` on the Settings document turns them off;
   any other value keeps them on (`webhooksDisabled` in
-  [models/lib/webhooksSwitch.js](../../../../models/lib/webhooksSwitch.js)).
+  [models/lib/webhooksSwitch.js](https://github.com/wekan/wekan/blob/main/models/lib/webhooksSwitch.js)).
 - **2 seconds**: the server reads the switch at most once every two seconds
   per server process (`CACHE_MS` in
-  [server/webhooksSwitch.js](../../../../server/webhooksSwitch.js)). Saving
+  [server/webhooksSwitch.js](https://github.com/wekan/wekan/blob/main/server/webhooksSwitch.js)). Saving
   clears the cache of the process that saved it at once; another process of the
   same WeKan follows within the two seconds.
 - **Queued webhooks** (a webhook whose delivery groups or schedules its
@@ -88,7 +88,7 @@ client (it holds no secret), and saved by the site-admin method
 `saveWebhooksDisabled`, which the Admin Panel audit log records.
 
 **Hidden in the interface** by the `{{webhooksOff}}` helper
-([client/lib/webhooksSwitch.js](../../../../client/lib/webhooksSwitch.js)).
+([client/lib/webhooksSwitch.js](https://github.com/wekan/wekan/blob/main/client/lib/webhooksSwitch.js)).
 
 **Not sent.** Every sender asks `webhooksOff()` before it builds a request:
 

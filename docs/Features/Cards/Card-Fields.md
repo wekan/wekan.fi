@@ -149,7 +149,7 @@ Card fields have no numbers of their own: whether a field is drawn is a yes
 or no of the board (and of Admin Panel / Settings / Features), the same for
 every card of the board, whatever the card holds. The order is the board's
 stored order, else the default section order above
-([models/lib/cardSettingsSections.js](../../../models/lib/cardSettingsSections.js)
+([models/lib/cardSettingsSections.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsSections.js)
 `DEFAULT_SECTION_ORDER`); the counts a section shows in Card Settings are
 described in [Card Settings](Card-Settings.md#how-the-numbers-are-calculated).
 

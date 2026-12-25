@@ -16,7 +16,7 @@
 param([switch]$SetupOnly)
 $ErrorActionPreference = 'Stop'
 
-$Repo = (Resolve-Path (Join-Path $PSScriptRoot '..\..\..\..')).Path
+$Repo = (Resolve-Path (Join-Path $PSScriptRoot '..\..\..\..\..\..\..')).Path
 $Expected = Join-Path $env:USERPROFILE 'Downloads\repos\wekan'
 if ($Repo -ne $Expected) {
   Write-Host "Note: the documented Windows checkout is $Expected; this one is $Repo."

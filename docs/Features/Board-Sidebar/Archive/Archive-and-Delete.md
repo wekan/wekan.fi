@@ -59,22 +59,22 @@ be restorable until there is room; the Archive says so.
 - **Permanent delete of boards**: one selection may delete at most 200 boards,
   and every one of them must be archived, or nothing is deleted
   (`permanentlyDeleteArchivedBoards` in
-  [server/models/boards.js](../../../../server/models/boards.js)).
+  [server/models/boards.js](https://github.com/wekan/wekan/blob/main/server/models/boards.js)).
 - The Archive lists show when each item was archived (**archived at**). The
   Boards in Archive page has its own search and pages.
 
 ## How it works in WeKan
 
 The board's Archive is the right-sidebar view in
-[client/components/sidebar/sidebarArchives.jade](../../../../client/components/sidebar/sidebarArchives.jade):
+[client/components/sidebar/sidebarArchives.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarArchives.jade):
 restore controls are drawn for members who may write (not workers, read-only or
 read-assigned-only members), and the delete controls for board admins only.
 Archived boards are the page
-[client/components/boards/boardArchive.jade](../../../../client/components/boards/boardArchive.jade)
-(route `archive` in [config/router.js](../../../../config/router.js)), which
+[client/components/boards/boardArchive.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardArchive.jade)
+(route `archive` in [config/router.js](https://github.com/wekan/wekan/blob/main/config/router.js)), which
 offers Restore Board only. Permanent delete of archived boards is the
 multi-selection action in
-[client/components/boards/allBoardsSidebar.jade](../../../../client/components/boards/allBoardsSidebar.jade),
+[client/components/boards/allBoardsSidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/allBoardsSidebar.jade),
 shown when `canPermanentlyDeleteArchivedBoards` (a Global Admin, the All Boards
 Archive section and `enablePermanentDelete` on); the server method checks every
 gate again before removing anything, records each deleted board in Admin Panel

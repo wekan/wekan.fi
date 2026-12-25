@@ -39,18 +39,18 @@ There is nothing to switch on; it always applies.
 
 - **Name length:** at most 30 characters, the extension kept
   (`MAX_AMIGA_FILENAME_CHARS` in
-  [imports/lib/fileNameDisplay.js](../../../imports/lib/fileNameDisplay.js)).
+  [imports/lib/fileNameDisplay.js](https://github.com/wekan/wekan/blob/main/imports/lib/fileNameDisplay.js)).
 - **Type detection** reads the first 64 KiB of a stored file (`HEADER_BYTES` in
-  [models/lib/fileTypeCorrection.js](../../../models/lib/fileTypeCorrection.js)).
+  [models/lib/fileTypeCorrection.js](https://github.com/wekan/wekan/blob/main/models/lib/fileTypeCorrection.js)).
 - **Serving an existing file** sniffs the first 8192 bytes; a file that begins
   like dangerous markup is buffered and cleaned only up to 8 MiB, larger ones
   stream unchanged (`SNIFF_BYTES`, `MAX_SANITIZE_BYTES` in
-  [models/lib/serveFileSanitizer.js](../../../models/lib/serveFileSanitizer.js)).
+  [models/lib/serveFileSanitizer.js](https://github.com/wekan/wekan/blob/main/models/lib/serveFileSanitizer.js)).
   An SVG is served through the streaming SVG sanitizer of
-  [server/lib/svgResponse.js](../../../server/lib/svgResponse.js), whatever
+  [server/lib/svgResponse.js](https://github.com/wekan/wekan/blob/main/server/lib/svgResponse.js), whatever
   its size.
 - **Disk space:** a write needs the file's size plus a 16 MiB margin free
-  (`hasEnoughDiskSpace()` in [models/lib/diskSpace.js](../../../models/lib/diskSpace.js));
+  (`hasEnoughDiskSpace()` in [models/lib/diskSpace.js](https://github.com/wekan/wekan/blob/main/models/lib/diskSpace.js));
   unknown free space is allowed.
 - **Collisions** in a storage move get `-1`, `-2`, ... appended.
 - **Look-alike folding** applies only when the name without its extension is

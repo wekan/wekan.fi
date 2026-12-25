@@ -42,7 +42,7 @@ unambiguously.
 
 ## How the numbers are calculated
 
-All in [models/lib/boardKey.js](../../../../models/lib/boardKey.js):
+All in [models/lib/boardKey.js](https://github.com/wekan/wekan/blob/main/models/lib/boardKey.js):
 
 - **A valid key** matches `^[A-Z][A-Z0-9]{1,9}$`: 2 to 10 characters.
 - **A suggested key** is made from the title after removing accents and taking
@@ -68,7 +68,7 @@ them.
 Code: `models/lib/boardKey.js`, `server/boardKeys.js`, `models/cards.js`
 (`getCardKey`). Tests: `tests/boardKey.test.cjs` and the runtime suite
 `server/lib/tests/boardKeys.tests.js`. The key field is in `boardChangeTitlePopup`
-([client/components/boards/boardHeader.jade](../../../../client/components/boards/boardHeader.jade)).
+([client/components/boards/boardHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardHeader.jade)).
 
 ## Commits
 

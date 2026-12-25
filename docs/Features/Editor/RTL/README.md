@@ -27,7 +27,7 @@ Persian, Hebrew and the other right-to-left languages read naturally.
 ## How the numbers are calculated
 
 There are no numbers. A language is RTL when its entry in
-[`imports/i18n/languages.js`](../../../../imports/i18n/languages.js) has the
+[`imports/i18n/languages.js`](https://github.com/wekan/wekan/blob/main/imports/i18n/languages.js) has the
 `rtl` flag `true`; there are 16 such entries: Arabic (`ar`, `ar-DZ`, `ar-EG`),
 Moroccan Arabic (`ary`), Central Kurdish (`ckb`), Persian/Farsi (`fa`, `fa-IR`),
 Hebrew (`he`, `he-IL`), Kashmiri (`ks`), Pashto (`ps`), Sindhi (`sd`), Uyghur
@@ -38,19 +38,19 @@ Yiddish.
 ## How it works in WeKan
 
 - `TAPi18n.isRTL()` and `getLanguageDirection()` in
-  [imports/i18n/tap.js](../../../../imports/i18n/tap.js) read that flag.
+  [imports/i18n/tap.js](https://github.com/wekan/wekan/blob/main/imports/i18n/tap.js) read that flag.
 - The root `<html>` element gets a reactive `dir="rtl"` / `dir="ltr"` attribute
   (and `lang`) that follows the chosen language
-  ([client/lib/i18n.js](../../../../client/lib/i18n.js)), so the direction
+  ([client/lib/i18n.js](https://github.com/wekan/wekan/blob/main/client/lib/i18n.js)), so the direction
   (and screen-reader pronunciation) switches instantly.
 - Component CSS uses CSS **logical properties** (for example
   `margin-inline-start` instead of `margin-left`, `inset-inline-start` instead
   of `left`, `text-align: start` instead of `text-align: left`, `float:
   inline-start` instead of `float: left`), so layouts flip automatically with
   `dir`. A check mark's border is the one physical side the tests allow.
-- RTL tests: [tests/rtl.test.js](../../../../tests/rtl.test.js) (fast,
+- RTL tests: [tests/rtl.test.js](https://github.com/wekan/wekan/blob/main/tests/rtl.test.js) (fast,
   server-less) and the Playwright
-  [tests/playwright/specs/18-rtl-layout.e2e.js](../../../../tests/playwright/specs/18-rtl-layout.e2e.js).
+  [tests/playwright/specs/18-rtl-layout.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/18-rtl-layout.e2e.js).
 
 ## Commits
 

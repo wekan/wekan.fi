@@ -63,14 +63,14 @@ The server refuses, and the popup says why in an alert, when:
 
 Watch has no numbers of its own. It has three levels and a default: a user
 with no entry in the board's `watchers` is **Muted**
-(`complexWatchDefault` in [models/watchable.js](../../../models/watchable.js)).
+(`complexWatchDefault` in [models/watchable.js](https://github.com/wekan/wekan/blob/main/models/watchable.js)).
 Who is notified of one activity is a set, worked out in two steps:
 
-1. In [server/models/activities.js](../../../server/models/activities.js) the
+1. In [server/models/activities.js](https://github.com/wekan/wekan/blob/main/server/models/activities.js) the
    candidates are every user at **Watching**, plus the users at **Tracking**
    who are a participant in that activity.
 2. `boardNotificationRecipients()` in
-   [models/lib/boardNotificationRecipients.js](../../../models/lib/boardNotificationRecipients.js)
+   [models/lib/boardNotificationRecipients.js](https://github.com/wekan/wekan/blob/main/models/lib/boardNotificationRecipients.js)
    then keeps only candidates who are **active** board members and whose board
    level is Watching or Tracking, or who explicitly watch the list or card
    concerned. Being assigned or mentioned does not reach a member who has muted
@@ -83,13 +83,13 @@ Who is notified of one activity is a set, worked out in two steps:
   A user with no entry is **Muted**, which is the default; choosing Muted
   removes the entry.
 - **Client**: the button and popup in
-  [client/components/boards/boardHeader.jade](../../../client/components/boards/boardHeader.jade),
+  [client/components/boards/boardHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardHeader.jade),
   the `watchLevel` helper and the `click .js-select-watch` handler in
-  [client/components/boards/boardHeader.js](../../../client/components/boards/boardHeader.js).
+  [client/components/boards/boardHeader.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardHeader.js).
   The handler shows the refusal in an alert; it used to close silently on
   success and do nothing on an error.
 - **Server**: the `watch` method in
-  [server/notifications/watch.js](../../../server/notifications/watch.js) checks
+  [server/notifications/watch.js](https://github.com/wekan/wekan/blob/main/server/notifications/watch.js) checks
   `getFeatureFlags().disableWatch` first, then `canSeeBoard()`, which asks the
   database with the same `boardVisibilitySelectors` the board publications use.
   For a card, an assigned-only member may watch only the cards assigned to
@@ -97,9 +97,9 @@ Who is notified of one activity is a set, worked out in two steps:
 - **What the level does**: an activity on the board notifies users at
   **Watching** for every activity, and users at **Tracking** only for
   activities they are a participant in; see the section above.
-- **Tests**: [tests/boardWatchSilent.test.cjs](../../../tests/boardWatchSilent.test.cjs)
+- **Tests**: [tests/boardWatchSilent.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardWatchSilent.test.cjs)
   and the browser spec
-  [tests/playwright/specs/14-voting-watchers.e2e.js](../../../tests/playwright/specs/14-voting-watchers.e2e.js).
+  [tests/playwright/specs/14-voting-watchers.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/14-voting-watchers.e2e.js).
 
 ## Related
 

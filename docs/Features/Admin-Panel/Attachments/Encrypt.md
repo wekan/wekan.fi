@@ -46,17 +46,17 @@ included, so links in cards, exports and previews work as before.
 
 ## How it works in WeKan
 
-- [server/lib/attachmentEncryption.js](../../../../server/lib/attachmentEncryption.js) -
+- [server/lib/attachmentEncryption.js](https://github.com/wekan/wekan/blob/main/server/lib/attachmentEncryption.js) -
   AES-256-CTR, the key stretched from the passphrase with scrypt; the header
   `WKATT1`, the salt and the IV are at the start of each file; a plain file is
   read as before.
-- [models/lib/fileStoreStrategy.js](../../../../models/lib/fileStoreStrategy.js)
+- [models/lib/fileStoreStrategy.js](https://github.com/wekan/wekan/blob/main/models/lib/fileStoreStrategy.js)
   `FileStoreStrategyFilesystem.getReadStream` decrypts every read, byte ranges
   included.
-- [server/lib/attachmentEncryptionRun.js](../../../../server/lib/attachmentEncryptionRun.js) -
+- [server/lib/attachmentEncryptionRun.js](https://github.com/wekan/wekan/blob/main/server/lib/attachmentEncryptionRun.js) -
   the pane's methods, the background runs, new uploads and the hourly sweep;
   each changed attachment's `meta.updatedAt` is set, so the filesystem
   integrity scan sees the change explained. The runs and the switch are in the
   Audit log.
-- Tested by [tests/attachmentEncryption.test.cjs](../../../../tests/attachmentEncryption.test.cjs)
-  and [tests/playwright/specs/attachment-encryption.e2e.js](../../../../tests/playwright/specs/attachment-encryption.e2e.js).
+- Tested by [tests/attachmentEncryption.test.cjs](https://github.com/wekan/wekan/blob/main/tests/attachmentEncryption.test.cjs)
+  and [tests/playwright/specs/attachment-encryption.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/attachment-encryption.e2e.js).

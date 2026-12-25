@@ -123,7 +123,7 @@ fixture coverage alone is not a substitute for that verification.
   links with metadata, or a block link card inside an expandable section
   or table cell. Include an embedded link next to media in an expandable
   section. Verify centered and end-aligned headings and paragraphs,
-  including text in table cells. Use the [read-only Jira Cloud description check](../../../../../../releases/live-tests/README.md#jira-cloud-description)
+  including text in table cells. Use the [read-only Jira Cloud description check](https://github.com/wekan/wekan/blob/main/releases/live-tests/README.md#jira-cloud-description)
   with the alignment issue to verify the outgoing document before testing
   the write. Use its indentation issue option to verify the outgoing
   description before testing indented headings, paragraphs and table
@@ -155,11 +155,11 @@ fixture coverage alone is not a substitute for that verification.
   [Atlassian documents multiline quotes and complex markup](https://confluence.atlassian.com/spaces/JIRA042/pages/231932484/Editing%2BRich-Text%2BFields).
   Nested multiline quote macros still need a Data Center renderer test
   before WeKan writes that combination. Use the optional nested quote issue in
-  the [read-only Data Center description check](../../../../../../releases/live-tests/README.md#jira-data-center-description).
+  the [read-only Data Center description check](https://github.com/wekan/wekan/blob/main/releases/live-tests/README.md#jira-data-center-description).
   Verify that a live Data Center project accepts description edits around
   an inline image with a Unicode filename, spaces, a thumbnail, a colored
   border, and a hover title. Check a clickable image in a table cell with
-  the [read-only Data Center description check](../../../../../../releases/live-tests/README.md#jira-data-center-description).
+  the [read-only Data Center description check](https://github.com/wekan/wekan/blob/main/releases/live-tests/README.md#jira-data-center-description).
   Use the Data Center check’s optional attachment issue to verify
   exact attachment URLs and a clickable table thumbnail together in an
   original Jira comment.
@@ -203,7 +203,7 @@ fixture coverage alone is not a substitute for that verification.
   beta enabled and global Jira administration permission. Verify the legacy
   field configuration fallback on a company-managed Jira Cloud project where
   the beta API is unavailable. Both modes are covered by the
-  [read-only Jira metadata check](../../../../../../releases/live-tests/README.md#jira-project-metadata).
+  [read-only Jira metadata check](https://github.com/wekan/wekan/blob/main/releases/live-tests/README.md#jira-project-metadata).
   Verify classification configuration import on
   a live Jira Cloud project with data classification enabled, including the
   project default, organization default, and permitted levels.
@@ -231,7 +231,7 @@ fixture coverage alone is not a substitute for that verification.
 
 - Verify that Jira attachment List Sync skips files restricted to private
   comments or private projects. Use the
-  [read-only Jira Cloud attachment check](../../../../../../releases/live-tests/README.md#jira-cloud-attachment-visibility)
+  [read-only Jira Cloud attachment check](https://github.com/wekan/wekan/blob/main/releases/live-tests/README.md#jira-cloud-attachment-visibility)
   with a public issue containing a private-comment file and a credential
   that can read it. Set `WEKAN_LIVE_JIRA_PRIVATE_ISSUE` and
   `WEKAN_LIVE_JIRA_PRIVATE_ATTACHMENT` for the private project. Confirm
@@ -622,62 +622,62 @@ The numbers every import has, this one included:
   ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the
   file. A record is an item of a top-level array, a line of a text file, or the
   items of all top-level arrays of an object added together
-  ([models/lib/importDeadline.js](../../../../../../models/lib/importDeadline.js),
-  [models/import.js](../../../../../../models/import.js)).
+  ([models/lib/importDeadline.js](https://github.com/wekan/wekan/blob/main/models/lib/importDeadline.js),
+  [models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js)).
 - **Many boards at once**: at most 500 files and 200 MB together
   (`MAX_MANY_FILES`, `MAX_MANY_BYTES` in
-  [models/lib/importManyFiles.js](../../../../../../models/lib/importManyFiles.js)).
+  [models/lib/importManyFiles.js](https://github.com/wekan/wekan/blob/main/models/lib/importManyFiles.js)).
 - **The loss report** counts what was not imported and the warnings, and lists
   the first 20 of them, each cut to 200 characters, then "and N more"
-  ([models/lib/importLossReport.js](../../../../../../models/lib/importLossReport.js)).
+  ([models/lib/importLossReport.js](https://github.com/wekan/wekan/blob/main/models/lib/importLossReport.js)).
 - **Every document** passes the one import and export boundary: at most 40
   levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one
   string
-  ([models/lib/importExportBoundary.js](../../../../../../models/lib/importExportBoundary.js)).
+  ([models/lib/importExportBoundary.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportBoundary.js)).
 
 ## How it works in WeKan
 
 An import is sent to the `importBoard` Meteor method in
-[models/import.js](../../../../../../models/import.js). It checks the types of
+[models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js). It checks the types of
 every argument first, refuses a caller who is not logged in (and records that
 attempt in Admin Panel → Problems), stops when Admin Panel has turned import off
-([models/lib/importExportSecurity.js](../../../../../../models/lib/importExportSecurity.js)),
+([models/lib/importExportSecurity.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportSecurity.js)),
 and asks
-[server/lib/boardCreationGuard.js](../../../../../../server/lib/boardCreationGuard.js)
+[server/lib/boardCreationGuard.js](https://github.com/wekan/wekan/blob/main/server/lib/boardCreationGuard.js)
 whether this user may create a board; an import into the current board replaces
 it only for a board admin. The import sources and their file types are described
 once, in
-[models/lib/importSources.js](../../../../../../models/lib/importSources.js).
+[models/lib/importSources.js](https://github.com/wekan/wekan/blob/main/models/lib/importSources.js).
 
 An export is a GET route of the REST API, the ones listed under REST API above:
 a board's export is served by
-[models/export.js](../../../../../../models/export.js)
+[models/export.js](https://github.com/wekan/wekan/blob/main/models/export.js)
 (`/api/boards/:boardId/export/<format>` for the formats of other tools) or by
 this format's own code below, and all boards at once by
 `/api/export-all-boards/<format>`
-([server/routes/exportAllBoards.js](../../../../../../server/routes/exportAllBoards.js)).
+([server/routes/exportAllBoards.js](https://github.com/wekan/wekan/blob/main/server/routes/exportAllBoards.js)).
 They stop first when Admin Panel has turned export off, need a logged-in user,
 and export only a board that user may see; a member who sees only the cards
 assigned to them gets no board-wide export
-([models/lib/exportAccess.js](../../../../../../models/lib/exportAccess.js)).
+([models/lib/exportAccess.js](https://github.com/wekan/wekan/blob/main/models/lib/exportAccess.js)).
 
 This format's own code:
-[models/jiraCreator.js](../../../../../../models/jiraCreator.js),
-[models/lib/jiraEstimateMapping.js](../../../../../../models/lib/jiraEstimateMapping.js),
-[models/lib/jiraIssueExtras.js](../../../../../../models/lib/jiraIssueExtras.js),
-[models/lib/jiraScrumMetadata.js](../../../../../../models/lib/jiraScrumMetadata.js),
-[models/lib/jiraScrumPlanning.js](../../../../../../models/lib/jiraScrumPlanning.js),
-[models/lib/jiraTimeTracking.js](../../../../../../models/lib/jiraTimeTracking.js).
+[models/jiraCreator.js](https://github.com/wekan/wekan/blob/main/models/jiraCreator.js),
+[models/lib/jiraEstimateMapping.js](https://github.com/wekan/wekan/blob/main/models/lib/jiraEstimateMapping.js),
+[models/lib/jiraIssueExtras.js](https://github.com/wekan/wekan/blob/main/models/lib/jiraIssueExtras.js),
+[models/lib/jiraScrumMetadata.js](https://github.com/wekan/wekan/blob/main/models/lib/jiraScrumMetadata.js),
+[models/lib/jiraScrumPlanning.js](https://github.com/wekan/wekan/blob/main/models/lib/jiraScrumPlanning.js),
+[models/lib/jiraTimeTracking.js](https://github.com/wekan/wekan/blob/main/models/lib/jiraTimeTracking.js).
 
 The tests that pin it:
-[tests/externalExportRoundTrip.test.cjs](../../../../../../tests/externalExportRoundTrip.test.cjs),
-[tests/jiraEstimateMapping.test.cjs](../../../../../../tests/jiraEstimateMapping.test.cjs),
-[tests/jiraIssueExtras.test.cjs](../../../../../../tests/jiraIssueExtras.test.cjs),
-[tests/jiraScrumMetadata.test.cjs](../../../../../../tests/jiraScrumMetadata.test.cjs),
-[tests/jiraScrumPlanning.test.cjs](../../../../../../tests/jiraScrumPlanning.test.cjs),
-[tests/jiraTimeTracking.test.cjs](../../../../../../tests/jiraTimeTracking.test.cjs),
-[tests/kanboardJiraCreator.import.test.cjs](../../../../../../tests/kanboardJiraCreator.import.test.cjs),
-[tests/playwright/specs/import-export-format-audit.e2e.js](../../../../../../tests/playwright/specs/import-export-format-audit.e2e.js).
+[tests/externalExportRoundTrip.test.cjs](https://github.com/wekan/wekan/blob/main/tests/externalExportRoundTrip.test.cjs),
+[tests/jiraEstimateMapping.test.cjs](https://github.com/wekan/wekan/blob/main/tests/jiraEstimateMapping.test.cjs),
+[tests/jiraIssueExtras.test.cjs](https://github.com/wekan/wekan/blob/main/tests/jiraIssueExtras.test.cjs),
+[tests/jiraScrumMetadata.test.cjs](https://github.com/wekan/wekan/blob/main/tests/jiraScrumMetadata.test.cjs),
+[tests/jiraScrumPlanning.test.cjs](https://github.com/wekan/wekan/blob/main/tests/jiraScrumPlanning.test.cjs),
+[tests/jiraTimeTracking.test.cjs](https://github.com/wekan/wekan/blob/main/tests/jiraTimeTracking.test.cjs),
+[tests/kanboardJiraCreator.import.test.cjs](https://github.com/wekan/wekan/blob/main/tests/kanboardJiraCreator.import.test.cjs),
+[tests/playwright/specs/import-export-format-audit.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/import-export-format-audit.e2e.js).
 
 The details of the format, what is kept and how it is tested are below.
 

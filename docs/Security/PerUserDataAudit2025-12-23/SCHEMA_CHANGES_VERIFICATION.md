@@ -9,7 +9,7 @@
 
 ### Swimlanes.js - Height Field ✅
 
-**File**: [models/swimlanes.js](../../../models/swimlanes.js)
+**File**: [models/swimlanes.js](https://github.com/wekan/wekan/blob/main/models/swimlanes.js)
 
 **Location**: Lines ~108-130 (after type field, before closing brace)
 
@@ -46,7 +46,7 @@ height: {
 
 ### Lists.js - Width Field ✅
 
-**File**: [models/lists.js](../../../models/lists.js)
+**File**: [models/lists.js](https://github.com/wekan/wekan/blob/main/models/lists.js)
 
 **Location**: Lines ~162-182 (after type field, before closing brace)
 

@@ -39,8 +39,8 @@ groups people and their addresses.
 
 ## How the numbers are calculated
 
-From [models/lib/loginTally.js](../../../../models/lib/loginTally.js) and
-[server/methods/loginOffices.js](../../../../server/methods/loginOffices.js):
+From [models/lib/loginTally.js](https://github.com/wekan/wekan/blob/main/models/lib/loginTally.js) and
+[server/methods/loginOffices.js](https://github.com/wekan/wekan/blob/main/server/methods/loginOffices.js):
 
 - **Logins** - each successful login adds 1 to the account's count for that
   address and to the address's count for that account, and sets the last login
@@ -55,31 +55,31 @@ From [models/lib/loginTally.js](../../../../models/lib/loginTally.js) and
   address it is.
 - Addresses are sorted by count, most first.
 - **Paging** - 25 people a page (`OFFICES_PER_PAGE` in
-  [client/components/settings/adminProblems.js](../../../../client/components/settings/adminProblems.js));
+  [client/components/settings/adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js));
   the server accepts 1 to 200, sorted by username.
 
 ## How it works in WeKan
 
 - Every successful login is folded into the account's `loginAddresses` tally
   and into the `LoginAddresses` collection
-  ([models/loginAddresses.js](../../../../models/loginAddresses.js)) by
-  [server/loginTallyOnLogin.js](../../../../server/loginTallyOnLogin.js) and
-  [server/lib/loginTally.js](../../../../server/lib/loginTally.js). The tally
+  ([models/loginAddresses.js](https://github.com/wekan/wekan/blob/main/models/loginAddresses.js)) by
+  [server/loginTallyOnLogin.js](https://github.com/wekan/wekan/blob/main/server/loginTallyOnLogin.js) and
+  [server/lib/loginTally.js](https://github.com/wekan/wekan/blob/main/server/lib/loginTally.js). The tally
   keys are short SHA-256 hashes, because an address or a username cannot be a
   Mongo field name.
 - The `loginOffices` method returns the people first, with all of each
   person's addresses kept together; `loginOffice(address)` returns one address
   in full. Both refuse anybody who is not `isAdmin`.
 - Location information comes from the configured trusted proxy/CDN headers
-  ([models/lib/geoHeaders.js](../../../../models/lib/geoHeaders.js)). Missing
+  ([models/lib/geoHeaders.js](https://github.com/wekan/wekan/blob/main/models/lib/geoHeaders.js)). Missing
   information remains unknown. An IPv4/IPv6 pair is only shown when the server
   has evidence linking the addresses; an address alone cannot establish
   someone's precise physical location.
 - This is an administrator report of locally recorded login activity. Its
   implementation does not require sending login addresses to an external
   geolocation service.
-- Tests: [tests/officesGroupedByPerson.test.cjs](../../../../tests/officesGroupedByPerson.test.cjs)
-  and [tests/playwright/specs/admin-office-location.e2e.js](../../../../tests/playwright/specs/admin-office-location.e2e.js).
+- Tests: [tests/officesGroupedByPerson.test.cjs](https://github.com/wekan/wekan/blob/main/tests/officesGroupedByPerson.test.cjs)
+  and [tests/playwright/specs/admin-office-location.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/admin-office-location.e2e.js).
 
 ## Commits
 

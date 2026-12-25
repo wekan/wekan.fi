@@ -50,7 +50,7 @@ This feature has no numbers of its own. Its rules are:
 ## How it works in WeKan
 
 The rows are `shareTargets` in
-[client/components/boards/boardsList.js](../../../client/components/boards/boardsList.js).
+[client/components/boards/boardsList.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardsList.js).
 
 ### Which groups are offered
 
@@ -86,19 +86,19 @@ group to the board and never removes an existing share:
 | Domain | `setBoardDomains` | `domains`: `{ domain, isActive: true }` |
 
 A board that already has that group is left as it is. The server methods
-([server/models/boards.js](../../../server/models/boards.js)) require the user
+([server/models/boards.js](https://github.com/wekan/wekan/blob/main/server/models/boards.js)) require the user
 to be an **admin of the board** being shared, and only organizations and teams
 the board admin belongs to may be added (a site admin may add any;
 `forbiddenNewGroupIds()` in
-[models/lib/boardGroupLinks.js](../../../models/lib/boardGroupLinks.js)).
+[models/lib/boardGroupLinks.js](https://github.com/wekan/wekan/blob/main/models/lib/boardGroupLinks.js)).
 
 | File | What it does |
 | --- | --- |
-| [server/sharedTemplateTargets.js](../../../server/sharedTemplateTargets.js) | `getMyShareableGroups`. |
-| [models/lib/sharedTemplatesScopes.js](../../../models/lib/sharedTemplatesScopes.js) | Pure: the three scopes and how the setting is read. |
-| [client/components/boards/boardsList.jade](../../../client/components/boards/boardsList.jade) | The heading and the rows. |
-| [tests/sharedTemplatesScopesSetting.test.cjs](../../../tests/sharedTemplatesScopesSetting.test.cjs) | The setting and its migration from `localStorage`. |
-| [tests/playwright/specs/26-shared-templates.e2e.js](../../../tests/playwright/specs/26-shared-templates.e2e.js) | The shared templates flow in a browser. |
+| [server/sharedTemplateTargets.js](https://github.com/wekan/wekan/blob/main/server/sharedTemplateTargets.js) | `getMyShareableGroups`. |
+| [models/lib/sharedTemplatesScopes.js](https://github.com/wekan/wekan/blob/main/models/lib/sharedTemplatesScopes.js) | Pure: the three scopes and how the setting is read. |
+| [client/components/boards/boardsList.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardsList.jade) | The heading and the rows. |
+| [tests/sharedTemplatesScopesSetting.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sharedTemplatesScopesSetting.test.cjs) | The setting and its migration from `localStorage`. |
+| [tests/playwright/specs/26-shared-templates.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/26-shared-templates.e2e.js) | The shared templates flow in a browser. |
 
 ### Related
 

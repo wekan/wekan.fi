@@ -154,7 +154,7 @@ bundles (and, for some, Docker images) only:
 ## New installs
 
 On a fresh install, every architecture starts on **FerretDB v1 (SQLite)** with
-these snap defaults (in [`snap-src/bin/config`](../../../../../snap-src/bin/config)):
+these snap defaults (in [`snap-src/bin/config`](https://github.com/wekan/wekan/blob/main/snap-src/bin/config)):
 
 - `database` = `ferretdb` — FerretDB v1 is the default backend.
 - `ddp-transport` (`DDP_TRANSPORT`) = `sockjs` — maximum proxy compatibility.
@@ -310,7 +310,7 @@ https://github.com/wekan/FerretDB/releases/latest/download/ferretdb-sqlite-riscv
 https://github.com/wekan/FerretDB/releases/latest/download/ferretdb-sqlite-ppc64le
 ```
 
-[`releases/ferretdb-asset.sh`](../../../../../releases/ferretdb-asset.sh) makes
+[`releases/ferretdb-asset.sh`](https://github.com/wekan/wekan/blob/main/releases/ferretdb-asset.sh) makes
 that choice: the newest release that has `ferretdb-sqlite-<arch>`, and the full
 `ferretdb-<arch>` of the newest release until one does. The build log says which.
 
@@ -322,8 +322,8 @@ bundle the snap's `wekan` part downloads, and staged to `$SNAP/ferretdb`
 
 - The **MongoDB 7 server (mongod)** is the one component still fetched from
   MongoDB (amd64/arm64 only). The `bump` job in
-  [`.github/workflows/release-all.yml`](../../../../../.github/workflows/release-all.yml)
-  runs [`releases/version.sh`](../../../../../releases/version.sh), which probes
+  [`.github/workflows/release-all.yml`](https://github.com/wekan/wekan/blob/main/.github/workflows/release-all.yml)
+  runs [`releases/version.sh`](https://github.com/wekan/wekan/blob/main/releases/version.sh), which probes
   upstream and rewrites the pinned MongoDB 7 server version (and the WeKan bundle
   version/URLs) in `snapcraft.yaml`.
 - The **FerretDB v1** server and the **MongoDB client binaries** are not pinned:

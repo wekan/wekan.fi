@@ -325,19 +325,19 @@ removed from storage when the board or owning account is normally deleted.
 
 - **Table view in lazy loading mode**: a server page holds 25 cards
   (`TABLE_PAGE_SIZE` in
-  [server/lib/boardTablePage.js](../../../../server/lib/boardTablePage.js)); search,
+  [server/lib/boardTablePage.js](https://github.com/wekan/wekan/blob/main/server/lib/boardTablePage.js)); search,
   sorting and swimlane grouping run over the whole authorized result before
   paging.
 - **Hide old cards in a list** (`columnAgeSelector` in
-  [models/lib/cardListEntry.js](../../../../models/lib/cardListEntry.js)): the
+  [models/lib/cardListEntry.js](https://github.com/wekan/wekan/blob/main/models/lib/cardListEntry.js)): the
   cutoff is now less N x 86,400,000 ms (N whole days, from 1 to 365,000; the
   form starts at 30). A card of that list is hidden when its `listEnteredAt` is
   before the cutoff; cards of other lists and cards with no entry date stay
   visible. The cutoff refreshes once per minute. The startup backfill reads
   cards in batches of 250
-  ([server/lib/cardListEntryBackfill.js](../../../../server/lib/cardListEntryBackfill.js)).
+  ([server/lib/cardListEntryBackfill.js](https://github.com/wekan/wekan/blob/main/server/lib/cardListEntryBackfill.js)).
 - **Created and Modified** (`cardRecencySelector` in
-  [models/lib/cardDateRange.js](../../../../models/lib/cardDateRange.js)): the
+  [models/lib/cardDateRange.js](https://github.com/wekan/wekan/blob/main/models/lib/cardDateRange.js)): the
   last 24 hours, 7 days or 30 days are now less 1, 7 or 30 x 24 hours,
   endpoints included and future times excluded; **more than 30 days ago** is
   strictly before the 30-day cutoff.
@@ -346,42 +346,42 @@ removed from storage when the board or owning account is normally deleted.
   zone, both days included.
 - **Due in the previous week** is the whole calendar week before the current
   one, from your first day of the week; **Due next month** the first to the
-  last day of the next calendar month ([client/lib/filter.js](../../../../client/lib/filter.js)).
+  last day of the next calendar month ([client/lib/filter.js](https://github.com/wekan/wekan/blob/main/client/lib/filter.js)).
 - **Limits**: card text up to 512 characters (other text fields up to 8,192)
-  ([models/lib/filterPresetState.js](../../../../models/lib/filterPresetState.js));
+  ([models/lib/filterPresetState.js](https://github.com/wekan/wekan/blob/main/models/lib/filterPresetState.js));
   a saved filter's name up to 80 characters
-  ([server/filterPresets.js](../../../../server/filterPresets.js)); the text
+  ([server/filterPresets.js](https://github.com/wekan/wekan/blob/main/server/filterPresets.js)); the text
   search reads cards 250 at a time
-  ([server/lib/boardTextSearch.js](../../../../server/lib/boardTextSearch.js)).
+  ([server/lib/boardTextSearch.js](https://github.com/wekan/wekan/blob/main/server/lib/boardTextSearch.js)).
 
 ## How it works in WeKan
 
 The panel is
-[client/components/sidebar/sidebarFilters.jade](../../../../client/components/sidebar/sidebarFilters.jade)
-and [client/components/sidebar/sidebarFilters.js](../../../../client/components/sidebar/sidebarFilters.js).
-Every filter is a class of [client/lib/filter.js](../../../../client/lib/filter.js)
+[client/components/sidebar/sidebarFilters.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarFilters.jade)
+and [client/components/sidebar/sidebarFilters.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarFilters.js).
+Every filter is a class of [client/lib/filter.js](https://github.com/wekan/wekan/blob/main/client/lib/filter.js)
 (`DateFilter`, `CardDateRangeFilter`, `CardRecencyFilter`, `ColumnAgeFilter`,
 `StringFilter`, `SetFilter`, `LabelFilter`, `AdvancedFilter`), which build one
 Mongo selector over the cards already published to the browser. The text
 search and the moved-during search run on the server
-([server/lib/boardTextSearch.js](../../../../server/lib/boardTextSearch.js),
-[server/lib/boardMovementSearch.js](../../../../server/lib/boardMovementSearch.js))
+([server/lib/boardTextSearch.js](https://github.com/wekan/wekan/blob/main/server/lib/boardTextSearch.js),
+[server/lib/boardMovementSearch.js](https://github.com/wekan/wekan/blob/main/server/lib/boardMovementSearch.js))
 and send back only matching card IDs, after the board's visibility and
 assigned-only membership are applied. Advanced comparisons share their builder
-with the Rules ([server/lib/advancedFilterMatch.js](../../../../server/lib/advancedFilterMatch.js)).
+with the Rules ([server/lib/advancedFilterMatch.js](https://github.com/wekan/wekan/blob/main/server/lib/advancedFilterMatch.js)).
 Saved combinations are stored per user and board by
-[server/filterPresets.js](../../../../server/filterPresets.js), validated by
-[models/lib/filterPresetState.js](../../../../models/lib/filterPresetState.js).
+[server/filterPresets.js](https://github.com/wekan/wekan/blob/main/server/filterPresets.js), validated by
+[models/lib/filterPresetState.js](https://github.com/wekan/wekan/blob/main/models/lib/filterPresetState.js).
 Extensions add controls through
-[client/lib/filterProviders.js](../../../../client/lib/filterProviders.js).
+[client/lib/filterProviders.js](https://github.com/wekan/wekan/blob/main/client/lib/filterProviders.js).
 Tests include
-[tests/advancedFilterGrammar.test.cjs](../../../../tests/advancedFilterGrammar.test.cjs),
-[tests/advancedFilterCardDates.test.cjs](../../../../tests/advancedFilterCardDates.test.cjs),
-[tests/boardTextFilter.test.cjs](../../../../tests/boardTextFilter.test.cjs),
-[tests/cardMovementFilter.test.cjs](../../../../tests/cardMovementFilter.test.cjs),
-[tests/cardRecencyFilter.test.cjs](../../../../tests/cardRecencyFilter.test.cjs),
-[tests/filterPresets.test.cjs](../../../../tests/filterPresets.test.cjs) and
-[tests/filterProviders.test.cjs](../../../../tests/filterProviders.test.cjs).
+[tests/advancedFilterGrammar.test.cjs](https://github.com/wekan/wekan/blob/main/tests/advancedFilterGrammar.test.cjs),
+[tests/advancedFilterCardDates.test.cjs](https://github.com/wekan/wekan/blob/main/tests/advancedFilterCardDates.test.cjs),
+[tests/boardTextFilter.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardTextFilter.test.cjs),
+[tests/cardMovementFilter.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardMovementFilter.test.cjs),
+[tests/cardRecencyFilter.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardRecencyFilter.test.cjs),
+[tests/filterPresets.test.cjs](https://github.com/wekan/wekan/blob/main/tests/filterPresets.test.cjs) and
+[tests/filterProviders.test.cjs](https://github.com/wekan/wekan/blob/main/tests/filterProviders.test.cjs).
 
 ## Commits
 

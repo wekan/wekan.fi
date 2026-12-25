@@ -71,7 +71,7 @@ can hide it in
 ## How the numbers are calculated
 
 From `computeCardsByAssigneeGroup` in
-[models/lib/chartCalculations.js](../../../../models/lib/chartCalculations.js):
+[models/lib/chartCalculations.js](https://github.com/wekan/wekan/blob/main/models/lib/chartCalculations.js):
 
 - **Which cards**: every card of the board that is not archived.
 - **Groups**: a card is listed under each of its assignees, so a card with two
@@ -87,31 +87,31 @@ From `computeCardsByAssigneeGroup` in
 ## How it works in WeKan
 
 - **View**:
-  [client/components/boards/groupByAssigneeView.jade](../../../../client/components/boards/groupByAssigneeView.jade)
-  and [.js](../../../../client/components/boards/groupByAssigneeView.js). It
+  [client/components/boards/groupByAssigneeView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/groupByAssigneeView.jade)
+  and [.js](https://github.com/wekan/wekan/blob/main/client/components/boards/groupByAssigneeView.js). It
   calls the `boardChartData` method with chart key `groupByAssignee` and
   renders the groups it gets back; card titles use the shared title viewer
   ([Board-view titles](Title-Rendering.md)).
 - **Server**: `boardChartData` in
-  [server/publications/boards.js](../../../../server/publications/boards.js)
+  [server/publications/boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js)
   loads the board's cards in
-  [server/lib/boardChartData.js](../../../../server/lib/boardChartData.js)
+  [server/lib/boardChartData.js](https://github.com/wekan/wekan/blob/main/server/lib/boardChartData.js)
   and groups them with the same fold the Dashboard and Time views use. It is
   computed on the server, so it is complete on a lazily loaded large board too.
 - **Permissions**: the method follows the board-data export rule
-  ([models/lib/exportAccess.js](../../../../models/lib/exportAccess.js)
+  ([models/lib/exportAccess.js](https://github.com/wekan/wekan/blob/main/models/lib/exportAccess.js)
   `canExportBoardData`): the board must be visible to you, and a member whose
   role sees only cards assigned to them gets no data, so for them the view
   stays at "Loading, please wait.".
 - **Menu and feature switch**: `board-view-group-by-assignee` in
-  [models/lib/boardViewSettings.js](../../../../models/lib/boardViewSettings.js),
+  [models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js),
   feature `views-overview` in
-  [models/lib/instanceFeatures.js](../../../../models/lib/instanceFeatures.js).
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js).
 - **Tests**:
-  [tests/boardViewMenu.test.cjs](../../../../tests/boardViewMenu.test.cjs),
-  [tests/boardViewTitleViewer.test.cjs](../../../../tests/boardViewTitleViewer.test.cjs),
-  [tests/calendarDateDisplay.test.cjs](../../../../tests/calendarDateDisplay.test.cjs),
-  [tests/chartCalculations.test.cjs](../../../../tests/chartCalculations.test.cjs)
+  [tests/boardViewMenu.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewMenu.test.cjs),
+  [tests/boardViewTitleViewer.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewTitleViewer.test.cjs),
+  [tests/calendarDateDisplay.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarDateDisplay.test.cjs),
+  [tests/chartCalculations.test.cjs](https://github.com/wekan/wekan/blob/main/tests/chartCalculations.test.cjs)
   (the shared group folds and the "No assignee" label).
 
 ## Commits

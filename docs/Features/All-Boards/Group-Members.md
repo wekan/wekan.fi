@@ -41,7 +41,7 @@ With no organizations or teams, there are no tabs.
 ## How the numbers are calculated
 
 - The panel lists **at most 1000** members, sorted by username (`groupMembers`
-  method, [server/groupMembers.js](../../../server/groupMembers.js)).
+  method, [server/groupMembers.js](https://github.com/wekan/wekan/blob/main/server/groupMembers.js)).
 - Each of `groupMembers`, `addGroupMember` and `removeGroupMember` is
   rate-limited to **20 calls per 10 seconds** per connection.
 - The tabs themselves have no count; the number of boards shared with a group
@@ -50,7 +50,7 @@ With no organizations or teams, there are no tabs.
 ## How it works in WeKan
 
 The tabs are listed from your own user document (`myGroups()` in
-[models/lib/groupMembers.js](../../../models/lib/groupMembers.js)): each entry of
+[models/lib/groupMembers.js](https://github.com/wekan/wekan/blob/main/models/lib/groupMembers.js)): each entry of
 `orgs` and `teams` with an id becomes a tab.
 
 ### The members panel
@@ -84,10 +84,10 @@ something.
 
 | File | What it does |
 | --- | --- |
-| [models/lib/groupMembers.js](../../../models/lib/groupMembers.js) | Pure: `KINDS`, `groupAccess`, `addModifier`, `removeModifier`, `myGroups`. |
-| [server/groupMembers.js](../../../server/groupMembers.js) | The methods `groupMembers`, `addGroupMember`, `removeGroupMember`. |
-| [client/components/boards/boardsList.jade](../../../client/components/boards/boardsList.jade) | The tabs and the members panel. |
-| [tests/groupMembers.test.cjs](../../../tests/groupMembers.test.cjs) | Who may manage, view or nothing, and the modifiers. |
+| [models/lib/groupMembers.js](https://github.com/wekan/wekan/blob/main/models/lib/groupMembers.js) | Pure: `KINDS`, `groupAccess`, `addModifier`, `removeModifier`, `myGroups`. |
+| [server/groupMembers.js](https://github.com/wekan/wekan/blob/main/server/groupMembers.js) | The methods `groupMembers`, `addGroupMember`, `removeGroupMember`. |
+| [client/components/boards/boardsList.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardsList.jade) | The tabs and the members panel. |
+| [tests/groupMembers.test.cjs](https://github.com/wekan/wekan/blob/main/tests/groupMembers.test.cjs) | Who may manage, view or nothing, and the modifiers. |
 
 ### Related
 

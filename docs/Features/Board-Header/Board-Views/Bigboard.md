@@ -70,18 +70,18 @@ as the regular board view.
 
 Bigboard has no numbers of its own. Which boards are shown, and in what order,
 is `bigboardQuery()` in
-[client/components/boards/bigboardView.js](../../../../client/components/boards/bigboardView.js):
+[client/components/boards/bigboardView.js](https://github.com/wekan/wekan/blob/main/client/components/boards/bigboardView.js):
 boards that are not archived, of type `board` (no templates), whose
 active members include you, and whose title is not an internal helper
 board's (`^Subtasks^` and the like, `notHelperBoardTitle()` in
-[models/lib/helperBoards.js](../../../../models/lib/helperBoards.js)), sorted by
+[models/lib/helperBoards.js](https://github.com/wekan/wekan/blob/main/models/lib/helperBoards.js)), sorted by
 the boards' `sort` field. There is no limit on the number of boards.
 
 ## How it works in WeKan
 
 - **Template**: `bigboardView` in
-  [client/components/boards/bigboardView.jade](../../../../client/components/boards/bigboardView.jade),
-  with [bigboardView.css](../../../../client/components/boards/bigboardView.css).
+  [client/components/boards/bigboardView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/bigboardView.jade),
+  with [bigboardView.css](https://github.com/wekan/wekan/blob/main/client/components/boards/bigboardView.css).
   Each board is a `.bigboard-board` section with a title link and the ordinary
   `listsGroup` or `swimlane` templates, so the existing list and card templates and their
   drag-and-drop work unmodified.
@@ -90,18 +90,18 @@ the boards' `sort` field. There is no limit on the number of boards.
   composite publication, the one a single board page uses, and shows *Loading*
   until all are ready.
 - **Cross-board drag**: the card drop handler in
-  [client/components/lists/list.js](../../../../client/components/lists/list.js)
+  [client/components/lists/list.js](https://github.com/wekan/wekan/blob/main/client/components/lists/list.js)
   takes the destination board from the list the card was dropped in, not from
   the board in the address bar. Lists are connected only within their own board
   (`connectWithSelector()` in
-  [client/components/swimlanes/swimlanes.js](../../../../client/components/swimlanes/swimlanes.js)).
+  [client/components/swimlanes/swimlanes.js](https://github.com/wekan/wekan/blob/main/client/components/swimlanes/swimlanes.js)).
 - **Permissions**: every board's own role permissions apply, as in every view
   ([Roles](../../Board-Sidebar/Members/Roles.md)).
-- **Tests**: [tests/boardViewMenu.test.cjs](../../../../tests/boardViewMenu.test.cjs)
+- **Tests**: [tests/boardViewMenu.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewMenu.test.cjs)
   (the menu entry and its templates),
-  [tests/listCardCrossBoardMove.test.cjs](../../../../tests/listCardCrossBoardMove.test.cjs)
+  [tests/listCardCrossBoardMove.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listCardCrossBoardMove.test.cjs)
   (a card dropped onto another board's list moves to that board) and
-  [tests/boardViewTitleViewer.test.cjs](../../../../tests/boardViewTitleViewer.test.cjs)
+  [tests/boardViewTitleViewer.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewTitleViewer.test.cjs)
   (board titles use the shared viewer).
 
 ## Comparing with Kanboard

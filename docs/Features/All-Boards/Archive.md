@@ -50,16 +50,16 @@ the right sidebar.
 ## How the numbers are calculated
 
 - **Rows per page** of the standalone `/archive` page: `TABLE_PAGE_ROWS_PER_PAGE`,
-  **10** ([models/lib/tablePage.js](../../../models/lib/tablePage.js)).
+  **10** ([models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js)).
 - **Boards shown at once** in the All Boards Archive section:
   `ARCHIVED_BOARDS_LIMIT`, **60**
-  ([client/components/boards/boardsList.js](../../../client/components/boards/boardsList.js)).
+  ([client/components/boards/boardsList.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardsList.js)).
   The publication's own default, when no limit is passed, is 30.
 - **The count beside the Archive row** is `getArchivedBoardsCount('')`, asked of
   the server: the number of boards that are archived, are not templates
   (`template-container` / `template-board`), and in which you are an active
   board admin. The same selector (`archivedBoardsSelector()` in
-  [server/publications/boards.js](../../../server/publications/boards.js))
+  [server/publications/boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js))
   decides what the Archive lists, so the count and the list agree. A search
   term is matched against the title, ignoring case, with special characters
   escaped.
@@ -67,7 +67,7 @@ the right sidebar.
 - **Permanent delete** takes 1 to **200** boards at a time, and refuses the
   whole request if any of them is not archived
   (`permanentlyDeleteArchivedBoards` in
-  [server/models/boards.js](../../../server/models/boards.js)).
+  [server/models/boards.js](https://github.com/wekan/wekan/blob/main/server/models/boards.js)).
 
 ## How it works in WeKan
 

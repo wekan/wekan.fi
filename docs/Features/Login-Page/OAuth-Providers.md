@@ -171,25 +171,25 @@ The providers have no numbers of their own. Their defaults and rules:
 
 ## How it works in WeKan
 
-- [models/lib/oauthProviders.js](../../../models/lib/oauthProviders.js) - pure
+- [models/lib/oauthProviders.js](https://github.com/wekan/wekan/blob/main/models/lib/oauthProviders.js) - pure
   catalog of the seven providers (service name, variables, login method,
   icon), how a secret file is read, whether a provider is enabled, and the
   merge rule. No secret is returned to a client from here.
-- [server/lib/oauthProviders.js](../../../server/lib/oauthProviders.js) -
+- [server/lib/oauthProviders.js](https://github.com/wekan/wekan/blob/main/server/lib/oauthProviders.js) -
   writes Meteor's `ServiceConfiguration` for each enabled provider, creates or
   links the user (`onCreateProviderUser`, called from `Accounts.onCreateUser`
   in `server/models/users.js`), refuses logins of a disabled provider and of a
   disallowed email domain on every login, and guards passwordless.
-- [server/models/settings.js](../../../server/models/settings.js) - reports the
+- [server/models/settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js) - reports the
   enabled providers to the sign-in page.
-- [models/lib/loginOriginMismatch.js](../../../models/lib/loginOriginMismatch.js) -
+- [models/lib/loginOriginMismatch.js](https://github.com/wekan/wekan/blob/main/models/lib/loginOriginMismatch.js) -
   the sign-in page's warning when WeKan was opened at another address than
   `ROOT_URL`.
-- Tests: [tests/oauthProviders.test.cjs](../../../tests/oauthProviders.test.cjs),
-  [tests/oauthProvidersAdminOverride.test.cjs](../../../tests/oauthProvidersAdminOverride.test.cjs),
-  [tests/oauthProvidersPlatformEnv.test.cjs](../../../tests/oauthProvidersPlatformEnv.test.cjs),
-  [tests/oauthProviderEmailDomains.test.cjs](../../../tests/oauthProviderEmailDomains.test.cjs),
-  [tests/loginOriginMismatch.test.cjs](../../../tests/loginOriginMismatch.test.cjs).
+- Tests: [tests/oauthProviders.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauthProviders.test.cjs),
+  [tests/oauthProvidersAdminOverride.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauthProvidersAdminOverride.test.cjs),
+  [tests/oauthProvidersPlatformEnv.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauthProvidersPlatformEnv.test.cjs),
+  [tests/oauthProviderEmailDomains.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauthProviderEmailDomains.test.cjs),
+  [tests/loginOriginMismatch.test.cjs](https://github.com/wekan/wekan/blob/main/tests/loginOriginMismatch.test.cjs).
 
 ## Troubleshooting
 

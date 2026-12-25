@@ -92,7 +92,7 @@ It was the **Registration** pane of Settings.
 
 ## How the numbers are calculated
 
-The defaults and limits are in [models/lib/authConfigCatalog.js](../../../../models/lib/authConfigCatalog.js):
+The defaults and limits are in [models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js):
 
 | Setting | Default | Largest value |
 | --- | --- | --- |
@@ -108,9 +108,9 @@ The defaults and limits are in [models/lib/authConfigCatalog.js](../../../../mod
 
 - **Cookie refresh limit**: how many login-cookie refreshes one client address
   may make per 10 seconds; every page load is one. Only a positive whole number
-  changes it ([server/accounts-common.js](../../../../server/accounts-common.js)).
+  changes it ([server/accounts-common.js](https://github.com/wekan/wekan/blob/main/server/accounts-common.js)).
 - **Automatic logout**: see the table below; the server checks once a minute
-  (`SWEEP_MS` in [server/logoutTimer.js](../../../../server/logoutTimer.js)),
+  (`SWEEP_MS` in [server/logoutTimer.js](https://github.com/wekan/wekan/blob/main/server/logoutTimer.js)),
   so a login can last up to a minute past its deadline.
 - **LDAP background sync**: runs on the schedule `LDAP_BACKGROUND_SYNC_INTERVAL`;
   **Sync LDAP users now** runs it once immediately.
@@ -202,9 +202,9 @@ directory users not in WeKan yet, and
 are. `LDAP_BACKGROUND_SYNC` (the schedule) does not have to be on, but with
 neither of the other two it says there is nothing to sync. A click during a
 scheduled run waits for that run instead of starting a second one. The list of variables per section is
-[models/lib/authConfigCatalog.js](../../../../models/lib/authConfigCatalog.js);
-SAML's is [models/lib/samlConfig.js](../../../../models/lib/samlConfig.js) and the
-OAuth login providers' is [models/lib/oauthProviders.js](../../../../models/lib/oauthProviders.js).
+[models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js);
+SAML's is [models/lib/samlConfig.js](https://github.com/wekan/wekan/blob/main/models/lib/samlConfig.js) and the
+OAuth login providers' is [models/lib/oauthProviders.js](https://github.com/wekan/wekan/blob/main/models/lib/oauthProviders.js).
 
 ### Automatic logout
 
@@ -222,19 +222,19 @@ Times are the server's local time. Once a minute the server removes every login
 that has passed its deadline, and the browsers using it are signed out. An
 unusable combination (an hour over 23, minutes without an hour, neither
 `LOGOUT_IN` nor `LOGOUT_ON_HOURS`) signs nobody out, and the server log says
-why. The deadline arithmetic is [models/lib/logoutTimer.js](../../../../models/lib/logoutTimer.js).
+why. The deadline arithmetic is [models/lib/logoutTimer.js](https://github.com/wekan/wekan/blob/main/models/lib/logoutTimer.js).
 
 ### Files, methods and tests
 
 - The pane is the `general` template in
-  [client/components/settings/settingBody.jade](../../../../client/components/settings/settingBody.jade)
+  [client/components/settings/settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade)
   (it moved here from Settings; Blaze templates are global, so it is still
   defined there), drawn by
-  [peopleBody.jade](../../../../client/components/settings/peopleBody.jade)
+  [peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade)
   together with three `authProviderSettings` forms
-  ([authProviderSettings.jade](../../../../client/components/settings/authProviderSettings.jade))
+  ([authProviderSettings.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/authProviderSettings.jade))
   for the `login`, `windowsSso` and `httpSecurity` sections of the catalog.
-- At run time [server/lib/authConfig.js](../../../../server/lib/authConfig.js)
+- At run time [server/lib/authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js)
   resolves every setting: the Admin Panel value first, then the environment
   variable (and its older aliases), then for a secret its `_FILE`. Forms are
   loaded with `getAuthConfigSources` and saved with `saveAuthConfigSettings`,
@@ -245,19 +245,19 @@ why. The deadline arithmetic is [models/lib/logoutTimer.js](../../../../models/l
   [Organizations](Organizations.md#organization-admins)).
 - On Sandstorm the login panes are not shown: the grain's login is
   Sandstorm's own.
-- Pinned by [tests/authConfigCatalog.test.cjs](../../../../tests/authConfigCatalog.test.cjs),
-  [tests/logoutTimer.test.cjs](../../../../tests/logoutTimer.test.cjs),
-  [tests/idleLogout.test.cjs](../../../../tests/idleLogout.test.cjs),
-  [tests/cookieRefreshRateLimit.test.cjs](../../../../tests/cookieRefreshRateLimit.test.cjs),
-  [tests/loginCookieExpiry.test.cjs](../../../../tests/loginCookieExpiry.test.cjs),
-  [tests/ldapTestConnectionProbe.test.cjs](../../../../tests/ldapTestConnectionProbe.test.cjs),
-  [tests/ldapSyncNow.test.cjs](../../../../tests/ldapSyncNow.test.cjs),
-  [tests/ldapAdminOverrideSecurity.test.cjs](../../../../tests/ldapAdminOverrideSecurity.test.cjs),
-  [tests/securityHeaders.test.cjs](../../../../tests/securityHeaders.test.cjs),
-  [tests/loginEmailPanesMoved.test.cjs](../../../../tests/loginEmailPanesMoved.test.cjs)
+- Pinned by [tests/authConfigCatalog.test.cjs](https://github.com/wekan/wekan/blob/main/tests/authConfigCatalog.test.cjs),
+  [tests/logoutTimer.test.cjs](https://github.com/wekan/wekan/blob/main/tests/logoutTimer.test.cjs),
+  [tests/idleLogout.test.cjs](https://github.com/wekan/wekan/blob/main/tests/idleLogout.test.cjs),
+  [tests/cookieRefreshRateLimit.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cookieRefreshRateLimit.test.cjs),
+  [tests/loginCookieExpiry.test.cjs](https://github.com/wekan/wekan/blob/main/tests/loginCookieExpiry.test.cjs),
+  [tests/ldapTestConnectionProbe.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapTestConnectionProbe.test.cjs),
+  [tests/ldapSyncNow.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapSyncNow.test.cjs),
+  [tests/ldapAdminOverrideSecurity.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ldapAdminOverrideSecurity.test.cjs),
+  [tests/securityHeaders.test.cjs](https://github.com/wekan/wekan/blob/main/tests/securityHeaders.test.cjs),
+  [tests/loginEmailPanesMoved.test.cjs](https://github.com/wekan/wekan/blob/main/tests/loginEmailPanesMoved.test.cjs)
   and the browser tests
-  [admin-login-env-overrides.e2e.js](../../../../tests/playwright/specs/admin-login-env-overrides.e2e.js)
-  and [admin-login-menu.e2e.js](../../../../tests/playwright/specs/admin-login-menu.e2e.js).
+  [admin-login-env-overrides.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/admin-login-env-overrides.e2e.js)
+  and [admin-login-menu.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/admin-login-menu.e2e.js).
 
 ## Commits
 

@@ -15,7 +15,7 @@ WeKan is not there yet (checked 2026-10-11: no `wekan` in `blueprints/`, and no 
 | [`docker-compose.yml`](blueprints/wekan/docker-compose.yml) | One container: WeKan with its bundled FerretDB v1 on SQLite (`WEKAN_DB=ferretdb`), everything under the named volume `/data` |
 | [`template.toml`](blueprints/wekan/template.toml) | A generated domain routed to port 8080, and `ROOT_URL` set from it |
 | [`meta.json`](blueprints/wekan/meta.json) | Name, version, description, links, tags; `version` = the image tag |
-| `wekan.svg` | Copy [meta/icons/wekan-150.svg](../../../../../../meta/icons/wekan-150.svg) to it |
+| `wekan.svg` | Copy [meta/icons/wekan-150.svg](https://github.com/wekan/wekan/blob/main/meta/icons/wekan-150.svg) to it |
 
 Dokploy's rules, and how the template meets them:
 

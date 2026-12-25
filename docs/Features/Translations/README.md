@@ -137,7 +137,7 @@ partially translated current catalog to make tests pass.
 ## How the numbers are calculated
 
 - WeKan has 246 catalog files in `imports/i18n/data/`, and 245 entries in
-  [imports/i18n/languages.js](../../../imports/i18n/languages.js) (counted
+  [imports/i18n/languages.js](https://github.com/wekan/wekan/blob/main/imports/i18n/languages.js) (counted
   for this page; English `en.i18n.json` is the source, with 5230 keys).
 - `node releases/translations/fill-translations.mjs --missing` counts, per
   language, the keys still equal to the English source; English and `en-*` are
@@ -147,15 +147,15 @@ partially translated current catalog to make tests pass.
 
 ## How it works in WeKan
 
-- `TAPi18n` in [imports/i18n/tap.js](../../../imports/i18n/tap.js) loads a
+- `TAPi18n` in [imports/i18n/tap.js](https://github.com/wekan/wekan/blob/main/imports/i18n/tap.js) loads a
   language's catalog on demand (`languages.js` maps each tag to its loader) and
   translates `{{_ 'key'}}` in templates and `TAPi18n.__('key')` in code.
-- [releases/translations/pull-translations.sh](../../../releases/translations/pull-translations.sh)
+- [releases/translations/pull-translations.sh](https://github.com/wekan/wekan/blob/main/releases/translations/pull-translations.sh)
   runs `tx pull -a -f` and then the per-key merge,
-  [merge-translations.mjs](../../../releases/translations/merge-translations.mjs);
-  [verify-human-preference.mjs](../../../releases/translations/verify-human-preference.mjs)
+  [merge-translations.mjs](https://github.com/wekan/wekan/blob/main/releases/translations/merge-translations.mjs);
+  [verify-human-preference.mjs](https://github.com/wekan/wekan/blob/main/releases/translations/verify-human-preference.mjs)
   proves a human translation is never overwritten.
-- [fill-translations.mjs](../../../releases/translations/fill-translations.mjs)
+- [fill-translations.mjs](https://github.com/wekan/wekan/blob/main/releases/translations/fill-translations.mjs)
   lists and fills only the keys still in English.
 - Admins can override single strings, see
   [Customize translations](Customize-Translations.md).

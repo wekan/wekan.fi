@@ -49,15 +49,15 @@ count of open sessions becomes 0.
 
 - **Menu and popup:** `js-logout` and `js-logout-everywhere` in the member menu,
   and `logoutEverywherePopup`, in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade).
-  The event in [userHeader.js](../../../client/components/users/userHeader.js)
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade).
+  The event in [userHeader.js](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.js)
   calls `logoutEverywhere`, returns without signing out when it fails, and
   otherwise calls `AccountsTemplates.logout()`.
 - **Method:** `logoutEverywhere` in
-  [server/models/users.js](../../../server/models/users.js) refuses a caller who
+  [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js) refuses a caller who
   is not signed in and sets `services.resume.loginTokens` to an empty list.
   Meteor closes every connection whose token is gone.
-- **Tests:** [tests/passkeys.test.cjs](../../../tests/passkeys.test.cjs) pins
+- **Tests:** [tests/passkeys.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passkeys.test.cjs) pins
   the method and its menu entry.
 
 ## Commits

@@ -43,32 +43,32 @@ See [all three date scopes and the member controls](../../Member-Settings/Date/R
 ## How the numbers are calculated
 
 - **Which format is shown** (`resolveDateFormat` in
-  [models/lib/dateFormatPolicy.js](../../../../models/lib/dateFormatPolicy.js)):
+  [models/lib/dateFormatPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/dateFormatPolicy.js)):
   the member's own format when they enabled it, otherwise this board's format
   when its override is on, otherwise the Admin Panel's format for everyone
   when it is enabled, otherwise `YYYY-MM-DD`. A format must be one of the six
   known ones - `YYYY-MM-DD`, `DD-MM-YYYY`, `MM-DD-YYYY` and the same three
   without the time - or the next level is used.
 - **Week numbers** follow ISO 8601 (`getISOWeek` in
-  [imports/lib/dateUtils.js](../../../../imports/lib/dateUtils.js)): weeks
+  [imports/lib/dateUtils.js](https://github.com/wekan/wekan/blob/main/imports/lib/dateUtils.js)): weeks
   start on Monday and week 1 is the week with the year's first Thursday; a
   date's week is the week of the Thursday of its Monday-to-Sunday week.
 - **Calendar sync**: due dates moved in the calendar are read back every 15
-  minutes ([server/caldavSync.js](../../../../server/caldavSync.js)).
+  minutes ([server/caldavSync.js](https://github.com/wekan/wekan/blob/main/server/caldavSync.js)).
 
 ## How it works in WeKan
 
 The popup is `boardDateSettingsPopup` in
-[client/components/forms/dateFormatSettings.jade](../../../../client/components/forms/dateFormatSettings.jade),
+[client/components/forms/dateFormatSettings.jade](https://github.com/wekan/wekan/blob/main/client/components/forms/dateFormatSettings.jade),
 with the shared `dateFormatEditor` that Member Settings uses too, and its code
 in
-[client/components/forms/dateFormatSettings.js](../../../../client/components/forms/dateFormatSettings.js).
+[client/components/forms/dateFormatSettings.js](https://github.com/wekan/wekan/blob/main/client/components/forms/dateFormatSettings.js).
 **Save** calls `setBoardDateFormat` in
-[server/models/boards.js](../../../../server/models/boards.js), which allows
+[server/models/boards.js](https://github.com/wekan/wekan/blob/main/server/models/boards.js), which allows
 only a board admin and stores `dateFormat` and `dateFormatOverride` on the
 board. The week toggle is the user's own setting. The CalDAV link is read and
 saved by `getCalDavLink`, `saveCalDavLink` and `syncCalDavNow` in
-[server/caldavSync.js](../../../../server/caldavSync.js), each for board admins
+[server/caldavSync.js](https://github.com/wekan/wekan/blob/main/server/caldavSync.js), each for board admins
 only; the password is never sent back to the browser.
 
 ## Commits

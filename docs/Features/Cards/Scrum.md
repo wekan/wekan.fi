@@ -137,7 +137,7 @@ please open a feature request describing the exact workflow.
 ## How the numbers are calculated
 
 - **The "∑ n" badge** (`sumCustomFieldValues` in
-  [models/lib/customFieldsSum.js](../../../models/lib/customFieldsSum.js)):
+  [models/lib/customFieldsSum.js](https://github.com/wekan/wekan/blob/main/models/lib/customFieldsSum.js)):
   the sum, over the list's non-archived cards (in Swimlanes view only those of
   that swimlane row), of every Number custom field of the board that has
   **Show sum of fields at top of list** ticked. A card without a value adds 0;
@@ -154,19 +154,19 @@ please open a feature request describing the exact workflow.
 
 - The sum badge: `numberFieldsSum`, `numberFieldsStats` and
   `numberFieldsSumTooltip` in
-  [client/components/lists/listHeader.js](../../../client/components/lists/listHeader.js),
-  drawn in [listHeader.jade](../../../client/components/lists/listHeader.jade);
+  [client/components/lists/listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js),
+  drawn in [listHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.jade);
   the toggle is `showSumAtTopOfList` in
-  [models/customFields.js](../../../models/customFields.js), set in
-  [client/components/sidebar/sidebarCustomFields.jade](../../../client/components/sidebar/sidebarCustomFields.jade).
+  [models/customFields.js](https://github.com/wekan/wekan/blob/main/models/customFields.js), set in
+  [client/components/sidebar/sidebarCustomFields.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarCustomFields.jade).
 - The card's Scrum settings section is `cardFieldSectionScrum` in
-  [client/components/cards/cardDetails.jade](../../../client/components/cards/cardDetails.jade);
+  [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade);
   its rows are the `scrum…` entries of
-  [models/lib/cardSettingsRows.js](../../../models/lib/cardSettingsRows.js),
-  and the Scrum rules are [models/lib/scrum.js](../../../models/lib/scrum.js).
-- Tests: [tests/scrumDomain.test.cjs](../../../tests/scrumDomain.test.cjs),
-  [tests/scrumViewHelpers.test.cjs](../../../tests/scrumViewHelpers.test.cjs)
-  and [tests/scrumMeetings.test.cjs](../../../tests/scrumMeetings.test.cjs).
+  [models/lib/cardSettingsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsRows.js),
+  and the Scrum rules are [models/lib/scrum.js](https://github.com/wekan/wekan/blob/main/models/lib/scrum.js).
+- Tests: [tests/scrumDomain.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumDomain.test.cjs),
+  [tests/scrumViewHelpers.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumViewHelpers.test.cjs)
+  and [tests/scrumMeetings.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumMeetings.test.cjs).
 
 ## Commits
 

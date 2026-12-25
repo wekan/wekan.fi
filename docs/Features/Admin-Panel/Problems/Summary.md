@@ -86,14 +86,14 @@ happened, how many times, when last, and the latest account or address.
 
 | Number | How it is computed |
 | --- | --- |
-| Reload | the pane reloads every 30 seconds (`Meteor.setInterval(..., 30000)` in [client/components/settings/problemsSummary.js](../../../../client/components/settings/problemsSummary.js)). |
-| Broken cards | `Cards.find(brokenCardsSelector()).countAsync()`: cards whose `boardId`, `swimlaneId` or `listId` is null, `''` or missing, or whose `type` is not one of the four card types WeKan shows ([models/lib/brokenCardsRepair.js](../../../../models/lib/brokenCardsRepair.js), the same definition the Broken cards pane lists with). |
+| Reload | the pane reloads every 30 seconds (`Meteor.setInterval(..., 30000)` in [client/components/settings/problemsSummary.js](https://github.com/wekan/wekan/blob/main/client/components/settings/problemsSummary.js)). |
+| Broken cards | `Cards.find(brokenCardsSelector()).countAsync()`: cards whose `boardId`, `swimlaneId` or `listId` is null, `''` or missing, or whose `type` is not one of the four card types WeKan shows ([models/lib/brokenCardsRepair.js](https://github.com/wekan/wekan/blob/main/models/lib/brokenCardsRepair.js), the same definition the Broken cards pane lists with). |
 | Repair broken cards result | how many cards were placed on their board's first usable list / swimlane, and how many cannot be placed (no board id at all; never deleted). |
-| Lists missing their swimlane | lists with no `swimlaneId` whose creation swimlane is recorded in the list's position history and still exists, and whose cards are not in another swimlane ([server/lib/restoreListSwimlanes.js](../../../../server/lib/restoreListSwimlanes.js), [models/lib/listSwimlaneRestore.js](../../../../models/lib/listSwimlaneRestore.js)). Restore reports how many were restored and how many remain. |
+| Lists missing their swimlane | lists with no `swimlaneId` whose creation swimlane is recorded in the list's position history and still exists, and whose cards are not in another swimlane ([server/lib/restoreListSwimlanes.js](https://github.com/wekan/wekan/blob/main/server/lib/restoreListSwimlanes.js), [models/lib/listSwimlaneRestore.js](https://github.com/wekan/wekan/blob/main/models/lib/listSwimlaneRestore.js)). Restore reports how many were restored and how many remain. |
 | Board data-repair | `boardsDone/boardsTotal` boards ([Repairs.md](Repairs.md)). |
 | Data health | `<date> UTC - Checks with findings: <found> / <checks>`, the date as `YYYY-MM-DD HH:MM`; "Never" when the scan has never run. |
-| New problems: N | per stream, rows newer than that stream's last acknowledgement whose severity is not `info` ([models/lib/eventLogProblems.js](../../../../models/lib/eventLogProblems.js)). Rows with no severity are counted. A stream with 0 is not listed. |
-| Clear | deletes every row of each ticked stream with a date up to now, and acknowledges it at that time ([models/eventLog.js](../../../../models/eventLog.js) `clearEventLog`). |
+| New problems: N | per stream, rows newer than that stream's last acknowledgement whose severity is not `info` ([models/lib/eventLogProblems.js](https://github.com/wekan/wekan/blob/main/models/lib/eventLogProblems.js)). Rows with no severity are counted. A stream with 0 is not listed. |
+| Clear | deletes every row of each ticked stream with a date up to now, and acknowledges it at that time ([models/eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js) `clearEventLog`). |
 | Retention | rows older than `EVENTLOG_RETENTION_DAYS` days (default 90; `0` keeps them for ever) are deleted, checked once an hour and run once a day for the whole installation (the first server to claim the day does it). |
 
 ## How it works in WeKan
@@ -101,14 +101,14 @@ happened, how many times, when last, and the latest account or address.
 The same overview is printed by `snap run wekan.problems` ([Snap.md](Snap.md))
 and returned by `GET /api/admin/problems`
 ([REST API](../../../API/REST-API.md#admin-panel-problems)), which also gives the
-new-problem count per stream ([server/models/eventLog.js](../../../../server/models/eventLog.js)).
+new-problem count per stream ([server/models/eventLog.js](https://github.com/wekan/wekan/blob/main/server/models/eventLog.js)).
 
 ### Status
 
 From the `systemStatusReport` method
-([server/methods/systemStatus.js](../../../../server/methods/systemStatus.js),
-[server/lib/systemStatus.js](../../../../server/lib/systemStatus.js),
-[models/lib/problemsOverview.js](../../../../models/lib/problemsOverview.js)).
+([server/methods/systemStatus.js](https://github.com/wekan/wekan/blob/main/server/methods/systemStatus.js),
+[server/lib/systemStatus.js](https://github.com/wekan/wekan/blob/main/server/lib/systemStatus.js),
+[models/lib/problemsOverview.js](https://github.com/wekan/wekan/blob/main/models/lib/problemsOverview.js)).
 
 **In progress** - every migration or repair that is running now, read from the
 persisted status collections so it is right after a restart too:
@@ -160,7 +160,7 @@ names every stream with the key its own pane has in the Problems menu: Security
 Report, Speed, Tests, CPU usage, Memory usage, Disk usage, Database problems,
 Filesystem integrity and Email. Until 2026-11-24 the last three had no entry and
 their line showed the stream id itself (`Admin Panel → Problems → database`);
-[tests/problemsSummaryLabels.test.cjs](../../../../tests/problemsSummaryLabels.test.cjs)
+[tests/problemsSummaryLabels.test.cjs](https://github.com/wekan/wekan/blob/main/tests/problemsSummaryLabels.test.cjs)
 now fails when a stream has no name or a different one than its pane.
 
 Tick the streams you have reviewed, then:
@@ -182,20 +182,20 @@ Rows also age out by themselves after `EVENTLOG_RETENTION_DAYS` days (default
 
 ### Tests
 
-- [tests/problemsStatus.test.cjs](../../../../tests/problemsStatus.test.cjs) -
+- [tests/problemsStatus.test.cjs](https://github.com/wekan/wekan/blob/main/tests/problemsStatus.test.cjs) -
   the Status overview: in progress, broken cards, login checks.
-- [tests/eventLogProblems.test.cjs](../../../../tests/eventLogProblems.test.cjs) -
+- [tests/eventLogProblems.test.cjs](https://github.com/wekan/wekan/blob/main/tests/eventLogProblems.test.cjs) -
   `info` rows are not new problems.
-- [tests/eventLogClearAndRetention.test.cjs](../../../../tests/eventLogClearAndRetention.test.cjs) -
+- [tests/eventLogClearAndRetention.test.cjs](https://github.com/wekan/wekan/blob/main/tests/eventLogClearAndRetention.test.cjs) -
   Clear and retention.
-- [tests/problemsSummaryLabels.test.cjs](../../../../tests/problemsSummaryLabels.test.cjs) -
+- [tests/problemsSummaryLabels.test.cjs](https://github.com/wekan/wekan/blob/main/tests/problemsSummaryLabels.test.cjs) -
   the counts read as translated sentences.
-- [tests/listSwimlaneRestore.test.cjs](../../../../tests/listSwimlaneRestore.test.cjs)
-  and [tests/dataHealth6818.test.cjs](../../../../tests/dataHealth6818.test.cjs) -
+- [tests/listSwimlaneRestore.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listSwimlaneRestore.test.cjs)
+  and [tests/dataHealth6818.test.cjs](https://github.com/wekan/wekan/blob/main/tests/dataHealth6818.test.cjs) -
   Restore and Data health.
-- [server/lib/tests/brokenCardsRepair.tests.js](../../../../server/lib/tests/brokenCardsRepair.tests.js) -
+- [server/lib/tests/brokenCardsRepair.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/brokenCardsRepair.tests.js) -
   Repair broken cards.
-- [tests/playwright/specs/problems-clear.e2e.js](../../../../tests/playwright/specs/problems-clear.e2e.js) -
+- [tests/playwright/specs/problems-clear.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/problems-clear.e2e.js) -
   the Clear button in a browser.
 
 ## Related

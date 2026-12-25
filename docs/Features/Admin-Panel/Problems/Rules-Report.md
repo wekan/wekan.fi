@@ -34,8 +34,8 @@ Address: `/admin/problems/rules`. Site administrators only.
 
 | Number | How it is computed |
 | --- | --- |
-| Total | `getRulesReportCount` counts every rule whose title matches the search (case-insensitive, the search text taken literally), or every rule when the search is empty ([server/publications/rules.js](../../../../server/publications/rules.js)). |
-| Rows per page | 10 (`TABLE_PAGE_ROWS_PER_PAGE` in [models/lib/tablePage.js](../../../../models/lib/tablePage.js)). |
+| Total | `getRulesReportCount` counts every rule whose title matches the search (case-insensitive, the search text taken literally), or every rule when the search is empty ([server/publications/rules.js](https://github.com/wekan/wekan/blob/main/server/publications/rules.js)). |
+| Rows per page | 10 (`TABLE_PAGE_ROWS_PER_PAGE` in [models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js)). |
 | Page count | `ceil(total / 10)`, at least 1. |
 | Order | by board id (`sort: { boardId: 1 }`), so the rules of one board are together. |
 
@@ -58,17 +58,17 @@ The search box applies when Enter is pressed and matches the rule title,
 case-insensitively. The pane is read-only: rules are edited on their board.
 
 The column labels are fixed English text in the table spec, not translated
-([client/components/settings/adminProblems.js](../../../../client/components/settings/adminProblems.js),
+([client/components/settings/adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js),
 `REPORT_TABLES['report-rules']`).
 
 ### Several triggers and actions
 
 A rule may have several triggers (any of them fires it) and several actions
 (run in order, the original first): `triggerId`/`actionId` plus
-`extraTriggerIds`/`extraActionIds` ([models/lib/ruleParts.js](../../../../models/lib/ruleParts.js)).
+`extraTriggerIds`/`extraActionIds` ([models/lib/ruleParts.js](https://github.com/wekan/wekan/blob/main/models/lib/ruleParts.js)).
 The publication sends every trigger and action of each rule on the page, but
 the actionType and activityType columns show the rule's **original** action and
-trigger (`rule.action()` and `rule.trigger()` in [models/rules.js](../../../../models/rules.js)).
+trigger (`rule.action()` and `rule.trigger()` in [models/rules.js](https://github.com/wekan/wekan/blob/main/models/rules.js)).
 
 ### Server side
 
@@ -81,9 +81,9 @@ trigger (`rule.action()` and `rule.trigger()` in [models/rules.js](../../../../m
 
 ### Tests
 
-- [tests/rulesBleed.test.cjs](../../../../tests/rulesBleed.test.cjs) - the rules
+- [tests/rulesBleed.test.cjs](https://github.com/wekan/wekan/blob/main/tests/rulesBleed.test.cjs) - the rules
   publications, `rulesReport` included, are admin-only.
-- [tests/adminPageRows.test.cjs](../../../../tests/adminPageRows.test.cjs) - the
+- [tests/adminPageRows.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminPageRows.test.cjs) - the
   report fetches one page of rows from the server and counts them separately.
 
 ## Related

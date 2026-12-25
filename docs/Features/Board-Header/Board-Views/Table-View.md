@@ -74,8 +74,8 @@ Role permissions apply here as in every view; see
 - **Rows per page** = 25; **pages** = `max(1, ceil(rows / 25))`, where rows
   is the number of matching cards (on a lazy board, the total the server
   reports); the page shown is never past the last page
-  ([client/components/boards/tableView.js](../../../../client/components/boards/tableView.js)).
-- **Sorting** ([models/lib/tableViewSort.js](../../../../models/lib/tableViewSort.js)):
+  ([client/components/boards/tableView.js](https://github.com/wekan/wekan/blob/main/client/components/boards/tableView.js)).
+- **Sorting** ([models/lib/tableViewSort.js](https://github.com/wekan/wekan/blob/main/models/lib/tableViewSort.js)):
   text columns compare case-insensitively and number-aware (`localeCompare`
   with `numeric: true, sensitivity: 'base'`, so "Card 2" comes before
   "Card 10"); date columns compare by time; an empty value is last in both
@@ -86,38 +86,38 @@ Role permissions apply here as in every view; see
   cut to 1 000 characters; an empty title is refused. The new card's sort is
   the last card's sort in that list and swimlane plus 1 (0 in an empty cell),
   and its number is the board's next card number
-  ([server/tableViewCards.js](../../../../server/tableViewCards.js)).
+  ([server/tableViewCards.js](https://github.com/wekan/wekan/blob/main/server/tableViewCards.js)).
 
 ## How it works in WeKan
 
 - **View**: `client/components/boards/tableView.jade`, `.js` and `.css`
-  ([tableView.jade](../../../../client/components/boards/tableView.jade),
-  [tableView.js](../../../../client/components/boards/tableView.js),
-  [tableView.css](../../../../client/components/boards/tableView.css)).
+  ([tableView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/tableView.jade),
+  [tableView.js](https://github.com/wekan/wekan/blob/main/client/components/boards/tableView.js),
+  [tableView.css](https://github.com/wekan/wekan/blob/main/client/components/boards/tableView.css)).
 - **Pure modules**: `models/lib/tableViewFilter.js` (the card selector, ANDed
   with the Filter), `tableViewSort.js`, `tableViewGrouping.js`,
   `tableViewTitleMode.js` (the two browser-saved toggles), `tableViewDrop.js`
   (where a dropped row goes) -
-  [tableViewFilter.js](../../../../models/lib/tableViewFilter.js),
-  [tableViewSort.js](../../../../models/lib/tableViewSort.js),
-  [tableViewGrouping.js](../../../../models/lib/tableViewGrouping.js),
-  [tableViewTitleMode.js](../../../../models/lib/tableViewTitleMode.js),
-  [tableViewDrop.js](../../../../models/lib/tableViewDrop.js).
+  [tableViewFilter.js](https://github.com/wekan/wekan/blob/main/models/lib/tableViewFilter.js),
+  [tableViewSort.js](https://github.com/wekan/wekan/blob/main/models/lib/tableViewSort.js),
+  [tableViewGrouping.js](https://github.com/wekan/wekan/blob/main/models/lib/tableViewGrouping.js),
+  [tableViewTitleMode.js](https://github.com/wekan/wekan/blob/main/models/lib/tableViewTitleMode.js),
+  [tableViewDrop.js](https://github.com/wekan/wekan/blob/main/models/lib/tableViewDrop.js).
 - **Server**: `server/tableViewCards.js` (`tableViewAddCard`, which checks
   `canWriteInList`) and `server/publications/boardTablePage.js` (the
   `boardTablePage` publication for lazy boards) -
-  [server/tableViewCards.js](../../../../server/tableViewCards.js),
-  [server/publications/boardTablePage.js](../../../../server/publications/boardTablePage.js).
+  [server/tableViewCards.js](https://github.com/wekan/wekan/blob/main/server/tableViewCards.js),
+  [server/publications/boardTablePage.js](https://github.com/wekan/wekan/blob/main/server/publications/boardTablePage.js).
 - **Tests**: `tests/tableView*.test.cjs`,
   `tests/integration/boardTablePage.test.cjs`,
   `tests/playwright/specs/table-lazy-page.e2e.js`, for example
-  [tests/tableViewSort.test.cjs](../../../../tests/tableViewSort.test.cjs),
-  [tests/tableViewDrop.test.cjs](../../../../tests/tableViewDrop.test.cjs),
-  [tests/tableViewGrouping.test.cjs](../../../../tests/tableViewGrouping.test.cjs),
-  [tests/tableViewTitleMode.test.cjs](../../../../tests/tableViewTitleMode.test.cjs),
-  [tests/integration/boardTablePage.test.cjs](../../../../tests/integration/boardTablePage.test.cjs),
-  [tests/playwright/specs/table-lazy-page.e2e.js](../../../../tests/playwright/specs/table-lazy-page.e2e.js),
-  [tests/playwright/specs/table-linked-dates.e2e.js](../../../../tests/playwright/specs/table-linked-dates.e2e.js).
+  [tests/tableViewSort.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tableViewSort.test.cjs),
+  [tests/tableViewDrop.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tableViewDrop.test.cjs),
+  [tests/tableViewGrouping.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tableViewGrouping.test.cjs),
+  [tests/tableViewTitleMode.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tableViewTitleMode.test.cjs),
+  [tests/integration/boardTablePage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/integration/boardTablePage.test.cjs),
+  [tests/playwright/specs/table-lazy-page.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/table-lazy-page.e2e.js),
+  [tests/playwright/specs/table-linked-dates.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/table-linked-dates.e2e.js).
 
 ## Commits
 

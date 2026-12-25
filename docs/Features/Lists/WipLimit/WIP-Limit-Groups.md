@@ -80,7 +80,7 @@ Prerequisites:
 
 ## How the numbers are calculated
 
-From [models/lib/wipLimitGroupDecision.js](../../../../models/lib/wipLimitGroupDecision.js):
+From [models/lib/wipLimitGroupDecision.js](https://github.com/wekan/wekan/blob/main/models/lib/wipLimitGroupDecision.js):
 
 - **Combined count**: the sum of the card counts of the group's lists (each
   list's non-archived cards, the server's count with lazy loading); a list id
@@ -100,23 +100,23 @@ From [models/lib/wipLimitGroupDecision.js](../../../../models/lib/wipLimitGroupD
 ## How it works in WeKan
 
 - Stored on the board as `board.wipLimitGroups` (`_id`, `name`, `listIds`,
-  `limit`, `enabled`) in [models/boards.js](../../../../models/boards.js),
+  `limit`, `enabled`) in [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js),
   with `addWipLimitGroup`, `updateWipLimitGroup`, `removeWipLimitGroup` and
   `getWipLimitGroups`.
 - Editing a saved group goes through the `updateWipLimitGroup` method in
-  [server/methods/wipLimitGroups.js](../../../../server/methods/wipLimitGroups.js):
+  [server/methods/wipLimitGroups.js](https://github.com/wekan/wekan/blob/main/server/methods/wipLimitGroups.js):
   a board admin or site admin only; it checks the limit and lists and refuses
   a concurrent change (`conflict`).
 - The popup `wipLimitGroupsPopup` is in
-  [client/components/sidebar/sidebar.jade](../../../../client/components/sidebar/sidebar.jade)
-  and [sidebar.js](../../../../client/components/sidebar/sidebar.js); the list
+  [client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade)
+  and [sidebar.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.js); the list
   header highlight is `exceededWipLimitGroup` in
-  [client/components/lists/listHeader.js](../../../../client/components/lists/listHeader.js).
-- Tests: [tests/wipLimitGroupDecision.test.cjs](../../../../tests/wipLimitGroupDecision.test.cjs),
-  [tests/swimlaneWipLimitGroup.test.cjs](../../../../tests/swimlaneWipLimitGroup.test.cjs),
-  [tests/wipLimitGroupMethod.test.cjs](../../../../tests/wipLimitGroupMethod.test.cjs),
-  [tests/wipGroupCheckboxVisibility.test.cjs](../../../../tests/wipGroupCheckboxVisibility.test.cjs),
-  [tests/playwright/specs/wip-limit-group-selection.e2e.js](../../../../tests/playwright/specs/wip-limit-group-selection.e2e.js).
+  [client/components/lists/listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js).
+- Tests: [tests/wipLimitGroupDecision.test.cjs](https://github.com/wekan/wekan/blob/main/tests/wipLimitGroupDecision.test.cjs),
+  [tests/swimlaneWipLimitGroup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/swimlaneWipLimitGroup.test.cjs),
+  [tests/wipLimitGroupMethod.test.cjs](https://github.com/wekan/wekan/blob/main/tests/wipLimitGroupMethod.test.cjs),
+  [tests/wipGroupCheckboxVisibility.test.cjs](https://github.com/wekan/wekan/blob/main/tests/wipGroupCheckboxVisibility.test.cjs),
+  [tests/playwright/specs/wip-limit-group-selection.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/wip-limit-group-selection.e2e.js).
 
 ## Commits
 

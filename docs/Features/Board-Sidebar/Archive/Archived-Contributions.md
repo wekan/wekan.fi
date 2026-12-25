@@ -37,7 +37,7 @@ selected language; archive-date boundaries use UTC for every viewer.
 
 ## How the numbers are calculated
 
-From [models/lib/archiveContributions.js](../../../../models/lib/archiveContributions.js):
+From [models/lib/archiveContributions.js](https://github.com/wekan/wekan/blob/main/models/lib/archiveContributions.js):
 
 - **A day's count** is the number of the board's cards that are archived now
   and whose `archivedAt` falls on that date in UTC. Each real calendar date
@@ -68,11 +68,11 @@ scope before returning. Apply refreshes the result; the grid is not a live
 subscription.
 
 The method is `archivedCardContributions` in
-[server/publications/boards.js](../../../../server/publications/boards.js),
+[server/publications/boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js),
 which reads through
-[server/lib/archiveContributions.js](../../../../server/lib/archiveContributions.js);
+[server/lib/archiveContributions.js](https://github.com/wekan/wekan/blob/main/server/lib/archiveContributions.js);
 the grid is drawn by
-[client/components/boards/charts/archiveContributions.js](../../../../client/components/boards/charts/archiveContributions.js).
+[client/components/boards/charts/archiveContributions.js](https://github.com/wekan/wekan/blob/main/client/components/boards/charts/archiveContributions.js).
 
 Coverage: `tests/archiveContributions.test.cjs` checks calendar boundaries,
 archive lifecycle, invalid input, deduplicated labels and color levels.

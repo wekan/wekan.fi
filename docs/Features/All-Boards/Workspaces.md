@@ -59,12 +59,12 @@ return to **Remaining**.
   over boards that are not archived, are of type `board` or
   `template-container`, have you as a member and are not internal helper boards
   (`workspaceCount` in
-  [client/components/boards/boardsList.js](../../../client/components/boards/boardsList.js)).
+  [client/components/boards/boardsList.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardsList.js)).
   Boards in sub-workspaces are not added to the parent's count.
 - **Where a drop lands**: with `EDGE_FRACTION` = **0.25**, an offset in the top
   quarter of the row's height means before, the bottom quarter means after, and
   the middle half means inside (`dropPosition()` in
-  [models/lib/workspacesTree.js](../../../models/lib/workspacesTree.js)). A
+  [models/lib/workspacesTree.js](https://github.com/wekan/wekan/blob/main/models/lib/workspacesTree.js)). A
   missing or invalid offset or height counts as inside.
 - **Depth**: unlimited. Each level is indented by one caret's width.
 - **Workspace id** for folding must match `^[A-Za-z0-9_-]{1,64}$`.

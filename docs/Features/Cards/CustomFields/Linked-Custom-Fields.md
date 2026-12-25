@@ -55,7 +55,7 @@ over.
 
 ## How the numbers are calculated
 
-The limits, from [models/lib/customFieldLinks.js](../../../../models/lib/customFieldLinks.js):
+The limits, from [models/lib/customFieldLinks.js](https://github.com/wekan/wekan/blob/main/models/lib/customFieldLinks.js):
 
 - A card can be linked to at most **20** cards (`MAX_FIELD_LINKS`).
 - A change travels along at most **5** links in a row (`MAX_CHAIN_DEPTH`) and
@@ -126,7 +126,7 @@ History like any other change.
   userId }`, where `mode` is `both`, `send` or - on the main card of a one-way
   link - `receive`) and are written only by the server methods
   `linkCardCustomFields` and `unlinkCardCustomFields`
-  ([server/models/customFieldLinks.js](../../../../server/models/customFieldLinks.js));
+  ([server/models/customFieldLinks.js](https://github.com/wekan/wekan/blob/main/server/models/customFieldLinks.js));
   `cardCustomFieldLinksInfo` gives the pop-up its list. A client that tries
   to write the field directly is refused, and the attempt is shown in Admin
   Panel -> Problems (canary `card.field-link-direct`).
@@ -134,7 +134,7 @@ History like any other change.
 ### Files and tests
 
 - The pop-up is `cardCustomFieldLinksPopup` in
-  [client/components/cards/cardCustomFields.jade](../../../../client/components/cards/cardCustomFields.jade).
+  [client/components/cards/cardCustomFields.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardCustomFields.jade).
 - Tests: `tests/customFieldLinks.test.cjs`,
   `server/lib/tests/customFieldLinks.tests.js` and
   `tests/playwright/specs/custom-field-links.e2e.js`.

@@ -57,7 +57,7 @@ paths.
 
 ## How the numbers are calculated
 
-From [server/lib/uptimeWatch.js](../../../../server/lib/uptimeWatch.js):
+From [server/lib/uptimeWatch.js](https://github.com/wekan/wekan/blob/main/server/lib/uptimeWatch.js):
 
 - A **heartbeat** is written every minute (`HEARTBEAT_MS` = 60,000 ms) with
   `cleanShutdown: false`; `SIGTERM` or `SIGINT` writes `cleanShutdown: true`.
@@ -72,9 +72,9 @@ From [server/lib/uptimeWatch.js](../../../../server/lib/uptimeWatch.js):
 - **Attempts** is the row's count: rows that repeat are folded into one
   summary row whose count grows (`server/lib/eventLogFold.js`).
 - Rows older than `EVENTLOG_RETENTION_DAYS` (default 90; `0` keeps them) are
-  deleted daily ([models/eventLog.js](../../../../models/eventLog.js)).
+  deleted daily ([models/eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js)).
 
-The daily file scan ([models/lib/fileIntegrity.js](../../../../models/lib/fileIntegrity.js))
+The daily file scan ([models/lib/fileIntegrity.js](https://github.com/wekan/wekan/blob/main/models/lib/fileIntegrity.js))
 runs once every 24 hours, does not start or continue while CPU is at 60 % or
 more, pauses 50 ms between files plus 20 ms per megabyte of the file, and stops
 after 15 minutes to continue the next day.
@@ -91,9 +91,9 @@ The rows are the `integrity` stream of the `eventlog` collection:
 | `ContinuousBackup` (category `backup`) | `high` | the continuous backup stream failed | `server/continuousBackup.js` |
 
 The heartbeat is the `heartbeat` document of the `IntegrityKeys` collection
-([models/fileIntegrity.js](../../../../models/fileIntegrity.js)), and
+([models/fileIntegrity.js](https://github.com/wekan/wekan/blob/main/models/fileIntegrity.js)), and
 `classifyPreviousRun` in
-[server/lib/uptimeWatch.js](../../../../server/lib/uptimeWatch.js) is the whole
+[server/lib/uptimeWatch.js](https://github.com/wekan/wekan/blob/main/server/lib/uptimeWatch.js) is the whole
 decision. A clean stop and a first run are not recorded. A database that is
 only momentarily unreachable is not a crash (`isTransientDatabaseError` in
 `server/00processErrors.js`): it is recorded on
@@ -101,9 +101,9 @@ only momentarily unreachable is not a crash (`isTransientDatabaseError` in
 
 The daily scan of stored files (same name, size, modification time, md5,
 sha256 and sha512, signed with ed25519;
-[server/lib/fileIntegrityScan.js](../../../../server/lib/fileIntegrityScan.js))
+[server/lib/fileIntegrityScan.js](https://github.com/wekan/wekan/blob/main/server/lib/fileIntegrityScan.js))
 and the hourly change history audit
-([server/lib/historyIntegrityScan.js](../../../../server/lib/historyIntegrityScan.js))
+([server/lib/historyIntegrityScan.js](https://github.com/wekan/wekan/blob/main/server/lib/historyIntegrityScan.js))
 report what they find to the [Security Report](Security-Report.md), as
 **StorageBleed** and **HistoryIntegrity**, not to this stream. They can be
 turned off with `WEKAN_INTEGRITY_SCAN=false` and
@@ -112,13 +112,13 @@ signing key instead of one generated and kept in the database.
 
 The table is the same read-only event table as the other streams
 ([Security Report](Security-Report.md)), rendered by `eventStreamReport` in
-[client/components/settings/adminProblems.jade](../../../../client/components/settings/adminProblems.jade).
+[client/components/settings/adminProblems.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.jade).
 
-Tests: [tests/fileIntegrity.test.cjs](../../../../tests/fileIntegrity.test.cjs)
+Tests: [tests/fileIntegrity.test.cjs](https://github.com/wekan/wekan/blob/main/tests/fileIntegrity.test.cjs)
 (drives `classifyPreviousRun`),
-[tests/restartIsNotACrash.test.cjs](../../../../tests/restartIsNotACrash.test.cjs),
-[tests/databaseDnsRestart.test.cjs](../../../../tests/databaseDnsRestart.test.cjs)
-and [tests/integrityBaselineForgottenOnDelete.test.cjs](../../../../tests/integrityBaselineForgottenOnDelete.test.cjs).
+[tests/restartIsNotACrash.test.cjs](https://github.com/wekan/wekan/blob/main/tests/restartIsNotACrash.test.cjs),
+[tests/databaseDnsRestart.test.cjs](https://github.com/wekan/wekan/blob/main/tests/databaseDnsRestart.test.cjs)
+and [tests/integrityBaselineForgottenOnDelete.test.cjs](https://github.com/wekan/wekan/blob/main/tests/integrityBaselineForgottenOnDelete.test.cjs).
 
 ## Commits
 

@@ -64,9 +64,9 @@ in the long local date format (`LLL`).
 ## How it works in WeKan
 
 - **Template and events**: `cardMorePopup` in
-  [client/components/cards/cardDetails.jade](../../../client/components/cards/cardDetails.jade)
+  [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade)
   and `Template.cardMorePopup` in
-  [client/components/cards/cardDetails.js](../../../client/components/cards/cardDetails.js).
+  [client/components/cards/cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js).
   The **Source board** list is the boards you are a member of that are not
   archived, without your Templates board.
 - **Parents**: the primary parent is the card's `parentId`; further parents are
@@ -79,7 +79,7 @@ in the long local date format (`LLL`).
   Sandstorm the Sandstorm sharing dialog.
 - Tests: the Playwright spec `copy-link-browser-origin.e2e.js` (how the card's
   address is built) and
-  [tests/destinationCards6917.test.cjs](../../../tests/destinationCards6917.test.cjs)
+  [tests/destinationCards6917.test.cjs](https://github.com/wekan/wekan/blob/main/tests/destinationCards6917.test.cjs)
   (the parent-card list of a lazily loaded board).
 
 ## Commits

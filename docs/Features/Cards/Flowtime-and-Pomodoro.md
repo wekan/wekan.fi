@@ -89,7 +89,7 @@ rows, just below Spent Time.
 
 ## How the numbers are calculated
 
-From [models/cards.js](../../../models/cards.js) (the session helpers) and the
+From [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js) (the session helpers) and the
 two client templates:
 
 - **Flowtime elapsed clock**: now minus `flowStartAt`, shown as `HH:MM:SS`,
@@ -113,20 +113,20 @@ two client templates:
 
 ## How it works in WeKan
 
-- **Client**: [client/components/cards/cardFlowtime.js](../../../client/components/cards/cardFlowtime.js)
+- **Client**: [client/components/cards/cardFlowtime.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardFlowtime.js)
   and `cardFlowtime.jade`,
-  [client/components/cards/cardPomodoro.js](../../../client/components/cards/cardPomodoro.js)
+  [client/components/cards/cardPomodoro.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardPomodoro.js)
   and `cardPomodoro.jade`. Each ticks once a second from the start time stored
   on the card, so a page reload does not lose a session; the Pomodoro tick
   switches the phase when its countdown reaches zero.
 - **Model**: `startFlowSession`, `addFlowInterruption`, `stopFlowSession`,
   `startPomodoro`, `completePomodoroWorkInterval`,
   `completePomodoroBreakInterval`, `stopPomodoro` and `addSpentTime` in
-  [models/cards.js](../../../models/cards.js). Card fields: `flowStartAt`,
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js). Card fields: `flowStartAt`,
   `flowInterruptions`, `flowUserId`, `pomodoroStartAt`, `pomodoroPhase`,
   `pomodoroCount`, `pomodoroUserId`, `pomodoroWorkMinutes`.
 - **Settings rows**: `flowtime` and `pomodoro` in
-  [models/lib/cardSettingsRows.js](../../../models/lib/cardSettingsRows.js).
+  [models/lib/cardSettingsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsRows.js).
 - Tests: `tests/flowtimeSession.test.cjs`, `tests/pomodoroTimer.test.cjs`,
   `tests/linkedTimerSessions.test.cjs` and the Playwright spec
   `linked-timer-sessions.e2e.js`.

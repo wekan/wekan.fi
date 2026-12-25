@@ -63,7 +63,7 @@ From Hogle Titlestad:
 A stored date is a UTC instant. In the browser it is shown with the browser's
 own zone (`Date.getHours()` and so on). Where a date is printed on the server,
 for PDF and Excel exports, `formatDateByUserPreference(date, format,
-includeTime, timeZone)` in [imports/lib/dateUtils.js](../../../imports/lib/dateUtils.js)
+includeTime, timeZone)` in [imports/lib/dateUtils.js](https://github.com/wekan/wekan/blob/main/imports/lib/dateUtils.js)
 reads the year, month, day, hours and minutes in the given IANA zone with
 `Intl.DateTimeFormat` (24-hour clock; an hour reported as `24` is shown as
 `00`). The format is `YYYY-MM-DD`, `DD-MM-YYYY` or `MM-DD-YYYY`, with ` HH:MM`
@@ -74,14 +74,14 @@ know falls back to the process's own zone.
 
 - A user profile has no time zone setting. For a server-rendered export the
   browser sends its zone, `Intl.DateTimeFormat().resolvedOptions().timeZone`
-  (`browserTimezone()` in [client/lib/exportLocale.js](../../../client/lib/exportLocale.js)),
+  (`browserTimezone()` in [client/lib/exportLocale.js](https://github.com/wekan/wekan/blob/main/client/lib/exportLocale.js)),
   together with the language and date format (#6586, "-2h wrong for
   Europe/Berlin").
 - Without a zone the card PDF renders UTC and says `UTC` after the time
-  (`formatDateValue()` in [models/server/ExporterCardPDF.js](../../../models/server/ExporterCardPDF.js)),
+  (`formatDateValue()` in [models/server/ExporterCardPDF.js](https://github.com/wekan/wekan/blob/main/models/server/ExporterCardPDF.js)),
   so the result does not depend on how the server was started.
 - Notification schedules have their own optional `timezone`, checked with
-  `Intl.DateTimeFormat` in [models/lib/notificationDelivery.js](../../../models/lib/notificationDelivery.js).
+  `Intl.DateTimeFormat` in [models/lib/notificationDelivery.js](https://github.com/wekan/wekan/blob/main/models/lib/notificationDelivery.js).
 
 ## Commits
 

@@ -78,24 +78,24 @@ How it is kept safe:
 
 Files:
 
-- [models/lib/passkeys.js](../../../models/lib/passkeys.js) - pure: the
+- [models/lib/passkeys.js](https://github.com/wekan/wekan/blob/main/models/lib/passkeys.js) - pure: the
   relying party from `ROOT_URL`, base64url, the browser option conversion,
   `passkeyName`, `MAX_PASSKEYS`.
-- [server/passkeys.js](../../../server/passkeys.js) - the methods
+- [server/passkeys.js](https://github.com/wekan/wekan/blob/main/server/passkeys.js) - the methods
   `passkeyRegistrationOptions`, `passkeyRegister`, `passkeyRemove`,
   `passkeyLoginOptions`, `passkeyList`, the `passkey` login handler, the
   `passkeyChallenges` collection, and the passkeys stored in the user's
   top-level `passkeys` field (never published).
-- [client/lib/passkeys.js](../../../client/lib/passkeys.js) - the browser's
+- [client/lib/passkeys.js](https://github.com/wekan/wekan/blob/main/client/lib/passkeys.js) - the browser's
   `navigator.credentials` calls.
-- [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade) -
+- [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade) -
   the `passkeysPopup` and `logoutEverywherePopup`;
-  [client/components/main/layouts.jade](../../../client/components/main/layouts.jade) -
+  [client/components/main/layouts.jade](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.jade) -
   the sign-in button.
-- [server/models/users.js](../../../server/models/users.js) -
+- [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js) -
   `logoutEverywhere` empties `services.resume.loginTokens`, so Meteor ends
   every session.
-- Test: [tests/passkeys.test.cjs](../../../tests/passkeys.test.cjs).
+- Test: [tests/passkeys.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passkeys.test.cjs).
 
 ## Commits
 

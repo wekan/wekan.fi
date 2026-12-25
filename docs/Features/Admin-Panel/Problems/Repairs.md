@@ -56,8 +56,8 @@ These are not part of this automatic set. Use **Repair broken cards** and
 
 ## How the numbers are calculated
 
-From [models/lib/boardRepair.js](../../../../models/lib/boardRepair.js) and
-[server/startup/repairBoardsOnStartup.js](../../../../server/startup/repairBoardsOnStartup.js):
+From [models/lib/boardRepair.js](https://github.com/wekan/wekan/blob/main/models/lib/boardRepair.js) and
+[server/startup/repairBoardsOnStartup.js](https://github.com/wekan/wekan/blob/main/server/startup/repairBoardsOnStartup.js):
 
 | Number | How it is computed |
 | --- | --- |
@@ -81,7 +81,7 @@ From [models/lib/boardRepair.js](../../../../models/lib/boardRepair.js) and
 
 The decision of what to fix is a pure, unit-tested planner
 (`models/lib/boardRepair.js`, `planBoardRepair`); the server applies it
-([server/lib/repairBoardData.js](../../../../server/lib/repairBoardData.js)).
+([server/lib/repairBoardData.js](https://github.com/wekan/wekan/blob/main/server/lib/repairBoardData.js)).
 
 **No longer repaired automatically: the \#6484 bound list.** This page used to
 list a third repair: a board-wide list (shown under every swimlane) that was
@@ -93,8 +93,8 @@ per-swimlane layout and cannot be told apart from a \#6484 list in the data, and
 un-binding them on upgrade made every per-swimlane list show in every swimlane.
 The \#6484 code bug itself is fixed. A board admin can still un-bind one board's
 lists on purpose with the `repairBoardWideLists` method
-([server/models/lists.js](../../../../server/models/lists.js), uses
-[models/lib/listUnbindRepair.js](../../../../models/lib/listUnbindRepair.js));
+([server/models/lists.js](https://github.com/wekan/wekan/blob/main/server/models/lists.js), uses
+[models/lib/listUnbindRepair.js](https://github.com/wekan/wekan/blob/main/models/lib/listUnbindRepair.js));
 no menu calls it. Lists the old repair un-bound are put back with **Restore** on
 [Summary](Summary.md) (\#6670).
 
@@ -113,7 +113,7 @@ page:
    that is deferred by concurrent changes, the pass fails and runs again on the
    next start.
 2. **Board open** — when a board opens, the client
-   ([client/components/boards/boardBody.js](../../../../client/components/boards/boardBody.js))
+   ([client/components/boards/boardBody.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardBody.js))
    calls `boardRepairNeeded` once per board; if something needs fixing and the
    viewer is a board admin (`canRepair`), it runs `repairBoardData` for that
    board. This catches anything corrupted after the startup pass. The method
@@ -125,7 +125,7 @@ page:
 
 ### Permissions
 
-[server/methods/repairBoardData.js](../../../../server/methods/repairBoardData.js):
+[server/methods/repairBoardData.js](https://github.com/wekan/wekan/blob/main/server/methods/repairBoardData.js):
 `boardRepairNeeded` needs a logged-in board member and returns the counts plus
 `canRepair`; `repairBoardData` needs a board admin and refuses anybody else
 with `not-authorized`.
@@ -133,7 +133,7 @@ with `not-authorized`.
 ### Progress dashboard
 
 While a repair (or migration) runs, the shared **migration-progress dashboard**
-([client/components/settings/migrationProgress.js](../../../../client/components/settings/migrationProgress.js))
+([client/components/settings/migrationProgress.js](https://github.com/wekan/wekan/blob/main/client/components/settings/migrationProgress.js))
 is shown. It is:
 
 - mounted app-wide, so it appears on a board and on the Admin Panel alike;
@@ -156,14 +156,14 @@ layout, recover from a backup.
 
 ### Tests
 
-- [tests/boardRepair.test.cjs](../../../../tests/boardRepair.test.cjs) - the
+- [tests/boardRepair.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardRepair.test.cjs) - the
   planner: missing and orphaned cards, archived swimlanes, and that lists are
   never un-bound.
-- [tests/listUnbindRepair.test.cjs](../../../../tests/listUnbindRepair.test.cjs) -
+- [tests/listUnbindRepair.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listUnbindRepair.test.cjs) -
   the explicit list un-bind.
-- [tests/listSwimlaneRestore.test.cjs](../../../../tests/listSwimlaneRestore.test.cjs) -
+- [tests/listSwimlaneRestore.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listSwimlaneRestore.test.cjs) -
   the \#6670 restore.
-- [tests/cardListEntryStartup.test.cjs](../../../../tests/cardListEntryStartup.test.cjs) -
+- [tests/cardListEntryStartup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardListEntryStartup.test.cjs) -
   the startup pass restores list entry dates first.
 
 ## Commits

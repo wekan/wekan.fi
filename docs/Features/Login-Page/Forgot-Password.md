@@ -215,7 +215,7 @@ And set yourself as admin.
 ## How the numbers are calculated
 
 - Rate limits per client address
-  ([server/models/users.js](../../../server/models/users.js), `DDPRateLimiter`
+  ([server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js), `DDPRateLimiter`
   rules): `forgotPassword` 5 calls and `resetPassword` 5 calls per 60 seconds,
   `verifyEmail` 10 per 60 seconds. A refused call is recorded in Admin Panel /
   Problems.
@@ -225,21 +225,21 @@ And set yourself as admin.
 
 ## How it works in WeKan
 
-- [config/accounts.js](../../../config/accounts.js) configures the
+- [config/accounts.js](https://github.com/wekan/wekan/blob/main/config/accounts.js) configures the
   `forgotPwd` and `resetPwd` routes only while forgot-password is allowed,
   and passes `showForgotPasswordLink` to the useraccounts form.
 - `disableForgotPassword` in the `settings` collection is the checkbox, stored
-  inverted ([client/components/settings/settingBody.jade](../../../client/components/settings/settingBody.jade)).
-  [client/components/main/layouts.js](../../../client/components/main/layouts.js)
+  inverted ([client/components/settings/settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade)).
+  [client/components/main/layouts.js](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.js)
   asks `isDisableForgotPassword` and adds the `forgotpwd-disabled` class to
   `<body>`, so the link stays hidden after the form re-renders (#4394).
-- [server/lib/resetPasswordEmail.js](../../../server/lib/resetPasswordEmail.js)
+- [server/lib/resetPasswordEmail.js](https://github.com/wekan/wekan/blob/main/server/lib/resetPasswordEmail.js)
   builds the reset, verify and enroll emails without ever throwing, and turns
   a failing SMTP send into a clean error instead of an HTTP 500 (#5706).
 - Locks: see [Brute force protection](Accounts-Lockout.md).
-- Tests: [tests/unit/resetPasswordEmail.test.js](../../../tests/unit/resetPasswordEmail.test.js),
-  [tests/emailTemplatesCustomization.test.cjs](../../../tests/emailTemplatesCustomization.test.cjs),
-  [tests/passwordChangeSessions.test.cjs](../../../tests/passwordChangeSessions.test.cjs).
+- Tests: [tests/unit/resetPasswordEmail.test.js](https://github.com/wekan/wekan/blob/main/tests/unit/resetPasswordEmail.test.js),
+  [tests/emailTemplatesCustomization.test.cjs](https://github.com/wekan/wekan/blob/main/tests/emailTemplatesCustomization.test.cjs),
+  [tests/passwordChangeSessions.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passwordChangeSessions.test.cjs).
 
 ### OLD INFO BELOW
 

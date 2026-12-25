@@ -41,15 +41,15 @@ The feature has no numbers. The Impersonation Report is a paged table of the
 
 ## How it works in WeKan
 
-- [client/components/settings/peopleBody.jade](../../../client/components/settings/peopleBody.jade):
+- [client/components/settings/peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade):
   the **⋯** link (`a.more-settings-user`) opens the `settingsUser` popup,
   whose first item is **Impersonate user**
-  ([client/components/settings/peopleBody.js](../../../client/components/settings/peopleBody.js)).
+  ([client/components/settings/peopleBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.js)).
   Without a user id in the popup it does not call the server (#6536).
-- The `impersonate` method in [server/models/users.js](../../../server/models/users.js)
+- The `impersonate` method in [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)
   checks that the user exists and that the caller is a site admin, inserts
   `{ adminId, userId, reason: 'clickedImpersonate' }` into
-  `impersonatedUsers` ([models/impersonatedUsers.js](../../../models/impersonatedUsers.js)),
+  `impersonatedUsers` ([models/impersonatedUsers.js](https://github.com/wekan/wekan/blob/main/models/impersonatedUsers.js)),
   and awaits `this.setUserId(userId)`, so Meteor 3 finishes restarting the
   subscriptions before the client switches (#6691). The client then calls
   `Meteor.connection.setUserId(userId)` and goes to `/`.
@@ -59,10 +59,10 @@ The feature has no numbers. The Impersonation Report is a paged table of the
 - While impersonating, the board exports (Excel, CSV, TSV, JSON) are
   authorized by the normal export permission check (`canExportBoardData()`);
   the impersonation record is the audit row written after it.
-- Tests: [tests/playwright/specs/38-impersonation.e2e.js](../../../tests/playwright/specs/38-impersonation.e2e.js),
-  [tests/playwright/specs/admin-impersonation-avatar.e2e.js](../../../tests/playwright/specs/admin-impersonation-avatar.e2e.js),
-  [server/lib/tests/impersonationReportQuery.tests.js](../../../server/lib/tests/impersonationReportQuery.tests.js),
-  [tests/boardViewMissingProfile6691.test.cjs](../../../tests/boardViewMissingProfile6691.test.cjs).
+- Tests: [tests/playwright/specs/38-impersonation.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/38-impersonation.e2e.js),
+  [tests/playwright/specs/admin-impersonation-avatar.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/admin-impersonation-avatar.e2e.js),
+  [server/lib/tests/impersonationReportQuery.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/impersonationReportQuery.tests.js),
+  [tests/boardViewMissingProfile6691.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewMissingProfile6691.test.cjs).
 
 ## Commits
 

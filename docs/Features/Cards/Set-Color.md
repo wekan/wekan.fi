@@ -27,7 +27,7 @@ readable on it automatically.
    **Card Actions**).
 2. Under **Appearance**, choose **Set color**. This opens the card's colour
    popup (`setCardColorPopup` in
-   [client/components/cards/cardDetails.jade](../../../client/components/cards/cardDetails.jade)).
+   [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade)).
 3. Click a colour of the palette, one of the custom swatches, or pick one
    under **Custom color**.
 4. Click **Save**. **Remove** takes the card's colour away.
@@ -59,11 +59,11 @@ Several cards can be coloured at once from
 ## How the numbers are calculated
 
 - **Palette:** the 25 named colours of `ALLOWED_COLORS` in
-  [config/const.js](../../../config/const.js) less white, so 24 swatches.
+  [config/const.js](https://github.com/wekan/wekan/blob/main/config/const.js) less white, so 24 swatches.
   Choosing white, or **Remove**, stores no colour (`setColor` in
-  [models/cards.js](../../../models/cards.js) writes `null`).
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js) writes `null`).
 - **Custom swatches** (`customColorsInUse` in
-  [models/lib/contrastColor.js](../../../models/lib/contrastColor.js)): the
+  [models/lib/contrastColor.js](https://github.com/wekan/wekan/blob/main/models/lib/contrastColor.js)): the
   `#rrggbb` colours of the board's non-archived cards, lower-cased, at most
   12, the most used first and equal counts in the order first seen.
 - **Colour wheel:** opens at the card's current colour as hex, or `#0079bf`
@@ -74,27 +74,27 @@ Several cards can be coloured at once from
   white (`#ffffff`). 0.179 is where black and white text have the same
   contrast ratio.
 - **Shown colour** (`effectiveCardColor` in
-  [models/lib/cardDisplayColor.js](../../../models/lib/cardDisplayColor.js)):
+  [models/lib/cardDisplayColor.js](https://github.com/wekan/wekan/blob/main/models/lib/cardDisplayColor.js)):
   the card's own colour; else the list's colour when the list says so and it
   is not white; else none.
 
 ## How it works in WeKan
 
-- The card's `color` field ([models/cards.js](../../../models/cards.js))
+- The card's `color` field ([models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js))
   accepts a named colour or a strict `#rrggbb` hex (`isAllowedCardColor`);
   anything else is refused by the schema. `colorClass()` gives a named colour
   its CSS class, `colorStyle()` sets a custom one inline with its readable text
   colour.
 - The popup is `setCardColorPopup` and the shared `customCardColorSwatches` in
-  [client/components/cards/cardDetails.jade](../../../client/components/cards/cardDetails.jade),
+  [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade),
   with its helpers and events in
-  [cardDetails.js](../../../client/components/cards/cardDetails.js);
+  [cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js);
   **Save** calls `card.setColor`, which writes the real card of a linked card.
-- Tests: [tests/contrastColor.test.cjs](../../../tests/contrastColor.test.cjs),
-  [tests/customColorContrast.test.cjs](../../../tests/customColorContrast.test.cjs),
-  [tests/cardDisplayColor.test.cjs](../../../tests/cardDisplayColor.test.cjs),
-  [tests/multiSelectionCustomColor.test.cjs](../../../tests/multiSelectionCustomColor.test.cjs)
-  and [tests/playwright/specs/multiselection-custom-color.e2e.js](../../../tests/playwright/specs/multiselection-custom-color.e2e.js).
+- Tests: [tests/contrastColor.test.cjs](https://github.com/wekan/wekan/blob/main/tests/contrastColor.test.cjs),
+  [tests/customColorContrast.test.cjs](https://github.com/wekan/wekan/blob/main/tests/customColorContrast.test.cjs),
+  [tests/cardDisplayColor.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardDisplayColor.test.cjs),
+  [tests/multiSelectionCustomColor.test.cjs](https://github.com/wekan/wekan/blob/main/tests/multiSelectionCustomColor.test.cjs)
+  and [tests/playwright/specs/multiselection-custom-color.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/multiselection-custom-color.e2e.js).
 
 ## Commits
 

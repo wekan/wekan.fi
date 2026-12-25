@@ -76,7 +76,7 @@ password from `hana-config/password.json` in the Compose directory. Set
 an external server. The preset's default handler is `hana` for existing
 Document Store deployments.
 
-The [unified Compose file](../../../../docker-compose.yml) uses the same WeKan
+The [unified Compose file](https://github.com/wekan/wekan/blob/main/docker-compose.yml) uses the same WeKan
 service across database profiles. A small Debian container downloads and
 verifies the FerretDB binary for its architecture from the newest
 [wekan/FerretDB release](https://github.com/wekan/FerretDB/releases), then caches
@@ -92,7 +92,7 @@ own `.sha256sum`:
 | `ferretdb-turso`, `ferretdb-duckdb` | Portable handlers plus the selected embedded engine | Optional local builds |
 
 WeKan release workflows download a checksum-verified asset using
-[`releases/ferretdb-asset.sh`](../../../../releases/ferretdb-asset.sh).
+[`releases/ferretdb-asset.sh`](https://github.com/wekan/wekan/blob/main/releases/ferretdb-asset.sh).
 Set `FERRETDB_VARIANT=full` for the full asset in those workflows. For a
 SQLite-only Compose installation, set `FERRETDB_BINARY=ferretdb-sqlite`.
 

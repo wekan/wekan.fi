@@ -20,7 +20,7 @@ Pick the script or project from the list below and follow its own README or
 header comment. For example, the API CLI in this repository:
 
 1. Edit `wekanurl`, `username` and `password` in
-   [api.py](../../../api.py).
+   [api.py](https://github.com/wekan/wekan/blob/main/api.py).
 2. Run `python3 api.py` to see its commands, for example
    `python3 api.py listdependencies BOARDID`.
 
@@ -33,7 +33,7 @@ The list:
 - [Scheduler](https://github.com/wekan/wekan-scheduler)
 - [Cleanup](https://github.com/wekan/wekan-cleanup)
 - [API client, most complete](https://github.com/wekan/python-wekan) (modelled after Trello API client)
-- [API CLI](../../../api.py)
+- [API CLI](https://github.com/wekan/wekan/blob/main/api.py)
 - [2nd API client](https://github.com/wekan/wekan-python-api-client)
 - [Stats](https://github.com/wekan/wekan-stats)
 - [Logstash and ElasticSearch](https://github.com/wekan/wekan-logstash)

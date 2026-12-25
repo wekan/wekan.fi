@@ -279,7 +279,7 @@ them, into `wekan-app`.
 
 ## Bun single files
 
-Every release also has a single file made from each [Bun bundle](../../releases/bun/README.md):
+Every release also has a single file made from each [Bun bundle](https://github.com/wekan/wekan/blob/main/releases/bun/README.md):
 `wekan-<version>-bun-<target>-single-file` (`.exe` on Windows) for
 `linux-x64`, `linux-arm64`, `linux-x64-musl`, `linux-arm64-musl` (Alpine and
 other musl systems), `macos-x64`, `macos-arm64`, `windows-x64` and

@@ -43,7 +43,7 @@ setup.
 
 ## How the numbers are calculated
 
-From [models/lib/cardRisk.js](../../../models/lib/cardRisk.js):
+From [models/lib/cardRisk.js](https://github.com/wekan/wekan/blob/main/models/lib/cardRisk.js):
 
 | Reason | Rule | Points |
 | --- | --- | --- |
@@ -70,31 +70,31 @@ From [models/lib/cardRisk.js](../../../models/lib/cardRisk.js):
 
 ## How it works in WeKan
 
-- [models/lib/cardRisk.js](../../../models/lib/cardRisk.js) is pure (no
+- [models/lib/cardRisk.js](https://github.com/wekan/wekan/blob/main/models/lib/cardRisk.js) is pure (no
   Meteor): `cardRisk(card, context)` returns `{ atRisk, score, reasons }`,
   `countBackMoves(moves, listSort)` counts the moves back, and `REASON_KEYS`
   names the i18n key of each reason (`at-risk-reason-overdue` ...
   `at-risk-reason-sent-back`).
-- [client/lib/cardRiskOf.js](../../../client/lib/cardRiskOf.js) `riskOf(card,
+- [client/lib/cardRiskOf.js](https://github.com/wekan/wekan/blob/main/client/lib/cardRiskOf.js) `riskOf(card,
   { withMoves })` hands the rules what the client has: the real card of a
   linked card, the checklist counts, the open `is-blocked-by` dependencies,
   whether the list is neither the first nor the last of its swimlane's lists
   (or of the board's shared lists), and - with `withMoves`, on the opened
   card - the `moveCard` activities. It joins the translated reasons with
   `; `.
-- [client/components/cards/minicard.js](../../../client/components/cards/minicard.js)
+- [client/components/cards/minicard.js](https://github.com/wekan/wekan/blob/main/client/components/cards/minicard.js)
   draws the triangle (`atRisk`), and
-  [client/components/cards/cardDetails.js](../../../client/components/cards/cardDetails.js)
+  [client/components/cards/cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js)
   the line with its reasons.
 - The board flags are `allowsAtRiskOnCard` and `allowsAtRiskOnMinicard` in
-  [models/boards.js](../../../models/boards.js), both on by default
-  ([models/lib/cardSettingsRows.js](../../../models/lib/cardSettingsRows.js),
+  [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js), both on by default
+  ([models/lib/cardSettingsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsRows.js),
   row `atRisk` in the Date section). The Admin Panel's Card fields overlay is
-  [models/lib/cardFieldVisibility.js](../../../models/lib/cardFieldVisibility.js).
+  [models/lib/cardFieldVisibility.js](https://github.com/wekan/wekan/blob/main/models/lib/cardFieldVisibility.js).
 - Nothing is stored: the score is computed whenever the card is drawn.
-- Tests: [tests/cardRisk.test.cjs](../../../tests/cardRisk.test.cjs) (the five
+- Tests: [tests/cardRisk.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardRisk.test.cjs) (the five
   rules, their points and the threshold) and
-  [tests/playwright/specs/assist-at-risk.e2e.js](../../../tests/playwright/specs/assist-at-risk.e2e.js).
+  [tests/playwright/specs/assist-at-risk.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/assist-at-risk.e2e.js).
 
 ## Commits
 

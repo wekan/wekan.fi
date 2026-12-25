@@ -109,19 +109,19 @@ beyond those of the export it belongs to.
 ## How it works in WeKan
 
 This format's own code:
-[client/components/users/dependencyMenu.js](../../../../../../client/components/users/dependencyMenu.js),
-[client/lib/exportDependencies.js](../../../../../../client/lib/exportDependencies.js),
-[client/lib/importDependencies.js](../../../../../../client/lib/importDependencies.js),
-[models/metadata/dependencies.js](../../../../../../models/metadata/dependencies.js),
-[server/models/dependencies.js](../../../../../../server/models/dependencies.js).
+[client/components/users/dependencyMenu.js](https://github.com/wekan/wekan/blob/main/client/components/users/dependencyMenu.js),
+[client/lib/exportDependencies.js](https://github.com/wekan/wekan/blob/main/client/lib/exportDependencies.js),
+[client/lib/importDependencies.js](https://github.com/wekan/wekan/blob/main/client/lib/importDependencies.js),
+[models/metadata/dependencies.js](https://github.com/wekan/wekan/blob/main/models/metadata/dependencies.js),
+[server/models/dependencies.js](https://github.com/wekan/wekan/blob/main/server/models/dependencies.js).
 
 The tests that pin it:
-[server/lib/tests/dependencyLayers.tests.js](../../../../../../server/lib/tests/dependencyLayers.tests.js),
-[tests/dependencyAccess.test.cjs](../../../../../../tests/dependencyAccess.test.cjs),
-[tests/duplicateDependencies.test.cjs](../../../../../../tests/duplicateDependencies.test.cjs),
-[tests/exportBoardPopupOrder.test.cjs](../../../../../../tests/exportBoardPopupOrder.test.cjs),
-[tests/playwright/specs/27-red-strings.e2e.js](../../../../../../tests/playwright/specs/27-red-strings.e2e.js),
-[tests/playwright/specs/my-dependencies.e2e.js](../../../../../../tests/playwright/specs/my-dependencies.e2e.js).
+[server/lib/tests/dependencyLayers.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/dependencyLayers.tests.js),
+[tests/dependencyAccess.test.cjs](https://github.com/wekan/wekan/blob/main/tests/dependencyAccess.test.cjs),
+[tests/duplicateDependencies.test.cjs](https://github.com/wekan/wekan/blob/main/tests/duplicateDependencies.test.cjs),
+[tests/exportBoardPopupOrder.test.cjs](https://github.com/wekan/wekan/blob/main/tests/exportBoardPopupOrder.test.cjs),
+[tests/playwright/specs/27-red-strings.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/27-red-strings.e2e.js),
+[tests/playwright/specs/my-dependencies.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/my-dependencies.e2e.js).
 
 The details of the format, what is kept and how it is tested are below.
 

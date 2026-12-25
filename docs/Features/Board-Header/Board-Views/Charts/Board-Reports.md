@@ -110,11 +110,11 @@ report reads (`server/lib/boardChartData.js` `loadBoardReport`): the cards,
 the move history for Time in List, the releases for Release Burndown, the
 last year's Activities for Activity Heatmap and the people for Workload. Every
 report answers the same `{ bars, table }` shape, drawn by
-[client/components/boards/charts/boardCharts.js](../../../../../client/components/boards/charts/boardCharts.js).
-Links: [models/lib/boardReports.js](../../../../../models/lib/boardReports.js),
-[server/lib/boardChartData.js](../../../../../server/lib/boardChartData.js),
-[tests/boardReports.test.cjs](../../../../../tests/boardReports.test.cjs) and
-the UI spec [tests/playwright/specs/board-reports.e2e.js](../../../../../tests/playwright/specs/board-reports.e2e.js).
+[client/components/boards/charts/boardCharts.js](https://github.com/wekan/wekan/blob/main/client/components/boards/charts/boardCharts.js).
+Links: [models/lib/boardReports.js](https://github.com/wekan/wekan/blob/main/models/lib/boardReports.js),
+[server/lib/boardChartData.js](https://github.com/wekan/wekan/blob/main/server/lib/boardChartData.js),
+[tests/boardReports.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardReports.test.cjs) and
+the UI spec [tests/playwright/specs/board-reports.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/board-reports.e2e.js).
 
 ### Who sees them
 

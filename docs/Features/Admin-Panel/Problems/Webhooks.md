@@ -59,9 +59,9 @@ webhooks are turned off.
 ## How the numbers are calculated
 
 - **25 rows a page** (`PER_PAGE` in
-  [client/components/settings/webhooksReport.js](../../../../client/components/settings/webhooksReport.js));
+  [client/components/settings/webhooksReport.js](https://github.com/wekan/wekan/blob/main/client/components/settings/webhooksReport.js));
   a request for more than **100** is cut to 100 (`REPORT_MAX_LIMIT` in
-  [models/lib/webhooksSwitch.js](../../../../models/lib/webhooksSwitch.js)).
+  [models/lib/webhooksSwitch.js](https://github.com/wekan/wekan/blob/main/models/lib/webhooksSwitch.js)).
 - **The total** is every webhook that matches the filter and the search.
 - **On / Off**: Off is a webhook whose `enabled` is `false`; everything else is
   On, as delivery decides it.
@@ -78,7 +78,7 @@ webhooks are turned off.
 ## How it works in WeKan
 
 The rows come from the Meteor method `webhooksReportPage`
-([server/webhooksSwitch.js](../../../../server/webhooksSwitch.js)), which
+([server/webhooksSwitch.js](https://github.com/wekan/wekan/blob/main/server/webhooksSwitch.js)), which
 answers only a site administrator (`not-authorized` for anybody else) and is
 not a publication, so nothing of it reaches the browser's own copy of the
 integrations. It reads the integrations with their token, and reduces each one
@@ -87,7 +87,7 @@ becomes *set or not* there, on the server, before the answer is sent. The
 board titles and owners are read for the matching webhooks only.
 
 Every cell is text interpolation in
-[webhooksReport.jade](../../../../client/components/settings/webhooksReport.jade),
+[webhooksReport.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/webhooksReport.jade),
 so a webhook title or URL is shown as text and never as markup.
 
 **Related files.**

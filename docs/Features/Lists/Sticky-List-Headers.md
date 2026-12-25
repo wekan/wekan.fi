@@ -43,17 +43,17 @@ This feature has no numbers of its own; its only value is the board's
 ## How it works in WeKan
 
 - The checkbox is `a.js-toggle-sticky-list-headers` in
-  [client/components/lists/listHeader.jade](../../../client/components/lists/listHeader.jade);
-  the click handler in [listHeader.js](../../../client/components/lists/listHeader.js)
+  [client/components/lists/listHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.jade);
+  the click handler in [listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js)
   calls the `setStickyListHeaders` server method
-  ([server/models/users.js](../../../server/models/users.js)), which checks
+  ([server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)), which checks
   `memberCan(board.members, userId, 'write')` and sets
   `board.stickyListHeaders`.
-- The field is `stickyListHeaders` in [models/boards.js](../../../models/boards.js)
+- The field is `stickyListHeaders` in [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)
   (`getStickyListHeaders()`); the pinning is CSS in
-  [client/components/lists/list.css](../../../client/components/lists/list.css).
-- Tests: [tests/stickyListHeaders.test.cjs](../../../tests/stickyListHeaders.test.cjs),
-  [tests/stickyListHeadersSwimlanesView.test.cjs](../../../tests/stickyListHeadersSwimlanesView.test.cjs).
+  [client/components/lists/list.css](https://github.com/wekan/wekan/blob/main/client/components/lists/list.css).
+- Tests: [tests/stickyListHeaders.test.cjs](https://github.com/wekan/wekan/blob/main/tests/stickyListHeaders.test.cjs),
+  [tests/stickyListHeadersSwimlanesView.test.cjs](https://github.com/wekan/wekan/blob/main/tests/stickyListHeadersSwimlanesView.test.cjs).
 
 ## Commits
 

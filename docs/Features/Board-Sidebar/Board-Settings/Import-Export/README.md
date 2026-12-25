@@ -57,20 +57,20 @@ the memory an export takes.
 ## How it works in WeKan
 
 **Export** and **Import** are drawn in `boardMenuPopup` in
-[client/components/sidebar/sidebar.jade](../../../../../client/components/sidebar/sidebar.jade):
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade):
 Export needs `withApi` and is hidden when `exportDisabled` (Admin Panel turned
 export off); Import is shown by `canImportIntoBoard`, which asks the same write
 capability the server asks when the import runs. Both open one popup body,
 `exportScopeBody`, in its export or import mode; its formats are one table,
 `EXPORT_FORMAT_GROUPS` in
-[client/components/boards/exportScope.js](../../../../../client/components/boards/exportScope.js),
+[client/components/boards/exportScope.js](https://github.com/wekan/wekan/blob/main/client/components/boards/exportScope.js),
 whose entries are either a link to a REST API route or an action. Entries
 marked for the board scope only (HTML, the dependency graph, CSV and the
 exports for another tool) appear here and not in the list, swimlane or card
 menus. The menu order is pinned by
-[tests/exportBoardPopupOrder.test.cjs](../../../../../tests/exportBoardPopupOrder.test.cjs)
+[tests/exportBoardPopupOrder.test.cjs](https://github.com/wekan/wekan/blob/main/tests/exportBoardPopupOrder.test.cjs)
 and the scopes by
-[tests/boardExportScope.test.cjs](../../../../../tests/boardExportScope.test.cjs).
+[tests/boardExportScope.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardExportScope.test.cjs).
 
 ## Commits
 

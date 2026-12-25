@@ -47,7 +47,7 @@ Teams work like [Organizations](Organizations.md), without the tenant part.
 ## How the numbers are calculated
 
 - **Rows per page**: 10, the shared table page's `TABLE_PAGE_ROWS_PER_PAGE`
-  ([models/lib/tablePage.js](../../../../models/lib/tablePage.js)); the total
+  ([models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js)); the total
   is the number of Teams matching the search, counted on the server.
 - **Propagate Members To Boards** reports how many boards were updated and how
   many members were added; it never removes or changes an existing member.
@@ -64,7 +64,7 @@ is enforced server-side, in the invite action and in the user-search typeahead a
 
 See [Organizations](Organizations.md) for the matching Organization checkbox and what
 having both on means. The decision is `canAddUserToBoard` in
-[server/lib/orgTeamRestriction.js](../../../../server/lib/orgTeamRestriction.js).
+[server/lib/orgTeamRestriction.js](https://github.com/wekan/wekan/blob/main/server/lib/orgTeamRestriction.js).
 
 ### The table
 
@@ -77,25 +77,25 @@ Members From Auth Provider** — which work exactly as the organization ones do
 A board membership that a team gave is marked with the team
 (`grantedBy: ['team:<id>']`), so leaving the team removes what it gave and
 nothing else; a direct membership is never touched, and a board admin is kept
-([models/lib/groupBoardMembership.js](../../../../models/lib/groupBoardMembership.js)).
+([models/lib/groupBoardMembership.js](https://github.com/wekan/wekan/blob/main/models/lib/groupBoardMembership.js)).
 
 ### Files and tests
 
-- Collection `team` ([models/team.js](../../../../models/team.js)), methods in
-  [server/models/team.js](../../../../server/models/team.js) (admin only),
+- Collection `team` ([models/team.js](https://github.com/wekan/wekan/blob/main/models/team.js)), methods in
+  [server/models/team.js](https://github.com/wekan/wekan/blob/main/server/models/team.js) (admin only),
   propagation in
-  [server/propagateOrgTeamMembers.js](../../../../server/propagateOrgTeamMembers.js).
+  [server/propagateOrgTeamMembers.js](https://github.com/wekan/wekan/blob/main/server/propagateOrgTeamMembers.js).
 - The pane is `teamGeneral`, `teamRow`, `editTeamPopup` and `settingsTeamPopup`
-  in [peopleBody.jade](../../../../client/components/settings/peopleBody.jade).
+  in [peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade).
 - Teams are site-admin only: a per-tenant Organization admin does not get this
   pane.
-- Pinned by [server/lib/tests/orgTeamRestriction.tests.js](../../../../server/lib/tests/orgTeamRestriction.tests.js),
-  [tests/propagateMembers.test.cjs](../../../../tests/propagateMembers.test.cjs),
-  [tests/groupBoardMembership.test.cjs](../../../../tests/groupBoardMembership.test.cjs),
-  [tests/teamBoardMemberSync.test.cjs](../../../../tests/teamBoardMemberSync.test.cjs),
-  [tests/peopleTeamFilter.test.cjs](../../../../tests/peopleTeamFilter.test.cjs)
+- Pinned by [server/lib/tests/orgTeamRestriction.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/orgTeamRestriction.tests.js),
+  [tests/propagateMembers.test.cjs](https://github.com/wekan/wekan/blob/main/tests/propagateMembers.test.cjs),
+  [tests/groupBoardMembership.test.cjs](https://github.com/wekan/wekan/blob/main/tests/groupBoardMembership.test.cjs),
+  [tests/teamBoardMemberSync.test.cjs](https://github.com/wekan/wekan/blob/main/tests/teamBoardMemberSync.test.cjs),
+  [tests/peopleTeamFilter.test.cjs](https://github.com/wekan/wekan/blob/main/tests/peopleTeamFilter.test.cjs)
   and the browser test
-  [32-org-team-feature-toggles.e2e.js](../../../../tests/playwright/specs/32-org-team-feature-toggles.e2e.js).
+  [32-org-team-feature-toggles.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/32-org-team-feature-toggles.e2e.js).
 
 ## Commits
 

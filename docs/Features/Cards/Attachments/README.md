@@ -133,26 +133,26 @@ The following backends are supported:
 - **Cloud storage** — S3 (and S3-compatible such as MinIO), Azure Blob, and Google
   Cloud Storage.
 - **WebDAV** — Nextcloud Files or any WebDAV server
-  ([models/lib/webdavStorage.js](../../../../models/lib/webdavStorage.js)).
+  ([models/lib/webdavStorage.js](https://github.com/wekan/wekan/blob/main/models/lib/webdavStorage.js)).
 
 Each backend has Read / Enabled toggles in Admin Panel / Attachments. The cloud
 backends (S3, Azure, Google Cloud Storage) have self-documenting fields and a "Test
 connection" button (**Test cloud connection**).
 
 The storage strategy that writes and reads each file is
-[models/lib/attachmentStoreStrategy.js](../../../../models/lib/attachmentStoreStrategy.js),
+[models/lib/attachmentStoreStrategy.js](https://github.com/wekan/wekan/blob/main/models/lib/attachmentStoreStrategy.js),
 with its names in
-[models/lib/fileStoreConstants.js](../../../../models/lib/fileStoreConstants.js),
-the cloud ones in [models/lib/cloudStorage.js](../../../../models/lib/cloudStorage.js)
+[models/lib/fileStoreConstants.js](https://github.com/wekan/wekan/blob/main/models/lib/fileStoreConstants.js),
+the cloud ones in [models/lib/cloudStorage.js](https://github.com/wekan/wekan/blob/main/models/lib/cloudStorage.js)
 and the legacy one in
-[models/lib/collectionFsStore.js](../../../../models/lib/collectionFsStore.js).
-The collection is `attachments` ([models/attachments.js](../../../../models/attachments.js),
-[models/attachments.server.js](../../../../models/attachments.server.js)), and
+[models/lib/collectionFsStore.js](https://github.com/wekan/wekan/blob/main/models/lib/collectionFsStore.js).
+The collection is `attachments` ([models/attachments.js](https://github.com/wekan/wekan/blob/main/models/attachments.js),
+[models/attachments.server.js](https://github.com/wekan/wekan/blob/main/models/attachments.server.js)), and
 files are served by
-[server/routes/universalFileServer.js](../../../../server/routes/universalFileServer.js)
+[server/routes/universalFileServer.js](https://github.com/wekan/wekan/blob/main/server/routes/universalFileServer.js)
 after the board-access check, the download block and size limit, and the
 storage's Read flag. The Admin Panel page is
-[client/components/settings/attachments.jade](../../../../client/components/settings/attachments.jade).
+[client/components/settings/attachments.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/attachments.jade).
 
 ### Moving / migrating files between backends
 
@@ -161,7 +161,7 @@ attachments and avatars from **any source to any destination** across Filesystem
 Meteor-Files GridFS, Cloud (S3 / Azure / GCS) and legacy CollectionFS GridFS. There
 is also a "Repair file locations" button to fix records whose stored location no
 longer matches where the bytes actually are
-([server/attachmentBulkMove.js](../../../../server/attachmentBulkMove.js)).
+([server/attachmentBulkMove.js](https://github.com/wekan/wekan/blob/main/server/attachmentBulkMove.js)).
 
 You can also calculate file counts per backend and run a MongoDB compact from this
 page (**Run MongoDB Compact**, in the GridFS pane).
@@ -170,7 +170,7 @@ page (**Run MongoDB Compact**, in the GridFS pane).
 
 Uploaded SVG images are **sanitized** (rather than rejected), so SVGs are safe to use
 as attachments and avatars. The sanitizer is a streaming tokenizer
-([models/lib/svgSanitizer.js](../../../../models/lib/svgSanitizer.js)): it works
+([models/lib/svgSanitizer.js](https://github.com/wekan/wekan/blob/main/models/lib/svgSanitizer.js)): it works
 on an SVG of any size, on upload, on validation and on every serve.
 
 ### Searching inside attachments
@@ -208,7 +208,7 @@ byte at that fraction of the file), scrolled a little it moves row by row,
 and at its end is the last row. A row ends at a newline, or at every 4096
 bytes of a longer line - so a 50 MB line of minified JSON is many rows - and
 never splits a character. The browser keeps at most sixteen 256 KB chunks of
-a file ([client/lib/attachmentWindow.js](../../../../client/lib/attachmentWindow.js)).
+a file ([client/lib/attachmentWindow.js](https://github.com/wekan/wekan/blob/main/client/lib/attachmentWindow.js)).
 A legacy CollectionFS attachment, which the server sends whole, is read only
 up to the rows wanted.
 
@@ -224,8 +224,8 @@ and parsing it as a stream. What it finds is written as **rows with an
 index** - one JSON object a line, and where each line starts - so the
 slideshow knows how many rows there are (the scrollbar is exact) and fetches
 the index entries and rows on the screen through Range requests
-([server/lib/attachmentPreviewStore.js](../../../../server/lib/attachmentPreviewStore.js),
-[client/lib/attachmentRecords.js](../../../../client/lib/attachmentRecords.js)).
+([server/lib/attachmentPreviewStore.js](https://github.com/wekan/wekan/blob/main/server/lib/attachmentPreviewStore.js),
+[client/lib/attachmentRecords.js](https://github.com/wekan/wekan/blob/main/client/lib/attachmentRecords.js)).
 
 - The converted preview is served at
   `/cdn/storage/attachments/<id>/preview-meta`, `preview-index` and
@@ -252,17 +252,17 @@ goes through the card viewer's own sanitizer.
 time, so a multi-line comment or string may be coloured as code on its later
 rows; a CSV value with a newline inside quotes shows as two rows.
 
-The viewers are [client/lib/attachmentRichViewer.js](../../../../client/lib/attachmentRichViewer.js),
-[client/lib/zipAttachmentViewer.js](../../../../client/lib/zipAttachmentViewer.js)
-and [client/lib/officeAttachmentViewer.js](../../../../client/lib/officeAttachmentViewer.js);
+The viewers are [client/lib/attachmentRichViewer.js](https://github.com/wekan/wekan/blob/main/client/lib/attachmentRichViewer.js),
+[client/lib/zipAttachmentViewer.js](https://github.com/wekan/wekan/blob/main/client/lib/zipAttachmentViewer.js)
+and [client/lib/officeAttachmentViewer.js](https://github.com/wekan/wekan/blob/main/client/lib/officeAttachmentViewer.js);
 the card's attachment list and slideshow are
-[client/components/cards/attachments.jade](../../../../client/components/cards/attachments.jade)
-and [attachments.js](../../../../client/components/cards/attachments.js).
+[client/components/cards/attachments.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/attachments.jade)
+and [attachments.js](https://github.com/wekan/wekan/blob/main/client/components/cards/attachments.js).
 
 ### Searchable text of PDF and Office documents
 
 The text of a PDF, DOCX, XLSX or PPTX attachment is extracted on the server
-for search only ([server/lib/documentGif.js](../../../../server/lib/documentGif.js),
+for search only ([server/lib/documentGif.js](https://github.com/wekan/wekan/blob/main/server/lib/documentGif.js),
 `indexDocumentText`). The document itself is shown from the original file:
 PDF by the browser's own PDF viewer, DOCX/XLSX/PPTX by the Office viewer
 (`@wekan/office-open-xml-viewer`) in the browser.
@@ -295,8 +295,8 @@ OCR/Tesseract are not installed.
 
 For storage limits and data-minimisation (GDPR) policies, WeKan can remove card
 attachments after a set time. Everything is **off unless configured**, and runs
-once a night at 03:45 ([server/attachmentRetention.js](../../../../server/attachmentRetention.js),
-rules in [models/lib/attachmentRetention.js](../../../../models/lib/attachmentRetention.js)).
+once a night at 03:45 ([server/attachmentRetention.js](https://github.com/wekan/wekan/blob/main/server/attachmentRetention.js),
+rules in [models/lib/attachmentRetention.js](https://github.com/wekan/wekan/blob/main/models/lib/attachmentRetention.js)).
 
 Each setting is an environment variable, and **Admin Panel / Attachments /
 Retention** (`/admin/attachments/retention`) overrides each one: a value set

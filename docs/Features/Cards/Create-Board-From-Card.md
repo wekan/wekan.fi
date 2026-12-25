@@ -52,32 +52,32 @@ is refused.
 ## How it works in WeKan
 
 - **Client**: `Template.createBoardFromCardPopup` in
-  [client/components/cards/cardDetails.js](../../../client/components/cards/cardDetails.js)
+  [client/components/cards/cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js)
   calls `createBoardFromCard`, then refreshes the board subscriptions so the new
   board can be opened. The entry is drawn by `cardDetailsActionsPopup` in
-  [client/components/cards/cardDetails.jade](../../../client/components/cards/cardDetails.jade)
+  [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade)
   when `boardCreationAllowed`
-  ([client/lib/boardCreationAllowed.js](../../../client/lib/boardCreationAllowed.js))
+  ([client/lib/boardCreationAllowed.js](https://github.com/wekan/wekan/blob/main/client/lib/boardCreationAllowed.js))
   says so.
 - **Server**: `createBoardFromCard`
-  ([server/models/cards.js](../../../server/models/cards.js)) checks that the
+  ([server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js)) checks that the
   card exists, is not archived and is not already a link or a template; you may
   write on its board; an assigned-only member converts only a card assigned to
   them (recorded in Admin Panel → Problems otherwise); the card's list does not
   refuse your role ([List permissions](../Lists/List-Permissions.md)); and you
   may create boards (`assertMayCreateBoard`,
-  [server/lib/boardCreationGuard.js](../../../server/lib/boardCreationGuard.js)).
+  [server/lib/boardCreationGuard.js](https://github.com/wekan/wekan/blob/main/server/lib/boardCreationGuard.js)).
 - **The new board** takes the source board's colour. It is private unless the
   source board is open, and always private when the instance allows private
   boards only (an inherited public visibility overridden this way is recorded
   in Admin Panel → Problems).
 - **The card** gets `type: 'cardType-linkedBoard'` and `linkedId: <new board>`,
   the same two fields the Link popup sets when linking to a whole board.
-- **Tests**: [tests/createBoardFromCardMethod.test.cjs](../../../tests/createBoardFromCardMethod.test.cjs),
-  [tests/createBleed.test.cjs](../../../tests/createBleed.test.cjs),
-  [tests/boardCreationAdminOnly.test.cjs](../../../tests/boardCreationAdminOnly.test.cjs),
-  [tests/assignedCardMethods.test.cjs](../../../tests/assignedCardMethods.test.cjs),
-  [tests/listLockBulkBleed.test.cjs](../../../tests/listLockBulkBleed.test.cjs)
+- **Tests**: [tests/createBoardFromCardMethod.test.cjs](https://github.com/wekan/wekan/blob/main/tests/createBoardFromCardMethod.test.cjs),
+  [tests/createBleed.test.cjs](https://github.com/wekan/wekan/blob/main/tests/createBleed.test.cjs),
+  [tests/boardCreationAdminOnly.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardCreationAdminOnly.test.cjs),
+  [tests/assignedCardMethods.test.cjs](https://github.com/wekan/wekan/blob/main/tests/assignedCardMethods.test.cjs),
+  [tests/listLockBulkBleed.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listLockBulkBleed.test.cjs)
   and the Playwright specs `create-board-from-card-menu.e2e.js`,
   `createbleed-board-creation-admin-only.e2e.js` and
   `67-private-only-board-policy.e2e.js`.

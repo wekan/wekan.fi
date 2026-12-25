@@ -69,7 +69,7 @@ And then use those Docker commands https://github.com/wekan/wekan/issues/3306#is
 ## How the numbers are calculated
 
 **Known users** (the username exists), per account **and per source address**
-([packages/wekan-accounts-lockout/src/lockoutDecision.js](../../../packages/wekan-accounts-lockout/src/lockoutDecision.js)):
+([packages/wekan-accounts-lockout/src/lockoutDecision.js](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-lockout/src/lockoutDecision.js)):
 
 - A correct password is always allowed and clears that address's counter.
 - A wrong password while locked (`unlockTime > now`) is refused with
@@ -82,22 +82,22 @@ And then use those Docker commands https://github.com/wekan/wekan/issues/3306#is
 - Below that, the next attempt from that address must wait
   `loginDelayBase * 2^(n-1)` seconds after the n-th failure, capped at
   `loginDelayMax`. Defaults: base 1 second, max 30 seconds
-  ([models/lockoutSettings.js](../../../models/lockoutSettings.js)); a base of 0
+  ([models/lockoutSettings.js](https://github.com/wekan/wekan/blob/main/models/lockoutSettings.js)); a base of 0
   turns the delays off. An attempt that comes too early is refused without
   being counted.
 
 **Unknown users** (the username does not exist), per source address
-([packages/wekan-accounts-lockout/src/unknownUser.js](../../../packages/wekan-accounts-lockout/src/unknownUser.js)):
+([packages/wekan-accounts-lockout/src/unknownUser.js](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-lockout/src/unknownUser.js)):
 the same count, window and lock period, kept per client address.
 
-**Defaults** ([server/models/collectionBootstrap.js](../../../server/models/collectionBootstrap.js)):
+**Defaults** ([server/models/collectionBootstrap.js](https://github.com/wekan/wekan/blob/main/server/models/collectionBootstrap.js)):
 3 failures before lockout, 60 seconds lockout period, 15 seconds failure
 window, for both kinds. The Admin Panel inputs accept 1-10 failures, 10-600
 seconds lockout period and 1-60 seconds failure window
-([client/components/settings/peopleBody.jade](../../../client/components/settings/peopleBody.jade)).
+([client/components/settings/peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade)).
 
 **Per account, from any address**
-([server/lib/accountLoginDelay.js](../../../server/lib/accountLoginDelay.js)):
+([server/lib/accountLoginDelay.js](https://github.com/wekan/wekan/blob/main/server/lib/accountLoginDelay.js)):
 after 5 failed logins on one account within 15 minutes, the account accepts
 one attempt per delay of `1 s * 2^(count - 5)`, at most 30 seconds. Up to 5
 addresses that signed in to that account successfully in the last 30 days are
@@ -106,38 +106,38 @@ exempt, so the owner is not slowed down.
 **The source address** is the connection's address. With
 `HTTP_FORWARDED_COUNT=n` (WeKan behind n proxies), it is the n-th entry from
 the right of `X-Forwarded-For`
-([packages/wekan-accounts-lockout/src/lockoutScope.js](../../../packages/wekan-accounts-lockout/src/lockoutScope.js)).
+([packages/wekan-accounts-lockout/src/lockoutScope.js](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-lockout/src/lockoutScope.js)).
 
 ## How it works in WeKan
 
 - The `wekan-accounts-lockout` package
-  ([packages/wekan-accounts-lockout](../../../packages/wekan-accounts-lockout))
+  ([packages/wekan-accounts-lockout](https://github.com/wekan/wekan/tree/main/packages/wekan-accounts-lockout))
   hooks into Meteor's login attempts. Known-user state is stored in the
   user document under `services.accounts-lockout.byAddress.<key>`, where the
   key is the first 32 hex digits of the SHA-256 of the address; unknown-user
   state is in the `AccountsLockout.Connections` collection.
-- [server/accounts-lockout-config.js](../../../server/accounts-lockout-config.js)
+- [server/accounts-lockout-config.js](https://github.com/wekan/wekan/blob/main/server/accounts-lockout-config.js)
   starts it with the values of the `lockoutSettings` collection
-  ([models/lockoutSettings.js](../../../models/lockoutSettings.js)); a value
+  ([models/lockoutSettings.js](https://github.com/wekan/wekan/blob/main/models/lockoutSettings.js)); a value
   that cannot be read falls back to its default instead of leaving the server
   without a lockout. The Sandstorm .spk is built without this package, like
   the password login it protects.
 - `Meteor.settings['accounts-lockout'].knownUsers` / `.unknownUsers` (an
   object) override the configured values
-  ([packages/wekan-accounts-lockout/src/lockoutSettings.js](../../../packages/wekan-accounts-lockout/src/lockoutSettings.js)).
-- [server/methods/lockedUsers.js](../../../server/methods/lockedUsers.js):
+  ([packages/wekan-accounts-lockout/src/lockoutSettings.js](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-lockout/src/lockoutSettings.js)).
+- [server/methods/lockedUsers.js](https://github.com/wekan/wekan/blob/main/server/methods/lockedUsers.js):
   `getLockedUsers`, `unlockUser` and `unlockAllUsers`, admin only; unlocking
   removes `services.accounts-lockout`.
 - Each lockout is reported in Admin Panel / Problems
-  ([server/lib/lockoutReporter.js](../../../server/lib/lockoutReporter.js)),
+  ([server/lib/lockoutReporter.js](https://github.com/wekan/wekan/blob/main/server/lib/lockoutReporter.js)),
   naming the targeted account.
-- Tests: [tests/lockoutPerSourceAddress.test.cjs](../../../tests/lockoutPerSourceAddress.test.cjs),
-  [tests/jamBleedVictimBlock.test.cjs](../../../tests/jamBleedVictimBlock.test.cjs),
-  [tests/lockoutSettings.test.cjs](../../../tests/lockoutSettings.test.cjs),
-  [tests/lockoutConfigFailsClosed.test.cjs](../../../tests/lockoutConfigFailsClosed.test.cjs),
-  [tests/accountLoginDelay.test.cjs](../../../tests/accountLoginDelay.test.cjs),
-  [tests/twoFactorLockoutErrors.test.cjs](../../../tests/twoFactorLockoutErrors.test.cjs),
-  [tests/playwright/specs/corsican-lockout-settings.e2e.js](../../../tests/playwright/specs/corsican-lockout-settings.e2e.js).
+- Tests: [tests/lockoutPerSourceAddress.test.cjs](https://github.com/wekan/wekan/blob/main/tests/lockoutPerSourceAddress.test.cjs),
+  [tests/jamBleedVictimBlock.test.cjs](https://github.com/wekan/wekan/blob/main/tests/jamBleedVictimBlock.test.cjs),
+  [tests/lockoutSettings.test.cjs](https://github.com/wekan/wekan/blob/main/tests/lockoutSettings.test.cjs),
+  [tests/lockoutConfigFailsClosed.test.cjs](https://github.com/wekan/wekan/blob/main/tests/lockoutConfigFailsClosed.test.cjs),
+  [tests/accountLoginDelay.test.cjs](https://github.com/wekan/wekan/blob/main/tests/accountLoginDelay.test.cjs),
+  [tests/twoFactorLockoutErrors.test.cjs](https://github.com/wekan/wekan/blob/main/tests/twoFactorLockoutErrors.test.cjs),
+  [tests/playwright/specs/corsican-lockout-settings.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/corsican-lockout-settings.e2e.js).
 
 ## Commits
 

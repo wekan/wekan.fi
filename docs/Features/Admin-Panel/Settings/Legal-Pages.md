@@ -74,25 +74,25 @@ possible.
 
 ## How it works in WeKan
 
-- [models/lib/legalPages.js](../../../../models/lib/legalPages.js) - the pages,
+- [models/lib/legalPages.js](https://github.com/wekan/wekan/blob/main/models/lib/legalPages.js) - the pages,
   the fields, what is public and how a save is shaped (pure).
-- [server/methods/legalPages.js](../../../../server/methods/legalPages.js) -
+- [server/methods/legalPages.js](https://github.com/wekan/wekan/blob/main/server/methods/legalPages.js) -
   `getLegalPages` for everybody, `getLegalPagesForAdmin`, `saveLegalPage` and
   `saveLegalContacts` for site administrators; the two saves are in the Audit
   log.
-- [models/legalPages.js](../../../../models/legalPages.js) - the `legalPages`
+- [models/legalPages.js](https://github.com/wekan/wekan/blob/main/models/legalPages.js) - the `legalPages`
   collection, which nothing writes from the browser.
 - The pages: `client/components/legal/legalPage.*`; the routes in
   `config/router.js` have no sign-in trigger.
-- [models/lib/legalAcceptance.js](../../../../models/lib/legalAcceptance.js)
-  and [server/requireLegalAcceptance.js](../../../../server/requireLegalAcceptance.js) -
+- [models/lib/legalAcceptance.js](https://github.com/wekan/wekan/blob/main/models/lib/legalAcceptance.js)
+  and [server/requireLegalAcceptance.js](https://github.com/wekan/wekan/blob/main/server/requireLegalAcceptance.js) -
   Require acceptance: the decision (pure) and the gate that refuses every
   other method and publication until it is met, built like REQUIRE_2FA's
   (`server/requireTwoFactor.js`). The REST API is not gated: integrations
   use it with an API token. The dialog and the sign-up checkbox:
   `client/components/legal/legalAcceptance.*`.
-- Tested by [tests/legalPages.test.cjs](../../../../tests/legalPages.test.cjs),
-  [tests/legalAcceptance.test.cjs](../../../../tests/legalAcceptance.test.cjs) and
-  [tests/playwright/specs/legal-acceptance.e2e.js](../../../../tests/playwright/specs/legal-acceptance.e2e.js).
+- Tested by [tests/legalPages.test.cjs](https://github.com/wekan/wekan/blob/main/tests/legalPages.test.cjs),
+  [tests/legalAcceptance.test.cjs](https://github.com/wekan/wekan/blob/main/tests/legalAcceptance.test.cjs) and
+  [tests/playwright/specs/legal-acceptance.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/legal-acceptance.e2e.js).
 
 ## Commits

@@ -79,26 +79,26 @@ no other numbers.
 
 ## How it works in WeKan
 
-- [client/lib/keyboard.js](../../../client/lib/keyboard.js) binds every key
+- [client/lib/keyboard.js](https://github.com/wekan/wekan/blob/main/client/lib/keyboard.js) binds every key
   with `hotkeys()` and lists them for the `?` page (`Template.keyboardShortcuts`,
-  drawn by [client/components/main/keyboardShortcuts.jade](../../../client/components/main/keyboardShortcuts.jade)).
+  drawn by [client/components/main/keyboardShortcuts.jade](https://github.com/wekan/wekan/blob/main/client/components/main/keyboardShortcuts.jade)).
 - `hotkeys.filter` lets a key through only when the user has shortcuts on
-  (`isKeyboardShortcuts()` in [models/users.js](../../../models/users.js),
+  (`isKeyboardShortcuts()` in [models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js),
   `profile.keyboardShortcuts`, default `true`), nothing is selected as text, and
   the focus is not in an editable field, input, select or text area. `Esc` is
   always handled. A focused control keeps the keys it uses itself.
 - Keys typed on a non-Latin keyboard layout are re-dispatched once, so they work
   on any layout.
 - The due date, Move Card and Copy Card keys use
-  [client/lib/dueDateHotkey.js](../../../client/lib/dueDateHotkey.js) and
-  [client/lib/cardMenuHotkey.js](../../../client/lib/cardMenuHotkey.js).
+  [client/lib/dueDateHotkey.js](https://github.com/wekan/wekan/blob/main/client/lib/dueDateHotkey.js) and
+  [client/lib/cardMenuHotkey.js](https://github.com/wekan/wekan/blob/main/client/lib/cardMenuHotkey.js).
 - The sidebar buttons are `js-shortcuts` and `js-keyboard-shortcuts-toggle` in
-  [client/components/sidebar/sidebar.jade](../../../client/components/sidebar/sidebar.jade).
-- Tests: [tests/cardMenuKeyboardShortcut.test.cjs](../../../tests/cardMenuKeyboardShortcut.test.cjs),
-  [tests/cardShortcutPopup.test.cjs](../../../tests/cardShortcutPopup.test.cjs),
-  [tests/dueDateKeyboardShortcut.test.cjs](../../../tests/dueDateKeyboardShortcut.test.cjs),
-  [tests/keyboardEventTarget.test.cjs](../../../tests/keyboardEventTarget.test.cjs),
-  [tests/keyboardNonLatinOnce.test.cjs](../../../tests/keyboardNonLatinOnce.test.cjs).
+  [client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade).
+- Tests: [tests/cardMenuKeyboardShortcut.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardMenuKeyboardShortcut.test.cjs),
+  [tests/cardShortcutPopup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardShortcutPopup.test.cjs),
+  [tests/dueDateKeyboardShortcut.test.cjs](https://github.com/wekan/wekan/blob/main/tests/dueDateKeyboardShortcut.test.cjs),
+  [tests/keyboardEventTarget.test.cjs](https://github.com/wekan/wekan/blob/main/tests/keyboardEventTarget.test.cjs),
+  [tests/keyboardNonLatinOnce.test.cjs](https://github.com/wekan/wekan/blob/main/tests/keyboardNonLatinOnce.test.cjs).
 
 ## Commits
 

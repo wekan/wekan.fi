@@ -52,7 +52,7 @@ and restart WeKan.
 - **Total** = `bsize × blocks`, **available** = `bsize × bavail` (what a
   non-root process may still write, capped at the total), and **used %** =
   `round((total − available) / total × 100)` (`statfsUsage` in
-  [models/lib/diskHighTracker.js](../../../../models/lib/diskHighTracker.js)).
+  [models/lib/diskHighTracker.js](https://github.com/wekan/wekan/blob/main/models/lib/diskHighTracker.js)).
   Missing numbers or a zero-sized filesystem give no reading.
 - **GB** are binary (1024³ bytes), shown with one decimal under 10 and as a whole
   number from 10 up.
@@ -91,7 +91,7 @@ Mirrors the CPU/RAM subsystems so the three Problems monitors share one shape, o
 event-stream mechanism, and one report template.
 
 **Measurement — the filesystems WeKan uses.**
-[server/lib/diskMonitor.js](../../../../server/lib/diskMonitor.js) samples on an
+[server/lib/diskMonitor.js](https://github.com/wekan/wekan/blob/main/server/lib/diskMonitor.js) samples on an
 interval (`WEKAN_DISK_SAMPLE_INTERVAL_MS`, default 30s — disks change more slowly
 than CPU/RAM, so a longer interval avoids needless `statfs` calls):
 
@@ -105,7 +105,7 @@ than CPU/RAM, so a longer interval avoids needless `statfs` calls):
   `WEKAN_DISK_WATCH_PATHS` (a `:`-separated list) replaces the defaults for other
   layouts, such as a database on its own disk.
 
-**Start/end only — [models/lib/diskHighTracker.js](../../../../models/lib/diskHighTracker.js).**
+**Start/end only — [models/lib/diskHighTracker.js](https://github.com/wekan/wekan/blob/main/models/lib/diskHighTracker.js).**
 A pure, unit-tested state machine (the `HighCpuTracker` of `cpuHighTracker.js`),
 tracked **per watched filesystem** so a full data disk and a full attachments disk
 are distinct episodes. Hysteresis prevents flapping, and the peak used% seen during
@@ -113,8 +113,8 @@ the episode is kept for the end row.
 
 **Report — Admin Panel → Problems → Disk usage.** Episodes are written to the
 `eventLog` collection on the **`disk`** stream (alongside `cpu` and `ram`) by
-[server/lib/diskLog.js](../../../../server/lib/diskLog.js) through
-[server/lib/resourceLog.js](../../../../server/lib/resourceLog.js), and shown by
+[server/lib/diskLog.js](https://github.com/wekan/wekan/blob/main/server/lib/diskLog.js) through
+[server/lib/resourceLog.js](https://github.com/wekan/wekan/blob/main/server/lib/resourceLog.js), and shown by
 the existing `eventStreamReport` template. Two rows per episode, per filesystem:
 
 - **start** (`detected`): `high disk usage started (>= 90%) on /var/lib/wekan
@@ -123,7 +123,7 @@ the existing `eventStreamReport` template. Two rows per episode, per filesystem:
   97%, back under 85%): 71% used, 23 GB free of 80 GB`
 
 Above the rows, a live line per filesystem (`diskCurrentStatus` in
-[client/components/settings/adminProblems.jade](../../../../client/components/settings/adminProblems.jade))
+[client/components/settings/adminProblems.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.jade))
 shows how full it is, free / total GB, its path and what WeKan keeps there,
 refreshed every 30 seconds. The menu entry (`report-disk`) and the page title use
 the existing `sandstorm-disk-usage` translation.
@@ -145,8 +145,8 @@ the existing `sandstorm-disk-usage` translation.
 - The tracker and the `statfs` → percentage helper are **pure functions** unit-tested
   without Meteor (positive + negative: missing free-space info, zero-total
   filesystems, per-filesystem episodes), exactly like `cpuHighTracker.js`:
-  [tests/diskHighTracker.test.cjs](../../../../tests/diskHighTracker.test.cjs).
-  [tests/resourceMonitorsWiring.test.cjs](../../../../tests/resourceMonitorsWiring.test.cjs)
+  [tests/diskHighTracker.test.cjs](https://github.com/wekan/wekan/blob/main/tests/diskHighTracker.test.cjs).
+  [tests/resourceMonitorsWiring.test.cjs](https://github.com/wekan/wekan/blob/main/tests/resourceMonitorsWiring.test.cjs)
   pins the wiring, the translations and that this page says Implemented.
 - Observe-and-report only, like [RAM-usage](RAM-usage.md): WeKan cannot free disk on
   its own, so the value is an early, self-describing warning. It complements the

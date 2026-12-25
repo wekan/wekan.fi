@@ -14,7 +14,7 @@ there is no separate metadata file. Files in the folder:
 | File | Required | Source |
 | --- | --- | --- |
 | `docker-compose.yml` | yes | here |
-| `icon.svg` | yes | copy [meta/icons/wekan-150.svg](../../../../../../meta/icons/wekan-150.svg) |
+| `icon.svg` | yes | copy [meta/icons/wekan-150.svg](https://github.com/wekan/wekan/blob/main/meta/icons/wekan-150.svg) |
 | `thumbnail.png` (784x442), `screenshot-1.png` ... (1280x720) | no | still to be made |
 
 What the file does, and why:

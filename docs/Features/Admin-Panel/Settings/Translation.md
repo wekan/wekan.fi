@@ -29,9 +29,9 @@ from [Transifex](https://explore.transifex.com/wekan/wekan/).
 2. Press **New**, the header of the first column.
 3. **Language** - the language tag, `en` by default; it must be one of the
    languages WeKan has (as listed in
-   [imports/i18n/languages.js](../../../../imports/i18n/languages.js)).
+   [imports/i18n/languages.js](https://github.com/wekan/wekan/blob/main/imports/i18n/languages.js)).
 4. **Text** - the **key** of the string to replace, as it is in
-   [imports/i18n/data/en.i18n.json](../../../../imports/i18n/data/en.i18n.json),
+   [imports/i18n/data/en.i18n.json](https://github.com/wekan/wekan/blob/main/imports/i18n/data/en.i18n.json),
    for example `add-board`. It is not the English sentence.
 5. **Translation text** - what it should say instead.
 6. Press **Save**. If that language already has an override for that key, the
@@ -54,7 +54,7 @@ from [Transifex](https://explore.transifex.com/wekan/wekan/).
 ## How the numbers are calculated
 
 - **Rows per page**: 10 (`TABLE_PAGE_ROWS_PER_PAGE` in
-  [models/lib/tablePage.js](../../../../models/lib/tablePage.js)). One page is
+  [models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js)). One page is
   fetched at a time, server-side, newest-modified first.
 - **The total** (*The number of custom translation strings is:*) is the number of
   strings that match the search, counted on the server by
@@ -69,33 +69,33 @@ from [Transifex](https://explore.transifex.com/wekan/wekan/).
 ## How it works in WeKan
 
 - **Collection** `translation`
-  ([models/translation.js](../../../../models/translation.js)): `language`
+  ([models/translation.js](https://github.com/wekan/wekan/blob/main/models/translation.js)): `language`
   (allowed values: the tags in `languages.js`), `text`, `translationText`,
   `createdAt`, `modifiedAt`.
-- **Methods** in [server/models/translation.js](../../../../server/models/translation.js),
+- **Methods** in [server/models/translation.js](https://github.com/wekan/wekan/blob/main/server/models/translation.js),
   each site-admin only: `setCreateTranslation` (refuses a second override of
   the same language and key with `text-already-taken`), `setTranslationText`,
   `deleteTranslation` and `getTranslationsCollectionCount`.
 - **Permission**: client-side insert, update and remove are site-admin only
-  ([server/permissions/translation.js](../../../../server/permissions/translation.js)),
+  ([server/permissions/translation.js](https://github.com/wekan/wekan/blob/main/server/permissions/translation.js)),
   because several strings render as HTML.
 - **Publication** `translation`
-  ([server/publications/translation.js](../../../../server/publications/translation.js))
+  ([server/publications/translation.js](https://github.com/wekan/wekan/blob/main/server/publications/translation.js))
   returns one page, and only to a site administrator; a selector carrying an
   execution operator such as `$where` is refused (`safeSelector`).
 - **Where the overrides are applied**: `loadLanguage()` in
-  [imports/i18n/tap.js](../../../../imports/i18n/tap.js) reads the overrides of
+  [imports/i18n/tap.js](https://github.com/wekan/wekan/blob/main/imports/i18n/tap.js) reads the overrides of
   that language and lays them over the built-in file. A value that is empty,
   only spaces or equal to the key is ignored, so the built-in text stays
   visible. On the server (emails and other server-made text) every override
   applies. In the browser the overrides come through the same `translation`
   publication, which sends rows only to site administrators, so in the current
   code a user who is not a site administrator sees the built-in text.
-- **The pane**: [client/components/settings/translationBody.jade](../../../../client/components/settings/translationBody.jade)
-  and [translationBody.js](../../../../client/components/settings/translationBody.js),
+- **The pane**: [client/components/settings/translationBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/translationBody.jade)
+  and [translationBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/translationBody.js),
   through the shared table page.
-- **Tests**: [tests/translationPane.test.cjs](../../../../tests/translationPane.test.cjs)
-  and [tests/tablePage.test.cjs](../../../../tests/tablePage.test.cjs).
+- **Tests**: [tests/translationPane.test.cjs](https://github.com/wekan/wekan/blob/main/tests/translationPane.test.cjs)
+  and [tests/tablePage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tablePage.test.cjs).
 
 ## Commits
 

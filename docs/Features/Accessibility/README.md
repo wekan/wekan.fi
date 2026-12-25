@@ -40,19 +40,19 @@ the keyboard shortcuts.
 ## How the numbers are calculated
 
 - The viewport allows pinch-to-zoom up to 5× (`maximum-scale=5` in
-  [client/components/main/layouts.jade](../../../client/components/main/layouts.jade)).
+  [client/components/main/layouts.jade](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.jade)).
 - WCAG AA contrast, which the audit and the theme tests check, is 4.5:1 for
   normal text and 3:1 for large text and icons.
 
 ## How it works in WeKan
 
-Files: [models/accessibilitySettings.js](../../../models/accessibilitySettings.js)
-(the statement), [client/components/main/accessibility.jade](../../../client/components/main/accessibility.jade)
+Files: [models/accessibilitySettings.js](https://github.com/wekan/wekan/blob/main/models/accessibilitySettings.js)
+(the statement), [client/components/main/accessibility.jade](https://github.com/wekan/wekan/blob/main/client/components/main/accessibility.jade)
 (the `/accessibility` page), and the skip link in
-[client/components/main/layouts.jade](../../../client/components/main/layouts.jade).
-Tests: [tests/accessibilityAuditFixes.test.cjs](../../../tests/accessibilityAuditFixes.test.cjs),
-[tests/playwright/specs/19-accessibility.e2e.js](../../../tests/playwright/specs/19-accessibility.e2e.js)
-and [tests/playwright/specs/45-axe-accessibility.e2e.js](../../../tests/playwright/specs/45-axe-accessibility.e2e.js).
+[client/components/main/layouts.jade](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.jade).
+Tests: [tests/accessibilityAuditFixes.test.cjs](https://github.com/wekan/wekan/blob/main/tests/accessibilityAuditFixes.test.cjs),
+[tests/playwright/specs/19-accessibility.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/19-accessibility.e2e.js)
+and [tests/playwright/specs/45-axe-accessibility.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/45-axe-accessibility.e2e.js).
 
 WeKan aims to be usable with a keyboard and with assistive technologies such as
 screen readers, following the [WCAG 2.2 AA](https://www.w3.org/WAI/WCAG22/quickref/)
@@ -159,7 +159,7 @@ and toggle keyboard shortcuts on or off from the board sidebar.
 Cross-cutting accessibility guarantees (page language, skip link, landmark roles,
 visible focus, dialog roles, accessible names on icon controls, and absence of
 duplicate element ids) are covered by the end-to-end test suite in
-[`tests/playwright/specs/19-accessibility.e2e.js`](../../../tests/playwright/specs/19-accessibility.e2e.js).
+[`tests/playwright/specs/19-accessibility.e2e.js`](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/19-accessibility.e2e.js).
 
 ### Reporting accessibility issues
 

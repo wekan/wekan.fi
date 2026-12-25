@@ -51,13 +51,13 @@ who is not **Comment only**, **Read only**, **Read assigned only** or
 ## How the numbers are calculated
 
 - **The palette** has 25 named colours, the `ALLOWED_COLORS` of
-  [config/const.js](../../../config/const.js) (white, green, yellow, orange,
+  [config/const.js](https://github.com/wekan/wekan/blob/main/config/const.js) (white, green, yellow, orange,
   red, purple, blue, sky, lime, pink, black, silver, peachpuff, crimson, plum,
   darkgreen, slateblue, magenta, gold, navy, gray, saddlebrown, paleturquoise,
   mistyrose, indigo).
 - **A custom colour** must be a full six-digit `#rrggbb` hex value
   (`isHexColor` in
-  [models/lib/contrastColor.js](../../../models/lib/contrastColor.js)).
+  [models/lib/contrastColor.js](https://github.com/wekan/wekan/blob/main/models/lib/contrastColor.js)).
 - **The text colour on a custom colour** is `contrastText()` in the same file:
   each sRGB channel `c = value / 255` is linearized (`c / 12.92` when
   `c <= 0.03928`, otherwise `((c + 0.055) / 1.055) ^ 2.4`), the relative
@@ -69,19 +69,19 @@ who is not **Comment only**, **Read only**, **Read assigned only** or
 ## How it works in WeKan
 
 - The colour is saved on the swimlane (`swimlane.color`, `setColor` in
-  [models/swimlanes.js](../../../models/swimlanes.js)). A value that is neither
+  [models/swimlanes.js](https://github.com/wekan/wekan/blob/main/models/swimlanes.js)). A value that is neither
   a palette colour nor a valid hex colour is saved as no colour
-  (`normalizeListColor` in [models/lists.js](../../../models/lists.js)); the
+  (`normalizeListColor` in [models/lists.js](https://github.com/wekan/wekan/blob/main/models/lists.js)); the
   schema's `custom()` check refuses anything else.
 - The swimlane header is drawn in that colour: a palette colour by its
   `swimlane-<name>` CSS class, a custom colour inline with a readable text
   colour (`colorClass`, `colorStyle`).
 - The popup is `setSwimlaneColorPopup` in
-  [client/components/swimlanes/swimlaneHeader.jade](../../../client/components/swimlanes/swimlaneHeader.jade)
+  [client/components/swimlanes/swimlaneHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/swimlanes/swimlaneHeader.jade)
   and `.js`; the menu entry is inside the `currentUser.isBoardAdmin` check.
-- Tests: [tests/contrastColor.test.cjs](../../../tests/contrastColor.test.cjs),
-  [tests/customColorContrast.test.cjs](../../../tests/customColorContrast.test.cjs),
-  [tests/listSwimlaneColorSubpath.test.cjs](../../../tests/listSwimlaneColorSubpath.test.cjs).
+- Tests: [tests/contrastColor.test.cjs](https://github.com/wekan/wekan/blob/main/tests/contrastColor.test.cjs),
+  [tests/customColorContrast.test.cjs](https://github.com/wekan/wekan/blob/main/tests/customColorContrast.test.cjs),
+  [tests/listSwimlaneColorSubpath.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listSwimlaneColorSubpath.test.cjs).
 
 Unlike [List menu / Set Color](../Lists/Set-Color.md) there is no option for
 cards to follow the swimlane's colour.

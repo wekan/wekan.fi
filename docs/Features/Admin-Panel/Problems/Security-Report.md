@@ -59,13 +59,13 @@ switches.
 
 | Number | How it is computed |
 | --- | --- |
-| Attempts | the row's `count`: how many occurrences were folded into it ([server/lib/eventLogFold.js](../../../../server/lib/eventLogFold.js)). Empty when it happened once. |
-| One row | the identity is stream, name (`bleed`), category, action, source, severity and CWE ([models/lib/eventLogSummary.js](../../../../models/lib/eventLogSummary.js)). The user and address are not part of it; they describe the most recent occurrence, and a capped per-user and per-address tally is kept inside the row. |
+| Attempts | the row's `count`: how many occurrences were folded into it ([server/lib/eventLogFold.js](https://github.com/wekan/wekan/blob/main/server/lib/eventLogFold.js)). Empty when it happened once. |
+| One row | the identity is stream, name (`bleed`), category, action, source, severity and CWE ([models/lib/eventLogSummary.js](https://github.com/wekan/wekan/blob/main/models/lib/eventLogSummary.js)). The user and address are not part of it; they describe the most recent occurrence, and a capped per-user and per-address tally is kept inside the row. |
 | Date and time | the most recent occurrence (`at`). |
-| Severity | from the catalog key in [models/lib/securityCategories.js](../../../../models/lib/securityCategories.js), unless the guard passes its own. |
-| Passwordless request limit | 5 `requestLoginTokenForUser` calls per source address per 60 seconds (`DDPRateLimiter` rule in [server/lib/oauthProviders.js](../../../../server/lib/oauthProviders.js)); each refused call is recorded as `brute.passwordless-request`, name **Passwordless**, `blocked`, severity `high`. |
-| Account disabled | when the row is `blocked`, of severity `high` or `critical`, names a logged-in user, and its catalog key does not set `blocksAccount: false` ([server/lib/blockOnSecurityEvent.js](../../../../server/lib/blockOnSecurityEvent.js)). |
-| New-problem count on Summary | rows newer than the last acknowledgement whose severity is not `info` ([models/lib/eventLogProblems.js](../../../../models/lib/eventLogProblems.js)). |
+| Severity | from the catalog key in [models/lib/securityCategories.js](https://github.com/wekan/wekan/blob/main/models/lib/securityCategories.js), unless the guard passes its own. |
+| Passwordless request limit | 5 `requestLoginTokenForUser` calls per source address per 60 seconds (`DDPRateLimiter` rule in [server/lib/oauthProviders.js](https://github.com/wekan/wekan/blob/main/server/lib/oauthProviders.js)); each refused call is recorded as `brute.passwordless-request`, name **Passwordless**, `blocked`, severity `high`. |
+| Account disabled | when the row is `blocked`, of severity `high` or `critical`, names a logged-in user, and its catalog key does not set `blocksAccount: false` ([server/lib/blockOnSecurityEvent.js](https://github.com/wekan/wekan/blob/main/server/lib/blockOnSecurityEvent.js)). |
+| New-problem count on Summary | rows newer than the last acknowledgement whose severity is not `info` ([models/lib/eventLogProblems.js](https://github.com/wekan/wekan/blob/main/models/lib/eventLogProblems.js)). |
 | Rows per page | 10. |
 | Retention | rows older than `EVENTLOG_RETENTION_DAYS` (default 90; `0` keeps them for ever) are deleted, checked once a day for the whole installation. |
 
@@ -73,8 +73,8 @@ switches.
 
 ### Where the rows come from
 
-The `security` stream of the `eventlog` collection ([models/eventLog.js](../../../../models/eventLog.js)).
-Every runtime guard reports through [server/lib/securityLog.js](../../../../server/lib/securityLog.js)
+The `security` stream of the `eventlog` collection ([models/eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js)).
+Every runtime guard reports through [server/lib/securityLog.js](https://github.com/wekan/wekan/blob/main/server/lib/securityLog.js)
 when it blocks, sanitizes, rate-limits or detects something, using a key from
 the catalog in `models/lib/securityCategories.js` (category, Hall of Fame name,
 severity, CWE). Besides the guards, this stream also receives:
@@ -126,7 +126,7 @@ page, read-only:
 | Action | `blocked`, `sanitized`, `rate-limited`, `remediated`, `detected` or `failed` |
 | Source | the guard or module that recorded it |
 | Username | the account, as it was called at the time; click it for the Edit user popup |
-| IPv4, Location, IPv6, Location (IPv6) | the address, resolved with `HTTP_FORWARDED_COUNT`, and a location only when a trusted proxy supplies one ([models/lib/addressReportColumns.js](../../../../models/lib/addressReportColumns.js)) |
+| IPv4, Location, IPv6, Location (IPv6) | the address, resolved with `HTTP_FORWARDED_COUNT`, and a location only when a trusted proxy supplies one ([models/lib/addressReportColumns.js](https://github.com/wekan/wekan/blob/main/models/lib/addressReportColumns.js)) |
 | Attempts | how many times this row happened; empty when once |
 | Detail | what the guard said |
 
@@ -142,19 +142,19 @@ stream cleared on [Summary](Summary.md). Rows older than
 
 ### Tests
 
-- [tests/securityLog.test.cjs](../../../../tests/securityLog.test.cjs) - the
+- [tests/securityLog.test.cjs](https://github.com/wekan/wekan/blob/main/tests/securityLog.test.cjs) - the
   logger and its wiring.
-- [tests/securityKeyWiring.test.cjs](../../../../tests/securityKeyWiring.test.cjs) -
+- [tests/securityKeyWiring.test.cjs](https://github.com/wekan/wekan/blob/main/tests/securityKeyWiring.test.cjs) -
   every key a guard uses is in the catalog.
-- [tests/hallOfFameProblemsCoverage.test.cjs](../../../../tests/hallOfFameProblemsCoverage.test.cjs) -
+- [tests/hallOfFameProblemsCoverage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/hallOfFameProblemsCoverage.test.cjs) -
   every Hall of Fame name that can be detected at runtime has a key, and the
   rest are listed with a reason.
-- [tests/problemsFalseBlocks.test.cjs](../../../../tests/problemsFalseBlocks.test.cjs)
-  and [tests/jamBleedVictimBlock.test.cjs](../../../../tests/jamBleedVictimBlock.test.cjs) -
+- [tests/problemsFalseBlocks.test.cjs](https://github.com/wekan/wekan/blob/main/tests/problemsFalseBlocks.test.cjs)
+  and [tests/jamBleedVictimBlock.test.cjs](https://github.com/wekan/wekan/blob/main/tests/jamBleedVictimBlock.test.cjs) -
   ordinary use and a guessed account are never disabled.
-- [tests/passwordlessMeteor36.test.cjs](../../../../tests/passwordlessMeteor36.test.cjs) -
+- [tests/passwordlessMeteor36.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passwordlessMeteor36.test.cjs) -
   the passwordless request limit is recorded.
-- [tests/eventLogSummary.test.cjs](../../../../tests/eventLogSummary.test.cjs) -
+- [tests/eventLogSummary.test.cjs](https://github.com/wekan/wekan/blob/main/tests/eventLogSummary.test.cjs) -
   one row per problem, with the capped tally.
 
 ## Related

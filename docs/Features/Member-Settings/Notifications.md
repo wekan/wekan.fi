@@ -72,25 +72,25 @@ several are combined, and when they are sent. See
 ## How the numbers are calculated
 
 - **Precedence:** `resolveNotificationSetting()` in
-  [models/lib/notificationSettings.js](../../../models/lib/notificationSettings.js)
+  [models/lib/notificationSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/notificationSettings.js)
   takes the member value if it is `true` or `false`, else the board value, else
   the admin value, else `true` (`HARDCODED_FALLBACK`). Anything that is not a
   real boolean counts as Default.
 - **E-mail delay: 30 seconds.** Activity e-mail is buffered for
   `EMAIL_NOTIFICATION_TIMEOUT` milliseconds, default 30000 when the variable is
   unset, not a number, or not above 0
-  ([server/notifications/emailQueue.js](../../../server/notifications/emailQueue.js));
+  ([server/notifications/emailQueue.js](https://github.com/wekan/wekan/blob/main/server/notifications/emailQueue.js));
   notifications for the same recipient are combined within it.
 - **Activity kinds:** **Notify me about** has 11 groups - labels, members,
   assignees, comments, moves, dates, checklists, attachments, custom fields,
   archive and created - each a list of activity types
-  ([models/lib/notificationActivityGroups.js](../../../models/lib/notificationActivityGroups.js));
+  ([models/lib/notificationActivityGroups.js](https://github.com/wekan/wekan/blob/main/models/lib/notificationActivityGroups.js));
   unticked groups are stored in `profile.notifyMutedActivities`.
 - **Due date reminder days:** comma-separated whole numbers, 0 = the due day,
   positive = days before, negative = days after; the server-wide
   `NOTIFY_DUE_DAYS_BEFORE_AND_AFTER` accepts -14..14 and drops other values,
   and `NOTIFY_DUE_AT_HOUR_OF_DAY` is an hour 0..23, default 8
-  ([models/lib/dueNotificationConfig.js](../../../models/lib/dueNotificationConfig.js)).
+  ([models/lib/dueNotificationConfig.js](https://github.com/wekan/wekan/blob/main/models/lib/dueNotificationConfig.js)).
   A board's own list overrides the server's.
 
 ## How it works in WeKan
@@ -110,18 +110,18 @@ specific non-Default choice wins for that person on that board.
 
 - **Popup:** `notificationSettingsPopup` (one template, `scope` = `member`,
   `board` or `admin`) in
-  [client/components/settings/notificationSettingsPopup.jade](../../../client/components/settings/notificationSettingsPopup.jade)
-  and [notificationSettingsPopup.js](../../../client/components/settings/notificationSettingsPopup.js),
+  [client/components/settings/notificationSettingsPopup.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/notificationSettingsPopup.jade)
+  and [notificationSettingsPopup.js](https://github.com/wekan/wekan/blob/main/client/components/settings/notificationSettingsPopup.js),
   opened from
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade),
-  [client/components/sidebar/sidebar.jade](../../../client/components/sidebar/sidebar.jade)
-  and [client/components/settings/peopleBody.jade](../../../client/components/settings/peopleBody.jade).
-- **Rules:** [models/lib/notificationSettings.js](../../../models/lib/notificationSettings.js)
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade),
+  [client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade)
+  and [client/components/settings/peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade).
+- **Rules:** [models/lib/notificationSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/notificationSettings.js)
   (services `tray` = the in-app tray `profile`, and `email`),
-  [models/lib/notificationActivityGroups.js](../../../models/lib/notificationActivityGroups.js),
-  [models/lib/notificationDelivery.js](../../../models/lib/notificationDelivery.js).
+  [models/lib/notificationActivityGroups.js](https://github.com/wekan/wekan/blob/main/models/lib/notificationActivityGroups.js),
+  [models/lib/notificationDelivery.js](https://github.com/wekan/wekan/blob/main/models/lib/notificationDelivery.js).
 - **Delivery:** `server/notifications/*.js`; e-mail through the durable queue of
-  [server/notifications/emailQueue.js](../../../server/notifications/emailQueue.js).
+  [server/notifications/emailQueue.js](https://github.com/wekan/wekan/blob/main/server/notifications/emailQueue.js).
 
 ### Watching and email delivery
 
@@ -189,14 +189,14 @@ MAIL_URL, Admin Panel and TLS-override installation through the real
 
 ### Tests
 
-[tests/notificationSettingsResolution.test.cjs](../../../tests/notificationSettingsResolution.test.cjs),
-[tests/notificationSettingsScope.test.cjs](../../../tests/notificationSettingsScope.test.cjs),
-[tests/boardMutedNotifications6658.test.cjs](../../../tests/boardMutedNotifications6658.test.cjs),
-[tests/notificationDelivery.test.cjs](../../../tests/notificationDelivery.test.cjs)
+[tests/notificationSettingsResolution.test.cjs](https://github.com/wekan/wekan/blob/main/tests/notificationSettingsResolution.test.cjs),
+[tests/notificationSettingsScope.test.cjs](https://github.com/wekan/wekan/blob/main/tests/notificationSettingsScope.test.cjs),
+[tests/boardMutedNotifications6658.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardMutedNotifications6658.test.cjs),
+[tests/notificationDelivery.test.cjs](https://github.com/wekan/wekan/blob/main/tests/notificationDelivery.test.cjs)
 and the browser tests
-[notification-settings-scope.e2e.js](../../../tests/playwright/specs/notification-settings-scope.e2e.js),
-[notification-email-delivery.e2e.js](../../../tests/playwright/specs/notification-email-delivery.e2e.js)
-and [notification-activity-mute.e2e.js](../../../tests/playwright/specs/notification-activity-mute.e2e.js).
+[notification-settings-scope.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/notification-settings-scope.e2e.js),
+[notification-email-delivery.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/notification-email-delivery.e2e.js)
+and [notification-activity-mute.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/notification-activity-mute.e2e.js).
 
 ## Commits
 

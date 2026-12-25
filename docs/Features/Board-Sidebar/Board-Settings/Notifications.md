@@ -49,11 +49,11 @@ sent.
 ## How the numbers are calculated
 
 - **Which setting wins** (`resolveNotificationSetting` in
-  [models/lib/notificationSettings.js](../../../../models/lib/notificationSettings.js)):
+  [models/lib/notificationSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/notificationSettings.js)):
   the member's own Yes or No first, then this board's, then the Admin Panel
   default; when none of them is set, notifications are on.
 - **Due date reminder days**
-  ([models/lib/dueNotificationConfig.js](../../../../models/lib/dueNotificationConfig.js)):
+  ([models/lib/dueNotificationConfig.js](https://github.com/wekan/wekan/blob/main/models/lib/dueNotificationConfig.js)):
   each day is a whole number from -14 to 14, at most 10 of them
   (`MAX_BOARD_DUE_DAYS`); a repeated day counts once, and they are kept sorted
   from the most days before to the most days after. An empty field means the
@@ -61,7 +61,7 @@ sent.
   -14..14 are dropped; an empty list means no reminders on this board. The
   reminders are sent at `NOTIFY_DUE_AT_HOUR_OF_DAY`, an hour from 0 to 23,
   default 8.
-- **Delivery** ([models/lib/notificationDelivery.js](../../../../models/lib/notificationDelivery.js)):
+- **Delivery** ([models/lib/notificationDelivery.js](https://github.com/wekan/wekan/blob/main/models/lib/notificationDelivery.js)):
   a schedule is immediate, every 5, 10, 15, 30, 60, 120, 240, 480, 720 or 1440
   minutes, or once a day at a time `HH:MM`; for each setting the most specific
   explicit value wins (Member Settings, then the board, then Admin Panel, then
@@ -70,15 +70,15 @@ sent.
 ## How it works in WeKan
 
 The popup is `notificationSettingsPopup` in
-[client/components/settings/notificationSettingsPopup.jade](../../../../client/components/settings/notificationSettingsPopup.jade),
+[client/components/settings/notificationSettingsPopup.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/notificationSettingsPopup.jade),
 opened from Board Settings with `scope: 'board'`; the same template is used by
 Member Settings and Admin Panel. **Yes**, **No** and **Default** call
-`board.setNotifyOverride()` in [models/boards.js](../../../../models/boards.js),
+`board.setNotifyOverride()` in [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js),
 which only a board admin or a site admin may do, and store
 `notifyOverrideTray` and `notifyOverrideEmail` on the board (Default removes
 the field). The due date reminders are saved by the `setBoardDueReminders`
 method in
-[server/methods/boardDueReminders.js](../../../../server/methods/boardDueReminders.js),
+[server/methods/boardDueReminders.js](https://github.com/wekan/wekan/blob/main/server/methods/boardDueReminders.js),
 which checks the caller is a board admin or site admin, and store
 `dueReminderDays` and `dueReminderWebhook` on the board. The delivery sections
 are shown at the board scope to board admins only, and their server method

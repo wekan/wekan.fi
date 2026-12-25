@@ -69,36 +69,36 @@ There is no import route and no mass export route for PDF.
 The limits and conversions of this format, from its own code:
 
 - The A4 page width, 595 points (72 dpi). (`PAGE_WIDTH` in
-  [models/lib/pdfDocument.js](../../../../../../models/lib/pdfDocument.js#L61))
+  [models/lib/pdfDocument.js](https://github.com/wekan/wekan/blob/main/models/lib/pdfDocument.js#L61))
 - The A4 page height, 842 points. (`PAGE_HEIGHT` in
-  [models/lib/pdfDocument.js](../../../../../../models/lib/pdfDocument.js#L62))
+  [models/lib/pdfDocument.js](https://github.com/wekan/wekan/blob/main/models/lib/pdfDocument.js#L62))
 - The page margin, 50 points. (`PAGE_MARGIN` in
-  [models/lib/pdfDocument.js](../../../../../../models/lib/pdfDocument.js#L63))
+  [models/lib/pdfDocument.js](https://github.com/wekan/wekan/blob/main/models/lib/pdfDocument.js#L63))
 - The line height, 14 points. (`LINE_HEIGHT` in
-  [models/lib/pdfDocument.js](../../../../../../models/lib/pdfDocument.js#L64))
+  [models/lib/pdfDocument.js](https://github.com/wekan/wekan/blob/main/models/lib/pdfDocument.js#L64))
 - The font size, 10 points. (`FONT_SIZE` in
-  [models/lib/pdfDocument.js](../../../../../../models/lib/pdfDocument.js#L65))
+  [models/lib/pdfDocument.js](https://github.com/wekan/wekan/blob/main/models/lib/pdfDocument.js#L65))
 - The text width: a line wraps at 90 characters of a monospaced font.
   (`TEXT_WIDTH` in
-  [models/lib/pdfDocument.js](../../../../../../models/lib/pdfDocument.js#L66))
+  [models/lib/pdfDocument.js](https://github.com/wekan/wekan/blob/main/models/lib/pdfDocument.js#L66))
 
 ## How it works in WeKan
 
 This format's own code:
-[client/components/boards/exportScope.jade](../../../../../../client/components/boards/exportScope.jade),
-[models/exportPDF.js](../../../../../../models/exportPDF.js),
-[models/lib/cardDocument.js](../../../../../../models/lib/cardDocument.js),
-[models/lib/cardExportDocument.js](../../../../../../models/lib/cardExportDocument.js),
-[models/lib/pdfDocument.js](../../../../../../models/lib/pdfDocument.js),
-[models/server/ExporterCardPDF.js](../../../../../../models/server/ExporterCardPDF.js),
-[models/server/buildUnicodePdf.js](../../../../../../models/server/buildUnicodePdf.js).
+[client/components/boards/exportScope.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/exportScope.jade),
+[models/exportPDF.js](https://github.com/wekan/wekan/blob/main/models/exportPDF.js),
+[models/lib/cardDocument.js](https://github.com/wekan/wekan/blob/main/models/lib/cardDocument.js),
+[models/lib/cardExportDocument.js](https://github.com/wekan/wekan/blob/main/models/lib/cardExportDocument.js),
+[models/lib/pdfDocument.js](https://github.com/wekan/wekan/blob/main/models/lib/pdfDocument.js),
+[models/server/ExporterCardPDF.js](https://github.com/wekan/wekan/blob/main/models/server/ExporterCardPDF.js),
+[models/server/buildUnicodePdf.js](https://github.com/wekan/wekan/blob/main/models/server/buildUnicodePdf.js).
 
 The tests that pin it:
-[tests/pdfDrawsTheDocument.test.cjs](../../../../../../tests/pdfDrawsTheDocument.test.cjs),
-[tests/pdfExport.test.cjs](../../../../../../tests/pdfExport.test.cjs),
-[tests/pdfkitEntryPatch.test.cjs](../../../../../../tests/pdfkitEntryPatch.test.cjs),
-[tests/playwright/specs/25-excel-pdf.e2e.js](../../../../../../tests/playwright/specs/25-excel-pdf.e2e.js),
-[tests/playwright/specs/export-access.e2e.js](../../../../../../tests/playwright/specs/export-access.e2e.js).
+[tests/pdfDrawsTheDocument.test.cjs](https://github.com/wekan/wekan/blob/main/tests/pdfDrawsTheDocument.test.cjs),
+[tests/pdfExport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/pdfExport.test.cjs),
+[tests/pdfkitEntryPatch.test.cjs](https://github.com/wekan/wekan/blob/main/tests/pdfkitEntryPatch.test.cjs),
+[tests/playwright/specs/25-excel-pdf.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/25-excel-pdf.e2e.js),
+[tests/playwright/specs/export-access.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/export-access.e2e.js).
 
 The details of the format, what is kept and how it is tested are below.
 

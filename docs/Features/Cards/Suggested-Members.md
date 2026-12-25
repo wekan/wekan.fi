@@ -35,7 +35,7 @@ A Worker sees no member list, and so no suggestions, in the Assignees popup.
 ## How the numbers are calculated
 
 Every other card of the board that is not archived gives points to its members
-and assignees ([models/lib/memberSuggestions.js](../../../models/lib/memberSuggestions.js)):
+and assignees ([models/lib/memberSuggestions.js](https://github.com/wekan/wekan/blob/main/models/lib/memberSuggestions.js)):
 
 | The other card shares with this one | Points |
 | --- | --- |
@@ -51,26 +51,26 @@ and assignees ([models/lib/memberSuggestions.js](../../../models/lib/memberSugge
   Assignees popup its assignees) are skipped, and only active members of the
   board are ever offered.
 - At most 1,000 of the board's open cards that the browser has are compared
-  ([client/lib/suggestedMembers.js](../../../client/lib/suggestedMembers.js)).
+  ([client/lib/suggestedMembers.js](https://github.com/wekan/wekan/blob/main/client/lib/suggestedMembers.js)).
 
 ## How it works in WeKan
 
-- [models/lib/memberSuggestions.js](../../../models/lib/memberSuggestions.js) -
+- [models/lib/memberSuggestions.js](https://github.com/wekan/wekan/blob/main/models/lib/memberSuggestions.js) -
   pure, no Meteor: `suggestMembers(card, others, activeIds, { field, limit })`,
   with `LIMIT` 3 and `POINTS`.
-- [client/lib/suggestedMembers.js](../../../client/lib/suggestedMembers.js) -
+- [client/lib/suggestedMembers.js](https://github.com/wekan/wekan/blob/main/client/lib/suggestedMembers.js) -
   `suggestedMembersFor(card, 'members' | 'assignees')`: reads the board's
   cards from the client cache (a linked card uses its real card), returns
   nothing when the board's `allowsSuggestedMembersOnCard` is `false`.
 - Drawn by `cardMembersPopup` and `cardAssigneesPopup` in
-  [client/components/cards/cardDetails.jade](../../../client/components/cards/cardDetails.jade),
-  with the helpers in [cardDetails.js](../../../client/components/cards/cardDetails.js).
+  [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade),
+  with the helpers in [cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js).
   Adding a suggestion uses the same `js-select-member` / `js-select-assignee`
   handlers, and so the same permission checks, as the full list.
 - No server method of its own: the client only ever sees the cards the board
   publication already sent it.
-- Tests: [tests/memberSuggestions.test.cjs](../../../tests/memberSuggestions.test.cjs)
-  and [tests/cardFieldVisibility.test.cjs](../../../tests/cardFieldVisibility.test.cjs).
+- Tests: [tests/memberSuggestions.test.cjs](https://github.com/wekan/wekan/blob/main/tests/memberSuggestions.test.cjs)
+  and [tests/cardFieldVisibility.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardFieldVisibility.test.cjs).
 
 ## Commits
 

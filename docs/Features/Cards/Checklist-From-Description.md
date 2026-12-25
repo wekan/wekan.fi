@@ -48,7 +48,7 @@ skipped, and a list inside a code block is not a list.
 
 ## How the numbers are calculated
 
-From [models/lib/descriptionListItems.js](../../../models/lib/descriptionListItems.js):
+From [models/lib/descriptionListItems.js](https://github.com/wekan/wekan/blob/main/models/lib/descriptionListItems.js):
 
 - At most **100** lines are taken from one description (`MAX_ITEMS`).
 - An item's title is cut at **500** characters (`MAX_TITLE`).
@@ -58,24 +58,24 @@ From [models/lib/descriptionListItems.js](../../../models/lib/descriptionListIte
 
 ## How it works in WeKan
 
-- [models/lib/descriptionListItems.js](../../../models/lib/descriptionListItems.js)
+- [models/lib/descriptionListItems.js](https://github.com/wekan/wekan/blob/main/models/lib/descriptionListItems.js)
   is pure: `descriptionListItems(markdown)` returns `[{ title, checked }]` in
   the order written, skipping fenced code blocks (```` ``` ```` / `~~~`); `x`
   or `X` in the box is checked.
-- [client/components/cards/fromText.js](../../../client/components/cards/fromText.js)
-  and [fromText.jade](../../../client/components/cards/fromText.jade):
+- [client/components/cards/fromText.js](https://github.com/wekan/wekan/blob/main/client/components/cards/fromText.js)
+  and [fromText.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/fromText.jade):
   `checklistFromDescriptionPopup`. **Make a checklist** inserts a `Checklists`
   document and its `ChecklistItems`; **Make subtasks** calls the
   `addSubtaskCard` method once per line. Both go through the same
   permission rules as the card's own forms.
-- [client/components/cards/checklists.jade](../../../client/components/cards/checklists.jade) /
-  [checklists.js](../../../client/components/cards/checklists.js) draw the
+- [client/components/cards/checklists.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/checklists.jade) /
+  [checklists.js](https://github.com/wekan/wekan/blob/main/client/components/cards/checklists.js) draw the
   **From description** button.
 - The board flag is `allowsChecklistFromDescriptionOnCard`, on by default
-  ([models/lib/cardSettingsRows.js](../../../models/lib/cardSettingsRows.js),
+  ([models/lib/cardSettingsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsRows.js),
   row `checklistFromDescription`); the Admin Panel overlay is
-  [models/lib/cardFieldVisibility.js](../../../models/lib/cardFieldVisibility.js).
-- Tests: [tests/descriptionListItems.test.cjs](../../../tests/descriptionListItems.test.cjs).
+  [models/lib/cardFieldVisibility.js](https://github.com/wekan/wekan/blob/main/models/lib/cardFieldVisibility.js).
+- Tests: [tests/descriptionListItems.test.cjs](https://github.com/wekan/wekan/blob/main/tests/descriptionListItems.test.cjs).
 
 ## Commits
 

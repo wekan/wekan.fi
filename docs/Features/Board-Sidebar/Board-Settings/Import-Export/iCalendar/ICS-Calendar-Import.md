@@ -28,7 +28,7 @@ show up on the board's **Calendar** and **Gantt** views.
 ### Creating cards: the Meteor method
 
 A thin server method wires the parser into the existing Cards API:
-[`server/methods/icsImport.js`](../../../../../../server/methods/icsImport.js), registered
+[`server/methods/icsImport.js`](https://github.com/wekan/wekan/blob/main/server/methods/icsImport.js), registered
 in `server/imports.js`.
 
 ```js
@@ -92,7 +92,7 @@ events still render on the calendar.
 ### The parser
 
 The core is a small, **dependency-free, pure** parser at
-[`server/lib/icsImport.js`](../../../../../../server/lib/icsImport.js). It uses only string
+[`server/lib/icsImport.js`](https://github.com/wekan/wekan/blob/main/server/lib/icsImport.js). It uses only string
 operations and regexes (no npm packages), which keeps it easy to unit-test and
 safe to reuse.
 
@@ -132,7 +132,7 @@ objects. Persisting them is the caller's responsibility (see below).
 ### Tests
 
 Unit tests (mocha + chai, self-contained) are at
-[`server/lib/tests/icsImport.tests.js`](../../../../../../server/lib/tests/icsImport.tests.js)
+[`server/lib/tests/icsImport.tests.js`](https://github.com/wekan/wekan/blob/main/server/lib/tests/icsImport.tests.js)
 and cover: single and multiple events, all-day vs date-time forms, folded
 lines, escaped text, `icsEventToCard` field mapping and the `dueAt` → `start`
 fallback, and empty/garbage input.

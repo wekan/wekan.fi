@@ -69,7 +69,7 @@ successful all-features validation.
 
 ## Import/export findings
 
-[Fixture provenance](../../tests/fixtures/import-formats/README.md) distinguishes
+[Fixture provenance](https://github.com/wekan/wekan/blob/main/tests/fixtures/import-formats/README.md) distinguishes
 current documented API shapes from native exports and unverified adapter samples.
 Fixtures use dummy Unicode and multiline text, comments, checklist entries,
 dates and file metadata. The binary sample contains non-text bytes.

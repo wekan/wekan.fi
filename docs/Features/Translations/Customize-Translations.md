@@ -25,10 +25,10 @@ and changes are immediately in use in WeKan.
 **Admin Panel / Translation.**
 
 1. Open Admin Panel / Settings / **Translation** and click **New**.
-2. **Language**: the language tag, as in [languages.js](../../../imports/i18n/languages.js)
+2. **Language**: the language tag, as in [languages.js](https://github.com/wekan/wekan/blob/main/imports/i18n/languages.js)
    (for example `fi`).
 3. **Text**: the source string to replace - its key in
-   [en.i18n.json](../../../imports/i18n/data/en.i18n.json) (for example
+   [en.i18n.json](https://github.com/wekan/wekan/blob/main/imports/i18n/data/en.i18n.json) (for example
    `board`). The code looks a custom string up by that key.
 4. **Translation text**: your new translation custom string.
 5. Save. It is in use at once for everybody who uses that language.
@@ -49,12 +49,12 @@ built-in translation stays visible.
 ## How it works in WeKan
 
 - The strings are documents of the `translation` collection
-  ([models/translation.js](../../../models/translation.js)) with `language`
+  ([models/translation.js](https://github.com/wekan/wekan/blob/main/models/translation.js)) with `language`
   (only tags listed in `languages.js` are allowed), `text` and
   `translationText`; the Admin Panel pages through them with
-  [server/publications/translation.js](../../../server/publications/translation.js)
-  and [client/components/settings/translationBody.js](../../../client/components/settings/translationBody.js).
-- When a language loads, `TAPi18n` in [imports/i18n/tap.js](../../../imports/i18n/tap.js)
+  [server/publications/translation.js](https://github.com/wekan/wekan/blob/main/server/publications/translation.js)
+  and [client/components/settings/translationBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/translationBody.js).
+- When a language loads, `TAPi18n` in [imports/i18n/tap.js](https://github.com/wekan/wekan/blob/main/imports/i18n/tap.js)
   reads that language's custom strings and lays them over the catalog
   (`acc[text] = translationText`), after trimming both.
 - Only a site admin may create, change or delete them (the MegaBleed /

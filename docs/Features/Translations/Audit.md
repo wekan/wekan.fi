@@ -5018,7 +5018,7 @@ were replaced merely because they use Devanagari like Hindi; a narrow scan for
 common Hindi copulas, pronouns and action words found zero candidates, which
 is not evidence that all Marathi wording has been semantically reviewed.
 
-The [supplemental audit](../../../releases/translations/audit-exempt-prose.mjs)
+The [supplemental audit](https://github.com/wekan/wekan/blob/main/releases/translations/audit-exempt-prose.mjs)
 is read-only. The main fill script exempts whole strings beginning with `S3`
 or `MongoDB`, not just product names, so an empty fill list missed ordinary
 English descriptions and settings states. The new queue exposes 4,121
@@ -21681,7 +21681,7 @@ clauses still need review. This is an
 explicit broader wrong-language review item and must be resolved before the
 full audit closes.
 
-The [correction ledger](../../../releases/translations/audited-corrections.json)
+The [correction ledger](https://github.com/wekan/wekan/blob/main/releases/translations/audited-corrections.json)
 records contain **31,004** exact before/after values, including unflagged
 repairs. [Detailed evidence](Audit-Evidence.md) preserves categorized findings,
 source references, dated commit history and low-confidence limits.

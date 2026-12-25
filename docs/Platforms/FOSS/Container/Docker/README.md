@@ -37,7 +37,7 @@ other possible platforms: [Possible additional platforms](../../../Platforms.md#
 
 ## Select a database in Docker Compose
 
-[The unified Compose file](../../../../../docker-compose.yml) uses the full
+[The unified Compose file](https://github.com/wekan/wekan/blob/main/docker-compose.yml) uses the full
 FerretDB v1 binary with embedded SQLite when you run `docker compose up -d`.
 The same file contains version tags and connection URL examples for the SQL
 backends, direct MongoDB, and FerretDB 2.
@@ -73,7 +73,7 @@ For building custom image, and then running it, uncomment these lines,
 that are currently here, but line numbers could change, if that docker-compose.yml
 is later modified:
 
-[docker-compose.yml](../../../../../docker-compose.yml#L144-L146)
+[docker-compose.yml](https://github.com/wekan/wekan/blob/main/docker-compose.yml#L144-L146)
 
 After your above modifications, text should look like this:
 
@@ -145,7 +145,7 @@ If you like to build from source, clone Wekan repo:
 ```
 git clone https://github.com/wekan/wekan
 ```
-Then edit docker-compose.yml with [these lines uncommented](../../../../../docker-compose.yml#L132-L142) this way:
+Then edit docker-compose.yml with [these lines uncommented](https://github.com/wekan/wekan/blob/main/docker-compose.yml#L132-L142) this way:
 ```
    #-------------------------------------------------------------------------------------
     # ==== BUILD wekan-app DOCKER CONTAINER FROM SOURCE, if you uncomment these ====
@@ -278,7 +278,7 @@ TODO: [Docker Compose: Wekan <=> MongoDB <=> ToroDB => MySQL read-only mirroring
 ## Admin Panel
 
 First registered Wekan user will get Admin Panel on new Docker and source based
-installs. You can also [enable Admin Panel manually](../../../../../CHANGELOG.md#v0111-rc2-2017-03-05-wekan-prerelease)
+installs. You can also [enable Admin Panel manually](https://github.com/wekan/wekan/blob/main/CHANGELOG.md#v0111-rc2-2017-03-05-wekan-prerelease)
 
 ## Docker Hub - sometimes broken
 

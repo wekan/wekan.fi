@@ -40,7 +40,7 @@ below).
 
 ## How the numbers are calculated
 
-From [models/lib/boardRoleCapabilities.js](../../../../models/lib/boardRoleCapabilities.js):
+From [models/lib/boardRoleCapabilities.js](https://github.com/wekan/wekan/blob/main/models/lib/boardRoleCapabilities.js):
 
 - **9 built-in roles** (`BOARD_ROLES`) and **8 member flags** (`ROLE_FLAGS`);
   setting a role writes all eight in one update, exactly one `true`.

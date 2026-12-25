@@ -47,21 +47,21 @@ cannot be dragged.
 ## How the numbers are calculated
 
 - **Default width**: **260px** (`--wekan-left-menu-width` on `:root`,
-  [client/components/settings/settingBody.css](../../../client/components/settings/settingBody.css));
+  [client/components/settings/settingBody.css](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.css));
   **250px** on tablets 768-1024px wide and **320px** from 1920px up
-  ([client/components/main/layouts.css](../../../client/components/main/layouts.css)).
+  ([client/components/main/layouts.css](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.css)).
 - **Dragged width, in the browser**: at least **160px** and at most
   `min(600px, window width − 240px)`
-  ([client/components/settings/leftMenu.js](../../../client/components/settings/leftMenu.js)).
+  ([client/components/settings/leftMenu.js](https://github.com/wekan/wekan/blob/main/client/components/settings/leftMenu.js)).
 - **Saved width, on the server**: rounded and clamped again to **120-1200px**;
   `NaN` and other non-finite numbers are refused
-  ([server/models/users.js](../../../server/models/users.js)).
+  ([server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)).
 - **The grip**: a **6px** strip, placed at
   `calc(var(--wekan-left-menu-width) - 3px)` from the row's inline start.
 - **Phone layout**: at **800px** and narrower the menu stacks above the
   content.
 - **Active entries**: always exactly one (`activeCount()` in
-  [models/lib/leftMenu.js](../../../models/lib/leftMenu.js)).
+  [models/lib/leftMenu.js](https://github.com/wekan/wekan/blob/main/models/lib/leftMenu.js)).
 
 ## How it works in WeKan
 

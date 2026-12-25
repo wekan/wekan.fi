@@ -89,7 +89,7 @@ rejected.
 
 ## How the numbers are calculated
 
-From [server/lib/headerLoginAuth.js](../../../server/lib/headerLoginAuth.js):
+From [server/lib/headerLoginAuth.js](https://github.com/wekan/wekan/blob/main/server/lib/headerLoginAuth.js):
 
 - The username is the header value trimmed, with `\` and `/` replaced by `-`,
   runs of whitespace made one space, and cut to the first **64** characters.
@@ -123,21 +123,21 @@ anyone. To prevent that, WeKan checks the **source IP** of each request against
 
 ### Code
 
-- [server/header-login.js](../../../server/header-login.js) is a WebApp
+- [server/header-login.js](https://github.com/wekan/wekan/blob/main/server/header-login.js) is a WebApp
   middleware. It handles only `GET` requests that are not under `/api/` or
   `/sockjs/` and carry no `meteor_login_token` cookie; for those it finds or
   creates the user and sets the `meteor_login_token`, `meteor_user_id` and
   `meteor_login_token_expires` cookies (`HttpOnly`, `SameSite=Lax`, `Secure`
   over HTTPS). An account locked to SQRL is not signed in this way.
-- [server/lib/headerLoginAuth.js](../../../server/lib/headerLoginAuth.js)
+- [server/lib/headerLoginAuth.js](https://github.com/wekan/wekan/blob/main/server/lib/headerLoginAuth.js)
   finds the user by username first, then by email; a new user gets
   `authenticationMethod: 'header'` and, when an email header is set, that
   email marked verified. Header login is off on Sandstorm.
 - The settings are section `headerLogin` (`envOnly: true`) of
-  [models/lib/authConfigCatalog.js](../../../models/lib/authConfigCatalog.js).
-- Tests: [server/lib/tests/headerLoginAuth.tests.js](../../../server/lib/tests/headerLoginAuth.tests.js),
-  [server/lib/tests/proxybleed.security.tests.js](../../../server/lib/tests/proxybleed.security.tests.js),
-  [tests/authConfigCatalog.test.cjs](../../../tests/authConfigCatalog.test.cjs).
+  [models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js).
+- Tests: [server/lib/tests/headerLoginAuth.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/headerLoginAuth.tests.js),
+  [server/lib/tests/proxybleed.security.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/proxybleed.security.tests.js),
+  [tests/authConfigCatalog.test.cjs](https://github.com/wekan/wekan/blob/main/tests/authConfigCatalog.test.cjs).
 
 ## Integration tests
 

@@ -133,7 +133,7 @@ The card's ID is returned in the format:
 
 # In Wekan code
 
-If you believe that code is the best documentation, be our guest: [models/cards.js](../../models/cards.js "Card API code")
+If you believe that code is the best documentation, be our guest: [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js "Card API code")
 ## Synchronize the cards on a board
 
 `GET /api/boards/:boardId/cards` returns the active cards in one array. Each

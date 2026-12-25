@@ -116,14 +116,14 @@ and Tab navigation.
 ## How the numbers are calculated
 
 - **18 calendars:** `CALENDAR_SYSTEM_IDS` in
-  [imports/lib/calendarSystems.js](../../../../imports/lib/calendarSystems.js).
+  [imports/lib/calendarSystems.js](https://github.com/wekan/wekan/blob/main/imports/lib/calendarSystems.js).
   Gregorian (`gregory` for Intl) and Jalali (`persian` for Intl) are always
   offered; each other one only when
   `new Intl.DateTimeFormat('en', { calendar }).resolvedOptions().calendar`
   gives that calendar back in this browser (`supportsCalendar()`).
 - **Months:** single-board and multi-board month views use the selected
   calendar's actual month boundaries in both the grid and list month views
-  ([imports/lib/calendarMonth.js](../../../../imports/lib/calendarMonth.js)).
+  ([imports/lib/calendarMonth.js](https://github.com/wekan/wekan/blob/main/imports/lib/calendarMonth.js)).
   Their day grids align each date with the member's selected weekday start,
   including months with 29, 30 or 31 days. Previous/next navigation moves
   between those months, including short months and leap months.
@@ -151,22 +151,22 @@ or translation service is used. Additional calendar conversion uses the
 browser's built-in `Intl.DateTimeFormat`; the existing Jalali converter is
 retained. Calendar-name translations use static
 [Unicode CLDR locale data](https://github.com/unicode-org/cldr-json), with the
-[Unicode license](../../../../imports/i18n/calendar-labels-LICENSE.txt).
+[Unicode license](https://github.com/wekan/wekan/blob/main/imports/i18n/calendar-labels-LICENSE.txt).
 Locales without CLDR calendar-name translations retain English placeholders
 for the new names, ready for the normal translation workflow. Existing
 translations are preserved.
 
 Files: the calendar list and conversion are
-[imports/lib/calendarSystems.js](../../../../imports/lib/calendarSystems.js)
+[imports/lib/calendarSystems.js](https://github.com/wekan/wekan/blob/main/imports/lib/calendarSystems.js)
 (`availableCalendarSystems()`, `nativeCalendarParts()`,
 `formatNativeCalendarDate()`), the month grids
-[imports/lib/calendarMonth.js](../../../../imports/lib/calendarMonth.js), the
+[imports/lib/calendarMonth.js](https://github.com/wekan/wekan/blob/main/imports/lib/calendarMonth.js), the
 shared input `calendarDateInput` in
-[client/components/forms/calendarDateInput.jade](../../../../client/components/forms/calendarDateInput.jade)
-and [calendarDateInput.js](../../../../client/components/forms/calendarDateInput.js),
+[client/components/forms/calendarDateInput.jade](https://github.com/wekan/wekan/blob/main/client/components/forms/calendarDateInput.jade)
+and [calendarDateInput.js](https://github.com/wekan/wekan/blob/main/client/components/forms/calendarDateInput.js),
 and the member's choice is part of the Date popup
 (`memberDateSettingsPopup` in
-[client/components/forms/dateFormatSettings.jade](../../../../client/components/forms/dateFormatSettings.jade)).
+[client/components/forms/dateFormatSettings.jade](https://github.com/wekan/wekan/blob/main/client/components/forms/dateFormatSettings.jade)).
 
 ### Verification
 
@@ -179,7 +179,7 @@ click selection, keyboard/RTL navigation, time selection and the Today button.
 `tests/calendarDropdowns.test.cjs` covers the year, month and day controls, and
 `tests/calendarPopupResize.test.cjs` the resizing. The Playwright
 calendar-display spec
-([44-calendar-date-display.e2e.js](../../../../tests/playwright/specs/44-calendar-date-display.e2e.js))
+([44-calendar-date-display.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/44-calendar-date-display.e2e.js))
 covers rendered badges, popup selection and saving; it requires a running
 WeKan server and database.
 

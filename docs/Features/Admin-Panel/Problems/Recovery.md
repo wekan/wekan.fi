@@ -99,21 +99,21 @@ Recovery report.
 | Number | How it is computed |
 | --- | --- |
 | Rows per page | 10 in every table of the pane (`TABLE_PAGE_ROWS_PER_PAGE`); the email queue counts ten recipients a page, the activity table ten summaries. |
-| Recovery event filter | Done = `done: true` or no `done` field (older events); Failed = `done: false`; Deleted = `deletedData: true` ([models/lib/recoveryReportQuery.js](../../../../models/lib/recoveryReportQuery.js)). Applied before counting and paging, and combined with the search. |
+| Recovery event filter | Done = `done: true` or no `done` field (older events); Failed = `done: false`; Deleted = `deletedData: true` ([models/lib/recoveryReportQuery.js](https://github.com/wekan/wekan/blob/main/models/lib/recoveryReportQuery.js)). Applied before counting and paging, and combined with the search. |
 | Recovery event search | case-insensitive literal match on `type`, `detail` or `db`. |
-| JSONL import | lines longer than 8192 characters, empty lines and junk are skipped; severity is `warning` or `error` when the line says so, otherwise `info` ([models/lib/recoveryEventsJsonl.js](../../../../models/lib/recoveryEventsJsonl.js)). |
+| JSONL import | lines longer than 8192 characters, empty lines and junk are skipped; severity is `warning` or `error` when the line says so, otherwise `info` ([models/lib/recoveryEventsJsonl.js](https://github.com/wekan/wekan/blob/main/models/lib/recoveryEventsJsonl.js)). |
 | Bloat repair | `page_count >= 256` (about 1 MiB at 4 KiB pages) and `freelist_count × 4 >= page_count` (a quarter or more free). |
 | OpLog cap | 16 MiB (`16 * 1024 * 1024` bytes) for `local.oplog.rs`. |
 | Recovery bridge page | up to `WEKAN_RECOVERY_BRIDGE_SECONDS` seconds, default 20. |
-| Email retries | 12 attempts per cycle (`MAX_EMAIL_ATTEMPTS`); the wait before the next try is `min(2 880 000 ms, 5000 ms × 2^(attempt − 1))` (attempt capped at 11), plus 0-25 % random jitter, so retries spread up to about an hour ([server/lib/emailRetryPolicy.js](../../../../server/lib/emailRetryPolicy.js)). |
-| Email workers | at most 4 notification senders at once across the deployment ([server/lib/emailSendSlots.js](../../../../server/lib/emailSendSlots.js)). |
+| Email retries | 12 attempts per cycle (`MAX_EMAIL_ATTEMPTS`); the wait before the next try is `min(2 880 000 ms, 5000 ms × 2^(attempt − 1))` (attempt capped at 11), plus 0-25 % random jitter, so retries spread up to about an hour ([server/lib/emailRetryPolicy.js](https://github.com/wekan/wekan/blob/main/server/lib/emailRetryPolicy.js)). |
+| Email workers | at most 4 notification senders at once across the deployment ([server/lib/emailSendSlots.js](https://github.com/wekan/wekan/blob/main/server/lib/emailSendSlots.js)). |
 | Receipt compaction | detailed terminal receipt metadata after 30 days by default. |
 | Sync run reports | reports older than 30 days are excluded. |
 | Activity recovery scan | at most 100 intent IDs per pass, every `ACTIVITY_NOTIFICATION_RECOVERY_INTERVAL_MS`. |
-| Cancelled activity notifications listed | while their activity is newer than `ACTIVITY_NOTIFICATION_RECOVERY_CANCELLED_DAYS` days, default 14; `0` lists none, any whole number up to 36500 is accepted. Pending ones are always listed. The receipts stay in the database ([server/lib/activityNotificationReport.js](../../../../server/lib/activityNotificationReport.js)). |
+| Cancelled activity notifications listed | while their activity is newer than `ACTIVITY_NOTIFICATION_RECOVERY_CANCELLED_DAYS` days, default 14; `0` lists none, any whole number up to 36500 is accepted. Pending ones are always listed. The receipts stay in the database ([server/lib/activityNotificationReport.js](https://github.com/wekan/wekan/blob/main/server/lib/activityNotificationReport.js)). |
 | Stuck List Sync operations / interrupted imports | only the oldest 50 are listed; discard or keep some and refresh to see more. |
 | List Sync replay | the `wekan-list-sync-replay` job runs every minute. |
-| Import considered stopped | its writer silent for longer than `WEKAN_IMPORT_RUN_STALE_MS` (default 10 minutes, at least 60 000 ms) ([server/importRuns.js](../../../../server/importRuns.js)). |
+| Import considered stopped | its writer silent for longer than `WEKAN_IMPORT_RUN_STALE_MS` (default 10 minutes, at least 60 000 ms) ([server/importRuns.js](https://github.com/wekan/wekan/blob/main/server/importRuns.js)). |
 | Rule email methods | 10 calls per 10 seconds per connection; the report 30 per 10 seconds. |
 
 ## How it works in WeKan
@@ -612,20 +612,20 @@ unfinished work; a diagnostic report is not a recovery plan.
   restore requests for automatic retry on restart).
 - FerretDB: `opendb_test.go` (corruption check + bloat `VACUUM`) and
   `msg_replset_test.go` (OpLog cap).
-- [tests/emailRecoveryMethods.test.cjs](../../../../tests/emailRecoveryMethods.test.cjs),
-  [tests/activityNotificationRecoveryMethods.test.cjs](../../../../tests/activityNotificationRecoveryMethods.test.cjs),
-  [tests/syncRuleEmailRecovery.test.cjs](../../../../tests/syncRuleEmailRecovery.test.cjs),
-  [tests/syncRuleEmailResolution.test.cjs](../../../../tests/syncRuleEmailResolution.test.cjs),
-  [tests/syncRuleEmailLegacy.test.cjs](../../../../tests/syncRuleEmailLegacy.test.cjs),
-  [tests/listSyncStuck.test.cjs](../../../../tests/listSyncStuck.test.cjs),
-  [tests/importRuns.test.cjs](../../../../tests/importRuns.test.cjs) and
-  [tests/syncRecoveryReport.test.cjs](../../../../tests/syncRecoveryReport.test.cjs) -
+- [tests/emailRecoveryMethods.test.cjs](https://github.com/wekan/wekan/blob/main/tests/emailRecoveryMethods.test.cjs),
+  [tests/activityNotificationRecoveryMethods.test.cjs](https://github.com/wekan/wekan/blob/main/tests/activityNotificationRecoveryMethods.test.cjs),
+  [tests/syncRuleEmailRecovery.test.cjs](https://github.com/wekan/wekan/blob/main/tests/syncRuleEmailRecovery.test.cjs),
+  [tests/syncRuleEmailResolution.test.cjs](https://github.com/wekan/wekan/blob/main/tests/syncRuleEmailResolution.test.cjs),
+  [tests/syncRuleEmailLegacy.test.cjs](https://github.com/wekan/wekan/blob/main/tests/syncRuleEmailLegacy.test.cjs),
+  [tests/listSyncStuck.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listSyncStuck.test.cjs),
+  [tests/importRuns.test.cjs](https://github.com/wekan/wekan/blob/main/tests/importRuns.test.cjs) and
+  [tests/syncRecoveryReport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/syncRecoveryReport.test.cjs) -
   the sections for unfinished work.
 - Playwright: `email-recovery-controls.e2e.js`,
   `activity-notification-recovery.e2e.js`, `activity-hold-restart.e2e.js`,
   `sync-rule-email-report.e2e.js`, `list-sync-stuck-recovery.e2e.js`,
   `import-run-recovery.e2e.js` and `sync-recovery-report.e2e.js` in
-  [tests/playwright/specs](../../../../tests/playwright/specs).
+  [tests/playwright/specs](https://github.com/wekan/wekan/tree/main/tests/playwright/specs).
 
 ## Commits
 

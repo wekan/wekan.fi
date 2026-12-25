@@ -39,14 +39,14 @@ project, the loss report and the validation boundary).
 ## How it works in WeKan
 
 The import sources are one list,
-[models/lib/importSources.js](../../../../../models/lib/importSources.js); the
+[models/lib/importSources.js](https://github.com/wekan/wekan/blob/main/models/lib/importSources.js); the
 export formats one table in
-[client/components/boards/exportScope.js](../../../../../client/components/boards/exportScope.js).
+[client/components/boards/exportScope.js](https://github.com/wekan/wekan/blob/main/client/components/boards/exportScope.js).
 Every document passes
-[models/lib/importExportBoundary.js](../../../../../models/lib/importExportBoundary.js),
+[models/lib/importExportBoundary.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportBoundary.js),
 and what an import could not keep is summed up by
-[models/lib/importLossReport.js](../../../../../models/lib/importLossReport.js).
-[tests/importExportDocsCoverage.test.cjs](../../../../../tests/importExportDocsCoverage.test.cjs)
+[models/lib/importLossReport.js](https://github.com/wekan/wekan/blob/main/models/lib/importLossReport.js).
+[tests/importExportDocsCoverage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/importExportDocsCoverage.test.cjs)
 checks that this index links every format's page and that each page has the
 shared structure.
 

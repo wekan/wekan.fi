@@ -57,7 +57,7 @@ The exported tables include the selected report parameters and underlying data.
 
 ## How the numbers are calculated
 
-The calculations are in [models/lib/flowAnalytics.js](../../../../../models/lib/flowAnalytics.js).
+The calculations are in [models/lib/flowAnalytics.js](https://github.com/wekan/wekan/blob/main/models/lib/flowAnalytics.js).
 A card is completed at `endAt`, falling back to `archivedAt`; cycle time starts
 at `startAt`, falling back to `createdAt`.
 
@@ -147,20 +147,20 @@ the plot. The report does not silently substitute actual spent time.
 ## How it works in WeKan
 
 The pages are `boardChartView` wrappers
-([client/components/boards/chartPlaceholderViews.jade](../../../../../client/components/boards/chartPlaceholderViews.jade))
+([client/components/boards/chartPlaceholderViews.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/chartPlaceholderViews.jade))
 of the shared chart view
-([client/components/boards/charts/boardCharts.jade](../../../../../client/components/boards/charts/boardCharts.jade),
-chart setup in [flowChartConfig.js](../../../../../client/components/boards/charts/flowChartConfig.js)).
+([client/components/boards/charts/boardCharts.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/charts/boardCharts.jade),
+chart setup in [flowChartConfig.js](https://github.com/wekan/wekan/blob/main/client/components/boards/charts/flowChartConfig.js)).
 The `boardChartData` method loads the cards, the card Activities and the
 universal History rows of the groups `position`, `dates`, `lifecycle` and
-`dependencies` ([server/lib/boardChartData.js](../../../../../server/lib/boardChartData.js)),
+`dependencies` ([server/lib/boardChartData.js](https://github.com/wekan/wekan/blob/main/server/lib/boardChartData.js)),
 adds removed cards back from their History snapshots
-([models/lib/timeHistory.js](../../../../../models/lib/timeHistory.js)) and
+([models/lib/timeHistory.js](https://github.com/wekan/wekan/blob/main/models/lib/timeHistory.js)) and
 calls `computeFlowAnalytics`. Export rows are built by
-[models/lib/flowAnalyticsRows.js](../../../../../models/lib/flowAnalyticsRows.js).
-Tests: [tests/flowAnalytics.test.cjs](../../../../../tests/flowAnalytics.test.cjs),
-[tests/flowAnalyticsTranslations.test.cjs](../../../../../tests/flowAnalyticsTranslations.test.cjs)
-and the UI spec [tests/playwright/specs/flow-analytics.e2e.js](../../../../../tests/playwright/specs/flow-analytics.e2e.js).
+[models/lib/flowAnalyticsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/flowAnalyticsRows.js).
+Tests: [tests/flowAnalytics.test.cjs](https://github.com/wekan/wekan/blob/main/tests/flowAnalytics.test.cjs),
+[tests/flowAnalyticsTranslations.test.cjs](https://github.com/wekan/wekan/blob/main/tests/flowAnalyticsTranslations.test.cjs)
+and the UI spec [tests/playwright/specs/flow-analytics.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/flow-analytics.e2e.js).
 
 ### Existing features reused
 

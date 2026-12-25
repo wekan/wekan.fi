@@ -42,7 +42,7 @@ archive, duplicate or export boards. The actions are rows of the right sidebar.
 
 Multi-Selection has no numbers of its own. The star row follows a three-case
 rule (none, some or all of the selection starred) in
-[models/lib/selectedStars.js](../../models/lib/selectedStars.js), described
+[models/lib/selectedStars.js](https://github.com/wekan/wekan/blob/main/models/lib/selectedStars.js), described
 below. **Set as Home board** needs exactly one selected board. The number keys
 `1`-`9` act on the selection with the board's labels in their board order.
 

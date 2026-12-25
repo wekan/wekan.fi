@@ -107,7 +107,7 @@ is on by default.
 
 ## How the numbers are calculated
 
-All from [models/lib/cardDrawing.js](../../../models/lib/cardDrawing.js), unless
+All from [models/lib/cardDrawing.js](https://github.com/wekan/wekan/blob/main/models/lib/cardDrawing.js), unless
 said otherwise:
 
 | Number | Value and how it is used |
@@ -141,10 +141,10 @@ pure), `client/components/main/popup.js` (moving and maximizing).
   card's `coverId`.
 - The SVG is built from the strokes (`strokesToSvg`), so nothing a member typed
   ever becomes SVG markup; colours pass only as `#rrggbb` (`cleanColor`).
-- Files: [client/components/cards/cardDrawing.js](../../../client/components/cards/cardDrawing.js),
-  [client/lib/newDrawing.js](../../../client/lib/newDrawing.js),
-  [models/lib/cardDrawing.js](../../../models/lib/cardDrawing.js),
-  [client/components/main/popup.js](../../../client/components/main/popup.js).
+- Files: [client/components/cards/cardDrawing.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDrawing.js),
+  [client/lib/newDrawing.js](https://github.com/wekan/wekan/blob/main/client/lib/newDrawing.js),
+  [models/lib/cardDrawing.js](https://github.com/wekan/wekan/blob/main/models/lib/cardDrawing.js),
+  [client/components/main/popup.js](https://github.com/wekan/wekan/blob/main/client/components/main/popup.js).
 
 Tests: `tests/cardDrawing.test.cjs`, `tests/cardDrawingPen.test.cjs`,
 `tests/cardDrawingLasso.test.cjs`, `tests/cardDrawingCanvasColors.test.cjs`,
@@ -162,10 +162,10 @@ stored - no script, event handler, `javascript:` URI, `foreignObject` or
 DOCTYPE/ENTITY XML loop - and sanitized again, whole, whenever it is served,
 under a Content-Security-Policy with no script and `sandbox`, so it runs nothing
 even opened directly. Both are streamed through one tokenizer,
-[models/lib/svgSanitizer.js](../../../models/lib/svgSanitizer.js), so an SVG of
+[models/lib/svgSanitizer.js](https://github.com/wekan/wekan/blob/main/models/lib/svgSanitizer.js), so an SVG of
 any size is sanitized whole, with bounded memory. Uploads used to be refused
 after JVN#74210258;
-[server/lib/svgResponse.js](../../../server/lib/svgResponse.js),
+[server/lib/svgResponse.js](https://github.com/wekan/wekan/blob/main/server/lib/svgResponse.js),
 `tests/svgServing.test.cjs` and `tests/svgSanitizerStreaming.test.cjs` are where
 it is now handled and checked.
 

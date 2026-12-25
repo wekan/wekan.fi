@@ -46,7 +46,7 @@ Apple has no public `userinfo_endpoint`; the user's identity is carried in the
 its `access_token` is opaque. WeKan sees the Apple address in
 `OAUTH2_SERVER_URL` and reads the claims (`sub`, `email`, `email_verified`,
 ...) from the `id_token` the token endpoint returns
-([models/lib/oidcProviderMode.js](../../../models/lib/oidcProviderMode.js)).
+([models/lib/oidcProviderMode.js](https://github.com/wekan/wekan/blob/main/models/lib/oidcProviderMode.js)).
 The ID token comes straight from Apple's token endpoint over TLS, which
 OpenID Connect Core 3.1.3.7 accepts in place of checking its signature. Any
 other provider that keeps its claims in the ID token can ask for the same with
@@ -55,7 +55,7 @@ page, with `OAUTH2_ADFS_ENABLED=true`, keeps working.
 
 **Docker**
 
-[docker-compose.yml](../../../docker-compose.yml)
+[docker-compose.yml](https://github.com/wekan/wekan/blob/main/docker-compose.yml)
 
 ```
       - OAUTH2_ENABLED=true
@@ -100,7 +100,7 @@ variables/snap config keys for your platform, following [OAuth2.md](./OAuth2.md)
      mints a short-lived one fresh on every token-exchange request instead)
 
    WeKan generates this JWT itself
-   ([packages/wekan-oidc/oauth2ClientSecretJwt.js](../../../packages/wekan-oidc/oauth2ClientSecretJwt.js),
+   ([packages/wekan-oidc/oauth2ClientSecretJwt.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oauth2ClientSecretJwt.js),
    using only Node's built-in `crypto` module - no external dependency) when
    `OAUTH2_SECRET_JWT_KEY_PATH` is set, and falls back to the plain
    `OAUTH2_SECRET` exactly as before when it is not. **This is opt-in and
@@ -124,7 +124,7 @@ variables/snap config keys for your platform, following [OAuth2.md](./OAuth2.md)
    included `scope=name` (and the user chose to share the name in Apple's
    consent dialog rather than "Hide My Email"). Nothing Apple-specific is
    needed for this in WeKan: `Accounts.onCreateUser`
-   ([server/models/users.js](../../../server/models/users.js)) copies the OIDC
+   ([server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)) copies the OIDC
    `fullname`/`email` claims into the WeKan user's own `profile.fullname` /
    `emails` fields **once, at account creation**, and never overwrites them
    again on later logins (that hook only runs when the user document is first
@@ -136,7 +136,7 @@ variables/snap config keys for your platform, following [OAuth2.md](./OAuth2.md)
 
 ## How the numbers are calculated
 
-From [packages/wekan-oidc/oauth2ClientSecretJwt.js](../../../packages/wekan-oidc/oauth2ClientSecretJwt.js):
+From [packages/wekan-oidc/oauth2ClientSecretJwt.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oauth2ClientSecretJwt.js):
 
 - `iat` is the current time in whole seconds, `Math.floor(Date.now() / 1000)`.
 - `exp = iat + max(1, OAUTH2_SECRET_JWT_EXPIRES_IN)`; an unset or non-numeric
@@ -149,20 +149,20 @@ milliseconds, 3600 seconds when the token response has none.
 
 ## How it works in WeKan
 
-- [packages/wekan-oidc/oidc_server.js](../../../packages/wekan-oidc/oidc_server.js)
+- [packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js)
   `resolveClientSecret()` calls `maybeGenerateOauth2ClientSecretJwt()` for
   every token exchange; it returns `null` when `OAUTH2_SECRET_JWT_KEY_PATH`
   is unset, and the stored `OAUTH2_SECRET` is used instead. The key file is
   read on every exchange, so a replaced key applies to the next login.
 - The `OAUTH2_SECRET_JWT_*` settings are in section `oidc` of
-  [models/lib/authConfigCatalog.js](../../../models/lib/authConfigCatalog.js)
+  [models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js)
   and can be overridden in Admin Panel / People / OAuth2.
 - `serviceData.email_verified` is copied from the token, and the
   `Accounts.onCreateUser` hook refuses to merge an OIDC login into an existing
   local account on an unverified email (GHSA-mp7g-hj5q-gxhq).
-- Tests: [tests/oauth2ClientSecretJwt.test.cjs](../../../tests/oauth2ClientSecretJwt.test.cjs)
+- Tests: [tests/oauth2ClientSecretJwt.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauth2ClientSecretJwt.test.cjs)
   (claims, header, signature verified with the public key, defaults),
-  [tests/oidcProfileMerge.test.cjs](../../../tests/oidcProfileMerge.test.cjs).
+  [tests/oidcProfileMerge.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcProfileMerge.test.cjs).
 
 ## Commits
 

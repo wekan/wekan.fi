@@ -44,7 +44,7 @@ Each row is ticked when the thing is **hidden**.
 - **Public boards** — hide them: only private boards may be created, and existing
   public boards are not offered. This is the setting stored as
   `tableVisibilityMode-allowPrivateOnly`; a board you may not open says so with the
-  same string. ([Wekan v5.55 and newer](../../../../CHANGELOG.md#v555-2021-08-31-wekan-release))
+  same string. ([Wekan v5.55 and newer](https://github.com/wekan/wekan/blob/main/CHANGELOG.md#v555-2021-08-31-wekan-release))
 
   <img src="allow-private-boards-only.png" width="60%" alt="Allow private boards only" />
 
@@ -202,17 +202,17 @@ copy the image link into the field here.
   then opens at `clamp(520px, <percent>vw, 100vw - 16px)`: never narrower than
   **520 px** and never wider than the window less 8 px each side. Empty means
   520 px. A user's dragged width (kept between 280 and 10000 px) wins over it
-  ([models/lib/cardDetailsWidth.js](../../../../models/lib/cardDetailsWidth.js)).
+  ([models/lib/cardDetailsWidth.js](https://github.com/wekan/wekan/blob/main/models/lib/cardDetailsWidth.js)).
 - **Date format** is chosen in this order
-  ([models/lib/dateFormatPolicy.js](../../../../models/lib/dateFormatPolicy.js)):
+  ([models/lib/dateFormatPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/dateFormatPolicy.js)):
   a member's own override, then the board's override, then this setting when
   ticked, else `YYYY-MM-DD`.
 - **Top-left logo height**: 27 px by default.
 - **Upload**: PNG, JPEG, GIF or WebP, at most **2 MB**
-  ([server/siteLogoUpload.js](../../../../server/siteLogoUpload.js)).
+  ([server/siteLogoUpload.js](https://github.com/wekan/wekan/blob/main/server/siteLogoUpload.js)).
 - **More link rules**: at most **50** rules are used; a rule needs exactly one
   `{number}`, at most one `{identifier}`, and an `http` or `https` address
-  ([npm-packages/autolink/externalLinkRules.js](../../../../npm-packages/autolink/externalLinkRules.js)).
+  ([npm-packages/autolink/externalLinkRules.js](https://github.com/wekan/wekan/blob/main/npm-packages/autolink/externalLinkRules.js)).
 
 ### Comment editor help
 
@@ -224,37 +224,37 @@ The hint is displayed as plain text above the new-comment box.
 ## How it works in WeKan
 
 - **Pane**: template `tableVisibilityModeSettings` with `part="appearance"` in
-  [settingBody.jade](../../../../client/components/settings/settingBody.jade);
+  [settingBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.jade);
   the same template draws Features and Feature profiles. The Save handlers in
-  [settingBody.js](../../../../client/components/settings/settingBody.js) write
+  [settingBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.js) write
   only the fields their group shows.
 - **Storage**: the three board switches are documents of
   `tableVisibilityModeSettings`
-  ([server/permissions/tableVisibilityModeSettings.js](../../../../server/permissions/tableVisibilityModeSettings.js));
+  ([server/permissions/tableVisibilityModeSettings.js](https://github.com/wekan/wekan/blob/main/server/permissions/tableVisibilityModeSettings.js));
   everything else is a field of the settings document
-  ([models/settings.js](../../../../models/settings.js)), updated by a site
-  administrator only ([server/permissions/settings.js](../../../../server/permissions/settings.js)).
-- **Board creation**: [models/lib/boardCreationPolicy.js](../../../../models/lib/boardCreationPolicy.js)
-  and [client/lib/boardCreationAllowed.js](../../../../client/lib/boardCreationAllowed.js).
-  **Instance editing**: [client/lib/instanceEditing.js](../../../../client/lib/instanceEditing.js).
-- **URL schemes**: [models/lib/urlSchemeAllowlist.js](../../../../models/lib/urlSchemeAllowlist.js);
+  ([models/settings.js](https://github.com/wekan/wekan/blob/main/models/settings.js)), updated by a site
+  administrator only ([server/permissions/settings.js](https://github.com/wekan/wekan/blob/main/server/permissions/settings.js)).
+- **Board creation**: [models/lib/boardCreationPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/boardCreationPolicy.js)
+  and [client/lib/boardCreationAllowed.js](https://github.com/wekan/wekan/blob/main/client/lib/boardCreationAllowed.js).
+  **Instance editing**: [client/lib/instanceEditing.js](https://github.com/wekan/wekan/blob/main/client/lib/instanceEditing.js).
+- **URL schemes**: [models/lib/urlSchemeAllowlist.js](https://github.com/wekan/wekan/blob/main/models/lib/urlSchemeAllowlist.js);
   the HandlerLink record is the `xss.handler-link` key of
-  [models/lib/securityCategories.js](../../../../models/lib/securityCategories.js).
-- **Autolinks**: [npm-packages/autolink/](../../../../npm-packages/autolink/),
+  [models/lib/securityCategories.js](https://github.com/wekan/wekan/blob/main/models/lib/securityCategories.js).
+- **Autolinks**: [npm-packages/autolink/](https://github.com/wekan/wekan/tree/main/npm-packages/autolink),
   shared by the app and the markdown package.
 - **Theme**: the colour picker writes the site theme; an Organization admin's
-  target is decided in [models/lib/tenantAdmin.js](../../../../models/lib/tenantAdmin.js).
+  target is decided in [models/lib/tenantAdmin.js](https://github.com/wekan/wekan/blob/main/models/lib/tenantAdmin.js).
 - **Logo upload**: method `uploadSiteLogo` in
-  [server/siteLogoUpload.js](../../../../server/siteLogoUpload.js), site admin
+  [server/siteLogoUpload.js](https://github.com/wekan/wekan/blob/main/server/siteLogoUpload.js), site admin
   only, stores the image as an attachment.
-- **Tests**: [tests/boardCreationAdminOnly.test.cjs](../../../../tests/boardCreationAdminOnly.test.cjs),
-  [tests/instanceEditing.test.cjs](../../../../tests/instanceEditing.test.cjs),
-  [tests/globalDateFormat.test.cjs](../../../../tests/globalDateFormat.test.cjs),
-  [tests/cardDetailsWidth.test.cjs](../../../../tests/cardDetailsWidth.test.cjs),
-  [tests/urlSchemeAllowlist.test.cjs](../../../../tests/urlSchemeAllowlist.test.cjs),
-  [tests/externalLinkRules.test.cjs](../../../../tests/externalLinkRules.test.cjs),
-  [tests/loginBackground6866.test.cjs](../../../../tests/loginBackground6866.test.cjs)
-  and [tests/siteLogo.test.cjs](../../../../tests/siteLogo.test.cjs).
+- **Tests**: [tests/boardCreationAdminOnly.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardCreationAdminOnly.test.cjs),
+  [tests/instanceEditing.test.cjs](https://github.com/wekan/wekan/blob/main/tests/instanceEditing.test.cjs),
+  [tests/globalDateFormat.test.cjs](https://github.com/wekan/wekan/blob/main/tests/globalDateFormat.test.cjs),
+  [tests/cardDetailsWidth.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardDetailsWidth.test.cjs),
+  [tests/urlSchemeAllowlist.test.cjs](https://github.com/wekan/wekan/blob/main/tests/urlSchemeAllowlist.test.cjs),
+  [tests/externalLinkRules.test.cjs](https://github.com/wekan/wekan/blob/main/tests/externalLinkRules.test.cjs),
+  [tests/loginBackground6866.test.cjs](https://github.com/wekan/wekan/blob/main/tests/loginBackground6866.test.cjs)
+  and [tests/siteLogo.test.cjs](https://github.com/wekan/wekan/blob/main/tests/siteLogo.test.cjs).
 
 ## Related
 

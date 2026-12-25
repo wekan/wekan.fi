@@ -279,8 +279,8 @@ ChecklistItems already store position per-board:
 |----------|---------|
 | [DATA_PERSISTENCE_ARCHITECTURE.md](DATA_PERSISTENCE_ARCHITECTURE.md) | Complete architecture specification |
 | [IMPLEMENTATION_GUIDE.md](IMPLEMENTATION_GUIDE.md) | Step-by-step implementation instructions |
-| [models/swimlanes.js](../../../models/swimlanes.js) | Swimlane model with new height field |
-| [models/lists.js](../../../models/lists.js) | List model with new width field |
+| [models/swimlanes.js](https://github.com/wekan/wekan/blob/main/models/swimlanes.js) | Swimlane model with new height field |
+| [models/lists.js](https://github.com/wekan/wekan/blob/main/models/lists.js) | List model with new width field |
 
 ---
 

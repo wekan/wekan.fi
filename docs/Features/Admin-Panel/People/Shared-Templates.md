@@ -45,7 +45,7 @@ There are no counts. What decides who appears:
   lower-cased, each once.
 - The scopes are kept in a fixed order - Organizations, Teams, Domains - and
   unknown values are dropped
-  ([models/lib/sharedTemplatesScopes.js](../../../../models/lib/sharedTemplatesScopes.js)).
+  ([models/lib/sharedTemplatesScopes.js](https://github.com/wekan/wekan/blob/main/models/lib/sharedTemplatesScopes.js)).
 
 ## How it works in WeKan
 
@@ -54,14 +54,14 @@ There are no counts. What decides who appears:
   used to be stored in the admin's browser (`localStorage`); an install that
   never stored the setting takes over those earlier ticks once.
 - The list comes from the `adminSharedTemplates` method in
-  [server/models/users.js](../../../../server/models/users.js), which is
+  [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js), which is
   site-admin only.
 - The pane is `templatesGeneral` in
-  [peopleBody.jade](../../../../client/components/settings/peopleBody.jade).
-- Pinned by [tests/sharedTemplatesScopesSetting.test.cjs](../../../../tests/sharedTemplatesScopesSetting.test.cjs),
-  [tests/sharedTemplateBoardPicker.test.cjs](../../../../tests/sharedTemplateBoardPicker.test.cjs)
+  [peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade).
+- Pinned by [tests/sharedTemplatesScopesSetting.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sharedTemplatesScopesSetting.test.cjs),
+  [tests/sharedTemplateBoardPicker.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sharedTemplateBoardPicker.test.cjs)
   and the browser test
-  [26-shared-templates.e2e.js](../../../../tests/playwright/specs/26-shared-templates.e2e.js).
+  [26-shared-templates.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/26-shared-templates.e2e.js).
 
 ## Commits
 

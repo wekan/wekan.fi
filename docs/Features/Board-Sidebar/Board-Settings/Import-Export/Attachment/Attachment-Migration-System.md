@@ -8,11 +8,11 @@ The Enhanced Attachment Migration System provides a comprehensive solution for m
 WeKan has today is the server-side **bulk move** of attachments and avatars
 between storage backends (filesystem, GridFS, S3, Azure, Google Cloud Storage
 and the legacy CollectionFS), with pause, resume and cancel, in **Admin Panel →
-Attachments** ([server/attachmentBulkMove.js](../../../../../../server/attachmentBulkMove.js):
+Attachments** ([server/attachmentBulkMove.js](https://github.com/wekan/wekan/blob/main/server/attachmentBulkMove.js):
 `startBulkAttachmentMove`, `pauseBulkAttachmentMove`,
 `resumeBulkAttachmentMove`, `cancelBulkAttachmentMove`,
 `repairAttachmentStorageLocations`), and the per-board migration of old
-attachments ([server/attachmentMigration.js](../../../../../../server/attachmentMigration.js):
+attachments ([server/attachmentMigration.js](https://github.com/wekan/wekan/blob/main/server/attachmentMigration.js):
 `attachmentMigration.migrateBoardAttachments`, `.getProgress`,
 `.getUnconvertedAttachments`, `.isBoardMigrated`). The methods named under API
 Reference below (`startAttachmentMigration` and the others) are not in the
@@ -338,16 +338,16 @@ survives the administrator leaving the page, and only one move runs at a time.
 
 ## How it works in WeKan
 
-[server/attachmentBulkMove.js](../../../../../../server/attachmentBulkMove.js) runs the move
+[server/attachmentBulkMove.js](https://github.com/wekan/wekan/blob/main/server/attachmentBulkMove.js) runs the move
 as a background job on the server, for site admins only (`requireAdmin`):
 within the Meteor-Files collection a file keeps its `_id`; to or from
 CollectionFS a new record is made and the old one deleted after success, with
-card covers remapped. [server/attachmentMigration.js](../../../../../../server/attachmentMigration.js)
+card covers remapped. [server/attachmentMigration.js](https://github.com/wekan/wekan/blob/main/server/attachmentMigration.js)
 migrates one board's old attachments, for that board's admins and site admins;
 the client side is
-[client/lib/attachmentMigrationManager.js](../../../../../../client/lib/attachmentMigrationManager.js),
+[client/lib/attachmentMigrationManager.js](https://github.com/wekan/wekan/blob/main/client/lib/attachmentMigrationManager.js),
 and the status is published by
-[server/publications/attachmentMigrationStatus.js](../../../../../../server/publications/attachmentMigrationStatus.js).
+[server/publications/attachmentMigrationStatus.js](https://github.com/wekan/wekan/blob/main/server/publications/attachmentMigrationStatus.js).
 
 ## Commits
 

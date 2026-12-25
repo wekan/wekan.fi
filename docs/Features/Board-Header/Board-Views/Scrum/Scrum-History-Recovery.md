@@ -103,7 +103,7 @@ than `KEY` is left alone. A successful resolution adds a
 
 ## How the numbers are calculated
 
-From [server/lib/scrumHistoryRecovery.js](../../../../../server/lib/scrumHistoryRecovery.js):
+From [server/lib/scrumHistoryRecovery.js](https://github.com/wekan/wekan/blob/main/server/lib/scrumHistoryRecovery.js):
 
 - The notice counts, of the checkpoint's records, how many were **written**
   (at their "after" value), **not written** (still at their "before" value) and
@@ -193,11 +193,11 @@ data.
 
 ### Files
 
-- [server/lib/scrumHistoryRecovery.js](../../../../../server/lib/scrumHistoryRecovery.js) -
+- [server/lib/scrumHistoryRecovery.js](https://github.com/wekan/wekan/blob/main/server/lib/scrumHistoryRecovery.js) -
   inspection and resolution, used by the methods in
-  [server/scrum.js](../../../../../server/scrum.js) and by
-  [releases/recover-scrum-history.cjs](../../../../../releases/recover-scrum-history.cjs).
-- [client/components/main/historyRecoveryNotice.js](../../../../../client/components/main/historyRecoveryNotice.js) -
+  [server/scrum.js](https://github.com/wekan/wekan/blob/main/server/scrum.js) and by
+  [releases/recover-scrum-history.cjs](https://github.com/wekan/wekan/blob/main/releases/recover-scrum-history.cjs).
+- [client/components/main/historyRecoveryNotice.js](https://github.com/wekan/wekan/blob/main/client/components/main/historyRecoveryNotice.js) -
   the notice.
 
 ### Tests

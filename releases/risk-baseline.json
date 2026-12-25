@@ -10337,7 +10337,7 @@
       "urls": [
         "http://&lt;public-host&gt;/attachment.txt",
         "http://127.0.0.1:18080/secret",
-        "http://127.0.0.1:\u2026",
+        "http://127.0.0.1:…",
         "https://github.com/RandomGenerator",
         "https://github.com/wekan/wekan/blob/main/CHANGELOG.md#upcoming-wekan--release",
         "https://github.com/wekan/wekan/blob/main/SECURITY.md",
@@ -11877,26 +11877,26 @@
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-4c76\\-w5pg\\-2qjj"
     ],
     "hall-of-fame/directorygroupbleed/index.html": [
-      "https://github\\.com/wekan/wekan/blob/main/docs/Security/Authentication-Boundary-Audit-2026-09-27\\.md",
+      "https://wekan\\.fi/docs/Security/Authentication-Boundary-Audit-2026-09-27/",
       "https://github\\.com/wekan/wekan/commit/679a8b349"
     ],
     "hall-of-fame/exportscopebleed/index.html": [
-      "https://github\\.com/wekan/wekan/blob/main/docs/Security/Export-Assignment-Scope-2026-09-27\\.md",
+      "https://wekan\\.fi/docs/Security/Export-Assignment-Scope-2026-09-27/",
       "https://github\\.com/wekan/wekan/commit/0c862047b"
     ],
     "hall-of-fame/historyscopebleed/index.html": [
-      "https://github\\.com/wekan/wekan/blob/main/docs/Security/History-Access-Boundary-2026-09-27\\.md",
+      "https://wekan\\.fi/docs/Security/History-Access-Boundary-2026-09-27/",
       "https://github\\.com/wekan/wekan/commit/285c1db24",
       "https://github\\.com/wekan/wekan/commit/1f368e9c7c"
     ],
     "hall-of-fame/ldapbindbleed/index.html": [
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-m87f\\-f43w\\-hwmc",
       "https://github\\.com/kta1kri",
-      "https://github\\.com/wekan/wekan/blob/main/docs/Security/Authentication-Boundary-Audit-2026-09-27\\.md",
+      "https://wekan\\.fi/docs/Security/Authentication-Boundary-Audit-2026-09-27/",
       "https://github\\.com/wekan/wekan/commit/679a8b349"
     ],
     "hall-of-fame/samlreplaybleed/index.html": [
-      "https://github\\.com/wekan/wekan/blob/main/docs/Security/Authentication-Boundary-Audit-2026-09-27\\.md",
+      "https://wekan\\.fi/docs/Security/Authentication-Boundary-Audit-2026-09-27/",
       "https://github\\.com/wekan/wekan/commit/679a8b349",
       "https://github\\.com/wekan/wekan/commit/3578e3ef8"
     ],
@@ -11909,18 +11909,18 @@
     "install/index.md": [
       "https://nodejs\\.org/dist/v26\\.\\d+\\.\\d+/",
       "https://unofficial-builds\\.nodejs\\.org/download/release/v26\\.\\d+\\.\\d+/",
-      "https://github\\.com/wekan/wekan/blob/main/docs/Databases/Supported\\.md",
-      "https://github\\.com/wekan/wekan/blob/main/docs/Databases/FerretDB/1/Conformance\\.md"
+      "https://wekan\\.fi/docs/Databases/Supported/",
+      "https://wekan\\.fi/docs/Databases/FerretDB/1/Conformance/"
     ],
     "hall-of-fame/adminfieldbleed/index.html": [
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-m8gh\\-2h78\\-f57x",
       "https://github\\.com/Hama1cco",
       "https://github\\.com/wekan/wekan/commit/89a65ee7c",
-      "https://github\\.com/wekan/wekan/blob/main/docs/Security/Admin-Only-Custom-Fields-2026-09-28\\.md"
+      "https://wekan\\.fi/docs/Security/Admin-Only-Custom-Fields-2026-09-28/"
     ],
     "hall-of-fame/copyidentitybleed/index.html": [
       "https://github\\.com/wekan/wekan/commit/1e44a1ffc",
-      "https://github\\.com/wekan/wekan/blob/main/docs/Security/Card-Copy-Boundary-2026-09-29\\.md",
+      "https://wekan\\.fi/docs/Security/Card-Copy-Boundary-2026-09-29/",
       "https://github\\.com/wekan/wekan/commit/c35ba4b35",
       "https://github\\.com/wekan/wekan/commit/94931c7ab"
     ],
@@ -12103,15 +12103,15 @@
     "hall-of-fame/samlsubjectbleed/index.html": [
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-966m\\-4qgp\\-j8w4",
       "https://github\\.com/alham\\-rizvi",
-      "https://github\\.com/wekan/wekan/blob/main/docs/Features/Login-Page/SAML\\.md",
+      "https://wekan\\.fi/docs/Features/Login-Page/SAML/",
       "https://github\\.com/wekan/wekan/commit/c0c6aa5414fd9fa28cef07ea89908670c424e2e9"
     ],
     "standard-for-public-code/index.html": [
-      "https://github\\.com/wekan/wekan/blob/main/docs/Databases/Supported\\.md"
+      "https://wekan\\.fi/docs/Databases/Supported/"
     ],
     "upgrade/index.md": [
-      "https://github\\.com/wekan/wekan/blob/main/docs/Databases/Supported\\.md",
-      "https://github\\.com/wekan/wekan/tree/main/docs/Platforms/FOSS/Container/Sandstorm"
+      "https://wekan\\.fi/docs/Databases/Supported/",
+      "https://wekan\\.fi/docs/Platforms/FOSS/Container/Sandstorm/"
     ],
     "hall-of-fame/stampbleed/index.html": [
       "https://github\\.com/wekan/wekan/commit/51111e1958",

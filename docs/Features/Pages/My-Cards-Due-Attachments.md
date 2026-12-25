@@ -81,11 +81,11 @@ those features are on.)
 - **My Cards** runs the search operator `user:<your username>` (a card where
   you are in `members` or `assignees`) with a limit of **200** cards
   (`OPERATOR_LIMIT, 200` in the `myCards` publication,
-  [server/publications/cards.js](../../../server/publications/cards.js)). The
+  [server/publications/cards.js](https://github.com/wekan/wekan/blob/main/server/publications/cards.js)). The
   cards are sorted by board, swimlane and list, and inside each by their
   `sort` value.
 - **Due Cards** shows **200 cards per page** (`PAGE_SIZE` in
-  [client/components/main/dueCards.js](../../../client/components/main/dueCards.js));
+  [client/components/main/dueCards.js](https://github.com/wekan/wekan/blob/main/client/components/main/dueCards.js));
   the publication clamps a page to 1-500 cards and skips
   `page * 200`. Only cards that are not archived and have a `dueAt` are
   included, sorted by `dueAt` ascending. In the **Me** view a card counts as
@@ -93,30 +93,30 @@ those features are on.)
   board where you are an assigned-only member, only the cards assigned to you
   are included, in both views. A card with an invalid due date sorts last
   (`dueAtToTime` uses 2100-12-31 as the far-future value,
-  [client/components/main/dueCardsLogic.js](../../../client/components/main/dueCardsLogic.js)).
+  [client/components/main/dueCardsLogic.js](https://github.com/wekan/wekan/blob/main/client/components/main/dueCardsLogic.js)).
   No cap is put on the total: every due card stays reachable by paging
   ([#5999](https://github.com/wekan/wekan/issues/5999)).
 - **My Attachments** shows **200 attachments per page** (`DEFAULT_LIMIT`;
   at most `MAX_LIMIT` 500 per request,
-  [models/lib/myAttachmentsQuery.js](../../../models/lib/myAttachmentsQuery.js)),
+  [models/lib/myAttachmentsQuery.js](https://github.com/wekan/wekan/blob/main/models/lib/myAttachmentsQuery.js)),
   newest first (`sort: { _id: -1 }`), and shows each file's size.
 
 ## How it works in WeKan
 
 - **Menu**: `memberMenuPopup` in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade)
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade)
   links the routes `my-cards`, `due-cards` and `my-attachments`.
 - **My Cards**:
-  [client/components/main/myCards.jade](../../../client/components/main/myCards.jade)
+  [client/components/main/myCards.jade](https://github.com/wekan/wekan/blob/main/client/components/main/myCards.jade)
   and `.js` subscribe to `myCards`, which builds a global-search query for the
   current user. A card opens in the card popup (`popupCardData`).
 - **Due Cards**:
-  [client/components/main/dueCards.jade](../../../client/components/main/dueCards.jade),
+  [client/components/main/dueCards.jade](https://github.com/wekan/wekan/blob/main/client/components/main/dueCards.jade),
   `.js` and the pure `dueCardsLogic.js`; the `dueCards` publication reads only
   the boards you are an active member of (or may see while signed in) and
   publishes only the fields the page needs.
 - **My Attachments**:
-  [client/components/main/myAttachments.jade](../../../client/components/main/myAttachments.jade)
+  [client/components/main/myAttachments.jade](https://github.com/wekan/wekan/blob/main/client/components/main/myAttachments.jade)
   and `.js`; the `myAttachments` composite publication uses the same
   board-visibility rule as All Boards (public boards, an active membership, or
   an organization, team or e-mail-domain share) and
@@ -124,15 +124,15 @@ those features are on.)
   you may see are published. A file deleted from its card (soft delete,
   `liveAttachments`) is left out.
 - The view choices are drawn in the shared page sidebar
-  ([models/lib/pageSidebar.js](../../../models/lib/pageSidebar.js)).
-- Tests: [tests/myAttachments.test.cjs](../../../tests/myAttachments.test.cjs),
-  [tests/myCardsInlineCardPopup.test.cjs](../../../tests/myCardsInlineCardPopup.test.cjs),
-  [tests/myCardLinkContext.test.cjs](../../../tests/myCardLinkContext.test.cjs),
-  [client/lib/tests/dueCards.logic.tests.js](../../../client/lib/tests/dueCards.logic.tests.js),
+  ([models/lib/pageSidebar.js](https://github.com/wekan/wekan/blob/main/models/lib/pageSidebar.js)).
+- Tests: [tests/myAttachments.test.cjs](https://github.com/wekan/wekan/blob/main/tests/myAttachments.test.cjs),
+  [tests/myCardsInlineCardPopup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/myCardsInlineCardPopup.test.cjs),
+  [tests/myCardLinkContext.test.cjs](https://github.com/wekan/wekan/blob/main/tests/myCardLinkContext.test.cjs),
+  [client/lib/tests/dueCards.logic.tests.js](https://github.com/wekan/wekan/blob/main/client/lib/tests/dueCards.logic.tests.js),
   and the browser tests
-  [tests/playwright/specs/09-my-cards-filter.e2e.js](../../../tests/playwright/specs/09-my-cards-filter.e2e.js)
+  [tests/playwright/specs/09-my-cards-filter.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/09-my-cards-filter.e2e.js)
   and
-  [tests/playwright/specs/due-cards-board-scope.e2e.js](../../../tests/playwright/specs/due-cards-board-scope.e2e.js).
+  [tests/playwright/specs/due-cards-board-scope.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/due-cards-board-scope.e2e.js).
 
 ## Related
 

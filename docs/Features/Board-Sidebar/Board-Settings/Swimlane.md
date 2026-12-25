@@ -59,7 +59,7 @@ Limit**), or removed (**Delete**).
 ## How the numbers are calculated
 
 - **A WIP limit group's count** (`combinedWipLimitGroupCount` in
-  [models/lib/wipLimitGroupDecision.js](../../../../models/lib/wipLimitGroupDecision.js))
+  [models/lib/wipLimitGroupDecision.js](https://github.com/wekan/wekan/blob/main/models/lib/wipLimitGroupDecision.js))
   is the sum of the card counts of every list in the group; a list that was
   archived or deleted after joining counts as 0. The group is **over** its
   limit when that sum is greater than the limit, and **has reached** it when
@@ -71,26 +71,26 @@ Limit**), or removed (**Delete**).
 ## How it works in WeKan
 
 The popup is `boardSwimlaneSettingsPopup` in
-[client/components/sidebar/sidebar.jade](../../../../client/components/sidebar/sidebar.jade),
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade),
 with its events in
-[client/components/sidebar/sidebar.js](../../../../client/components/sidebar/sidebar.js).
+[client/components/sidebar/sidebar.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.js).
 The height lock is `board.setSwimlaneHeightResizeLocked()` and the shared
 header row `board.setSharedListHeaders()` in
-[models/boards.js](../../../../models/boards.js), stored as
+[models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js), stored as
 `swimlaneHeightResizeLocked` and `sharedListHeaders` on the board; the board's
 update rule allows them only to a board admin. The Draggable row is the shared
 `boardDragSettings` table
-([models/lib/boardDragging.js](../../../../models/lib/boardDragging.js),
+([models/lib/boardDragging.js](https://github.com/wekan/wekan/blob/main/models/lib/boardDragging.js),
 `allowsSwimlaneDragging`, saved by `setBoardDragging`; a board that never set
 it keeps dragging allowed). The Scrum rows are saved by `scrum.configure` into
 the board's Scrum visibility. WIP limit groups are the board's `wipLimitGroups`
 array (`name`, `listIds`, `limit`, `enabled`). Tests:
-[tests/sharedListHeaders.test.cjs](../../../../tests/sharedListHeaders.test.cjs),
-[tests/sharedListRow6902.test.cjs](../../../../tests/sharedListRow6902.test.cjs),
-[tests/boardDragging.test.cjs](../../../../tests/boardDragging.test.cjs),
-[tests/wipLimitGroupDecision.test.cjs](../../../../tests/wipLimitGroupDecision.test.cjs),
-[tests/wipLimitGroupMethod.test.cjs](../../../../tests/wipLimitGroupMethod.test.cjs)
-and [tests/swimlaneWipLimitGroup.test.cjs](../../../../tests/swimlaneWipLimitGroup.test.cjs).
+[tests/sharedListHeaders.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sharedListHeaders.test.cjs),
+[tests/sharedListRow6902.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sharedListRow6902.test.cjs),
+[tests/boardDragging.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardDragging.test.cjs),
+[tests/wipLimitGroupDecision.test.cjs](https://github.com/wekan/wekan/blob/main/tests/wipLimitGroupDecision.test.cjs),
+[tests/wipLimitGroupMethod.test.cjs](https://github.com/wekan/wekan/blob/main/tests/wipLimitGroupMethod.test.cjs)
+and [tests/swimlaneWipLimitGroup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/swimlaneWipLimitGroup.test.cjs).
 
 ## Commits
 

@@ -122,7 +122,7 @@ part missing. When node-patches serves, npm is taken from the official amd64
 tarball of the same version. npm is JavaScript and runs on whatever node
 executes it, so an npm built for one CPU drives a node built for another.
 
-[`releases/resolve-node-source.sh`](../../releases/resolve-node-source.sh)
+[`releases/resolve-node-source.sh`](https://github.com/wekan/wekan/blob/main/releases/resolve-node-source.sh)
 is the one place where that order and the platform-name mapping are defined.
 The bundle jobs, the extra-arch preflight and the `Dockerfile` all call it, so
 they cannot disagree about where a platform's Node.js comes from.

@@ -37,11 +37,11 @@ card itself is not changed.
 ## How the numbers are calculated
 
 - A card can have at most **100** attached cards (`MAX_ATTACHED_CARDS` in
-  [models/lib/attachedCards.js](../../../../models/lib/attachedCards.js)); the
+  [models/lib/attachedCards.js](https://github.com/wekan/wekan/blob/main/models/lib/attachedCards.js)); the
   101st is refused with "Too many attached cards".
 - Typing a title shows at most **8** matching cards of this board, sorted by
   title: cards that are not archived, not this card and not already attached
-  ([client/components/cards/attachments.js](../../../../client/components/cards/attachments.js)).
+  ([client/components/cards/attachments.js](https://github.com/wekan/wekan/blob/main/client/components/cards/attachments.js)).
   Text that starts with `http:`/`https:` or contains `/` is taken as a link,
   not searched.
 - The stored list holds each id once; attaching a card that is already there
@@ -72,9 +72,9 @@ card itself is not changed.
 ### For developers
 
 - Data: `cards.attachedCardIds`, a list of card ids
-  ([models/lib/attachedCards.js](../../../../models/lib/attachedCards.js), at
+  ([models/lib/attachedCards.js](https://github.com/wekan/wekan/blob/main/models/lib/attachedCards.js), at
   most 100).
-- Methods ([server/models/attachedCards.js](../../../../server/models/attachedCards.js)):
+- Methods ([server/models/attachedCards.js](https://github.com/wekan/wekan/blob/main/server/models/attachedCards.js)):
   `attachCardToCard(cardId, cardLinkOrId)`, `detachCardFromCard(cardId,
   attachedCardId)` and `attachedCardsInfo(cardId)`, which returns `{ cardId,
   title, boardId, boardTitle, listTitle, url, archived }` for a readable
@@ -82,7 +82,7 @@ card itself is not changed.
   checked with `canEditCardOrLinkedCard`, reading with `canReadBoard` and the
   assigned-only rule.
 - UI: the `attachCard` popup and the attached-card rows in
-  [client/components/cards/attachments.jade](../../../../client/components/cards/attachments.jade).
+  [client/components/cards/attachments.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/attachments.jade).
 - Tests: `tests/attachedCards.test.cjs`, `server/lib/tests/attachedCards.tests.js`
   and `tests/playwright/specs/attached-cards.e2e.js`.
 

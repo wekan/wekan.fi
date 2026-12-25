@@ -46,7 +46,7 @@ A hidden board is left out of All Boards and out of
 ## How the numbers are calculated
 
 - **At most 1000 hidden boards.** `hiddenBoardsAfter()` in
-  [models/lib/boardInvites.js](../../../models/lib/boardInvites.js) first drops
+  [models/lib/boardInvites.js](https://github.com/wekan/wekan/blob/main/models/lib/boardInvites.js) first drops
   the board's id from the list (so each id is there once), then on hide adds it
   at the end and keeps the last 1000 (`slice(-1000)`): when a 1001st board is
   hidden, the one hidden longest ago drops off the list and shows again.
@@ -57,16 +57,16 @@ A hidden board is left out of All Boards and out of
 ## How it works in WeKan
 
 - **Popup:** `hiddenBoardsPopup` in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade)
-  and [userHeader.js](../../../client/components/users/userHeader.js).
-- **Methods** in [server/models/boards.js](../../../server/models/boards.js):
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade)
+  and [userHeader.js](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.js).
+- **Methods** in [server/models/boards.js](https://github.com/wekan/wekan/blob/main/server/models/boards.js):
   leaving is `quitBoard`, restoring is `restoreHiddenBoard`.
-- **Decisions** in [models/lib/boardInvites.js](../../../models/lib/boardInvites.js):
+- **Decisions** in [models/lib/boardInvites.js](https://github.com/wekan/wekan/blob/main/models/lib/boardInvites.js):
   `planQuitBoard()` says whether to remove the member entry, pull an invitation
   and hide the board; `reachesBoardOtherwise()` and `hiddenBoardsAfter()` as
   above.
-- **Tests:** [tests/hiddenBoards.test.cjs](../../../tests/hiddenBoards.test.cjs)
-  and [tests/boardInvites.test.cjs](../../../tests/boardInvites.test.cjs).
+- **Tests:** [tests/hiddenBoards.test.cjs](https://github.com/wekan/wekan/blob/main/tests/hiddenBoards.test.cjs)
+  and [tests/boardInvites.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardInvites.test.cjs).
 
 ## Commits
 

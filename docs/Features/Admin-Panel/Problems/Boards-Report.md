@@ -45,7 +45,7 @@ The pane is read-only.
 ## How the numbers are calculated
 
 - **Rows per page**: 10 (`TABLE_PAGE_ROWS_PER_PAGE` in
-  [models/lib/tablePage.js](../../../../models/lib/tablePage.js)).
+  [models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js)).
 - **Total and pages**: the total is `getBoardsReportCount(search, permission)`,
   a count of the same query the page uses; pages =
   `max(1, ceil(total / 10))`. The total is counted again only when the search
@@ -59,7 +59,7 @@ The pane is read-only.
 The shared [table page](../../Table.md) renders it, fetched one page at a
 time from the server:
 
-- [server/publications/boards.js](../../../../server/publications/boards.js) -
+- [server/publications/boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js) -
   the `boardsReport` publication and the `getBoardsReportCount` method. Both
   refuse anybody who is not a site administrator (`isAdmin`); the publication
   returns nothing and the method throws `not-authorized`. The query is
@@ -69,15 +69,15 @@ time from the server:
   observe hangs on FerretDB's oplog. With the boards it publishes the members'
   safe user fields (never the current user's, \#6919), and the boards'
   organizations and teams.
-- [client/components/settings/adminProblems.js](../../../../client/components/settings/adminProblems.js) -
+- [client/components/settings/adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js) -
   the `report-boards` column spec in `REPORT_TABLES`, `memberNames` (which skips
   members with `isActive: false`), the Permission filter and the paging.
 - Collections: `boards` (`title`, `permission`, `archived`, `members`, `orgs`,
   `teams`, `sort`), `users`, `org`, `team`.
-- Tests: [tests/boardsReportFilter.test.cjs](../../../../tests/boardsReportFilter.test.cjs)
+- Tests: [tests/boardsReportFilter.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardsReportFilter.test.cjs)
   pins the Permission filter,
-  [tests/adminPageRows.test.cjs](../../../../tests/adminPageRows.test.cjs) the
-  page of ten, and [tests/tablePage.test.cjs](../../../../tests/tablePage.test.cjs)
+  [tests/adminPageRows.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminPageRows.test.cjs) the
+  page of ten, and [tests/tablePage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tablePage.test.cjs)
   the shared table and the `report-boards` menu entry.
 
 ## Commits

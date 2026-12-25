@@ -111,7 +111,7 @@ required. WeKan software has no visibility into data hosted by an operator.
 
 ## Disclosure and incident handling
 
-- Security reports follow [SECURITY.md](../../SECURITY.md).
+- Security reports follow [SECURITY.md](https://github.com/wekan/wekan/blob/main/SECURITY.md).
 - Set a security contact so `/.well-known/security.txt` is published.
 - Use the vulnerability support period and release SBOM for risk decisions.
 - Review `Admin Panel / Problems / Security`, Integrity, Data access and

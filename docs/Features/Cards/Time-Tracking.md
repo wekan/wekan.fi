@@ -68,17 +68,17 @@ estimate it reads like `1h30m / 4h`.
 ## How the numbers are calculated
 
 - **Spent time** is stored in decimal hours (`spentTime` in
-  [models/cards.js](../../../models/cards.js)); a value below 0 is refused
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js)); a value below 0 is refused
   with **Invalid time**.
 - **The badge** shows it as a duration
-  ([models/lib/spentTimeFormat.js](../../../models/lib/spentTimeFormat.js)):
+  ([models/lib/spentTimeFormat.js](https://github.com/wekan/wekan/blob/main/models/lib/spentTimeFormat.js)):
   the hours are rounded to whole seconds and split into days (24 h), hours,
   minutes and seconds, leaving out zero units - `12h34m56s`, `1d2h`, `0s`.
   Its tooltip says **Spent Time** or **Overtime**, with the hours rounded to
   two decimals.
 - **Estimated hours:** 0 to 10,000, in steps of 0.25 in the popup; what is
   left is the estimate less the time spent.
-- **Time by day** ([models/lib/timeEntries.js](../../../models/lib/timeEntries.js)):
+- **Time by day** ([models/lib/timeEntries.js](https://github.com/wekan/wekan/blob/main/models/lib/timeEntries.js)):
   an entry is more than 0 and at most 1,000 hours, on a `YYYY-MM-DD` date,
   with a note of at most 500 characters; hours are rounded to four decimals.
   Logging adds the hours to the card's total and removing one takes them off
@@ -91,25 +91,25 @@ estimate it reads like `1h30m / 4h`.
 ## How it works in WeKan
 
 - Card fields `spentTime`, `estimatedHours`, `billable` and `isOvertime` in
-  [models/cards.js](../../../models/cards.js), with `getSpentTime`,
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js), with `getSpentTime`,
   `setSpentTime`, `getIsOvertime`, `setIsOvertime` and the estimate and
   billable helpers.
 - The popup `editCardSpentTimePopup`, the badge `cardSpentTime` and
   `cardTimeEntries` are in
-  [client/components/cards/cardTime.jade](../../../client/components/cards/cardTime.jade)
-  and [cardTime.js](../../../client/components/cards/cardTime.js); the Time
-  section is in [cardDetails.jade](../../../client/components/cards/cardDetails.jade).
-- [server/timeEntries.js](../../../server/timeEntries.js) - the methods
+  [client/components/cards/cardTime.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardTime.jade)
+  and [cardTime.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardTime.js); the Time
+  section is in [cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade).
+- [server/timeEntries.js](https://github.com/wekan/wekan/blob/main/server/timeEntries.js) - the methods
   `timeEntryAdd`, `timeEntryRemove` and `timeEntriesOfCard`, and the hook that
   turns every other change of `spentTime` into an entry. Who may change the
   card may log time on it; who may see it may read its entries; an entry on an
   invoice or approved is not removed.
 - REST: `spentTime` and `isOverTime` (the REST spelling, stored as
   `isOvertime`) on the card edit endpoint in
-  [server/models/cards.js](../../../server/models/cards.js).
-- Tests: [tests/spentTimeFormat.test.cjs](../../../tests/spentTimeFormat.test.cjs),
-  [tests/spentTimeCardSettings.test.cjs](../../../tests/spentTimeCardSettings.test.cjs)
-  and [tests/timeEntries.test.cjs](../../../tests/timeEntries.test.cjs).
+  [server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js).
+- Tests: [tests/spentTimeFormat.test.cjs](https://github.com/wekan/wekan/blob/main/tests/spentTimeFormat.test.cjs),
+  [tests/spentTimeCardSettings.test.cjs](https://github.com/wekan/wekan/blob/main/tests/spentTimeCardSettings.test.cjs)
+  and [tests/timeEntries.test.cjs](https://github.com/wekan/wekan/blob/main/tests/timeEntries.test.cjs).
 
 ## Commits
 

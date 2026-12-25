@@ -293,12 +293,12 @@ setting, as checklists do:
 
 ## How the numbers are calculated
 
-- **A section's count `n/m`** ([client/components/sidebar/sidebar.js](../../../client/components/sidebar/sidebar.js)):
+- **A section's count `n/m`** ([client/components/sidebar/sidebar.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.js)):
   `m` is the number of the section's rows on that pane's side (for Custom
   Fields, the board's custom fields), and `n` how many of them are ticked.
   A field the administrator turned off in Admin Panel / Settings / Features
   is not counted. The count stays while the section is hidden whole.
-- **The splitter** ([models/lib/cardSettingsSplit.js](../../../models/lib/cardSettingsSplit.js)):
+- **The splitter** ([models/lib/cardSettingsSplit.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsSplit.js)):
   the Minicard pane's share of the width, a fraction from 0 to 1, starts at
   **0.5** (`DEFAULT_SPLIT`, half and half - a double-click goes back to it).
   Neither pane is narrower than **16em** (`MIN_PANE_EM`); when the two
@@ -308,12 +308,12 @@ setting, as checklists do:
   (`profile.cardSettingsSplit`), and `aria-valuenow` is the share in percent.
 - **Side by side or stacked**: the panes go side by side when the popup's
   content is at least **40em** wide (the `card-settings-panes` container
-  query in [client/components/cards/cardAddFields.css](../../../client/components/cards/cardAddFields.css)),
+  query in [client/components/cards/cardAddFields.css](https://github.com/wekan/wekan/blob/main/client/components/cards/cardAddFields.css)),
   about 20em per pane.
 - **The popup's width** is `min(96vw, 1100px)`
-  ([client/components/main/popup.css](../../../client/components/main/popup.css),
+  ([client/components/main/popup.css](https://github.com/wekan/wekan/blob/main/client/components/main/popup.css),
   mirrored as `CARD_SETTINGS_MAX_WIDTH` in
-  [client/lib/popupOffset.js](../../../client/lib/popupOffset.js)).
+  [client/lib/popupOffset.js](https://github.com/wekan/wekan/blob/main/client/lib/popupOffset.js)).
 
 ## How it works in WeKan
 

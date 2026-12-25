@@ -42,7 +42,7 @@ When this browser cannot make passkeys (no WebAuthn support), the popup says
 ## How the numbers are calculated
 
 - **Up to 20 passkeys** per account (`MAX_PASSKEYS` in
-  [models/lib/passkeys.js](../../../models/lib/passkeys.js)); adding one more
+  [models/lib/passkeys.js](https://github.com/wekan/wekan/blob/main/models/lib/passkeys.js)); adding one more
   is refused.
 - **Name:** control characters are removed, the rest trimmed and cut to 60
   characters; an empty name becomes *Passkey* (`passkeyName()`). The field
@@ -54,13 +54,13 @@ When this browser cannot make passkeys (no WebAuthn support), the popup says
 ## How it works in WeKan
 
 - **Popup:** `passkeysPopup` in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade);
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade);
   it calls `passkeyList` and `passkeyRemove`, and adds through
-  [client/lib/passkeys.js](../../../client/lib/passkeys.js).
-- **Server:** [server/passkeys.js](../../../server/passkeys.js) creates the
+  [client/lib/passkeys.js](https://github.com/wekan/wekan/blob/main/client/lib/passkeys.js).
+- **Server:** [server/passkeys.js](https://github.com/wekan/wekan/blob/main/server/passkeys.js) creates the
   registration options for `ROOT_URL`'s host, verifies the answer and pushes
   the passkey onto the user's `passkeys` list only while it has fewer than 20.
-- **Tests:** [tests/passkeys.test.cjs](../../../tests/passkeys.test.cjs).
+- **Tests:** [tests/passkeys.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passkeys.test.cjs).
 
 ## Commits
 

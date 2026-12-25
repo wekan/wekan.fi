@@ -31,7 +31,7 @@ The details, and the language mappings, follow below.
 ## How the numbers are calculated
 
 From `retryingRequest()` in
-[releases/translations/push-all-translations.mjs](../../../releases/translations/push-all-translations.mjs):
+[releases/translations/push-all-translations.mjs](https://github.com/wekan/wekan/blob/main/releases/translations/push-all-translations.mjs):
 
 - A read that fails with HTTP 408, 500, 502, 503 or 504, a network failure or a
   timeout is tried at most 6 times in all; the wait doubles from 2 s
@@ -43,11 +43,11 @@ From `retryingRequest()` in
 
 ## How it works in WeKan
 
-Files: [releases/translations/push-all-translations.sh](../../../releases/translations/push-all-translations.sh)
-and [push-all-translations.mjs](../../../releases/translations/push-all-translations.mjs).
-Tests: [tests/transifexForcePush.test.cjs](../../../tests/transifexForcePush.test.cjs),
-[tests/transifexUploadRetry.test.cjs](../../../tests/transifexUploadRetry.test.cjs),
-[tests/transifexPartialUpload.test.cjs](../../../tests/transifexPartialUpload.test.cjs).
+Files: [releases/translations/push-all-translations.sh](https://github.com/wekan/wekan/blob/main/releases/translations/push-all-translations.sh)
+and [push-all-translations.mjs](https://github.com/wekan/wekan/blob/main/releases/translations/push-all-translations.mjs).
+Tests: [tests/transifexForcePush.test.cjs](https://github.com/wekan/wekan/blob/main/tests/transifexForcePush.test.cjs),
+[tests/transifexUploadRetry.test.cjs](https://github.com/wekan/wekan/blob/main/tests/transifexUploadRetry.test.cjs),
+[tests/transifexPartialUpload.test.cjs](https://github.com/wekan/wekan/blob/main/tests/transifexPartialUpload.test.cjs).
 
 Run the explicit upload operation from any directory:
 

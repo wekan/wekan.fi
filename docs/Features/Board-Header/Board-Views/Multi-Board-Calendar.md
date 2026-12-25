@@ -69,11 +69,11 @@ admin can turn the calendar views off with "Calendar views" in
 ## How the numbers are calculated
 
 - **Which boards**
-  ([client/components/boards/multiboardCalendarView.js](../../../../client/components/boards/multiboardCalendarView.js)):
+  ([client/components/boards/multiboardCalendarView.js](https://github.com/wekan/wekan/blob/main/client/components/boards/multiboardCalendarView.js)):
   boards that are not archived, are of type `board` (not templates), list
   you in their members, and whose title is not a helper board's `^...^`
-  ([models/lib/helperBoards.js](../../../../models/lib/helperBoards.js)).
-- **Which cards** ([models/lib/calendarFilter.js](../../../../models/lib/calendarFilter.js)),
+  ([models/lib/helperBoards.js](https://github.com/wekan/wekan/blob/main/models/lib/helperBoards.js)).
+- **Which cards** ([models/lib/calendarFilter.js](https://github.com/wekan/wekan/blob/main/models/lib/calendarFilter.js)),
   for the visible range [start, end], never archived cards:
   - a Start-End entry for a card whose Start-End span overlaps the range
     (starts before and runs at its start, starts before and runs at its end,
@@ -86,35 +86,35 @@ admin can turn the calendar views off with "Calendar views" in
 - **Week numbers** in the first column count weeks from the week that holds
   1 January, with weeks starting on the day of your "start day of week"
   setting: `floor((days from that first week's start) / 7) + 1`
-  ([models/lib/weekStart.js](../../../../models/lib/weekStart.js)).
+  ([models/lib/weekStart.js](https://github.com/wekan/wekan/blob/main/models/lib/weekStart.js)).
 - **Colour**: an entry has the card's colour; Received, Due and End entries
   get their own class.
 
 ## How it works in WeKan
 
 - **View**:
-  [client/components/boards/multiboardCalendarView.jade](../../../../client/components/boards/multiboardCalendarView.jade)
-  and [.js](../../../../client/components/boards/multiboardCalendarView.js).
+  [client/components/boards/multiboardCalendarView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/multiboardCalendarView.jade)
+  and [.js](https://github.com/wekan/wekan/blob/main/client/components/boards/multiboardCalendarView.js).
   It subscribes to the `board` publication of every one of your boards, and
   builds the FullCalendar events from each board's `cardsInInterval`,
   `cardsReceivedInBetween`, `cardsDueInBetween` and `cardsEndInBetween`
-  ([models/boards.js](../../../../models/boards.js)).
+  ([models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)).
 - **Shared options**: the toolbar, week numbers, time format, first day of
   the week, translation and right-to-left direction come from
-  [models/lib/calendarBaseOptions.js](../../../../models/lib/calendarBaseOptions.js),
+  [models/lib/calendarBaseOptions.js](https://github.com/wekan/wekan/blob/main/models/lib/calendarBaseOptions.js),
   the same as the single-board Calendar; this view sets `editable`,
   `selectable` and `navLinks` off.
 - **Permissions**: only boards whose publication you may receive are shown,
   so the board's normal visibility and role rules apply.
 - **Menu and feature switch**: `board-view-multiboard-cal` in
-  [models/lib/boardViewSettings.js](../../../../models/lib/boardViewSettings.js),
+  [models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js),
   feature `views-calendar` in
-  [models/lib/instanceFeatures.js](../../../../models/lib/instanceFeatures.js).
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js).
 - **Tests**:
-  [tests/multiboardCalendarRuntime.test.cjs](../../../../tests/multiboardCalendarRuntime.test.cjs),
-  [tests/calendarBaseOptions.test.cjs](../../../../tests/calendarBaseOptions.test.cjs),
-  [tests/calendarFilter.test.cjs](../../../../tests/calendarFilter.test.cjs),
-  [tests/boardViewMenu.test.cjs](../../../../tests/boardViewMenu.test.cjs).
+  [tests/multiboardCalendarRuntime.test.cjs](https://github.com/wekan/wekan/blob/main/tests/multiboardCalendarRuntime.test.cjs),
+  [tests/calendarBaseOptions.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarBaseOptions.test.cjs),
+  [tests/calendarFilter.test.cjs](https://github.com/wekan/wekan/blob/main/tests/calendarFilter.test.cjs),
+  [tests/boardViewMenu.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewMenu.test.cjs).
 
 ## Commits
 

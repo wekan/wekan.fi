@@ -88,24 +88,24 @@ field opens the same edit form).
 ## How the numbers are calculated
 
 - **Display order** is each field's `sort`, ascending, lower first
-  ([models/lib/customFieldsWD.js](../../../../models/lib/customFieldsWD.js)).
+  ([models/lib/customFieldsWD.js](https://github.com/wekan/wekan/blob/main/models/lib/customFieldsWD.js)).
   Two fields with the same `sort`, and fields with no `sort`, are ordered by
   name; fields with no `sort` come after all that have one.
 - After a drop, the fields get `sort` 0, 1, 2, ... in their new order, and
   only the fields whose `sort` changed are written (`sortsAfterDrop` in
-  [models/lib/cardSettingsCustomFields.js](../../../../models/lib/cardSettingsCustomFields.js)).
+  [models/lib/cardSettingsCustomFields.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsCustomFields.js)).
 - A new field gets `sort` = the number of fields the board already has, so it
-  is last ([client/components/sidebar/sidebarCustomFields.js](../../../../client/components/sidebar/sidebarCustomFields.js)).
+  is last ([client/components/sidebar/sidebarCustomFields.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarCustomFields.js)).
 - Admin only and Read-only have no numbers; both default to off.
 
 ## How it works in WeKan
 
 - **Fields**: `adminOnly`, `readOnly` and `sort` on the `customFields`
-  definition ([models/customFields.js](../../../../models/customFields.js)),
+  definition ([models/customFields.js](https://github.com/wekan/wekan/blob/main/models/customFields.js)),
   `adminOnly` and `readOnly` defaulting to `false`.
 - **Admin only is enforced on the server, not only hidden in the UI**
-  ([models/lib/adminOnlyCustomFields.js](../../../../models/lib/adminOnlyCustomFields.js),
-  [server/lib/adminOnlyCustomFields.js](../../../../server/lib/adminOnlyCustomFields.js)):
+  ([models/lib/adminOnlyCustomFields.js](https://github.com/wekan/wekan/blob/main/models/lib/adminOnlyCustomFields.js),
+  [server/lib/adminOnlyCustomFields.js](https://github.com/wekan/wekan/blob/main/server/lib/adminOnlyCustomFields.js)):
   for a user who is not an active admin of the board, the value is replaced
   by `null` in what the server sends (publications, REST, activities and
   history), while the field's id and place stay, so the card editors keep
@@ -118,7 +118,7 @@ field opens the same edit form).
   read the field sees its value, and only a board admin changes it - by hand,
   through the REST API or by a rule.
 - **Order**: the drag in Card Settings is
-  [client/components/sidebar/sidebar.js](../../../../client/components/sidebar/sidebar.js)
+  [client/components/sidebar/sidebar.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.js)
   (`placeCustomFieldOrder`), which writes `sort` through the ordinary
   CustomFields update.
 - Tests: `tests/adminOnlyCustomField3141.test.cjs`,

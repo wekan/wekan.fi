@@ -76,7 +76,7 @@ or exporting.
 - **Largest import (MB)**: a whole number of megabytes; the value is rounded
   down, and empty or 0 removes the limit (`importMaxMegabytes` is unset). The
   server turns it into bytes as `MB × 1024 × 1024` (`importLimitBytes()` in
-  [server/lib/importDiskSpace.js](../../../../server/lib/importDiskSpace.js)).
+  [server/lib/importDiskSpace.js](https://github.com/wekan/wekan/blob/main/server/lib/importDiskSpace.js)).
 - **Free disk space** for an import is the free space of the disk less a
   reserve of **512 MB** (`IMPORT_DISK_RESERVE_MB` changes it), so an import that
   would fit to the last byte is still refused.
@@ -85,41 +85,41 @@ or exporting.
   full name become `<word><n>` (`user1`, `käyttäjä1`, ...), initials the first
   letter of the word in upper case followed by `n` (`U1`)
   (`buildUserAnonymizationMap()` in
-  [models/lib/importExportSecurity.js](../../../../models/lib/importExportSecurity.js)).
+  [models/lib/importExportSecurity.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportSecurity.js)).
 
 ## How it works in WeKan
 
 - **Fields** on the settings document
-  ([models/settings.js](../../../../models/settings.js)):
+  ([models/settings.js](https://github.com/wekan/wekan/blob/main/models/settings.js)):
   `renderLinksAsPlainText`, `alwaysShowCodeAsText`, `disableAllImport`,
   `importMaxMegabytes`, `disableAllExport`, `disableImportAvatars`,
   `disableExportAvatars`, `anonymizeImportUsers`, `anonymizeExportUsers`. The
   pane is template `featuresSecurity` in
-  [client/components/settings/adminProblems.jade](../../../../client/components/settings/adminProblems.jade),
-  its handlers in [adminProblems.js](../../../../client/components/settings/adminProblems.js);
+  [client/components/settings/adminProblems.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.jade),
+  its handlers in [adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js);
   only a site administrator may update the settings document
-  ([server/permissions/settings.js](../../../../server/permissions/settings.js)).
+  ([server/permissions/settings.js](https://github.com/wekan/wekan/blob/main/server/permissions/settings.js)).
 - **Rich text**: the viewer in
-  [client/components/main/editor.js](../../../../client/components/main/editor.js)
+  [client/components/main/editor.js](https://github.com/wekan/wekan/blob/main/client/components/main/editor.js)
   strips links when `renderLinksAsPlainText` is on, and sets the Markdown
   package's `alwaysShowCodeAsText` flag
-  ([packages/markdown/src/template-integration.js](../../../../packages/markdown/src/template-integration.js)).
+  ([packages/markdown/src/template-integration.js](https://github.com/wekan/wekan/blob/main/packages/markdown/src/template-integration.js)).
 - **Import and export**:
-  [models/lib/importExportSecurity.js](../../../../models/lib/importExportSecurity.js)
+  [models/lib/importExportSecurity.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportSecurity.js)
   holds `assertImportEnabled()` (called by every import method, `cloneBoard`
-  included, in [models/import.js](../../../../models/import.js) and the import
+  included, in [models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js) and the import
   routes), `assertExportEnabled()` and `refuseDisabledExport()` (every export
   method and HTTP route; an export asked for while export is disabled is
   recorded in Admin Panel / Problems as `authz.export-disabled`), and the
   anonymization helpers. The Blaze helpers `importDisabled` and
   `exportDisabled` in
-  [client/config/blazeHelpers.js](../../../../client/config/blazeHelpers.js)
+  [client/config/blazeHelpers.js](https://github.com/wekan/wekan/blob/main/client/config/blazeHelpers.js)
   hide the menu options.
-- **Tests**: [tests/externalLinkAutolink.test.cjs](../../../../tests/externalLinkAutolink.test.cjs),
-  [tests/crossBoardExportBleed.test.cjs](../../../../tests/crossBoardExportBleed.test.cjs),
-  [tests/importUpload.test.cjs](../../../../tests/importUpload.test.cjs),
-  [tests/userAnonymization.test.cjs](../../../../tests/userAnonymization.test.cjs)
-  and [tests/scrumAnonymization.test.cjs](../../../../tests/scrumAnonymization.test.cjs).
+- **Tests**: [tests/externalLinkAutolink.test.cjs](https://github.com/wekan/wekan/blob/main/tests/externalLinkAutolink.test.cjs),
+  [tests/crossBoardExportBleed.test.cjs](https://github.com/wekan/wekan/blob/main/tests/crossBoardExportBleed.test.cjs),
+  [tests/importUpload.test.cjs](https://github.com/wekan/wekan/blob/main/tests/importUpload.test.cjs),
+  [tests/userAnonymization.test.cjs](https://github.com/wekan/wekan/blob/main/tests/userAnonymization.test.cjs)
+  and [tests/scrumAnonymization.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumAnonymization.test.cjs).
 
 ## Related
 

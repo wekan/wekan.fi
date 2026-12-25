@@ -52,7 +52,7 @@ empty (the remaining time shows `…`). See
 ## How the numbers are calculated
 
 **Time spent summary** (`boardStatus` in
-[server/publications/boards.js](../../../../server/publications/boards.js)),
+[server/publications/boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js)),
 over the board's cards that are not archived (and the cards of its subtasks
 board when you can see it):
 
@@ -63,7 +63,7 @@ board when you can see it):
 
 **Remaining time until due** (`computeRemainingTimeSum` and
 `formatRemainingTime` in
-[models/lib/chartCalculations.js](../../../../models/lib/chartCalculations.js)):
+[models/lib/chartCalculations.js](https://github.com/wekan/wekan/blob/main/models/lib/chartCalculations.js)):
 
 - Only open cards count: not archived, no End date, and a Due date set.
 - The sum is `Σ (Due - now)` over those cards. An overdue card adds a negative
@@ -82,7 +82,7 @@ cards that are not archived and have `spentTime` over 0:
   hours first.
 
 **Time adjustments by author** (`timeAdjustments` in
-[models/lib/timeHistory.js](../../../../models/lib/timeHistory.js)):
+[models/lib/timeHistory.js](https://github.com/wekan/wekan/blob/main/models/lib/timeHistory.js)):
 
 - Each change history row of a card's `spentTime` is one adjustment:
   **Δ hours** = new value - previous value (a missing value counts as 0); a
@@ -93,38 +93,38 @@ cards that are not archived and have `spentTime` over 0:
 - Cards deleted since are still named, from the removal snapshot the history
   kept.
 
-**Export** ([models/lib/chartExportRows.js](../../../../models/lib/chartExportRows.js)
+**Export** ([models/lib/chartExportRows.js](https://github.com/wekan/wekan/blob/main/models/lib/chartExportRows.js)
 `'time'`): a two-column Name / Hours table with the sections Remaining time
 until due, Time adjustments by author, Assignees and Card.
 
 ## How it works in WeKan
 
 - **View**:
-  [client/components/boards/timeView.jade](../../../../client/components/boards/timeView.jade)
-  and [timeView.js](../../../../client/components/boards/timeView.js). It calls
+  [client/components/boards/timeView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/timeView.jade)
+  and [timeView.js](https://github.com/wekan/wekan/blob/main/client/components/boards/timeView.js). It calls
   the `boardStatus` method for the summary, and `boardChartData` with chart
   key `time` for the rest; card titles use the shared title viewer
   ([Board-view titles](Title-Rendering.md)).
 - **Server**: the `boardStatus` method in
-  [server/publications/boards.js](../../../../server/publications/boards.js);
-  [server/lib/boardChartData.js](../../../../server/lib/boardChartData.js)
+  [server/publications/boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js);
+  [server/lib/boardChartData.js](https://github.com/wekan/wekan/blob/main/server/lib/boardChartData.js)
   (`'time'`), which reads the card change history rows of `spentTime` and the
   card lifecycle rows; the permission is
-  [models/lib/exportAccess.js](../../../../models/lib/exportAccess.js)
+  [models/lib/exportAccess.js](https://github.com/wekan/wekan/blob/main/models/lib/exportAccess.js)
   `canExportBoardData`.
 - **Pure modules**:
-  [models/lib/timeHistory.js](../../../../models/lib/timeHistory.js),
-  [models/lib/chartCalculations.js](../../../../models/lib/chartCalculations.js).
+  [models/lib/timeHistory.js](https://github.com/wekan/wekan/blob/main/models/lib/timeHistory.js),
+  [models/lib/chartCalculations.js](https://github.com/wekan/wekan/blob/main/models/lib/chartCalculations.js).
 - **Menu and feature switch**: `board-view-time` in
-  [models/lib/boardViewSettings.js](../../../../models/lib/boardViewSettings.js),
+  [models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js),
   feature `views-time` in
-  [models/lib/instanceFeatures.js](../../../../models/lib/instanceFeatures.js).
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js).
 - **Tests**:
-  [tests/timeViewReportAndExport.test.cjs](../../../../tests/timeViewReportAndExport.test.cjs),
-  [tests/timeHistory.test.cjs](../../../../tests/timeHistory.test.cjs),
-  [tests/chartCalculations.test.cjs](../../../../tests/chartCalculations.test.cjs),
-  [tests/playwright/specs/time-history.e2e.js](../../../../tests/playwright/specs/time-history.e2e.js),
-  [tests/playwright/specs/time-view-title.e2e.js](../../../../tests/playwright/specs/time-view-title.e2e.js).
+  [tests/timeViewReportAndExport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/timeViewReportAndExport.test.cjs),
+  [tests/timeHistory.test.cjs](https://github.com/wekan/wekan/blob/main/tests/timeHistory.test.cjs),
+  [tests/chartCalculations.test.cjs](https://github.com/wekan/wekan/blob/main/tests/chartCalculations.test.cjs),
+  [tests/playwright/specs/time-history.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/time-history.e2e.js),
+  [tests/playwright/specs/time-view-title.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/time-view-title.e2e.js).
 
 ## Commits
 

@@ -50,9 +50,9 @@ WeKan JSON export and import.
 
 - **Threading depth is one level.** A reply to a reply is stored as a reply
   to the top-level comment (`resolveParentId` in
-  [models/cardComments.js](../../../models/cardComments.js)), so nesting
+  [models/cardComments.js](https://github.com/wekan/wekan/blob/main/models/cardComments.js)), so nesting
   never goes deeper than one level however many times **Reply** is clicked.
-- **The badge tooltip** ([models/lib/commentBadgeTitle.js](../../../models/lib/commentBadgeTitle.js))
+- **The badge tooltip** ([models/lib/commentBadgeTitle.js](https://github.com/wekan/wekan/blob/main/models/lib/commentBadgeTitle.js))
   is the comment's text when the card has exactly one visible, nonempty
   comment. With two or more comments it is the localized comment-count
   message; empty comments fall back to that message; cards without comments
@@ -73,10 +73,10 @@ WeKan JSON export and import.
   "In reply to: <parent text>" quote for context.
 - `resolveParentId` flattens a reply to a reply onto that reply's parent, both
   on the client when **Reply** is clicked
-  ([client/components/activities/comments.js](../../../client/components/activities/comments.js))
+  ([client/components/activities/comments.js](https://github.com/wekan/wekan/blob/main/client/components/activities/comments.js))
   and on the server in a `before.insert` hook, so a caller that sends its own
   `parentId` cannot nest deeper.
-- `groupCommentsByThread` ([imports/lib/commentThreading.js](../../../imports/lib/commentThreading.js))
+- `groupCommentsByThread` ([imports/lib/commentThreading.js](https://github.com/wekan/wekan/blob/main/imports/lib/commentThreading.js))
   orders the comments so each reply comes directly under its parent instead of
   interleaved by date with unrelated comments.
 - The WeKan JSON import keeps comment replies.
@@ -96,24 +96,24 @@ A board-level setting controls whether board admins may moderate other users'
 comments.
 
 - Board setting: `restrictCommentEditing` (Boolean, default `false`) in
-  [models/boards.js](../../../models/boards.js).
+  [models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js).
   - `false` (default): historical behaviour — board admins may edit/delete any
     comment on the board.
   - `true`: board admins may **not** edit or delete comments authored by other
     users. Only the comment's own author can edit/delete it.
 - The decision is a pure, unit-tested function
   `canEditComment({ isAuthor, isBoardAdmin, restrictCommentEditing })` exported
-  from [models/cardComments.js](../../../models/cardComments.js).
+  from [models/cardComments.js](https://github.com/wekan/wekan/blob/main/models/cardComments.js).
 - Enforcement lives on the **server**: `assertCanMutateComment` in
   `models/cardComments.js`, called from the `before.update` / `before.remove`
   collection hooks, throws a `Meteor.Error` (`error-comment-edit-not-allowed`,
   HTTP 403) when the action is not allowed. The REST API's comment PUT and
   DELETE handlers in
-  [server/models/cardComments.js](../../../server/models/cardComments.js) call
+  [server/models/cardComments.js](https://github.com/wekan/wekan/blob/main/server/models/cardComments.js) call
   the same function with the request's user before touching the collection
   (CommentBleed, GHSA-pqr4-rxgp-hv2m: they used to bypass it), and the
   webhook comment sync in
-  [server/notifications/storedWebhooks.js](../../../server/notifications/storedWebhooks.js)
+  [server/notifications/storedWebhooks.js](https://github.com/wekan/wekan/blob/main/server/notifications/storedWebhooks.js)
   applies `canEditComment` too.
 - The UI also hides the edit/delete links accordingly, using the same decision
   function (`canEditThisComment` in `client/components/activities/comments.js`).
@@ -147,14 +147,14 @@ rendered markup. This also works for read-only board members.
 
 ### Tests
 
-- [tests/commentReplyFlattening.test.cjs](../../../tests/commentReplyFlattening.test.cjs)
-  and [tests/commentThreadGrouping.test.cjs](../../../tests/commentThreadGrouping.test.cjs) -
+- [tests/commentReplyFlattening.test.cjs](https://github.com/wekan/wekan/blob/main/tests/commentReplyFlattening.test.cjs)
+  and [tests/commentThreadGrouping.test.cjs](https://github.com/wekan/wekan/blob/main/tests/commentThreadGrouping.test.cjs) -
   one level of threading, replies under their parent.
-- [server/lib/tests/comments.permissions.tests.js](../../../server/lib/tests/comments.permissions.tests.js)
-  and [tests/restCommentDeleteAcl.test.cjs](../../../tests/restCommentDeleteAcl.test.cjs) -
+- [server/lib/tests/comments.permissions.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/comments.permissions.tests.js)
+  and [tests/restCommentDeleteAcl.test.cjs](https://github.com/wekan/wekan/blob/main/tests/restCommentDeleteAcl.test.cjs) -
   `canEditComment` and the REST API's checks.
-- [tests/commentBadgeTitle1933.test.cjs](../../../tests/commentBadgeTitle1933.test.cjs)
-  and [tests/playwright/specs/comment-badge-tooltip.e2e.js](../../../tests/playwright/specs/comment-badge-tooltip.e2e.js) -
+- [tests/commentBadgeTitle1933.test.cjs](https://github.com/wekan/wekan/blob/main/tests/commentBadgeTitle1933.test.cjs)
+  and [tests/playwright/specs/comment-badge-tooltip.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/comment-badge-tooltip.e2e.js) -
   the badge tooltip.
 
 ## Commits

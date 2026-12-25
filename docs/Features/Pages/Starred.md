@@ -87,16 +87,16 @@ left the bookmarks out would say 2 above a dropdown showing five rows.
 ## How the numbers are calculated
 
 - **The count** beside the caret is `starredCount()` in
-  [models/users.js](../../../models/users.js): starred boards + starred pages +
+  [models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js): starred boards + starred pages +
   starred swimlanes + starred lists + starred cards. Each part counts only the
   entries that still resolve (an id whose board, swimlane, list or card is
   gone, or a page entry that does not survive a round trip, is not counted).
 - **50 bookmarks** at most (`MAX_STARRED_PAGES` in
-  [models/lib/starredPages.js](../../../models/lib/starredPages.js)). When a
+  [models/lib/starredPages.js](https://github.com/wekan/wekan/blob/main/models/lib/starredPages.js)). When a
   51st page is starred, the list keeps the last 50, dropping from the front.
 - **5 per kind** in the header dropdown for swimlanes, lists and cards, the
   most recently starred first (`DROPDOWN_ITEMS_PER_TYPE` in
-  [client/components/main/header.js](../../../client/components/main/header.js));
+  [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js));
   the Starred page shows all.
 - **Reordering** moves one entry to the position of the target entry
   (`moveStarredPage`): the moved entry is taken out, and put back in front of
@@ -209,12 +209,12 @@ the same pure rules the client used.
 ### Swimlanes, lists and cards
 
 `toggleSwimlaneStar`, `toggleListStar` and `toggleCardStar`
-([server/models/users.js](../../../server/models/users.js)) add or remove an id
+([server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)) add or remove an id
 in `profile.starredSwimlanes`, `profile.starredLists` or `profile.starredCards`.
 One function, `starredItemsByType()` in
-[client/components/main/header.js](../../../client/components/main/header.js),
+[client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js),
 resolves them for both the dropdown and the Starred page
-([client/components/main/starredItems.jade](../../../client/components/main/starredItems.jade)).
+([client/components/main/starredItems.jade](https://github.com/wekan/wekan/blob/main/client/components/main/starredItems.jade)).
 
 ### Related files
 

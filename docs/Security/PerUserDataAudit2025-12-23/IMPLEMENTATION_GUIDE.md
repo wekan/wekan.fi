@@ -421,9 +421,9 @@ If issues occur:
 
 | File | Change | Status |
 |------|--------|--------|
-| [models/swimlanes.js](../../../models/swimlanes.js) | Add height field | ✅ Done |
-| [models/lists.js](../../../models/lists.js) | Add width field | ✅ Done |
-| [models/users.js](../../../models/users.js) | Refactor height/width methods | ⏳ TODO |
+| [models/swimlanes.js](https://github.com/wekan/wekan/blob/main/models/swimlanes.js) | Add height field | ✅ Done |
+| [models/lists.js](https://github.com/wekan/wekan/blob/main/models/lists.js) | Add width field | ✅ Done |
+| [models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js) | Refactor height/width methods | ⏳ TODO |
 | server/migrations/migrateToPerBoardStorage.js | Migration script | ⏳ TODO |
 | [docs/Security/PerUserDataAudit2025-12-23/DATA_PERSISTENCE_ARCHITECTURE.md](DATA_PERSISTENCE_ARCHITECTURE.md) | Architecture docs | ✅ Done |
 

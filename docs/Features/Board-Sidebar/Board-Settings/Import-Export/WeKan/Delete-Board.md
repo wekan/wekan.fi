@@ -41,12 +41,12 @@ where the setting is.
 
 One selection deletes at most 200 boards, and every selected board must be
 archived, or nothing is deleted (`permanentlyDeleteArchivedBoards` in
-[server/models/boards.js](../../../../../../server/models/boards.js)).
+[server/models/boards.js](https://github.com/wekan/wekan/blob/main/server/models/boards.js)).
 
 ## How it works in WeKan
 
 The **Delete** button is drawn by `allBoardsMultiSelectionSidebar` in
-[client/components/boards/allBoardsSidebar.jade](../../../../../../client/components/boards/allBoardsSidebar.jade)
+[client/components/boards/allBoardsSidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/allBoardsSidebar.jade)
 only when `canPermanentlyDeleteArchivedBoards` (a Global Admin, the Archive
 section, and `enablePermanentDelete` on). The server method
 `permanentlyDeleteArchivedBoards` checks the same gates again, removes each

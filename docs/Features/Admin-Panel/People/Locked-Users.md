@@ -48,9 +48,9 @@ pane itself shows only the settings; it no longer lists the locked accounts.)
 
 ## How the numbers are calculated
 
-From [packages/wekan-accounts-lockout/src/lockoutDecision.js](../../../../packages/wekan-accounts-lockout/src/lockoutDecision.js),
-[server/accounts-lockout-config.js](../../../../server/accounts-lockout-config.js)
-and [models/lib/accountLockout.js](../../../../models/lib/accountLockout.js):
+From [packages/wekan-accounts-lockout/src/lockoutDecision.js](https://github.com/wekan/wekan/blob/main/packages/wekan-accounts-lockout/src/lockoutDecision.js),
+[server/accounts-lockout-config.js](https://github.com/wekan/wekan/blob/main/server/accounts-lockout-config.js)
+and [models/lib/accountLockout.js](https://github.com/wekan/wekan/blob/main/models/lib/accountLockout.js):
 
 | Field | Default | Form range |
 | --- | --- | --- |
@@ -82,7 +82,7 @@ WeKan without a lockout.
   switches the delays off), or `Meteor.settings['accounts-lockout'].knownUsers`.
   Until 2026-11-24 no delay was applied at all: the settings WeKan built at
   startup and on Save left these two out. Every setting is now read from one
-  list, [models/lib/lockoutConfig.js](../../../../models/lib/lockoutConfig.js).
+  list, [models/lib/lockoutConfig.js](https://github.com/wekan/wekan/blob/main/models/lib/lockoutConfig.js).
 - **Locked, in People**: an account counts as locked while any of its
   addresses has an unlock time in the future. The remaining time is the
   longest of them, rounded up to whole seconds.
@@ -90,35 +90,35 @@ WeKan without a lockout.
 ## How it works in WeKan
 
 - The settings are documents of the `lockoutSettings` collection,
-  [models/lockoutSettings.js](../../../../models/lockoutSettings.js), with ids
+  [models/lockoutSettings.js](https://github.com/wekan/wekan/blob/main/models/lockoutSettings.js), with ids
   `known-failuresBeforeLockout`, `known-lockoutPeriod`, `known-failureWindow`
   and the same three with `unknown-`.
 - The pane is the `lockedUsersGeneral` template in
-  [peopleBody.jade](../../../../client/components/settings/peopleBody.jade)
-  and [lockedUsersBody.js](../../../../client/components/settings/lockedUsersBody.js).
+  [peopleBody.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.jade)
+  and [lockedUsersBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/lockedUsersBody.js).
   Save writes the six documents and then calls `reloadAccountsLockout`
-  ([server/methods/lockoutSettings.js](../../../../server/methods/lockoutSettings.js)),
+  ([server/methods/lockoutSettings.js](https://github.com/wekan/wekan/blob/main/server/methods/lockoutSettings.js)),
   which is admin-only and restarts the lockout with the new values.
-- At startup, [server/accounts-lockout-config.js](../../../../server/accounts-lockout-config.js)
+- At startup, [server/accounts-lockout-config.js](https://github.com/wekan/wekan/blob/main/server/accounts-lockout-config.js)
   reads the same settings and starts the `wekan-accounts-lockout` package,
   which hooks into Meteor's `Accounts.validateLoginAttempt`. A lockout that
   fires is reported to Admin Panel / Problems
-  ([server/lib/lockoutReporter.js](../../../../server/lib/lockoutReporter.js)).
+  ([server/lib/lockoutReporter.js](https://github.com/wekan/wekan/blob/main/server/lib/lockoutReporter.js)).
 - `getLockedUsers`, `unlockUser` and `unlockAllUsers`
-  ([server/methods/lockedUsers.js](../../../../server/methods/lockedUsers.js))
+  ([server/methods/lockedUsers.js](https://github.com/wekan/wekan/blob/main/server/methods/lockedUsers.js))
   are admin-only; unlocking is recorded in the [Audit log](Audit-Log.md).
 - The lock state of a user is `services.accounts-lockout.byAddress`; the
   `lockedUntil` field beside it is for the People screen only and is never read
   by the lockout decision.
 - The Sandstorm package is built without password login, so it has no lockout.
-- Pinned by [tests/lockoutSettings.test.cjs](../../../../tests/lockoutSettings.test.cjs),
-  [tests/lockoutPerSourceAddress.test.cjs](../../../../tests/lockoutPerSourceAddress.test.cjs),
-  [tests/lockoutConfigFailsClosed.test.cjs](../../../../tests/lockoutConfigFailsClosed.test.cjs),
-  [tests/lockoutDelayApplied.test.cjs](../../../../tests/lockoutDelayApplied.test.cjs),
-  [tests/loginFailureDecision.test.cjs](../../../../tests/loginFailureDecision.test.cjs),
-  [tests/accountLoginDelay.test.cjs](../../../../tests/accountLoginDelay.test.cjs)
+- Pinned by [tests/lockoutSettings.test.cjs](https://github.com/wekan/wekan/blob/main/tests/lockoutSettings.test.cjs),
+  [tests/lockoutPerSourceAddress.test.cjs](https://github.com/wekan/wekan/blob/main/tests/lockoutPerSourceAddress.test.cjs),
+  [tests/lockoutConfigFailsClosed.test.cjs](https://github.com/wekan/wekan/blob/main/tests/lockoutConfigFailsClosed.test.cjs),
+  [tests/lockoutDelayApplied.test.cjs](https://github.com/wekan/wekan/blob/main/tests/lockoutDelayApplied.test.cjs),
+  [tests/loginFailureDecision.test.cjs](https://github.com/wekan/wekan/blob/main/tests/loginFailureDecision.test.cjs),
+  [tests/accountLoginDelay.test.cjs](https://github.com/wekan/wekan/blob/main/tests/accountLoginDelay.test.cjs)
   and the browser test
-  [tests/playwright/specs/corsican-lockout-settings.e2e.js](../../../../tests/playwright/specs/corsican-lockout-settings.e2e.js).
+  [tests/playwright/specs/corsican-lockout-settings.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/corsican-lockout-settings.e2e.js).
 
 ## Commits
 

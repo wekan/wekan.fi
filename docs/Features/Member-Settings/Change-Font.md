@@ -37,7 +37,7 @@ Every signed-in member sees it.
 ## How the numbers are calculated
 
 - **Font sizes** (`UI_FONT_SIZES` in
-  [models/lib/uiFonts.js](../../../models/lib/uiFonts.js)): Smaller 80 %,
+  [models/lib/uiFonts.js](https://github.com/wekan/wekan/blob/main/models/lib/uiFonts.js)): Smaller 80 %,
   Small 90 %, Default 100 %, Large 115 %, Larger 130 %, Largest 150 %. The
   percent divided by 100 becomes the CSS variable `--wekan-ui-font-scale`
   (`fontScaleValue()`), and every px font size and line height in the
@@ -46,9 +46,9 @@ Every signed-in member sees it.
 - **Fonts:** the curated list `UI_FONTS` has 29 fonts. A font is offered when
   drawing a probe string in it on a canvas gives a different width than the
   generic base font
-  ([client/lib/fontDetector.js](../../../client/lib/fontDetector.js)).
+  ([client/lib/fontDetector.js](https://github.com/wekan/wekan/blob/main/client/lib/fontDetector.js)).
 - **Text color contrast: 4.5:1.** `readableUiTextColor()` in
-  [models/lib/uiFonts.js](../../../models/lib/uiFonts.js) keeps the chosen hue
+  [models/lib/uiFonts.js](https://github.com/wekan/wekan/blob/main/models/lib/uiFonts.js) keeps the chosen hue
   and lightens or darkens it by the smallest step that reaches a 4.5:1
   contrast ratio (`ensureContrast()` in `models/lib/contrastColor.js`) against
   every surface of the theme in use: five light greys (`#cccccc` ... `#ffffff`)
@@ -59,17 +59,17 @@ Every signed-in member sees it.
 ## How it works in WeKan
 
 - **Popup:** `changeFontPopup` in
-  [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade)
-  and [userHeader.js](../../../client/components/users/userHeader.js). The
+  [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade)
+  and [userHeader.js](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.js). The
   font, scale and color are applied to the page by
-  [client/components/main/uiFont.js](../../../client/components/main/uiFont.js).
-- **Methods** in [server/models/users.js](../../../server/models/users.js):
+  [client/components/main/uiFont.js](https://github.com/wekan/wekan/blob/main/client/components/main/uiFont.js).
+- **Methods** in [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js):
   `setUiFont` (refuses a font not in `UI_FONTS`, so an arbitrary string never
   reaches a CSS `font-family`), `setUiFontSize` (refuses an unknown size key)
   and `setUiColors` (saves only a 6-digit hex color). They store
   `profile.uiFont`, `profile.uiFontSize` and `profile.uiTextColor`.
-- **Tests:** [tests/uiFonts.test.cjs](../../../tests/uiFonts.test.cjs) and
-  [tests/cjkFontLocale.test.cjs](../../../tests/cjkFontLocale.test.cjs).
+- **Tests:** [tests/uiFonts.test.cjs](https://github.com/wekan/wekan/blob/main/tests/uiFonts.test.cjs) and
+  [tests/cjkFontLocale.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cjkFontLocale.test.cjs).
 
 ## Commits
 

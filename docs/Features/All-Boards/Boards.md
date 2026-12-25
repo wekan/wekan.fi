@@ -86,9 +86,9 @@ Archived boards are not deleted - you can restore them from the archive.
 
 - The **star count** in the first header bar is everything you have starred:
   starred boards + starred pages + starred swimlanes + starred lists + starred
-  cards (`starredCount()` in [models/users.js](../../../models/users.js), shown
+  cards (`starredCount()` in [models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js), shown
   by `starredBoardsCount` in
-  [client/components/main/header.js](../../../client/components/main/header.js)).
+  [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js)).
 - There is no limit on how many boards you may have or star.
 
 The counts beside each All Boards section are explained in
@@ -97,19 +97,19 @@ The counts beside each All Boards section are explained in
 ## How it works in WeKan
 
 - A board is a document of the `boards` collection
-  ([models/boards.js](../../../models/boards.js)); its members are in
+  ([models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)); its members are in
   `members`, its visibility in `permission`, and archiving sets `archived` and
   `archivedAt`.
 - Starring writes the board id into the user's `profile.starredBoards`
-  ([models/users.js](../../../models/users.js)).
+  ([models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js)).
 - Who watches a board, list or card is kept in its `watchers` array
-  ([models/watchable.js](../../../models/watchable.js)); the
+  ([models/watchable.js](https://github.com/wekan/wekan/blob/main/models/watchable.js)); the
   header button is in
-  [client/components/boards/boardHeader.jade](../../../client/components/boards/boardHeader.jade).
+  [client/components/boards/boardHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/boardHeader.jade).
 - Board Settings is `boardMenuPopup`, opened from
-  [client/components/sidebar/sidebar.jade](../../../client/components/sidebar/sidebar.jade).
+  [client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade).
 - Restoring is in
-  [client/components/boards/boardArchive.js](../../../client/components/boards/boardArchive.js).
+  [client/components/boards/boardArchive.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardArchive.js).
 
 ### Related
 

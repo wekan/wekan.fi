@@ -61,29 +61,29 @@ time-zone calculations, deadlines, reminders and date/time editing are unchanged
 ## How the numbers are calculated
 
 - **Font size presets** (`UI_FONT_SIZES` in
-  [models/lib/uiFonts.js](../../../../models/lib/uiFonts.js)): 80%, 90%, 100%
+  [models/lib/uiFonts.js](https://github.com/wekan/wekan/blob/main/models/lib/uiFonts.js)): 80%, 90%, 100%
   (default), 115%, 130% and 150% of the base font size.
 - **Defaults** (`CARD_SETTINGS_ROWS` in
-  [models/lib/cardSettingsRows.js](../../../../models/lib/cardSettingsRows.js)):
+  [models/lib/cardSettingsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsRows.js)):
   the card's collapse control is on, labels above the title are off, the
   minicard's checklist due dates are off and its checklist title is on.
 - **Date-only formats** are three of the six formats of
-  [models/lib/dateFormatPolicy.js](../../../../models/lib/dateFormatPolicy.js).
+  [models/lib/dateFormatPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/dateFormatPolicy.js).
 
 ## How it works in WeKan
 
 Each control is one row of `CARD_SETTINGS_ROWS` in
-[models/lib/cardSettingsRows.js](../../../../models/lib/cardSettingsRows.js),
+[models/lib/cardSettingsRows.js](https://github.com/wekan/wekan/blob/main/models/lib/cardSettingsRows.js),
 with a field on the board for the card side and one for the minicard side:
 `allowsCardCollapse` / `allowsMinicardCollapse`, `labelsAboveTitleOnCard` /
 `labelsAboveTitleOnMinicard`, `allowsChecklistDueDate` /
 `allowsChecklistDueDateOnMinicard` and `allowsChecklistTitle` /
 `allowsChecklistTitleOnMinicard`. The rows are checked against the templates,
 the handlers and the Boards schema by
-[tests/cardSettingsCoverage.test.cjs](../../../../tests/cardSettingsCoverage.test.cjs).
+[tests/cardSettingsCoverage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardSettingsCoverage.test.cjs).
 The font presets are in
-[models/lib/uiFonts.js](../../../../models/lib/uiFonts.js) and the date formats
-in [models/lib/dateFormatPolicy.js](../../../../models/lib/dateFormatPolicy.js).
+[models/lib/uiFonts.js](https://github.com/wekan/wekan/blob/main/models/lib/uiFonts.js) and the date formats
+in [models/lib/dateFormatPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/dateFormatPolicy.js).
 
 ### September 2026 feedback coverage
 

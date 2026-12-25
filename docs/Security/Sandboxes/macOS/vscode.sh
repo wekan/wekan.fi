@@ -31,7 +31,7 @@ case "${1:-}" in
 	*) echo "Usage: $0 [--setup-only|--check|--claude-token]" >&2; exit 2 ;;
 esac
 
-REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../.." && pwd)"
+REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/../../../../../../.." && pwd)"
 if [ "$REPO" != "$HOME/Documents/repos/wekan" ]; then
 	echo "Note: the documented macOS checkout is ~/Documents/repos/wekan; this one is $REPO."
 	echo "      The sandbox is made for $REPO."

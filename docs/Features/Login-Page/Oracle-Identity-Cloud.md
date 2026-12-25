@@ -41,11 +41,11 @@ This login has no numbers of its own; the defaults are those of
 ## How it works in WeKan
 
 It is the generic OIDC login:
-[packages/wekan-oidc/oidc_server.js](../../../packages/wekan-oidc/oidc_server.js)
+[packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js)
 exchanges the code and reads the user info, and
-[packages/wekan-oidc/endpoint.js](../../../packages/wekan-oidc/endpoint.js)
+[packages/wekan-oidc/endpoint.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/endpoint.js)
 joins each endpoint to `OAUTH2_SERVER_URL` (a full `https://` endpoint is used
-as it is). [server/authentication.js](../../../server/authentication.js)
+as it is). [server/authentication.js](https://github.com/wekan/wekan/blob/main/server/authentication.js)
 writes the `oidc` service configuration from the settings in effect.
 
 ## Commits

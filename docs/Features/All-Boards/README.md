@@ -99,7 +99,7 @@ Or drag one board onto **Archive** in the left menu and confirm.
 ### How the numbers are calculated
 
 The counts beside the left-menu rows (`menuItemCountOf()` in
-[client/components/boards/boardsList.js](../../../client/components/boards/boardsList.js))
+[client/components/boards/boardsList.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardsList.js))
 are counted over the boards that are not archived, are of type `board` or
 `template-container`, are not internal helper boards, and have you as a member -
 plus the public or instance boards you have starred:
@@ -116,14 +116,14 @@ plus the public or instance boards you have starred:
 Other numbers:
 
 - **Table view**: `TABLE_PAGE_ROWS_PER_PAGE`, **10** rows per page
-  ([models/lib/tablePage.js](../../../models/lib/tablePage.js)).
+  ([models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js)).
 - **Archive section**: up to `ARCHIVED_BOARDS_LIMIT`, **60**, archived boards at
   once.
 - **Right sidebar**: **420px** wide; on a desktop the boards move aside by that
   much (`margin-inline-end: 420px` in
-  [client/components/boards/boardsList.css](../../../client/components/boards/boardsList.css)).
+  [client/components/boards/boardsList.css](https://github.com/wekan/wekan/blob/main/client/components/boards/boardsList.css)).
 - **Header labels**: hidden at **1000px** and narrower
-  ([client/components/main/header.css](../../../client/components/main/header.css)).
+  ([client/components/main/header.css](https://github.com/wekan/wekan/blob/main/client/components/main/header.css)).
 - The facet bar's counts are explained in
   [Board labels](Board-Labels.md#how-the-numbers-are-calculated).
 

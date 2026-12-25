@@ -49,7 +49,7 @@ Each row includes the event count and the first and last observations.
 
 ## How the numbers are calculated
 
-From [server/lib/speedMiddleware.js](../../../../server/lib/speedMiddleware.js):
+From [server/lib/speedMiddleware.js](https://github.com/wekan/wekan/blob/main/server/lib/speedMiddleware.js):
 
 | Number | How it is computed |
 | --- | --- |
@@ -62,7 +62,7 @@ From [server/lib/speedMiddleware.js](../../../../server/lib/speedMiddleware.js):
 | Retention | rows older than `EVENTLOG_RETENTION_DAYS` (default 90) are deleted once a day. |
 
 Folding: a row's identity is its stream, name, category, action, source,
-severity and CWE ([models/lib/eventLogSummary.js](../../../../models/lib/eventLogSummary.js)),
+severity and CWE ([models/lib/eventLogSummary.js](https://github.com/wekan/wekan/blob/main/models/lib/eventLogSummary.js)),
 not its path. So every slow request of the same severity is folded into the
 same row, whose count and date go up, and the Detail column shows the most
 recent request. (An earlier version of this page said rows were folded per
@@ -77,7 +77,7 @@ The `speed` stream of the `eventlog` collection. Today one detector writes it:
 asset (`.js`, `.css`, `.png`, `.jpg`/`.jpeg`, `.gif`, `.svg`, `.woff`/`.woff2`,
 `.ico`, `.map`, `.webp`, `.avif`) or under `/cdn/`, and when one takes at least
 `WEKAN_SLOW_REQUEST_MS` milliseconds (default `2000`; `0` turns the detector off)
-it records, through [server/lib/speedLog.js](../../../../server/lib/speedLog.js):
+it records, through [server/lib/speedLog.js](https://github.com/wekan/wekan/blob/main/server/lib/speedLog.js):
 
 - category `slow-request`, name `SlowRequest`, action `detected`, source `http`;
 - severity `low`, or `medium` when it took three times the threshold or more;
@@ -101,7 +101,7 @@ Date and time, Category, Name, Severity, Action, Source, Username, IPv4,
 Location, IPv6, Location, Attempts and Detail, newest first, 10 rows a page,
 with a search box that filters as you type. It shows "No new problems." when the
 stream is empty. The rows come from the admin-only `eventLogCount` and
-`eventLogPage` methods in [models/eventLog.js](../../../../models/eventLog.js).
+`eventLogPage` methods in [models/eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js).
 
 Acknowledge or clear the stream on [Summary](Summary.md). Rows older than
 `EVENTLOG_RETENTION_DAYS` (default 90) are deleted daily. The rows are also on
@@ -110,14 +110,14 @@ Acknowledge or clear the stream on [Summary](Summary.md). Rows older than
 
 ### Tests
 
-- [tests/securityLog.test.cjs](../../../../tests/securityLog.test.cjs) -
+- [tests/securityLog.test.cjs](https://github.com/wekan/wekan/blob/main/tests/securityLog.test.cjs) -
   the loggers behind the security, speed and tests streams, including the
   slow-request middleware.
-- [tests/eventLogSummary.test.cjs](../../../../tests/eventLogSummary.test.cjs) -
+- [tests/eventLogSummary.test.cjs](https://github.com/wekan/wekan/blob/main/tests/eventLogSummary.test.cjs) -
   folding into one row per problem.
-- [tests/resourceStreamNames.test.cjs](../../../../tests/resourceStreamNames.test.cjs) -
+- [tests/resourceStreamNames.test.cjs](https://github.com/wekan/wekan/blob/main/tests/resourceStreamNames.test.cjs) -
   the `SlowRequest` name.
-- [tests/eventLogClearAndRetention.test.cjs](../../../../tests/eventLogClearAndRetention.test.cjs) -
+- [tests/eventLogClearAndRetention.test.cjs](https://github.com/wekan/wekan/blob/main/tests/eventLogClearAndRetention.test.cjs) -
   Clear and the 90-day retention.
 
 ## Related

@@ -61,18 +61,18 @@ its retries) are those of the request that uses the proxy:
 The numbers every outgoing webhook has:
 
 - **Timeout**: one request may take 30 seconds (`totalTimeoutMs: 30000` in
-  [server/notifications/outgoing.js](../../../../../server/notifications/outgoing.js)).
+  [server/notifications/outgoing.js](https://github.com/wekan/wekan/blob/main/server/notifications/outgoing.js)).
   A 2xx answer is success.
 - **At once or queued**: a webhook with the built-in delivery settings is
   POSTed at once. One whose delivery groups or schedules its notifications
   goes through the durable queue
-  ([server/lib/webhookOutbox.js](../../../../../server/lib/webhookOutbox.js)),
+  ([server/lib/webhookOutbox.js](https://github.com/wekan/wekan/blob/main/server/lib/webhookOutbox.js)),
   scanned every 5 seconds: at most 100 jobs a pass, a body of at most 1 MB,
   and a failed job is tried again after `min(60 minutes, 30 seconds x
   2^(attempts - 1))` - 30 s, 1 min, 2 min, 4 min ... - up to 10 attempts.
 - **Internal destinations**: Admin Panel can list at most 50 hosts on WeKan's
   own network that webhooks may reach
-  ([models/lib/internalWebhookHosts.js](../../../../../models/lib/internalWebhookHosts.js)).
+  ([models/lib/internalWebhookHosts.js](https://github.com/wekan/wekan/blob/main/models/lib/internalWebhookHosts.js)).
 
 ## How it works in WeKan
 
@@ -80,9 +80,9 @@ Code: `server/lib/outboundProxy.js` (which proxy), `server/lib/ssrfGuard.js`
 (the connection). Tests: `tests/outboundProxy.test.cjs`, with a real proxy on
 the loopback interface.
 
-[server/lib/outboundProxy.js](../../../../../server/lib/outboundProxy.js) decides
+[server/lib/outboundProxy.js](https://github.com/wekan/wekan/blob/main/server/lib/outboundProxy.js) decides
 which proxy a request uses, and
-[server/lib/ssrfGuard.js](../../../../../server/lib/ssrfGuard.js) makes the
+[server/lib/ssrfGuard.js](https://github.com/wekan/wekan/blob/main/server/lib/ssrfGuard.js) makes the
 connection: it resolves the name, checks every address, and only then asks the
 proxy for that checked address.
 

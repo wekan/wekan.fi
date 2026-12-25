@@ -32,7 +32,7 @@ in the inbox of WeKan's From address.
 
 ## How the numbers are calculated
 
-From `DEFAULT_RULES` in [models/lib/emailBounce.js](../../../models/lib/emailBounce.js):
+From `DEFAULT_RULES` in [models/lib/emailBounce.js](https://github.com/wekan/wekan/blob/main/models/lib/emailBounce.js):
 
 - Each address keeps a count per kind; the kind's actions run once that count
   reaches the kind's threshold.

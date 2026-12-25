@@ -42,19 +42,19 @@ written, autologin does not redirect at all. The default is off.
 
 ## How it works in WeKan
 
-- [server/models/settings.js](../../../server/models/settings.js) -
+- [server/models/settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js) -
   `isOidcRedirectionEnabled` answers true only when `OIDC_REDIRECTION_ENABLED`
   is `true` and an `oidc` service configuration exists.
-- [client/components/main/layouts.js](../../../client/components/main/layouts.js) -
+- [client/components/main/layouts.js](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.js) -
   `userFormsLayout.onCreated` asks it, rechecks that nobody signed in while the
   call was in flight, and calls `Meteor.loginWithOidc` with the redirect style.
-- [client/lib/oidcAutoRedirect.js](../../../client/lib/oidcAutoRedirect.js) -
-  the once-per-tab latch; [config/accounts.js](../../../config/accounts.js)
+- [client/lib/oidcAutoRedirect.js](https://github.com/wekan/wekan/blob/main/client/lib/oidcAutoRedirect.js) -
+  the once-per-tab latch; [config/accounts.js](https://github.com/wekan/wekan/blob/main/config/accounts.js)
   clears it on login, and its `onLogoutHook` goes to `OAUTH2_LOGOUT_ENDPOINT`
-  (built by [server/lib/oauthLogoutUrl.js](../../../server/lib/oauthLogoutUrl.js))
+  (built by [server/lib/oauthLogoutUrl.js](https://github.com/wekan/wekan/blob/main/server/lib/oauthLogoutUrl.js))
   or, without it, to the OAuth2 server.
-- Tests: [tests/oidcAutoRedirectLoop.test.cjs](../../../tests/oidcAutoRedirectLoop.test.cjs),
-  [tests/oauthLogoutUrl.test.cjs](../../../tests/oauthLogoutUrl.test.cjs).
+- Tests: [tests/oidcAutoRedirectLoop.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcAutoRedirectLoop.test.cjs),
+  [tests/oauthLogoutUrl.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauthLogoutUrl.test.cjs).
 
 ## Commits
 

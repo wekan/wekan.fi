@@ -116,19 +116,19 @@ are also readable and writable through the REST API; see [API docs](../../API/Ch
 
 ## How the numbers are calculated
 
-- **Automatic reset** ([models/lib/checklistResetSchedule.js](../../../models/lib/checklistResetSchedule.js)):
+- **Automatic reset** ([models/lib/checklistResetSchedule.js](https://github.com/wekan/wekan/blob/main/models/lib/checklistResetSchedule.js)):
   the next reset is due at the last reset (`lastResetAt`), or the
   checklist's creation date (`createdAt`) the first time, plus 24 hours
   (Daily), 7 x 24 hours (Weekly) or one calendar month (Monthly, with
   `setMonth`, so a reset on the 31st does not drift). The job runs **once an
   hour**, so a reset happens within an hour after it is due.
-- **Progress** ([models/checklists.js](../../../models/checklists.js)): a
+- **Progress** ([models/checklists.js](https://github.com/wekan/wekan/blob/main/models/checklists.js)): a
   checklist's finished count is its ticked items, its percentage is
   `round(finished / items x 100)` (0 for an empty checklist), and it is
   finished when it has items and all are ticked. The card's checklist count
-  is the sum over all its checklists ([models/cards.js](../../../models/cards.js)
+  is the sum over all its checklists ([models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js)
   `checklistFinishedCount` / `checklistItemCount`).
-- **Bulk text edit** ([models/lib/checklistItemsAsText.js](../../../models/lib/checklistItemsAsText.js)):
+- **Bulk text edit** ([models/lib/checklistItemsAsText.js](https://github.com/wekan/wekan/blob/main/models/lib/checklistItemsAsText.js)):
   empty lines are dropped, and the new items are numbered `sort` 0, 1, 2 ...
   in the order of the lines.
 
@@ -136,28 +136,28 @@ are also readable and writable through the REST API; see [API docs](../../API/Ch
 
 - **Automatic reset**: the checklist's `resetInterval`
   (`none`/`daily`/`weekly`/`monthly`) and `lastResetAt`.
-  [models/lib/checklistResetSchedule.js](../../../models/lib/checklistResetSchedule.js)
+  [models/lib/checklistResetSchedule.js](https://github.com/wekan/wekan/blob/main/models/lib/checklistResetSchedule.js)
   is the pure arithmetic (`computeNextResetAt`, `isChecklistResetDue`,
   `selectChecklistsDueForReset`), and
-  [server/checklistResetSchedule.js](../../../server/checklistResetSchedule.js)
+  [server/checklistResetSchedule.js](https://github.com/wekan/wekan/blob/main/server/checklistResetSchedule.js)
   is the hourly `quave:synced-cron` job that unchecks every item of a due
   checklist in one update. The popup is `checklistResetIntervalPopup` in
-  [client/components/cards/checklists.jade](../../../client/components/cards/checklists.jade).
+  [client/components/cards/checklists.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/checklists.jade).
 - **Bulk text edit**: `checklistItemsToText` writes the text,
   `parseChecklistItemsText` reads it back, and `planChecklistItemsTextUpdate`
   plans the change - a line whose title matches an existing item keeps that
   item (and so its due date and other fields; only its order and tick
   change), a new line is inserted, and an item no line matches is removed.
   The popup is `editChecklistItemsAsTextPopup` in
-  [client/components/cards/checklists.js](../../../client/components/cards/checklists.js).
+  [client/components/cards/checklists.js](https://github.com/wekan/wekan/blob/main/client/components/cards/checklists.js).
 - **Deadlines**: the checklist's due date, edited through the shared date
   popup, and the checklist REST endpoints.
-- Tests: [tests/checklistResetSchedule.test.cjs](../../../tests/checklistResetSchedule.test.cjs),
-  [tests/checklistResetIndex.test.cjs](../../../tests/checklistResetIndex.test.cjs),
-  [tests/checklistItemsAsText.test.cjs](../../../tests/checklistItemsAsText.test.cjs),
-  [tests/checklistBulkCheck.test.cjs](../../../tests/checklistBulkCheck.test.cjs),
-  [tests/checklistDeadlines.test.cjs](../../../tests/checklistDeadlines.test.cjs)
-  and [tests/playwright/specs/12-checklists.e2e.js](../../../tests/playwright/specs/12-checklists.e2e.js).
+- Tests: [tests/checklistResetSchedule.test.cjs](https://github.com/wekan/wekan/blob/main/tests/checklistResetSchedule.test.cjs),
+  [tests/checklistResetIndex.test.cjs](https://github.com/wekan/wekan/blob/main/tests/checklistResetIndex.test.cjs),
+  [tests/checklistItemsAsText.test.cjs](https://github.com/wekan/wekan/blob/main/tests/checklistItemsAsText.test.cjs),
+  [tests/checklistBulkCheck.test.cjs](https://github.com/wekan/wekan/blob/main/tests/checklistBulkCheck.test.cjs),
+  [tests/checklistDeadlines.test.cjs](https://github.com/wekan/wekan/blob/main/tests/checklistDeadlines.test.cjs)
+  and [tests/playwright/specs/12-checklists.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/12-checklists.e2e.js).
 
 ## Commits
 

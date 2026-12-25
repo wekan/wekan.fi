@@ -57,23 +57,23 @@ Nothing has to be switched on; it is how every sign-in is kept.
 
 ## How it works in WeKan
 
-- [server/accounts-common.js](../../../server/accounts-common.js) -
+- [server/accounts-common.js](https://github.com/wekan/wekan/blob/main/server/accounts-common.js) -
   `Accounts.config({ clientStorage: 'none', useHttpOnlyCookies: true, ... })`,
   the login expiry, the refresh limit, and the `setHeader` wrapper that adds
   the fallback expiry.
-- [server/lib/loginCookieExpiry.js](../../../server/lib/loginCookieExpiry.js) -
+- [server/lib/loginCookieExpiry.js](https://github.com/wekan/wekan/blob/main/server/lib/loginCookieExpiry.js) -
   the pure decision whether a `Set-Cookie` needs a `Max-Age`.
-- [imports/lib/accountsCookiePaths.js](../../../imports/lib/accountsCookiePaths.js),
-  installed from [client/00-startup.js](../../../client/00-startup.js) - sends
+- [imports/lib/accountsCookiePaths.js](https://github.com/wekan/wekan/blob/main/imports/lib/accountsCookiePaths.js),
+  installed from [client/00-startup.js](https://github.com/wekan/wekan/blob/main/client/00-startup.js) - sends
   the cookie set / refresh / clear requests to `<ROOT_URL path>/_accounts/cookie`
   when WeKan is under a path.
 - A state-changing HTTP request that logs in only with the cookie must come
   from WeKan itself (`server/crossSiteRequestGuard.js`).
-- Tests: [tests/httpOnlySessionCookie.test.cjs](../../../tests/httpOnlySessionCookie.test.cjs),
-  [tests/loginCookieExpiry.test.cjs](../../../tests/loginCookieExpiry.test.cjs),
-  [tests/accountsCookiePaths.test.cjs](../../../tests/accountsCookiePaths.test.cjs),
-  [tests/cookieRefreshRateLimit.test.cjs](../../../tests/cookieRefreshRateLimit.test.cjs),
-  [tests/playwrightCookieResume.test.cjs](../../../tests/playwrightCookieResume.test.cjs).
+- Tests: [tests/httpOnlySessionCookie.test.cjs](https://github.com/wekan/wekan/blob/main/tests/httpOnlySessionCookie.test.cjs),
+  [tests/loginCookieExpiry.test.cjs](https://github.com/wekan/wekan/blob/main/tests/loginCookieExpiry.test.cjs),
+  [tests/accountsCookiePaths.test.cjs](https://github.com/wekan/wekan/blob/main/tests/accountsCookiePaths.test.cjs),
+  [tests/cookieRefreshRateLimit.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cookieRefreshRateLimit.test.cjs),
+  [tests/playwrightCookieResume.test.cjs](https://github.com/wekan/wekan/blob/main/tests/playwrightCookieResume.test.cjs).
 
 ## Commits
 

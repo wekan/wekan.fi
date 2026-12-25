@@ -47,8 +47,8 @@ use; up to ten per account. **Turn off for this device** stops it.
 
 ## How the numbers are calculated
 
-From [models/lib/ntfy.js](../../../models/lib/ntfy.js) and
-[models/lib/webPush.js](../../../models/lib/webPush.js):
+From [models/lib/ntfy.js](https://github.com/wekan/wekan/blob/main/models/lib/ntfy.js) and
+[models/lib/webPush.js](https://github.com/wekan/wekan/blob/main/models/lib/webPush.js):
 
 - A topic name is 1 to 64 letters, digits, `_` or `-`; the address is at most
   500 characters, http or https, with no user, password, query or fragment.
@@ -67,7 +67,7 @@ From [models/lib/ntfy.js](../../../models/lib/ntfy.js) and
 
 - `ntfyRequest()` builds a JSON publish (POST to the server's root with
   `{ topic, title, message, click }`), so a title in any language needs no
-  header encoding; [server/notifications/ntfy.js](../../../server/notifications/ntfy.js)
+  header encoding; [server/notifications/ntfy.js](https://github.com/wekan/wekan/blob/main/server/notifications/ntfy.js)
   sends it.
 - The topic address and token are yours alone: they are saved through your own
   account, never shown to other members, and never sent to browsers.
@@ -82,14 +82,14 @@ From [models/lib/ntfy.js](../../../models/lib/ntfy.js) and
 private key on the server, and sends only to the push services browsers use
 (Google, Mozilla, Apple, Microsoft), so a member cannot point it anywhere else
 (`isPushServiceEndpoint()` in `models/lib/webPush.js`;
-[server/webPush.js](../../../server/webPush.js)). It is not offered on
+[server/webPush.js](https://github.com/wekan/wekan/blob/main/server/webPush.js)). It is not offered on
 Sandstorm.
 
 The settings form is
-[client/components/settings/notificationSettingsPopup.js](../../../client/components/settings/notificationSettingsPopup.js).
-Tests: [tests/ntfy.test.cjs](../../../tests/ntfy.test.cjs),
-[tests/webPush.test.cjs](../../../tests/webPush.test.cjs) and
-[server/lib/tests/webPush.tests.js](../../../server/lib/tests/webPush.tests.js).
+[client/components/settings/notificationSettingsPopup.js](https://github.com/wekan/wekan/blob/main/client/components/settings/notificationSettingsPopup.js).
+Tests: [tests/ntfy.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ntfy.test.cjs),
+[tests/webPush.test.cjs](https://github.com/wekan/wekan/blob/main/tests/webPush.test.cjs) and
+[server/lib/tests/webPush.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/webPush.tests.js).
 
 ## Commits
 

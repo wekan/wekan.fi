@@ -264,7 +264,7 @@ values fall from 173 to 171. Original flagged counts unchanged.
 
 ## Search operator names and aliases, 2026-09-15 (`c365e2cf6`)
 
-The production [query parser](../../../config/query-classes.js) maps
+The production [query parser](https://github.com/wekan/wekan/blob/main/config/query-classes.js) maps
 translated `operator-*` values to search predicates. It accepts
 Tifinagh letters in full operator names, and its short aliases are
 syntax codes. Thirteen Arabic or French values are repaired.

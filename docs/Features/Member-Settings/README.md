@@ -60,7 +60,7 @@ order:
 | Log out everywhere | [End every session of your account](Log-Out-Everywhere.md); not on Sandstorm |
 
 The labels are the English texts of the menu (`memberMenuPopup` in
-[client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade)).
+[client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade)).
 An administrator who is a per-tenant Global Admin rather than a site admin is
 sent to Admin Panel / People instead of Settings.
 

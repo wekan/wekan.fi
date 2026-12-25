@@ -234,10 +234,10 @@ Litecoin and Ether are kept to 8 decimals.
 
 ## How the numbers are calculated
 
-All in [models/lib/billing.js](../../../models/lib/billing.js) unless named:
+All in [models/lib/billing.js](https://github.com/wekan/wekan/blob/main/models/lib/billing.js) unless named:
 
 - **Amounts** are integers of the currency's minor unit
-  ([models/lib/currencies.js](../../../models/lib/currencies.js)).
+  ([models/lib/currencies.js](https://github.com/wekan/wekan/blob/main/models/lib/currencies.js)).
 - **Cost of hours** = hours × rate, rounded to the minor unit; a card's hours
   are shared equally between its assignees, else its members, else charged at
   the board default.
@@ -261,7 +261,7 @@ All in [models/lib/billing.js](../../../models/lib/billing.js) unless named:
   year.
 - **Finnish reference**: the check digit uses the weights 7, 3, 1 repeated from
   the right; **RF reference**: `98 - (number + "RF00" as digits) mod 97`
-  ([models/lib/paymentCodes.js](../../../models/lib/paymentCodes.js)).
+  ([models/lib/paymentCodes.js](https://github.com/wekan/wekan/blob/main/models/lib/paymentCodes.js)).
 - **Hours** are rounded to two decimals in the totals.
 
 ## How it works in WeKan
@@ -318,7 +318,7 @@ accounting system the invoices go to as e-invoices.
 | `tests/billing.test.cjs`, `tests/timeEntries.test.cjs`, `tests/paymentCodes.test.cjs`, `tests/ublInvoice.test.cjs`, `tests/invoiceFiles.test.cjs` | the rules and the files; `tests/billingAccess.test.cjs` who may do what; `tests/billingLineKinds.test.cjs` that every place naming the line kinds names them all |
 
 The browser test is
-[tests/playwright/specs/billing-invoice.e2e.js](../../../tests/playwright/specs/billing-invoice.e2e.js).
+[tests/playwright/specs/billing-invoice.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/billing-invoice.e2e.js).
 
 ## Commits
 

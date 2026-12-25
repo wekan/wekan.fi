@@ -132,53 +132,53 @@ tally names the account (when the call had one) and the address it came from.
 
 ## How it works in WeKan
 
-- [models/lib/passwordLoginPolicy.js](../../../models/lib/passwordLoginPolicy.js)
+- [models/lib/passwordLoginPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/passwordLoginPolicy.js)
   decides the login settings: `passwordLoginRefusal` for a DDP sign-in,
   `restPasswordLoginRoute` for `POST /users/login`, `forgotPasswordRefusal`
-  for `forgotPassword`. [server/authentication.js](../../../server/authentication.js)
+  for `forgotPassword`. [server/authentication.js](https://github.com/wekan/wekan/blob/main/server/authentication.js)
   asks it in a wrapper around Meteor's `login` method (`loginRequestRefusal`,
   before any account is looked up, so a right and a wrong password get the
   same answer), in an `Accounts.validateLoginAttempt` hook for the other
-  password sign-ins, and in a wrapper around Meteor's `forgotPassword` method; [server/apiAuthRoutes.js](../../../server/apiAuthRoutes.js)
+  password sign-ins, and in a wrapper around Meteor's `forgotPassword` method; [server/apiAuthRoutes.js](https://github.com/wekan/wekan/blob/main/server/apiAuthRoutes.js)
   asks it before the user lookup.
-- [models/lib/selfAccountRemoval.js](../../../models/lib/selfAccountRemoval.js)
+- [models/lib/selfAccountRemoval.js](https://github.com/wekan/wekan/blob/main/models/lib/selfAccountRemoval.js)
   decides deleting or anonymizing your own account (`selfRemovalRefusal`),
   asked by `removeUser`, by `anonymizeUser` through
-  [models/lib/userAnonymization.js](../../../models/lib/userAnonymization.js)
+  [models/lib/userAnonymization.js](https://github.com/wekan/wekan/blob/main/models/lib/userAnonymization.js)
   and by `DELETE /api/users/:userId` in
-  [server/models/users.js](../../../server/models/users.js). The username
+  [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js). The username
   write is a `Users.deny` rule in
-  [server/permissions/users.js](../../../server/permissions/users.js).
-- [models/lib/featureServerGates.js](../../../models/lib/featureServerGates.js)
+  [server/permissions/users.js](https://github.com/wekan/wekan/blob/main/server/permissions/users.js).
+- [models/lib/featureServerGates.js](https://github.com/wekan/wekan/blob/main/models/lib/featureServerGates.js)
   lists every feature's server paths (`SERVER_PATHS`), the ones refused as
   writes (`WRITE_GATED`) and the display-only ones with why (`DISPLAY_ONLY`).
-  [server/lib/assistGate.js](../../../server/lib/assistGate.js)
+  [server/lib/assistGate.js](https://github.com/wekan/wekan/blob/main/server/lib/assistGate.js)
   `requireFeature` / `featureAllowed` ask
-  [models/lib/instanceFeatures.js](../../../models/lib/instanceFeatures.js)
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js)
   for the caller (feature profiles and previews included); the Scrum methods
-  are wrapped in one place in [server/scrum.js](../../../server/scrum.js), the
+  are wrapped in one place in [server/scrum.js](https://github.com/wekan/wekan/blob/main/server/scrum.js), the
   flow policies are deny rules in
-  [server/permissions/boards.js](../../../server/permissions/boards.js) and
-  [server/permissions/lists.js](../../../server/permissions/lists.js).
+  [server/permissions/boards.js](https://github.com/wekan/wekan/blob/main/server/permissions/boards.js) and
+  [server/permissions/lists.js](https://github.com/wekan/wekan/blob/main/server/permissions/lists.js).
 - The Problems names are keys of
-  [models/lib/securityCategories.js](../../../models/lib/securityCategories.js),
+  [models/lib/securityCategories.js](https://github.com/wekan/wekan/blob/main/models/lib/securityCategories.js),
   recorded with `securityLog.record({ key, action: 'blocked', ... })`.
-- Tests: [tests/passwordLoginPolicy.test.cjs](../../../tests/passwordLoginPolicy.test.cjs)
+- Tests: [tests/passwordLoginPolicy.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passwordLoginPolicy.test.cjs)
   (the decisions, and every server path that checks a local password asks
-  them) and [server/lib/tests/passwordLoginDisabled.tests.js](../../../server/lib/tests/passwordLoginDisabled.tests.js)
+  them) and [server/lib/tests/passwordLoginDisabled.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/passwordLoginDisabled.tests.js)
   (a DDP and a REST sign-in refused on a running server);
-  [tests/selfAccountRemoval.test.cjs](../../../tests/selfAccountRemoval.test.cjs)
+  [tests/selfAccountRemoval.test.cjs](https://github.com/wekan/wekan/blob/main/tests/selfAccountRemoval.test.cjs)
   (the rule, and every server file that removes or anonymizes users asks it)
-  and [server/lib/tests/selfAccountRemoval.tests.js](../../../server/lib/tests/selfAccountRemoval.tests.js);
-  [tests/importDisabledEverywhere.test.cjs](../../../tests/importDisabledEverywhere.test.cjs)
+  and [server/lib/tests/selfAccountRemoval.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/selfAccountRemoval.tests.js);
+  [tests/importDisabledEverywhere.test.cjs](https://github.com/wekan/wekan/blob/main/tests/importDisabledEverywhere.test.cjs)
   (every import method and route asks `assertImportEnabled`, or says why it is
   no import of board data);
-  [tests/featureServerGates.test.cjs](../../../tests/featureServerGates.test.cjs)
+  [tests/featureServerGates.test.cjs](https://github.com/wekan/wekan/blob/main/tests/featureServerGates.test.cjs)
   (every catalog feature is decided, and every method and publication of a
   feature file asks the gate, so a new one cannot skip it) and
-  [server/lib/tests/featureServerGates.tests.js](../../../server/lib/tests/featureServerGates.tests.js);
+  [server/lib/tests/featureServerGates.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/featureServerGates.tests.js);
   and in a browser,
-  [tests/playwright/specs/settings-enforced-on-server.e2e.js](../../../tests/playwright/specs/settings-enforced-on-server.e2e.js)
+  [tests/playwright/specs/settings-enforced-on-server.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/settings-enforced-on-server.e2e.js)
   (an unticked feature, own account deletion and password login, each called
   from the page the way the hidden button would).
 

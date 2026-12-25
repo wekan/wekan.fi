@@ -67,8 +67,8 @@ Admin Panel → Version → **Reactivity mode** shows which is live (`polling` v
 
 ## How the numbers are calculated
 
-From [server/methods/migrateTextDatabase.js](../../../../server/methods/migrateTextDatabase.js)
-and [client/components/settings/attachments.js](../../../../client/components/settings/attachments.js):
+From [server/methods/migrateTextDatabase.js](https://github.com/wekan/wekan/blob/main/server/methods/migrateTextDatabase.js)
+and [client/components/settings/attachments.js](https://github.com/wekan/wekan/blob/main/client/components/settings/attachments.js):
 
 - **Batch size:** documents are copied 200 at a time (`BATCH`), as one
   `bulkWrite` of `replaceOne` upserts; a batch that fails is retried one
@@ -110,15 +110,15 @@ runs is refused (`already-running`).
 
 **Progress dashboard.** The migration drives the **same** blue,
 Product-name-branded progress dashboard as the board repairs (mounted app-wide,
-[client/components/settings/migrationProgress.js](../../../../client/components/settings/migrationProgress.js)).
+[client/components/settings/migrationProgress.js](https://github.com/wekan/wekan/blob/main/client/components/settings/migrationProgress.js)).
 The dashboard is fed from the migration status poll, so the two phases above
 appear as two steps.
 
 **Visible without a browser.** The migration and the startup repair **persist**
 their progress to the `text_migration_status` collection
-([models/textMigrationStatus.js](../../../../models/textMigrationStatus.js)).
+([models/textMigrationStatus.js](https://github.com/wekan/wekan/blob/main/models/textMigrationStatus.js)).
 That means a separate process can see whether a migration/repair is running,
-through [server/lib/systemStatus.js](../../../../server/lib/systemStatus.js).
+through [server/lib/systemStatus.js](https://github.com/wekan/wekan/blob/main/server/lib/systemStatus.js).
 This is why an in-memory-only progress object was not enough: a CLI or the
 Problems page in another session could not read it.
 
@@ -155,11 +155,11 @@ Two guards make `wekan-ferretdb-oplog=false` truly polling only:
 So if you see the pegged-`ferretdb` / idle-`node` pattern, force polling with
 the commands under How to use it.
 
-Tests: [tests/ferretdbMigrationStale.test.cjs](../../../../tests/ferretdbMigrationStale.test.cjs),
-[tests/ferretdbOplogGating.test.cjs](../../../../tests/ferretdbOplogGating.test.cjs),
-[tests/boardRepair.test.cjs](../../../../tests/boardRepair.test.cjs),
-[tests/problemsStatus.test.cjs](../../../../tests/problemsStatus.test.cjs) and
-[tests/sandstormSlim.test.cjs](../../../../tests/sandstormSlim.test.cjs).
+Tests: [tests/ferretdbMigrationStale.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ferretdbMigrationStale.test.cjs),
+[tests/ferretdbOplogGating.test.cjs](https://github.com/wekan/wekan/blob/main/tests/ferretdbOplogGating.test.cjs),
+[tests/boardRepair.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardRepair.test.cjs),
+[tests/problemsStatus.test.cjs](https://github.com/wekan/wekan/blob/main/tests/problemsStatus.test.cjs) and
+[tests/sandstormSlim.test.cjs](https://github.com/wekan/wekan/blob/main/tests/sandstormSlim.test.cjs).
 
 ## Commits
 

@@ -62,7 +62,7 @@ is the same as no argument. `help` (also `-h`, `--help`) prints the usage line.
 
 ## How the numbers are calculated
 
-From [snap-src/bin/wekan-problems.mjs](../../../../snap-src/bin/wekan-problems.mjs):
+From [snap-src/bin/wekan-problems.mjs](https://github.com/wekan/wekan/blob/main/snap-src/bin/wekan-problems.mjs):
 
 | Number | How it is computed |
 | --- | --- |
@@ -114,13 +114,13 @@ and `board-repair` documents of `text_migration_status`, an active
 `recoveryStatus`, running `cronJobStatus` jobs and a running
 `attachmentMigrationStatus`.
 
-**Login page checks** mirror [models/lib/loginProblems.js](../../../../models/lib/loginProblems.js):
+**Login page checks** mirror [models/lib/loginProblems.js](https://github.com/wekan/wekan/blob/main/models/lib/loginProblems.js):
 "Migration or repair" (a warning while anything is in progress), "ROOT_URL"
 (an error when it is not set), and the informational "LDAP is enabled" and
 "Running under Sandstorm" lines. A failing check is also listed under Problems.
 
 **Databases on this machine** is printed by the shell wrapper
-[snap-src/bin/wekan-problems](../../../../snap-src/bin/wekan-problems) after the
+[snap-src/bin/wekan-problems](https://github.com/wekan/wekan/blob/main/snap-src/bin/wekan-problems) after the
 overview (for no argument, `status` or `databases`): which database is being
 served (`database-role --why`), whether MongoDB files and a FerretDB database
 exist in `$SNAP_COMMON`, and, when both do, the `database-compare` and
@@ -162,14 +162,14 @@ migrate the text data across — see [Migrations.md](Migrations.md)).
   sees.
 - The `mongodb` driver is taken from the WeKan bundle inside the snap; when it
   cannot be found the command exits with a FATAL message.
-- The snap app is declared in [snapcraft.yaml](../../../../snapcraft.yaml) as
+- The snap app is declared in [snapcraft.yaml](https://github.com/wekan/wekan/blob/main/snapcraft.yaml) as
   `problems`, with the `network` and `network-bind` plugs.
 
 ### Tests
 
-- [tests/problemsStatus.test.cjs](../../../../tests/problemsStatus.test.cjs) -
+- [tests/problemsStatus.test.cjs](https://github.com/wekan/wekan/blob/main/tests/problemsStatus.test.cjs) -
   the Status overview and the snap command agree.
-- [tests/snapProblemsDatabases.test.cjs](../../../../tests/snapProblemsDatabases.test.cjs) -
+- [tests/snapProblemsDatabases.test.cjs](https://github.com/wekan/wekan/blob/main/tests/snapProblemsDatabases.test.cjs) -
   the "Databases on this machine" section.
 
 ## Commits

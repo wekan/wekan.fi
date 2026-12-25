@@ -52,14 +52,14 @@ is hashed.
 - Meteor `accounts-password` (see `.meteor/versions`) does the hashing and the
   comparison; its user document keeps `services.password.bcrypt` (or
   `services.password.argon2`, when argon2 is enabled).
-- [server/lib/loginTimingDefense.js](../../../server/lib/loginTimingDefense.js)
-  and [server/loginTimingNormalization.js](../../../server/loginTimingNormalization.js) -
+- [server/lib/loginTimingDefense.js](https://github.com/wekan/wekan/blob/main/server/lib/loginTimingDefense.js)
+  and [server/loginTimingNormalization.js](https://github.com/wekan/wekan/blob/main/server/loginTimingNormalization.js) -
   the dummy comparison against timing attacks (GHSA-2g94-9x3m-hv37); they read
   the hash the same way accounts-password does, argon2 or bcrypt.
-- [models/lib/passwordPolicy.js](../../../models/lib/passwordPolicy.js) - the
+- [models/lib/passwordPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/passwordPolicy.js) - the
   length and breach rules for new passwords.
-- Tests: [tests/loginTimingDefense.test.cjs](../../../tests/loginTimingDefense.test.cjs),
-  [tests/passwordPolicy.test.cjs](../../../tests/passwordPolicy.test.cjs).
+- Tests: [tests/loginTimingDefense.test.cjs](https://github.com/wekan/wekan/blob/main/tests/loginTimingDefense.test.cjs),
+  [tests/passwordPolicy.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passwordPolicy.test.cjs).
 
 ## TODO
 

@@ -65,15 +65,15 @@ default beyond that.
 ## How it works in WeKan
 
 The date is the optional `dueAt` field of a label in the board's `labels`
-array ([models/boards.js](../../../../models/boards.js)), so labels and boards
+array ([models/boards.js](https://github.com/wekan/wekan/blob/main/models/boards.js)), so labels and boards
 without it are unaffected. The label form `formLabel` in
-[client/components/cards/labels.jade](../../../../client/components/cards/labels.jade)
+[client/components/cards/labels.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/labels.jade)
 has the **Due date** field (`labelDueAt`); the create and edit popups pass it
 to `board.addLabel(name, color, dueAt)` and `board.editLabel(labelId, name,
 color, dueAt)`, which set `dueAt` when there is one and remove it when the
 field is empty. The label is drawn with the date beside it
 (`card-label-due-at`). Pinned by
-[tests/labelDueAt.test.cjs](../../../../tests/labelDueAt.test.cjs).
+[tests/labelDueAt.test.cjs](https://github.com/wekan/wekan/blob/main/tests/labelDueAt.test.cjs).
 
 ### Prerequisites
 

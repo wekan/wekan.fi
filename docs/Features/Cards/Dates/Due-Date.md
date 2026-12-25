@@ -43,8 +43,8 @@ on in your member settings).
 
 ## How the numbers are calculated
 
-From [client/lib/dueDateColor.js](../../../../client/lib/dueDateColor.js) and
-[client/components/cards/cardDate.js](../../../../client/components/cards/cardDate.js):
+From [client/lib/dueDateColor.js](https://github.com/wekan/wekan/blob/main/client/lib/dueDateColor.js) and
+[client/components/cards/cardDate.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDate.js):
 
 - **Due-date colour** (`dueDateClass`): when the card has an end date, the
   due badge is *completed* (light green), or *completed early* (green) when the
@@ -62,7 +62,7 @@ From [client/lib/dueDateColor.js](../../../../client/lib/dueDateColor.js) and
   **green** (early, before the due date), **orange** (late, after it) or
   **blue** (on time).
 - **Due-date change count** (`getDueDateChangeCount` in
-  [models/cards.js](../../../../models/cards.js)): the number of the card's
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js)): the number of the card's
   `a-dueAt` activities - one for every time the due date was set, changed or
   cleared (clearing a date the card does not have records nothing). It is shown
   only when it is at least 1.
@@ -72,17 +72,17 @@ From [client/lib/dueDateColor.js](../../../../client/lib/dueDateColor.js) and
 ## How it works in WeKan
 
 - The dates are the card's `receivedAt`, `startAt`, `dueAt` and `endAt`
-  fields ([models/cards.js](../../../../models/cards.js), `setDue`/`unsetDue`
+  fields ([models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js), `setDue`/`unsetDue`
   and the like). A linked card shows and sets its source card's dates.
 - Each change is recorded by the card's update hook in
-  [server/models/cards.js](../../../../server/models/cards.js) as an activity
+  [server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js) as an activity
   `a-receivedAt`, `a-startAt`, `a-dueAt` or `a-endAt` with the new and old
   value; rules can trigger on these, and the due-date change count reads the
   `a-dueAt` ones.
 - The badges and popups are
-  [client/components/cards/cardDate.jade](../../../../client/components/cards/cardDate.jade),
+  [client/components/cards/cardDate.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDate.jade),
   `cardDate.js` and `cardDate.css` (and `minicard.css` for the minicard). The
-  `d` shortcut is in [client/lib/keyboard.js](../../../../client/lib/keyboard.js).
+  `d` shortcut is in [client/lib/keyboard.js](https://github.com/wekan/wekan/blob/main/client/lib/keyboard.js).
 - Tests: `tests/dueDateCountdown.test.cjs`,
   `tests/dueDateKeyboardShortcut.test.cjs`, `tests/dueDateShortcuts.test.cjs`
   and the browser tests `tests/playwright/specs/11-labels-duedates.e2e.js`,

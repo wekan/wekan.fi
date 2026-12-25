@@ -42,7 +42,7 @@ matrix results below do not verify the current release.
    [certificate and registration](#b2-get-a-signing-certificate-one-time) and
    [secrets](#a5-secretskeys-to-add-wekanwekan).
 6. **The maintainer runs the standalone publication workflow.** Run
-   [nextcloud.yml](../../../../../../.github/workflows/nextcloud.yml) manually
+   [nextcloud.yml](https://github.com/wekan/wekan/blob/main/.github/workflows/nextcloud.yml) manually
    with the selected published WeKan version, then check its job summary and
    the App Store listing. It builds the versioned images, signs the archive and
    submits it; missing secrets cause a no-publication skip. The normal WeKan
@@ -144,7 +144,7 @@ See the companion README for `occ app_api:app:register` test-install instruction
 
 ### A4. Standalone `nextcloud.yml` publishing workflow
 
-[nextcloud.yml](../../../../../../.github/workflows/nextcloud.yml) is started separately
+[nextcloud.yml](https://github.com/wekan/wekan/blob/main/.github/workflows/nextcloud.yml) is started separately
 from GitHub Actions **Run workflow** or the command below, after the selected
 WeKan release and Docker image exist. To retry a failed publication, run it again
 with the same version:

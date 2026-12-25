@@ -48,7 +48,7 @@ sudo snap set wekan oauth2-id-map='sub'
 
 **Docker**
 
-[docker-compose.yml](../../../docker-compose.yml)
+[docker-compose.yml](https://github.com/wekan/wekan/blob/main/docker-compose.yml)
 
 ```
       - OAUTH2_ENABLED=true
@@ -74,11 +74,11 @@ sudo snap set wekan oauth2-id-map='sub'
   `OAUTH2_EMAIL_MAP` is not used for it while `OAUTH2_B2C_ENABLED=true`.
 - The session expiry is `now + 1000 * expires_in` milliseconds; a token
   response without a usable `expires_in` counts as 3600 seconds
-  ([packages/wekan-oidc/oidc_server.js](../../../packages/wekan-oidc/oidc_server.js)).
+  ([packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js)).
 
 ## How it works in WeKan
 
-- [packages/wekan-oidc/oidc_server.js](../../../packages/wekan-oidc/oidc_server.js):
+- [packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js):
   with `OAUTH2_B2C_ENABLED=true` (like `OAUTH2_ADFS_ENABLED`) the claims are
   decoded from the access token (`getTokenContent()`), not fetched from a
   userinfo endpoint. Both `serviceData.email` and `profile.email` are set
@@ -86,11 +86,11 @@ sudo snap set wekan oauth2-id-map='sub'
   the login with "the token carries no "emails" claim" (#5174) instead of a
   TypeError.
 - The setting is field `b2cEnabled` of section `oidc` in
-  [models/lib/authConfigCatalog.js](../../../models/lib/authConfigCatalog.js),
-  resolved per login by [server/lib/authConfig.js](../../../server/lib/authConfig.js).
-- Tests: [tests/oidcNullUserinfo.test.cjs](../../../tests/oidcNullUserinfo.test.cjs)
+  [models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js),
+  resolved per login by [server/lib/authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js).
+- Tests: [tests/oidcNullUserinfo.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcNullUserinfo.test.cjs)
   (missing `emails` claim, undecodable token),
-  [tests/authConfigCatalog.test.cjs](../../../tests/authConfigCatalog.test.cjs).
+  [tests/authConfigCatalog.test.cjs](https://github.com/wekan/wekan/blob/main/tests/authConfigCatalog.test.cjs).
 
 ## Commits
 

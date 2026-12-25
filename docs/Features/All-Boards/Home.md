@@ -49,10 +49,10 @@ The board becomes Home, replacing any board that was there.
   a board that is still in the boards the page has (not archived, one you are a
   member of), and `0` otherwise - including when the id points at a board that
   was deleted or archived (`menuItemCountOf('home')` in
-  [client/components/boards/boardsList.js](../../../client/components/boards/boardsList.js)).
+  [client/components/boards/boardsList.js](https://github.com/wekan/wekan/blob/main/client/components/boards/boardsList.js)).
 - **How many boards can be Home**: exactly one or none.
 - **How often login opens it**: once per session, by the redirect in
-  [config/router.js](../../../config/router.js).
+  [config/router.js](https://github.com/wekan/wekan/blob/main/config/router.js).
 
 ## How it works in WeKan
 

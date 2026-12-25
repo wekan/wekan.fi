@@ -48,18 +48,18 @@ a notice offers **Try again** and **Forget it**.
 ## How the numbers are calculated
 
 - **Rows per page.** The History table asks for 25 rows per page (`PAGE_SIZE`
-  in [client/components/history/historyTable.js](../../../client/components/history/historyTable.js));
+  in [client/components/history/historyTable.js](https://github.com/wekan/wekan/blob/main/client/components/history/historyTable.js));
   the server accepts 1 to 200 (`MAX_PAGE_SIZE` in
-  [server/models/changeHistory.js](../../../server/models/changeHistory.js))
+  [server/models/changeHistory.js](https://github.com/wekan/wekan/blob/main/server/models/changeHistory.js))
   and uses 25 when none is given. This is not the app-wide
   `TABLE_PAGE_ROWS_PER_PAGE` of 10 that the [Table Page](../Table.md) describes.
 - **Pages.** `pages = max(1, ceil(total / 25))`; a page number past the end is
   clamped to the last page (`pageInfo()` in
-  [models/lib/tablePage.js](../../../models/lib/tablePage.js)).
+  [models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js)).
 - **Total and contributor counts** count only the rows the reader may read and
   that match the search: rows are read newest first in batches of 100, checked
   for permission, then counted (`scanHistoryPage()` in
-  [server/lib/historyPageScan.js](../../../server/lib/historyPageScan.js));
+  [server/lib/historyPageScan.js](https://github.com/wekan/wekan/blob/main/server/lib/historyPageScan.js));
   contributors are sorted by their count, highest first. This is an exact count,
   so it scans the whole scope.
 - **Undo and redo** pick from your latest 50 rows on the board that are not

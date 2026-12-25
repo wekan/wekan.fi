@@ -238,13 +238,13 @@ deleted after `EVENTLOG_RETENTION_DAYS` (default 90).
 
 | File | What it does |
 | --- | --- |
-| [server/lib/cpuMonitor.js](../../../../server/lib/cpuMonitor.js) | sampling, the tracker, the governor, the FerretDB loop, statistics, `runWhenCpuLow` |
-| [models/lib/cpuHighTracker.js](../../../../models/lib/cpuHighTracker.js) | the pure start/end state machine |
-| [server/lib/cpuLog.js](../../../../server/lib/cpuLog.js) | writes the `cpu` stream |
-| [server/lib/ferretdbGovernor.js](../../../../server/lib/ferretdbGovernor.js) | the `throttle` command calls, timeout and cooldown |
-| [models/eventLog.js](../../../../models/eventLog.js) | `EVENT_STREAMS`, `eventLogPage`, `eventLogCount` |
-| [client/components/settings/adminProblems.js](../../../../client/components/settings/adminProblems.js) | the menu entry, `eventStreamReport`, `cpuStatus` and the 5-second refresh |
-| [client/components/settings/adminProblems.jade](../../../../client/components/settings/adminProblems.jade) | the `cpuCurrentStatus` live line |
+| [server/lib/cpuMonitor.js](https://github.com/wekan/wekan/blob/main/server/lib/cpuMonitor.js) | sampling, the tracker, the governor, the FerretDB loop, statistics, `runWhenCpuLow` |
+| [models/lib/cpuHighTracker.js](https://github.com/wekan/wekan/blob/main/models/lib/cpuHighTracker.js) | the pure start/end state machine |
+| [server/lib/cpuLog.js](https://github.com/wekan/wekan/blob/main/server/lib/cpuLog.js) | writes the `cpu` stream |
+| [server/lib/ferretdbGovernor.js](https://github.com/wekan/wekan/blob/main/server/lib/ferretdbGovernor.js) | the `throttle` command calls, timeout and cooldown |
+| [models/eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js) | `EVENT_STREAMS`, `eventLogPage`, `eventLogCount` |
+| [client/components/settings/adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js) | the menu entry, `eventStreamReport`, `cpuStatus` and the 5-second refresh |
+| [client/components/settings/adminProblems.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.jade) | the `cpuCurrentStatus` live line |
 
 ### Requirements this was built to
 
@@ -261,14 +261,14 @@ deleted after `EVENTLOG_RETENTION_DAYS` (default 90).
 
 ### Tests
 
-- [tests/cpuHighTracker.test.cjs](../../../../tests/cpuHighTracker.test.cjs) —
+- [tests/cpuHighTracker.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cpuHighTracker.test.cjs) —
   start/end thresholds, duration + peak, and the no-flap hysteresis (positive +
   negative).
-- [tests/cpuMonitorWiring.test.cjs](../../../../tests/cpuMonitorWiring.test.cjs) —
+- [tests/cpuMonitorWiring.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cpuMonitorWiring.test.cjs) —
   source guards: system-CPU sampling, start/end only, the `cpu` stream, the
   governor (`isHighCpu`/`pauseIfBusy` + batch usage), and the Admin Panel report
   wiring.
-- [tests/tablePage.test.cjs](../../../../tests/tablePage.test.cjs) — this page
+- [tests/tablePage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/tablePage.test.cjs) — this page
   links the shared Table Page design.
 
 ## Commits

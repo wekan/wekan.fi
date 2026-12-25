@@ -128,4 +128,4 @@ Source fingerprint drift is now informational. Release menus and workflows use
 suspicious keyword occurrences and new URL literals. Existing artifact signatures
 and telemetry-removal/runtime checks remain active. Local logging is retained.
 These are best-effort checks, not comprehensive verification or an AI approval
-requirement. See [release menus and indicator configuration](../../releases/README-release.md).
+requirement. See [release menus and indicator configuration](https://github.com/wekan/wekan/blob/main/releases/README-release.md).

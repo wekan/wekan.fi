@@ -59,13 +59,13 @@ The rows are also on `GET /api/admin/problems/database`
 
 - **At most once a minute**: the same problem (rule id) on the same database is
   recorded at most once per 60 seconds (`QUIET_MS` in
-  [server/lib/databaseProblems.js](../../../../server/lib/databaseProblems.js));
+  [server/lib/databaseProblems.js](https://github.com/wekan/wekan/blob/main/server/lib/databaseProblems.js));
   the in-memory map of recent problems drops entries not seen for an hour once it
   holds more than 200.
 - **The health probe** runs 30 seconds after startup and then every five minutes
   (`PROBE_MS`), on one server of the installation per period
-  ([server/lib/databaseHealth.js](../../../../server/lib/databaseHealth.js),
-  thresholds in [models/lib/databaseHealth.js](../../../../models/lib/databaseHealth.js)):
+  ([server/lib/databaseHealth.js](https://github.com/wekan/wekan/blob/main/server/lib/databaseHealth.js),
+  thresholds in [models/lib/databaseHealth.js](https://github.com/wekan/wekan/blob/main/models/lib/databaseHealth.js)):
   - **restart**: MongoDB's `uptime` is more than 5 seconds lower than at the
     previous probe;
   - **slow storage**: average read latency between two probes
@@ -91,7 +91,7 @@ The rows are also on `GET /api/admin/problems/database`
 ### Where the rows come from
 
 The `database` stream of the `eventlog` collection, written by
-[server/lib/databaseProblems.js](../../../../server/lib/databaseProblems.js):
+[server/lib/databaseProblems.js](https://github.com/wekan/wekan/blob/main/server/lib/databaseProblems.js):
 
 - **What the database said.** Every uncaught error of a method or publication
   passes `Meteor._debug`; one whose text looks like a database or process
@@ -100,17 +100,17 @@ The `database` stream of the `eventlog` collection, written by
   database image, an oversized document) is recorded. The startup, process
   error and busy-write retry handlers record theirs too.
 - **What WeKan measured.** The database health probe
-  ([server/lib/databaseHealth.js](../../../../server/lib/databaseHealth.js), at
+  ([server/lib/databaseHealth.js](https://github.com/wekan/wekan/blob/main/server/lib/databaseHealth.js), at
   startup and every five minutes on one server of the installation) records
   restarts, a data directory on a network filesystem, storage latency, disk
   space running out, a high read rate and queries without an index; startup
   records an index it had to create
-  ([server/lib/mongoStartup.js](../../../../server/lib/mongoStartup.js)).
+  ([server/lib/mongoStartup.js](https://github.com/wekan/wekan/blob/main/server/lib/mongoStartup.js)).
   FerretDB answers only some of these commands; what it cannot answer is
   skipped.
 
 Each message is classified by the pure rules in
-[models/lib/databaseErrors.js](../../../../models/lib/databaseErrors.js) (23
+[models/lib/databaseErrors.js](https://github.com/wekan/wekan/blob/main/models/lib/databaseErrors.js) (23
 rules, for example `connection-lost`, `disk-full`, `auth-failed`,
 `mysql-syntax`, `deadlock`, `timeout`, `duplicate-key`, `database-corrupt`,
 `memory-exhausted`, and `unclassified` for anything no rule knows).
@@ -123,10 +123,10 @@ problem: it goes to the [Security Report](Security-Report.md) instead.
 
 The same read-only event table as the other streams
 ([Security Report](Security-Report.md)): the `eventStreamReport` template in
-[client/components/settings/adminProblems.js](../../../../client/components/settings/adminProblems.js)
+[client/components/settings/adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js)
 (`EVENT_STREAM_COLUMNS`, which puts `db` in Category and joins `detail` and
 `message` in Detail), reading the admin-only `eventLogPage` / `eventLogCount`
-methods of [models/eventLog.js](../../../../models/eventLog.js), whose search
+methods of [models/eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js), whose search
 covers `db`, `kind`, `type` and `message` as well as the common columns.
 
 ## Commits

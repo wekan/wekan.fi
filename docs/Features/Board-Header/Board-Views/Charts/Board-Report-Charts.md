@@ -128,8 +128,8 @@ Resolved, Net Flow and others) are in [Board reports](Board-Reports.md).
 
 ## How the numbers are calculated
 
-All in [models/lib/chartCalculations.js](../../../../../models/lib/chartCalculations.js),
-fed by [server/lib/boardChartData.js](../../../../../server/lib/boardChartData.js):
+All in [models/lib/chartCalculations.js](https://github.com/wekan/wekan/blob/main/models/lib/chartCalculations.js),
+fed by [server/lib/boardChartData.js](https://github.com/wekan/wekan/blob/main/server/lib/boardChartData.js):
 
 - **Completed**: a card's completion date is its `endAt`, else its
   `archivedAt`; with neither, it is not completed. WeKan has no "Done" list
@@ -171,7 +171,7 @@ fed by [server/lib/boardChartData.js](../../../../../server/lib/boardChartData.j
 - **Pulse**: the number of the board's Activities on each of the last 30 days
   (today and the 29 days before it); a day with no activity is 0, never left
   out. The archive grid
-  ([models/lib/archiveContributions.js](../../../../../models/lib/archiveContributions.js))
+  ([models/lib/archiveContributions.js](https://github.com/wekan/wekan/blob/main/models/lib/archiveContributions.js))
   counts the cards archived on each UTC day of the chosen year (1900-9998);
   its shading level is 0 for none, else `min(4, 1 + floor(log2(count)))`.
   Restored cards and archives without a date are not counted.
@@ -179,39 +179,39 @@ fed by [server/lib/boardChartData.js](../../../../../server/lib/boardChartData.j
 ## How it works in WeKan
 
 - Every chart is a thin wrapper
-  ([client/components/boards/chartPlaceholderViews.jade](../../../../../client/components/boards/chartPlaceholderViews.jade))
+  ([client/components/boards/chartPlaceholderViews.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/chartPlaceholderViews.jade))
   around one shared view
-  ([client/components/boards/charts/boardCharts.jade](../../../../../client/components/boards/charts/boardCharts.jade),
-  [boardCharts.js](../../../../../client/components/boards/charts/boardCharts.js))
+  ([client/components/boards/charts/boardCharts.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/charts/boardCharts.jade),
+  [boardCharts.js](https://github.com/wekan/wekan/blob/main/client/components/boards/charts/boardCharts.js))
   that reads live numbers from the `boardChartData` server method
-  ([server/publications/boards.js](../../../../../server/publications/boards.js),
-  loading in [server/lib/boardChartData.js](../../../../../server/lib/boardChartData.js),
-  calculations in [models/lib/chartCalculations.js](../../../../../models/lib/chartCalculations.js)),
+  ([server/publications/boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js),
+  loading in [server/lib/boardChartData.js](https://github.com/wekan/wekan/blob/main/server/lib/boardChartData.js),
+  calculations in [models/lib/chartCalculations.js](https://github.com/wekan/wekan/blob/main/models/lib/chartCalculations.js)),
   draws a Chart.js canvas plus the underlying data table, and offers the
   **Export** popup
-  ([client/components/boards/charts/exportChart.js](../../../../../client/components/boards/charts/exportChart.js))
+  ([client/components/boards/charts/exportChart.js](https://github.com/wekan/wekan/blob/main/client/components/boards/charts/exportChart.js))
   with PDF and Excel for the same numbers
-  ([models/exportCharts.js](../../../../../models/exportCharts.js),
-  [models/lib/chartExportRows.js](../../../../../models/lib/chartExportRows.js)).
+  ([models/exportCharts.js](https://github.com/wekan/wekan/blob/main/models/exportCharts.js),
+  [models/lib/chartExportRows.js](https://github.com/wekan/wekan/blob/main/models/lib/chartExportRows.js)).
 - **Who sees them**: `boardChartData` follows the export rule
-  ([models/lib/exportAccess.js](../../../../../models/lib/exportAccess.js)): a
+  ([models/lib/exportAccess.js](https://github.com/wekan/wekan/blob/main/models/lib/exportAccess.js)): a
   member who may see only the cards assigned to them gets none of these
   charts, because each reads every card of the board. A chart export follows
   Admin Panel → Anonymize export users for names.
 - The instance can turn the charts off with the **Flow charts** group in
   [Admin Panel / Settings / Features](../../../Admin-Panel/Settings/Features.md)
-  ([models/lib/instanceFeatures.js](../../../../../models/lib/instanceFeatures.js)),
+  ([models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js)),
   and a board admin can hide each one in
   [Board Settings / Board View](../../../Board-Sidebar/Board-Settings/Board-View.md).
-- Tests: [tests/chartCalculations.test.cjs](../../../../../tests/chartCalculations.test.cjs)
+- Tests: [tests/chartCalculations.test.cjs](https://github.com/wekan/wekan/blob/main/tests/chartCalculations.test.cjs)
   (the formulas, also against charts.tsv),
-  [tests/archiveContributions.test.cjs](../../../../../tests/archiveContributions.test.cjs),
-  [tests/chartExportRows.test.cjs](../../../../../tests/chartExportRows.test.cjs),
-  [tests/chartExportPopup.test.cjs](../../../../../tests/chartExportPopup.test.cjs),
-  [tests/chartExportRoutesAuth.test.cjs](../../../../../tests/chartExportRoutesAuth.test.cjs),
-  [tests/exportAccess.test.cjs](../../../../../tests/exportAccess.test.cjs) and
-  the UI specs [tests/playwright/specs/board-view-titles.e2e.js](../../../../../tests/playwright/specs/board-view-titles.e2e.js)
-  and [tests/playwright/specs/export-access.e2e.js](../../../../../tests/playwright/specs/export-access.e2e.js).
+  [tests/archiveContributions.test.cjs](https://github.com/wekan/wekan/blob/main/tests/archiveContributions.test.cjs),
+  [tests/chartExportRows.test.cjs](https://github.com/wekan/wekan/blob/main/tests/chartExportRows.test.cjs),
+  [tests/chartExportPopup.test.cjs](https://github.com/wekan/wekan/blob/main/tests/chartExportPopup.test.cjs),
+  [tests/chartExportRoutesAuth.test.cjs](https://github.com/wekan/wekan/blob/main/tests/chartExportRoutesAuth.test.cjs),
+  [tests/exportAccess.test.cjs](https://github.com/wekan/wekan/blob/main/tests/exportAccess.test.cjs) and
+  the UI specs [tests/playwright/specs/board-view-titles.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/board-view-titles.e2e.js)
+  and [tests/playwright/specs/export-access.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/export-access.e2e.js).
 
 ## Related
 

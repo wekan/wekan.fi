@@ -54,21 +54,21 @@ than the highest sort number of the list when it has no cards.
 ## How it works in WeKan
 
 - **Client**: `Template.linkCardToBoardPopup` in
-  [client/components/cards/cardDetails.js](../../../client/components/cards/cardDetails.js)
+  [client/components/cards/cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js)
   calls `card.link(boardId, swimlaneId, listId)` and then `move()` to place it,
   and remembers the destination in `profile.moveAndCopyDialog`.
-- **Model**: `link()` in [models/cards.js](../../../models/cards.js) copies the
+- **Model**: `link()` in [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js) copies the
   card's document, points `linkedId` at the original (or at the original's own
   source when this card already is a link), sets the new board, swimlane and
   list, drops `labelIds`, and keeps only the destination board's custom-field
   values (`customFieldsForBoard`).
 - **Permissions**: the insert goes through the Cards allow/deny rules
-  ([server/permissions/cards.js](../../../server/permissions/cards.js)): the
+  ([server/permissions/cards.js](https://github.com/wekan/wekan/blob/main/server/permissions/cards.js)): the
   destination board must let you write, and `denyUnauthorizedCardLink` refuses
   a linked card whose source is on a board you may not write on (recorded in
   Admin Panel → Problems as a linked-write denial).
-- Tests: [tests/linkCardToBoard4281.test.cjs](../../../tests/linkCardToBoard4281.test.cjs),
-  [tests/linkedWritePolicy.test.cjs](../../../tests/linkedWritePolicy.test.cjs)
+- Tests: [tests/linkCardToBoard4281.test.cjs](https://github.com/wekan/wekan/blob/main/tests/linkCardToBoard4281.test.cjs),
+  [tests/linkedWritePolicy.test.cjs](https://github.com/wekan/wekan/blob/main/tests/linkedWritePolicy.test.cjs)
   and the Playwright spec `74-linked-write-policy.e2e.js`.
 
 ## Commits

@@ -70,7 +70,7 @@ sudo snap set wekan oauth2-email-map='email'
 
 **Docker**
 
-[docker-compose.yml](../../../../docker-compose.yml)
+[docker-compose.yml](https://github.com/wekan/wekan/blob/main/docker-compose.yml)
 ```
 - DEBUG=true
 - OAUTH2_ENABLED=true
@@ -105,30 +105,30 @@ the policy if they must authenticate again immediately.
 
 ## How the numbers are calculated
 
-- **Email domains** ([packages/wekan-oidc/emailDomainPolicy.js](../../../../packages/wekan-oidc/emailDomainPolicy.js)):
+- **Email domains** ([packages/wekan-oidc/emailDomainPolicy.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/emailDomainPolicy.js)):
   the list is split at commas, each entry trimmed and lower-cased. Each entry
   must be a valid domain (letters, digits, `.` and `-`, no label starting or
   ending with `-`), or every login is refused. The email must have exactly one
   `@`, no whitespace, and its domain, lower-cased, must equal one entry.
 - **Session expiry**: `now + 1000 * expires_in` milliseconds, 3600 seconds
   when Keycloak's token response has none
-  ([packages/wekan-oidc/oidc_server.js](../../../../packages/wekan-oidc/oidc_server.js)).
+  ([packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js)).
 
 ## How it works in WeKan
 
-- The OIDC login is [packages/wekan-oidc](../../../../packages/wekan-oidc):
+- The OIDC login is [packages/wekan-oidc](https://github.com/wekan/wekan/tree/main/packages/wekan-oidc):
   relative endpoints are joined to `OAUTH2_SERVER_URL`
-  ([packages/wekan-oidc/endpoint.js](../../../../packages/wekan-oidc/endpoint.js)),
+  ([packages/wekan-oidc/endpoint.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/endpoint.js)),
   and the email domain check runs before any group or board routine and before
   an account is created or merged.
-- [server/lib/oauthLogoutUrl.js](../../../../server/lib/oauthLogoutUrl.js)
+- [server/lib/oauthLogoutUrl.js](https://github.com/wekan/wekan/blob/main/server/lib/oauthLogoutUrl.js)
   builds the logout URL: `OAUTH2_LOGOUT_ENDPOINT` (joined to the server URL
   when relative) with `post_logout_redirect_uri=<ROOT_URL>` and
   `client_id=<OAUTH2_CLIENT_ID>`.
-- Tests: [tests/oidcEmailDomainPolicy.test.cjs](../../../../tests/oidcEmailDomainPolicy.test.cjs),
-  [tests/oauthLogoutUrl.test.cjs](../../../../tests/oauthLogoutUrl.test.cjs),
-  [tests/oidcAutoRedirectLoop.test.cjs](../../../../tests/oidcAutoRedirectLoop.test.cjs),
-  [tests/playwright/specs/oidc-redirect-guard.e2e.js](../../../../tests/playwright/specs/oidc-redirect-guard.e2e.js).
+- Tests: [tests/oidcEmailDomainPolicy.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcEmailDomainPolicy.test.cjs),
+  [tests/oauthLogoutUrl.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauthLogoutUrl.test.cjs),
+  [tests/oidcAutoRedirectLoop.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcAutoRedirectLoop.test.cjs),
+  [tests/playwright/specs/oidc-redirect-guard.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/oidc-redirect-guard.e2e.js).
 
 ### Log Out redirects to the Keycloak home page (issue #6158)
 

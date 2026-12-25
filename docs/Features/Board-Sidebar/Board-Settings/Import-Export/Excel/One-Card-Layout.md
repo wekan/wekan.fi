@@ -70,7 +70,7 @@ and a page.
 
 ## Markdown  *(done)*
 
-[`models/lib/exportMarkdown.js`](../../../../../../models/lib/exportMarkdown.js) parses a
+[`models/lib/exportMarkdown.js`](https://github.com/wekan/wekan/blob/main/models/lib/exportMarkdown.js) parses a
 card's text with **the same markdown-it options the reader's renderer uses** —
 `html`, `linkify`, `typographer`, `breaks` — and returns blocks of styled runs:
 
@@ -93,7 +93,7 @@ under bare node.
 
 Done since this design was written: the PDF embeds JPEG and PNG attachment
 images (`PDF_IMAGE_TYPES` and `attachmentImages` in
-[models/server/ExporterCardPDF.js](../../../../../../models/server/ExporterCardPDF.js)),
+[models/server/ExporterCardPDF.js](https://github.com/wekan/wekan/blob/main/models/server/ExporterCardPDF.js)),
 and the PDF draws the shared card document; see [PDF](../PDF/README.md). The plan
 as it was:
 

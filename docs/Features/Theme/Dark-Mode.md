@@ -31,7 +31,7 @@ make every page dark, WeKan included.
 
 There are no numbers. Dark themes take no custom colours (`CUSTOM_COLOR_COUNT`
 has no `dark` entry in
-[models/lib/themeCategories.js](../../../models/lib/themeCategories.js)),
+[models/lib/themeCategories.js](https://github.com/wekan/wekan/blob/main/models/lib/themeCategories.js)),
 because a single custom colour would break their contrast.
 
 ## How it works in WeKan
@@ -40,7 +40,7 @@ Each dark theme is a `board-color-<name>` class with its own CSS, chosen with
 the shared picker (`client/components/main/themeColorPicker.jade`). A few
 components also follow the system setting with `@media (prefers-color-scheme:
 dark)`, for example
-[client/components/sidebar/sidebarOriginalPositions.css](../../../client/components/sidebar/sidebarOriginalPositions.css).
+[client/components/sidebar/sidebarOriginalPositions.css](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebarOriginalPositions.css).
 
 ### Other Dark Modes
 

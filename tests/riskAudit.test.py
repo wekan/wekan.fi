@@ -407,7 +407,7 @@ class RiskAudit(unittest.TestCase):
         page.write_text(f'<a href="{url}">Database support</a>')
         r.inspect(self.root, self.policy)
 
-        for unreviewed in [url + '?report=1', url.replace('Supported.md', 'Other.md')]:
+        for unreviewed in [url + '?report=1', url.replace('Supported/', 'Other/')]:
             with self.subTest(url=unreviewed):
                 page.write_text(f'<a href="{unreviewed}">Database support</a>')
                 with self.assertRaisesRegex(ValueError, 'standard-for-public-code/index.html: new URL'):
@@ -438,7 +438,7 @@ class RiskAudit(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError, 'main.js: new URL'):
                     r.inspect(self.root, self.policy)
         self.file.write_text('console.log("local diagnostics");')
-        for url in [urls[0]+'?report=1', urls[1]+'0', urls[2].replace('.md', 'Xmd'),
+        for url in [urls[0]+'?report=1', urls[1]+'0', urls[2].rstrip('/') + 'X/',
                     'https://github.com/unreviewed',
                     'https://github.com/other/repo/commit/679a8b349',
                     'https://github.com.evil.example/kta1kri']:

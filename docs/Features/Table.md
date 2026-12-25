@@ -39,7 +39,7 @@ On any table page:
 
 ## How the numbers are calculated
 
-From [models/lib/tablePage.js](../../models/lib/tablePage.js):
+From [models/lib/tablePage.js](https://github.com/wekan/wekan/blob/main/models/lib/tablePage.js):
 
 - **Rows per page** is `TABLE_PAGE_ROWS_PER_PAGE = 10` (see the exception below,
   History with 25).

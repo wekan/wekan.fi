@@ -221,31 +221,31 @@ The limits and conversions of this format, from its own code:
 
 - When the free disk space cannot be measured, a Trello .zip may unpack to at
   most 1 GB. (`DEFAULT_TOTAL_UNCOMPRESSED` in
-  [server/routes/importTrelloZip.js](../../../../../../server/routes/importTrelloZip.js#L30))
+  [server/routes/importTrelloZip.js](https://github.com/wekan/wekan/blob/main/server/routes/importTrelloZip.js#L30))
 - A Trello .zip may hold at most 5,000 files. (`MAX_ENTRIES` in
-  [server/routes/importTrelloZip.js](../../../../../../server/routes/importTrelloZip.js#L31))
+  [server/routes/importTrelloZip.js](https://github.com/wekan/wekan/blob/main/server/routes/importTrelloZip.js#L31))
 - One file inside a Trello .zip may unpack to at most 100 MB. (`MAX_FILE_BYTES`
   in
-  [server/routes/importTrelloZip.js](../../../../../../server/routes/importTrelloZip.js#L32))
+  [server/routes/importTrelloZip.js](https://github.com/wekan/wekan/blob/main/server/routes/importTrelloZip.js#L32))
 - At most 50 warnings are kept for one Trello API export. (`MAX_WARNINGS` in
-  [server/trelloApiExport.js](../../../../../../server/trelloApiExport.js#L26))
+  [server/trelloApiExport.js](https://github.com/wekan/wekan/blob/main/server/trelloApiExport.js#L26))
 - Requests to the Trello API are at least 120 ms apart. (`MIN_REQUEST_GAP_MS` in
-  [server/trelloApiImport.js](../../../../../../server/trelloApiImport.js#L72))
+  [server/trelloApiImport.js](https://github.com/wekan/wekan/blob/main/server/trelloApiImport.js#L72))
 - A failed Trello API request is retried up to 5 times. (`MAX_RETRIES` in
-  [server/trelloApiImport.js](../../../../../../server/trelloApiImport.js#L73))
+  [server/trelloApiImport.js](https://github.com/wekan/wekan/blob/main/server/trelloApiImport.js#L73))
 - The wait before a retry starts at 1,000 ms. (`BASE_BACKOFF_MS` in
-  [server/trelloApiImport.js](../../../../../../server/trelloApiImport.js#L74))
+  [server/trelloApiImport.js](https://github.com/wekan/wekan/blob/main/server/trelloApiImport.js#L74))
 - The wait before a retry is at most 30,000 ms. (`MAX_BACKOFF_MS` in
-  [server/trelloApiImport.js](../../../../../../server/trelloApiImport.js#L75))
+  [server/trelloApiImport.js](https://github.com/wekan/wekan/blob/main/server/trelloApiImport.js#L75))
 - One Trello API request may take 30,000 ms. (`REQUEST_TIMEOUT_MS` in
-  [server/trelloApiImport.js](../../../../../../server/trelloApiImport.js#L76))
+  [server/trelloApiImport.js](https://github.com/wekan/wekan/blob/main/server/trelloApiImport.js#L76))
 - An attachment download follows at most 5 redirects. (`MAX_DOWNLOAD_REDIRECTS`
   in
-  [server/trelloApiImport.js](../../../../../../server/trelloApiImport.js#L133))
+  [server/trelloApiImport.js](https://github.com/wekan/wekan/blob/main/server/trelloApiImport.js#L133))
 - A server that runs a durable Trello import job holds it for 2 minutes at a
   time and renews it while it works, so another server can take over a job whose
   server stopped. (`JOB_LEASE_MS` in
-  [server/trelloApiImport.js](../../../../../../server/trelloApiImport.js#L675))
+  [server/trelloApiImport.js](https://github.com/wekan/wekan/blob/main/server/trelloApiImport.js#L675))
 
 The numbers every import has, this one included:
 
@@ -253,68 +253,68 @@ The numbers every import has, this one included:
   ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the
   file. A record is an item of a top-level array, a line of a text file, or the
   items of all top-level arrays of an object added together
-  ([models/lib/importDeadline.js](../../../../../../models/lib/importDeadline.js),
-  [models/import.js](../../../../../../models/import.js)).
+  ([models/lib/importDeadline.js](https://github.com/wekan/wekan/blob/main/models/lib/importDeadline.js),
+  [models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js)).
 - **Many boards at once**: at most 500 files and 200 MB together
   (`MAX_MANY_FILES`, `MAX_MANY_BYTES` in
-  [models/lib/importManyFiles.js](../../../../../../models/lib/importManyFiles.js)).
+  [models/lib/importManyFiles.js](https://github.com/wekan/wekan/blob/main/models/lib/importManyFiles.js)).
 - **The loss report** counts what was not imported and the warnings, and lists
   the first 20 of them, each cut to 200 characters, then "and N more"
-  ([models/lib/importLossReport.js](../../../../../../models/lib/importLossReport.js)).
+  ([models/lib/importLossReport.js](https://github.com/wekan/wekan/blob/main/models/lib/importLossReport.js)).
 - **Every document** passes the one import and export boundary: at most 40
   levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one
   string
-  ([models/lib/importExportBoundary.js](../../../../../../models/lib/importExportBoundary.js)).
+  ([models/lib/importExportBoundary.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportBoundary.js)).
 
 ## How it works in WeKan
 
 An import is sent to the `importBoard` Meteor method in
-[models/import.js](../../../../../../models/import.js). It checks the types of
+[models/import.js](https://github.com/wekan/wekan/blob/main/models/import.js). It checks the types of
 every argument first, refuses a caller who is not logged in (and records that
 attempt in Admin Panel → Problems), stops when Admin Panel has turned import off
-([models/lib/importExportSecurity.js](../../../../../../models/lib/importExportSecurity.js)),
+([models/lib/importExportSecurity.js](https://github.com/wekan/wekan/blob/main/models/lib/importExportSecurity.js)),
 and asks
-[server/lib/boardCreationGuard.js](../../../../../../server/lib/boardCreationGuard.js)
+[server/lib/boardCreationGuard.js](https://github.com/wekan/wekan/blob/main/server/lib/boardCreationGuard.js)
 whether this user may create a board; an import into the current board replaces
 it only for a board admin. The import sources and their file types are described
 once, in
-[models/lib/importSources.js](../../../../../../models/lib/importSources.js).
+[models/lib/importSources.js](https://github.com/wekan/wekan/blob/main/models/lib/importSources.js).
 
 An export is a GET route of the REST API, the ones listed under REST API above:
 a board's export is served by
-[models/export.js](../../../../../../models/export.js)
+[models/export.js](https://github.com/wekan/wekan/blob/main/models/export.js)
 (`/api/boards/:boardId/export/<format>` for the formats of other tools) or by
 this format's own code below, and all boards at once by
 `/api/export-all-boards/<format>`
-([server/routes/exportAllBoards.js](../../../../../../server/routes/exportAllBoards.js)).
+([server/routes/exportAllBoards.js](https://github.com/wekan/wekan/blob/main/server/routes/exportAllBoards.js)).
 They stop first when Admin Panel has turned export off, need a logged-in user,
 and export only a board that user may see; a member who sees only the cards
 assigned to them gets no board-wide export
-([models/lib/exportAccess.js](../../../../../../models/lib/exportAccess.js)).
+([models/lib/exportAccess.js](https://github.com/wekan/wekan/blob/main/models/lib/exportAccess.js)).
 
 This format's own code:
-[client/components/import/trelloMembersMapper.js](../../../../../../client/components/import/trelloMembersMapper.js),
-[imports/sandstorm/egress.mjs](../../../../../../imports/sandstorm/egress.mjs),
-[models/lib/trelloExportPlan.js](../../../../../../models/lib/trelloExportPlan.js),
-[models/trelloCreator.js](../../../../../../models/trelloCreator.js),
-[models/trelloImportJobs.js](../../../../../../models/trelloImportJobs.js),
-[server/routes/importTrelloZip.js](../../../../../../server/routes/importTrelloZip.js),
-[server/sandstormEgress.js](../../../../../../server/sandstormEgress.js),
-[server/trelloApiExport.js](../../../../../../server/trelloApiExport.js),
-[server/trelloApiImport.js](../../../../../../server/trelloApiImport.js).
+[client/components/import/trelloMembersMapper.js](https://github.com/wekan/wekan/blob/main/client/components/import/trelloMembersMapper.js),
+[imports/sandstorm/egress.mjs](https://github.com/wekan/wekan/blob/main/imports/sandstorm/egress.mjs),
+[models/lib/trelloExportPlan.js](https://github.com/wekan/wekan/blob/main/models/lib/trelloExportPlan.js),
+[models/trelloCreator.js](https://github.com/wekan/wekan/blob/main/models/trelloCreator.js),
+[models/trelloImportJobs.js](https://github.com/wekan/wekan/blob/main/models/trelloImportJobs.js),
+[server/routes/importTrelloZip.js](https://github.com/wekan/wekan/blob/main/server/routes/importTrelloZip.js),
+[server/sandstormEgress.js](https://github.com/wekan/wekan/blob/main/server/sandstormEgress.js),
+[server/trelloApiExport.js](https://github.com/wekan/wekan/blob/main/server/trelloApiExport.js),
+[server/trelloApiImport.js](https://github.com/wekan/wekan/blob/main/server/trelloApiImport.js).
 
 The tests that pin it:
-[tests/durableTrelloImport.test.cjs](../../../../../../tests/durableTrelloImport.test.cjs),
-[tests/externalExportRoundTrip.test.cjs](../../../../../../tests/externalExportRoundTrip.test.cjs),
-[tests/externalScrumPlanning.test.cjs](../../../../../../tests/externalScrumPlanning.test.cjs),
-[tests/playwright/specs/import-export-format-audit.e2e.js](../../../../../../tests/playwright/specs/import-export-format-audit.e2e.js),
-[tests/relayBleed.test.cjs](../../../../../../tests/relayBleed.test.cjs),
-[tests/sandstormApiEgress.test.mjs](../../../../../../tests/sandstormApiEgress.test.mjs),
-[tests/trelloApiExport.test.cjs](../../../../../../tests/trelloApiExport.test.cjs),
-[tests/trelloCreator.import.test.js](../../../../../../tests/trelloCreator.import.test.js),
-[tests/trelloExportPlan.test.cjs](../../../../../../tests/trelloExportPlan.test.cjs),
-[tests/trelloImport.maplink.test.js](../../../../../../tests/trelloImport.maplink.test.js),
-[tests/trelloImport.zip.test.js](../../../../../../tests/trelloImport.zip.test.js).
+[tests/durableTrelloImport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/durableTrelloImport.test.cjs),
+[tests/externalExportRoundTrip.test.cjs](https://github.com/wekan/wekan/blob/main/tests/externalExportRoundTrip.test.cjs),
+[tests/externalScrumPlanning.test.cjs](https://github.com/wekan/wekan/blob/main/tests/externalScrumPlanning.test.cjs),
+[tests/playwright/specs/import-export-format-audit.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/import-export-format-audit.e2e.js),
+[tests/relayBleed.test.cjs](https://github.com/wekan/wekan/blob/main/tests/relayBleed.test.cjs),
+[tests/sandstormApiEgress.test.mjs](https://github.com/wekan/wekan/blob/main/tests/sandstormApiEgress.test.mjs),
+[tests/trelloApiExport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/trelloApiExport.test.cjs),
+[tests/trelloCreator.import.test.js](https://github.com/wekan/wekan/blob/main/tests/trelloCreator.import.test.js),
+[tests/trelloExportPlan.test.cjs](https://github.com/wekan/wekan/blob/main/tests/trelloExportPlan.test.cjs),
+[tests/trelloImport.maplink.test.js](https://github.com/wekan/wekan/blob/main/tests/trelloImport.maplink.test.js),
+[tests/trelloImport.zip.test.js](https://github.com/wekan/wekan/blob/main/tests/trelloImport.zip.test.js).
 
 The details of the format, what is kept and how it is tested are below.
 

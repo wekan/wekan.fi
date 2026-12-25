@@ -30,7 +30,7 @@ The Layout pane it used to be in is [PWA](../Admin-Panel/Settings/PWA.md)
 now, and holds only the PWA settings.
 
 **Or set the default with an environment variable.** Allowed Wait Spinners
-([source](../../../config/const.js)), currently:
+([source](https://github.com/wekan/wekan/blob/main/config/const.js)), currently:
 
 ```
   'Bounce',
@@ -66,32 +66,32 @@ sudo snap set wekan-gantt-gpl wait-spinner='Bounce'
 ## How the numbers are calculated
 
 There are no numbers. The default is `Bounce`: `getSpinnerName()` in
-[client/lib/spinner.js](../../../client/lib/spinner.js) starts from `Bounce`,
+[client/lib/spinner.js](https://github.com/wekan/wekan/blob/main/client/lib/spinner.js) starts from `Bounce`,
 uses `WAIT_SPINNER` when it is one of the allowed names, and then the Admin
 Panel choice (`spinnerName`) when one is saved, so the Admin Panel wins.
 
 ## How it works in WeKan
 
-- [server/spinner.js](../../../server/spinner.js) copies `WAIT_SPINNER` into
+- [server/spinner.js](https://github.com/wekan/wekan/blob/main/server/spinner.js) copies `WAIT_SPINNER` into
   `Meteor.settings.public.WAIT_SPINNER` for the client.
-- `ALLOWED_WAIT_SPINNERS` in [config/const.js](../../../config/const.js) is the
+- `ALLOWED_WAIT_SPINNERS` in [config/const.js](https://github.com/wekan/wekan/blob/main/config/const.js) is the
   list the Admin Panel select (`selectSpinnerName` in
-  [client/components/settings/settingBody.js](../../../client/components/settings/settingBody.js))
+  [client/components/settings/settingBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.js))
   offers; the choice is saved as `spinnerName` in the `settings` collection
-  ([models/settings.js](../../../models/settings.js)) and published by
-  [server/publications/settings.js](../../../server/publications/settings.js).
+  ([models/settings.js](https://github.com/wekan/wekan/blob/main/models/settings.js)) and published by
+  [server/publications/settings.js](https://github.com/wekan/wekan/blob/main/server/publications/settings.js).
 - `getSpinnerTemplate()` turns the name into a template name, `spinner` plus the
   name without its first `-` (for example `spinnerCubeGrid`), rendered by
-  [client/components/main/spinner.js](../../../client/components/main/spinner.js);
+  [client/components/main/spinner.js](https://github.com/wekan/wekan/blob/main/client/components/main/spinner.js);
   each animation is its own `spinner_*.jade` and `spinner_*.css` in
   `client/components/main/`. Lists use the same name for the CSS class
-  `sk-spinner-<name>` ([client/components/lists/listBody.js](../../../client/components/lists/listBody.js)).
+  `sk-spinner-<name>` ([client/components/lists/listBody.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.js)).
 
 ## Translations
 
 Non-English translations are done at the web only, at
 [Transifex](https://app.transifex.com/wekan/). The original English source is
-[imports/i18n/data/en.i18n.json](../../../imports/i18n/data/en.i18n.json)
+[imports/i18n/data/en.i18n.json](https://github.com/wekan/wekan/blob/main/imports/i18n/data/en.i18n.json)
 (key `wait-spinner`).
 
 ## Commits

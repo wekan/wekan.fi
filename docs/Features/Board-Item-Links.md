@@ -30,7 +30,7 @@ box.
 ## How the numbers are calculated
 
 There are no counts. The timings are in
-[client/lib/revealBoardItem.js](../../client/lib/revealBoardItem.js): WeKan
+[client/lib/revealBoardItem.js](https://github.com/wekan/wekan/blob/main/client/lib/revealBoardItem.js): WeKan
 looks for the swimlane or list every 100 ms (`RETRY_MS`), gives up after 8000 ms
 (`GIVE_UP_MS`), and removes the outline 2000 ms after it is drawn. A swimlane or
 list address has five path segments, a card address four.

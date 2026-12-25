@@ -83,7 +83,7 @@ From `models/cards.js` (`pokerCount*`, `pokerWinner`, `expiredPoker`):
 - **Data**: `card.poker` - `question` (true while a vote exists),
   `allowNonBoardMembers`, the ten vote lists, `end` and `estimation`. A card
   that never had a vote has no `poker` at all.
-- **Server methods** in [server/models/cards.js](../../../server/models/cards.js):
+- **Server methods** in [server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js):
   `cards.setPokerQuestion` (start), `cards.pokerVote`, `cards.setPokerEnd` /
   `cards.unsetPokerEnd`, `cards.replayPoker`, `cards.setPokerEstimation` /
   `cards.unsetPokerEstimation` and `cards.unsetPoker` (delete). Voting needs
@@ -92,12 +92,12 @@ From `models/cards.js` (`pokerCount*`, `pokerWinner`, `expiredPoker`):
   member cannot vote for somebody else: the server takes the voter from the
   signed-in user.
 - **Client**: `cardFieldSectionPoker` and `cardStartPlanningPokerPopup` in
-  [client/components/cards/cardDetails.jade](../../../client/components/cards/cardDetails.jade),
+  [client/components/cards/cardDetails.jade](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.jade),
   their events in
-  [client/components/cards/cardDetails.js](../../../client/components/cards/cardDetails.js);
+  [client/components/cards/cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js);
   the minicard badge in `client/components/cards/minicard.jade`.
-- Tests: [server/lib/tests/cards.methods.tests.js](../../../server/lib/tests/cards.methods.tests.js)
-  and [server/lib/tests/cards.security.tests.js](../../../server/lib/tests/cards.security.tests.js).
+- Tests: [server/lib/tests/cards.methods.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/cards.methods.tests.js)
+  and [server/lib/tests/cards.security.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/cards.security.tests.js).
 
 ## Commits
 

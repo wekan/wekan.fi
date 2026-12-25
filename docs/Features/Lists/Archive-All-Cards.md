@@ -41,23 +41,23 @@ only the cards of the swimlane the list belongs to, otherwise the whole list.
 ## How the numbers are calculated
 
 - The card ids are the list's non-archived cards (`list.allCards(swimlaneId)`
-  in [client/components/lists/listHeader.js](../../../client/components/lists/listHeader.js)),
+  in [client/components/lists/listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js)),
   scoped to the list's own `swimlaneId` only in the Swimlanes view. An empty
   selection sends nothing.
 - The server removes duplicate ids and refuses a selection that is empty or
   has more than **5000** cards (`archiveSelectedCards` in
-  [server/models/cards.js](../../../server/models/cards.js)).
+  [server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js)).
 - It answers `{ archived: n }`, where n is the number of distinct cards
   archived.
 
 ## How it works in WeKan
 
 - The menu entry and its confirm popup (`listArchiveCardsPopup`) are in
-  [client/components/lists/listHeader.jade](../../../client/components/lists/listHeader.jade);
+  [client/components/lists/listHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.jade);
   the click handler is `'click .js-archive-list-cards'` in
-  [client/components/lists/listHeader.js](../../../client/components/lists/listHeader.js).
+  [client/components/lists/listHeader.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listHeader.js).
 - The cards are archived by the `archiveSelectedCards` server method
-  ([server/models/cards.js](../../../server/models/cards.js)), the same one
+  ([server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js)), the same one
   Multi-Selection's archive uses. It validates the whole selection before it
   archives the first card, and archives in the order the ids were sent.
 
@@ -74,8 +74,8 @@ when:
 A refusal is shown as an alert. Archived cards can be restored from the
 [Archive](../Board-Sidebar/Archive/Archive-and-Delete.md).
 
-Tests: [tests/listArchiveAllCards3383.test.cjs](../../../tests/listArchiveAllCards3383.test.cjs),
-[server/lib/tests/archiveListCards.tests.js](../../../server/lib/tests/archiveListCards.tests.js).
+Tests: [tests/listArchiveAllCards3383.test.cjs](https://github.com/wekan/wekan/blob/main/tests/listArchiveAllCards3383.test.cjs),
+[server/lib/tests/archiveListCards.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/archiveListCards.tests.js).
 
 ## Commits
 

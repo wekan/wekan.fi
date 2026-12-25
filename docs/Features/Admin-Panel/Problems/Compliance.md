@@ -42,9 +42,9 @@ where it is changed. It changes nothing.
 
 ## How it works in WeKan
 
-- [models/lib/complianceChecks.js](../../../../models/lib/complianceChecks.js) -
+- [models/lib/complianceChecks.js](https://github.com/wekan/wekan/blob/main/models/lib/complianceChecks.js) -
   the rows and their status, from the facts (pure).
-- [server/methods/complianceChecks.js](../../../../server/methods/complianceChecks.js) -
+- [server/methods/complianceChecks.js](https://github.com/wekan/wekan/blob/main/server/methods/complianceChecks.js) -
   `getComplianceChecks`, site administrators only: reads the facts.
 - `client/components/settings/complianceReport.*` - the pane.
-- Tested by [tests/complianceChecks.test.cjs](../../../../tests/complianceChecks.test.cjs).
+- Tested by [tests/complianceChecks.test.cjs](https://github.com/wekan/wekan/blob/main/tests/complianceChecks.test.cjs).

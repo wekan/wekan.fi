@@ -59,7 +59,7 @@ sudo snap set wekan oauth2-request-permissions='openid profile email'
 
 **Docker**
 
-[docker-compose.yml](../../../docker-compose.yml)
+[docker-compose.yml](https://github.com/wekan/wekan/blob/main/docker-compose.yml)
 
 ```
       - OAUTH2_ENABLED=true
@@ -92,24 +92,24 @@ Authelia has no numbers of its own. The OAuth2 login's session expiry is
 `now + 1000 * expires_in` milliseconds, 3600 seconds when Authelia's token
 response has no `expires_in`, and when `OAUTH2_REQUEST_PERMISSIONS` is unset
 the requested scope is `openid profile email`
-([packages/wekan-oidc/oidc_client.js](../../../packages/wekan-oidc/oidc_client.js)).
+([packages/wekan-oidc/oidc_client.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_client.js)).
 
 ## How it works in WeKan
 
-- [packages/wekan-oidc/oidc_client.js](../../../packages/wekan-oidc/oidc_client.js)
+- [packages/wekan-oidc/oidc_client.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_client.js)
   builds the authorization request (`response_type=code`, `redirect_uri`
   `<ROOT_URL>/_oauth/oidc`, `state`, `scope`).
-- [packages/wekan-oidc/oidc_server.js](../../../packages/wekan-oidc/oidc_server.js)
+- [packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js)
   exchanges the code at the token endpoint, calls the userinfo endpoint with
   the access token and maps the claims named by the `OAUTH2_*_MAP` settings.
   Relative endpoints are joined to `OAUTH2_SERVER_URL`, absolute ones are used
-  as written ([packages/wekan-oidc/endpoint.js](../../../packages/wekan-oidc/endpoint.js)).
+  as written ([packages/wekan-oidc/endpoint.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/endpoint.js)).
 - With `OAUTH2_LOGOUT_ENDPOINT` unset, the logout URL builder
-  ([server/lib/oauthLogoutUrl.js](../../../server/lib/oauthLogoutUrl.js))
+  ([server/lib/oauthLogoutUrl.js](https://github.com/wekan/wekan/blob/main/server/lib/oauthLogoutUrl.js))
   returns an empty string and WeKan does not redirect to the provider.
-- Tests: [tests/oidcEndpoint.test.cjs](../../../tests/oidcEndpoint.test.cjs),
-  [tests/oauthLogoutUrl.test.cjs](../../../tests/oauthLogoutUrl.test.cjs),
-  [tests/oauth2LoginStyle.test.cjs](../../../tests/oauth2LoginStyle.test.cjs).
+- Tests: [tests/oidcEndpoint.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oidcEndpoint.test.cjs),
+  [tests/oauthLogoutUrl.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauthLogoutUrl.test.cjs),
+  [tests/oauth2LoginStyle.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauth2LoginStyle.test.cjs).
 
 ## Commits
 

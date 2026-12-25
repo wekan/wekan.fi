@@ -96,23 +96,23 @@ What it does and does not do:
 ## How it works in WeKan
 
 - Meteor `accounts-passwordless` creates and checks the code;
-  [server/accounts-common.js](../../../server/accounts-common.js) sets its
+  [server/accounts-common.js](https://github.com/wekan/wekan/blob/main/server/accounts-common.js) sets its
   length and lifetime.
-- [server/lib/oauthProviders.js](../../../server/lib/oauthProviders.js) -
+- [server/lib/oauthProviders.js](https://github.com/wekan/wekan/blob/main/server/lib/oauthProviders.js) -
   wraps `requestLoginTokenForUser` so that it does nothing while passwordless
   is off and creates no account while registration is closed
-  ([models/lib/passwordlessRequestGuard.cjs](../../../models/lib/passwordlessRequestGuard.cjs)),
+  ([models/lib/passwordlessRequestGuard.cjs](https://github.com/wekan/wekan/blob/main/models/lib/passwordlessRequestGuard.cjs)),
   and refuses `passwordless` logins while it is off.
-- [server/lib/passwordlessTokenConsumption.cjs](../../../server/lib/passwordlessTokenConsumption.cjs) -
+- [server/lib/passwordlessTokenConsumption.cjs](https://github.com/wekan/wekan/blob/main/server/lib/passwordlessTokenConsumption.cjs) -
   removes the used code with a compare-and-set update, so it cannot be reused
   on a database backend whose positional update matched nothing.
-- [client/components/main/layouts.jade](../../../client/components/main/layouts.jade) -
+- [client/components/main/layouts.jade](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.jade) -
   the two forms on the sign-in page.
 - REST API: `PUT /api/admin/passwordless` switches it
   ([REST API](../../API/REST-API.md#admin-panel-oauth-login-providers-and-passwordless)).
-- Tests: [tests/passwordlessTokenConsumption.test.cjs](../../../tests/passwordlessTokenConsumption.test.cjs),
-  [tests/passwordlessMeteor36.test.cjs](../../../tests/passwordlessMeteor36.test.cjs),
-  [tests/oauthProvidersPlatformEnv.test.cjs](../../../tests/oauthProvidersPlatformEnv.test.cjs).
+- Tests: [tests/passwordlessTokenConsumption.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passwordlessTokenConsumption.test.cjs),
+  [tests/passwordlessMeteor36.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passwordlessMeteor36.test.cjs),
+  [tests/oauthProvidersPlatformEnv.test.cjs](https://github.com/wekan/wekan/blob/main/tests/oauthProvidersPlatformEnv.test.cjs).
 
 ## Integration tests
 

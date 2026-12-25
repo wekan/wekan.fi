@@ -44,20 +44,20 @@ The server still decides whether the move is allowed, including a
 - **Move to Bottom**: new sort = (the highest such `sort`) + 1 (`getMaxSort`).
 - Both include the card itself; when nothing is found the lowest or highest is
   taken as 0. Both are read by `getSort` in
-  [models/cards.js](../../../models/cards.js), sorted by `sort` ascending or
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js), sorted by `sort` ascending or
   descending.
 
 ## How it works in WeKan
 
 - **Client**: the `click .js-move-card-to-top` and `click .js-move-card-to-bottom`
   events of `cardDetailsActionsPopup` in
-  [client/components/cards/cardDetails.js](../../../client/components/cards/cardDetails.js).
+  [client/components/cards/cardDetails.js](https://github.com/wekan/wekan/blob/main/client/components/cards/cardDetails.js).
 - **Model**: `getMinSort`, `getMaxSort`, `getSort` and `move()` in
-  [models/cards.js](../../../models/cards.js); `move()` writes only the `sort`,
+  [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js); `move()` writes only the `sort`,
   so the cross-board hooks do not run.
-- Tests: [tests/cardActionsOrder.test.cjs](../../../tests/cardActionsOrder.test.cjs)
+- Tests: [tests/cardActionsOrder.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardActionsOrder.test.cjs)
   (the entries' place in the menu) and
-  [tests/cardMoveModifier.test.cjs](../../../tests/cardMoveModifier.test.cjs)
+  [tests/cardMoveModifier.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardMoveModifier.test.cjs)
   (only the changed fields are written).
 
 ## Commits

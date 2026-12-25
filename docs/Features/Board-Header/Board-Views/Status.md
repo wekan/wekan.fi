@@ -61,7 +61,7 @@ view.
 ## How the numbers are calculated
 
 All from the `boardStatus(boardId)` method in
-[server/publications/boards.js](../../../../server/publications/boards.js):
+[server/publications/boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js):
 
 - **Cards** = the number of cards that are not archived on this board, plus on
   the board's subtasks board when you can see that board.
@@ -77,7 +77,7 @@ All from the `boardStatus(boardId)` method in
   (`all`, `lazy`, or `auto`, the default). `lazy` is always lazy, `all` never;
   with `auto` the board is lazy when its **Cards** count is over the threshold:
   `cardsLoadingLazyThreshold`, default **500**
-  ([models/lib/cardsLoading.js](../../../../models/lib/cardsLoading.js)
+  ([models/lib/cardsLoading.js](https://github.com/wekan/wekan/blob/main/models/lib/cardsLoading.js)
   `effectiveBoardCardsMode`). Operators set them with the `CARDS_LOADING` and
   `CARDS_LOADING_LAZY_THRESHOLD` environment variables.
 - While the answer is loading, each value shows `…`.
@@ -98,22 +98,22 @@ locally would be wrong. The method counts on the server with `countAsync()`
 see the board can open it: the method checks `board.isVisibleBy`.
 
 - **View**:
-  [client/components/boards/statsView.jade](../../../../client/components/boards/statsView.jade),
-  [.js](../../../../client/components/boards/statsView.js) and
-  [.css](../../../../client/components/boards/statsView.css). Its stylesheet is
+  [client/components/boards/statsView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/statsView.jade),
+  [.js](https://github.com/wekan/wekan/blob/main/client/components/boards/statsView.js) and
+  [.css](https://github.com/wekan/wekan/blob/main/client/components/boards/statsView.css). Its stylesheet is
   shared by the other text views (Time, Group by Assignee, Timeline).
 - **Server**: `boardStatus` in
-  [server/publications/boards.js](../../../../server/publications/boards.js),
+  [server/publications/boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js),
   using `assignedOnlyCardScope` from
-  [models/lib/boardCardScope.js](../../../../models/lib/boardCardScope.js).
+  [models/lib/boardCardScope.js](https://github.com/wekan/wekan/blob/main/models/lib/boardCardScope.js).
 - **Menu and feature switch**: `board-view-stats` in
-  [models/lib/boardViewSettings.js](../../../../models/lib/boardViewSettings.js),
+  [models/lib/boardViewSettings.js](https://github.com/wekan/wekan/blob/main/models/lib/boardViewSettings.js),
   feature `views-overview` in
-  [models/lib/instanceFeatures.js](../../../../models/lib/instanceFeatures.js).
+  [models/lib/instanceFeatures.js](https://github.com/wekan/wekan/blob/main/models/lib/instanceFeatures.js).
 - **Tests**:
-  [tests/boardViewFullWidth.test.cjs](../../../../tests/boardViewFullWidth.test.cjs),
-  [tests/boardViewMenu.test.cjs](../../../../tests/boardViewMenu.test.cjs),
-  [tests/cardsLoading.test.cjs](../../../../tests/cardsLoading.test.cjs).
+  [tests/boardViewFullWidth.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewFullWidth.test.cjs),
+  [tests/boardViewMenu.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardViewMenu.test.cjs),
+  [tests/cardsLoading.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardsLoading.test.cjs).
 
 ## Commits
 

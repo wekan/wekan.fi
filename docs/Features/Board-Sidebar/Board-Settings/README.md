@@ -6,7 +6,7 @@
 rules, its planning, its look, its views, its lists and cards, its export and
 import, its notifications and webhooks, and its archive. It is one popup,
 `boardMenuPopup` in
-[client/components/sidebar/sidebar.jade](../../../../client/components/sidebar/sidebar.jade),
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade),
 whose entries are listed below with the page that describes each one.
 
 ## How to use it
@@ -66,9 +66,9 @@ See the pages above.
 ## How it works in WeKan
 
 The menu is drawn by `boardMenuPopup` in
-[client/components/sidebar/sidebar.jade](../../../../client/components/sidebar/sidebar.jade),
+[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade),
 and its clicks open the popups in
-[client/components/sidebar/sidebar.js](../../../../client/components/sidebar/sidebar.js).
+[client/components/sidebar/sidebar.js](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.js).
 Who sees which entry is decided there: the Rules group, Scrum settings, the
 board's look, Board View, Swimlane, List, Shop, Notifications and Outgoing
 Webhooks are inside `currentUser.isBoardAdmin`; a member of a board that shows its Rules
@@ -79,7 +79,7 @@ follow `allowFeature`; **Daily standup** and **Retrospective board** follow
 `showsStandupTimer` and `showsRetrospectiveBoard`; **Save as Template** and
 **Move Board to Archive** are for board admins and not on the templates board.
 The order is pinned by
-[tests/boardMenuOrder.test.cjs](../../../../tests/boardMenuOrder.test.cjs).
+[tests/boardMenuOrder.test.cjs](https://github.com/wekan/wekan/blob/main/tests/boardMenuOrder.test.cjs).
 
 ## Commits
 

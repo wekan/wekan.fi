@@ -43,8 +43,8 @@ sed -i 's|FindThisText|ReplaceWithThisText|g' *
 - Migrations https://github.com/wekan/wekan/blob/v0.77/server/migrations.js
 
 #### Newest
-- Schema [models](../../../../../../models)
-- Migrations: the startup schema steps in [server/lib/schemaUpgradeSteps.js](../../../../../../server/lib/schemaUpgradeSteps.js) and the scripts in [server/migrations](../../../../../../server/migrations) (`server/migrations.js` is gone)
+- Schema [models](https://github.com/wekan/wekan/tree/main/models)
+- Migrations: the startup schema steps in [server/lib/schemaUpgradeSteps.js](https://github.com/wekan/wekan/blob/main/server/lib/schemaUpgradeSteps.js) and the scripts in [server/migrations](https://github.com/wekan/wekan/tree/main/server/migrations) (`server/migrations.js` is gone)
 
 ### 5) Some migrations could be missing
 
@@ -63,7 +63,7 @@ Some of the database schema can be different. If you see difference in these fil
 ## How the numbers are calculated
 
 The manual steps have no numbers. WeKan's own startup schema upgrade
-([server/lib/schemaUpgradeSteps.js](../../../../../../server/lib/schemaUpgradeSteps.js))
+([server/lib/schemaUpgradeSteps.js](https://github.com/wekan/wekan/blob/main/server/lib/schemaUpgradeSteps.js))
 re-checks the database only after the WeKan version changed (or with
 `WEKAN_FORCE_SCHEMA_UPGRADE=true`): the `_wekan_migration` marker holds the
 version of the last successful re-check, so a start with the same version costs
@@ -73,11 +73,11 @@ one lookup.
 
 When WeKan starts after a new version, it re-checks the database and migrates
 only what is missing
-([server/lib/schemaUpgradeSteps.js](../../../../../../server/lib/schemaUpgradeSteps.js)),
+([server/lib/schemaUpgradeSteps.js](https://github.com/wekan/wekan/blob/main/server/lib/schemaUpgradeSteps.js)),
 each step idempotent, replicating the steps of the old `server/migrations.js`
 of WeKan v0.9 to v8.00 - text data from every old version is brought to the
 newest structure by itself;
-the scripts in [server/migrations](../../../../../../server/migrations) repair
+the scripts in [server/migrations](https://github.com/wekan/wekan/tree/main/server/migrations) repair
 older data. A version older than those steps know needs the manual work above.
 See [History of schema migration systems](History-of-Schema-Migrations-Systems.md)
 for why migrations work this way.

@@ -26,13 +26,13 @@ wins over the environment variable. Then reload the sign-in page.
 ```
 sudo snap set wekan password-login-enabled='false'
 ```
-[wekan-help](../../../snap-src/bin/wekan-help#L816)
+[wekan-help](https://github.com/wekan/wekan/blob/main/snap-src/bin/wekan-help#L816)
 
 **Docker**
 ```
 - PASSWORD_LOGIN_ENABLED=false
 ```
-[docker-compose.yml](../../../docker-compose.yml#L998)
+[docker-compose.yml](https://github.com/wekan/wekan/blob/main/docker-compose.yml#L998)
 
 **Windows On-Premise**
 
@@ -40,7 +40,7 @@ sudo snap set wekan password-login-enabled='false'
 ```
 SET PASSWORD_LOGIN_ENABLED=false
 ```
-[start-wekan.bat](../../../start-wekan.bat#L807)
+[start-wekan.bat](https://github.com/wekan/wekan/blob/main/start-wekan.bat#L807)
 
 **Linux On-Premise**
 
@@ -48,7 +48,7 @@ SET PASSWORD_LOGIN_ENABLED=false
 ```
 export PASSWORD_LOGIN_ENABLED=false
 ```
-[start-wekan.sh](../../../start-wekan.sh#L844)
+[start-wekan.sh](https://github.com/wekan/wekan/blob/main/start-wekan.sh#L844)
 
 ## How the numbers are calculated
 
@@ -57,25 +57,25 @@ shown); only the exact value `false` hides it.
 
 ## How it works in WeKan
 
-- [server/models/settings.js](../../../server/models/settings.js) method
+- [server/models/settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js) method
   `isPasswordLoginEnabled` returns `!(authEnv('PASSWORD_LOGIN_ENABLED') ===
   'false')`; `authEnv` reads the Admin Panel value first, then the
-  environment variable ([server/lib/authConfig.js](../../../server/lib/authConfig.js),
+  environment variable ([server/lib/authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js),
   field `passwordLoginEnabled` of section `login` in
-  [models/lib/authConfigCatalog.js](../../../models/lib/authConfigCatalog.js)).
-- [client/components/main/layouts.js](../../../client/components/main/layouts.js)
+  [models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js)).
+- [client/components/main/layouts.js](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.js)
   keeps the password form (`.at-pwd-form`) hidden and shows it only when the
   method does not answer `false`, waiting for the form to render first; an
   error answer shows the form rather than leaving the page with no fields at
   all.
 - It is enforced on the server too, not only hidden
-  ([models/lib/passwordLoginPolicy.js](../../../models/lib/passwordLoginPolicy.js)):
+  ([models/lib/passwordLoginPolicy.js](https://github.com/wekan/wekan/blob/main/models/lib/passwordLoginPolicy.js)):
   a DDP sign-in through the password service (`login`, and also
   `resetPassword`, `verifyEmail` and `createUser`) is refused by an
   `Accounts.validateLoginAttempt` hook in
-  [server/authentication.js](../../../server/authentication.js), whether the
+  [server/authentication.js](https://github.com/wekan/wekan/blob/main/server/authentication.js), whether the
   password was right or not, and `POST /users/login`
-  ([server/apiAuthRoutes.js](../../../server/apiAuthRoutes.js)) answers 403
+  ([server/apiAuthRoutes.js](https://github.com/wekan/wekan/blob/main/server/apiAuthRoutes.js)) answers 403
   `password-login-disabled` before it looks up any user. With LDAP on, a
   username sent to `POST /users/login` goes to the directory only, and the LDAP
   handler's own `LDAP_LOGIN_FALLBACK` keeps working, because that is an LDAP
@@ -83,11 +83,11 @@ shown); only the exact value `false` hides it.
   link would only lead to a refused sign-in. Every refusal shows in
   **Admin Panel / Problems** as *Password login disabled*. See
   [Settings enforced on the server](../Admin-Panel/Settings-Enforced-On-Server.md).
-- Tests: [tests/authConfigCatalog.test.cjs](../../../tests/authConfigCatalog.test.cjs)
+- Tests: [tests/authConfigCatalog.test.cjs](https://github.com/wekan/wekan/blob/main/tests/authConfigCatalog.test.cjs)
   (the setting is in the catalog and on every platform),
-  [tests/passwordLoginPolicy.test.cjs](../../../tests/passwordLoginPolicy.test.cjs)
+  [tests/passwordLoginPolicy.test.cjs](https://github.com/wekan/wekan/blob/main/tests/passwordLoginPolicy.test.cjs)
   (the decision, and every server path that checks a password) and
-  [server/lib/tests/passwordLoginDisabled.tests.js](../../../server/lib/tests/passwordLoginDisabled.tests.js)
+  [server/lib/tests/passwordLoginDisabled.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/passwordLoginDisabled.tests.js)
   (a DDP and a REST sign-in refused on a running server).
 
 ## Commits

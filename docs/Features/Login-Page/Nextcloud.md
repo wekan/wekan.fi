@@ -44,7 +44,7 @@ with no WeKan sign-in page at all.
    ```
 
    The same lines are commented out under `==== OAUTH2 Nextcloud ====` in
-   [docker-compose.yml](../../../docker-compose.yml).
+   [docker-compose.yml](https://github.com/wekan/wekan/blob/main/docker-compose.yml).
 3. Restart WeKan (or save in the Admin Panel) and click **Sign in with Oidc**
    on the sign-in page.
 
@@ -72,7 +72,7 @@ Nextcloud URL and user id (`server/lib/nextcloudIdentity.js`).
 ## How it works in WeKan
 
 **OAuth2.** Nextcloud's user info answer is wrapped in `ocs.data`;
-[packages/wekan-oidc/oidc_server.js](../../../packages/wekan-oidc/oidc_server.js)
+[packages/wekan-oidc/oidc_server.js](https://github.com/wekan/wekan/blob/main/packages/wekan-oidc/oidc_server.js)
 unwraps it ("Nextcloud hack"), and the rest is the generic OAuth2 login.
 
 **ExApp**, only when `NEXTCLOUD_EXAPP=true`:
@@ -80,23 +80,23 @@ unwraps it ("Nextcloud hack"), and the rest is the generic OAuth2 login.
 - The in-container gateway checks AppAPI's headers and replaces the identity
   headers with `x-wekan-nextcloud-user` and an HMAC signature made with
   `WEKAN_NEXTCLOUD_PROXY_KEY`, a random key only the gateway and WeKan know.
-- [server/lib/nextcloudIdentity.js](../../../server/lib/nextcloudIdentity.js)
+- [server/lib/nextcloudIdentity.js](https://github.com/wekan/wekan/blob/main/server/lib/nextcloudIdentity.js)
   verifies the signature and the issuer (`NEXTCLOUD_URL`), and derives the
   user id and the admin flag (`NEXTCLOUD_ADMIN_USERS`).
-- [server/nextcloud.js](../../../server/nextcloud.js) registers the
+- [server/nextcloud.js](https://github.com/wekan/wekan/blob/main/server/nextcloud.js) registers the
   `nextcloud` login handler, creates the account on the first visit (never
   linking by email or username), keeps `isAdmin` in step with
   `NEXTCLOUD_ADMIN_USERS`, refuses a disabled account, and makes every login
   (resume tokens too) match the identity of the connection.
-- [server/lib/nextcloudTransport.js](../../../server/lib/nextcloudTransport.js)
+- [server/lib/nextcloudTransport.js](https://github.com/wekan/wekan/blob/main/server/lib/nextcloudTransport.js)
   keeps the verified identity bound to the WebSocket before SockJS drops
   custom headers.
-- [client/nextcloud.js](../../../client/nextcloud.js) logs in with
+- [client/nextcloud.js](https://github.com/wekan/wekan/blob/main/client/nextcloud.js) logs in with
   `{ nextcloud: true }` when the server says it runs as an ExApp.
-- Tests: [tests/nextcloudLogin.test.cjs](../../../tests/nextcloudLogin.test.cjs),
-  [tests/nextcloudIdentity.test.cjs](../../../tests/nextcloudIdentity.test.cjs),
-  [tests/nextcloudTransport.test.cjs](../../../tests/nextcloudTransport.test.cjs)
-  and the live Nextcloud runs in [tests/nextcloud](../../../tests/nextcloud).
+- Tests: [tests/nextcloudLogin.test.cjs](https://github.com/wekan/wekan/blob/main/tests/nextcloudLogin.test.cjs),
+  [tests/nextcloudIdentity.test.cjs](https://github.com/wekan/wekan/blob/main/tests/nextcloudIdentity.test.cjs),
+  [tests/nextcloudTransport.test.cjs](https://github.com/wekan/wekan/blob/main/tests/nextcloudTransport.test.cjs)
+  and the live Nextcloud runs in [tests/nextcloud](https://github.com/wekan/wekan/tree/main/tests/nextcloud).
 
 ## Commits
 

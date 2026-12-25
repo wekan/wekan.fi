@@ -96,25 +96,25 @@ Prerequisites:
 
 ## How it works in WeKan
 
-- [client/components/users/userHeader.jade](../../../client/components/users/userHeader.jade)
+- [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade)
   and `userHeader.js` - the `twoFactorAuthPopup`, calling
   `Accounts.generate2faActivationQrCode`, `Accounts.enableUser2fa` and
   `Accounts.disableUser2fa`.
-- [client/components/main/layouts.jade](../../../client/components/main/layouts.jade) -
+- [client/components/main/layouts.jade](https://github.com/wekan/wekan/blob/main/client/components/main/layouts.jade) -
   the second sign-in step, shown when a password login answers `no-2fa-code`
   or `invalid-2fa-code`
-  ([imports/lib/twoFactorAuthLoginDecision.js](../../../imports/lib/twoFactorAuthLoginDecision.js),
-  wired in [config/accounts.js](../../../config/accounts.js)).
-- [models/lib/twoFactorRequirement.js](../../../models/lib/twoFactorRequirement.js)
-  and [server/requireTwoFactor.js](../../../server/requireTwoFactor.js) - the
+  ([imports/lib/twoFactorAuthLoginDecision.js](https://github.com/wekan/wekan/blob/main/imports/lib/twoFactorAuthLoginDecision.js),
+  wired in [config/accounts.js](https://github.com/wekan/wekan/blob/main/config/accounts.js)).
+- [models/lib/twoFactorRequirement.js](https://github.com/wekan/wekan/blob/main/models/lib/twoFactorRequirement.js)
+  and [server/requireTwoFactor.js](https://github.com/wekan/wekan/blob/main/server/requireTwoFactor.js) - the
   compulsory mode: until enrolled, every method but signing in/out and the 2FA
   methods is refused, publications but the login page's are empty, HTTP routes
   and the REST API do not accept the login;
-  [client/components/users/twoFactorRequired.jade](../../../client/components/users/twoFactorRequired.jade)
+  [client/components/users/twoFactorRequired.jade](https://github.com/wekan/wekan/blob/main/client/components/users/twoFactorRequired.jade)
   shows only the set-up.
-- Tests: [tests/requireTwoFactor.test.cjs](../../../tests/requireTwoFactor.test.cjs),
-  [tests/twoFactorLoginState.test.cjs](../../../tests/twoFactorLoginState.test.cjs),
-  [tests/twoFactorLockoutErrors.test.cjs](../../../tests/twoFactorLockoutErrors.test.cjs).
+- Tests: [tests/requireTwoFactor.test.cjs](https://github.com/wekan/wekan/blob/main/tests/requireTwoFactor.test.cjs),
+  [tests/twoFactorLoginState.test.cjs](https://github.com/wekan/wekan/blob/main/tests/twoFactorLoginState.test.cjs),
+  [tests/twoFactorLockoutErrors.test.cjs](https://github.com/wekan/wekan/blob/main/tests/twoFactorLockoutErrors.test.cjs).
 
 ## Integration tests
 

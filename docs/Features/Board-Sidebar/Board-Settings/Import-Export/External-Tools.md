@@ -295,7 +295,7 @@ Basecamp, Google Tasks and Google Keep are imported now by reading their API
 app with undocumented columns. Airtable and Leantime
 write CSV headers that are undocumented or in the user's language. Things 3 exports only
 its SQLite database. Wrike's automation rules have no export, import or API.
-[TODO.md](../../../../../TODO.md) keeps the reason for each (it was the TODO
+[TODO.md](https://github.com/wekan/wekan/blob/main/TODO.md) keeps the reason for each (it was the TODO
 Later section of the changelog).
 
 ### REST API and `api.py`
@@ -324,11 +324,11 @@ python3 api.py exportallboards excel all-boards.xlsx
 ## How the numbers are calculated
 
 - **Import sources**: the entries of `IMPORT_SOURCES` in
-  [models/lib/importSources.js](../../../../../models/lib/importSources.js),
+  [models/lib/importSources.js](https://github.com/wekan/wekan/blob/main/models/lib/importSources.js),
   85 today, WeKan's own included; some are several products of one tool, such
   as the Sandstorm grain apps and the website platforms.
 - **Export formats**: the entries of `EXPORT_FORMAT_GROUPS` in
-  [client/components/boards/exportScope.js](../../../../../client/components/boards/exportScope.js),
+  [client/components/boards/exportScope.js](https://github.com/wekan/wekan/blob/main/client/components/boards/exportScope.js),
   some sixty.
 - The size limits of large files and of many boards at once are given above
   and on each format's page.
@@ -336,11 +336,11 @@ python3 api.py exportallboards excel all-boards.xlsx
 ## How it works in WeKan
 
 The import page reads its sources from one list,
-[models/lib/importSources.js](../../../../../models/lib/importSources.js), and
+[models/lib/importSources.js](https://github.com/wekan/wekan/blob/main/models/lib/importSources.js), and
 the export menu its formats from
-[client/components/boards/exportScope.js](../../../../../client/components/boards/exportScope.js);
-both group them by [models/lib/toolGroups.js](../../../../../models/lib/toolGroups.js).
-[tests/importExportDocsCoverage.test.cjs](../../../../../tests/importExportDocsCoverage.test.cjs)
+[client/components/boards/exportScope.js](https://github.com/wekan/wekan/blob/main/client/components/boards/exportScope.js);
+both group them by [models/lib/toolGroups.js](https://github.com/wekan/wekan/blob/main/models/lib/toolGroups.js).
+[tests/importExportDocsCoverage.test.cjs](https://github.com/wekan/wekan/blob/main/tests/importExportDocsCoverage.test.cjs)
 checks that every source and format is named on this page and has its own
 page, so the page cannot go stale again.
 

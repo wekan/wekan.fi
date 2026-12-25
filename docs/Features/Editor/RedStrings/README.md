@@ -40,13 +40,13 @@ Duplicate relations do not count as blockers in Blocker Analysis.
 
 Each card keeps its lines in `cardDependencies` (Board Dependencies); a user's
 private lines are `profile.myDependencies`. Who may see and edit them is
-[models/lib/dependencyAccess.js](../../../../models/lib/dependencyAccess.js),
+[models/lib/dependencyAccess.js](https://github.com/wekan/wekan/blob/main/models/lib/dependencyAccess.js),
 the methods and REST permission are
-[server/models/dependencies.js](../../../../server/models/dependencies.js),
+[server/models/dependencies.js](https://github.com/wekan/wekan/blob/main/server/models/dependencies.js),
 and the overlay is
-[client/components/boards/dependencyOverlay.js](../../../../client/components/boards/dependencyOverlay.js).
-Tests include [tests/dependencyAccess.test.cjs](../../../../tests/dependencyAccess.test.cjs)
-and [tests/exportDependencies.test.cjs](../../../../tests/exportDependencies.test.cjs).
+[client/components/boards/dependencyOverlay.js](https://github.com/wekan/wekan/blob/main/client/components/boards/dependencyOverlay.js).
+Tests include [tests/dependencyAccess.test.cjs](https://github.com/wekan/wekan/blob/main/tests/dependencyAccess.test.cjs)
+and [tests/exportDependencies.test.cjs](https://github.com/wekan/wekan/blob/main/tests/exportDependencies.test.cjs).
 The full implementation table is in
 [Board and My Dependencies](Board-And-My-Dependencies.md).
 

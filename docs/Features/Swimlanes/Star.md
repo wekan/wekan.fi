@@ -39,12 +39,12 @@ profile.
 
 - The header's bookmarks dropdown shows at most the **5 most recently starred
   swimlanes** (`DROPDOWN_ITEMS_PER_TYPE = 5` in
-  [client/components/main/header.js](../../../client/components/main/header.js)).
+  [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js)).
   `$addToSet` appends, so `profile.starredSwimlanes` is oldest-first and
   `starredItemsByType()` reads it in reverse. The **Starred** page shows them
   all, with no cap.
 - Every starred swimlane adds 1 to the count beside the caret of the star
-  group: `starredCount()` in [models/users.js](../../../models/users.js) is
+  group: `starredCount()` in [models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js) is
   starred boards + starred pages + starred swimlanes + starred lists + starred
   cards. A starred id whose swimlane no longer exists is not counted.
 
@@ -52,19 +52,19 @@ profile.
 
 - The star is per user: the swimlane's id is added to or removed from your
   `profile.starredSwimlanes` by the `toggleSwimlaneStar` server method
-  ([server/models/users.js](../../../server/models/users.js)), which checks
+  ([server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)), which checks
   the argument and that you are logged in, and writes only your own profile.
   Nobody else sees it, and the swimlane is not changed.
 - The icon is a filled star and the entry reads **Unstar** while the
   swimlane is starred (`isSwimlaneItemStarred`, `hasStarredSwimlane`).
 - Starred swimlanes appear in the header's bookmarks dropdown
   (`starredBoardsPopup` in
-  [client/components/main/header.jade](../../../client/components/main/header.jade))
+  [client/components/main/header.jade](https://github.com/wekan/wekan/blob/main/client/components/main/header.jade))
   and on the **Starred** page
-  ([client/components/main/starredItems.jade](../../../client/components/main/starredItems.jade)).
+  ([client/components/main/starredItems.jade](https://github.com/wekan/wekan/blob/main/client/components/main/starredItems.jade)).
   Both use the one `starredItemsByType()` query. See
   [Starred](../Pages/Starred.md).
-- Tests: [tests/starredItems.test.cjs](../../../tests/starredItems.test.cjs).
+- Tests: [tests/starredItems.test.cjs](https://github.com/wekan/wekan/blob/main/tests/starredItems.test.cjs).
 
 The same entry exists in the [list menu](../Lists/Star.md) and the
 [card menu](../Cards/Watch-Star.md).

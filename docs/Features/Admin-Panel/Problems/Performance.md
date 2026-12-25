@@ -43,7 +43,7 @@ much a big board costs to open.
 
 ## How the numbers are calculated
 
-From [models/lib/cardsLoading.js](../../../../models/lib/cardsLoading.js):
+From [models/lib/cardsLoading.js](https://github.com/wekan/wekan/blob/main/models/lib/cardsLoading.js):
 
 - A board with **more than** the threshold of cards (default **500**) loads
   lazily; a board with 500 cards or fewer loads every card
@@ -51,7 +51,7 @@ From [models/lib/cardsLoading.js](../../../../models/lib/cardsLoading.js):
 - The threshold is `CARDS_LOADING_LAZY_THRESHOLD` parsed as a whole number;
   unset, invalid or negative gives 500 (`cardsLoadingLazyThreshold`).
 - A lazy list shows 10 cards at first and 10 more each time it is scrolled to
-  the end ([client/components/lists/listBody.js](../../../../client/components/lists/listBody.js)).
+  the end ([client/components/lists/listBody.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.js)).
 
 ## How it works in WeKan
 
@@ -67,19 +67,19 @@ From [models/lib/cardsLoading.js](../../../../models/lib/cardsLoading.js):
 `all` sends every non-archived card of a board to each viewer; filtering,
 search, counts, sorting and drag and drop then run in the browser. `lazy`
 sends only the visible window of each list, through a windowed publication per
-list ([server/publications/cardsWindow.js](../../../../server/publications/cardsWindow.js)).
+list ([server/publications/cardsWindow.js](https://github.com/wekan/wekan/blob/main/server/publications/cardsWindow.js)).
 
-- [server/cards-loading.js](../../../../server/cards-loading.js) reads the
+- [server/cards-loading.js](https://github.com/wekan/wekan/blob/main/server/cards-loading.js) reads the
   environment variables and passes them to the browser as
   `Meteor.settings.public.cardsLoading` and `cardsLoadingLazyThreshold`.
-- [client/lib/lazyCards.js](../../../../client/lib/lazyCards.js) decides per
+- [client/lib/lazyCards.js](https://github.com/wekan/wekan/blob/main/client/lib/lazyCards.js) decides per
   board in the browser, from the `boardCardLoadingModes` the server publishes,
   and reads the server-side counts.
 - The pane is the `featuresPerformance` template in
-  [client/components/settings/adminProblems.jade](../../../../client/components/settings/adminProblems.jade);
+  [client/components/settings/adminProblems.jade](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.jade);
   its text is the `cards-loading-description` translation.
-- Tests: [tests/cardsLoading.test.cjs](../../../../tests/cardsLoading.test.cjs)
-  and [tests/playwright/specs/large-board-lazy-loading.e2e.js](../../../../tests/playwright/specs/large-board-lazy-loading.e2e.js).
+- Tests: [tests/cardsLoading.test.cjs](https://github.com/wekan/wekan/blob/main/tests/cardsLoading.test.cjs)
+  and [tests/playwright/specs/large-board-lazy-loading.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/large-board-lazy-loading.e2e.js).
 
 ## Commits
 

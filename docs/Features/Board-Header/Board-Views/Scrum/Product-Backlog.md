@@ -47,16 +47,16 @@ The same editor is used for sprint work in [Sprints](Sprints.md).
 
 ## How the numbers are calculated
 
-- **Order** ([models/lib/scrumCardOrder.js](../../../../../models/lib/scrumCardOrder.js)
+- **Order** ([models/lib/scrumCardOrder.js](https://github.com/wekan/wekan/blob/main/models/lib/scrumCardOrder.js)
   `compareScrumCards`): by the card's backlog rank, else its normal board sort
   position, else 0; smaller first. Equal values are ordered by card ID.
-- **Estimate** ([models/lib/scrum.js](../../../../../models/lib/scrum.js)
+- **Estimate** ([models/lib/scrum.js](https://github.com/wekan/wekan/blob/main/models/lib/scrum.js)
   `getCardEstimate`): the card's Planning Poker estimate, or the numeric custom
   field chosen in the Scrum settings. A missing, negative or non-numeric value
   is **Unknown estimate**, not 0; an explicit 0 stays 0.
 - **Rank**: any number of 0 or more; a card can be in at most 100 releases.
 - Paging: 100 cards per page (`CARD_PAGE` in
-  [client/components/boards/scrum/scrumView.js](../../../../../client/components/boards/scrum/scrumView.js)).
+  [client/components/boards/scrum/scrumView.js](https://github.com/wekan/wekan/blob/main/client/components/boards/scrum/scrumView.js)).
 
 ## How it works in WeKan
 
@@ -97,21 +97,21 @@ Assignment to a different board's sprint is rejected. Revision checks reject
 stale edits rather than silently overwriting another person's metadata.
 
 **Files:** the view is
-[client/components/boards/scrum/scrumView.jade](../../../../../client/components/boards/scrum/scrumView.jade)
-and [scrumView.js](../../../../../client/components/boards/scrum/scrumView.js);
+[client/components/boards/scrum/scrumView.jade](https://github.com/wekan/wekan/blob/main/client/components/boards/scrum/scrumView.jade)
+and [scrumView.js](https://github.com/wekan/wekan/blob/main/client/components/boards/scrum/scrumView.js);
 it reads `scrum.getBoardData` and saves with `scrum.updateCard`
-([server/scrum.js](../../../../../server/scrum.js)). The card's Scrum data is
+([server/scrum.js](https://github.com/wekan/wekan/blob/main/server/scrum.js)). The card's Scrum data is
 its `scrum` field (`sprintId`, `pastSprintIds`, `backlogRank`, `releaseIds`
 with the legacy `releaseId`, `issueType`, `acceptanceCriteria`), validated by
-`normalizeScrumMetadata` in [models/lib/scrum.js](../../../../../models/lib/scrum.js).
+`normalizeScrumMetadata` in [models/lib/scrum.js](https://github.com/wekan/wekan/blob/main/models/lib/scrum.js).
 
-**Tests:** [tests/scrumCardOrder.test.cjs](../../../../../tests/scrumCardOrder.test.cjs),
-[tests/scrumMultipleReleases.test.cjs](../../../../../tests/scrumMultipleReleases.test.cjs),
-[tests/scrumDomain.test.cjs](../../../../../tests/scrumDomain.test.cjs) and the
-UI specs [tests/playwright/specs/scrum.e2e.js](../../../../../tests/playwright/specs/scrum.e2e.js),
-[scrum-backlog-paging.e2e.js](../../../../../tests/playwright/specs/scrum-backlog-paging.e2e.js),
-[scrum-release-assignment.e2e.js](../../../../../tests/playwright/specs/scrum-release-assignment.e2e.js)
-and [scrum-multiple-releases.e2e.js](../../../../../tests/playwright/specs/scrum-multiple-releases.e2e.js).
+**Tests:** [tests/scrumCardOrder.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumCardOrder.test.cjs),
+[tests/scrumMultipleReleases.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumMultipleReleases.test.cjs),
+[tests/scrumDomain.test.cjs](https://github.com/wekan/wekan/blob/main/tests/scrumDomain.test.cjs) and the
+UI specs [tests/playwright/specs/scrum.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum.e2e.js),
+[scrum-backlog-paging.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum-backlog-paging.e2e.js),
+[scrum-release-assignment.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum-release-assignment.e2e.js)
+and [scrum-multiple-releases.e2e.js](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/scrum-multiple-releases.e2e.js).
 
 See [Sprints](Sprints.md) for lifecycle and optional field visibility, and
 [the Scrum design](Scrum-Design.md) for remaining implementation work.
