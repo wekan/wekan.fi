@@ -1,5 +1,10 @@
 # Upcoming wekan.fi release
 
+- Maintain documentation and examples directly here. The release job
+  updates Windows download links alongside the install page. Check the
+  new documentation URLs on the specific pages that link to them,
+  including the Hall of Fame reports. Thanks to xet7.
+
 - Use the browser's preferred language for matching WeKan labels on
   the website and docs. Pages keep their English text when JavaScript
   is off or a translation is missing. Thanks to xet7.

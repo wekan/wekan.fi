@@ -384,8 +384,8 @@ class RiskAudit(unittest.TestCase):
                         r.inspect(self.root, self.policy)
                     self.file.write_text('console.log("local diagnostics");')
                     for other in [url+'?report=1', url+'0',
-                                  url.replace('github.com', 'githubXcom'),
-                                  url.replace('github.com/', 'github.com/unreviewed/')]:
+                                  url.replace('.', 'X', 1),
+                                  url.replace('https://', 'https://unreviewed.example/')]:
                         page.write_text('<a href="'+other+'">Unreviewed</a>')
                         with self.assertRaisesRegex(ValueError, 'new URL'):
                             r.inspect(self.root, self.policy)
