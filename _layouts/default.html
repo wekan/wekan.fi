@@ -77,8 +77,28 @@
 </div>
 
 {% unless home %}<div class="container-fluid bg-white">
-    <div class="container px-4 py-5">{% endunless %}
+    <div class="{% if docs %}docs-layout{% else %}container px-4 py-5{% endif %}">{% endunless %}
 {{ content }}
+{% if docs %}
+<script>
+    const menu = document.querySelector('.docs-menu');
+    const wide = window.matchMedia('(min-width: 62rem)');
+    function placeMenu() {
+        menu.open = wide.matches;
+    }
+    placeMenu();
+    wide.addEventListener('change', placeMenu);
+    // Reveal deep links without scrolling the article or moving keyboard focus.
+    function revealPage() {
+        if (!menu.open) return;
+        const nav = menu.querySelector('nav');
+        const page = nav.querySelector('[aria-current]');
+        nav.scrollTop += page.getBoundingClientRect().top - nav.getBoundingClientRect().top - nav.clientHeight / 3;
+    }
+    menu.addEventListener('toggle', revealPage);
+    window.addEventListener('load', revealPage);
+</script>
+{% endif %}
 {% unless home %}    </div>
 </div>{% endunless %}
 

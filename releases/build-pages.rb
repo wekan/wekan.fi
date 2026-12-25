@@ -109,6 +109,24 @@ def destination(url, file, targets)
   target + suffix.to_s
 end
 
+# Use the same routes as the article index, including generated directory pages.
+def tree_item(path, current, children)
+  name = path == "docs" ? "Docs" : label(path).gsub(/\bwekan\b/i, "WeKan")
+  active = path == current ? ' aria-current="page"' : ""
+  anchor = %(<a href="/#{CGI.escapeHTML(path)}/"#{active}>#{CGI.escapeHTML(name)}</a>)
+  branches = children.fetch(path, [])
+  return anchor if branches.empty?
+
+  items = branches.sort_by(&:downcase).map do |child|
+    "<li>#{tree_item(child, current, children)}</li>"
+  end
+  list = "<ul>#{items.join}</ul>"
+  return anchor + list if path == "docs"
+
+  expanded = path == current || current.start_with?("#{path}/")
+  %(<details#{expanded ? " open" : ""}><summary>#{anchor}</summary>#{list}</details>)
+end
+
 def navigation(path, children, headings)
   crumbs = []
   parts = path.split("/")
@@ -227,7 +245,14 @@ paths.each do |path|
     intro += "<h2>#{link("/api/#{tag}/", tag)}</h2>"
   end
   content = nav + intro + fragment.to_html
-  write_page.call(path, "#{title} · WeKan Docs", %(<article class="documentation">#{content}</article>))
+  body = <<~HTML
+    <details class="docs-menu" open>
+      <summary>Documentation</summary>
+      <nav aria-label="Docs">#{tree_item("docs", path, children)}</nav>
+    </details>
+    <article class="documentation">#{content}</article>
+  HTML
+  write_page.call(path, "#{title} · WeKan Docs", body)
 end
 FileUtils.rm_f(Dir["#{CACHE}/*.html"].reject { |file| used.include?(file) })
 build_translations(OUTPUT)

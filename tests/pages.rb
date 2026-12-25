@@ -7,10 +7,25 @@ files = Dir["_site/**/*"].select { |path| File.file?(path) }.to_set
 abort "Source leaked into Pages" if files.any? { |file| file.start_with?("_site/docs/") && file.end_with?(".md") }
 pages = files.grep(%r{\A_site/docs/(?:.*/)?index.html\z})
 abort "Incomplete documentation" if pages.size < Dir["docs/**/*.md"].size - 1
+routes = pages.map { |path| path.delete_prefix("_site").delete_suffix("index.html") }.to_set
 pages.each do |path|
   page = Nokogiri::HTML5(File.read(path))
   abort "Missing theme on #{path}" unless page.at_css("header [aria-current]")&.text == "Docs" &&
     page.at_css('link[href$="css/bootstrap.min.css"]') && page.at_css("article > nav.docs-index")
+  tree = page.at_css(".docs-menu > nav") or abort "Missing tree on #{path}"
+  links = tree.css("a")
+  urls = links.map { |link| URI::DEFAULT_PARSER.unescape(link["href"]) }
+  abort "Incomplete or duplicate tree on #{path}" unless urls.size == routes.size && urls.to_set == routes
+  current = tree.css('a[aria-current="page"]')
+  route = path.delete_prefix("_site").delete_suffix("index.html")
+  abort "Wrong current page on #{path}" unless current.size == 1 && current.first["href"] == route
+  parents = current.first.ancestors("details").reject { |node| node["class"] == "docs-menu" }
+  expanded = tree.css("details[open] > summary > a").map { |link| link["href"] }
+  expected = routes.select { |url| url != "/docs/" && route.start_with?(url) && url != route }
+  expected << route if current.first.parent.name == "summary"
+  abort "Wrong branches expanded on #{path}" unless expanded.sort == expected.sort &&
+    parents.all? { |node| node.key?("open") }
+  tree.remove
   page.css('a[href^="/docs/"], img[src^="/docs/"]').each do |node|
     url = (node["href"] || node["src"]).split(/[?#]/).first
     file = "_site" + URI::DEFAULT_PARSER.unescape(url)

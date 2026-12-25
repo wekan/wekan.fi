@@ -45,7 +45,8 @@ Dir.mktmpdir("pages-test-") do |dir|
       File.write("api/#{version}/index.html", "API")
       File.write("api/index.html", %(<h2><a href="#{version}/">#{version}</a></h2>))
       # Changing only the API landing link updates one generated page.
-      build.call(i.zero? ? 1 : 0, i.zero? ? 3 : 1)
+      # Adding a category changes the tree on every guide.
+      build.call(i.zero? ? 1 : 0, i.zero? ? 5 : 1)
       api = File.read("_site/docs/API/index.html")
       abort "Stale API reference" unless api.include?(%(<h1>API</h1><h2><a href="/api/#{version}/">#{version}</a>))
     end
