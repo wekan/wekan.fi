@@ -91,28 +91,37 @@ Turning it back on restores access to the saved folders and links.
    title bar to move it, resize it at the edge, or use **×** to close it.
    A star icon identifies an internal page.
 
-The preview blocks scripts and forms. A site may also refuse to appear in
-a frame. Use the link above the preview to open a separate tab for sign-in
-or an interactive app.
+The reminder beside the link explains that the site must allow embedding
+to appear in the preview. The preview blocks scripts and forms. Use the
+link above it to open a separate tab for sign-in or an interactive app.
 
 ### Organize bookmarks
 
-Open **See all starred items**. Use **+ Folder** for a top-level folder or
-the **+** on a folder row to create a subfolder. Select the folder name to
-expand or collapse it.
+Open **See all starred items**. Lines connect folders to their contents.
+Click the folder icon to expand or collapse a branch. Click the star or
+server icon to open a bookmark.
 
-- Drag a bookmark or folder to the top or bottom of a row to place it
-  before or after that row. Drop it on the middle of a folder to move it
-  inside. When drag handles are visible, start on the handle at the left.
+Click a **name** to highlight one row. The drag handle appears beside its
+name and the actions appear on the right. Selecting another row moves
+the controls to it. The Favorites popup stays free of editing controls.
+
+- Use **+ Folder** for a top-level folder or the **+** on the selected
+  folder to create a subfolder.
+- Drag the selected row by its handle. This works the same regardless of
+  the general drag handle setting. Drop at the top or bottom of a row
+  to place it before or after that row. Drop on the middle of a folder
+  to move it inside.
 - Use the pencil to edit a name or address and choose **Save**. Keep
   internal page addresses relative, for example `/allboards`.
-- Use **×** beside the edit controls and confirm to remove an item. Removing
-  a folder moves its contents up one level. The Favorites menu has no
-  removal buttons.
+- Use the trash icon to remove a bookmark after confirmation. For a folder,
+  choose whether to delete the folder and everything in it, delete only
+  the folder and move its contents up one level, or cancel. Deleting a
+  whole folder includes subfolders and links hidden from view.
 
 ### Delete all bookmarks
 
-Choose **Delete all** at the right of the import and export row. Confirm
+The bookmark buttons appear beside **Search**. Choose **Delete all** at
+the right end of the row. Confirm
 to remove all your starred pages, website links and folders, including
 those outside the current search. This leaves your starred boards, cards,
 lists and swimlanes intact. Export a copy first if you want to keep one.

@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Describe bookmark tree lines, row selection, dragging by the handle,
+  folder deletion choices and the website embedding reminder. Thanks to xet7.
+
 - Explain what Delete all removes on Starred Items. Thanks to xet7.
 
 - Update the Starred Items guide to show the removal button beside the
