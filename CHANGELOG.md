@@ -1,6 +1,7 @@
 # Upcoming wekan.fi release
 
-- Describe the windows and board header logo at both ends of 3D corridors. Thanks to xet7.
+- Describe the corridor windows and the board header logo in 3D rooms
+  and corridors. Thanks to xet7.
 
 - Describe larger 3D boards, the clock above the door and elevators at
   both ends of each corridor. Thanks to xet7.
