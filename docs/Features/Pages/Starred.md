@@ -98,14 +98,14 @@ link above it to open a separate tab for sign-in or an interactive app.
 ### Organize bookmarks
 
 Open **See all starred items**. Lines connect folders to their contents.
-Click the folder icon to expand or collapse a branch. Click the star or
-server icon to open a bookmark.
+Click the folder icon to expand or collapse a branch. Click the star
+to visit a WeKan page. Website bookmarks always show a link icon.
+Click it to open the preview popup without first selecting the row.
 
 Click a **name** to highlight one row. The drag handle appears beside its
 name and the actions appear on the right. Selecting another row moves
-the controls to it. On a selected bookmark, the star or server icon
-changes to a link icon to the left of the drag handle. Click it to
-visit a WeKan page or open a website in the preview popup.
+the controls to it. On a selected WeKan page, the star changes to a
+link icon to the left of the drag handle.
 The Favorites popup stays free of editing controls.
 
 - Use **+ Folder** for a top-level folder or the **+** on the selected

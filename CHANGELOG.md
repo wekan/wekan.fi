@@ -1,6 +1,6 @@
 # Upcoming wekan.fi release
 
-- Show the selected bookmark link to the left of its drag handle. Thanks to xet7.
+- Explain that website bookmarks always show a link icon on Starred Items. Thanks to xet7.
 
 - Describe bookmark tree lines, row selection, dragging by the handle,
   folder deletion choices and the website embedding reminder. Thanks to xet7.
