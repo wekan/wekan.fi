@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain temporary speech bubbles and who can close them in a 3D room. Thanks to xet7.
+
 - Explain 3D board rooms, wall views and workspace elevators. Thanks to xet7.
 
 - Document the geographic board map, saving a location, card routes and
