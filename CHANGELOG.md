@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Link the published OidcEmailBleed advisory and credit the HistoryScopeBleed follow-up. Thanks to inanna-malick, kats1123 and xet7.
+
 - Document scheduled action limits, source-only card recurrence and recovery from 3D reload loops. Thanks to xet7.
 
 - Explain how the 3D view reuses one live board as you turn. Thanks to xet7.

@@ -72,7 +72,8 @@ because they are missing from the public catalogue.
 
 | Entry | Date | Previous | Current | GHSA evidence | Reason / remaining review |
 | --- | --- | ---: | ---: | --- | --- |
-| OidcEmailBleed | 2026-12-25 | - | 5 | Private security advisory | inanna-malick supplied a reproduction and suggested a fix. |
+| HistoryScopeBleed (follow-up) | 2026-12-26 | - | 5 | Pending disclosure | kats1123 supplied a reproduction and suggested a fix. |
+| OidcEmailBleed | 2026-12-25 | - | 5 | [GHSA-p623-hwv9-mjfj](https://github.com/wekan/wekan/security/advisories/GHSA-p623-hwv9-mjfj) | inanna-malick supplied a reproduction and suggested a fix. |
 | BoardStyleBleed | 2026-12-24 | - | 5 | [GHSA-pc68-2r2v-27fc](https://github.com/wekan/wekan/security/advisories/GHSA-pc68-2r2v-27fc) | Morro888 supplied a reproduction and suggested a fix. |
 | ListDestinationBleed | 2026-12-24 | - | 5 | [GHSA-6jhf-fjpw-gg2f](https://github.com/wekan/wekan/security/advisories/GHSA-6jhf-fjpw-gg2f) | Morro888 supplied a reproduction and suggested a fix. |
 | AssignedDeleteBleed | 2026-12-24 | - | 5 | [GHSA-qcp3-rhf2-6x36](https://github.com/wekan/wekan/security/advisories/GHSA-qcp3-rhf2-6x36) | Morro888 supplied a reproduction and suggested a fix. |

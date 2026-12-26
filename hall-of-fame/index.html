@@ -91,7 +91,7 @@
         <th width="19%">Vulnerabilities</th>
       </tr>
 <tr>
-<td valign="top">Pending disclosure</td>
+<td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-p623-hwv9-mjfj">GHSA-p623-hwv9-mjfj</a></td>
 <td class="icon" valign="top"><h2><span role="img" aria-label="OidcEmailBleed"><i class="fa fa-sign-in" aria-hidden="true"></i> <i class="fa fa-envelope" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b><a href="oidcemailbleed/">OidcEmailBleed</a></b></td>
 <td valign="top">2026-12-25</td>
@@ -99,7 +99,7 @@
 <td class="stars" valign="top"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"></td>
 <td valign="top"><details><summary>Process</summary>
 
-<p>inanna-malick submitted a private security advisory with a reproduction and a suggested fix.</p>
+<p>inanna-malick submitted a reproduction and a suggested fix through GitHub. The advisory was published on 2026-12-25.</p>
 </details></td>
 <td valign="top"><details><summary>Details</summary>
 
@@ -914,18 +914,18 @@ Reported privately by Hama1cco through GitHub Security Advisory GHSA-m8gh-2h78-f
 <td valign="top"><details><summary>Details</summary><p>Board-wide exporters accepted private-board visibility for assigned-only members while reading unassigned cards and related data. All nine exporter authorization methods now share an assignment-aware decision. Unfiltered exports are refused for assigned-only members; explicitly scoped Scrum reports retain access.</p><p>CWE-863. High severity. No CVE assigned. Fix prepared for the Upcoming release.</p><p><a href="exportscopebleed/">Fix and verification</a></p></details></td>
 </tr>
 <tr>
-<td valign="top">-</td>
+<td valign="top">-<br>Pending disclosure</td>
 <td valign="top"><h2><span role="img" aria-label="HistoryScopeBleed"><i class="fa fa-history" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b><a href="historyscopebleed/">HistoryScopeBleed</a></b></td>
-<td valign="top">2026-09-27</td>
-<td class="by" valign="top"><b><a href="https://github.com/xet7">xet7</a></b></td>
-<td class="stars" valign="top"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top">2026-09-27<br>2026-12-26</td>
+<td class="by" valign="top"><b><a href="https://github.com/xet7">xet7</a></b><br><b><a href="https://github.com/kats1123">kats1123</a></b></td>
+<td class="stars" valign="top"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><br><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"><img src="GoldStar.png" width="30" height="30" alt="Gold star"></td>
 <td valign="top"><details><summary>Process</summary>
 
-Found and fixed while integrating Scrum with universal History; current access and historical authorship were not consistently separated.</details></td>
+Found and fixed while integrating Scrum with universal History; current access and historical authorship were not consistently separated. On 2026-12-26 kats1123 reported a related issue with a reproduction and suggested a fix.</details></td>
 <td valign="top"><details><summary>Details</summary>
 
-<p>Universal History returned hidden cards to assigned-only members and could retain private-board history access after membership was removed. Its reversal path could also use an old board’s access to edit a card now on another board. Reads now enforce current scope before searching or counting; restore, undo and redo share current scope and card edit checks.</p><p>CWE-863. High severity. No CVE assigned. Fix prepared for the Upcoming release.</p><p><a href="historyscopebleed/">Fix and verification</a></p><p>Follow-up fix (2026-10-02): history follows what it changes to its current board.</p></details></td>
+<p>Universal History returned hidden cards to assigned-only members and could retain private-board history access after membership was removed. Its reversal path could also use an old board’s access to edit a card now on another board. Reads now enforce current scope before searching or counting; restore, undo and redo share current scope and card edit checks.</p><p>CWE-863. High severity for the original report. No CVE assigned.</p><p><a href="historyscopebleed/">Fix and verification</a></p><p>Follow-up fix (2026-10-02): history follows what it changes to its current board.</p><p>The 2026-12-26 follow-up checks the actual destination of a card move.</p></details></td>
 </tr>
 <tr>
 <td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-m87f-f43w-hwmc">GHSA-m87f-f43w-hwmc</a></td>
