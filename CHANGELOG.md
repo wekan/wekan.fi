@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain how 3D elevators number floors from the bottom up. Thanks to xet7.
+
 - Explain how to find the current board in a 3D elevator. Thanks to xet7.
 
 - Describe the direction pad in 3D rooms. Thanks to xet7.
