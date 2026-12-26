@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Describe browser windows for bookmarked sites and how sign-in works.
+  Thanks to xet7.
+
 - Explain that website bookmarks always show a link icon on Starred Items. Thanks to xet7.
 
 - Describe bookmark tree lines, row selection, dragging by the handle,
