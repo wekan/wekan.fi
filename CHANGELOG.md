@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Describe the wooden clock sign, glass table and corridor kitchen in the 3D view. Thanks to xet7.
+
 - Explain which window shows the sun in 3D rooms and corridors. Thanks to xet7.
 
 - Describe the window below the clock in 3D rooms and the plant
