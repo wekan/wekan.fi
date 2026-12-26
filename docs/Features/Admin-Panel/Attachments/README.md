@@ -1,5 +1,18 @@
 # Admin Panel / Attachments
 
+## Compacting the database
+
+Open **Admin Panel → Attachments → MongoDB GridFS Storage**
+(`/admin/attachments/gridfs`). A site administrator connected to the bundled
+FerretDB SQLite backend sees **Compact SQLite** here. WeKan checks the backend
+again when you confirm. It asks FerretDB to run one full compact operation
+on the application database. This runs SQLite VACUUM once for the entire file.
+
+Back up the database first. Schedule downtime for writes and leave free disk
+space for a second copy of the database. Deleting [problem report ZIPs](../Problems/All-Logs.md)
+releases their storage for reuse. Compacting can return unused space to the
+filesystem. On MongoDB the existing compact action targets GridFS collections.
+
 ## What it is
 
 The Attachments tab of the Admin Panel says where files live, how big they may

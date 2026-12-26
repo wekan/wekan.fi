@@ -12,6 +12,25 @@ them. Address: `/admin/problems/summary` (the bare `/admin/problems` and the old
 authorized" to anybody else, and every method behind it refuses a caller who is
 not `isAdmin`. Organization administrators do not see it.
 
+## Check overall status or run repairs
+
+The top of Summary shows the latest completed check and repair run with
+their times and ZIP downloads. **Check overall status** starts a fresh data
+health scan, then collects the problem reports. **Fix all** runs the
+automatic repairs. Leave the extra checkbox clear to skip repairs requiring
+confirmation. Selecting it and confirming includes permanent removal of
+orphaned checklist items, invalid custom field values and field definitions
+left only on deleted boards, plus repairs to parent and checklist references.
+
+Each action shows the current step and the total. After repairs WeKan scans
+again. A completed run can still leave findings for review. For example,
+choose a board administrator or decide which duplicate card number to change
+in **Details**. A failed stage is listed in the log. Check it before retrying.
+
+Open [All logs](All-Logs.md) to review earlier runs, recover removed records
+or back up a board before removing marked duplicate cards. This last operation
+has its own confirmation and never runs merely because you clicked **Fix all**.
+
 ## Read more
 
 - [Dashboard (computing)](https://en.wikipedia.org/wiki/Dashboard_(computing))

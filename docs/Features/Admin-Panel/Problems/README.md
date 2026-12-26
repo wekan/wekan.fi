@@ -51,6 +51,7 @@ Admin Panel / Settings (see [The menu](#the-menu) below).
 | Problems / Summary | `summary` | [Summary.md](Summary.md) |
 | Problems / Compliance | `compliance` | [Compliance.md](Compliance.md) |
 | Problems / Backup | `backup` | [Backup.md](../../../Backup/Backup.md#did-the-backup-work-history-health-and-monitoring) |
+| Problems / All logs | `all-logs` | [All logs](All-Logs.md) |
 | Problems / Security Report | `security-report` | [Security-Report.md](Security-Report.md) |
 | Problems / Impersonation Report | `impersonation` | [Impersonation-Report.md](Impersonation-Report.md) |
 | Problems / Password length | `password-length` | [Password-length.md](Password-length.md) |
@@ -101,7 +102,7 @@ Their old `/admin/problems/...` addresses redirect there.
   failed or overdue backup is also listed on Summary
   ([Backup.md](../../../Backup/Backup.md)).
 
-**Reports** — Security Report, Impersonation Report, Password length,
+**Reports** — All logs, Security Report, Impersonation Report, Password length,
 Performance, Speed, Tests, CPU usage, Memory usage, Disk usage,
 Instrumentation, Broken Cards, Files Report, Rules Report, All webhooks, Boards
 Report, Cards Report, Recovery, Offices, API, Database problems, Filesystem integrity and

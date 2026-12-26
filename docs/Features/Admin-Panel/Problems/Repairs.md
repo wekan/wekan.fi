@@ -6,6 +6,10 @@ Status: **Implemented** · Owner: xet7 · Related: `models/lib/boardRepair.js`,
 `client/components/boards/boardBody.js`,
 `client/components/settings/migrationProgress.*`.
 
+See [All logs](All-Logs.md) for private recovery archives, confirmed
+duplicate removal and in-place board restore. [Summary](Summary.md) explains
+the difference between automatic and separately confirmed repairs.
+
 ## What it is
 
 WeKan repairs a small set of board data problems automatically: cards that do

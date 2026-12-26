@@ -1,5 +1,9 @@
 # Admin Panel / Attachments / Backup
 
+For one board, see [All logs](../Problems/All-Logs.md). An organization
+Global Admin can download that organization's board restore points from the
+Backup pane without joining those boards.
+
 ## What it is
 
 Admin Panel / Attachments / Backup takes a backup archive of this WeKan now or
