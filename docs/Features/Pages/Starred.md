@@ -110,6 +110,13 @@ expand or collapse it.
   a folder moves its contents up one level. The Favorites menu has no
   removal buttons.
 
+### Delete all bookmarks
+
+Choose **Delete all** at the right of the import and export row. Confirm
+to remove all your starred pages, website links and folders, including
+those outside the current search. This leaves your starred boards, cards,
+lists and swimlanes intact. Export a copy first if you want to keep one.
+
 ### Exchange bookmarks with Firefox or Chrome
 
 1. Export bookmarks as an HTML file from the browser.

@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain what Delete all removes on Starred Items. Thanks to xet7.
+
 - Update the Starred Items guide to show the removal button beside the
   edit controls. Thanks to xet7.
 
