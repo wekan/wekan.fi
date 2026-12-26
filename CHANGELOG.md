@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Describe larger 3D boards, the clock above the door and elevators at
+  both ends of each corridor. Thanks to xet7.
+
 - Explain how to enter a workspace corridor from the 3D elevator and
   return to the previous board. Thanks to xet7.
 
