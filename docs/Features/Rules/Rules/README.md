@@ -182,8 +182,17 @@ Evaluated by a server cron job every minute:
 - **Cron schedule (UTC):** a five-field cron expression, `minute hour day month
   weekday` (`*`, lists, ranges, `*/N` steps, `MON`-`SUN`, `JAN`-`DEC`), in UTC as
   GitHub Actions runs them, optionally limited to cards in a named list. An
-  invalid expression is not saved. A cron rule, like every scheduled rule, acts
-  on each card of its list, or of the board when no list is named.
+  invalid expression is not saved.
+
+**Create card**, **Add swimlane** and **Move all cards in a list** run once
+per scheduled trigger. For example, a daily rule that creates a card adds
+one card whether its list is empty or contains a million cards. A due date
+or aging trigger needs at least one match before it runs a board action.
+
+Card actions run in order for each matching card. The server reads cards
+in batches of 100. If a scheduled trigger would copy or link more than
+1,000 cards in one run, WeKan skips the whole run and logs the trigger ID.
+Narrow the selection before the next scheduled run.
 
 A **disabled** rule never fires: not on an event, not on a schedule and not
 from its button.

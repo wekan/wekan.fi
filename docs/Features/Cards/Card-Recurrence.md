@@ -97,19 +97,29 @@ From [models/lib/cardRecurrenceSchedule.js](https://github.com/wekan/wekan/blob/
 2. Once an hour, [server/cardRecurrenceSchedule.js](https://github.com/wekan/wekan/blob/main/server/cardRecurrenceSchedule.js)
    (the `wekan-card-recurrence` `SyncedCron` job) scans every card with a
    recurrence interval set that is not archived, and checks whether it is due
-   (`isCardRecurrenceDue()` and `selectCardsDueForRecurrence()` in
+   (`isCardRecurrenceDue()` in
    `models/lib/cardRecurrenceSchedule.js`). An index on `recurrenceInterval`
    ([server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js))
    keeps that scan from reading every card.
 3. For each due card, `createCardRecurrence()` creates a brand-new card in
    the same board, swimlane and list, carrying over the title, description,
    labels and custom fields (mirroring what a plain copy carries when the
-   destination is the same board). The new card starts otherwise fresh - no
-   members, checklists or dates copied over - and keeps the same recurrence
-   interval, so the chain keeps recurring.
+   destination is the same board). The new card starts with recurrence
+   **Off**. It has no copied members, checklists or dates. The original
+   card continues to schedule the next copy.
 4. The source card's `lastRecurrenceAt` is stamped so the next due date
    counts from this occurrence, not from when recurrence was first turned on.
 5. One card that fails is logged and does not stop the rest.
+
+### Boards with many recurring cards
+
+Earlier releases copied the recurrence setting to every new card. Existing
+cards keep their settings because the server cannot reliably distinguish a
+copy from a template someone created intentionally. Starting with the first
+hourly check after an upgrade, WeKan skips a board with more than 1,000
+active recurring cards and logs the board ID and count. Other boards
+continue to run. The job resumes automatically at the next check after the
+number of active recurring cards drops to 1,000 or fewer.
 
 The job is loaded from the server's import chain; until 2026-10-16 the module
 was never imported, so the setting was saved and nothing recurred.
