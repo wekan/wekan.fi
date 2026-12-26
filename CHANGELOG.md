@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Use localized Bookmarks and Manage bookmarks labels throughout the
+  translated navigation and help. Thanks to xet7.
+
 - Use Bookmarks and Manage bookmarks in the navigation guides and
   English and Finnish help text. Thanks to xet7.
 
