@@ -1,7 +1,7 @@
 # Upcoming wekan.fi release
 
-- Describe the window above the clock in 3D rooms and the potted
-  plants below the corridor windows. Thanks to xet7.
+- Describe the window above the clock in 3D rooms and the plant
+  tables in front of the corridor windows. Thanks to xet7.
 
 - Describe larger 3D boards, the clock above the door and elevators at
   both ends of each corridor. Thanks to xet7.
