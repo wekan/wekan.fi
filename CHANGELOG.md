@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Explain how to enter a workspace corridor from the 3D elevator and
+  return to the previous board. Thanks to xet7.
+
 - Describe the wall number, board and workspace on 3D walls and the
   elevator button, the right-hand exit and corridor controls. Thanks to xet7.
 
