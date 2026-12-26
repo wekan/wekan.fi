@@ -1,7 +1,7 @@
 # Upcoming wekan.fi release
 
-- Describe the workspace name above the 3D room clock, the right-hand
-  exit and corridor controls. Thanks to xet7.
+- Describe the wall number, board and workspace on 3D walls and the
+  elevator button, the right-hand exit and corridor controls. Thanks to xet7.
 
 - Describe automatic doors, corridor controls, workspace and board
   selection and names on T-shirts in 3D. Thanks to xet7.
