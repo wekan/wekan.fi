@@ -6,7 +6,7 @@ Card menu (☰ in the opened card's header, **Card Actions**) has two
 per-user toggles under the **Watch** heading: **Watch** / **Unwatch** and
 **Star** / **Unstar**. Watching a card means you get notified of what happens
 on it; starring it bookmarks it for you, so you find it again from the header
-and the Starred page. Every signed-in user who can open the menu sees both,
+and the Bookmarks page. Every signed-in user who can open the menu sees both,
 and neither changes the card for anybody else.
 
 ## Read more
@@ -14,7 +14,7 @@ and neither changes the card for anybody else.
 - Wikipedia: [Watchlist](https://en.wikipedia.org/wiki/Watchlist),
   [Notification system](https://en.wikipedia.org/wiki/Notification_system)
   and [Bookmark (digital)](https://en.wikipedia.org/wiki/Bookmark_(digital)).
-- In WeKan: [Starred](../Pages/Starred.md), the list menu's
+- In WeKan: [Bookmarks](../Pages/Starred.md), the list menu's
   [Star](../Lists/Star.md), the swimlane menu's [Star](../Swimlanes/Star.md)
   and [Admin Panel / Settings / Activities and notifications](../Admin-Panel/Settings/Activities-and-Notifications.md).
 
@@ -32,7 +32,7 @@ and neither changes the card for anybody else.
 1. Open the card and click ☰ in its header.
 2. Click **Star**; it now reads **Unstar**.
 3. Find the card again in the header's bookmarks dropdown or on the
-   **Starred** page (`/starred-items`), where a starred card opens in place.
+   **Bookmarks** page (`/starred-items`), where a starred card opens in place.
 
 ### Watch
 
@@ -52,8 +52,8 @@ and neither changes the card for anybody else.
   method (`server/models/users.js`). Nobody else sees it, and the card is not
   changed.
 - Starred cards appear in the header's bookmarks dropdown (the five most
-  recently starred) and on the **Starred** page (`/starred-items`), where a
-  starred card opens in place. See [Starred](../Pages/Starred.md).
+  recently starred) and on the **Bookmarks** page (`/starred-items`), where a
+  starred card opens in place. See [Bookmarks](../Pages/Starred.md).
 
 The same Star entry exists in the [list menu](../Lists/Star.md) and the
 [swimlane menu](../Swimlanes/Star.md).
@@ -65,7 +65,7 @@ The same Star entry exists in the [list menu](../Lists/Star.md) and the
 - **Bookmarks dropdown:** at most 5 starred cards (`DROPDOWN_ITEMS_PER_TYPE`
   in [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js)),
   the most recently starred first - `$addToSet` appends, so the id list is
-  read in reverse. The **Starred** page lists all of them in the same order.
+  read in reverse. The **Bookmarks** page lists all of them in the same order.
 
 ## How it works in WeKan
 
@@ -84,7 +84,7 @@ The same Star entry exists in the [list menu](../Lists/Star.md) and the
 - **Star:** `toggleCardStar` in
   [server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js) `$addToSet`s or
   `$pull`s the card id in the caller's `profile.starredCards`. The dropdown and
-  the Starred page read it through `starredItemsByType` in
+  the Bookmarks page read it through `starredItemsByType` in
   [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js)
   and [client/components/main/starredItems.js](https://github.com/wekan/wekan/blob/main/client/components/main/starredItems.js).
 - Both entries are in `cardDetailsActionsPopup` in

@@ -105,8 +105,8 @@ because login can open only one Home board.
 Dragging several selected boards onto Home follows the same rule and reports
 the same message without clearing the selection or changing Home.
 
-When a board or selection is dragged from Remaining, Starred and Archive join
-the existing green targets. A Starred drop adds stars without removing the
+When a board or selection is dragged from Remaining, Bookmarks and Archive join
+the existing green targets. Dropping onto Bookmarks adds stars without removing the
 boards from Remaining; an Archive drop uses the normal confirmation and moves
 the boards into Archive.
 
@@ -116,7 +116,7 @@ not shown there; those actions remain available in the other live-board
 sections.
 
 While Multi-Selection is on, **Select All** and **Select None** sit above the
-board icons in Remaining, Starred, Home, Templates and Archive. Select All uses
+board icons in Remaining, Bookmarks, Home, Templates and Archive. Select All uses
 the exact section/search result being drawn, so it never checks a hidden board;
 Select None clears the shared selection. Home uses the same controls even though
 it contains at most one board, keeping Multi-Selection consistent across every

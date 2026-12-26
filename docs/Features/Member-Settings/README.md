@@ -4,7 +4,7 @@
 
 **Member Settings** is the menu that opens when you click your username or
 avatar at the **top right**. It holds your own pages (My Cards, Due Cards,
-Starred ...), the overviews (All Boards, Public, Archive), and every personal
+Bookmarks ...), the overviews (All Boards, Public, Archive), and every personal
 setting: profile, date, display, notifications, font, avatar, password,
 two-factor authentication, passkeys, language and logging out. Entries depend on
 your account type, role and site settings.
@@ -31,7 +31,7 @@ order:
 | Workload and capacity | [Workload](../Workload/README.md), when the feature is allowed |
 | Budget and billing | [Billing](../Billing/README.md), when the feature is allowed |
 | My Attachments | [Your attachments](../Pages/My-Cards-Due-Attachments.md) |
-| Starred | [Favorite boards and items](../Pages/Starred.md) |
+| Bookmarks | [Bookmarked boards and items](../Pages/Starred.md) |
 | Search All Boards | [Search across accessible content](../Board-Header/Search.md) |
 | All Boards | [Board overview](../All-Boards/README.md) |
 | Public | [Public boards](../All-Boards/Public.md) |

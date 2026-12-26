@@ -15,7 +15,7 @@ of them; a board can be starred, watched, archived and restored.
   star is
 - [Progressive web app](https://en.wikipedia.org/wiki/Progressive_web_app) - the
   standalone app mode
-- [All Boards](README.md), [Starred](../Pages/Starred.md),
+- [All Boards](README.md), [Bookmarks](../Pages/Starred.md),
   [Archive](Archive.md) in these docs
 
 ## How to use it
@@ -35,8 +35,8 @@ items.
 2. Click the star icon (*Click to star this board. It will show up at top of
    your boards list.*).
 
-Starred boards appear in the **Starred** section of All Boards and in the
-**Starred** dropdown of the first header bar.
+Starred boards appear in the **Bookmarks** section of All Boards and in the
+**Bookmarks** dropdown of the first header bar.
 
 ![Wekan star board screenshot](screenshot-star-board.png)
 

@@ -27,7 +27,7 @@ leaving it in painted a tall empty strip under the first bar.
   - how the bar wraps, mirrors and measures itself.
 - [WCAG 2.1: Label in Name](https://www.w3.org/WAI/WCAG21/Understanding/label-in-name.html)
   - why every button shows its name.
-- In WeKan: [Starred](../Pages/Starred.md), [Board key](Board-Title/Board-Key.md),
+- In WeKan: [Bookmarks](../Pages/Starred.md), [Board key](Board-Title/Board-Key.md),
   [Admin Panel URLs](../Admin-Panel/Admin-Panel-URLs.md),
   [All Boards URLs](../All-Boards/URLs.md).
 
@@ -47,7 +47,7 @@ leaving it in painted a tall empty strip under the first bar.
    Muted, Sort Cards, Filter, Search, Show dependencies and Multi-Selection away,
    and again to bring them back.
 7. Use the **star group**: the caret and count open your starred items, the
-   star stars or unstars what you are looking at. See [Starred](../Pages/Starred.md).
+   star stars or unstars what you are looking at. See [Bookmarks](../Pages/Starred.md).
 8. Click **Filter** or **Search** to open the sidebar on that view, and again to
    close it (Filter stays open while a filter is on).
 9. At the end of the bar: help, your **avatar and name** (the member menu), and
@@ -339,7 +339,7 @@ shows against it, while these buttons sit on the bar's own colour and need a
 light one. Without any outline the two read as unrelated icons that happen to be
 adjacent.
 
-The dropdown's popup is **titled** "Starred" and so has a header, and the
+The dropdown's popup is **titled** "Bookmarks" and so has a header, and the
 header is what carries the close button — a titleless pop-over renders `no-title`
 with nothing to shut it but clicking away. (It was "Starred Boards" while the
 list held boards only.)

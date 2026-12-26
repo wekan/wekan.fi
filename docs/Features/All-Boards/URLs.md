@@ -36,7 +36,7 @@ The URLs have no numbers of their own. Their rules:
 
 - the route is `'/allboards/:section?/:path*'`, and `:path*` is zero or more
   segments, so there is no depth limit;
-- an unknown section falls back to Starred (`resolveSection()`, `DEFAULT_SECTION`
+- an unknown section falls back to Bookmarks (`resolveSection()`, `DEFAULT_SECTION`
   in `models/lib/allBoardsUrls.js`);
 - a workspace name that slugifies to nothing uses the workspace id instead;
 - of two sibling workspaces with the same slug, the first wins.
@@ -46,7 +46,7 @@ The URLs have no numbers of their own. Their rules:
 Every left-menu entry of All Boards has its own URL — the workspaces tree
 included.
 
-The page was three addresses: `/` (Starred), `/templates` and `/remaining`. The
+The page was three addresses: `/` (Bookmarks), `/templates` and `/remaining`. The
 workspaces tree had none at all. Which workspace you had open was a ReactiveVar,
 so a workspace could not be linked to a colleague, bookmarked, opened in a second
 tab or reached with the back button.
@@ -70,7 +70,7 @@ segments** — `[^/]+` would stop at the first slash, and a workspace two levels
 down would not resolve — so a workspace nests as deep as its tree does.
 
 `/` stays the app's home. It names no section, so the page picks one:
-Starred when you have starred boards, Remaining when you have none (and,
+Bookmarks when you have starred boards, Remaining when you have none (and,
 once per session after login, it first opens your [Home](Home.md) board when
 one is set).
 
@@ -94,7 +94,7 @@ wins. That is the rule a duplicate board slug already follows.
 
 ### The title bar names the same things
 
-`All Boards / Starred`, `All Boards / Workspaces / Engineering / Backend`. The
+`All Boards / Bookmarks`, `All Boards / Workspaces / Engineering / Backend`. The
 page is several lists of boards under one name, and a workspace is a tree under one
 of them, so "All Boards" alone named the page and not the list you were looking
 at.
@@ -103,7 +103,7 @@ The section's words are the **left menu's own key**, so the title and the row
 highlighted beside it say the same words. A workspace's words are its **name**,
 not its slug — the slug is lowercase and hyphenated and is not what the
 workspace is called — and the name is printed as text rather than translated: it
-is what a person typed, and a workspace called "starred" is not the Starred
+is what a person typed, and a workspace called "starred" is not the Bookmarks
 section.
 
 The header walks the tree itself, from the URL and from
@@ -125,7 +125,7 @@ has as many as its tree is deep.
 
 | | |
 | --- | --- |
-| The **route** | resolves the *section* (an unknown one falls back to Starred), splits the wildcard into slugs, and hands them over in `boardListWorkspacePath`. |
+| The **route** | resolves the *section* (an unknown one falls back to Bookmarks), splits the wildcard into slugs, and hands them over in `boardListWorkspacePath`. |
 | The **page** | resolves the *workspace*, in an `autorun`, once its tree has loaded. |
 
 The router cannot resolve the workspace: the tree lives on the user document,

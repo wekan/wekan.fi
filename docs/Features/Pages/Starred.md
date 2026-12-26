@@ -1,4 +1,4 @@
-# Starred: boards, and bookmarks to everything else
+# Bookmarks
 
 ## What it is
 
@@ -7,7 +7,7 @@ places you come back to one click away. You can star a board, any other page
 of WeKan (All Boards / Remaining, a workspace, Admin Panel / Settings /
 Version ...), and, from their own menus, a swimlane, a list or a card. The
 stars are yours alone. They are listed in the header's dropdown, as tiles in
-All Boards / Starred, and on the full **Starred** page (`/starred-items`).
+All Boards / Bookmarks, and on the full **Bookmarks** page (`/starred-items`).
 
 The group reads, in order:
 
@@ -39,28 +39,28 @@ You can search your saved pages even when website bookmarks are disabled.
 
 1. Open the board or the page you want to keep.
 2. Click the star at the end of the star group in the first header bar. It
-   fills in, its title says **Click to unstar this page.**, and the count goes
+   fills in, its title says **Remove this bookmark.**, and the count goes
    up by one.
 3. Click it again to unstar.
 
 **Open something you starred**
 
 1. Click the caret (or the count) of the star group. The dropdown lists the
-   starred boards, then **Starred Pages**, **Starred Swimlanes**, **Starred
-   Lists** and **Starred Cards**.
-2. Click a row to go there, or **See all starred items** for the full
-   **Starred** page. The same page is **Starred** in the member menu.
+   starred boards, then **Bookmarks**, **Swimlanes**, **Lists** and **Cards**.
+2. Click a row to go there, or **Manage bookmarks** for the full
+   **Bookmarks** page. The same page is **Bookmarks** in the member menu.
 
 **Manage the bookmark tiles**
 
-1. Open **All Boards / Starred**. Starred pages are tiles in the same grid as
+1. Open **All Boards / Bookmarks**. Starred pages are tiles in the same grid as
    the starred boards.
 2. Click a tile's own unstar button to remove a bookmark without going there.
 3. Drag a bookmark tile past another to reorder it.
 
 ## Find a bookmark
 
-Open the Favorites popup or **See all starred items** (`/starred-items`).
+Open the **Bookmarks** menu. Choose **Manage bookmarks** to open the full
+page (`/starred-items`).
 Search stays at the top as you scroll in either view. A short menu grows
 to fit its bookmarks. When the menu would overflow, it fills the screen
 and shows as many columns as fit. Scroll down for more bookmarks.
@@ -74,7 +74,7 @@ Clear the field to return to the previous folder view.
 
 ## Personal website bookmarks
 
-In **Admin Panel → Features**, select **Favorites Custom URL, like Self-Hosted
+In **Admin Panel → Features**, select **Bookmarks – Custom URL, e.g. self-hosted
 kanban**. This option is off by default. It applies to all members, and each
 member manages their own links. Turning it off hides existing website links
 and folders and blocks website changes and bookmark file transfers on the
@@ -83,8 +83,8 @@ Turning it back on restores access to the saved folders and links.
 
 ### Save and open a site
 
-1. Open Favorites using the caret next to the header star.
-2. Below **See all starred items**, enter a name such as **Team kanban**
+1. Open **Bookmarks** using the caret next to the header star.
+2. Below **Manage bookmarks**, enter a name such as **Team kanban**
    and an address such as `https://kanban.example.org/`. Choose **Save**.
    WeKan accepts HTTP and HTTPS addresses without embedded credentials.
 3. Choose the link icon or the site name to open the website inside
@@ -99,7 +99,7 @@ use the link above the preview to open it in a separate tab.
 
 ### Organize bookmarks
 
-Open **See all starred items**. Lines connect folders to their contents.
+Choose **Manage bookmarks**. Lines connect folders to their contents.
 Click the folder icon to expand or collapse a branch. Click the star
 to visit a WeKan page. Website bookmarks always show a link icon.
 Click it to open the preview without first selecting the row.
@@ -108,7 +108,7 @@ Click a **name** to highlight one row. The drag handle appears beside its
 name and the actions appear on the right. Selecting another row moves
 the controls to it. On a selected WeKan page, the star changes to a
 link icon to the left of the drag handle.
-The Favorites popup stays free of editing controls.
+The Bookmarks popup stays free of editing controls.
 
 - Use **+ Folder** for a top-level folder or the **+** on the selected
   folder to create a subfolder.
@@ -134,7 +134,7 @@ lists and swimlanes intact. Export a copy first if you want to keep one.
 ### Exchange bookmarks with Firefox or Chrome
 
 1. Export bookmarks as an HTML file from the browser.
-2. In WeKan, open **See all starred items → Import Bookmarks** and choose
+2. In WeKan, open **Manage bookmarks → Import Bookmarks** and choose
    the file. Keep the page open until the import finishes. Duplicate URLs
    are skipped. If you already have bookmarks, each import creates a folder
    at the top named with the import date and time in UTC. Open it to find the
@@ -160,10 +160,10 @@ shared with the board's other members' stars through the board's own counter,
 and on a board page it is the star the group draws.
 
 A logged-in reader can also star a **public board they do not belong to**. That
-board appears in their Starred overview and header menu after a reload. Only
+board appears in their Bookmarks overview and header menu after a reload. Only
 the starred public board is added to their board list; other public boards stay
 on the Public Boards page. If the owner makes it private, the old star does not
-grant access or keep it in Starred.
+grant access or keep it in Bookmarks.
 
 A **page** is starred as a **bookmark**: a *relative URL* and a *title*. It has
 no id to star, and there is nothing on the page itself to hang a count from — a
@@ -182,13 +182,13 @@ left the bookmarks out would say 2 above a dropdown showing five rows.
   starred swimlanes + starred lists + starred cards. Each part counts only the
   entries that still resolve (an id whose board, swimlane, list or card is
   gone, or a page entry that does not survive a round trip, is not counted).
-- **Internal page bookmarks** have no 50-page limit. The menu, Starred Items
+- **Internal page bookmarks** have no 50-page limit. The menu, Bookmarks
   and All Boards load rows as you scroll. The header includes website links
   when enabled. Folders do not count as links.
 - **5 per kind** in the header dropdown for swimlanes, lists and cards, the
   most recently starred first (`DROPDOWN_ITEMS_PER_TYPE` in
   [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js));
-  the Starred page shows all.
+  the Bookmarks page shows all.
 - **Reordering** moves one entry to the position of the target entry
   (`moveStarredPage`): the moved entry is taken out, and put back in front of
   the target; with no target it goes to the end.
@@ -236,11 +236,10 @@ before its own template was registered and threw.
 
 A board page is unchanged: `Board title - Product name`.
 
-### The tiles in All Boards / Starred
+### The tiles in All Boards / Bookmarks
 
-Starred is *the list of places you keep*, so the bookmarks are drawn there too,
-as **tiles in the same grid** as the starred boards rather than as a list
-somewhere else on the page.
+Page bookmarks appear as **tiles in the same grid** as the boards you
+have bookmarked.
 
 A bookmark tile carries the **white border the template-container tile has**
 (`border: 4px solid #fff`) — one signal for "this is not an ordinary board",
@@ -259,7 +258,7 @@ off the list except going there to un-star it — a trip for nothing.
 
 ### Reordering
 
-Drag a bookmark tile past another to change its place in Favorites.
+Drag a bookmark tile past another to change its place in Bookmarks.
 `moveStarredPage()` identifies both pages by URL. Internal tiles follow
 the order of the internal pages in the bookmark tree.
 
@@ -289,7 +288,7 @@ Names are limited to 120 characters and addresses to 2,048 characters.
 in `profile.starredSwimlanes`, `profile.starredLists` or `profile.starredCards`.
 One function, `starredItemsByType()` in
 [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js),
-resolves them for both the dropdown and the Starred page
+resolves them for both the dropdown and the Bookmarks page
 ([client/components/main/starredItems.jade](https://github.com/wekan/wekan/blob/main/client/components/main/starredItems.jade)).
 
 ### Related files
@@ -305,13 +304,13 @@ resolves them for both the dropdown and the Starred page
 | `server/models/users.js` | `.js` methods | `toggleStarredPage` and `moveStarredPage`, and the swimlane, list and card star toggles. |
 | `client/components/main/header.js` | `.js` client | The group's count, whether this page is starrable, the click that stars it, publishing the path, and `starredItemsByType()`. |
 | `client/components/main/header.jade` | `.jade` template | The caret / count / star group, and the dropdown's sections. |
-| `client/components/main/starredItems.jade` | `.jade` template | The full Starred page, `/starred-items`. |
+| `client/components/main/starredItems.jade` | `.jade` template | The full Bookmarks page, `/starred-items`. |
 | `client/lib/headerPathVar.js` | `.js` client, leaf | The path the header computes, for whoever else needs it. |
 | `client/lib/utils.js` | `.js` client | The browser tab's title. |
 | `client/components/boards/boardsList.js` | `.js` client | The bookmark tiles, unstarring one, and the reorder drag. |
 | `client/components/boards/boardsList.css` | `.css` | The tile: the border, the theme colour, the URL line. |
 | `tests/starredPages.test.cjs` | `.cjs` Node test | The rules, the refusals, the tile, the reorder and what the server checks. |
-| `tests/starredItems.test.cjs` | `.cjs` Node test | The swimlane, list and card stars and the Starred page. |
+| `tests/starredItems.test.cjs` | `.cjs` Node test | The swimlane, list and card stars and the Bookmarks page. |
 
 ### Related
 

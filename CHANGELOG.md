@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Use Bookmarks and Manage bookmarks in the navigation guides and
+  English and Finnish help text. Thanks to xet7.
+
 - Explain JavaScript, message filtering and sign-in in website previews.
   Thanks to xet7.
 

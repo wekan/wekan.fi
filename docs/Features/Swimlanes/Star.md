@@ -5,14 +5,14 @@
 Swimlane menu (☰ in the swimlane header) → **Star** / **Unstar** bookmarks
 the swimlane for you ([#1172](https://github.com/wekan/wekan/issues/1172)).
 A starred swimlane is one click away from the header's bookmarks dropdown and
-from the **Starred** page, so a lane you work in every day does not have to be
+from the **Bookmarks** page, so a lane you work in every day does not have to be
 looked for. The star is personal: nobody else sees it.
 
 ## Read more
 
 - [Bookmark (digital)](https://en.wikipedia.org/wiki/Bookmark_(digital)) - the
   general idea of keeping a shortcut to a place, on Wikipedia.
-- In WeKan: [Starred](../Pages/Starred.md), the
+- In WeKan: [Bookmarks](../Pages/Starred.md), the
   [list menu's Star](../Lists/Star.md) and the
   [card menu's Watch and Star](../Cards/Watch-Star.md).
 
@@ -23,9 +23,9 @@ looked for. The star is personal: nobody else sees it.
 3. Under **Share and history**, click **Star**. The icon becomes a filled star
    and the entry now reads **Unstar**.
 4. To reach the swimlane later, open the caret of the star group in the first
-   header bar: it is listed under **Starred Swimlanes**. **See all starred
-   items** opens the full **Starred** page (`/starred-items`), which is also in
-   the member menu as **Starred**.
+   header bar and look under **Swimlanes**. Choose **Manage bookmarks**
+   to open the **Bookmarks** page (`/starred-items`). You can also open
+   **Bookmarks** from the member menu.
 5. To remove the star, open the menu again and click **Unstar**.
 
 ### Who sees it
@@ -41,7 +41,7 @@ profile.
   swimlanes** (`DROPDOWN_ITEMS_PER_TYPE = 5` in
   [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js)).
   `$addToSet` appends, so `profile.starredSwimlanes` is oldest-first and
-  `starredItemsByType()` reads it in reverse. The **Starred** page shows them
+  `starredItemsByType()` reads it in reverse. The **Bookmarks** page shows them
   all, with no cap.
 - Every starred swimlane adds 1 to the count beside the caret of the star
   group: `starredCount()` in [models/users.js](https://github.com/wekan/wekan/blob/main/models/users.js) is
@@ -60,10 +60,10 @@ profile.
 - Starred swimlanes appear in the header's bookmarks dropdown
   (`starredBoardsPopup` in
   [client/components/main/header.jade](https://github.com/wekan/wekan/blob/main/client/components/main/header.jade))
-  and on the **Starred** page
+  and on the **Bookmarks** page
   ([client/components/main/starredItems.jade](https://github.com/wekan/wekan/blob/main/client/components/main/starredItems.jade)).
   Both use the one `starredItemsByType()` query. See
-  [Starred](../Pages/Starred.md).
+  [Bookmarks](../Pages/Starred.md).
 - Tests: [tests/starredItems.test.cjs](https://github.com/wekan/wekan/blob/main/tests/starredItems.test.cjs).
 
 The same entry exists in the [list menu](../Lists/Star.md) and the

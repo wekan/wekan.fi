@@ -25,7 +25,7 @@ The pages below explain the header's parts:
 - [Dependencies](../Editor/RedStrings/README.md)
 - [Right sidebar](../Board-Sidebar/README.md)
 - [Board key](Board-Title/Board-Key.md)
-- [Starred](../Pages/Starred.md)
+- [Bookmarks](../Pages/Starred.md)
 
 See the pages above.
 

@@ -41,7 +41,7 @@ board in the board menu, **Board announcement**.
 **As a user**
 
 1. The banner is shown at the top of Home, every All Boards list (Remaining,
-   Starred, Templates, Archive) and every board you are a member of.
+   Bookmarks, Templates, Archive) and every board you are a member of.
 2. Press the **×** at its right end to close it. It stays closed for you until
    the administrator changes the text.
 

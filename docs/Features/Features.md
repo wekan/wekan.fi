@@ -14,7 +14,7 @@ visibility depends on your role, the board and the site's settings.
 | --- | --- |
 | Top header | [Header](Header-Bar/README.md): navigation, notifications and board controls |
 | All Boards | [All Boards](All-Boards/README.md): boards, workspaces, public and starred items |
-| Personal pages | [Pages](Pages/README.md): My Cards, Due Cards, My Attachments, Starred |
+| Personal pages | [Pages](Pages/README.md): My Cards, Due Cards, My Attachments, Bookmarks |
 | Your username at the end of the header bar / Member Settings | [Member Settings](Member-Settings/README.md): personal pages, Date, appearance, notifications and account settings |
 | Member menu / Workload and capacity, Budget and billing | Professional services: [Workload](Workload/README.md) and [Budget and billing](Billing/README.md) |
 | Cloud Panel Domain / Cloud Panel | [Cloud Panel](Admin-Panel/Cloud-Panel.md): customer domains, their databases, CloudFlare, Caddy, invoices and chat |

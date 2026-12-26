@@ -3,7 +3,7 @@
 ## What it is
 
 **All Boards** is the page that lists the boards you can open, sorted into
-sections in a left menu: Starred, Remaining, Home, Templates, Archive, your
+sections in a left menu: Bookmarks, Remaining, Home, Templates, Archive, your
 workspaces and one tab per organization and team you are in. Each section has
 its own address, so it can be bookmarked or sent to a colleague. Access still
 follows board membership and public/private visibility; this page only shows
@@ -23,7 +23,7 @@ The pages of this folder:
 - [Workspaces](Workspaces.md): workspace choices and roles
 - [Home](Home.md): the board that opens after login
 - [Public](Public.md): public boards and favorites
-- [Starred](../Pages/Starred.md): starred boards and items
+- [Bookmarks](../Pages/Starred.md): starred boards and items
 - [Page URLs](URLs.md): direct links and navigation
 - [Archives](Archive.md): archived content
 - [My Cards, Due Cards and My Attachments](../Pages/My-Cards-Due-Attachments.md)
@@ -46,7 +46,7 @@ See the pages above.
 ### What it is
 
 **All Boards** is the page that lists your boards. A left menu picks which
-boards are shown - Starred, Remaining, Home, Templates, Archive, a workspace or
+boards are shown - Bookmarks, Remaining, Home, Templates, Archive, a workspace or
 an organization or team - and the boards are drawn as icons or as a table. The
 first header bar holds the page's controls: sort, search, export, and
 Multi-Selection for acting on several boards at once.
@@ -68,7 +68,7 @@ Multi-Selection for acting on several boards at once.
 
 **Find a board**
 
-1. Open **All Boards** (`/`). It opens on **Starred**, or on **Remaining** when
+1. Open **All Boards** (`/`). It opens on **Bookmarks**, or on **Remaining** when
    you have starred nothing.
 2. Click a section, workspace or group in the left menu.
 3. Optionally click a group in the facet bar, or **Search boards** in the
@@ -106,7 +106,7 @@ plus the public or instance boards you have starred:
 
 | Row | Count |
 | --- | --- |
-| Starred | Those boards you have starred (`profile.starredBoards`). |
+| Bookmarks | Your bookmarked boards and WeKan pages. |
 | Remaining | Those boards in no workspace (`profile.boardWorkspaceAssignments`) that are not template containers. A starred board is counted here too. |
 | Home | `1` when your Home board is among those boards, otherwise `0`. |
 | Templates | The template containers among those boards. |
@@ -139,7 +139,7 @@ particular to it is described here.
 #### The controls live in the header bar
 
 There is **one** row of controls, and it is the **first** top header bar — the
-one that is always on screen and says `All Boards / Starred`. They sit to the
+one that is always on screen and says `All Boards / Bookmarks`. They sit to the
 **left of the notification bell**, which is exactly where a board's own controls
 sit, styled the same way: `.board-header-btn`, the same Font Awesome glyphs, the
 same emphasis state when a control is on.
@@ -158,9 +158,9 @@ label at 1000px and narrower with every other one, keeping its tooltip — see
 
 **Archive is not one of them.** The controls above act on the boards in
 front of you; the Archive is a *place* you go instead, so it is a row of the
-**left menu**, the last of its five section rows (Starred, Remaining, Home,
+**left menu**, the last of its five section rows (Bookmarks, Remaining, Home,
 Templates, Archive), with a count beside it like the board lists above it.
-It is labelled **Archive** — one word, like Starred, Templates and Remaining
+It is labelled **Archive** — one word, like Bookmarks, Templates and Remaining
 beside it, and the menu already says what it is listing. That is `archives`, an
 existing key, and the *section title* uses the same one so the header's path and
 the highlighted row cannot name one place two ways.
@@ -190,7 +190,7 @@ accident — a board dragged to reorder that lands one row low.
 #### The pane's heading
 
 The right pane opens with a **heading naming the section you are looking at** —
-Starred, Remaining, Home, Templates, Archive, or a workspace's own name. The
+Bookmarks, Remaining, Home, Templates, Archive, or a workspace's own name. The
 page is five lists of boards under one name, and without it the pane began with
 board tiles and nothing said which list they were.
 
@@ -207,14 +207,14 @@ Its words are the section's own **title key** — the same key the first header
 bar names the page with, and the same one the highlighted menu row carries — so
 all three say the same thing. A **workspace** is the exception: its name is what
 somebody typed, so it is passed as a label and never goes through the
-translator, because a workspace called "starred" is not the Starred section.
+translator, because a workspace called "starred" is not the Bookmarks section.
 
 #### Which section the page opens on
 
-Starred was always the landing section, and on an account that has starred
+The Bookmarks section used to open by default, and on an account that has starred
 nothing that is an **empty page with a full one behind it** — which reads as
 WeKan having lost the boards rather than as a section the reader has not filled
-yet. So `/`, which names no section, opens **Starred when anything is starred
+yet. So `/`, which names no section, opens **Bookmarks when anything is starred
 and Remaining when nothing is**, and the menu puts whichever one that is **on
 top**, so the highlighted row is the first row.
 
@@ -231,7 +231,7 @@ lands after the template is created, and a single read would answer "nothing is
 starred" for everybody. It asks the user document's own `profile.starredBoards`
 rather than `user.starredBoards()`, whose Boards query depends on the
 subscription and would flip from none to some partway through a load — drawing
-Remaining and then jumping to Starred under the reader.
+Remaining and then jumping to Bookmarks under the reader.
 
 An address that **does** name a section still wins over all of this: selecting a
 row navigates, the route puts that name in the Session, and the fallback stops
@@ -297,10 +297,8 @@ and the sidebar's home rows are the same markup in two places, so each has its
 own map; a copy with markup but no map is a button that silently does nothing,
 which is what happened to Boards in Archive once already.
 
-**Starred is not a control here.** It is a *section*, and the left menu already
-lists it beside Templates and Remaining, counts it, and highlights it when it is
-the one shown. A second way to reach one section, one click away from the first,
-is a button whose only job is to be kept in step with the menu.
+The left menu lists **Bookmarks** beside Templates and Remaining. It shows
+the count and highlights the current section.
 
 **The actions on a selection are in the sidebar**, not in this bar. They were
 four icon-only buttons crowded in beside the controls; the sidebar gives each
@@ -441,11 +439,9 @@ field — the same set the Lists view would draw.
 
 #### What stays on the left
 
-The left menu keeps its sections (Starred, Remaining, Home, Templates, Archive),
+The left menu keeps its sections (Bookmarks, Remaining, Home, Templates, Archive),
 the workspaces tree, the organization and team tabs and the organization / team
-filters. Starred is *only* here now: the header
-bar had a Starred button beside it, and two ways to reach one section, one click
-apart, is a control that has to be kept in step with the menu for no gain.
+filters. Choose **Bookmarks** in this menu to see your saved boards and pages.
 
 ##### What a workspace row shows
 

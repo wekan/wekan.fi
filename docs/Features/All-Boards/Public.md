@@ -13,7 +13,7 @@ Clicking a row opens the board. It changes nothing.
   [Pagination](https://en.wikipedia.org/wiki/Pagination) on Wikipedia
 - [The Table page design](../Table.md),
   [Allow private boards only: Disable Public Boards](../Admin-Panel/Settings/Appearance.md)
-  and [Starred](../Pages/Starred.md) in these docs
+  and [Bookmarks](../Pages/Starred.md) in these docs
 
 ## How to use it
 
@@ -47,7 +47,7 @@ about this one.
 
 `/public` used to render `boardList`, the All Boards page, with its query swapped
 for `{ permission: 'public' }`. That brought the whole of All Boards with it —
-the Starred / Templates / Remaining menu, the workspaces tree, the org and team
+the Bookmarks / Templates / Remaining menu, the workspaces tree, the org and team
 filters, Multi-Selection with its archive and duplicate actions, the sort popup,
 board dragging, the "Add board" tile — none of which means anything for a list of
 somebody else's public boards. Multi-Selection offered to archive boards the user

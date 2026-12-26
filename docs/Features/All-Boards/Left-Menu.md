@@ -123,7 +123,7 @@ pane title, with its own rows. From top to bottom:
 
 | Menu entry | Guide |
 | --- | --- |
-| Starred and Remaining (Starred first when anything is starred, Remaining first when nothing is) | [All Boards](README.md), [Starred](../Pages/Starred.md) |
+| Bookmarks and Remaining (Bookmarks first when anything is starred, Remaining first when nothing is) | [All Boards](README.md), [Bookmarks](../Pages/Starred.md) |
 | Home | [Home](Home.md) |
 | Templates | [Templates](Templates.md) |
 | Share template with (under Templates, while it is selected) | [Share template with](Share-Template-With.md) |

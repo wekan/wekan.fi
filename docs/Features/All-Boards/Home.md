@@ -64,7 +64,7 @@ It has always existed — `profile.defaultBoardId`, set from Multi-Selection's
 **Set as Home board (opened after login)** — but there was nowhere that *said*
 which board it was. The setting was write-only: you could change it, and then
 the only way to find out what you had chosen was to log out. Home is now a
-**section of All Boards**, with a row in the left menu like Starred and
+**section of All Boards**, with a row in the left menu like Bookmarks and
 Templates, so there is a place that answers the question.
 
 ### Home is a mark, not a place
@@ -86,7 +86,7 @@ behind in the profile, and a row that counts 1 with nothing under it looks
 broken.
 
 **It sits under the two board lists**, above Templates and the Archive. The top
-row is the one the page opens on — Starred when anything is starred, Remaining
+row is the one the page opens on — Bookmarks when anything is starred, Remaining
 when nothing is — and Home does not take it: after login you are already *in*
 the Home board, so the row that names it is a place to look, not the place to
 start. The row is there whether or not a board is at it, because the place to
@@ -142,7 +142,7 @@ It **asks before doing**, the way the drop on the Archive asks, and the question
 says the board itself is not deleted: that is what a reader wants to know when a
 trash can is under a board they care about.
 
-**Every other target refuses the drop.** Remaining, Starred, Templates, the
+**Every other target refuses the drop.** Remaining, Bookmarks, Templates, the
 Archive and the workspaces tree all check, *in `dragover`*, whether the board
 came from Home — and if it did they simply do not call `preventDefault()`, which
 is how HTML5 drag and drop says no. The cursor says no while the board is still

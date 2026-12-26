@@ -5,13 +5,13 @@
 List menu (☰ in the list header) → **Star** / **Unstar** bookmarks the list
 for you ([#1172](https://github.com/wekan/wekan/issues/1172)). A starred
 list can be reached again from the header's bookmarks dropdown and the
-**Starred** page, without opening its board first.
+**Bookmarks** page, without opening its board first.
 
 ## Read more
 
 - [Bookmark (digital)](https://en.wikipedia.org/wiki/Bookmark_(digital)) on
   Wikipedia.
-- WeKan: [Starred](../Pages/Starred.md), the same entry in the
+- WeKan: [Bookmarks](../Pages/Starred.md), the same entry in the
   [swimlane menu](../Swimlanes/Star.md) and the
   [card menu](../Cards/Watch-Star.md).
 
@@ -25,8 +25,8 @@ that change the board, because starring changes only your own profile.
    and the entry reads **Unstar** while the list is starred.
 3. Click **Unstar** to remove the bookmark.
 4. Open the starred list from the header's bookmarks dropdown, or from the
-   **Starred** page (`/starred-items`), with starred boards, swimlanes and
-   cards. See [Starred](../Pages/Starred.md).
+   **Bookmarks** page (`/starred-items`), with starred boards, swimlanes and
+   cards. See [Bookmarks](../Pages/Starred.md).
 
 ## How the numbers are calculated
 
@@ -36,7 +36,7 @@ that change the board, because starring changes only your own profile.
   the most recently starred first: `profile.starredLists` is kept in the order
   the lists were starred and read in reverse. A list that no longer exists or
   that you cannot see is skipped.
-- The **Starred** page shows all of them, with no cap.
+- The **Bookmarks** page shows all of them, with no cap.
 
 ## How it works in WeKan
 

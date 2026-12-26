@@ -98,7 +98,7 @@ than by spelling the path out in four places that can drift apart.
 
 They used to go to `/archive`, the full-width page. That page is what the section
 replaced: the same list of boards, but with no left menu beside it, so there was
-no way across to Starred or Remaining without going back first, and the one row
+no way across to Bookmarks or Remaining without going back first, and the one row
 in the menu that says "Archive" was not the row you had arrived at. A menu entry
 should land you on the same Archive the menu itself offers.
 
@@ -138,7 +138,7 @@ It keeps what made it worth having:
   before removing anything. It validates the DDP argument before its first
   asynchronous lookup, as required by Meteor's argument auditor; malformed
   attempts are still recorded in Recovery after the actor lookup.
-- Like Remaining, Starred and Templates, while Multi-Selection is active the
+- Like Remaining, Bookmarks and Templates, while Multi-Selection is active the
   Archive shows **Select All** and **Select None** in the right page above its
   board icons. They check or uncheck exactly the icons currently shown by the
   section and its search filter. Home has the same controls; Select All checks

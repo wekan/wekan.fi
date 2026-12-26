@@ -25,7 +25,7 @@ check each board individually:
   Attachments are shown a page at a time.
 - In WeKan: [Due date](../Cards/Dates/Due-Date.md),
   [Attachments](../Cards/Attachments/README.md),
-  [Starred](Starred.md), [Search](../Board-Header/Search.md).
+  [Bookmarks](Starred.md), [Search](../Board-Header/Search.md).
 
 ## How to use it
 
@@ -40,7 +40,7 @@ Cards** (with the calendar icon), or **My Attachments**.
 │ ▸ My Cards                 │
 │ ▸ Due Cards                │
 │ ▸ My Attachments           │
-│ ▸ Starred                  │
+│ ▸ Bookmarks                │
 │ ▸ Search All Boards        │
 │ ─────────────────────────  │
 │   All Boards                │
@@ -136,7 +136,7 @@ those features are on.)
 
 ## Related
 
-- [Starred](Starred.md) - a separate, manually curated list of
+- [Bookmarks](Starred.md) - a separate, manually curated list of
   boards/cards you starred, rather than an automatic "assigned to me" filter.
 
 ## Commits
