@@ -1,6 +1,7 @@
 # Upcoming wekan.fi release
 
-- Describe the 3D room clock, right-hand exit and corridor controls. Thanks to xet7.
+- Describe the workspace name above the 3D room clock, the right-hand
+  exit and corridor controls. Thanks to xet7.
 
 - Describe automatic doors, corridor controls, workspace and board
   selection and names on T-shirts in 3D. Thanks to xet7.
