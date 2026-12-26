@@ -91,11 +91,36 @@ Turning it back on restores access to the saved folders and links.
    WeKan. Drag the title bar to move the popup, resize it at the edge,
    or choose **×** to close it.
 
-The site must allow embedding. Its JavaScript can run in the sandbox,
-but it cannot read the WeKan page. WeKan filters window messages from
-the sandbox before they reach application handlers. Forms, cookies and
-storage are restricted. If a site needs sign-in or blocks embedding,
-use the link above the preview to open it in a separate tab.
+You can keep several previews open. Select a title bar to bring that
+window forward. Closing one leaves the others open. Signing out of
+WeKan or disabling website bookmarks closes all previews.
+
+A site on another origin can run JavaScript and submit its own sign-in
+form. WeKan filters messages from the previews and their nested frames.
+Links on the same origin as the main WeKan keep stricter storage and
+form restrictions. Browsers can limit cookies in embedded sites. If a
+site blocks embedding or sign-in fails, use the link above the preview
+to open the site in a separate tab.
+
+### Preview another WeKan server
+
+Use distinct hostnames for each WeKan, for example `home.example.org`,
+`team.example.org` and `projects.example.org`. Different ports on one
+hostname share cookies, so signing in to one server can replace another
+server's session when you reload a preview.
+
+On each **embedded** server, allow the origin of the WeKan that opens
+the previews. For a main WeKan at `https://home.example.org`, set
+
+```sh
+BROWSER_POLICY_ENABLED=true
+TRUSTED_URL=https://home.example.org
+```
+
+Include the port if it is nonstandard. Restart the embedded server after
+changing these settings. Its reverse proxy must also allow embedding.
+With the policy enabled, a missing or incorrect trusted origin prevents
+another origin from embedding the page.
 
 ### Organize bookmarks
 

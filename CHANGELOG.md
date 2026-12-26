@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Explain signing in to multiple WeKan previews, distinct hostnames and
+  the trusted origin on each embedded server. Thanks to xet7.
+
 - Use localized Bookmarks and Manage bookmarks labels throughout the
   translated navigation and help. Thanks to xet7.
 
