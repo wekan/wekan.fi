@@ -87,7 +87,7 @@ Turning it back on restores access to the saved folders and links.
 2. Below **See all starred items**, enter a name such as **Team kanban**
    and an address such as `https://kanban.example.org/`. Choose **Save**.
    WeKan accepts HTTP and HTTPS addresses without embedded credentials.
-3. Choose the server icon or the site name to open the website inside
+3. Choose the link icon or the site name to open the website inside
    WeKan. Drag the title bar to move the popup, resize it at the edge,
    or choose **×** to close it.
 

@@ -3,7 +3,7 @@
 - Explain JavaScript, message filtering and sign-in in website previews.
   Thanks to xet7.
 
-- Explain that website bookmarks always show a link icon on Starred Items. Thanks to xet7.
+- Describe the link icon for websites in Favorites and Starred Items. Thanks to xet7.
 
 - Describe bookmark tree lines, row selection, dragging by the handle,
   folder deletion choices and the website embedding reminder. Thanks to xet7.
