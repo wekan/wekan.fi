@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Describe automatic doors, corridor controls, teleporting between
+  boards and names on T-shirts in 3D. Thanks to xet7.
+
 - Explain how 3D elevators number floors from the bottom up. Thanks to xet7.
 
 - Explain how to find the current board in a 3D elevator. Thanks to xet7.
