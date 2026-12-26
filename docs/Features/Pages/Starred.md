@@ -106,7 +106,7 @@ expand or collapse it.
   inside. When drag handles are visible, start on the handle at the left.
 - Use the pencil to edit a name or address and choose **Save**. Keep
   internal page addresses relative, for example `/allboards`.
-- Use the **×** at the right of a row and confirm to remove it. Removing
+- Use **×** beside the edit controls and confirm to remove an item. Removing
   a folder moves its contents up one level. The Favorites menu has no
   removal buttons.
 

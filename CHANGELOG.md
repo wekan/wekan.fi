@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Update the Starred Items guide to show the removal button beside the
+  edit controls. Thanks to xet7.
+
 - Describe the full-screen Favorites grid and pinned search in both
   bookmark views. Thanks to xet7.
 
