@@ -1,6 +1,6 @@
 # Upcoming wekan.fi release
 
-- Describe the tall window and palm beside each 3D board. Thanks to xet7.
+- Describe the sunlit window and palm beside each 3D board. Thanks to xet7.
 
 - Describe the window below the clock in 3D rooms and the plant
   tables in front of the corridor windows. Thanks to xet7.
