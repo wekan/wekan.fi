@@ -102,6 +102,34 @@ form restrictions. Browsers can limit cookies in embedded sites. If a
 site blocks embedding or sign-in fails, use the link above the preview
 to open the site in a separate tab.
 
+### Open videos, maps and shared documents
+
+Save the normal sharing link as a website bookmark. WeKan recognizes
+these link formats and loads the provider's embedded viewer.
+
+| Service | Supported links |
+| --- | --- |
+| YouTube | Watch, Shorts, live, playlist, embed and `youtu.be` links |
+| Vimeo, Dailymotion, TikTok | Individual videos, including `dai.ly` links |
+| Twitch | Video recordings and clips |
+| PeerTube | `/videos/watch/` followed by the full video UUID |
+| Loom, TED, Internet Archive | Shared recordings, talks and item details |
+| Google Docs, Sheets, Slides, Forms and Drive | Document edit and view links, published form links and file views |
+| Figma, Canva | Designs, Figma boards and prototypes, Canva view links |
+| CodePen, JSFiddle | Pens and fiddles |
+| OpenStreetMap | Map links with `#map=zoom/latitude/longitude` and optional markers |
+| Google Maps | Searches with `q` or `query` on `www.google.com/maps` |
+
+YouTube uses `www.youtube-nocookie.com`. A time such as `?t=1m5s`
+requests playback from 65 seconds when you press Play. Embedded
+viewers can receive the origin of your WeKan server without its page
+path or query. Sharing permissions and sign-in requirements still apply.
+
+For other services, use the address from the provider's embed code.
+Copy only the URL in the iframe's `src` attribute. If the site refuses
+embedding, use the original link above the preview to open it in a tab.
+The saved bookmark and exported HTML always keep the original address.
+
 ### Preview another WeKan server
 
 Use distinct hostnames for each WeKan, for example `home.example.org`,

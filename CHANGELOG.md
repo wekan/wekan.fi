@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- List bookmark previews for videos, maps and shared documents, including
+  YouTube start times. Thanks to xet7.
+
 - Explain signing in to multiple WeKan previews, distinct hostnames and
   the trusted origin on each embedded server. Thanks to xet7.
 
