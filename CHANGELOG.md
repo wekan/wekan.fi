@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain how to open a selected bookmark with the link icon. Thanks to xet7.
+
 - Describe bookmark tree lines, row selection, dragging by the handle,
   folder deletion choices and the website embedding reminder. Thanks to xet7.
 
