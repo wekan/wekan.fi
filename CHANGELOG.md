@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Explain how to enable personal website favorites, search and organize
+  bookmarks, and transfer browser HTML files. Document paged internal stars
+  and add bookmark records to the data inventory. Thanks to xet7.
+
 - Group related guides by topic and put old status reports last in each
   section. Keep existing URLs and fold technical references below the
   instructions. Thanks to xet7.

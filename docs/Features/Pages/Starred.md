@@ -19,12 +19,8 @@ the **caret** that opens the list, the **count** of what is in it, and the
 **star** that says whether the thing you are looking at is among them — inside
 one rounded outline, because the three are one control.
 
-It used to hold boards only. A board could be starred and reached from the
-dropdown; every other page — All Boards / Remaining, a workspace, Admin Panel /
-Settings / Version — could not, so the one control for *keep this where I can
-get at it* worked on one kind of destination and was simply absent on the rest.
-Those pages have had their own addresses since the All Boards and Admin Panel
-URLs landed, which is what made bookmarking them possible at all.
+Administrators can also enable [personal website bookmarks](#personal-website-bookmarks).
+You can search your saved pages even when website bookmarks are disabled.
 
 ## Read more
 
@@ -60,7 +56,76 @@ URLs landed, which is what made bookmarking them possible at all.
 1. Open **All Boards / Starred**. Starred pages are tiles in the same grid as
    the starred boards.
 2. Click a tile's own unstar button to remove a bookmark without going there.
-3. Drag a bookmark tile past another to reorder; the header dropdown follows.
+3. Drag a bookmark tile past another to reorder it.
+
+## Find a bookmark
+
+Open **See all starred items** (`/starred-items`). Type part of a name or
+address in **Search** and press **Enter**, just as in Admin Panel → People.
+For example, enter `kanban.example.org` to find bookmarks on that server.
+The search ignores case and treats punctuation literally. It includes
+bookmarks inside closed folders and bookmarks you have yet to scroll to.
+Clear the field to return to the previous folder view.
+
+## Personal website bookmarks
+
+In **Admin Panel → Features**, select **Favorites Custom URL, like Self-Hosted
+kanban**. This option is off by default. It applies to all members, and each
+member manages their own links. Turning it off hides existing website links
+and folders and blocks website changes and bookmark file transfers on the
+server. Members can still star, search and open internal WeKan pages.
+Turning it back on restores access to the saved folders and links.
+
+### Save and open a site
+
+1. Open Favorites using the caret next to the header star.
+2. Below **See all starred items**, enter a name such as **Team kanban**
+   and an address such as `https://kanban.example.org/`. Choose **Save**.
+   WeKan accepts HTTP and HTTPS addresses without embedded credentials.
+3. Choose the server icon or the site name to open a preview. Drag the
+   title bar to move it, resize it at the edge, or use **×** to close it.
+   A star icon identifies an internal page.
+
+The preview blocks scripts and forms. A site may also refuse to appear in
+a frame. Use the link above the preview to open a separate tab for sign-in
+or an interactive app.
+
+### Organize bookmarks
+
+Open **See all starred items**. Use **+ Folder** for a top-level folder or
+the **+** on a folder row to create a subfolder. Select the folder name to
+expand or collapse it.
+
+- Drag a bookmark or folder to the top or bottom of a row to place it
+  before or after that row. Drop it on the middle of a folder to move it
+  inside. When drag handles are visible, start on the handle at the left.
+- Use the pencil to edit a name or address and choose **Save**. Keep
+  internal page addresses relative, for example `/allboards`.
+- Use the **×** at the right of a row and confirm to remove it. Removing
+  a folder moves its contents up one level. The Favorites menu has no
+  removal buttons.
+
+### Exchange bookmarks with Firefox or Chrome
+
+1. Export bookmarks as an HTML file from the browser.
+2. In WeKan, open **See all starred items → Import Bookmarks** and choose
+   the file. Keep the page open until the import finishes. Duplicate URLs
+   are skipped. If you already have bookmarks, each import creates a folder
+   at the top named with the import date and time in UTC. Open it to find the
+   new bookmarks and their subfolders. In an empty library, the imported
+   tree starts directly at the top level. Folders with the same name under
+   the same parent merge.
+3. Choose **Export Bookmarks** to download `bookmarks.html`. Use the
+   browser's HTML bookmark import command to open it. Export includes
+   the whole bookmark tree, even when a search is active.
+
+The site-wide import and export switches can disable either button.
+WeKan processes the file in small batches. If interrupted, completed
+batches remain saved and you can import the file again. The importer
+keeps names, validated addresses, folder relationships and order.
+It discards scripts, icons and other markup. Export builds fresh HTML
+from those fields and streams it to the browser. Treat the download as
+private because addresses can contain private paths and query parameters.
 
 ### Two kinds of starred thing
 
@@ -91,9 +156,9 @@ left the bookmarks out would say 2 above a dropdown showing five rows.
   starred swimlanes + starred lists + starred cards. Each part counts only the
   entries that still resolve (an id whose board, swimlane, list or card is
   gone, or a page entry that does not survive a round trip, is not counted).
-- **50 bookmarks** at most (`MAX_STARRED_PAGES` in
-  [models/lib/starredPages.js](https://github.com/wekan/wekan/blob/main/models/lib/starredPages.js)). When a
-  51st page is starred, the list keeps the last 50, dropping from the front.
+- **Internal page bookmarks** have no 50-page limit. The menu, Starred Items
+  and All Boards load rows as you scroll. The header includes website links
+  when enabled. Folders do not count as links.
 - **5 per kind** in the header dropdown for swimlanes, lists and cards, the
   most recently starred first (`DROPDOWN_ITEMS_PER_TYPE` in
   [client/components/main/header.js](https://github.com/wekan/wekan/blob/main/client/components/main/header.js));
@@ -104,7 +169,7 @@ left the bookmarks out would say 2 above a dropdown showing five rows.
 
 ## How it works in WeKan
 
-### What a bookmark stores
+### What an internal page bookmark stores
 
 **A relative URL.** What is stored has to survive the site moving to another
 host, and an absolute URL pins a bookmark to the hostname it was made on. It is
@@ -168,15 +233,9 @@ off the list except going there to un-star it — a trip for nothing.
 
 ### Reordering
 
-Drag a bookmark tile past another and they swap. **The order is the reader's,
-and it is one order**: the tiles and the rows of the header dropdown are two
-views of the same array, so rearranging the tiles rearranges the menu. Anything
-else would be two lists that disagree about the same bookmarks.
-
-`moveStarredPage()` matches both ends **by URL rather than by index**, because
-the two views are rendered separately and an index from one of them is a guess
-about the other. An unknown URL, or a tile dropped on itself, changes nothing.
-Dropping past the last tile sends a bookmark to the end.
+Drag a bookmark tile past another to change its place in Favorites.
+`moveStarredPage()` identifies both pages by URL. Internal tiles follow
+the order of the internal pages in the bookmark tree.
 
 The drag carries its own type, `application/x-wekan-bookmark`, so a bookmark and
 a board cannot be dropped on each other — a board dropped between two bookmarks
@@ -185,26 +244,17 @@ from `dataTransfer.types` rather than with `getData()`, because a target has to
 decide whether to accept a drop in `dragover`, where the data store is still in
 protected mode.
 
-### Limits and rules
+### Storage and limits
 
-- **50 bookmarks.** This is a dropdown; a list that grows without limit quietly
-  stops being useful. The cap drops from the **front**, which is the bookmark
-  starred longest ago.
-- **Newest last**, so the list reads in the order the reader built it.
-- Starring a page that is already starred **removes** it, whatever title is
-  passed — the button is one button, and matching on the URL is what makes the
-  second click predictable.
-- An entry keeps its place in the list; re-starring is never how an entry is
-  moved, because moving it would reorder a list the reader has learned. (The
-  source comment of `toggleStarredPage` speaks of re-starring with a new title
-  keeping the place and taking the new title; the code itself removes an
-  already starred URL, so a renamed page is starred again after that.)
-- Entries that do not survive a round trip — written by an older version, or
-  hand-edited into the profile — are **dropped rather than drawn**.
+The profile keeps counts and a revision in `profile.bookmarkLibrary`.
+Each bookmark or folder has its own `userBookmarks` record with its owner's
+ID, name, parent and position. Links also store a URL. An indexed ordering
+key lets WeKan retrieve internal pages in tree order separately. Older
+profile arrays migrate on first use. Erasing the account removes the records.
 
-`toggleStarredPage` and `moveStarredPage` are Meteor methods that write only the
-caller's own profile, check their arguments before anything else, and re-apply
-the same pure rules the client used.
+The server returns only the requested window of results. An open view keeps
+one slice and replaces it on scroll. Folders can be nested 24 levels deep.
+Names are limited to 120 characters and addresses to 2,048 characters.
 
 ### Swimlanes, lists and cards
 
@@ -220,7 +270,11 @@ resolves them for both the dropdown and the Starred page
 
 | File Path | File Type | Description |
 | --- | --- | --- |
-| `models/lib/starredPages.js` | `.js` module, pure | Every rule: what can be starred, the toggle, the cap, the reorder, and the tab's title. No Meteor, so it runs the same on both sides. |
+| `models/lib/starredPages.js` | `.js` module, pure | Internal address validation and browser tab titles. No Meteor, so it runs the same on both sides. |
+| `server/bookmarks.js` | Server | Profile migration, permissions, search and download tickets. |
+| `server/lib/bookmarkStore.js` | Database | Paged reads, edits and folder order. |
+| `models/lib/bookmarkHtml.js` | Import | Streaming HTML tokenizer and field selection. |
+| `server/lib/bookmarkFiles.js` | Export | Streaming HTML generation. |
 | `models/users.js` | `.js` collection | `starredPages()`, `hasStarredPage()`, `starredCount()`, and the profile schema. |
 | `server/models/users.js` | `.js` methods | `toggleStarredPage` and `moveStarredPage`, and the swimlane, list and card star toggles. |
 | `client/components/main/header.js` | `.js` client | The group's count, whether this page is starrable, the click that stars it, publishing the path, and `starredItemsByType()`. |
