@@ -53,12 +53,17 @@ Save. Who among your users sees a feature is decided one level down, by
 hidden from everyone's interface and refused by the server; its data is kept
 and no permission changes.
 The catalog, in page order: Table view, Calendar views, Time views, Overview
-views, Gantt views, Scrum views, Flow charts, Map view, Geographic map, Email view, Chat view,
+views, Gantt views, Scrum views, Flow charts, Map view, 3D, Geographic map, Email view, Chat view,
 Website view, Version Control view, Column sets, Rule suggestions, Summary,
 Since your last visit, Search phrases, List policies, Commitment point, WIP
 limit per person, Split lists, Daily standup timer, Retrospective board,
 Workload and capacity, Budget and billing. Swimlanes and lists are the core of
 a board and are never in it.
+
+[3D](../../Board-Header/Board-Views/3D.md) starts on. Turn it off to
+hide board rooms and stop sharing positions. To hide it for selected
+users, teams or organizations, tick **3D** among the features their
+[feature profile](Feature-Profiles.md) hides.
 
 [Geographic map](../../Board-Header/Board-Views/Geographic-Map.md) starts
 off. Enable it to show card locations and routes. A blank style uses

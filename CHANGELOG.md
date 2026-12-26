@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain 3D board rooms, wall views and workspace elevators. Thanks to xet7.
+
 - Document the geographic board map, saving a location, card routes and
   sharing GPX and GeoJSON files. Thanks to xet7.
 

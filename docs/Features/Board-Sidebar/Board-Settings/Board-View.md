@@ -145,6 +145,7 @@ menu's own order**, with the same translation keys the menu uses:
 54. Website (`board-view-website`)
 55. Shop (`board-view-shop`)
 56. Geographic map (`board-view-geographic-map`)
+57. 3D (`board-view-3d`)
 
 The one list is `BOARD_VIEWS` in `models/lib/boardViewSettings.js`. Both the
 popup and the Board View menu (`boardChangeViewPopup` in

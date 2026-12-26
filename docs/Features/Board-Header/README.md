@@ -168,6 +168,7 @@ draws it. Role permissions apply in every view; see
 | Website | `board-view-website` | `websiteView` in `client/components/boards/websiteView.jade` | [Website](../Board-Sidebar/Board-Settings/Import-Export/Website/README.md) |
 | Shop | `board-view-shop` | `shopView` in `client/components/boards/shopView.jade` | [Shop](Board-Views/Shop.md) |
 | Geographic map | `board-view-geographic-map` | `geographicMapView` in `client/components/boards/geographicMapView.jade` | [Geographic map](Board-Views/Geographic-Map.md) |
+| 3D | `board-view-3d` | `roomView` in `client/components/boards/roomView.jade` | [3D](Board-Views/3D.md) |
 
 ## Commits
 

@@ -20,6 +20,7 @@ Open a page:
 - [Group by Assignee](Group-By-Assignee.md)
 - [Map view](Map-View.md)
 - [Geographic map](Geographic-Map.md)
+- [3D](3D.md)
 - [Multi Board Calendar](Multi-Board-Calendar.md)
 - [Roadmap](Roadmap.md)
 - [Board View Settings popup](Settings-Popup.md)
