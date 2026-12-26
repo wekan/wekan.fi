@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Describe the direction pad in 3D rooms. Thanks to xet7.
+
 - Explain how to choose boards from the 3D elevators and the ↕ button. Thanks to xet7.
 
 - Document the Chat wall and the Swimlanes resize grip in 3D. Thanks to xet7.
