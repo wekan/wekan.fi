@@ -103,8 +103,9 @@ server icon to open a bookmark.
 
 Click a **name** to highlight one row. The drag handle appears beside its
 name and the actions appear on the right. Selecting another row moves
-the controls to it. Use the link icon to the right of the trash button
-to visit a WeKan page or open a website in the preview popup.
+the controls to it. On a selected bookmark, the star or server icon
+changes to a link icon to the left of the drag handle. Click it to
+visit a WeKan page or open a website in the preview popup.
 The Favorites popup stays free of editing controls.
 
 - Use **+ Folder** for a top-level folder or the **+** on the selected
