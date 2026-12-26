@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain complete problem reports, confirmed repairs and assigning administrators to boards and templates. Thanks to xet7.
+
 - Document Problems reports, private board restore points, audited downloads, permanent ZIP removal and SQLite compaction. Thanks to xet7.
 
 - Link the published OidcEmailBleed advisory and credit the HistoryScopeBleed follow-up. Thanks to inanna-malick, kats1123 and xet7.

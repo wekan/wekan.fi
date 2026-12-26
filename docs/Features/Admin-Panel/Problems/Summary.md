@@ -22,10 +22,42 @@ confirmation. Selecting it and confirming includes permanent removal of
 orphaned checklist items, invalid custom field values and field definitions
 left only on deleted boards, plus repairs to parent and checklist references.
 
-Each action shows the current step and the total. After repairs WeKan scans
-again. A completed run can still leave findings for review. For example,
-choose a board administrator or decide which duplicate card number to change
-in **Details**. A failed stage is listed in the log. Check it before retrying.
+The confirmation also covers the following changes. Review the report first.
+
+- For each repeated number on an open board's open cards, keep the first
+  card in creation date and ID order and allocate new numbers above the
+  board's current maximum. Archived cards keep their numbers.
+- Convert a link whose target is missing into an ordinary card. Its own
+  contents stay on the board.
+- Repair nonfinite sort values, missing archive flags and mismatched board
+  references on checklists, comments and text notes.
+- Back up and remove checklists with their items, comments and text notes
+  whose parent card is missing. Attachments go to the trash only after
+  their metadata and file versions have been backed up. A missing file
+  stays unresolved. Check the skipped counts and reasons in the repair ZIP.
+
+The progress bar counts completed steps. WeKan scans again after repairs.
+Review the before and after counts and the manifest for failures.
+The anonymized ZIP includes all duplicate number groups and their card IDs,
+archived counts by board and script run, Node heap usage and limit,
+instrumentation error categories, and a fresh file audit. An interrupted
+detail stream records its reason and marks the result as truncated.
+IDs can be matched within one report only. Keep the private recovery ZIPs
+secure because they contain original data.
+
+## Boards without BoardAdmin
+
+Site administrators can open **Problems → Boards without BoardAdmin**.
+The table starts with ordinary open boards. Choose **Template** or
+**Template Container** to work on those separately. Hover over a member
+avatar to see the name. Click the avatar and confirm to promote that member.
+
+To appoint someone else, search by username or full name above the table,
+choose a result, and click the button on a board's row. This grants access
+even if the person was not a member. **All Boards** applies to all pages
+of the selected type. Clear the board title filter to enable it. Check the
+name, type and count before confirming. Refresh if the set changed.
+**Fix all** leaves the choice of administrator to you.
 
 Open [All logs](All-Logs.md) to review earlier runs, recover removed records
 or back up a board before removing marked duplicate cards. This last operation

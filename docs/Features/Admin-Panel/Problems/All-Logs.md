@@ -27,11 +27,12 @@ database before maintenance.
 The two diagnostic packages use a separate set of fields. They omit raw
 messages, names, credentials, addresses and locations. Matching references
 receive the same pseudonym within one package. The key changes for each run.
-The manifest lists failed stages. A new check scans data health and reads
-the latest available event, file and history audit results. It does not
-start a filesystem or history audit. Counts cover the full data health scan.
-Detail reports sample up to 1,000 findings per group, up to 101 cards per
-duplicate number and up to 500 latest events per stream. Use **Details** on
+The manifest lists failed stages. A new check scans data health, runs or
+joins a full file audit and reads the latest history audit. Check the file
+audit state and limitations before interpreting a partial scan.
+The ZIP streams all data health findings, including every card in each
+duplicate number group. A failed cursor marks its output as truncated.
+Event reports include up to 500 latest events per stream. Use **Details** on
 Summary to investigate identifiable records locally.
 
 ## Back up and remove marked duplicate cards

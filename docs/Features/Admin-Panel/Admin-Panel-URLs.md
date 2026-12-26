@@ -83,6 +83,7 @@ OAuth providers and Passwordless login each have their own menu entry.
 | `/admin/problems/summary` | Summary | `report-summary` |
 | `/admin/problems/compliance` | Compliance (a read-only checklist) | `report-compliance` |
 | `/admin/problems/backup` | Backup (status and history; settings stay in Attachments / Backup) | `features-backup` |
+| `/admin/problems/boards-without-admin` | Boards without BoardAdmin | `report-missing-admins` |
 | `/admin/problems/all-logs` | All logs | `report-all-logs` |
 | `/admin/problems/security-report` | Security Report | `report-security` |
 | `/admin/problems/impersonation` | Impersonation Report | `report-impersonation` |
