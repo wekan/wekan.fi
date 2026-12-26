@@ -1,6 +1,6 @@
 # Upcoming wekan.fi release
 
-- Describe browser windows for bookmarked sites and how sign-in works.
+- Explain JavaScript, message filtering and sign-in in website previews.
   Thanks to xet7.
 
 - Explain that website bookmarks always show a link icon on Starred Items. Thanks to xet7.

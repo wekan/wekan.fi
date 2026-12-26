@@ -87,22 +87,22 @@ Turning it back on restores access to the saved folders and links.
 2. Below **See all starred items**, enter a name such as **Team kanban**
    and an address such as `https://kanban.example.org/`. Choose **Save**.
    WeKan accepts HTTP and HTTPS addresses without embedded credentials.
-3. Choose the server icon or the site name. WeKan asks your browser to
-   open a separate window. Depending on your settings, the browser may
-   open a tab instead. If nothing opens, check the browser's popup settings.
+3. Choose the server icon or the site name to open the website inside
+   WeKan. Drag the title bar to move the popup, resize it at the edge,
+   or choose **×** to close it.
 
-The website runs its own JavaScript and uses its own sign-in cookies.
-It can open even if it blocks embedding. The browser opens it without
-a reference to the WeKan window or a referring address. This does not
-create a private browsing session. A star icon identifies an internal
-WeKan page, which opens in the current window.
+The site must allow embedding. Its JavaScript can run in the sandbox,
+but it cannot read the WeKan page. WeKan filters window messages from
+the sandbox before they reach application handlers. Forms, cookies and
+storage are restricted. If a site needs sign-in or blocks embedding,
+use the link above the preview to open it in a separate tab.
 
 ### Organize bookmarks
 
 Open **See all starred items**. Lines connect folders to their contents.
 Click the folder icon to expand or collapse a branch. Click the star
 to visit a WeKan page. Website bookmarks always show a link icon.
-Click it to open the website without first selecting the row.
+Click it to open the preview without first selecting the row.
 
 Click a **name** to highlight one row. The drag handle appears beside its
 name and the actions appear on the right. Selecting another row moves
