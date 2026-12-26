@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Document the geographic board map, saving a location, card routes and
+  sharing GPX and GeoJSON files. Thanks to xet7.
+
 - List bookmark previews for videos, maps and shared documents, including
   YouTube start times. Thanks to xet7.
 

@@ -19,6 +19,7 @@ Open a page:
 - [Gantt chart](Gantt.md)
 - [Group by Assignee](Group-By-Assignee.md)
 - [Map view](Map-View.md)
+- [Geographic map](Geographic-Map.md)
 - [Multi Board Calendar](Multi-Board-Calendar.md)
 - [Roadmap](Roadmap.md)
 - [Board View Settings popup](Settings-Popup.md)

@@ -25,6 +25,17 @@ them.
 
 ## How to use it
 
+With [Geographic map](../../Board-Header/Board-Views/Geographic-Map.md)
+enabled, editors can press **Save · Current location** in the Location
+section. Grant the browser location access on HTTPS or localhost. This
+appends a single reading to the card. Other people who can see the card
+can see the coordinates. Each new reading keeps the previous stops.
+
+With two or more points, press **Route** to see a numbered path between
+this card's locations. The path follows their saved order. Press the
+crosshair below the map zoom controls to see where you are without
+adding a stop. Close the map with the × button or Escape.
+
 ### Location section on the card
 
 The card detail shows a **Location** section (after Labels and Stickers) listing each

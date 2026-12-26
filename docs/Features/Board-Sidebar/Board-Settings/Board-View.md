@@ -144,6 +144,7 @@ menu's own order**, with the same translation keys the menu uses:
 53. Activity Heatmap (`board-view-activity-heatmap`)
 54. Website (`board-view-website`)
 55. Shop (`board-view-shop`)
+56. Geographic map (`board-view-geographic-map`)
 
 The one list is `BOARD_VIEWS` in `models/lib/boardViewSettings.js`. Both the
 popup and the Board View menu (`boardChangeViewPopup` in
