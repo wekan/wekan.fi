@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Describe the full-screen Favorites grid and pinned search in both
+  bookmark views. Thanks to xet7.
+
 - Explain how to enable personal website favorites, search and organize
   bookmarks, and transfer browser HTML files. Document paged internal stars
   and add bookmark records to the data inventory. Thanks to xet7.

@@ -60,7 +60,12 @@ You can search your saved pages even when website bookmarks are disabled.
 
 ## Find a bookmark
 
-Open **See all starred items** (`/starred-items`). Type part of a name or
+Open the Favorites popup or **See all starred items** (`/starred-items`).
+Search stays at the top as you scroll in either view. A short menu grows
+to fit its bookmarks. When the menu would overflow, it fills the screen
+and shows as many columns as fit. Scroll down for more bookmarks.
+
+Type part of a name or
 address in **Search** and press **Enter**, just as in Admin Panel → People.
 For example, enter `kanban.example.org` to find bookmarks on that server.
 The search ignores case and treats punctuation literally. It includes
