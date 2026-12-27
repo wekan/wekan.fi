@@ -331,3 +331,45 @@ test('file headings use the file management vocabulary', async () => {
     assert.equal(nodes[0].data, files, locale);
   }
 });
+
+test('European Hall of Fame pages keep advisory names and CVE identifiers', async () => {
+  const {region} = await import('../releases/translation-regions.mjs');
+  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
+  const page = '/hall-of-fame/adminbleed/';
+  const title = 'WeKan — Hall of Fame / AdminBleed';
+  const labels = [
+    'Back to Hall of Fame Contents', 'Back to WeKan Website', 'CVE requested',
+    'upcoming WeKan release', 'Fixed at', 'Responsible Security Disclosure by',
+    'Source fix and regression coverage', 'Vulnerability name', 'Responsible Security Disclosure',
+    'CVE Hall of Fame', 'WeKan — CVE Hall of Fame', 'Stars', 'Process', 'Vulnerabilities',
+  ];
+  const tested = new Set();
+  for (const [tag, [name]] of Object.entries(locales)) {
+    if (region(name) !== 'Europe' || tested.has(name)) continue;
+    tested.add(name);
+    const {nodes} = await render([tag], null, page, [...labels, title, 'CVE-2025-1234', title]);
+    for (const [i, source] of labels.entries()) {
+      assert.notEqual(nodes[i].data, source, name + ' missing ' + source);
+      for (const term of ['WeKan', 'CVE']) {
+        if (source.includes(term)) assert.ok(nodes[i].data.includes(term), name + ' ' + source);
+      }
+    }
+    assert.equal(nodes.at(-3).data, 'WeKan — ' + JSON.parse(read('i18n/' + name + '.json'))['Hall of Fame'] + ' / AdminBleed');
+    assert.equal(nodes.at(-2).data, 'CVE-2025-1234');
+    assert.equal(nodes.at(-1).data, title);
+  }
+  const {nodes} = await render(['fi'], null, '/', [title, 'code']);
+  assert.equal(nodes[0].data, title);
+});
+
+test('Hall of Fame columns refer to stars and vulnerabilities', async () => {
+  for (const [tag, stars, vulnerabilities] of [
+    ['se', 'Násttit', 'Sihkarvuođaváilevašvuođat'],
+    ['fo', 'Stjørnur', 'Trygdarveikleikar'],
+    ['cy', 'Sêr', 'Gwendidau diogelwch'],
+    ['fi', 'Tähdet', 'Haavoittuvuudet'],
+  ]) {
+    const {nodes} = await render([tag], null, '/hall-of-fame/', ['Stars', 'Vulnerabilities', 'code']);
+    assert.deepEqual(nodes.map(node => node.data), [stars, vulnerabilities, 'code']);
+  }
+});

@@ -15,6 +15,8 @@ const path = '/docs/Features/Board-Header/Board-Views/3D/';
 const asana = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
 const languageGuide = '/docs/Features/Translations/Language-Popup/';
 const languageTitle = 'Change language popup';
+const advisory = '/hall-of-fame/adminbleed/';
+const advisoryTitle = 'WeKan — Hall of Fame / AdminBleed';
 const audit = '/docs/Features/Translations/Audit-Evidence/';
 const evidence = 'Detailed translation audit evidence';
 const homeImport = '. xet7 is adding a way to import from those files to WeKan.';
@@ -56,6 +58,12 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      const translatedTitle = translator(dictionary, advisory)(advisoryTitle);
+      assert.ok(translatedTitle?.endsWith(' / AdminBleed'), name);
+      for (const title of [advisoryTitle, translatedTitle]) {
+        const hit = search(db, title, localized).find(result => result.path === advisory);
+        assert.equal(hit?.title, title, name + ' ' + title);
+      }
       const bulkHeading = translator(dictionary, asana)(bulkImport);
       assert.ok(bulkHeading, 'Missing bulk import heading in ' + name);
       check(bulkHeading, localized, name, asana);

@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate Hall of Fame navigation and fix details in European languages. Keep advisory names searchable in both the original and localized page titles. Thanks to xet7.
+
 - Translate the audit report heading and explanations of foreign words and replacement batches in 40 more European catalogs. Preserve quoted examples and test bilingual search across Europe. Thanks to xet7.
 
 - Translate recurring audit explanations about identical translations, related languages and legacy calendar names in 40 more European catalogs. Check that the explanations can be found in English and the selected language. Thanks to xet7.

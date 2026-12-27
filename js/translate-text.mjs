@@ -42,10 +42,18 @@ export function translator(dictionary, page) {
     return (value || label) + ' · ' + (lookup('WeKan Docs') || 'WeKan ' + (lookup('Docs') || 'Docs'));
   }
 
+  // The advisory's own name also identifies it in links and search results.
+  function advisoryTitle(key) {
+    const prefix = 'WeKan — Hall of Fame / ';
+    if (!page?.startsWith('/hall-of-fame/') || !key.startsWith(prefix)) return;
+    const label = lookup('Hall of Fame');
+    if (label) return 'WeKan — ' + label + ' / ' + key.slice(prefix.length);
+  }
+
   return function translate(original) {
     const key = original.trim().replace(/\s+/gu, ' ');
     if (!key) return;
-    const value = lookup(key) ?? (isGuide ? guideLabel(key) : undefined);
+    const value = lookup(key) ?? (isGuide ? guideLabel(key) : advisoryTitle(key));
     if (!value || value === key) return;
     return original.slice(0, original.length - original.trimStart().length) +
       value + original.slice(original.trimEnd().length);
