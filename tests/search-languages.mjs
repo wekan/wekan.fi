@@ -13,8 +13,11 @@ const image = gunzipSync(readFileSync('_site/search/pages.sqlite.gz'));
 const db = openReadOnly(await init(), new Uint8Array(image));
 const path = '/docs/Features/Board-Header/Board-Views/3D/';
 const asana = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
+const audit = '/docs/Features/Translations/Audit-Evidence/';
+const evidence = 'Detailed translation audit evidence';
 const timeout = 'How long an import may take';
 const required = new Set('fi de de_DE de-AT de-CH sv es fr fr-BE fr-CH fr-FR it nl nl-NL vl-SS pl pl-PL pt pt-PT'.split(' '));
+const auditLocales = new Set([...required, 'ca', 'ca_ES', 'ca@valencia', 'cs', 'cs-CZ', 'da', 'nb', 'ro', 'ro-RO']);
 function check(query, localized, locale, target = path) {
   const results = search(db, query, localized).filter(hit => hit.path === target);
   assert.equal(results.length, 1, locale + ' ' + query);
@@ -36,6 +39,12 @@ try {
     if (heading) {
       check(heading, localized, name, asana);
       check(timeout, localized, name, asana);
+    }
+    if (auditLocales.has(name)) {
+      const title = translator(dictionary, audit)(evidence);
+      assert.ok(title, 'Missing translation audit heading in ' + name);
+      check(title, localized, name, audit);
+      check(evidence, localized, name, audit);
     }
     console.log(region(name), name, 'OK');
   }
