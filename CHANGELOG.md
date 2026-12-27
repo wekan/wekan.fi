@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain the live attendance count and traffic light beside occupied rooms in the 3D elevator menu. Thanks to xet7.
+
 - Describe the public 3D door, the visibility sign and how the header visibility control and Board View settings work together. Thanks to xet7.
 
 - Explain direct 3D entry on green and yellow and door notifications on red. Thanks to xet7.
