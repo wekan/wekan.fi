@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Complete the drag and drop overview in European languages and translate the introduction to mobile, board and search examples. Translate the technical notes in Finnish, German and Swedish and check the new text in search. Thanks to xet7.
+
 - Use board control labels for documentation links and breadcrumbs. Translate drag and drop instructions and work in progress limits across European languages. Thanks to xet7.
 
 - Translate Hall of Fame navigation and fix details in European languages. Keep advisory names searchable in both the original and localized page titles. Thanks to xet7.

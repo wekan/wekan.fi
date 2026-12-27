@@ -16,6 +16,10 @@ const asana = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/'
 const languageGuide = '/docs/Features/Translations/Language-Popup/';
 const languageTitle = 'Change language popup';
 const dragGuide = '/docs/Features/DragDrop/Drag-Drop/';
+const dragIntro = Object.values(read('i18n/data/en.i18n.json')).find(text =>
+  text.startsWith('Drag and drop is how you reorder things in WeKan'));
+assert.ok(dragIntro);
+const dragCases = 'The mobile, All Boards, board and search-result cases are described below.';
 const dragStep = 'Grab the item (or its drag handle, when handles are shown) and move it.';
 const advisory = '/hall-of-fame/adminbleed/';
 const advisoryTitle = 'WeKan — Hall of Fame / AdminBleed';
@@ -61,6 +65,13 @@ try {
     }
     if (region(name) === 'Europe') {
       const drag = translator(dictionary, dragGuide);
+      const intro = drag(dragIntro);
+      assert.ok(intro?.includes('WeKan'), 'Missing drag overview in ' + name);
+      assert.ok(localized.get(dragGuide).body.includes(intro.replace(/\s+/gu, ' ')), name);
+      const cases = drag(dragCases);
+      assert.ok(cases, 'Missing drag examples introduction in ' + name);
+      check(cases, localized, name, dragGuide);
+      check(dragCases, localized, name, dragGuide);
       const translatedStep = drag(dragStep);
       assert.ok(translatedStep, 'Missing drag instructions in ' + name);
       check(translatedStep, localized, name, dragGuide);

@@ -413,3 +413,20 @@ test('documentation menu uses translated UI labels without changing guide URLs',
     if (name === 'de') assert.equal(nodes.at(-2).data, 'Mit');
   }
 });
+
+test('drag handle instructions separate the setting label and explain local storage', async () => {
+  const guide = '/docs/Features/DragDrop/Drag-Drop/';
+  const english = require('../i18n/data/en.i18n.json');
+  const storage = Object.values(english).find(text => text.startsWith('method), so it follows the user'));
+  assert.ok(storage);
+  const label = 'Show desktop drag handles';
+  const after = ') in the header bar, or the same entry in the member menu, to enable drag handles';
+  for (const locale of ['fi', 'de', 'sv']) {
+    const {nodes} = await render([locale], null, guide, [label, after, storage, 'toggleDesktopDragHandles']);
+    assert.notEqual(nodes[0].data, label);
+    assert.match(nodes[1].data, /^\s+\S/);
+    assert.notEqual(nodes[2].data, storage);
+    assert.ok(nodes[2].data.includes('localStorage'));
+    assert.equal(nodes[3].data, 'toggleDesktopDragHandles');
+  }
+});
