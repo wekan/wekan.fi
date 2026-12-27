@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Show a screenshot at the start of the 3D board view guide. Thanks to xet7.
+
 - Clarify that MarkupBleed is fixed in WeKan 14.04 and standalone converter 1.0.4. Thanks to xet7.
 
 - Add MarkupBleed and its HTML converter advisory to the Hall of Fame. Thanks to salemalem and xet7.
