@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate import and export instructions in European languages and reuse the board menu labels in searchable import paths across languages. Thanks to xet7.
+
 - Translate the status archive menu, common guide headings and bulk import and export headings across the European catalogs. Correct file and troubleshooting labels. Thanks to xet7.
 
 - Match translated search phrases containing nonbreaking spaces and highlight them in the results. Thanks to xet7.

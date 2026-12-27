@@ -95,6 +95,17 @@ def build_translations(output)
         end
       end
     end
+    # Some labels occur only inside menu paths, never as standalone nodes.
+    # Include the app's wording even when it coincides with English.
+    %w[all-boards add-board import chooseBoardSourcePopup-title boardMenuPopup-title
+       export admin-panel problems recoveryReportTitle].each do |key|
+      label = english[key]
+      value = catalog[key]
+      next unless label && value.is_a?(String) && !value.strip.empty?
+      scopes = dictionary["__docs"] ||= {}
+      shared = scopes["*"] ||= {}
+      shared[label] ||= dictionary[label] || value
+    end
     # These short labels describe the mobile and desktop columns only here.
     # Prefer the guide's wording over the corresponding WeKan mode labels.
     if catalog["mobile-mode"] && catalog["desktop-mode"]

@@ -35,6 +35,8 @@ function check(query, localized, locale, target = path) {
 }
 try {
   check('What it is', undefined, 'en');
+  const menu = 'All Boards → Add Board → Import → Import board → Asana';
+  check(menu, undefined, 'en', asana);
   const bulkImport = 'How to import many boards at once';
   check(bulkImport, undefined, 'en', asana);
   for (const name of names) {
@@ -44,8 +46,13 @@ try {
     const localized = localize(db, dictionary);
     check(translated, localized, name);
     check('What it is', localized, name);
-    const heading = translator(dictionary, asana)(timeout);
-    if (required.has(name)) {
+    const guide = translator(dictionary, asana);
+    const menuLabel = guide(menu);
+    assert.ok(menuLabel?.endsWith(' → Asana'), 'Import path in ' + name);
+    check(menuLabel, localized, name, asana);
+    check(menu, localized, name, asana);
+    const heading = guide(timeout);
+    if (region(name) === 'Europe') {
       assert.ok(heading && heading !== timeout, 'Missing import timeout heading in ' + name);
     }
     if (heading) {

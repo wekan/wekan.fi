@@ -30,7 +30,12 @@ export function translator(dictionary, page) {
     if (!title && !label.includes(separator) && !label.endsWith(')')) return;
     let value = heading(label);
     if (!value && label.includes(separator)) {
-      const parts = label.split(separator).map(part => /^[A-Z]{2,}$/.test(part) ? part : heading(part));
+      // The final item in an import path names the format or product.
+      const importSource = label.startsWith('All Boards → Add Board → Import → Import board → ');
+      const parts = label.split(separator).map((part, index, path) => {
+        if (importSource && index === 4 && path.length === 5) return part;
+        return /^[A-Z]{2,}$/.test(part) ? part : heading(part);
+      });
       if (parts.every(Boolean)) value = parts.join(separator);
     }
     if (!title) return value;

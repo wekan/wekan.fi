@@ -202,6 +202,33 @@ test('documentation translates complete arrow paths, preserving unknown paths', 
   assert.equal(nodes[1].data, input[1]);
 });
 
+test('import paths preserve product names and format punctuation', async () => {
+  const prefix = 'All Boards → Add Board → Import → Import board';
+  const formats = ['CSV / TSV', 'Mail (mbox, .eml)', 'GitHub'];
+  const paths = formats.map(format => prefix + ' → ' + format);
+  const unknown = prefix + ' → Unknown → More';
+  const {nodes} = await render(['fi'], null, '/docs/', [prefix, ...paths, unknown, prefix]);
+  assert.notEqual(nodes[0].data, prefix);
+  formats.forEach((format, i) => assert.equal(nodes[i + 1].data, nodes[0].data + ' → ' + format));
+  assert.equal(nodes.at(-2).data, unknown);
+  assert.equal(nodes.at(-1).data, prefix);
+});
+
+test('every import source keeps its name in all translated guides', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const prefix = 'All Boards → Add Board → Import → Import board → ';
+  const english = JSON.parse(fs.readFileSync('i18n/data/en.i18n.json', 'utf8'));
+  const paths = Object.values(english).filter(label => label.startsWith(prefix));
+  assert.ok(paths.some(path => path.endsWith(' → Asana')));
+  for (const file of fs.readdirSync('_site/i18n').filter(f => f.endsWith('.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + file)), '/docs/');
+    for (const path of paths) {
+      const result = translate(path);
+      assert.ok(result?.endsWith(' → ' + path.slice(prefix.length)), file + ' ' + path);
+    }
+  }
+});
+
 test('browser matrix keeps page-specific Finnish labels and uses local mode labels elsewhere', async () => {
   const page = '/docs/Browsers/Browser-compatibility-matrix/';
   const labels = ['Browser', 'Mobile', 'Desktop', 'Android Newest', 'Android Yes', 'code'];
@@ -274,7 +301,9 @@ test('European guides translate the archive menu and common instructions', async
     'Files and tests', 'Verification', 'Result example', 'How to import',
     'How to import many boards at once', 'How to export', 'How to export all boards at once',
     'Format details', 'What is kept', 'What is not kept', 'How it is built and tested',
-    'Files', 'Troubleshooting',
+    'Files', 'Troubleshooting', 'In WeKan, go to', 'In WeKan, open the board, then',
+    'On the import page, under', 'How long an import may take', 'The loss report',
+    'Admin Panel → Problems → Recovery', 'Board Settings → Export',
   ];
   const guide = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
   const tested = new Set();
