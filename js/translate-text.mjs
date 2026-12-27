@@ -55,7 +55,10 @@ export function translator(dictionary, page) {
     if (!key) return;
     const value = lookup(key) ?? (isGuide ? guideLabel(key) : advisoryTitle(key));
     if (!value || value === key) return;
-    return original.slice(0, original.length - original.trimStart().length) +
+    // A guide translation may start a new sentence after an inline code
+    // element, or add a comma after a link where English had only a space.
+    const joinsPrevious = isGuide && /^[.,]\s/u.test(value);
+    return (joinsPrevious ? '' : original.slice(0, original.length - original.trimStart().length)) +
       value + original.slice(original.trimEnd().length);
   };
 }

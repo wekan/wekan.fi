@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate how board imports check sign-in, site settings and permission to create or replace a board in European languages. Keep punctuation next to source links in both translated guides and search results. Thanks to xet7.
+
 - Translate import deadlines, loss reports, document limits and format-specific headings across European languages. Check the numeric limits and both English and translated search results. Thanks to xet7.
 
 - Translate the shared import and export instructions, data loss reports, import limits and Wikipedia references in European languages. Check the limits and search for the instructions in English and each translation. Thanks to xet7.

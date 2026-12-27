@@ -23,6 +23,13 @@ const importLimits = [
   [asana, english['wekan-fi-text-b950b838e4e2e93d853c']],
   [recovery, english['wekan-fi-text-4f43a1b7259e1778b9bc']],
 ];
+const importAccess = [
+  english['wekan-fi-text-81f45e2e2e74a85155fd'],
+  english['wekan-fi-text-3435769e02f757048ace'],
+  english['wekan-fi-text-7ffa1216803499737350'],
+  english['wekan-fi-text-3904e6eb2d2f0dd9adcb'],
+  english['wekan-fi-text-daa3ffb54670c1a69cee'],
+];
 const importOverview = english['wekan-fi-text-d8389c7f2262ffe29e2c'];
 assert.ok(importOverview.startsWith('Each task has its own steps below'));
 const languageGuide = '/docs/Features/Translations/Language-Popup/';
@@ -85,6 +92,20 @@ try {
         check(limit, localized, name, page);
         check(source, localized, name, page);
       }
+      const access = importAccess.map(source => guide(source));
+      const body = localized.get(asana).body;
+      let offset = 0;
+      for (const [i, fragment] of access.entries()) {
+        assert.ok(fragment && fragment !== importAccess[i], name + ' missing import access text ' + i);
+        const text = fragment.replace(/\s+/gu, ' ');
+        const start = body.indexOf(text, offset);
+        assert.ok(start >= 0, name + ' misplaced import access text ' + i);
+        offset = start + text.length;
+      }
+      assert.ok(access[2].includes('→') && access[2].endsWith('(') && access[3].startsWith(')'), name);
+      assert.doesNotMatch(body, /importBoard [.,]|boardCreationGuard\.js [.,]/u, name);
+      check(access[4], localized, name, asana);
+      check(importAccess[4], localized, name, asana);
       const overview = guide(importOverview);
       assert.ok(overview?.includes('REST') && (overview.includes('API') || (name === 'fi' && overview.includes('REST-rajapinnan'))), name);
       assert.ok(localized.get(asana).body.includes(overview.replace(/\s+/gu, ' ')), name);

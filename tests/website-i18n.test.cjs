@@ -214,6 +214,23 @@ test('import paths preserve product names and format punctuation', async () => {
   assert.equal(nodes.at(-1).data, prefix);
 });
 
+test('guide punctuation attaches to inline code and links in both page and search text', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
+  const english = JSON.parse(fs.readFileSync('i18n/data/en.i18n.json', 'utf8'));
+  const fragments = [' Meteor method in\n', ' ' + english['wekan-fi-text-daa3ffb54670c1a69cee']];
+  const {nodes} = await render(['fi'], null, page, [...fragments, 'code']);
+  const translate = translator(JSON.parse(read('i18n/fi.json')), page);
+  assert.match(nodes[0].data, /^\. Tämä Meteor-menetelmä.*\n$/u);
+  assert.match(nodes[1].data, /^, saako käyttäjä/u);
+  assert.deepEqual(fragments.map(translate), nodes.slice(0, 2).map(node => node.data));
+  assert.match(translate('), and asks'), /^\)\. Jos tuonti on sallittu,/u);
+  const ca = JSON.parse(read('i18n/ca.json'));
+  assert.ok(translator(ca, page)(fragments[0]).startsWith(', un mètode'));
+  assert.equal(translator(ca, '/hall-of-fame/clonebleed/')(fragments[0]), undefined);
+  assert.equal(translator({word: 'sana'}, page)(' word '), ' sana ');
+});
+
 test('every import source keeps its name in all translated guides', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const prefix = 'All Boards → Add Board → Import → Import board → ';
