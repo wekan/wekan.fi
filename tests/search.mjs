@@ -19,6 +19,11 @@ try {
   assert.deepEqual(docs('Esimerkki'), []); // code stays in English
   assert.deepEqual(search(db, 'Kotisivu'), []); // no dictionary selected
   assert.deepEqual(search(db, 'kotisivu', fi).map(hit => hit.path), ['/docs/']);
+  const french = localize(db, {Home: '«\u00a0Accueil\u202f»  \t\u00a0Suite'});
+  for (const query of ['« Accueil »', '«\u00a0Accueil\u202f»']) {
+    const found = search(db, query, french).find(hit => hit.path === '/docs/');
+    assert.ok(found?.snippet.includes('« Accueil » Suite'), query);
+  }
   const hits = search(db, expected.toLowerCase());
   assert(hits.some(hit => hit.path === path && hit.snippet.includes(expected)));
   assert.deepEqual(search(db, removed), []);

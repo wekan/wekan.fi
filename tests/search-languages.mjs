@@ -20,11 +20,18 @@ const evidence = 'Detailed translation audit evidence';
 const homeImport = '. xet7 is adding a way to import from those files to WeKan.';
 const timeout = 'How long an import may take';
 const required = new Set('fi de de_DE de-AT de-CH sv es fr fr-BE fr-CH fr-FR it nl nl-NL vl-SS pl pl-PL pt pt-PT'.split(' '));
-const auditLocales = new Set([...required, 'ca', 'ca_ES', 'ca@valencia', 'cs', 'cs-CZ', 'da', 'nb', 'ro', 'ro-RO']);
+const auditLocales = new Set([
+  ...required, 'ca', 'ca_ES', 'ca@valencia', 'cs', 'cs-CZ', 'da', 'nb', 'ro', 'ro-RO',
+  'ru', 'ru-RU', 'ru-UA', 'uk', 'uk-UA', 'be', 'bg', 'mk', 'sr', 'hr', 'bs', 'sl',
+  'sl_SI', 'sk', 'hu', 'el', 'el-GR', 'et-EE', 'lv', 'lt',
+]);
+const finding = 'The pulled wording contains Spanish vocabulary (“tarjeta”) in the Esperanto locale. ' +
+  'Check the full phrase rather than protecting it solely because it is non-English.';
 function check(query, localized, locale, target = path) {
-  const results = search(db, query, localized).filter(hit => hit.path === target);
+  const input = query.trim().replace(/\s+/gu, ' ');
+  const results = search(db, input, localized).filter(hit => hit.path === target);
   assert.equal(results.length, 1, locale + ' ' + query);
-  assert.ok(results[0].snippet.toLowerCase().includes(query.toLowerCase()), locale + ' ' + query);
+  assert.ok(results[0].snippet.toLowerCase().includes(input.toLowerCase()), locale + ' ' + query);
 }
 try {
   check('What it is', undefined, 'en');
@@ -65,7 +72,12 @@ try {
       check(languageTitle, localized, name, languageGuide);
     }
     if (auditLocales.has(name)) {
-      const title = translator(dictionary, audit)(evidence);
+      const auditText = translator(dictionary, audit);
+      const note = auditText(finding);
+      assert.ok(note?.includes('tarjeta'), 'Missing audit example in ' + name);
+      check(note, localized, name, audit);
+      check(finding, localized, name, audit);
+      const title = auditText(evidence);
       assert.ok(title, 'Missing translation audit heading in ' + name);
       check(title, localized, name, audit);
       check(evidence, localized, name, audit);

@@ -9,6 +9,15 @@ export function openReadOnly(sqlite, bytes) {
   return db;
 }
 
+// The search field and the English index collapse whitespace. Apply the
+// same rule to the worker's copy of translated text, including French
+// nonbreaking spaces. Highlight offsets then refer to the displayed snippet.
+function searchText(text) {
+  // Leave single ASCII spaces alone. Replacing every word separator
+  // allocates millions of temporary fragments for large audit reports.
+  return text.replace(/[^\S ]\s*| \s+/gu, ' ');
+}
+
 // Translate each eligible page only once per worker. Keep the original in
 // SQLite so both languages can match without downloading another database.
 export function localize(db, dictionary) {
@@ -38,7 +47,7 @@ export function localize(db, dictionary) {
       const label = translate(title);
       if (label || copied) {
         fragments.push(body.slice(copied));
-        pages.set(path, { title: label || title, body: fragments.join('') });
+        pages.set(path, { title: searchText(label || title), body: searchText(fragments.join('')) });
       }
     }
   });
@@ -48,7 +57,7 @@ export function localize(db, dictionary) {
 export function search(db, query, localized = new Map()) {
   // Literal Unicode search also handles one-character terms, punctuation
   // and scripts for which SQLite's built-in lower() has no case mapping.
-  const pattern = new RegExp(query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'iu');
+  const pattern = new RegExp(searchText(query).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'iu');
   const hits = [];
   db.exec({
     sql: `SELECT path, title, (

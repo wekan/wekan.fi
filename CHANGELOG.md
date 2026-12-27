@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Match translated search phrases containing nonbreaking spaces and highlight them in the results. Thanks to xet7.
+- Translate recurring review notes for 29 European languages and check that searches find the original examples inside translated explanations. Thanks to xet7.
+
 - Choose the website and search language by its native name, support standard browser language tags and translate the language selection guide into 12 European languages. Thanks to xet7.
 - Fill missing European homepage translations, correct mixed-language board examples and check search for the Trello import note. Thanks to xet7.
 - Localize the audit table headings for all European catalogs and show translated language names alongside the original native names. Thanks to xet7.

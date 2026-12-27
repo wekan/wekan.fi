@@ -43,7 +43,8 @@ test('all catalogs carry the website keys in English order with matching tokens'
       assert.deepEqual(literals(value), literals(english[key]), file + ':' + key);
       // The quoted word is evidence of the original language, even when
       // the explanation and its quotation marks are localized.
-      if (english[key].startsWith('The full wording matches the same key')) {
+      if (english[key].startsWith('The full wording matches the same key') ||
+          english[key].startsWith('The pulled wording contains')) {
         const sample = english[key].match(/“([^”]+)”/u)[1];
         assert.ok(value.includes(sample), file + ':' + key + ' lost ' + sample);
       }
