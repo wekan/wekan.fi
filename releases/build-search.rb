@@ -18,7 +18,7 @@ def searchable_content(html)
 
   # Preserve complete translatable text nodes. Offsets are UTF-16 code units
   # because the worker slices JavaScript strings, including after emoji.
-  skipped = body.css('code,pre,kbd,samp,textarea,math,[translate="no"],[contenteditable]').xpath(".//text()").to_set
+  skipped = body.xpath('.//*[self::code or self::pre or self::kbd or self::samp or self::textarea or self::math or @translate="no" or @contenteditable]//text()').to_set
   # Delta lengths keep repeated short labels compact in the compressed index.
   ranges = []
   text = +""

@@ -25,6 +25,8 @@ def build_translations(output)
   english = JSON.parse(File.read("i18n/data/en.i18n.json"))
   candidates = Hash.new { |hash, text| hash[text] = [] }
   english.each do |key, value|
+    # Prose is sparse. Process only translated keys for each locale below.
+    next if key.start_with?("wekan-fi-text-")
     text = value.gsub(/[[:space:]]+/, " ").strip
     next unless text.match?(/[a-z]{2}/i)
     # Leave ambiguous prepositions alone. The lowercase conjunctions between
@@ -72,6 +74,12 @@ def build_translations(output)
         end
         break
       end
+    end
+    catalog.each do |key, translation|
+      next unless key.start_with?("wekan-fi-text-")
+      source = english.fetch(key)
+      next if translation.strip.empty? || translation == source
+      variants.fetch(source.downcase, []).each { |text| dictionary[text] ||= translation }
     end
     guide = "i18n/docs/#{name}.json"
     if File.file?(guide)

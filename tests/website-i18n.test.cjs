@@ -210,3 +210,21 @@ test('browser matrix keeps page-specific Finnish labels and uses local mode labe
     for (const label of labels.slice(0, -1)) assert.ok(matrix[label]?.trim(), file + ' ' + label);
   }
 });
+
+test('3D guide and shared import instructions use the selected European catalog', async () => {
+  const page = '/docs/Features/Board-Header/Board-Views/3D/';
+  const rooms = ['Board View → 3D', 'Check a room before entering', 'Speech bubbles', 'code'];
+  const expected = {
+    fi: ['Taulunäkymä → 3D', 'Tarkista huoneen tilanne ennen sisäänmenoa', 'Puhekuplat'],
+    de: ['Boardansicht → 3D', 'Raum vor dem Betreten prüfen', 'Sprechblasen'],
+    sv: ['Tavelvy → 3D', 'Kontrollera ett rum innan du går in', 'Pratbubblor'],
+  };
+  for (const tag of ['fi-FI', 'de', 'de-DE', 'de-AT', 'de-CH', 'sv-SE']) {
+    const result = await render([tag], null, page, rooms);
+    assert.deepEqual(result.nodes.map(n => n.data), [...expected[tag.slice(0, 2)], 'code']);
+    const label = 'The details of the format, what is kept and how it is tested are below.';
+    const other = await render([tag], null, '/docs/Features/', [label, rooms[1], 'code']);
+    assert.notEqual(other.nodes[0].data, label);
+    assert.equal(other.nodes[1].data, rooms[1]);
+  }
+});

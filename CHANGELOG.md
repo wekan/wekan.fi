@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Keep website translations and English guide sources in wekan.fi. Refresh shared application labels without overwriting local translations. Thanks to xet7.
+- Translate the 3D guide, shared import and export instructions and success stories into Finnish, German and Swedish. Thanks to xet7.
+- Test English and localized search against the SQLite index for each supported browser catalog. Thanks to xet7.
+
 - Find and highlight both English text and the translations shown in the browser. Thanks to xet7.
 
 - Add header search with highlighted results. Every Pages build updates the read-only SQLite index used by the browser. Thanks to xet7.

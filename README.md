@@ -57,24 +57,26 @@ When the selected locale has WeKan's RTL flag, the browser sets the document
 direction to right-to-left after loading its dictionary. The navigation,
 columns, lists and tables follow that direction. Code remains left-to-right.
 
-WeKan's `imports/i18n/data/` and `imports/i18n/docs/` supply translations, including
-the website-only `wekan-fi-*` keys. Edit and commit translations in WeKan.
-Release All copies the complete catalogs to `i18n/data/` and regenerates
-`i18n/locales.json` from WeKan's language registry before publishing the
-website. Local edits to these generated files are overwritten.
+This repository owns every `wekan-fi-*` entry in `i18n/data/` and all of
+`i18n/docs/`. WeKan Release All refreshes only the application labels and
+`i18n/locales.json`. To refresh them locally, run
+`bundle exec ruby releases/sync-i18n.rb` with the WeKan checkout path.
 
-After editing English page content,
-build it and run `bundle exec ruby releases/sync-i18n.rb --add-english`
-from this directory. This appends new website strings and documentation
-menu labels to the enclosing WeKan checkout's `imports/i18n/data/en.i18n.json`.
-Review those additions in WeKan. Imported articles and advisories can reuse
-existing translations without copying their full text into the app catalog.
+After building changed pages, run
+`bundle exec ruby releases/sync-i18n.rb --add-english` here. It adds
+missing English text to this site's `i18n/data/en.i18n.json`. Translate
+new `wekan-fi-text-*` keys in the corresponding language files. Add only
+translated entries for this prose, since missing values already display
+the original English. See [guide terminology](releases/website-terminology.md)
+for page-specific translations. Rebuild to refresh the browser dictionaries.
 
-To refresh just the snapshot and language metadata, run
-`bundle exec ruby releases/sync-i18n.rb`. Either command accepts a path to
-the WeKan checkout. Review any new URL examples in the catalogs against
-the website's path-specific release audit. Rebuild to refresh the compact
-dictionaries. Only these dictionaries and the script go into `_site/i18n/`.
+Run `node releases/translation-coverage.mjs Europe` to check a region,
+or `node releases/translation-coverage.mjs fi /docs/ 20` to list the
+20 untranslated fragments covering the most words in Finnish guides.
+With no arguments it checks Europe, the Americas, Asia and the remaining
+catalogs in order. Counts refer to replaced source words in indexed page
+bodies, excluding code, navigation and untranslated archives. Identical
+spellings and proper names can lower the count.
 
 ## Build and test
 
@@ -86,7 +88,8 @@ npm ci --ignore-scripts
 bundle exec ruby releases/build-pages.rb
 bundle exec ruby tests/pages.rb
 bundle exec ruby tests/pages-incremental.rb
-node --test tests/website-i18n.test.cjs
+node --test tests/website-i18n.test.cjs tests/websiteEnglishStrings.test.cjs
+node tests/search-languages.mjs
 node tests/terms-menu.test.cjs
 node tests/brand-spelling.test.cjs
 python3 -m http.server 8000 --bind 127.0.0.1 --directory _site

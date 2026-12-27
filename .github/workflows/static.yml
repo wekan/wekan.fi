@@ -47,7 +47,8 @@ jobs:
           bundle exec ruby tests/pages.rb
           bundle exec ruby tests/pages-incremental.rb
           node tests/terms-menu.test.cjs
-          node --test tests/website-i18n.test.cjs tests/pages-deploy-retry.test.cjs
+          node tests/search-languages.mjs
+          node --test tests/website-i18n.test.cjs tests/websiteEnglishStrings.test.cjs tests/pages-deploy-retry.test.cjs
       - uses: actions/upload-pages-artifact@v3
         if: github.ref == 'refs/heads/main'
         with:

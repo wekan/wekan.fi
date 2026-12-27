@@ -249,6 +249,19 @@ paths.each do |path|
   file = by_path[path]
   source = file ? render.call(file, File.read(file)) : ""
   fragment = Nokogiri::HTML5.fragment(source, max_tree_depth: 512)
+  # Translation audits quote original translations and keys as evidence.
+  # Translating those cells would change the examples being discussed.
+  if path.start_with?("docs/Features/Translations/")
+    literal = ["Language file name", "Translation key", "Translation local value",
+               "Translation Transifex value", "Source key", "Native value", "Key",
+               "Current local value", "Entry ID", "Tifinagh", "Native form"]
+    fragment.css("table").each do |table|
+      table.css("thead th").each_with_index do |heading, i|
+        next unless literal.include?(heading.text.strip)
+        table.xpath("./tbody/tr/td[#{i + 1}]").each { |cell| cell["translate"] = "no" }
+      end
+    end
+  end
   fragment.css("a[href], img[src], video[src], source[src]").each do |node|
     attr = node.name == "a" ? "href" : "src"
     url = node[attr]
