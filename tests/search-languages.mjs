@@ -166,6 +166,22 @@ try {
       }
       const access = importAccess.map(source => guide(source));
       const body = localized.get(asana).body;
+      const parser = english['wekan-fi-text-a2968a80afe4a5c143cf'];
+      const writer = english['wekan-fi-text-088c50495181473063d2'];
+      const file = 'models/lib/externalParsers.js';
+      const creator = 'models/kanboardCreator.js';
+      const references = dictionary.__docs['@source-file'];
+      const reference = 'EXTERNAL_PARSERS ' + references.in + ' ' + file +
+        references['), which'] + ' ' + creator;
+      assert.ok(guide(parser)?.endsWith('(') && guide(parser).includes('Kanboard'), name);
+      assert.ok(guide(writer)?.includes('WeKan'), name);
+      for (const collection of ['Boards', 'Swimlanes', 'Lists', 'Cards', 'Checklists',
+        'ChecklistItems', 'CardComments', 'Attachments']) {
+        assert.ok(guide(writer).includes(collection), name + ' lost ' + collection);
+      }
+      assert.ok(body.includes(guide(parser) + reference + ' ' + guide(writer)), name + ' file references');
+      check(reference, localized, name, asana);
+      check('EXTERNAL_PARSERS in ' + file + '), which ' + creator, localized, name, asana);
       let offset = 0;
       for (const [i, fragment] of access.entries()) {
         assert.ok(fragment && fragment !== importAccess[i], name + ' missing import access text ' + i);

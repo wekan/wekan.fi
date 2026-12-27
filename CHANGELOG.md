@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate import parsers, database writes and testing instructions in European guides. Match source file references on the page and in search without translating unrelated uses of “in”. Thanks to xet7.
+
 - Translate board and Scrum import recovery and repeated API import headings across European languages. Use the board settings export label in documentation and search. Correct product names and punctuation in import navigation. Keep an explicit language choice when opening search results. Thanks to xet7.
 
 - Translate recurring audit findings about untranslated words, Chinese kanban terminology and calendar labels across European languages. Preserve the quoted examples in the report and in search results. Thanks to xet7.

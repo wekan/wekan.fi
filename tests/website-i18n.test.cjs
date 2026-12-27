@@ -293,6 +293,22 @@ test('import navigation distinguishes recovery actions and keeps product names',
   ]);
 });
 
+test('file reference translations use the following path in both HTML and search', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const dictionary = JSON.parse(read('i18n/fi.json'));
+  const translate = translator(dictionary, '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/');
+  const file = 'models/lib/externalParsers.js';
+  const creator = 'models/kanboardCreator.js';
+  assert.equal(translate(' in ', {textContent: file}), ' tiedostossa ');
+  assert.equal(translate(' in ', 'X in ' + file + ')', 5), ' tiedostossa ');
+  assert.equal(translate('), which ', {textContent: creator}), '), jonka ');
+  assert.equal(translate('), which ', creator + ' writes'), '), jonka ');
+  assert.equal(translate('in', {textContent: 'Sync'}), undefined);
+  assert.equal(translate('in', 'models/boards.json'), undefined);
+  assert.equal(translate('), which ', {textContent: 'other text'}), undefined);
+  assert.equal(translator(dictionary, '/')(' in ', file), undefined);
+});
+
 test('every import source keeps its name in all translated guides', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const prefix = 'All Boards → Add Board → Import → Import board → ';

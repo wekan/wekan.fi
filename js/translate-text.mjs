@@ -61,10 +61,23 @@ export function translator(dictionary, page) {
     if (label) return 'WeKan — ' + label + ' / ' + key.slice(prefix.length);
   }
 
-  return function translate(original) {
+  // The page supplies the adjacent node. Search already has the complete
+  // text and the end offset, so read ahead only for these ambiguous words.
+  function sourceFileLabel(key, next, offset) {
+    const labels = docs?.['@source-file'];
+    if (!labels || !next || (key !== 'in' && key !== '), which')) return;
+    const following = typeof next === 'string' ? next.slice(offset, offset + 160) : next.textContent;
+    if (key === '), which') {
+      if (following?.startsWith('models/kanboardCreator.js')) return labels[key];
+    } else if (/^(?:models|server|client|tests)\/[\w./-]+\.(?:js|mjs|cjs)\b/u.test(following)) {
+      return labels[key];
+    }
+  }
+
+  return function translate(original, next, offset = 0) {
     const key = original.trim().replace(/\s+/gu, ' ');
     if (!key) return;
-    const value = lookup(key) ?? (isGuide ? guideLabel(key) : advisoryTitle(key));
+    const value = lookup(key) ?? sourceFileLabel(key, next, offset) ?? (isGuide ? guideLabel(key) : advisoryTitle(key));
     if (!value || value === key) return;
     // A guide translation may start a new sentence after an inline code
     // element, or add a comma after a link where English had only a space.

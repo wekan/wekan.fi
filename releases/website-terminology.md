@@ -13,6 +13,10 @@ Use `@archive-inputs` for the shared command-line file instructions in the
 import guides listed in `js/translate-text.mjs`. Check the text on both sides
 of the inline `.zip` before adding another guide to this group.
 
+Use `@source-file` for fragments such as “in” immediately before JavaScript
+file paths in the guides. The page and search worker both check the following
+text to distinguish file references from ordinary sentences.
+
 The browser looks up the page, then its group, the documentation glossary and the
 shared catalog. Unmatched text stays in English. To check a change, build wekan.fi and
 run the website translation tests listed in the README.

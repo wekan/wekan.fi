@@ -38,7 +38,7 @@ export function localize(db, dictionary) {
       for (let i = 0; i < lengths.length; i += 2) {
         const start = end + lengths[i];
         end = start + lengths[i + 1];
-        const value = translate(body.slice(start, end));
+        const value = translate(body.slice(start, end), body, end);
         if (value) {
           fragments.push(body.slice(copied, start), value);
           copied = end;
