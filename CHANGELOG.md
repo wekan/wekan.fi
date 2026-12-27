@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain 3D room attendance, corridor signs, shared traffic lights and recovery after a failed load. Thanks to xet7.
+
 - Document streaming file checks, temporary disk use and how to interpret incomplete scans. Thanks to xet7.
 
 - Explain how to open public boards in read-only 3D or hide the room from visitors. Thanks to xet7.
