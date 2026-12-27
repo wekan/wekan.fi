@@ -182,10 +182,15 @@ column. Ticking another view moves the tick there and un-ticks the previous
 default; clicking the already-ticked default does nothing (a board always has
 a default view - it cannot be un-set).
 
-A default view is always shown: making a view the default also ticks its
-*Show* box in the same column, and the *Show* box of the current default
-cannot be un-ticked (the click does nothing). To hide the current default,
-pick another default first.
+Making a view the default also ticks its *Show* box. Normally, pick
+another default before hiding the current one.
+
+For **3D**, ticking **Default on Public Board** opens the room for
+visitors who have no saved visible choice. Clear **Show on Public Board**
+to hide 3D even from visitors who previously chose it. If 3D was the
+public default, the popup switches the default to Swimlanes or the first
+other visible, enabled view in board order. If 3D is the only public
+view, show a replacement first. Members keep their private settings.
 
 Every setting is on by default: a board that has never opened this popup
 shows every view on both public and private, and opens in **Swimlanes**
@@ -224,8 +229,8 @@ view added to WeKan later appears at the end of an existing custom order.
 - **Defaults**: every view is shown on both sides, and both sides open in
   Swimlanes (`board-view-swimlanes`), until a board admin changes them.
 - **Exactly one default per side**: a *Default* click sets that view and ticks
-  its *Show* box; a *Show* click that would hide that side's default changes
-  nothing.
+  its *Show* box. Hiding a public 3D default in the popup sets a visible
+  replacement in the same update.
 - **The order** is made whole before use (`normalizeBoardViewOrder`): unknown
   and repeated keys are dropped, and every known view missing from it is
   appended in the default order, so the menu always shows each view once.
@@ -322,7 +327,7 @@ tests:
 | `visibleBoardViews(board, visibility)` | `orderedBoardViews` filtered by `isBoardViewShown` |
 | `boardViewMenuEntries(board, currentView)` | what the menu renders: the visible views in order, each with `jsClass`, `isCurrent` and `separatorAfter` (default order only, after the views in `SEPARATOR_AFTER`) |
 | `resolveBoardView(board, requestedView)` | the view to render: `requestedView` if the board shows it for `board.permission`, else that side's default, else `DEFAULT_BOARD_VIEW` |
-| `showBoardViewModifier(board, view, visibility, shown)` | the `$set` for a *Show* click; returns `null` when it would hide that side's default |
+| `showBoardViewModifier(board, view, visibility, shown, allowView)` | the `$set` for a *Show* click; the popup passes `allowView` to replace a public 3D default. API callers must specify a replacement |
 | `defaultBoardViewModifier(board, view, visibility)` | the `$set` for a *Default* click: sets the default AND that side's `showOn…` to `true`; returns `null` for an unknown view |
 
 `visibility` is `'public'` or `'private'`; anything else is treated as

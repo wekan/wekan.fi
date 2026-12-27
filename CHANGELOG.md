@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain how to open public boards in read-only 3D or hide the room from visitors. Thanks to xet7.
+
 - Credit carfeii for SharedFieldBleed and link the published HistoryScopeBleed follow-up from kats1123. Thanks to carfeii, kats1123 and xet7.
 
 - Explain complete problem reports, confirmed repairs and assigning administrators to boards and templates. Thanks to xet7.
