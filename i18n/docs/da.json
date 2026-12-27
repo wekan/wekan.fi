@@ -16,5 +16,15 @@
   "@source-file": {
     "in": "i filen",
     "), which": ")."
+  },
+  "@board-exports": {
+    "One": "Der hentes ét arkiv i formatet",
+    "in the": "i arkivet",
+    "with one": ". Det indeholder én fil (",
+    "downloads, with one": ". Det indeholder én fil (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") for hver tavle, du kan eksportere. Kun tavler, du er medlem af, medtages. Arkiverede tavler og skabeloner udelades.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") for hver tavle, du kan eksportere. Kun tavler, du er medlem af, medtages. Arkiverede tavler og skabeloner udelades.",
+    "file per board you can export.": ") for hver tavle, du kan eksportere.",
+    "per board you can export.": ") for hver tavle, du kan eksportere."
   }
 }

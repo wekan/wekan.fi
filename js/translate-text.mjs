@@ -74,10 +74,35 @@ export function translator(dictionary, page) {
     }
   }
 
+  // These export instructions wrap a file extension in its own code element.
+  // Limit short fragments like "One" to guides with the matching ZIP sentence.
+  const exports = docs?.['@board-exports'];
+  const format = exports && page.startsWith(imports) ? page.slice(imports.length, -1) : '';
+  function exportLabel(key, next, offset) {
+    if (!format) return;
+    if (key === 'In' || key === 'Go to') {
+      const following = typeof next === 'string' ? next.slice(offset, offset + 20) : next?.textContent;
+      if (/^All Boards\b/u.test(following)) return lookup('In WeKan, go to');
+      return;
+    }
+    if (key === 'and choose' && ['monday-com', 'Quire', 'Vikunja', 'Taiga'].includes(format)) {
+      return lookup(', choose');
+    }
+    if (!Object.hasOwn(exports, key)) return;
+    if (key === 'One' || key === 'in the' || key.endsWith('one')) {
+      const following = typeof next === 'string' ? next.slice(offset, offset + 12) : next?.textContent;
+      const extension = key === 'One' || key === 'in the' ? /^\.zip\b/u :
+        /^\.(?:csv|enex|jsonl?|mbox|xlsx|xml|zip)\b/u;
+      if (!extension.test(following)) return;
+    }
+    return exports[key];
+  }
+
   return function translate(original, next, offset = 0) {
     const key = original.trim().replace(/\s+/gu, ' ');
     if (!key) return;
-    const value = lookup(key) ?? sourceFileLabel(key, next, offset) ?? (isGuide ? guideLabel(key) : advisoryTitle(key));
+    const value = lookup(key) ?? sourceFileLabel(key, next, offset) ??
+      exportLabel(key, next, offset) ?? (isGuide ? guideLabel(key) : advisoryTitle(key));
     if (!value || value === key) return;
     // A guide translation may start a new sentence after an inline code
     // element, or add a comma after a link where English had only a space.
@@ -93,6 +118,10 @@ export function translator(dictionary, page) {
     const needsSpace = isGuide && /^,\s/u.test(original) && /^\p{L}/u.test(value);
     const leading = original.slice(0, original.length - original.trimStart().length);
     const prefix = joinsPrevious ? '' : needsSpace ? ' ' : leading;
+    if (format && value === exports[key]) {
+      if (value.startsWith(')')) return value + original.slice(original.trimEnd().length);
+      if (value.endsWith('(')) return prefix + value;
+    }
     return prefix + value + original.slice(original.trimEnd().length);
   };
 }

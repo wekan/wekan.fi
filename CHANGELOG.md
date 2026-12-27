@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the All Boards export menu, ZIP contents, membership requirements and skipped board instructions across European guides. Keep format names and file extensions searchable in context. Thanks to xet7.
+
 - Translate import parsers, database writes and testing instructions in European guides. Match source file references on the page and in search without translating unrelated uses of “in”. Thanks to xet7.
 
 - Translate board and Scrum import recovery and repeated API import headings across European languages. Use the board settings export label in documentation and search. Correct product names and punctuation in import navigation. Keep an explicit language choice when opening search results. Thanks to xet7.

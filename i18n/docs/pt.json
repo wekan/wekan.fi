@@ -56,5 +56,15 @@
   "@source-file": {
     "in": "no ficheiro",
     "), which": "), que"
+  },
+  "@board-exports": {
+    "One": "É transferido um único arquivo no formato",
+    "in the": "dentro do arquivo",
+    "with one": ". Contém um ficheiro (",
+    "downloads, with one": ". Contém um ficheiro (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") por cada quadro que pode exportar. São incluídos apenas os quadros de que é membro. Os quadros arquivados e os modelos ficam de fora.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") por cada quadro que pode exportar. São incluídos apenas os quadros de que é membro. Os quadros arquivados e os modelos ficam de fora.",
+    "file per board you can export.": ") por cada quadro que pode exportar.",
+    "per board you can export.": ") por cada quadro que pode exportar."
   }
 }

@@ -360,5 +360,15 @@
   "@source-file": {
     "in": "in der Datei",
     "), which": "), das"
+  },
+  "@board-exports": {
+    "One": "Sie laden ein Archiv im folgenden Format herunter:",
+    "in the": "im Archiv",
+    "with one": ". Es enthält eine Datei (",
+    "downloads, with one": ". Es enthält eine Datei (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") für jedes Board, das Sie exportieren dürfen. Berücksichtigt werden nur Boards, deren Mitglied Sie sind. Archivierte Boards und Vorlagen sind ausgeschlossen.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") für jedes Board, das Sie exportieren dürfen. Berücksichtigt werden nur Boards, deren Mitglied Sie sind. Archivierte Boards und Vorlagen sind ausgeschlossen.",
+    "file per board you can export.": ") für jedes Board, das Sie exportieren dürfen.",
+    "per board you can export.": ") für jedes Board, das Sie exportieren dürfen."
   }
 }

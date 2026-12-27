@@ -16,5 +16,15 @@
   "@source-file": {
     "in": "failis",
     "), which": ")."
+  },
+  "@board-exports": {
+    "One": "Alla laaditakse üks arhiiv vormingus",
+    "in the": "arhiivis",
+    "with one": ". See sisaldab iga eksporditava tahvli kohta üht faili (",
+    "downloads, with one": ". See sisaldab iga eksporditava tahvli kohta üht faili (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": "). Kaasa tulevad ainult tahvlid, mille liige oled. Arhiveeritud tahvlid ja mallid jäetakse välja.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": "). Kaasa tulevad ainult tahvlid, mille liige oled. Arhiveeritud tahvlid ja mallid jäetakse välja.",
+    "file per board you can export.": ").",
+    "per board you can export.": ")."
   }
 }

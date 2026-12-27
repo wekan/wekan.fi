@@ -57,5 +57,15 @@
   "@source-file": {
     "in": "в файле",
     "), which": ")."
+  },
+  "@board-exports": {
+    "One": "Загрузится один архив в формате",
+    "in the": "в архиве",
+    "with one": ". В нём будет по одному файлу (",
+    "downloads, with one": ". В нём будет по одному файлу (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") для каждой доски, которую можно экспортировать. Включаются только доски, в которых вы участвуете. Архивные доски и шаблоны исключаются.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") для каждой доски, которую можно экспортировать. Включаются только доски, в которых вы участвуете. Архивные доски и шаблоны исключаются.",
+    "file per board you can export.": ") для каждой доски, которую можно экспортировать.",
+    "per board you can export.": ") для каждой доски, которую можно экспортировать."
   }
 }

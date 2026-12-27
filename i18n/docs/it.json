@@ -56,5 +56,15 @@
   "@source-file": {
     "in": "nel file",
     "), which": "), che"
+  },
+  "@board-exports": {
+    "One": "Viene scaricato un unico archivio in formato",
+    "in the": "all’interno dell’archivio",
+    "with one": ". Contiene un file (",
+    "downloads, with one": ". Contiene un file (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") per ogni bacheca che puoi esportare. Sono incluse solo le bacheche di cui fai parte. Le bacheche archiviate e i modelli sono esclusi.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") per ogni bacheca che puoi esportare. Sono incluse solo le bacheche di cui fai parte. Le bacheche archiviate e i modelli sono esclusi.",
+    "file per board you can export.": ") per ogni bacheca che puoi esportare.",
+    "per board you can export.": ") per ogni bacheca che puoi esportare."
   }
 }

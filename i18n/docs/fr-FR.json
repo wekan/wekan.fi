@@ -150,5 +150,15 @@
   "@source-file": {
     "in": "dans le fichier",
     "), which": "), que"
+  },
+  "@board-exports": {
+    "One": "Vous téléchargez une archive au format",
+    "in the": "de l’archive",
+    "with one": ". Elle contient un fichier (",
+    "downloads, with one": ". Elle contient un fichier (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") par tableau que vous pouvez exporter. Seuls les tableaux dont vous êtes membre sont inclus. Les tableaux archivés et les modèles sont exclus.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") par tableau que vous pouvez exporter. Seuls les tableaux dont vous êtes membre sont inclus. Les tableaux archivés et les modèles sont exclus.",
+    "file per board you can export.": ") par tableau que vous pouvez exporter.",
+    "per board you can export.": ") par tableau que vous pouvez exporter."
   }
 }

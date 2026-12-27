@@ -309,6 +309,26 @@ test('file reference translations use the following path in both HTML and search
   assert.equal(translator(dictionary, '/')(' in ', file), undefined);
 });
 
+test('board exports translate ZIP references and preserve file extension boundaries', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const dictionary = JSON.parse(read('i18n/fi.json'));
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const clickUp = translator(dictionary, base + 'ClickUp/');
+  const azure = translator(dictionary, base + 'Azure-DevOps/');
+  const asana = translator(dictionary, base + 'Asana/');
+  assert.equal(azure('One ', {textContent: '.zip'}), 'Saat yhden arkiston muodossa ');
+  assert.equal(azure('One ', 'owner_username'), undefined);
+  assert.equal(clickUp('In ', {textContent: 'All Boards'}), 'Siirry WeKanissa kohtaan ');
+  assert.equal(clickUp('In ', {textContent: 'ClickUp'}), undefined);
+  assert.equal(clickUp(' and choose ', 'other text'), undefined);
+  assert.equal(asana(' in the ', '.zip.'), ' arkistossa ');
+  assert.equal(asana(' in the ', 'sidebar'), undefined);
+  assert.equal(clickUp(' with one ', '.csv') + '.csv' + clickUp(' file per board you can export.'),
+    '. Siinä on yksi tiedosto (.csv) kutakin vietävissä olevaa taulua kohti.');
+  assert.equal(clickUp(' with one ', 'member'), undefined);
+  assert.equal(translator(dictionary, '/docs/')(' with one ', '.csv'), undefined);
+});
+
 test('every import source keeps its name in all translated guides', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const prefix = 'All Boards → Add Board → Import → Import board → ';

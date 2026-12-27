@@ -361,5 +361,15 @@
   "@source-file": {
     "in": "i filen",
     "), which": "), som"
+  },
+  "@board-exports": {
+    "One": "Du laddar ner ett arkiv i formatet",
+    "in the": "i arkivet",
+    "with one": ". Det innehåller en fil (",
+    "downloads, with one": ". Det innehåller en fil (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") för varje tavla som du får exportera. Bara tavlor som du är medlem i tas med. Arkiverade tavlor och mallar utelämnas.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") för varje tavla som du får exportera. Bara tavlor som du är medlem i tas med. Arkiverade tavlor och mallar utelämnas.",
+    "file per board you can export.": ") för varje tavla som du får exportera.",
+    "per board you can export.": ") för varje tavla som du får exportera."
   }
 }

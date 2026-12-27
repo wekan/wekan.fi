@@ -166,6 +166,20 @@ try {
       }
       const access = importAccess.map(source => guide(source));
       const body = localized.get(asana).body;
+      const exportMenu = 'All Boards → sidebar → Export all boards';
+      const menuText = guide(exportMenu);
+      assert.equal(menuText?.split(' → ').length, 3, name + ' export menu');
+      assert.ok(body.includes(menuText), name + ' export menu in Asana');
+      const archive = dictionary.__docs['@board-exports'];
+      assert.ok(body.includes('skipped.txt ' + archive['in the'] + ' .zip'), name + ' skipped boards');
+      for (const [tool, extension] of [['ClickUp', '.csv'], ['Azure-DevOps', '.csv'],
+        ['Focalboard', '.jsonl'], ['monday-com', '.xlsx'], ['Microsoft-Project', '.xml']]) {
+        const article = localized.get(formats + tool + '/').body;
+        assert.ok(article.includes(archive.One + ' .zip' + archive['with one'] + extension + ')'),
+          name + ' broken extension in ' + tool);
+      }
+      check(menuText, localized, name, asana);
+      check(exportMenu, localized, name, asana);
       const parser = english['wekan-fi-text-a2968a80afe4a5c143cf'];
       const writer = english['wekan-fi-text-088c50495181473063d2'];
       const file = 'models/lib/externalParsers.js';

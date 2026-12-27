@@ -54,5 +54,15 @@
   "@source-file": {
     "in": "у файлі",
     "), which": ")."
+  },
+  "@board-exports": {
+    "One": "Завантажиться один архів у форматі",
+    "in the": "в архіві",
+    "with one": ". Він містить по одному файлу (",
+    "downloads, with one": ". Він містить по одному файлу (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") для кожної дошки, яку можна експортувати. Включаються лише дошки, учасником яких ви є. Архівовані дошки та шаблони не включаються.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") для кожної дошки, яку можна експортувати. Включаються лише дошки, учасником яких ви є. Архівовані дошки та шаблони не включаються.",
+    "file per board you can export.": ") для кожної дошки, яку можна експортувати.",
+    "per board you can export.": ") для кожної дошки, яку можна експортувати."
   }
 }

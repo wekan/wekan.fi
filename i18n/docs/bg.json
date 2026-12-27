@@ -16,5 +16,15 @@
   "@source-file": {
     "in": "във файла",
     "), which": ")."
+  },
+  "@board-exports": {
+    "One": "Изтегля се един архив във формат",
+    "in the": "в архива",
+    "with one": ". Той съдържа по един файл (",
+    "downloads, with one": ". Той съдържа по един файл (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") за всяко табло, което можете да експортирате. Включват се само табла, в които членувате и които не са архивирани и не са шаблони.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") за всяко табло, което можете да експортирате. Включват се само табла, в които членувате и които не са архивирани и не са шаблони.",
+    "file per board you can export.": ") за всяко табло, което можете да експортирате.",
+    "per board you can export.": ") за всяко табло, което можете да експортирате."
   }
 }
