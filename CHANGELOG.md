@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate recurring audit findings about untranslated words, Chinese kanban terminology and calendar labels across European languages. Preserve the quoted examples in the report and in search results. Thanks to xet7.
+
 - Translate bulk import results, CSV and Excel column matching, rule imports, OpenProject members, Sandstorm backups and website, Plane and Vikunja archives across European languages. Translate command-line file selection in 29 guides. Keep file extensions and translated endings together on the page and in search. Thanks to xet7.
 
 - Translate multiple-file import steps, member mapping and loss report introductions across European guides. Keep translated instructions separated from inline buttons on the page and in search. Thanks to xet7.

@@ -159,6 +159,10 @@ test('European audit reports distinguish matches in one or several languages', a
   const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
   const locales = require('../i18n/locales.json');
   const notes = Object.keys(english).filter(key =>
+    english[key].startsWith('Only letter case, spacing or punctuation') ||
+    english[key].startsWith('董事会 means') ||
+    english[key].startsWith('The same foreign Turkic-looking') ||
+    english[key].startsWith('The calendar label contains Fars') ||
     english[key].startsWith('The phrase exactly matches the same key in ') ||
     english[key].startsWith('The full wording matches the same key') ||
     english[key].startsWith('The pulled wording contains') ||
@@ -174,8 +178,12 @@ test('European audit reports distinguish matches in one or several languages', a
       const value = catalog[key];
       assert.ok(value && value !== english[key] && !value.includes('#'), name + ' ' + key);
       assert.ok(!translations.has(value), name + ' indistinguishable language comparison ' + key);
-      if (english[key].includes('امروز/نشده')) {
-        assert.ok(value.includes('امروز/نشده'), name + ' lost the Persian examples');
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name + ' ' + key);
+      for (const example of ['امروز/نشده', '董事会', '看板', 'görünüşü', 'Fars']) {
+        if (english[key].includes(example)) {
+          assert.equal(value.split(example).length, english[key].split(example).length,
+            name + ' lost or repeated ' + example + ' in ' + key);
+        }
       }
       translations.add(value);
     }

@@ -98,6 +98,7 @@ const dragStep = 'Grab the item (or its drag handle, when handles are shown) and
 const advisory = '/hall-of-fame/adminbleed/';
 const advisoryTitle = 'WeKan — Hall of Fame / AdminBleed';
 const audit = '/docs/Features/Translations/Audit-Evidence/';
+const boardTerminology = english['wekan-fi-text-db64a99d46b55149dc11'];
 const evidence = 'Detailed translation audit evidence';
 const homeImport = '. xet7 is adding a way to import from those files to WeKan.';
 const timeout = 'How long an import may take';
@@ -235,6 +236,10 @@ try {
       assert.ok(translatedMatch, 'Missing explanation of identical translations in ' + name);
       check(translatedMatch, localized, name, audit);
       check(exactMatch, localized, name, audit);
+      const terminology = translate(boardTerminology);
+      assert.ok(terminology && terminology !== boardTerminology, name + ' missing board terminology');
+      check(terminology, localized, name, audit);
+      check(boardTerminology, localized, name, audit);
       const note = translate(finding);
       assert.ok(note?.includes('tarjeta'), 'Missing audit example in ' + name);
       check(note, localized, name, audit);
