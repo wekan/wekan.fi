@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Describe the public 3D door, the visibility sign and how the header visibility control and Board View settings work together. Thanks to xet7.
+
 - Explain direct 3D entry on green and yellow and door notifications on red. Thanks to xet7.
 
 - Explain 3D room attendance, corridor signs, shared traffic lights and recovery after a failed load. Thanks to xet7.

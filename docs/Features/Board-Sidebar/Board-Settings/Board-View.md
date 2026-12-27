@@ -2,12 +2,15 @@
 
 ## What it is
 
-Per board, choose which entries of the **Board View** menu (Swimlanes, Lists,
-Table, Calendar, the Gantt views, the charts, …) are offered, and which one a
-board opens in - separately for when the board is **public** and when it is
-**private**. A public board that is a read-only roadmap for the world can
-offer only Roadmap and Gantt and open in Roadmap, while the same board, made
-private again, shows its members every view and opens in Swimlanes.
+Choose which views appear in the **Board View** menu and which view opens
+by default. A board admin can offer a public roadmap to visitors while
+members open the same board in Swimlanes.
+
+Use the [visibility button in the board header](../../Board-Header/Visibility.md)
+to choose **Private**, **Signed-in users** or **Public**. Changing the
+public columns here leaves that visibility setting unchanged. See
+[3D room and corridor examples](../../Board-Header/Board-Views/3D.md#public-boards)
+for how these choices work with the meeting lights.
 
 ## Read more
 
@@ -68,10 +71,10 @@ column, the description last). Five columns, left to right:
 
 | Column | Meaning |
 | --- | --- |
-| Default on Public Board | the view a **public** board opens in |
-| Show on Public Board | the view is in the Board View menu of a **public** board |
-| Default on Private Board | the view a **private** board opens in |
-| Show on Private Board | the view is in the Board View menu of a **private** board |
+| Default on Public Board | initial view for visitors on a public board |
+| Show on Public Board | offer this view to visitors on a public board |
+| Default on Private Board | initial view for members and for boards restricted to signed-in users |
+| Show on Private Board | offer this view to members and on boards restricted to signed-in users |
 | Description | the view's name - the same translated label the Board View menu shows |
 
 ```
