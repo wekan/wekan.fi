@@ -304,6 +304,11 @@ test('European guides translate the archive menu and common instructions', async
     'Files', 'Troubleshooting', 'In WeKan, go to', 'In WeKan, open the board, then',
     'On the import page, under', 'How long an import may take', 'The loss report',
     'Admin Panel → Problems → Recovery', 'Board Settings → Export',
+    'The details of the format, what is kept and how it is tested are below.',
+    'Read the loss report on the import page. It is also kept in',
+    'Many boards at once', 'From a script:', 'In WeKan:', 'The tests that pin it:',
+    'The numbers every import has, this one included:', 'on Wikipedia.',
+    ': at most 500 files and 200 MB together (', ': at most 200 boards from one file (',
   ];
   const guide = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
   const tested = new Set();
@@ -313,6 +318,10 @@ test('European guides translate the archive menu and common instructions', async
     const {nodes} = await render([tag], null, guide, [...headings, 'How to import']);
     for (const [i, source] of headings.entries()) {
       assert.notEqual(nodes[i].data, source, name + ' missing ' + source);
+      if (source.startsWith(': at most')) {
+        assert.deepEqual(nodes[i].data.match(/\d+/g), source.match(/\d+/g), name);
+        assert.ok(nodes[i].data.trimEnd().endsWith('('), name);
+      }
     }
     assert.equal(nodes.at(-1).data, 'How to import');
     const kept = nodes[headings.indexOf('What is kept')];

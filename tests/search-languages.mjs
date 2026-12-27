@@ -13,6 +13,8 @@ const image = gunzipSync(readFileSync('_site/search/pages.sqlite.gz'));
 const db = openReadOnly(await init(), new Uint8Array(image));
 const path = '/docs/Features/Board-Header/Board-Views/3D/';
 const asana = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
+const importOverview = read('i18n/data/en.i18n.json')['wekan-fi-text-d8389c7f2262ffe29e2c'];
+assert.ok(importOverview.startsWith('Each task has its own steps below'));
 const languageGuide = '/docs/Features/Translations/Language-Popup/';
 const languageTitle = 'Change language popup';
 const dragGuide = '/docs/Features/DragDrop/Drag-Drop/';
@@ -64,6 +66,11 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      const overview = guide(importOverview);
+      assert.ok(overview?.includes('REST') && (overview.includes('API') || (name === 'fi' && overview.includes('REST-rajapinnan'))), name);
+      assert.ok(localized.get(asana).body.includes(overview.replace(/\s+/gu, ' ')), name);
+      check(overview, localized, name, asana);
+      check(importOverview, localized, name, asana);
       const drag = translator(dictionary, dragGuide);
       const intro = drag(dragIntro);
       assert.ok(intro?.includes('WeKan'), 'Missing drag overview in ' + name);
