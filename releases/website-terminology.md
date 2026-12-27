@@ -9,7 +9,11 @@ as separate nodes. Use the rendered page URL including its trailing slash
 for a local translation, or `*` for all guides. For example, “Press” on
 `/docs/` links to press coverage. Elsewhere it can be a keyboard instruction.
 
-The browser looks up the page, then the documentation glossary, then the
+Use `@archive-inputs` for the shared command-line file instructions in the
+import guides listed in `js/translate-text.mjs`. Check the text on both sides
+of the inline `.zip` before adding another guide to this group.
+
+The browser looks up the page, then its group, the documentation glossary and the
 shared catalog. Unmatched text stays in English. To check a change, build wekan.fi and
 run the website translation tests listed in the README.
 

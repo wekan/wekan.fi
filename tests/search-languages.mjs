@@ -27,7 +27,33 @@ const importLimits = [
 const exportAccess = english['wekan-fi-text-2954aa439fecaf9116bb'];
 const bulkFiles = ', choose several Asana JSON files, or one';
 const bulkMembers = english['wekan-fi-text-bf8d3f3b6374ee8e1b0b'];
+const archiveCommands = [
+  ['It takes files, directories of files, or', 'Plane Vikunja Businessmap Rules Taiga Teamwork Wrike'],
+  ['The arguments are files, directories of files, or',
+    'ClickUp Focalboard Linear MeisterTask Microsoft-Planner Pivotal-Tracker TickTick Todoist'],
+  ['takes files, directories of files, or', 'Asana Kanboard Nextcloud-Deck OpenProject Trello ZenKit'],
+  ['(files, directories of files, or', 'CSV Excel Forgejo GitHub GitLab Gitea Redmine Super-Productivity'],
+];
 const selectionSteps = [
+  ['Asana', 'to import them.'],
+  ['OpenProject', english['wekan-fi-text-272ae0c67b5ecdf6b80c']],
+  ['Sandstorm', 'On the import page, choose the app under'],
+  ['Sandstorm', 'choose several grain backups.'],
+  ['Website', 'Choose several files of the same format in'],
+  ['Website', ': each file is a board. A'],
+  ['Website', 'of a Markdown or HTML site is one site, one board.'],
+  ['External-Tools', english['wekan-fi-text-88d263c2f8f0bba090db']],
+  ['External-Tools', 'that holds them, under'],
+  ['External-Tools', english['wekan-fi-text-5e765ada68b34935620d']],
+  ['External-Tools', english['wekan-fi-text-a0ac0085511230212843']],
+  ['CSV', english['wekan-fi-text-2d03edd06e6086211070']],
+  ['CSV', 'in your language.'],
+  ['Excel', english['wekan-fi-text-ef82a8a902a1d8aff97f']],
+  ['Rules', english['wekan-fi-text-cb0e7b70c7d1b25d15a5']],
+  ['Plane', english['wekan-fi-text-0a31ed2c5fd25306efdb']],
+  ['Plane', english['wekan-fi-text-8ffafb7cc0896c368ff2']],
+  ['Vikunja', 'A Vikunja data export'],
+  ['Vikunja', english['wekan-fi-text-331bddd3f61fc055a00d']],
   ['Azure-DevOps', 'choose several files.'],
   ['Businessmap', 'files, or one'],
   ['ClickUp', 'choose several CSV files, or one'],
@@ -148,6 +174,21 @@ try {
         const value = translator(dictionary, page)(source);
         assert.ok(value && value !== source, name + ' missing ' + source);
         assert.ok(localized.get(page).body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + page);
+      }
+      for (const [command, formatsList] of archiveCommands) {
+        const suffix = command.startsWith('(') ? ' files).' : ' files.';
+        for (const format of formatsList.split(' ')) {
+          const page = formats + format + '/';
+          const translate = translator(dictionary, page);
+          const ending = translate(suffix);
+          assert.ok(translate(command) && ending && ending.trim() !== suffix.trim(), name + ' ' + page);
+          const query = translate(command) + ' .zip' + ending;
+          assert.ok(localized.get(page).body.includes(query), name + ' ' + page + ' ' + query);
+          if (format === 'Plane') {
+            check(query, localized, name, page);
+            check(command + ' .zip files.', localized, name, page);
+          }
+        }
       }
       for (const source of exportGuide) {
         const value = guide(source);

@@ -243,6 +243,44 @@ test('bulk import keeps words separated after a translated button label', async 
   }
 });
 
+test('archive extensions join translated endings only in the relevant guides', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  for (const [locale, ending] of [['fi', '.zip-tiedostoja.'], ['fr', '.zip.'], ['ru', '.zip файлов.']]) {
+    const dictionary = JSON.parse(read('i18n/' + locale + '.json'));
+    for (const tool of ['Plane', 'Vikunja']) {
+      const page = base + tool + '/';
+      const {nodes} = await render([locale], null, page, [' files.', 'code']);
+      assert.equal('.zip' + nodes[0].data, ending);
+      assert.equal(nodes[0].data, translator(dictionary, page)(' files.'));
+    }
+    assert.equal(translator(dictionary, base + 'Leo/')(' files.'), undefined);
+  }
+});
+
+test('bulk import summaries join both inline archive extensions', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/External-Tools/';
+  const english = require('../i18n/data/en.i18n.json');
+  for (const [locale, ending] of [['fi', '-tiedosto'], ['de', '-Datei'], ['ru', ', ']]) {
+    const translate = translator(JSON.parse(read('i18n/' + locale + '.json')), page);
+    for (const source of ['that holds them, under', english['wekan-fi-text-a0ac0085511230212843']]) {
+      assert.ok(translate(' ' + source).startsWith(ending), locale + ' ' + source);
+    }
+  }
+});
+
+test('Veps and Venetian use distinct import page instructions', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/External-Tools/';
+  const english = require('../i18n/data/en.i18n.json');
+  const source = english['wekan-fi-text-88d263c2f8f0bba090db'];
+  const veps = translator(JSON.parse(read('i18n/ve-PP.json')), page);
+  const venetian = translator(JSON.parse(read('i18n/ve-CC.json')), page);
+  assert.match(veps(source), /tomižen lehtpol/u);
+  assert.match(venetian(source), /pàjina de inportasion/u);
+});
+
 test('every import source keeps its name in all translated guides', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const prefix = 'All Boards → Add Board → Import → Import board → ';

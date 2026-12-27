@@ -41,5 +41,13 @@
     "create card": "Kaart aanmaken",
     "move card to list": "Kaart naar een lijst verplaatsen",
     "archive/unarchive": "Archiveren of terugzetten"
+  },
+  "@archive-inputs": {
+    "It takes files, directories of files, or": "De opdracht accepteert bestanden, mappen met bestanden of",
+    "files.": "-bestanden.",
+    "The arguments are files, directories of files, or": "De opdracht accepteert bestanden, mappen met bestanden of",
+    "takes files, directories of files, or": ". De opdracht accepteert bestanden, mappen met bestanden of",
+    "(files, directories of files, or": "(De opdracht accepteert bestanden, mappen met bestanden of",
+    "files).": "-bestanden)."
   }
 }

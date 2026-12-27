@@ -3,7 +3,18 @@
 export function translator(dictionary, page) {
   const isGuide = page?.startsWith('/docs/');
   const docs = isGuide ? dictionary.__docs : undefined;
-  const sources = [docs?.[page], docs?.['*'], dictionary].filter(Boolean);
+  // The fragment "files." follows an inline .zip in these instructions.
+  // Other guides use it for unrelated formats or in different grammatical cases.
+  const archive = docs?.['@archive-inputs'];
+  const imports = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const archivePage = archive && page.startsWith(imports) && [
+    'Businessmap/', 'Rules/', 'Taiga/', 'Teamwork/', 'Wrike/', 'Plane/', 'Vikunja/',
+    'ClickUp/', 'Focalboard/', 'Linear/', 'MeisterTask/', 'Microsoft-Planner/',
+    'Pivotal-Tracker/', 'TickTick/', 'Todoist/', 'Asana/', 'Kanboard/', 'Nextcloud-Deck/',
+    'OpenProject/', 'Trello/', 'ZenKit/', 'CSV/', 'Excel/', 'Forgejo/', 'GitHub/',
+    'GitLab/', 'Gitea/', 'Redmine/', 'Super-Productivity/',
+  ].includes(page.slice(imports.length));
+  const sources = [docs?.[page], archivePage && archive, docs?.['*'], dictionary].filter(Boolean);
 
   function lookup(key) {
     const source = sources.find(entries => Object.hasOwn(entries, key));
@@ -57,7 +68,13 @@ export function translator(dictionary, page) {
     if (!value || value === key) return;
     // A guide translation may start a new sentence after an inline code
     // element, or add a comma after a link where English had only a space.
-    const joinsPrevious = isGuide && /^[.,]\s/u.test(value);
+    // After an inline extension, the noun may move before it (French
+    // "fichiers .zip.") or form a compound (Finnish ".zip-tiedostoja.").
+    const followsExtension = key === 'files.' || key === 'files).' ||
+      key === 'that holds them, under' ||
+      key.startsWith('that is itself one export (');
+    const fileEnding = followsExtension && (value === '.' || value === ').' || /^-\p{L}/u.test(value));
+    const joinsPrevious = isGuide && (fileEnding || /^[.,]\s/u.test(value));
     // When the translation drops a comma after an inline label, retain
     // the space that separated the next word from the English comma.
     const needsSpace = isGuide && /^,\s/u.test(original) && /^\p{L}/u.test(value);

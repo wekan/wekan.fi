@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate bulk import results, CSV and Excel column matching, rule imports, OpenProject members, Sandstorm backups and website, Plane and Vikunja archives across European languages. Translate command-line file selection in 29 guides. Keep file extensions and translated endings together on the page and in search. Thanks to xet7.
+
 - Translate multiple-file import steps, member mapping and loss report introductions across European guides. Keep translated instructions separated from inline buttons on the page and in search. Thanks to xet7.
 
 - Translate board export permissions, selection steps and format links across European languages. Check that the guide retains its API paths and can be found with both English and translated text. Thanks to xet7.
