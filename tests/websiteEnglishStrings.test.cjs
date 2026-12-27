@@ -154,3 +154,23 @@ test('European homepage paragraphs include localized task examples and import in
     for (const term of ['Trello', 'JSON', 'xet7']) assert.ok(trello.includes(term), locale + ':' + term);
   }
 });
+
+test('European audit reports distinguish matches in one or several languages', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const locales = require('../i18n/locales.json');
+  const notes = Object.keys(english).filter(key =>
+    english[key].startsWith('The phrase exactly matches the same key in ') ||
+    english[key].startsWith('A legacy English calendar name remains') ||
+    english[key].startsWith('This value matches another related-language locale'));
+  assert.ok(notes.some(key => english[key].includes('Bosnian') && english[key].includes('Croatian')));
+  for (const name of orderedCatalogs(locales).filter(name => region(name) === 'Europe')) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    const translations = new Set();
+    for (const key of notes) {
+      const value = catalog[key];
+      assert.ok(value && value !== english[key] && !value.includes('#'), name + ' ' + key);
+      assert.ok(!translations.has(value), name + ' indistinguishable language comparison ' + key);
+      translations.add(value);
+    }
+  }
+});

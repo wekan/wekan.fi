@@ -25,6 +25,8 @@ const auditLocales = new Set([
   'ru', 'ru-RU', 'ru-UA', 'uk', 'uk-UA', 'be', 'bg', 'mk', 'sr', 'hr', 'bs', 'sl',
   'sl_SI', 'sk', 'hu', 'el', 'el-GR', 'et-EE', 'lv', 'lt',
 ]);
+const exactMatch = 'The phrase exactly matches the same key in French in a locale with an observed seed problem. ' +
+  'Equality alone is not proof: verify language and legitimate shared terminology.';
 const finding = 'The pulled wording contains Spanish vocabulary (“tarjeta”) in the Esperanto locale. ' +
   'Check the full phrase rather than protecting it solely because it is non-English.';
 function check(query, localized, locale, target = path) {
@@ -68,6 +70,10 @@ try {
       check(translatedImport, localized, name, '/');
       check(homeImport, localized, name, '/');
       const translate = translator(dictionary, audit);
+      const translatedMatch = translate(exactMatch);
+      assert.ok(translatedMatch, 'Missing explanation of identical translations in ' + name);
+      check(translatedMatch, localized, name, audit);
+      check(exactMatch, localized, name, audit);
       const columns = ['Language file name', 'Language full name', 'Translation key',
         'Translation local value', 'Translation Transifex value', 'Problem description'];
       for (const column of columns) {

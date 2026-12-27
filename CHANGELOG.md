@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate recurring audit explanations about identical translations, related languages and legacy calendar names in 40 more European catalogs. Check that the explanations can be found in English and the selected language. Thanks to xet7.
+
 - Translate import and export instructions in European languages and reuse the board menu labels in searchable import paths across languages. Thanks to xet7.
 
 - Translate the status archive menu, common guide headings and bulk import and export headings across the European catalogs. Correct file and troubleshooting labels. Thanks to xet7.
