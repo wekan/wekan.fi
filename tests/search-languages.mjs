@@ -13,12 +13,22 @@ const image = gunzipSync(readFileSync('_site/search/pages.sqlite.gz'));
 const db = openReadOnly(await init(), new Uint8Array(image));
 const path = '/docs/Features/Board-Header/Board-Views/3D/';
 const asana = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
-const importOverview = read('i18n/data/en.i18n.json')['wekan-fi-text-d8389c7f2262ffe29e2c'];
+const recovery = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Import-Run-Recovery/';
+const english = read('i18n/data/en.i18n.json');
+// The source links follow these fragments. Translations may reorder numbers or use different group separators.
+const numbers = text => text.replace(/(\d)[.,\s](?=000\b)/gu, '$1').match(/\d+/g).sort();
+const importLimits = [
+  [asana, english['wekan-fi-text-46fc0de6822b622d4822']],
+  [asana, english['wekan-fi-text-1d1180473bbccf1d04aa']],
+  [asana, english['wekan-fi-text-b950b838e4e2e93d853c']],
+  [recovery, english['wekan-fi-text-4f43a1b7259e1778b9bc']],
+];
+const importOverview = english['wekan-fi-text-d8389c7f2262ffe29e2c'];
 assert.ok(importOverview.startsWith('Each task has its own steps below'));
 const languageGuide = '/docs/Features/Translations/Language-Popup/';
 const languageTitle = 'Change language popup';
 const dragGuide = '/docs/Features/DragDrop/Drag-Drop/';
-const dragIntro = Object.values(read('i18n/data/en.i18n.json')).find(text =>
+const dragIntro = Object.values(english).find(text =>
   text.startsWith('Drag and drop is how you reorder things in WeKan'));
 assert.ok(dragIntro);
 const dragCases = 'The mobile, All Boards, board and search-result cases are described below.';
@@ -66,6 +76,15 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      for (const [page, source] of importLimits) {
+        const limit = translator(dictionary, page)(source);
+        assert.ok(limit && limit !== source, name + ' missing import limit on ' + page);
+        assert.deepEqual(numbers(limit), numbers(source), name + ' import limits');
+        if (source.includes('N more')) assert.ok(limit.includes('N'), name + ' remaining count');
+        assert.ok(limit.endsWith('('), name + ' missing opening parenthesis before source link');
+        check(limit, localized, name, page);
+        check(source, localized, name, page);
+      }
       const overview = guide(importOverview);
       assert.ok(overview?.includes('REST') && (overview.includes('API') || (name === 'fi' && overview.includes('REST-rajapinnan'))), name);
       assert.ok(localized.get(asana).body.includes(overview.replace(/\s+/gu, ' ')), name);

@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate import deadlines, loss reports, document limits and format-specific headings across European languages. Check the numeric limits and both English and translated search results. Thanks to xet7.
+
 - Translate the shared import and export instructions, data loss reports, import limits and Wikipedia references in European languages. Check the limits and search for the instructions in English and each translation. Thanks to xet7.
 
 - Complete the drag and drop overview in European languages and translate the introduction to mobile, board and search examples. Translate the technical notes in Finnish, German and Swedish and check the new text in search. Thanks to xet7.
