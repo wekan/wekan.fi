@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain direct 3D entry on green and yellow and door notifications on red. Thanks to xet7.
+
 - Explain 3D room attendance, corridor signs, shared traffic lights and recovery after a failed load. Thanks to xet7.
 
 - Document streaming file checks, temporary disk use and how to interpret incomplete scans. Thanks to xet7.
