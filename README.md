@@ -70,6 +70,14 @@ translated entries for this prose, since missing values already display
 the original English. See [guide terminology](releases/website-terminology.md)
 for page-specific translations. Rebuild to refresh the browser dictionaries.
 
+To fill missing language names in the translation audit, run
+`node releases/audit-language-names.mjs Europe` from the website root.
+Use `Americas`, `Asia` or `Other` for the other groups. This reads the
+[Unicode language names](docs/Features/Translations/Unicode-LICENSE.txt)
+bundled with Node and keeps the original native names alongside them.
+Review the resulting catalog changes before committing. Existing translations
+are preserved. Missing language data requires manual translation.
+
 Run `node releases/translation-coverage.mjs Europe` to check a region,
 or `node releases/translation-coverage.mjs fi /docs/ 20` to list the
 20 untranslated fragments covering the most words in Finnish guides.

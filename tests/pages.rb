@@ -94,3 +94,13 @@ abort "API link must follow the API title" unless api.at_css("article > h1")&.te
   guide && guide.text == current.text && guide["href"] == "/api/#{current['href']}"
 abort "Missing versioned API reference" unless files.include?("_site#{guide['href']}index.html") &&
   files.include?("_site#{guide['href']}wekan.yml")
+
+# Column labels and language names are translatable. The evidence itself
+# must stay literal both on the page and in the search translation ranges.
+audit = Nokogiri::HTML5(File.read("_site/docs/Features/Translations/Audit-Evidence/index.html"))
+rows = audit.css("table").select { |table| table.at_css("th")&.text == "Language file name" }
+abort "Missing translation evidence tables" if rows.empty?
+rows.each do |table|
+  cells = table.css("tbody tr").first.css("td")
+  abort "Unexpected translation evidence columns" unless cells.map { |td| td["translate"] } == ["no", nil, "no", "no", "no", nil]
+end

@@ -113,3 +113,16 @@ test('documentation translations preserve formatting tokens in each scope', () =
     }
   }
 });
+
+test('audit labels preserve native names and identify historical WeKan language codes', () => {
+  const fi = require('../i18n/data/fi.i18n.json');
+  const keys = new Map(Object.entries(english).map(([key, text]) => [text, key]));
+  for (const [label, expected] of [
+    ['Spanish (Laos) (Español de América Latina)', 'amerikanespanja (Español de América Latina)'],
+    ['Veps (Vepsän kelʹ)', 'vepsä (Vepsän kelʹ)'],
+    ['Walloon (RR) (Wáray-Wáray)', 'waray (Wáray-Wáray)'],
+    ['Uzbek (Argentina) (O\'zbek (arab))', 'uzbekki (arabialainen) (O\'zbek (arab))'],
+  ]) {
+    assert.equal(fi[keys.get(label)], expected, label);
+  }
+});

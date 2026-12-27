@@ -40,6 +40,18 @@ try {
       check(heading, localized, name, asana);
       check(timeout, localized, name, asana);
     }
+    if (region(name) === 'Europe') {
+      const translate = translator(dictionary, audit);
+      const columns = ['Language file name', 'Language full name', 'Translation key',
+        'Translation local value', 'Translation Transifex value', 'Problem description'];
+      for (const column of columns) {
+        assert.ok(translate(column), name + ' missing ' + column);
+      }
+      check(translate(columns[1]), localized, name, audit);
+      check(columns[1], localized, name, audit);
+      const language = 'Asturian (Spain) (Español de Asturias)';
+      if (translate(language)) check(translate(language), localized, name, audit);
+    }
     if (auditLocales.has(name)) {
       const title = translator(dictionary, audit)(evidence);
       assert.ok(title, 'Missing translation audit heading in ' + name);
