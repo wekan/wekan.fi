@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Credit carfeii for SharedFieldBleed and link the published HistoryScopeBleed follow-up from kats1123. Thanks to carfeii, kats1123 and xet7.
+
 - Explain complete problem reports, confirmed repairs and assigning administrators to boards and templates. Thanks to xet7.
 
 - Document Problems reports, private board restore points, audited downloads, permanent ZIP removal and SQLite compaction. Thanks to xet7.

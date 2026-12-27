@@ -18,9 +18,14 @@ const fa = new Set([...fs.readFileSync(path.resolve(root, '../font-awesome/css/f
   .matchAll(/\.(fa-[a-z0-9-]+):before/g)].map((m) => m[1]));
 const icons = new Map([...read('Audit-Icons.md').matchAll(/^\| (\w+) \| ([^|]*) \|/gm)]
   .map((m) => [m[1], [...m[2].matchAll(/`(fa-[a-z0-9-]+)`/g)].map((x) => x[1])]));
+// A second credited report shares its vulnerability's index row.
+const followups = new Map();
+for (const m of read('Audit-Stars.md').matchAll(/^\| (\w+) \(follow-up\) \| [^|]* \| [^|]* \| (\d+) \|/gm)) {
+  followups.set(m[1], (followups.get(m[1]) || 0) + Number(m[2]));
+}
 const inventory = new Map();
 for (const m of read('Audit-Stars.md').matchAll(/^\| (\w+) \| ([^|]*) \| ([^|]*) \| ([^|]*) \|/gm)) {
-  if (!inventory.has(m[1])) inventory.set(m[1], m[4].trim());
+  if (!inventory.has(m[1])) inventory.set(m[1], String(Number(m[4].trim()) + (followups.get(m[1]) || 0)));
 }
 
 const seen = new Map();

@@ -6,11 +6,13 @@ const rows=index.match(/<tr>[\s\S]*?<\/tr>/g).filter(row=>row.includes('<b><a hr
 assert.equal(rows.length,1);
 const cells=rows[0].match(/<td\b[^>]*>[\s\S]*?<\/td>/g);assert.equal(cells.length,8);
 assert.match(cells[1],/fa-tint/);assert.match(cells[4],/github.com\/xet7/);
-assert.equal((cells[5].match(/GoldStar.png/g)||[]).length,3);
+assert.match(cells[4],/github.com\/kats1123/);
+assert.match(cells[0],/GHSA-hch8-69p8-ph6v/);
+assert.deepEqual(cells[5].split('<br>').map(s => (s.match(/GoldStar.png/g)||[]).length), [3,5]);
 assert.match(cells[6],/<details><summary>Process<\/summary>/);
 assert.match(cells[7],/<details><summary>Details<\/summary>/);
 const page=fs.readFileSync(path.join(root,'historyscopebleed/index.html'),'utf8');
 assert.doesNotMatch(page,/<details>/);assert.match(page,/285c1db24/);
-assert.match(page,/No CVE assigned/);assert.match(page,/Upcoming release/);
+assert.match(page,/No CVE assigned/);assert.match(page,/GHSA-hch8-69p8-ph6v/);assert.match(page,/0b432d0ad5/);
 assert.match(page,/legitimate concurrent reassignment/);assert.match(page,/not exercised/);
 console.log('History Hall of Fame structure, attribution, source link and verification limits pass.');
