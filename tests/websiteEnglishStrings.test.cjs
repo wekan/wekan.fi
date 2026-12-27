@@ -160,6 +160,10 @@ test('European audit reports distinguish matches in one or several languages', a
   const locales = require('../i18n/locales.json');
   const notes = Object.keys(english).filter(key =>
     english[key].startsWith('The phrase exactly matches the same key in ') ||
+    english[key].startsWith('The full wording matches the same key') ||
+    english[key].startsWith('The pulled wording contains') ||
+    english[key].startsWith('This changed value belongs to the batch') ||
+    english[key].startsWith('Persian vocabulary such as') ||
     english[key].startsWith('A legacy English calendar name remains') ||
     english[key].startsWith('This value matches another related-language locale'));
   assert.ok(notes.some(key => english[key].includes('Bosnian') && english[key].includes('Croatian')));
@@ -170,6 +174,9 @@ test('European audit reports distinguish matches in one or several languages', a
       const value = catalog[key];
       assert.ok(value && value !== english[key] && !value.includes('#'), name + ' ' + key);
       assert.ok(!translations.has(value), name + ' indistinguishable language comparison ' + key);
+      if (english[key].includes('امروز/نشده')) {
+        assert.ok(value.includes('امروز/نشده'), name + ' lost the Persian examples');
+      }
       translations.add(value);
     }
   }

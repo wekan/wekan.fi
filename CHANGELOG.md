@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the audit report heading and explanations of foreign words and replacement batches in 40 more European catalogs. Preserve quoted examples and test bilingual search across Europe. Thanks to xet7.
+
 - Translate recurring audit explanations about identical translations, related languages and legacy calendar names in 40 more European catalogs. Check that the explanations can be found in English and the selected language. Thanks to xet7.
 
 - Translate import and export instructions in European languages and reuse the board menu labels in searchable import paths across languages. Thanks to xet7.

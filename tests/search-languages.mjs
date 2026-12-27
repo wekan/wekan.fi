@@ -19,12 +19,6 @@ const audit = '/docs/Features/Translations/Audit-Evidence/';
 const evidence = 'Detailed translation audit evidence';
 const homeImport = '. xet7 is adding a way to import from those files to WeKan.';
 const timeout = 'How long an import may take';
-const required = new Set('fi de de_DE de-AT de-CH sv es fr fr-BE fr-CH fr-FR it nl nl-NL vl-SS pl pl-PL pt pt-PT'.split(' '));
-const auditLocales = new Set([
-  ...required, 'ca', 'ca_ES', 'ca@valencia', 'cs', 'cs-CZ', 'da', 'nb', 'ro', 'ro-RO',
-  'ru', 'ru-RU', 'ru-UA', 'uk', 'uk-UA', 'be', 'bg', 'mk', 'sr', 'hr', 'bs', 'sl',
-  'sl_SI', 'sk', 'hu', 'el', 'el-GR', 'et-EE', 'lv', 'lt',
-]);
 const exactMatch = 'The phrase exactly matches the same key in French in a locale with an observed seed problem. ' +
   'Equality alone is not proof: verify language and legitimate shared terminology.';
 const finding = 'The pulled wording contains Spanish vocabulary (“tarjeta”) in the Esperanto locale. ' +
@@ -74,6 +68,14 @@ try {
       assert.ok(translatedMatch, 'Missing explanation of identical translations in ' + name);
       check(translatedMatch, localized, name, audit);
       check(exactMatch, localized, name, audit);
+      const note = translate(finding);
+      assert.ok(note?.includes('tarjeta'), 'Missing audit example in ' + name);
+      check(note, localized, name, audit);
+      check(finding, localized, name, audit);
+      const title = translate(evidence);
+      assert.ok(title, 'Missing translation audit heading in ' + name);
+      check(title, localized, name, audit);
+      check(evidence, localized, name, audit);
       const columns = ['Language file name', 'Language full name', 'Translation key',
         'Translation local value', 'Translation Transifex value', 'Problem description'];
       for (const column of columns) {
@@ -88,17 +90,6 @@ try {
     if (guideTitle) {
       check(guideTitle, localized, name, languageGuide);
       check(languageTitle, localized, name, languageGuide);
-    }
-    if (auditLocales.has(name)) {
-      const auditText = translator(dictionary, audit);
-      const note = auditText(finding);
-      assert.ok(note?.includes('tarjeta'), 'Missing audit example in ' + name);
-      check(note, localized, name, audit);
-      check(finding, localized, name, audit);
-      const title = auditText(evidence);
-      assert.ok(title, 'Missing translation audit heading in ' + name);
-      check(title, localized, name, audit);
-      check(evidence, localized, name, audit);
     }
     console.log(region(name), name, 'OK');
   }
