@@ -35,6 +35,8 @@ function check(query, localized, locale, target = path) {
 }
 try {
   check('What it is', undefined, 'en');
+  const bulkImport = 'How to import many boards at once';
+  check(bulkImport, undefined, 'en', asana);
   for (const name of names) {
     const dictionary = read('_site/i18n/' + name + '.json');
     const translated = translator(dictionary, path)('What it is');
@@ -51,6 +53,9 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      const bulkHeading = translator(dictionary, asana)(bulkImport);
+      assert.ok(bulkHeading, 'Missing bulk import heading in ' + name);
+      check(bulkHeading, localized, name, asana);
       const translatedImport = translator(dictionary, '/')(homeImport);
       assert.ok(translatedImport?.includes('xet7') && translatedImport.includes('WeKan'), name);
       check(translatedImport, localized, name, '/');

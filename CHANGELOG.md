@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the status archive menu, common guide headings and bulk import and export headings across the European catalogs. Correct file and troubleshooting labels. Thanks to xet7.
+
 - Match translated search phrases containing nonbreaking spaces and highlight them in the results. Thanks to xet7.
 - Translate recurring review notes for 29 European languages and check that searches find the original examples inside translated explanations. Thanks to xet7.
 

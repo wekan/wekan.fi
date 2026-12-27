@@ -264,3 +264,41 @@ test('language guide explains profile preference in the translated instructions'
     assert.notEqual(nodes[1].data, source, locale);
   }
 });
+
+test('European guides translate the archive menu and common instructions', async () => {
+  const {region} = await import('../releases/translation-regions.mjs');
+  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
+  const headings = [
+    'Old status reports', 'Technical details and links', 'Related', 'See also',
+    'Related files', 'Who sees it', 'Prerequisites', 'Usage', 'Where to find it',
+    'Files and tests', 'Verification', 'Result example', 'How to import',
+    'How to import many boards at once', 'How to export', 'How to export all boards at once',
+    'Format details', 'What is kept', 'What is not kept', 'How it is built and tested',
+    'Files', 'Troubleshooting',
+  ];
+  const guide = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
+  const tested = new Set();
+  for (const [tag, [name]] of Object.entries(locales)) {
+    if (region(name) !== 'Europe' || tested.has(name)) continue;
+    tested.add(name);
+    const {nodes} = await render([tag], null, guide, [...headings, 'How to import']);
+    for (const [i, source] of headings.entries()) {
+      assert.notEqual(nodes[i].data, source, name + ' missing ' + source);
+    }
+    assert.equal(nodes.at(-1).data, 'How to import');
+    const kept = nodes[headings.indexOf('What is kept')];
+    const omitted = nodes[headings.indexOf('What is not kept')];
+    assert.notEqual(kept.data, omitted.data, name + ' must distinguish retained and omitted data');
+  }
+});
+
+test('file headings use the file management vocabulary', async () => {
+  const expected = {
+    sv: 'filer', da: 'filer', nb: 'filer', nl: 'bestanden', 'et-EE': 'failid',
+    hu: 'fájlok', el: 'αρχεία', uk: 'файли', 've-PP': 'failad', fi: 'Tiedostot',
+  };
+  for (const [locale, files] of Object.entries(expected)) {
+    const {nodes} = await render([locale], null, '/docs/API/Optional-APIs/', ['Files', 'code']);
+    assert.equal(nodes[0].data, files, locale);
+  }
+});
