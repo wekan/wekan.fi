@@ -13,6 +13,8 @@ const image = gunzipSync(readFileSync('_site/search/pages.sqlite.gz'));
 const db = openReadOnly(await init(), new Uint8Array(image));
 const path = '/docs/Features/Board-Header/Board-Views/3D/';
 const asana = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
+const languageGuide = '/docs/Features/Translations/Language-Popup/';
+const languageTitle = 'Change language popup';
 const audit = '/docs/Features/Translations/Audit-Evidence/';
 const evidence = 'Detailed translation audit evidence';
 const homeImport = '. xet7 is adding a way to import from those files to WeKan.';
@@ -56,6 +58,11 @@ try {
       check(columns[1], localized, name, audit);
       const language = 'Asturian (Spain) (Español de Asturias)';
       if (translate(language)) check(translate(language), localized, name, audit);
+    }
+    const guideTitle = translator(dictionary, languageGuide)(languageTitle);
+    if (guideTitle) {
+      check(guideTitle, localized, name, languageGuide);
+      check(languageTitle, localized, name, languageGuide);
     }
     if (auditLocales.has(name)) {
       const title = translator(dictionary, audit)(evidence);

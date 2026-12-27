@@ -2,20 +2,74 @@
 // accessible labels are eligible, never markup, links, code or form values.
 globalThis.wekanTranslation = (async () => {
   const locales = /* generated locales */ {};
+  // Standard browser tags for catalogs with historical WeKan identifiers.
+  const aliases = {
+    vep: 've-pp', vec: 've-cc', vls: 'vl-ss', war: 'wa-rr', 'es-419': 'es-la',
+    'be-by': 'be-be', 'uz-arab': 'uz-ar', 'uz-latn': 'uz-la', iw: 'he', ji: 'yi',
+    in: 'id', no: 'nb', yue: 'yue-cn', wuu: 'wuu-hans', 'zh-mo': 'zh-hant',
+  };
   function preferredLocale() {
     const preferences = navigator.languages?.length ? navigator.languages : [navigator.language];
     for (const preference of preferences) {
-      let tag = preference.toLowerCase().replaceAll('_', '-');
+      let tag = preference.toLowerCase().replace(/[_@]/g, '-');
       while (tag) {
         if (tag === 'en' || tag.startsWith('en-')) return;
         if (Object.hasOwn(locales, tag)) return tag;
+        if (Object.hasOwn(aliases, tag) && Object.hasOwn(locales, aliases[tag])) return aliases[tag];
         tag = tag.split('-').slice(0, -1).join('-');
       }
     }
   }
 
-  const tag = preferredLocale();
-  if (!tag) return;
+  const storageKey = 'wekan.fi.language';
+  const parameter = 'lang';
+  let choice = '';
+  try {
+    choice = localStorage.getItem(storageKey) || '';
+  } catch {
+    // The page can still be translated when browser storage is disabled.
+  }
+  if (location.search) {
+    const requested = new URLSearchParams(location.search).get(parameter);
+    if (requested === '' || (requested && Object.hasOwn(locales, requested))) choice = requested;
+  }
+  if (!Object.hasOwn(locales, choice)) choice = '';
+
+  const picker = document.getElementById?.('site-language');
+  if (picker) {
+    const seen = new Set();
+    const entries = Object.entries(locales).sort((a, b) => a[0].length - b[0].length);
+    const options = [];
+    for (const [tag, [catalog, rtl, name]] of entries) {
+      if (seen.has(catalog) || tag.startsWith('en-')) continue;
+      seen.add(catalog);
+      const option = new Option(name || catalog, tag);
+      option.lang = tag;
+      option.dir = rtl ? 'rtl' : 'ltr';
+      option.translate = false;
+      options.push(option);
+    }
+    options.sort((a, b) => a.text.localeCompare(b.text));
+    picker.append(...options);
+    const selected = choice && locales[choice][0];
+    picker.value = options.find(option => locales[option.value][0] === selected)?.value || '';
+    picker.hidden = false;
+    picker.addEventListener('change', () => {
+      const url = new URL(location.href);
+      try {
+        if (picker.value) localStorage.setItem(storageKey, picker.value);
+        else localStorage.removeItem(storageKey);
+        url.searchParams.delete(parameter);
+      } catch {
+        url.searchParams.set(parameter, picker.value);
+      }
+      if (url.href === location.href) location.reload();
+      else location.replace(url.href);
+    });
+  }
+
+  const tag = choice || preferredLocale();
+  if (!tag || tag === 'en' || tag.startsWith('en-')) return;
   const [catalog, rtl] = locales[tag];
   let dictionary;
   try {

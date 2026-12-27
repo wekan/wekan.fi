@@ -45,10 +45,17 @@ site over HTTP for local testing so module workers and fetch can run.
 
 ## Browser translations
 
-Every published page starts in English. On the main site, in the docs and
-on standalone reports, the deferred script checks the browser's preferred
-languages in order. It tries a regional or script tag before the base
-language and stops at English. It requests one local dictionary for a
+Choose a language from the website header to override browser detection.
+The menu lists languages by their native names. The choice is stored in
+this browser for wekan.fi and applies to search and subsequent visits.
+Choose Automatic to remove it. This does not change a WeKan account.
+With browser storage disabled, the selection applies to the current
+page via its `lang` query parameter.
+
+Every published page starts in English. When there is no saved choice,
+the main site, documentation and standalone reports check the browser's
+preferred languages in order. The script tries a regional or script tag
+before the base language and stops at English. It requests one local dictionary for a
 supported non-English preference. Missing entries and failed requests leave
 the original text in place. Code, link destinations and form values stay
 unchanged. The versioned Redoc archive and blog redirect are independent.

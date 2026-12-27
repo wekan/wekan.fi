@@ -1,5 +1,6 @@
 # Upcoming wekan.fi release
 
+- Choose the website and search language by its native name, support standard browser language tags and translate the language selection guide into 12 European languages. Thanks to xet7.
 - Fill missing European homepage translations, correct mixed-language board examples and check search for the Trello import note. Thanks to xet7.
 - Localize the audit table headings for all European catalogs and show translated language names alongside the original native names. Thanks to xet7.
 - Translate recurring audit explanations into 14 European languages, preserve the quoted evidence and test search for the localized report. Thanks to xet7.

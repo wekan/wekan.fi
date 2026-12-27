@@ -7,7 +7,7 @@ const vm = require('node:vm');
 const read = file => fs.readFileSync('_site/' + file, 'utf8');
 const script = new vm.Script(read('i18n/translate.js'));
 
-async function render(languages, fetchResult, pathname = '/', texts) {
+async function render(languages, fetchResult, pathname = '/', texts, settings = {}) {
   const requests = [];
   const root = {lang: 'en'};
   const code = {hasAttribute: () => false};
@@ -22,7 +22,9 @@ async function render(languages, fetchResult, pathname = '/', texts) {
   nodes.at(-1).parentElement.closest = skip => skip.includes('code');
   let i = 0;
   await script.runInNewContext({
-    location: {pathname},
+    URLSearchParams,
+    location: {pathname, search: settings.search},
+    localStorage: {getItem: () => settings.saved},
     navigator: {languages, language: 'fi-FI'},
     NodeFilter: {SHOW_TEXT: 4},
     document: {
@@ -226,5 +228,39 @@ test('3D guide and shared import instructions use the selected European catalog'
     const other = await render([tag], null, '/docs/Features/', [label, rooms[1], 'code']);
     assert.notEqual(other.nodes[0].data, label);
     assert.equal(other.nodes[1].data, rooms[1]);
+  }
+});
+
+test('browser language aliases resolve to the intended WeKan catalog', async () => {
+  for (const [tag, file] of Object.entries({
+    vep: 've-PP', 'vec-IT': 've-CC', vls: 'vl-SS', war: 'wa-RR',
+    'uz-Arab': 'uz-AR', 'es-419': 'es-LA', 'zh-MO': 'zh-Hant',
+    'ca@valencia': 'ca@valencia', no: 'nb', 'be-BY': 'be',
+  })) {
+    assert.deepEqual((await render([tag])).requests, ['/i18n/' + file + '.json'], tag);
+  }
+});
+
+test('website choice overrides browser preferences and accepts only known catalogs', async () => {
+  const page = settings => render(['fi'], null, '/', undefined, settings);
+  for (const saved of ['lld', 'nap', 'rup', 've-pp']) {
+    const file = saved === 've-pp' ? 've-PP' : saved;
+    assert.deepEqual((await page({saved})).requests, ['/i18n/' + file + '.json']);
+  }
+  assert.deepEqual((await page({saved: 'en'})).requests, []);
+  assert.deepEqual((await page({saved: 'ar'})).root, {lang: 'ar', dir: 'rtl'});
+  assert.deepEqual((await page({saved: 'constructor'})).requests, ['/i18n/fi.json']);
+  assert.deepEqual((await page({search: '?lang=../bad'})).requests, ['/i18n/fi.json']);
+  assert.deepEqual((await page({search: '?lang=lld'})).requests, ['/i18n/lld.json']);
+  assert.deepEqual((await page({saved: 'lld', search: '?lang='})).requests, ['/i18n/fi.json']);
+});
+
+test('language guide explains profile preference in the translated instructions', async () => {
+  const guide = '/docs/Features/Translations/Language-Popup/';
+  const source = 'A saved profile language always wins over the browser\'s preferences.';
+  for (const locale of 'fi sv de de-DE de-AT de-CH fr fr-BE fr-CH fr-FR es it pt pt-PT nl nl-NL vl-SS pl pl-PL da nb cs cs-CZ'.split(' ')) {
+    const {nodes} = await render([locale], null, guide, ['Change language popup', source, 'code']);
+    assert.notEqual(nodes[0].data, 'Change language popup', locale);
+    assert.notEqual(nodes[1].data, source, locale);
   }
 });
