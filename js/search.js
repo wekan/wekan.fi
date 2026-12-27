@@ -68,7 +68,11 @@
     status(query ? 'loading' : '');
     if (!query) return;
     pattern = new RegExp(query.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'giu');
-    timer = setTimeout(() => {
+    const request = id;
+    timer = setTimeout(async () => {
+      // Share the dictionary selected by the page, including locale fallback.
+      const dictionary = worker ? undefined : await globalThis.wekanTranslation;
+      if (request !== id || !dialog.open) return;
       if (!worker) {
         worker = new Worker('/search/search-worker.js', { type: 'module' });
         worker.onerror = failed;
@@ -80,7 +84,7 @@
           showBatch();
         };
       }
-      worker.postMessage({ query, id });
+      worker.postMessage({ query, id, dictionary });
     }, 200);
   }
 

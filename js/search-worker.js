@@ -1,4 +1,4 @@
-import { openReadOnly, search } from './search-db.mjs';
+import { localize, openReadOnly, search } from './search-db.mjs';
 import sqlite3InitModule from './index.mjs';
 
 async function openIndex() {
@@ -12,14 +12,16 @@ async function openIndex() {
 }
 
 let database;
+let localized;
 let latest;
 self.onmessage = async ({ data }) => {
   latest = data;
   try {
     database ??= openIndex();
     const db = await database;
+    localized ??= localize(db, data.dictionary);
     if (latest !== data) return;
-    const hits = search(db, data.query);
+    const hits = search(db, data.query, localized);
     postMessage({ id: data.id, hits });
   } catch (error) {
     console.error(error);

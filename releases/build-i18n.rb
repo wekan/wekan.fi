@@ -8,6 +8,8 @@ require "set"
 def build_translations(output)
   locales = JSON.parse(File.read("i18n/locales.json"))
   script = File.read("js/translate.js").sub("/* generated locales */ {}") { JSON.generate(locales) }
+  # Inline the shared helper so translating a page still needs just one script.
+  script.sub!("/* shared translator */") { File.read("js/translate-text.mjs").sub("export function", "function") }
   FileUtils.mkdir_p("#{output}/i18n")
   File.write("#{output}/i18n/translate.js", script)
 

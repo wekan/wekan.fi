@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Find and highlight both English text and the translations shown in the browser. Thanks to xet7.
+
 - Add header search with highlighted results. Every Pages build updates the read-only SQLite index used by the browser. Thanks to xet7.
 
 - Show a screenshot at the start of the 3D board view guide. Thanks to xet7.

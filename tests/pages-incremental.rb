@@ -1,5 +1,6 @@
 # Exercise the real builder in a small standalone site, with a miniature API archive.
 require "tmpdir"
+require "json"
 require "fileutils"
 require "open3"
 
@@ -15,7 +16,12 @@ Dir.mktmpdir("pages-test-") do |dir|
     File.write("i18n/data/fi.i18n.json", '{"home":"Koti"}')
     FileUtils.mkdir_p(%w[api blog css donated featured font-awesome hall-of-fame standard-for-public-code store docs/Group])
     File.write("docs/index.md", "---\ntitle: Docs\n---\n\n## Overview\n")
-    File.write("docs/README.md", "[Guide](Group/Guide.md#test)")
+    File.write("docs/README.md", "[Guide](Group/Guide.md#test)\n\n🌍 **Home** and `Example`")
+    FileUtils.mkdir_p("i18n/docs")
+    File.write("i18n/docs/fi.json", JSON.generate({
+      "*" => { "Example" => "Esimerkki" },
+      "/docs/" => { "Home" => "Kotisivu", "and" => "ja" }
+    }))
     file = "docs/Group/Guide.md"
     url = "https://example.org/path/with/a/long/address"
     code = "models/longExampleIdentifier.js"

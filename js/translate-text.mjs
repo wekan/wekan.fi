@@ -1,0 +1,48 @@
+// Shared by page rendering and the search worker. Guide overrides are
+// scoped to the result page, not the page where the search started.
+export function translator(dictionary, page) {
+  const isGuide = page?.startsWith('/docs/');
+  const docs = isGuide ? dictionary.__docs : undefined;
+  const sources = [docs?.[page], docs?.['*'], dictionary].filter(Boolean);
+
+  function lookup(key) {
+    const source = sources.find(entries => Object.hasOwn(entries, key));
+    const value = source?.[key];
+    return typeof value === 'string' && value.trim() ? value : undefined;
+  }
+
+  // Reuse complete labels in documentation menu paths and headings such
+  // as "Features / Rules" and "Rules (Automation)". Avoid partial prose.
+  function heading(key) {
+    const value = lookup(key);
+    if (value) return value;
+    const pair = key.match(/^([^()]+) \(([^()]+)\)$/u);
+    if (!pair) return;
+    const label = lookup(pair[1]);
+    if (label) return label + ' (' + (lookup(pair[2]) || pair[2]) + ')';
+  }
+
+  function guideLabel(key) {
+    const suffix = ' · WeKan Docs';
+    const title = key.endsWith(suffix);
+    const label = title ? key.slice(0, -suffix.length) : key;
+    const separator = label.includes(' → ') ? ' → ' : ' / ';
+    if (!title && !label.includes(separator) && !label.endsWith(')')) return;
+    let value = heading(label);
+    if (!value && label.includes(separator)) {
+      const parts = label.split(separator).map(part => /^[A-Z]{2,}$/.test(part) ? part : heading(part));
+      if (parts.every(Boolean)) value = parts.join(separator);
+    }
+    if (!title) return value;
+    return (value || label) + ' · ' + (lookup('WeKan Docs') || 'WeKan ' + (lookup('Docs') || 'Docs'));
+  }
+
+  return function translate(original) {
+    const key = original.trim().replace(/\s+/gu, ' ');
+    if (!key) return;
+    const value = lookup(key) ?? (isGuide ? guideLabel(key) : undefined);
+    if (!value || value === key) return;
+    return original.slice(0, original.length - original.trimStart().length) +
+      value + original.slice(original.trimEnd().length);
+  };
+}

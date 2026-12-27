@@ -11,15 +11,16 @@ with tempfile.TemporaryDirectory() as work:
     image = Path(work) / 'search.sqlite'
     db = sqlite3.connect(image)
     db.executescript("""
-        CREATE TABLE pages(id INTEGER PRIMARY KEY, path TEXT UNIQUE, title TEXT);
+        CREATE TABLE pages(id INTEGER PRIMARY KEY, path TEXT UNIQUE, title TEXT, ranges TEXT);
         CREATE TABLE texts(id INTEGER PRIMARY KEY, content TEXT);
         CREATE TABLE parts(page INTEGER, position INTEGER, text_id INTEGER,
                            PRIMARY KEY(page, position)) WITHOUT ROWID;
     """)
     index = json.load(sys.stdin)
     db.executemany('INSERT INTO texts VALUES (?, ?)', enumerate(index['texts']))
-    for page, (path, title, parts) in enumerate(index['pages']):
-        db.execute('INSERT INTO pages VALUES (?, ?, ?)', (page, path, title))
+    for page, (path, title, parts, ranges) in enumerate(index['pages']):
+        db.execute('INSERT INTO pages VALUES (?, ?, ?, ?)',
+                   (page, path, title, json.dumps(ranges, separators=(',', ':')) if ranges is not None else None))
         db.executemany('INSERT INTO parts VALUES (?, ?, ?)',
                        ((page, i, part) for i, part in enumerate(parts)))
     db.commit()

@@ -27,8 +27,9 @@ Scripts and configuration link to their source on GitHub.
 ## Search
 
 Choose **Search** after Blog in the header. Search matches literal text in
-the English page titles and content, including code, the API archive and
-Hall of Fame. Results link to the original pages and highlight matches.
+both the English source and the translation selected by your browser.
+It uses the same dictionary and page-specific wording as the website.
+Code, the API archive and untranslated text remain searchable in English. Results link to the original pages and highlight matches.
 Search runs in a browser worker. The query stays in the browser.
 
 Every Pages build regenerates `_site/search/pages.sqlite.gz` from all
