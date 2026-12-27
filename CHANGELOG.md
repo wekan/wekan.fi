@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Clarify that MarkupBleed is fixed in WeKan 14.04 and standalone converter 1.0.4. Thanks to xet7.
+
 - Add MarkupBleed and its HTML converter advisory to the Hall of Fame. Thanks to salemalem and xet7.
 
 - Explain the live attendance count and traffic light beside occupied rooms in the 3D elevator menu. Thanks to xet7.
