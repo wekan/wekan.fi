@@ -42,6 +42,7 @@ jobs:
             pages-v1-
       - name: Build Markdown pages and check navigation
         run: |
+          npm ci --ignore-scripts --no-audit --no-fund
           bundle exec ruby releases/build-pages.rb
           bundle exec ruby tests/pages.rb
           bundle exec ruby tests/pages-incremental.rb

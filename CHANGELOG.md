@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Add header search with highlighted results. Every Pages build updates the read-only SQLite index used by the browser. Thanks to xet7.
+
 - Show a screenshot at the start of the 3D board view guide. Thanks to xet7.
 
 - Clarify that MarkupBleed is fixed in WeKan 14.04 and standalone converter 1.0.4. Thanks to xet7.

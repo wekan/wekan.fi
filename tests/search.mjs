@@ -1,0 +1,23 @@
+// Exercise the generated artifact with the same WASM engine and query as the worker.
+import assert from 'node:assert/strict';
+import { readFileSync, existsSync } from 'node:fs';
+import { gunzipSync } from 'node:zlib';
+import init from '@sqlite.org/sqlite-wasm';
+import { openReadOnly, search } from '../js/search-db.mjs';
+
+const [path, expected, removed] = process.argv.slice(2);
+const bytes = gunzipSync(readFileSync('_site/search/pages.sqlite.gz'));
+const db = openReadOnly(await init({ printErr: () => {} }), new Uint8Array(bytes));
+try {
+  assert.equal(db.selectValue('PRAGMA query_only'), 1);
+  assert.throws(() => db.exec("UPDATE pages SET title = 'test'"), /readonly/i);
+  const hits = search(db, expected.toLowerCase());
+  assert(hits.some(hit => hit.path === path && hit.snippet.includes(expected)));
+  assert.deepEqual(search(db, removed), []);
+  assert.deepEqual(search(db, ".*' OR 1=1 --"), []);
+  for (const [url] of db.selectArrays('SELECT path FROM pages')) {
+    assert(existsSync('_site' + url + 'index.html'), 'Stale search result ' + url);
+  }
+} finally {
+  db.close();
+}

@@ -54,13 +54,15 @@
 
     </style>
     {% if docs %}<link rel="stylesheet" href="{{ up }}css/docs.css?v=5">{% endif %}
+    <link rel="stylesheet" href="/css/search.css">
+    <script defer src="/search/search.js"></script>
     <script defer src="/i18n/translate.js"></script>
 </head>
 <body>
 
 <a name="home"></a>
 <div class="container-fluid wekan-dark-blue">
-    <header class="container mb-auto site-header py-1">
+    <header data-search-ignore class="container mb-auto site-header py-1">
         <div class="row align-items-center">
             <div class="col-md-auto">
                 <div class="mb-3 mt-3">
@@ -69,6 +71,24 @@
             </div>
             <div class="col-md site-menu">
 {{ menu }}
+                <button type="button" class="btn btn-link text-white" id="open-search" aria-haspopup="dialog" aria-controls="site-search">Search</button>
+                <dialog id="site-search" aria-labelledby="search-title">
+                    <div class="search-controls">
+                        <form method="dialog">
+                            <label id="search-title" for="search-query">Search</label>
+                            <button class="btn-close" aria-label="Close" type="submit"></button>
+                        </form>
+                        <input type="search" class="form-control" id="search-query" autofocus dir="auto">
+                    </div>
+                    <div role="status">
+                        <span id="search-loading" hidden>Loading, please wait.</span>
+                        <span id="search-empty" hidden>No results</span>
+                        <span id="search-error" hidden>Error</span>
+                        <span id="search-count"></span>
+                    </div>
+                    <ol id="search-results" translate="no"></ol>
+                    <button class="btn btn-primary" type="button" id="search-more" hidden>More</button>
+                </dialog>
             </div>
         </div>
     </header>
@@ -113,7 +133,7 @@
 </div>{% endunless %}
 
 <div class="container-fluid wekan-dark-blue">
-    <div class="container px-4 py-5">
+    <div data-search-ignore class="container px-4 py-5">
         <div class="row">
             <div class="col-12 text-white">
                 <a href="https://wekan.fi/WeKan-Trademark.pdf" class="text-white">Registered trademark in Finland</a>.

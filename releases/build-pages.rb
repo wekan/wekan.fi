@@ -1,6 +1,7 @@
 # Run from the website root with bundle exec ruby releases/build-pages.rb
 require "jekyll"
 require_relative "build-i18n"
+require_relative "build-search"
 require_relative "docs-menu"
 require "nokogiri"
 require "digest"
@@ -296,4 +297,5 @@ paths.each do |path|
 end
 FileUtils.rm_f(Dir["#{CACHE}/*.html"].reject { |file| used.include?(file) })
 build_translations(OUTPUT)
+build_search(OUTPUT)
 puts "Converted #{converted} Markdown files, rendered #{assembled} pages, assembled #{paths.size} docs pages."

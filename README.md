@@ -24,6 +24,24 @@ contents are generated from the tree. The **Features by menu** link opens
 WeKan's own menu guide. Relative links are resolved before publishing.
 Scripts and configuration link to their source on GitHub.
 
+## Search
+
+Choose **Search** after Blog in the header. Search matches literal text in
+the English page titles and content, including code, the API archive and
+Hall of Fame. Results link to the original pages and highlight matches.
+Search runs in a browser worker. The query stays in the browser.
+
+Every Pages build regenerates `_site/search/pages.sqlite.gz` from all
+rendered HTML files, including cached pages. The build runs on every
+branch push and publishes the index with the site on a successful main
+deployment. Deleted URLs drop out automatically. The generated database
+stays out of Git.
+
+The first query after opening Search revalidates the compressed database.
+The worker opens it read-only with the locally hosted SQLite WASM runtime.
+Closing Search terminates the worker and releases the database. Serve the
+site over HTTP for local testing so module workers and fetch can run.
+
 ## Browser translations
 
 Every published page starts in English. On the main site, in the docs and
@@ -59,10 +77,11 @@ dictionaries. Only these dictionaries and the script go into `_site/i18n/`.
 
 ## Build and test
 
-With Python 3, Ruby 4.0, Bundler and Node.js installed, run from the website root
+With Python 3, Ruby 4.0, Bundler and Node.js 22 or newer installed, run from the website root
 
 ```sh
 bundle install
+npm ci --ignore-scripts
 bundle exec ruby releases/build-pages.rb
 bundle exec ruby tests/pages.rb
 bundle exec ruby tests/pages-incremental.rb

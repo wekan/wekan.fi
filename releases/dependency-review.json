@@ -2,6 +2,8 @@
   "scope": "Informational dependency fingerprints. Ordinary changes do not block builds; automated risk indicators do. No AI approval is required.",
   "files": {
     "Gemfile": "4d6dbf3ee4114971231d59b07b733d01d186bd2afdd9aa2f8d1ce514a01d134d",
-    "Gemfile.lock": "98d74e21c01c79a8d525fdd4b934fa71ced8f490770039d5e2b335a47b0a96b6"
+    "Gemfile.lock": "98d74e21c01c79a8d525fdd4b934fa71ced8f490770039d5e2b335a47b0a96b6",
+    "package.json": "17f4b26a4095f80dd775f96dfb05b0c861b23b277861f6560be2c96ac8843d3c",
+    "package-lock.json": "ae55d18f8bb383b8f68771ef3dac53cfd02b6d886a0f4136e9705a6422fc4107"
   }
 }
