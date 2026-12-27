@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Document streaming file checks, temporary disk use and how to interpret incomplete scans. Thanks to xet7.
+
 - Explain how to open public boards in read-only 3D or hide the room from visitors. Thanks to xet7.
 
 - Credit carfeii for SharedFieldBleed and link the published HistoryScopeBleed follow-up from kats1123. Thanks to carfeii, kats1123 and xet7.

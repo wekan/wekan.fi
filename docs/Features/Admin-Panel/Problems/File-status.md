@@ -32,9 +32,8 @@ are evidence for an administrator to review.
    same progress and result.
 3. Press one of:
    - **Check files and history** - compares attachment/avatar metadata with
-     storage, inspects local content and looks for recovery evidence. It checks
-     headers across the inventory first, then uses the remaining budget for
-     full hashes.
+     storage, inspects local content and looks for recovery evidence. It reads each local file once, calculates its SHA-256 checksum
+     in chunks and keeps the header for type detection.
    - **Check file types and extensions** - adds content detection and compares
      detected MIME types/extensions with the original name and version
      metadata. It also performs the inventory/history checks so mismatches have
@@ -57,22 +56,22 @@ restore history, move storage, or reset an integrity baseline.
 
 ## How the numbers are calculated
 
-The limits are `LIMITS` in
-[server/lib/fileStatusAudit.js](https://github.com/wekan/wekan/blob/main/server/lib/fileStatusAudit.js) and
-the constants in
-[server/methods/fileStatusAudit.js](https://github.com/wekan/wekan/blob/main/server/methods/fileStatusAudit.js):
+The full check also runs in the **Check overall status** ZIP. It continues
+past two minutes, 256 MiB of total reads and 32 MiB per file. It scans
+metadata and GridFS chunks in batches. The number of records, file versions
+and directory entries no longer ends the scan early.
 
-| Limit | Value |
+WeKan uses a private, temporary SQLite index for matches between records,
+files, history and checksums, including when the main database is MongoDB.
+The index can grow on disk. Allow free space in the server's temporary
+directory for metadata and paths. SQLite removes the index when the scan
+closes. The index contains no copies of the local file payloads.
+
+| Resource | Value |
 | --- | --- |
-| Time per scan | 2 minutes (120,000 ms) |
-| Records per collection | 100,000 |
-| File versions | 250,000 |
-| Directory and GridFS chunk entries | 50,000 |
-| History rows per stream | 20,000 |
-| Directory depth | 12 levels |
-| Type header read per file | 64 KiB |
-| One full local checksum read | 32 MiB |
-| All content reads together | 256 MiB |
+| Local file read buffer | 256 KiB reused across files |
+| Type header per file | Up to 64 KiB |
+| Temporary index page cache target | 4 MiB |
 | Displayed findings | 500 |
 | Remote (GridFS/S3/Azure/GCS) read | at most 64 KiB, with a 5-second timeout |
 | Cooldown between two scans | 30 seconds |
@@ -83,11 +82,17 @@ the constants in
   a kind with fewer listed rows takes the place of the last row of the kind
   with the most, so one kind cannot fill the whole list and hide the others.
   Every kind still has its whole count in the totals.
-- Bytes read are summed per scan; a read that would pass the 256 MiB budget is
-  not done, and the report says the results are partial.
-- When a limit is reached the scan state is `partial`; a cancel is
-  `cancelled`; a failure is `failed`. Skipped content is not classified as
-  verified.
+- **Files checked** counts successful local reads. **Checksums** counts
+  complete local hashes. **Bytes inspected** includes remote samples.
+- **Partial** means some checks could not finish. An unreadable directory,
+  a changing file or a remote read failure leaves the other checks running.
+  Review the error count and the findings. Check storage mounts and access
+  permissions, then rerun the scan after active uploads finish.
+- **Failed** shows the phase and cause when the database or temporary index
+  cannot be read or written. For `ENOSPC` or `EDQUOT`, check free space and
+  quotas on the database and temporary volumes before retrying.
+- **Cancelled** means an administrator stopped the scan. A retry starts
+  from the beginning. An incomplete read never contributes a checksum.
 
 ## How it works in WeKan
 
