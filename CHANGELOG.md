@@ -1,5 +1,6 @@
 # Upcoming wekan.fi release
 
+- Translate shared import and export instructions into French, Spanish, Italian, Portuguese, Dutch and Polish and check search in those guides. Thanks to xet7.
 - Keep website translations and English guide sources in wekan.fi. Refresh shared application labels without overwriting local translations. Thanks to xet7.
 - Translate the 3D guide, shared import and export instructions and success stories into Finnish, German and Swedish. Thanks to xet7.
 - Test English and localized search against the SQLite index for each supported browser catalog. Thanks to xet7.

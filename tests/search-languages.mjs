@@ -12,8 +12,11 @@ const names = orderedCatalogs(read('i18n/locales.json'));
 const image = gunzipSync(readFileSync('_site/search/pages.sqlite.gz'));
 const db = openReadOnly(await init(), new Uint8Array(image));
 const path = '/docs/Features/Board-Header/Board-Views/3D/';
-function check(query, localized, locale) {
-  const results = search(db, query, localized).filter(hit => hit.path === path);
+const asana = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
+const timeout = 'How long an import may take';
+const required = new Set('fi de de_DE de-AT de-CH sv es fr fr-BE fr-CH fr-FR it nl nl-NL vl-SS pl pl-PL pt pt-PT'.split(' '));
+function check(query, localized, locale, target = path) {
+  const results = search(db, query, localized).filter(hit => hit.path === target);
   assert.equal(results.length, 1, locale + ' ' + query);
   assert.ok(results[0].snippet.toLowerCase().includes(query.toLowerCase()), locale + ' ' + query);
 }
@@ -26,6 +29,14 @@ try {
     const localized = localize(db, dictionary);
     check(translated, localized, name);
     check('What it is', localized, name);
+    const heading = translator(dictionary, asana)(timeout);
+    if (required.has(name)) {
+      assert.ok(heading && heading !== timeout, 'Missing import timeout heading in ' + name);
+    }
+    if (heading) {
+      check(heading, localized, name, asana);
+      check(timeout, localized, name, asana);
+    }
     console.log(region(name), name, 'OK');
   }
   console.log('Search passed in English and', names.length, 'translated catalogs');
