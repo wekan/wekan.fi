@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Add MarkupBleed and its HTML converter advisory to the Hall of Fame. Thanks to salemalem and xet7.
+
 - Explain the live attendance count and traffic light beside occupied rooms in the 3D elevator menu. Thanks to xet7.
 
 - Describe the public 3D door, the visibility sign and how the header visibility control and Board View settings work together. Thanks to xet7.

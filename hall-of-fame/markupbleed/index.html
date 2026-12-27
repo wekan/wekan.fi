@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / MarkupBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>MarkupBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">Pending publication<br><a href="https://github.com/wekan/html-to-markdown/security/advisories/GHSA-2xrc-qvc2-7989">GHSA-2xrc-qvc2-7989</a></td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="MarkupBleed"><i class="fa fa-code" aria-hidden="true"></i> <i class="fa fa-clock-o" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b>MarkupBleed</b></td>
+<td valign="top">2026-12-27</td>
+<td class="by" valign="top"><b><a href="https://github.com/salemalem">salemalem</a></b></td>
+<td class="stars" valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><p>salemalem reported the issue privately through GitHub and suggested a fix.</p></td>
+<td valign="top"><p>Incomplete HTML could stall the editor while it converted text to Markdown.</p></td>
+</tr>
+</table>
+<h2>Fix</h2>
+<p>WeKan and <code>@wekanteam/html-to-markdown</code> 1.0.3 use the same fix.
+Each formatter reads the text from left to right and preserves unmatched tags.
+Processing time grows in proportion to the input length.</p>
+<h2>Detection</h2>
+<p>WeKan converts text in the browser. The server receives no rejected request
+to record in Admin Panel → Problems.</p>
+<h2>Verification</h2>
+<p>Run <code>npm test</code> in the converter package to check incomplete
+HTML, ordinary formatting and repeated tags.</p>
+</div></body></html>
