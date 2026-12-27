@@ -281,6 +281,18 @@ test('Veps and Venetian use distinct import page instructions', async () => {
   assert.match(venetian(source), /pàjina de inportasion/u);
 });
 
+test('import navigation distinguishes recovery actions and keeps product names', async () => {
+  const page = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const products = ['monday.com', 'Rocket.Chat', 'Tasks.org', 'todo.txt', 'Google Keep', 'Microsoft Outlook'];
+  const labels = ['Board Settings / Export and Import', 'Import Run Recovery', 'Scrum Import Recovery',
+    'When to repeat an import', ...products, 'code'];
+  const {nodes} = await render(['fi'], null, page, labels);
+  assert.deepEqual(nodes.map(node => node.data), [
+    'Tauluasetukset / Vienti ja tuonti', 'Keskeytyneen taulun tuonnin palauttaminen',
+    'Keskeytyneen Scrum-tuonnin palauttaminen', 'Milloin tuonti kannattaa toistaa?', ...products, 'code',
+  ]);
+});
+
 test('every import source keeps its name in all translated guides', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const prefix = 'All Boards → Add Board → Import → Import board → ';
@@ -504,5 +516,53 @@ test('drag handle instructions separate the setting label and explain local stor
     assert.notEqual(nodes[2].data, storage);
     assert.ok(nodes[2].data.includes('localStorage'));
     assert.equal(nodes[3].data, 'toggleDesktopDragHandles');
+  }
+});
+
+test('search links keep URL language overrides without copying unrelated parameters', async () => {
+  const search = new vm.Script(read('search/search.js'));
+  for (const [query, selected, suffix] of [
+    ['?lang=fi&other=private', 'fi', '?lang=fi'],
+    ['?lang=fr-fr', 'fr', '?lang=fr'],
+    ['?lang=', '', '?lang='],
+    ['?lang=../bad', '', ''],
+    ['?other=private', 'sv', ''],
+  ]) {
+    const links = [];
+    const elements = new Map();
+    const get = id => {
+      if (!elements.has(id)) elements.set(id, {
+        addEventListener(event, callback) { this[event] = callback; },
+        replaceChildren() {}, append() {},
+      });
+      return elements.get(id);
+    };
+    get('site-search').open = true;
+    get('site-language').value = selected;
+    get('search-query').value = 'Import';
+    let run;
+    search.runInNewContext({
+      document: {
+        getElementById: get,
+        createElement(tag) {
+          const element = {append() {}};
+          if (tag === 'a') links.push(element);
+          return element;
+        },
+      },
+      location: {search: query}, URLSearchParams,
+      clearTimeout() {}, setTimeout(callback) { run = callback; },
+      Worker: class {
+        postMessage({id}) {
+          const hit = {path: '/docs/Import test/', title: 'Import', snippet: 'Import'};
+          this.onmessage({data: {id, hits: Array(21).fill(hit)}});
+        }
+      },
+    });
+    get('search-query').input();
+    await run();
+    get('search-more').click();
+    assert.equal(links.length, 21);
+    for (const link of links) assert.equal(link.href, '/docs/Import%20test/' + suffix);
   }
 });

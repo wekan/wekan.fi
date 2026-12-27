@@ -47,6 +47,13 @@ end
 # The menu groups related guides without moving their published URLs.
 tree = Nokogiri::HTML5(File.read("_site/docs/index.html")).at_css(".docs-menu")
 {
+  "monday-com" => "monday.com", "Rocket-Chat" => "Rocket.Chat", "Tasks-org" => "Tasks.org",
+  "Teamwork" => "Teamwork.com", "Todo-txt" => "todo.txt", "ZenKit" => "Zenkit"
+}.each do |directory, name|
+  route = "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/#{directory}/"
+  abort "Wrong product name for #{directory}" unless tree.at_css(%(a[href="#{route}"]))&.text == name
+end
+{
   "/docs/Security/" => ["Features/Admin-Panel/Problems/Security-Report", "Features/Login-Page"],
   "/docs/Features/Accessibility/" => ["Features/Member-Settings/Change-Font", "Features/Keyboard-Shortcuts"],
   "/docs/Features/Notifications/" => ["Features/Member-Settings/Notifications", "Features/Board-Sidebar/Board-Settings/Notifications"]

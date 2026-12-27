@@ -28,12 +28,18 @@
   }
 
   function showBatch() {
+    // A URL selection can override storage, including when storage is disabled.
+    // Carry only the validated picker value, leaving unrelated parameters behind.
+    const requested = new URLSearchParams(location.search).get('lang');
+    const language = get('site-language')?.value;
+    const suffix = requested === '' ? '?lang=' :
+      requested && language ? '?lang=' + encodeURIComponent(language) : '';
     const end = Math.min(shown + 20, hits.length);
     for (; shown < end; shown++) {
       const { path, title, snippet } = hits[shown];
       const item = document.createElement('li');
       const link = document.createElement('a');
-      link.href = path.split('/').map(encodeURIComponent).join('/');
+      link.href = path.split('/').map(encodeURIComponent).join('/') + suffix;
       highlight(link, title);
       const url = document.createElement('small');
       url.textContent = path;

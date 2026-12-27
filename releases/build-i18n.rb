@@ -106,6 +106,12 @@ def build_translations(output)
       shared = scopes["*"] ||= {}
       shared[label] ||= dictionary[label] || value
     end
+    # The board settings guide uses title case for the app's export menu.
+    if catalog["menu-group-export"]
+      scopes = dictionary["__docs"] ||= {}
+      shared = scopes["*"] ||= {}
+      shared["Export and Import"] ||= dictionary["Export and Import"] || catalog["menu-group-export"]
+    end
     # These short labels describe the mobile and desktop columns only here.
     # Prefer the guide's wording over the corresponding WeKan mode labels.
     if catalog["mobile-mode"] && catalog["desktop-mode"]

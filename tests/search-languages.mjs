@@ -18,6 +18,12 @@ const recovery = formats + 'Import-Run-Recovery/';
 const english = read('i18n/data/en.i18n.json');
 // The source links follow these fragments. Translations may reorder numbers or use different group separators.
 const numbers = text => text.replace(/(\d)[.,\s](?=000\b)/gu, '$1').match(/\d+/g).sort();
+const importHeadings = [
+  [formats, 'Board Settings / Export and Import'],
+  [recovery, 'Recover an interrupted board import'],
+  [formats + 'Scrum-Import-Recovery/', 'Recover an interrupted Scrum import'],
+  [formats + 'Self-Hosted-Imports/', 'Repeating a self-hosted API import'],
+];
 const importLimits = [
   [asana, english['wekan-fi-text-46fc0de6822b622d4822']],
   [asana, english['wekan-fi-text-1d1180473bbccf1d04aa']],
@@ -139,6 +145,16 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      for (const [page, source] of importHeadings) {
+        const heading = translator(dictionary, page)(source);
+        assert.ok(heading && heading !== source, name + ' missing ' + source);
+        assert.ok(localized.get(page)?.body.includes(heading), name + ' missing heading in ' + page);
+        assert.ok(localized.get(page).title.includes(heading), name + ' missing title in ' + page);
+        if (page === recovery) {
+          check(heading, localized, name, page);
+          check(source, localized, name, page);
+        }
+      }
       for (const [page, source] of importLimits) {
         const limit = translator(dictionary, page)(source);
         assert.ok(limit && limit !== source, name + ' missing import limit on ' + page);

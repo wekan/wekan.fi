@@ -61,6 +61,14 @@ MENU_LABELS = {
   "docs/FAQ/Press" => "News about WeKan",
   "docs/Features/Admin-Panel/People/E-mail" => "Email",
   "docs/Features/Board-Sidebar/Board-Settings/Import-Export" => "Import / Export",
+  # Preserve the punctuation of service and file format names in the menu
+  # and breadcrumbs. Splitting the directory names turns them into prose.
+  "docs/Features/Board-Sidebar/Board-Settings/Import-Export/monday-com" => "monday.com",
+  "docs/Features/Board-Sidebar/Board-Settings/Import-Export/Rocket-Chat" => "Rocket.Chat",
+  "docs/Features/Board-Sidebar/Board-Settings/Import-Export/Tasks-org" => "Tasks.org",
+  "docs/Features/Board-Sidebar/Board-Settings/Import-Export/Teamwork" => "Teamwork.com",
+  "docs/Features/Board-Sidebar/Board-Settings/Import-Export/Todo-txt" => "todo.txt",
+  "docs/Features/Board-Sidebar/Board-Settings/Import-Export/ZenKit" => "Zenkit",
   "docs/Features/Cards/Cover" => "Cover image",
   "docs/Features/Cards/CustomFields" => "Custom Fields",
   "docs/Features/DragDrop" => "Drag and drop",
