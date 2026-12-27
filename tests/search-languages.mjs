@@ -15,6 +15,8 @@ const path = '/docs/Features/Board-Header/Board-Views/3D/';
 const asana = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
 const languageGuide = '/docs/Features/Translations/Language-Popup/';
 const languageTitle = 'Change language popup';
+const dragGuide = '/docs/Features/DragDrop/Drag-Drop/';
+const dragStep = 'Grab the item (or its drag handle, when handles are shown) and move it.';
 const advisory = '/hall-of-fame/adminbleed/';
 const advisoryTitle = 'WeKan — Hall of Fame / AdminBleed';
 const audit = '/docs/Features/Translations/Audit-Evidence/';
@@ -58,6 +60,11 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      const drag = translator(dictionary, dragGuide);
+      const translatedStep = drag(dragStep);
+      assert.ok(translatedStep, 'Missing drag instructions in ' + name);
+      check(translatedStep, localized, name, dragGuide);
+      check(dragStep, localized, name, dragGuide);
       const translatedTitle = translator(dictionary, advisory)(advisoryTitle);
       assert.ok(translatedTitle?.endsWith(' / AdminBleed'), name);
       for (const title of [advisoryTitle, translatedTitle]) {

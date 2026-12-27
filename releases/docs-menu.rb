@@ -55,6 +55,22 @@ TOPICS = {
 }.freeze
 
 MENU_LABELS = {
+  # Use UI labels instead of folder names so the menu and breadcrumbs
+  # share translations with the board controls.
+  "docs/DeveloperDocs" => "Developer Documentation",
+  "docs/FAQ/Press" => "News about WeKan",
+  "docs/Features/Admin-Panel/People/E-mail" => "Email",
+  "docs/Features/Board-Sidebar/Board-Settings/Import-Export" => "Import / Export",
+  "docs/Features/Cards/Cover" => "Cover image",
+  "docs/Features/Cards/CustomFields" => "Custom Fields",
+  "docs/Features/DragDrop" => "Drag and drop",
+  "docs/Features/DragDrop/Drag-Drop" => "How to use it",
+  "docs/Features/DragDrop/dragdrop" => "Files",
+  "docs/Features/Lists/WipLimit" => "WIP Limits",
+  "docs/Features/Login-Page/Passwordless" => "Passwordless login",
+  "docs/Features/Login-Page/Two-Factor-Authentication" => "Two-Factor Authentication",
+  "docs/Features/Multi-Selection" => "Multi-Selection",
+  "docs/Features/Pages/Starred" => "Bookmarks",
   "docs/Security/brute-force-protection" => "Sign-in protection",
   "docs/Security/gh" => "GitHub reports",
   "docs/Features/Admin-Panel/Settings/Security" => "Admin Panel / Security",

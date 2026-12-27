@@ -373,3 +373,43 @@ test('Hall of Fame columns refer to stars and vulnerabilities', async () => {
     assert.deepEqual(nodes.map(node => node.data), [stars, vulnerabilities, 'code']);
   }
 });
+
+test('documentation menu uses translated UI labels without changing guide URLs', async () => {
+  const {region} = await import('../releases/translation-regions.mjs');
+  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
+  const guide = '/docs/Features/DragDrop/Drag-Drop/';
+  const menu = read(guide.slice(1) + 'index.html');
+  const links = {
+    'DeveloperDocs': 'Developer Documentation',
+    'FAQ/Press': 'News about WeKan',
+    'Features/Admin-Panel/People/E-mail': 'Email',
+    'Features/Board-Sidebar/Board-Settings/Import-Export': 'Import / Export',
+    'Features/Cards/Cover': 'Cover image',
+    'Features/Cards/CustomFields': 'Custom Fields',
+    'Features/DragDrop': 'Drag and drop',
+    'Features/Lists/WipLimit': 'WIP Limits',
+    'Features/Login-Page/Passwordless': 'Passwordless login',
+    'Features/Login-Page/Two-Factor-Authentication': 'Two-Factor Authentication',
+    'Features/Multi-Selection': 'Multi-Selection',
+    'Features/Pages/Starred': 'Bookmarks',
+  };
+  for (const [path, label] of Object.entries(links)) {
+    assert.ok(menu.includes('href="/docs/' + path + '/">' + label + '</a>'), path);
+  }
+  const texts = [...Object.values(links), 'Linked Cards', 'Touch screen support',
+    'Grab the item (or its drag handle, when handles are shown) and move it.',
+    'Drop it between two others; a list moved to another swimlane on a touch screen asks for confirmation first.',
+    'to undo a move you did not mean.', 'Press'];
+  const tested = new Set();
+  for (const [tag, [name]] of Object.entries(locales)) {
+    if (region(name) !== 'Europe' || tested.has(name)) continue;
+    tested.add(name);
+    const {nodes} = await render([tag], null, guide, [...texts, 'Ctrl+Z']);
+    for (const [i, source] of texts.entries()) {
+      assert.notEqual(nodes[i].data, source, name + ' missing ' + source);
+    }
+    assert.equal(nodes.at(-1).data, 'Ctrl+Z');
+    assert.ok(nodes[1].data.includes('WeKan'), name + ' news link');
+    if (name === 'de') assert.equal(nodes.at(-2).data, 'Mit');
+  }
+});

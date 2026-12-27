@@ -38,7 +38,7 @@ Wekan is distributed under the [MIT License], allowing anyone to easily work wit
 * [FAQ](FAQ/FAQ.md)
 * [IRC FAQ](FAQ/IRC-FAQ.md) - answers to questions asked at IRC
 * [Team](FAQ/Team.md)
-* [Press](FAQ/Press.md)
+* [News about WeKan](FAQ/Press.md)
 * [Blog](https://wekan.fi/blog)
 * [Wekan vs Trello vs Restyaboard](Design/Wekan-vs-Trello-vs-Restyaboard.md)
 * [Results of Survey 2020-01](https://wekan.fi/blog/2020/06/results-of-wekan-survey-2020-01/)

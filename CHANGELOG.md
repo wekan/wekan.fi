@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Use board control labels for documentation links and breadcrumbs. Translate drag and drop instructions and work in progress limits across European languages. Thanks to xet7.
+
 - Translate Hall of Fame navigation and fix details in European languages. Keep advisory names searchable in both the original and localized page titles. Thanks to xet7.
 
 - Translate the audit report heading and explanations of foreign words and replacement batches in 40 more European catalogs. Preserve quoted examples and test bilingual search across Europe. Thanks to xet7.
