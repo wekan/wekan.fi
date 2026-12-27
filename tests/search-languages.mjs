@@ -15,6 +15,7 @@ const path = '/docs/Features/Board-Header/Board-Views/3D/';
 const asana = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
 const audit = '/docs/Features/Translations/Audit-Evidence/';
 const evidence = 'Detailed translation audit evidence';
+const homeImport = '. xet7 is adding a way to import from those files to WeKan.';
 const timeout = 'How long an import may take';
 const required = new Set('fi de de_DE de-AT de-CH sv es fr fr-BE fr-CH fr-FR it nl nl-NL vl-SS pl pl-PL pt pt-PT'.split(' '));
 const auditLocales = new Set([...required, 'ca', 'ca_ES', 'ca@valencia', 'cs', 'cs-CZ', 'da', 'nb', 'ro', 'ro-RO']);
@@ -41,6 +42,10 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      const translatedImport = translator(dictionary, '/')(homeImport);
+      assert.ok(translatedImport?.includes('xet7') && translatedImport.includes('WeKan'), name);
+      check(translatedImport, localized, name, '/');
+      check(homeImport, localized, name, '/');
       const translate = translator(dictionary, audit);
       const columns = ['Language file name', 'Language full name', 'Translation key',
         'Translation local value', 'Translation Transifex value', 'Problem description'];

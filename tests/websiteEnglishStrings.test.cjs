@@ -126,3 +126,30 @@ test('audit labels preserve native names and identify historical WeKan language 
     assert.equal(fi[keys.get(label)], expected, label);
   }
 });
+
+test('European homepage paragraphs include localized task examples and import instructions', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const locales = require('../i18n/locales.json');
+  const keys = [
+    'wekan-fi-you-can-make-many-boards-for-different',
+    'wekan-fi-wekan-uses-lists-on-a-kanban-board',
+    'wekan-fi-a-card-represents-a-task-on-a',
+    'wekan-fi-one-of-the-biggest-advantages-of-wekan',
+    'wekan-fi-wekan-allows-you-to-set-up-access',
+    'wekan-fi-wekan-is-an-open-source-project-which',
+    'wekan-fi-assessment-was-made-at-2023-11-currently',
+    'wekan-fi-wekan-has-several-features-to-protect-your',
+    'wekan-fi-at-2024-04-08-trello-will-limit',
+    'wekan-fi-experience-efficient-task-management-with-wekan-the',
+  ];
+  for (const locale of orderedCatalogs(locales).filter(name => region(name) === 'Europe')) {
+    const catalog = require('../i18n/data/' + locale + '.i18n.json');
+    for (const key of keys) {
+      const text = catalog[key];
+      assert.ok(text && text !== english[key], locale + ':' + key);
+      assert.doesNotMatch(text, /\b(?:Doing|To Do|Done|privacy-focused|customizable|xet7 recommends)\b/i, locale + ':' + key);
+    }
+    const trello = catalog['wekan-fi-at-2024-04-08-trello-will-limit'];
+    for (const term of ['Trello', 'JSON', 'xet7']) assert.ok(trello.includes(term), locale + ':' + term);
+  }
+});
