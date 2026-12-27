@@ -12,8 +12,9 @@ const names = orderedCatalogs(read('i18n/locales.json'));
 const image = gunzipSync(readFileSync('_site/search/pages.sqlite.gz'));
 const db = openReadOnly(await init(), new Uint8Array(image));
 const path = '/docs/Features/Board-Header/Board-Views/3D/';
-const asana = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
-const recovery = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Import-Run-Recovery/';
+const formats = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+const asana = formats + 'Asana/';
+const recovery = formats + 'Import-Run-Recovery/';
 const english = read('i18n/data/en.i18n.json');
 // The source links follow these fragments. Translations may reorder numbers or use different group separators.
 const numbers = text => text.replace(/(\d)[.,\s](?=000\b)/gu, '$1').match(/\d+/g).sort();
@@ -22,6 +23,24 @@ const importLimits = [
   [asana, english['wekan-fi-text-1d1180473bbccf1d04aa']],
   [asana, english['wekan-fi-text-b950b838e4e2e93d853c']],
   [recovery, english['wekan-fi-text-4f43a1b7259e1778b9bc']],
+];
+const exportAccess = english['wekan-fi-text-2954aa439fecaf9116bb'];
+const selectionSteps = [
+  ['Excel', 'exports only those boards.'],
+  ['Notion', 'To export only some boards: open'],
+  ['CSV', 'To export only some boards:'],
+  ['Notion', 'to export only those boards'],
+  ['Businessmap', 'to export only those boards.'],
+  ['Businessmap', 'To export only some boards, choose'],
+  ['ClickUp', 'in the All Boards sidebar, select the boards, then click'],
+];
+const exportGuide = [
+  'See also:', 'format coverage', 'all formats',
+  'To export only some boards, use', 'in the All Boards sidebar, select the boards, then',
+  'exports only the boards listed.',
+  english['wekan-fi-text-889c8c2a2c60ea8c0578'],
+  english['wekan-fi-text-8d66ce5befc77b9bf2ad'],
+  exportAccess,
 ];
 const importAccess = [
   english['wekan-fi-text-81f45e2e2e74a85155fd'],
@@ -106,6 +125,22 @@ try {
       assert.doesNotMatch(body, /importBoard [.,]|boardCreationGuard\.js [.,]/u, name);
       check(access[4], localized, name, asana);
       check(importAccess[4], localized, name, asana);
+      for (const [format, source] of selectionSteps) {
+        const page = formats + format + '/';
+        const value = translator(dictionary, page)(source);
+        assert.ok(value && value !== source, name + ' missing ' + source);
+        assert.ok(localized.get(page).body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + page);
+      }
+      for (const source of exportGuide) {
+        const value = guide(source);
+        assert.ok(value && value !== source, name + ' missing ' + source);
+        assert.ok(body.includes(value.replace(/\s+/gu, ' ')), name + ' export guide ' + source);
+      }
+      assert.ok(body.includes('/api/boards/:boardId/export/<format>'), name);
+      assert.ok(body.includes('/api/export-all-boards/<format>'), name);
+      assert.ok(guide(exportAccess).startsWith(')') && guide(exportAccess).endsWith('('), name);
+      check(guide(exportAccess), localized, name, asana);
+      check(exportAccess, localized, name, asana);
       const overview = guide(importOverview);
       assert.ok(overview?.includes('REST') && (overview.includes('API') || (name === 'fi' && overview.includes('REST-rajapinnan'))), name);
       assert.ok(localized.get(asana).body.includes(overview.replace(/\s+/gu, ' ')), name);
