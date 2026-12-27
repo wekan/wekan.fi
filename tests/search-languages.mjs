@@ -25,7 +25,17 @@ const importLimits = [
   [recovery, english['wekan-fi-text-4f43a1b7259e1778b9bc']],
 ];
 const exportAccess = english['wekan-fi-text-2954aa439fecaf9116bb'];
+const bulkFiles = ', choose several Asana JSON files, or one';
+const bulkMembers = english['wekan-fi-text-bf8d3f3b6374ee8e1b0b'];
 const selectionSteps = [
+  ['Azure-DevOps', 'choose several files.'],
+  ['Businessmap', 'files, or one'],
+  ['ClickUp', 'choose several CSV files, or one'],
+  ['Discord', 'choose several files, or one'],
+  ['Jira', ', choose several Jira JSON, XML, RSS or CSV files, or one'],
+  ['Notion', ', choose several export files, or one'],
+  ['Taiga', 'The import reports these in the loss report:'],
+  ['Businessmap', 'The import reports these on the loss report, rather than dropping them silently:'],
   ['Excel', 'exports only those boards.'],
   ['Notion', 'To export only some boards: open'],
   ['CSV', 'To export only some boards:'],
@@ -125,6 +135,14 @@ try {
       assert.doesNotMatch(body, /importBoard [.,]|boardCreationGuard\.js [.,]/u, name);
       check(access[4], localized, name, asana);
       check(importAccess[4], localized, name, asana);
+      const files = guide(bulkFiles);
+      assert.ok(files?.includes('Asana') && files.includes('JSON'), name);
+      assert.match(files, /^(?:, | )/u, name);
+      const members = guide(bulkMembers);
+      assert.ok(members && members !== bulkMembers, name);
+      assert.ok(body.includes((guide('Import many boards') + files + ' .zip').replace(/\s+/gu, ' ')), name);
+      check(members, localized, name, asana);
+      check(bulkMembers, localized, name, asana);
       for (const [format, source] of selectionSteps) {
         const page = formats + format + '/';
         const value = translator(dictionary, page)(source);

@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate multiple-file import steps, member mapping and loss report introductions across European guides. Keep translated instructions separated from inline buttons on the page and in search. Thanks to xet7.
+
 - Translate board export permissions, selection steps and format links across European languages. Check that the guide retains its API paths and can be found with both English and translated text. Thanks to xet7.
 
 - Translate how board imports check sign-in, site settings and permission to create or replace a board in European languages. Keep punctuation next to source links in both translated guides and search results. Thanks to xet7.

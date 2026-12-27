@@ -58,7 +58,11 @@ export function translator(dictionary, page) {
     // A guide translation may start a new sentence after an inline code
     // element, or add a comma after a link where English had only a space.
     const joinsPrevious = isGuide && /^[.,]\s/u.test(value);
-    return (joinsPrevious ? '' : original.slice(0, original.length - original.trimStart().length)) +
-      value + original.slice(original.trimEnd().length);
+    // When the translation drops a comma after an inline label, retain
+    // the space that separated the next word from the English comma.
+    const needsSpace = isGuide && /^,\s/u.test(original) && /^\p{L}/u.test(value);
+    const leading = original.slice(0, original.length - original.trimStart().length);
+    const prefix = joinsPrevious ? '' : needsSpace ? ' ' : leading;
+    return prefix + value + original.slice(original.trimEnd().length);
   };
 }

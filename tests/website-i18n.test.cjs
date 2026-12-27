@@ -231,6 +231,18 @@ test('guide punctuation attaches to inline code and links in both page and searc
   assert.equal(translator({word: 'sana'}, page)(' word '), ' sana ');
 });
 
+test('bulk import keeps words separated after a translated button label', async () => {
+  const page = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
+  const texts = ['Import many boards', ', choose several Asana JSON files, or one ', 'code'];
+  for (const [locale, separator] of [['fi', ' valitse'], ['de', ' wählen'], ['fr', ', sélectionnez']]) {
+    const {nodes} = await render([locale], null, page, texts);
+    assert.notEqual(nodes[0].data, texts[0]);
+    assert.ok(nodes[1].data.startsWith(separator), locale);
+    assert.ok(nodes[1].data.endsWith(' '), locale);
+    assert.equal(nodes[2].data, 'code');
+  }
+});
+
 test('every import source keeps its name in all translated guides', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const prefix = 'All Boards → Add Board → Import → Import board → ';
