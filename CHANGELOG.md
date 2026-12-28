@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Clarify Worker permissions and link the API role guide directly to known gaps. Translate these instructions in 88 European catalogs and check both the link text and its destination in search. Thanks to xet7.
+
 - Keep an explicit language choice when following internal documentation links, including when browser storage is unavailable. Thanks to xet7.
 
 - Translate board role changes in the web interface and API guides in 88 European catalogs. Match the examples to the role labels and sync the corrected Swedish and Occitan administrator spellings. Thanks to xet7.

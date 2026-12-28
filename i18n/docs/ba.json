@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Meteor 3.0 версияһына яңыртыу",
     "This system has been removed. These notes describe how it used to work.": "Был система бөтөрөлдө. Был яҙмаларҙа уның элек нисек эшләүе аңлатыла.",
     "Lists belong to the board and appear in every swimlane.": "Исемлектәр таҡтаға ҡарай һәм һәр юлда күренә.",
-    "Change Role at Web UI and API": "Веб-интерфейста һәм API аша ролде үҙгәртеү"
+    "Change Role at Web UI and API": "Веб-интерфейста һәм API аша ролде үҙгәртеү",
+    "Known gaps": "Билдәле етешһеҙлектәр"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Файлдарҙы, файлдар булған каталогтарҙы йәки",
@@ -415,7 +416,12 @@
     "Change Role of Existing Board Member": "Таҡталағы ҡатнашыусының ролен үҙгәртеү",
     "Login to API": "API-ға инеү",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Таҡта администраторы ҡулланыусының ролен үҙгәртә ала. Уң яҡ панелдә уның аватарына баҫығыҙ һәм «Администратор» йәки «Ғәҙәти» кеүек ролде һайлағыҙ.",
-    "This example adds with normal role. See examples below for other roles.": "Был миҫалда ҡатнашыусы «Ғәҙәти» роле менән өҫтәлә. Башҡа ролдәрҙең миҫалдары түбәндә бирелгән."
+    "This example adds with normal role. See examples below for other roles.": "Был миҫалда ҡатнашыусы «Ғәҙәти» роле менән өҫтәлә. Башҡа ролдәрҙең миҫалдары түбәндә бирелгән.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Кодҡа нигеҙләнгән туғыҙ стандарт ролдең хоҡуҡтарын сағыштырыу өсөн ошо бүлекте ҡарағыҙ",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API ҡатнашыусының һәр билдәһен айырым ҡуя. Шуға күрә веб-интерфейста булмаған берләшмәләрҙе лә ҡулланырға мөмкин. Ошо бүлекте ҡарағыҙ",
+    "Disclaimer": "Яуаплылыҡты сикләү",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Хеҙмәткәрҙәр таҡта эсендә карточкаларҙы күсерә, үҙҙәрен башҡарыусы итеп тәғәйенләй, был вазифанан сыға һәм аңлатма яҙа ала.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Улар башҡа башҡарыусыларҙы йәки таҡта көйләүҙәрен үҙгәртә, карточка йәки тамғаларҙы булдыра, мөхәррирләй йәки юя алмай."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",
@@ -522,5 +528,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Исемде һәм тасуирламаны һайлағыҙ. Тамғалар, торош һәм аңлатмалар өсөн мәсьәлә нескәлектәрен ҡабыҙығыҙ. Сығарылыштарҙы һәм ағзаларҙы сағыштырып бәйләү өсөн тейешле мәғлүмәт һәм рөхсәт кәрәк. Репозиторийға тоташыу файлдарҙы импортлауҙан айырым башҡарыла.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Бер нисә репозиторий өсөн мәсьәләләрҙең JSON файлдарын бергә импортлағыҙ. Төркөмләп экспортлау ошо файлдарҙы ZIP архивында күсереп ала. Ул репозиторийҙар булдырмай һәм Git тарихын күсермәй. Docker мөхитендәге ябыҡ репозиторийҙы ике тапҡыр синхронлаштырҙыҡ. Мәсьәлә һәм уға аңлатма бер генә тапҡыр күренде, мәсьәләнең исемен ZIP архивында таптыҡ. Шулай уҡ ҡарағыҙ",
     "test coverage": "һынауҙар менән ҡаплау"
+  },
+  "/docs/API/Role/": {
+    "For example": "Мәҫәлән"
   }
 }

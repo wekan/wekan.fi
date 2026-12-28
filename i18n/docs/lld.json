@@ -95,7 +95,8 @@
     "Upgrade to Meteor 3.0": "Atualisaziun a Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Chësc sistem é gnü tut demez. Chëstes notes spliega co ch’al funzionâ dant.",
     "Lists belong to the board and appear in every swimlane.": "Les listes é dla taora y se mostra te vigni corsia.",
-    "Change Role at Web UI and API": "Mudé le rol tl’interfacia web y cun l’API"
+    "Change Role at Web UI and API": "Mudé le rol tl’interfacia web y cun l’API",
+    "Known gaps": "Manćiances conesciüdes"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Al tol sö files, carteles cun files o files",
@@ -411,7 +412,12 @@
     "Change Role of Existing Board Member": "Mudé le rol de n mëmber bele sön la taola",
     "Login to API": "Azès a l’API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "L’aministradëur dla taola pó mudé le rol de n utënt. Tl bar lateral dërch fej clic sön so avatar y chir fora n rol sciöche «Aministradëur» o «Normel».",
-    "This example adds with normal role. See examples below for other roles.": "Chësc ejëmpl injunta n mëmber cun le rol «Normel». Plü jö ciafes ejëmpli por i atri roi."
+    "This example adds with normal role. See examples below for other roles.": "Chësc ejëmpl injunta n mëmber cun le rol «Normel». Plü jö ciafes ejëmpli por i atri roi.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Por confronté i dërc de düc i nü roli integrá aladô dl codesc, ciara",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "L’API met vigni segn dl mëmber a pert. Insciö é les combinaziuns che l’interfacia web ne pîta nia ince poscibles. Ciara",
+    "Disclaimer": "Limitaziun dla responsabilité",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "I laurënć pó sposté les schëdes te na taola, s’injunté o se tó ia dala lista di incaricá y scrì comënć.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ai ne pó nia mudé i atri incaricá o les impostaziuns dla taola, nen cherié, mudé o scancelé schëdes o etichëtes."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",
@@ -518,5 +524,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Chir fora titul y descriziun. Ativëia i detais dles segnalaziuns por ciapé etichetes, stat y comënc. Por lië versiuns y mëmbri adoran i dac y i permësc che s’alda. La conescion al deposit é separada dal’importaziun di files.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importëia deboriada i files JSON dles segnalazions de deplü depoc. L’esportaziun en bloc descarghea n archif ZIP coi files dles segnalazions. Ara ne cria degun depot y ne copieia nia la cronologia Git. I án sincronisé dui iadi n depot privat te Docker, controlé che la segnalaziun y so coment pares fora ma n iade y ciafé le titul tl ZIP. Ciara la",
     "test coverage": "coertura di tesć"
+  },
+  "/docs/API/Role/": {
+    "For example": "Por ejëmpl"
   }
 }

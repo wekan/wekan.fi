@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Aggiornamento a Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Stu sistema è stato luvato. Sti nnote spiegano comme funzionava primma.",
     "Lists belong to the board and appear in every swimlane.": "’E lliste songo d’ ’a lavagna e se vedono dint’a ogne corsia.",
-    "Change Role at Web UI and API": "Cagnà ’o ruolo dint’â nterfaccia web e cu ll’API"
+    "Change Role at Web UI and API": "Cagnà ’o ruolo dint’â nterfaccia web e cu ll’API",
+    "Known gaps": "Mancanze canusciute"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accetta file, cartelle cu file o file",
@@ -414,7 +415,12 @@
     "Change Role of Existing Board Member": "Cagnà ’o ruolo ’e nu membro ca sta già dint’â tavula",
     "Login to API": "Trasì dint’a ll’API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "L’ammenistratore d’ ’a tavula pò cagnà ’o ruolo ’e n’utente. Dint’â barra laterale ’e deritta, fa’ clic ncopp’ô suo avatar e sceglie nu ruolo comme «Ammenistratore» o «Normale».",
-    "This example adds with normal role. See examples below for other roles.": "St’esempio aggiogne nu membro c’ ’o ruolo «Normale». Cchiù abbascio ce stanno ll’esempie pe ll’ate ruole."
+    "This example adds with normal role. See examples below for other roles.": "St’esempio aggiogne nu membro c’ ’o ruolo «Normale». Cchiù abbascio ce stanno ll’esempie pe ll’ate ruole.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Pe cunfruntà ’e permesse ’e tutt’ ’e nove ruole integrate secunno ’o codice, vide",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "Ll’API mette ogne indicatore d’ ’o membro pe cunto suo. Accussì se ponno fà cumbinazziune ca ’a nterfaccia web nun offre. Vide",
+    "Disclaimer": "Limitazzione ’e rispunsabilità",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "’E faticature ponno spustà ’e schede dint’â tavula, se ponno aggiognere o levà d’ ’a lista ’e ll’incaricate e ponno cummentà.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Nun ponno cagnà ll’ate incaricate o ll’mpustazziune d’ ’a tavula, né crià, cagnà o scancellà schede o etichette."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",
@@ -521,5 +527,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sceglie titolo e descrizzione. Attiva ’e dettaglie d’ ’e segnalazione pe’ piglià etichette, stato e cummiente. Pe’ cullegà versiune e membre ce vonno ’e date e ’e permisse ’e competenza. ’A cunnessione ô deposito è separata ’a ll’mpurtazione d’ ’e file.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Mpuorta nzieme ’e file JSON d’ ’e segnalazzione ’e cchiù depuosete. L’esportazzione ’n blocco scarreca nu ZIP cu ’e file d’ ’e segnalazzione. Nun crea depuosete e nun copia ’a storia ’e Git. Avimmo sincronizzato ddoje vote nu depuoseto privato dint’a Docker, cuntrullato ca ’a segnalazzione e ’o cummento suo se vedevano na vota sola e truvato ’o titolo dint’ô ZIP. Vide ’a",
     "test coverage": "cupertura d’ ’e test"
+  },
+  "/docs/API/Role/": {
+    "For example": "Pe esempio"
   }
 }

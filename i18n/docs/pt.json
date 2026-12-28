@@ -124,7 +124,8 @@
     "Upgrade to Meteor 3.0": "Atualização para Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Este sistema foi removido. Estas notas descrevem como funcionava antes.",
     "Lists belong to the board and appear in every swimlane.": "As listas pertencem ao quadro e aparecem em cada faixa.",
-    "Change Role at Web UI and API": "Alterar a função na interface web e através da API"
+    "Change Role at Web UI and API": "Alterar a função na interface web e através da API",
+    "Known gaps": "Limitações conhecidas"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Abrir as regras pelo menu",
@@ -453,7 +454,12 @@
     "Change Role of Existing Board Member": "Alterar a função de um membro atual do quadro",
     "Login to API": "Iniciar sessão na API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "O administrador do quadro pode alterar a função de um utilizador. Na barra lateral direita, clique no avatar do utilizador e escolha uma função, por exemplo, «Administrador» ou «Padrão».",
-    "This example adds with normal role. See examples below for other roles.": "Este exemplo adiciona um membro com a função «Padrão». Veja abaixo exemplos das outras funções."
+    "This example adds with normal role. See examples below for other roles.": "Este exemplo adiciona um membro com a função «Padrão». Veja abaixo exemplos das outras funções.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Para comparar as permissões das nove funções integradas com base no código, consulte",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "A API define cada indicador do membro separadamente. Isto permite combinações que a interface web não oferece. Consulte",
+    "Disclaimer": "Aviso legal",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Os trabalhadores podem mover cartões dentro do quadro, adicionar-se à lista de responsáveis ou retirar-se dela e comentar.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Não podem alterar os outros responsáveis nem as definições do quadro, nem criar, editar ou eliminar cartões ou etiquetas."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleção",
@@ -560,5 +566,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selecione o título e a descrição. Ative os detalhes das ocorrências para incluir etiquetas, estado e comentários. Para associar versões e membros são necessários os dados e as permissões correspondentes. A ligação ao repositório é independente da importação de ficheiros.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importe em conjunto os ficheiros JSON com as questões de vários repositórios. A exportação em lote descarrega um arquivo ZIP com os ficheiros das questões. Não cria repositórios nem copia o histórico do Git. Sincronizámos duas vezes um repositório privado no Docker, verificámos que a questão e o respetivo comentário apareceram apenas uma vez e encontrámos o título no ZIP. Consulte a",
     "test coverage": "cobertura dos testes"
+  },
+  "/docs/API/Role/": {
+    "For example": "Por exemplo"
   }
 }

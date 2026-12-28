@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Actualización a Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Este sistema eliminouse. Estas notas explican como funcionaba antes.",
     "Lists belong to the board and appear in every swimlane.": "As listas pertencen ao taboleiro e aparecen en cada carril.",
-    "Change Role at Web UI and API": "Cambiar o rol na interface web e coa API"
+    "Change Role at Web UI and API": "Cambiar o rol na interface web e coa API",
+    "Known gaps": "Limitacións coñecidas"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Acepta ficheiros, directorios con ficheiros ou ficheiros",
@@ -414,7 +415,12 @@
     "Change Role of Existing Board Member": "Cambiar o rol dun membro actual do taboleiro",
     "Login to API": "Iniciar sesión na API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "O administrador do taboleiro pode cambiar o rol dun usuario. Na barra lateral dereita, preme no seu avatar e escolle un rol, como «Administrador» ou «Habitual».",
-    "This example adds with normal role. See examples below for other roles.": "Este exemplo engade un membro co rol «Habitual». Máis abaixo atoparás exemplos dos outros roles."
+    "This example adds with normal role. See examples below for other roles.": "Este exemplo engade un membro co rol «Habitual». Máis abaixo atoparás exemplos dos outros roles.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Para comparar os permisos dos nove roles integrados segundo o código, consulta",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "A API establece cada indicador do membro por separado. Isto permite combinacións que a interface web non ofrece. Consulta",
+    "Disclaimer": "Aviso legal",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Os traballadores poden mover tarxetas dentro do taboleiro, engadirse á lista de responsables ou retirarse dela e comentar.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Non poden cambiar os demais responsables nin a configuración do taboleiro, nin crear, editar ou eliminar tarxetas ou etiquetas."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",
@@ -521,5 +527,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selecciona o título e a descrición. Activa os detalles das incidencias para incluír etiquetas, estado e comentarios. Para asociar versións e membros cómpren os datos e permisos correspondentes. A conexión ao repositorio é independente da importación de ficheiros.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importa xuntos os ficheiros JSON das incidencias de varios repositorios. A exportación en lote descarga un ZIP cos ficheiros das incidencias. Non crea repositorios nin copia o historial de Git. Sincronizamos dúas veces un repositorio privado en Docker, comprobamos que a incidencia e o seu comentario só aparecían unha vez e atopamos o título no ZIP. Consulta a",
     "test coverage": "cobertura das probas"
+  },
+  "/docs/API/Role/": {
+    "For example": "Por exemplo"
   }
 }

@@ -137,7 +137,8 @@
     "Upgrade to Meteor 3.0": "Mise à niveau vers Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Ce système a été supprimé. Ces notes décrivent son ancien fonctionnement.",
     "Lists belong to the board and appear in every swimlane.": "Les listes appartiennent au tableau et apparaissent dans chaque couloir.",
-    "Change Role at Web UI and API": "Changer de rôle dans l’interface web et via l’API"
+    "Change Role at Web UI and API": "Changer de rôle dans l’interface web et via l’API",
+    "Known gaps": "Lacunes connues"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Ouvrir les règles depuis le menu",
@@ -549,7 +550,12 @@
     "Change Role of Existing Board Member": "Modifier le rôle d’un membre actuel du tableau",
     "Login to API": "Connexion à l’API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "L’administrateur du tableau peut modifier le rôle d’un utilisateur. Dans la barre latérale droite, cliquez sur son avatar et choisissez un rôle, par exemple « Administrateur » ou « Habituel ».",
-    "This example adds with normal role. See examples below for other roles.": "Cet exemple ajoute un membre avec le rôle « Habituel ». Vous trouverez ci-dessous des exemples pour les autres rôles."
+    "This example adds with normal role. See examples below for other roles.": "Cet exemple ajoute un membre avec le rôle « Habituel ». Vous trouverez ci-dessous des exemples pour les autres rôles.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Pour comparer les droits des neuf rôles intégrés à partir du code source, consultez",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "L’API définit chaque indicateur du membre séparément. Elle permet ainsi des combinaisons que l’interface web ne propose pas. Consultez",
+    "Disclaimer": "Limitation de responsabilité",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Les intervenants peuvent déplacer les cartes dans le tableau, s’ajouter à la liste des responsables ou s’en retirer et laisser des commentaires.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ils ne peuvent ni modifier les autres responsables ou les paramètres du tableau, ni créer, modifier ou supprimer des cartes ou des étiquettes."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collection de données",
@@ -656,5 +662,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sélectionnez le titre et la description. Activez les détails des tickets pour inclure les étiquettes, le statut et les commentaires. Pour associer les versions et les membres, vous devez disposer des données et des autorisations correspondantes. La connexion au dépôt est indépendante de l’importation de fichiers.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Pour plusieurs dépôts, importez ensemble leurs fichiers JSON de tickets. L’exportation par lots télécharge une archive ZIP contenant ces fichiers. Elle ne crée aucun dépôt et ne copie pas l’historique Git. Nous avons synchronisé deux fois un dépôt privé dans Docker, vérifié qu’un ticket et son commentaire n’apparaissaient qu’une fois et retrouvé le titre du ticket dans le ZIP. Voir la",
     "test coverage": "couverture des tests"
+  },
+  "/docs/API/Role/": {
+    "For example": "Par exemple"
   }
 }

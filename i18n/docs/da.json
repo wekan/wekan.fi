@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Opgradering til Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Dette system er fjernet. Her beskrives, hvordan det fungerede tidligere.",
     "Lists belong to the board and appear in every swimlane.": "Listerne tilhører tavlen og vises i hver bane.",
-    "Change Role at Web UI and API": "Skift rolle i webgrænsefladen og via API’et"
+    "Change Role at Web UI and API": "Skift rolle i webgrænsefladen og via API’et",
+    "Known gaps": "Kendte mangler"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Den accepterer filer, mapper med filer eller",
@@ -412,7 +413,12 @@
     "Change Role of Existing Board Member": "Skift rolle for et eksisterende tavlemedlem",
     "Login to API": "Log ind på API’et",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "En tavleadministrator kan ændre en brugers rolle. Klik på brugerens avatar i højre sidepanel, og vælg en rolle som »Administrator« eller »Almindelig«.",
-    "This example adds with normal role. See examples below for other roles.": "Dette eksempel tilføjer et medlem med rollen »Almindelig«. Se eksempler på de øvrige roller nedenfor."
+    "This example adds with normal role. See examples below for other roles.": "Dette eksempel tilføjer et medlem med rollen »Almindelig«. Se eksempler på de øvrige roller nedenfor.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Se en sammenligning af rettighederne for alle ni indbyggede roller ud fra koden under",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API’et indstiller hvert medlemsflag for sig. Det giver mulighed for kombinationer, som webgrænsefladen ikke tilbyder. Se",
+    "Disclaimer": "Ansvarsfraskrivelse",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Medarbejdere kan flytte kort på tavlen, tilføje eller fjerne sig selv som ansvarlige og skrive kommentarer.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "De kan ikke ændre andre ansvarlige eller tavlens indstillinger eller oprette, redigere eller slette kort eller etiketter."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",
@@ -519,5 +525,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vælg titel og beskrivelse. Slå sagsdetaljer til for at få etiketter, status og kommentarer med. Tilknytning af udgivelser og medlemmer kræver de relevante data og tilladelser. Forbindelsen til kodelageret er adskilt fra filimporten.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importér JSON-filerne med sager fra flere kodelagre samlet. Masseeksport henter en ZIP-fil med sagsfilerne. Den opretter ikke kodelagre og kopierer ikke Git-historikken. Vi synkroniserede et privat kodelager i Docker to gange, kontrollerede, at en sag og dens kommentar kun blev vist én gang, og fandt sagens titel i ZIP-filen. Se",
     "test coverage": "testdækning"
+  },
+  "/docs/API/Role/": {
+    "For example": "Eksempel"
   }
 }

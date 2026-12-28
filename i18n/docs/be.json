@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Абнаўленне да Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Гэтую сістэму выдалілі. Тут апісана, як яна працавала раней.",
     "Lists belong to the board and appear in every swimlane.": "Спісы належаць дошцы і паказваюцца ў кожнай дарожцы.",
-    "Change Role at Web UI and API": "Змена ролі ў вэб-інтэрфейсе і праз API"
+    "Change Role at Web UI and API": "Змена ролі ў вэб-інтэрфейсе і праз API",
+    "Known gaps": "Вядомыя недахопы"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Можна перадаць файлы, каталогі з файламі або некалькі",
@@ -415,7 +416,12 @@
     "Change Role of Existing Board Member": "Змена ролі наяўнага ўдзельніка дошкі",
     "Login to API": "Уваход у API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Адміністратар дошкі можа змяніць ролю карыстальніка. На правай бакавой панэлі націсніце на яго аватар і выберыце ролю, напрыклад «Адміністратар» ці «Звычайны».",
-    "This example adds with normal role. See examples below for other roles.": "У гэтым прыкладзе дадаецца ўдзельнік з роляй «Звычайны». Прыклады іншых роляў глядзіце ніжэй."
+    "This example adds with normal role. See examples below for other roles.": "У гэтым прыкладзе дадаецца ўдзельнік з роляй «Звычайны». Прыклады іншых роляў глядзіце ніжэй.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Каб параўнаць правы ўсіх дзевяці ўбудаваных роляў паводле кода, глядзіце раздзел",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API задае кожны сцяжок удзельніка асобна. Гэта дазваляе спалучэнні, якіх няма ў вэб-інтэрфейсе. Глядзіце раздзел",
+    "Disclaimer": "Адмова ад адказнасці",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Работнікі могуць перамяшчаць карткі ў межах дошкі, дадаваць сябе ў выканаўцы, выдаляць сябе са спіса і каментаваць.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Яны не могуць змяняць іншых выканаўцаў ці налады дошкі, ствараць, рэдагаваць ці выдаляць карткі або меткі."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Калекцыя",
@@ -522,5 +528,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Выберыце загаловак і апісанне. Уключыце падрабязнасці задач, каб атрымаць меткі, стан і каментарыі. Каб супаставіць выпускі і ўдзельнікаў, патрэбныя адпаведныя даныя і правы. Падключэнне да рэпазіторыя і імпарт файлаў выконваюцца асобна.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Для некалькіх рэпазіторыяў імпартуйце іх JSON-файлы задач разам. Групавы экспарт спампоўвае ZIP з файламі задач. Ён не стварае рэпазіторыяў і не капіруе гісторыю Git. Мы двойчы сінхранізавалі прыватны рэпазіторый у Docker, праверылі, што задача і яе каментарый з’явіліся толькі адзін раз, і знайшлі загаловак задачы ў ZIP. Глядзіце",
     "test coverage": "ахоп тэстамі"
+  },
+  "/docs/API/Role/": {
+    "For example": "Напрыклад"
   }
 }

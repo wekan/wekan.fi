@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Ođasmahttin Meteor 3.0 veršuvdnii",
     "This system has been removed. These notes describe how it used to work.": "Dát vuogádat lea sihkkojuvvon. Dát čállosat čilgejit mo dat ovdal doaibmái.",
     "Lists belong to the board and appear in every swimlane.": "Listtut gullet távvalii ja oidnojit juohke ráiddus.",
-    "Change Role at Web UI and API": "Rievdat rolla neahttaovttadagas ja API bokte"
+    "Change Role at Web UI and API": "Rievdat rolla neahttaovttadagas ja API bokte",
+    "Known gaps": "Dovddus váilevašvuođat"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Sáhtát addit fiillaid, máhpaid main leat fiillat dahje máŋga",
@@ -415,7 +416,12 @@
     "Change Role of Existing Board Member": "Rievdat dálá távvala lahtu rolla",
     "Login to API": "Čálit sisa API:ii",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Távvala hálddašeaddji sáhttá rievdadit geavaheaddji rolla. Coahkkal geavaheaddji govva olgeš siidofilttas ja vállje rolla, ovdamearkka dihte «Hálddašeaddji» dahje «Dábálaš».",
-    "This example adds with normal role. See examples below for other roles.": "Dát ovdamearka lasiha lahtu geas lea rolla «Dábálaš». Geahča eará rollaid ovdamearkkaid vuolábealde."
+    "This example adds with normal role. See examples below for other roles.": "Dát ovdamearka lasiha lahtu geas lea rolla «Dábálaš». Geahča eará rollaid ovdamearkkaid vuolábealde.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Jus háliidat buohtastahttit buot ovcci sisahuksejuvvon rolla vuoigatvuođaid koda vuođul, geahča",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API bidjá juohke lahtu mearkka sierra. Danne sáhtát ovttastahttit daid maid dakkár vogiid maid neahttaovttadat ii fála. Geahča",
+    "Disclaimer": "Ovddasvástádusa ráddjen",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Bargit sáhttet sirdit koarttaid seamma távvala siste, lasihit iežaset ovddasvástideaddjiid listui dahje váldit iežaset eret das ja kommenteret.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Sii eai sáhte rievdadit eará ovddasvástideaddjiid dahje távvala heivehusaid, eaige ráhkadit, rievdadit dahje sihkkut koarttaid dahje merkošiid."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Čoakkáldat",
@@ -522,5 +528,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vállje bajilčállaga ja válddahusa. Váldde áššiid dárkilis dieđuid atnui vai oaččut gilkorid, dili ja kommentáraid. Don dárbbašat guoskevaš dieđuid ja vuoigatvuođaid vai sáhtát čatnat veršuvnnaid ja miellahtuid. Oktavuohta vurkkái lea sierra fiillaid sisafievrrideamis.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Buvtte máŋgga vurkká bargguid JSON-fiillaid oktanaga. Joavkoviežžan viežžá ZIP-arkiivva mas leat bargofiillat. Dat ii ráhkat vurkkáid iige máŋge Git-historjjá. Mii synkroniseriimet priváhta vurkká Dockeris guktii, dárkkisteimmet ahte bargu ja dan kommentára oidnojedje dušše oktii ja gávnnaimet barggu bajilčállaga ZIP-arkiivvas. Geahča",
     "test coverage": "iskosiid gokčan"
+  },
+  "/docs/API/Role/": {
+    "For example": "Ovdamearkka dihte"
   }
 }

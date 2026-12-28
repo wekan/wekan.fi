@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Aġġornament għal Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Din is-sistema tneħħiet. Dawn in-noti jiddeskrivu kif kienet taħdem.",
     "Lists belong to the board and appear in every swimlane.": "Il-listi huma tal-bord u jidhru f’kull korsija.",
-    "Change Role at Web UI and API": "Ibdel ir-rwol fl-interfaċċa tal-web u bl-API"
+    "Change Role at Web UI and API": "Ibdel ir-rwol fl-interfaċċa tal-web u bl-API",
+    "Known gaps": "Nuqqasijiet magħrufa"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Jaċċetta fajls, direttorji bil-fajls jew fajls",
@@ -413,7 +414,12 @@
     "Change Role of Existing Board Member": "Ibdel ir-rwol ta’ membru eżistenti tal-bord",
     "Login to API": "Idħol fl-API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "L-amministratur tal-bord jista’ jibdel ir-rwol ta’ utent. Fil-bar tal-ġenb fuq il-lemin ikklikkja fuq l-avatar tal-utent u agħżel rwol bħal “Amministratur” jew “Normali”.",
-    "This example adds with normal role. See examples below for other roles.": "Dan l-eżempju jżid membru bir-rwol “Normali”. Ara l-eżempji ta’ rwoli oħra hawn taħt."
+    "This example adds with normal role. See examples below for other roles.": "Dan l-eżempju jżid membru bir-rwol “Normali”. Ara l-eżempji ta’ rwoli oħra hawn taħt.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Għal tqabbil tal-permessi tad-disa’ rwoli integrati skont il-kodiċi, ara",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "L-API tissettja kull indikatur tal-membru separatament. Dan jippermetti kombinazzjonijiet li l-interfaċċa tal-web ma toffrix. Ara",
+    "Disclaimer": "Ċaħda ta’ responsabbiltà",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Il-ħaddiema jistgħu jċaqilqu l-karti fl-istess bord, iżidu jew ineħħu lilhom infushom mil-lista tal-inkarigati u jikkummentaw.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ma jistgħux ibiddlu l-inkarigati l-oħra jew is-settings tal-bord, jew joħolqu, jeditjaw jew iħassru karti jew tikketti."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",
@@ -520,5 +526,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Agħżel it-titlu u d-deskrizzjoni. Attiva d-dettalji tal-kwistjonijiet biex tinkludi t-tikketti, l-istat u l-kummenti. Biex torbot il-verżjonijiet u l-membri jeħtieġlek id-data u l-permessi korrispondenti. Il-konnessjoni mar-repożitorju hija separata mill-importazzjoni tal-fajls.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importa flimkien il-fajls JSON tal-kompiti minn diversi repożitorji. L-esportazzjoni fi grupp tniżżel arkivju ZIP bil-fajls tal-kompiti. Ma toħloqx repożitorji u ma tikkopjax l-istorja ta’ Git. Issinkronizzajna repożitorju privat f’Docker darbtejn, ivverifikajna li l-kompitu u l-kumment tiegħu dehru darba biss u sibna t-titlu fl-arkivju ZIP. Ara",
     "test coverage": "kopertura tat-testijiet"
+  },
+  "/docs/API/Role/": {
+    "For example": "Pereżempju"
   }
 }

@@ -2,16 +2,16 @@
 
 BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.
 
-For what each role may and may not do — a column-by-column comparison of all nine
-board roles, written from the code — see
-[Board roles](../Features/Board-Sidebar/Members/Roles.md). Note that this API sets the member
-flags **individually**, so it can produce combinations the Web UI cannot; the
-"Known gaps" section of that page says which of those are worth avoiding.
+For a comparison of the permissions of all nine built-in roles based on the code, see
+[Board roles](../Features/Board-Sidebar/Members/Roles.md).
+
+The API sets each member flag separately. This allows combinations that the web interface does not offer.
+See [Known gaps](../Features/Board-Sidebar/Members/Roles.md#known-gaps).
 
 # Change Role with API
 
 - https://wekan.fi/api/
-- api.py at https://github.com/wekan/wekan
+- [api.py](https://github.com/wekan/wekan/blob/main/api.py)
 - Login to API [REST API](REST-API.md#example-call---as-json)
 
 # Disclaimer
@@ -27,7 +27,7 @@ curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
      http://localhost:3000/api/boards/BOARD-ID-HERE/members/USER-ID-HERE/add \
      -d '{"action": "add","isAdmin": "false", "isNoComments":"false", "isCommentOnly": "false", "isWorker": "false" }'
 ```
-like
+For example
 ```
 /api/boards/{boardid}/members/{MEMBERID}/add Body{ "action" : add, "isadmin" : false ...........
 ```
@@ -76,8 +76,8 @@ curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
      -d '{"isAdmin": "false", "isNoComments":"false", "isCommentOnly": "true", "isWorker": "false"}'
 ```
 ## Worker
-- Can: move cards, can assign himself to card, can comment.
-- Cannot: anything else including revoke card, change settings, create/delete/edit cards/tags and so on...
+- Workers can move cards within the board, add or remove themselves as assignees and comment.
+- They cannot change other assignees or board settings, or create, edit or delete cards or labels.
 ```
 curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
      -H "Content-type:application/json" \

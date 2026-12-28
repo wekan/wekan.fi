@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Nadgradnja na Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Ta sistem je bil odstranjen. Tu je opisano, kako je deloval prej.",
     "Lists belong to the board and appear in every swimlane.": "Seznami pripadajo tabli in so prikazani v vsaki stezi.",
-    "Change Role at Web UI and API": "Sprememba vloge v spletnem vmesniku in prek API-ja"
+    "Change Role at Web UI and API": "Sprememba vloge v spletnem vmesniku in prek API-ja",
+    "Known gaps": "Znane pomanjkljivosti"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Sprejme datoteke, mape z datotekami ali več",
@@ -413,7 +414,12 @@
     "Change Role of Existing Board Member": "Sprememba vloge obstoječega člana table",
     "Login to API": "Prijava v API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Skrbnik table lahko spremeni vlogo uporabnika. V desni stranski vrstici kliknite uporabnikovo sliko in izberite vlogo, na primer »Administrator« ali »Normalno«.",
-    "This example adds with normal role. See examples below for other roles.": "Ta primer doda člana z vlogo »Normalno«. Spodaj so primeri za druge vloge."
+    "This example adds with normal role. See examples below for other roles.": "Ta primer doda člana z vlogo »Normalno«. Spodaj so primeri za druge vloge.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Za primerjavo dovoljenj vseh devetih vgrajenih vlog na podlagi kode glejte",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API nastavi vsako zastavico člana posebej. To omogoča kombinacije, ki jih spletni vmesnik ne ponuja. Glejte",
+    "Disclaimer": "Izjava o omejitvi odgovornosti",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Delavci lahko premikajo kartice znotraj table, se dodajo na seznam izvajalcev ali se z njega odstranijo in komentirajo.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ne morejo spreminjati drugih izvajalcev ali nastavitev table, niti ustvarjati, urejati ali brisati kartic ali oznak."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zbirka",
@@ -520,5 +526,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Izberite naslov in opis. Vklopite podrobnosti prijav za oznake, stanje in komentarje. Za povezovanje izdaj in članov potrebujete ustrezne podatke in dovoljenja. Povezava z repozitorijem je ločena od uvoza datotek.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Skupaj uvozite datoteke JSON z nalogami iz več repozitorijev. Skupinski izvoz prenese arhiv ZIP z datotekami nalog. Ne ustvari repozitorijev in ne kopira zgodovine Git. Dvakrat smo sinhronizirali zasebni repozitorij v Dockerju, preverili, da sta se naloga in njen komentar pojavila samo enkrat, in našli naslov naloge v arhivu ZIP. Glejte",
     "test coverage": "pokritost s preizkusi"
+  },
+  "/docs/API/Role/": {
+    "For example": "Na primer"
   }
 }

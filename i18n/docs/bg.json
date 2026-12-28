@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Обновяване до Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Тази система е премахната. Тук е описано как е работила преди.",
     "Lists belong to the board and appear in every swimlane.": "Списъците принадлежат на таблото и се виждат във всяка пътека.",
-    "Change Role at Web UI and API": "Промяна на роля в уеб интерфейса и чрез API"
+    "Change Role at Web UI and API": "Промяна на роля в уеб интерфейса и чрез API",
+    "Known gaps": "Известни пропуски"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Приема файлове, директории с файлове или няколко",
@@ -414,7 +415,12 @@
     "Change Role of Existing Board Member": "Промяна на ролята на съществуващ член на таблото",
     "Login to API": "Вход в API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Администраторът на таблото може да промени ролята на потребител. В дясната странична лента натиснете аватара му и изберете роля, например „Администратор“ или „Нормално“.",
-    "This example adds with normal role. See examples below for other roles.": "В този пример се добавя член с роля „Нормално“. По-долу има примери за другите роли."
+    "This example adds with normal role. See examples below for other roles.": "В този пример се добавя член с роля „Нормално“. По-долу има примери за другите роли.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "За сравнение на правата на деветте вградени роли според кода вижте",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API задава всеки флаг на члена поотделно. Това позволява комбинации, които уеб интерфейсът не предлага. Вижте",
+    "Disclaimer": "Отказ от отговорност",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Работниците могат да местят карти в таблото, да се добавят или премахват като изпълнители и да коментират.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Не могат да променят другите изпълнители или настройките на таблото, нито да създават, редактират или изтриват карти или етикети."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекция",
@@ -521,5 +527,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Изберете заглавие и описание. Включете подробностите за задачите, за да получите етикетите, състоянието и коментарите. За съпоставяне на издания и членове са нужни съответните данни и права. Свързването с хранилището е отделно от импортирането на файлове.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "За няколко хранилища импортирайте заедно техните JSON файлове със задачи. Груповото експортиране изтегля ZIP с тези файлове. То не създава хранилища и не копира историята на Git. Синхронизирахме два пъти частно хранилище в Docker, проверихме, че задачата и коментарът ѝ се появяват само веднъж, и намерихме заглавието в ZIP архива. Вижте",
     "test coverage": "покритие на тестовете"
+  },
+  "/docs/API/Role/": {
+    "For example": "Например"
   }
 }

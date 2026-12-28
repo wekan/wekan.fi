@@ -124,7 +124,8 @@
     "Upgrade to Meteor 3.0": "Upgraden naar Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Dit systeem is verwijderd. Deze notities beschrijven hoe het vroeger werkte.",
     "Lists belong to the board and appear in every swimlane.": "De lijsten horen bij het bord en verschijnen in elke zwembaan.",
-    "Change Role at Web UI and API": "Rol wijzigen in de webinterface en via de API"
+    "Change Role at Web UI and API": "Rol wijzigen in de webinterface en via de API",
+    "Known gaps": "Bekende tekortkomingen"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Open de regels via het menu",
@@ -450,7 +451,12 @@
     "Change Role of Existing Board Member": "De rol van een bestaand bordlid wijzigen",
     "Login to API": "Aanmelden bij de API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "De bordbeheerder kan de rol van een gebruiker wijzigen. Klik in de rechterzijbalk op de avatar van de gebruiker en kies een rol zoals ‘Administrator’ of ‘Normaal’.",
-    "This example adds with normal role. See examples below for other roles.": "Dit voorbeeld voegt een lid toe met de rol ‘Normaal’. Hieronder staan voorbeelden voor andere rollen."
+    "This example adds with normal role. See examples below for other roles.": "Dit voorbeeld voegt een lid toe met de rol ‘Normaal’. Hieronder staan voorbeelden voor andere rollen.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Zie voor een vergelijking van de rechten van alle negen ingebouwde rollen op basis van de broncode",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "De API stelt elke lidmaatschapsvlag apart in. Daardoor zijn combinaties mogelijk die de webinterface niet biedt. Zie",
+    "Disclaimer": "Beperking van aansprakelijkheid",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Medewerkers kunnen kaarten binnen het bord verplaatsen, zichzelf als verantwoordelijke toevoegen of verwijderen en reacties plaatsen.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ze kunnen andere verantwoordelijken of de bordinstellingen niet wijzigen en geen kaarten of labels aanmaken, bewerken of verwijderen."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Verzameling",
@@ -557,5 +563,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Kies titel en beschrijving. Schakel de details van meldingen in om labels, status en reacties over te nemen. Voor het koppelen van versies en leden hebt u de bijbehorende gegevens en rechten nodig. De verbinding met een repository staat los van de bestandsimport.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importeer de JSON-bestanden met meldingen uit meerdere repositories tegelijk. Bij bulkexport download je een ZIP-archief met de meldingsbestanden. Er worden geen repositories aangemaakt en de Git-geschiedenis wordt niet gekopieerd. We synchroniseerden een privérepository in Docker twee keer, controleerden dat de melding en de reactie maar één keer verschenen en vonden de titel in het ZIP-archief. Zie de",
     "test coverage": "testdekking"
+  },
+  "/docs/API/Role/": {
+    "For example": "Bijvoorbeeld"
   }
 }

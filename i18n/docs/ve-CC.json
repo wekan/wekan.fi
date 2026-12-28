@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Ajornamento a Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Sto sistema el ze stà cavà. Ste note łe spiega cofà che el funsionava prima.",
     "Lists belong to the board and appear in every swimlane.": "Łe łiste łe ze de ła łavagna e łe se vede in ogni corsia.",
-    "Change Role at Web UI and API": "Canbiar el roło inte l’interfasa web e co l’API"
+    "Change Role at Web UI and API": "Canbiar el roło inte l’interfasa web e co l’API",
+    "Known gaps": "Mancanse conosùe"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "El aceta file, cartełe co file o file",
@@ -414,7 +415,12 @@
     "Change Role of Existing Board Member": "Canbiar el roło de un menbro za su ła toła",
     "Login to API": "Acedar a l’API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "L’amministratore de ła toła el pol canbiar el roło de un utente. Inte ła bara łaterałe de drita, fa clic so el so avatar e sełesiona un roło cofà «Amministratore» o «Normałe».",
-    "This example adds with normal role. See examples below for other roles.": "Sto ezenpio el zonta un menbro co el roło «Normałe». Pì in baso te trovi i ezenpi par i altri rołi."
+    "This example adds with normal role. See examples below for other roles.": "Sto ezenpio el zonta un menbro co el roło «Normałe». Pì in baso te trovi i ezenpi par i altri rołi.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Par confrontar i parmesi de tuti i nove rołi integrà secondo el còdeze, varda",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "L’API ła inposta ogni indicador del menbro par conto so. Cusì se pol far conbinasion che l’interfasa web no ła ofre. Varda",
+    "Disclaimer": "Limitasion de responsabilità",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "I łaoratori i pol spostar łe schede drento ła toła, zontarse o cavarse da ła lista dei incarigà e comentar.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "No i pol canbiar i altri incarigà o łe inpostasion de ła toła, né crear, modifegar o scancełar schede o etichete."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cołesion",
@@ -521,5 +527,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sełesiona el tìtoło e ła descrision. Ativa i detaji de łe segnałasion par ver etichete, stato e comenti. Par cołegar version e menbri ghe vołe i dati e i parmesi corispondenti. Ła conesion al depòxito ła xe separà da l’inportasion dei file.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Inporta insieme i file JSON de łe segnałasion de pì depòxiti. L’esportasion in bloco scarìga un archivio ZIP co i file de łe segnałasion. No ła crea depòxiti e no ła copia ła cronolojìa Git. Gavemo sincronizà do volte un depòxito privà in Docker, controłà che ła segnałasion e el so comento i vegnesse fora na volta soła e catà el tìtoło inte’l ZIP. Varda ła",
     "test coverage": "coertura dei test"
+  },
+  "/docs/API/Role/": {
+    "For example": "Par ezenpio"
   }
 }

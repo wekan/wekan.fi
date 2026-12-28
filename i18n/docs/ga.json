@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Uasghrádú go Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Baineadh an córas seo. Míníonn na nótaí seo conas a d’oibrigh sé roimhe seo.",
     "Lists belong to the board and appear in every swimlane.": "Baineann na liostaí leis an gclár agus taispeántar iad i ngach lána.",
-    "Change Role at Web UI and API": "Ról a athrú sa chomhéadan gréasáin agus leis an API"
+    "Change Role at Web UI and API": "Ról a athrú sa chomhéadan gréasáin agus leis an API",
+    "Known gaps": "Easnaimh aitheanta"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Glacann sé le comhaid, comhadlanna ina bhfuil comhaid nó comhaid",
@@ -414,7 +415,12 @@
     "Change Role of Existing Board Member": "Ról ball atá ar an mbord cheana a athrú",
     "Login to API": "Logáil isteach san API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Is féidir le riarthóir an bhoird ról úsáideora a athrú. Cliceáil ar abhatár an úsáideora sa bharra taoibh ar dheis agus roghnaigh ról amhail “Riarthóir” nó “Gnáth”.",
-    "This example adds with normal role. See examples below for other roles.": "Cuireann an sampla seo ball leis an ról “Gnáth” ar an mbord. Féach thíos le haghaidh samplaí de na róil eile."
+    "This example adds with normal role. See examples below for other roles.": "Cuireann an sampla seo ball leis an ról “Gnáth” ar an mbord. Féach thíos le haghaidh samplaí de na róil eile.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Chun ceadanna na naoi ról ionsuite a chur i gcomparáid de réir an chóid, féach",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "Socraíonn an API gach bratach ballraíochta ar leithligh. Fágann sin gur féidir teaglamaí a úsáid nach dtairgeann an comhéadan gréasáin. Féach",
+    "Disclaimer": "Séanadh",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Is féidir le hoibrithe cártaí a bhogadh laistigh den bhord, iad féin a chur le liosta na sannaithe nó a bhaint de agus nótaí tráchta a scríobh.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ní féidir leo sannaithe eile ná socruithe an bhoird a athrú, ná cártaí nó lipéid a chruthú, a chur in eagar nó a scriosadh."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bailiúchán",
@@ -521,5 +527,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Roghnaigh an teideal agus an cur síos. Cumasaigh sonraí na bhfadhbanna chun lipéid, stádas agus nótaí tráchta a chur san áireamh. Teastaíonn na sonraí agus na ceadanna cuí chun eisiúintí agus baill a nascadh. Tá an nasc leis an stór ar leithligh ó iompórtáil comhad.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Iompórtáil comhaid JSON na bhfadhbanna ó roinnt stórtha le chéile. Íoslódálann an easpórtáil bhaisc cartlann ZIP de na comhaid sin. Ní chruthaíonn sí stórtha ná ní chóipeálann sí stair Git. Shioncrónaíomar stór príobháideach in Docker faoi dhó, dheimhníomar nach raibh an fhadhb ná an nóta tráchta le feiceáil ach uair amháin agus fuaireamar teideal na faidhbe sa chartlann ZIP. Féach",
     "test coverage": "cumhdach tástála"
+  },
+  "/docs/API/Role/": {
+    "For example": "Mar shampla"
   }
 }

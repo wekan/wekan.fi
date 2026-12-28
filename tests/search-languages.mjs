@@ -1318,8 +1318,9 @@ try {
       assert.ok(roleText(example)?.includes(roleText('Normal') || 'Normal'), name);
       for (const [page, labels] of [
         [roleApi, ['Change Role at Web UI', 'Change Role with API', 'Change Role of Existing Board Member',
-          'Login to API', instructions, example]],
-        [roleGuide, ['Change Role at Web UI and API']],
+          'Login to API', instructions, example, 'Disclaimer', 'For example', 'Known gaps',
+          english['wekan-fi-text-5f8ba3d29287e64b1ac0'], english['wekan-fi-text-35c7f431aa2ad59314a7']]],
+        [roleGuide, ['Change Role at Web UI and API', 'Known gaps']],
       ]) {
         const label = translator(dictionary, page);
         for (const key of labels) {
@@ -1327,6 +1328,12 @@ try {
           check(label(key), localized, name, page);
           check(key, localized, name, page);
         }
+      }
+      for (const [id, link] of [['c32c00c9c9a69b8c6ebe', 'Board roles'], ['a6a5285c7a69ff6dc64d', 'Known gaps']]) {
+        const intro = english['wekan-fi-text-' + id];
+        assert.equal(roleText(link), translator(dictionary, roleGuide)(link), name + ' ' + link);
+        check(roleText(intro) + ' ' + roleText(link), localized, name, roleApi);
+        check(intro + ' ' + link, localized, name, roleApi);
       }
       const apiNotice = english['wekan-fi-text-df0ff0047ed8b874bd19'];
       for (const guide of ['Boards', 'Cards', 'Role', 'Swimlanes', 'User']) {

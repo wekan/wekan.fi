@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Aktualizace na Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Tento systém byl odstraněn. Tyto poznámky popisují, jak dříve fungoval.",
     "Lists belong to the board and appear in every swimlane.": "Seznamy patří k nástěnce a zobrazují se v každé dráze.",
-    "Change Role at Web UI and API": "Změna role ve webovém rozhraní a přes API"
+    "Change Role at Web UI and API": "Změna role ve webovém rozhraní a přes API",
+    "Known gaps": "Známé nedostatky"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Přijímá soubory, adresáře se soubory nebo soubory",
@@ -416,7 +417,12 @@
     "Change Role of Existing Board Member": "Změna role stávajícího člena nástěnky",
     "Login to API": "Přihlášení k API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Správce nástěnky může změnit roli uživatele. V pravém postranním panelu klikněte na jeho avatar a vyberte roli, například „Administrátor“ nebo „Normální“.",
-    "This example adds with normal role. See examples below for other roles.": "Tento příklad přidá člena s rolí „Normální“. Příklady dalších rolí najdete níže."
+    "This example adds with normal role. See examples below for other roles.": "Tento příklad přidá člena s rolí „Normální“. Příklady dalších rolí najdete níže.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Porovnání oprávnění všech devíti vestavěných rolí podle zdrojového kódu najdete v části",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API nastavuje každý příznak člena zvlášť. Umožňuje tak i kombinace, které webové rozhraní nenabízí. Viz",
+    "Disclaimer": "Vyloučení odpovědnosti",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Pracovníci mohou přesouvat karty v rámci nástěnky, přidávat se mezi řešitele, odebírat se z jejich seznamu a komentovat.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Nemohou měnit ostatní řešitele ani nastavení nástěnky, vytvářet, upravovat nebo mazat karty či štítky."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",
@@ -523,5 +529,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vyberte název a popis. Chcete-li zahrnout štítky, stav a komentáře, zapněte podrobnosti úkolů. K přiřazení vydání a členů potřebujete příslušná data a oprávnění. Připojení k repozitáři je nezávislé na importu souborů.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "U více repozitářů importujte jejich soubory JSON s úkoly společně. Hromadný export stáhne archiv ZIP s těmito soubory. Nevytváří repozitáře ani nekopíruje historii Gitu. Soukromý repozitář v Dockeru jsme synchronizovali dvakrát, ověřili jsme, že se úkol i jeho komentář objevily jen jednou, a našli jsme název úkolu v archivu ZIP. Viz",
     "test coverage": "pokrytí testy"
+  },
+  "/docs/API/Role/": {
+    "For example": "Například"
   }
 }

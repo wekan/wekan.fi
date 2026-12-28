@@ -125,7 +125,8 @@
     "Upgrade to Meteor 3.0": "Обновление до Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Эта система удалена. Здесь описано, как она работала раньше.",
     "Lists belong to the board and appear in every swimlane.": "Списки принадлежат доске и отображаются в каждой дорожке.",
-    "Change Role at Web UI and API": "Изменение роли в веб-интерфейсе и через API"
+    "Change Role at Web UI and API": "Изменение роли в веб-интерфейсе и через API",
+    "Known gaps": "Известные ограничения"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Откройте правила в меню",
@@ -458,7 +459,12 @@
     "Change Role of Existing Board Member": "Изменение роли существующего участника доски",
     "Login to API": "Вход через API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Администратор доски может изменить роль пользователя. На правой боковой панели нажмите на аватар пользователя и выберите роль, например «Администратор» или «Обычный».",
-    "This example adds with normal role. See examples below for other roles.": "В этом примере добавляется участник с ролью «Обычный». Примеры для других ролей приведены ниже."
+    "This example adds with normal role. See examples below for other roles.": "В этом примере добавляется участник с ролью «Обычный». Примеры для других ролей приведены ниже.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Сравнение прав всех девяти встроенных ролей на основе исходного кода см. в разделе",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API задаёт каждый флаг участника отдельно. Это позволяет использовать сочетания, недоступные в веб-интерфейсе. См. раздел",
+    "Disclaimer": "Отказ от ответственности",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Исполнители могут перемещать карточки в пределах доски, добавлять себя в список ответственных и удалять себя из него, а также оставлять комментарии.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Они не могут менять других ответственных или настройки доски, создавать, редактировать или удалять карточки и метки."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",
@@ -565,5 +571,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Выберите заголовок и описание. Включите подробности задач, чтобы получить метки, статус и комментарии. Для сопоставления выпусков и участников нужны соответствующие данные и права доступа. Подключение к репозиторию и импорт файлов выполняются отдельно.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Импортируйте JSON-файлы с задачами из нескольких репозиториев одновременно. При массовом экспорте скачивается ZIP-архив с файлами задач. Репозитории не создаются, история Git не копируется. Мы дважды синхронизировали закрытый репозиторий в Docker, убедились, что задача и комментарий появились только один раз, и нашли заголовок задачи в ZIP-архиве. См. раздел",
     "test coverage": "охват тестами"
+  },
+  "/docs/API/Role/": {
+    "For example": "Например"
   }
 }

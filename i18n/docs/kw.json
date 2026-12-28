@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "Nowedhi dhe Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Diles yw an system ma. An notennow ma a dhiskwedh fatel wre oberi kyns.",
     "Lists belong to the board and appear in every swimlane.": "An rollyow a berthyn dhe’n bord hag a omdhiskwedh yn pub hyns.",
-    "Change Role at Web UI and API": "Chanjya rann y’n ynterfas gwias ha gans an API"
+    "Change Role at Web UI and API": "Chanjya rann y’n ynterfas gwias ha gans an API",
+    "Known gaps": "Fowtys aswonys"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Degemeres a wra restrennow, plegellow gans restrennow po restrennow",
@@ -414,7 +415,12 @@
     "Change Role of Existing Board Member": "Chanjya rann esel usi war an bord seulabrys",
     "Login to API": "Omgelmi orth an API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Menystrer an bord a yll chanjya rann usyer. Yn barr tenewen an tu dyghow, klyck war avatar an usyer ha dewis rann kepar ha “Menystrer” po “Usadow”.",
-    "This example adds with normal role. See examples below for other roles.": "An ensampel ma a geworr esel gans an rann “Usadow”. Gwel ensamplow a rannow erel a-woles."
+    "This example adds with normal role. See examples below for other roles.": "An ensampel ma a geworr esel gans an rann “Usadow”. Gwel ensamplow a rannow erel a-woles.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "Rag keheveli an grontys a bub unn a’n naw rann ynwrys herwydh an kod, gwel",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "An API a settya pub baner esel a-dreus. Yma hedna ow ri tu dhe geskelmys na brofy an ynterfas gwias. Gwel",
+    "Disclaimer": "Nagha charj",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Laboryon a yll gwaya kartennow a-bervedh an bord, keworra aga honan dhe rol an dus deverys po omdenna dhyworto ha skrifa askorransow.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ny allons i chanjya tus erel deverys na settyansow an bord, na gwruthyl, chanjya po dilea kartennow po labelyow."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",
@@ -521,5 +527,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Dewis titel ha deskrifans. Gweredha manylyon an kudynnow rag labeli, studh ha displegyansow. Res yw kavos an data hag an kummyasyow gwiw rag junya dyllansow hag eseli. An junyans dhe’n kovva yw diblans diworth ynporth restrow.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Ynportya restrennow JSON an kudynnow a lies kovva war-barth. An esperthyans a-vaglen a iskarg unn restren ZIP gans restrennow an kudynnow. Ny wra kovvaow nowydh na kopia istori Git. Ni a gesamseryas kovva bryves yn Docker diwweyth, profya nag esa an kudyn hag y askorrans ow tiskwedhes marnas unnweyth ha kavos an titel y’n ZIP. Gwel",
     "test coverage": "gorchydh an assayow"
+  },
+  "/docs/API/Role/": {
+    "For example": "Rag ensampel"
   }
 }

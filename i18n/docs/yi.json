@@ -98,7 +98,8 @@
     "Upgrade to Meteor 3.0": "דערהײַנטיקן צו Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "די סיסטעם איז אַוועקגענומען געוואָרן. די הערות באַשרײַבן ווי זי האָט אַמאָל געאַרבעט.",
     "Lists belong to the board and appear in every swimlane.": "די רשימות געהערן צום ברעט און באַווײַזן זיך אין יעדער ליניע.",
-    "Change Role at Web UI and API": "בײַטן די ראָלע אינעם וועב־צובינד און דורך דעם API"
+    "Change Role at Web UI and API": "בײַטן די ראָלע אינעם וועב־צובינד און דורך דעם API",
+    "Known gaps": "באַקאַנטע חסרונות"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "מע קען געבן טעקעס, טעקעס־פּאַפּקעס אָדער",
@@ -414,7 +415,12 @@
     "Change Role of Existing Board Member": "בײַטן די ראָלע פֿון אַן עקזיסטירנדיק מיטגליד פֿונעם ברעט",
     "Login to API": "אַרײַנלאָגירן זיך אינעם API",
     "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "דער פֿאַרוואַלטער פֿונעם ברעט קען בײַטן די ראָלע פֿון אַ באַניצער. קליקט אויפֿן אַוואַטאַר פֿונעם באַניצער אין דער רעכטער זײַט־פּאַס און קלײַבט אויס אַ ראָלע, למשל „אַדמין“ אָדער „נאָרמאַל“.",
-    "This example adds with normal role. See examples below for other roles.": "דער בײַשפּיל לייגט צו אַ מיטגליד מיט דער ראָלע „נאָרמאַל“. אונטן געפֿינט איר בײַשפּילן פֿאַר אַנדערע ראָלעס."
+    "This example adds with normal role. See examples below for other roles.": "דער בײַשפּיל לייגט צו אַ מיטגליד מיט דער ראָלע „נאָרמאַל“. אונטן געפֿינט איר בײַשפּילן פֿאַר אַנדערע ראָלעס.",
+    "For a comparison of the permissions of all nine built-in roles based on the code, see": "כּדי צו פֿאַרגלײַכן די רעכט פֿון אַלע נײַן אײַנגעבויטע ראָלעס לויטן קאָד, זעט",
+    "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "דער API שטעלט יעדן מיטגלידער־סימן באַזונדער. אַזוי קען מען מאַכן קאָמבינאַציעס וואָס דער וועב־צובינד שטעלט נישט צו. זעט",
+    "Disclaimer": "באַגרענעצונג פֿון אַחריות",
+    "Workers can move cards within the board, add or remove themselves as assignees and comment.": "אַרבעטער קענען רירן קאַרטלעך אויפֿן זעלבן ברעט, זיך צולייגן צו דער רשימה פֿון פֿאַראַנטוואָרטלעכע אָדער זיך אַראָפּנעמען דערפֿון און שרײַבן באַמערקונגען.",
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "זיי קענען נישט בײַטן אַנדערע פֿאַראַנטוואָרטלעכע אָדער די ברעט־אײַנשטעלונגען, און נישט שאַפֿן, רעדאַקטירן אָדער אויסמעקן קאַרטלעך אָדער עטיקעטן."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "זאַמלונג",
@@ -521,5 +527,8 @@
     ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". קלײַבט אויס טיטל און באַשרײַבונג. אַקטיווירט די פּרטים פֿון די פֿראַגעס כּדי אַרײַנצונעמען עטיקעטן, סטאַטוס און באַמערקונגען. כּדי צו פֿאַרבינדן ווערסיעס און מיטגלידער דאַרף מען די פּאַסיקע דאַטן און דערלויבענישן. די פֿאַרבינדונג מיטן רעפּאָזיטאָריע איז באַזונדער פֿונעם אימפּאָרט פֿון טעקעס.",
     "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "אימפּאָרטירט צוזאַמען די JSON־טעקעס מיט פֿראַגעס פֿון עטלעכע רעפּאָזיטאָריעס. בײַם עקספּאָרט אין גרופּעס לאָדט מען אַראָפּ אַ ZIP־אַרכיוו מיט די טעקעס פֿון די פֿראַגעס. עס שאַפֿט נישט קיין רעפּאָזיטאָריעס און קאָפּירט נישט די Git־געשיכטע. מיר האָבן צוויי מאָל סינכראָניזירט אַ פּריוואַטן רעפּאָזיטאָריע אין Docker, באַשטעטיקט אַז די פֿראַגע און איר באַמערקונג זײַנען נאָר איין מאָל דערשינען און געפֿונען דעם טיטל אינעם ZIP־אַרכיוו. זעט",
     "test coverage": "פּרוּוו־דעקונג"
+  },
+  "/docs/API/Role/": {
+    "For example": "למשל"
   }
 }
