@@ -13,6 +13,8 @@ each entry of the list menu.
 
 ## How to use it
 
+Click the add list icon at the right end of a list header, or Add in the list menu, type a name and choose which list it comes after; pasting several lines can create one list per line. Click a list title to rename it, and the caret in its header collapses or expands it just for you. The list menu also has copy, move and archive, and you can drag the handle between lists to resize them when resizing is allowed.
+
 Open the list menu (☰ in the list header, **List Actions**) and pick the
 entry; each row below links to its guide. The entries are in menu order
 (`listActionPopup`), grouped under the headings **Share and history**,

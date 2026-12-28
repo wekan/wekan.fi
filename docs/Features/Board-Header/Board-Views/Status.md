@@ -31,6 +31,8 @@ earlier Status popup.
 
 ## How to use it
 
+Open Statistics from the Overview group of the Board View menu and read the Board status table. Card loading tells whether this board loads only the visible cards or all cards, and whether that was chosen automatically for a big board. The counts are computed on the server, so they are right even on a large board. Any value can be selected and copied, and opening the view changes nothing.
+
 1. Open a board.
 2. Click the **Board View** button in the board header (it shows the current
    view's name and a caret) → **Statistics**, in the menu's **Overview** group.

@@ -25,6 +25,8 @@ the [FullCalendar](https://fullcalendar.io/docs) library.
 
 ## How to use it
 
+Use Today, Previous and Next to move around, and switch between day, week and month, each as a grid or a list. Drag a card to give it a new due date, or stretch it to change its end date. Click a day, or drag over hours in the week or day grid, to create a new card due then; it goes to the board's first swimlane and first list.
+
 Choose the calendar in Member Settings. See
 [calendar systems and accessible date/time selection](../../Member-Settings/Date/Calendar-Systems.md).
 

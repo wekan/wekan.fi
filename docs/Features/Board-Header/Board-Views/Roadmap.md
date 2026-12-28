@@ -22,6 +22,8 @@ Gantt chart.
 
 ## How to use it
 
+The board needs at least one text or dropdown custom field. Choose the field in Group by at the top; each value gets its own small Gantt chart of its cards, and cards without a value are grouped under No value. Cards are placed by their dates, so give them start and due dates to see them on the timeline.
+
 **Where to find it.** **Board View menu (top bar) → Roadmap**, in the menu's
 **Calendar and time** group.
 

@@ -31,6 +31,8 @@ https://github.com/wekan/wekan
 
 ## How to use it
 
+Choose Gantt, Frappe Gantt or DHTMLX Gantt in the Calendar and time group of the Board View menu; cards need at least one received, start, due or end date. In Gantt, each week with dates gets its own table; click a card name to open the card or a date icon to edit that date. In Frappe Gantt and DHTMLX Gantt, members with write access can drag a bar to reschedule the card.
+
 **Where to find it.** At "All Boards" page, click board to open one board view.
 There, the Gantt views are in the **Board View** menu (the button in the board
 header that shows the current view's name and a caret), in the group

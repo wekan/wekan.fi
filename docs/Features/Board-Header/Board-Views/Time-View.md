@@ -24,6 +24,8 @@ Features.
 
 ## How to use it
 
+Read the time spent summary at the top, then the breakdown by assignee and by card, with overtime cards marked. Below it every change to a card's recorded hours is listed by the person who made it. Click Export to save the report as PDF or Excel. Members who may only see cards assigned to them get the summary for their own cards, while the other sections stay empty.
+
 1. Open a board.
 2. Board header → **Board View** → **Time** (in the menu's **Calendar and
    time** group).

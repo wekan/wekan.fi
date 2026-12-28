@@ -35,6 +35,8 @@ and both can be exported to PDF or Excel.
 
 ## How to use it
 
+Choose a chart in the Overview group of the Board View menu. Each page draws the chart from the board's cards and history and shows the table of numbers behind it. Click Export at the top to save the same data as PDF or Excel. When there is nothing to draw yet, the chart says No results.
+
 ### Where to find it
 
 Open a board, then **Board View menu (top bar) →** one of the charts. The

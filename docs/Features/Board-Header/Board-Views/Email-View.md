@@ -26,6 +26,8 @@ address, so the answers come back to the board as cards and comments.
 
 ## How to use it
 
+Click Inbox, Sent, All mail, a list or a label to choose what is shown, type in the search box to narrow the rows, and click a row to open the card, whose comments are the conversation. Compose writes a new email and the reply arrow answers one, sent from the board's address. The board must first receive email, turned on in the board's Notification Settings under Email to card.
+
 | Gmail | Email view |
 | --- | --- |
 | Inbox | The list that [email to card](../../Email/Email-To-Card.md) puts new cards in (Board → Notification Settings → Email to card → List for new cards), or the first list |

@@ -23,6 +23,8 @@ estimate changes do not rewrite finished results.
 
 ## How to use it
 
+In Sprint Report, choose a sprint and choose Cards or Estimate above the bars, then read the daily scope and remaining work and the change-by-change history below. In Velocity, read one row per closed sprint. Results come from snapshots taken when each sprint started and closed, so later estimate changes do not rewrite them. Export saves the results as PDF or Excel, and Refresh reloads the report.
+
 **Sprint Report:**
 
 1. Open the board, then **Board View → Scrum → Sprint Report**.

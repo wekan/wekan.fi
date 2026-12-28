@@ -20,6 +20,8 @@ opens the card.
 
 ## How to use it
 
+A board admin clicks Upload a map image and chooses a PNG, JPEG, GIF or WebP file, and can remove it later without losing the card places. People who may change the board see the cards that are not on the map yet; drag one onto the image, or choose it and click where it belongs, and drag a marker to move it. A marker takes the colour of the card's first label, and clicking it opens the card.
+
 **Open it.** Board header → **Board View** → **Map** (in the menu's **Board**
 group). A site admin can turn it off with "Map view" in
 [Admin Panel → Settings → Features](../../Admin-Panel/Settings/Features.md).

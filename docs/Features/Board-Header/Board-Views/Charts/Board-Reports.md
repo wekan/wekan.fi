@@ -31,6 +31,8 @@ also what the export writes.
 
 ## How to use it
 
+Choose a report in the Kanban flow group of the Board View menu: Created vs. Resolved, Net Flow, Time in List, Average Age, Throughput Run Chart or Due Date Performance. Each shows a chart and, under it, the table of numbers it is drawn from. Click Export at the top to save that table as PDF or Excel.
+
 1. Open a board.
 2. Click the **Board View** menu at the top of the board.
 3. Choose a report from its group: **Kanban flow** (Created vs. Resolved, Net

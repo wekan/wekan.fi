@@ -1,5 +1,6 @@
 // Exercise the deployed search engine using one language at a time.
 import assert from 'node:assert/strict';
+import boardViewGuides from '../tests/board-view-guides.cjs';
 import administratorGuides from '../tests/administrator-guides.cjs';
 import { readFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
@@ -217,6 +218,15 @@ try {
           check(value, localized, name, target);
           check(source, localized, name, target);
         }
+      }
+    }
+    for (const {page, key} of boardViewGuides) {
+      const source = english[key];
+      const value = translator(dictionary, page)(source);
+      assert.ok(value && localized.get(page).body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + key);
+      if (key === 'help-board-view-website-how-it-works-description') {
+        check(value, localized, name, page);
+        check(source, localized, name, page);
       }
     }
     for (const {page, keys, labels, id} of administratorGuides) {

@@ -22,6 +22,8 @@ cards, their due dates and which of them are over time, on one page. See
 
 ## How to use it
 
+Open it from the Board View menu. Each assignee gets a section with their cards, the due date where one is set and a clock when a card is over time; cards without an assignee are under No assignee. Click a card title to open the card. The grouping uses the card's Assignee field, not its Members. People whose role only lets them see cards assigned to them get no data here.
+
 **Where to find it.** **Board View menu (top bar) → Group by Assignee**, in the
 menu's **Board** group.
 

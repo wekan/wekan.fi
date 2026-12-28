@@ -24,6 +24,8 @@ title so cards from different boards stay distinguishable. See
 
 ## How to use it
 
+Open it from the Board View menu of any board and wait until the cards of all your boards have loaded. Use Today, Previous and Next and the day, week and month views, each also as a list. Received, due and end dates get their own entries. Click an entry to open that card on its board. Dates cannot be dragged here.
+
 **Where to find it.** **Board View menu (top bar) → Multi Board Calendar**, from
 inside any board, in the menu's **Calendar and time** group.
 

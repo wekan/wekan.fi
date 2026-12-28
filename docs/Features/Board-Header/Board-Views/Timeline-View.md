@@ -20,6 +20,8 @@ views" in Admin Panel / Settings / Features.
 
 ## How to use it
 
+Click a point on the line to see each card as it was then, grouped by its list at that time, with its title, description, labels, members and due date. Click Now to return to the present. On a card, Restore to this state sets those values back after you confirm. Nothing is deleted: the restore is recorded as new history, and the button is shown only to people who may change that card.
+
 **See the board at a moment.**
 
 1. Open a board.

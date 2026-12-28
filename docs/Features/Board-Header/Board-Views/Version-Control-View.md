@@ -36,6 +36,8 @@ Forgejo, and can import a whole GitHub organization.
 
 ## How to use it
 
+Browse open and closed issues, filter by label or milestone, and open an issue to read and add to its conversation. A card counts as closed when it is archived or in a list such as Closed or Done. New issues become cards in the board's open list, and Close or Reopen moves the card between the open and closed lists. Everything is ordinary card data, so changes are kept in the board's history.
+
 **Open it.** Board header → **Board View** → **Version Control**, in the menu's
 **Communication and code** group. A site admin can turn it off with "Version
 Control view" in

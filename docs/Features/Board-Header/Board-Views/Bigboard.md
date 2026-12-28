@@ -21,6 +21,8 @@ just all your boards at once. It is WeKan's equivalent of Kanboard's
 
 ## How to use it
 
+Open Bigboard from the Board View menu and wait while every board's cards load. Each board section works like a normal board: drag cards between lists, open cards and edit lists. You can also drag a card into a list of another board on the page, which moves it to that board. Lists can only be dragged within their own board. Click a board's title to open it on its own.
+
 **Board View menu (top bar) → Bigboard**, from inside any board you are a
 member of.
 

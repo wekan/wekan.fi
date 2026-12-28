@@ -11,6 +11,8 @@ horizontal bands of a board; the Swimlanes view is the default
 
 ## How to use it
 
+Click + in a swimlane header, or choose Add Swimlane in its menu, type a name and choose whether it goes above or below the selected lane. Pasting several lines can create one swimlane per line. Click a name to rename it, use the caret to collapse or expand a lane, drag its handle to reorder lanes, and drag its bottom edge to change its height unless a board admin has locked resizing.
+
 Open a board in the **Swimlanes** view and click ☰ in a swimlane header. That
 opens **Swimlane Actions**; the pages below explain each entry.
 

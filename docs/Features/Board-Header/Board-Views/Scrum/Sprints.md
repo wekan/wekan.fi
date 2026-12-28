@@ -28,6 +28,8 @@ Scrum accountabilities do not grant additional permissions.
 
 ## How to use it
 
+A board admin first opens Scrum settings, turns on Scrum planning and chooses the estimate source, unit, completion policy and working days. Then create a planned sprint with a name, goal, start and end, assign cards to it from the Product Backlog, and click Start sprint. To finish, choose where unfinished work goes and click Close sprint, or give a reason and click Cancel sprint. Only board admins manage sprints.
+
 **Configure the board (board administrator)**
 
 1. Open the board, then **Board View → Scrum → Sprints**.

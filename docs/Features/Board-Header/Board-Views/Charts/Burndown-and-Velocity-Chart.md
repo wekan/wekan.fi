@@ -33,6 +33,8 @@ External tools that draw a burndown from a WeKan board:
 
 ## How to use it
 
+Choose the chart under Scrum in the Board View menu. Each draws from the board's own cards and sprints and shows the numbers in a table under the chart. Velocity needs at least one closed sprint, and lets you choose Cards or Estimate. Click Export at the top to save the same numbers as PDF or Excel. A chart with nothing to draw yet says No results.
+
 **The board's burndown and burnup:**
 
 1. Open a board.

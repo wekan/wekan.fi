@@ -24,6 +24,8 @@ backlog is an order on top of the board.
 
 ## How to use it
 
+Find a card in the table and, in its Actions cell, set its Sprint, Backlog rank, Release, Work item type and Acceptance criteria, then click Save. Smaller ranks come first. Hold Ctrl, or Cmd on a Mac, to put a card in several releases. Click a card title to open the card, and Show more to load the next 100 cards. Editing follows the usual card permissions.
+
 **Order and plan a card**
 
 1. Open the board, then **Board View → Scrum → Product Backlog**.

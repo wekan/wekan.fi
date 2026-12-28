@@ -44,6 +44,8 @@ view can be shown.
 
 ## How to use it
 
+A board admin sets the shop up in Board Settings / Shop: the price, product code and stock fields, a private Orders list, the currency, VAT, payment methods, the lists on sale and the labels shown as categories, then ticks The shop is open. Shoppers filter by category, add products to the cart and check out. Each order becomes a new card in the Orders list, and the buyer gets a confirmation email.
+
 ### Set up the shop (a board admin)
 
 1. On the board, add a custom field for the price: open a card, its menu →

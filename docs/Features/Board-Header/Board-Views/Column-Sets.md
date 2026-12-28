@@ -19,6 +19,8 @@ whatever the team thinks in - without moving a card out of its list.
 
 ## How to use it
 
+A board admin types a name in New column set and clicks Add, then adds columns with a name and colour. Choose a set at the top; every card is in one of its columns or in Not placed. Drag a card to another column to change its place in this set only; its list, swimlane, labels and members stay the same. Each card also shows small labels for its column in the other sets.
+
 Board View → **Column sets** (in the **Board** group):
 
 - A board admin makes a set - **New column set**, say "Priority" - and adds its

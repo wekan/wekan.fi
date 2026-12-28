@@ -24,6 +24,8 @@ with the number of messages you have not read yet.
 
 ## How to use it
 
+Open a workspace and a board in Channels and click a card; it opens in the middle pane and its messages in the chat pane. Type a message and press Enter or click Send; Shift+Enter starts a new line. To start a conversation on a card with no messages, click Show all cards for that board and pick the card. The panes are mirrored for right-to-left languages.
+
 | Pane | What it shows |
 | --- | --- |
 | Channels | A tree of your **Workspaces** (the ones from All Boards), the boards in each, and inside a board its **swimlanes**, their **lists** and the **cards**. Each card is a channel (`# title`). At first only cards that have a conversation are listed; boards in no workspace are listed after the tree, and boards with no conversation at all under **Other boards**. |

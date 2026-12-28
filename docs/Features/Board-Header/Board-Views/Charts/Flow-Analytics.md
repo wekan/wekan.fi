@@ -33,6 +33,8 @@ The exported tables include the selected report parameters and underlying data.
 
 ## How to use it
 
+Choose a chart in the Kanban flow group of the Board View menu. Read the note under the title, which says how it measures, then the chart and the table under it. Some pages take settings, such as target cards and date for Monte Carlo Forecasts or the size field for Work Item Size vs. Cycle Time, applied with Apply. Export at the top saves the tables as PDF or Excel.
+
 **Open a report:**
 
 1. Open a board.

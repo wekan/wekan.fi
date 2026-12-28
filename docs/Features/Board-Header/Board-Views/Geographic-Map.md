@@ -9,6 +9,8 @@ from Trello. For a floor plan, use the separate [Map view](Map-View.md).
 
 ## How to use it
 
+Filter cards or click a marker to open its card. Drag a marker to move it. Choose an unplaced card or Add card, then click the map. Route connects visible points in board order. Import GPX or GeoJSON to overlay a route for this visit.
+
 1. Open a card and add a location with latitude and longitude. Or choose
    an unplaced card in the map's side panel and click its destination.
    You can also drag an unplaced card onto the map.

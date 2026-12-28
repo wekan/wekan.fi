@@ -1745,3 +1745,25 @@ test('Administrator guides use the application help and preserve the direct admi
     }
   }
 });
+
+test('Board view descriptions link to guides with localized instructions', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const en = require('../i18n/data/en.i18n.json');
+  const guides = require('./board-view-guides.cjs');
+  const article = page => read(page.slice(1) + 'index.html').split('<article class="documentation">')[1];
+  const index = article(guides[0].page);
+  assert.equal(guides.length, 58);
+  for (const {page, key} of guides) {
+    assert.ok(index.includes('href="' + page + '"') || page === guides[0].page, page);
+    assert.ok(article(page).includes('<p>' + en[key] + '</p>'), key);
+  }
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const {page, key} of guides) {
+      assert.notEqual(catalog[key], en[key], name + ' ' + key);
+      assert.equal(translator(dictionary, page)(en[key]), catalog[key], name + ' ' + key);
+    }
+  }
+});

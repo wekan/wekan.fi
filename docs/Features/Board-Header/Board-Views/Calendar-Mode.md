@@ -21,6 +21,8 @@ dates, use the [Calendar](Calendar.md) view.
 
 ## How to use it
 
+Use Today, Previous and Next to move by a month or a week, and Week or Month to switch the grid; the choice is remembered in this browser. Click a card to open it. Archived cards are left out and the sidebar Filter applies. To change dates by dragging, use the Calendar view instead.
+
 1. Open a board.
 2. Click **Board View** in the header bar → **Calendar Mode** (in the
    **Calendar and time** group).
