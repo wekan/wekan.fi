@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "За други услуги користете ја адресата од кодот за вградување на давателот. Копирајте ја само URL-адресата од атрибутот",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "на елементот iframe. Ако страницата не дозволува вградување, отворете ја во јазиче преку изворната врска над прегледот. Зачуваниот обележувач и извезената HTML-датотека секогаш ја задржуваат изворната адреса.",
     "Use distinct hostnames for each WeKan, for example": "Користете различно име на домаќин за секоја инсталација на WeKan, на пример",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Различните порти на исто име на домаќин ги делат колачињата. Затоа, ако се најавите на еден сервер, неговата сесија може да ја замени сесијата на друг сервер кога повторно ќе го вчитате прегледот."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Различните порти на исто име на домаќин ги делат колачињата. Затоа, ако се најавите на еден сервер, неговата сесија може да ја замени сесијата на друг сервер кога повторно ќе го вчитате прегледот.",
+    "On each": "На секој",
+    "embedded": "вграден",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "сервер дозволете го потеклото на инсталацијата на WeKan што ги отвора прегледите. Ако главната инсталација на WeKan е на адресата",
+    ", set": ", поставете ги следниве вредности",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Вклучете ја и портата ако не е стандардна. По промената на поставките рестартирајте го вградениот сервер. И неговиот обратен прокси мора да дозволува вградување. Кога правилото е вклучено, ако доверливото потекло недостига или е погрешно, друго потекло не може да ја вгради страницата."
   }
 }

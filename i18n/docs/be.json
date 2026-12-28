@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Для іншых сэрвісаў выкарыстоўвайце адрас з кода ўбудоўвання пастаўшчыка. Скапіруйце толькі URL з атрыбута",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "элемента iframe. Калі сайт забараняе ўбудоўванне, адкрыйце яго ва ўкладцы па зыходнай спасылцы над акном папярэдняга прагляду. Захаваная закладка і экспартаваны HTML заўсёды змяшчаюць зыходны адрас.",
     "Use distinct hostnames for each WeKan, for example": "Выкарыстоўвайце асобнае імя хоста для кожнага асобніка WeKan, напрыклад",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Розныя парты аднаго імя хоста выкарыстоўваюць агульныя файлы cookie. Таму пасля ўваходу на адзін сервер яго сеанс можа замяніць сеанс іншага сервера пры паўторнай загрузцы акна папярэдняга прагляду."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Розныя парты аднаго імя хоста выкарыстоўваюць агульныя файлы cookie. Таму пасля ўваходу на адзін сервер яго сеанс можа замяніць сеанс іншага сервера пры паўторнай загрузцы акна папярэдняга прагляду.",
+    "On each": "На кожным",
+    "embedded": "убудаваным",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "серверы дазвольце крыніцу таго асобніка WeKan, які адкрывае вокны папярэдняга прагляду. Калі асноўны асобнік WeKan мае адрас",
+    ", set": ", задайце наступныя значэнні",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Пакажыце порт, калі ён нестандартны. Пасля змены налад перазапусціце ўбудаваны сервер. Яго адваротны проксі таксама павінен дазваляць убудоўванне. Калі палітыка ўключана, а давераная крыніца не пазначана або пазначана няправільна, іншая крыніца не зможа ўбудаваць старонку."
   }
 }

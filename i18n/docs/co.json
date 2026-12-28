@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Per l’altri servizii, aduprate l’indirizzu di u codice d’integrazione di u furnidore. Cupiate solu l’URL di l’attributu",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "di l’elementu iframe. S’è u situ ricusa l’integrazione, apritelu in un’unghjetta cù u ligame originale sopra à l’anteprima. U segnalibru salvatu è l’HTML spurtatu tenenu sempre l’indirizzu originale.",
     "Use distinct hostnames for each WeKan, for example": "Aduprate un nome d’ospite sfarente per ogni istanza di WeKan, per esempiu",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". I porti sfarenti d’un listessu nome d’ospite spartenu i cookies. Dunque, dopu a cunnessione à un servitore, a so sessione pò rimpiazzà quella d’un altru servitore quandu ricaricate l’anteprima."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". I porti sfarenti d’un listessu nome d’ospite spartenu i cookies. Dunque, dopu a cunnessione à un servitore, a so sessione pò rimpiazzà quella d’un altru servitore quandu ricaricate l’anteprima.",
+    "On each": "Nant’à ogni servitore",
+    "embedded": "integratu",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", permettite l’origine di l’istanza di WeKan chì apre l’anteprime. S’è l’istanza principale di WeKan hè à l’indirizzu",
+    ", set": ", stabilite i valori seguenti",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Indicate dinù u portu s’ellu ùn hè micca quellu predefinitu. Riavviate u servitore integratu dopu avè cambiatu sti parametri. U so proxy inversu deve dinù permette l’integrazione. Quandu a pulitica hè attiva, s’è l’origine di fiducia manca o hè sbagliata, un’altra origine ùn pò integrà a pagina."
   }
 }

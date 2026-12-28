@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Fyri aðrar tænastur skalt tú brúka bústaðin úr innfellingarkotuni hjá veitaranum. Avrita bara URL-bústaðin úr eginleikanum",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "í iframe-elementinum. Loyvir síðan ikki innfelling, lat hana upp í einum spjaldri við upprunaliga leinkinum oman fyri undansýningina. Goymda bókamerkið og útflutta HTML-fílan varðveita altíð upprunaliga bústaðin.",
     "Use distinct hostnames for each WeKan, for example": "Brúka ymisk vertsnøvn til hvørja WeKan-uppseting, til dømis",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Ymisk port undir sama vertsnavni deila farspor. Tá ið tú ritar inn á ein ambætara, kann tann setan tí koma í staðin fyri setanina á einum øðrum ambætara, tá ið tú heintar undansýningina av nýggjum."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Ymisk port undir sama vertsnavni deila farspor. Tá ið tú ritar inn á ein ambætara, kann tann setan tí koma í staðin fyri setanina á einum øðrum ambætara, tá ið tú heintar undansýningina av nýggjum.",
+    "On each": "Á hvørjum",
+    "embedded": "innfeldum",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "ambætara skalt tú loyva upprunanum hjá WeKan-uppsetingini, sum letur undansýningarnar upp. Er høvuðsuppsetingin av WeKan á bústaðnum",
+    ", set": ", set so hesi virði",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Tak portið við, um tað ikki er standardportið. Byrja innfelda ambætaran av nýggjum eftir broytingarnar. Tann øvuti proxy-ambætarin má eisini loyva innfelling. Tá ið reglan er virkin og álítandi upprunin manglar ella er skeivur, kann ein annar uppruni ikki fella síðuna inn."
   }
 }

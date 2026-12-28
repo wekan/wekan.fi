@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "За други услуги използвайте адреса от кода за вграждане на доставчика. Копирайте само URL адреса от атрибута",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "на елемента iframe. Ако сайтът не позволява вграждане, отворете го в раздел чрез оригиналната връзка над прегледа. Запазената отметка и експортираният HTML винаги съдържат оригиналния адрес.",
     "Use distinct hostnames for each WeKan, for example": "Използвайте различно име на хост за всяка инсталация на WeKan, например",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Различните портове на едно и също име на хост споделят бисквитки. Затова след вход в един сървър сесията му може да замени тази на друг сървър, когато презаредите прегледа."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Различните портове на едно и също име на хост споделят бисквитки. Затова след вход в един сървър сесията му може да замени тази на друг сървър, когато презаредите прегледа.",
+    "On each": "На всеки",
+    "embedded": "вграден",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "сървър разрешете произхода на инсталацията на WeKan, която отваря прозорците за преглед. Ако основната инсталация на WeKan е на адрес",
+    ", set": ", задайте следните стойности",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Включете порта, ако се различава от стандартния. След промяна на настройките рестартирайте вградения сървър. Обратният му прокси сървър също трябва да разрешава вграждане. Когато правилото е включено и надеждният произход липсва или е грешен, друг произход не може да вгради страницата."
   }
 }

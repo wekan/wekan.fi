@@ -167,6 +167,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Fyrir aðrar þjónustur skaltu nota vistfangið úr innfellingarkóða þjónustuveitunnar. Afritaðu aðeins URL-slóðina úr eigindinni",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "í iframe-einingunni. Ef vefsvæðið leyfir ekki innfellingu skaltu opna það í flipa með upphaflega tenglinum fyrir ofan forskoðunina. Vistaða bókamerkið og útflutta HTML-skráin geyma alltaf upphaflega vistfangið.",
     "Use distinct hostnames for each WeKan, for example": "Notaðu sérstakt vélarheiti fyrir hverja uppsetningu WeKan, til dæmis",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Mismunandi gáttir á sama vélarheiti deila vefkökum. Þegar þú skráir þig inn á einn þjón getur sú seta því komið í stað setu á öðrum þjóni þegar þú endurhleður forskoðun."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Mismunandi gáttir á sama vélarheiti deila vefkökum. Þegar þú skráir þig inn á einn þjón getur sú seta því komið í stað setu á öðrum þjóni þegar þú endurhleður forskoðun.",
+    "On each": "Á hverjum",
+    "embedded": "innfelldum",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "þjóni skaltu leyfa uppruna þeirrar uppsetningar WeKan sem opnar forskoðunargluggana. Ef aðaluppsetning WeKan er á vistfanginu",
+    ", set": "skaltu stilla eftirfarandi gildi",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Taktu gáttina með ef hún er önnur en sjálfgefna gáttin. Endurræstu innfellda þjóninn eftir að þú breytir stillingunum. Öfugi milliþjónninn þarf einnig að leyfa innfellingu. Þegar reglan er virk og traustan uppruna vantar eða hann er rangur getur annar uppruni ekki fellt síðuna inn."
   }
 }

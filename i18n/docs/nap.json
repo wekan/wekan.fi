@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Pe ll’ate servizie, usa ll’indirizzo dô codice pe ’ncorporà dato dô furnitore. Copia sulo ll’URL ’e ll’attributo",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "’e ll’elemento iframe. Si ’o sito nun se fa ’ncorporà, arapelo dint’a na scheda cu ’o cullegamento originale ’ncopp’a ll’anteprimma. ’O segnalibbro sarvato e ’o file HTML esportato se teneno sempe ll’indirizzo originale.",
     "Use distinct hostnames for each WeKan, for example": "Usa nu nomme host diverso pe ogne installazzione ’e WeKan, pe esempio",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Porte diverse cu ’o stesso nomme host sparteno ’e cookie. Pe chesto, si trase dint’a nu server, ’a sessione soja po’ piglià ’o posto ’e chella ’e n’ato server quanno tuorne a carrecà n’anteprimma."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Porte diverse cu ’o stesso nomme host sparteno ’e cookie. Pe chesto, si trase dint’a nu server, ’a sessione soja po’ piglià ’o posto ’e chella ’e n’ato server quanno tuorne a carrecà n’anteprimma.",
+    "On each": "Ncopp’a ogne server",
+    "embedded": "’ncorporato",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", permette ll’origine ’e ll’installazzione ’e WeKan ca arape ll’anteprimme. Si ’o WeKan principale sta a ll’indirizzo",
+    ", set": ", miette sti valure",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Miette pure ’a porta si nun è chella normale. Fà partì n’ata vota ’o server ’ncorporato doppo ca hê cagnato sti ’mpustazzione. Pure ’o proxy ’nverso sujo adda permettere ’e ’ncorporà. Cu ’a regola attiva, si manca ll’origine fidata o è sbagliata, n’ata origine nun po’ ’ncorporà ’a paggena."
   }
 }

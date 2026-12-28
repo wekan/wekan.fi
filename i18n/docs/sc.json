@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Pro àteros servìtzios imprea s’indiritzu de su còdighe de incorporatzione de su frunidore. Còpia isceti s’URL de s’atributu",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "de s’elementu iframe. Si su situ non permitit s’incorporatzione, aberilu in un’ischeda cun su ligàmene originale in subra de s’anteprima. Su sinnalibru sarvadu e su documentu HTML esportadu cunservant semper s’indiritzu originale.",
     "Use distinct hostnames for each WeKan, for example": "Imprea unu nùmene de host diferente pro cada istàntzia de WeKan, pro esempru",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Portas diferentes de su matessi nùmene de host cumpartzint sos cookies. Duncas, si intràs in unu serbidore, sa sessione sua podet pigare su logu de sa de un’àteru serbidore cando torras a carrigare un’anteprima."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Portas diferentes de su matessi nùmene de host cumpartzint sos cookies. Duncas, si intràs in unu serbidore, sa sessione sua podet pigare su logu de sa de un’àteru serbidore cando torras a carrigare un’anteprima.",
+    "On each": "In cada serbidore",
+    "embedded": "incorporadu",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", permiti s’orìgine de s’istàntzia de WeKan chi aberit sas anteprimas. Si s’istàntzia printzipale de WeKan est a s’indiritzu",
+    ", set": ", configura custos valores",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Include sa porta si est diferente dae sa predefinida. Torra a aviare su serbidore incorporadu a pustis de àere modificadu custas cunfiguratziones. Su proxy inversu suo depet permìtere puru s’incorporatzione. Cun sa règula ativa, si mancat s’orìgine de cunfiantza o est isballiada, un’àtera orìgine non podet incorporare sa pàgina."
   }
 }

@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "За друге услуге користите адресу из кода за уграђивање који даје пружалац услуге. Копирајте само URL из атрибута",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "елемента iframe. Ако сајт не дозвољава уграђивање, отворите га на картици помоћу изворне везе изнад прегледа. Сачувани обележивач и извезена HTML датотека увек задржавају изворну адресу.",
     "Use distinct hostnames for each WeKan, for example": "За сваку инсталацију WeKan-а користите засебно име хоста, на пример",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Различити портови истог имена хоста деле колачиће. Зато након пријаве на један сервер његова сесија може заменити сесију другог сервера када поново учитате преглед."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Различити портови истог имена хоста деле колачиће. Зато након пријаве на један сервер његова сесија може заменити сесију другог сервера када поново учитате преглед.",
+    "On each": "На сваком",
+    "embedded": "уграђеном",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "серверу дозволите порекло инсталације WeKan-а која отвара прозоре за преглед. Ако је главна инсталација WeKan-а на адреси",
+    ", set": ", подесите следеће вредности",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Наведите и порт ако није стандардни. После измене подешавања поново покрените уграђени сервер. Његов обрнути прокси такође мора да дозволи уграђивање. Када је правило укључено, а поуздано порекло недостаје или је погрешно, друго порекло не може да угради страницу."
   }
 }

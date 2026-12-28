@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Per auters servetschs dovra l’adressa dal code d’integraziun dal purschider. Copiescha mo l’URL da l’attribut",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "da l’element iframe. Sche la website na permetta betg l’integraziun, avra ella en in register cun la colliaziun originala sur la previsualisaziun. Il segnapagina memorisà e la datoteca HTML exportada mantegnan adina l’adressa originala.",
     "Use distinct hostnames for each WeKan, for example": "Dovra in num d’ospitant different per mintga installaziun da WeKan, per exempel",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Differents ports dal medem num d’ospitant partan ils cookies. Sche ti t’annunzias tar in server, po sia sesida perquai remplazzar quella d’in auter server cura che ti chargias danovamain ina previsualisaziun."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Differents ports dal medem num d’ospitant partan ils cookies. Sche ti t’annunzias tar in server, po sia sesida perquai remplazzar quella d’in auter server cura che ti chargias danovamain ina previsualisaziun.",
+    "On each": "Sin mintga server",
+    "embedded": "integrà",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "permetta l’origin da l’installaziun da WeKan che avra las previsualisaziuns. Sche l’installaziun principala da WeKan è a l’adressa",
+    ", set": ", fixescha las suandantas valurs",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Inditgescha er il port sch’el sa differenziescha dal port da standard. Reavia il server integrà suenter avair midà questas configuraziuns. Er ses proxy invers sto permetter l’integraziun. Sche la regla è activa e l’origin fidà manca u è fauss, na po in auter origin betg integrar la pagina."
   }
 }

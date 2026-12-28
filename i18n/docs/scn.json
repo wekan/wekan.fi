@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Pi l’àutri sirvizza usa l’indirizzu dû còdici di ncurpurazzioni dû furnituri. Copia sulu l’URL di l’attributu",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "di l’elementu iframe. Si lu situ nun pirmetti la ncurpurazzioni, àprilu nta na scheda cô lijami urigginali supra l’antiprima. Lu nzingalibbru sarvatu e lu schedariu HTML espurtatu tèninu sempri l’indirizzu urigginali.",
     "Use distinct hostnames for each WeKan, for example": "Usa un nomu host diversu pi ogni istanza di WeKan, pi esempiu",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Porti diversi dû stissu nomu host spartinu li cookie. Pi chistu, si trasi nta un sirviduri, la so sissioni pò pigghiari lu postu di chidda di n’àutru sirviduri quannu torni a caricari n’antiprima."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Porti diversi dû stissu nomu host spartinu li cookie. Pi chistu, si trasi nta un sirviduri, la so sissioni pò pigghiari lu postu di chidda di n’àutru sirviduri quannu torni a caricari n’antiprima.",
+    "On each": "Nta ogni sirviduri",
+    "embedded": "ncurpuratu",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "pirmetti l’orìggini di l’istanza di WeKan ca grapì l’antiprimi. Si l’istanza principali di WeKan è a l’indirizzu",
+    ", set": ", metti sti valuri",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Metti puru la porta si nun è chidda pridifinuta. Fai ripàrtiri lu sirviduri ncurpuratu doppu ca canci sti mpustazzioni. Lu so proxy nversu havi a pirmèttiri la ncurpurazzioni puru iddu. Câ règula attiva, si manca l’orìggini fidata o è sbagghiata, n’autra orìggini nun pò ncurpurari la pàggina."
   }
 }

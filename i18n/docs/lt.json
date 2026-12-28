@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Kitoms paslaugoms naudokite adresą iš teikėjo įterpimo kodo. Nukopijuokite tik URL iš elemento iframe atributo",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": ". Jei svetainė neleidžia jos įterpti, atverkite ją kortelėje naudodamiesi pradine nuoroda virš peržiūros. Išsaugotoje žymėje ir eksportuotame HTML faile visada išlieka pradinis adresas.",
     "Use distinct hostnames for each WeKan, for example": "Kiekvienam WeKan egzemplioriui naudokite skirtingą serverio vardą, pavyzdžiui",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Skirtingi to paties serverio vardo prievadai naudoja tuos pačius slapukus. Todėl prisijungus prie vieno serverio jo seansas gali pakeisti kito serverio seansą, kai iš naujo įkelsite peržiūrą."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Skirtingi to paties serverio vardo prievadai naudoja tuos pačius slapukus. Todėl prisijungus prie vieno serverio jo seansas gali pakeisti kito serverio seansą, kai iš naujo įkelsite peržiūrą.",
+    "On each": "Kiekviename",
+    "embedded": "įterpiamame",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "serveryje leiskite tos WeKan sistemos, kuri atveria peržiūras, kilmę. Jei pagrindinės WeKan sistemos adresas yra",
+    ", set": ", nustatykite šias reikšmes",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Jei prievadas nestandartinis, nurodykite ir jį. Pakeitę nuostatas iš naujo paleiskite įterpiamą serverį. Jo atvirkštinis įgaliotasis serveris taip pat turi leisti įterpimą. Kai ši taisyklė įjungta, o patikima kilmė nenurodyta arba neteisinga, kitos kilmės svetainė negali įterpti puslapio."
   }
 }

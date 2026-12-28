@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Citiem pakalpojumiem izmantojiet adresi no pakalpojuma sniedzēja iegulšanas koda. Kopējiet tikai URL no iframe elementa atribūta",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": ". Ja vietne neļauj sevi iegult, atveriet to cilnē, izmantojot sākotnējo saiti virs priekšskatījuma. Saglabātajā grāmatzīmē un eksportētajā HTML failā vienmēr paliek sākotnējā adrese.",
     "Use distinct hostnames for each WeKan, for example": "Katrai WeKan instancei izmantojiet atšķirīgu resursdatora nosaukumu, piemēram",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Dažādi viena resursdatora nosaukuma porti koplieto sīkdatnes. Tāpēc pēc pieteikšanās vienā serverī tā sesija var aizstāt cita servera sesiju, kad atkārtoti ielādējat priekšskatījumu."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Dažādi viena resursdatora nosaukuma porti koplieto sīkdatnes. Tāpēc pēc pieteikšanās vienā serverī tā sesija var aizstāt cita servera sesiju, kad atkārtoti ielādējat priekšskatījumu.",
+    "On each": "Katrā",
+    "embedded": "iegultajā",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "serverī atļaujiet tās WeKan instances izcelsmi, kura atver priekšskatījumus. Ja galvenās WeKan instances adrese ir",
+    ", set": ", iestatiet šādas vērtības",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Norādiet arī portu, ja tas nav standarta ports. Pēc iestatījumu maiņas restartējiet iegulto serveri. Arī tā reversajam starpniekserverim jāatļauj iegulšana. Ja politika ir iespējota un uzticamā izcelsme nav norādīta vai ir nepareiza, citas izcelsmes vietne nevar iegult šo lapu."
   }
 }

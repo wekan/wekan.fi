@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Son shirveishyn elley, jean ymmyd jeh’n enmys ayns coad cur stiagh y chiarteyder. Jean coip ynrycan jeh’n URL ayns tro",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "yn iframe. Mannagh lhig yn ynnyd da cur stiagh, foshil eh ayns tab lesh y chied chiangley erskyn yn roie-hilley. Ta’n cowrey lioar freilt as yn HTML currit magh dy kinjagh freayll yn chied enmys.",
     "Use distinct hostnames for each WeKan, for example": "Jean ymmyd jeh ennym oasteyr er lheh son dagh WeKan, myr sampleyr",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Ta puirt anchasley er yn un ennym oasteyr rheynn cookieyn. My hed oo stiagh er un cherver, foddee yn seshoon shen goaill ynnyd seshoon server elley tra t’ou laadey roie-hilley reesht."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Ta puirt anchasley er yn un ennym oasteyr rheynn cookieyn. My hed oo stiagh er un cherver, foddee yn seshoon shen goaill ynnyd seshoon server elley tra t’ou laadey roie-hilley reesht.",
+    "On each": "Er dagh server",
+    "embedded": "currit stiagh",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", lhig da bun y WeKan ta fosley ny roie-hillaghyn. My ta’n ard WeKan ec",
+    ", set": ", cur ny towseyn shoh ayn",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Cur stiagh yn port mannagh nee yn port cadjin t’ayn. Jean goaill toshiaght reesht lesh y cherver currit stiagh lurg caghlaa ny hoieaghyn shoh. Shegin da’n phroxy er ash lhiggey da cur stiagh neesht. Tra ta’n reill ayns bree, mannagh vel y bun treishteil ayn ny my t’eh neu-chiart, cha nod bun elley cur y duillag stiagh."
   }
 }

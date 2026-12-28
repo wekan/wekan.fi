@@ -167,6 +167,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Per a altres serveis, feu servir l’adreça del codi d’incrustació del proveïdor. Copieu només l’URL de l’atribut",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "de l’element iframe. Si el lloc no permet la incrustació, obriu-lo en una pestanya amb l’enllaç original de sobre la previsualització. L’adreça d’interès desada i l’HTML exportat sempre conserven l’adreça original.",
     "Use distinct hostnames for each WeKan, for example": "Utilitzeu un nom d’amfitrió diferent per a cada instal·lació de WeKan, per exemple",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Els ports d’un mateix nom d’amfitrió comparteixen galetes. Per això, si inicieu la sessió en un servidor, aquesta sessió pot substituir la d’un altre servidor quan torneu a carregar la previsualització."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Els ports d’un mateix nom d’amfitrió comparteixen galetes. Per això, si inicieu la sessió en un servidor, aquesta sessió pot substituir la d’un altre servidor quan torneu a carregar la previsualització.",
+    "On each": "A cada servidor",
+    "embedded": "incrustat",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", permeteu l’origen de la instal·lació de WeKan que obre les previsualitzacions. Si la instal·lació principal de WeKan és a",
+    ", set": ", establiu els valors següents",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Incloeu-hi el port si és diferent del predeterminat. Reinicieu el servidor incrustat després de canviar aquests paràmetres. El seu servidor intermediari invers també ha de permetre la incrustació. Amb la política activada, si falta l’origen de confiança o és incorrecte, cap altre origen pot incrustar la pàgina."
   }
 }

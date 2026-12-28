@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Fir aner Servicer benotzt d’Adress aus dem Abettungscode vum Ubidder. Kopéiert just d’URL aus dem Attribut",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "vum iframe-Element. Wann de Site d’Agebetten net erlaabt, maacht en iwwer den urspréngleche Link iwwer der Virschau an engem Tab op. D’gespäichert Lieszeechen an déi exportéiert HTML-Datei halen ëmmer déi ursprénglech Adress.",
     "Use distinct hostnames for each WeKan, for example": "Benotzt fir all WeKan-Instanz en eegene Hostnumm, zum Beispill",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Verschidde Porte mam selwechten Hostnumm deele sech d’Cookien. Wann Dir Iech op engem Server umellt, kann déi nei Sëtzung dofir d’Sëtzung vun engem anere Server ersetzen, wann Dir eng Virschau nei luet."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Verschidde Porte mam selwechten Hostnumm deele sech d’Cookien. Wann Dir Iech op engem Server umellt, kann déi nei Sëtzung dofir d’Sëtzung vun engem anere Server ersetzen, wann Dir eng Virschau nei luet.",
+    "On each": "Erlaabt op all",
+    "embedded": "agebettetem",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "Server den Ursprong vun der WeKan-Instanz, déi d’Virschaufensteren opmécht. Wann d’Haaptinstanz vu WeKan op",
+    ", set": "läit, stellt dës Wäerter an",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Gitt och de Port un, wann e vum Standardport ofwäicht. Start den agebettete Server no den Ännerungen nei. Säi Reverse Proxy muss d’Agebetten och erlaben. Wann d’Reegel aktiv ass an de vertrauenswierdegen Ursprong feelt oder falsch ass, kann en aneren Ursprong d’Säit net abetten."
   }
 }

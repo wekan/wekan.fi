@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Pa otros servicios, usa la direición del códigu d’incrustación del provisor. Copia namás la URL del atributu",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "del iframe. Si’l sitiu nun permite la incrustación, ábrilu nuna llingüeta col enllaz orixinal enriba de la vista previa. El marcador guardáu y l’HTML esportáu caltienen siempre la direición orixinal.",
     "Use distinct hostnames for each WeKan, for example": "Usa un nome d’equipu distintu pa cada WeKan, por exemplu",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Los puertos distintos d’un mesmu nome d’equipu comparten les cookies. Poro, al aniciar sesión nun sirvidor, la sesión pue sustituyir la d’otru al volver cargar la vista previa."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Los puertos distintos d’un mesmu nome d’equipu comparten les cookies. Poro, al aniciar sesión nun sirvidor, la sesión pue sustituyir la d’otru al volver cargar la vista previa.",
+    "On each": "En cada sirvidor",
+    "embedded": "encrustáu",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "permite l’orixe de la instancia de WeKan qu’abre les vistes previes. Si’l WeKan principal ta en",
+    ", set": ", configura lo siguiente",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Inclúi’l puertu si nun ye’l predetermináu. Reanicia’l sirvidor encrustáu dempués de camudar estos axustes. El so proxy inversu tamién tien que permitir la incrustación. Cola política activada, si falta l’orixe d’enfotu o ye incorreutu, otru orixe nun pue incrustar la páxina."
   }
 }

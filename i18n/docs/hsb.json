@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Za druhe słužby wužiwajće adresu z koda poskićowarja za zasadźenje. Kopěrujće jenož URL z atributa",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "elementa iframe. Jeli websydło zasadźenje njedowoli, wočińće jo w rajtarku z prěnjotnym wotkazom nad předhladom. Składowana zapołožka a eksportowana HTML-dataja přeco prěnjotnu adresu wobchowatej.",
     "Use distinct hostnames for each WeKan, for example": "Wužiwajće za kóždu instalaciju WeKan druhe serwerowe mjeno, na přikład",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Rozdźělne porty samsneho serweroweho mjena placki dźěla. Hdyž so na jednym serwerje přizjewiće, móže jeho posedźenje při znowazačitanju předhlada posedźenje druheho serwera narunać."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Rozdźělne porty samsneho serweroweho mjena placki dźěla. Hdyž so na jednym serwerje přizjewiće, móže jeho posedźenje při znowazačitanju předhlada posedźenje druheho serwera narunać.",
+    "On each": "Na kóždym",
+    "embedded": "zasadźenym",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "serwerje dowolće pochad instalacije WeKan, kotraž předhlady wočinja. Jeli je hłowna instalacija WeKan na adresy",
+    ", set": ", nastavće slědowace hódnoty",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Podajće tež port, jeli so od standardneho porta rozeznawa. Po změnje nastajenjow zasadźeny serwer znowa startujće. Tež jeho nawopakny proksy dyrbi zasadźenje dowolić. Hdyž je prawidło zmóžnjene a dowěryhódny pochad faluje abo je wopačny, druhi pochad njemóže stronu zasadźić."
   }
 }

@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Maidir le seirbhísí eile, úsáid an seoladh ó chód leabaithe an tsoláthraí. Ná cóipeáil ach an URL ón aitreabúid",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "den eilimint iframe. Mura gceadaíonn an suíomh leabú, oscail i gcluaisín é leis an nasc bunaidh os cionn an réamhamhairc. Coinníonn an leabharmharc sábháilte agus an comhad HTML easpórtáilte an bunseoladh i gcónaí.",
     "Use distinct hostnames for each WeKan, for example": "Úsáid óstainm ar leith do gach suiteáil WeKan, mar shampla",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Roinneann poirt éagsúla ar an óstainm céanna fianáin. Mar sin, tar éis duit logáil isteach ar fhreastalaí amháin, féadfaidh an seisiún sin teacht in áit seisiún freastalaí eile nuair a athlódálann tú réamhamharc."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Roinneann poirt éagsúla ar an óstainm céanna fianáin. Mar sin, tar éis duit logáil isteach ar fhreastalaí amháin, féadfaidh an seisiún sin teacht in áit seisiún freastalaí eile nuair a athlódálann tú réamhamharc.",
+    "On each": "Ar gach freastalaí",
+    "embedded": "leabaithe",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", ceadaigh bunús na suiteála WeKan a osclaíonn na réamhamhairc. Má tá príomhshuiteáil WeKan ag",
+    ", set": ", socraigh na luachanna seo a leanas",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Cuir an port san áireamh mura é an port caighdeánach é. Atosaigh an freastalaí leabaithe tar éis na socruithe seo a athrú. Caithfidh a sheachfhreastalaí droim ar ais leabú a cheadú freisin. Nuair atá an polasaí cumasaithe, ní féidir le bunús eile an leathanach a leabú má tá an bunús iontaofa ar iarraidh nó mícheart."
   }
 }

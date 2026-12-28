@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Po les ôtes siervices, siervoz vos di l’ adresse do côde d’ emantchaedje do fornixheu. Copiez seulmint l’ URL di l’ atribut",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "di l’ elemint iframe. Si l’ site ni vout nén esse emantchî, drovoz l’ dins ene linwete avou l’ loyén d’ oridjinne å dzeu del prévoeyådjhe. Li rimårke wårdêye et l’ fitchî HTML eberweté wårdèt todi l’ adresse d’ oridjinne.",
     "Use distinct hostnames for each WeKan, for example": "Eployîz on no d’ lodjeu diferin po tchaeke astalaedje di WeKan, metans",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Les diferins pôrts d’ on minme no d’ lodjeu pårtaedjèt les coukes. Cwand vos vos elodjîz so on sierveu, si session pout prinde li plaece del cene d’ èn ôte sierveu cwand vos rtcherdjîz ene prévoeyådjhe."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Les diferins pôrts d’ on minme no d’ lodjeu pårtaedjèt les coukes. Cwand vos vos elodjîz so on sierveu, si session pout prinde li plaece del cene d’ èn ôte sierveu cwand vos rtcherdjîz ene prévoeyådjhe.",
+    "On each": "So tchaeke sierveu",
+    "embedded": "emantchî",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", permetoz l’oridjinne di l’ astalaedje di WeKan ki drovier les prévoeyådjhes. Si l’ mwaisse astalaedje di WeKan est a l’ adresse",
+    ", set": ", metoz ces valixhances ci",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Metoz l’ pôrt eto s’ il est diferin do pôrt di costake. Renondoz l’ sierveu emantchî après aveur candjî ces apontiaedjes. Si proxy å rvier doet permete l’ emantchaedje eto. Cwand l’ rîle est en alaedje, si l’oridjinne di fiyate manke ou est mwaijhe, ene ôte oridjinne ni pout nén emantchî l’ pådje."
   }
 }

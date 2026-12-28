@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Pes altris servizis dopre la direzion dal codiç di incorporazion dal furnidôr. Copie dome l’URL dal atribût",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "dal element iframe. Se il sît nol permet la incorporazion, vierçilu intune schede cul colegament origjinâl parsore de anteprime. Il segnelibri salvât e il file HTML espuartât a conservin simpri la direzion origjinâl.",
     "Use distinct hostnames for each WeKan, for example": "Dopre un non di host diviers par ogni istance di WeKan, par esempli",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Lis puartis diferentis dal stes non di host a condividin i cookie. Duncje, cuant che tu jentris suntun servidôr, la sô session e pues sostituî chê di un altri servidôr cuant che tu tornis a cjariâ une anteprime."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Lis puartis diferentis dal stes non di host a condividin i cookie. Duncje, cuant che tu jentris suntun servidôr, la sô session e pues sostituî chê di un altri servidôr cuant che tu tornis a cjariâ une anteprime.",
+    "On each": "Su ogni servidôr",
+    "embedded": "incorporât",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "permet la origjin de istance di WeKan che e vierç lis anteprimis. Se la istance principâl di WeKan e je ae direzion",
+    ", set": ", stabilìs chescj valôrs",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Inclût la puarte se e je diferente di chê predefinide. Torne a inviâ il servidôr incorporât dopo vê cambiât chestis impostazions. Ancje il so proxy inviers al à di permeti la incorporazion. Cu la regule ative, se la origjin fidade e mancje o e je sbaliade, une altre origjin no pues incorporâ la pagjine."
   }
 }

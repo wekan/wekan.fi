@@ -172,6 +172,11 @@
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "an elfenn iframe. Ma nac’h al lec’hienn an enframmañ, digorit anezhi en un ivinell gant an ere orin a-us d’ar rakwel. Mirout a ra ar sined enrollet hag an HTML ezporzhiet ar chomlec’h orin atav.",
     "Use distinct hostnames for each WeKan, for example": "Implijit un anv ostiz disheñvel evit pep staliadur WeKan, da skouer",
     ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Rannañ a ra porzhioù disheñvel an hevelep anv ostiz an hevelep toupinoù. Goude kennaskañ ouzh ur servijer e c’hall e zalc’h kemer plas dalc’h ur servijer all pa adkargit ar rakwel.",
-    "and": "ha"
+    "and": "ha",
+    "On each": "War pep servijer",
+    "embedded": "enframmet",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", aotroit orin ar staliadur WeKan a zigor ar rakweled. Ma vez ar staliadur pennañ eus WeKan er chomlec’h",
+    ", set": ", termonit an talvoudoù-mañ",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Merkit ar porzh ivez ma n’eo ket ar porzh dre ziouer. Adloc’hit ar servijer enframmet goude kemmañ an arventennoù-mañ. Ret eo d’e broksi eilpennet aotren an enframmañ ivez. Pa vez gweredekaet ar reolenn, ma vank an orin fiziet ennañ pe m’eo faziek, ne c’hall ket un orin all enframmañ ar bajenn."
   }
 }

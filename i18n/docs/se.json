@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Eará bálvalusaide geavat čujuhusa bálvalusfállá siskkildankodas. Máŋge dušše iframe-elemeantta",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "attribuhta URL-čujuhusa. Jus neahttasiidu ii suova siskkildeami, raba dan gilkorii ovdačájeheami bajábeale álgovuolggalaš liŋkkain. Vurkejuvvon girjemearka ja olggos fievrreduvvon HTML-fiila seailluhit álo álgovuolggalaš čujuhusa.",
     "Use distinct hostnames for each WeKan, for example": "Geavat sierra guossoheaddjinama juohke WeKan-sajáduhttimii, ovdamearkka dihte",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Sierra verrádagat seamma guossoheaddjinamas juogadit diehtočoahkuid. Danin sáhttá ovtta bálvvái sisačáliheapmi buhttet nuppi bálvvá bargovuoru go viežžat ovdačájeheami ođđasit."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Sierra verrádagat seamma guossoheaddjinamas juogadit diehtočoahkuid. Danin sáhttá ovtta bálvvái sisačáliheapmi buhttet nuppi bálvvá bargovuoru go viežžat ovdačájeheami ođđasit.",
+    "On each": "Juohke",
+    "embedded": "siskkildan",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "bálvvás galggat suovvat dan WeKan-sajáduhttima gáldu mii rahpá ovdačájehemiid. Jus váldo-WeKan lea čujuhusas",
+    ", set": ", ásat čuovvovaš árvvuid",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Čále maiddái verrádaga jus dat spiehkasta standárdaverrádagas. Álggat siskkildan bálvvá ođđasit go leat rievdadan ásahusaid. Maiddái dan ruovttoluotta gaskabálvá ferte suovvat siskkildeami. Go njuolggadus lea anus ja luohttevaš gáldu váilu dahje lea boastut, de ii sáhte eará gáldu siskkildit siiddu."
   }
 }

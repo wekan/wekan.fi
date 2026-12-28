@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Par i altri servisi dòpara l’indiriso del còdeze de incorporasion del fornidor. Còpia soło l’URL de l’atributo",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "de l’ełemento iframe. Se el sito no’l se łasa incorporar, vèrzilo inte na scheda co’l cołegamento originałe sora l’anteprima. El segnałibro salvà e el file HTML esportà i ten senpre l’indiriso originałe.",
     "Use distinct hostnames for each WeKan, for example": "Dòpara un nome host difarente par ogni instałasion de WeKan, par ezenpio",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Porte difarenti co’l steso nome host łe sparte i cookie. Par sto motivo, se te entri inte un server, ła so sesion ła pol ciapar el posto de queła de n’altro server co te carghi da novo na anteprima."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Porte difarenti co’l steso nome host łe sparte i cookie. Par sto motivo, se te entri inte un server, ła so sesion ła pol ciapar el posto de queła de n’altro server co te carghi da novo na anteprima.",
+    "On each": "So ogni server",
+    "embedded": "incorporà",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", permeti l’orìjine de l’instansa de WeKan che ła verze łe anteprime. Se l’instansa prinsipałe de WeKan ła xe a l’indiriso",
+    ", set": ", inposta sti vałori",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Meti anca ła porta se ła xe difarente da queła predefinìa. Fà ripartir el server incorporà dopo aver canbià ste inpostasion. Anca el so proxy inverso el ga da permétar l’incorporasion. Co ła règoła ativa, se manca l’orìjine fidà o ła xe sbalià, n’altra orìjine no ła pol incorporar ła pàjina."
   }
 }

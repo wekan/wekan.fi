@@ -167,6 +167,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Beste zerbitzuetarako, erabili hornitzailearen kapsulatze-kodeko helbidea. Kopiatu iframe elementuaren",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "atributuko URLa soilik. Guneak kapsulatzea onartzen ez badu, ireki fitxa batean aurrebistaren gaineko jatorrizko estekaren bidez. Gordetako laster-markak eta esportatutako HTMLak jatorrizko helbidea gordetzen dute beti.",
     "Use distinct hostnames for each WeKan, for example": "Erabili ostalari-izen desberdin bat WeKan instantzia bakoitzerako, adibidez",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Ostalari-izen bereko atakek cookieak partekatzen dituzte. Horregatik, zerbitzari batean saioa hasi ondoren, saio horrek beste zerbitzari batekoa ordezka dezake aurrebista berriz kargatzean."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Ostalari-izen bereko atakek cookieak partekatzen dituzte. Horregatik, zerbitzari batean saioa hasi ondoren, saio horrek beste zerbitzari batekoa ordezka dezake aurrebista berriz kargatzean.",
+    "On each": "Zerbitzari",
+    "embedded": "kapsulatu",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "bakoitzean, baimendu aurrebistak irekitzen dituen WeKan instantziaren jatorria. WeKan instantzia nagusiaren helbidea",
+    ", set": "bada, ezarri balio hauek",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Gehitu ataka ere, lehenetsia ez bada. Ezarpenak aldatu ondoren, berrabiarazi kapsulatutako zerbitzaria. Haren alderantzizko proxyak ere kapsulatzea baimendu behar du. Politika gaituta dagoenean, konfiantzazko jatorria falta bada edo okerra bada, beste jatorri batek ezin du orria kapsulatu."
   }
 }

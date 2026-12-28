@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Ытти услугӑсем валли услугӑ параканӑн кӗртмелли кодӗнчи адреса усӑ курӑр. iframe элеменчӗн",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "атрибутӗнчи URL адресне ҫеҫ куҫарса илӗр. Сайт кӗртме чарат пулсан, малтан пӑхмалли чӳрече ҫинчелти тӗп ҫыхӑнупа ӑна вкладкӑра уҫӑр. Упранӑ кӗнеке паллинче тата экспортланӑ HTML файлӗнче тӗп адрес яланах юлать.",
     "Use distinct hostnames for each WeKan, for example": "Кашни WeKan валли уйрӑм хост ячӗпе усӑ курӑр, тӗслӗхрен",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Пӗр хост ячӗнчи тӗрлӗ портсем пӗр пек cookie файлӗсемпе усӑ кураҫҫӗ. Ҫавӑнпа пӗр сервера кӗнӗ хыҫҫӑн малтан пӑхмалли чӳречене ҫӗнӗрен тиенӗ чух ун сессийӗ тепӗр сервер сессийӗн вырӑнне йышӑнма пултарать."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Пӗр хост ячӗнчи тӗрлӗ портсем пӗр пек cookie файлӗсемпе усӑ кураҫҫӗ. Ҫавӑнпа пӗр сервера кӗнӗ хыҫҫӑн малтан пӑхмалли чӳречене ҫӗнӗрен тиенӗ чух ун сессийӗ тепӗр сервер сессийӗн вырӑнне йышӑнма пултарать.",
+    "On each": "Кашни",
+    "embedded": "кӗртнӗ",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "серверта малтан пӑхмалли чӳречесене уҫакан WeKan ҫӑлкуҫне ирӗк парӑр. Тӗп WeKan адресӗ",
+    ", set": "пулсан ҫак пӗлтерӗшсене лартӑр",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Порт яланхинчен уйрӑлсан ӑна та кӑтартӑр. Майлавсене улӑштарнӑ хыҫҫӑн кӗртнӗ сервера ҫӗнӗрен ӗҫлеттерӗр. Унӑн кайри проксиӗ те кӗртме ирӗк памалла. Правило ӗҫленӗ чух шанчӑклӑ ҫӑлкуҫне кӑтартман е тӗрӗс мар кӑтартнӑ пулсан урӑх ҫӑлкуҫ страницӑна кӗртме пултараймасть."
   }
 }

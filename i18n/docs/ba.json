@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Башҡа хеҙмәттәр өсөн тәьмин итеүсе биргән өҫтәү кодындағы адресты ҡулланығыҙ. iframe элементының",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "атрибутындағы URL адресын ғына күсерегеҙ. Сайт үҙен башҡа биткә өҫтәргә рөхсәт итмәһә, алдан ҡарау тәҙрәһе өҫтөндәге төп һылтанма аша уны айырым битлектә асығыҙ. Һаҡланған ҡыҫтырғыста һәм экспортланған HTML файлында һәр саҡ төп адрес ҡала.",
     "Use distinct hostnames for each WeKan, for example": "Һәр WeKan өсөн айырым хост исеме ҡулланығыҙ, мәҫәлән",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Бер хост исемендәге төрлө порттар бер үк cookie файлдарын ҡуллана. Шуға күрә бер серверға ингәндән һуң алдан ҡарау тәҙрәһен яңынан йөкләгәндә икенсе серверҙағы сеанс алмашыныуы мөмкин."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Бер хост исемендәге төрлө порттар бер үк cookie файлдарын ҡуллана. Шуға күрә бер серверға ингәндән һуң алдан ҡарау тәҙрәһен яңынан йөкләгәндә икенсе серверҙағы сеанс алмашыныуы мөмкин.",
+    "On each": "Һәр",
+    "embedded": "эскә ҡуйылған",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "серверҙа алдан ҡарау тәҙрәләрен асҡан WeKan сығанағына рөхсәт итегеҙ. Төп WeKan адресы",
+    ", set": "булһа, түбәндәге ҡиммәттәрҙе ҡуйығыҙ",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Порт ғәҙәттәгенән айырылһа, уны ла күрһәтегеҙ. Көйләүҙәрҙе үҙгәрткәс, эскә ҡуйылған серверҙы яңынан эшләтегеҙ. Уның кире проксиһы ла эскә ҡуйыуҙы рөхсәт итергә тейеш. Был ҡағиҙә ғәмәлдә булғанда, ышаныслы сығанаҡ күрһәтелмәһә йәки дөрөҫ булмаһа, башҡа сығанаҡ битте эскә ҡуя алмай."
   }
 }

@@ -167,6 +167,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Per d’autri servisc doura l adres tl codesc de inserimënt dl fornitëur. Copia mé l’URL dl atribut",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "dl elemënt iframe. Sce l sit ne lascia nia l mëter ite, daurel te na scheda cun l colegamënt originel dessura l’anteprima. L segnaliber salvà y l file HTML esportà tën dagnora l adres originel.",
     "Use distinct hostnames for each WeKan, for example": "Doura n inuem de host desvalif per vigni instalazion de WeKan, per ejëmpl",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Portes desvalives dl medemo inuem de host spartësc i cookies. Sce te vas ite te n server, si sescion possa tò l post de chëla de n auter server canche te ciareies endò na anteprima."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Portes desvalives dl medemo inuem de host spartësc i cookies. Sce te vas ite te n server, si sescion possa tò l post de chëla de n auter server canche te ciareies endò na anteprima.",
+    "On each": "Sun vigni server",
+    "embedded": "metù ite",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", lascia pro l’urigin de l’instalazion de WeKan che daur les anteprimes. Sce l’instalazion prinzipala de WeKan é al adres",
+    ", set": ", mëta chisc valëures",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Mëta ite ence la porta sce la é desvaliva da chëla normala. Fà partì endò l server metù ite do avëi mudà chëstes impostazions. Ence si proxy al revers muessa lascé pro l’inserimënt. Cun la regula ativa, sce l’urigin de fidanza manca o é faleda, n’autra urigin ne possa nia mëter ite la plata."
   }
 }

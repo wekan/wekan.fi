@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Għal servizzi oħra, uża l-indirizz mill-kodiċi tal-inkorporazzjoni tal-fornitur. Ikkopja biss il-URL mill-attribut",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "tal-element iframe. Jekk is-sit ma jippermettix l-inkorporazzjoni, iftħu f’tab bil-link oriġinali ta’ fuq il-previżjoni. Is-sinjalibru ssejvjat u l-fajl HTML esportat dejjem iżommu l-indirizz oriġinali.",
     "Use distinct hostnames for each WeKan, for example": "Uża isem tal-host differenti għal kull installazzjoni ta’ WeKan, pereżempju",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Portijiet differenti bl-istess isem tal-host jaqsmu l-cookies. Għalhekk, meta tidħol f’server wieħed, is-sessjoni tiegħu tista’ tieħu post dik ta’ server ieħor meta terġa’ ttella’ previżjoni."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Portijiet differenti bl-istess isem tal-host jaqsmu l-cookies. Għalhekk, meta tidħol f’server wieħed, is-sessjoni tiegħu tista’ tieħu post dik ta’ server ieħor meta terġa’ ttella’ previżjoni.",
+    "On each": "Fuq kull server",
+    "embedded": "inkorporat",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", ippermetti l-oriġini tal-installazzjoni ta’ WeKan li tiftaħ il-previżjonijiet. Jekk l-installazzjoni ewlenija ta’ WeKan tinsab fl-indirizz",
+    ", set": ", issettja dawn il-valuri",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Inkludi l-port jekk ma jkunx dak standard. Erġa’ ħaddem is-server inkorporat wara li tibdel dawn is-settings. Ir-reverse proxy tiegħu għandu jippermetti l-inkorporazzjoni wkoll. Meta l-politika tkun attiva u l-oriġini ta’ fiduċja tkun nieqsa jew ħażina, oriġini oħra ma tistax tinkorpora l-paġna."
   }
 }

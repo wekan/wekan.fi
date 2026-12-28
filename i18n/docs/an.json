@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Ta atros servicios, usa l’adreza d’o codigo d’incrustación d’o proveedor. Copia nomás a URL de l’atributo",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "de l’iframe. Si o puesto no permite a incrustación, ubre-lo en una pestanya con l’enlaz orichinal dencima d’a vista previa. O marcapachinas alzau y l’HTML exportau conservan siempre l’adreza orichinal.",
     "Use distinct hostnames for each WeKan, for example": "Usa un nombre d’equipo diferent ta cada WeKan, por exemplo",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Os puertos diferents d’un mesmo nombre d’equipo comparten as cookies. Por ixo, si inicias sesión en un servidor, a suya sesión puede reemplazar a d’unatro quan tornas a cargar a vista previa."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Os puertos diferents d’un mesmo nombre d’equipo comparten as cookies. Por ixo, si inicias sesión en un servidor, a suya sesión puede reemplazar a d’unatro quan tornas a cargar a vista previa.",
+    "On each": "En cada servidor",
+    "embedded": "incrustau",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "permite l’orichen d’a instancia de WeKan que ubre as vistas previas. Si o WeKan principal ye en",
+    ", set": ", configura lo siguient",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Incluye o puerto si no ye o predeterminau. Reinicia o servidor incrustau dimpués de cambiar istos achustes. O suyo proxy inverso tamién ha de permitir a incrustación. Con a politica activada, si falta l’orichen de confianza u ye incorrecto, unatro orichen no puede incrustar a pachina."
   }
 }

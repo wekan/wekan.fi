@@ -171,6 +171,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Ti alti servicii ufilisea adresa di tu codlu di încorporari a furnizorlui. Copieadză maș URL dit atributlu",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "a elementului iframe. Di site-lu nu lasă s’hii băgat tu pagină, dișcljidi-l tu ună filă cu ligătura di ninti di pi previzualizari. Semnulu di carte păstrat și fișierlu HTML exportat țân tutna adresa di ninti.",
     "Use distinct hostnames for each WeKan, for example": "Ufilisea câti ună numă di gazdă difirită ti cathi instalari di WeKan, di exemplu",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Porturli difiriti cu idhyea numă di gazdă împartu cookie-urli. Di ațea, după ți intri pi un server, sesiunea a lui poati s’lea loclu a sesiuniljei di pi altu server cându ăncarț iara ună previzualizari."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Porturli difiriti cu idhyea numă di gazdă împartu cookie-urli. Di ațea, după ți intri pi un server, sesiunea a lui poati s’lea loclu a sesiuniljei di pi altu server cându ăncarț iara ună previzualizari.",
+    "On each": "Pi cathi server",
+    "embedded": "încorporat",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "lasă urighina a instalareljei WeKan cari dișcljidi previzualizările. Di instalarea prințipală di WeKan easti la adresa",
+    ", set": ", baga aesti valori",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Baga și portulu di nu easti ațel di totna. Porneaști iara serverlu încorporat după ți schinji aesti setări. Și proxy-lu a lui inversu lipseaști s’lasă încorporarea. Cu regula activă, di urighina di anvidezari lipseaști ică easti arău, altă urighină nu poati s’bagă pagina."
   }
 }

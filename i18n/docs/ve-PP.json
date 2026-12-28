@@ -167,6 +167,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Toižile palveluzile kävuta adresad andajan südäimehe panendan kodaspäi. Kopirui vaiše iframe-elementan",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "atributan URL-adres. Ku sait ei anna panda ičez lehtpol’he, avada se eri lehtpolel edelkäceluziknan üläpuolel oleval ezmäžel sidoksel. Muštho pandud kirjamerk da ulosvedetud HTML-fail pidaba kaiket ezmäžen adresan.",
     "Use distinct hostnames for each WeKan, for example": "Kävuta eri hostan nimed kaikučele WeKan-ale, ezimerks",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Ühten hostan nimen eri portad jagaba cookie-failoid. Sen täht ku astud sisäle ühte serverha, sen sessii voib vaihetada toižen serveran sessijan, konz ladid edelkäceluziknan udes."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Ühten hostan nimen eri portad jagaba cookie-failoid. Sen täht ku astud sisäle ühte serverha, sen sessii voib vaihetada toižen serveran sessijan, konz ladid edelkäceluziknan udes.",
+    "On each": "Kaikučel",
+    "embedded": "südäimehe pandud",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "serveral anda luba necen WeKan-an alglähtele, kudamb avab edelkäceluziknad. Ku pä-WeKan-an adres om",
+    ", set": ", pane näid arvoid",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Ližada ka port, ku se om toižine kut tavaline port. Vaihetandan jäl’ges augotta südäimehe pandud server udes. Ka sen tagazeproxy pidab anda luba südäimehe panda. Ku sänd om kävütamises da lugetud alglähte puutub vai om vär, toižine alglähte ei voi panda lehtpol’t südäimehe."
   }
 }

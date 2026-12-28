@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Do inkszych usug użyj adresy z kodu ôsadzaniŏ dostŏwcy. Skopiuj ino URL z atrybutu",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "elymyntu iframe. Jak strōna niy zwŏlŏ na ôsadzanie, ôdewrzij jōm w karcie ôryginalnym linkym nad podglōndym. Zapisanŏ zokłodka i wyeksportowany plik HTML dycki zachowujōm ôryginalno adresa.",
     "Use distinct hostnames for each WeKan, for example": "Do kożdyj instalacyje WeKan użyj inkszego miana hosta, na przikłod",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Rōżne porty tego samego miana hosta dzielōm ciastka. Bez to po zalogowaniu sie na jedyn serwer jego sesyjŏ może zastōmpić sesyjŏ inkszego serwera, jak zaś wczytŏsz podglōnd."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Rōżne porty tego samego miana hosta dzielōm ciastka. Bez to po zalogowaniu sie na jedyn serwer jego sesyjŏ może zastōmpić sesyjŏ inkszego serwera, jak zaś wczytŏsz podglōnd.",
+    "On each": "Na kożdym",
+    "embedded": "ôsadzōnym",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "serwerze zwōl na zdrzōdło instalacyje WeKan, co ôtwiyrŏ ôkna podglōndu. Jak głōwnŏ instalacyjŏ WeKan je pod adresōm",
+    ", set": ", nasztaluj take wertōści",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Podej tyż port, jak je inkszy ôd sztandardowego. Po zmianie nasztalowań sztartnij ôsadzōny serwer zaś. Jego ôdwrōcōny proxy tyż musi zwŏlać na ôsadzanie. Jak reguła je włōnczōnŏ, a zaufanego zdrzōdła brakuje abo je złe, inksze zdrzōdło niy może ôsadzić strōny."
   }
 }

@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Rag servisys erel devnydh an drigva yn kod ynworras an provier. Kopia an URL hepken dhyworth gnas",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "an elven iframe. Mars yw ynworras lettys gans an wiasva, ygor hi yn tab gans an gevren wredhek a-ugh an ragwel. An lyververk gwithys ha’n HTML esperthys a with pub prys an drigva wredhek.",
     "Use distinct hostnames for each WeKan, for example": "Devnydh hanow ost diblans rag pub WeKan, rag ensampel",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Porthow dyffrans war an keth hanow ost a rann kokis. Rag henna, mar te’ta dhe omgelmi orth unn servellor, an esedhek ma a yll kemeres tyller esedhek servellor aral pan wres ta karga ragwel arta."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Porthow dyffrans war an keth hanow ost a rann kokis. Rag henna, mar te’ta dhe omgelmi orth unn servellor, an esedhek ma a yll kemeres tyller esedhek servellor aral pan wres ta karga ragwel arta.",
+    "On each": "War pub servellor",
+    "embedded": "ynworrys",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", gront dalleth an WeKan a ygor an ragwelyow. Mars yw an penn WeKan yn trigva",
+    ", set": ", settya an gwerthow ma",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Gor an porth ynno mar nyns yw an porth usys. Dalleth arta an servellor ynworrys wosa chanjya an settyansow ma. Res yw dhe’n proksi gorthenep grontya ynworras ynwedh. Pan vo an rewl yn nerth, mar nyns eus dalleth fysek po mars yw kamm, ny yll dalleth aral ynworras an folen."
   }
 }

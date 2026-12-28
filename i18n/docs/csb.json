@@ -167,6 +167,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Dlô jinëch ùsłëgów brëkùj adresë z kòdu òsadzaniô dôwcë. Skòpiérëj blós URL z atribùtu",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "elemeńtu iframe. Czej strona nie pòzwôlô na òsadzanié, òtemkni jã w kôrce przez pierszi lënk nad pòdzérkã. Zapisónô załóżka i wëeksportowóny HTML wiedno trzëmôją òriginalną adresã.",
     "Use distinct hostnames for each WeKan, for example": "Brëkùj jinégò miona hòsta dlô kòżdégò WeKan, na przëmiôr",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Rozmajité pòrtë tegò samégò miona hòsta dzelą kùszczi cookie. Dlôte pò zalogòwanim na jeden serwer jegò sesëjô mòże zastãpic sesëjã jinégò serwera przë znowicznym wczëtanim pòdzérkù."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Rozmajité pòrtë tegò samégò miona hòsta dzelą kùszczi cookie. Dlôte pò zalogòwanim na jeden serwer jegò sesëjô mòże zastãpic sesëjã jinégò serwera przë znowicznym wczëtanim pòdzérkù.",
+    "On each": "Na kòżdim",
+    "embedded": "òsadzonym",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "serwerze pòzwòl na zdrzódło instalacëji WeKan, jakô òtmikô pòdzérczi. Czej przédny WeKan je pòd adresą",
+    ", set": ", nastôwi nôslédné wôrtnotë",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Pòdôj téż pòrt, jeżlë je jinszi jak zwëczajny. Pò zmianie nastôwów zrëszë òsadzony serwer znowa. Jegò òdwrócony proxy téż mùszi pòzwòlëc na òsadzanié. Czej reglë są włączoné, a zafónégò zdrzódła felëje abò je lëché, jiné zdrzódło nie mòże òsadzëc stronë."
   }
 }

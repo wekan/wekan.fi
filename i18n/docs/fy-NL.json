@@ -166,6 +166,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Brûk foar oare tsjinsten it adres út de ynslútkoade fan de oanbieder. Kopiearje allinnich de URL út it attribút",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "fan it iframe-elemint. As de webside ynsluten net tastiet, iepenje dy dan yn in ljepblêd mei de oarspronklike keppeling boppe it foarbyld. De bewarre blêdwizer en it eksportearre HTML-bestân hâlde altyd it oarspronklike adres.",
     "Use distinct hostnames for each WeKan, for example": "Brûk foar elke WeKan-ynstallaasje in oare hostnamme, bygelyks",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Ferskillende poarten fan deselde hostnamme diele cookies. As jo jo oanmelde by in tsjinner, kin dy sesje dêrom de sesje fan in oare tsjinner ferfange as jo in foarbyld opnij lade."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Ferskillende poarten fan deselde hostnamme diele cookies. As jo jo oanmelde by in tsjinner, kin dy sesje dêrom de sesje fan in oare tsjinner ferfange as jo in foarbyld opnij lade.",
+    "On each": "Lit op elke",
+    "embedded": "ynsletten",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "tsjinner de oarsprong ta fan de WeKan-ynstallaasje dy’t de foarbylden iepenet. Stiet de haadynstallaasje fan WeKan op",
+    ", set": ", stel dan it folgjende yn",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Jou de poarte ek op as dy ôfwykt fan de standertpoarte. Start de ynsletten tsjinner opnij nei it feroarjen fan de ynstellingen. De omkearde proxy moat it ynsluten ek tastean. As it belied aktyf is en de fertroude oarsprong ûntbrekt of ferkeard is, kin in oare oarsprong de side net ynslute."
   }
 }

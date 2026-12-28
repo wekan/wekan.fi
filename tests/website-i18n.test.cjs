@@ -1040,11 +1040,9 @@ test('European WeKan preview instructions keep distinct hosts and the trusted or
     assert.match(t(hosts[0]), /WeKan.* $/u, name);
     assert.match(t(hosts[4]), /^ \S+ $/u, name);
     assert.match(t(hosts[6]), /^\. \S/u, name);
-    if (/^(?:cs|da|de|el|es|et|fi|fr|hr|hu|it|nb|nl|pl|pt|ro|ru|sk|sl|sv|uk|vl)(?:[-_]|$)/u.test(name)) {
-      for (const i of [0, 1, 2, 4]) assert.ok(t(origin[i]), name + ' ' + origin[i]);
-      assert.match(t(origin[2]), /WeKan.* $/u, name);
-      assert.match(t(origin[4]), /^,? \S/u, name);
-      assert.ok(t(restart[0]), name);
-    }
+    for (const i of [0, 1, 2, 4]) assert.ok(t(origin[i]), name + ' ' + origin[i]);
+    assert.match(t(origin[2]), /WeKan.* $/u, name);
+    assert.match(t(origin[4]), /^,? \S/u, name);
+    assert.ok(t(restart[0]), name);
   }
 });

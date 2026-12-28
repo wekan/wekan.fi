@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Pels autres servicis, utilizatz l’adreça del còdi d’integracion del provesidor. Copiatz sonque l’URL de l’atribut",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "de l’element iframe. Se lo site refusa l’integracion, dobrissètz-lo dins un onglet amb lo ligam d’origina al dessús de l’apercebut. Lo marcapagina enregistrat e lo fichièr HTML exportat gardan totjorn l’adreça d’origina.",
     "Use distinct hostnames for each WeKan, for example": "Utilizatz un nom d’òste diferent per cada instància de WeKan, per exemple",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Los diferents pòrts d’un meteis nom d’òste partejan los cookies. Se vos connectatz a un servidor, sa session pòt doncas remplaçar la d’un autre servidor quand tornatz cargar un apercebut."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Los diferents pòrts d’un meteis nom d’òste partejan los cookies. Se vos connectatz a un servidor, sa session pòt doncas remplaçar la d’un autre servidor quand tornatz cargar un apercebut.",
+    "On each": "Sus cada servidor",
+    "embedded": "integrat",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", autorizatz l’origina de l’instància de WeKan que dobrís los apercebuts. Se l’instància principala de WeKan se tròba a l’adreça",
+    ", set": ", definissètz las valors seguentas",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Indicatz tanben lo pòrt s’es diferent del pòrt per defaut. Tornatz aviar lo servidor integrat aprèp aver modificat aqueles paramètres. Son servidor mandatari invèrs deu tanben permetre l’integracion. Quand la politica es activa, se l’origina de fisança manca o es incorrècta, una autra origina pòt pas integrar la pagina."
   }
 }

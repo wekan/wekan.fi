@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "פֿאַר אַנדערע דינסטן ניצט דעם אַדרעס פֿונעם אײַנבעט־קאָד פֿונעם צושטעלער. קאָפּירט בלויז דעם URL פֿונעם אַטריבוט",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "פֿונעם iframe־עלעמענט. אויב דאָס וועבזײַטל לאָזט זיך ניט אײַנבעטן, עפֿנט עס אין אַ קוויטל מיט דער אָריגינעלער פֿאַרבינדונג איבערן פֿאָרויסווײַז. דאָס אָפּגעהיטע לייענצייכן און די עקספּאָרטירטע HTML־טעקע היטן שטענדיק אָפּ דעם אָריגינעלן אַדרעס.",
     "Use distinct hostnames for each WeKan, for example": "ניצט אַ באַזונדערן האָסטנאָמען פֿאַר יעדער אינסטאַלאַציע פֿון WeKan, למשל",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". פֿאַרשידענע פּאָרטן מיטן זעלבן האָסטנאָמען טיילן די זעלבע קיכלעך. דערפֿאַר קען נאָך דעם ווי איר שרײַבט זיך אײַן אויף איין סערווער, זײַן סעסיע פֿאַרבײַטן די סעסיע פֿון אַן אַנדער סערווער ווען איר לאָדט אַ פֿאָרויסווײַז פֿון דאָס נײַ."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". פֿאַרשידענע פּאָרטן מיטן זעלבן האָסטנאָמען טיילן די זעלבע קיכלעך. דערפֿאַר קען נאָך דעם ווי איר שרײַבט זיך אײַן אויף איין סערווער, זײַן סעסיע פֿאַרבײַטן די סעסיע פֿון אַן אַנדער סערווער ווען איר לאָדט אַ פֿאָרויסווײַז פֿון דאָס נײַ.",
+    "On each": "אויף יעדן",
+    "embedded": "אײַנגעבעטן",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "סערווער לאָזט צו דעם אָפּשטאַם פֿון דער WeKan־אינסטאַלאַציע וואָס עפֿנט די פֿאָרויסווײַזן. אויב די הויפּט־אינסטאַלאַציע פֿון WeKan געפֿינט זיך אויפֿן אַדרעס",
+    ", set": ", שטעלט אײַן די ווײַטערדיקע ווערטן",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "גיט אויך אָן דעם פּאָרט אויב ער איז אַנדערש פֿונעם געוויינטלעכן פּאָרט. נאָך דער ענדערונג פֿונעם אײַנשטעל הייבט דעם אײַנגעבעטן סערווער ווידער אָן. זײַן פֿאַרקערטער פּראָקסי מוז אויך דערלויבן דאָס אײַנבעטן. ווען דער כּלל איז אַקטיוו און דער פֿאַרלאָזלעכער אָפּשטאַם פֿעלט אָדער איז פֿאַלש, קען אַן אַנדער אָפּשטאַם ניט אײַנבעטן דעם בלאַט."
   }
 }

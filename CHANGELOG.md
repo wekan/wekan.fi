@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Complete the embedded WeKan server settings in the remaining 50 European language variants and require both English and translated search results for the restart instructions. Thanks to xet7.
+
 - Explain separate hostnames and shared cookies for WeKan previews in 88 European language variants and embedded server settings in 38 variants. Check the trusted origin example and bilingual search. Thanks to xet7.
 
 - Translate the YouTube start time and iframe address instructions in all 88 European language variants. Verify the timestamp, address examples and bilingual search results. Thanks to xet7.

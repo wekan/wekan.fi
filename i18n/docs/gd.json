@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Airson seirbheisean eile, cleachd an seòladh ann an còd leabachaidh an t-solaraiche. Na dèan lethbhreac ach den URL sa bhuadh",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "aig an eileamaid iframe. Mur leig an làrach leat a leabachadh, fosgail ann an taba i leis a’ cheangal thùsail os cionn an ro-sheallaidh. Cumaidh an comharra-lìn a shàbhail thu agus am faidhle HTML às-phortaichte an seòladh tùsail an-còmhnaidh.",
     "Use distinct hostnames for each WeKan, for example": "Cleachd ainm òstair eadar-dhealaichte airson gach stàladh WeKan, mar eisimpleir",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Tha puirt eadar-dhealaichte air an aon ainm òstair a’ co-roinn bhriosgaidean. Mar sin, ma chlàraicheas tu a-steach air aon fhrithealaiche, faodaidh an seisean sin gabhail àite seisean frithealaiche eile nuair a luchdaicheas tu ro-shealladh a-rithist."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Tha puirt eadar-dhealaichte air an aon ainm òstair a’ co-roinn bhriosgaidean. Mar sin, ma chlàraicheas tu a-steach air aon fhrithealaiche, faodaidh an seisean sin gabhail àite seisean frithealaiche eile nuair a luchdaicheas tu ro-shealladh a-rithist.",
+    "On each": "Air gach frithealaiche",
+    "embedded": "leabaichte",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": ", ceadaich tùs an stàlaidh WeKan a dh’fhosglas na ro-sheallaidhean. Ma tha prìomh stàladh WeKan aig",
+    ", set": ", suidhich na luachan a leanas",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Cuir am port ris mur e am port bunaiteach a th’ ann. Ath-thòisich am frithealaiche leabaichte às dèidh dhut na roghainnean seo atharrachadh. Feumaidh a phrogsaidh cùil leabachadh a cheadachadh cuideachd. Ma tha am poileasaidh an comas agus an tùs earbsach a dhìth no ceàrr, chan urrainn do thùs eile an duilleag a leabachadh."
   }
 }

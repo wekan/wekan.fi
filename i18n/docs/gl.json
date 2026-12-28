@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Para outros servizos, usa o enderezo do código de inserción do provedor. Copia só o URL do atributo",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "do elemento iframe. Se o sitio non permite a inserción, ábreo nunha lapela coa ligazón orixinal situada sobre a vista previa. O marcador gardado e o HTML exportado sempre conservan o enderezo orixinal.",
     "Use distinct hostnames for each WeKan, for example": "Usa un nome de servidor distinto para cada instalación de WeKan, por exemplo",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Os distintos portos dun mesmo nome de servidor comparten as cookies. Por iso, ao iniciar sesión nun servidor, a nova sesión pode substituír a doutro cando volvas cargar unha vista previa."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Os distintos portos dun mesmo nome de servidor comparten as cookies. Por iso, ao iniciar sesión nun servidor, a nova sesión pode substituír a doutro cando volvas cargar unha vista previa.",
+    "On each": "En cada servidor",
+    "embedded": "incrustado",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "permite a orixe da instalación de WeKan que abre as vistas previas. Se a instalación principal de WeKan está en",
+    ", set": ", establece os seguintes valores",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Inclúe o porto se non é o predeterminado. Reinicia o servidor incrustado despois de cambiar estes axustes. O seu proxy inverso tamén debe permitir a incrustación. Coa política activada, se falta a orixe de confianza ou é incorrecta, outra orixe non pode incrustar a páxina."
   }
 }

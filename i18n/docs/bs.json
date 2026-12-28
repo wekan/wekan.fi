@@ -170,6 +170,11 @@
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Za druge usluge koristite adresu iz koda za ugrađivanje koji daje pružalac usluge. Kopirajte samo URL iz atributa",
     "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "elementa iframe. Ako stranica ne dopušta ugrađivanje, otvorite je u kartici pomoću izvorne veze iznad pregleda. Sačuvana zabilješka i izvezeni HTML uvijek zadržavaju izvornu adresu.",
     "Use distinct hostnames for each WeKan, for example": "Koristite različita imena hostova za svaku instalaciju WeKana, naprimjer",
-    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Različiti portovi istog imena hosta dijele kolačiće. Zato nakon prijave na jedan server njegova sesija može zamijeniti sesiju drugog servera kad ponovo učitate pregled."
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Različiti portovi istog imena hosta dijele kolačiće. Zato nakon prijave na jedan server njegova sesija može zamijeniti sesiju drugog servera kad ponovo učitate pregled.",
+    "On each": "Na svakom",
+    "embedded": "ugrađenom",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "serveru dozvolite porijeklo instalacije WeKana koja otvara preglede. Ako je glavna instalacija WeKana na adresi",
+    ", set": ", postavite sljedeće vrijednosti",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Navedite i port ako nije standardni. Nakon promjene postavki ponovo pokrenite ugrađeni server. Njegov obrnuti proxy također mora dozvoliti ugrađivanje. Kad je pravilo uključeno, a pouzdano porijeklo nedostaje ili je pogrešno, drugo porijeklo ne može ugraditi stranicu."
   }
 }
