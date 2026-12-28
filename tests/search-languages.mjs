@@ -306,6 +306,15 @@ try {
         check(label, localized, name, target);
         check(translated, localized, name, target);
       }
+      const backlog = views + 'Scrum/Product-Backlog/';
+      const plan = translator(dictionary, backlog);
+      for (const key of ['d1f67bfd6e957e8766d8', '1440fae3599601ff09fb', '32e70930e1ed57f60ce0', '3f6db64df9aea22710b9']) {
+        const source = english['wekan-fi-text-' + key];
+        const value = plan(source);
+        assert.ok(value && localized.get(backlog).body.includes(value), name + ' ' + source);
+        check(source, localized, name, backlog);
+        check(value, localized, name, backlog);
+      }
       const sprintPage = views + 'Scrum/Sprint-Reports/';
       const sprint = translator(dictionary, sprintPage);
       for (const key of ['65693fb8728442516945', '07bcb7e153ef6d0d317b', '0adee78a2e7f1548e577']) {

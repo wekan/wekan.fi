@@ -24,23 +24,27 @@ backlog is an order on top of the board.
 
 ## How to use it
 
-**Order and plan a card:**
+**Order and plan a card**
 
 1. Open the board, then **Board View → Scrum → Product Backlog**.
-2. Find the card in the table (columns **Card**, **Estimate**, **Sprint**,
-   **Backlog rank**, **Release**, **Actions**). The card title opens the
-   existing card details view.
-3. In the card's **Actions** cell, set **Sprint** (a planned or active sprint,
-   or **Product Backlog** for none), **Backlog rank**, **Release**, **Work item
-   type** and **Acceptance criteria**.
-4. Click **Save**.
+2. Find the card in the table. Click its title to open its details.
+   The columns are **Card**, **Estimate**, **Sprint**, **Backlog rank**,
+   **Release** and **Actions**.
+3. Edit the card in **Actions**.
+4. Choose a planned or active sprint in **Sprint**. To keep the card outside
+   a sprint, choose **Product Backlog**.
+5. Set **Backlog rank**, **Release**, **Work item type** and **Acceptance criteria**.
+6. Choose **Save**.
 
-**Put a card in several releases:** in **Release**, hold Ctrl (Cmd on a Mac)
-and choose more than one. Clear every choice to take the card out of all
-releases.
+**Release**
 
-**See more cards:** the table shows 100 cards at first; **Show N more** adds
-the next 100.
+A card can be in several releases. Hold Ctrl (Cmd on a Mac) to choose more
+than one. Clear all selections to remove the card from every release.
+
+**Show 100 more**
+
+The table initially shows up to 100 cards. The button shows how many more
+cards you can load, up to 100 at a time.
 
 The same editor is used for sprint work in [Sprints](Sprints.md).
 

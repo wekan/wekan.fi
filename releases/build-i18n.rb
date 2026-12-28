@@ -128,14 +128,26 @@ def build_translations(output)
         end
       end
     end
-    # The Scrum selector uses scrum-estimate. Other views can use the same
-    # English word for a size, which is a different menu label.
-    estimate = catalog["scrum-estimate"]
-    if estimate.is_a?(String) && !estimate.strip.empty?
-      %w[Product-Backlog Sprint-Reports].each do |guide_name|
-        page = "/docs/Features/Board-Header/Board-Views/Scrum/#{guide_name}/"
-        entries = ((dictionary["__docs"] ||= {})[page] ||= {})
-        entries[english.fetch("scrum-estimate")] ||= estimate
+    # Match the actual Scrum fields. Other views use the same English
+    # labels for different concepts, such as a size instead of an estimate.
+    %w[Product-Backlog Sprint-Reports].each do |guide_name|
+      page = "/docs/Features/Board-Header/Board-Views/Scrum/#{guide_name}/"
+      next unless File.file?("#{output}#{page}index.html")
+      entries = ((dictionary["__docs"] ||= {})[page] ||= {})
+      fields = %w[scrum-estimate scrum-sprint]
+      if guide_name == "Product-Backlog"
+        fields += %w[card scrum-backlog-rank scrum-release actions scrum-product-backlog
+                     scrum-issue-type scrum-acceptance-criteria save]
+        # Render the example count in the same position as the live button.
+        more = catalog["scrum-show-more"]
+        entries["Show 100 more"] ||= more.sub("__count__", "100") if more.is_a?(String) && more.scan("__count__").one?
+        help = english["wekan-fi-text-3f6db64df9aea22710b9"]
+        selection = catalog["scrum-releases-select-help"]
+        entries[help] ||= selection if help && selection.is_a?(String) && !selection.strip.empty?
+      end
+      fields.each do |key|
+        value = catalog[key]
+        entries[english.fetch(key)] ||= value if value.is_a?(String) && !value.strip.empty?
       end
     end
     # Keep path-only labels (including unchanged names like Scrum) separate

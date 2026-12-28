@@ -1445,3 +1445,34 @@ test('Scrum guides use the application estimate selector and European sprint rep
     assert.ok(t(steps[6][1]).endsWith(' → ' + catalog['board-view-velocity']), name);
   }
 });
+
+test('Product backlog fields, multiple releases and page size follow the app catalog', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Board-Header/Board-Views/Scrum/Product-Backlog/';
+  const article = read(page.slice(1) + 'index.html').split('<article class="documentation">')[1];
+  const instructions = article.split('<strong>Order and plan a card</strong>')[1].split('<h2')[0];
+  const help = instructions.match(/<p>(A card can be in several releases[^<]+)<\/p>/u)[1].replace(/\s+/gu, ' ');
+  const pagination = instructions.match(/<p>(The table initially shows[^<]+)<\/p>/u)[1];
+  const en = require('../i18n/data/en.i18n.json');
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of ['card', 'scrum-estimate', 'scrum-sprint', 'scrum-backlog-rank', 'scrum-release',
+      'actions', 'scrum-product-backlog', 'scrum-issue-type', 'scrum-acceptance-criteria', 'save']) {
+      assert.ok(instructions.includes('<strong>' + en[key] + '</strong>'), key);
+      assert.equal(t(en[key]) || en[key], catalog[key], name + ' ' + key);
+    }
+    assert.equal(t(help) || help, catalog['scrum-releases-select-help'], name);
+    const count = t('Show 100 more') || 'Show 100 more';
+    assert.equal(count, catalog['scrum-show-more'].replace('__count__', '100'), name);
+    assert.ok(!count.includes('__count__'), name);
+    if (region(name) !== 'Europe') continue;
+    assert.deepEqual(t(pagination).match(/\d+/gu), ['100', '100'], name);
+    for (const part of instructions.split(/<[^>]+>/gu)) {
+      if (part.trim().split(/\s+/gu).length > 3 && part.trim() !== 'Show 100 more') {
+        assert.ok(t(part), name + ' ' + part);
+      }
+    }
+  }
+});
