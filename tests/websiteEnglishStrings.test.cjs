@@ -228,3 +228,19 @@ test('sponsorship prices retain the currency, billing interval and distinct plat
     assert.equal(new Set(placements.slice(1)).size, 1, name);
   }
 });
+
+test('European webhook delivery limits keep the protocol, response class and numeric values', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const tokens = value => value.match(/2xx|POST|\d+/gu).sort();
+  const ids = ['f9fda8736763c4a8bfd7', '2150238657fedd8129ae', '79faad9425b2902f74ed',
+    '01af9fa7431e621bd83e', '0bc3f2dce0eb5903bb99', '2f63a1faa5c7d093883e'];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const id of ids) {
+      const key = 'wekan-fi-text-' + id;
+      assert.notEqual(catalog[key], english[key], name + ':' + key);
+      assert.deepEqual(tokens(catalog[key]), tokens(english[key]), name + ':' + key);
+    }
+  }
+});

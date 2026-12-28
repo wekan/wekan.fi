@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate outgoing webhook timeouts, delivery queues, retries and internal destination limits across ten guides in European languages. Thanks to xet7.
+
 - Translate monthly sponsorship prices and logo placement together in all site languages so the links and search results show complete offers. Thanks to xet7.
 
 - Translate sponsorship instructions, sponsor tiers, donor credits and award links in European languages and correct misleading labels. Thanks to xet7.

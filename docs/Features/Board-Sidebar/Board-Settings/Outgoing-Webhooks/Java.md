@@ -54,7 +54,7 @@ If you call some Java interface that returns some data, you can then write that 
 
 The numbers every outgoing webhook has:
 
-- **Timeout**: one request may take 30 seconds (`totalTimeoutMs: 30000` in
+- **Timeout**: one request may take 30 seconds (`totalTimeoutMs: 30000`,
   [server/notifications/outgoing.js](https://github.com/wekan/wekan/blob/main/server/notifications/outgoing.js)).
   A 2xx answer is success.
 - **At once or queued**: a webhook with the built-in delivery settings is

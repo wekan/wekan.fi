@@ -169,6 +169,31 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      const hooks = '/docs/Features/Board-Sidebar/Board-Settings/Outgoing-Webhooks/';
+      const hookHeading = 'The numbers every outgoing webhook has:';
+      const hookPages = [
+        'Chat/Mattermost', 'Chat/RocketChat', 'Discord/Outgoing-Webhook-to-Discord', 'Java',
+        'Matrix/Outgoing-Webhook-to-Matrix', 'Node-RED', 'Proxy', 'Receiving-Webhooks',
+        'WebHook-And-CA', 'Webhook-data',
+      ];
+      for (const suffix of hookPages) {
+        const page = hooks + suffix + '/';
+        const text = translator(dictionary, page);
+        const limit = text('Timeout') + text(': one request may take 30 seconds (');
+        const sentence = limit + 'totalTimeoutMs: 30000, server/notifications/outgoing.js' +
+          text('). A 2xx answer is success.');
+        const body = localized.get(page).body;
+        assert.ok(body.includes(text(hookHeading) + ' ' + sentence), name + ' ' + page);
+        assert.ok(body.includes(text('At once or queued') + text(english['wekan-fi-text-79faad9425b2902f74ed']) +
+          'server/lib/webhookOutbox.js' + text(english['wekan-fi-text-01af9fa7431e621bd83e'])), name + ' queue');
+        assert.ok(body.includes('min(60 minutes, 30 seconds x 2^(attempts - 1)) ' +
+          text(english['wekan-fi-text-0bc3f2dce0eb5903bb99'])), name + ' retry');
+        assert.ok(body.includes(text('Internal destinations') + text(english['wekan-fi-text-2f63a1faa5c7d093883e']) +
+          'models/lib/internalWebhookHosts.js'), name + ' hosts');
+      }
+      const mattermost = hooks + 'Chat/Mattermost/';
+      check(translator(dictionary, mattermost)(hookHeading), localized, name, mattermost);
+      check(hookHeading, localized, name, mattermost);
       for (const service of ['Forgejo', 'Gitea', 'GitHub', 'GitLab']) {
         const page = formats + service + '/';
         const translate = translator(dictionary, page);
