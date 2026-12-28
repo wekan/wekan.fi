@@ -144,6 +144,15 @@ try {
     const translated = translator(dictionary, path)('What it is');
     assert.ok(translated, 'Missing heading in ' + name);
     const localized = localize(db, dictionary);
+    const sponsorship = '/sponsor/';
+    const prices = translator(dictionary, sponsorship);
+    const platinum = english['wekan-fi-sponsorship-400'];
+    check(prices(platinum), localized, name, sponsorship);
+    check(platinum, localized, name, sponsorship);
+    for (const amount of [200, 100, 50]) {
+      const offer = prices(english['wekan-fi-sponsorship-' + amount]);
+      assert.ok(offer && localized.get(sponsorship).body.includes(offer), name + ' ' + amount);
+    }
     check(translated, localized, name);
     check('What it is', localized, name);
     const guide = translator(dictionary, asana);

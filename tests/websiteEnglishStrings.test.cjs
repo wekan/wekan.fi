@@ -206,3 +206,25 @@ test('European award image descriptions and donor credits keep the project and r
     }
   }
 });
+
+test('sponsorship prices retain the currency, billing interval and distinct platinum placement', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  for (const name of ['en', ...orderedCatalogs(require('../i18n/locales.json'))]) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    const placements = [];
+    const amounts = [400, 200, 100, 50];
+    const monthly = amounts.map(amount => {
+      const key = 'wekan-fi-sponsorship-' + amount;
+      const label = catalog[key];
+      if (name !== 'en') assert.notEqual(label, english[key], name);
+      assert.deepEqual(label.match(/\d+/gu), [String(amount)], name);
+      const [price, placement] = label.split(' · ');
+      assert.ok(price.includes('€') && placement, name);
+      placements.push(placement);
+      return price.replace(String(amount), '');
+    });
+    assert.equal(new Set(monthly).size, 1, name);
+    assert.notEqual(placements[0], placements[1], name);
+    assert.equal(new Set(placements.slice(1)).size, 1, name);
+  }
+});

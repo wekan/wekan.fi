@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate monthly sponsorship prices and logo placement together in all site languages so the links and search results show complete offers. Thanks to xet7.
+
 - Translate sponsorship instructions, sponsor tiers, donor credits and award links in European languages and correct misleading labels. Thanks to xet7.
 
 - Translate import steps for pasted text and JSON, empty member lists, one board per repository or project, and the loss of links between boards in European guides. Thanks to xet7.

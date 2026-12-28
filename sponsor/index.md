@@ -15,19 +15,19 @@ At https://wekan.fi/sponsors/ page:
 
 ### Platinum Sponsor
 
-400 euro / month. Logo at **top** of <https://wekan.fi/sponsors/> webpage.
+**[€400 per month · Logo at the top of the sponsors page](https://wekan.fi/sponsors/)**
 
 ### Gold Sponsor
 
-200 euro / month. Logo at <https://wekan.fi/sponsors/> webpage.
+[€200 per month · Logo on the sponsors page](https://wekan.fi/sponsors/)
 
 ### Silver Sponsor
 
-100 euro / month. Logo at <https://wekan.fi/sponsors/> webpage.
+[€100 per month · Logo on the sponsors page](https://wekan.fi/sponsors/)
 
 ### Bronze Sponsor
 
-50 euro / month. Logo at <https://wekan.fi/sponsors/> webpage.
+[€50 per month · Logo on the sponsors page](https://wekan.fi/sponsors/)
 
 ## Payment
 
