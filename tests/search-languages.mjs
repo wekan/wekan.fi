@@ -190,10 +190,27 @@ try {
           text(english['wekan-fi-text-0bc3f2dce0eb5903bb99'])), name + ' retry');
         assert.ok(body.includes(text('Internal destinations') + text(english['wekan-fi-text-2f63a1faa5c7d093883e']) +
           'models/lib/internalWebhookHosts.js'), name + ' hosts');
+        // The proxy guide documents proxy configuration instead of webhook storage.
+        if (suffix === 'Proxy') continue;
+        const fragments = ['2a85b77cae64f0a66e62', '7d4ddd9daafbf6298f87', '05345fd7e756d40d72c6',
+          '9fa73ac61f285ec873dd', '46a9c0e6a53923eb19fa', 'c79ecf52b131994a5434',
+          '0732287d5e5034c39a88', '48343f2e53d1fd8b9635'];
+        for (const id of fragments) {
+          const label = text(english['wekan-fi-text-' + id]);
+          assert.ok(label && body.includes(label), name + ' ' + page + ' ' + id);
+        }
+        const globalMenu = text('Admin Panel → Settings → Global Webhooks');
+        assert.ok(globalMenu && body.includes('_global (' + globalMenu + ')'), name + ' global webhooks');
+        assert.ok(body.includes(text('Trusted CA certificate for TLS') + ' · WEBHOOK_TLS_CA_CERT'), name);
+        assert.ok(body.includes(text('Webhook settings dialog') + ' · outgoingWebhooksPopup'), name);
+
       }
       const mattermost = hooks + 'Chat/Mattermost/';
       check(translator(dictionary, mattermost)(hookHeading), localized, name, mattermost);
       check(hookHeading, localized, name, mattermost);
+      const dialog = 'Webhook settings dialog';
+      check(translator(dictionary, mattermost)(dialog), localized, name, mattermost);
+      check(dialog, localized, name, mattermost);
       for (const service of ['Forgejo', 'Gitea', 'GitHub', 'GitLab']) {
         const page = formats + service + '/';
         const translate = translator(dictionary, page);

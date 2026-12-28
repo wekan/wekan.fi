@@ -8352,5 +8352,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Kdo zodpovědně nahlásil zranitelnost",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "Celý text odpovídá stejnému klíči ve francouzštině a obsahuje výraz „supprimer“, který je pro tento jazyk typický. Patří do překladu ve francouzštině a zde je v nesprávném jazyce.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "kečuánština (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Jednotkové testy:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Jednotkové testy:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan ukládá každý webhook jako dokument v následující kolekci ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Dokument obsahuje nástěnku, typ webhooku, název, URL, volitelný token a události k odeslání. Globální webhooky používají tento identifikátor nástěnky ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Webhook může přidat, upravit nebo odebrat pouze správce nástěnky nebo webu. Webhook nelze přesunout na jinou nástěnku. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Oba typy zpracovávají odpovědi odlišně. Pouze obousměrný webhook může na základě odpovědi změnit nástěnku.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Při události na nástěnce vytvoří WeKan tělo požadavku ve formátu JSON a odešle je metodou POST přes filtr odchozích požadavků. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Filtr blokuje soukromé adresy, adresy zpětné smyčky a adresy místní linky, pokud je správce výslovně nepovolí v panelu správce.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Důvěryhodný certifikát CA pro TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Dialog nastavení webhooku"
 }

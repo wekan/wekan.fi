@@ -8340,5 +8340,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "A sérülékenység felelős bejelentője",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "A teljes szöveg egyezik ugyanennek a kulcsnak egy másik nyelvű (francia) értékével, és az arra jellemző „supprimer” kifejezést tartalmazza. A szöveg abba a nyelvi változatba való, itt hibás a nyelve.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "kecsua (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Egységtesztek:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Egységtesztek:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "A WeKan minden webhookot dokumentumként tárol a következő gyűjteményben ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). A dokumentum tartalmazza a táblát, a webhook típusát, nevét, URL-címét, a választható tokent és az elküldendő eseményeket. A globális webhookok ezt a táblaazonosítót használják ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Csak a tábla vagy a webhely rendszergazdája adhat hozzá, szerkeszthet vagy távolíthat el webhookot. A webhook nem helyezhető át másik táblára. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· A két típus eltérően kezeli a válaszokat. Csak a kétirányú webhook módosíthatja a táblát a válasz alapján.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Ha esemény történik a táblán, a WeKan JSON formátumban összeállítja a kérés törzsét, majd POST metódussal elküldi a kimenő kérések szűrőjén keresztül. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") A szűrő letiltja a privát, visszacsatolási és helyi kapcsolati címeket, kivéve, ha a rendszergazda kifejezetten engedélyezi őket az adminisztrációs panelen.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Megbízható CA-tanúsítvány a TLS-hez",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "A webhook beállítási ablaka"
 }

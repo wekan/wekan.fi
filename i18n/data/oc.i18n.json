@@ -8120,5 +8120,13 @@
   "wekan-fi-text-ff2981de39b43395196b": ". L’importacion crea un tablèu per cada corredor. Lo tablèu pren lo nom del corredor. Al moment d’importar dempuèi Pivotal Tracker, totas las cartas van dins lo corredor",
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Persona qu’a senhalat la vulnerabilitat de manièra responsabla",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "Lo tèxte entièr correspond al de la meteissa clau dins una autra traduccion (Français) e conten un mot tipic d’aquela lenga (“supprimer”). Aparten pas a la lenga cibla.",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Tèsts unitaris:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Tèsts unitaris:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan enregistra cada webhook coma document dins la colleccion seguenta ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Lo document conten lo tablèu, lo tipe de webhook, lo nom, l’URL, lo geton facultatiu e los eveniments de mandar. Los webhooks globals utilizan aqueste identificador de tablèu ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Sols los administrators del tablèu o del site pòdon apondre, modificar o suprimir un webhook. Se pòt pas desplaçar cap a un autre tablèu. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Los dos tipes tractan las responsas diferentament. Sol un webhook bidireccional pòt modificar lo tablèu segon la responsa.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Quand un eveniment se produtz sul tablèu, WeKan prepara lo còrs de la requèsta en JSON e lo manda per POST a travèrs del filtre de las requèstas sortentas. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Lo filtre blòca las adreças privadas, de bocla locala e de ligam local, levat se l’administrator las autoriza explicitament dins lo panèl d’administracion.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Certificat de CA de fisança per TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Fenèstra de configuracion del webhook"
 }

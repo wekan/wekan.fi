@@ -8344,5 +8344,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Persona qu’informó de la vulnerabilidá",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "El testu enteru coincide cola mesma clave d’otra traducción (francés) y contién una pallabra típica d’esa llingua (“supprimer”). Nun correspuende a la llingua de destín.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "quechua (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Pruebes unitaries:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Pruebes unitaries:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan guarda cada webhook como un documentu na colección siguiente ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). El documentu rexistra’l tableru, el tipu de webhook, el nome, la URL, el token opcional y los eventos que s’unvien. Los webhooks globales usen esti identificador de tableru ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Namái los alministradores del tableru o del sitiu puen amestar, editar o desaniciar un webhook. Nun se pue mover a otru tableru. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Los dos tipos traten les respuestes de mou distintu. Namái un webhook bidireicional pue cambiar el tableru según la respuesta.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Cuando hai un eventu nel tableru, WeKan prepara’l cuerpu JSON de la solicitú y únvialu por POST al traviés del filtru de solicitúes salientes. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") El filtru bloquia les direiciones privaes, de bucle local y d’enllaz local sacantes que l’alministrador les permita espresamente nel panel d’alministración.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Certificáu de CA d’enfotu pa TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Diálogu de configuración del webhook"
 }

@@ -8347,5 +8347,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Segnalazione responsabile della vulnerabilità da parte di",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "Il testo completo coincide con quello della stessa chiave in francese e contiene un’espressione tipica di questa lingua («supprimer»). Appartiene alla traduzione in francese ed è nella lingua sbagliata per questa versione.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "quechua (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Test unitari:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Test unitari:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan salva ogni webhook come documento nella raccolta seguente ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Il documento contiene la bacheca, il tipo di webhook, il nome, l’URL, il token facoltativo e gli eventi da inviare. I webhook globali usano questo identificativo di bacheca ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Solo gli amministratori della bacheca o del sito possono aggiungere, modificare o rimuovere un webhook. Non è possibile spostarlo in un’altra bacheca. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· I due tipi gestiscono le risposte in modo diverso. Solo un webhook bidirezionale può modificare la bacheca in base alla risposta.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Quando si verifica un evento nella bacheca, WeKan prepara il corpo della richiesta in formato JSON e lo invia tramite POST attraverso il filtro delle richieste in uscita. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Il filtro blocca gli indirizzi privati, di loopback e di collegamento locale, salvo quelli espressamente consentiti dall’amministratore nel pannello di amministrazione.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Certificato CA attendibile per TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Finestra delle impostazioni del webhook"
 }

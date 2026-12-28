@@ -8341,5 +8341,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Persoana care a raportat responsabil vulnerabilitatea",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "Întregul text corespunde aceleiași chei în franceză și conține expresia „supprimer”, caracteristică acestei limbi. Textul aparține traducerii în franceză și este aici în limba greșită.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "quechua (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Teste unitare:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Teste unitare:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan stochează fiecare webhook ca document în următoarea colecție ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Documentul conține panoul, tipul webhookului, numele, adresa URL, tokenul opțional și evenimentele de trimis. Webhookurile globale folosesc acest identificator de panou ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Doar administratorii panoului sau ai site-ului pot adăuga, edita sau elimina un webhook. Acesta nu poate fi mutat pe alt panou. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Cele două tipuri tratează răspunsurile diferit. Doar un webhook bidirecțional poate modifica panoul pe baza unui răspuns.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Când are loc un eveniment pe panou, WeKan creează corpul cererii în format JSON și îl trimite prin POST folosind filtrul pentru cereri de ieșire. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Filtrul blochează adresele private, de buclă locală și de legătură locală, cu excepția celor permise explicit de administrator în panoul de administrare.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Certificat CA de încredere pentru TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Fereastra de configurare a webhookului"
 }

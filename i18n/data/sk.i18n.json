@@ -8341,5 +8341,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Kto zodpovedne nahlásil zraniteľnosť",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "Celý text sa zhoduje s hodnotou rovnakého kľúča v inej jazykovej verzii (francúzština) a obsahuje výraz „supprimer“, ktorý je pre daný jazyk typický. Text patrí do tejto verzie a tu je v nesprávnom jazyku.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "kečuánčina (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Jednotkové testy:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Jednotkové testy:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan ukladá každý webhook ako dokument v nasledujúcej kolekcii ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Dokument obsahuje tabuľu, typ webhooku, názov, URL, voliteľný token a udalosti na odoslanie. Globálne webhooky používajú tento identifikátor tabule ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Webhook môžu pridať, upraviť alebo odstrániť len správcovia tabule alebo webu. Nedá sa presunúť na inú tabuľu. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Oba typy spracúvajú odpovede odlišne. Iba obojsmerný webhook môže zmeniť tabuľu na základe odpovede.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Pri udalosti na tabuli WeKan vytvorí telo požiadavky vo formáte JSON a odošle ho metódou POST cez filter odchádzajúcich požiadaviek. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Filter blokuje súkromné adresy, adresy spätnej slučky a adresy lokálneho spojenia, pokiaľ ich správca výslovne nepovolí v paneli správcu.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Dôveryhodný certifikát CA pre TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Dialóg nastavení webhooku"
 }

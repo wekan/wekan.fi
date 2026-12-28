@@ -8269,5 +8269,13 @@
   "wekan-fi-text-ff2981de39b43395196b": ". L-importazzjoni toħloq bord separat għal kull korsija. Il-bord jieħu l-isem tal-korsija. Meta timporta minn Pivotal Tracker, il-karti kollha jmorru fil-korsija",
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Min irrapporta l-vulnerabbiltà b’mod responsabbli",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "It-test kollu jaqbel mat-test tal-istess ċavetta fi traduzzjoni oħra (Franċiż) u fih kelma tipika ta’ dik il-lingwa (“supprimer”). Ma tappartjenix għal-lingwa fil-mira.",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Testijiet tal-unitajiet:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Testijiet tal-unitajiet:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan jaħżen kull webhook bħala dokument fil-kollezzjoni li ġejja ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Id-dokument jirreġistra l-bord, it-tip ta’ webhook, l-isem, il-URL, it-token fakultattiv u l-avvenimenti li jintbagħtu. Il-webhooks globali jużaw dan l-identifikatur tal-bord ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "L-amministraturi tal-bord jew tas-sit biss jistgħu jżidu, jeditjaw jew ineħħu webhook. Ma tistax tmexxi webhook għal bord ieħor. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Iż-żewġ tipi jittrattaw it-tweġibiet b’mod differenti. Webhook b’żewġ direzzjonijiet biss jista’ jibdel il-bord skont tweġiba.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Meta jseħħ avveniment fuq il-bord, WeKan joħloq il-kontenut tat-talba f’format JSON u jibagħtu b’POST mill-filtru tat-talbiet ħerġin. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Il-filtru jimblokka l-indirizzi privati, tal-loopback u tal-konnessjoni lokali sakemm l-amministratur ma jippermettihomx espliċitament fil-pannell tal-amministrazzjoni.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Ċertifikat CA fdat għal TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Djalogu tas-settings tal-webhook"
 }

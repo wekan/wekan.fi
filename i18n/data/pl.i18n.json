@@ -8347,5 +8347,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Osoba odpowiedzialnie zgłaszająca lukę",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "Cały tekst odpowiada temu samemu kluczowi w języku francuskim i zawiera charakterystyczne dla niego wyrażenie „supprimer”. Tekst należy do wersji w języku francuskim i jest tu w niewłaściwym języku.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "keczua (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Testy jednostkowe:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Testy jednostkowe:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan zapisuje każdy webhook jako dokument w następującej kolekcji ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Dokument zawiera tablicę, typ webhooka, nazwę, adres URL, opcjonalny token oraz zdarzenia do wysłania. Globalne webhooki używają tego identyfikatora tablicy ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Tylko administrator tablicy lub witryny może dodać, edytować lub usunąć webhook. Nie można przenieść go na inną tablicę. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Oba typy inaczej obsługują odpowiedzi. Tylko dwukierunkowy webhook może zmienić tablicę na podstawie odpowiedzi.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Gdy na tablicy wystąpi zdarzenie, WeKan przygotowuje treść żądania w formacie JSON i wysyła ją metodą POST przez filtr żądań wychodzących. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Filtr blokuje adresy prywatne, adresy pętli zwrotnej i adresy lokalne łącza, chyba że administrator wyraźnie zezwoli na nie w panelu administracyjnym.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Zaufany certyfikat CA dla TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Okno ustawień webhooka"
 }

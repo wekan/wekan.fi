@@ -8346,5 +8346,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Kas atsakingai pranešė apie pažeidžiamumą",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "Visas tekstas sutampa su to paties rakto reikšme kitos kalbos versijoje (prancūzų) ir jame yra tai kalbai būdingas posakis „supprimer“. Tekstas priklauso tai versijai ir čia pateiktas netinkama kalba.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "kečujų (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Modulių testai:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Modulių testai:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan kiekvieną „webhook“ įrašą saugo kaip dokumentą šiame rinkinyje ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Dokumente nurodoma lenta, „webhook“ tipas, pavadinimas, URL, pasirinktinis prieigos raktas ir siunčiami įvykiai. Visuotiniai „webhook“ naudoja šį lentos identifikatorių ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Tik lentos arba svetainės administratoriai gali pridėti, redaguoti ar pašalinti „webhook“. Jo negalima perkelti į kitą lentą. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Šie du tipai atsakymus apdoroja skirtingai. Tik dvikryptis „webhook“ gali pakeisti lentą pagal atsakymą.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Lentoje įvykus įvykiui, WeKan suformuoja užklausos turinį JSON formatu ir siunčia jį POST metodu per siunčiamų užklausų filtrą. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Filtras blokuoja privačius, vietinio grįžtamojo ryšio ir vietinės jungties adresus, nebent administratorius juos aiškiai leidžia administravimo skydelyje.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Patikimas CA liudijimas TLS ryšiui",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "„Webhook“ nuostatų langas"
 }

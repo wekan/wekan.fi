@@ -8337,5 +8337,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Persoa que comunicou a vulnerabilidade de xeito responsable",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "O texto completo coincide co da mesma chave noutra tradución (francés) e contén unha palabra propia desa lingua (“supprimer”). Non pertence á lingua de destino.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "quechua (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Probas unitarias:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Probas unitarias:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan garda cada webhook como documento na seguinte colección ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). O documento recolle o taboleiro, o tipo de webhook, o nome, o URL, o token opcional e os eventos que se envían. Os webhooks globais usan este identificador de taboleiro ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Só quen administra o taboleiro ou o sitio pode engadir, editar ou retirar un webhook. Non se pode mover a outro taboleiro. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Os dous tipos xestionan as respostas de xeito distinto. Só un webhook bidireccional pode cambiar o taboleiro segundo a resposta.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Cando se produce un evento no taboleiro, WeKan crea o corpo da solicitude en JSON e envíao mediante POST a través do filtro de solicitudes saíntes. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") O filtro bloquea os enderezos privados, de bucle local e de ligazón local, agás se o administrador os permite expresamente no panel de administración.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Certificado de CA de confianza para TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Diálogo de configuración do webhook"
 }

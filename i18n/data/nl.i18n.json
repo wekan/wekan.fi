@@ -8295,5 +8295,13 @@
   "wekan-fi-text-ff2981de39b43395196b": ". Bij het importeren krijgt elke werkbaan een eigen bord. Het bord krijgt de naam van de werkbaan. Bij het importeren uit Pivotal Tracker komen alle kaarten in de werkbaan",
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Kwetsbaarheid verantwoord gemeld door",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "De volledige tekst komt overeen met dezelfde sleutel in het Frans en bevat een kenmerkende uitdrukking uit die taal (‘supprimer’). De tekst hoort bij de vertaling in het Frans en staat hier in de verkeerde taal.",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Eenheidstests:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Eenheidstests:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan slaat elke webhook als document op in de volgende verzameling ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Het document bevat het bord, het type webhook, de naam, de URL, het optionele token en de te verzenden gebeurtenissen. Globale webhooks gebruiken deze bord-ID ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Alleen beheerders van het bord of de site kunnen een webhook toevoegen, bewerken of verwijderen. U kunt een webhook niet naar een ander bord verplaatsen. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· De twee typen verwerken antwoorden verschillend. Alleen een tweerichtingswebhook kan het bord op basis van een antwoord wijzigen.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Bij een gebeurtenis op het bord maakt WeKan de inhoud van het verzoek aan in JSON en verstuurt deze met POST via het filter voor uitgaande verzoeken. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Het filter blokkeert privé-, loopback- en linklokale adressen, tenzij de beheerder ze uitdrukkelijk toestaat in het beheerpaneel.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Vertrouwd CA-certificaat voor TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Dialoogvenster met webhookinstellingen"
 }

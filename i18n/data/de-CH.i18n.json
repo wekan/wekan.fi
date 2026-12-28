@@ -8263,5 +8263,13 @@
   "wekan-fi-text-ff2981de39b43395196b": ". Beim Import entsteht für jede Arbeitsbahn eine eigene Arbeitstafel. Die Arbeitstafel erhält den Namen der Arbeitsbahn. Beim Import aus Pivotal Tracker kommen alle Karten in die Arbeitsbahn",
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Verantwortungsvolle Meldung der Sicherheitslücke durch",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "Der gesamte Text stimmt mit dem Eintrag für denselben Schlüssel auf Französisch überein und enthält den sprachtypischen Ausdruck „supprimer“. Er gehört in die Übersetzung für Französisch und ist hier in der falschen Sprache.",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Modultests:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Modultests:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan speichert jeden Webhook als Dokument in der folgenden Sammlung ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Das Dokument enthält das Board, den Webhook-Typ, den Namen, die URL, ein optionales Token und die zu sendenden Ereignisse. Globale Webhooks verwenden diese Board-ID ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Nur Board- oder Website-Administratoren können Webhooks hinzufügen, bearbeiten oder entfernen. Ein Webhook lässt sich nicht auf ein anderes Board verschieben. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Die beiden Typen verarbeiten Antworten unterschiedlich. Nur ein bidirektionaler Webhook kann das Board anhand einer Antwort ändern.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Bei einem Ereignis auf dem Board erstellt WeKan den Inhalt der Anfrage im JSON-Format und sendet ihn per POST über den Filter für ausgehende Anfragen. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Der Filter sperrt private, Loopback- und linklokale Adressen, sofern der Administrator sie nicht ausdrücklich im Administrationsbereich zulässt.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Vertrauenswürdiges CA-Zertifikat für TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Dialog für Webhook-Einstellungen"
 }

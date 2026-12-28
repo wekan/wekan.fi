@@ -8342,5 +8342,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Comunicação responsável da vulnerabilidade por",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "O texto completo coincide com o da mesma chave em francês e contém uma expressão característica dessa língua («supprimer»). Pertence à tradução em francês e está na língua errada para esta versão.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "quíchua (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Testes unitários:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Testes unitários:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "O WeKan guarda cada webhook como documento na seguinte coleção ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). O documento contém o quadro, o tipo de webhook, o nome, o URL, o token opcional e os eventos a enviar. Os webhooks globais usam este identificador de quadro ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Só os administradores do quadro ou do site podem adicionar, editar ou remover um webhook. Não é possível movê-lo para outro quadro. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Os dois tipos tratam as respostas de forma diferente. Só um webhook bidirecional pode alterar o quadro com base numa resposta.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Quando ocorre um evento no quadro, o WeKan prepara o corpo do pedido em JSON e envia-o por POST através do filtro de pedidos de saída. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") O filtro bloqueia endereços privados, de retorno e de ligação local, exceto os que o administrador permitir expressamente no painel de administração.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Certificado de CA fidedigno para TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Janela de configuração do webhook"
 }

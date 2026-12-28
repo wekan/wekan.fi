@@ -79,23 +79,20 @@ The numbers every outgoing webhook has:
 
 ## How it works in WeKan
 
-A webhook is a document of the `Integrations` collection
-([models/integrations.js](https://github.com/wekan/wekan/blob/main/models/integrations.js)): the board it
-belongs to (`_global` for Admin Panel → Settings → Global Webhooks), its type
-(Outgoing Webhooks, or Two-Way Webhooks whose answer can change the board), its
-name, URL, optional token and the activities it sends. Only a board admin or a
-site admin may add, change or remove one, and it cannot be moved to another
-board ([server/permissions/integrations.js](https://github.com/wekan/wekan/blob/main/server/permissions/integrations.js)).
-When a board activity happens,
-[server/notifications/outgoing.js](https://github.com/wekan/wekan/blob/main/server/notifications/outgoing.js)
-builds the JSON body ([models/lib/webhookPayload.js](https://github.com/wekan/wekan/blob/main/models/lib/webhookPayload.js),
-described in [Webhook data](../Webhook-data.md))
-and POSTs it through the outgoing request guard
-([server/lib/ssrfGuard.js](https://github.com/wekan/wekan/blob/main/server/lib/ssrfGuard.js)), which
-refuses private, loopback and link-local addresses unless Admin Panel lists
-them, and trusts `WEBHOOK_TLS_CA_CERT` for TLS. The webhooks are set in
-`outgoingWebhooksPopup` in
-[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade).
+WeKan stores each webhook as a document in the following collection · `Integrations` ([models/integrations.js](https://github.com/wekan/wekan/blob/main/models/integrations.js)).
+The document records the board, webhook type, name, URL, optional token and the events to send.
+Global webhooks use this board identifier · `_global` (**Admin Panel → Settings → Global Webhooks**).
+
+Only board or site administrators can add, edit or remove a webhook. A webhook cannot be moved to another board. ([server/permissions/integrations.js](https://github.com/wekan/wekan/blob/main/server/permissions/integrations.js))
+
+**Outgoing Webhooks** / **Two-Way Webhooks** · The two types differ in how they handle replies. Only a two-way webhook can change the board based on a reply.
+
+When an event occurs on the board, WeKan builds the JSON request body and sends it by POST through the outgoing request guard.
+([server/notifications/outgoing.js](https://github.com/wekan/wekan/blob/main/server/notifications/outgoing.js), [models/lib/webhookPayload.js](https://github.com/wekan/wekan/blob/main/models/lib/webhookPayload.js), [Webhook data](../Webhook-data.md), [server/lib/ssrfGuard.js](https://github.com/wekan/wekan/blob/main/server/lib/ssrfGuard.js))
+The guard blocks private, loopback and link-local addresses unless the administrator explicitly allows them in the Admin Panel.
+
+- **Trusted CA certificate for TLS** · `WEBHOOK_TLS_CA_CERT`
+- **Webhook settings dialog** · `outgoingWebhooksPopup` ([client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade))
 
 The direct messages are the webhook's own body with `channel` set to
 `@username`, one per person, made by

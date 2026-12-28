@@ -8342,5 +8342,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Osoba koja je odgovorno prijavila ranjivost",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "Cijeli se tekst podudara s vrijednošću istog ključa u drugoj jezičnoj inačici (francuski) i sadrži izraz „supprimer” karakterističan za taj jezik. Tekst pripada toj inačici i ovdje je na pogrešnom jeziku.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "kečuanski (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Jedinični testovi:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Jedinični testovi:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan sprema svaki webhook kao dokument u sljedeću zbirku ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Dokument sadrži ploču, vrstu webhooka, naziv, URL, neobavezni token i događaje za slanje. Globalni webhookovi koriste ovaj identifikator ploče ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Samo administratori ploče ili web-mjesta mogu dodati, urediti ili ukloniti webhook. Ne može se premjestiti na drugu ploču. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Ove dvije vrste različito obrađuju odgovore. Samo dvosmjerni webhook može izmijeniti ploču na temelju odgovora.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Kada se na ploči dogodi događaj, WeKan sastavlja tijelo zahtjeva u formatu JSON i šalje ga metodom POST kroz filtar odlaznih zahtjeva. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Filtar blokira privatne adrese, adrese povratne petlje i adrese lokalne veze osim ako ih administrator izričito dopusti na administratorskoj ploči.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Pouzdani CA certifikat za TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Dijaloški okvir postavki webhooka"
 }

@@ -8345,5 +8345,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Signalement responsable de la vulnérabilité par",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "Le texte entier correspond à la même clé en français et contient une expression caractéristique de cette langue (« supprimer »). Il appartient à la traduction en français et ne convient pas à la langue cible.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "quechua (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Tests unitaires :"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Tests unitaires :",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan enregistre chaque webhook sous forme de document dans la collection suivante ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Le document précise le tableau, le type de webhook, le nom, l’URL, le jeton facultatif et les événements à envoyer. Les webhooks globaux utilisent cet identifiant de tableau ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Seuls les administrateurs du tableau ou du site peuvent ajouter, modifier ou supprimer un webhook. Il est impossible de le déplacer vers un autre tableau. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Les deux types traitent les réponses différemment. Seul un webhook bidirectionnel peut modifier le tableau en fonction d’une réponse.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Lorsqu’un événement se produit sur le tableau, WeKan compose le corps de la requête au format JSON et l’envoie par POST via le filtre des requêtes sortantes. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Le filtre bloque les adresses privées, de bouclage et de liaison locale, sauf si l’administrateur les autorise explicitement dans le panneau d’administration.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Certificat CA de confiance pour TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Fenêtre de configuration du webhook"
 }

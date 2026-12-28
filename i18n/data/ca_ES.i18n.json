@@ -8342,5 +8342,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Persona que ha comunicat responsablement la vulnerabilitat",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "El text sencer coincideix amb el de la mateixa clau en francès i conté una expressió característica d’aquesta llengua («supprimer»). Pertany a la traducció en francès i aquí és en una llengua incorrecta.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "quítxua (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Proves unitàries:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Proves unitàries:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan desa cada webhook com a document a la col·lecció següent ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). El document conté el tauler, el tipus de webhook, el nom, l’URL, el testimoni opcional i els esdeveniments que cal enviar. Els webhooks globals fan servir aquest identificador de tauler ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Només els administradors del tauler o del lloc poden afegir, editar o suprimir un webhook. No es pot moure a un altre tauler. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· Els dos tipus gestionen les respostes de manera diferent. Només un webhook bidireccional pot modificar el tauler segons la resposta.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Quan es produeix un esdeveniment al tauler, WeKan prepara el cos JSON de la petició i l’envia mitjançant POST a través del filtre de peticions de sortida. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") El filtre bloqueja les adreces privades, de bucle local i d’enllaç local, tret que l’administrador les permeti explícitament al tauler d’administració.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Certificat de CA de confiança per a TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Diàleg de configuració del webhook"
 }

@@ -86154,5 +86154,14 @@
   "wekan-fi-text-e4090403aed580e406df": "API & Webhooks",
   "wekan-fi-text-e46a4b55d8a65cffd89b": "Change color sets",
   "wekan-fi-text-e7b8fb6f99a7454cb8be": "Card numbering",
-  "wekan-fi-text-ff3b2d76c401011dd34f": "Account verification"
+  "wekan-fi-text-ff3b2d76c401011dd34f": "Account verification",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Only board or site administrators can add, edit or remove a webhook. A webhook cannot be moved to another board. (",
+  "wekan-fi-text-0732287d5e5034c39a88": "Trusted CA certificate for TLS",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan stores each webhook as a document in the following collection ·",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "When an event occurs on the board, WeKan builds the JSON request body and sends it by POST through the outgoing request guard. (",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Webhook settings dialog",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). The document records the board, webhook type, name, URL, optional token and the events to send. Global webhooks use this board identifier ·",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· The two types differ in how they handle replies. Only a two-way webhook can change the board based on a reply.",
+  "wekan-fi-text-c79ecf52b131994a5434": ") The guard blocks private, loopback and link-local addresses unless the administrator explicitly allows them in the Admin Panel.",
+  "wekan-fi-text-70fee4defa36da160b27": "Admin Panel → Settings → Global Webhooks"
 }

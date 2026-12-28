@@ -8353,5 +8353,13 @@
   "wekan-fi-text-ff4fe25c0d1c2c453f66": "Sårbarheten ble meldt inn på en ansvarlig måte av",
   "wekan-fi-text-ffb771bcb1694bc6ae21": "Hele teksten samsvarer med samme nøkkel på fransk og inneholder det karakteristiske uttrykket «supprimer». Teksten hører hjemme i oversettelsen til fransk og står her på feil språk.",
   "wekan-fi-text-ffb87b143c19e7fcee10": "quechua (Runasimi)",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "Enhetstester:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "Enhetstester:",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan lagrer hver webhook som et dokument i følgende samling ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Dokumentet inneholder tavlen, typen webhook, navnet, URL-en, et valgfritt token og hendelsene som skal sendes. Globale webhooks bruker denne tavle-ID-en ·",
+  "wekan-fi-text-05345fd7e756d40d72c6": "Bare administratorer for tavlen eller nettstedet kan legge til, redigere eller fjerne en webhook. Den kan ikke flyttes til en annen tavle. (",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· De to typene behandler svar ulikt. Bare en toveis webhook kan endre tavlen på grunnlag av et svar.",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Når det skjer noe på tavlen, oppretter WeKan innholdet i forespørselen i JSON-format og sender det med POST gjennom filteret for utgående forespørsler. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Filteret blokkerer private adresser, loopback-adresser og linklokale adresser med mindre administratoren uttrykkelig tillater dem i administrasjonspanelet.",
+  "wekan-fi-text-0732287d5e5034c39a88": "Klarert CA-sertifikat for TLS",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Dialogboks for webhookinnstillinger"
 }
