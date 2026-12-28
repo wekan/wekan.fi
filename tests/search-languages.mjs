@@ -175,6 +175,21 @@ try {
           check(label, localized, name, page);
         }
       }
+      for (const [tool, label, literals] of [
+        ['Wrike', 'Import and export boards as Teamwork.com Excel task import templates', ['Teamwork.com', 'Excel']],
+        ['ClickUp', 'Import and export boards as ClickUp task CSV', ['ClickUp', 'CSV']],
+        ['Discord', english['wekan-fi-text-2b90ede887cca7594773'], ['mbox/.eml', 'iCalendar', 'Google Takeout', 'Slack', 'Mattermost', 'Telegram']],
+        ['Azure-DevOps', english['wekan-fi-text-74018230deaa52a99d04'], ['Azure DevOps Boards', 'Microsoft Lists', 'Project', 'Outlook', 'Teams', 'OneNote']],
+      ]) {
+        const page = formats + tool + '/';
+        const translatedLink = translator(dictionary, page)(label);
+        assert.ok(translatedLink && localized.get(page)?.body.includes(translatedLink), name + ' ' + label);
+        for (const literal of literals) assert.ok(translatedLink.includes(literal), name + ' ' + literal);
+        if (tool === 'Wrike' || tool === 'Discord') {
+          check(translatedLink, localized, name, page);
+          check(label, localized, name, page);
+        }
+      }
       const folderPage = '/docs/Features/Date/';
       const folder = translator(dictionary, folderPage);
       const folderIntro = folder('The main page of the ') + 'docs/Features/Date' +
