@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Videbis descriptionem tabulae, indices activos, sodales et 10 actiones recentissimas, si tabula actiones ostendit. Quisque index numerum schedarum activarum per omnes ordines et limitem operum in cursu, si constitutus est, ostendit. Minister solas schedas quas videre licet numerat, etiam eas quae nondum oneratae sunt. Conspectum iterum aperi ut numeros renoves."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Elige cursum brevem finitum in campo",
+    "Above the bars, choose": "Supra columnas elige",
+    "Below the report, read": "Infra relationem lege",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "eventus cursus in forma PDF vel Excel deponit. Pars cotidiana proprium globulum ad observationes exportandas habet.",
+    "reloads the report.": "relationem denuo onerat.",
+    ". Each row represents one closed sprint.": ". Quisque ordo unum cursum finitum repraesentat.",
+    "downloads the rows as PDF or Excel.": "ordines in forma PDF vel Excel deponit."
   }
 }

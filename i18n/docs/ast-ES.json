@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Vas ver la descripción del tableru, les llistes actives, los miembros y, si’l tableru amuesa l’actividá, les 10 actividaes más recién. Cada llista amuesa’l total de tarxetes actives de tolos carriles y la llende de trabayu en cursu si ta activada. El sirvidor namái cuenta les tarxetes que pues ver, incluyíes les que nun se cargaron entá. Vuelve abrir la vista p’anovar los totales."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Escueyi una iteración zarrada en",
+    "Above the bars, choose": "Enriba de les barres, escueyi",
+    "Below the report, read": "Debaxo del informe, llee",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "descarga los resultaos de la iteración en PDF o Excel. La seición diaria tien un botón d’esportación propiu pa les observaciones.",
+    "reloads the report.": "vuelve cargar l’informe.",
+    ". Each row represents one closed sprint.": ". Cada filera representa una iteración zarrada.",
+    "downloads the rows as PDF or Excel.": "descarga les fileres en PDF o Excel."
   }
 }

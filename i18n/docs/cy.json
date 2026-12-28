@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Fe welwch ddisgrifiad y bwrdd, y rhestrau gweithredol, yr aelodau a’r 10 gweithgaredd diweddaraf os yw’r bwrdd yn dangos gweithgarwch. Mae pob rhestr yn dangos cyfanswm y cardiau gweithredol ym mhob lôn a’r terfyn gwaith ar y gweill os yw wedi’i alluogi. Dim ond y cardiau y cewch eu gweld y mae’r gweinydd yn eu cyfrif, gan gynnwys rhai sydd heb eu llwytho eto. Ailagorwch yr olwg i ddiweddaru’r niferoedd."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Dewiswch sbrint caeedig yn y maes",
+    "Above the bars, choose": "Uwchben y barrau, dewiswch",
+    "Below the report, read": "O dan yr adroddiad, darllenwch",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "sy’n lawrlwytho canlyniadau’r sbrint fel PDF neu Excel. Mae gan yr adran ddyddiol fotwm ar wahân i allforio’r arsylwadau.",
+    "reloads the report.": "sy’n ail-lwytho’r adroddiad.",
+    ". Each row represents one closed sprint.": ". Mae pob rhes yn cynrychioli un sbrint caeedig.",
+    "downloads the rows as PDF or Excel.": "sy’n lawrlwytho’r rhesi fel PDF neu Excel."
   }
 }

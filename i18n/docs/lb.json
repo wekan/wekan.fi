@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Dir gesitt d’Beschreiwung vun der Tafel, déi aktiv Lëschten, d’Memberen an déi lescht 10 Aktivitéiten, wann d’Tafel Aktivitéite weist. All Lëscht weist d’Zuel vun den aktive Kaarten iwwer all Bunnen an d’Limitt fir lafend Aarbechten, wann dës ageschalt ass. De Server zielt nëmme Kaarten, déi Dir gesinn dierft, och déi, déi nach net geluede sinn. Maacht d’Usiicht nei op fir d’Zuelen ze aktualiséieren."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Wielt en ofgeschlossene Sprint am Feld",
+    "Above the bars, choose": "Wielt iwwer de Balken",
+    "Below the report, read": "Liest ënner dem Rapport",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "luet d’Resultater vum Sprint als PDF oder Excel erof. D’Dagesrubrik huet en eegene Knäppchen fir d’Observatiounen ze exportéieren.",
+    "reloads the report.": "luet de Rapport nei.",
+    ". Each row represents one closed sprint.": ". All Zeil steet fir een ofgeschlossene Sprint.",
+    "downloads the rows as PDF or Excel.": "luet d’Zeilen als PDF oder Excel erof."
   }
 }

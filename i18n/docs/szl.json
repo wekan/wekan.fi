@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Ôbejrzysz ôpis tabule, aktywne listy, człōnkōw i 10 ôstatnich działań, jak tabula pokazuje działania. Kożdo lista pokazuje wielo je aktywnych kartōw we wszyjskich pasach i limit roboty w toku, jak je włōnczōny. Serwer rachuje ino karty, kere mosz prawo ôbejrzeć, tyż te, co sie jeszcze niy wgrały. Ôtwōrz widok zaś, coby ôdświyżyć liczby."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Ôbier zawarty sprint we polu",
+    "Above the bars, choose": "Nad słupkami ôbier",
+    "Below the report, read": "Pod raportym przeczytej działy",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "pobiyro wyniki sprintu we formacie PDF abo Excel. Dzienny dział mo ôsobny knefel do eksportu ôbserwacyji.",
+    "reloads the report.": "wczytuje zaś raport.",
+    ". Each row represents one closed sprint.": ". Kożdy wiersz ôznaczo jedyn zawarty sprint.",
+    "downloads the rows as PDF or Excel.": "pobiyro wiersze we formacie PDF abo Excel."
   }
 }

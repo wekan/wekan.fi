@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Videli boste opis table, aktivne sezname, člane in zadnjih 10 dejavnosti, če tabla prikazuje dejavnosti. Vsak seznam prikazuje skupno število aktivnih kartic na vseh stezah in omejitev dela v teku, če je vklopljena. Strežnik šteje samo kartice, ki jih smete videti, tudi tiste, ki se še niso naložile. Za osvežitev številk znova odprite pogled."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Izberite zaključen sprint v polju",
+    "Above the bars, choose": "Nad stolpci izberite",
+    "Below the report, read": "Pod poročilom preberite razdelka",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "prenese rezultate sprinta v obliki PDF ali Excel. Dnevni razdelek ima ločen gumb za izvoz opažanj.",
+    "reloads the report.": "znova naloži poročilo.",
+    ". Each row represents one closed sprint.": ". Vsaka vrstica predstavlja en zaključen sprint.",
+    "downloads the rows as PDF or Excel.": "prenese vrstice v obliki PDF ali Excel."
   }
 }

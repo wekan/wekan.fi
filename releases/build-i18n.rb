@@ -128,6 +128,16 @@ def build_translations(output)
         end
       end
     end
+    # The Scrum selector uses scrum-estimate. Other views can use the same
+    # English word for a size, which is a different menu label.
+    estimate = catalog["scrum-estimate"]
+    if estimate.is_a?(String) && !estimate.strip.empty?
+      %w[Product-Backlog Sprint-Reports].each do |guide_name|
+        page = "/docs/Features/Board-Header/Board-Views/Scrum/#{guide_name}/"
+        entries = ((dictionary["__docs"] ||= {})[page] ||= {})
+        entries[english.fetch("scrum-estimate")] ||= estimate
+      end
+    end
     # Keep path-only labels (including unchanged names like Scrum) separate
     # so they never translate ordinary prose outside a menu path.
     menu = {}

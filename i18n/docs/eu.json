@@ -219,5 +219,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Arbelaren deskribapena, zerrenda aktiboak, kideak eta azken 10 jarduerak ikusiko dituzu, arbelak jarduerak erakusten baditu. Zerrenda bakoitzak errei guztietako txartel aktiboen kopurua eta, gaituta badago, abian diren lanen muga erakusten ditu. Zerbitzariak ikusteko baimena duzun txartelak soilik zenbatzen ditu, oraindik kargatu gabeak ere bai. Ireki ikuspegia berriro kopuruak eguneratzeko."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Hautatu amaitutako sprint bat eremu honetan —",
+    "Above the bars, choose": "Barren gainean, hautatu",
+    "Below the report, read": "Txostenaren azpian, irakurri",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "botoiak sprintaren emaitzak PDF edo Excel formatuan deskargatzen ditu. Eguneko atalak behaketak esportatzeko botoi bereizia du.",
+    "reloads the report.": "botoiak txostena berriro kargatzen du.",
+    ". Each row represents one closed sprint.": ". Errenkada bakoitzak amaitutako sprint bat adierazten du.",
+    "downloads the rows as PDF or Excel.": "botoiak errenkadak PDF edo Excel formatuan deskargatzen ditu."
   }
 }

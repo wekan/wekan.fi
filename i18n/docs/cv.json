@@ -222,5 +222,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Хӑма сӑнлавне, активлӑ списоксене, хутшӑнакансене тата, хӑма ҫинче ӗҫсене кӑтартсан, юлашки 10 ӗҫе курӑр. Кашни списка пур йӗркесенчи активлӑ карточкӑсен шутне тата пуҫланӑ ӗҫсен чиккине, вӑл ҫутӑ пулсан, кӑтартать. Сервер эсир курма пултаракан карточкӑсене кӑна шутлать, халӗ те тиеменнисене те. Шутсене ҫӗнетме курӑнӑва тепӗр хут уҫӑр."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Вӗҫленӗ спринта ҫак уйра суйлӑр —",
+    "Above the bars, choose": "Юпасем ҫинче суйлӑр —",
+    "Below the report, read": "Отчет айӗнче вулар —",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "кнопка спринт результачӗсене PDF е Excel форматпа тиет. Кунсеренхи пайра сӑнавсене экспортлама уйрӑм кнопка пур.",
+    "reloads the report.": "кнопка отчета тепӗр хут тиет.",
+    ". Each row represents one closed sprint.": ". Кашни йӗрке пӗр вӗҫленӗ спринта кӑтартать.",
+    "downloads the rows as PDF or Excel.": "кнопка йӗркесене PDF е Excel форматпа тиет."
   }
 }

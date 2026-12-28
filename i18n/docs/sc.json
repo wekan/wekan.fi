@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". As a bìdere sa descritzione de sa tàula, sas listas ativas, sos membros e sas ùrtimas 10 atividades si sa tàula ammustrat sas atividades. Cada lista ammustrat su nùmeru de ischedas ativas in totu sas corsias e su lìmite de traballu in cursu si est ativadu. Su serbidore contat isceti sas ischedas chi podes bìdere, fintzas cussas chi no sunt istadas ancora carrigadas. Torra a abèrrere sa vista pro atualizare sos nùmeros."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Sèbera un’iteratzione serrada in su campu",
+    "Above the bars, choose": "Subra de sas barras, sèbera",
+    "Below the report, read": "Suta de su raportu, leghe",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "iscàrrigat sos resurtados de s’iteratzione in PDF o Excel. Sa setzione de cada die tenet unu butone separadu pro esportare sas osservatziones.",
+    "reloads the report.": "torrat a carrigare su raportu.",
+    ". Each row represents one closed sprint.": ". Cada riga rapresentat un’iteratzione serrada.",
+    "downloads the rows as PDF or Excel.": "iscàrrigat sas rigas in PDF o Excel."
   }
 }

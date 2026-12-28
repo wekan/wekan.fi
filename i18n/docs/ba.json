@@ -222,5 +222,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Таҡтаның тасуирламаһын, әүҙем исемлектәрҙе, ҡатнашыусыларҙы һәм, әгәр эшмәкәрлек күрһәтелһә, һуңғы 10 ғәмәлде күрерһегеҙ. Һәр исемлектә бөтә юлдарҙағы әүҙем карточкалар һаны һәм, әгәр ҡуйылһа, башҡарылған эштәргә сик күрһәтелә. Сервер һеҙ күрә алған карточкаларҙы ғына, шул иҫәптән әле йөкләнмәгәндәрен дә, иҫәпләй. Һандарҙы яңыртыу өсөн күренеште ҡабат асығыҙ."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Түбәндәге яланда тамамланған спринтты һайлағыҙ —",
+    "Above the bars, choose": "Бағаналар өҫтөндә һайлағыҙ —",
+    "Below the report, read": "Отчет аҫтында уҡығыҙ —",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "төймәһе спринт һөҙөмтәләрен PDF йәки Excel форматында күсереп ала. Көндәлек бүлектә күҙәтеүҙәрҙе экспортлау өсөн айырым төймә бар.",
+    "reloads the report.": "төймәһе отчетты яңынан йөкләй.",
+    ". Each row represents one closed sprint.": ". Һәр юл бер тамамланған спринтты күрһәтә.",
+    "downloads the rows as PDF or Excel.": "төймәһе юлдарҙы PDF йәки Excel форматында күсереп ала."
   }
 }

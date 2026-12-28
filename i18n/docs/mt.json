@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Se tara d-deskrizzjoni tal-bord, il-listi attivi, il-membri u l-aħħar 10 attivitajiet jekk il-bord juri l-attivitajiet. Kull lista turi l-għadd ta’ karti attivi fil-korsiji kollha u l-limitu tax-xogħol għaddej jekk ikun attivat. Is-server jgħodd biss il-karti li għandek permess tara, inklużi dawk li għadhom ma ttellgħux. Erġa’ iftaħ il-veduta biex taġġorna l-għadd."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Agħżel sprint magħluq fil-qasam",
+    "Above the bars, choose": "Fuq l-istrixxi, agħżel",
+    "Below the report, read": "Taħt ir-rapport, aqra",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "iniżżel ir-riżultati tal-isprint bħala PDF jew Excel. It-taqsima ta’ kuljum għandha buttuna separata għall-esportazzjoni tal-osservazzjonijiet.",
+    "reloads the report.": "jerġa’ jtella’ r-rapport.",
+    ". Each row represents one closed sprint.": ". Kull ringiela tirrappreżenta sprint magħluq wieħed.",
+    "downloads the rows as PDF or Excel.": "iniżżel ir-ringieli bħala PDF jew Excel."
   }
 }

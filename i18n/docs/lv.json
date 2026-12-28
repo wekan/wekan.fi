@@ -222,5 +222,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Redzēsiet dēļa aprakstu, aktīvos sarakstus, dalībniekus un 10 jaunākās darbības, ja dēlī tiek rādītas darbības. Katram sarakstam tiek rādīts aktīvo kartīšu skaits visās joslās un iesākto darbu ierobežojums, ja tas ir iespējots. Serveris skaita tikai kartītes, kuras drīkstat redzēt, arī tās, kas vēl nav ielādētas. Lai atjauninātu skaitļus, atveriet skatu vēlreiz."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Izvēlieties pabeigtu sprintu laukā",
+    "Above the bars, choose": "Virs joslām izvēlieties",
+    "Below the report, read": "Zem pārskata izlasiet sadaļas",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "lejupielādē sprinta rezultātus PDF vai Excel formātā. Dienas sadaļā ir atsevišķa poga novērojumu eksportēšanai.",
+    "reloads the report.": "atkārtoti ielādē pārskatu.",
+    ". Each row represents one closed sprint.": ". Katra rinda atbilst vienam pabeigtam sprintam.",
+    "downloads the rows as PDF or Excel.": "lejupielādē rindas PDF vai Excel formātā."
   }
 }

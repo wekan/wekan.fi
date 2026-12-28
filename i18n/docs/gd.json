@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Chì thu tuairisgeul a’ bhùird, na liostaichean gnìomhach, na buill agus na 10 gnìomhan as ùire ma sheallas am bòrd gnìomhan. Seallaidh gach liosta àireamh nan cairtean gnìomhach thar nan slighean uile agus crìoch na h-obrach a tha a’ dol air adhart ma tha i an comas. Cha chunnt am frithealaiche ach na cairtean a tha cead agad fhaicinn, fiù ’s an fheadhainn nach deach a luchdadh fhathast. Fosgail an sealladh a-rithist airson na h-àireamhan ùrachadh."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Tagh sprint dùinte san raon",
+    "Above the bars, choose": "Os cionn nam bàraichean, tagh",
+    "Below the report, read": "Fon aithisg, leugh",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "a luchdaicheas a-nuas toraidhean an sprint mar PDF no Excel. Tha putan fa leth san earrann làitheil airson na beachdan às-phortadh.",
+    "reloads the report.": "a luchdaicheas an aithisg a-rithist.",
+    ". Each row represents one closed sprint.": ". Tha gach ràgh a’ riochdachadh aon sprint dùinte.",
+    "downloads the rows as PDF or Excel.": "a luchdaicheas na ràghan a-nuas mar PDF no Excel."
   }
 }

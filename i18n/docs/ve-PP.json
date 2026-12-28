@@ -219,5 +219,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Näged laudan kirjutusen, aktivižed listad, členad da 10 jäl’gmäšt tegendad, ku laud ozutab tegendad. Kaik list ozutab aktivižiden kartoiden lugun kaikil tehil da tegemižes olevan radon rajan, ku se om kävutuses. Server lugeb vaiše kartoid, kudambid saad nähta, ka niid, kudambid ei ole vel ladattud. Ava nägo udesti, miše udištada lugud."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Valiče lopetadud sprint pöudhas",
+    "Above the bars, choose": "Stolboiden üläpolele valiče",
+    "Below the report, read": "Raportan alaz luge",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "ladab sprintan rezultatoid PDF- vai Excel-mudos. Päivänižes palas om eri knopk huomaičendoiden eksportimižeks.",
+    "reloads the report.": "ladab raportan udesti.",
+    ". Each row represents one closed sprint.": ". Kaik rivi ozutab ühten lopetadud sprintan.",
+    "downloads the rows as PDF or Excel.": "ladab rivid PDF- vai Excel-mudos."
   }
 }

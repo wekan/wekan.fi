@@ -357,5 +357,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Verás la descripción del tablero, las listas activas, los miembros y las 10 actividades más recientes si el tablero muestra la actividad. Cada lista indica el total de tarjetas activas de todos los carriles y el límite de trabajo en curso si está activado. El servidor solo cuenta las tarjetas que tienes permiso para ver, incluidas las que aún no se han cargado. Vuelve a abrir la vista para actualizar las cifras."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Elige un sprint cerrado en el campo",
+    "Above the bars, choose": "Encima de las barras, elige",
+    "Below the report, read": "Debajo del informe, lee",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "descarga los resultados del sprint en PDF o Excel. La sección diaria tiene un botón propio para exportar las observaciones.",
+    "reloads the report.": "vuelve a cargar el informe.",
+    ". Each row represents one closed sprint.": ". Cada fila representa un sprint cerrado.",
+    "downloads the rows as PDF or Excel.": "descarga las filas en PDF o Excel."
   }
 }

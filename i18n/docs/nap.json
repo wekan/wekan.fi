@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Vide ’a descrizzione d’ ’a tavula, ’e liste attive, ’e membre e ll’ùrdeme 10 attività si ’a tavula mostra ll’attività. Ogne lista mostra ’o nùmmero ’e schede attive dint’a tutt’ ’e corsie e ’o limite d’ ’o lavoro ’n corso si è attivo. ’O server conta sulo ’e schede ca puó vedé, pure chelle ca nun so’ state carrecate ancora. Arape n’ata vota ’a vista pe aggiornà ’e nùmmere."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Sciglie n’iterazzione chiusa dint’ô campo",
+    "Above the bars, choose": "Ncopp’ê barre, sciglie",
+    "Below the report, read": "Sott’ô rapporto, liegge",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "scarreca ’e risultate ’e ll’iterazzione ’n PDF o Excel. ’A sezzione ’e ogne ghiuorno tene nu buttone a parte pe esportà ll’osservaziune.",
+    "reloads the report.": "carreca n’ata vota ’o rapporto.",
+    ". Each row represents one closed sprint.": ". Ogne riga rappresenta n’iterazzione chiusa.",
+    "downloads the rows as PDF or Excel.": "scarreca ’e righe ’n PDF o Excel."
   }
 }

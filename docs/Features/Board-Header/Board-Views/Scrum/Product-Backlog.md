@@ -26,8 +26,7 @@ backlog is an order on top of the board.
 
 **Order and plan a card:**
 
-1. Open a board, click the **Board View** menu and choose **Scrum → Product
-   Backlog**.
+1. Open the board, then **Board View → Scrum → Product Backlog**.
 2. Find the card in the table (columns **Card**, **Estimate**, **Sprint**,
    **Backlog rank**, **Release**, **Actions**). The card title opens the
    existing card details view.

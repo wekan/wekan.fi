@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Widźiće wopisanje tafle, aktiwne lisćiny, čłonow a poslednich 10 aktiwitow, jeli tafla aktiwity pokazuje. Kóžda lisćina pokazuje ličbu aktiwnych kartkow we wšěch ćěrach a wobmjezowanje běžneho dźěła, jeli je zmóžnjene. Serwer liči jenož kartki, kotrež směće widźeć, tež te, kotrež hišće začitane njejsu. Wočińće napohlad znowa, zo byšće ličby aktualizowali."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Wubjerće zakónčeny sprint w polu",
+    "Above the bars, choose": "Nad stołpikami wubjerće",
+    "Below the report, read": "Pod rozprawu čitajće",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "sćehnje wuslědki sprinta jako PDF abo Excel. Dnjowy wotrězk ma swój knefl za eksport wobkedźbowanjow.",
+    "reloads the report.": "začita rozprawu znowa.",
+    ". Each row represents one closed sprint.": ". Kóžda linka předstaja jedyn zakónčeny sprint.",
+    "downloads the rows as PDF or Excel.": "sćehnje linki jako PDF abo Excel."
   }
 }

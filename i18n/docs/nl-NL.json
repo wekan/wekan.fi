@@ -260,5 +260,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Je ziet de bordbeschrijving, actieve lijsten, leden en de 10 recentste activiteiten als het bord activiteiten toont. Bij elke lijst zie je het aantal actieve kaarten in alle banen samen en de limiet voor werk in uitvoering als die is ingeschakeld. De server telt alleen kaarten die je mag zien, ook als ze nog niet zijn geladen. Open de weergave opnieuw om de aantallen bij te werken."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Kies een afgesloten sprint in het veld",
+    "Above the bars, choose": "Kies boven de balken",
+    "Below the report, read": "Lees onder het rapport de onderdelen",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "downloadt de sprintresultaten als PDF of Excel. Het dagoverzicht heeft een aparte knop om waarnemingen te exporteren.",
+    "reloads the report.": "laadt het rapport opnieuw.",
+    ". Each row represents one closed sprint.": ". Elke rij staat voor één afgesloten sprint.",
+    "downloads the rows as PDF or Excel.": "downloadt de rijen als PDF of Excel."
   }
 }

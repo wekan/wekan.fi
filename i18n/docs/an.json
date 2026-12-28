@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Veyerás a descripción d’o tablero, as listas activas, os miembros y, si o tablero amuestra l’actividat, as 10 actividatz mas recients. Cada lista indica o total de tarchetas activas de todas as carreras y o limite de treballo en curso si ye activau. O servidor nomás conta as tarchetas que puetz veyer, incluyidas as que encara no s’han cargau. Torna a ubrir a vista pa actualizar os totals."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Tría una iteración zarrada en",
+    "Above the bars, choose": "Dencima d’as barras, tría",
+    "Below the report, read": "Debaixo d’o informe, leye",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "descarga os resultaus d’a iteración en PDF u Excel. A sección diaria tiene un botón d’exportación propio pa las observacions.",
+    "reloads the report.": "torna a cargar l’informe.",
+    ". Each row represents one closed sprint.": ". Cada ringlera representa una iteración zarrada.",
+    "downloads the rows as PDF or Excel.": "descarga as ringleras en PDF u Excel."
   }
 }

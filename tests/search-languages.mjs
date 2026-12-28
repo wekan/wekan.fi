@@ -306,6 +306,15 @@ try {
         check(label, localized, name, target);
         check(translated, localized, name, target);
       }
+      const sprintPage = views + 'Scrum/Sprint-Reports/';
+      const sprint = translator(dictionary, sprintPage);
+      for (const key of ['65693fb8728442516945', '07bcb7e153ef6d0d317b', '0adee78a2e7f1548e577']) {
+        const source = english['wekan-fi-text-' + key];
+        const value = sprint(source);
+        assert.ok(value && localized.get(sprintPage).body.includes(value), name + ' ' + source);
+        check(source, localized, name, sprintPage);
+        check(value, localized, name, sprintPage);
+      }
       const indexLabel = translator(dictionary, views);
       for (const label of ['Gantt chart', 'Board View Settings popup', 'Board-view titles', 'Board View / Statistics']) {
         const value = indexLabel(label);

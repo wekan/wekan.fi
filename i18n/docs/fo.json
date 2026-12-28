@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Tú sært lýsingina av talvuni, virkar listar, limir og 10 tær seinastu hendingarnar, um talvan vísir hendingar. Hvør listi vísir talið á virknum kortum á øllum breytum og markið fyri arbeiði í gongd, um tað er sett til. Ambætarin telur bert kort, sum tú hevur loyvi at síggja, eisini tey, ið ikki eru lisin inn enn. Lat sýnið upp aftur fyri at dagføra tølini."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Vel eina lidna sprint í teiginum",
+    "Above the bars, choose": "Oman fyri stabbarnar velur tú",
+    "Below the report, read": "Les undir frágreiðingini",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "tekur úrslitini av sprintini niður sum PDF ella Excel. Dagsbýtti parturin hevur ein serstakan knapp til at flyta eygleiðingar út.",
+    "reloads the report.": "lesur frágreiðingina inn aftur.",
+    ". Each row represents one closed sprint.": ". Hvør rað vísir eina lidna sprint.",
+    "downloads the rows as PDF or Excel.": "tekur røðini niður sum PDF ella Excel."
   }
 }

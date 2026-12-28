@@ -1414,3 +1414,34 @@ test('European chart and Scrum links use the same labels as the destination guid
     }
   }
 });
+
+test('Scrum guides use the application estimate selector and European sprint report steps', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const root = '/docs/Features/Board-Header/Board-Views/Scrum/';
+  const page = root + 'Sprint-Reports/';
+  const body = read(page.slice(1) + 'index.html').split('<article class="documentation">')[1];
+  const steps = [...body.matchAll(/<li>([^<]*<strong>[^<]+<\/strong>.*?)<\/li>/gsu)]
+    .slice(0, 9).map(match => match[1].split(/<\/?strong>/gu));
+  assert.equal(steps.length, 9);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const path of [page, root + 'Product-Backlog/']) {
+      const t = translator(dictionary, path);
+      assert.equal(t('Estimate') || 'Estimate', catalog['scrum-estimate'], name);
+    }
+    if (region(name) !== 'Europe') continue;
+    const t = translator(dictionary, page);
+    for (const parts of steps) {
+      for (const source of parts) {
+        if (source.trim().split(/\s+/u).length < 2) continue;
+        const value = t(source);
+        assert.ok(value, name + ' ' + source);
+        if (source.includes('PDF')) assert.match(value, /PDF.*Excel/u, name);
+      }
+    }
+    assert.ok(t(steps[0][1]).endsWith(' → ' + catalog['board-view-sprint-report']), name);
+    assert.ok(t(steps[6][1]).endsWith(' → ' + catalog['board-view-velocity']), name);
+  }
+});

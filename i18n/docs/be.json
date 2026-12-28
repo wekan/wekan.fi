@@ -222,5 +222,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Вы ўбачыце апісанне дошкі, актыўныя спісы, удзельнікаў і, калі на дошцы паказваюцца дзеянні, 10 апошніх дзеянняў. Кожны спіс паказвае колькасць актыўных картак на ўсіх дарожках і ліміт незавершанай працы, калі ён уключаны. Сервер лічыць толькі даступныя вам карткі, у тым ліку яшчэ не загружаныя. Адкрыйце выгляд нанова, каб абнавіць лічбы."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Выберыце завершаны спрынт у полі",
+    "Above the bars, choose": "Над слупкамі выберыце",
+    "Below the report, read": "Пад справаздачай прачытайце раздзелы",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "спампоўвае вынікі спрынту ў фармаце PDF або Excel. У раздзеле па днях ёсць асобная кнопка экспарту назіранняў.",
+    "reloads the report.": "загружае справаздачу нанова.",
+    ". Each row represents one closed sprint.": ". Кожны радок адпавядае аднаму завершанаму спрынту.",
+    "downloads the rows as PDF or Excel.": "спампоўвае радкі ў фармаце PDF або Excel."
   }
 }

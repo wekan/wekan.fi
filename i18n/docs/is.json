@@ -218,5 +218,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Þú sérð lýsingu töflunnar, virka lista, meðlimi og 10 nýjustu aðgerðirnar ef taflan sýnir aðgerðir. Hver listi sýnir fjölda virkra spjalda á öllum brautum og hámark verka í vinnslu ef það er virkt. Netþjónninn telur aðeins spjöld sem þú mátt sjá, líka þau sem ekki hafa verið sótt enn. Opnaðu yfirlitið aftur til að uppfæra tölurnar."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Veldu lokaðan sprett í reitnum",
+    "Above the bars, choose": "Veldu fyrir ofan súlurnar",
+    "Below the report, read": "Lestu eftirfarandi undir skýrslunni —",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "sækir niðurstöður sprettsins sem PDF eða Excel. Daglegi hlutinn hefur sérstakan hnapp til að flytja út athuganir.",
+    "reloads the report.": "hleður skýrslunni aftur.",
+    ". Each row represents one closed sprint.": ". Hver röð sýnir einn lokaðan sprett.",
+    "downloads the rows as PDF or Excel.": "sækir raðirnar sem PDF eða Excel."
   }
 }

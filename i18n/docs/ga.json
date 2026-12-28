@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Feicfidh tú cur síos an chláir, na liostaí gníomhacha, na baill agus na 10 ngníomhaíocht is déanaí má thaispeánann an clár gníomhaíochtaí. Taispeánann gach liosta líon na gcártaí gníomhacha sna lánaí uile agus an teorainn ar obair idir lámha má tá sí cumasaithe. Ní chomhaireann an freastalaí ach na cártaí a bhfuil cead agat iad a fheiceáil, fiú na cinn nár lódáladh fós. Oscail an t-amharc arís chun na huimhreacha a nuashonrú."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Roghnaigh ráib dhúnta sa réimse",
+    "Above the bars, choose": "Os cionn na mbarraí, roghnaigh",
+    "Below the report, read": "Faoin tuairisc, léigh",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "a íoslódálann torthaí na ráibe i bhformáid PDF nó Excel. Tá cnaipe ar leith sa rannán laethúil chun na breathnuithe a easpórtáil.",
+    "reloads the report.": "a athlódálann an tuairisc.",
+    ". Each row represents one closed sprint.": ". Seasann gach ró do ráib dhúnta amháin.",
+    "downloads the rows as PDF or Excel.": "a íoslódálann na rónna i bhformáid PDF nó Excel."
   }
 }

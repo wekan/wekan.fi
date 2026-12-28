@@ -218,5 +218,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Ùzdrzisz òpis tôblëcë, aktiwné lëstë, człónków i 10 slédnëch dzejaniôw, jeżlë tôblëca pòkazywô dzejania. Kòżdô lësta pòkazywô lëczbã aktiwnëch kartów we wszëtczich pasach i limit robòtë w cëskù, jeżlë je włączony. Serwer rechùje blós kartë, jaczé mòżesz widzec, téż te, co jesz nie są wladënkowóné. Òtemkni widok znowa, bë òdswiéżëc lëczbë."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Wëbierzë zamkłi sprint w pòlu",
+    "Above the bars, choose": "Nad słupkama wëbierzë",
+    "Below the report, read": "Pòd rapòrtã przeczëtôj",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "zladëje wëniki sprintu w fòrmace PDF abò Excel. Dzénny dzél mô òsobny knąp do ekspòrtu òbserwacëjów.",
+    "reloads the report.": "ladëje rapòrt znowa.",
+    ". Each row represents one closed sprint.": ". Kòżdi réżk òznôczô jeden zamkłi sprint.",
+    "downloads the rows as PDF or Excel.": "zladëje réżczi w fòrmace PDF abò Excel."
   }
 }

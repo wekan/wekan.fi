@@ -25,20 +25,18 @@ estimate changes do not rewrite finished results.
 
 **Sprint Report:**
 
-1. Open a board, click the **Board View** menu and choose **Scrum → Sprint
-   Report**.
-2. Choose the sprint in **Sprint**.
-3. Choose **Cards** or **Estimate** in the selector above the bars.
-4. Under the report, read **Daily scope and remaining work (observations)**
+1. Open the board, then **Board View → Scrum → Sprint Report**.
+2. Choose a closed sprint in **Sprint**.
+3. Above the bars, choose **Cards** or **Estimate**.
+4. Below the report, read **Daily scope and remaining work (observations)**
    and **Scope and burndown, change by change**.
-5. **Export** in the toolbar downloads the sprint results as **PDF** or
-   **Excel**; the daily section has an **Export** of its own for the
-   observations. **Refresh** reloads the report.
+5. **Export** downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.
+6. **Refresh** reloads the report.
 
 **Velocity:**
 
-1. Open **Board View → Scrum → Velocity**.
-2. Choose **Cards** or **Estimate**, and read one row per closed sprint.
+1. Open the board, then **Board View → Scrum → Velocity**.
+2. Choose **Cards** or **Estimate**. Each row represents one closed sprint.
 3. **Export** downloads the rows as PDF or Excel.
 
 ## How the numbers are calculated

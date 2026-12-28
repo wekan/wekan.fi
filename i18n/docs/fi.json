@@ -996,5 +996,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Näet taulun kuvauksen, aktiiviset listat ja jäsenet. Jos taululla näytetään tapahtumat, näet myös 10 viimeisintä tapahtumaa. Kunkin listan kohdalla näkyy aktiivisten korttien yhteismäärä kaikilta uimaradoilta sekä keskeneräisten töiden raja, jos se on käytössä. Palvelin laskee vain kortit, joita sinulla on oikeus katsella. Mukana ovat myös kortit, joita ei ole vielä ladattu. Päivitä lukumäärät avaamalla näkymä uudelleen."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Valitse päättynyt sprintti kentästä",
+    "Above the bars, choose": "Valitse pylväiden yläpuolelta",
+    "Below the report, read": "Lue raportin alta kohdat",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "lataa sprintin tulokset PDF- tai Excel-tiedostona. Päiväkohtaisessa osiossa on oma painike havaintojen vientiä varten.",
+    "reloads the report.": "lataa raportin uudelleen.",
+    ". Each row represents one closed sprint.": ". Kukin rivi vastaa yhtä päättynyttä sprinttiä.",
+    "downloads the rows as PDF or Excel.": "lataa rivit PDF- tai Excel-tiedostona."
   }
 }

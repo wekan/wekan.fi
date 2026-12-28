@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Θα δείτε την περιγραφή του πίνακα, τις ενεργές λίστες, τα μέλη και τις 10 πιο πρόσφατες δραστηριότητες, αν ο πίνακας εμφανίζει δραστηριότητες. Κάθε λίστα δείχνει το πλήθος των ενεργών καρτών σε όλες τις λωρίδες και το όριο εργασιών σε εξέλιξη, αν έχει ενεργοποιηθεί. Ο διακομιστής μετρά μόνο τις κάρτες που επιτρέπεται να δείτε, ακόμη και όσες δεν έχουν φορτωθεί. Ανοίξτε ξανά την προβολή για να ενημερωθούν οι αριθμοί."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Επιλέξτε ένα ολοκληρωμένο σπριντ στο πεδίο",
+    "Above the bars, choose": "Πάνω από τις ράβδους επιλέξτε",
+    "Below the report, read": "Κάτω από την αναφορά διαβάστε",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "κατεβάζει τα αποτελέσματα του σπριντ σε PDF ή Excel. Η ημερήσια ενότητα έχει ξεχωριστό κουμπί εξαγωγής των παρατηρήσεων.",
+    "reloads the report.": "φορτώνει ξανά την αναφορά.",
+    ". Each row represents one closed sprint.": ". Κάθε γραμμή αντιστοιχεί σε ένα ολοκληρωμένο σπριντ.",
+    "downloads the rows as PDF or Excel.": "κατεβάζει τις γραμμές σε PDF ή Excel."
   }
 }

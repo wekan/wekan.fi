@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Te vedarè ła descrision del quadro, łe łiste ative, i menbri e łe ùltime 10 atività se el quadro el mostra łe atività. Ogni łista ła mostra el nùmaro de schede ative in tute łe corsie e el łìmite del łavoro in corso se el xe ativà. El server el conta soło łe schede che te pol védar, anca quełe che no łe xe stà cargàe ancora. Verzi de novo ła vista par ajornar i nùmari."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Siełi un sprint serà inte el canpo",
+    "Above the bars, choose": "Sora łe bare, siełi",
+    "Below the report, read": "Soto el raporto, łezi",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "descarga i rezułtati del sprint in PDF o Excel. Ła sesion de ogni dì ła ga un boton separà par esportar łe oservasion.",
+    "reloads the report.": "ricarga el raporto.",
+    ". Each row represents one closed sprint.": ". Ogni riga ła raprezenta un sprint serà.",
+    "downloads the rows as PDF or Excel.": "descarga łe righe in PDF o Excel."
   }
 }

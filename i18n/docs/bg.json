@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Ще видите описанието на таблото, активните списъци, членовете и последните 10 действия, ако таблото показва действия. Всеки списък показва броя на активните карти във всички ленти и ограничението за текуща работа, ако е включено. Сървърът брои само картите, които можете да виждате, включително още незаредените. Отворете изгледа отново, за да обновите броя."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Изберете приключил спринт в полето",
+    "Above the bars, choose": "Над стълбовете изберете",
+    "Below the report, read": "Под отчета прочетете",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "изтегля резултатите от спринта във формат PDF или Excel. Дневният раздел има отделен бутон за износ на наблюденията.",
+    "reloads the report.": "зарежда отчета отново.",
+    ". Each row represents one closed sprint.": ". Всеки ред представя един приключил спринт.",
+    "downloads the rows as PDF or Excel.": "изтегля редовете във формат PDF или Excel."
   }
 }

@@ -222,5 +222,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Megjelenik a tábla leírása, az aktív listák és a tagok, valamint a 10 legutóbbi tevékenység, ha a tábla megjeleníti a tevékenységeket. Minden listán látható az összes sáv aktív kártyáinak száma és a folyamatban lévő munka korlátja, ha engedélyezve van. A kiszolgáló csak az Ön számára látható kártyákat számolja, beleértve a még be nem töltötteket is. A számok frissítéséhez nyissa meg újra a nézetet."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Válasszon lezárt sprintet ebben a mezőben —",
+    "Above the bars, choose": "Az oszlopok fölött válassza az egyiket —",
+    "Below the report, read": "A jelentés alatt olvassa el a következőket —",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "letölti a sprint eredményeit PDF vagy Excel formátumban. A napi szakaszban külön gombbal exportálhatja a megfigyeléseket.",
+    "reloads the report.": "újratölti a jelentést.",
+    ". Each row represents one closed sprint.": ". Minden sor egy lezárt sprintet jelöl.",
+    "downloads the rows as PDF or Excel.": "letölti a sorokat PDF vagy Excel formátumban."
   }
 }

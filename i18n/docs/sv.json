@@ -549,5 +549,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Du ser tavlans beskrivning, aktiva listor, medlemmar och de 10 senaste aktiviteterna om tavlan visar aktiviteter. Varje lista visar det sammanlagda antalet aktiva kort i alla simbanor och gränsen för pågående arbete om den är aktiverad. Servern räknar bara kort som du har rätt att se, även sådana som ännu inte har lästs in. Öppna vyn igen för att uppdatera antalen."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Välj en avslutad sprint i fältet",
+    "Above the bars, choose": "Välj ovanför staplarna antingen",
+    "Below the report, read": "Läs avsnitten under rapporten —",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "hämtar sprintresultaten som PDF eller Excel. Dagsavsnittet har en separat knapp för att exportera observationerna.",
+    "reloads the report.": "läser in rapporten på nytt.",
+    ". Each row represents one closed sprint.": ". Varje rad motsvarar en avslutad sprint.",
+    "downloads the rows as PDF or Excel.": "hämtar raderna som PDF eller Excel."
   }
 }

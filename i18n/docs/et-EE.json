@@ -222,5 +222,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Näed tahvli kirjeldust, aktiivseid loendeid, liikmeid ja 10 viimast tegevust, kui tahvel kuvab tegevusi. Iga loend näitab aktiivsete kaartide koguarvu kõigil radadel ning pooleliolevate tööde piirangut, kui see on lubatud. Server loendab ainult sulle nähtavaid kaarte, sealhulgas neid, mida pole veel laaditud. Arvude värskendamiseks ava vaade uuesti."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Vali lõpetatud sprint väljal",
+    "Above the bars, choose": "Vali tulpade kohal",
+    "Below the report, read": "Loe aruande alt jaotisi",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "laadib sprindi tulemused alla PDF- või Exceli failina. Päevade jaotises on vaatluste eksportimiseks eraldi nupp.",
+    "reloads the report.": "laadib aruande uuesti.",
+    ". Each row represents one closed sprint.": ". Iga rida näitab üht lõpetatud sprinti.",
+    "downloads the rows as PDF or Excel.": "laadib read alla PDF- või Exceli failina."
   }
 }

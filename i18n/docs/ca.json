@@ -218,5 +218,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Veureu la descripció del tauler, les llistes actives, els membres i les 10 darreres activitats si el tauler mostra l’activitat. Cada llista mostra el total de targetes actives de tots els carrils i el límit de treball en curs si està activat. El servidor només compta les targetes que podeu veure, incloses les que encara no s’han carregat. Torneu a obrir la vista per actualitzar els recomptes."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Trieu una iteració tancada al camp",
+    "Above the bars, choose": "A sobre de les barres, trieu",
+    "Below the report, read": "A sota de l’informe, llegiu",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "baixa els resultats de la iteració en PDF o Excel. La secció diària té un botó propi per exportar les observacions.",
+    "reloads the report.": "torna a carregar l’informe.",
+    ". Each row represents one closed sprint.": ". Cada fila representa una iteració tancada.",
+    "downloads the rows as PDF or Excel.": "baixa les files en PDF o Excel."
   }
 }

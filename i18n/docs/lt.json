@@ -222,5 +222,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Matysite lentos aprašą, aktyvius sąrašus, narius ir 10 naujausių veiksmų, jei lentoje rodomi veiksmai. Prie kiekvieno sąrašo rodomas aktyvių kortelių skaičius visose juostose ir vykdomų darbų riba, jei ji įjungta. Serveris skaičiuoja tik korteles, kurias turite teisę matyti, įskaitant dar neįkeltas. Norėdami atnaujinti skaičius, iš naujo atverkite rodinį."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Pasirinkite užbaigtą sprintą lauke",
+    "Above the bars, choose": "Virš stulpelių pasirinkite",
+    "Below the report, read": "Po ataskaita perskaitykite skiltis",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "atsiunčia sprinto rezultatus PDF arba Excel formatu. Dienos skiltyje yra atskiras mygtukas stebėjimams eksportuoti.",
+    "reloads the report.": "iš naujo įkelia ataskaitą.",
+    ". Each row represents one closed sprint.": ". Kiekviena eilutė atitinka vieną užbaigtą sprintą.",
+    "downloads the rows as PDF or Excel.": "atsiunčia eilutes PDF arba Excel formatu."
   }
 }

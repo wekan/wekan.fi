@@ -221,5 +221,14 @@
   },
   "/docs/Features/Board-Header/Board-Views/Overview/": {
     "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Hee oo coontey jeh’n voayrd, ny rolleyghyn obbragh, ny olteynyn as ny 10 obbraghyn s’jerree my ta’n boayrd soilshaghey obbraghyn. Ta dagh rolley soilshaghey earroo ny kaartyn obbragh ayns dagh raad as cagliagh yn obbyr fo raad my t’eh er ny chur er. Cha nel y shirveishagh coontey agh ny kaartyn ta kied ayd dy akin, goaill stiagh adsyn nagh vel laadit foast. Foshil y reayrt reesht dy yannoo ny earrooyn noa."
+  },
+  "/docs/Features/Board-Header/Board-Views/Scrum/Sprint-Reports/": {
+    "Choose a closed sprint in": "Reih ratch doont ayns y vagher",
+    "Above the bars, choose": "Harrish ny barryn, reih",
+    "Below the report, read": "Fo’n tuarastyl, lhaih",
+    "downloads the sprint results as PDF or Excel. The daily section has a separate export button for observations.": "ta laadey neose eiyrtyssyn y ratch myr PDF ny Excel. Ta cramman er lheh ’sy rheynn laaoil son ny baghtyn y chur magh.",
+    "reloads the report.": "ta laadey yn tuarastyl reesht.",
+    ". Each row represents one closed sprint.": ". Ta gagh linney soilshaghey un ratch doont.",
+    "downloads the rows as PDF or Excel.": "ta laadey neose ny linnaghyn myr PDF ny Excel."
   }
 }

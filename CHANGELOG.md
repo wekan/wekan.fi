@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate sprint report and velocity instructions across Europe. Match the Estimate selector to the Scrum view in both the report and product backlog guides in all languages. Thanks to xet7.
+
 - Translate the Scrum and time audit guide titles across 88 European language variants. Correct chart names, translate the full path to Scrum and verify that links, headings and bilingual search results agree. Thanks to xet7.
 
 - Translate the full board overview guide in 88 European language variants, including how visibility and loading affect card counts. Sync the Yiddish Board View label and test English and localized search. Thanks to xet7.
