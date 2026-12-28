@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the YouTube start time and iframe address instructions in all 88 European language variants. Verify the timestamp, address examples and bilingual search results. Thanks to xet7.
+
 - Translate the document, design, code and map link rows in the bookmark guide across 88 European language variants. Verify service names, map parameters and bilingual searches. Thanks to xet7.
 
 - Translate the sharing link introduction, table headings and video bookmark formats in 88 European language variants. Check bilingual search and spacing around short video links. Thanks to xet7.

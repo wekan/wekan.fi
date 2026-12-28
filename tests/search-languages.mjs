@@ -17,8 +17,9 @@ const asana = formats + 'Asana/';
 const recovery = formats + 'Import-Run-Recovery/';
 const english = read('i18n/data/en.i18n.json');
 const previewSteps = Object.values(english).filter(text =>
-  text.startsWith('You can keep several previews') || text.startsWith('A site on another origin'));
-assert.equal(previewSteps.length, 2);
+  text.startsWith('You can keep several previews') || text.startsWith('A site on another origin') ||
+  text.startsWith('requests playback from 65 seconds') || text.startsWith('For other services, use the address'));
+assert.equal(previewSteps.length, 4);
 // The source links follow these fragments. Translations may reorder numbers or use different group separators.
 const normalizeNumbers = text => text.replace(/(\d)[.,\s](?=\d{3}\b)/gu, '$1');
 const numbers = text => normalizeNumbers(text).match(/\d+/g).sort();

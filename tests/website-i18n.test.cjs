@@ -1003,3 +1003,24 @@ test('European document and map bookmark rows retain service names and map param
     assert.ok(cells[4].endsWith(' q ' + t('or') + ' query ' + t('at the address') + ' ' + codes[3]), name);
   }
 });
+
+test('European sharing instructions preserve playback time and iframe address syntax', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="open-videos-maps-and-shared-documents">')[1].split('</table>')[1];
+  const paragraphs = section.split('<p>').slice(1, 3).map(p => p.split('</p>')[0].split(/<[^>]+>/u));
+  assert.deepEqual(paragraphs.flatMap(parts => parts.filter((_, i) => i % 2)), ['www.youtube-nocookie.com', '?t=1m5s', 'src']);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const [play, embed] = paragraphs.map(parts => parts.map((part, i) => {
+      if (i % 2) return part;
+      assert.ok(t(part), name + ' ' + part);
+      return t(part);
+    }).join('').replace(/\s+/gu, ' '));
+    assert.match(play, /YouTube.* www\.youtube-nocookie\.com\. .* \?t=1m5s,? .*65.*WeKan/u, name);
+    assert.match(embed, / src\.? .*HTML/u, name);
+    for (const token of ['iframe', 'URL']) assert.ok(embed.includes(token), name + ' ' + token);
+  }
+});
