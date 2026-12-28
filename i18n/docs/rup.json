@@ -454,7 +454,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Cara tabla ufiliseashti estimări individuali, apandisili ti ună cartă ică ună listă di cărtsă au assigneeEffort. Totalili cuprindu tuti persoanili distribuiti.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Carta lipseashti s-hibă distribuită a persoanăl’ei. Arăndăsirli a tablăl’ei spun cari di ufilisitoril’i cu dreptu di scriari pi cartă pot s-alăsescu estimări.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Trimiti lucrul estimat și atsel arămas tu unitatea a tablăl’ei, oari ică dzâli. Ună dzuuă fatsi optu oari.",
-    "To clear this person’s estimate, send this instead.": "Ti s-ashterdz estimarea a persoanăl’ei aestă, trimiti aestu tu loclu a l’ei."
+    "To clear this person’s estimate, send this instead.": "Ti s-ashterdz estimarea a persoanăl’ei aestă, trimiti aestu tu loclu a l’ei.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Trimiti di la 1 pãnã la 500 di actualizări la cadă țireri. Ma ninti lia revision di cadă cartă cu țirearea di ma gios.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Tu fields ufiliseashti idzli numa ca ti ună singură cartă. Tu customFields bagă mași alăxirli a câmpurilor personalizati tsi suntu. Alanti valori s-alăsescu.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Ti s-ufilisești api.py, alăseashti corpul a țirearil’ei ca updates.json și lucreadză cumanda di ma gios.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Și după HTTP 200, controleadză results tu aradha a țirearil’ei. Cadă cartă ari status a l’ei și semnul updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Codlu 412 înseamnă că revision easti veacl’i, 428 că lipseashti. Actualizărlì arâșiti s-alăsescu ahoryea și s-ved tu registrul di activitati."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

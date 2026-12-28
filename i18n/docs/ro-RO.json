@@ -452,7 +452,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Dacă panoul folosește estimări individuale, răspunsurile pentru un card sau o listă de carduri includ assigneeEffort. Totalurile cuprind toate persoanele desemnate.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Cardul trebuie să fie atribuit persoanei. Setările panoului stabilesc care utilizatori cu drept de scriere pe card pot salva estimări.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Trimiteți volumul de muncă estimat și cel rămas în unitatea panoului, ore sau zile. O zi echivalează cu opt ore.",
-    "To clear this person’s estimate, send this instead.": "Pentru a șterge estimarea acestei persoane, trimiteți în locul ei următoarele date."
+    "To clear this person’s estimate, send this instead.": "Pentru a șterge estimarea acestei persoane, trimiteți în locul ei următoarele date.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Trimiteți între 1 și 500 de actualizări per cerere. Mai întâi obțineți valoarea revision a fiecărui card cu următoarea interogare.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "În fields folosiți aceleași nume ca pentru un singur card. În customFields includeți doar modificările câmpurilor personalizate existente. Celelalte valori se păstrează.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Pentru a folosi api.py, salvați corpul cererii ca updates.json și executați următoarea comandă.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Chiar și după HTTP 200, verificați results în ordinea cererii. Fiecare card are propriul status și indicatorul updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Codul 412 înseamnă că valoarea revision este învechită, iar 428 că lipsește. Actualizările reușite se salvează separat și apar în jurnalul de activitate."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

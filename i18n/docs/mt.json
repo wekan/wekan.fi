@@ -452,7 +452,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Meta l-bord juża stimi individwali, it-tweġibiet għal kard jew lista ta’ kards jinkludu assigneeEffort. It-totali jkopru l-persuni assenjati kollha.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Il-kard trid tkun assenjata lill-persuna. Is-settings tal-bord jiddeterminaw min mill-utenti bi dritt li jiktbu fuq il-kard jista’ jsalva l-istimi.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Ibgħat ix-xogħol stmat u dak li fadal fl-unità tal-bord, sigħat jew jiem. Jum wieħed huwa daqs tmien sigħat.",
-    "To clear this person’s estimate, send this instead.": "Biex tħassar l-istima ta’ din il-persuna, ibgħat dan minflokha."
+    "To clear this person’s estimate, send this instead.": "Biex tħassar l-istima ta’ din il-persuna, ibgħat dan minflokha.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Ibgħat minn 1 sa 500 aġġornament għal kull talba. L-ewwel ġib il-valur ta’ revision ta’ kull kard bil-mistoqsija li ġejja.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "F’fields uża l-istess ismijiet bħal għal kard waħda. F’customFields inkludi biss tibdil fl-oqsma personalizzati eżistenti. Il-valuri l-oħra jinżammu.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Biex tuża api.py, issejvja l-korp tat-talba bħala updates.json u ħaddem il-kmand li ġej.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Anki wara HTTP 200, iċċekkja results fl-ordni tat-talba. Kull kard għandha l-valur status u l-indikatur updated tagħha.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Il-kodiċi 412 ifisser li revision mhix aġġornata u 428 li hi nieqsa. L-aġġornamenti li jirnexxu jiġu ssejvjati separatament u jidhru fir-reġistru tal-attività."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",

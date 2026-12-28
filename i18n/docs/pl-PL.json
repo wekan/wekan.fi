@@ -494,7 +494,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Jeśli na tablicy stosuje się indywidualne oszacowania, odpowiedzi dla karty lub listy kart zawierają pole assigneeEffort. Sumy obejmują wszystkie przypisane osoby.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Osoba musi być przypisana do karty. Ustawienia tablicy określają, którzy użytkownicy z prawem zapisu na karcie mogą zapisywać oszacowania.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Wyślij szacowany i pozostały nakład pracy w jednostce tablicy, godzinach lub dniach. Jeden dzień odpowiada ośmiu godzinom.",
-    "To clear this person’s estimate, send this instead.": "Aby usunąć oszacowanie tej osoby, wyślij zamiast niego poniższe dane."
+    "To clear this person’s estimate, send this instead.": "Aby usunąć oszacowanie tej osoby, wyślij zamiast niego poniższe dane.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Wyślij od 1 do 500 aktualizacji w jednym żądaniu. Najpierw pobierz wartość revision każdej karty za pomocą poniższego zapytania.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "W fields użyj tych samych nazw co dla pojedynczej karty. W customFields uwzględnij tylko zmiany istniejących pól niestandardowych. Pozostałe wartości zostaną zachowane.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Aby użyć api.py, zapisz treść żądania jako updates.json i wykonaj poniższe polecenie.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Nawet po otrzymaniu HTTP 200 sprawdź results w kolejności z żądania. Każda karta ma własny status i znacznik updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kod 412 oznacza, że wartość revision jest nieaktualna, a 428 oznacza jej brak. Udane aktualizacje są zapisywane niezależnie i widoczne w dzienniku aktywności."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcja",

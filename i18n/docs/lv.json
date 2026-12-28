@@ -454,7 +454,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Ja tāfelē izmanto individuālas aplēses, atbildēs par kartīti vai kartīšu sarakstu ir lauks assigneeEffort. Kopsummās ietvertas visas piesaistītās personas.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Personai jābūt piesaistītai kartītei. Tāfeles iestatījumi nosaka, kuri lietotāji ar rakstīšanas tiesībām kartītē var saglabāt aplēses.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Nosūtiet paredzēto un atlikušo darba apjomu tāfeles mērvienībās, stundās vai dienās. Viena diena atbilst astoņām stundām.",
-    "To clear this person’s estimate, send this instead.": "Lai dzēstu šīs personas aplēsi, tās vietā nosūtiet tālāk norādītos datus."
+    "To clear this person’s estimate, send this instead.": "Lai dzēstu šīs personas aplēsi, tās vietā nosūtiet tālāk norādītos datus.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Vienā pieprasījumā sūtiet no 1 līdz 500 atjauninājumiem. Vispirms ar šo vaicājumu iegūstiet katras kartītes revision vērtību.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Laukā fields lietojiet tos pašus nosaukumus kā vienai kartītei. Laukā customFields iekļaujiet tikai esošo pielāgoto lauku izmaiņas. Pārējās vērtības saglabājas.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Lai izmantotu api.py, saglabājiet pieprasījuma saturu failā updates.json un izpildiet šo komandu.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Arī pēc HTTP 200 pārbaudiet results ierakstus pieprasījuma secībā. Katrai kartītei ir sava status vērtība un updated atzīme.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kods 412 nozīmē, ka revision vērtība ir novecojusi, bet 428 – ka tās trūkst. Veiksmīgie atjauninājumi tiek saglabāti atsevišķi un parādās darbību žurnālā."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

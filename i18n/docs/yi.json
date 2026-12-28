@@ -453,7 +453,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "ווען דאָס ברעט ניצט פּערזענלעכע אָפּשאַצונגען, אַנטהאַלטן די ענטפֿערס פֿאַר אַ קאַרטל אָדער אַ רשימה פֿון קאַרטלעך דאָס פֿעלד assigneeEffort. די סומעס נעמען אַרײַן אַלע צוגעטיילטע מענטשן.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "דאָס קאַרטל מוז זײַן צוגעטיילט צום מענטש. די ברעט־אײַנשטעלונגען באַשטימען וועלכע באַניצער מיט שרײַברעכט אויפֿן קאַרטל מעגן אָפּהיטן אָפּשאַצונגען.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "שיקט די געשאַצטע און די פֿאַרבליבענע אַרבעט אין דער מאָס פֿונעם ברעט, שעהען אָדער טעג. איין טאָג איז אַכט שעה.",
-    "To clear this person’s estimate, send this instead.": "כּדי אויסצומעקן דעם מענטשנס אָפּשאַצונג, שיקט אַנשטאָט דעם די פֿאָלגנדיקע דאַטן."
+    "To clear this person’s estimate, send this instead.": "כּדי אויסצומעקן דעם מענטשנס אָפּשאַצונג, שיקט אַנשטאָט דעם די פֿאָלגנדיקע דאַטן.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "שיקט 1 ביז 500 דערהײַנטיקונגען אין יעדער בקשה. נעמט ערשט דעם revision פֿון יעדן קאַרטל מיט דער פֿאָלגנדיקער אָנפֿרעג.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "אין fields ניצט די זעלבע נעמען ווי פֿאַר איין קאַרטל. אין customFields נעמט אַרײַן נאָר ענדערונגען אין עקזיסטירנדיקע צוגעפּאַסטע פֿעלדער. די אַנדערע ווערטן בלײַבן.",
+    "To use api.py, save the request body as updates.json and run the following command.": "כּדי צו ניצן api.py, היט אָפּ דעם אינהאַלט פֿון דער בקשה ווי updates.json און פֿירט אויס דעם פֿאָלגנדיקן באַפֿעל.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "אַפֿילו נאָך HTTP 200, קאָנטראָלירט results לויטן סדר פֿון דער בקשה. יעדעס קאַרטל האָט זײַן אייגענעם status און צייכן updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "קאָד 412 מיינט אַז revision איז פֿאַרעלטערט, און 428 אַז עס פֿעלט. געלונגענע דערהײַנטיקונגען ווערן אָפּגעהיט באַזונדער און דערשײַנען אינעם טעטיקייט־זשורנאַל."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "זאַמלונג",

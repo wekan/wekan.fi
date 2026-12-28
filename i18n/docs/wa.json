@@ -454,7 +454,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Si l’ tåvlea eploye des estimåcions pa djin, les responses po ene cåte ou ene djivêye di cåtes contnèt assigneeEffort. Les totås comptèt totes les djins a kî l’ cåte a stî atribuwêye.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Li cåte doet esse atribuwêye al djin. Les apontiaedjes do tåvlea dijhèt kî des uzeus k’ ont l’ droet di scrire sol cåte pout schaper des estimåcions.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Evoyîz l’ ovraedje estimé et çou k’ i dmeure dins l’ unité do tåvlea, eures ou djoûs. On djoû våt ût eures.",
-    "To clear this person’s estimate, send this instead.": "Po disfacer l’ estimåcion di cisse djin ci, evoyîz çouchal a s’ plaece."
+    "To clear this person’s estimate, send this instead.": "Po disfacer l’ estimåcion di cisse djin ci, evoyîz çouchal a s’ plaece.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Evoyîz di 1 a 500 metaedjes a djoû pa dimande. Cwerîz d’abôrd revision di tchaeke cåte avou l’ dimande ci dzo.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Dins fields eployîz les minmes nos ki po ene seule cåte. Dins customFields metoz rén ki les candjmints des tchamps da vosse k’ egzistèt ddja. Les ôtès valixhances dimorèt.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Po eployî api.py, schapez l’ coir del dimande come updates.json et enondez l’ comande ci dzo.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Minme après HTTP 200, verifyîz results dins l’ ôre del dimande. Tchaeke cåte a si status et si sinne updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Li côde 412 vout dire ki revision est trop vijhe, 428 k’ ele måke. Les metaedjes a djoû reussis sont schapés a pårt et aparexhnut dins l’ djournå des activités."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

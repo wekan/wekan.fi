@@ -1229,7 +1229,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Kun taululla käytetään henkilökohtaisia työmääräarvioita, yksittäisen kortin ja korttilistan vastauksissa on kenttä assigneeEffort. Summat kattavat kaikki vastuuhenkilöt.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Henkilön on oltava kortin vastuuhenkilö. Taulun asetukset määräävät, ketkä kortin kirjoitusoikeuden saaneista käyttäjistä voivat tallentaa arvioita.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Lähetä arvioitu ja jäljellä oleva työmäärä taulun käyttämässä yksikössä eli tunteina tai päivinä. Yksi päivä vastaa kahdeksaa tuntia.",
-    "To clear this person’s estimate, send this instead.": "Poista henkilön arvio lähettämällä sen sijaan seuraava pyyntörunko."
+    "To clear this person’s estimate, send this instead.": "Poista henkilön arvio lähettämällä sen sijaan seuraava pyyntörunko.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Lähetä yhdessä pyynnössä 1–500 päivitystä. Hae ensin kunkin kortin revision-arvo seuraavalla kyselyllä.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Käytä fields-kentässä samoja nimiä kuin yksittäisen kortin päivityksessä. Lisää customFields-kenttään vain olemassa olevien mukautettujen kenttien muutokset. Muut arvot säilyvät.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Jos käytät api.py-komentosarjaa, tallenna pyynnön sisältö tiedostoon updates.json ja suorita seuraava komento.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Tarkista results-taulukko pyynnön mukaisessa järjestyksessä myös silloin, kun saat vastauksen HTTP 200. Jokaisella kortilla on oma status-arvo ja updated-merkintä.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Koodi 412 tarkoittaa, että revision-arvo on vanhentunut, ja 428, että se puuttuu. Onnistuneet päivitykset tallennetaan toisistaan riippumatta ja ne näkyvät tapahtumalokissa."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kokoelma",

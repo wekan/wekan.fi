@@ -453,7 +453,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Ако таблата користи поединечни процени, одговорите за картичка или список на картички содржат assigneeEffort. Збировите ги опфаќаат сите задолжени лица.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Лицето мора да биде задолжено за картичката. Поставките на таблата одредуваат кои корисници со право на запишување на картичката можат да зачуваат процени.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Испратете ги проценетата и преостанатата работа во единицата на таблата, часови или денови. Еден ден е еднаков на осум часа.",
-    "To clear this person’s estimate, send this instead.": "За да ја избришете процената на ова лице, наместо неа испратете го следново."
+    "To clear this person’s estimate, send this instead.": "За да ја избришете процената на ова лице, наместо неа испратете го следново.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Испратете од 1 до 500 ажурирања по барање. Прво добијте ја вредноста revision за секоја картичка со следново барање.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Во fields користете ги истите имиња како за една картичка. Во customFields вклучете ги само измените на постојните приспособени полиња. Другите вредности се зачувуваат.",
+    "To use api.py, save the request body as updates.json and run the following command.": "За да користите api.py, зачувајте го телото на барањето како updates.json и извршете ја следнава наредба.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Дури и по HTTP 200 проверете ги results по редоследот на барањето. Секоја картичка има свој status и ознака updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Кодот 412 значи дека revision е застарена, а 428 дека недостасува. Успешните ажурирања се зачувуваат одделно и се прикажуваат во дневникот на активности."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Збирка",

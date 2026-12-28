@@ -779,7 +779,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Wenn das Board individuelle Schätzungen verwendet, enthalten Antworten für eine Karte oder eine Kartenliste das Feld assigneeEffort. Die Summen berücksichtigen alle zugewiesenen Personen.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Die Person muss der Karte zugewiesen sein. Die Board-Einstellungen legen fest, wer von den Benutzern mit Schreibzugriff auf die Karte Schätzungen speichern darf.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Senden Sie den geschätzten und den verbleibenden Aufwand in der Einheit des Boards, Stunden oder Tagen. Ein Tag entspricht acht Stunden.",
-    "To clear this person’s estimate, send this instead.": "Um die Schätzung dieser Person zu löschen, senden Sie stattdessen Folgendes."
+    "To clear this person’s estimate, send this instead.": "Um die Schätzung dieser Person zu löschen, senden Sie stattdessen Folgendes.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Senden Sie pro Anfrage 1 bis 500 Aktualisierungen. Rufen Sie zunächst mit der folgenden Abfrage für jede Karte den Wert von revision ab.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Verwenden Sie in fields dieselben Namen wie bei einer einzelnen Karte. Geben Sie in customFields nur Änderungen an vorhandenen benutzerdefinierten Feldern an. Andere Werte bleiben erhalten.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Um api.py zu verwenden, speichern Sie den Anfrageinhalt als updates.json und führen Sie den folgenden Befehl aus.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Prüfen Sie auch bei HTTP 200 die Einträge in results in der Reihenfolge der Anfrage. Jede Karte hat einen eigenen status und ein eigenes Kennzeichen updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Code 412 bedeutet, dass der Wert von revision veraltet ist, 428, dass er fehlt. Erfolgreiche Aktualisierungen werden unabhängig voneinander gespeichert und im Aktivitätsprotokoll angezeigt."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

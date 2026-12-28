@@ -779,7 +779,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "När tavlan använder individuella uppskattningar innehåller svar för ett kort eller en lista med kort fältet assigneeEffort. Summorna omfattar alla som tilldelats kortet.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Personen måste ha tilldelats kortet. Tavlans inställningar avgör vilka användare med skrivbehörighet till kortet som får spara uppskattningar.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Skicka den uppskattade och återstående arbetsmängden i tavlans enhet, timmar eller dagar. En dag motsvarar åtta timmar.",
-    "To clear this person’s estimate, send this instead.": "Om du vill ta bort personens uppskattning skickar du följande i stället."
+    "To clear this person’s estimate, send this instead.": "Om du vill ta bort personens uppskattning skickar du följande i stället.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Skicka 1 till 500 uppdateringar per begäran. Hämta först värdet för revision för varje kort med följande fråga.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Använd samma namn i fields som för ett enskilt kort. Ta bara med ändringar av befintliga anpassade fält i customFields. Övriga värden bevaras.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Om du använder api.py sparar du innehållet i begäran som updates.json och kör följande kommando.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Kontrollera results i samma ordning som i begäran även efter HTTP 200. Varje kort har ett eget status-värde och en egen updated-flagga.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kod 412 betyder att revision är inaktuell och 428 att den saknas. Lyckade uppdateringar sparas oberoende av varandra och visas i aktivitetsloggen."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

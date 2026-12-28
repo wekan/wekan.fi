@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate bulk card updates in 88 European catalogs, including revision errors and per-card results after HTTP 200. Thanks to xet7.
+
 - Translate per-assignee effort instructions in 88 European catalogs and show how individual estimates add up in the card API. Thanks to xet7.
 
 - Translate board card synchronization in 88 European catalogs and test searches for changes, removed cards, full refreshes and conditional requests. Thanks to xet7.

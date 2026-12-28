@@ -1310,6 +1310,11 @@ try {
       const cardsApi = '/docs/API/Cards/';
       const cardLabel = translator(dictionary, cardsApi);
       for (const [id, literals] of [
+        ['c09f518938f0e5e3e55a', ['1', '500', 'revision']],
+        ['00088611a004135b194e', ['fields', 'customFields']],
+        ['171ac9a33bc0d0ba4f59', ['api.py', 'updates.json']],
+        ['7eb212861a7e8d53dfcf', ['HTTP 200', 'results', 'status', 'updated']],
+        ['237dfd208263372c6b61', ['412', 'revision', '428']],
         ['795789f010f6aa6de7ff', ['assigneeEffort']],
         ['056e3a98254528a86d7c', ['listId', 'swimlaneId', 'createdAt', 'userId']],
         ['4dd8a361364b974c6bc4', ['modifiedSince', 'ISO']],

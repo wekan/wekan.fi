@@ -453,7 +453,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Se o taboleiro usa estimacións individuais, as respostas para unha tarxeta ou unha lista de tarxetas inclúen assigneeEffort. Os totais abranguen todas as persoas asignadas.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "A persoa debe estar asignada á tarxeta. A configuración do taboleiro determina que usuarios con permiso de escritura na tarxeta poden gardar estimacións.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Envíe o traballo estimado e o pendente na unidade do taboleiro, horas ou días. Un día equivale a oito horas.",
-    "To clear this person’s estimate, send this instead.": "Para borrar a estimación desta persoa, envíe isto no seu lugar."
+    "To clear this person’s estimate, send this instead.": "Para borrar a estimación desta persoa, envíe isto no seu lugar.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Envíe de 1 a 500 actualizacións por solicitude. Primeiro obteña o valor de revision de cada tarxeta coa seguinte consulta.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "En fields use os mesmos nomes que para unha soa tarxeta. En customFields inclúa só cambios nos campos personalizados existentes. Consérvanse os demais valores.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Para usar api.py, garde o corpo da solicitude como updates.json e execute a seguinte orde.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Mesmo con HTTP 200, revise results na orde da solicitude. Cada tarxeta ten o seu propio status e o indicador updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "O código 412 indica que o valor de revision está desactualizado e o 428 que falta. As actualizacións correctas gárdanse por separado e aparecen no rexistro de actividade."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

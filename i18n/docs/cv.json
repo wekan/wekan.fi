@@ -454,7 +454,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Хăма çинче кашни çынăн хаклавне усă курсан, карточка е карточкăсен списоке валли панă хуравсенче assigneeEffort пур. Пĕтĕмĕшле шутра пĕтĕм палăртнă çынсене шута илеççĕ.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Çынна карточкăна палăртмалла. Карточка çине çырма ирĕк пур усă куракансенчен кам хаклавсене упрама пултарнине хăма настройкăсем палăртаççĕ.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Хакланă тата юлнă ĕçе хăман виçе пĕрлĕхĕпе, сехетпе е кунпа ярăр. Пĕр кун сакăр сехете тăрать.",
-    "To clear this person’s estimate, send this instead.": "Ку çыннăн хаклавне кăларса пăрахма ун вырăнне çакна ярăр."
+    "To clear this person’s estimate, send this instead.": "Ку çыннăн хаклавне кăларса пăрахма ун вырăнне çакна ярăр.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Пĕр ыйтура 1 тарантан 500 таранах çĕнетӳ ярăр. Малтан кашни карточкăн revision пĕлтерĕшне çак ыйтупа илĕр.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "fields валли пĕр карточкăри пекех ятсене усă курăр. customFields валли пур хушма хирсен улшăнăвĕсене кăна кĕртĕр. Ытти пĕлтерĕшсем упранаççĕ.",
+    "To use api.py, save the request body as updates.json and run the following command.": "api.py усă курма ыйту содержанийĕне updates.json ятпа упрар тата çак командăна пурнăçлăр.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "HTTP 200 пулсан та results пĕтĕмĕшне ыйту йĕркипе тĕрĕслĕр. Кашни карточкăн хăйĕн status тата updated палли пур.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "412 код revision кивелнине, 428 вăл çуккине пĕлтерет. Ăнăçлă çĕнетӳсем уйрăм упранаççĕ тата ĕç журналĕнче курăнаççĕ."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекци",

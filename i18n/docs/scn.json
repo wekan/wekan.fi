@@ -453,7 +453,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Si a lavagna usa stimi nnividuali, i risposti pi na scheda o na lista di schedi cuntèninu assigneeEffort. I tutali cumprènninu tutti i pirsuni assignati.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "A scheda havi a èssiri assignata â pirsuna. I mpustazzioni dâ lavagna ditèrminanu cu po sarvari stimi ntra l’utenti cu pirmissu di scrìviri ntâ scheda.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Manna u travagghiu stimatu e chiddu chi resta nta l’unità dâ lavagna, uri o jorna. Un jornu vali ottu uri.",
-    "To clear this person’s estimate, send this instead.": "Pi cancillari a stima di sta pirsuna, manna chistu ô so postu."
+    "To clear this person’s estimate, send this instead.": "Pi cancillari a stima di sta pirsuna, manna chistu ô so postu.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Manna di 1 a 500 attualizzazzioni pi richiesta. Prima pigghia revision d’ogni scheda cu sta dumanna.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Nta fields usa li stissi noma comu pi na scheda sula. Nta customFields metti sulu li canciamenti di li campi pirsunalizzati esistenti. L’autri valura arrestanu.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Pi usari api.py, sarva u corpu dâ richiesta comu updates.json e esegui stu cumannu.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Puru doppu HTTP 200, cuntrolla results nta l’òrdini dâ richiesta. Ogni scheda havi u so status e u so signali updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "U còdici 412 voli diri ca revision è vecchia, 428 ca manca. L’attualizzazzioni arrinisciuti si sàrvanu a parti e si vìdinu ntô riggistru di l’attività."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullizzioni",

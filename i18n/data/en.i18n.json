@@ -86573,5 +86573,10 @@
   "wekan-fi-text-5c708309ce20064adba7": "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.",
   "wekan-fi-text-74c25e06694472834a60": "To clear this person’s estimate, send this instead.",
   "wekan-fi-text-795789f010f6aa6de7ff": "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.",
-  "wekan-fi-text-bdc6c4b30b1153b11db7": "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours."
+  "wekan-fi-text-bdc6c4b30b1153b11db7": "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.",
+  "wekan-fi-text-00088611a004135b194e": "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.",
+  "wekan-fi-text-171ac9a33bc0d0ba4f59": "To use api.py, save the request body as updates.json and run the following command.",
+  "wekan-fi-text-237dfd208263372c6b61": "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.",
+  "wekan-fi-text-7eb212861a7e8d53dfcf": "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.",
+  "wekan-fi-text-c09f518938f0e5e3e55a": "Send 1 to 500 updates per request. First get the revision of each card with the following query."
 }

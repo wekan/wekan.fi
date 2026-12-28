@@ -189,10 +189,13 @@ To clear this person’s estimate, send this instead.
 
 ## Update cards in bulk
 
-Send `PUT /api/boards/:boardId/cards/bulk` with 1 to 500 card updates. Get
-each card's `revision` from `GET /api/cards/:cardId`. Use the same names
-in `fields` as for single-card updates. Use `customFields` to update
-values of fields already attached to the card. Other values are preserved.
+`PUT /api/boards/:boardId/cards/bulk`
+
+Send 1 to 500 updates per request. First get the revision of each card with the following query.
+
+`GET /api/cards/:cardId`
+
+In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.
 
 ```json
 {
@@ -207,16 +210,15 @@ values of fields already attached to the card. Other values are preserved.
 }
 ```
 
-With `api.py`, save the request body as `updates.json` and run
+To use api.py, save the request body as updates.json and run the following command.
 
 ```sh
 python3 api.py request PUT /api/boards/BOARDID/cards/bulk --json-file updates.json
 ```
 
-Read the `results` array even when the response is HTTP 200. Its entries
-follow request order and report each card's `status` and `updated` flag.
-A stale revision returns 412 and a missing revision returns 428 for that
-entry. Successful cards are updated independently and appear in activity.
+Even after HTTP 200, check results in request order. Each card has its own status and updated flag.
+
+Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.
 
 ### Required fields when moving into a list
 

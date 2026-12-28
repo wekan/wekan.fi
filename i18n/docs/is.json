@@ -450,7 +450,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Ef taflan notar einstaklingsbundið mat innihalda svör fyrir spjald eða lista yfir spjöld reitinn assigneeEffort. Samtölurnar taka til allra sem spjaldinu er úthlutað til.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Spjaldinu verður að hafa verið úthlutað til viðkomandi. Stillingar töflunnar ákvarða hvaða notendur með skrifaðgang að spjaldinu geta vistað mat.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Sendu áætlað vinnumagn og það sem eftir er í einingu töflunnar, klukkustundum eða dögum. Einn dagur jafngildir átta klukkustundum.",
-    "To clear this person’s estimate, send this instead.": "Til að hreinsa mat viðkomandi skaltu senda eftirfarandi í staðinn."
+    "To clear this person’s estimate, send this instead.": "Til að hreinsa mat viðkomandi skaltu senda eftirfarandi í staðinn.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Sendu 1 til 500 uppfærslur í hverri beiðni. Sæktu fyrst revision fyrir hvert spjald með eftirfarandi fyrirspurn.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Notaðu sömu heiti í fields og fyrir stakt spjald. Settu eingöngu breytingar á fyrirliggjandi sérsniðnum reitum í customFields. Önnur gildi haldast.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Til að nota api.py skaltu vista meginmál beiðninnar sem updates.json og keyra eftirfarandi skipun.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Athugaðu results í röð beiðninnar jafnvel eftir HTTP 200. Hvert spjald hefur eigið status og eigið updated-merki.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kóði 412 þýðir að revision er úrelt og 428 að hana vantar. Uppfærslur sem takast eru vistaðar hver fyrir sig og birtast í aðgerðaskránni."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Safn",

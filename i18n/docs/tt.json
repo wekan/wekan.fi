@@ -451,7 +451,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Тактада шәхси бәяләр кулланылса, карточка яки карточкалар исемлеге өчен җавапларда assigneeEffort кыры була. Нәтиҗәләрдә барлык билгеләнгән башкаручылар исәпкә алына.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Кеше карточкага башкаручы итеп билгеләнгән булырга тиеш. Карточкага язу хокукы булган кулланучыларның кайсылары бәяләрне саклый алуын такта көйләүләре билгели.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Бәяләнгән һәм калган эш күләмен тактаның үлчәү берәмлегендә, сәгатьләрдә яки көннәрдә җибәрегез. Бер көн сигез сәгатькә тигез.",
-    "To clear this person’s estimate, send this instead.": "Бу кешенең бәясен бетерү өчен аның урынына түбәндәгене җибәрегез."
+    "To clear this person’s estimate, send this instead.": "Бу кешенең бәясен бетерү өчен аның урынына түбәндәгене җибәрегез.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Бер сорауда 1 дән 500 гә кадәр яңарту җибәрегез. Башта түбәндәге сорау белән һәр карточканың revision кыйммәтен алыгыз.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "fields өчен бер карточкадагы кебек үк исемнәр кулланыгыз. customFields эченә булган өстәмә кырларның үзгәрешләрен генә кертегез. Башка кыйммәтләр саклана.",
+    "To use api.py, save the request body as updates.json and run the following command.": "api.py куллану өчен сорау эчтәлеген updates.json файлына саклагыз һәм түбәндәге боерыкны үтәгез.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "HTTP 200 булса да, results эчтәлеген сораудагы тәртиптә тикшерегез. Һәр карточканың үз status кыйммәте һәм updated билгесе бар.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "412 коды revision кыйммәтенең искерүен, 428 аның булмавын аңлата. Уңышлы яңартулар аерым саклана һәм гамәлләр журналында күренә."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

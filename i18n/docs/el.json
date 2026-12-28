@@ -453,7 +453,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Αν ο πίνακας χρησιμοποιεί ατομικές εκτιμήσεις, οι απαντήσεις για μία κάρτα ή λίστα καρτών περιλαμβάνουν το assigneeEffort. Τα σύνολα αφορούν όλα τα άτομα στα οποία έχει ανατεθεί η κάρτα.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Η κάρτα πρέπει να έχει ανατεθεί στο άτομο. Οι ρυθμίσεις του πίνακα καθορίζουν ποιοι χρήστες με δικαίωμα εγγραφής στην κάρτα μπορούν να αποθηκεύουν εκτιμήσεις.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Στείλτε την εκτιμώμενη και την υπολειπόμενη εργασία στη μονάδα του πίνακα, ώρες ή ημέρες. Μία ημέρα ισοδυναμεί με οκτώ ώρες.",
-    "To clear this person’s estimate, send this instead.": "Για να διαγράψετε την εκτίμηση αυτού του ατόμου, στείλτε το εξής στη θέση της."
+    "To clear this person’s estimate, send this instead.": "Για να διαγράψετε την εκτίμηση αυτού του ατόμου, στείλτε το εξής στη θέση της.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Στείλτε 1 έως 500 ενημερώσεις ανά αίτημα. Πρώτα λάβετε την τιμή revision κάθε κάρτας με το ακόλουθο ερώτημα.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Στο fields χρησιμοποιήστε τα ίδια ονόματα όπως για μία κάρτα. Στο customFields συμπεριλάβετε μόνο αλλαγές σε υπάρχοντα προσαρμοσμένα πεδία. Οι άλλες τιμές διατηρούνται.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Για να χρησιμοποιήσετε το api.py, αποθηκεύστε το σώμα του αιτήματος ως updates.json και εκτελέστε την ακόλουθη εντολή.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Ακόμη και μετά από HTTP 200, ελέγξτε το results με τη σειρά του αιτήματος. Κάθε κάρτα έχει δικό της status και ένδειξη updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Ο κωδικός 412 σημαίνει ότι η τιμή revision είναι παλιά και ο 428 ότι λείπει. Οι επιτυχείς ενημερώσεις αποθηκεύονται ανεξάρτητα και εμφανίζονται στο αρχείο δραστηριότητας."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

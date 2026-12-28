@@ -453,7 +453,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Kej tabula używo ôsobnych ôszacowań, ôdpowiedzi do karty abo listy kart zawiyrajōm pole assigneeEffort. Sumy ôbyjmujōm wszyjske przipisane ôsoby.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Ôsoba musi być przipisano do karty. Sztelōnki tabule ôkryślajōm, fto z używŏczōw z prawym zapisu na karcie może spamiyntać ôszacowania.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Poślij ôszacowano i pozostało robota we jednostce tabule, godzinach abo dniach. Jedyn dziyń to ôsiym godzin.",
-    "To clear this person’s estimate, send this instead.": "Żeby skasować ôszacowanie tyj ôsoby, poślij zamiast niego to."
+    "To clear this person’s estimate, send this instead.": "Żeby skasować ôszacowanie tyj ôsoby, poślij zamiast niego to.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Poślij ôd 1 do 500 aktualizacyji we jednym żōndaniu. Nōjprzōd pobier revision kożdyj karty tym pytaniym.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "We fields użyj tych samych mianōw co dlo jednyj karty. Do customFields dej ino zmiany istniyjōncych włosnych pōl. Inksze wertōści ôstowajōm.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Żeby użyć api.py, zapisz treść żōndanio jako updates.json i puść nastympno kōmynda.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Nawet po HTTP 200 wejzdrzij na results we kolejności żōndanio. Kożdo karta mo swōj status i znacznik updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kod 412 znaczy, że revision je przestarzałe, a 428, że go brakuje. Udane aktualizacyje zapisujōm sie ôsobno i widać je we dziynniku aktywności."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcyjo",

@@ -455,7 +455,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Pokud nástěnka používá individuální odhady, odpovědi pro kartu nebo seznam karet obsahují assigneeEffort. Součty zahrnují všechny přiřazené osoby.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Osoba musí být přiřazena ke kartě. Nastavení nástěnky určuje, kdo z uživatelů s právem zápisu na kartu může ukládat odhady.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Odešlete odhadované a zbývající množství práce v jednotkách nástěnky, hodinách nebo dnech. Jeden den odpovídá osmi hodinám.",
-    "To clear this person’s estimate, send this instead.": "Chcete-li smazat odhad této osoby, odešlete místo něj následující údaje."
+    "To clear this person’s estimate, send this instead.": "Chcete-li smazat odhad této osoby, odešlete místo něj následující údaje.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "V jednom požadavku odešlete 1 až 500 aktualizací. Nejprve následujícím dotazem získejte revision každé karty.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Ve fields použijte stejné názvy jako u jedné karty. Do customFields zahrňte pouze změny stávajících vlastních polí. Ostatní hodnoty zůstanou zachovány.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Chcete-li použít api.py, uložte tělo požadavku jako updates.json a spusťte následující příkaz.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "I po odpovědi HTTP 200 zkontrolujte results v pořadí požadavku. Každá karta má vlastní status a příznak updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kód 412 znamená, že hodnota revision je zastaralá, kód 428 znamená, že chybí. Úspěšné aktualizace se ukládají samostatně a zobrazí se v protokolu aktivit."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

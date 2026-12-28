@@ -454,7 +454,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Ha a tábla személyenkénti becsléseket használ, a kártyák és kártyalisták lekérdezésére adott válasz tartalmazza az assigneeEffort mezőt. Az összesítés minden felelősre kiterjed.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "A személyt hozzá kell rendelni a kártyához. A tábla beállításai határozzák meg, hogy a kártyára írásra jogosult felhasználók közül ki menthet becsléseket.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "A becsült és a hátralévő munkamennyiséget a tábla mértékegységében, órában vagy napban küldje el. Egy nap nyolc órának felel meg.",
-    "To clear this person’s estimate, send this instead.": "A személy becslésének törléséhez küldje el helyette a következőt."
+    "To clear this person’s estimate, send this instead.": "A személy becslésének törléséhez küldje el helyette a következőt.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Kérésenként 1–500 frissítést küldjön. Először kérje le minden kártya revision értékét a következő lekérdezéssel.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "A fields mezőben az egyedi kártyáknál használt neveket adja meg. A customFields csak a meglévő egyéni mezők módosításait tartalmazza. A többi érték megmarad.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Az api.py használatához mentse a kérés törzsét updates.json néven, majd futtassa a következő parancsot.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "HTTP 200 esetén is ellenőrizze a results elemeit a kérés sorrendjében. Minden kártyának saját status értéke és updated jelzője van.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "A 412 kód azt jelenti, hogy a revision értéke elavult, a 428 pedig azt, hogy hiányzik. A sikeres frissítések egymástól függetlenül mentődnek és megjelennek a tevékenységnaplóban."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

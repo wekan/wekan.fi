@@ -453,7 +453,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Kui tahvlil kasutatakse isiklikke hinnanguid, sisaldavad kaardi ja kaartide loendi vastused välja assigneeEffort. Summad hõlmavad kõiki kaardile määratud inimesi.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Inimene peab olema kaardile määratud. Tahvli sätted määravad, kes kaardile kirjutamise õigusega kasutajatest saab hinnanguid salvestada.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Saatke hinnanguline ja järelejäänud töömaht tahvli ühikutes, tundides või päevades. Üks päev võrdub kaheksa tunniga.",
-    "To clear this person’s estimate, send this instead.": "Selle inimese hinnangu kustutamiseks saatke selle asemel järgmine päringu sisu."
+    "To clear this person’s estimate, send this instead.": "Selle inimese hinnangu kustutamiseks saatke selle asemel järgmine päringu sisu.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Saatke päringus 1 kuni 500 uuendust. Esmalt hankige järgmise päringuga iga kaardi revision.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Kasutage väljal fields samu nimesid nagu ühe kaardi puhul. Lisage väljale customFields ainult olemasolevate kohandatud väljade muudatused. Muud väärtused säilivad.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Skripti api.py kasutamiseks salvestage päringu sisu faili updates.json ja käivitage järgmine käsk.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Kontrollige ka vastuse HTTP 200 korral välja results kirjeid päringu järjekorras. Igal kaardil on oma status ja märge updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kood 412 tähendab, et revision on aegunud, 428 tähendab, et see puudub. Õnnestunud uuendused salvestatakse eraldi ja kuvatakse tegevuslogis."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

@@ -453,7 +453,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Se ła łavagna dòpara stime individuałi, łe risposte par na scheda o na łista de schede łe ga assigneeEffort. I totałi i ciapa rento tute łe persone assegnàe.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Ła scheda ła ga da èsar assegnà a ła persona. Łe inpostasion de ła łavagna łe deside chi che pol salvar łe stime tra i utenti col dirito de scrìvar su ła scheda.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Manda el laoro stimà e cueło che resta inte l’unità de ła łavagna, ore o dì. Un dì el vałe oto ore.",
-    "To clear this person’s estimate, send this instead.": "Par scancełar ła stima de sta persona, manda sto cuà al so posto."
+    "To clear this person’s estimate, send this instead.": "Par scancełar ła stima de sta persona, manda sto cuà al so posto.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Manda da 1 a 500 ajornamenti par richiesta. Prima ciapa revision de ogni scheda co ła domanda chi soto.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "In fields dòpara i stessi nomi de na scheda soła. In customFields meti soło i canbiamenti ai canpi personałizà che ghe xe za. I altri vałori i resta.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Par doparar api.py, salva el corpo de ła richiesta cofà updates.json e fa partir el comando chi soto.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Anca dopo HTTP 200, controła results inte l’órdine de ła richiesta. Ogni scheda ła ga el so status e el so segnałe updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "El còdeze 412 vol dir che revision ła xe vecia, 428 che ła manca. I ajornamenti reusìi i se salva separai e i se vede inte’l rejistro de łe atività."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cołesion",

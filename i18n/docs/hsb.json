@@ -452,7 +452,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Hdyž tafla jednotliwe trochowanja wužiwa, wobsahuja wotmołwy za kartu abo lisćinu kartow assigneeEffort. Sumy wšě připokazane wosoby zapřijimaja.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Wosoba dyrbi karće připokazana być. Nastajenja tafle postaja, štó z wužiwarjow z prawom pisanja na karće smě trochowanja składować.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Pósćelće trochowane a zbytne dźěło w jednotce tafle, hodźinach abo dnjach. Jedyn dźeń wotpowěduje wosom hodźinam.",
-    "To clear this person’s estimate, send this instead.": "Zo byšće trochowanje tuteje wosoby zhašeli, pósćelće město toho slědowace."
+    "To clear this person’s estimate, send this instead.": "Zo byšće trochowanje tuteje wosoby zhašeli, pósćelće město toho slědowace.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Pósćelće 1 hač 500 aktualizacijow na naprašowanje. Wotwołajće najprjedy revision kóždeje karty ze slědowacym wotprašowanjom.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "W fields wužiwajće samsne mjena kaž za jednotliwu kartu. Do customFields zapřijmiće jenož změny eksistowacych swójskich polow. Druhe hódnoty so wobchowaja.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Zo byšće api.py wužiwali, składujće wobsah naprašowanja jako updates.json a wuwjedźće slědowacy přikaz.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Tež po HTTP 200 přepruwujće results w porjedźe naprašowanja. Kóžda karta ma swójski status a znamjo updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kod 412 woznamjenja, zo revision je zestarjena, a 428, zo faluje. Wuspěšne aktualizacije so jednotliwje składuja a w protokolu aktiwitow jewja."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zběrka",

@@ -453,7 +453,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Si’l tableru usa estimaciones individuales, les respuestes d’una tarxeta o d’una llista de tarxetes inclúin assigneeEffort. Los totales inclúin a toles persones asignaes.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "La persona ha tar asignada a la tarxeta. La configuración del tableru determina quién pue guardar estimaciones ente quienes tienen permisu d’escritura na tarxeta.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Unvia’l trabayu estimáu y el pendiente na unidá del tableru, hores o díes. Un día equival a ocho hores.",
-    "To clear this person’s estimate, send this instead.": "Pa borrar la estimación d’esta persona, unvia esto nel so llugar."
+    "To clear this person’s estimate, send this instead.": "Pa borrar la estimación d’esta persona, unvia esto nel so llugar.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Unvia de 1 a 500 actualizaciones por solicitú. Primero obtén revision de cada tarxeta cola consulta siguiente.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "En fields usa los mesmos nomes que pa una sola tarxeta. En customFields inclúi namái los cambeos de los campos personalizaos esistentes. Los demás valores caltiénense.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Pa usar api.py, guarda’l cuerpu de la solicitú como updates.json y executa la orde siguiente.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Anque recibas HTTP 200, revisa results nel orde de la solicitú. Cada tarxeta tien el so status y l’indicador updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "El códigu 412 indica que revision ta caducada y el 428 que falta. Les actualizaciones correutes guárdense por separao y apaecen nel rexistru d’actividá."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleición",

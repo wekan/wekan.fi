@@ -453,7 +453,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Kada ploča koristi pojedinačne procjene, odgovori za karticu ili popis kartica sadrže assigneeEffort. Zbrojevi obuhvaćaju sve zadužene osobe.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "Osoba mora biti zadužena za karticu. Postavke ploče određuju koji korisnici s pravom pisanja na kartici mogu spremati procjene.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Pošaljite procijenjeni i preostali rad u jedinici ploče, satima ili danima. Jedan dan odgovara osam sati.",
-    "To clear this person’s estimate, send this instead.": "Za brisanje procjene ove osobe umjesto nje pošaljite sljedeće."
+    "To clear this person’s estimate, send this instead.": "Za brisanje procjene ove osobe umjesto nje pošaljite sljedeće.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Pošaljite od 1 do 500 ažuriranja po zahtjevu. Najprije sljedećim upitom dohvatite revision svake kartice.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "U fields koristite iste nazive kao za jednu karticu. U customFields uključite samo promjene postojećih prilagođenih polja. Ostale vrijednosti ostaju sačuvane.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Za korištenje api.py spremite tijelo zahtjeva kao updates.json i pokrenite sljedeću naredbu.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Čak i nakon HTTP 200 provjerite results redoslijedom iz zahtjeva. Svaka kartica ima vlastiti status i oznaku updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kod 412 znači da je vrijednost revision zastarjela, a 428 da nedostaje. Uspješna ažuriranja spremaju se zasebno i prikazuju u dnevniku aktivnosti."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zbirka",

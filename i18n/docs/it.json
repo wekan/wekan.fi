@@ -494,7 +494,12 @@
     "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.": "Se la bacheca usa stime individuali, le risposte per una scheda o un elenco di schede includono assigneeEffort. I totali comprendono tutti gli assegnatari.",
     "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.": "La scheda deve essere assegnata alla persona. Le impostazioni della bacheca stabiliscono quali utenti con accesso in scrittura alla scheda possono salvare le stime.",
     "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.": "Invia il lavoro stimato e quello rimanente nell’unità della bacheca, ore o giorni. Un giorno equivale a otto ore.",
-    "To clear this person’s estimate, send this instead.": "Per cancellare la stima di questa persona, invia invece quanto segue."
+    "To clear this person’s estimate, send this instead.": "Per cancellare la stima di questa persona, invia invece quanto segue.",
+    "Send 1 to 500 updates per request. First get the revision of each card with the following query.": "Invia da 1 a 500 aggiornamenti per richiesta. Prima recupera il valore di revision di ogni scheda con la seguente interrogazione.",
+    "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "In fields usa gli stessi nomi di una singola scheda. In customFields includi solo le modifiche ai campi personalizzati esistenti. Gli altri valori vengono conservati.",
+    "To use api.py, save the request body as updates.json and run the following command.": "Per usare api.py, salva il corpo della richiesta come updates.json ed esegui il seguente comando.",
+    "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Anche dopo HTTP 200, verifica results nell’ordine della richiesta. Ogni scheda ha il proprio status e il proprio indicatore updated.",
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Il codice 412 indica che revision è obsoleto e il 428 che manca. Gli aggiornamenti riusciti vengono salvati separatamente e compaiono nel registro delle attività."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Raccolta",
