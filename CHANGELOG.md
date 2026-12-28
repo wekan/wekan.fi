@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate sponsorship instructions, sponsor tiers, donor credits and award links in European languages and correct misleading labels. Thanks to xet7.
+
 - Translate import steps for pasted text and JSON, empty member lists, one board per repository or project, and the loss of links between boards in European guides. Thanks to xet7.
 
 - Translate import requirements, project and swimlane options, member mapping, CSV instructions and archive exclusions in European guides. Thanks to xet7.

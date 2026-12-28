@@ -187,6 +187,25 @@ try {
       const translatedMemberStep = parts.map((part, i) => memberStep(part, parts[i + 1]) || part).join('');
       assert.ok(memberStep('. A ', 'Map members') && memberStep(parts[4]) && memberStep(parts[8]), name);
       assert.ok(localized.get(todoist).body.includes(translatedMemberStep.replace(/\s+/gu, ' ')), name + ' member step');
+      const awards = '/awards/';
+      const prize = english['wekan-fi-20i-foss-awards-winners-announced-press-release'];
+      const localizedPrize = translator(dictionary, awards)(prize);
+      assert.ok(localizedPrize?.includes('20i FOSS Awards') && localizedPrize.includes('PDF'), name);
+      check(localizedPrize, localized, name, awards);
+      check(prize, localized, name, awards);
+      const sponsorGuide = '/sponsor/';
+      const sponsorTitle = english['wekan-fi-sponsor-development-of-wekan'];
+      const translatedSponsorTitle = translator(dictionary, sponsorGuide)(sponsorTitle);
+      assert.ok(translatedSponsorTitle?.includes('WeKan'), name + ' sponsorship');
+      check(translatedSponsorTitle, localized, name, sponsorGuide);
+      check(sponsorTitle, localized, name, sponsorGuide);
+      const sponsors = '/sponsors/';
+      const translateTier = translator(dictionary, sponsors);
+      const tiers = ['Platinum Sponsors', 'Gold Sponsors', 'Silver Sponsors', 'Bronze Sponsors'].map(s => translateTier(s));
+      assert.equal(new Set(tiers).size, 4, name);
+      for (const tier of tiers) {
+        assert.ok(tier && localized.get(sponsors).body.includes(tier.replace(/\s+/gu, ' ')), name + ' sponsor tier');
+      }
       const markdownPage = formats + 'Markdown/';
       const markdown = translator(dictionary, markdownPage);
       const swimlane = english['wekan-fi-text-061f0e152891a96a452c'];

@@ -189,3 +189,20 @@ test('European audit reports distinguish matches in one or several languages', a
     }
   }
 });
+
+test('European award image descriptions and donor credits keep the project and reviewer names', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const locales = require('../i18n/locales.json');
+  const expected = {
+    'wekan-fi-foss-awards-2022-winner-project-management-wekan': 'WeKan',
+    'wekan-fi-ngi-ontochain-hackathon-2-2023-2nd-winner': '2023',
+    'wekan-fi-ai-donated-by-all-code-and-prs': 'xet7',
+  };
+  for (const name of orderedCatalogs(locales).filter(name => region(name) === 'Europe')) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const [key, term] of Object.entries(expected)) {
+      assert.notEqual(catalog[key], english[key], name + ':' + key);
+      assert.ok(catalog[key]?.includes(term), name + ':' + term);
+    }
+  }
+});
