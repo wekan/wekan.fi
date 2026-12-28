@@ -352,6 +352,18 @@
     "Requires Auth (Board access)": "Nepieciešama autentifikācija (Piekļuve tāfelei)",
     "Requires Auth (May edit the card)": "Nepieciešama autentifikācija (Tiesības rediģēt kartīti)",
     "Parameters": "Parametri",
-    "API URL / Code Link": "API adrese / Saite uz kodu"
+    "API URL / Code Link": "API adrese / Saite uz kodu",
+    "Disable sign-in": "Aizliegt pieteikšanos",
+    "Enable sign-in": "Atļaut pieteikšanos",
+    "Take ownership of boards": "Pārņemt tāfeles īpašumā",
+    "User Information": "Lietotāja informācija",
+    "Signed-in user": "Lietotājs, kas pieteicies",
+    "Request body": "Pieprasījuma saturs",
+    "Example request": "Pieprasījuma piemērs",
+    "Example response": "Atbildes piemērs",
+    "Example request (Form data)": "Pieprasījuma piemērs (Veidlapas dati)",
+    "Disabling sign-in revokes the user’s login tokens.": "Aizliedzot pieteikšanos, lietotāja pieteikšanās pilnvaras tiek atsauktas.",
+    "Warning": "Brīdinājums",
+    "Use JSON for sign-in requests.": "Pieteikšanās pieprasījumiem izmantojiet JSON."
   }
 }

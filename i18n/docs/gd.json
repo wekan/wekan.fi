@@ -351,6 +351,18 @@
     "Requires Auth (Board access)": "Tha dearbhadh a dhìth (Cothrom air a’ bhòrd)",
     "Requires Auth (May edit the card)": "Tha dearbhadh a dhìth (Cead a’ chairt a dheasachadh)",
     "Parameters": "Paramadairean",
-    "API URL / Code Link": "URL an API / Ceangal ris a’ chòd"
+    "API URL / Code Link": "URL an API / Ceangal ris a’ chòd",
+    "Disable sign-in": "Cuir clàradh a-steach à comas",
+    "Enable sign-in": "Cuir clàradh a-steach an comas",
+    "Take ownership of boards": "Gabh seilbh air na bùird",
+    "User Information": "Fiosrachadh a’ chleachdaiche",
+    "Signed-in user": "Cleachdaiche a chlàraich a-steach",
+    "Request body": "Bodhaig an iarrtais",
+    "Example request": "Eisimpleir de dh’iarrtas",
+    "Example response": "Eisimpleir de fhreagairt",
+    "Example request (Form data)": "Eisimpleir de dh’iarrtas (Dàta foirme)",
+    "Disabling sign-in revokes the user’s login tokens.": "Nuair a chuireas tu clàradh a-steach à comas, thèid tòcanan clàraidh a-steach a’ chleachdaiche a chùl-ghairm.",
+    "Warning": "Rabhadh",
+    "Use JSON for sign-in requests.": "Cleachd JSON airson iarrtasan clàraidh a-steach."
   }
 }

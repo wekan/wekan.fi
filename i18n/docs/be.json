@@ -352,6 +352,18 @@
     "Requires Auth (Board access)": "Патрабуецца аўтэнтыфікацыя (Доступ да дошкі)",
     "Requires Auth (May edit the card)": "Патрабуецца аўтэнтыфікацыя (Права рэдагаваць картку)",
     "Parameters": "Параметры",
-    "API URL / Code Link": "Адрас API / Спасылка на код"
+    "API URL / Code Link": "Адрас API / Спасылка на код",
+    "Disable sign-in": "Забараніць уваход",
+    "Enable sign-in": "Дазволіць уваход",
+    "Take ownership of boards": "Стаць уладальнікам дошак",
+    "User Information": "Звесткі пра карыстальніка",
+    "Signed-in user": "Карыстальнік, які ўвайшоў у сістэму",
+    "Request body": "Цела запыту",
+    "Example request": "Прыклад запыту",
+    "Example response": "Прыклад адказу",
+    "Example request (Form data)": "Прыклад запыту (Даныя формы)",
+    "Disabling sign-in revokes the user’s login tokens.": "Забарона ўваходу анулюе токены ўваходу карыстальніка.",
+    "Warning": "Папярэджанне",
+    "Use JSON for sign-in requests.": "Для запытаў уваходу выкарыстоўвайце JSON."
   }
 }

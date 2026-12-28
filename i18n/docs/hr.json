@@ -351,6 +351,18 @@
     "Requires Auth (Board access)": "Potrebna je autentifikacija (Pristup ploči)",
     "Requires Auth (May edit the card)": "Potrebna je autentifikacija (Dopuštenje za uređivanje kartice)",
     "Parameters": "Parametri",
-    "API URL / Code Link": "URL API-ja / Poveznica na kôd"
+    "API URL / Code Link": "URL API-ja / Poveznica na kôd",
+    "Disable sign-in": "Onemogući prijavu",
+    "Enable sign-in": "Omogući prijavu",
+    "Take ownership of boards": "Preuzmi vlasništvo nad pločama",
+    "User Information": "Podaci o korisniku",
+    "Signed-in user": "Prijavljeni korisnik",
+    "Request body": "Tijelo zahtjeva",
+    "Example request": "Primjer zahtjeva",
+    "Example response": "Primjer odgovora",
+    "Example request (Form data)": "Primjer zahtjeva (Podaci obrasca)",
+    "Disabling sign-in revokes the user’s login tokens.": "Onemogućavanjem prijave poništavaju se korisnikovi tokeni za prijavu.",
+    "Warning": "Upozorenje",
+    "Use JSON for sign-in requests.": "Za zahtjeve za prijavu upotrijebite JSON."
   }
 }

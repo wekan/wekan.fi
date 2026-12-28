@@ -347,6 +347,18 @@
     "Requires Auth (Board access)": "Cal autenticació (Accés al tauler)",
     "Requires Auth (May edit the card)": "Cal autenticació (Permís per editar la targeta)",
     "Parameters": "Paràmetres",
-    "API URL / Code Link": "URL de l’API / Enllaç al codi"
+    "API URL / Code Link": "URL de l’API / Enllaç al codi",
+    "Disable sign-in": "Desactiva l’inici de sessió",
+    "Enable sign-in": "Activa l’inici de sessió",
+    "Take ownership of boards": "Assumeix la propietat dels taulers",
+    "User Information": "Informació de l’usuari",
+    "Signed-in user": "Usuari amb sessió iniciada",
+    "Request body": "Cos de la sol·licitud",
+    "Example request": "Exemple de sol·licitud",
+    "Example response": "Exemple de resposta",
+    "Example request (Form data)": "Exemple de sol·licitud (Dades del formulari)",
+    "Disabling sign-in revokes the user’s login tokens.": "En desactivar l’inici de sessió es revoquen els testimonis d’accés de l’usuari.",
+    "Warning": "Avís",
+    "Use JSON for sign-in requests.": "Feu servir JSON per a les sol·licituds d’inici de sessió."
   }
 }

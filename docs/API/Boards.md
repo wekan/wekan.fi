@@ -1,4 +1,4 @@
-# Disclaimer
+# Boards {#disclaimer}
 
 This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an [issue](https://github.com/wekan/wekan/issues/new).
 
@@ -12,7 +12,9 @@ curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
 
 [Add/Remove Board Member and Change Role admin/normal/nocomments/commentonly](Role.md).
 
-## The admin takes the ownership of ALL boards of the user (archived and not archived) where the user is admin on.
+## Take ownership of boards {#the-admin-takes-the-ownership-of-all-boards-of-the-user-archived-and-not-archived-where-the-user-is-admin-on}
+
+The admin takes the ownership of ALL boards of the user (archived and not archived) where the user is admin on.
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
@@ -51,6 +53,6 @@ curl  -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
       -d '{"title":"Board title here","owner":"ABCDE12345","permission":"private","color":"nephritis"}'
 ```
 
-## In Wekan code
+## Code {#in-wekan-code}
 
-If you believe that code is the best documentation, be our guest: [models/cards.js](https://github.com/wekan/wekan/blob/main/models/boards.js "Board API code")
+[server/models/boards.js](https://github.com/wekan/wekan/blob/main/server/models/boards.js)

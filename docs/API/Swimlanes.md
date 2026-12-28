@@ -21,7 +21,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/swimlanes \
      -d '{ "title": "Swimlane title text" }'
 ```
-## Result example
+## Example response {#result-example}
 The new swimlane's ID is returned in the format:
 ```json
 {
@@ -41,7 +41,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      -X DELETE \
      http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/lists/PgTuf6sFJsaxto5dC/cards/ssrNX9CvXvPxuC5DE
 ```
-## Result example
+## Example response {#result-example-1}
 The swimlane's ID is returned in the format:
 ```json
 {
@@ -49,6 +49,6 @@ The swimlane's ID is returned in the format:
 }
 ```
 
-# In Wekan code
+# Code {#in-wekan-code}
 
-If you believe that code is the best documentation, be our guest: [models/cards.js](https://github.com/wekan/wekan/blob/main/models/swimlanes.js "Swimlane API code")
+[server/models/swimlanes.js](https://github.com/wekan/wekan/blob/main/server/models/swimlanes.js)

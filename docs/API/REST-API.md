@@ -25,25 +25,27 @@ When calling a production Wekan server, ensure it is running via HTTPS and has a
 
 # Summary
 
+**Requires Auth** → `Authorization: Bearer <token>`
+
 ### Authentication
 
 | HTTP Method | URL | Description |
 | :--- | :--- | :--- |
-| `POST` | `/users/login` | [Authenticate with the REST API.](#login) |
+| `POST` | `/users/login` | [API Login](#login) |
 
 ### Users
 
 | HTTP Method | URL | Description |
 | :--- | :--- | :--- |
-| `POST` | `/users/register` | [Register a new user.](User.md#user-register) |
-| `POST` | `/api/users` | [Create a new user.](User.md#user-create) |
-| `PUT` | `/api/users/:id` | [Disable an existing user.](User.md#disable-a-user-the-user-is-not-allowed-to-login-and-his-login-tokens-are-purged) |
-| `PUT` | `/api/users/:id` | [Enable an existing user.](User.md#enable-a-user) |
-| `PUT` | `/api/users/:id` | [Admin takes the ownership.](Boards.md#the-admin-takes-the-ownership-of-all-boards-of-the-user-archived-and-not-archived-where-the-user-is-admin-on) |
-| `DELETE` | `/api/users/:id` | [Delete an existing user.](User.md#user-delete) ([Warning](https://github.com/wekan/wekan/issues/1289))|
-| `GET` | `/api/users/:id` | [Gets a user's information.](User.md#user-information) |
-| `GET` | `/api/users` | [All of the users.](User.md#user-list) |
-| `GET` | `/api/user` | [Gets a logged-in user.](User.md#user-logged-in) |
+| `POST` | `/users/register` | [Register](User.md#user-register) |
+| `POST` | `/api/users` | [New User](User.md#user-create) |
+| `PUT` | `/api/users/:id` | [Disable sign-in](User.md#disable-a-user-the-user-is-not-allowed-to-login-and-his-login-tokens-are-purged) |
+| `PUT` | `/api/users/:id` | [Enable sign-in](User.md#enable-a-user) |
+| `PUT` | `/api/users/:id` | [Take ownership of boards](Boards.md#the-admin-takes-the-ownership-of-all-boards-of-the-user-archived-and-not-archived-where-the-user-is-admin-on) |
+| `DELETE` | `/api/users/:id` | [Delete Account](User.md#user-delete) ([Warning](https://github.com/wekan/wekan/issues/1289))|
+| `GET` | `/api/users/:id` | [User Information](User.md#user-information) |
+| `GET` | `/api/users` | [All Users](User.md#user-list) |
+| `GET` | `/api/user` | [Signed-in user](User.md#user-logged-in) |
 
 ### Cards
 
@@ -126,35 +128,33 @@ When calling a production Wekan server, ensure it is running via HTTPS and has a
 
 ---
 
-# Login
+# API Login {#login}
 
 | URL | Requires Auth | HTTP Method |
 | :--- | :--- | :--- |
 | `/users/login` | No | `POST` |
 
-## Payload
+## Request body {#payload}
 
-### Authentication with username
+### Authentication (Username) {#authentication-with-username}
 
 | Argument | Example | Required | Description |
 | :--- | :--- | :--- | :--- |
 | `username` | `myusername` | Required | Username |
 | `password` | `my$up3erP@ssw0rd` | Required | Password |
 
-### Authentication with email
+### Authentication (Email) {#authentication-with-email}
 
 | Argument | Example | Required | Description |
 | :--- | :--- | :--- | :--- |
 | `email` | `my@email.com` | Required | Email |
 | `password` | `my$up3erP@ssw0rd` | Required | Password |
 
-* Notes:
- * **You will need to provide the `token` for any of the authenticated methods.**
+## Example request (Form data) {#example-call---as-form-data}
 
-## Example Call - As Form Data
+**Warning** · [#4807](https://github.com/wekan/wekan/issues/4807)
 
-DOES NOT WORK ! Please use As JSON example below !
-https://github.com/wekan/wekan/issues/4807
+Use JSON for sign-in requests.
 
 ```bash
 curl http://localhost:3000/users/login \
@@ -167,9 +167,9 @@ curl http://localhost:3000/users/login \
 ```
 
 
-## Example Call - As JSON
+## Example request (JSON) {#example-call---as-json}
 
-THIS WORKS !! Alternatively, look at api.py example at https://github.com/wekan/wekan
+[api.py](https://github.com/wekan/wekan/blob/main/api.py)
 
 NOTE: Username and password is case sensitive. So type BIG and small letters correctly.
 
@@ -195,7 +195,7 @@ curl -H "Content-type:application/json" \
 }
 ```
 
-## Result example
+## Example response {#result-example}
 ```json
 {
   "id": "XQMZgynx9M79qTtQc",
@@ -221,7 +221,7 @@ The matching `api.py` commands are `boarddomains`, `addboarddomain` and
 
 ## List board domains
 
-| URL | Requires Auth | HTTP Method |
+| URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
 | `/api/boards/:boardId/domains` | Yes | `GET` |
 

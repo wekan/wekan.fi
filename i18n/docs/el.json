@@ -351,6 +351,18 @@
     "Requires Auth (Board access)": "Απαιτείται έλεγχος ταυτότητας (Πρόσβαση στον πίνακα)",
     "Requires Auth (May edit the card)": "Απαιτείται έλεγχος ταυτότητας (Δικαίωμα επεξεργασίας της κάρτας)",
     "Parameters": "Παράμετροι",
-    "API URL / Code Link": "URL του API / Σύνδεσμος προς τον κώδικα"
+    "API URL / Code Link": "URL του API / Σύνδεσμος προς τον κώδικα",
+    "Disable sign-in": "Απενεργοποίηση σύνδεσης",
+    "Enable sign-in": "Ενεργοποίηση σύνδεσης",
+    "Take ownership of boards": "Ανάληψη κυριότητας πινάκων",
+    "User Information": "Στοιχεία χρήστη",
+    "Signed-in user": "Συνδεδεμένος χρήστης",
+    "Request body": "Σώμα αιτήματος",
+    "Example request": "Παράδειγμα αιτήματος",
+    "Example response": "Παράδειγμα απόκρισης",
+    "Example request (Form data)": "Παράδειγμα αιτήματος (Δεδομένα φόρμας)",
+    "Disabling sign-in revokes the user’s login tokens.": "Η απενεργοποίηση της σύνδεσης ανακαλεί τα διακριτικά σύνδεσης του χρήστη.",
+    "Warning": "Προειδοποίηση",
+    "Use JSON for sign-in requests.": "Χρησιμοποιήστε JSON για τα αιτήματα σύνδεσης."
   }
 }

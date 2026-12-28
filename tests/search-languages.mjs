@@ -907,6 +907,17 @@ try {
       check(apiLabels('Requires Auth (May edit the card)'), localized, name, restGuide);
       check('Requires Auth (May edit the card)', localized, name, restGuide);
       check(apiLabels('Requires Admin Auth'), localized, name, '/docs/API/User/');
+      const userGuide = '/docs/API/User/';
+      const userLabels = translator(dictionary, userGuide);
+      for (const label of ['Disable sign-in', 'Enable sign-in', 'User Information', 'Signed-in user',
+        'Example request (Form data)', 'Example response', 'Request body']) {
+        const value = userLabels(label);
+        assert.ok(value && localized.get(userGuide).body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + label);
+      }
+      const warning = 'Disabling sign-in revokes the user’s login tokens.';
+      check(userLabels(warning), localized, name, userGuide);
+      check(warning, localized, name, userGuide);
+      check(apiLabels('Take ownership of boards'), localized, name, restGuide);
       const translate = translator(dictionary, audit);
       for (const [id, literals] of [
         ['67459c0b4eaeb2b39f70', ['fill-translations']],

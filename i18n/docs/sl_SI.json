@@ -350,6 +350,18 @@
     "Requires Auth (Board access)": "Zahteva preverjanje pristnosti (Dostop do table)",
     "Requires Auth (May edit the card)": "Zahteva preverjanje pristnosti (Dovoljenje za urejanje kartice)",
     "Parameters": "Parametri",
-    "API URL / Code Link": "Naslov API-ja / Povezava do kode"
+    "API URL / Code Link": "Naslov API-ja / Povezava do kode",
+    "Disable sign-in": "Onemogoči prijavo",
+    "Enable sign-in": "Omogoči prijavo",
+    "Take ownership of boards": "Prevzemi lastništvo tabel",
+    "User Information": "Podatki o uporabniku",
+    "Signed-in user": "Prijavljeni uporabnik",
+    "Request body": "Telo zahteve",
+    "Example request": "Primer zahteve",
+    "Example response": "Primer odgovora",
+    "Example request (Form data)": "Primer zahteve (Podatki obrazca)",
+    "Disabling sign-in revokes the user’s login tokens.": "Če onemogočite prijavo, se uporabnikovi prijavni žetoni prekličejo.",
+    "Warning": "Opozorilo",
+    "Use JSON for sign-in requests.": "Za zahteve za prijavo uporabite JSON."
   }
 }

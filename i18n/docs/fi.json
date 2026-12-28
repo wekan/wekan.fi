@@ -1128,6 +1128,18 @@
     "Parameters": "Parametrit",
     "API URL / Code Link": "API-osoite / Linkki lähdekoodiin",
     "Requires Auth (Board admin)": "Vaatii tunnistautumisen taulun ylläpitäjänä",
-    "Requires Auth (GlobalAdmin)": "Vaatii tunnistautumisen pääylläpitäjänä (GlobalAdmin)"
+    "Requires Auth (GlobalAdmin)": "Vaatii tunnistautumisen pääylläpitäjänä (GlobalAdmin)",
+    "Disable sign-in": "Estä kirjautuminen",
+    "Enable sign-in": "Salli kirjautuminen",
+    "Take ownership of boards": "Ota taulut omistukseen",
+    "User Information": "Käyttäjän tiedot",
+    "Signed-in user": "Kirjautunut käyttäjä",
+    "Request body": "Pyynnön sisältö",
+    "Example request": "Esimerkkipyyntö",
+    "Example response": "Esimerkkivastaus",
+    "Example request (Form data)": "Esimerkkipyyntö (Lomaketiedot)",
+    "Disabling sign-in revokes the user’s login tokens.": "Kirjautumisen estäminen mitätöi käyttäjän kirjautumistunnisteet.",
+    "Warning": "Varoitus",
+    "Use JSON for sign-in requests.": "Käytä kirjautumispyynnöissä JSON-muotoa."
   }
 }

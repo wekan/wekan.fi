@@ -92,7 +92,7 @@ curl -H "Authorization: Bearer TOKEN" \
      http://localhost:3000/api/boards/BOARDID/rules/RULEID
 ```
 
-Result example:
+### Result example
 
 ```json
 {

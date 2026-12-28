@@ -487,6 +487,18 @@
     "Requires Auth (Board access)": "Authentification requise (Accès au tableau)",
     "Requires Auth (May edit the card)": "Authentification requise (Droit de modifier la carte)",
     "Parameters": "Paramètres",
-    "API URL / Code Link": "URL de l’API / Lien vers le code"
+    "API URL / Code Link": "URL de l’API / Lien vers le code",
+    "Disable sign-in": "Désactiver la connexion",
+    "Enable sign-in": "Autoriser la connexion",
+    "Take ownership of boards": "Prendre possession des tableaux",
+    "User Information": "Informations sur l’utilisateur",
+    "Signed-in user": "Utilisateur connecté",
+    "Request body": "Corps de la requête",
+    "Example request": "Exemple de requête",
+    "Example response": "Exemple de réponse",
+    "Example request (Form data)": "Exemple de requête (Données de formulaire)",
+    "Disabling sign-in revokes the user’s login tokens.": "La désactivation de la connexion révoque les jetons de connexion de l’utilisateur.",
+    "Warning": "Avertissement",
+    "Use JSON for sign-in requests.": "Utilisez JSON pour les requêtes de connexion."
   }
 }

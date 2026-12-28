@@ -351,6 +351,18 @@
     "Requires Auth (Board access)": "Изисква удостоверяване (Достъп до таблото)",
     "Requires Auth (May edit the card)": "Изисква удостоверяване (Право за редактиране на картата)",
     "Parameters": "Параметри",
-    "API URL / Code Link": "URL на API / Връзка към кода"
+    "API URL / Code Link": "URL на API / Връзка към кода",
+    "Disable sign-in": "Забрана за вход",
+    "Enable sign-in": "Разрешаване на вход",
+    "Take ownership of boards": "Поемане на собствеността върху таблата",
+    "User Information": "Данни за потребителя",
+    "Signed-in user": "Влязъл потребител",
+    "Request body": "Тяло на заявката",
+    "Example request": "Примерна заявка",
+    "Example response": "Примерен отговор",
+    "Example request (Form data)": "Примерна заявка (Данни от формуляра)",
+    "Disabling sign-in revokes the user’s login tokens.": "Забраната за вход обезсилва токените за вход на потребителя.",
+    "Warning": "Предупреждение",
+    "Use JSON for sign-in requests.": "Използвайте JSON за заявките за вход."
   }
 }

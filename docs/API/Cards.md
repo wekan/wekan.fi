@@ -13,7 +13,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      -X GET \
      http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/swimlanes/PgTuf6sFJsaxto5dC/cards
 ```
-## Result example
+## Example response {#result-example}
 
 ```shell
 [
@@ -81,7 +81,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/lists/PgTuf6sFJsaxto5dC/cards \
      -d '{ "title": "Card title text", "description": "Card description text", "authorId": "The appropriate existing userId", "swimlaneId": "The destination swimlaneId" }'
 ```
-## Result example
+## Example response {#result-example-1}
 The new card's ID is returned in the format:
 ```json
 {
@@ -103,7 +103,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/lists/PgTuf6sFJsaxto5dC/cards/ssrNX9CvXvPxuC5DE \
      -d '{ "title": "New title text", "listId": "New destination listId", "description": "New description text" }'
 ```
-## Result example
+## Example response {#result-example-2}
 The card's ID is returned in the format:
 ```json
 {
@@ -123,7 +123,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/lists/PgTuf6sFJsaxto5dC/cards/ssrNX9CvXvPxuC5DE \
      -d '{ "authorId": "the appropriate existing userId"}'
 ```
-## Result example
+## Example response {#result-example-3}
 The card's ID is returned in the format:
 ```json
 {
@@ -131,9 +131,9 @@ The card's ID is returned in the format:
 }
 ```
 
-# In Wekan code
+# Code {#in-wekan-code}
 
-If you believe that code is the best documentation, be our guest: [models/cards.js](https://github.com/wekan/wekan/blob/main/models/cards.js "Card API code")
+[server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js)
 ## Synchronize the cards on a board
 
 `GET /api/boards/:boardId/cards` returns the active cards in one array. Each

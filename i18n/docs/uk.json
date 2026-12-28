@@ -392,6 +392,18 @@
     "Requires Auth (Board access)": "Потрібна автентифікація (Доступ до дошки)",
     "Requires Auth (May edit the card)": "Потрібна автентифікація (Право редагувати картку)",
     "Parameters": "Параметри",
-    "API URL / Code Link": "Адреса API / Посилання на код"
+    "API URL / Code Link": "Адреса API / Посилання на код",
+    "Disable sign-in": "Заборонити вхід",
+    "Enable sign-in": "Дозволити вхід",
+    "Take ownership of boards": "Стати власником дощок",
+    "User Information": "Відомості про користувача",
+    "Signed-in user": "Користувач, який увійшов",
+    "Request body": "Тіло запиту",
+    "Example request": "Приклад запиту",
+    "Example response": "Приклад відповіді",
+    "Example request (Form data)": "Приклад запиту (Дані форми)",
+    "Disabling sign-in revokes the user’s login tokens.": "Заборона входу відкликає токени входу користувача.",
+    "Warning": "Попередження",
+    "Use JSON for sign-in requests.": "Для запитів на вхід використовуйте JSON."
   }
 }

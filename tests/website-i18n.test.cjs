@@ -1857,6 +1857,13 @@ test('API tables translate permissions and examples without changing routes or o
       assert.equal(t(label), translated, name + ' ' + label);
       assert.deepEqual(translationTokens(translated), translationTokens(label), name + ' ' + label);
     }
+    const user = translator(dictionary, '/docs/API/User/');
+    for (const operation of ['Enable sign-in', 'Disable sign-in', 'Signed-in user', 'User Information']) {
+      assert.ok(user(operation), name + ' ' + operation);
+      assert.equal(user(operation), t(operation), name + ' ' + operation);
+    }
+    assert.notEqual(user('Enable sign-in'), user('Disable sign-in'), name);
+    assert.ok(t('Use JSON for sign-in requests.').includes('JSON'), name);
     assert.equal(t('/api/boards/:boardId/domains'), undefined);
   }
   const sample = {__docs: {'@api': {Argument: 'Argumentti'}}};

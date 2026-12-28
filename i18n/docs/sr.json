@@ -351,6 +351,18 @@
     "Requires Auth (Board access)": "Потребна је пријава (Приступ табли)",
     "Requires Auth (May edit the card)": "Потребна је пријава (Дозвола за уређивање картице)",
     "Parameters": "Параметри",
-    "API URL / Code Link": "Адреса API-ја / Веза до кода"
+    "API URL / Code Link": "Адреса API-ја / Веза до кода",
+    "Disable sign-in": "Онемогући пријављивање",
+    "Enable sign-in": "Омогући пријављивање",
+    "Take ownership of boards": "Преузми власништво над таблама",
+    "User Information": "Подаци о кориснику",
+    "Signed-in user": "Пријављени корисник",
+    "Request body": "Тело захтева",
+    "Example request": "Пример захтева",
+    "Example response": "Пример одговора",
+    "Example request (Form data)": "Пример захтева (Подаци обрасца)",
+    "Disabling sign-in revokes the user’s login tokens.": "Онемогућавање пријављивања поништава корисникове токене за пријављивање.",
+    "Warning": "Упозорење",
+    "Use JSON for sign-in requests.": "За захтеве за пријављивање користите JSON."
   }
 }

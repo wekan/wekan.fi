@@ -1,14 +1,16 @@
-# Disclaimer
+# Users {#disclaimer}
+
+**Requires Auth** → `Authorization: Bearer <token>`
 
 This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an [issue](https://github.com/wekan/wekan/issues/new).
 
-# User Register
+# Register {#user-register}
 
 | URL | Requires Auth | HTTP Method |
 | :--- | :--- | :--- |
 | `/users/register` | No | `POST` |
 
-## Payload
+## Request body {#payload}
 
 | Argument | Example | Required | Description |
 | :--- | :--- | :--- | :--- |
@@ -16,17 +18,14 @@ This page tries to be as up to date as possible. If you see something wrong here
 | `password` | `my$up3erP@ssw0rd` | Required | Password |
 | `email` | `my@email.com` | Required | Email |
 
-* Notes:
- * **You will need to provide the `token` for any of the authenticated methods.**
-
-## Example Call - As Form Data
+## Example request (Form data) {#example-call---as-form-data}
 ```bash
 curl http://localhost:3000/users/register \
      -d "username=myusername&password=mypassword&email=my@email.com"
 ```
 
 
-## Example Call - As JSON
+## Example request (JSON) {#example-call---as-json}
 ```bash
 curl -H "Content-type:application/json" \
       http://localhost:3000/users/register \
@@ -43,7 +42,7 @@ curl -H "Content-type:application/json" \
 }
 ```
 
-## Result example
+## Example response {#result-example}
 ```json
 {
   "id": "XQMZgynx9M79qTtQc",
@@ -52,13 +51,13 @@ curl -H "Content-type:application/json" \
 }
 ```
 
-# User Create
+# New User {#user-create}
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
 | `/api/users` | Yes | `POST` |
 
-## Payload
+## Request body {#payload-1}
 
 | Argument | Example | Required | Description |
 | :--- | :--- | :--- | :--- |
@@ -66,10 +65,7 @@ curl -H "Content-type:application/json" \
 | `password` | `my$up3erP@ssw0rd` | Required | Password |
 | `email` | `my@email.com` | Required | Email |
 
-* Notes:
- * **You will need to provide the `token` for any of the authenticated methods.**
-
-## Example Call - As Form Data
+## Example request (Form data) {#example-call---as-form-data-1}
 ```bash
 curl  -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
       -X POST \
@@ -77,7 +73,7 @@ curl  -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
       -d "username=myusername&password=mypassword&email=my@email.com"
 ```
 
-## Example Call - As JSON
+## Example request (JSON) {#example-call---as-json-1}
 ```bash
 curl  -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
       -H "Content-type:application/json" \
@@ -86,47 +82,48 @@ curl  -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
       -d '{ "username": "myusername", "password": "mypassword", "email": "my@email.com" }'
 ```
 
-## Example of all steps of create user
+## New User (Example) {#example-of-all-steps-of-create-user}
 
-1) Login
-
-```
-curl http://example.com/users/login \
-     -d "username=YOUR-USERNAME-HERE&password=YOUR-PASSWORD-HERE"
-```
-
-As response you get your id and token:
+**1.** **API Login**
 
 ```
-"id":"YOUR-ID-HERE","token":"YOUR-TOKEN-HERE","tokenExpires":"2017-12-23T21:07:10.395Z"}
+curl https://example.com/users/login \
+     -H "Content-Type: application/json" \
+     -d '{"username":"YOUR-USERNAME-HERE","password":"YOUR-PASSWORD-HERE"}'
 ```
 
-2) Create user. Works both when serf-register enabled and disabled.
+**Example response**
+
+```
+{"id":"YOUR-ID-HERE","token":"YOUR-TOKEN-HERE","tokenExpires":"2017-12-23T21:07:10.395Z"}
+```
+
+**2.** **New User** · **Site administrators only.**
 
 ```
 curl  -H "Authorization: Bearer YOUR-TOKEN-HERE" \
       -H "Content-type:application/json" \
       -X POST \
-      http://example.com/api/users \
-      -d '{ "username": "tester", "password": "tester", "email": "tester@example.com", "fromAdmin": "true" }'
+      https://example.com/api/users \
+      -d '{ "username": "tester", "password": "tester", "email": "tester@example.com" }'
 ```
 
-As reply you get new user's id.
+**Example response**
 
 ```
-{"id":"NEW-USER-ID-HERE"}
+{"_id":"NEW-USER-ID-HERE"}
 ```
 
-3) You can get user details with your new user's id:
+**3.** **User Information**
 
 ```
 curl -H "Authorization: Bearer YOUR-TOKEN-HERE" \
-      http://example.com/api/users/NEW-USER-ID-HERE
+      https://example.com/api/users/NEW-USER-ID-HERE
 ```
 
 ## Result
 
-Returns the id of the created user.
+**New User** → **User ID**
 
 
 ```json
@@ -135,14 +132,14 @@ Returns the id of the created user.
 }
 ```
 
-## Result example
+## Example response {#result-example-1}
 ```json
 {
   "_id": "EnhMbvxh65Hr7YvtG"
 }
 ```
 
-# User Delete
+# Delete Account {#user-delete}
 
 > IMPORTANT : Should not be used as long as [this bug](https://github.com/wekan/wekan/issues/1289) exists. 
 
@@ -154,18 +151,18 @@ Returns the id of the created user.
 
 | Argument | Example | Required | Description |
 | :--- | :--- | :--- | :--- |
-| `id` | `BsNr28znDkG8aeo7W` | Required | The id of the user to delete. |
+| `id` | `BsNr28znDkG8aeo7W` | Required | User ID |
 
-## Example Call
+## Example request {#example-call}
 ```bash
 curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
       -X DELETE \
       http://localhost:3000/api/users/EnhMbvxh65Hr7YvtG    
 ```
 
-## Example Result
+## Example response {#example-result}
 
-Returns the id of the deleted user.
+**Delete Account** → **User ID**
 
 ```json
 {
@@ -174,53 +171,24 @@ Returns the id of the deleted user.
 ```
 
 # User Information
-Retrieves information about a user.
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
 | `/api/users/:id` | Yes | `GET` |
 
-* Notes:
- * **You will need to provide the `token` for any of the authenticated methods.**
- * **Only the admin user (the first user) can call the REST API.**
+**Site administrators only.**
 
-## Example Call
+## Example request {#example-call-1}
 ```bash
 curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
       http://localhost:3000/api/users/XQMZgynx9M79qTtQc
 ```
 
-## Result example
+## Example response {#result-example-2}
 ```json
 {
   "_id": "XQMZgynx9M79qTtQc",
   "createdAt": "2017-09-13T06:45:53.127Z",
-  "services": {
-    "password": {
-      "bcrypt": "$2a$10$CRZrpT4x.VpG2FdJxR3rN.9m0NbQb0OPsSPBDAZukggxrskMtWA8."
-    },
-    "email": {
-      "verificationTokens": [
-        {
-          "token": "8rzwpq_So2PVYHVSfrcc5f5QZnuV2wEtu7QRQGwOJx8",
-          "address": "my@email.com",
-          "when": "2017-09-13T06:45:53.157Z"
-        }
-      ]
-    },
-    "resume": {
-      "loginTokens": [
-        {
-          "when": "2017-09-13T06:45:53.265Z",
-          "hashedToken": "CY/PWeDa3fAkl+k94+GWzCtpB5nPcVxLzzzjXs4kI3A="
-        },
-        {
-          "when": "2017-09-16T06:06:19.741Z",
-          "hashedToken": "74MQNXfsgjkItx/gpgPb29Y0MSNAvBrsnSGQmr4YGvQ="
-        }
-      ]
-    }
-  },
   "username": "john",
   "emails": [
     {
@@ -232,18 +200,15 @@ curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
   "profile": {}
 }
 ```
-# User List
-Retrieves the user list.
+# All Users {#user-list}
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
 | `/api/users` | Yes | `GET` |
 
-* Notes:
- * **You will need to provide the `token` for any of the authenticated methods.**
- * **Only the admin user (the first user) can call the REST API.**
+**Site administrators only.**
 
-## Example Call
+## Example request {#example-call-2}
 ```bash
 curl -H "Authorization: Bearer cwUZ3ZsTaE6ni2R3ppSkYd-KrDvxsLcBIkSVfOCfIkA" \
       http://localhost:3000/api/users
@@ -259,7 +224,7 @@ curl -H "Authorization: Bearer cwUZ3ZsTaE6ni2R3ppSkYd-KrDvxsLcBIkSVfOCfIkA" \
 ]
 ```
 
-## Result example
+## Example response {#result-example-3}
 ```json
 [
   {
@@ -273,23 +238,19 @@ curl -H "Authorization: Bearer cwUZ3ZsTaE6ni2R3ppSkYd-KrDvxsLcBIkSVfOCfIkA" \
 ]
 ```
 
-# User Logged-in
-Retrieves information about a logged-in user with his auth token.
+# Signed-in user {#user-logged-in}
 
 | URL | Requires Auth | HTTP Method |
 | :--- | :--- | :--- |
 | `/api/user` | Yes | `GET` |
 
-* Notes:
- * **You will need to provide the `token` for any of the authenticated methods.**
-
-## Example Call
+## Example request {#example-call-3}
 ```bash
 curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
       http://localhost:3000/api/user
 ```
 
-## Result example
+## Example response {#result-example-4}
 ```json
 {
   "_id": "vy4WYj7k7NBhf3AFc",
@@ -305,7 +266,9 @@ curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
 }
 ```
 
-# Disable a user (the user is not allowed to login and his login tokens are purged)
+# Disable sign-in {#disable-a-user-the-user-is-not-allowed-to-login-and-his-login-tokens-are-purged}
+
+Disabling sign-in revokes the user’s login tokens.
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
@@ -319,7 +282,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      -d '{ "action": "disableLogin" }'
 ```
 
-# Enable a user
+# Enable sign-in {#enable-a-user}
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
@@ -333,6 +296,6 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      -d '{ "action": "enableLogin" }'
 ```
 
-# In Wekan code
+# Code {#in-wekan-code}
 
-If you believe that code is the best documentation, be our guest: [models/cards.js](https://github.com/wekan/wekan/blob/main/models/users.js "User API code")
+[server/models/users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js)

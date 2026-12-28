@@ -352,6 +352,18 @@
     "Requires Auth (Board access)": "Reikia patvirtinti tapatybę (Prieiga prie lentos)",
     "Requires Auth (May edit the card)": "Reikia patvirtinti tapatybę (Teisė redaguoti kortelę)",
     "Parameters": "Parametrai",
-    "API URL / Code Link": "API adresas / Nuoroda į kodą"
+    "API URL / Code Link": "API adresas / Nuoroda į kodą",
+    "Disable sign-in": "Uždrausti prisijungti",
+    "Enable sign-in": "Leisti prisijungti",
+    "Take ownership of boards": "Perimti lentų nuosavybę",
+    "User Information": "Naudotojo informacija",
+    "Signed-in user": "Prisijungęs naudotojas",
+    "Request body": "Užklausos turinys",
+    "Example request": "Užklausos pavyzdys",
+    "Example response": "Atsakymo pavyzdys",
+    "Example request (Form data)": "Užklausos pavyzdys (Formos duomenys)",
+    "Disabling sign-in revokes the user’s login tokens.": "Uždraudus prisijungti, naudotojo prisijungimo prieigos raktai nustoja galioti.",
+    "Warning": "Įspėjimas",
+    "Use JSON for sign-in requests.": "Prisijungimo užklausoms naudokite JSON."
   }
 }

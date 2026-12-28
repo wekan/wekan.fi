@@ -348,6 +348,18 @@
     "Requires Auth (Board access)": "Krefst auðkenningar (Aðgangur að töflu)",
     "Requires Auth (May edit the card)": "Krefst auðkenningar (Heimild til að breyta kortinu)",
     "Parameters": "Færibreytur",
-    "API URL / Code Link": "Veffang API / Tengill á kóða"
+    "API URL / Code Link": "Veffang API / Tengill á kóða",
+    "Disable sign-in": "Gera innskráningu óvirka",
+    "Enable sign-in": "Virkja innskráningu",
+    "Take ownership of boards": "Taka við eignarhaldi á töflum",
+    "User Information": "Upplýsingar um notanda",
+    "Signed-in user": "Innskráður notandi",
+    "Request body": "Meginmál beiðni",
+    "Example request": "Dæmi um beiðni",
+    "Example response": "Dæmi um svar",
+    "Example request (Form data)": "Dæmi um beiðni (Eyðublaðsgögn)",
+    "Disabling sign-in revokes the user’s login tokens.": "Þegar slökkt er á innskráningu eru innskráningartákn notandans afturkölluð.",
+    "Warning": "Viðvörun",
+    "Use JSON for sign-in requests.": "Notaðu JSON fyrir innskráningarbeiðnir."
   }
 }

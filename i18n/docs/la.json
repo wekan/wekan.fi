@@ -351,6 +351,18 @@
     "Requires Auth (Board access)": "Identitas probanda est (Aditus ad tabulam)",
     "Requires Auth (May edit the card)": "Identitas probanda est (Licentia schedulam mutandi)",
     "Parameters": "Parametra",
-    "API URL / Code Link": "Inscriptio API / Nexus ad codicem"
+    "API URL / Code Link": "Inscriptio API / Nexus ad codicem",
+    "Disable sign-in": "Aditum interdicere",
+    "Enable sign-in": "Aditum permittere",
+    "Take ownership of boards": "Dominium tabularum suscipere",
+    "User Information": "Notitiae de usore",
+    "Signed-in user": "Usor qui intravit",
+    "Request body": "Corpus petitionis",
+    "Example request": "Exemplum petitionis",
+    "Example response": "Exemplum responsi",
+    "Example request (Form data)": "Exemplum petitionis (Data formulae)",
+    "Disabling sign-in revokes the user’s login tokens.": "Interdicto aditu, tesserae ingressus usoris irritae fiunt.",
+    "Warning": "Monitum",
+    "Use JSON for sign-in requests.": "Ad petitiones ingressus forma JSON utere."
   }
 }

@@ -352,6 +352,18 @@
     "Requires Auth (Board access)": "Hitelesítés szükséges (Hozzáférés a táblához)",
     "Requires Auth (May edit the card)": "Hitelesítés szükséges (Jogosultság a kártya szerkesztésére)",
     "Parameters": "Paraméterek",
-    "API URL / Code Link": "API-cím / Hivatkozás a kódra"
+    "API URL / Code Link": "API-cím / Hivatkozás a kódra",
+    "Disable sign-in": "Bejelentkezés letiltása",
+    "Enable sign-in": "Bejelentkezés engedélyezése",
+    "Take ownership of boards": "Táblák tulajdonjogának átvétele",
+    "User Information": "Felhasználói adatok",
+    "Signed-in user": "Bejelentkezett felhasználó",
+    "Request body": "A kérés törzse",
+    "Example request": "Mintakérés",
+    "Example response": "Mintaválasz",
+    "Example request (Form data)": "Mintakérés (Űrlapadatok)",
+    "Disabling sign-in revokes the user’s login tokens.": "A bejelentkezés letiltása érvényteleníti a felhasználó bejelentkezési tokenjeit.",
+    "Warning": "Figyelmeztetés",
+    "Use JSON for sign-in requests.": "A bejelentkezési kérésekhez használjon JSON-formátumot."
   }
 }

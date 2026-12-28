@@ -393,6 +393,18 @@
     "Requires Auth (Board access)": "Autenticazione richiesta (Accesso alla bacheca)",
     "Requires Auth (May edit the card)": "Autenticazione richiesta (Autorizzazione a modificare la scheda)",
     "Parameters": "Parametri",
-    "API URL / Code Link": "URL dell’API / Collegamento al codice"
+    "API URL / Code Link": "URL dell’API / Collegamento al codice",
+    "Disable sign-in": "Disabilita l’accesso",
+    "Enable sign-in": "Abilita l’accesso",
+    "Take ownership of boards": "Assumi la proprietà delle bacheche",
+    "User Information": "Informazioni sull’utente",
+    "Signed-in user": "Utente connesso",
+    "Request body": "Corpo della richiesta",
+    "Example request": "Esempio di richiesta",
+    "Example response": "Esempio di risposta",
+    "Example request (Form data)": "Esempio di richiesta (Dati del modulo)",
+    "Disabling sign-in revokes the user’s login tokens.": "Disabilitando l’accesso si revocano i token di accesso dell’utente.",
+    "Warning": "Avviso",
+    "Use JSON for sign-in requests.": "Usa JSON per le richieste di accesso."
   }
 }

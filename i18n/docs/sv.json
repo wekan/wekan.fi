@@ -678,6 +678,18 @@
     "Requires Auth (Board access)": "Kräver autentisering (Åtkomst till tavlan)",
     "Requires Auth (May edit the card)": "Kräver autentisering (Behörighet att redigera kortet)",
     "Parameters": "Parametrar",
-    "API URL / Code Link": "API-adress / Länk till koden"
+    "API URL / Code Link": "API-adress / Länk till koden",
+    "Disable sign-in": "Inaktivera inloggning",
+    "Enable sign-in": "Aktivera inloggning",
+    "Take ownership of boards": "Ta över ägarskapet för tavlor",
+    "User Information": "Användarinformation",
+    "Signed-in user": "Inloggad användare",
+    "Request body": "Begärans innehåll",
+    "Example request": "Exempel på begäran",
+    "Example response": "Exempel på svar",
+    "Example request (Form data)": "Exempel på begäran (Formulärdata)",
+    "Disabling sign-in revokes the user’s login tokens.": "Om du inaktiverar inloggning återkallas användarens inloggningstoken.",
+    "Warning": "Varning",
+    "Use JSON for sign-in requests.": "Använd JSON för inloggningsbegäranden."
   }
 }

@@ -351,6 +351,18 @@
     "Requires Auth (Board access)": "Vajab autentimist (Juurdepääs tahvlile)",
     "Requires Auth (May edit the card)": "Vajab autentimist (Kaardi muutmise õigus)",
     "Parameters": "Parameetrid",
-    "API URL / Code Link": "API aadress / Koodi link"
+    "API URL / Code Link": "API aadress / Koodi link",
+    "Disable sign-in": "Keela sisselogimine",
+    "Enable sign-in": "Luba sisselogimine",
+    "Take ownership of boards": "Võta tahvlid enda omandisse",
+    "User Information": "Kasutaja andmed",
+    "Signed-in user": "Sisselogitud kasutaja",
+    "Request body": "Päringu sisu",
+    "Example request": "Näidispäring",
+    "Example response": "Näidisvastus",
+    "Example request (Form data)": "Näidispäring (Vormi andmed)",
+    "Disabling sign-in revokes the user’s login tokens.": "Sisselogimise keelamine tühistab kasutaja sisselogimistõendid.",
+    "Warning": "Hoiatus",
+    "Use JSON for sign-in requests.": "Kasuta sisselogimispäringutes JSON-vormingut."
   }
 }

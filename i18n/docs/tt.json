@@ -349,6 +349,18 @@
     "Requires Auth (Board access)": "Шәхесне раслау кирәк (Тактага керү хокукы)",
     "Requires Auth (May edit the card)": "Шәхесне раслау кирәк (Карточканы үзгәртү хокукы)",
     "Parameters": "Параметрлар",
-    "API URL / Code Link": "API адресы / Кодка сылтама"
+    "API URL / Code Link": "API адресы / Кодка сылтама",
+    "Disable sign-in": "Керүне тыю",
+    "Enable sign-in": "Керүгә рөхсәт бирү",
+    "Take ownership of boards": "Такта хуҗасы булу",
+    "User Information": "Кулланучы турында мәгълүмат",
+    "Signed-in user": "Системага кергән кулланучы",
+    "Request body": "Сорау эчтәлеге",
+    "Example request": "Сорау үрнәге",
+    "Example response": "Җавап үрнәге",
+    "Example request (Form data)": "Сорау үрнәге (Форма мәгълүматлары)",
+    "Disabling sign-in revokes the user’s login tokens.": "Керү тыелгач, кулланучының керү токеннары гамәлдән чыгарыла.",
+    "Warning": "Кисәтү",
+    "Use JSON for sign-in requests.": "Керү сораулары өчен JSON кулланыгыз."
   }
 }

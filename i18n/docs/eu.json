@@ -349,6 +349,18 @@
     "Requires Auth (Board access)": "Autentifikazioa behar da (Taularako sarbidea)",
     "Requires Auth (May edit the card)": "Autentifikazioa behar da (Txartela editatzeko baimena)",
     "Parameters": "Parametroak",
-    "API URL / Code Link": "APIaren URLa / Koderako esteka"
+    "API URL / Code Link": "APIaren URLa / Koderako esteka",
+    "Disable sign-in": "Desgaitu saio-hasiera",
+    "Enable sign-in": "Gaitu saio-hasiera",
+    "Take ownership of boards": "Hartu taulen jabetza",
+    "User Information": "Erabiltzailearen informazioa",
+    "Signed-in user": "Saioa hasi duen erabiltzailea",
+    "Request body": "Eskaeraren gorputza",
+    "Example request": "Eskaeraren adibidea",
+    "Example response": "Erantzunaren adibidea",
+    "Example request (Form data)": "Eskaeraren adibidea (Formularioaren datuak)",
+    "Disabling sign-in revokes the user’s login tokens.": "Saio-hasiera desgaitzean erabiltzailearen saioa hasteko tokenak baliogabetzen dira.",
+    "Warning": "Abisua",
+    "Use JSON for sign-in requests.": "Erabili JSON saioa hasteko eskaeretan."
   }
 }

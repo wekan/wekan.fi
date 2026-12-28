@@ -487,6 +487,18 @@
     "Requires Auth (Board access)": "Requiere autenticación (Acceso al tablero)",
     "Requires Auth (May edit the card)": "Requiere autenticación (Permiso para editar la tarjeta)",
     "Parameters": "Parámetros",
-    "API URL / Code Link": "URL de la API / Enlace al código"
+    "API URL / Code Link": "URL de la API / Enlace al código",
+    "Disable sign-in": "Desactivar el inicio de sesión",
+    "Enable sign-in": "Activar el inicio de sesión",
+    "Take ownership of boards": "Asumir la propiedad de los tableros",
+    "User Information": "Información del usuario",
+    "Signed-in user": "Usuario con sesión iniciada",
+    "Request body": "Cuerpo de la solicitud",
+    "Example request": "Ejemplo de solicitud",
+    "Example response": "Ejemplo de respuesta",
+    "Example request (Form data)": "Ejemplo de solicitud (Datos del formulario)",
+    "Disabling sign-in revokes the user’s login tokens.": "Al desactivar el inicio de sesión se revocan los tokens de acceso del usuario.",
+    "Warning": "Advertencia",
+    "Use JSON for sign-in requests.": "Usa JSON para las solicitudes de inicio de sesión."
   }
 }

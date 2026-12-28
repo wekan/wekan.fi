@@ -348,6 +348,18 @@
     "Requires Auth (Board access)": "Pidab kirjuta sisse (Pästmine laudale)",
     "Requires Auth (May edit the card)": "Pidab kirjuta sisse (Oiktus toižetada kartad)",
     "Parameters": "Parametrad",
-    "API URL / Code Link": "API-adres / Kosketus kodaha"
+    "API URL / Code Link": "API-adres / Kosketus kodaha",
+    "Disable sign-in": "Kelda kirjuta sisse",
+    "Enable sign-in": "Luba kirjuta sisse",
+    "Take ownership of boards": "Ota taulud ičeze omaks",
+    "User Information": "Kävutajan tedod",
+    "Signed-in user": "Sisse kirjutanu kävutai",
+    "Request body": "Küzundan südäimišt",
+    "Example request": "Küzundan ezimerk",
+    "Example response": "Vastusen ezimerk",
+    "Example request (Form data)": "Küzundan ezimerk (Forman tedod)",
+    "Disabling sign-in revokes the user’s login tokens.": "Sissekirjutandan kel’domine mitatab kävutajan sissekirjutandan tokenad.",
+    "Warning": "Varoituz",
+    "Use JSON for sign-in requests.": "Kävuta JSON-formatoid sissekirjutandan küzundoiš."
   }
 }

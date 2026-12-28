@@ -393,6 +393,18 @@
     "Requires Auth (Board access)": "Wymaga uwierzytelnienia (Dostęp do tablicy)",
     "Requires Auth (May edit the card)": "Wymaga uwierzytelnienia (Uprawnienie do edycji karty)",
     "Parameters": "Parametry",
-    "API URL / Code Link": "Adres URL API / Odnośnik do kodu"
+    "API URL / Code Link": "Adres URL API / Odnośnik do kodu",
+    "Disable sign-in": "Wyłącz logowanie",
+    "Enable sign-in": "Włącz logowanie",
+    "Take ownership of boards": "Przejmij tablice",
+    "User Information": "Informacje o użytkowniku",
+    "Signed-in user": "Zalogowany użytkownik",
+    "Request body": "Treść żądania",
+    "Example request": "Przykładowe żądanie",
+    "Example response": "Przykładowa odpowiedź",
+    "Example request (Form data)": "Przykładowe żądanie (Dane formularza)",
+    "Disabling sign-in revokes the user’s login tokens.": "Wyłączenie logowania unieważnia tokeny logowania użytkownika.",
+    "Warning": "Ostrzeżenie",
+    "Use JSON for sign-in requests.": "W żądaniach logowania używaj formatu JSON."
   }
 }

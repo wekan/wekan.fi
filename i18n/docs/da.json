@@ -349,6 +349,18 @@
     "Requires Auth (Board access)": "Kræver godkendelse (Adgang til tavlen)",
     "Requires Auth (May edit the card)": "Kræver godkendelse (Tilladelse til at redigere kortet)",
     "Parameters": "Parametre",
-    "API URL / Code Link": "API-adresse / Link til koden"
+    "API URL / Code Link": "API-adresse / Link til koden",
+    "Disable sign-in": "Deaktiver login",
+    "Enable sign-in": "Aktiver login",
+    "Take ownership of boards": "Overtag ejerskab af tavler",
+    "User Information": "Brugeroplysninger",
+    "Signed-in user": "Bruger, der er logget ind",
+    "Request body": "Forespørgslens indhold",
+    "Example request": "Eksempel på forespørgsel",
+    "Example response": "Eksempel på svar",
+    "Example request (Form data)": "Eksempel på forespørgsel (Formulardata)",
+    "Disabling sign-in revokes the user’s login tokens.": "Deaktivering af login tilbagekalder brugerens login-tokens.",
+    "Warning": "Advarsel",
+    "Use JSON for sign-in requests.": "Brug JSON til loginanmodninger."
   }
 }

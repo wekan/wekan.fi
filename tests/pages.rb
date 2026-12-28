@@ -122,7 +122,20 @@ end
     columns = table.css("thead th").size
     abort "Malformed table in #{guide}" unless columns >= 3 && table.css("tbody tr").all? { |row| row.css("td").size == columns }
   end
-  next unless guide == "REST-API"
+  if guide == "User"
+    examples = page.css("article.documentation pre code").map(&:text).join
+    abort "Sensitive user fields in examples" if examples.match?(/"services"|"bcrypt"|"loginTokens"/)
+    next
+  end
+  %w[User Boards].each do |target|
+    guide_page = Nokogiri::HTML5(File.read("_site/docs/API/#{target}/index.html"))
+    links = page.css("article.documentation td a[href^='/docs/API/#{target}/#']")
+    abort "Missing links to #{target}" if links.empty?
+    links.each do |link|
+      anchor = link["href"].split("#").last
+      abort "Broken API link #{link['href']}" unless guide_page.at_css("##{anchor}")
+    end
+  end
   anchors = page.css('article.documentation td a[href^="#"]')
   abort "API summary fragment links left the guide" unless anchors.size == 19
   anchors.each do |link|

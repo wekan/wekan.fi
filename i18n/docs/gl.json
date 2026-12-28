@@ -351,6 +351,18 @@
     "Requires Auth (Board access)": "Require autenticación (Acceso ao taboleiro)",
     "Requires Auth (May edit the card)": "Require autenticación (Permiso para editar a tarxeta)",
     "Parameters": "Parámetros",
-    "API URL / Code Link": "URL da API / Ligazón ao código"
+    "API URL / Code Link": "URL da API / Ligazón ao código",
+    "Disable sign-in": "Desactivar o inicio de sesión",
+    "Enable sign-in": "Activar o inicio de sesión",
+    "Take ownership of boards": "Asumir a propiedade dos taboleiros",
+    "User Information": "Información do usuario",
+    "Signed-in user": "Usuario coa sesión iniciada",
+    "Request body": "Corpo da solicitude",
+    "Example request": "Exemplo de solicitude",
+    "Example response": "Exemplo de resposta",
+    "Example request (Form data)": "Exemplo de solicitude (Datos do formulario)",
+    "Disabling sign-in revokes the user’s login tokens.": "Ao desactivar o inicio de sesión revóganse os tokens de acceso do usuario.",
+    "Warning": "Aviso",
+    "Use JSON for sign-in requests.": "Usa JSON para as solicitudes de inicio de sesión."
   }
 }

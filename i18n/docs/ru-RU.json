@@ -395,6 +395,18 @@
     "Requires Auth (Board access)": "Требуется аутентификация (Доступ к доске)",
     "Requires Auth (May edit the card)": "Требуется аутентификация (Право редактировать карточку)",
     "Parameters": "Параметры",
-    "API URL / Code Link": "Адрес API / Ссылка на код"
+    "API URL / Code Link": "Адрес API / Ссылка на код",
+    "Disable sign-in": "Запретить вход",
+    "Enable sign-in": "Разрешить вход",
+    "Take ownership of boards": "Стать владельцем досок",
+    "User Information": "Сведения о пользователе",
+    "Signed-in user": "Вошедший пользователь",
+    "Request body": "Тело запроса",
+    "Example request": "Пример запроса",
+    "Example response": "Пример ответа",
+    "Example request (Form data)": "Пример запроса (Данные формы)",
+    "Disabling sign-in revokes the user’s login tokens.": "При запрете входа токены входа пользователя отзываются.",
+    "Warning": "Предупреждение",
+    "Use JSON for sign-in requests.": "Для запросов на вход используйте JSON."
   }
 }
