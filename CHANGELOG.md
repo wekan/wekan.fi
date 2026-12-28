@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Use menu 1 for Git and menu 6 for Release All and Release All Missing on Unix and Windows. Thanks to xet7.
+
 - Add git pull and git push to the first build.sh menu item. Sync the current branch with origin before pushing and retry once if the push fails. Thanks to xet7.
 
 - Translate passkey setup, device loss and sign-out instructions across Europe. Use the Member Settings help and confirmation in every language and verify bilingual searches. Thanks to xet7.

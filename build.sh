@@ -4,9 +4,8 @@ root="$(cd "$(dirname "$0")" && pwd)"
 command="${1:-}"
 if [ -z "$command" ]; then
   printf '1) Git
-2) Release All
-3) Release All Missing
 4) Stop all builds in GitHub Actions
+6) Releases
 0) Exit
 Selection: '
   read -r choice
@@ -23,8 +22,18 @@ Selection: '
         0) exit 0 ;;
         *) echo 'Invalid selection' >&2; exit 2 ;;
       esac ;;
-    2) command=release-all ;;
-    3) command=release-all-missing ;;
+    6)
+      printf '1) Release All
+2) Release All Missing
+0) Exit
+Selection: '
+      read -r choice
+      case "$choice" in
+        1) command=release-all ;;
+        2) command=release-all-missing ;;
+        0) exit 0 ;;
+        *) echo 'Invalid selection' >&2; exit 2 ;;
+      esac ;;
     4) command=stop-builds ;;
     0) exit 0 ;;
     *) echo 'Invalid selection' >&2; exit 2 ;;
