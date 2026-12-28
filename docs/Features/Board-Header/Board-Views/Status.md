@@ -1,4 +1,4 @@
-# Board view: Statistics (Tilastot)
+# Board View / Statistics
 
 Status: **Implemented** · Owner: xet7 · Related:
 `client/components/boards/statsView.jade` / `.js` / `.css`,

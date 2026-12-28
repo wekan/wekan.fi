@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate board view links, the 3D introduction, room controls and section headings in European languages. Include the 3D view in translated menu paths and search. Thanks to xet7.
+
 - Correct and translate webhook setup in seven guides. Choose activity groups after creating the webhook, and use the disable option to pause delivery. Thanks to xet7.
 
 - Translate webhook storage, permissions, reply handling and request filtering in nine European-language guides. Reuse the application’s menu labels. Thanks to xet7.

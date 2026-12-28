@@ -28,7 +28,8 @@ def build_translations(output)
     # Prose is sparse. Process only translated keys for each locale below.
     next if key.start_with?("wekan-fi-text-")
     text = value.gsub(/[[:space:]]+/, " ").strip
-    next unless text.match?(/[a-z]{2}/i)
+    # The 3D label also completes translated menu paths in the board guide.
+    next unless text.match?(/[a-z]{2}/i) || key == "board-view-3d"
     # Leave ambiguous prepositions alone. The lowercase conjunctions between
     # linked labels have their own translations in the WeKan catalog.
     next if text.match?(/\A(?:of|on|at|with|for|by|in|to|is|from|as|if|do|an|the)\z/i)

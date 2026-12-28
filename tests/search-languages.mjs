@@ -169,6 +169,26 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      const views = '/docs/Features/Board-Header/Board-Views/';
+      const indexLabel = translator(dictionary, views);
+      for (const label of ['Gantt chart', 'Board View Settings popup', 'Board-view titles', 'Board View / Statistics']) {
+        const value = indexLabel(label);
+        assert.ok(value && localized.get(views).body.includes(value), name + ' ' + label);
+      }
+      const room = translator(dictionary, path);
+      const roomText = localized.get(path).body;
+      const menu3D = 'Board View → 3D';
+      assert.ok(room(menu3D)?.endsWith(' → 3D'), name + ' ' + menu3D);
+      assert.ok(room('Admin Panel → Settings → Features → 3D')?.endsWith(' → 3D'), name + ' features');
+      const start = room('Choose') + ' ' + room(menu3D) + room(' ' + english['wekan-fi-text-698d97bd649222c25781']);
+      assert.ok(roomText.includes(start), name + ' 3D introduction');
+      for (const key of ['8e9799dbbbb64c7deea7', '85674813fe12e70c5f4c']) {
+        const value = room(english['wekan-fi-text-' + key]);
+        assert.ok(value && roomText.includes(value), name + ' ' + key);
+      }
+      check(room(menu3D), localized, name);
+      check(menu3D, localized, name);
+      check(room('Speech bubbles'), localized, name);
       const hooks = '/docs/Features/Board-Sidebar/Board-Settings/Outgoing-Webhooks/';
       const hookHeading = 'The numbers every outgoing webhook has:';
       const hookPages = [

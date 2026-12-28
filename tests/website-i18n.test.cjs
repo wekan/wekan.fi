@@ -706,3 +706,26 @@ test('the split article before Map members translates only in its import step', 
   assert.equal(guide('. A '), undefined);
   assert.equal(translator(dictionary, '/docs/')('. A ', 'Map members'), undefined);
 });
+
+test('European 3D guides retain direction arrows, localized menu paths and image descriptions', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const en = require('../i18n/data/en.i18n.json');
+  const page = '/docs/Features/Board-Header/Board-Views/3D/';
+  const headings = [...read(page.slice(1) + 'index.html').matchAll(/<h[23] id="[^"]+">([^<]+)<\/h[23]>/gu)];
+  assert.ok(headings.length >= 14);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const room = translator(dictionary, page);
+    const alt = room('WeKan 3D board view');
+    assert.ok(alt?.includes('3D') && alt.includes('WeKan'), name);
+    const directions = room(en['wekan-fi-text-85674813fe12e70c5f4c']);
+    assert.deepEqual(directions.match(/[↑↓←→]/gu), ['↑', '↓', '←', '→'], name);
+    for (const [, heading] of headings) {
+      const scoped = dictionary.__docs[page][heading];
+      assert.ok(room(heading) || scoped === heading, name + ' ' + heading);
+    }
+    assert.equal(translator(dictionary, '/docs/')('Speech bubbles'), undefined, name);
+  }
+});

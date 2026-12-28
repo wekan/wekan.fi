@@ -25,7 +25,7 @@ Open a page:
 - [Roadmap](Roadmap.md)
 - [Board View Settings popup](Settings-Popup.md)
 - [Shop](Shop.md)
-- [Board view: Statistics (Tilastot)](Status.md)
+- [Board View / Statistics](Status.md)
 - [Table view](Table-View.md)
 - [Time view](Time-View.md)
 - [Timeline view](Timeline-View.md)
