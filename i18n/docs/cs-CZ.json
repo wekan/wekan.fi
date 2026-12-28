@@ -92,5 +92,13 @@
     "If a page reload interrupts the first attempt to open a 3D room, WeKan pauses before loading it again in that tab. Turning between walls does not count. The browser needs session storage to remember an unfinished attempt across page loads.": "Pokud opětovné načtení stránky přeruší první pokus o otevření 3D místnosti, WeKan v této kartě načítání pozastaví. Otočení k jiné stěně se za opětovné načtení nepovažuje. Aby si prohlížeč po načtení stránky pamatoval přerušený pokus, potřebuje úložiště relace.",
     "Choose another allowed board view, or press": "Vyberte jiné povolené zobrazení nástěnky nebo stiskněte",
     "beside the message. This permits one attempt. If the page reloads again immediately or the board fails to open within 30 seconds, the same choices return. Other tabs and boards keep their own settings.": "vedle zprávy. Získáte jeden další pokus. Pokud se stránka ihned znovu načte nebo se nástěnka neotevře do 30 sekund, objeví se stejné možnosti. Ostatní karty a nástěnky si zachovají vlastní nastavení."
+  },
+  "@action-steps": {
+    "Under": "V části",
+    ", click": "klikněte na",
+    "Click": "Klikněte na"
+  },
+  "/docs/Features/Cards/Watch-Star/": {
+    "page (": "("
   }
 }

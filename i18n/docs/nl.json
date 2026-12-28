@@ -129,5 +129,13 @@
     "If a page reload interrupts the first attempt to open a 3D room, WeKan pauses before loading it again in that tab. Turning between walls does not count. The browser needs session storage to remember an unfinished attempt across page loads.": "Als de pagina opnieuw wordt geladen tijdens de eerste poging om een 3D-ruimte te openen, onderbreekt WeKan het laden in dat tabblad. Naar een andere muur draaien telt niet als opnieuw laden. De browser heeft sessieopslag nodig om de onderbroken poging te onthouden wanneer de pagina opnieuw wordt geladen.",
     "Choose another allowed board view, or press": "Kies een andere toegestane bordweergave of druk op",
     "beside the message. This permits one attempt. If the page reloads again immediately or the board fails to open within 30 seconds, the same choices return. Other tabs and boards keep their own settings.": "naast het bericht. Je kunt het dan één keer opnieuw proberen. Als de pagina meteen weer wordt geladen of het bord niet binnen 30 seconden opent, verschijnen dezelfde opties opnieuw. Andere tabbladen en borden behouden hun eigen instellingen."
+  },
+  "@action-steps": {
+    "Under": "Klik onder",
+    ", click": "op",
+    "Click": "Klik op"
+  },
+  "/docs/Features/Cards/Watch-Star/": {
+    "page (": "("
   }
 }

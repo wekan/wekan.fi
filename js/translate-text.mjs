@@ -22,7 +22,13 @@ export function translator(dictionary, page) {
     'Database-problems/', 'Disk-usage/', 'RAM-usage/', 'Recovery/', 'Rules-Report/',
     'Security-Report/', 'Speed/', 'Tests/',
   ].includes(page.slice(reports.length)) && docs['@report-menu'];
-  const sources = [docs?.[page], archivePage && archive, reportMenu, docs?.['*'], dictionary].filter(Boolean);
+  // The menu instructions split a command around two bold action names.
+  // Keep the imperative form of "Click" out of labels and unrelated pages.
+  const actionSteps = docs?.['@action-steps'] && [
+    'Cards/Watch-Star/', 'Cards/QR-Code/', 'Lists/Select-All-Cards/',
+    'Lists/Archive-All-Cards/', 'Lists/Sticky-List-Headers/', 'Lists/Star/', 'Swimlanes/Star/',
+  ].some(path => page === '/docs/Features/' + path) && docs['@action-steps'];
+  const sources = [docs?.[page], archivePage && archive, reportMenu, actionSteps, docs?.['*'], dictionary].filter(Boolean);
 
   function lookup(key) {
     const source = sources.find(entries => Object.hasOwn(entries, key));

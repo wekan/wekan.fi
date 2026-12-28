@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate instructions for watching and starring cards, activity notifications and opening list and swimlane menus in European languages. Scope command wording to the relevant guides and check search in both languages. Thanks to xet7.
+
 - Translate card, list and swimlane menu names and header instructions in European languages. Reuse action labels in guide titles and search, including paired actions. Thanks to xet7.
 
 - Translate links to supported formats and kanban boards, board creation notes and test references in European languages. Verify translated and English searches in the Taiga guide. Thanks to xet7.

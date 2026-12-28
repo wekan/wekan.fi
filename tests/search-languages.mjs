@@ -180,6 +180,14 @@ try {
         check(translated, localized, name, target);
         check(title, localized, name, target);
       }
+      const watch = '/docs/Features/Cards/Watch-Star/';
+      const cardStep = translator(dictionary, watch);
+      for (const phrase of ['Watch a card:', 'Watchers of a card receive notifications of its activities.']) {
+        const text = cardStep(phrase);
+        assert.ok(text && localized.get(watch).body.includes(text), name + ' ' + phrase);
+        check(text, localized, name, watch);
+        check(phrase, localized, name, watch);
+      }
       const taiga = formats + 'Taiga/';
       const taigaLabel = translator(dictionary, taiga);
       for (const phrase of ['format coverage table', 'creates the board.']) {

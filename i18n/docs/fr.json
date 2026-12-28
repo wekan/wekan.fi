@@ -227,5 +227,13 @@
     "If a page reload interrupts the first attempt to open a 3D room, WeKan pauses before loading it again in that tab. Turning between walls does not count. The browser needs session storage to remember an unfinished attempt across page loads.": "Si la page se recharge pendant la première tentative d’ouverture d’une salle 3D, WeKan suspend le chargement dans cet onglet. Se tourner vers un autre mur ne compte pas comme un rechargement. Le navigateur utilise le stockage de session pour mémoriser la tentative interrompue lorsque la page se recharge.",
     "Choose another allowed board view, or press": "Choisissez une autre vue autorisée du tableau ou cliquez sur",
     "beside the message. This permits one attempt. If the page reloads again immediately or the board fails to open within 30 seconds, the same choices return. Other tabs and boards keep their own settings.": "à côté du message. Vous disposez alors d’un essai. Si la page se recharge à nouveau immédiatement ou si le tableau ne s’ouvre pas dans les 30 secondes, les mêmes choix réapparaissent. Les autres onglets et tableaux conservent leurs réglages."
+  },
+  "@action-steps": {
+    "Under": "Dans la rubrique",
+    ", click": ", cliquez sur",
+    "Click": "Cliquez sur"
+  },
+  "/docs/Features/Cards/Watch-Star/": {
+    "page (": "("
   }
 }

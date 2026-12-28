@@ -799,3 +799,31 @@ test('paired actions preserve exact translations and leave unknown actions alone
   dictionary.__docs[page] = {[label]: 'Kortin seuraaminen ja merkitseminen tähdellä'};
   assert.equal(translator(dictionary, page)(label), dictionary.__docs[page][label]);
 });
+
+test('European action steps preserve the menu icon and scope commands to the relevant guides', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const root = '/docs/Features/';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const card = translator(dictionary, root + 'Cards/Watch-Star/');
+    const list = translator(dictionary, root + 'Lists/Star/');
+    const lane = translator(dictionary, root + 'Swimlanes/Star/');
+    for (const t of [card, list, lane]) {
+      assert.ok(t('Click') && t(', click') && t('Under'), name);
+    }
+    assert.ok(card('Open the card and click ☰ in its header (')?.endsWith(' ('), name);
+    assert.ok(card('Open the card and click ☰ in its header.')?.includes('☰'), name);
+    assert.ok(card('Star a card:')?.endsWith(':'), name);
+    assert.equal(card(' page ('), ' (', name);
+    assert.ok(card('), where a starred card opens in place.')?.startsWith('), '), name);
+    assert.notEqual(list(' page ('), ' (', name);
+    assert.ok(list('Click ☰ (')?.endsWith('☰ ('), name);
+    assert.ok(list(') in the list header →')?.endsWith(' →'), name);
+    assert.ok(lane(') in the swimlane header.')?.startsWith(') '), name);
+  }
+  const sample = {Click: 'Napsautus', __docs: {'@action-steps': {Click: 'Napsauta'}}};
+  assert.equal(translator(sample, root + 'Cards/QR-Code/')('Click'), 'Napsauta');
+  assert.equal(translator(sample, root + 'Cards/')('Click'), 'Napsautus');
+});
