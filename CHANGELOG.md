@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate batch selection and ZIP instructions in 16 import guides for all 88 European catalogs. Add connection steps for eight services in 22 catalogs and check searches across inline menu labels. Thanks to xet7.
+
 - Translate the unresolved menu audit status and coordinated disclosure notes on ten Hall of Fame pages for all 88 European catalogs. Check searches in English and each translation. Thanks to xet7.
 
 - Translate the LoginMetadataBleed report in all 88 European website catalogs and check English and translated searches for each passage. Thanks to xet7.
