@@ -19,6 +19,18 @@
        as before, so the table still fits - and it is sized in percentages only, with
        no fixed or minimum table width, so it stays as wide as the page at every
        browser width. */
+    .reporting {
+      max-width: 70ch;
+      margin-inline: auto;
+      line-height: 1.5;
+      overflow-wrap: anywhere;
+    }
+
+    .reporting a {
+      color: #165ccc;
+      text-decoration: underline;
+    }
+
     .hof td.stars img {
       width: 24px;
       height: auto;
@@ -66,15 +78,16 @@
   <div class="hof">
     <h1 class="hof">Contents</h1>
 
-    <h3 class="hof">
-      See <a href="https://github.com/wekan/wekan/blob/main/SECURITY.md" style="color: red;">SECURITY.md</a>
-      how to do Responsible Security Disclosure. Ranking:
-      <a href="https://github.com/wekan/wekan.fi/blob/main/hall-of-fame/Audit-Stars.md">Stars Audit</a>,
-      <a href="https://github.com/wekan/wekan.fi/blob/main/hall-of-fame/Audit-Icons.md">Icons Audit</a>.
-      A report sent to security@wekan.fi or some other way, with a suggested fix, has 3 stars;
-      when the researcher later adds it as a <a href="https://github.com/wekan/wekan/security/advisories">GitHub security advisory</a>,
-      the CVE is requested through it and the 3 stars become 5.
-    </h3>
+    <div class="reporting">
+      <p>
+        <a href="https://github.com/wekan/wekan/blob/main/SECURITY.md">How to report a vulnerability</a> ·
+        <a href="https://github.com/wekan/wekan.fi/blob/main/hall-of-fame/Audit-Stars.md">How stars are awarded</a> ·
+        <a href="https://github.com/wekan/wekan.fi/blob/main/hall-of-fame/Audit-Icons.md">What the icons mean</a>
+      </p>
+      <p>Reports with a suggested fix sent to security@wekan.fi or by another channel earn 3 stars.</p>
+      <p>If you later submit the details and suggested fix in a GitHub security advisory (GHSA), WeKan requests a CVE through it and awards 5 stars.</p>
+      <p><a href="https://github.com/wekan/wekan/security/advisories">GitHub security advisory</a></p>
+    </div>
 
     <table border="1" margin="0" padding="10px" width="100%">
       <tr>
@@ -83,8 +96,7 @@
         <th width="12%">Vulnerability name</th>
         <th width="8%">Date</th>
         <th width="27%" class="by">
-          <a href="https://github.com/wekan/wekan/blob/main/SECURITY.md" style="color: red;">Responsible Security Disclosure</a>
-          by
+          <a href="https://github.com/wekan/wekan/blob/main/SECURITY.md" style="color: red;">Responsible Security Disclosure by</a>
         </th>
         <th width="12%" class="stars">Stars</th>
         <th width="10%">Process</th>

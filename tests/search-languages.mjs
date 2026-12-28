@@ -697,6 +697,24 @@ try {
       const hall = '/hall-of-fame/';
       const credit = translator(dictionary, hall);
       const hallText = localized.get(hall).body;
+      const rating = [
+        english['wekan-fi-text-d61792c9372d54784ee7'],
+        english['wekan-fi-text-8e2c92e9b840cb948736'],
+        english['wekan-fi-text-7622da8916378ebbce1e'],
+        english['wekan-fi-text-fdcf6105926181b46b3f'],
+        english['wekan-fi-text-6066b6c15625ddfa0f53'],
+      ];
+      for (const source of rating) {
+        const value = credit(source);
+        assert.ok(value, name + ' ' + source);
+        const tokens = text => (text.match(/security@wekan\.fi|GitHub|GHSA|WeKan|CVE|\d+/gu) || []).sort();
+        assert.deepEqual(tokens(value), tokens(source), name + ' ' + source);
+        check(value, localized, name, hall);
+        check(source, localized, name, hall);
+      }
+      for (const page of [hall, hall + 'adminbleed/', hall + 'framebleed/']) {
+        check(credit('Responsible Security Disclosure by'), localized, name, page);
+      }
       const avatarNotice = english['wekan-fi-text-de0e7579048021bf07ba'];
       for (const page of [hall, hall + 'importavatarbleed/']) {
         check(credit(avatarNotice), localized, name, page);

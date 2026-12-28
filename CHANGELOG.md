@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate Hall of Fame reporting instructions and star criteria in European languages. Keep linked reporter headings together so they translate as a phrase. Thanks to xet7.
+
 - Translate Hall of Fame reporting, publication and fix details in European languages. Check that English and translated searches match across advisory links. Thanks to xet7.
 
 - Translate historical migration warnings, developer reports and database guide titles in European languages. Keep existing section links and distinguish retired migrations from current repairs. Thanks to xet7.

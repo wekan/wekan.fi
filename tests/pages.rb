@@ -154,6 +154,23 @@ check("docs/Features/Cards/Subtasks/files/", 'href="/docs/Features/Cards/Subtask
 check("install/", '<pre id="version-info">WeKan ', '<span class="version-number">')
 check("commercial-support/", "paypal.HostedButtons", "paypal.com/sdk/js")
 check("hall-of-fame/", "Hall of Fame")
+# A translated credit must include the preposition in the same text node.
+Dir["_site/hall-of-fame/**/index.html"].each do |file|
+  page = Nokogiri::HTML5(File.read(file))
+  page.css('th a[href$="/SECURITY.md"]').each do |link|
+    label = link.text.split.join(" ")
+    abort "Split disclosure label in #{file}" unless label == "Responsible Security Disclosure by" &&
+      link.parent.text.strip == link.text.strip
+  end
+end
+hall = Nokogiri::HTML5(File.read("_site/hall-of-fame/index.html"))
+abort "Missing reporting links" unless hall.css(".reporting a").map { |link| link["href"] } == [
+  "https://github.com/wekan/wekan/blob/main/SECURITY.md",
+  "https://github.com/wekan/wekan.fi/blob/main/hall-of-fame/Audit-Stars.md",
+  "https://github.com/wekan/wekan.fi/blob/main/hall-of-fame/Audit-Icons.md",
+  "https://github.com/wekan/wekan/security/advisories"
+]
+
 check("api/", "WeKan API")
 puts "Checked #{pages.size} documentation pages and local links."
 
