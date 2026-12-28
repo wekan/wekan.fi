@@ -1117,3 +1117,24 @@ test('European guides translate the folder and full bookmark deletion warnings a
     }
   }
 });
+
+test('European browser exchange instructions keep menu paths, UTC, URLs and the download name', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="exchange-bookmarks-with-firefox-or-chrome">')[1].split('</ol>')[0];
+  const [browser, upload, download] = section.split('<li>').slice(1).map(li => li.split('</li>')[0].split(/<[^>]+>/u));
+  assert.equal(download[3], 'bookmarks.html');
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    assert.match(t(browser[0]), /HTML/u, name);
+    assert.match(t(upload[0]), /WeKan.* $/u, name);
+    assert.match(t(upload[1]), / → /u, name);
+    assert.match(t(upload[2]), /^ .*URL.*UTC/u, name);
+    assert.ok(t(download[0]) && t(download[1]), name);
+    assert.match(t(download[2]), /^[,]? \S.* $/u, name);
+    assert.equal(t(download[3]), undefined, name);
+    assert.match(t(download[4]), /^\. .*HTML/u, name);
+  }
+});

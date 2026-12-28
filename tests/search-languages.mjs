@@ -23,8 +23,9 @@ const bookmarkSteps = Object.values(english).filter(text =>
   text.startsWith('. Lines connect folders') || text.startsWith('Drag the selected row by its handle.') ||
   text.startsWith('to highlight one row.') || text.startsWith('Use the pencil to edit a name') ||
   text.startsWith('. Keep internal page addresses relative') || text.startsWith('Use the trash icon to remove a bookmark') ||
-  text.startsWith('at the right end of the row. Confirm'));
-assert.equal(bookmarkSteps.length, 13);
+  text.startsWith('at the right end of the row. Confirm') || text.startsWith('and choose the file. Keep the page open') ||
+  text.startsWith(". Use the browser's HTML bookmark") || text === 'Export bookmarks as an HTML file from the browser.');
+assert.equal(bookmarkSteps.length, 16);
 // The source links follow these fragments. Translations may reorder numbers or use different group separators.
 const normalizeNumbers = text => text.replace(/(\d)[.,\s](?=\d{3}\b)/gu, '$1');
 const numbers = text => normalizeNumbers(text).match(/\d+/g).sort();
@@ -214,6 +215,7 @@ try {
         check(label, localized, name, bookmarks);
         check(phrase, localized, name, bookmarks);
       }
+      check('bookmarks.html', localized, name, bookmarks);
       for (const step of bookmarkSteps) {
         const label = bookmarkText(step);
         assert.ok(label && localized.get(bookmarks).body.includes(label), name + ' ' + step);
