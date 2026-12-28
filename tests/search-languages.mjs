@@ -505,6 +505,10 @@ try {
       for (const [slug, source] of [
         ['casbleed', 'Privately reported 8 issues reviewed against WeKan v9.95.0. Later submitted as GitHub Security Advisory'],
         ['casbleed', ', with the details, a proof of concept and a suggested fix.'],
+        ['casbleed', ') on local self-hosted instances only. Fixed at the'],
+        ['oidcracebleed', ') on local self-hosted instances only, and later submitted as'],
+        ['oidcracebleed', '. When the report arrived, the race was already fixed by #4897; a source guard keeps it fixed.'],
+        ['scannerbleed', 'Fixed at the upcoming WeKan release.'],
         ['oidcracebleed', '), who reviewed 8 issues against WeKan'],
         ['casbleed', 'Reported privately by meifukun ('],
         ['unassignedattachbleed', 'Reported privately by Javier García Herrera through GitHub Security Advisory'],

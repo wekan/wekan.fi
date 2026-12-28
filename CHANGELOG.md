@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the scope of local testing and the timing of fixes in Hall of Fame reports across 88 European language variants. Preserve the earlier OIDC fix reference and check linked and plain release wording. Thanks to xet7.
+
 - Translate private report credits and the WeKan v9.95.0 review of eight issues in 88 European language variants. Verify names, version numbers and search across linked text. Thanks to xet7.
 
 - Translate coordinated disclosure notices and private report credits in 88 European language variants. Verify reporter names, GHSA identifiers, spacing before links and bilingual search results. Thanks to xet7.

@@ -508,6 +508,29 @@ test('European private reports retain names and the reviewed version around link
   }
 });
 
+test('European disclosure reports distinguish release fixes from an earlier OIDC fix', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), '/hall-of-fame/casbleed/');
+    const fixed = t('Fixed at the ');
+    const release = t('upcoming WeKan release');
+    assert.match(t(' (commit '), /^ \(.+ $/u, name);
+    assert.equal(t('. Fixed at the '), '. ' + fixed, name);
+    assert.equal(t('Fixed at the upcoming WeKan release'), fixed + release, name);
+    assert.equal(t('Fixed at the upcoming WeKan release.'), fixed + release + '.', name);
+    const local = t(') on local self-hosted instances only. Fixed at the ');
+    const later = t(') on local self-hosted instances only, and later submitted as ');
+    assert.match(local, /^\) .+ $/u, name);
+    assert.ok(local.endsWith(fixed), name);
+    assert.match(later, /^\) .+ $/u, name);
+    assert.notEqual(local, later, name);
+    const earlier = t('. When the report arrived, the race was already fixed by #4897; a source guard keeps it fixed.');
+    assert.deepEqual(earlier.match(/#\d+/gu), ['#4897'], name);
+  }
+});
+
 test('European Hall of Fame pages keep advisory names and CVE identifiers', async () => {
   const {region} = await import('../releases/translation-regions.mjs');
   const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
