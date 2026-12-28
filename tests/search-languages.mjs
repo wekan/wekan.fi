@@ -17,7 +17,17 @@ const asana = formats + 'Asana/';
 const recovery = formats + 'Import-Run-Recovery/';
 const english = read('i18n/data/en.i18n.json');
 // The source links follow these fragments. Translations may reorder numbers or use different group separators.
-const numbers = text => text.replace(/(\d)[.,\s](?=000\b)/gu, '$1').match(/\d+/g).sort();
+const normalizeNumbers = text => text.replace(/(\d)[.,\s](?=\d{3}\b)/gu, '$1');
+const numbers = text => normalizeNumbers(text).match(/\d+/g).sort();
+const sizeWarnings = Object.values(english).filter(text => text.endsWith('More stops the import with an error. ('));
+assert.ok(sizeWarnings.length >= 49);
+function sizeTokens(text) {
+  // Retain every group of three digits, even when the last group is not 000.
+  return normalizeNumbers(text)
+    .replace(/\b([MG])[ot]\b/gu, '$1B')
+    .match(/\d+|\b[MG]B\b|\.(?:tar|zip|msg)|\b(?:JSON|OPML|CSV|API|Plane|Vikunja|Notion|Leo|Project XML|Org|iCalendar|mbox)\b/gu)
+    .sort();
+}
 const importHeadings = [
   [formats, 'Board Settings / Export and Import'],
   [recovery, 'Recover an interrupted board import'],
@@ -25,6 +35,8 @@ const importHeadings = [
   [formats + 'Self-Hosted-Imports/', 'Repeating a self-hosted API import'],
 ];
 const importLimits = [
+  [formats + 'Discord/', english['wekan-fi-text-a0a5867e6b33af6d926e']],
+  [formats + 'Vikunja/', english['wekan-fi-text-1d20a08a3e2a407f90c7']],
   [asana, english['wekan-fi-text-46fc0de6822b622d4822']],
   [asana, english['wekan-fi-text-1d1180473bbccf1d04aa']],
   [asana, english['wekan-fi-text-b950b838e4e2e93d853c']],
@@ -190,6 +202,11 @@ try {
           check(heading, localized, name, page);
           check(source, localized, name, page);
         }
+      }
+      for (const source of sizeWarnings) {
+        const warning = dictionary[source];
+        assert.ok(warning?.endsWith('(') && warning !== source, name + ' missing ' + source);
+        assert.deepEqual(sizeTokens(warning), sizeTokens(source), name + ' ' + source);
       }
       for (const [page, source] of importLimits) {
         const limit = translator(dictionary, page)(source);

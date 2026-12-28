@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate import limits and error messages for 37 format guides across European languages. Verify sizes, units, file extensions and searches for English and translated warnings. Thanks to xet7.
+
 - Translate table headings and values in administration reports, import guides, API references and platform comparisons across European languages. Check searches for translated card fields and pagination labels. Thanks to xet7.
 
 - Translate documentation folder introductions, related page links and security advisory headings across European languages. Test English and translated searches for both documentation and advisories. Thanks to xet7.
