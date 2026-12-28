@@ -1,4 +1,5 @@
-# Priority 2 Optimizations - Implementation Summary
+# Priority 2 optimizations
+{: id="priority-2-optimizations---implementation-summary"}
 
 All Priority 2 optimizations have been successfully implemented to replace polling with real-time pub/sub.
 

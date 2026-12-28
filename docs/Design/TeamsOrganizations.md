@@ -1,4 +1,5 @@
-# Design research: Organizations, Teams and managing many people
+# Organizations / Teams
+{: id="design-research-organizations-teams-and-managing-many-people"}
 
 Status: research report for the maintainer, 2026-10-10. It describes options and
 a recommendation; nothing here is decided or implemented by this document.

@@ -992,6 +992,36 @@ try {
       }
       check(translate(columns[1]), localized, name, audit);
       check(columns[1], localized, name, audit);
+      const archiveLabel = translator(dictionary, '/docs/');
+      const obsolete = 'This system has been removed. These notes describe how it used to work.';
+      const lists = 'Lists belong to the board and appear in every swimlane.';
+      for (const [file, label] of [
+        ['Databases/Migrations', 'Archived migrations'],
+        ['Databases/Migrations/CODE_CHANGES_SUMMARY', 'Code changes'],
+        ['Databases/Migrations/MIGRATION_SYSTEM_IMPROVEMENTS', 'Migration improvements'],
+        ['Databases/Migrations/MIGRATION_SYSTEM_REVIEW_COMPLETE', 'Review results'],
+        ['Databases/Migrations/SESSION_SUMMARY', 'Session summary'],
+        ['DeveloperDocs/Optimized-2025-02-07/Performance_optimization_analysis', 'Performance analysis'],
+        ['DeveloperDocs/Optimized-2025-02-07/Priority_2_optimizations', 'Priority 2 optimizations'],
+        ['DeveloperDocs/Optimized-2025-02-07/UI_optimization_complete', 'Interface performance'],
+        ['Design/LessCode', 'Less Code'],
+        ['Databases/FerretDB/1/VersionHistory', 'Version history'],
+        ['Upgrade/METEOR3_MIGRATION', 'Upgrade to Meteor 3.0'],
+      ]) {
+        const page = '/docs/' + file + '/';
+        const translated = archiveLabel(label);
+        assert.ok(translated && localized.get(page).title.includes(translated), name + ' ' + page);
+        check(translated, localized, name, page);
+        check(label, localized, name, page);
+        if (file.startsWith('Databases/Migrations/')) {
+          for (const message of [obsolete, lists]) {
+            check(archiveLabel(message), localized, name, page);
+            check(message, localized, name, page);
+          }
+        }
+      }
+      assert.ok(archiveLabel('Priority 2 optimizations').includes('2'), name);
+      assert.ok(archiveLabel('Upgrade to Meteor 3.0').includes('Meteor 3.0'), name);
       const auditPath = '/docs/Security/PerUserDataAudit2025-12-23/';
       const auditName = 'User data audit (2025-12-23)';
       const auditMenu = translator(dictionary, '/docs/');

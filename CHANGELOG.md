@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate historical migration warnings, developer reports and database guide titles in European languages. Keep existing section links and distinguish retired migrations from current repairs. Thanks to xet7.
+
 - Show translated titles for the December 2025 user data audit in the documentation menu, breadcrumbs and search. Preserve the existing report links and use the app label for subtask settings. Thanks to xet7.
 
 - Translate board downloads and selected-board exports in European languages. Keep REST request bodies and file formats alongside their routes in 23 guides. Thanks to xet7.

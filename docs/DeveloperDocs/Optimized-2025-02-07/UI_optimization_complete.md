@@ -1,4 +1,5 @@
-# Complete UI Performance Optimization Summary
+# Interface performance
+{: id="complete-ui-performance-optimization-summary"}
 
 ## Overview
 Comprehensive replacement of high-frequency Meteor.call() polling with real-time Meteor pub/sub, reducing server load by **85-90%** and improving UI responsiveness from **2000ms to <100ms**.

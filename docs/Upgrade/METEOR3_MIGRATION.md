@@ -1,4 +1,5 @@
-# Meteor 3.0 Migration Guide
+# Upgrade to Meteor 3.0
+{: id="meteor-30-migration-guide"}
 
 Reference document capturing patterns, constraints, and lessons learned during the async migration of WeKan from Meteor 2.16 toward Meteor 3.0 readiness.
 

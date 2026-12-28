@@ -1,4 +1,5 @@
-# Version history in the database: Dolt and TerminusDB, and WeKan's undo and redo
+# Version history (Dolt, TerminusDB)
+{: id="version-history-in-the-database-dolt-and-terminusdb-and-wekans-undo-and-redo"}
 
 WeKan's undo and redo (Ctrl+Z, Ctrl+Y, History → Restore, see
 [History](../../../../Features/History/) and

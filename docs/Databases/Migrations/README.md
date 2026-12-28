@@ -1,4 +1,5 @@
-# Migrations
+# Archived migrations
+{: id="migrations"}
 
 WeKan's own schema migrations: the ones that move existing boards, lists, cards
 and users to the shape a newer WeKan expects. This is not about migrating between
@@ -11,11 +12,11 @@ explain why the current system looks the way it does.
 
 | File | What is in it |
 | --- | --- |
-| [MIGRATION_SYSTEM_IMPROVEMENTS.md](MIGRATION_SYSTEM_IMPROVEMENTS.md) | What the old system did badly and what was changed |
-| [CODE_CHANGES_SUMMARY.md](CODE_CHANGES_SUMMARY.md) | The code those improvements touched |
-| [MIGRATION_SYSTEM_REVIEW_COMPLETE.md](MIGRATION_SYSTEM_REVIEW_COMPLETE.md) | The review that went with them |
-| [SESSION_SUMMARY.md](SESSION_SUMMARY.md) | The summary of that review session |
+| [Migration improvements](MIGRATION_SYSTEM_IMPROVEMENTS.md) | What the old system did badly and what was changed |
+| [Code changes](CODE_CHANGES_SUMMARY.md) | The code those improvements touched |
+| [Review results](MIGRATION_SYSTEM_REVIEW_COMPLETE.md) | The review that went with them |
+| [Session summary](SESSION_SUMMARY.md) | The summary of that review session |
 | [verify-migrations.sh](verify-migrations.sh) | The script that verified the old system |
 
 The migration system WeKan runs today is described in
-[../../Features/Admin-Panel/Problems/Migrations.md](../../Features/Admin-Panel/Problems/Migrations.md).
+[Migrations](../../Features/Admin-Panel/Problems/Migrations.md).

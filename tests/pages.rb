@@ -61,6 +61,31 @@ end
 
 # The menu groups related guides without moving their published URLs.
 tree = Nokogiri::HTML5(File.read("_site/docs/index.html")).at_css(".docs-menu")
+# Old migration notes and performance reports still have incoming links.
+{
+  "Databases/Migrations" => "migrations",
+  "Databases/Migrations/CODE_CHANGES_SUMMARY" => "key-code-changes---migration-system-improvements",
+  "Databases/Migrations/MIGRATION_SYSTEM_IMPROVEMENTS" => "migration-system-improvements-summary",
+  "Databases/Migrations/MIGRATION_SYSTEM_REVIEW_COMPLETE" => "wekan-migration-system---comprehensive-review-complete-",
+  "Databases/Migrations/SESSION_SUMMARY" => "-migration-system-comprehensive-review---complete",
+  "DeveloperDocs/Optimized-2025-02-07/Priority_2_optimizations" => "priority-2-optimizations---implementation-summary",
+  "DeveloperDocs/Optimized-2025-02-07/UI_optimization_complete" => "complete-ui-performance-optimization-summary",
+  "Design/LessCode" => "less-code",
+  "Databases/FerretDB/1/VersionHistory" => "version-history-in-the-database-dolt-and-terminusdb-and-wekans-undo-and-redo",
+  "Upgrade/METEOR3_MIGRATION" => "meteor-30-migration-guide",
+  "Design/TeamsOrganizations" => "design-research-organizations-teams-and-managing-many-people",
+}.each do |path, fragment|
+  url = "/docs/#{path}/"
+  label = tree.at_css(%(a[href="#{url}"])).text
+  doc = Nokogiri::HTML5(File.read("_site#{url}index.html"))
+  heading = doc.at_css("article h1")
+  abort "Broken report heading for #{url}" unless heading["id"] == fragment &&
+    heading.text.include?(label) && !label.include?("_")
+  next unless path.start_with?("Databases/Migrations/")
+  warning = doc.at_css("article blockquote strong")
+  abort "Missing migration warning for #{url}" unless warning&.text&.start_with?("This system has been removed.")
+end
+
 # Report names are translated in the menu and headings. Keep existing deep links.
 audit = "/docs/Security/PerUserDataAudit2025-12-23/"
 {
