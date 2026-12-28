@@ -73,9 +73,10 @@ because they are missing from the public catalogue.
 | Entry | Date | Previous | Current | GHSA evidence | Reason / remaining review |
 | --- | --- | ---: | ---: | --- | --- |
 | HistoryScopeBleed (follow-up) | 2026-12-26 | - | 5 | [GHSA-hch8-69p8-ph6v](https://github.com/wekan/wekan/security/advisories/GHSA-hch8-69p8-ph6v) | kats1123 supplied a reproduction and suggested a fix. |
-| ImportAvatarBleed | 2026-12-28 | - | 5 | Pending disclosure | carfeii supplied a reproduction and suggested a fix. |
-| MarkupBleed | 2026-12-27 | - | 5 | GHSA-2xrc-qvc2-7989 | salemalem supplied a reproduction and suggested a fix. |
-| SharedFieldBleed | 2026-12-27 | - | 5 | Pending disclosure | carfeii supplied a reproduction and suggested a fix. |
+| LoginMetadataBleed | 2026-12-28 | - | 4 | Pending disclosure | ch-ammar-abid supplied a reproduction without a suggested fix. |
+| ImportAvatarBleed | 2026-12-28 | - | 5 | [GHSA-wpxf-jq2h-9r55](https://github.com/wekan/wekan/security/advisories/GHSA-wpxf-jq2h-9r55) | carfeii supplied a reproduction and suggested a fix. |
+| MarkupBleed | 2026-12-27 | - | 5 | [GHSA-2xrc-qvc2-7989](https://github.com/wekan/html-to-markdown/security/advisories/GHSA-2xrc-qvc2-7989) | salemalem supplied a reproduction and suggested a fix. |
+| SharedFieldBleed | 2026-12-27 | - | 5 | [GHSA-hrwr-r398-346g](https://github.com/wekan/wekan/security/advisories/GHSA-hrwr-r398-346g) | carfeii supplied a reproduction and suggested a fix. |
 | OidcEmailBleed | 2026-12-25 | - | 5 | [GHSA-p623-hwv9-mjfj](https://github.com/wekan/wekan/security/advisories/GHSA-p623-hwv9-mjfj) | inanna-malick supplied a reproduction and suggested a fix. |
 | BoardStyleBleed | 2026-12-24 | - | 5 | [GHSA-pc68-2r2v-27fc](https://github.com/wekan/wekan/security/advisories/GHSA-pc68-2r2v-27fc) | Morro888 supplied a reproduction and suggested a fix. |
 | ListDestinationBleed | 2026-12-24 | - | 5 | [GHSA-6jhf-fjpw-gg2f](https://github.com/wekan/wekan/security/advisories/GHSA-6jhf-fjpw-gg2f) | Morro888 supplied a reproduction and suggested a fix. |

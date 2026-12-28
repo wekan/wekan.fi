@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / LoginMetadataBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>LoginMetadataBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">Pending disclosure</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="LoginMetadataBleed"><i class="fa fa-user-circle" aria-hidden="true"></i> <i class="fa fa-clock-o" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b>LoginMetadataBleed</b></td>
+<td valign="top">2026-12-28</td>
+<td class="by" valign="top"><b><a href="https://github.com/ch-ammar-abid">ch-ammar-abid</a></b></td>
+<td class="stars" valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><p>ch-ammar-abid reported the issue privately through GitHub and provided a reproduction.</p></td>
+<td valign="top"><p>A signed-in user could see another account’s sign-in method and last connection time.</p></td>
+</tr>
+</table>
+<h2 class="hof">Details</h2>
+<p>Profile previews included login information even when the viewer had no permission to see it. Board member profiles also exposed the sign-in method.</p>
+<h2>Fix</h2>
+<p>WeKan omits both fields from shared profiles. Boards identify imported placeholders for Remap User without disclosing how real members sign in.</p>
+<h2>Detection</h2>
+<p>The server chooses the fields for every profile lookup. Ordinary lookups are indistinguishable from attempts to read the omitted fields.</p>
+<h2>Verification</h2>
+<p><code>tests/loginMetadataBleed.test.cjs</code> checks shared profiles and imported members.</p>
+</div></body></html>

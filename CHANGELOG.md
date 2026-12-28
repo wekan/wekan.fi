@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Credit ch-ammar-abid for LoginMetadataBleed and update the published
+  advisories for ImportAvatarBleed, SharedFieldBleed and MarkupBleed.
+  Thanks to ch-ammar-abid, carfeii, salemalem and xet7 !
+
 - Match the Release All configuration to the website changelog heading so version preparation can proceed. Thanks to xet7.
 
 - Translate the remaining numeric retention periods and limits in European data inventories. Check that the search index preserves each duration, field name and configuration variable. Thanks to xet7.
