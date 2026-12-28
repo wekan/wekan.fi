@@ -397,7 +397,17 @@
     "Example request (Form data)": "Näidispäring (Vormi andmed)",
     "Disabling sign-in revokes the user’s login tokens.": "Sisselogimise keelamine tühistab kasutaja sisselogimistõendid.",
     "Warning": "Hoiatus",
-    "Use JSON for sign-in requests.": "Kasuta sisselogimispäringutes JSON-vormingut."
+    "Use JSON for sign-in requests.": "Kasuta sisselogimispäringutes JSON-vormingut.",
+    "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Püüame hoida selle lehe teabe ajakohasena. Kui märkad viga, saad selle parandada ja aidata teisi meie API-de kasutajaid. Kui sa ei soovi lehte ise muuta, saada meile",
+    "issue": "veateade",
+    "Information about boards of user": "Kasutaja tahvlite andmed",
+    "Add/Remove Board Member and Change Role": "Tahvli liikme lisamine ja eemaldamine ning rolli muutmine",
+    "Fields for syncing": "Sünkroonimisväljad",
+    "Synchronize the cards on a board": "Tahvli kaartide sünkroonimine",
+    "Per-assignee effort": "Töömaht täitja kohta",
+    "Update cards in bulk": "Mitme kaardi korraga uuendamine",
+    "Add New Board Member with Role": "Uue liikme lisamine tahvlile koos rolliga",
+    "Remove Member from Board": "Liikme eemaldamine tahvlilt"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

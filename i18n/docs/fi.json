@@ -1173,7 +1173,17 @@
     "Example request (Form data)": "Esimerkkipyyntö (Lomaketiedot)",
     "Disabling sign-in revokes the user’s login tokens.": "Kirjautumisen estäminen mitätöi käyttäjän kirjautumistunnisteet.",
     "Warning": "Varoitus",
-    "Use JSON for sign-in requests.": "Käytä kirjautumispyynnöissä JSON-muotoa."
+    "Use JSON for sign-in requests.": "Käytä kirjautumispyynnöissä JSON-muotoa.",
+    "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Pyrimme pitämään tämän sivun ajan tasalla. Jos huomaat virheen, voit korjata sen ja auttaa samalla muita rajapintojemme käyttäjiä. Jos et halua muokata sivua itse, tee meille",
+    "issue": "virheilmoitus",
+    "Information about boards of user": "Käyttäjän taulujen tiedot",
+    "Add/Remove Board Member and Change Role": "Taulun jäsenen lisääminen, poistaminen ja roolin vaihtaminen",
+    "Fields for syncing": "Synkronoitavat kentät",
+    "Synchronize the cards on a board": "Taulun korttien synkronointi",
+    "Per-assignee effort": "Työmäärä vastuuhenkilöittäin",
+    "Update cards in bulk": "Usean kortin päivittäminen kerralla",
+    "Add New Board Member with Role": "Uuden jäsenen lisääminen taululle ja roolin määrittäminen",
+    "Remove Member from Board": "Jäsenen poistaminen taululta"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kokoelma",

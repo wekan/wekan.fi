@@ -1307,6 +1307,27 @@ try {
       assert.ok(translatedImport?.includes('xet7') && translatedImport.includes('WeKan'), name);
       check(translatedImport, localized, name, '/');
       check(homeImport, localized, name, '/');
+      const apiNotice = english['wekan-fi-text-df0ff0047ed8b874bd19'];
+      for (const guide of ['Boards', 'Cards', 'Role', 'Swimlanes', 'User']) {
+        const page = '/docs/API/' + guide + '/';
+        const label = translator(dictionary, page);
+        assert.ok(label(apiNotice) && label('issue'), name + ' ' + page);
+        check(label(apiNotice) + ' ' + label('issue'), localized, name, page);
+        check(apiNotice + ' issue', localized, name, page);
+      }
+      for (const [guide, headings] of [
+        ['Boards', ['Information about boards of user', 'Add/Remove Board Member and Change Role']],
+        ['Cards', ['Fields for syncing', 'Synchronize the cards on a board', 'Per-assignee effort', 'Update cards in bulk']],
+        ['Role', ['Add New Board Member with Role', 'Remove Member from Board']],
+      ]) {
+        const page = '/docs/API/' + guide + '/';
+        const label = translator(dictionary, page);
+        for (const title of headings) {
+          assert.ok(label(title), name + ' ' + title);
+          check(label(title), localized, name, page);
+          check(title, localized, name, page);
+        }
+      }
       const restGuide = '/docs/API/REST-API/';
       const apiLabels = translator(dictionary, restGuide);
       for (const label of ['Requires Auth (Board access)', 'Requires Auth (May edit the card)']) {

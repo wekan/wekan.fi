@@ -438,7 +438,17 @@
     "Example request (Form data)": "Esempio di richiesta (Dati del modulo)",
     "Disabling sign-in revokes the user’s login tokens.": "Disabilitando l’accesso si revocano i token di accesso dell’utente.",
     "Warning": "Avviso",
-    "Use JSON for sign-in requests.": "Usa JSON per le richieste di accesso."
+    "Use JSON for sign-in requests.": "Usa JSON per le richieste di accesso.",
+    "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Cerchiamo di tenere aggiornata questa pagina. Se trovi un errore, puoi correggerlo e aiutare altre persone che dipendono dalle nostre API. Se preferisci non modificare la pagina, inviaci una",
+    "issue": "segnalazione",
+    "Information about boards of user": "Informazioni sulle bacheche dell’utente",
+    "Add/Remove Board Member and Change Role": "Aggiungere o rimuovere un membro della bacheca e modificarne il ruolo",
+    "Fields for syncing": "Campi da sincronizzare",
+    "Synchronize the cards on a board": "Sincronizzare le schede di una bacheca",
+    "Per-assignee effort": "Impegno per assegnatario",
+    "Update cards in bulk": "Aggiornare le schede in blocco",
+    "Add New Board Member with Role": "Aggiungere un nuovo membro alla bacheca con un ruolo",
+    "Remove Member from Board": "Rimuovere un membro dalla bacheca"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Raccolta",

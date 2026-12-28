@@ -398,7 +398,17 @@
     "Example request (Form data)": "Mintakérés (Űrlapadatok)",
     "Disabling sign-in revokes the user’s login tokens.": "A bejelentkezés letiltása érvényteleníti a felhasználó bejelentkezési tokenjeit.",
     "Warning": "Figyelmeztetés",
-    "Use JSON for sign-in requests.": "A bejelentkezési kérésekhez használjon JSON-formátumot."
+    "Use JSON for sign-in requests.": "A bejelentkezési kérésekhez használjon JSON-formátumot.",
+    "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Igyekszünk naprakészen tartani ezt az oldalt. Ha hibát talál, javítsa ki, ezzel másoknak is segít, akik az API-jainkra támaszkodnak. Ha inkább nem szerkesztené az oldalt, küldjön nekünk",
+    "issue": "hibajelentést",
+    "Information about boards of user": "A felhasználó tábláinak adatai",
+    "Add/Remove Board Member and Change Role": "Táblatag hozzáadása és eltávolítása, szerepkör módosítása",
+    "Fields for syncing": "Szinkronizálandó mezők",
+    "Synchronize the cards on a board": "Egy tábla kártyáinak szinkronizálása",
+    "Per-assignee effort": "Ráfordítás felelősönként",
+    "Update cards in bulk": "Kártyák tömeges frissítése",
+    "Add New Board Member with Role": "Új tag hozzáadása a táblához szerepkörrel",
+    "Remove Member from Board": "Tag eltávolítása a tábláról"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

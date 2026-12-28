@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate eight board, card and role headings, the API documentation correction notice and its GitHub issue link in 88 European catalogs. Check the complete notice in both languages on five API pages. Thanks to xet7.
+
 - Translate repository synchronization and bulk issue files in the Forgejo, Gitea and GitLab guides in 88 European catalogs. Check search in English and the selected language. Thanks to xet7.
 
 - Translate Vikunja repeat intervals, position spacing and API instructions in 88 European catalogs. Check full import and export requests in five guides, including optional board selection. Thanks to xet7.
