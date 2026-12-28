@@ -1,4 +1,4 @@
-# Wekan Persistence Improvements - Quick Reference
+# User data audit (2025-12-23) / Quick reference {#wekan-persistence-improvements---quick-reference}
 
 ## What Was Changed?
 

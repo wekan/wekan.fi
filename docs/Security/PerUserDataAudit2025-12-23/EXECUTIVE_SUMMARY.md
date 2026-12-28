@@ -1,4 +1,4 @@
-# Executive Summary - Per-User Data Architecture Updates
+# User data audit (2025-12-23) / Key findings {#executive-summary---per-user-data-architecture-updates}
 
 **Date**: 2025-12-23  
 **Status**: ✅ Complete and Current  

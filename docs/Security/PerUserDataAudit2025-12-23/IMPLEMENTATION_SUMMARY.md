@@ -1,4 +1,4 @@
-# Wekan Architecture Improvements - Implementation Summary
+# User data audit (2025-12-23) / Implementation summary {#wekan-architecture-improvements---implementation-summary}
 
 ## Status: ✅ Complete and Ready for Testing
 

@@ -1,4 +1,4 @@
-# Per-User Data Audit 2025-12-23 - Complete Documentation Index
+# User data audit (2025-12-23) {#per-user-data-audit-2025-12-23---complete-documentation-index}
 
 **Last Updated**: 2025-12-23  
 **Status**: ✅ Current (All data persistence architecture up-to-date)  

@@ -1,4 +1,4 @@
-# Per-User Data Audit - Current Status Summary
+# User data audit (2025-12-23) / Audit status {#per-user-data-audit---current-status-summary}
 
 **Last Updated**: 2025-12-23  
 **Status**: ✅ Architecture Finalized  

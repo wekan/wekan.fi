@@ -1,4 +1,4 @@
-# Schema Changes Verification Checklist
+# User data audit (2025-12-23) / Schema verification {#schema-changes-verification-checklist}
 
 **Date**: 2025-12-23  
 **Status**: ✅ Verification Complete

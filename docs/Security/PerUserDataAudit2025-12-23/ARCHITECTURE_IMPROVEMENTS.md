@@ -1,4 +1,4 @@
-# Wekan Persistence Architecture Improvements
+# User data audit (2025-12-23) / Storage improvements {#wekan-persistence-architecture-improvements}
 
 ## Changes Implemented
 

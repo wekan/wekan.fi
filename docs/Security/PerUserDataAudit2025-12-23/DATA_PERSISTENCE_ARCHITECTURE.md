@@ -1,4 +1,4 @@
-# Wekan Data Persistence Architecture - 2025-12-23
+# User data audit (2025-12-23) / Storage architecture {#wekan-data-persistence-architecture---2025-12-23}
 
 **Status**: ✅ Latest Current  
 **Updated**: 2025-12-23  

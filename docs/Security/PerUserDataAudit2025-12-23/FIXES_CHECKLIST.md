@@ -1,4 +1,4 @@
-# Wekan Persistence Architecture - Fixes Applied Checklist
+# User data audit (2025-12-23) / Applied fixes {#wekan-persistence-architecture---fixes-applied-checklist}
 
 ## ✅ Issues Fixed
 

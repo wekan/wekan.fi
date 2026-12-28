@@ -61,6 +61,30 @@ end
 
 # The menu groups related guides without moving their published URLs.
 tree = Nokogiri::HTML5(File.read("_site/docs/index.html")).at_css(".docs-menu")
+# Report names are translated in the menu and headings. Keep existing deep links.
+audit = "/docs/Security/PerUserDataAudit2025-12-23/"
+{
+  "ARCHITECTURE_IMPROVEMENTS/" => "wekan-persistence-architecture-improvements",
+  "COMPLETION_SUMMARY/" => "completion-summary---wekan-data-persistence-architecture-update",
+  "CURRENT_STATUS/" => "per-user-data-audit---current-status-summary",
+  "DATA_PERSISTENCE_ARCHITECTURE/" => "wekan-data-persistence-architecture---2025-12-23",
+  "EXECUTIVE_SUMMARY/" => "executive-summary---per-user-data-architecture-updates",
+  "FIXES_CHECKLIST/" => "wekan-persistence-architecture---fixes-applied-checklist",
+  "IMPLEMENTATION_GUIDE/" => "implementation-guide---per-board-vs-per-user-data-storage",
+  "IMPLEMENTATION_SUMMARY/" => "wekan-architecture-improvements---implementation-summary",
+  "PERSISTENCE_AUDIT/" => "wekan-persistence-audit-report",
+  "QUICK_REFERENCE/" => "wekan-persistence-improvements---quick-reference",
+  "QUICK_START/" => "quick-start---data-persistence-architecture-2025-12-23",
+  "" => "per-user-data-audit-2025-12-23---complete-documentation-index",
+  "SCHEMA_CHANGES_VERIFICATION/" => "schema-changes-verification-checklist",
+}.each do |suffix, fragment|
+  url = audit + suffix
+  label = tree.at_css(%(a[href="#{url}"])).text
+  doc = Nokogiri::HTML5(File.read("_site#{url}index.html"))
+  heading = doc.at_css("article h1")
+  abort "Broken audit heading for #{url}" unless heading["id"] == fragment &&
+    heading.text.end_with?(label) && !label.include?("_") && doc.at_css("title").text.start_with?(heading.text)
+end
 {
   "monday-com" => "monday.com", "Rocket-Chat" => "Rocket.Chat", "Tasks-org" => "Tasks.org",
   "Teamwork" => "Teamwork.com", "Todo-txt" => "todo.txt", "ZenKit" => "Zenkit"

@@ -1,4 +1,4 @@
-# Implementation Guide - Per-Board vs Per-User Data Storage
+# User data audit (2025-12-23) / Implementation guide {#implementation-guide---per-board-vs-per-user-data-storage}
 
 **Status**: ✅ Complete  
 **Updated**: 2025-12-23  

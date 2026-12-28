@@ -992,6 +992,34 @@ try {
       }
       check(translate(columns[1]), localized, name, audit);
       check(columns[1], localized, name, audit);
+      const auditPath = '/docs/Security/PerUserDataAudit2025-12-23/';
+      const auditName = 'User data audit (2025-12-23)';
+      const auditMenu = translator(dictionary, '/docs/');
+      const reports = {
+        ARCHITECTURE_IMPROVEMENTS: 'Storage improvements',
+        COMPLETION_SUMMARY: 'Completed work',
+        CURRENT_STATUS: 'Audit status',
+        DATA_PERSISTENCE_ARCHITECTURE: 'Storage architecture',
+        EXECUTIVE_SUMMARY: 'Key findings',
+        FIXES_CHECKLIST: 'Applied fixes',
+        IMPLEMENTATION_GUIDE: 'Implementation guide',
+        IMPLEMENTATION_SUMMARY: 'Implementation summary',
+        PERSISTENCE_AUDIT: 'Storage audit',
+        QUICK_REFERENCE: 'Quick reference',
+        QUICK_START: 'Quick start',
+        SCHEMA_CHANGES_VERIFICATION: 'Schema verification',
+      };
+      assert.ok(auditMenu(auditName)?.endsWith('(2025-12-23)'), name);
+      for (const [file, label] of Object.entries(reports)) {
+        const page = auditPath + file + '/';
+        const translated = auditMenu(label);
+        assert.ok(translated, name + ' ' + label);
+        const heading = auditMenu(auditName) + ' / ' + translated;
+        assert.ok(localized.get(page).title.startsWith(heading), name + ' ' + page);
+        assert.ok(localized.get(page).body.includes(heading), name + ' ' + heading);
+        check(translated, localized, name, page);
+        check(label, localized, name, page);
+      }
       const auditText = localized.get(audit).body;
       for (const [prefix, native] of auditNames) {
         const source = native ? prefix + ' (' + native + ')' : prefix;

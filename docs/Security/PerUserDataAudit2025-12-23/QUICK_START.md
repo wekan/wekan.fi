@@ -1,4 +1,4 @@
-# QUICK START - Data Persistence Architecture (2025-12-23)
+# User data audit (2025-12-23) / Quick start {#quick-start---data-persistence-architecture-2025-12-23}
 
 **STATUS**: ✅ Phase 1 Complete  
 **LOCATION**: `/home/wekan/repos/wekan/docs/Security/PerUserDataAudit2025-12-23/`

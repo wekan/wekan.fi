@@ -1,4 +1,4 @@
-# Wekan Persistence Audit Report
+# User data audit (2025-12-23) / Storage audit {#wekan-persistence-audit-report}
 
 ## Overview
 This document audits the persistence mechanisms for Wekan board data, including swimlanes, lists, cards, checklists, and their properties (order, color, background, titles, etc.), as well as per-user settings.

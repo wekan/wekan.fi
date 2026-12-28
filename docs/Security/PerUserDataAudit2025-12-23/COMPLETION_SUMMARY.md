@@ -1,4 +1,4 @@
-# COMPLETION SUMMARY - Wekan Data Persistence Architecture Update
+# User data audit (2025-12-23) / Completed work {#completion-summary---wekan-data-persistence-architecture-update}
 
 **Date Completed**: 2025-12-23  
 **Status**: ✅ PHASE 1 COMPLETE  

@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Show translated titles for the December 2025 user data audit in the documentation menu, breadcrumbs and search. Preserve the existing report links and use the app label for subtask settings. Thanks to xet7.
+
 - Translate board downloads and selected-board exports in European languages. Keep REST request bodies and file formats alongside their routes in 23 guides. Thanks to xet7.
 
 - Translate export selections and supported fields in European versions of the import and export guides. Reuse section names in page text and search results. Thanks to xet7.
