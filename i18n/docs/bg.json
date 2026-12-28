@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ви връща на този адрес. Ако отворите WeKan на друг адрес, страницата за вход ще ви предупреди, че входът не може да завърши.",
     "Testing login with local identity servers": "Тестване на входа с локални сървъри за идентичност",
     "Brute force protection: accounts lockout": "Защита от налучкване на пароли чрез заключване на профили",
-    "Click your avatar to open": "Щракнете върху аватара си, за да отворите"
+    "Click your avatar to open": "Щракнете върху аватара си, за да отворите",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm управлява входа, затова WeKan не предлага там ключове за достъп.",
+    "You can add a passkey on each device, up to 20 per account.": "Можете да добавите ключ за достъп на всяко устройство, до 20 на профил.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Елементът от менюто е скрит за профили в Sandstorm и OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Приема файлове, директории с файлове или няколко",
@@ -312,14 +315,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Влезте с пръстов отпечатък, лицево разпознаване, заключване на екрана или ключ за сигурност. WeKan съхранява само публичния ключ.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Ако изгубите устройство, премахнете ключа му за достъп и излезте отвсякъде.",
     "Add a passkey": "Добавяне на ключ за достъп",
-    "You can add a passkey on each device, up to 20 per account.": "Можете да добавите ключ за достъп на всяко устройство, до 20 на профил.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Изберете в браузъра ключ за достъп до този сайт. Можете да влезете без потребителско име.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Потвърдете прекратяването на всички сесии. Ключовете за достъп, паролата и настройките ви се запазват.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm управлява входа, затова WeKan не предлага там ключове за достъп."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Потвърдете прекратяването на всички сесии. Ключовете за достъп, паролата и настройките ви се запазват."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Кодът се изисква само при вход с парола за WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Елементът от менюто е скрит за профили в Sandstorm и OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Ако администраторът изисква двуфакторно удостоверяване, настройте го, преди да продължите. Не можете да го изключите, докато е задължително."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Всички влезли в профила си членове виждат тази опция.",
+    "On a phone you can also take a picture with the camera.": "На телефон можете също да направите снимка с камерата."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan запазва тези настройки в профила ви.",
+    "Saving the number closes the popup.": "Когато запазите числото, изскачащият прозорец се затваря."
   }
 }

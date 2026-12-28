@@ -2,10 +2,11 @@
 
 ## What it is
 
-SQRL ("Secure Quick Reliable Login") signs you in by scanning a QR code with a
-SQRL app, without a password ([#2460](https://github.com/wekan/wekan/issues/2460)).
-**SQRL** in the member menu is where you add your SQRL identity to your account
-once, and remove it. The entry is shown only when a site administrator has
+SQRL lets you sign in by scanning a QR code with a SQRL app, without a password. Here you add your SQRL identity to your account once, or remove it again.
+
+Secure Quick Reliable Login · [#2460](https://github.com/wekan/wekan/issues/2460)
+
+The entry is shown only when a site administrator has
 turned on **Sign in with SQRL** in
 [Admin Panel / Settings / Features](../Admin-Panel/Settings/Features.md), and
 never on Sandstorm.
@@ -19,17 +20,11 @@ never on Sandstorm.
 
 ## How to use it
 
-**Add your SQRL identity**
+Click your avatar or username at the top right and choose **SQRL**.
 
-1. Click your username or avatar at the top right, then **SQRL**.
-2. The popup starts with a short description, and *No SQRL identity is
-   added.*
-3. Click **Add my SQRL identity**. A QR code appears with a hint.
-4. Scan it with a SQRL app, or click **Open SQRL client** for a client on this
-   computer.
-5. When the client has answered, the popup says the identity was added. It also
-   says when the code expired, when WeKan is not at an `https://` address, or
-   when it failed.
+Click Add my SQRL identity and a QR code appears. Scan it with a SQRL app, or click Open SQRL client for a client on this computer; the popup tells you when the identity was added, or if the code expired or failed. Remove my SQRL identity takes it off your account.
+
+Before setup the popup shows *No SQRL identity is added.* It also warns you if WeKan is not using `https://`.
 
 **Remove it**
 

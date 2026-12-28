@@ -2,11 +2,9 @@
 
 ## What it is
 
-**Hidden boards** lists the boards you left that WeKan still could have shown
-you through a team, an organization or your e-mail domain, and lets you bring
-them back ([#4265](https://github.com/wekan/wekan/issues/4265)). Leaving such a
-board hides it for you only; your team or organization membership is not
-changed. Every signed-in member sees this entry.
+Hidden boards lists the boards you left that you could still reach through a team, an organization or your email domain, so WeKan hid them for you instead. Leaving such a board does not change your team or organization membership.
+
+[#4265](https://github.com/wekan/wekan/issues/4265)
 
 ## Read more
 
@@ -35,13 +33,11 @@ A hidden board is left out of All Boards and out of
 
 **Restore a hidden board**
 
-1. Click your username or avatar at the top right, then **Hidden boards**.
-2. The popup shows one row per hidden board, with its title (or its id, when
-   the board is not available in this browser), or *No hidden boards.* when
-   the list is empty.
-3. Click **Restore** beside a row. The board is back in All Boards. This only
-   removes the board from your own hidden list; whether you may open the board
-   is still decided by the board itself.
+Click your avatar or username at the top right and choose **Hidden boards**.
+
+The popup shows one row per hidden board, or says there are none. Click Restore beside a board to bring it back to All Boards. This only takes it off your own hidden list; whether you may open the board is still decided by the board itself.
+
+When the board is unavailable in this browser, the row shows its ID instead of its title. An empty list shows *No hidden boards.*
 
 ## How the numbers are calculated
 

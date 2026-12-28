@@ -81,7 +81,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ti riporta a questo indirizzo. Se apri WeKan a un altro indirizzo, la pagina di accesso ti avvisa che non potrai completare l’accesso.",
     "Testing login with local identity servers": "Prove di accesso con server di identità locali",
     "Brute force protection: accounts lockout": "Blocco degli account contro gli attacchi di forza bruta",
-    "Click your avatar to open": "Fai clic sul tuo avatar per aprire"
+    "Click your avatar to open": "Fai clic sul tuo avatar per aprire",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestisce direttamente l’accesso, quindi WeKan non offre passkey in questo ambiente.",
+    "You can add a passkey on each device, up to 20 per account.": "Puoi aggiungere una passkey su ogni dispositivo, fino a 20 per account.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "La voce del menu è nascosta per gli account Sandstorm e OAuth2/OIDC."
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Apri le regole dal menu",
@@ -354,14 +357,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Accedi con l’impronta digitale, il riconoscimento facciale, il blocco schermo o una chiave di sicurezza. WeKan conserva solo la chiave pubblica.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Se perdi un dispositivo, rimuovi la sua passkey e disconnettiti ovunque.",
     "Add a passkey": "Aggiungere una passkey",
-    "You can add a passkey on each device, up to 20 per account.": "Puoi aggiungere una passkey su ogni dispositivo, fino a 20 per account.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Scegli nel browser una passkey per questo sito. Puoi accedere senza nome utente.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Conferma per chiudere tutte le sessioni. Passkey, password e impostazioni restano invariate.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestisce direttamente l’accesso, quindi WeKan non offre passkey in questo ambiente."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Conferma per chiudere tutte le sessioni. Passkey, password e impostazioni restano invariate."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Il codice è richiesto solo quando accedi con una password di WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "La voce del menu è nascosta per gli account Sandstorm e OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Se l’amministratore richiede l’autenticazione a due fattori, configurala prima di continuare. Non puoi disattivarla finché è obbligatoria."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Tutti i membri che hanno effettuato l’accesso vedono questa opzione.",
+    "On a phone you can also take a picture with the camera.": "Sul telefono puoi anche scattare una foto con la fotocamera."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan salva queste scelte nel tuo profilo.",
+    "Saving the number closes the popup.": "Quando salvi il numero, la finestra si chiude."
   }
 }

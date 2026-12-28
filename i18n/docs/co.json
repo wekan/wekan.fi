@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vi rimanda à st’indirizzu. S’è vo aprite WeKan à un altru indirizzu, a pagina di cunnessione vi prevene chì a cunnessione ùn pò compiesi.",
     "Testing login with local identity servers": "Pruvà a cunnessione cù servitori d’identità lucali",
     "Brute force protection: accounts lockout": "Bluccamentu di i conti contr’à l’attacchi di forza bruta",
-    "Click your avatar to open": "Cliccate nant’à u vostru avatar per apre"
+    "Click your avatar to open": "Cliccate nant’à u vostru avatar per apre",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestisce a cunnessione, dunque WeKan ùn ci prupone chjave d’accessu.",
+    "You can add a passkey on each device, up to 20 per account.": "Pudete aghjunghje una chjave d’accessu nant’à ogni apparechju, finu à 20 per contu.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "A voce di u menù hè piatta pè i conti Sandstorm è OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accetta schedarii, cartulari cù schedarii o schedarii",
@@ -312,14 +315,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Cunnettitevi cù l’impronta digitale, a ricunniscenza facciale, u serramentu di u screnu o una chjave di sicurità. WeKan cunserva solu a chjave publica.",
     "If you lose a device, remove its passkey and sign out everywhere.": "S’è vo perdite un apparechju, cacciate a so chjave d’accessu è scunnettitevi dapertuttu.",
     "Add a passkey": "Aghjunghje una chjave d’accessu",
-    "You can add a passkey on each device, up to 20 per account.": "Pudete aghjunghje una chjave d’accessu nant’à ogni apparechju, finu à 20 per contu.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Sceglite in u navigatore una chjave d’accessu per stu situ. Pudete cunnettavi senza nome d’utilizatore.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Cunfirmate per chjode tutte e sessioni. E chjave d’accessu, a parolla d’intesa è i paràmetri ùn cambianu micca.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestisce a cunnessione, dunque WeKan ùn ci prupone chjave d’accessu."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Cunfirmate per chjode tutte e sessioni. E chjave d’accessu, a parolla d’intesa è i paràmetri ùn cambianu micca."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "U codice hè dumandatu solu per accede cù una parolla d’ordine di WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "A voce di u menù hè piatta pè i conti Sandstorm è OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "S’è l’amministratore richiede l’autentificazione à dui fattori, cunfiguratela nanzu di cuntinuà. Ùn pudete micca disattivalla finch’ella hè ubligatoria."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Ogni membru cunnessu vede st’opzione.",
+    "On a phone you can also take a picture with the camera.": "Nant’à un telefunu pudete dinù piglià una fotò cù a camera."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan salva ste scelte in u vostru prufilu.",
+    "Saving the number closes the popup.": "Quandu salvate u numeru, a finestra affissata si chjode."
   }
 }

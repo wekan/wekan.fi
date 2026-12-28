@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google suunab sind tagasi sellele aadressile. Kui avad WeKani mujal, hoiatab sisselogimisleht, et sisselogimist ei saa lõpule viia.",
     "Testing login with local identity servers": "Sisselogimise testimine kohalike identiteediserveritega",
     "Brute force protection: accounts lockout": "Kontode lukustamine paroolide äraarvamise vastu",
-    "Click your avatar to open": "Klõpsa oma avataril, et avada"
+    "Click your avatar to open": "Klõpsa oma avataril, et avada",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm haldab sisselogimist ise, seega WeKan seal pääsuvõtmeid ei paku.",
+    "You can add a passkey on each device, up to 20 per account.": "Saad lisada igas seadmes pääsuvõtme, kokku kuni 20 konto kohta.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Sandstormi ja OAuth2/OIDC kontodel on see menüüvalik peidetud."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Sisendiks võib anda faile, failidega kaustu või mitu",
@@ -313,14 +316,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Logi sisse sõrmejälje, näotuvastuse, ekraaniluku või turvavõtmega. WeKan salvestab ainult avaliku võtme.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Kui kaotad seadme, eemalda selle pääsuvõti ja logi kõikjal välja.",
     "Add a passkey": "Pääsuvõtme lisamine",
-    "You can add a passkey on each device, up to 20 per account.": "Saad lisada igas seadmes pääsuvõtme, kokku kuni 20 konto kohta.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Vali brauseris selle saidi pääsuvõti. Saad sisse logida kasutajanimeta.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Kinnita kõigi seansside lõpetamine. Pääsuvõtmed, parool ja sätted jäävad samaks.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm haldab sisselogimist ise, seega WeKan seal pääsuvõtmeid ei paku."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Kinnita kõigi seansside lõpetamine. Pääsuvõtmed, parool ja sätted jäävad samaks."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Koodi nõutakse ainult WeKani parooliga sisselogimisel.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Sandstormi ja OAuth2/OIDC kontodel on see menüüvalik peidetud.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Kui administraator nõuab kaheastmelist autentimist, seadista see enne jätkamist. Seda ei saa välja lülitada, kuni see on kohustuslik."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Seda näevad kõik sisselogitud liikmed.",
+    "On a phone you can also take a picture with the camera.": "Telefonis saad teha ka kaameraga pilti."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan salvestab need valikud sinu profiili.",
+    "Saving the number closes the popup.": "Arvu salvestamisel hüpikaken sulgub."
   }
 }

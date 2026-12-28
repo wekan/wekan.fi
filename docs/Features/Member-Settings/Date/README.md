@@ -2,12 +2,7 @@
 
 ## What it is
 
-The date format decides how dates are written in WeKan: year-month-day,
-day-month-year or month-day-year, with or without the time. It can be set at
-three levels - for everyone by a site admin, for one board by a board admin,
-and for yourself - and the most personal enabled one wins. The **Date** entry
-of the member menu also holds the first day of the week and the calendar
-system; they have pages of their own:
+Date chooses how dates are written for you, such as year-month-day or day-month-year, with or without the time. Your own enabled format wins over the board's and the site's. The same popup sets the first day of the week and the calendar system.
 
 - [Set day of the week start](Day-of-week-start.md)
 - [Calendar systems](Calendar-Systems.md)
@@ -23,17 +18,11 @@ system; they have pages of their own:
 
 ## How to use it
 
-**Set your own date format**
+Click your avatar or username at the top right and choose **Date**.
 
-1. Click your username or avatar at the top right, then **Date**.
-2. The popup first shows **Date Format for everyone** and **Board: Date
-   Format**, each *Enabled* or *Disabled* with its saved value, so you can see
-   what you would inherit.
-3. Under **Member Settings: Date Format**, tick the checkbox (it shows
-   *Enabled* or *Disabled* at once) and pick a format in the drop-down.
-4. Optionally set **Set day of the week start** and **Calendar system (date
-   display)** below it.
-5. Click **Save**. Save applies all three selections.
+The top of the popup shows the site's and the current board's formats, so you can see what you would inherit. Tick Member Settings: Date Format and choose a format, set the week start and calendar system if you like, and click Save. Untick your format and save to follow the board or site again.
+
+**Member Settings: Date Format** → **Set day of the week start** → **Calendar system (date display)** → **Save**
 
 Date format settings apply in this order, using only checked settings:
 

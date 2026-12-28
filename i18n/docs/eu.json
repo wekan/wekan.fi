@@ -52,7 +52,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google-k helbide honetara itzultzen zaitu. WeKan beste nonbait irekitzen baduzu, saioa hasteko orriak ohartaraziko dizu ezin duzula saioa hasi.",
     "Testing login with local identity servers": "Saioa hasteko probak tokiko identitate-zerbitzariekin",
     "Brute force protection: accounts lockout": "Kontuak blokeatzea indar gordineko erasoen aurka",
-    "Click your avatar to open": "Egin klik zure avatarrean hau irekitzeko:"
+    "Click your avatar to open": "Egin klik zure avatarrean hau irekitzeko:",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstormek berak kudeatzen du saio-hasiera, eta horregatik WeKanek ez du han sarbide-gakorik eskaintzen.",
+    "You can add a passkey on each device, up to 20 per account.": "Gailu bakoitzean sarbide-gako bat gehi dezakezu, gehienez 20 kontu bakoitzeko.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Menuko aukera ezkutatuta dago Sandstorm eta OAuth2/OIDC kontuetarako."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Fitxategiak, fitxategiak dituzten direktorioak edo hainbat",
@@ -310,14 +313,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Hasi saioa hatz-markarekin, aurpegi-ezagutzarekin, pantaila-blokeoarekin edo segurtasun-giltzarekin. WeKanek gako publikoa soilik gordetzen du.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Gailu bat galtzen baduzu, kendu haren sarbide-gakoa eta itxi saioa toki guztietan.",
     "Add a passkey": "Sarbide-gako bat gehitzea",
-    "You can add a passkey on each device, up to 20 per account.": "Gailu bakoitzean sarbide-gako bat gehi dezakezu, gehienez 20 kontu bakoitzeko.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Aukeratu gune honetako sarbide-gako bat nabigatzailean. Erabiltzaile-izenik gabe has dezakezu saioa.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Berretsi saio guztiak amaitzeko. Sarbide-gakoak, pasahitza eta ezarpenak ez dira aldatuko.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstormek berak kudeatzen du saio-hasiera, eta horregatik WeKanek ez du han sarbide-gakorik eskaintzen."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Berretsi saio guztiak amaitzeko. Sarbide-gakoak, pasahitza eta ezarpenak ez dira aldatuko."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "WeKaneko pasahitzarekin saioa hastean bakarrik eskatzen da kodea.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Menuko aukera ezkutatuta dago Sandstorm eta OAuth2/OIDC kontuetarako.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Administratzaileak bi faktoreko autentifikazioa eskatzen badu, konfiguratu jarraitu aurretik. Ezin duzu desgaitu derrigorrezkoa den bitartean."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Saioa hasi duten kide guztiek ikusten dute.",
+    "On a phone you can also take a picture with the camera.": "Telefonoan, kamerarekin argazki bat ere atera dezakezu."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKanek zure profilean gordetzen ditu aukera hauek.",
+    "Saving the number closes the popup.": "Zenbakia gordetzean leiho gainerakorra ixten da."
   }
 }

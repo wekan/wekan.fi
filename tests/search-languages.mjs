@@ -202,6 +202,22 @@ try {
     const translated = translator(dictionary, path)('What it is');
     assert.ok(translated, 'Missing heading in ' + name);
     const localized = localize(db, dictionary);
+    const members = '/docs/Features/Member-Settings/';
+    for (const guide of ['', 'Change-Avatar', 'Change-Font', 'Change-Language', 'Change-Password',
+      'Change-Settings', 'Date', 'Edit-Profile', 'Hidden-Boards', 'Invite-People', 'Passkeys', 'SQRL']) {
+      const target = members + (guide ? guide + '/' : '');
+      const t = translator(dictionary, target);
+      for (const part of ['what-it-is', 'how-it-works']) {
+        const key = 'help-member-' + (guide.toLowerCase() || 'settings') + '-' + part + '-description';
+        const source = english[key];
+        const value = t(source);
+        assert.ok(value && localized.get(target).body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + key);
+        if (guide === 'Change-Language' && part === 'how-it-works') {
+          check(value, localized, name, target);
+          check(source, localized, name, target);
+        }
+      }
+    }
     const sponsorship = '/sponsor/';
     const prices = translator(dictionary, sponsorship);
     const platinum = english['wekan-fi-sponsorship-400'];
@@ -227,6 +243,17 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      for (const [guide, keys] of [
+        ['Change-Avatar', ['204f6cebed059d772645', '20816510f76bec1e1fb3']],
+        ['Change-Settings', ['c7910120a00de5f6b4fa', '039ed49cb53d57f63a20']],
+      ]) {
+        const target = members + guide + '/';
+        for (const key of keys) {
+          const label = english['wekan-fi-text-' + key];
+          const value = translator(dictionary, target)(label);
+          assert.ok(value && localized.get(target).body.includes(value), name + ' ' + label);
+        }
+      }
       const loginIndex = '/docs/Features/Login-Page/';
       const loginLabel = translator(dictionary, loginIndex);
       for (const key of ['00666ed2531a8b9fb4ff', 'b5b3991de7d1c9faa47a', '02f865a6cf7af20d2ee1',

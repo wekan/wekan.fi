@@ -81,7 +81,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google stuurt je terug naar dit adres. Als je WeKan op een ander adres opent, waarschuwt de aanmeldpagina dat je de aanmelding niet kunt voltooien.",
     "Testing login with local identity servers": "Aanmelden testen met lokale identiteitsservers",
     "Brute force protection: accounts lockout": "Accountvergrendeling om herhaald raden van wachtwoorden te voorkomen",
-    "Click your avatar to open": "Klik op je avatar om dit te openen:"
+    "Click your avatar to open": "Klik op je avatar om dit te openen:",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm regelt zelf het aanmelden. Daarom biedt WeKan daar geen toegangssleutels aan.",
+    "You can add a passkey on each device, up to 20 per account.": "Je kunt op elk apparaat een toegangssleutel toevoegen, tot 20 per account.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "De menuoptie is verborgen voor Sandstorm- en OAuth2/OIDC-accounts."
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Open de regels via het menu",
@@ -351,14 +354,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Meld je aan met een vingerafdruk, gezichtsherkenning, schermvergrendeling of beveiligingssleutel. WeKan bewaart alleen de openbare sleutel.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Als je een apparaat verliest, verwijder dan de toegangssleutel ervan en meld je overal af.",
     "Add a passkey": "Een toegangssleutel toevoegen",
-    "You can add a passkey on each device, up to 20 per account.": "Je kunt op elk apparaat een toegangssleutel toevoegen, tot 20 per account.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Kies in je browser een toegangssleutel voor deze site. Je kunt je zonder gebruikersnaam aanmelden.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Bevestig om alle sessies te beëindigen. Je toegangssleutels, wachtwoord en instellingen blijven ongewijzigd.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm regelt zelf het aanmelden. Daarom biedt WeKan daar geen toegangssleutels aan."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Bevestig om alle sessies te beëindigen. Je toegangssleutels, wachtwoord en instellingen blijven ongewijzigd."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "De code is alleen vereist als je je aanmeldt met een WeKan-wachtwoord.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "De menuoptie is verborgen voor Sandstorm- en OAuth2/OIDC-accounts.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Als je beheerder tweefactorauthenticatie verplicht stelt, stel deze dan in voordat je verdergaat. Je kunt deze niet uitschakelen zolang die verplicht is."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Alle aangemelde leden zien deze optie.",
+    "On a phone you can also take a picture with the camera.": "Op een telefoon kun je ook een foto maken met de camera."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan slaat deze keuzes op in je profiel.",
+    "Saving the number closes the popup.": "Zodra je het getal opslaat, sluit het pop-upvenster."
   }
 }

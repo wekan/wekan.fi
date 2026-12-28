@@ -52,7 +52,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google otab sinda tagaze necehe adresaha. Ku avad WeKan toižes adresas, sissekirjutandan leht sanub, mi sissekirjutandad ei voi lopetta.",
     "Testing login with local identity servers": "Sissekirjutandan koitus paikaližiden identitetan serveroidenke",
     "Brute force protection: accounts lockout": "Tilojen lukičend salasanan arvandad vasta",
-    "Click your avatar to open": "Paina oma kuva avadakseš"
+    "Click your avatar to open": "Paina oma kuva avadakseš",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm iče ohjab sišätulendad, sikš WeKan ei anda sigä sišätulendan avadimid.",
+    "You can add a passkey on each device, up to 20 per account.": "Void ližata sišätulendan avadimen kaikučele laittele, kuni 20 ühtel tilal.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Menün punkt om peittud Sandstorm- da OAuth2/OIDC-kävitajiden edest."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Voit anda failad, papkad failoidenke vai",
@@ -310,14 +313,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Tule sišä sormen jälgen, kasvoiden tundmižen, ekranan lukun vai turva-avadimen abul. WeKan panda muistho vai avonedan avadimen.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Ku kadodad laiten, heita sen sišätulendan avadin da lähte ulos kaikiš päi.",
     "Add a passkey": "Ližata sišätulendan avadin",
-    "You can add a passkey on each device, up to 20 per account.": "Void ližata sišätulendan avadimen kaikučele laittele, kuni 20 ühtel tilal.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Valiče selainas necen saitan sišätulendan avadin. Void tulda sišä kävitajan nimetpäi.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Vahvista kaikiden sessijoiden lopetand. Avadimed, salasana da sädlused jääba endižikš.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm iče ohjab sišätulendad, sikš WeKan ei anda sigä sišätulendan avadimid."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Vahvista kaikiden sessijoiden lopetand. Avadimed, salasana da sädlused jääba endižikš."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Kod om tarbhai vai konz tuləd sišä WeKan-an salasananke.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Menün punkt om peittud Sandstorm- da OAuth2/OIDC-kävitajiden edest.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Ku administrator pakitab kahte faktorad, säta kahtfaktoran tundmine edel jatkamist. Et voi kändta sidä poi, kuni se om vajag."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Kaik sišä tulnuded členad nägeba necen valičendan.",
+    "On a phone you can also take a picture with the camera.": "Telefonal void mugažo teha kuvan kameral."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan panda nece valičendad sinun profilha.",
+    "Saving the number closes the popup.": "Konz kirjutad lujun muštho, ikn sulgese."
   }
 }

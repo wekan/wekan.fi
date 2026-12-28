@@ -193,6 +193,30 @@ def build_translations(output)
       shared = (dictionary["__docs"] ||= {})["*"] ||= {}
       shared[path] ||= labels.join(" / ")
     end
+    # Bind ambiguous labels such as Font and Default to the member menu
+    # and its popups. Full help paragraphs use the exact-text matcher above.
+    {
+      "Change-Avatar" => %w[change-avatar],
+      "Change-Font" => %w[change-font font-default font-size font-size-smaller font-size-small
+                          font-size-default font-size-large font-size-larger font-size-largest text-color],
+      "Change-Language" => %w[changeLanguagePopup-title],
+      "Change-Password" => %w[changePasswordPopup-title],
+      "Change-Settings" => %w[change-settings],
+      "Date" => %w[date],
+      "Edit-Profile" => %w[edit-profile],
+      "Hidden-Boards" => %w[hiddenBoardsPopup-title hidden-boards-none],
+      "Invite-People" => %w[invite-people],
+      "Passkeys" => %w[passkeysPopup-title passkey-add passkeys-none passkeys-unsupported],
+      "SQRL" => %w[sqrlPopup-title],
+    }.each do |guide_name, fields|
+      page = "/docs/Features/Member-Settings/#{guide_name}/"
+      next unless File.file?("#{output}#{page}index.html")
+      entries = ((dictionary["__docs"] ||= {})[page] ||= {})
+      fields.each do |key|
+        value = catalog[key]
+        entries[english.fetch(key)] ||= value if value.is_a?(String) && !value.strip.empty?
+      end
+    end
     # Keep form labels, help text and confirmations in sync with the app.
     {
       "Two-Factor-Authentication" => %w[memberMenuPopup-title twoFactorAuthPopup-title

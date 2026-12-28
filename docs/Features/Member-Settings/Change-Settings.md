@@ -2,12 +2,9 @@
 
 ## What it is
 
-**Change Settings** holds your personal editing and display choices: drag
-handles, marking changed cards, what happens to the title and the form when
-you add a card, the focus outline, saving editors with Enter, opening many
-cards, the checklist sound, the list card count and the card-description
-rescue dialogue. They are saved to your profile and apply only to you, on every
-board.
+Change Settings holds your personal editing and display choices, such as drag handles, marking cards changed since you last opened them, the focus outline, saving editors with Enter, opening many cards at once and the checklist sound. They apply only to you, on every board.
+
+WeKan saves these choices to your profile.
 
 To change date format, the first day of the week or the calendar system, use
 [Member Settings / Date](Date/README.md).
@@ -26,11 +23,13 @@ To control delivery, use [Notifications](Notifications.md).
 
 ## How to use it
 
-1. Click your username or avatar at the top right, then **Change Settings**.
-2. Click a switch to turn it on or off. A check mark shows that it is on. The
-   switches are saved at once.
-3. For **Show cards count if list contains more than**, type a number and click
-   **Save**. **Save** applies this number and closes the popup.
+Click your avatar or username at the top right and choose **Change Settings**.
+
+Click a switch to turn it on or off; a check mark shows it is on and it is saved at once. For Show cards count if list contains more than, type a number and click Save. Date format, week start and notifications have entries of their own in Member Settings.
+
+**Show cards count if list contains more than** → **Save**
+
+Saving the number closes the popup.
 
 The switches, in the order of the popup:
 

@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ju kthen në këtë adresë. Nëse e hapni WeKan diku tjetër, faqja e hyrjes ju paralajmëron se hyrja nuk mund të përfundojë.",
     "Testing login with local identity servers": "Provimi i hyrjes me shërbyes vendorë identiteti",
     "Brute force protection: accounts lockout": "Bllokimi i llogarive kundër provave të përsëritura të fjalëkalimeve",
-    "Click your avatar to open": "Klikoni avatarin tuaj për të hapur"
+    "Click your avatar to open": "Klikoni avatarin tuaj për të hapur",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm e administron vetë hyrjen, ndaj WeKan nuk ofron çelësa kalimi atje.",
+    "You can add a passkey on each device, up to 20 per account.": "Mund të shtoni një çelës kalimi në çdo pajisje, deri në 20 për llogari.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Zëri i menusë është i fshehur për llogaritë Sandstorm dhe OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Pranon skedarë, drejtori me skedarë ose skedarë",
@@ -313,14 +316,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Hyni me gjurmë gishti, njohje të fytyrës, kyçje të ekranit ose çelës sigurie. WeKan ruan vetëm çelësin publik.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Nëse humbni një pajisje, hiqni çelësin e saj të kalimit dhe dilni nga të gjitha pajisjet.",
     "Add a passkey": "Shtimi i një çelësi kalimi",
-    "You can add a passkey on each device, up to 20 per account.": "Mund të shtoni një çelës kalimi në çdo pajisje, deri në 20 për llogari.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Në shfletues zgjidhni një çelës kalimi për këtë sajt. Mund të hyni pa emër përdoruesi.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Konfirmoni për të mbyllur të gjitha sesionet. Çelësat e kalimit, fjalëkalimi dhe cilësimet mbeten të njëjta.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm e administron vetë hyrjen, ndaj WeKan nuk ofron çelësa kalimi atje."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Konfirmoni për të mbyllur të gjitha sesionet. Çelësat e kalimit, fjalëkalimi dhe cilësimet mbeten të njëjta."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Kodi kërkohet vetëm kur hyni me një fjalëkalim WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Zëri i menusë është i fshehur për llogaritë Sandstorm dhe OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Nëse administratori kërkon vërtetim me dy faktorë, konfigurojeni para se të vazhdoni. Nuk mund ta çaktivizoni për sa kohë që është i detyrueshëm."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Këtë mundësi e shohin të gjithë anëtarët që kanë hyrë.",
+    "On a phone you can also take a picture with the camera.": "Në telefon mund të bëni edhe një fotografi me kamerën."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan i ruan këto zgjedhje në profilin tuaj.",
+    "Saving the number closes the popup.": "Kur ruani numrin, dritarja mbyllet."
   }
 }

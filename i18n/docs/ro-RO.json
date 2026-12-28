@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vă redirecționează la această adresă. Dacă deschideți WeKan la altă adresă, pagina de autentificare vă avertizează că autentificarea nu se poate încheia.",
     "Testing login with local identity servers": "Testarea autentificării cu servere locale de identitate",
     "Brute force protection: accounts lockout": "Blocarea conturilor împotriva atacurilor prin forță brută",
-    "Click your avatar to open": "Faceți clic pe avatar pentru a deschide"
+    "Click your avatar to open": "Faceți clic pe avatar pentru a deschide",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestionează autentificarea, așa că WeKan nu oferă chei de acces acolo.",
+    "You can add a passkey on each device, up to 20 per account.": "Puteți adăuga o cheie de acces pe fiecare dispozitiv, maximum 20 pe cont.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Opțiunea din meniu este ascunsă pentru conturile Sandstorm și OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Acceptă fișiere, directoare cu fișiere sau fișiere",
@@ -312,14 +315,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Autentificați-vă cu amprenta, recunoașterea facială, blocarea ecranului sau o cheie de securitate. WeKan păstrează doar cheia publică.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Dacă pierdeți un dispozitiv, eliminați cheia lui de acces și deconectați-vă de peste tot.",
     "Add a passkey": "Adăugarea unei chei de acces",
-    "You can add a passkey on each device, up to 20 per account.": "Puteți adăuga o cheie de acces pe fiecare dispozitiv, maximum 20 pe cont.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Alegeți în browser o cheie de acces pentru acest site. Vă puteți autentifica fără nume de utilizator.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Confirmați pentru a încheia toate sesiunile. Cheile de acces, parola și setările rămân neschimbate.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestionează autentificarea, așa că WeKan nu oferă chei de acces acolo."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Confirmați pentru a încheia toate sesiunile. Cheile de acces, parola și setările rămân neschimbate."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Codul este necesar numai când te autentifici cu o parolă WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Opțiunea din meniu este ascunsă pentru conturile Sandstorm și OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Dacă administratorul impune autentificarea cu doi factori, configureaz-o înainte de a continua. Nu o poți dezactiva cât timp este obligatorie."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Toți membrii autentificați văd această opțiune.",
+    "On a phone you can also take a picture with the camera.": "Pe telefon poți face și o fotografie cu camera."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan salvează aceste opțiuni în profilul tău.",
+    "Saving the number closes the popup.": "Când salvezi numărul, fereastra se închide."
   }
 }

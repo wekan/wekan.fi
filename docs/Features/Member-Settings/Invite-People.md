@@ -2,10 +2,7 @@
 
 ## What it is
 
-**Invite People** sends an e-mail with an invitation code to people who do not
-have an account yet, so they can register while self-registration is off. You
-can also pick boards they join when they register. It lets members of an
-organization's own e-mail domain bring colleagues in without an administrator.
+Invite People sends an email with an invitation code to people who do not have an account yet, so they can register while self-registration is off. It lets members of the organization's own email domain bring in colleagues without an administrator.
 
 ## Read more
 
@@ -31,15 +28,16 @@ Administrators can also invite from the box in Admin Panel / People / Login.
 
 **Send invitations**
 
-1. Click your username or avatar at the top right, then **Invite People**.
-2. In **Email Addresses**, write one address per line, or several separated by
-   commas. Addresses are lowercased; anything that does not look like an
-   e-mail address is skipped. With no valid address, nothing is sent.
-3. Under **To board(s)**, tick the boards the invited people should join when
-   they register. The list shows your boards, each with a checkbox.
-4. Click **Invite**. The top of the popup then says *Invitation to register
-   sent with success*, or *Error while sending invitation to register*. The
-   popup stays open.
+Click your avatar or username at the top right and choose **Invite People**.
+
+Write the email addresses, one per line or separated by commas, tick the boards they should join when they register, and click Invite. The popup says whether the invitations were sent. You need a board role that may invite for every ticked board, and an address that already has an account stops the sending.
+
+**Email Addresses** → **To board(s)** → **Invite**
+
+Addresses are lowercased. Invalid addresses are skipped. With no valid address, nothing is sent. The popup stays open and shows one of these messages.
+
+- *Invitation to register sent with success*
+- *Error while sending invitation to register*
 
 **What the server checks**
 

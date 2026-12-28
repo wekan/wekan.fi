@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Use translated WeKan help and menu labels in twelve Member Settings guides. Check the translated search index for all twelve and search for language selection in English and the selected language. Thanks to xet7.
+
 - Use menu 1 for Git and menu 6 for Release All and Release All Missing on Unix and Windows. Thanks to xet7.
 
 - Translate two-factor setup and password login requirements across Europe. Reuse the application’s verification prompts and test searches in both languages. Thanks to xet7.

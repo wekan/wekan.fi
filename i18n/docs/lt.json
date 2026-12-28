@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google grąžina jus šiuo adresu. Jei atversite WeKan kitu adresu, prisijungimo puslapyje bus įspėjama, kad prisijungti nepavyks.",
     "Testing login with local identity servers": "Prisijungimo tikrinimas naudojant vietinius tapatybės serverius",
     "Brute force protection: accounts lockout": "Paskyrų užrakinimas nuo slaptažodžių spėjimo",
-    "Click your avatar to open": "Spustelėkite savo profilio paveikslėlį ir atverkite"
+    "Click your avatar to open": "Spustelėkite savo profilio paveikslėlį ir atverkite",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Prisijungimą tvarko pati „Sandstorm“, todėl WeKan ten nesiūlo prieigos raktų.",
+    "You can add a passkey on each device, up to 20 per account.": "Kiekviename įrenginyje galite pridėti prieigos raktą, iš viso iki 20 vienai paskyrai.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "„Sandstorm“ ir „OAuth2/OIDC“ paskyrose šis meniu punktas paslėptas."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Galima pateikti failus, aplankus su failais arba",
@@ -313,14 +316,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Prisijunkite piršto atspaudu, veido atpažinimu, ekrano užraktu arba saugos raktu. WeKan saugo tik viešąjį raktą.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Jei pamestumėte įrenginį, pašalinkite jo prieigos raktą ir atsijunkite visur.",
     "Add a passkey": "Prieigos rakto pridėjimas",
-    "You can add a passkey on each device, up to 20 per account.": "Kiekviename įrenginyje galite pridėti prieigos raktą, iš viso iki 20 vienai paskyrai.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Naršyklėje pasirinkite šios svetainės prieigos raktą. Galite prisijungti be naudotojo vardo.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Patvirtinkite visų seansų užbaigimą. Prieigos raktai, slaptažodis ir nuostatos nepasikeis.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Prisijungimą tvarko pati „Sandstorm“, todėl WeKan ten nesiūlo prieigos raktų."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Patvirtinkite visų seansų užbaigimą. Prieigos raktai, slaptažodis ir nuostatos nepasikeis."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Kodas reikalingas tik jungiantis su „WeKan“ slaptažodžiu.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "„Sandstorm“ ir „OAuth2/OIDC“ paskyrose šis meniu punktas paslėptas.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Jei administratorius reikalauja dviejų veiksnių autentifikavimo, prieš tęsdami jį nustatykite. Kol jis privalomas, jo išjungti negalite."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Šią parinktį mato visi prisijungę nariai.",
+    "On a phone you can also take a picture with the camera.": "Telefone taip pat galite nufotografuoti fotoaparatu."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "„WeKan“ išsaugo šias parinktis jūsų profilyje.",
+    "Saving the number closes the popup.": "Išsaugojus skaičių iškylantysis langas užsidaro."
   }
 }

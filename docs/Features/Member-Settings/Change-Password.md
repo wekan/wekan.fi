@@ -2,11 +2,9 @@
 
 ## What it is
 
-**Change Password** replaces the password you sign in to WeKan with. It is
-meant for accounts with a WeKan password: the entry is hidden on Sandstorm and
-for accounts that sign in with OAuth2, whose password lives at the identity
-provider. After a change, every session of your account is signed out, this
-one too, and you sign in again with the new password.
+Change Password replaces the password you sign in to WeKan with. It is for accounts with a WeKan password; accounts that sign in through another service change their password there.
+
+The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.
 
 ## Read more
 
@@ -24,13 +22,11 @@ one too, and you sign in again with the new password.
 
 ## How to use it
 
-1. Click your username or avatar at the top right, then **Change Password**.
-2. The popup is the standard change-password form of the accounts package
-   (useraccounts, state `changePwd`): your current password, the new password
-   and the new password again. The cursor starts in the current-password field.
-3. Fill in the three fields and submit.
-4. WeKan signs every session of the account out and opens the sign-in page;
-   sign in with the new password.
+Click your avatar or username at the top right and choose **Change Password**.
+
+Enter your current password, then the new password twice, and submit. The site may require a minimum length and refuse passwords that are too close to your username or email, or found in known data breaches. After the change every session of your account is signed out, and you sign in again with the new password.
+
+The form opens with the cursor in the current password field (useraccounts state `changePwd`).
 
 Which new passwords are accepted:
 

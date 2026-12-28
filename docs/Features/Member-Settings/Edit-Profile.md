@@ -2,11 +2,9 @@
 
 ## What it is
 
-**Edit Profile** changes how other people see you in WeKan - your full name and
-initials - and, when the site allows it, your username and e-mail address. When
-the site allows members to delete themselves, it is also where you delete or
-anonymize your own account. The entry is hidden for accounts that sign in with
-OAuth2, whose profile comes from the identity provider.
+Edit Profile changes how other people see you in WeKan: your full name and initials, and, when the site allows it, your username and email address. When the site allows it, you can also delete or anonymize your own account here.
+
+The entry is hidden for accounts that sign in with OAuth2, whose profile comes from the identity provider.
 
 ## Read more
 
@@ -21,22 +19,20 @@ OAuth2, whose profile comes from the identity provider.
 
 ## How to use it
 
+Click your avatar or username at the top right and choose **Edit Profile**.
+
+Change the fields and click Save; the popup closes when it worked and shows the error otherwise. A username or email address already used by another account is refused, and a changed email address is marked unverified. Delete removes your account with no undo, while Anonymize account keeps your history but replaces your name.
+
 **Change your name, initials, username or e-mail**
 
-1. Click your username or avatar at the top right, then **Edit Profile**.
-2. Change the fields you may change:
+| Field | Editable when |
+| --- | --- |
+| **Full Name** | always (up to 256 characters) |
+| **Username** | **Username Change** is allowed in [Admin Panel / People / Login](../Admin-Panel/People/Login.md); otherwise read-only |
+| **Initials** | always (up to 20 characters); shown in the avatar when you have no picture |
+| **Email** | **Allow Email Change** is on in [Admin Panel / People / E-mail](../Admin-Panel/People/E-mail.md); otherwise read-only |
 
-   | Field | Editable when |
-   | --- | --- |
-   | **Full Name** | always (up to 256 characters) |
-   | **Username** | **Username Change** is allowed in [Admin Panel / People / Login](../Admin-Panel/People/Login.md); otherwise read-only |
-   | **Initials** | always (up to 20 characters); shown in the avatar when you have no picture |
-   | **Email** | **Allow Email Change** is on in [Admin Panel / People / E-mail](../Admin-Panel/People/E-mail.md); otherwise read-only |
-
-3. Click **Save**. The popup closes when the save worked, and stays open with
-   the error otherwise.
-
-What Save does:
+**Save**
 
 - Full name and initials are always saved.
 - A changed e-mail address replaces your address and is marked unverified. It

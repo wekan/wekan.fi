@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google te porta indrìo a sto indiriso. Se te verzi WeKan a n’altro indiriso, ła pàjina de aceso ła te avisa che no te pol finir l’aceso.",
     "Testing login with local identity servers": "Provar l’aceso co server de identità łocałi",
     "Brute force protection: accounts lockout": "Bloco dei conti par evitar che i indovina łe password",
-    "Click your avatar to open": "Fà clic sul to avatar par verzir"
+    "Click your avatar to open": "Fà clic sul to avatar par verzir",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestise l’aceso, donca WeKan no ofre ciavi de aceso łà.",
+    "You can add a passkey on each device, up to 20 per account.": "Te pol zontar na ciave de aceso su ogni aparecio, fin a 20 par conto.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Ła voxe del menù xe sconta par i account Sandstorm e OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "El aceta file, cartełe co file o file",
@@ -312,14 +315,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Entra co l’inpronta del déo, el riconosimento de ła fàsa, el bloco del schermo o na ciave de seguresa. WeKan salva soło ła ciave pùblega.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Se te perdi un aparecio, cava ła so ciave de aceso e va fora dapartuto.",
     "Add a passkey": "Zontar na ciave de aceso",
-    "You can add a passkey on each device, up to 20 per account.": "Te pol zontar na ciave de aceso su ogni aparecio, fin a 20 par conto.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Sernisi inte el navigador na ciave de aceso par sto sito. Te pol entrar sensa nome utente.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Conferma par sarar tute łe sesion. Łe ciavi, ła password e łe inpostasion no łe canbia.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestise l’aceso, donca WeKan no ofre ciavi de aceso łà."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Conferma par sarar tute łe sesion. Łe ciavi, ła password e łe inpostasion no łe canbia."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "El còdexe xe richiesto soło co te entri co na password de WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Ła voxe del menù xe sconta par i account Sandstorm e OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Se l’aministrador el domanda l’autenticazion a do fatori, configùreła prima de ndar vanti. No te pol dezativarła fin che ła xe obłigatoria."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Tuti i menbri che i ga fato l’aceso i vede sta opsion.",
+    "On a phone you can also take a picture with the camera.": "Sul tełèfono te pol anca far na foto co ła fotocàmera."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan el salva ste selte inte’l to profiło.",
+    "Saving the number closes the popup.": "Co te salvi el nùmaro, ła fenestra se sara."
   }
 }

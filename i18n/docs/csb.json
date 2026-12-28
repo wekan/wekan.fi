@@ -52,7 +52,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google wrôcô do ny adresë. Czej òtemkniesz WeKan jindze, starna logòwaniô òstrzédżë, że ni mòże skùńczëc logòwaniô.",
     "Testing login with local identity servers": "Testowanié logòwaniô z lokalnyma serwerama identicznoscë",
     "Brute force protection: accounts lockout": "Blokada kònt przed zgadywanim hasłów",
-    "Click your avatar to open": "Klëkni swòj awatar, żebë òtemknąc"
+    "Click your avatar to open": "Klëkni swòj awatar, żebë òtemknąc",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm sóm sprôwió logòwanim, dlôte WeKan nie dôwô tam kluczów przistãpù.",
+    "You can add a passkey on each device, up to 20 per account.": "Na kòżdim ùrządzenim mòżesz dodac klucz przistãpù, do 20 na kònto.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Pùnkt menu je zatacony dlô kòntów Sandstorm i OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Przëjimô lopczi, katalogòwé z lopkama abò czile",
@@ -309,14 +312,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Zalogùj sã òdcëskã pôlca, rozpòznanim gãbë, blokadą ekranu abò kluczã bezpiekù. WeKan zapisëje le pùbliczny klucz.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Jak zgùbisz ùrządzenié, rëmôj jegò klucz przistãpù ë wëlogùj sã wszãdze.",
     "Add a passkey": "Dodanié klucza przistãpù",
-    "You can add a passkey on each device, up to 20 per account.": "Na kòżdim ùrządzenim mòżesz dodac klucz przistãpù, do 20 na kònto.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Wëbierz w przezérnikù klucz przistãpù dlô ti starnë. Mòżesz sã zalogòwac bez miona brëkòwnika.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Pòcwierdzë zakùńczenié wszëtczich sesëjów. Klucze przistãpù, hasło ë ùstawienia sã nie zmienią.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm sóm sprôwió logòwanim, dlôte WeKan nie dôwô tam kluczów przistãpù."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Pòcwierdzë zakùńczenié wszëtczich sesëjów. Klucze przistãpù, hasło ë ùstawienia sã nie zmienią."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Kòd je pòtrzébny blós przë logòwanim z hasłã WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Pùnkt menu je zatacony dlô kòntów Sandstorm i OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Jeżlë administrator wëmôgô dwùfaktorowégò ùwierzëtelnieniô, ùstôwi je przed dalszą robòtą. Nie mòżesz gò wëłączëc, pòkąd je òbòwiązkòwé."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Kòżdi zalogòwóny człónk widzy nã òptacëjã.",
+    "On a phone you can also take a picture with the camera.": "Na telefónie mòżesz téż zrobic òdjimk aparatã."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan zapisëje te wëbiérczi w twòjim profilu.",
+    "Saving the number closes the popup.": "Pò zapisanim lëczbë òkno sã zamikô."
   }
 }

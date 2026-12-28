@@ -2,12 +2,9 @@
 
 ## What it is
 
-**Font** lets each member choose the typeface, the text size and the text color
-of the whole WeKan interface for themselves
-([#4759](https://github.com/wekan/wekan/issues/4759)). It helps reading: a
-larger size, a familiar font, or a color that suits your eyes. The choices are
-personal, saved to your profile, and apply at once: there is no Save button.
-Every signed-in member sees it.
+Font lets you choose the typeface, text size and text colour of the whole WeKan interface for yourself. It helps reading, for example with a larger size or a colour that suits your eyes.
+
+[#4759](https://github.com/wekan/wekan/issues/4759)
 
 ## Read more
 
@@ -23,16 +20,19 @@ Every signed-in member sees it.
 
 ## How to use it
 
-1. Click your username or avatar at the top right, then **Font**.
-2. Under **Font**, click **Default (no custom font)** or one of the font
-   buttons. Each button is shown in its own font; only fonts this browser has
-   installed are offered.
-3. Check the preview line (*The quick brown fox jumps over the lazy dog
-   0123456789*); it uses the chosen font, size and text color.
-4. Under **Font size**, click Smaller, Small, Default, Large, Larger or Largest.
-5. Under **Text color**, pick a color on the color wheel, or click **Remove** to
-   go back to the theme's color. When WeKan had to adjust the color to make it
-   readable on the current theme, the popup shows the color actually used.
+Click your avatar or username at the top right and choose **Font**.
+
+Click Default or one of the font buttons; only fonts installed in your browser are offered. Choose a size and pick a text colour on the colour wheel, or click Remove to go back to the theme's colour. Changes apply at once and are saved to your profile, and the preview line shows the result.
+
+Each button uses its own font. If WeKan adjusts a colour for readability, the popup shows the actual colour.
+
+**Font** → **Default (no custom font)**
+
+> The quick brown fox jumps over the lazy dog 0123456789
+
+**Font size** → **Smaller** / **Small** / **Default** / **Large** / **Larger** / **Largest**
+
+**Text color** → **Remove**
 
 ## How the numbers are calculated
 

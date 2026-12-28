@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ברענגט אײַך צוריק צו דער אַדרעס. אויב איר עפֿנט WeKan בײַ אַן אַנדער אַדרעס, וואָרנט דאָס אַרײַנשרײַבבלאַט אַז איר קענט נישט פֿאַרענדיקן דאָס אַרײַנשרײַבן.",
     "Testing login with local identity servers": "פּרוּוון דאָס אַרײַנשרײַבן מיט אָרטיקע אידענטיטעט־סערווערס",
     "Brute force protection: accounts lockout": "פֿאַרשליסן קאָנטעס כּדי צו פֿאַרהיטן דאָס טרעפֿן פּאַראָלן",
-    "Click your avatar to open": "קליקט אויף אײַער פּראָפֿילבילד כּדי צו עפֿענען"
+    "Click your avatar to open": "קליקט אויף אײַער פּראָפֿילבילד כּדי צו עפֿענען",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm פֿאַרוואַלט אַליין דאָס אַרײַנשרײַבן, דערפֿאַר שטעלט WeKan דאָרט נישט צו קיין אַרײַנגאַנג־שליסלען.",
+    "You can add a passkey on each device, up to 20 per account.": "איר קענט צולייגן אַן אַרײַנגאַנג־שליסל אויף יעדן אַפּאַראַט, ביז 20 אויף אַ קאָנטע.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "דער מעניו־פּונקט איז באַהאַלטן פֿאַר Sandstorm־ און OAuth2/OIDC־קאָנטעס."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "מע קען געבן טעקעס, טעקעס־פּאַפּקעס אָדער",
@@ -312,14 +315,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "שרײַבט זיך אַרײַן מיט אַ פֿינגעראָפּדרוק, פּנים־דערקענונג, אַן עקראַן־שלאָס אָדער אַ זיכערהייט־שליסל. WeKan היט נאָר דעם עפֿנטלעכן שליסל.",
     "If you lose a device, remove its passkey and sign out everywhere.": "אויב איר פֿאַרלירט אַן אַפּאַראַט, נעמט אַוועק זײַן אַרײַנגאַנג־שליסל און שרײַבט זיך אומעטום אַרויס.",
     "Add a passkey": "צולייגן אַן אַרײַנגאַנג־שליסל",
-    "You can add a passkey on each device, up to 20 per account.": "איר קענט צולייגן אַן אַרײַנגאַנג־שליסל אויף יעדן אַפּאַראַט, ביז 20 אויף אַ קאָנטע.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "קלײַבט אויס אינעם בלעטערער אַן אַרײַנגאַנג־שליסל פֿאַר דעם וועבזײַטל. איר קענט זיך אַרײַנשרײַבן אָן אַ באַניצערנאָמען.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "באַשטעטיקט כּדי צו פֿאַרענדיקן אַלע סעסיעס. אײַערע שליסלען, פּאַראָל און אײַנשטעלונגען בלײַבן די זעלבע.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm פֿאַרוואַלט אַליין דאָס אַרײַנשרײַבן, דערפֿאַר שטעלט WeKan דאָרט נישט צו קיין אַרײַנגאַנג־שליסלען."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "באַשטעטיקט כּדי צו פֿאַרענדיקן אַלע סעסיעס. אײַערע שליסלען, פּאַראָל און אײַנשטעלונגען בלײַבן די זעלבע."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "מען דאַרף דעם קאָד נאָר בײַם אַרײַנשרײַבן זיך מיט אַ WeKan־פּאַראָל.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "דער מעניו־פּונקט איז באַהאַלטן פֿאַר Sandstorm־ און OAuth2/OIDC־קאָנטעס.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "אויב דער אַדמיניסטראַטאָר פֿאָדערט אַ באַשטעטיקונג מיט צוויי פֿאַקטאָרן, שטעלט זי אײַן איידער איר גייט ווײַטער. איר קענט זי נישט אויסלעשן אַזוי לאַנג ווי זי איז אַ פֿאָדערונג."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "אַלע מיטגלידער וואָס האָבן זיך אַרײַנגעשריבן זעען די ברירה.",
+    "On a phone you can also take a picture with the camera.": "אויפֿן טעלעפֿאָן קענט איר אויך מאַכן אַ בילד מיט דער קאַמערע."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan היט די ברירות אין אײַער פּראָפֿיל.",
+    "Saving the number closes the popup.": "ווען איר היט די צאָל, פֿאַרמאַכט זיך דאָס פֿענצטער."
   }
 }

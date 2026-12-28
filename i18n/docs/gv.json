@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Ta Google dy chur erash gys yn enmys shoh. My t’ou fosley WeKan ayns boayl elley, nee yn duillag raa nagh vod oo loggal stiagh dy slane.",
     "Testing login with local identity servers": "Prowal loggal stiagh lesh shirveishee enney ynnydagh",
     "Brute force protection: accounts lockout": "Glassagh coontyssyn noi guillyn er focklyn follit",
-    "Click your avatar to open": "Crig er dty chaslys dy osley"
+    "Click your avatar to open": "Crig er dty chaslys dy osley",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Ta Sandstorm stiurey loggal stiagh hene, myr shen cha vel WeKan chebbal ogheryn çheet stiagh ayns shen.",
+    "You can add a passkey on each device, up to 20 per account.": "Foddee oo cur ogher çheet stiagh er dagh greie, seose gys 20 son dagh coontey.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Ta’n reih ’sy rolley follit son coontyssyn Sandstorm as OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "T’eh goaill coadanyn, coodaghyn lesh coadanyn ny coadanyn",
@@ -312,14 +315,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Log stiagh lesh cow meir, enney eddin, glesskey fastee ny ogher shickyrys. Cha vel WeKan freayll agh yn ogher foshlit.",
     "If you lose a device, remove its passkey and sign out everywhere.": "My chaill oo greie, gow ersooyl yn ogher çheet stiagh echey as log magh dy chooilley raad.",
     "Add a passkey": "Cur ogher çheet stiagh er",
-    "You can add a passkey on each device, up to 20 per account.": "Foddee oo cur ogher çheet stiagh er dagh greie, seose gys 20 son dagh coontey.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Reih ogher çheet stiagh son y ynnyd shoh ayns dty yeeaghadeyr. Foddee oo loggal stiagh gyn ennym ymmydeyr.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Feeree dy chur jerrey er dy chooilley hesshoon. Cha jean dty ogheryn, dty ockle follit ny dty hoieaghyn caghlaa.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Ta Sandstorm stiurey loggal stiagh hene, myr shen cha vel WeKan chebbal ogheryn çheet stiagh ayns shen."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Feeree dy chur jerrey er dy chooilley hesshoon. Cha jean dty ogheryn, dty ockle follit ny dty hoieaghyn caghlaa."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Cha nel feme er y choad agh tra t’ou goll stiagh lesh fockle follit WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Ta’n reih ’sy rolley follit son coontyssyn Sandstorm as OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "My ta’n reireyder shirrey firrinaghey daa-factoor, soiaghey eh roish my hed oo er. Cha nod oo eh y chur ass choud as ta feme er."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Ta dy chooilley oltey t’er gholl stiagh fakin y reih shoh.",
+    "On a phone you can also take a picture with the camera.": "Er çhellvane foddee oo cochaslys y ghoaill lesh y chamra neesht."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "Ta WeKan sauail ny reihyn shoh ayns dty phrofail.",
+    "Saving the number closes the popup.": "Tra t’ou sauail yn earroo, ta’n uinnag dooney."
   }
 }

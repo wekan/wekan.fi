@@ -2,12 +2,7 @@
 
 ## What it is
 
-**Member Settings** is the menu that opens when you click your username or
-avatar at the **top right**. It holds your own pages (My Cards, Due Cards,
-Bookmarks ...), the overviews (All Boards, Public, Archive), and every personal
-setting: profile, date, display, notifications, font, avatar, password,
-two-factor authentication, passkeys, language and logging out. Entries depend on
-your account type, role and site settings.
+Member Settings is your own menu, opened from your username or avatar at the top right. It has your own pages such as My Cards, Due Cards and Bookmarks, the board overviews, and all your personal settings, from profile and password to language and fonts.
 
 When a site administrator has given you a
 [feature profile](../Admin-Panel/Settings/Feature-Profiles.md) that hides
@@ -17,8 +12,7 @@ then hidden on purpose, not missing.
 
 ## How to use it
 
-Click your username or avatar at the top right and pick an entry. In menu
-order:
+Click your username or avatar and pick an entry; its page or popup opens. What you see depends on your account type, your role and the site's settings. When a site administrator's feature profile hides some features for you, the menu says how many are hidden.
 
 | Entry | What to use it for |
 | --- | --- |

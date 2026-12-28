@@ -52,7 +52,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google us retorna a aquesta adreça. Si obriu WeKan en una altra adreça, la pàgina d’inici de sessió us avisa que no podreu completar l’accés.",
     "Testing login with local identity servers": "Proves d’inici de sessió amb servidors d’identitat locals",
     "Brute force protection: accounts lockout": "Bloqueig de comptes per protegir-se dels atacs de força bruta",
-    "Click your avatar to open": "Feu clic a l’avatar per obrir"
+    "Click your avatar to open": "Feu clic a l’avatar per obrir",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestiona l’inici de sessió i per això WeKan no hi ofereix claus d’accés.",
+    "You can add a passkey on each device, up to 20 per account.": "Podeu afegir una clau d’accés a cada dispositiu, fins a 20 per compte.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "L’opció del menú s’amaga per als comptes de Sandstorm i OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Admet fitxers, directoris amb fitxers o fitxers",
@@ -309,14 +312,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Inicieu la sessió amb l’empremta digital, el reconeixement facial, el bloqueig de pantalla o una clau de seguretat. WeKan només desa la clau pública.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Si perdeu un dispositiu, suprimiu-ne la clau d’accés i tanqueu la sessió a tot arreu.",
     "Add a passkey": "Afegir una clau d’accés",
-    "You can add a passkey on each device, up to 20 per account.": "Podeu afegir una clau d’accés a cada dispositiu, fins a 20 per compte.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Trieu al navegador una clau d’accés per a aquest lloc. Podeu iniciar la sessió sense nom d’usuari.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Confirmeu per tancar totes les sessions. Les claus d’accés, la contrasenya i la configuració no canvien.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestiona l’inici de sessió i per això WeKan no hi ofereix claus d’accés."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Confirmeu per tancar totes les sessions. Les claus d’accés, la contrasenya i la configuració no canvien."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Només cal el codi quan inicieu la sessió amb una contrasenya de WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "L’opció del menú s’amaga per als comptes de Sandstorm i OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Si l’administrador exigeix l’autenticació de dos factors, configureu-la abans de continuar. No la podeu desactivar mentre sigui obligatòria."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Tots els membres que han iniciat la sessió veuen aquesta opció.",
+    "On a phone you can also take a picture with the camera.": "Al telèfon també podeu fer una foto amb la càmera."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan desa aquestes opcions al vostre perfil.",
+    "Saving the number closes the popup.": "En desar el nombre, es tanca la finestra emergent."
   }
 }

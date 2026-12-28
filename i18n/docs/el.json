@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Η Google σας επιστρέφει σε αυτή τη διεύθυνση. Αν ανοίξετε το WeKan αλλού, η σελίδα σύνδεσης σας προειδοποιεί ότι η σύνδεση δεν μπορεί να ολοκληρωθεί.",
     "Testing login with local identity servers": "Δοκιμή σύνδεσης με τοπικούς διακομιστές ταυτότητας",
     "Brute force protection: accounts lockout": "Κλείδωμα λογαριασμών για προστασία από διαδοχικές δοκιμές κωδικών",
-    "Click your avatar to open": "Πατήστε την εικόνα προφίλ σας για να ανοίξετε"
+    "Click your avatar to open": "Πατήστε την εικόνα προφίλ σας για να ανοίξετε",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Το Sandstorm διαχειρίζεται τη σύνδεση, οπότε το WeKan δεν προσφέρει κλειδιά πρόσβασης εκεί.",
+    "You can add a passkey on each device, up to 20 per account.": "Μπορείτε να προσθέσετε ένα κλειδί πρόσβασης σε κάθε συσκευή, έως 20 ανά λογαριασμό.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Η επιλογή του μενού είναι κρυφή για λογαριασμούς Sandstorm και OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Δέχεται αρχεία, καταλόγους με αρχεία ή αρχεία",
@@ -312,14 +315,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Συνδεθείτε με δακτυλικό αποτύπωμα, αναγνώριση προσώπου, κλείδωμα οθόνης ή κλειδί ασφαλείας. Το WeKan αποθηκεύει μόνο το δημόσιο κλειδί.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Αν χάσετε μια συσκευή, αφαιρέστε το κλειδί πρόσβασής της και αποσυνδεθείτε από παντού.",
     "Add a passkey": "Προσθήκη κλειδιού πρόσβασης",
-    "You can add a passkey on each device, up to 20 per account.": "Μπορείτε να προσθέσετε ένα κλειδί πρόσβασης σε κάθε συσκευή, έως 20 ανά λογαριασμό.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Επιλέξτε στο πρόγραμμα περιήγησης ένα κλειδί πρόσβασης για αυτόν τον ιστότοπο. Μπορείτε να συνδεθείτε χωρίς όνομα χρήστη.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Επιβεβαιώστε για να τερματίσετε όλες τις συνεδρίες. Τα κλειδιά πρόσβασης, ο κωδικός και οι ρυθμίσεις σας παραμένουν ίδια.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Το Sandstorm διαχειρίζεται τη σύνδεση, οπότε το WeKan δεν προσφέρει κλειδιά πρόσβασης εκεί."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Επιβεβαιώστε για να τερματίσετε όλες τις συνεδρίες. Τα κλειδιά πρόσβασης, ο κωδικός και οι ρυθμίσεις σας παραμένουν ίδια."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Ο κωδικός απαιτείται μόνο όταν συνδέεστε με συνθηματικό WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Η επιλογή του μενού είναι κρυφή για λογαριασμούς Sandstorm και OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Αν ο διαχειριστής απαιτεί έλεγχο ταυτότητας δύο παραγόντων, ρυθμίστε τον πριν συνεχίσετε. Δεν μπορείτε να τον απενεργοποιήσετε όσο είναι υποχρεωτικός."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Η επιλογή εμφανίζεται σε όλα τα συνδεδεμένα μέλη.",
+    "On a phone you can also take a picture with the camera.": "Στο κινητό μπορείτε επίσης να τραβήξετε φωτογραφία με την κάμερα."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "Το WeKan αποθηκεύει αυτές τις επιλογές στο προφίλ σας.",
+    "Saving the number closes the popup.": "Όταν αποθηκεύσετε τον αριθμό, το αναδυόμενο παράθυρο κλείνει."
   }
 }

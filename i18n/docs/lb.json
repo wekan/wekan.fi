@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google féiert Iech op dës Adress zeréck. Wann Dir WeKan op enger anerer Adress opmaacht, warnt d’Umeldungssäit Iech, datt d’Umeldung net ofgeschloss ka ginn.",
     "Testing login with local identity servers": "Umeldung mat lokalen Identitéitsserveren testen",
     "Brute force protection: accounts lockout": "Kontespär géint d’Rode vu Passwierder",
-    "Click your avatar to open": "Klickt op Ären Avatar fir dëst opzemaachen:"
+    "Click your avatar to open": "Klickt op Ären Avatar fir dëst opzemaachen:",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm geréiert d’Umeldung selwer. Dofir bitt WeKan do keng Passkeyen un.",
+    "You can add a passkey on each device, up to 20 per account.": "Dir kënnt op all Apparat e Passkey derbäisetzen, bis zu 20 pro Kont.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "De Menüpunkt ass fir Sandstorm- an OAuth2/OIDC-Konte verstoppt."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "De Kommando akzeptéiert Fichieren, Dossiere mat Fichieren oder",
@@ -312,14 +315,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Mellt Iech mat Fangerofdrock, Gesiichtserkennung, Bildschiermspär oder Sécherheetsschlëssel un. WeKan späichert just den ëffentleche Schlëssel.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Wann Dir en Apparat verléiert, läscht säi Passkey a mellt Iech iwwerall of.",
     "Add a passkey": "E Passkey derbäisetzen",
-    "You can add a passkey on each device, up to 20 per account.": "Dir kënnt op all Apparat e Passkey derbäisetzen, bis zu 20 pro Kont.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Wielt am Browser e Passkey fir dëse Site. Dir kënnt Iech ouni Benotzernumm umellen.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Bestätegt fir all Sëtzungen ofzeschléissen. Är Passkeyen, Äert Passwuert an Är Astellunge bleiwen onverännert.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm geréiert d’Umeldung selwer. Dofir bitt WeKan do keng Passkeyen un."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Bestätegt fir all Sëtzungen ofzeschléissen. Är Passkeyen, Äert Passwuert an Är Astellunge bleiwen onverännert."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "De Code gëtt nëmme gefrot, wann Dir Iech mat engem WeKan-Passwuert umellt.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "De Menüpunkt ass fir Sandstorm- an OAuth2/OIDC-Konte verstoppt.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Wann den Administrateur eng Zwee-Faktor-Authentifikatioun verlaangt, riicht se an, ier Dir weiderfuert. Dir kënnt se net ausschalten, soulaang se obligatoresch ass."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "All ugemellte Member gesäit dës Optioun.",
+    "On a phone you can also take a picture with the camera.": "Um Telefon kënnt Dir och eng Foto mat der Kamera maachen."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan späichert dës Astellungen an Ärem Profil.",
+    "Saving the number closes the popup.": "Wann Dir d’Zuel späichert, geet d’Fënster zou."
   }
 }

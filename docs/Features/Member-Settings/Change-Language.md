@@ -2,12 +2,9 @@
 
 ## What it is
 
-**Change Language** chooses the language of the WeKan interface for you. WeKan
-offers 245 languages and regional variants; the choice is saved to
-your profile, so it follows you to every browser. Until you choose one, WeKan
-follows the languages your browser asks for, and falls back to English. A site
-administrator can also set the language of all users at once in the database,
-as shown below.
+Change Language chooses the language of the WeKan interface for you. Your choice is saved to your profile, so it follows you to every browser. Until you choose, WeKan follows your browser's languages and falls back to English.
+
+A site administrator can also set the language of all users at once in the database, as shown below.
 
 ## Read more
 
@@ -26,13 +23,9 @@ as shown below.
 
 ## How to use it
 
-**Choose your own language**
+Click your avatar or username at the top right and choose **Change Language**.
 
-1. Click your username or avatar at the top right, then **Change Language**.
-2. The popup lists every language by its own name, with a flag, the region on
-   a second line for regional variants, and *(RTL)* for languages written right
-   to left. The current one has a check mark.
-3. Click a language. The interface switches at once and the choice is saved.
+Languages are listed by their own names, with a flag, a region line for regional variants and a note for right-to-left languages; the current one has a check mark. Click a language and the interface switches at once.
 
 **Change language for all users**
 

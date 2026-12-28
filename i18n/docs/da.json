@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google sender dig tilbage til denne adresse. Hvis du åbner WeKan på en anden adresse, advarer loginsiden om, at du ikke kan fuldføre login.",
     "Testing login with local identity servers": "Test af login med lokale identitetsservere",
     "Brute force protection: accounts lockout": "Låsning af konti som beskyttelse mod systematiske adgangskodeforsøg",
-    "Click your avatar to open": "Klik på din avatar for at åbne"
+    "Click your avatar to open": "Klik på din avatar for at åbne",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm håndterer selv login, så WeKan tilbyder ikke adgangsnøgler der.",
+    "You can add a passkey on each device, up to 20 per account.": "Du kan tilføje en adgangsnøgle på hver enhed, højst 20 pr. konto.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Menupunktet er skjult for Sandstorm- og OAuth2/OIDC-konti."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Den accepterer filer, mapper med filer eller",
@@ -311,14 +314,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Log ind med fingeraftryk, ansigtsgenkendelse, skærmlås eller en sikkerhedsnøgle. WeKan gemmer kun den offentlige nøgle.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Hvis du mister en enhed, skal du fjerne dens adgangsnøgle og logge ud overalt.",
     "Add a passkey": "Tilføj en adgangsnøgle",
-    "You can add a passkey on each device, up to 20 per account.": "Du kan tilføje en adgangsnøgle på hver enhed, højst 20 pr. konto.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Vælg en adgangsnøgle til dette websted i browseren. Du kan logge ind uden brugernavn.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Bekræft for at afslutte alle sessioner. Dine adgangsnøgler, din adgangskode og dine indstillinger ændres ikke.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm håndterer selv login, så WeKan tilbyder ikke adgangsnøgler der."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Bekræft for at afslutte alle sessioner. Dine adgangsnøgler, din adgangskode og dine indstillinger ændres ikke."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Koden kræves kun, når du logger ind med en WeKan-adgangskode.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Menupunktet er skjult for Sandstorm- og OAuth2/OIDC-konti.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Hvis administratoren kræver tofaktorgodkendelse, skal du konfigurere den, før du fortsætter. Du kan ikke slå den fra, så længe den er påkrævet."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Alle medlemmer, der er logget ind, kan se den.",
+    "On a phone you can also take a picture with the camera.": "På en telefon kan du også tage et billede med kameraet."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan gemmer disse valg i din profil.",
+    "Saving the number closes the popup.": "Når du gemmer tallet, lukkes pop op-vinduet."
   }
 }

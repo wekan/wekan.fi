@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Mae Google yn eich dychwelyd i’r cyfeiriad hwn. Os agorwch WeKan yn rhywle arall, bydd y dudalen fewngofnodi yn eich rhybuddio na allwch orffen mewngofnodi.",
     "Testing login with local identity servers": "Profi mewngofnodi gyda gweinyddion hunaniaeth lleol",
     "Brute force protection: accounts lockout": "Cloi cyfrifon i atal ymosodiadau grym noeth",
-    "Click your avatar to open": "Cliciwch eich rhithffurf i agor"
+    "Click your avatar to open": "Cliciwch eich rhithffurf i agor",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Mae Sandstorm yn rheoli’r mewngofnodi ei hun, felly nid yw WeKan yn cynnig allweddi mynediad yno.",
+    "You can add a passkey on each device, up to 20 per account.": "Gallwch ychwanegu allwedd mynediad ar bob dyfais, hyd at 20 fesul cyfrif.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Mae’r eitem ar y ddewislen wedi’i chuddio ar gyfer cyfrifon Sandstorm ac OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Mae’n derbyn ffeiliau, cyfeiriaduron o ffeiliau neu ffeiliau",
@@ -312,14 +315,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Mewngofnodwch ag ôl bys, adnabyddiaeth wyneb, clo sgrin neu allwedd ddiogelwch. Dim ond yr allwedd gyhoeddus y mae WeKan yn ei chadw.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Os collwch ddyfais, tynnwch ei hallwedd mynediad ac allgofnodwch ym mhobman.",
     "Add a passkey": "Ychwanegu allwedd mynediad",
-    "You can add a passkey on each device, up to 20 per account.": "Gallwch ychwanegu allwedd mynediad ar bob dyfais, hyd at 20 fesul cyfrif.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Dewiswch allwedd mynediad ar gyfer y wefan hon yn eich porwr. Gallwch fewngofnodi heb enw defnyddiwr.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Cadarnhewch i ddod â phob sesiwn i ben. Bydd eich allweddi mynediad, cyfrinair a gosodiadau yn aros yr un fath.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Mae Sandstorm yn rheoli’r mewngofnodi ei hun, felly nid yw WeKan yn cynnig allweddi mynediad yno."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Cadarnhewch i ddod â phob sesiwn i ben. Bydd eich allweddi mynediad, cyfrinair a gosodiadau yn aros yr un fath."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Dim ond wrth fewngofnodi gyda chyfrinair WeKan y mae angen y cod.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Mae’r eitem ar y ddewislen wedi’i chuddio ar gyfer cyfrifon Sandstorm ac OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Os yw eich gweinyddwr yn mynnu dilysu dau ffactor, gosodwch ef cyn parhau. Ni allwch ei ddiffodd tra bo’n orfodol."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Mae pob aelod sydd wedi mewngofnodi yn ei weld.",
+    "On a phone you can also take a picture with the camera.": "Ar ffôn, gallwch hefyd dynnu llun gyda’r camera."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "Mae WeKan yn cadw’r dewisiadau hyn yn eich proffil.",
+    "Saving the number closes the popup.": "Mae cadw’r rhif yn cau’r ffenestr naid."
   }
 }

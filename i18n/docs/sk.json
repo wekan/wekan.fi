@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vás vráti na túto adresu. Ak otvoríte WeKan na inej adrese, prihlasovacia stránka vás upozorní, že prihlásenie nemožno dokončiť.",
     "Testing login with local identity servers": "Testovanie prihlásenia s lokálnymi servermi identity",
     "Brute force protection: accounts lockout": "Uzamknutie účtov na ochranu pred hádaním hesiel",
-    "Click your avatar to open": "Kliknutím na svoj avatar otvorte"
+    "Click your avatar to open": "Kliknutím na svoj avatar otvorte",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Prihlásenie spravuje samotný Sandstorm, preto tam WeKan neponúka prístupové kľúče.",
+    "You can add a passkey on each device, up to 20 per account.": "Na každom zariadení môžete pridať prístupový kľúč, najviac 20 na účet.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Pre účty Sandstorm a OAuth2/OIDC je táto položka ponuky skrytá."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Prijíma súbory, priečinky so súbormi alebo súbory",
@@ -313,14 +316,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Prihláste sa odtlačkom prsta, rozpoznaním tváre, zámkom obrazovky alebo bezpečnostným kľúčom. WeKan ukladá iba verejný kľúč.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Ak zariadenie stratíte, odstráňte jeho prístupový kľúč a odhláste sa všade.",
     "Add a passkey": "Pridanie prístupového kľúča",
-    "You can add a passkey on each device, up to 20 per account.": "Na každom zariadení môžete pridať prístupový kľúč, najviac 20 na účet.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "V prehliadači vyberte prístupový kľúč pre tento web. Môžete sa prihlásiť bez používateľského mena.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Potvrďte ukončenie všetkých relácií. Prístupové kľúče, heslo a nastavenia sa nezmenia.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Prihlásenie spravuje samotný Sandstorm, preto tam WeKan neponúka prístupové kľúče."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Potvrďte ukončenie všetkých relácií. Prístupové kľúče, heslo a nastavenia sa nezmenia."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Kód sa vyžaduje iba pri prihlásení heslom WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Pre účty Sandstorm a OAuth2/OIDC je táto položka ponuky skrytá.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Ak správca vyžaduje dvojfaktorové overenie, pred pokračovaním ho nastavte. Kým je povinné, nemôžete ho vypnúť."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Túto možnosť vidia všetci prihlásení členovia.",
+    "On a phone you can also take a picture with the camera.": "V telefóne môžete urobiť aj snímku fotoaparátom."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan uloží tieto voľby do vášho profilu.",
+    "Saving the number closes the popup.": "Po uložení čísla sa kontextové okno zatvorí."
   }
 }

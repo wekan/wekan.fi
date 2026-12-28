@@ -1681,3 +1681,40 @@ test('Two-factor setup matches the login forms and identifies password-only enfo
     assert.ok(t(details[1]).includes('Sandstorm') && t(details[1]).includes('OAuth2/OIDC'), name);
   }
 });
+
+test('Member Settings guides use translated application help and the matching menu entry', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const en = require('../i18n/data/en.i18n.json');
+  const menu = {
+    '': 'memberMenuPopup-title', 'Change-Avatar': 'change-avatar', 'Change-Font': 'change-font',
+    'Change-Language': 'changeLanguagePopup-title', 'Change-Password': 'changePasswordPopup-title',
+    'Change-Settings': 'change-settings', 'Edit-Profile': 'edit-profile',
+    'Hidden-Boards': 'hiddenBoardsPopup-title', 'Invite-People': 'invite-people',
+    Passkeys: 'passkeysPopup-title', SQRL: 'sqrlPopup-title', Date: 'date',
+  };
+  const action = 'Click your avatar or username at the top right and choose';
+  const guides = Object.entries(menu).map(([name, label]) => {
+    const page = '/docs/Features/Member-Settings/' + (name ? name + '/' : '');
+    const article = read(page.slice(1) + 'index.html').split('<article class="documentation">')[1];
+    const topic = name.toLowerCase() || 'settings';
+    const keys = ['what-it-is', 'how-it-works'].map(part => 'help-member-' + topic + '-' + part + '-description');
+    for (const key of keys) assert.ok(article.includes('<p>' + en[key] + '</p>'), key);
+    if (name) assert.ok(article.includes(action + ' <strong>' + en[label] + '</strong>'), name);
+    return {page, keys, label, name};
+  });
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const guide of guides) {
+      const t = translator(dictionary, guide.page);
+      for (const key of guide.keys) {
+        assert.notEqual(catalog[key], en[key], name + ' ' + key);
+        assert.equal(t(en[key]), catalog[key], name + ' ' + key);
+      }
+      if (!guide.name) continue;
+      assert.equal(t(en[guide.label]) || en[guide.label], catalog[guide.label], name + ' ' + guide.label);
+      if (region(name) === 'Europe') assert.ok(t(action), name + ' ' + guide.page);
+    }
+  }
+});

@@ -2,10 +2,9 @@
 
 ## What it is
 
-Your avatar is the small picture shown for you on minicards, in member lists,
-comments and the header. **Change Avatar** lets you upload pictures, pick which
-one is used, delete them, or go back to your initials. Every signed-in member
-sees it.
+Your avatar is the small picture shown for you on cards, in member lists, comments and the header. Change Avatar lets you upload pictures, choose which one is used, delete them, or go back to your initials.
+
+Every signed-in member sees it.
 
 ## Read more
 
@@ -19,13 +18,11 @@ sees it.
 
 ## How to use it
 
-**Upload and use a picture**
+Click your avatar or username at the top right and choose **Change Avatar**.
 
-1. Click your username or avatar at the top right, then **Change Avatar**.
-2. Click **Upload an avatar** and pick an image file (on a phone, the camera is
-   offered).
-3. The picture is added to the list in the popup. Click its row to use it; the
-   one in use has a check mark.
+Click Upload an avatar and pick an image; it is added to the list, and clicking its row makes it your avatar, marked with a check. Click Initials to show your initials instead. The trash icon deletes a picture after you confirm. The popup shows the size and file type limits when the site sets them.
+
+On a phone you can also take a picture with the camera.
 
 Above the button the popup shows the maximum size in bytes and the allowed file
 types, when the server sets them, and that an invalid file name cancels the

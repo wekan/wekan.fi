@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ti riporta a st’indirizzu. Si grapi WeKan a n’autru indirizzu, la pàggina d’accessu t’avvisa ca nun po’ finiri l’accessu.",
     "Testing login with local identity servers": "Pruvari l’accessu cu sirvidura lucali d’idintità",
     "Brute force protection: accounts lockout": "Bloccu dî cunti contra li tintativi di nzirtari li password",
-    "Click your avatar to open": "Clicca supra lu tò avatar pi gràpiri"
+    "Click your avatar to open": "Clicca supra lu tò avatar pi gràpiri",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestisci l’accessu, dunca WeKan nun offri chiavi d’accessu ddà.",
+    "You can add a passkey on each device, up to 20 per account.": "Po’ agghiùnciri na chiavi d’accessu pi ogni apparecchiu, nzinu a 20 pi cuntu.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "La vuci dû minù è ammucciata pi li cunti Sandstorm e OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accetta file, cartelli cu file o file",
@@ -312,14 +315,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Trasi cu l’impronta dû jìditu, lu riconuscimentu dâ facci, lu bloccu dû schermu o na chiavi di sicurizza. WeKan sarva sulu la chiavi pùbblica.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Si perdi n’apparecchiu, leva la so chiavi d’accessu e nesci di tutti li parti.",
     "Add a passkey": "Agghiùnciri na chiavi d’accessu",
-    "You can add a passkey on each device, up to 20 per account.": "Po’ agghiùnciri na chiavi d’accessu pi ogni apparecchiu, nzinu a 20 pi cuntu.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Scegghi ntô navigaturi na chiavi d’accessu pi stu situ. Po’ tràsiri senza nomu utenti.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Cunferma pi chiùdiri tutti li sissioni. Li chiavi, la password e li mpustazzioni nun càncianu.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestisci l’accessu, dunca WeKan nun offri chiavi d’accessu ddà."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Cunferma pi chiùdiri tutti li sissioni. Li chiavi, la password e li mpustazzioni nun càncianu."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Lu còdici è nicissariu sulu quannu trasi cu na password di WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "La vuci dû minù è ammucciata pi li cunti Sandstorm e OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Si l’amministraturi richiedi l’autinticazzioni a dui fattura, cunfigùrala prima di cuntinuari. Nun la poi disattivari finch’è ubbligatoria."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Tutti li membri ca trasèru vìdinu sta scigghiuta.",
+    "On a phone you can also take a picture with the camera.": "Ntô tilèfunu poi macari fari na fotu câ fotucàmira."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan sarva sti scigghiuti ntô tò prufilu.",
+    "Saving the number closes the popup.": "Quannu sarvi lu nùmmaru, la finestra si chiudi."
   }
 }

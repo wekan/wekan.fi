@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ошо адресҡа кире ҡайтара. WeKan-ды башҡа адреста асһағыҙ, инеү битендә процесты тамамлап булмауы тураһында иҫкәртеү сыға.",
     "Testing login with local identity servers": "Урындағы шәхесте раҫлау серверҙары менән инеүҙе һынау",
     "Brute force protection: accounts lockout": "Серһүҙҙе һайлап табыуҙан һаҡлау өсөн иҫәп яҙмаларын бикләү",
-    "Click your avatar to open": "Асыу өсөн аватарығыҙға баҫығыҙ"
+    "Click your avatar to open": "Асыу өсөн аватарығыҙға баҫығыҙ",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm инеүҙе үҙе идара итә, шуға WeKan унда инеү асҡыстарын тәҡдим итмәй.",
+    "You can add a passkey on each device, up to 20 per account.": "Һәр ҡоролмала инеү асҡысын өҫтәй алаһығыҙ. Бер иҫәп яҙмаһына 20-гә тиклем асҡыс рөхсәт ителә.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Sandstorm һәм OAuth2/OIDC иҫәп яҙмалары өсөн меню пункты йәшерелгән."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Файлдарҙы, файлдар булған каталогтарҙы йәки",
@@ -313,14 +316,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Бармаҡ эҙе, йөҙҙө таныу, экран йоҙағы йәки хәүефһеҙлек асҡысы ярҙамында инегеҙ. WeKan асыҡ асҡысты ғына һаҡлай.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Ҡоролманы юғалтһағыҙ, уның инеү асҡысын юйығыҙ һәм бөтә ерҙә лә системанан сығығыҙ.",
     "Add a passkey": "Инеү асҡысын өҫтәү",
-    "You can add a passkey on each device, up to 20 per account.": "Һәр ҡоролмала инеү асҡысын өҫтәй алаһығыҙ. Бер иҫәп яҙмаһына 20-гә тиклем асҡыс рөхсәт ителә.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Браузерҙа ошо сайт өсөн инеү асҡысын һайлағыҙ. Ҡулланыусы исемен яҙмайынса инергә мөмкин.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Бөтә сеанстарҙы тамамлауҙы раҫлағыҙ. Инеү асҡыстары, серһүҙ һәм көйләүҙәр үҙгәрмәй.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm инеүҙе үҙе идара итә, шуға WeKan унда инеү асҡыстарын тәҡдим итмәй."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Бөтә сеанстарҙы тамамлауҙы раҫлағыҙ. Инеү асҡыстары, серһүҙ һәм көйләүҙәр үҙгәрмәй."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Код WeKan серһүҙе менән ингәндә генә талап ителә.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Sandstorm һәм OAuth2/OIDC иҫәп яҙмалары өсөн меню пункты йәшерелгән.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Администратор ике факторлы аутентификация талап итһә, дауам итер алдынан уны көйләгеҙ. Ул мотлаҡ булғанда уны һүндереп булмай."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Быны системаға ингән һәр ағза күрә.",
+    "On a phone you can also take a picture with the camera.": "Телефонда камера менән фотоға ла төшөрөргә мөмкин."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan был көйләүҙәрҙе профилегеҙҙә һаҡлай.",
+    "Saving the number closes the popup.": "Һанды һаҡлағас, ҡалҡып сыҡҡан тәҙрә ябыла."
   }
 }

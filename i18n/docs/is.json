@@ -52,7 +52,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vísar þér aftur á þessa slóð. Ef þú opnar WeKan annars staðar varar innskráningarsíðan þig við að ekki sé hægt að ljúka innskráningu.",
     "Testing login with local identity servers": "Prófun innskráningar með staðbundnum auðkennisþjónum",
     "Brute force protection: accounts lockout": "Læsing reikninga til varnar ágiskunum á lykilorð",
-    "Click your avatar to open": "Smelltu á notandamyndina til að opna"
+    "Click your avatar to open": "Smelltu á notandamyndina til að opna",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm sér um innskráninguna og því býður WeKan ekki upp á aðgangslykla þar.",
+    "You can add a passkey on each device, up to 20 per account.": "Þú getur bætt við aðgangslykli í hverju tæki, allt að 20 á hvern reikning.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Valmyndaratriðið er falið fyrir Sandstorm- og OAuth2/OIDC-reikninga."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Skipunin tekur við skrám, möppum með skrám eða skrám á sniðinu",
@@ -309,14 +312,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Skráðu þig inn með fingrafari, andlitsgreiningu, skjálás eða öryggislykli. WeKan geymir aðeins dreifilykilinn.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Ef þú týnir tæki skaltu fjarlægja aðgangslykil þess og skrá þig út alls staðar.",
     "Add a passkey": "Bæta við aðgangslykli",
-    "You can add a passkey on each device, up to 20 per account.": "Þú getur bætt við aðgangslykli í hverju tæki, allt að 20 á hvern reikning.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Veldu aðgangslykil fyrir þennan vef í vafranum. Þú getur skráð þig inn án notandanafns.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Staðfestu til að ljúka öllum setum. Aðgangslyklar, lykilorð og stillingar haldast óbreytt.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm sér um innskráninguna og því býður WeKan ekki upp á aðgangslykla þar."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Staðfestu til að ljúka öllum setum. Aðgangslyklar, lykilorð og stillingar haldast óbreytt."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Kóðinn er aðeins nauðsynlegur þegar þú skráir þig inn með WeKan-lykilorði.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Valmyndaratriðið er falið fyrir Sandstorm- og OAuth2/OIDC-reikninga.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Ef kerfisstjóri krefst tveggja þátta auðkenningar skaltu setja hana upp áður en þú heldur áfram. Þú getur ekki slökkt á henni á meðan hún er áskilin."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Allir innskráðir meðlimir sjá þennan valkost.",
+    "On a phone you can also take a picture with the camera.": "Í síma geturðu líka tekið mynd með myndavélinni."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan vistar þessar stillingar á notandasíðunni þinni.",
+    "Saving the number closes the popup.": "Glugginn lokast þegar þú vistar töluna."
   }
 }

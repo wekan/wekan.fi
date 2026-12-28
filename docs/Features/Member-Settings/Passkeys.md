@@ -2,12 +2,11 @@
 
 ## What it is
 
-A passkey lets you sign in with this device's fingerprint, face, screen lock or
-security key instead of your password
-([#5847](https://github.com/wekan/wekan/issues/5847)). It stays on your device;
-WeKan keeps only its public key. **Passkeys** in the member menu is where you add
-passkeys to your account and remove them. The entry is shown to every
-signed-in member except on Sandstorm, where Sandstorm signs you in.
+A passkey lets you sign in with this device's fingerprint, face, screen lock or security key instead of your password. The passkey stays on your device and WeKan keeps only its public part.
+
+Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.
+
+[#5847](https://github.com/wekan/wekan/issues/5847)
 
 ## Read more
 
@@ -22,22 +21,15 @@ signed-in member except on Sandstorm, where Sandstorm signs you in.
 
 ## How to use it
 
-**Add a passkey**
+Click your avatar or username at the top right and choose **Passkeys**.
 
-1. Click your username or avatar at the top right, then **Passkeys**.
-2. Type a name in the field (*Name, like "My phone"*, up to 60 characters).
-3. Click **Add a passkey on this device**. The browser asks you to confirm with
-   your screen lock; the passkey is made on this device and saved to your
-   account. The message line tells whether adding worked.
+Type a name such as My phone and click Add a passkey on this device, then confirm with your screen lock when the browser asks. Your passkeys are listed with their names and dates, and the trash icon removes one. If the browser cannot make passkeys, the popup says so.
 
-**Remove a passkey**
+**Name, like "My phone"** → **Add a passkey on this device**
 
-1. Open **Passkeys**. Your passkeys are listed one per row, with the name, the
-   date it was added and a trash icon (*No passkeys yet.* when there are none).
-2. Click the trash icon of the passkey to remove it.
+You can add a passkey on each device, up to 20 per account.
 
-When this browser cannot make passkeys (no WebAuthn support), the popup says
-*This browser cannot make passkeys.* instead of the field and button.
+The popup shows *No passkeys yet.* for an empty list. If the browser lacks WebAuthn support, the form is replaced by *This browser cannot make passkeys.*
 
 ## How the numbers are calculated
 

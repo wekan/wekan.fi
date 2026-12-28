@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "A Google erre a címre irányítja vissza. Ha máshol nyitja meg a WeKant, a bejelentkezési oldal figyelmezteti, hogy a bejelentkezés nem fejezhető be.",
     "Testing login with local identity servers": "Bejelentkezés tesztelése helyi azonosítási kiszolgálókkal",
     "Brute force protection: accounts lockout": "Fiókzárolás a jelszópróbálgatás ellen",
-    "Click your avatar to open": "Kattintson a profilképére, majd válassza ezt:"
+    "Click your avatar to open": "Kattintson a profilképére, majd válassza ezt:",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "A bejelentkezést a Sandstorm kezeli, így a WeKan ott nem kínál azonosítókulcsokat.",
+    "You can add a passkey on each device, up to 20 per account.": "Minden eszközön hozzáadhat egy azonosítókulcsot, fiókonként legfeljebb 20-at.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "A menüpont rejtve van a Sandstorm- és az OAuth2/OIDC-fiókoknál."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Megadhat fájlokat, fájlokat tartalmazó könyvtárakat vagy több",
@@ -313,14 +316,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Jelentkezzen be ujjlenyomattal, arcfelismeréssel, képernyőzárral vagy biztonsági kulccsal. A WeKan csak a nyilvános kulcsot tárolja.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Ha elveszít egy eszközt, távolítsa el az azonosítókulcsát, és jelentkezzen ki mindenhonnan.",
     "Add a passkey": "Azonosítókulcs hozzáadása",
-    "You can add a passkey on each device, up to 20 per account.": "Minden eszközön hozzáadhat egy azonosítókulcsot, fiókonként legfeljebb 20-at.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Válasszon a böngészőben egy azonosítókulcsot ehhez a webhelyhez. Felhasználónév nélkül is bejelentkezhet.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Erősítse meg az összes munkamenet lezárását. Az azonosítókulcsok, a jelszó és a beállítások változatlanok maradnak.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "A bejelentkezést a Sandstorm kezeli, így a WeKan ott nem kínál azonosítókulcsokat."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Erősítse meg az összes munkamenet lezárását. Az azonosítókulcsok, a jelszó és a beállítások változatlanok maradnak."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "A kód csak WeKan-jelszóval történő bejelentkezéskor szükséges.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "A menüpont rejtve van a Sandstorm- és az OAuth2/OIDC-fiókoknál.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Ha a rendszergazda kétfaktoros hitelesítést ír elő, állítsa be a folytatás előtt. Amíg kötelező, nem kapcsolhatja ki."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Minden bejelentkezett tag látja ezt a lehetőséget.",
+    "On a phone you can also take a picture with the camera.": "Telefonon a kamerával is készíthet fényképet."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "A WeKan a profiljába menti ezeket a beállításokat.",
+    "Saving the number closes the popup.": "A szám mentésekor az előugró ablak bezárul."
   }
 }

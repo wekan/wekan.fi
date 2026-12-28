@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ti torrat a custu indiritzu. Si aberis WeKan in un’àteru indiritzu, sa pàgina de atzessu t’avisat chi no podes acabare s’atzessu.",
     "Testing login with local identity servers": "Proare s’atzessu cun serbidores de identidade locales",
     "Brute force protection: accounts lockout": "Blocu de sos contos pro evitare provas ripetidas de craes",
-    "Click your avatar to open": "Incarca s’avatar tuo pro abèrrere"
+    "Click your avatar to open": "Incarca s’avatar tuo pro abèrrere",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm controllat s’atzessu, duncas WeKan no oferit craes de atzessu in cue.",
+    "You can add a passkey on each device, up to 20 per account.": "Podes agiùnghere una crae de atzessu in cada dispositivu, finas a 20 pro contu.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Sa boghe de su menù est cua pro sos contos Sandstorm e OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Atzetat archìvios, cartellas cun archìvios o archìvios",
@@ -312,14 +315,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Intra cun s’imprenta digitale, su reconnoschimentu de sa cara, su blocu de s’ischermu o una crae de seguresa. WeKan sarvat petzi sa crae pùblica.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Si perdes unu dispositivu, boga sa crae de atzessu sua e essi dae totue.",
     "Add a passkey": "Agiùnghere una crae de atzessu",
-    "You can add a passkey on each device, up to 20 per account.": "Podes agiùnghere una crae de atzessu in cada dispositivu, finas a 20 pro contu.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Sèbera in su navigadore una crae de atzessu pro custu situ. Podes intrare sena nùmene de utente.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Cunfirma pro serrare totu sas sessiones. Sas craes de atzessu, sa crae e sas cunfiguratziones non càmbiant.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm controllat s’atzessu, duncas WeKan no oferit craes de atzessu in cue."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Cunfirma pro serrare totu sas sessiones. Sas craes de atzessu, sa crae e sas cunfiguratziones non càmbiant."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Su còdighe est rechèdidu petzi cando intràs cun una crae de WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Sa boghe de su menù est cua pro sos contos Sandstorm e OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Si s’amministradore rechèdet s’autenticatzione a duos fatores, cunfigura·la prima de sighire. No la podes disativare finas a cando est obligatòria."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Totu sos membros chi ant fatu s’atzessu bident custa optzione.",
+    "On a phone you can also take a picture with the camera.": "In su telèfonu podes fàghere fintzas una fotografia cun sa fotocàmera."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "WeKan sarvat custas sèberas in su profilu tuo.",
+    "Saving the number closes the popup.": "Cando sarvas su nùmeru, sa ventana si serrat."
   }
 }

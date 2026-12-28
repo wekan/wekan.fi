@@ -55,7 +55,10 @@
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Seolann Google ar ais chuig an seoladh seo thú. Má osclaíonn tú WeKan in áit eile, tugann an leathanach logála isteach foláireamh duit nach féidir an logáil isteach a chríochnú.",
     "Testing login with local identity servers": "Logáil isteach a thástáil le freastalaithe aitheantais áitiúla",
     "Brute force protection: accounts lockout": "Glasáil cuntas mar chosaint ar ionsaithe fórsa thréin",
-    "Click your avatar to open": "Cliceáil d’abhatár chun é seo a oscailt:"
+    "Click your avatar to open": "Cliceáil d’abhatár chun é seo a oscailt:",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Láimhseálann Sandstorm an logáil isteach féin, mar sin ní thairgeann WeKan eochracha rochtana ansin.",
+    "You can add a passkey on each device, up to 20 per account.": "Is féidir leat eochair rochtana a chur le gach gléas, suas le 20 in aghaidh an chuntais.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Tá an rogha sa roghchlár i bhfolach do chuntais Sandstorm agus OAuth2/OIDC."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Glacann sé le comhaid, comhadlanna ina bhfuil comhaid nó comhaid",
@@ -312,14 +315,19 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Logáil isteach le méarlorg, aithint aghaidhe, glas scáileáin nó eochair shlándála. Ní stórálann WeKan ach an eochair phoiblí.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Má chailleann tú gléas, bain a eochair rochtana agus logáil amach i ngach áit.",
     "Add a passkey": "Eochair rochtana a chur leis",
-    "You can add a passkey on each device, up to 20 per account.": "Is féidir leat eochair rochtana a chur le gach gléas, suas le 20 in aghaidh an chuntais.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Roghnaigh eochair rochtana don suíomh seo i do bhrabhsálaí. Is féidir leat logáil isteach gan ainm úsáideora.",
-    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Deimhnigh chun gach seisiún a chríochnú. Ní athrófar d’eochracha rochtana, do phasfhocal ná do shocruithe.",
-    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Láimhseálann Sandstorm an logáil isteach féin, mar sin ní thairgeann WeKan eochracha rochtana ansin."
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Deimhnigh chun gach seisiún a chríochnú. Ní athrófar d’eochracha rochtana, do phasfhocal ná do shocruithe."
   },
   "/docs/Features/Login-Page/Two-Factor-Authentication/": {
     "The code is required only when signing in with a WeKan password.": "Ní gá an cód a chur isteach ach nuair a shíníonn tú isteach le pasfhocal WeKan.",
-    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Tá an rogha sa roghchlár i bhfolach do chuntais Sandstorm agus OAuth2/OIDC.",
     "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Má éilíonn do riarthóir fíordheimhniú dhá fhachtóir, socraigh é sula leanann tú ar aghaidh. Ní féidir leat é a mhúchadh fad atá sé éigeantach."
+  },
+  "/docs/Features/Member-Settings/Change-Avatar/": {
+    "Every signed-in member sees it.": "Feiceann gach ball atá sínithe isteach an rogha seo.",
+    "On a phone you can also take a picture with the camera.": "Ar fhón, is féidir leat grianghraf a thógáil leis an gceamara freisin."
+  },
+  "/docs/Features/Member-Settings/Change-Settings/": {
+    "WeKan saves these choices to your profile.": "Sábhálann WeKan na roghanna seo i do phróifíl.",
+    "Saving the number closes the popup.": "Dúnann an phreabfhuinneog nuair a shábhálann tú an uimhir."
   }
 }
