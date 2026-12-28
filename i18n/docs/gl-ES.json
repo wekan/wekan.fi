@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "O administrador pasa a ser propietario de todos os taboleiros que administra o usuario, incluídos os arquivados.",
     "The signed-in user becomes the board owner.": "O usuario que iniciou sesión pasa a ser propietario do taboleiro.",
     "Boards are private by default. The site may require all boards to stay private.": "Os taboleiros son privados por defecto. O sitio pode esixir que todos sigan sendo privados.",
-    "Board colors": "Cores do taboleiro"
+    "Board colors": "Cores do taboleiro",
+    "Retrieve cards by list id": "Obter tarxetas polo identificador da lista",
+    "Add Card to List-Board-Swimlane": "Engadir unha tarxeta a unha lista, un taboleiro e un carril",
+    "Update a card": "Actualizar unha tarxeta",
+    "Delete a card": "Eliminar unha tarxeta",
+    "Required fields when moving into a list": "Campos obrigatorios ao mover unha tarxeta a unha lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Só se devolven as tarxetas activas sen arquivar, na súa orde de clasificación. Omítense os campos que a tarxeta non ten.",
+    "You can change (any of) the card's title, list, and description.": "Podes cambiar o título, a lista e a descrición da tarxeta xuntos ou por separado.",
+    "The new card's ID is returned in the format:": "A resposta contén o identificador da nova tarxeta.",
+    "The card's ID is returned in the format:": "A resposta contén o identificador da tarxeta.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Le primeiro a tarxeta. Envía o valor de ETag, incluídas as comiñas, na cabeceira If-Match.",
+    "Add a card to a list, board, and swimlane.": "Engadir unha tarxeta a unha lista, un taboleiro e un carril.",
+    "Update a card.": "Actualizar unha tarxeta.",
+    "Delete a card.": "Eliminar unha tarxeta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

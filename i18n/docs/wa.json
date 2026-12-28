@@ -432,7 +432,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Li manaedjeu divént prôpietaire di tos les tåvleas ki l’ uzeu manaedje, minme les cis e l’ årtchive.",
     "The signed-in user becomes the board owner.": "L’ uzeu raloyî divént prôpietaire do tåvlea.",
     "Boards are private by default. The site may require all boards to stay private.": "Les tåvleas sont privés por vosse prumî tchoes. Li site pout dimander ki tos les tåvleas dmorèt privés.",
-    "Board colors": "Coleurs do tåvlea"
+    "Board colors": "Coleurs do tåvlea",
+    "Retrieve cards by list id": "Riprinde les cwåtes pa ID del djivêye",
+    "Add Card to List-Board-Swimlane": "Radjouter ene cwåte a ene djivêye, on tåvlea et on couloe",
+    "Update a card": "Mete a djoû ene cwåte",
+    "Delete a card": "Disfacer ene cwåte",
+    "Required fields when moving into a list": "Tchamps obligatweres po bodjî ene cwåte viè ene djivêye",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "I gn a k’ les cwåtes en alaedje foû di l’ årtchive ki sont renvoyeyes dins leu ôre. Les tchamps ki mankèt sol cwåte sont leyîs foû.",
+    "You can change (any of) the card's title, list, and description.": "Vos ploz candjî l’ tite, li djivêye et l’ discrijhaedje del cwåte eshonne ou a pårt.",
+    "The new card's ID is returned in the format:": "Li response contént l’ ID del novele cwåte.",
+    "The card's ID is returned in the format:": "Li response contént l’ ID del cwåte.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Léjhoz l’ cwåte po cmincî. Evoyîz l’ valixhance di ETag avou les guirmets dins l’ tiestire If-Match.",
+    "Add a card to a list, board, and swimlane.": "Radjouter ene cwåte a ene djivêye, on tåvlea et on couloe.",
+    "Update a card.": "Mete a djoû ene cwåte.",
+    "Delete a card.": "Disfacer ene cwåte."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate card actions, response descriptions and revision instructions in 88 European catalogs. Correct the REST deletion link and show how to read the card before updating it with If-Match. Thanks to xet7.
+
 - Translate board creation, ownership and swimlane API instructions in 88 European catalogs. Correct the swimlane deletion example, identify the required access and document who owns a newly created board. Thanks to xet7.
 
 - Clarify Worker permissions and link the API role guide directly to known gaps. Translate these instructions in 88 European catalogs and check both the link text and its destination in search. Thanks to xet7.

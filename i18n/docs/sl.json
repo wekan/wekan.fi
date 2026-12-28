@@ -430,7 +430,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Skrbnik prevzame lastništvo vseh tabel, ki jih upravlja uporabnik, tudi arhiviranih.",
     "The signed-in user becomes the board owner.": "Prijavljeni uporabnik postane lastnik table.",
     "Boards are private by default. The site may require all boards to stay private.": "Table so privzeto zasebne. Spletišče lahko zahteva, da vse table ostanejo zasebne.",
-    "Board colors": "Barve table"
+    "Board colors": "Barve table",
+    "Retrieve cards by list id": "Pridobivanje kartic po ID-ju seznama",
+    "Add Card to List-Board-Swimlane": "Dodajanje kartice na seznam, tablo in stezo",
+    "Update a card": "Posodobitev kartice",
+    "Delete a card": "Brisanje kartice",
+    "Required fields when moving into a list": "Obvezna polja pri premikanju kartice na seznam",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "V odgovoru so samo aktivne nearhivirane kartice v vrstnem redu razvrščanja. Polja, ki jih kartica nima, so izpuščena.",
+    "You can change (any of) the card's title, list, and description.": "Naslov, seznam in opis kartice lahko spremenite skupaj ali posebej.",
+    "The new card's ID is returned in the format:": "Odgovor vsebuje ID nove kartice.",
+    "The card's ID is returned in the format:": "Odgovor vsebuje ID kartice.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Najprej pridobite kartico. V glavi If-Match pošljite vrednost ETag skupaj z narekovaji.",
+    "Add a card to a list, board, and swimlane.": "Dodajanje kartice na seznam, tablo in stezo.",
+    "Update a card.": "Posodobitev kartice.",
+    "Delete a card.": "Brisanje kartice."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zbirka",

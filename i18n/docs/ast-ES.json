@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "L’alministrador pasa a ser propietariu de tolos tableros qu’alministra l’usuariu, incluyíos los archivaos.",
     "The signed-in user becomes the board owner.": "L’usuariu qu’anició sesión pasa a ser propietariu del tableru.",
     "Boards are private by default. The site may require all boards to stay private.": "Los tableros son privaos de mou predetermináu. El sitiu pue esixir que toos sigan siendo privaos.",
-    "Board colors": "Colores del tableru"
+    "Board colors": "Colores del tableru",
+    "Retrieve cards by list id": "Obtener tarxetes pol identificador de la llista",
+    "Add Card to List-Board-Swimlane": "Amestar una tarxeta a una llista, un tableru y un carril",
+    "Update a card": "Anovar una tarxeta",
+    "Delete a card": "Desaniciar una tarxeta",
+    "Required fields when moving into a list": "Campos obligatorios al mover una tarxeta a una llista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Namás se devuelven les tarxetes actives ensin archivar, nel so orde. Omítense los campos que nun tien la tarxeta.",
+    "You can change (any of) the card's title, list, and description.": "Pues cambiar el títulu, la llista y la descripción de la tarxeta, xuntos o por separao.",
+    "The new card's ID is returned in the format:": "La respuesta contién l’identificador de la tarxeta nueva.",
+    "The card's ID is returned in the format:": "La respuesta contién l’identificador de la tarxeta.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Llei primero la tarxeta. Unvia’l valor d’ETag, coles comines, na testera If-Match.",
+    "Add a card to a list, board, and swimlane.": "Amestar una tarxeta a una llista, un tableru y un carril.",
+    "Update a card.": "Anovar una tarxeta.",
+    "Delete a card.": "Desaniciar una tarxeta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleición",

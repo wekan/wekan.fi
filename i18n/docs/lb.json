@@ -430,7 +430,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Den Administrateur iwwerhëlt all Brieder, déi de Benotzer geréiert, och déi archivéiert.",
     "The signed-in user becomes the board owner.": "Den ugemellte Benotzer gëtt Proprietär vum Briet.",
     "Boards are private by default. The site may require all boards to stay private.": "Brieder si standardméisseg privat. De Site ka verlaangen, datt all Brieder privat bleiwen.",
-    "Board colors": "Faarwe vum Briet"
+    "Board colors": "Faarwe vum Briet",
+    "Retrieve cards by list id": "Kaarten no der ID vun der Lëscht ofruffen",
+    "Add Card to List-Board-Swimlane": "Eng Kaart bei eng Lëscht, e Briet an eng Spuer derbäisetzen",
+    "Update a card": "Eng Kaart aktualiséieren",
+    "Delete a card": "Eng Kaart läschen",
+    "Required fields when moving into a list": "Flichtfelder beim Réckele vun enger Kaart op eng Lëscht",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Nëmmen aktiv Kaarte baussent dem Archiv ginn an hirer Zortéierungsreiefolleg zeréckginn. Felder, déi d’Kaart net huet, gi fortgelooss.",
+    "You can change (any of) the card's title, list, and description.": "Dir kënnt den Titel, d’Lëscht an d’Beschreiwung vun der Kaart zesummen oder eenzel änneren.",
+    "The new card's ID is returned in the format:": "D’Äntwert enthält d’ID vun der neier Kaart.",
+    "The card's ID is returned in the format:": "D’Äntwert enthält d’ID vun der Kaart.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Rufft fir d’éischt d’Kaart of. Schéckt de Wäert vun ETag mat den Uféiwerungszeechen am Header If-Match.",
+    "Add a card to a list, board, and swimlane.": "Eng Kaart bei eng Lëscht, e Briet an eng Spuer derbäisetzen.",
+    "Update a card.": "Eng Kaart aktualiséieren.",
+    "Delete a card.": "Eng Kaart läschen."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

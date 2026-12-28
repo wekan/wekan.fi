@@ -433,7 +433,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Správce převezme vlastnictví všech nástěnek, které uživatel spravuje, včetně archivovaných.",
     "The signed-in user becomes the board owner.": "Vlastníkem nástěnky se stane přihlášený uživatel.",
     "Boards are private by default. The site may require all boards to stay private.": "Nástěnky jsou ve výchozím nastavení soukromé. Web může vyžadovat, aby všechny nástěnky zůstaly soukromé.",
-    "Board colors": "Barvy nástěnky"
+    "Board colors": "Barvy nástěnky",
+    "Retrieve cards by list id": "Načtení karet podle ID seznamu",
+    "Add Card to List-Board-Swimlane": "Přidání karty do seznamu, na nástěnku a do plavecké dráhy",
+    "Update a card": "Aktualizace karty",
+    "Delete a card": "Odstranění karty",
+    "Required fields when moving into a list": "Povinná pole při přesunu karty do seznamu",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Vrátí se pouze aktivní nearchivované karty v pořadí podle řazení. Pole, která karta nemá, se vynechají.",
+    "You can change (any of) the card's title, list, and description.": "Název, seznam a popis karty můžete změnit společně nebo jednotlivě.",
+    "The new card's ID is returned in the format:": "Odpověď obsahuje ID nové karty.",
+    "The card's ID is returned in the format:": "Odpověď obsahuje ID karty.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Nejprve načtěte kartu. Hodnotu ETag včetně uvozovek odešlete v hlavičce If-Match.",
+    "Add a card to a list, board, and swimlane.": "Přidání karty do seznamu, na nástěnku a do plavecké dráhy.",
+    "Update a card.": "Aktualizace karty.",
+    "Delete a card.": "Odstranění karty."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

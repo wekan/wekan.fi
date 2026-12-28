@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "L’amministratore el deventa paron de tute łe tołe aministrà da l’utente, anca quełe archivià.",
     "The signed-in user becomes the board owner.": "L’utente che ga fato l’aceso el deventa paron de ła toła.",
     "Boards are private by default. The site may require all boards to stay private.": "Łe tołe łe xe private de norma. El sito el pol domandar che tute łe tołe łe resta private.",
-    "Board colors": "Cołori de ła toła"
+    "Board colors": "Cołori de ła toła",
+    "Retrieve cards by list id": "Recuperar łe schede co l’ID de ła lista",
+    "Add Card to List-Board-Swimlane": "Zontar na scheda a na lista, na toła e na corsia",
+    "Update a card": "Ajornar na scheda",
+    "Delete a card": "Cancełar na scheda",
+    "Required fields when moving into a list": "Canpi obłigatori co se sposta na scheda inte na lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Vien tornà soło łe schede ative mìa archivià, inte’l so órdene. I canpi che manca inte ła scheda i vien saltà.",
+    "You can change (any of) the card's title, list, and description.": "Te pol canbiar el tìtoło, ła lista e ła descrision de ła scheda insieme o par conto so.",
+    "The new card's ID is returned in the format:": "Ła risposta ła contien l’ID de ła scheda nova.",
+    "The card's ID is returned in the format:": "Ła risposta ła contien l’ID de ła scheda.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Łezi prima ła scheda. Manda el vałor de ETag co łe virgołete inte l’intestasion If-Match.",
+    "Add a card to a list, board, and swimlane.": "Zontar na scheda a na lista, na toła e na corsia.",
+    "Update a card.": "Ajornar na scheda.",
+    "Delete a card.": "Cancełar na scheda."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cołesion",

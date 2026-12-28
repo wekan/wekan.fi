@@ -566,7 +566,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "El administrador adquiere la propiedad de todos los tableros que administra el usuario, incluidos los archivados.",
     "The signed-in user becomes the board owner.": "El usuario que ha iniciado sesión se convierte en el propietario del tablero.",
     "Boards are private by default. The site may require all boards to stay private.": "Los tableros son privados de forma predeterminada. El sitio puede exigir que todos los tableros sigan siendo privados.",
-    "Board colors": "Colores del tablero"
+    "Board colors": "Colores del tablero",
+    "Retrieve cards by list id": "Obtener tarjetas por el identificador de la lista",
+    "Add Card to List-Board-Swimlane": "Añadir una tarjeta a una lista, un tablero y un carril",
+    "Update a card": "Actualizar una tarjeta",
+    "Delete a card": "Eliminar una tarjeta",
+    "Required fields when moving into a list": "Campos obligatorios al mover una tarjeta a una lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Solo se devuelven las tarjetas activas sin archivar, en su orden de clasificación. Se omiten los campos que no tenga la tarjeta.",
+    "You can change (any of) the card's title, list, and description.": "Puedes cambiar el título, la lista y la descripción de la tarjeta juntos o por separado.",
+    "The new card's ID is returned in the format:": "La respuesta contiene el identificador de la nueva tarjeta.",
+    "The card's ID is returned in the format:": "La respuesta contiene el identificador de la tarjeta.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Primero lee la tarjeta. Envía el valor de ETag con las comillas incluidas en la cabecera If-Match.",
+    "Add a card to a list, board, and swimlane.": "Añadir una tarjeta a una lista, un tablero y un carril.",
+    "Update a card.": "Actualizar una tarjeta.",
+    "Delete a card.": "Eliminar una tarjeta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

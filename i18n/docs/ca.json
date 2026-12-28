@@ -427,7 +427,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "L’administrador passa a ser propietari de tots els taulers que administra l’usuari, inclosos els arxivats.",
     "The signed-in user becomes the board owner.": "L’usuari que ha iniciat la sessió esdevé el propietari del tauler.",
     "Boards are private by default. The site may require all boards to stay private.": "Els taulers són privats per defecte. El lloc pot exigir que tots els taulers continuïn sent privats.",
-    "Board colors": "Colors del tauler"
+    "Board colors": "Colors del tauler",
+    "Retrieve cards by list id": "Obtenir les targetes per l’identificador de la llista",
+    "Add Card to List-Board-Swimlane": "Afegir una targeta a una llista, un tauler i un carril",
+    "Update a card": "Actualitzar una targeta",
+    "Delete a card": "Suprimir una targeta",
+    "Required fields when moving into a list": "Camps obligatoris en moure una targeta a una llista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Només es retornen les targetes actives sense arxivar, en l’ordre establert. S’ometen els camps que la targeta no té.",
+    "You can change (any of) the card's title, list, and description.": "Podeu canviar el títol, la llista i la descripció de la targeta, junts o per separat.",
+    "The new card's ID is returned in the format:": "La resposta conté l’identificador de la targeta nova.",
+    "The card's ID is returned in the format:": "La resposta conté l’identificador de la targeta.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Llegiu primer la targeta. Envieu el valor d’ETag, amb les cometes, a la capçalera If-Match.",
+    "Add a card to a list, board, and swimlane.": "Afegir una targeta a una llista, un tauler i un carril.",
+    "Update a card.": "Actualitzar una targeta.",
+    "Delete a card.": "Suprimir una targeta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Col·lecció",

@@ -1958,3 +1958,24 @@ test('swimlane removal targets the example lane and board creation uses the sign
   assert.doesNotMatch(create, /"(owner|isAdmin|isActive|isNoComments|isCommentOnly)"/);
   assert.match(create, /-X POST/);
 });
+
+test('card API examples use matching IDs and the update sends the revision', () => {
+  const guide = fs.readFileSync('docs/API/Cards.md', 'utf8');
+  const create = guide.split('# Add Card to List-Board-Swimlane')[1].split('# Update a card')[0];
+  const id = create.match(/"_id": "([^"]+)"/)[1];
+  const edit = guide.split('# Update a card')[1].split('# Delete a card')[0];
+  const remove = guide.split('# Delete a card')[1].split('# Code')[0];
+  assert.ok(edit.includes('/api/cards/' + id));
+  assert.match(edit, /curl -i [\s\S]+If-Match: \$CARD_ETAG[\s\S]+-X PUT/);
+  assert.match(remove, /-X DELETE/);
+  for (const section of [edit, remove]) {
+    assert.ok(section.includes('/cards/' + id));
+    assert.ok(section.includes('"_id": "' + id + '"'));
+    assert.doesNotMatch(section, /Requires Admin Auth/);
+  }
+  assert.doesNotMatch(create + remove, /"authorId"/);
+  const index = read('docs/API/REST-API/index.html');
+  for (const action of ['update', 'delete']) {
+    assert.ok(index.toLowerCase().includes('#' + action + '-a-card">' + action + ' a card.</a>'));
+  }
+});

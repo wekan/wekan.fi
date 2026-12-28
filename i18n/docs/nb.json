@@ -429,7 +429,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administratoren overtar eierskapet til alle tavlene brukeren administrerer, inkludert arkiverte tavler.",
     "The signed-in user becomes the board owner.": "Den påloggede brukeren blir eier av tavlen.",
     "Boards are private by default. The site may require all boards to stay private.": "Tavler er private som standard. Nettstedet kan kreve at alle tavler forblir private.",
-    "Board colors": "Tavlefarger"
+    "Board colors": "Tavlefarger",
+    "Retrieve cards by list id": "Hent kort etter liste-ID",
+    "Add Card to List-Board-Swimlane": "Legg til et kort i en liste, på en tavle og i en bane",
+    "Update a card": "Oppdater et kort",
+    "Delete a card": "Slett et kort",
+    "Required fields when moving into a list": "Obligatoriske felt når et kort flyttes til en liste",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Bare aktive kort utenfor arkivet returneres i sorteringsrekkefølge. Felt som kortet ikke har, utelates.",
+    "You can change (any of) the card's title, list, and description.": "Du kan endre kortets tittel, liste og beskrivelse samlet eller hver for seg.",
+    "The new card's ID is returned in the format:": "Svaret inneholder ID-en til det nye kortet.",
+    "The card's ID is returned in the format:": "Svaret inneholder ID-en til kortet.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Hent kortet først. Send verdien av ETag med anførselstegn i If-Match-hodet.",
+    "Add a card to a list, board, and swimlane.": "Legg til et kort i en liste, på en tavle og i en bane.",
+    "Update a card.": "Oppdater et kort.",
+    "Delete a card.": "Slett et kort."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

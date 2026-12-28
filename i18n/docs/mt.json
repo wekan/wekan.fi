@@ -430,7 +430,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "L-amministratur isir sid il-bordijiet kollha amministrati mill-utent, inklużi dawk arkivjati.",
     "The signed-in user becomes the board owner.": "L-utent li daħal isir sid il-bord.",
     "Boards are private by default. The site may require all boards to stay private.": "Il-bordijiet huma privati b’mod awtomatiku. Is-sit jista’ jitlob li l-bordijiet kollha jibqgħu privati.",
-    "Board colors": "Kuluri tal-bord"
+    "Board colors": "Kuluri tal-bord",
+    "Retrieve cards by list id": "Ikseb il-karti skont l-ID tal-lista",
+    "Add Card to List-Board-Swimlane": "Żid karta ma’ lista, bord u korsija",
+    "Update a card": "Aġġorna karta",
+    "Delete a card": "Ħassar karta",
+    "Required fields when moving into a list": "Oqsma meħtieġa meta tmexxi karta għal lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Jintbagħtu lura biss il-karti attivi li mhumiex arkivjati, fl-ordni tagħhom. L-oqsma li ma jkunux fil-karta jitħallew barra.",
+    "You can change (any of) the card's title, list, and description.": "Tista’ tibdel it-titlu, il-lista u d-deskrizzjoni tal-karta flimkien jew separatament.",
+    "The new card's ID is returned in the format:": "It-tweġiba fiha l-ID tal-karta l-ġdida.",
+    "The card's ID is returned in the format:": "It-tweġiba fiha l-ID tal-karta.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "L-ewwel aqra l-karta. Ibgħat il-valur ta’ ETag bil-virgoletti fl-intestatura If-Match.",
+    "Add a card to a list, board, and swimlane.": "Żid karta ma’ lista, bord u korsija.",
+    "Update a card.": "Aġġorna karta.",
+    "Delete a card.": "Ħassar karta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",

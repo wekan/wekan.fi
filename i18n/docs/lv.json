@@ -432,7 +432,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administrators pārņem īpašumā visas lietotāja administrētās tāfeles, arī arhivētās.",
     "The signed-in user becomes the board owner.": "Lietotājs, kas pieteicies sistēmā, kļūst par tāfeles īpašnieku.",
     "Boards are private by default. The site may require all boards to stay private.": "Pēc noklusējuma tāfeles ir privātas. Vietne var pieprasīt, lai visas tāfeles paliktu privātas.",
-    "Board colors": "Tāfeles krāsas"
+    "Board colors": "Tāfeles krāsas",
+    "Retrieve cards by list id": "Kartīšu izgūšana pēc saraksta ID",
+    "Add Card to List-Board-Swimlane": "Kartītes pievienošana sarakstam, tāfelei un joslai",
+    "Update a card": "Kartītes atjaunināšana",
+    "Delete a card": "Kartītes dzēšana",
+    "Required fields when moving into a list": "Obligātie lauki, pārvietojot kartīti uz sarakstu",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Tiek atgrieztas tikai aktīvās, nearhivētās kartītes kārtošanas secībā. Lauki, kuru kartītē nav, tiek izlaisti.",
+    "You can change (any of) the card's title, list, and description.": "Kartītes nosaukumu, sarakstu un aprakstu var mainīt kopā vai atsevišķi.",
+    "The new card's ID is returned in the format:": "Atbildē ir jaunās kartītes ID.",
+    "The card's ID is returned in the format:": "Atbildē ir kartītes ID.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Vispirms izgūstiet kartīti. Nosūtiet ETag vērtību kopā ar pēdiņām galvenē If-Match.",
+    "Add a card to a list, board, and swimlane.": "Kartītes pievienošana sarakstam, tāfelei un joslai.",
+    "Update a card.": "Kartītes atjaunināšana.",
+    "Delete a card.": "Kartītes dzēšana."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

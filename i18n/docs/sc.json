@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "S’amministradore diventat mere de totu sas tàulas amministradas dae s’utente, fintzas sas archiviadas.",
     "The signed-in user becomes the board owner.": "S’utente connessu diventat mere de sa tàula.",
     "Boards are private by default. The site may require all boards to stay private.": "Sas tàulas sunt privadas pro impostatzione predefinida. Su situ podet pretèndere chi totu sas tàulas abarrent privadas.",
-    "Board colors": "Colores de sa tàula"
+    "Board colors": "Colores de sa tàula",
+    "Retrieve cards by list id": "Recuperare sas ischedas cun s’ID de sa lista",
+    "Add Card to List-Board-Swimlane": "Agiùnghere un’ischeda a una lista, una tàula e una corsia",
+    "Update a card": "Agiornare un’ischeda",
+    "Delete a card": "Cantzellare un’ischeda",
+    "Required fields when moving into a list": "Campos obrigatòrios pro mòvere un’ischeda a una lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Si torrant petzi sas ischedas ativas non archiviadas, in s’òrdine issoro. Sos campos chi mancant in s’ischeda si lassant a foras.",
+    "You can change (any of) the card's title, list, and description.": "Podes cambiare su tìtulu, sa lista e sa descritzione de s’ischeda paris o a parte.",
+    "The new card's ID is returned in the format:": "Sa risposta cuntenet s’ID de s’ischeda noa.",
+    "The card's ID is returned in the format:": "Sa risposta cuntenet s’ID de s’ischeda.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Leghe prima s’ischeda. Imbia su valore de ETag cun sas vìrgulas dobras in s’intestatzione If-Match.",
+    "Add a card to a list, board, and swimlane.": "Agiùnghere un’ischeda a una lista, una tàula e una corsia.",
+    "Update a card.": "Agiornare un’ischeda.",
+    "Delete a card.": "Cantzellare un’ischeda."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colletzione",

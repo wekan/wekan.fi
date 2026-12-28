@@ -429,7 +429,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Администратор кулланучы идарә иткән барлык такталарга, шул исәптән архивтагыларына да, хуҗа була.",
     "The signed-in user becomes the board owner.": "Системага кергән кулланучы такта хуҗасы була.",
     "Boards are private by default. The site may require all boards to stay private.": "Такталар башта шәхси була. Сайт барлык такталарның шәхси булып калуын таләп итә ала.",
-    "Board colors": "Такта төсләре"
+    "Board colors": "Такта төсләре",
+    "Retrieve cards by list id": "Исемлек идентификаторы буенча карточкаларны алу",
+    "Add Card to List-Board-Swimlane": "Исемлеккә, тактага һәм юлга карточка өстәү",
+    "Update a card": "Карточканы яңарту",
+    "Delete a card": "Карточканы бетерү",
+    "Required fields when moving into a list": "Карточканы исемлеккә күчергәндә мәҗбүри кырлар",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Архивка күчерелмәгән актив карточкалар гына тәртипләү эзлеклелегендә кайтарыла. Карточкада булмаган кырлар төшереп калдырыла.",
+    "You can change (any of) the card's title, list, and description.": "Карточканың исемен, исемлеген һәм тасвирламасын бергә яки аерым үзгәртә аласыз.",
+    "The new card's ID is returned in the format:": "Җавапта яңа карточканың идентификаторы бар.",
+    "The card's ID is returned in the format:": "Җавапта карточканың идентификаторы бар.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Башта карточканы алыгыз. ETag кыйммәтен куштырнаклары белән If-Match башлыгында җибәрегез.",
+    "Add a card to a list, board, and swimlane.": "Исемлеккә, тактага һәм юлга карточка өстәү.",
+    "Update a card.": "Карточканы яңарту.",
+    "Delete a card.": "Карточканы бетерү."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

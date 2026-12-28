@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Gabhaidh an rianaire sealbh air a h-uile bòrd a tha an cleachdaiche a’ rianachd, na bùird san tasglann nam measg.",
     "The signed-in user becomes the board owner.": "Bidh an cleachdaiche a chlàraich a-steach na shealbhadair air a’ bhòrd.",
     "Boards are private by default. The site may require all boards to stay private.": "Tha bùird prìobhaideach a ghnàth. Faodaidh an làrach iarraidh gum fuirich gach bòrd prìobhaideach.",
-    "Board colors": "Dathan a’ bhùird"
+    "Board colors": "Dathan a’ bhùird",
+    "Retrieve cards by list id": "Faigh cairtean a rèir ID na liosta",
+    "Add Card to List-Board-Swimlane": "Cuir cairt ri liosta, bòrd agus làn",
+    "Update a card": "Ùraich cairt",
+    "Delete a card": "Sguab às cairt",
+    "Required fields when moving into a list": "Raointean riatanach nuair a ghluaiseas tu cairt gu liosta",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Chan fhaigh thu air ais ach na cairtean gnìomhach nach eil san tasglann, san òrdugh seòrsachaidh aca. Thèid raointean nach eil air a’ chairt fhàgail às.",
+    "You can change (any of) the card's title, list, and description.": "Faodaidh tu tiotal, liosta agus tuairisgeul na cairt atharrachadh còmhla no fa leth.",
+    "The new card's ID is returned in the format:": "Tha ID na cairt ùire san fhreagairt.",
+    "The card's ID is returned in the format:": "Tha ID na cairt san fhreagairt.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Leugh a’ chairt an toiseach. Cuir luach ETag, na comharran-labhairt nam measg, sa bhann-cinn If-Match.",
+    "Add a card to a list, board, and swimlane.": "Cuir cairt ri liosta, bòrd agus làn.",
+    "Update a card.": "Ùraich cairt.",
+    "Delete a card.": "Sguab às cairt."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cruinneachadh",

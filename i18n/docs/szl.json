@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administrator przejmuje na włŏsność wszyjske tabule, kerymi zarzōndzŏ używŏcz, tyż te z archiwum.",
     "The signed-in user becomes the board owner.": "Zalogowany używŏcz ôstŏwŏ włŏścicielym tabule.",
     "Boards are private by default. The site may require all boards to stay private.": "Tabule sōm wychodnie prywatne. Plac może wymŏgać, coby wszyjske tabule ôstały prywatne.",
-    "Board colors": "Farby tabule"
+    "Board colors": "Farby tabule",
+    "Retrieve cards by list id": "Pobiyranie kart podle ID listy",
+    "Add Card to List-Board-Swimlane": "Przidŏwanie karty do listy, tabule i toru",
+    "Update a card": "Ôdnowianie karty",
+    "Delete a card": "Kasowanie karty",
+    "Required fields when moving into a list": "Wymŏgane pola przi przenoszyniu karty na lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Wrŏcajōm ino aktywne karty spoza archiwum, podle koleje sortowanio. Pola, kerych karta niy mŏ, sōm ômijane.",
+    "You can change (any of) the card's title, list, and description.": "Tytuł, lista i ôpis karty idzie zmiynić do kupy abo ôsobno.",
+    "The new card's ID is returned in the format:": "Ôdpowiydź zawiyrŏ ID nowyj karty.",
+    "The card's ID is returned in the format:": "Ôdpowiydź zawiyrŏ ID karty.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Nŏprzōd pobier karta. Wyślij wŏrtość ETag razym z cudzysłowami we nagłōwku If-Match.",
+    "Add a card to a list, board, and swimlane.": "Przidŏwanie karty do listy, tabule i toru.",
+    "Update a card.": "Ôdnowianie karty.",
+    "Delete a card.": "Kasowanie karty."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcyjo",

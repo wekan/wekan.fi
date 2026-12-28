@@ -428,7 +428,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administrator przejimô wszëtczé tôfle, jaczima sprôwiô brëkòwnik, téż te w archiwùm.",
     "The signed-in user becomes the board owner.": "Zalogòwóny brëkòwnik òstôwô włôscëcelã tôflë.",
     "Boards are private by default. The site may require all boards to stay private.": "Tôfle są domëslnie priwatné. Strona mòże wëmôgac, żebë wszëtczé tôfle òstałë priwatné.",
-    "Board colors": "Farwë tôflë"
+    "Board colors": "Farwë tôflë",
+    "Retrieve cards by list id": "Pòbieranié kôrtów wedle ID lëstë",
+    "Add Card to List-Board-Swimlane": "Dodôwanié kôrtë do lëstë, tôflë i pasma",
+    "Update a card": "Aktualizacjô kôrtë",
+    "Delete a card": "Rëmanié kôrtë",
+    "Required fields when moving into a list": "Wëmôgóné pòla przë przesëwanim kôrtë na lëstã",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Zwrôcóné są blós aktiwné kôrtë spòza archiwùm, wedle pòsobnicë zortowaniô. Pòla, jaczich kôrta ni mô, są òmijóné.",
+    "You can change (any of) the card's title, list, and description.": "Mòżesz zmienic titel, lëstã i òpisënk kôrtë razã abò òsóbno.",
+    "The new card's ID is returned in the format:": "Òdpòwiesc zamëkô w se ID nowi kôrtë.",
+    "The card's ID is returned in the format:": "Òdpòwiesc zamëkô w se ID kôrtë.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Nôprzód przeczëtôj kôrtã. Wësli wôrtnotã ETag razã z cytownikama w nôdgłówkù If-Match.",
+    "Add a card to a list, board, and swimlane.": "Dodôwanié kôrtë do lëstë, tôflë i pasma.",
+    "Update a card.": "Aktualizacjô kôrtë.",
+    "Delete a card.": "Rëmanié kôrtë."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kòlekcjô",

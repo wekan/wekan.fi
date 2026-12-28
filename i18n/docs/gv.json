@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Ta’n reireyder goaill shelloo jeh dy chooilley voayrd ta’n ymmydeyr dy reirey, goaill stiagh ny buird ayns y tasht-lioar.",
     "The signed-in user becomes the board owner.": "Ta’n ymmydeyr ta loggit stiagh cheet dy ve ny shellooder y vuird.",
     "Boards are private by default. The site may require all boards to stay private.": "Ta buird preevaadjagh liorish cliaghtey. Foddee yn ynnyd shirrey dy bee dy chooilley voayrd preevaadjagh.",
-    "Board colors": "Daaghyn y vuird"
+    "Board colors": "Daaghyn y vuird",
+    "Retrieve cards by list id": "Feddyn kaartyn liorish ID y rolley",
+    "Add Card to List-Board-Swimlane": "Cur kaart er rolley, boayrd as lane",
+    "Update a card": "Noaaghey kaart",
+    "Delete a card": "Scrys kaart",
+    "Required fields when moving into a list": "Magheryn ymmyrchagh tra t’ou scughey kaart dys rolley",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Cha vel agh kaartyn bio nagh vel ayns y tasht-lioar er nyn gur er ash, ayns nyn oardagh. Ta magheryn nagh vel er y chaart faagit magh.",
+    "You can change (any of) the card's title, list, and description.": "Foddee oo enmys, rolley as coontey y chaart y chaghlaa ry-cheilley ny er lheh.",
+    "The new card's ID is returned in the format:": "Ta ID y chaart noa ayns y freggyrt.",
+    "The card's ID is returned in the format:": "Ta ID y chaart ayns y freggyrt.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Lhaih y chaart hoshiaght. Cur leagh ETag marish ny cowraghyn goaill arrane ayns kione If-Match.",
+    "Add a card to a list, board, and swimlane.": "Cur kaart er rolley, boayrd as lane.",
+    "Update a card.": "Noaaghey kaart.",
+    "Delete a card.": "Scrys kaart."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Chaglym",

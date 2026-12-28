@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Администраторот ја презема сопственоста на сите табли со кои управува корисникот, вклучувајќи ги архивираните.",
     "The signed-in user becomes the board owner.": "Најавениот корисник станува сопственик на таблата.",
     "Boards are private by default. The site may require all boards to stay private.": "Таблите стандардно се приватни. Сајтот може да бара сите табли да останат приватни.",
-    "Board colors": "Бои на таблата"
+    "Board colors": "Бои на таблата",
+    "Retrieve cards by list id": "Преземање картички според идентификаторот на списокот",
+    "Add Card to List-Board-Swimlane": "Додавање картичка во список, табла и патека",
+    "Update a card": "Ажурирање картичка",
+    "Delete a card": "Бришење картичка",
+    "Required fields when moving into a list": "Задолжителни полиња при преместување картичка во список",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Се враќаат само активните неархивирани картички според редоследот на сортирање. Полињата што ги нема на картичката се изоставуваат.",
+    "You can change (any of) the card's title, list, and description.": "Насловот, списокот и описот на картичката може да ги смените заедно или одделно.",
+    "The new card's ID is returned in the format:": "Одговорот го содржи идентификаторот на новата картичка.",
+    "The card's ID is returned in the format:": "Одговорот го содржи идентификаторот на картичката.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Прво преземете ја картичката. Испратете ја вредноста на ETag заедно со наводниците во заглавието If-Match.",
+    "Add a card to a list, board, and swimlane.": "Додавање картичка во список, табла и патека.",
+    "Update a card.": "Ажурирање картичка.",
+    "Delete a card.": "Бришење картичка."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Збирка",

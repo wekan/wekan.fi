@@ -432,7 +432,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Администратор ҡулланыусы идара иткән бөтә таҡталарға, шул иҫәптән архивтағыларына ла, хужа була.",
     "The signed-in user becomes the board owner.": "Системаға ингән ҡулланыусы таҡтаның хужаһы була.",
     "Boards are private by default. The site may require all boards to stay private.": "Ғәҙәттә таҡталар шәхси була. Сайт бөтә таҡталарҙың шәхси булып ҡалыуын талап итә ала.",
-    "Board colors": "Таҡта төҫтәре"
+    "Board colors": "Таҡта төҫтәре",
+    "Retrieve cards by list id": "Исемлек идентификаторы буйынса карточкаларҙы алыу",
+    "Add Card to List-Board-Swimlane": "Исемлеккә, таҡтаға һәм юлға карточка өҫтәү",
+    "Update a card": "Карточканы яңыртыу",
+    "Delete a card": "Карточканы юйыу",
+    "Required fields when moving into a list": "Карточканы исемлеккә күсергәндә мотлаҡ тултырыла торған ҡырҙар",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Архивҡа күсерелмәгән әүҙем карточкалар ғына үҙ тәртибендә ҡайтарыла. Карточкала булмаған ҡырҙар төшөрөп ҡалдырыла.",
+    "You can change (any of) the card's title, list, and description.": "Карточканың исемен, исемлеген һәм тасуирламаһын бергә йәки айырым үҙгәртә алаһығыҙ.",
+    "The new card's ID is returned in the format:": "Яуапта яңы карточканың идентификаторы бар.",
+    "The card's ID is returned in the format:": "Яуапта карточканың идентификаторы бар.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Башта карточканы уҡығыҙ. ETag ҡиммәтен тырнаҡтары менән бергә If-Match башлығында ебәрегеҙ.",
+    "Add a card to a list, board, and swimlane.": "Исемлеккә, таҡтаға һәм юлға карточка өҫтәү.",
+    "Update a card.": "Карточканы яңыртыу.",
+    "Delete a card.": "Карточканы юйыу."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

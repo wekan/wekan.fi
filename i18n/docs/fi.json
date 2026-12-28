@@ -1207,7 +1207,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Ylläpitäjä saa omistukseensa kaikki käyttäjän ylläpitämät taulut, myös arkistoidut.",
     "The signed-in user becomes the board owner.": "Kirjautuneesta käyttäjästä tulee taulun omistaja.",
     "Boards are private by default. The site may require all boards to stay private.": "Taulut ovat oletuksena yksityisiä. Sivuston asetukset voivat edellyttää, että kaikki taulut pysyvät yksityisinä.",
-    "Board colors": "Taulun värit"
+    "Board colors": "Taulun värit",
+    "Retrieve cards by list id": "Korttien haku listan tunnisteella",
+    "Add Card to List-Board-Swimlane": "Kortin lisääminen listalle, taululle ja uimaradalle",
+    "Update a card": "Kortin päivittäminen",
+    "Delete a card": "Kortin poistaminen",
+    "Required fields when moving into a list": "Pakolliset kentät siirrettäessä korttia listalle",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Vastaus sisältää vain aktiiviset, arkistoimattomat kortit niiden lajittelujärjestyksessä. Kortilta puuttuvat kentät jätetään pois.",
+    "You can change (any of) the card's title, list, and description.": "Voit muuttaa kortin otsikkoa, listaa ja kuvausta yhdessä tai erikseen.",
+    "The new card's ID is returned in the format:": "Vastaus sisältää uuden kortin tunnisteen.",
+    "The card's ID is returned in the format:": "Vastaus sisältää kortin tunnisteen.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Hae ensin kortti. Lähetä ETag-arvo lainausmerkkeineen If-Match-otsakkeessa.",
+    "Add a card to a list, board, and swimlane.": "Kortin lisääminen listalle, taululle ja uimaradalle.",
+    "Update a card.": "Kortin päivittäminen.",
+    "Delete a card.": "Kortin poistaminen."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kokoelma",

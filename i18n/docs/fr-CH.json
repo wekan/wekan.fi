@@ -566,7 +566,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "L’administrateur devient propriétaire de tous les tableaux administrés par l’utilisateur, y compris les tableaux archivés.",
     "The signed-in user becomes the board owner.": "L’utilisateur connecté devient propriétaire du tableau.",
     "Boards are private by default. The site may require all boards to stay private.": "Les tableaux sont privés par défaut. Le site peut imposer que tous les tableaux restent privés.",
-    "Board colors": "Couleurs du tableau"
+    "Board colors": "Couleurs du tableau",
+    "Retrieve cards by list id": "Récupérer les cartes par identifiant de liste",
+    "Add Card to List-Board-Swimlane": "Ajouter une carte à une liste, à un tableau et à un couloir",
+    "Update a card": "Mettre à jour une carte",
+    "Delete a card": "Supprimer une carte",
+    "Required fields when moving into a list": "Champs obligatoires lors du déplacement d’une carte vers une liste",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Seules les cartes actives non archivées sont renvoyées dans leur ordre de tri. Les champs absents de la carte sont omis.",
+    "You can change (any of) the card's title, list, and description.": "Vous pouvez modifier le titre, la liste et la description de la carte ensemble ou séparément.",
+    "The new card's ID is returned in the format:": "La réponse contient l’identifiant de la nouvelle carte.",
+    "The card's ID is returned in the format:": "La réponse contient l’identifiant de la carte.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Récupérez d’abord la carte. Envoyez la valeur ETag, guillemets compris, dans l’en-tête If-Match.",
+    "Add a card to a list, board, and swimlane.": "Ajouter une carte à une liste, à un tableau et à un couloir.",
+    "Update a card.": "Mettre à jour une carte.",
+    "Delete a card.": "Supprimer une carte."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collection de données",

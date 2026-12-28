@@ -426,7 +426,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "De behearder wurdt eigner fan alle buorden dy’t de brûker beheart, ek de argivearre buorden.",
     "The signed-in user becomes the board owner.": "De oanmelde brûker wurdt eigner fan it boerd.",
     "Boards are private by default. The site may require all boards to stay private.": "Buorden binne standert privee. De side kin easkje dat alle buorden privee bliuwe.",
-    "Board colors": "Boerdkleuren"
+    "Board colors": "Boerdkleuren",
+    "Retrieve cards by list id": "Kaarten ophelje op list-ID",
+    "Add Card to List-Board-Swimlane": "In kaart oan in list, in boerd en in baan tafoegje",
+    "Update a card": "In kaart bywurkje",
+    "Delete a card": "In kaart fuortsmite",
+    "Required fields when moving into a list": "Ferplichte fjilden by it ferpleatsen fan in kaart nei in list",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Allinnich aktive kaarten bûten it argyf wurde yn de sortearfolchoarder weromjûn. Fjilden dy’t de kaart net hat, wurde weilitten.",
+    "You can change (any of) the card's title, list, and description.": "De titel, list en beskriuwing fan de kaart kinne jo tagelyk of apart feroarje.",
+    "The new card's ID is returned in the format:": "It antwurd befettet de ID fan de nije kaart.",
+    "The card's ID is returned in the format:": "It antwurd befettet de ID fan de kaart.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Helje earst de kaart op. Stjoer de wearde fan ETag mei de oanhellingstekens yn de koptekst If-Match.",
+    "Add a card to a list, board, and swimlane.": "In kaart oan in list, in boerd en in baan tafoegje.",
+    "Update a card.": "In kaart bywurkje.",
+    "Delete a card.": "In kaart fuortsmite."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

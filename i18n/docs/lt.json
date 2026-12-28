@@ -432,7 +432,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administratorius perima visas naudotojo administruojamas lentas, įskaitant archyvuotas.",
     "The signed-in user becomes the board owner.": "Prisijungęs naudotojas tampa lentos savininku.",
     "Boards are private by default. The site may require all boards to stay private.": "Pagal numatytąsias nuostatas lentos yra privačios. Svetainėje gali būti reikalaujama, kad visos lentos liktų privačios.",
-    "Board colors": "Lentos spalvos"
+    "Board colors": "Lentos spalvos",
+    "Retrieve cards by list id": "Kortelių gavimas pagal sąrašo ID",
+    "Add Card to List-Board-Swimlane": "Kortelės pridėjimas prie sąrašo, lentos ir juostos",
+    "Update a card": "Kortelės atnaujinimas",
+    "Delete a card": "Kortelės šalinimas",
+    "Required fields when moving into a list": "Privalomi laukai perkeliant kortelę į sąrašą",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Grąžinamos tik aktyvios nearchyvuotos kortelės jų rikiavimo tvarka. Laukai, kurių kortelė neturi, praleidžiami.",
+    "You can change (any of) the card's title, list, and description.": "Kortelės pavadinimą, sąrašą ir aprašą galite keisti kartu arba atskirai.",
+    "The new card's ID is returned in the format:": "Atsakyme pateikiamas naujos kortelės ID.",
+    "The card's ID is returned in the format:": "Atsakyme pateikiamas kortelės ID.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Pirmiausia gaukite kortelę. ETag reikšmę su kabutėmis siųskite antraštėje If-Match.",
+    "Add a card to a list, board, and swimlane.": "Kortelės pridėjimas prie sąrašo, lentos ir juostos.",
+    "Update a card.": "Kortelės atnaujinimas.",
+    "Delete a card.": "Kortelės šalinimas."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

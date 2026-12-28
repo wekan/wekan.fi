@@ -472,7 +472,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administrator przejmuje na własność wszystkie tablice, którymi zarządza użytkownik, w tym tablice zarchiwizowane.",
     "The signed-in user becomes the board owner.": "Zalogowany użytkownik zostaje właścicielem tablicy.",
     "Boards are private by default. The site may require all boards to stay private.": "Domyślnie tablice są prywatne. Witryna może wymagać, aby wszystkie tablice pozostały prywatne.",
-    "Board colors": "Kolory tablicy"
+    "Board colors": "Kolory tablicy",
+    "Retrieve cards by list id": "Pobieranie kart według identyfikatora listy",
+    "Add Card to List-Board-Swimlane": "Dodawanie karty do listy, tablicy i toru",
+    "Update a card": "Aktualizacja karty",
+    "Delete a card": "Usuwanie karty",
+    "Required fields when moving into a list": "Pola wymagane przy przenoszeniu karty na listę",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Zwracane są tylko aktywne karty spoza archiwum, w kolejności sortowania. Pola, których karta nie ma, są pomijane.",
+    "You can change (any of) the card's title, list, and description.": "Tytuł, listę i opis karty można zmienić razem lub osobno.",
+    "The new card's ID is returned in the format:": "Odpowiedź zawiera identyfikator nowej karty.",
+    "The card's ID is returned in the format:": "Odpowiedź zawiera identyfikator karty.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Najpierw pobierz kartę. W nagłówku If-Match wyślij wartość ETag wraz z cudzysłowami.",
+    "Add a card to a list, board, and swimlane.": "Dodawanie karty do listy, tablicy i toru.",
+    "Update a card.": "Aktualizacja karty.",
+    "Delete a card.": "Usuwanie karty."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcja",

@@ -428,7 +428,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administrator sab ičeleze kaik laudod, kudambid kävutai valičeb, ka arhivoidud laudod.",
     "The signed-in user becomes the board owner.": "Siš kirjutanu kävutai tuleb laudan ižandaks.",
     "Boards are private by default. The site may require all boards to stay private.": "Laudod oma edel päi privatad. Sait voib vaati, miše kaik laudod jäiba privatad.",
-    "Board colors": "Laudan värid"
+    "Board colors": "Laudan värid",
+    "Retrieve cards by list id": "Kartoižen saamind nimikirjan ID:n mödhe",
+    "Add Card to List-Board-Swimlane": "Kartan ližamine nimikirjha, laudal da radoho",
+    "Update a card": "Kartan udištamine",
+    "Delete a card": "Kartan čutmine",
+    "Required fields when moving into a list": "Pakonaližed kendad kartan sirtes nimikirjha",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Tagaze tuloba vaiše aktivized kartad, kudambad ei ole arhivas, omaš järgenduses. Kartaspäi vajehud kendad jätetas pois.",
+    "You can change (any of) the card's title, list, and description.": "Void toižetada kartan päkirjuten, nimikirjan da kirjutusen ühtes vai erišti.",
+    "The new card's ID is returned in the format:": "Vastuses om uden kartan ID.",
+    "The card's ID is returned in the format:": "Vastuses om kartan ID.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Luge edel karta. Oigenda ETag-arvo kacičusmerkoidenke If-Match-päkirjutes.",
+    "Add a card to a list, board, and swimlane.": "Kartan ližamine nimikirjha, laudal da radoho.",
+    "Update a card.": "Kartan udištamine.",
+    "Delete a card.": "Kartan čutmine."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

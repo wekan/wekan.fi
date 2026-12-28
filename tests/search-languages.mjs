@@ -1307,6 +1307,22 @@ try {
       assert.ok(translatedImport?.includes('xet7') && translatedImport.includes('WeKan'), name);
       check(translatedImport, localized, name, '/');
       check(homeImport, localized, name, '/');
+      const cardsApi = '/docs/API/Cards/';
+      const cardLabel = translator(dictionary, cardsApi);
+      const cardRevision = english['wekan-fi-text-a44a52015d6f89ffbff4'];
+      for (const token of ['ETag', 'If-Match']) {
+        assert.ok(cardLabel(cardRevision)?.includes(token), name + ' ' + token);
+      }
+      for (const id of [
+        '76b61966ca16d60978f3', '0946686c1767134ed962', '0b3f517db4aa37b3df25', '25854d60829e3b2f6beb',
+        'f0758a78516ee46ab785', '5a3a50cf5480402e645a', '74ca24fcaf096c36cafb', '4bdc422009c8bfd778c9',
+        'ab2885f3d988ada07f30', 'a44a52015d6f89ffbff4',
+      ]) {
+        const key = english['wekan-fi-text-' + id];
+        assert.ok(cardLabel(key), name + ' ' + key);
+        check(cardLabel(key), localized, name, cardsApi);
+        check(key, localized, name, cardsApi);
+      }
       const byLane = 'Retrieve cards by swimlane id';
       const writeAccess = 'Requires Auth (Board write access)';
       for (const [guide, keys] of [
@@ -1376,6 +1392,14 @@ try {
       }
       const restGuide = '/docs/API/REST-API/';
       const apiLabels = translator(dictionary, restGuide);
+      for (const [heading, link] of [
+        ['Add Card to List-Board-Swimlane', 'Add a card to a list, board, and swimlane.'],
+        ['Update a card', 'Update a card.'], ['Delete a card', 'Delete a card.'],
+      ]) {
+        assert.equal(apiLabels(link), cardLabel(heading) + '.', name + ' ' + link);
+        check(apiLabels(link), localized, name, restGuide);
+        check(link, localized, name, restGuide);
+      }
       for (const label of ['Requires Auth (Board access)', 'Requires Auth (May edit the card)']) {
         const value = apiLabels(label);
         assert.ok(value && localized.get(restGuide).body.includes(value), name + ' ' + label);

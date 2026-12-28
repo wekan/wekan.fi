@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Glacann an riarthóir seilbh ar na boird go léir a riarann an t-úsáideoir, na boird chartlannaithe san áireamh.",
     "The signed-in user becomes the board owner.": "Is é an t-úsáideoir atá logáilte isteach úinéir an bhoird.",
     "Boards are private by default. The site may require all boards to stay private.": "Bíonn boird príobháideach de réir réamhshocraithe. Féadfaidh an suíomh a éileamh go bhfanfaidh gach bord príobháideach.",
-    "Board colors": "Dathanna an bhoird"
+    "Board colors": "Dathanna an bhoird",
+    "Retrieve cards by list id": "Faigh cártaí de réir aitheantas an liosta",
+    "Add Card to List-Board-Swimlane": "Cuir cárta le liosta, bord agus lána",
+    "Update a card": "Nuashonraigh cárta",
+    "Delete a card": "Scrios cárta",
+    "Required fields when moving into a list": "Réimsí riachtanacha agus cárta á bhogadh chuig liosta",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Ní chuirtear ar ais ach cártaí gníomhacha nach bhfuil sa chartlann, san ord sórtála. Fágtar réimsí nach bhfuil ar an gcárta ar lár.",
+    "You can change (any of) the card's title, list, and description.": "Is féidir leat teideal, liosta agus cur síos an chárta a athrú le chéile nó astu féin.",
+    "The new card's ID is returned in the format:": "Tá aitheantas an chárta nua sa fhreagra.",
+    "The card's ID is returned in the format:": "Tá aitheantas an chárta sa fhreagra.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Léigh an cárta ar dtús. Seol luach ETag, na comharthaí athfhriotail san áireamh, sa cheanntásc If-Match.",
+    "Add a card to a list, board, and swimlane.": "Cuir cárta le liosta, bord agus lána.",
+    "Update a card.": "Nuashonraigh cárta.",
+    "Delete a card.": "Scrios cárta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bailiúchán",

@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "L’aministradôr al devente proprietari di dutis lis lavagnis ministradis dal utent, ancje chês archiviadis.",
     "The signed-in user becomes the board owner.": "L’utent che al à fat l’acès al devente proprietari de lavagne.",
     "Boards are private by default. The site may require all boards to stay private.": "Lis lavagnis a son privadis di norme. Il sît al pues pretindi che dutis a restin privadis.",
-    "Board colors": "Colôrs de lavagne"
+    "Board colors": "Colôrs de lavagne",
+    "Retrieve cards by list id": "Recuperâ lis schedis par ID de liste",
+    "Add Card to List-Board-Swimlane": "Zontâ une schede a une liste, a une lavagne e a une corsie",
+    "Update a card": "Inzornâ une schede",
+    "Delete a card": "Eliminâ une schede",
+    "Required fields when moving into a list": "Cjamps obligatoris cuant che si sposte une schede intune liste",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Si tornin dome lis schedis ativis no archiviadis, tal lôr ordin. I cjamps che la schede no à a vegnin ometûts.",
+    "You can change (any of) the card's title, list, and description.": "O podês cambiâ titul, liste e descrizion de schede adun o par singul.",
+    "The new card's ID is returned in the format:": "La rispueste e conten l’ID de gnove schede.",
+    "The card's ID is returned in the format:": "La rispueste e conten l’ID de schede.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Lei prime la schede. Mande il valôr di ETag, cu lis virgulutis, te intestazion If-Match.",
+    "Add a card to a list, board, and swimlane.": "Zontâ une schede a une liste, a une lavagne e a une corsie.",
+    "Update a card.": "Inzornâ une schede.",
+    "Delete a card.": "Eliminâ une schede."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

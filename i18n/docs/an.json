@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "L’administrador pasa a estar o propietario de totz os tableros que l’usuario administra, incluyius os archivaus.",
     "The signed-in user becomes the board owner.": "L’usuario que ha encetau a sesión pasa a estar o propietario d’o tablero.",
     "Boards are private by default. The site may require all boards to stay private.": "Os tableros son privaus por defecto. O puesto puede exichir que totz sigan privaus.",
-    "Board colors": "Colors d’o tablero"
+    "Board colors": "Colors d’o tablero",
+    "Retrieve cards by list id": "Obtener tarchetas por identificador de lista",
+    "Add Card to List-Board-Swimlane": "Anyadir una tarcheta a una lista, un tablero y un carril",
+    "Update a card": "Actualizar una tarcheta",
+    "Delete a card": "Borrar una tarcheta",
+    "Required fields when moving into a list": "Campos obrigatorios en mover una tarcheta a una lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Nomás se tornan as tarchetas activas sin archivar, en o suyo orden. S’omiten os campos que a tarcheta no tiene.",
+    "You can change (any of) the card's title, list, and description.": "Puetz cambiar o titol, a lista y a descripción d’a tarcheta, chuntos u por separau.",
+    "The new card's ID is returned in the format:": "A respuesta contiene l’identificador d’a nueva tarcheta.",
+    "The card's ID is returned in the format:": "A respuesta contiene l’identificador d’a tarcheta.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Leye primero a tarcheta. Ninvia a valor d’ETag, con as cometas, en a cabecera If-Match.",
+    "Add a card to a list, board, and swimlane.": "Anyadir una tarcheta a una lista, un tablero y un carril.",
+    "Update a card.": "Actualizar una tarcheta.",
+    "Delete a card.": "Borrar una tarcheta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

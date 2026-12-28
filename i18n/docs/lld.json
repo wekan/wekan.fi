@@ -428,7 +428,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "L’aministradëur deventa patrun de dötes les taoles aministrades dal utënt, ince chëres archiviades.",
     "The signed-in user becomes the board owner.": "L’utënt che á fat l’azès deventa patrun dla taola.",
     "Boards are private by default. The site may require all boards to stay private.": "Les taoles é privates de norma. Le sit pó damané che dötes les taoles restes privates.",
-    "Board colors": "Corus dla taola"
+    "Board colors": "Corus dla taola",
+    "Retrieve cards by list id": "Chirì les schëdes aladô dl ID dla lista",
+    "Add Card to List-Board-Swimlane": "Injunté na schëda a na lista, na taola y na corsia",
+    "Update a card": "Ajorné na schëda",
+    "Delete a card": "Scancelé na schëda",
+    "Required fields when moving into a list": "Ciampi obligatori canche an sposta na schëda te na lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Al vëgn dè zoruch ma les schëdes atives nia archiviades, te süa ordinaziun. I ciampi che mancia tla schëda vëgn lascè fora.",
+    "You can change (any of) the card's title, list, and description.": "Te pos mudé le titul, la lista y la descriziun dla schëda deboriada o a pert.",
+    "The new card's ID is returned in the format:": "La resposta contëgn l’ID dla schëda nöia.",
+    "The card's ID is returned in the format:": "La resposta contëgn l’ID dla schëda.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Lî dantadöt la schëda. Manda la valüta de ETag cun les virgoletes tl’intestaziun If-Match.",
+    "Add a card to a list, board, and swimlane.": "Injunté na schëda a na lista, na taola y na corsia.",
+    "Update a card.": "Ajorné na schëda.",
+    "Delete a card.": "Scancelé na schëda."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

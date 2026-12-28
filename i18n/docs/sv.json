@@ -757,7 +757,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administratören tar över ägarskapet för alla tavlor som användaren administrerar, även arkiverade tavlor.",
     "The signed-in user becomes the board owner.": "Den inloggade användaren blir tavlans ägare.",
     "Boards are private by default. The site may require all boards to stay private.": "Tavlor är privata som standard. Webbplatsen kan kräva att alla tavlor förblir privata.",
-    "Board colors": "Tavlans färger"
+    "Board colors": "Tavlans färger",
+    "Retrieve cards by list id": "Hämta kort efter listans ID",
+    "Add Card to List-Board-Swimlane": "Lägg till ett kort i en lista, på en tavla och i en bana",
+    "Update a card": "Uppdatera ett kort",
+    "Delete a card": "Ta bort ett kort",
+    "Required fields when moving into a list": "Obligatoriska fält när ett kort flyttas till en lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Endast aktiva kort utanför arkivet returneras i sin sorteringsordning. Fält som kortet saknar utelämnas.",
+    "You can change (any of) the card's title, list, and description.": "Du kan ändra kortets rubrik, lista och beskrivning tillsammans eller var för sig.",
+    "The new card's ID is returned in the format:": "Svaret innehåller det nya kortets ID.",
+    "The card's ID is returned in the format:": "Svaret innehåller kortets ID.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Hämta kortet först. Skicka värdet för ETag inklusive citattecknen i rubrikfältet If-Match.",
+    "Add a card to a list, board, and swimlane.": "Lägg till ett kort i en lista, på en tavla och i en bana.",
+    "Update a card.": "Uppdatera ett kort.",
+    "Delete a card.": "Ta bort ett kort."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

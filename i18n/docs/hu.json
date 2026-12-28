@@ -432,7 +432,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Az adminisztrátor átveszi a felhasználó által kezelt összes tábla tulajdonjogát, az archiváltakét is.",
     "The signed-in user becomes the board owner.": "A bejelentkezett felhasználó lesz a tábla tulajdonosa.",
     "Boards are private by default. The site may require all boards to stay private.": "A táblák alapértelmezés szerint privátak. A webhely előírhatja, hogy minden tábla privát maradjon.",
-    "Board colors": "A tábla színei"
+    "Board colors": "A tábla színei",
+    "Retrieve cards by list id": "Kártyák lekérése a lista azonosítója alapján",
+    "Add Card to List-Board-Swimlane": "Kártya hozzáadása listához, táblához és sávhoz",
+    "Update a card": "Kártya frissítése",
+    "Delete a card": "Kártya törlése",
+    "Required fields when moving into a list": "Kötelező mezők a kártya listára helyezésekor",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Csak az aktív, nem archivált kártyák szerepelnek a válaszban, a rendezési sorrendjükben. A kártyáról hiányzó mezők kimaradnak.",
+    "You can change (any of) the card's title, list, and description.": "A kártya címét, listáját és leírását együtt vagy külön is módosíthatja.",
+    "The new card's ID is returned in the format:": "A válasz az új kártya azonosítóját tartalmazza.",
+    "The card's ID is returned in the format:": "A válasz a kártya azonosítóját tartalmazza.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Először kérje le a kártyát. Az ETag értékét az idézőjelekkel együtt küldje el az If-Match fejlécben.",
+    "Add a card to a list, board, and swimlane.": "Kártya hozzáadása listához, táblához és sávhoz.",
+    "Update a card.": "Kártya frissítése.",
+    "Delete a card.": "Kártya törlése."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

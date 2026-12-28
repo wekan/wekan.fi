@@ -430,7 +430,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administratorul devine proprietarul tuturor panourilor administrate de utilizator, inclusiv al celor arhivate.",
     "The signed-in user becomes the board owner.": "Utilizatorul autentificat devine proprietarul panoului.",
     "Boards are private by default. The site may require all boards to stay private.": "Panourile sunt private în mod implicit. Site-ul poate impune ca toate panourile să rămână private.",
-    "Board colors": "Culorile panoului"
+    "Board colors": "Culorile panoului",
+    "Retrieve cards by list id": "Obținerea cardurilor după ID-ul listei",
+    "Add Card to List-Board-Swimlane": "Adăugarea unui card într-o listă, un panou și un culoar",
+    "Update a card": "Actualizarea unui card",
+    "Delete a card": "Ștergerea unui card",
+    "Required fields when moving into a list": "Câmpuri obligatorii la mutarea unui card într-o listă",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Sunt returnate doar cardurile active nearhivate, în ordinea de sortare. Câmpurile care lipsesc din card sunt omise.",
+    "You can change (any of) the card's title, list, and description.": "Puteți schimba titlul, lista și descrierea cardului împreună sau separat.",
+    "The new card's ID is returned in the format:": "Răspunsul conține ID-ul cardului nou.",
+    "The card's ID is returned in the format:": "Răspunsul conține ID-ul cardului.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Mai întâi citiți cardul. Trimiteți valoarea ETag cu tot cu ghilimele în antetul If-Match.",
+    "Add a card to a list, board, and swimlane.": "Adăugarea unui card într-o listă, un panou și un culoar.",
+    "Update a card.": "Actualizarea unui card.",
+    "Delete a card.": "Ștergerea unui card."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

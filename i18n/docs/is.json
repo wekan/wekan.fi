@@ -428,7 +428,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Stjórnandinn tekur við eignarhaldi á öllum töflum sem notandinn stýrir, einnig þeim sem hafa verið settar í safn.",
     "The signed-in user becomes the board owner.": "Innskráði notandinn verður eigandi töflunnar.",
     "Boards are private by default. The site may require all boards to stay private.": "Töflur eru sjálfgefið lokaðar. Vefsvæðið getur krafist þess að allar töflur haldist lokaðar.",
-    "Board colors": "Litir töflu"
+    "Board colors": "Litir töflu",
+    "Retrieve cards by list id": "Sækja spjöld eftir auðkenni lista",
+    "Add Card to List-Board-Swimlane": "Bæta spjaldi við lista, töflu og braut",
+    "Update a card": "Uppfæra spjald",
+    "Delete a card": "Eyða spjaldi",
+    "Required fields when moving into a list": "Áskildir reitir þegar spjald er flutt á lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Aðeins virk spjöld utan safns eru send til baka í röðinni sem þau voru flokkuð í. Reitum sem vantar á spjaldið er sleppt.",
+    "You can change (any of) the card's title, list, and description.": "Þú getur breytt titli, lista og lýsingu spjaldsins saman eða hverju fyrir sig.",
+    "The new card's ID is returned in the format:": "Svarið inniheldur auðkenni nýja spjaldsins.",
+    "The card's ID is returned in the format:": "Svarið inniheldur auðkenni spjaldsins.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Sæktu spjaldið fyrst. Sendu gildi ETag ásamt gæsalöppunum í hausnum If-Match.",
+    "Add a card to a list, board, and swimlane.": "Bæta spjaldi við lista, töflu og braut.",
+    "Update a card.": "Uppfæra spjald.",
+    "Delete a card.": "Eyða spjaldi."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Safn",

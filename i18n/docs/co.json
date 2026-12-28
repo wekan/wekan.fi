@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "L’amministratore diventa u pruprietariu di tutti i tavuloni amministrati da l’utilizatore, ancu quelli archiviati.",
     "The signed-in user becomes the board owner.": "L’utilizatore cunnessu diventa u pruprietariu di u tavulone.",
     "Boards are private by default. The site may require all boards to stay private.": "I tavuloni sò privati per difettu. U situ pò impone chì tutti i tavuloni ferminu privati.",
-    "Board colors": "Culori di u tavulone"
+    "Board colors": "Culori di u tavulone",
+    "Retrieve cards by list id": "Ricuperà e carte cù l’identificatore di a lista",
+    "Add Card to List-Board-Swimlane": "Aghjunghje una carta à una lista, un tavulone è una corsia",
+    "Update a card": "Aghjurnà una carta",
+    "Delete a card": "Sguassà una carta",
+    "Required fields when moving into a list": "Campi ubligatorii quandu si sposta una carta in una lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Sò restituite solu e carte attive micca archiviate, in l’ordine di classifica. I campi chì mancanu in a carta sò omessi.",
+    "You can change (any of) the card's title, list, and description.": "Pudete cambià u titulu, a lista è a descrizzione di a carta inseme o à parte.",
+    "The new card's ID is returned in the format:": "A risposta cuntene l’identificatore di a nova carta.",
+    "The card's ID is returned in the format:": "A risposta cuntene l’identificatore di a carta.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Leghjite prima a carta. Mandate u valore d’ETag, cù e virgulette, in l’intestazione If-Match.",
+    "Add a card to a list, board, and swimlane.": "Aghjunghje una carta à una lista, un tavulone è una corsia.",
+    "Update a card.": "Aghjurnà una carta.",
+    "Delete a card.": "Sguassà una carta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

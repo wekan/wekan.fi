@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "An menystrer a gemmer perghennogeth a bub bord menystres gans an usyer, ynkludys an bordow yn kovskrif.",
     "The signed-in user becomes the board owner.": "An usyer omgelmys a dheu ha bos perghen an bord.",
     "Boards are private by default. The site may require all boards to stay private.": "Pryves yw bordow dre dhifyk. An wiasva a yll govyn may whra pub bord pesya pryves.",
-    "Board colors": "Liwyow an bord"
+    "Board colors": "Liwyow an bord",
+    "Retrieve cards by list id": "Kavos kartennow herwydh ID an rol",
+    "Add Card to List-Board-Swimlane": "Keworra kartenn dhe rol, bord ha hyns",
+    "Update a card": "Nowedha kartenn",
+    "Delete a card": "Dilea kartenn",
+    "Required fields when moving into a list": "Parkow res pan wayir kartenn dhe rol",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Kartennow byw hepken nag yw yn kovskrif a dhisweler yn aga aray. Parkow nag eus dhe’n gartenn a vydh gesys mes.",
+    "You can change (any of) the card's title, list, and description.": "Ty a yll chanjya titel, rol ha deskrifans an gartenn war-barth po a-banow.",
+    "The new card's ID is returned in the format:": "Yma ID an gartenn nowydh y’n gorthyp.",
+    "The card's ID is returned in the format:": "Yma ID an gartenn y’n gorthyp.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Red an gartenn kyns. Danvon talvosogeth ETag gans an arwodhow dyvynna y’n pennlinen If-Match.",
+    "Add a card to a list, board, and swimlane.": "Keworra kartenn dhe rol, bord ha hyns.",
+    "Update a card.": "Nowedha kartenn.",
+    "Delete a card.": "Dilea kartenn."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",

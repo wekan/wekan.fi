@@ -470,7 +470,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "O administrador assume a propriedade de todos os quadros que o utilizador administra, incluindo os arquivados.",
     "The signed-in user becomes the board owner.": "O utilizador com sessão iniciada torna-se proprietário do quadro.",
     "Boards are private by default. The site may require all boards to stay private.": "Os quadros são privados por predefinição. O site pode exigir que todos os quadros permaneçam privados.",
-    "Board colors": "Cores do quadro"
+    "Board colors": "Cores do quadro",
+    "Retrieve cards by list id": "Obter cartões pelo ID da lista",
+    "Add Card to List-Board-Swimlane": "Adicionar um cartão a uma lista, a um quadro e a uma faixa",
+    "Update a card": "Atualizar um cartão",
+    "Delete a card": "Eliminar um cartão",
+    "Required fields when moving into a list": "Campos obrigatórios ao mover um cartão para uma lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "São devolvidos apenas os cartões ativos não arquivados, pela ordem de classificação. Os campos que o cartão não tem são omitidos.",
+    "You can change (any of) the card's title, list, and description.": "Pode alterar o título, a lista e a descrição do cartão em conjunto ou em separado.",
+    "The new card's ID is returned in the format:": "A resposta contém o ID do novo cartão.",
+    "The card's ID is returned in the format:": "A resposta contém o ID do cartão.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Obtenha primeiro o cartão. Envie o valor de ETag, incluindo as aspas, no cabeçalho If-Match.",
+    "Add a card to a list, board, and swimlane.": "Adicionar um cartão a uma lista, a um quadro e a uma faixa.",
+    "Update a card.": "Atualizar um cartão.",
+    "Delete a card.": "Eliminar um cartão."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleção",

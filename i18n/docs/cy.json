@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Mae’r gweinyddwr yn cymryd perchnogaeth o bob bwrdd y mae’r defnyddiwr yn ei weinyddu, gan gynnwys byrddau wedi’u harchifo.",
     "The signed-in user becomes the board owner.": "Y defnyddiwr sydd wedi mewngofnodi fydd perchennog y bwrdd.",
     "Boards are private by default. The site may require all boards to stay private.": "Mae byrddau’n breifat yn ddiofyn. Gall y wefan fynnu bod pob bwrdd yn aros yn breifat.",
-    "Board colors": "Lliwiau’r bwrdd"
+    "Board colors": "Lliwiau’r bwrdd",
+    "Retrieve cards by list id": "Nôl cardiau yn ôl dynodwr y rhestr",
+    "Add Card to List-Board-Swimlane": "Ychwanegu cerdyn at restr, bwrdd a lôn",
+    "Update a card": "Diweddaru cerdyn",
+    "Delete a card": "Dileu cerdyn",
+    "Required fields when moving into a list": "Meysydd gofynnol wrth symud cerdyn i restr",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Dim ond cardiau gweithredol sydd heb eu harchifo a ddychwelir, yn eu trefn ddidoli. Hepgorir unrhyw faes nad oes gan y cerdyn.",
+    "You can change (any of) the card's title, list, and description.": "Gallwch newid teitl, rhestr a disgrifiad y cerdyn gyda’i gilydd neu ar wahân.",
+    "The new card's ID is returned in the format:": "Mae’r ymateb yn cynnwys dynodwr y cerdyn newydd.",
+    "The card's ID is returned in the format:": "Mae’r ymateb yn cynnwys dynodwr y cerdyn.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Darllenwch y cerdyn yn gyntaf. Anfonwch werth ETag, gan gynnwys y dyfynodau, ym mhennyn If-Match.",
+    "Add a card to a list, board, and swimlane.": "Ychwanegu cerdyn at restr, bwrdd a lôn.",
+    "Update a card.": "Diweddaru cerdyn.",
+    "Delete a card.": "Dileu cerdyn."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "L’ammenistratore addeventa patrone ’e tutt’ ’e tavule ammenistrate ’a ll’utente, pure chelle archiviate.",
     "The signed-in user becomes the board owner.": "L’utente ca è trasuto addeventa patrone d’ ’a tavula.",
     "Boards are private by default. The site may require all boards to stay private.": "’E tavule so’ private ’e solito. ’O sito pò vulé ca tutt’ ’e tavule restano private.",
-    "Board colors": "Culure d’ ’a tavula"
+    "Board colors": "Culure d’ ’a tavula",
+    "Retrieve cards by list id": "Piglià ’e schede cu ll’ID d’ ’a lista",
+    "Add Card to List-Board-Swimlane": "Aggiognere na scheda a na lista, na tavula e na corsia",
+    "Update a card": "Aggiornà na scheda",
+    "Delete a card": "Scancellà na scheda",
+    "Required fields when moving into a list": "Campe obbligatorie quanno spuoste na scheda dint’a na lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Tornano sulo ’e schede attive senza archivià, dint’ô lloro ordine. ’E campe ca nun tene ’a scheda nun escono.",
+    "You can change (any of) the card's title, list, and description.": "Puó cagnà ’o titolo, ’a lista e ’a descrizzione d’ ’a scheda ’nzieme o a uno a uno.",
+    "The new card's ID is returned in the format:": "’A risposta tene ll’ID d’ ’a scheda nova.",
+    "The card's ID is returned in the format:": "’A risposta tene ll’ID d’ ’a scheda.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Primma liegge ’a scheda. Manna ’o valore ’e ETag cu ’e virgulette dint’â ntestazzione If-Match.",
+    "Add a card to a list, board, and swimlane.": "Aggiognere na scheda a na lista, na tavula e na corsia.",
+    "Update a card.": "Aggiornà na scheda.",
+    "Delete a card.": "Scancellà na scheda."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

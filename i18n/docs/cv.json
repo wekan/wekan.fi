@@ -432,7 +432,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Администратор усӑ куракан ертсе пыракан пур хӑмасен, архиврисен те, хуҫи пулать.",
     "The signed-in user becomes the board owner.": "Системӑна кӗнӗ усӑ куракан хӑма хуҫи пулать.",
     "Boards are private by default. The site may require all boards to stay private.": "Яланхи мелпе хӑмасем хӑйне евӗрлӗ хупӑ пулса тӑраҫҫӗ. Сайт пур хӑмасене те хупӑ хӑварма ыйтма пултарать.",
-    "Board colors": "Хӑма тӗсӗсем"
+    "Board colors": "Хӑма тӗсӗсем",
+    "Retrieve cards by list id": "Список идентификаторӗ тӑрӑх карточкӑсене илесси",
+    "Add Card to List-Board-Swimlane": "Список, хӑма тата йӗр ҫине карточка хушасси",
+    "Update a card": "Карточкӑна ҫӗнетесси",
+    "Delete a card": "Карточкӑна пӗтересси",
+    "Required fields when moving into a list": "Карточкӑна списка куҫарнӑ чухне тултармалли уйсем",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Архива яман активлӑ карточкӑсем кӑна сортланӑ йӗркепе таврӑнаҫҫӗ. Карточкӑра ҫук уйсене сиктерсе хӑвараҫҫӗ.",
+    "You can change (any of) the card's title, list, and description.": "Карточкӑн ятне, списоко тата сӑнлавне пӗрле е уйрӑм улӑштарма пултаратӑр.",
+    "The new card's ID is returned in the format:": "Хуравра ҫӗнӗ карточкӑн идентификаторӗ пур.",
+    "The card's ID is returned in the format:": "Хуравра карточкӑн идентификаторӗ пур.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Малтан карточкӑна вуламалла. ETag пӗлтерӗшне кавычкӑсемпе пӗрле If-Match пуҫламӑшӗнче ярӑр.",
+    "Add a card to a list, board, and swimlane.": "Список, хӑма тата йӗр ҫине карточка хушасси.",
+    "Update a card.": "Карточкӑна ҫӗнетесси.",
+    "Delete a card.": "Карточкӑна пӗтересси."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекци",

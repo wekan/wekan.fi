@@ -430,7 +430,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "L’administrator ven proprietari de totes los tablèus administrats per l’utilizaire, compreses los archiviats.",
     "The signed-in user becomes the board owner.": "L’utilizaire connectat ven proprietari del tablèu.",
     "Boards are private by default. The site may require all boards to stay private.": "Los tablèus son privats per defaut. Lo site pòt exigir que totes demòren privats.",
-    "Board colors": "Colors del tablèu"
+    "Board colors": "Colors del tablèu",
+    "Retrieve cards by list id": "Recuperar las cartas per identificador de lista",
+    "Add Card to List-Board-Swimlane": "Ajustar una carta a una lista, un tablèu e un corredor",
+    "Update a card": "Metre a jorn una carta",
+    "Delete a card": "Suprimir una carta",
+    "Required fields when moving into a list": "Camps obligatoris quand se desplaça una carta dins una lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Sonque las cartas activas pas archiviadas son tornadas dins lor òrdre de triada. Los camps absents de la carta son omeses.",
+    "You can change (any of) the card's title, list, and description.": "Podètz cambiar lo títol, la lista e la descripcion de la carta amassa o separadament.",
+    "The new card's ID is returned in the format:": "La responsa conten l’identificador de la carta novèla.",
+    "The card's ID is returned in the format:": "La responsa conten l’identificador de la carta.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Legissètz d’en primièr la carta. Mandatz la valor d’ETag amb las verguetas dins l’entèsta If-Match.",
+    "Add a card to a list, board, and swimlane.": "Ajustar una carta a una lista, un tablèu e un corredor.",
+    "Update a card.": "Metre a jorn una carta.",
+    "Delete a card.": "Suprimir una carta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colleccion",

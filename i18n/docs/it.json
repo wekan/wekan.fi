@@ -472,7 +472,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "L’amministratore diventa proprietario di tutte le bacheche amministrate dall’utente, comprese quelle archiviate.",
     "The signed-in user becomes the board owner.": "L’utente che ha effettuato l’accesso diventa proprietario della bacheca.",
     "Boards are private by default. The site may require all boards to stay private.": "Le bacheche sono private per impostazione predefinita. Il sito può imporre che tutte le bacheche rimangano private.",
-    "Board colors": "Colori della bacheca"
+    "Board colors": "Colori della bacheca",
+    "Retrieve cards by list id": "Recuperare le schede per ID dell’elenco",
+    "Add Card to List-Board-Swimlane": "Aggiungere una scheda a un elenco, a una bacheca e a una corsia",
+    "Update a card": "Aggiornare una scheda",
+    "Delete a card": "Eliminare una scheda",
+    "Required fields when moving into a list": "Campi obbligatori quando si sposta una scheda in un elenco",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Vengono restituite solo le schede attive non archiviate, nell’ordine previsto. I campi assenti nella scheda vengono omessi.",
+    "You can change (any of) the card's title, list, and description.": "Puoi cambiare il titolo, l’elenco e la descrizione della scheda insieme o separatamente.",
+    "The new card's ID is returned in the format:": "La risposta contiene l’ID della nuova scheda.",
+    "The card's ID is returned in the format:": "La risposta contiene l’ID della scheda.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Recupera prima la scheda. Invia il valore di ETag, virgolette incluse, nell’intestazione If-Match.",
+    "Add a card to a list, board, and swimlane.": "Aggiungere una scheda a un elenco, a una bacheca e a una corsia.",
+    "Update a card.": "Aggiornare una scheda.",
+    "Delete a card.": "Eliminare una scheda."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Raccolta",

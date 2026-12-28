@@ -472,7 +472,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Адміністратор стає власником усіх дощок, якими керує користувач, включно з архівованими.",
     "The signed-in user becomes the board owner.": "Власником дошки стає користувач, який увійшов у систему.",
     "Boards are private by default. The site may require all boards to stay private.": "За замовчуванням дошки приватні. Сайт може вимагати, щоб усі дошки залишалися приватними.",
-    "Board colors": "Кольори дошки"
+    "Board colors": "Кольори дошки",
+    "Retrieve cards by list id": "Отримання карток за ідентифікатором списку",
+    "Add Card to List-Board-Swimlane": "Додавання картки до списку, дошки й доріжки",
+    "Update a card": "Оновлення картки",
+    "Delete a card": "Видалення картки",
+    "Required fields when moving into a list": "Обов’язкові поля під час переміщення картки до списку",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Повертаються лише активні картки поза архівом у порядку сортування. Поля, яких немає в картці, пропускаються.",
+    "You can change (any of) the card's title, list, and description.": "Заголовок, список і опис картки можна змінювати разом або окремо.",
+    "The new card's ID is returned in the format:": "Відповідь містить ідентифікатор нової картки.",
+    "The card's ID is returned in the format:": "Відповідь містить ідентифікатор картки.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Спочатку отримайте картку. Передайте значення ETag разом із лапками в заголовку If-Match.",
+    "Add a card to a list, board, and swimlane.": "Додавання картки до списку, дошки й доріжки.",
+    "Update a card.": "Оновлення картки.",
+    "Delete a card.": "Видалення картки."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекція",

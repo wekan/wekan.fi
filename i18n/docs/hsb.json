@@ -430,7 +430,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administrator přewozmje wobsydstwo wšěch taflow, kotrež wužiwar zarjaduje, inkluziwnje archiwowanych taflow.",
     "The signed-in user becomes the board owner.": "Přizjewjeny wužiwar budźe wobsedźer tafle.",
     "Boards are private by default. The site may require all boards to stay private.": "Tafle su po standardźe priwatne. Sydło móže sej žadać, zo wšě tafle priwatne wostanu.",
-    "Board colors": "Barby tafle"
+    "Board colors": "Barby tafle",
+    "Retrieve cards by list id": "Karty po ID lisćiny wotwołać",
+    "Add Card to List-Board-Swimlane": "Kartu lisćinje, tafli a čarje přidać",
+    "Update a card": "Kartu aktualizować",
+    "Delete a card": "Kartu zhašeć",
+    "Required fields when moving into a list": "Trěbne pola při přesuwanju karty do lisćiny",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Jenož aktiwne njearchiwowane karty so w jich sortěrowanskim porjedźe wróća. Pola, kotrež karta nima, so wuwostajeja.",
+    "You can change (any of) the card's title, list, and description.": "Titul, lisćinu a wopisanje karty móžeće zhromadnje abo jednotliwje změnić.",
+    "The new card's ID is returned in the format:": "Wotmołwa wobsahuje ID noweje karty.",
+    "The card's ID is returned in the format:": "Wotmołwa wobsahuje ID karty.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Čitajće najprjedy kartu. Pósćelće hódnotu ETag z pazorkami w hłowowej lince If-Match.",
+    "Add a card to a list, board, and swimlane.": "Kartu lisćinje, tafli a čarje přidać.",
+    "Update a card.": "Kartu aktualizować.",
+    "Delete a card.": "Kartu zhašeć."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zběrka",

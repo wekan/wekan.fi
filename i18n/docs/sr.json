@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Администратор преузима власништво над свим таблама којима корисник управља, укључујући архивиране.",
     "The signed-in user becomes the board owner.": "Пријављени корисник постаје власник табле.",
     "Boards are private by default. The site may require all boards to stay private.": "Табле су подразумевано приватне. Сајт може захтевати да све табле остану приватне.",
-    "Board colors": "Боје табле"
+    "Board colors": "Боје табле",
+    "Retrieve cards by list id": "Преузимање картица по идентификатору списка",
+    "Add Card to List-Board-Swimlane": "Додавање картице на списак, таблу и стазу",
+    "Update a card": "Ажурирање картице",
+    "Delete a card": "Брисање картице",
+    "Required fields when moving into a list": "Обавезна поља при премештању картице на списак",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Враћају се само активне, неархивиране картице по редоследу сортирања. Поља која картица нема се изостављају.",
+    "You can change (any of) the card's title, list, and description.": "Наслов, списак и опис картице можете променити заједно или појединачно.",
+    "The new card's ID is returned in the format:": "Одговор садржи идентификатор нове картице.",
+    "The card's ID is returned in the format:": "Одговор садржи идентификатор картице.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Прво преузмите картицу. У заглављу If-Match пошаљите вредност ETag заједно са наводницима.",
+    "Add a card to a list, board, and swimlane.": "Додавање картице на списак, таблу и стазу.",
+    "Update a card.": "Ажурирање картице.",
+    "Delete a card.": "Брисање картице."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Збирка",

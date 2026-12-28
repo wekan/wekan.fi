@@ -430,7 +430,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Umsitarin yvirtekur allar talvur, sum brúkarin umsitur, eisini tær savnaðu.",
     "The signed-in user becomes the board owner.": "Innritaði brúkarin verður eigari av talvuni.",
     "Boards are private by default. The site may require all boards to stay private.": "Talvur eru sum sjálvgevið privatar. Heimasíðan kann krevja, at allar talvur verða verandi privatar.",
-    "Board colors": "Litir á talvuni"
+    "Board colors": "Litir á talvuni",
+    "Retrieve cards by list id": "Heinta kort eftir eyðmerki á lista",
+    "Add Card to List-Board-Swimlane": "Legg kort á lista, talvu og geil",
+    "Update a card": "Dagfør eitt kort",
+    "Delete a card": "Strika eitt kort",
+    "Required fields when moving into a list": "Kravdir teigar tá kort verður flutt á lista",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Bert virkin kort, ið ikki eru løgd í savn, verða latin aftur í raðfylgju. Teigar, ið kortið ikki hevur, verða lopnir um.",
+    "You can change (any of) the card's title, list, and description.": "Tú kanst broyta heiti, lista og lýsing á kortinum saman ella hvørt sær.",
+    "The new card's ID is returned in the format:": "Svarið inniheldur eyðmerkið á nýggja kortinum.",
+    "The card's ID is returned in the format:": "Svarið inniheldur eyðmerkið á kortinum.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Heinta fyrst kortið. Send virðið á ETag við gásareygum í If-Match-høvdinum.",
+    "Add a card to a list, board, and swimlane.": "Legg kort á lista, talvu og geil.",
+    "Update a card.": "Dagfør eitt kort.",
+    "Delete a card.": "Strika eitt kort."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

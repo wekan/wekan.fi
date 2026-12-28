@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administrator dominium omnium tabularum quas usor administrat suscipit, etiam earum quae in archivo sunt.",
     "The signed-in user becomes the board owner.": "Usor qui accessit dominus tabulae fit.",
     "Boards are private by default. The site may require all boards to stay private.": "Tabulae initio privatae sunt. Situs postulare potest ut omnes tabulae privatae maneant.",
-    "Board colors": "Colores tabulae"
+    "Board colors": "Colores tabulae",
+    "Retrieve cards by list id": "Schedulas secundum identificatorem indicis petere",
+    "Add Card to List-Board-Swimlane": "Schedulam indici, tabulae et ordini addere",
+    "Update a card": "Schedulam renovare",
+    "Delete a card": "Schedulam delere",
+    "Required fields when moving into a list": "Campi necessarii cum schedula in indicem transfertur",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Solum schedulae activae extra archivum ordine suo redduntur. Campi qui in schedula desunt omittuntur.",
+    "You can change (any of) the card's title, list, and description.": "Titulum, indicem et descriptionem schedulae simul vel singillatim mutare potes.",
+    "The new card's ID is returned in the format:": "Responsum identificatorem novae schedulae continet.",
+    "The card's ID is returned in the format:": "Responsum identificatorem schedulae continet.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Primum schedulam lege. Valorem ETag cum signis citationis in capite If-Match mitte.",
+    "Add a card to a list, board, and swimlane.": "Schedulam indici, tabulae et ordini addere.",
+    "Update a card.": "Schedulam renovare.",
+    "Delete a card.": "Schedulam delere."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

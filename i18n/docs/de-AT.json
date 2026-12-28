@@ -701,7 +701,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Der Administrator übernimmt alle Boards, die der Benutzer verwaltet, einschließlich der archivierten Boards.",
     "The signed-in user becomes the board owner.": "Der angemeldete Benutzer wird Eigentümer des Boards.",
     "Boards are private by default. The site may require all boards to stay private.": "Boards sind standardmäßig privat. Die Website kann vorschreiben, dass alle Boards privat bleiben.",
-    "Board colors": "Boardfarben"
+    "Board colors": "Boardfarben",
+    "Retrieve cards by list id": "Karten anhand der Listen-ID abrufen",
+    "Add Card to List-Board-Swimlane": "Karte zu einer Liste, einem Board und einer Swimlane hinzufügen",
+    "Update a card": "Karte aktualisieren",
+    "Delete a card": "Karte löschen",
+    "Required fields when moving into a list": "Pflichtfelder beim Verschieben einer Karte in eine Liste",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Die Antwort enthält nur aktive, nicht archivierte Karten in ihrer Sortierreihenfolge. Felder, die eine Karte nicht hat, werden ausgelassen.",
+    "You can change (any of) the card's title, list, and description.": "Sie können Titel, Liste und Beschreibung der Karte einzeln oder zusammen ändern.",
+    "The new card's ID is returned in the format:": "Die Antwort enthält die ID der neuen Karte.",
+    "The card's ID is returned in the format:": "Die Antwort enthält die ID der Karte.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Rufen Sie zuerst die Karte ab. Senden Sie den Wert von ETag einschließlich der Anführungszeichen im Header If-Match.",
+    "Add a card to a list, board, and swimlane.": "Karte zu einer Liste, einem Board und einer Swimlane hinzufügen.",
+    "Update a card.": "Karte aktualisieren.",
+    "Delete a card.": "Karte löschen."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

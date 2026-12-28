@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administraator võtab üle kõik kasutaja hallatavad tahvlid, sealhulgas arhiveeritud tahvlid.",
     "The signed-in user becomes the board owner.": "Sisselogitud kasutajast saab tahvli omanik.",
     "Boards are private by default. The site may require all boards to stay private.": "Vaikimisi on tahvlid privaatsed. Sait võib nõuda, et kõik tahvlid jääksid privaatseks.",
-    "Board colors": "Tahvli värvid"
+    "Board colors": "Tahvli värvid",
+    "Retrieve cards by list id": "Kaartide pärimine loendi ID järgi",
+    "Add Card to List-Board-Swimlane": "Kaardi lisamine loendisse, tahvlile ja ujumisrajale",
+    "Update a card": "Kaardi uuendamine",
+    "Delete a card": "Kaardi kustutamine",
+    "Required fields when moving into a list": "Kohustuslikud väljad kaardi loendisse teisaldamisel",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Tagastatakse ainult aktiivsed arhiivimata kaardid sortimisjärjekorras. Kaardil puuduvad väljad jäetakse välja.",
+    "You can change (any of) the card's title, list, and description.": "Kaardi pealkirja, loendit ja kirjeldust saab muuta koos või eraldi.",
+    "The new card's ID is returned in the format:": "Vastus sisaldab uue kaardi ID-d.",
+    "The card's ID is returned in the format:": "Vastus sisaldab kaardi ID-d.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Loe kõigepealt kaart. Saada ETag väärtus koos jutumärkidega päises If-Match.",
+    "Add a card to a list, board, and swimlane.": "Kaardi lisamine loendisse, tahvlile ja ujumisrajale.",
+    "Update a card.": "Kaardi uuendamine.",
+    "Delete a card.": "Kaardi kustutamine."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

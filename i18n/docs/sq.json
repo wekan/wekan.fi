@@ -432,7 +432,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administratori merr pronësinë e të gjitha tabelave që administron përdoruesi, përfshirë ato të arkivuara.",
     "The signed-in user becomes the board owner.": "Përdoruesi që ka hyrë bëhet pronar i tabelës.",
     "Boards are private by default. The site may require all boards to stay private.": "Si parazgjedhje tabelat janë private. Sajti mund të kërkojë që të gjitha tabelat të mbeten private.",
-    "Board colors": "Ngjyrat e tabelës"
+    "Board colors": "Ngjyrat e tabelës",
+    "Retrieve cards by list id": "Merrni kartat sipas ID-së së listës",
+    "Add Card to List-Board-Swimlane": "Shtoni një kartë në një listë, tabelë dhe korsi",
+    "Update a card": "Përditësoni një kartë",
+    "Delete a card": "Fshini një kartë",
+    "Required fields when moving into a list": "Fushat e detyrueshme kur zhvendosni një kartë në një listë",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Kthehen vetëm kartat aktive të paarkivuara, sipas renditjes. Fushat që mungojnë në kartë lihen jashtë.",
+    "You can change (any of) the card's title, list, and description.": "Mund ta ndryshoni titullin, listën dhe përshkrimin e kartës së bashku ose veçmas.",
+    "The new card's ID is returned in the format:": "Përgjigjja përmban ID-në e kartës së re.",
+    "The card's ID is returned in the format:": "Përgjigjja përmban ID-në e kartës.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Së pari lexoni kartën. Dërgoni vlerën e ETag bashkë me thonjëzat në kryen If-Match.",
+    "Add a card to a list, board, and swimlane.": "Shtoni një kartë në një listë, tabelë dhe korsi.",
+    "Update a card.": "Përditësoni një kartë.",
+    "Delete a card.": "Fshini një kartë."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Koleksioni",

@@ -9,7 +9,7 @@ This page tries to be as up to date as possible. If you see something wrong here
 | [/api/boards/:boardId/swimlanes/:swimlaneId/cards](https://github.com/wekan/wekan/blob/main/server/models/cards.js#L1529) | Yes | `GET` |
 
 ```shell
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      -X GET \
      http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/swimlanes/PgTuf6sFJsaxto5dC/cards
 ```
@@ -41,12 +41,12 @@ not have is left out.
 
 # Retrieve cards by list id
 
-| API URL / Code Link | Requires Admin Auth | HTTP Method |
+| API URL / Code Link | Requires Auth (Board access) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/boards/:boardId/lists/:listId/cards` | **No** (*Board* → *Member*) | `GET` |
+| `/api/boards/:boardId/lists/:listId/cards` | Yes | `GET` |
 
 ```shell
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      -X GET \
      http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/lists/RPRtDTQMKpShpgqoj/cards
 ```
@@ -70,16 +70,16 @@ Checklists, comments and attachments are still only in the single-card `GET`.
 
 # Add Card to List-Board-Swimlane
 
-| API URL / Code Link | Requires Admin Auth | HTTP Method |
+| API URL / Code Link | Requires Auth (Board write access) | HTTP Method |
 | :--- | :--- | :--- |
-| [/api/boards/:boardId/lists/:listId/cards](https://github.com/wekan/wekan/blob/c115046a7c86b30ab5deb8762d3ef7a5ea3f4f90/models/cards.js#L487) | Yes | `POST` |
+| [/api/boards/:boardId/lists/:listId/cards](https://github.com/wekan/wekan/blob/main/server/models/cards.js#L1685) | Yes | `POST` |
 
 ```shell
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      -H "Content-type:application/json" \
      -X POST \
      http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/lists/PgTuf6sFJsaxto5dC/cards \
-     -d '{ "title": "Card title text", "description": "Card description text", "authorId": "The appropriate existing userId", "swimlaneId": "The destination swimlaneId" }'
+     -d '{ "title": "Card title text", "description": "Card description text", "swimlaneId": "The destination swimlaneId" }'
 ```
 ## Example response {#result-example-1}
 The new card's ID is returned in the format:
@@ -92,16 +92,24 @@ The new card's ID is returned in the format:
 # Update a card
 You can change (any of) the card's title, list, and description.
 
-| API URL / Code Link | Requires Admin Auth | HTTP Method |
+| API URL / Code Link | Requires Auth (Board write access) | HTTP Method |
 | :--- | :--- | :--- |
-| [/api/boards/:boardId/lists/:fromListId/cards/:cardId](https://github.com/wekan/wekan/blob/c115046a7c86b30ab5deb8762d3ef7a5ea3f4f90/models/cards.js#L520) | Yes | `PUT` |
+| [/api/boards/:boardId/lists/:fromListId/cards/:cardId](https://github.com/wekan/wekan/blob/main/server/models/cards.js#L2350) | Yes | `PUT` |
+
+Read the card first. Send the ETag value, including its quotes, in the If-Match header.
 
 ```shell
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
-     -H "Content-type:application/json" \
+curl -i -H "Authorization: Bearer $WEKAN_API_TOKEN" \
+     http://localhost:3000/api/cards/W9m9YxQKT6zZrKzRW
+```
+
+```shell
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
+     -H "Content-Type: application/json" \
+     -H "If-Match: $CARD_ETAG" \
      -X PUT \
-     http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/lists/PgTuf6sFJsaxto5dC/cards/ssrNX9CvXvPxuC5DE \
-     -d '{ "title": "New title text", "listId": "New destination listId", "description": "New description text" }'
+     http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/lists/PgTuf6sFJsaxto5dC/cards/W9m9YxQKT6zZrKzRW \
+     -d '{ "title": "New title text", "description": "New description text" }'
 ```
 ## Example response {#result-example-2}
 The card's ID is returned in the format:
@@ -112,16 +120,14 @@ The card's ID is returned in the format:
 ```
 # Delete a card
 
-| API URL / Code Link | Requires Admin Auth | HTTP Method |
+| API URL / Code Link | Requires Auth (Board write access) | HTTP Method |
 | :--- | :--- | :--- |
-| [/api/boards/:boardId/lists/:listId/cards/:cardId](https://github.com/wekan/wekan/blob/c115046a7c86b30ab5deb8762d3ef7a5ea3f4f90/models/cards.js#L554) | Yes | `DELETE` |
+| [/api/boards/:boardId/lists/:listId/cards/:cardId](https://github.com/wekan/wekan/blob/main/server/models/cards.js#L2393) | Yes | `DELETE` |
 
 ```shell
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
-     -H "Content-type:application/json" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      -X DELETE \
-     http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/lists/PgTuf6sFJsaxto5dC/cards/ssrNX9CvXvPxuC5DE \
-     -d '{ "authorId": "the appropriate existing userId"}'
+     http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/lists/PgTuf6sFJsaxto5dC/cards/W9m9YxQKT6zZrKzRW
 ```
 ## Example response {#result-example-3}
 The card's ID is returned in the format:

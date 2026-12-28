@@ -429,7 +429,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Administratzailea erabiltzaileak kudeatzen dituen taula guztien jabe bihurtzen da, artxibatutakoak barne.",
     "The signed-in user becomes the board owner.": "Saioa hasi duen erabiltzailea taularen jabe bihurtzen da.",
     "Boards are private by default. The site may require all boards to stay private.": "Taulak pribatuak dira lehenespenez. Guneak taula guztiak pribatu mantentzea eska dezake.",
-    "Board colors": "Taularen koloreak"
+    "Board colors": "Taularen koloreak",
+    "Retrieve cards by list id": "Eskuratu txartelak zerrendaren IDaren arabera",
+    "Add Card to List-Board-Swimlane": "Gehitu txartel bat zerrenda, taula eta errei bati",
+    "Update a card": "Eguneratu txartel bat",
+    "Delete a card": "Ezabatu txartel bat",
+    "Required fields when moving into a list": "Txartela zerrenda batera mugitzean bete beharreko eremuak",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Artxibatu gabeko txartel aktiboak soilik itzultzen dira, beren ordenan. Txartelak ez dituen eremuak kanpoan uzten dira.",
+    "You can change (any of) the card's title, list, and description.": "Txartelaren izenburua, zerrenda eta deskribapena batera edo banaka alda ditzakezu.",
+    "The new card's ID is returned in the format:": "Erantzunak txartel berriaren IDa du.",
+    "The card's ID is returned in the format:": "Erantzunak txartelaren IDa du.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Irakurri txartela lehenik. Bidali ETag balioa komatxoekin batera If-Match goiburuan.",
+    "Add a card to a list, board, and swimlane.": "Gehitu txartel bat zerrenda, taula eta errei bati.",
+    "Update a card.": "Eguneratu txartel bat.",
+    "Delete a card.": "Ezabatu txartel bat."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

@@ -431,7 +431,20 @@
     "The administrator takes ownership of all boards the user administers, including archived boards.": "Ο διαχειριστής αναλαμβάνει την κυριότητα όλων των πινάκων που διαχειρίζεται ο χρήστης, ακόμη και των αρχειοθετημένων.",
     "The signed-in user becomes the board owner.": "Ο συνδεδεμένος χρήστης γίνεται κάτοχος του πίνακα.",
     "Boards are private by default. The site may require all boards to stay private.": "Οι πίνακες είναι ιδιωτικοί από προεπιλογή. Ο ιστότοπος μπορεί να απαιτεί να παραμένουν ιδιωτικοί όλοι οι πίνακες.",
-    "Board colors": "Χρώματα πίνακα"
+    "Board colors": "Χρώματα πίνακα",
+    "Retrieve cards by list id": "Ανάκτηση καρτών με το αναγνωριστικό της λίστας",
+    "Add Card to List-Board-Swimlane": "Προσθήκη κάρτας σε λίστα, πίνακα και λωρίδα",
+    "Update a card": "Ενημέρωση κάρτας",
+    "Delete a card": "Διαγραφή κάρτας",
+    "Required fields when moving into a list": "Υποχρεωτικά πεδία κατά τη μετακίνηση κάρτας σε λίστα",
+    "Only active (not archived) cards, in their sort order. A field the card does not have is left out.": "Επιστρέφονται μόνο οι ενεργές κάρτες εκτός αρχείου, με τη σειρά ταξινόμησής τους. Τα πεδία που δεν έχει η κάρτα παραλείπονται.",
+    "You can change (any of) the card's title, list, and description.": "Μπορείτε να αλλάξετε τον τίτλο, τη λίστα και την περιγραφή της κάρτας μαζί ή χωριστά.",
+    "The new card's ID is returned in the format:": "Η απάντηση περιέχει το αναγνωριστικό της νέας κάρτας.",
+    "The card's ID is returned in the format:": "Η απάντηση περιέχει το αναγνωριστικό της κάρτας.",
+    "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Διαβάστε πρώτα την κάρτα. Στείλτε την τιμή ETag μαζί με τα εισαγωγικά στην κεφαλίδα If-Match.",
+    "Add a card to a list, board, and swimlane.": "Προσθήκη κάρτας σε λίστα, πίνακα και λωρίδα.",
+    "Update a card.": "Ενημέρωση κάρτας.",
+    "Delete a card.": "Διαγραφή κάρτας."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",
