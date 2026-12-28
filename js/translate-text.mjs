@@ -35,7 +35,11 @@ export function translator(dictionary, page) {
   const fetched = docs?.['@fetched-json'] && page.startsWith(imports) &&
     ['Google-Keep/', 'Google-Tasks/', 'Microsoft-To-Do/'].includes(page.slice(imports.length)) &&
     docs['@fetched-json'];
-  const sources = [docs?.[page], api, archivePage && archive, reportMenu, actionSteps, fetched, docs?.['*'], dictionary].filter(Boolean);
+  // The sync instructions wrap the List Sync menu item and repository path.
+  const repositorySync = docs?.['@repository-sync'] && page.startsWith(imports) &&
+    ['Forgejo/', 'Gitea/', 'GitLab/'].includes(page.slice(imports.length)) &&
+    docs['@repository-sync'];
+  const sources = [docs?.[page], api, archivePage && archive, reportMenu, actionSteps, fetched, repositorySync, docs?.['*'], dictionary].filter(Boolean);
 
   function lookup(key) {
     const source = sources.find(entries => Object.hasOwn(entries, key));

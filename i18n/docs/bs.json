@@ -494,5 +494,14 @@
     "as its text.": "kao tekst.",
     "exports all boards, with an optional": "izvozi sve ploče. Dodajte",
     "for selected boards.": "da biste izvezli samo te ploče."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sinhronizacija repozitorija i grupna obrada datoteka",
+    "Use": "Otvorite",
+    "with the server URL, an access token and": "i unesite URL servera, pristupni token i",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Odaberite naslov i opis. Uključite detalje prijava da biste dobili oznake, status i komentare. Za povezivanje procjena, sprintova, izdanja i članova potrebni su odgovarajući podaci i dozvole. Povezivanje s repozitorijem odvojeno je od uvoza datoteka.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Odaberite naslov i opis. Uključite detalje prijava da biste dobili oznake, status i komentare. Za povezivanje izdanja i članova potrebni su odgovarajući podaci i dozvole. Povezivanje s repozitorijem odvojeno je od uvoza datoteka.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Za više repozitorija uvezite zajedno njihove JSON datoteke s prijavama. Grupnim izvozom preuzima se ZIP s tim datotekama. Izvoz ne stvara repozitorije i ne kopira historiju Gita. Dvaput smo sinhronizirali privatni repozitorij u Dockeru, provjerili da su se prijava i njen komentar pojavili samo jednom i pronašli naslov prijave u ZIP arhivi. Pogledajte",
+    "test coverage": "pokrivenost testovima"
   }
 }

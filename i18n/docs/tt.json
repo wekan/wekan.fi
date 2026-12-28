@@ -493,5 +493,14 @@
     "as its text.": "текст итеп.",
     "exports all boards, with an optional": "барлык такталарны экспортлый. Өстәгез",
     "for selected boards.": "шул такталарны гына экспортлау өчен."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Репозиторийны синхронлаштыру һәм файлларны төркемләп эшкәртү",
+    "Use": "Ачыгыз",
+    "with the server URL, an access token and": "һәм серверның URL адресын, керү токенын һәм юлны кертегез",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Исемне һәм тасвирламаны сайлагыз. Тамгаларны, халәтне һәм аңлатмаларны алу өчен мәсьәлә нечкәлекләрен кабызыгыз. Бәяләрне, спринтларны, чыгарылышларны һәм әгъзаларны бәйләү өчен тиешле мәгълүмат һәм рөхсәтләр кирәк. Репозиторийга тоташу файлларны импортлаудан аерым башкарыла.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Исемне һәм тасвирламаны сайлагыз. Тамгаларны, халәтне һәм аңлатмаларны алу өчен мәсьәлә нечкәлекләрен кабызыгыз. Чыгарылышларны һәм әгъзаларны бәйләү өчен тиешле мәгълүмат һәм рөхсәтләр кирәк. Репозиторийга тоташу файлларны импортлаудан аерым башкарыла.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Берничә репозиторийдагы мәсьәләләрнең JSON файлларын бергә импортлагыз. Күпләп экспортлаганда мәсьәлә файллары булган ZIP архивы йөкләнә. Репозиторийлар төзелми һәм Git тарихы күчерелми. Без Docker мохитендә ябык репозиторийны ике тапкыр синхронлаштырдык, мәсьәлә һәм аңа аңлатма бер генә тапкыр күренгәнен тикшердек һәм мәсьәлә исемен ZIP архивында таптык. Карагыз",
+    "test coverage": "тестлар белән каплау"
   }
 }

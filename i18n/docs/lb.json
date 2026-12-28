@@ -494,5 +494,14 @@
     "as its text.": "als Text.",
     "exports all boards, with an optional": "exportéiert all Tafelen. Füügt bäi",
     "for selected boards.": "fir nëmmen déi Tafelen ze exportéieren."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Synchronisatioun vum Repository a Veraarbechtung vu méi Dateien",
+    "Use": "Maacht dëse Menü op",
+    "with the server URL, an access token and": "a gitt d’URL vum Server, en Zougrëffstoken an dëse Wee an",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Wielt Titel a Beschreiwung. Aktivéiert d’Detailer vun den Ticketen, fir Etiketten, Status a Kommentaren ze kréien. Fir Schätzungen, Sprints, Versiounen a Memberen zouzeuerdnen, braucht Dir déi entspriechend Donnéeën a Rechter. D’Verbindung mam Repository ass onofhängeg vum Dateiimport.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Wielt Titel a Beschreiwung. Aktivéiert d’Detailer vun den Ticketen, fir Etiketten, Status a Kommentaren ze kréien. Fir Versiounen a Memberen zouzeuerdnen, braucht Dir déi entspriechend Donnéeën a Rechter. D’Verbindung mam Repository ass onofhängeg vum Dateiimport.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importéiert d’JSON-Dateie mat den Tickete vu méi Depoten zesummen. De Sammelexport luet eng ZIP-Datei mat den Ticketdateien erof. E leet keng Depoten un a kopéiert de Git-Verlaf net. Mir hunn e privaten Depot an Docker zweemol synchroniséiert, iwwerpréift datt den Ticket a säi Kommentar nëmmen eemol opgetruede sinn an den Titel am ZIP fonnt. Kuckt d’Rubrik",
+    "test coverage": "Testofdeckung"
   }
 }

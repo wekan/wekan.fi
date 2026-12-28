@@ -492,5 +492,14 @@
     "as its text.": "sem texta.",
     "exports all boards, with an optional": "flytur út allar töflur. Bættu við",
     "for selected boards.": "til að flytja aðeins þessar töflur út."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Samstilling kóðasafns og fjöldavinnsla skráa",
+    "Use": "Opnaðu",
+    "with the server URL, an access token and": "og sláðu inn URL þjónsins, aðgangstákn og",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Veldu titil og lýsingu. Virkjaðu upplýsingar um mál til að fá merkingar, stöðu og athugasemdir. Til að tengja áætlanir, spretti, útgáfur og meðlimi þarf viðeigandi gögn og heimildir. Tenging við kóðasafn er óháð innflutningi skráa.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Veldu titil og lýsingu. Virkjaðu upplýsingar um mál til að fá merkingar, stöðu og athugasemdir. Til að tengja útgáfur og meðlimi þarf viðeigandi gögn og heimildir. Tenging við kóðasafn er óháð innflutningi skráa.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Flyttu JSON-skrár með verkbeiðnum úr mörgum söfnum inn í einu. Við fjöldaútflutning færðu ZIP-safn með skrám verkbeiðnanna. Engin söfn eru stofnuð og Git-ferillinn er ekki afritaður. Við samstilltum einkasafn í Docker tvisvar, staðfestum að verkbeiðnin og athugasemdin við hana birtust aðeins einu sinni og fundum heitið í ZIP-safninu. Sjá",
+    "test coverage": "umfang prófana"
   }
 }

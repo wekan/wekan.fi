@@ -496,5 +496,14 @@
     "as its text.": "ca textu.",
     "exports all boards, with an optional": "exportă tuti tăblili. Adavgă",
     "for selected boards.": "ti s’exportãdz ma atseali tabeli."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronizari di depozit și fișieri în grup",
+    "Use": "Dișcl’idi",
+    "with the server URL, an access token and": "și bagă URL-lu di server, un token di intrari și",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Aleadzi titlul și discrirea. Activeadză detaliili a problemilor trâ eticheti, stari și comentarii. Trâ a li lega estimărili, sprinturli, versiunili și membril’i lipseaști s-ai datili și permisiunili corispundidzătoari. Ligătura cu depozitlu easti ahoryea di importarea di fișieri.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Aleadzi titlul și discrirea. Activeadză detaliili a problemilor trâ eticheti, stari și comentarii. Trâ a li lega versiunili și membril’i lipseaști s-ai datili și permisiunili corispundidzătoari. Ligătura cu depozitlu easti ahoryea di importarea di fișieri.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importă deadun fișierili JSON cu problemili di ma multe dipuziti. Exportu tu grup dizcarcă un arhiv ZIP cu fișierili a problemilor. Nu fațe dipuziti și nu copieadză istoria Git. Sincronizăm di doauă ori un dipuzit privat tu Docker, verificăm că problema și comentarlu a l’ei apărură ma ună oară și aflăm titlul tu arhivlu ZIP. Vedz",
+    "test coverage": "acupirirea a testilor"
   }
 }

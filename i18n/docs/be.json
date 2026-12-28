@@ -496,5 +496,14 @@
     "as its text.": "як тэкст.",
     "exports all boards, with an optional": "экспартуе ўсе дошкі. Дадайце",
     "for selected boards.": "каб экспартаваць толькі гэтыя дошкі."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Сінхранізацыя рэпазіторыя і групавая апрацоўка файлаў",
+    "Use": "Адкрыйце",
+    "with the server URL, an access token and": "і ўвядзіце URL сервера, токен доступу і шлях",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Выберыце загаловак і апісанне. Уключыце падрабязнасці задач, каб атрымаць меткі, стан і каментарыі. Каб супаставіць ацэнкі, спрынты, выпускі і ўдзельнікаў, патрэбныя адпаведныя даныя і правы. Падключэнне да рэпазіторыя і імпарт файлаў выконваюцца асобна.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Выберыце загаловак і апісанне. Уключыце падрабязнасці задач, каб атрымаць меткі, стан і каментарыі. Каб супаставіць выпускі і ўдзельнікаў, патрэбныя адпаведныя даныя і правы. Падключэнне да рэпазіторыя і імпарт файлаў выконваюцца асобна.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Для некалькіх рэпазіторыяў імпартуйце іх JSON-файлы задач разам. Групавы экспарт спампоўвае ZIP з файламі задач. Ён не стварае рэпазіторыяў і не капіруе гісторыю Git. Мы двойчы сінхранізавалі прыватны рэпазіторый у Docker, праверылі, што задача і яе каментарый з’явіліся толькі адзін раз, і знайшлі загаловак задачы ў ZIP. Глядзіце",
+    "test coverage": "ахоп тэстамі"
   }
 }

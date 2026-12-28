@@ -496,5 +496,14 @@
     "as its text.": "si tekst.",
     "exports all boards, with an optional": "eksporton të gjitha tabelat. Shtoni",
     "for selected boards.": "për të eksportuar vetëm ato tabela."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sinkronizimi i depos dhe përpunimi i skedarëve në grup",
+    "Use": "Hapni",
+    "with the server URL, an access token and": "dhe vendosni URL-në e shërbyesit, një token hyrjeje dhe",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Zgjidhni titullin dhe përshkrimin. Aktivizoni hollësitë e çështjeve për të përfshirë etiketat, gjendjen dhe komentet. Për të lidhur vlerësimet, sprintet, versionet dhe anëtarët nevojiten të dhënat dhe lejet përkatëse. Lidhja me depon është e ndarë nga importimi i skedarëve.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Zgjidhni titullin dhe përshkrimin. Aktivizoni hollësitë e çështjeve për të përfshirë etiketat, gjendjen dhe komentet. Për të lidhur versionet dhe anëtarët nevojiten të dhënat dhe lejet përkatëse. Lidhja me depon është e ndarë nga importimi i skedarëve.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importoni së bashku skedarët JSON të çështjeve nga disa depo. Eksportimi në grup shkarkon një arkiv ZIP me skedarët e çështjeve. Nuk krijon depo dhe nuk kopjon historikun e Git. Sinkronizuam dy herë një depo private në Docker, verifikuam se çështja dhe komenti i saj u shfaqën vetëm një herë dhe gjetëm titullin në arkivin ZIP. Shihni",
+    "test coverage": "mbulimi me teste"
   }
 }

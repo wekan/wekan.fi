@@ -531,5 +531,14 @@
     "as its text.": "als tekst.",
     "exports all boards, with an optional": "exporteert alle borden. Voeg toe",
     "for selected boards.": "om alleen die borden te exporteren."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Synchronisatie van repositories en verwerking van meerdere bestanden",
+    "Use": "Open",
+    "with the server URL, an access token and": "en vul de URL van de server, een toegangstoken en het volgende pad in",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Kies titel en beschrijving. Schakel de details van meldingen in om labels, status en reacties over te nemen. Voor het koppelen van schattingen, sprints, versies en leden hebt u de bijbehorende gegevens en rechten nodig. De verbinding met een repository staat los van de bestandsimport.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Kies titel en beschrijving. Schakel de details van meldingen in om labels, status en reacties over te nemen. Voor het koppelen van versies en leden hebt u de bijbehorende gegevens en rechten nodig. De verbinding met een repository staat los van de bestandsimport.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importeer de JSON-bestanden met meldingen uit meerdere repositories tegelijk. Bij bulkexport download je een ZIP-archief met de meldingsbestanden. Er worden geen repositories aangemaakt en de Git-geschiedenis wordt niet gekopieerd. We synchroniseerden een privérepository in Docker twee keer, controleerden dat de melding en de reactie maar één keer verschenen en vonden de titel in het ZIP-archief. Zie de",
+    "test coverage": "testdekking"
   }
 }

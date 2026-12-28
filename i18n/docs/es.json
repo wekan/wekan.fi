@@ -630,5 +630,14 @@
     "as its text.": "como texto.",
     "exports all boards, with an optional": "exporta todos los tableros. Añade",
     "for selected boards.": "para exportar solo esos tableros."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronización de repositorios y archivos por lotes",
+    "Use": "Abre",
+    "with the server URL, an access token and": "e introduce la URL del servidor, un token de acceso y",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selecciona el título y la descripción. Activa los detalles de las incidencias para incluir etiquetas, estado y comentarios. Para vincular estimaciones, sprints, versiones y miembros necesitas los datos y permisos correspondientes. La conexión al repositorio es independiente de la importación de archivos.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selecciona el título y la descripción. Activa los detalles de las incidencias para incluir etiquetas, estado y comentarios. Para vincular versiones y miembros necesitas los datos y permisos correspondientes. La conexión al repositorio es independiente de la importación de archivos.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Para varios repositorios, importa juntos sus archivos JSON de incidencias. La exportación por lotes descarga un ZIP con esos archivos. No crea repositorios ni copia el historial de Git. Sincronizamos dos veces un repositorio privado en Docker, comprobamos que una incidencia y su comentario solo aparecían una vez y encontramos el título de la incidencia en el ZIP. Consulta la",
+    "test coverage": "cobertura de las pruebas"
   }
 }

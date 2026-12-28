@@ -496,5 +496,14 @@
     "as its text.": "текст пек.",
     "exports all boards, with an optional": "пур хӑмасене экспортлать. Хушӑр",
     "for selected boards.": "ҫав хӑмасене кӑна экспорт тума."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Репозиторие синхронлани тата файлсемпе ушкӑнпа ӗҫлени",
+    "Use": "Уҫӑр",
+    "with the server URL, an access token and": "тата серверӑн URL адресне, кӗмелли токена тата ҫулне кӗртӗр",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Ятне тата ӑнлантарӑвне суйлӑр. Паллӑсене, лару-тӑрӑва тата комментарисене илме ыйтӑвӑн тулли даннӑйӗсене ҫутӑр. Хаклавсене, спринтсене, кӑларӑмсене тата хутшӑнакансене ҫыхӑнтарма тивӗҫлӗ даннӑйсемпе ирӗксем кирлӗ. Репозиторие ҫыхӑнни файлсене импортлас ӗҫрен уйрӑм пулать.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Ятне тата ӑнлантарӑвне суйлӑр. Паллӑсене, лару-тӑрӑва тата комментарисене илме ыйтӑвӑн тулли даннӑйӗсене ҫутӑр. Кӑларӑмсене тата хутшӑнакансене ҫыхӑнтарма тивӗҫлӗ даннӑйсемпе ирӗксем кирлӗ. Репозиторие ҫыхӑнни файлсене импортлас ӗҫрен уйрӑм пулать.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Темиҫе репозитори валли вӗсен ыйтӑвӗсен JSON файлӗсене пӗрле импортлӑр. Ушкӑнпа экспортланӑ чух ҫак файлсене ZIP архивӗпе тиесе илеҫҫӗ. Экспорт репозиторисем тумасть, Git историне куҫармасть. Эпир Docker системинчи хупӑ репозиторие икӗ хут синхронларӑмӑр. Ыйтупа ун комментари пӗрре кӑна курӑнчӗҫ, ыйтӑвӑн ятне ZIP архивӗнче тупрӑмӑр. Пӑхӑр",
+    "test coverage": "тестсемпе витни"
   }
 }

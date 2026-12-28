@@ -495,5 +495,14 @@
     "as its text.": "come testo.",
     "exports all boards, with an optional": "esporta tute łe łavagne. Zonta",
     "for selected boards.": "par esportar soło quei quadri."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronizasion del depòxito e file in bloco",
+    "Use": "Verxi",
+    "with the server URL, an access token and": "e meti l’URL del server, un token de aceso e",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sełesiona el tìtoło e ła descrision. Ativa i detaji de łe segnałasion par ver etichete, stato e comenti. Par cołegar stime, sprint, version e menbri ghe vołe i dati e i parmesi corispondenti. Ła conesion al depòxito ła xe separà da l’inportasion dei file.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sełesiona el tìtoło e ła descrision. Ativa i detaji de łe segnałasion par ver etichete, stato e comenti. Par cołegar version e menbri ghe vołe i dati e i parmesi corispondenti. Ła conesion al depòxito ła xe separà da l’inportasion dei file.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Inporta insieme i file JSON de łe segnałasion de pì depòxiti. L’esportasion in bloco scarìga un archivio ZIP co i file de łe segnałasion. No ła crea depòxiti e no ła copia ła cronolojìa Git. Gavemo sincronizà do volte un depòxito privà in Docker, controłà che ła segnałasion e el so comento i vegnesse fora na volta soła e catà el tìtoło inte’l ZIP. Varda ła",
+    "test coverage": "coertura dei test"
   }
 }

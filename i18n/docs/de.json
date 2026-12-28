@@ -821,5 +821,14 @@
     "as its text.": "als Text.",
     "exports all boards, with an optional": "exportiert alle Boards. Ergänzen Sie",
     "for selected boards.": "um nur diese Boards zu exportieren."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Repository-Synchronisierung und Stapelverarbeitung von Dateien",
+    "Use": "Öffnen Sie",
+    "with the server URL, an access token and": "und geben Sie die Server-URL, ein Zugriffstoken und diesen Pfad an",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Wählen Sie Titel und Beschreibung aus. Aktivieren Sie die Details der Issues, um Labels, Status und Kommentare zu übernehmen. Für die Zuordnung von Schätzungen, Sprints, Veröffentlichungen und Mitgliedern benötigen Sie die entsprechenden Daten und Berechtigungen. Die Verbindung zum Repository ist unabhängig vom Dateiimport.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Wählen Sie Titel und Beschreibung aus. Aktivieren Sie die Details der Issues, um Labels, Status und Kommentare zu übernehmen. Für die Zuordnung von Veröffentlichungen und Mitgliedern benötigen Sie die entsprechenden Daten und Berechtigungen. Die Verbindung zum Repository ist unabhängig vom Dateiimport.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importieren Sie die JSON-Dateien mit den Issues mehrerer Repositorys gemeinsam. Der Sammelexport lädt die Dateien als ZIP-Archiv herunter. Er erstellt keine Repositorys und kopiert keinen Git-Verlauf. Wir haben ein privates Repository in Docker zweimal synchronisiert, geprüft, dass ein Issue und sein Kommentar jeweils nur einmal erschienen, und den Titel des Issues im ZIP-Archiv gefunden. Siehe",
+    "test coverage": "Testabdeckung"
   }
 }

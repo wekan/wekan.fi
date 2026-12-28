@@ -494,5 +494,14 @@
     "as its text.": "coma tèxte.",
     "exports all boards, with an optional": "expòrta totes los tablèus. Apondètz",
     "for selected boards.": "per exportar sonque aqueles tablèus."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronizacion dels depauses e fichièrs per lòts",
+    "Use": "Dobrissètz",
+    "with the server URL, an access token and": "e picatz l’URL del servidor, un geton d’accès e",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Seleccionatz lo títol e la descripcion. Activatz los detalhs dels problèmas per inclure las etiquetas, l’estat e los comentaris. Per associar las estimacions, los esprints, las versions e los membres cal las donadas e las autorizacions correspondentas. La connexion al depaus es independenta de l’importacion de fichièrs.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Seleccionatz lo títol e la descripcion. Activatz los detalhs dels problèmas per inclure las etiquetas, l’estat e los comentaris. Per associar las versions e los membres cal las donadas e las autorizacions correspondentas. La connexion al depaus es independenta de l’importacion de fichièrs.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importatz amassa los fichièrs JSON dels problèmas de mantun depaus. L’exportacion en lòt telecarga un archiu ZIP dels fichièrs dels problèmas. Crea pas de depauses e còpia pas l’istoric Git. Avèm sincronizat dos còps un depaus privat dins Docker, verificat que lo problèma e son comentari apareissián pas qu’un còp e trobat lo títol dins lo ZIP. Vejatz la",
+    "test coverage": "cobertura dels tèsts"
   }
 }

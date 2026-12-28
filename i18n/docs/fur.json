@@ -495,5 +495,14 @@
     "as its text.": "come test.",
     "exports all boards, with an optional": "al espuarte dutis lis lavagnis. Zonte",
     "for selected boards.": "par espuartâ dome chês lavagnis."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronizazion dai dipuesits e files in bloc",
+    "Use": "Vierç",
+    "with the server URL, an access token and": "e inserìs l’URL dal servidôr, un token di acès e",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selezione titul e descrizion. Ative i detais des segnalazions par includi etichetis, stât e coments. Par associâ stimis, sprint, versions e membris a coventin i dâts e i permès corispondents. La conession al dipuesit e je separade de importazion dai files.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selezione titul e descrizion. Ative i detais des segnalazions par includi etichetis, stât e coments. Par associâ versions e membris a coventin i dâts e i permès corispondents. La conession al dipuesit e je separade de importazion dai files.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Par plui depuês, impuarte adun i files JSON des segnalazions. L’esportazion in bloc e discjame un archivi ZIP cui files des segnalazions. No cree depuês e no copie la cronologjie Git. Intun depues privât su Docker o vin fat la sincronizazion dôs voltis, verificât che une segnalazion e il so coment a comparissin une volte sole e cjatât il titul tal ZIP. Viôt la",
+    "test coverage": "cuvierture des provis"
   }
 }

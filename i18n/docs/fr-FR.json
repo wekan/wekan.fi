@@ -630,5 +630,14 @@
     "as its text.": "sous forme de texte.",
     "exports all boards, with an optional": "exporte tous les tableaux. Ajoutez",
     "for selected boards.": "pour exporter uniquement ces tableaux."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Synchronisation des dépôts et traitement des fichiers par lots",
+    "Use": "Ouvrez",
+    "with the server URL, an access token and": "et saisissez l’URL du serveur, un jeton d’accès et",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sélectionnez le titre et la description. Activez les détails des tickets pour inclure les étiquettes, le statut et les commentaires. Pour associer les estimations, les sprints, les versions et les membres, vous devez disposer des données et des autorisations correspondantes. La connexion au dépôt est indépendante de l’importation de fichiers.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sélectionnez le titre et la description. Activez les détails des tickets pour inclure les étiquettes, le statut et les commentaires. Pour associer les versions et les membres, vous devez disposer des données et des autorisations correspondantes. La connexion au dépôt est indépendante de l’importation de fichiers.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Pour plusieurs dépôts, importez ensemble leurs fichiers JSON de tickets. L’exportation par lots télécharge une archive ZIP contenant ces fichiers. Elle ne crée aucun dépôt et ne copie pas l’historique Git. Nous avons synchronisé deux fois un dépôt privé dans Docker, vérifié qu’un ticket et son commentaire n’apparaissaient qu’une fois et retrouvé le titre du ticket dans le ZIP. Voir la",
+    "test coverage": "couverture des tests"
   }
 }

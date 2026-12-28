@@ -495,5 +495,14 @@
     "as its text.": "cum’è testu.",
     "exports all boards, with an optional": "espurta tutte e tavule. Aghjunghjite",
     "for selected boards.": "per espurtà solu ste tavule."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronizazione di u dipositu è schedarii in gruppu",
+    "Use": "Aprite",
+    "with the server URL, an access token and": "è inserite l’URL di u servore, un gettone d’accessu è",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sceglite u titulu è a discrizzione. Attivate i detagli di i prublemi per avè l’etichette, u statu è i cummenti. Per assucià e stime, i sprint, e versioni è i membri ci volenu i dati è i permessi currispundenti. A cunnessione à u dipositu hè indipendente da l’impurtazione di schedarii.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sceglite u titulu è a discrizzione. Attivate i detagli di i prublemi per avè l’etichette, u statu è i cummenti. Per assucià e versioni è i membri ci volenu i dati è i permessi currispundenti. A cunnessione à u dipositu hè indipendente da l’impurtazione di schedarii.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Per parechji dipositi, impurtate inseme i schedarii JSON di i prublemi. L’espurtazione in gruppu scarica un ZIP cù sti schedarii. Ùn crea dipositi nè copia a storia Git. Avemu sincronizatu duie volte un dipositu privatu in Docker, verificatu chì un prublema è u so cummentu cumparissinu una sola volta è trovu u titulu in u ZIP. Vede a",
+    "test coverage": "cupertura di e prove"
   }
 }

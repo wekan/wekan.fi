@@ -821,5 +821,14 @@
     "as its text.": "som text.",
     "exports all boards, with an optional": "exporterar alla tavlor. Lägg till",
     "for selected boards.": "för att bara exportera dessa tavlor."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Synkronisering av kodförråd och grupphantering av filer",
+    "Use": "Öppna",
+    "with the server URL, an access token and": "och ange serverns URL, en åtkomsttoken och",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Välj titel och beskrivning. Aktivera ärendedetaljer för att få med etiketter, status och kommentarer. För att koppla uppskattningar, sprintar, utgåvor och medlemmar krävs motsvarande uppgifter och behörigheter. Anslutningen till ett kodförråd är oberoende av filimporten.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Välj titel och beskrivning. Aktivera ärendedetaljer för att få med etiketter, status och kommentarer. För att koppla utgåvor och medlemmar krävs motsvarande uppgifter och behörigheter. Anslutningen till ett kodförråd är oberoende av filimporten.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importera JSON-filerna med ärenden från flera kodförråd samtidigt. Vid massexport hämtas ett ZIP-arkiv med ärendefilerna. Inga kodförråd skapas och ingen Git-historik kopieras. Vi synkroniserade ett privat kodförråd i Docker två gånger, kontrollerade att ärendet och kommentaren bara visades en gång och hittade ärendets rubrik i ZIP-arkivet. Se",
+    "test coverage": "testtäckning"
   }
 }

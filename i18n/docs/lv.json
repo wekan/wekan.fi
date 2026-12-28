@@ -496,5 +496,14 @@
     "as its text.": "kā tekstu.",
     "exports all boards, with an optional": "eksportē visas tāfeles. Pievienojiet",
     "for selected boards.": "lai eksportētu tikai šos dēļus."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Krātuves sinhronizēšana un failu pakešapstrāde",
+    "Use": "Atveriet",
+    "with the server URL, an access token and": "un ievadiet servera URL, piekļuves pilnvaru un ceļu",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Atlasiet nosaukumu un aprakstu. Iespējojiet pieteikumu informāciju, lai iekļautu etiķetes, statusu un komentārus. Lai sasaistītu aplēses, sprintus, laidienus un dalībniekus, vajadzīgi atbilstošie dati un atļaujas. Savienojums ar krātuvi ir neatkarīgs no failu importēšanas.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Atlasiet nosaukumu un aprakstu. Iespējojiet pieteikumu informāciju, lai iekļautu etiķetes, statusu un komentārus. Lai sasaistītu laidienus un dalībniekus, vajadzīgi atbilstošie dati un atļaujas. Savienojums ar krātuvi ir neatkarīgs no failu importēšanas.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importējiet vairāku repozitoriju uzdevumu JSON failus kopā. Masveida eksportēšana lejupielādē ZIP arhīvu ar uzdevumu failiem. Tā neveido repozitorijus un nekopē Git vēsturi. Divreiz sinhronizējām privātu repozitoriju Docker vidē, pārbaudījām, ka uzdevums un tā komentārs parādās tikai vienreiz, un atradām uzdevuma nosaukumu ZIP arhīvā. Skatiet sadaļu",
+    "test coverage": "testu pārklājums"
   }
 }

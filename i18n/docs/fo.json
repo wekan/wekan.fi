@@ -494,5 +494,14 @@
     "as its text.": "sum tekst.",
     "exports all boards, with an optional": "flytur allar talvur út. Legg afturat",
     "for selected boards.": "fyri bert at flyta hesar talvur út."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Samstilling av goymslu og viðgerð av fleiri fílum",
+    "Use": "Lat upp",
+    "with the server URL, an access token and": "og skriva URL hjá ambætaranum, eitt atgongdarmerki og",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vel heiti og lýsing. Virkja upplýsingar um mál fyri at fáa merkir, støðu og viðmerkingar við. Til at knýta metingar, sprint, útgávur og limir saman krevjast viðkomandi upplýsingar og loyvi. Sambandið við goymsluna er óheft av innflutningi av fílum.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vel heiti og lýsing. Virkja upplýsingar um mál fyri at fáa merkir, støðu og viðmerkingar við. Til at knýta útgávur og limir saman krevjast viðkomandi upplýsingar og loyvi. Sambandið við goymsluna er óheft av innflutningi av fílum.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Flyt JSON-fílurnar við málum úr fleiri goymslum inn í senn. Hópútflutningur tekur niður eina ZIP-fílu við málunum. Hann stovnar ikki goymslur og avritar ikki Git-søguna. Vit samstilltu eina privata goymslu í Docker tvær ferðir, kannaðu at eitt mál og viðmerkingin til tað bert komu fram eina ferð og funnu heitið í ZIP-fíluni. Sí",
+    "test coverage": "hvussu royndirnar fevna"
   }
 }

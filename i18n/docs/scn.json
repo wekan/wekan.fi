@@ -495,5 +495,14 @@
     "as its text.": "comu testu.",
     "exports all boards, with an optional": "spòrta tutti li lavagni. Agghiunci",
     "for selected boards.": "pi spurtari sulu chiddi tavuli."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincrunizzazzioni dû dipòsitu e file ’n gruppu",
+    "Use": "Grapi",
+    "with the server URL, an access token and": "e metti l’URL dû sirvuri, nu token d’accessu e",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Scegghi tìtulu e discrizzioni. Attiva li dittagghi dî signalazzioni pi nclùdiri etichetti, statu e cummenti. Pi assuciari stimi, sprint, virsioni e mèmmira ci vonnu li dati e li pirmissi currispunnenti. La cunnissioni ô dipòsitu è siparata dâ mpurtazzioni dî file.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Scegghi tìtulu e discrizzioni. Attiva li dittagghi dî signalazzioni pi nclùdiri etichetti, statu e cummenti. Pi assuciari virsioni e mèmmira ci vonnu li dati e li pirmissi currispunnenti. La cunnissioni ô dipòsitu è siparata dâ mpurtazzioni dî file.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Mporta nzèmmula i file JSON dî signalazzioni di cchiù dipòsiti. L’esportazzioni n bloccu scàrrica n’archiviu ZIP chî file dî signalazzioni. Nun crea dipòsiti e nun copia a crunuluggìa Git. Sincrunizzammu dui voti un dipòsitu privatu nta Docker, cuntrullammu chi a signalazzioni e u so cummentu cumparìanu na vota sula e attruvammu u tìtulu ntô ZIP. Vidi a",
+    "test coverage": "cupirtura dî provi"
   }
 }

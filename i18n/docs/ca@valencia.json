@@ -491,5 +491,14 @@
     "as its text.": "com a text.",
     "exports all boards, with an optional": "exporta tots els taulers. Afegeix",
     "for selected boards.": "per exportar només aquests taulers."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronització de repositoris i fitxers per lots",
+    "Use": "Obre",
+    "with the server URL, an access token and": "i introdueix l’URL del servidor, un testimoni d’accés i",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selecciona el títol i la descripció. Activa els detalls de les incidències per incloure les etiquetes, l’estat i els comentaris. Per vincular estimacions, esprints, versions i membres calen les dades i els permisos corresponents. La connexió al repositori és independent de la importació de fitxers.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selecciona el títol i la descripció. Activa els detalls de les incidències per incloure les etiquetes, l’estat i els comentaris. Per vincular versions i membres calen les dades i els permisos corresponents. La connexió al repositori és independent de la importació de fitxers.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Per a diversos repositoris, importa junts els fitxers JSON d’incidències. L’exportació per lots descarrega un ZIP amb aquests fitxers. No crea repositoris ni copia l’historial de Git. Vam sincronitzar dues vegades un repositori privat a Docker, vam comprovar que una incidència i el seu comentari només hi apareixien un cop i vam trobar el títol de la incidència al ZIP. Consulta la",
+    "test coverage": "cobertura de les proves"
   }
 }

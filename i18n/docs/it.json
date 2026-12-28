@@ -536,5 +536,14 @@
     "as its text.": "come testo.",
     "exports all boards, with an optional": "esporta tutte le bacheche. Aggiungi",
     "for selected boards.": "per esportare solo quelle bacheche."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronizzazione del repository e gestione dei file in blocco",
+    "Use": "Apri",
+    "with the server URL, an access token and": "e inserisci l’URL del server, un token di accesso e",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Seleziona titolo e descrizione. Attiva i dettagli delle segnalazioni per includere etichette, stato e commenti. Per associare stime, sprint, versioni e membri servono i relativi dati e permessi. La connessione al repository è indipendente dall’importazione dei file.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Seleziona titolo e descrizione. Attiva i dettagli delle segnalazioni per includere etichette, stato e commenti. Per associare versioni e membri servono i relativi dati e permessi. La connessione al repository è indipendente dall’importazione dei file.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importa insieme i file JSON delle segnalazioni di più repository. L’esportazione in blocco scarica un archivio ZIP con i file delle segnalazioni. Non crea repository né copia la cronologia Git. Abbiamo sincronizzato due volte un repository privato in Docker, verificato che la segnalazione e il suo commento comparissero una sola volta e trovato il titolo della segnalazione nello ZIP. Consulta la",
+    "test coverage": "copertura dei test"
   }
 }

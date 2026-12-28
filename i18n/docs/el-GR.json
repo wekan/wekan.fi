@@ -495,5 +495,14 @@
     "as its text.": "ως κείμενο.",
     "exports all boards, with an optional": "εξάγει όλους τους πίνακες. Προσθέστε",
     "for selected boards.": "για να εξαγάγετε μόνο αυτούς τους πίνακες."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Συγχρονισμός αποθετηρίου και μαζική επεξεργασία αρχείων",
+    "Use": "Ανοίξτε την επιλογή",
+    "with the server URL, an access token and": "και εισαγάγετε το URL του διακομιστή, ένα διακριτικό πρόσβασης και",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Επιλέξτε τίτλο και περιγραφή. Ενεργοποιήστε τις λεπτομέρειες των ζητημάτων για να συμπεριλάβετε ετικέτες, κατάσταση και σχόλια. Για την αντιστοίχιση εκτιμήσεων, σπριντ, εκδόσεων και μελών απαιτούνται τα αντίστοιχα δεδομένα και δικαιώματα. Η σύνδεση με το αποθετήριο είναι ανεξάρτητη από την εισαγωγή αρχείων.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Επιλέξτε τίτλο και περιγραφή. Ενεργοποιήστε τις λεπτομέρειες των ζητημάτων για να συμπεριλάβετε ετικέτες, κατάσταση και σχόλια. Για την αντιστοίχιση εκδόσεων και μελών απαιτούνται τα αντίστοιχα δεδομένα και δικαιώματα. Η σύνδεση με το αποθετήριο είναι ανεξάρτητη από την εισαγωγή αρχείων.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Για πολλά αποθετήρια, εισαγάγετε μαζί τα αρχεία JSON των ζητημάτων τους. Η μαζική εξαγωγή κατεβάζει ένα ZIP με τα αρχεία αυτά. Δεν δημιουργεί αποθετήρια ούτε αντιγράφει το ιστορικό Git. Συγχρονίσαμε δύο φορές ένα ιδιωτικό αποθετήριο στο Docker, ελέγξαμε ότι ένα ζήτημα και το σχόλιό του εμφανίστηκαν μόνο μία φορά και βρήκαμε τον τίτλο του ζητήματος στο ZIP. Δείτε την",
+    "test coverage": "κάλυψη δοκιμών"
   }
 }

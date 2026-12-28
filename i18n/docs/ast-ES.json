@@ -495,5 +495,14 @@
     "as its text.": "como testu.",
     "exports all boards, with an optional": "esporta tolos tableros. Amiesta",
     "for selected boards.": "pa esportar namás esos tableros."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronización de repositorios y ficheros por llotes",
+    "Use": "Abri",
+    "with the server URL, an access token and": "ya indica la URL del sirvidor, un token d’accesu y",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Esbilla’l títulu y la descripción. Activa los detalles de les incidencies pa incluyir etiquetes, estáu y comentarios. P’asociar estimaciones, sprints, versiones y miembros faen falta los datos y permisos correspondientes. La conexón al repositoriu ye independiente de la importación de ficheros.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Esbilla’l títulu y la descripción. Activa los detalles de les incidencies pa incluyir etiquetes, estáu y comentarios. P’asociar versiones y miembros faen falta los datos y permisos correspondientes. La conexón al repositoriu ye independiente de la importación de ficheros.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Pa varios repositorios, importa xuntos los ficheros JSON d’incidencies. La esportación por llotes descarga un ZIP con esos ficheros. Nun crea repositorios nin copia l’historial de Git. Nun repositoriu priváu en Docker sincronizamos dos veces, comprobamos qu’una incidencia y el so comentariu apaecíen una sola vez y atopamos el títulu nel ZIP. Consulta la",
+    "test coverage": "cobertura de les pruebes"
   }
 }

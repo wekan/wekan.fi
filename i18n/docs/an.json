@@ -495,5 +495,14 @@
     "as its text.": "como texto.",
     "exports all boards, with an optional": "exporta totz os tableros. Anyade",
     "for selected boards.": "ta exportar nomás ixos tableros."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronización de repositorios y fichers en lote",
+    "Use": "Ubra",
+    "with the server URL, an access token and": "y indica a URL d'o servidor, un token d'acceso y",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tría o titol y a descripción. Activa os detalles d'as incidencias pa obtener etiquetas, estau y comentarios. Pa relacionar estimacions, sprints, versions y miembros calen os datos y permisos correspondients. A connexión con o repositorio ye independient d'a importación de fichers.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tría o titol y a descripción. Activa os detalles d'as incidencias pa obtener etiquetas, estau y comentarios. Pa relacionar versions y miembros calen os datos y permisos correspondients. A connexión con o repositorio ye independient d'a importación de fichers.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Pa quantos repositorios, importa chuntos os fichers JSON d’incidencias. A exportación en lote descarga un ZIP con istos fichers. No creya repositorios ni copia l’historial de Git. En un repositorio privau en Docker sincronizemos dos vegadas, comprobemos que una incidencia y o suyo comentario amaneixeban una sola vegada y trobemos o titol en o ZIP. Consulta la",
+    "test coverage": "cobertura d'as prebas"
   }
 }

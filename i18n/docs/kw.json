@@ -495,5 +495,14 @@
     "as its text.": "avel tekst.",
     "exports all boards, with an optional": "a esperth pub bord. Keworr",
     "for selected boards.": "rag esperthi an estyllennow na hepken."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Kettessyans an kovva ha bagasow a restrow",
+    "Use": "Ygor",
+    "with the server URL, an access token and": "ha gorr yn-barth URL an servyour, tokyn hedhas ha",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Dewis titel ha deskrifans. Gweredha manylyon an kudynnow rag labeli, studh ha displegyansow. Res yw kavos an data hag an kummyasyow gwiw rag junya towlennow, sprintow, dyllansow hag eseli. An junyans dhe’n kovva yw diblans diworth ynporth restrow.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Dewis titel ha deskrifans. Gweredha manylyon an kudynnow rag labeli, studh ha displegyansow. Res yw kavos an data hag an kummyasyow gwiw rag junya dyllansow hag eseli. An junyans dhe’n kovva yw diblans diworth ynporth restrow.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Ynportya restrennow JSON an kudynnow a lies kovva war-barth. An esperthyans a-vaglen a iskarg unn restren ZIP gans restrennow an kudynnow. Ny wra kovvaow nowydh na kopia istori Git. Ni a gesamseryas kovva bryves yn Docker diwweyth, profya nag esa an kudyn hag y askorrans ow tiskwedhes marnas unnweyth ha kavos an titel y’n ZIP. Gwel",
+    "test coverage": "gorchydh an assayow"
   }
 }

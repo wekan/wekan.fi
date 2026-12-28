@@ -493,5 +493,14 @@
     "as its text.": "testu gisa.",
     "exports all boards, with an optional": "taula guztiak esportatzen ditu. Gehitu",
     "for selected boards.": "taula horiek soilik esportatzeko."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Biltegiaren sinkronizazioa eta fitxategien multzokako kudeaketa",
+    "Use": "Ireki",
+    "with the server URL, an access token and": "eta sartu zerbitzariaren URLa, sarbide-token bat eta",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Hautatu izenburua eta deskribapena. Gaitu arazoen xehetasunak etiketak, egoera eta iruzkinak jasotzeko. Estimazioak, sprintak, argitalpenak eta kideak lotzeko, dagozkien datuak eta baimenak behar dira. Biltegira konektatzea eta fitxategiak inportatzea eragiketa bereiziak dira.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Hautatu izenburua eta deskribapena. Gaitu arazoen xehetasunak etiketak, egoera eta iruzkinak jasotzeko. Argitalpenak eta kideak lotzeko, dagozkien datuak eta baimenak behar dira. Biltegira konektatzea eta fitxategiak inportatzea eragiketa bereiziak dira.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Hainbat biltegitarako, inportatu batera arazoen JSON fitxategiak. Multzokako esportazioak fitxategi horiek ZIP batean deskargatzen ditu. Ez du biltegirik sortzen eta ez du Git historia kopiatzen. Docker-eko biltegi pribatu bat bitan sinkronizatu genuen, arazo bat eta haren iruzkina behin bakarrik agertu zirela egiaztatu eta arazoaren izenburua ZIP fitxategian aurkitu genuen. Ikusi",
+    "test coverage": "proben estaldura"
   }
 }

@@ -490,5 +490,14 @@
     "as its text.": "as tekst.",
     "exports all boards, with an optional": "eksportearret alle buorden. Foegje ta",
     "for selected boards.": "om allinnich dy boerden te eksportearjen."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Syngronisaasje fan repositories en groepsferwurking fan bestannen",
+    "Use": "Iepenje",
+    "with the server URL, an access token and": "en fier de URL fan de tsjinner, in tagongstoken en it folgjende paad yn",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Kies titel en beskriuwing. Skeakelje de details fan meldingen yn foar labels, status en reaksjes. Foar it keppeljen fan rûzings, sprints, útjeften en leden binne de byhearrende gegevens en tagongsrjochten nedich. De ferbining mei de repository stiet los fan it ymportearjen fan bestannen.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Kies titel en beskriuwing. Skeakelje de details fan meldingen yn foar labels, status en reaksjes. Foar it keppeljen fan útjeften en leden binne de byhearrende gegevens en tagongsrjochten nedich. De ferbining mei de repository stiet los fan it ymportearjen fan bestannen.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Ymportearje de JSON-bestannen mei meldingen fan ferskate repositories tagelyk. By eksport yn bulk krije jo in ZIP-bestân mei de meldingsbestannen. Der wurde gjin repositories oanmakke en de Git-skiednis wurdt net kopiearre. Wy syngronisearren in priveerepository yn Docker twa kear, seagen dat de melding en de reaksje mar ien kear ferskynden en fûnen de titel yn it ZIP-bestân. Sjoch de",
+    "test coverage": "testdekking"
   }
 }

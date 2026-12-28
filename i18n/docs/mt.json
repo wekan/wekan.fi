@@ -494,5 +494,14 @@
     "as its text.": "bħala test.",
     "exports all boards, with an optional": "jesporta t-twavel kollha. Żid",
     "for selected boards.": "biex tesporta dawk il-bordijiet biss."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sinkronizzazzjoni tar-repożitorju u pproċessar ta’ fajls fi gruppi",
+    "Use": "Iftaħ",
+    "with the server URL, an access token and": "u daħħal il-URL tas-server, token ta’ aċċess u",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Agħżel it-titlu u d-deskrizzjoni. Attiva d-dettalji tal-kwistjonijiet biex tinkludi t-tikketti, l-istat u l-kummenti. Biex torbot l-istimi, l-isprints, il-verżjonijiet u l-membri jeħtieġlek id-data u l-permessi korrispondenti. Il-konnessjoni mar-repożitorju hija separata mill-importazzjoni tal-fajls.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Agħżel it-titlu u d-deskrizzjoni. Attiva d-dettalji tal-kwistjonijiet biex tinkludi t-tikketti, l-istat u l-kummenti. Biex torbot il-verżjonijiet u l-membri jeħtieġlek id-data u l-permessi korrispondenti. Il-konnessjoni mar-repożitorju hija separata mill-importazzjoni tal-fajls.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importa flimkien il-fajls JSON tal-kompiti minn diversi repożitorji. L-esportazzjoni fi grupp tniżżel arkivju ZIP bil-fajls tal-kompiti. Ma toħloqx repożitorji u ma tikkopjax l-istorja ta’ Git. Issinkronizzajna repożitorju privat f’Docker darbtejn, ivverifikajna li l-kompitu u l-kumment tiegħu dehru darba biss u sibna t-titlu fl-arkivju ZIP. Ara",
+    "test coverage": "kopertura tat-testijiet"
   }
 }

@@ -495,5 +495,14 @@
     "as its text.": "како текст.",
     "exports all boards, with an optional": "ги извезува сите табли. Додајте",
     "for selected boards.": "за да ги извезете само тие табли."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Синхронизација на складиште и групна обработка на датотеки",
+    "Use": "Отворете",
+    "with the server URL, an access token and": "и внесете ја URL-адресата на серверот, токен за пристап и",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Изберете наслов и опис. Вклучете ги деталите за пријавите за да добиете ознаки, статус и коментари. За поврзување на процените, спринтовите, изданијата и членовите се потребни соодветните податоци и дозволи. Поврзувањето со складиштето е одвоено од увозот на датотеки.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Изберете наслов и опис. Вклучете ги деталите за пријавите за да добиете ознаки, статус и коментари. За поврзување на изданијата и членовите се потребни соодветните податоци и дозволи. Поврзувањето со складиштето е одвоено од увозот на датотеки.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Увезете ги заедно JSON-датотеките со задачи од повеќе складишта. Групниот извоз презема ZIP-архива со датотеките на задачите. Не создава складишта и не ја копира историјата на Git. Двапати синхронизиравме приватно складиште во Docker, проверивме дека задачата и нејзиниот коментар се појавуваат само еднаш и го најдовме насловот во ZIP-архивата. Видете",
+    "test coverage": "покриеност со тестови"
   }
 }

@@ -495,5 +495,14 @@
     "as its text.": "myr teks.",
     "exports all boards, with an optional": "t’eh cur magh dy chooilley voayrd. Cur rish",
     "for selected boards.": "dy chur magh ny boayrdyn shen ynrican."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Co-hraa yn stoyr as possanyn dy choadanyn",
+    "Use": "Foshil",
+    "with the server URL, an access token and": "as cur stiagh URL y tendeilagh, cowrey entreilys as",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Reih yn enmys as y choontey. Cur er mynphoyntyn ny cooishyn son lipaidyn, stayd as imraaidyn. Ta feme er ny fysseree as ny kiedyn kiart dy chiangley towseyn, roieyn, lishaghyn as olteynyn. Ta kiangley rish y stoyr er lheh veih cur stiagh coadanyn.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Reih yn enmys as y choontey. Cur er mynphoyntyn ny cooishyn son lipaidyn, stayd as imraaidyn. Ta feme er ny fysseree as ny kiedyn kiart dy chiangley lishaghyn as olteynyn. Ta kiangley rish y stoyr er lheh veih cur stiagh coadanyn.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Cur stiagh coadanyn JSON ny cooishyn ass ymmodee tashtey ry-cheilley. Ta’n cur magh ayns possan laadey neose ZIP lesh coadanyn ny cooishyn. Cha jean eh tashtey noa ny coipal jeh shennaghys Git. Ren shin tashtey preevaadjagh ayns Docker y chohesheenaghey daa cheayrt, hie shin er-shickyr nagh row yn chooish as e haght er ny hoilshaghey agh un cheayrt as hooar shin yn enmys ayns y ZIP. Jeeagh er",
+    "test coverage": "coodaghey ny prowallyn"
   }
 }

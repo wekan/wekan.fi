@@ -495,5 +495,14 @@
     "as its text.": "como texto.",
     "exports all boards, with an optional": "exporta todos os taboleiros. Engade",
     "for selected boards.": "para exportar só eses taboleiros."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronización de repositorios e ficheiros por lotes",
+    "Use": "Abre",
+    "with the server URL, an access token and": "e introduce o URL do servidor, un token de acceso e",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selecciona o título e a descrición. Activa os detalles das incidencias para incluír etiquetas, estado e comentarios. Para asociar estimacións, sprints, versións e membros cómpren os datos e permisos correspondentes. A conexión ao repositorio é independente da importación de ficheiros.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selecciona o título e a descrición. Activa os detalles das incidencias para incluír etiquetas, estado e comentarios. Para asociar versións e membros cómpren os datos e permisos correspondentes. A conexión ao repositorio é independente da importación de ficheiros.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importa xuntos os ficheiros JSON das incidencias de varios repositorios. A exportación en lote descarga un ZIP cos ficheiros das incidencias. Non crea repositorios nin copia o historial de Git. Sincronizamos dúas veces un repositorio privado en Docker, comprobamos que a incidencia e o seu comentario só aparecían unha vez e atopamos o título no ZIP. Consulta a",
+    "test coverage": "cobertura das probas"
   }
 }

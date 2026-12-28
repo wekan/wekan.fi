@@ -496,5 +496,14 @@
     "as its text.": "come tecse.",
     "exports all boards, with an optional": "ebague tos les tåvleas. Radjoutez",
     "for selected boards.": "po n’ ebaguer ki ces tåvleas la."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronijhaedje do depot eyet fitchîs pa lots",
+    "Use": "Droviz",
+    "with the server URL, an access token and": "eyet tapez l’ URL do sierveu, on djeton d’ accès eyet",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tchoezixhoz l’ tite et l’ discrijhaedje. Metoz en alaedje les detays des problinmes po-z aveur les etiketes, li estat et les rawetes. Po raloyî les estimåcions, les sprints, les modêyes et les mimbes i fåt les dnêyes et les droets ki convnèt. Li raloyaedje å depot est waireut di l’ abagaedje des fitchîs.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tchoezixhoz l’ tite et l’ discrijhaedje. Metoz en alaedje les detays des problinmes po-z aveur les etiketes, li estat et les rawetes. Po raloyî les modêyes et les mimbes i fåt les dnêyes et les droets ki convnèt. Li raloyaedje å depot est waireut di l’ abagaedje des fitchîs.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Abaguit les fitchîs JSON des problinmes di sacwants depots eshonne. Li rexhowe pa lots aberwete on fitchî ZIP avou les fitchîs des problinmes. Ele ni fwait nén d’ depots et n’ copeye nén l’ istwere Git. Nos avans sincronijhî deus côps on depot privé dins Docker, verifyî ki l’ problinme et si rawete n’ aparexhint k’ on côp et trové l’ tite dins l’ ZIP. Veyoz li",
+    "test coverage": "covraedje des sayes"
   }
 }

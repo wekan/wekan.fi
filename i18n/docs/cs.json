@@ -497,5 +497,14 @@
     "as its text.": "jako text.",
     "exports all boards, with an optional": "exportuje všechny nástěnky. Přidejte",
     "for selected boards.": "pro export pouze těchto nástěnek."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Synchronizace repozitáře a hromadná práce se soubory",
+    "Use": "Otevřete",
+    "with the server URL, an access token and": "a zadejte URL serveru, přístupový token a",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vyberte název a popis. Chcete-li zahrnout štítky, stav a komentáře, zapněte podrobnosti úkolů. K přiřazení odhadů, sprintů, vydání a členů potřebujete příslušná data a oprávnění. Připojení k repozitáři je nezávislé na importu souborů.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vyberte název a popis. Chcete-li zahrnout štítky, stav a komentáře, zapněte podrobnosti úkolů. K přiřazení vydání a členů potřebujete příslušná data a oprávnění. Připojení k repozitáři je nezávislé na importu souborů.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "U více repozitářů importujte jejich soubory JSON s úkoly společně. Hromadný export stáhne archiv ZIP s těmito soubory. Nevytváří repozitáře ani nekopíruje historii Gitu. Soukromý repozitář v Dockeru jsme synchronizovali dvakrát, ověřili jsme, že se úkol i jeho komentář objevily jen jednou, a našli jsme název úkolu v archivu ZIP. Viz",
+    "test coverage": "pokrytí testy"
   }
 }

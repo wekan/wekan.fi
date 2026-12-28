@@ -536,5 +536,14 @@
     "as its text.": "як текст.",
     "exports all boards, with an optional": "експортує всі дошки. Додайте",
     "for selected boards.": "щоб експортувати лише ці дошки."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Синхронізація репозиторію та пакетна обробка файлів",
+    "Use": "Відкрийте",
+    "with the server URL, an access token and": "й укажіть URL сервера, токен доступу та шлях",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Виберіть заголовок і опис. Увімкніть подробиці завдань, щоб отримати мітки, стан і коментарі. Для зіставлення оцінок, спринтів, випусків і учасників потрібні відповідні дані та дозволи. Підключення до репозиторію та імпорт файлів виконуються окремо.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Виберіть заголовок і опис. Увімкніть подробиці завдань, щоб отримати мітки, стан і коментарі. Для зіставлення випусків і учасників потрібні відповідні дані та дозволи. Підключення до репозиторію та імпорт файлів виконуються окремо.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Імпортуйте файли JSON із завданнями з кількох репозиторіїв одночасно. Під час групового експорту завантажується ZIP-архів із файлами завдань. Репозиторії не створюються, історія Git не копіюється. Ми двічі синхронізували приватний репозиторій у Docker, перевірили, що завдання та коментар з’явилися лише раз, і знайшли заголовок завдання в ZIP-архіві. Див. розділ",
+    "test coverage": "покриття тестами"
   }
 }

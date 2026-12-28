@@ -494,5 +494,14 @@
     "as its text.": "ca text.",
     "exports all boards, with an optional": "exportă toate panourile. Adăugați",
     "for selected boards.": "pentru a exporta doar acele panouri."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronizarea depozitului și procesarea fișierelor în lot",
+    "Use": "Deschideți",
+    "with the server URL, an access token and": "și introduceți URL-ul serverului, un token de acces și",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selectați titlul și descrierea. Activați detaliile sesizărilor pentru a include etichetele, starea și comentariile. Pentru asocierea estimărilor, sprinturilor, versiunilor și membrilor sunt necesare datele și permisiunile corespunzătoare. Conectarea la depozit este separată de importul fișierelor.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selectați titlul și descrierea. Activați detaliile sesizărilor pentru a include etichetele, starea și comentariile. Pentru asocierea versiunilor și membrilor sunt necesare datele și permisiunile corespunzătoare. Conectarea la depozit este separată de importul fișierelor.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importă împreună fișierele JSON cu probleme din mai multe depozite. Exportul în bloc descarcă o arhivă ZIP cu fișierele problemelor. Nu creează depozite și nu copiază istoricul Git. Am sincronizat de două ori un depozit privat în Docker, am verificat că problema și comentariul ei au apărut o singură dată și am găsit titlul problemei în arhiva ZIP. Vezi",
+    "test coverage": "acoperirea testelor"
   }
 }

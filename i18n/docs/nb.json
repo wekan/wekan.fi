@@ -493,5 +493,14 @@
     "as its text.": "som tekst.",
     "exports all boards, with an optional": "eksporterer alle tavler. Legg til",
     "for selected boards.": "for bare å eksportere disse tavlene."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Synkronisering av kodelager og massebehandling av filer",
+    "Use": "Åpne",
+    "with the server URL, an access token and": "og oppgi serverens URL, et tilgangstoken og",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Velg tittel og beskrivelse. Slå på saksdetaljer for å få med etiketter, status og kommentarer. Kobling av estimater, sprinter, utgivelser og medlemmer krever tilhørende data og tillatelser. Tilkobling til et kodelager er uavhengig av filimport.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Velg tittel og beskrivelse. Slå på saksdetaljer for å få med etiketter, status og kommentarer. Kobling av utgivelser og medlemmer krever tilhørende data og tillatelser. Tilkobling til et kodelager er uavhengig av filimport.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importer JSON-filene med saker fra flere kodelagre samtidig. Masseeksport laster ned en ZIP-fil med saksfilene. Den oppretter ingen kodelagre og kopierer ikke Git-historikken. Vi synkroniserte et privat kodelager i Docker to ganger, sjekket at saken og kommentaren bare dukket opp én gang, og fant sakstittelen i ZIP-filen. Se",
+    "test coverage": "testdekning"
   }
 }

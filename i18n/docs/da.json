@@ -493,5 +493,14 @@
     "as its text.": "som tekst.",
     "exports all boards, with an optional": "eksporterer alle tavler. Tilføj",
     "for selected boards.": "for kun at eksportere disse tavler."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Synkronisering af kodelagre og massebehandling af filer",
+    "Use": "Åbn",
+    "with the server URL, an access token and": "og angiv serverens URL, et adgangstoken og",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vælg titel og beskrivelse. Slå sagsdetaljer til for at få etiketter, status og kommentarer med. Tilknytning af estimater, sprint, udgivelser og medlemmer kræver de relevante data og tilladelser. Forbindelsen til kodelageret er adskilt fra filimporten.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vælg titel og beskrivelse. Slå sagsdetaljer til for at få etiketter, status og kommentarer med. Tilknytning af udgivelser og medlemmer kræver de relevante data og tilladelser. Forbindelsen til kodelageret er adskilt fra filimporten.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importér JSON-filerne med sager fra flere kodelagre samlet. Masseeksport henter en ZIP-fil med sagsfilerne. Den opretter ikke kodelagre og kopierer ikke Git-historikken. Vi synkroniserede et privat kodelager i Docker to gange, kontrollerede, at en sag og dens kommentar kun blev vist én gang, og fandt sagens titel i ZIP-filen. Se",
+    "test coverage": "testdækning"
   }
 }

@@ -495,5 +495,14 @@
     "as its text.": "ווי טעקסט.",
     "exports all boards, with an optional": "עקספּאָרטירט אַלע טאָוולען. לייגט צו",
     "for selected boards.": "כּדי צו עקספּאָרטירן נאָר יענע ברעטער."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "סינכראָניזירן דעם רעפּאָזיטאָריע און באַאַרבעטן טעקעס אין גרופּעס",
+    "Use": "עפֿנט",
+    "with the server URL, an access token and": "און גיט אַרײַן דעם URL פֿונעם סערווער, אַן אַקסעס־זשעטאָן און",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". קלײַבט אויס טיטל און באַשרײַבונג. אַקטיווירט די פּרטים פֿון די פֿראַגעס כּדי אַרײַנצונעמען עטיקעטן, סטאַטוס און באַמערקונגען. כּדי צו פֿאַרבינדן שאַצונגען, ספּרינטן, ווערסיעס און מיטגלידער דאַרף מען די פּאַסיקע דאַטן און דערלויבענישן. די פֿאַרבינדונג מיטן רעפּאָזיטאָריע איז באַזונדער פֿונעם אימפּאָרט פֿון טעקעס.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". קלײַבט אויס טיטל און באַשרײַבונג. אַקטיווירט די פּרטים פֿון די פֿראַגעס כּדי אַרײַנצונעמען עטיקעטן, סטאַטוס און באַמערקונגען. כּדי צו פֿאַרבינדן ווערסיעס און מיטגלידער דאַרף מען די פּאַסיקע דאַטן און דערלויבענישן. די פֿאַרבינדונג מיטן רעפּאָזיטאָריע איז באַזונדער פֿונעם אימפּאָרט פֿון טעקעס.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "אימפּאָרטירט צוזאַמען די JSON־טעקעס מיט פֿראַגעס פֿון עטלעכע רעפּאָזיטאָריעס. בײַם עקספּאָרט אין גרופּעס לאָדט מען אַראָפּ אַ ZIP־אַרכיוו מיט די טעקעס פֿון די פֿראַגעס. עס שאַפֿט נישט קיין רעפּאָזיטאָריעס און קאָפּירט נישט די Git־געשיכטע. מיר האָבן צוויי מאָל סינכראָניזירט אַ פּריוואַטן רעפּאָזיטאָריע אין Docker, באַשטעטיקט אַז די פֿראַגע און איר באַמערקונג זײַנען נאָר איין מאָל דערשינען און געפֿונען דעם טיטל אינעם ZIP־אַרכיוו. זעט",
+    "test coverage": "פּרוּוו־דעקונג"
   }
 }

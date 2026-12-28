@@ -496,5 +496,14 @@
     "as its text.": "текст итеп.",
     "exports all boards, with an optional": "бөтә таҡталарҙы экспортлай. Өҫтәгеҙ",
     "for selected boards.": "тик шул таҡталарҙы экспортлау өсөн."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Репозиторийҙы синхронлаштырыу һәм файлдар менән төркөмләп эшләү",
+    "Use": "Асығыҙ",
+    "with the server URL, an access token and": "һәм серверҙың URL адресын, инеү токенын һәм ошо юлды күрһәтегеҙ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Исемде һәм тасуирламаны һайлағыҙ. Тамғалар, торош һәм аңлатмалар өсөн мәсьәлә нескәлектәрен ҡабыҙығыҙ. Баһаларҙы, спринттарҙы, сығарылыштарҙы һәм ағзаларҙы сағыштырып бәйләү өсөн тейешле мәғлүмәт һәм рөхсәт кәрәк. Репозиторийға тоташыу файлдарҙы импортлауҙан айырым башҡарыла.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Исемде һәм тасуирламаны һайлағыҙ. Тамғалар, торош һәм аңлатмалар өсөн мәсьәлә нескәлектәрен ҡабыҙығыҙ. Сығарылыштарҙы һәм ағзаларҙы сағыштырып бәйләү өсөн тейешле мәғлүмәт һәм рөхсәт кәрәк. Репозиторийға тоташыу файлдарҙы импортлауҙан айырым башҡарыла.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Бер нисә репозиторий өсөн мәсьәләләрҙең JSON файлдарын бергә импортлағыҙ. Төркөмләп экспортлау ошо файлдарҙы ZIP архивында күсереп ала. Ул репозиторийҙар булдырмай һәм Git тарихын күсермәй. Docker мөхитендәге ябыҡ репозиторийҙы ике тапҡыр синхронлаштырҙыҡ. Мәсьәлә һәм уға аңлатма бер генә тапҡыр күренде, мәсьәләнең исемен ZIP архивында таптыҡ. Шулай уҡ ҡарағыҙ",
+    "test coverage": "һынауҙар менән ҡаплау"
   }
 }

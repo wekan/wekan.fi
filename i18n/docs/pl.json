@@ -536,5 +536,14 @@
     "as its text.": "jako tekst.",
     "exports all boards, with an optional": "eksportuje wszystkie tablice. Dodaj",
     "for selected boards.": "aby wyeksportować tylko te tablice."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Synchronizacja repozytorium i zbiorcze przetwarzanie plików",
+    "Use": "Otwórz",
+    "with the server URL, an access token and": "i podaj adres URL serwera, token dostępu oraz ścieżkę",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Wybierz tytuł i opis. Włącz szczegóły zgłoszeń, aby uwzględnić etykiety, stan i komentarze. Do powiązania oszacowań, sprintów, wydań i członków potrzebne są odpowiednie dane i uprawnienia. Połączenie z repozytorium jest niezależne od importu plików.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Wybierz tytuł i opis. Włącz szczegóły zgłoszeń, aby uwzględnić etykiety, stan i komentarze. Do powiązania wydań i członków potrzebne są odpowiednie dane i uprawnienia. Połączenie z repozytorium jest niezależne od importu plików.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Zaimportuj razem pliki JSON ze zgłoszeniami z kilku repozytoriów. Eksport zbiorczy pobiera archiwum ZIP z plikami zgłoszeń. Nie tworzy repozytoriów ani nie kopiuje historii Git. Dwukrotnie zsynchronizowaliśmy prywatne repozytorium w Dockerze, sprawdziliśmy, że zgłoszenie i komentarz pojawiły się tylko raz, i znaleźliśmy tytuł zgłoszenia w archiwum ZIP. Zobacz",
+    "test coverage": "zakres testów"
   }
 }

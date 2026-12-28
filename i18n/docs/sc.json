@@ -495,5 +495,14 @@
     "as its text.": "comente testu.",
     "exports all boards, with an optional": "esportat totu sas lavagnas. Agiunghe",
     "for selected boards.": "pro esportare sonque cussas tàulas."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronizatzione de sos depòsitos e archìvios in grupu",
+    "Use": "Aberi",
+    "with the server URL, an access token and": "e inserta s’URL de su serbidore, unu token de atzessu e",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sèbera tìtulu e descritzione. Ativa sos detàllios de sas sinnalatziones pro incluire etichetas, istadu e cummentos. Pro assotziare istimas, sprint, versiones e membros serbint sos datos e sos permissos currispondentes. Sa connessione a su depòsitu est indipendente dae s’importatzione de archìvios.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sèbera tìtulu e descritzione. Ativa sos detàllios de sas sinnalatziones pro incluire etichetas, istadu e cummentos. Pro assotziare versiones e membros serbint sos datos e sos permissos currispondentes. Sa connessione a su depòsitu est indipendente dae s’importatzione de archìvios.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importa paris sos documentos JSON de sas sinnalatziones de prus depòsitos. S’esportatzione in brocu iscàrrigat un’archìviu ZIP cun sos documentos de sas sinnalatziones. Non creat depòsitos e non còpiat sa cronologia Git. Amus sincronizadu duas bortas unu depòsitu privadu in Docker, averiguadu chi sa sinnalatzione e su cummentu suo cumpariant una borta ebbia e agatadu su tìtulu in s’archìviu ZIP. Bide sa",
+    "test coverage": "cobertura de sas provas"
   }
 }

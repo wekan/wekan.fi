@@ -539,5 +539,14 @@
     "as its text.": "как текст.",
     "exports all boards, with an optional": "экспортирует все доски. Добавьте",
     "for selected boards.": "чтобы экспортировать только эти доски."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Синхронизация репозитория и пакетная обработка файлов",
+    "Use": "Откройте",
+    "with the server URL, an access token and": "и введите URL сервера, токен доступа и путь",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Выберите заголовок и описание. Включите подробности задач, чтобы получить метки, статус и комментарии. Для сопоставления оценок, спринтов, выпусков и участников нужны соответствующие данные и права доступа. Подключение к репозиторию и импорт файлов выполняются отдельно.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Выберите заголовок и описание. Включите подробности задач, чтобы получить метки, статус и комментарии. Для сопоставления выпусков и участников нужны соответствующие данные и права доступа. Подключение к репозиторию и импорт файлов выполняются отдельно.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Импортируйте JSON-файлы с задачами из нескольких репозиториев одновременно. При массовом экспорте скачивается ZIP-архив с файлами задач. Репозитории не создаются, история Git не копируется. Мы дважды синхронизировали закрытый репозиторий в Docker, убедились, что задача и комментарий появились только один раз, и нашли заголовок задачи в ZIP-архиве. См. раздел",
+    "test coverage": "охват тестами"
   }
 }

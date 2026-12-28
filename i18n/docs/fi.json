@@ -1271,5 +1271,14 @@
     "as its text.": "tekstinä.",
     "exports all boards, with an optional": "vie kaikki taulut. Lisää",
     "for selected boards.": "jos haluat viedä vain kyseiset taulut."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Tietovaraston synkronointi ja tiedostojen eräkäsittely",
+    "Use": "Avaa",
+    "with the server URL, an access token and": "ja anna palvelimen URL-osoite, käyttöoikeustunnus ja polku",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Valitse otsikko ja kuvaus. Ota tehtävien lisätiedot käyttöön, jotta saat mukaan tunnisteet, tilan ja kommentit. Arvioiden, sprinttien, julkaisujen ja jäsenten kohdistaminen edellyttää tarvittavia tietoja ja käyttöoikeuksia. Tietovarastoon yhdistäminen ja tiedostojen tuonti ovat erillisiä toimintoja.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Valitse otsikko ja kuvaus. Ota tehtävien lisätiedot käyttöön, jotta saat mukaan tunnisteet, tilan ja kommentit. Julkaisujen ja jäsenten kohdistaminen edellyttää tarvittavia tietoja ja käyttöoikeuksia. Tietovarastoon yhdistäminen ja tiedostojen tuonti ovat erillisiä toimintoja.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Voit tuoda usean tietovaraston tehtävät kerralla valitsemalla niiden JSON-tiedostot. Erävienti lataa tehtävätiedostot ZIP-arkistona. Se ei luo tietovarastoja eikä kopioi Git-historiaa. Synkronoimme Dockerissa toimivan yksityisen tietovaraston kahdesti ja tarkistimme, että tehtävä ja sen kommentti näkyivät vain kerran. Löysimme tehtävän otsikon myös eräviennin ZIP-arkistosta. Katso",
+    "test coverage": "testien kattavuus"
   }
 }

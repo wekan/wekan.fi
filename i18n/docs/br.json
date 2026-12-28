@@ -497,5 +497,14 @@
     "as its text.": "evel testenn.",
     "exports all boards, with an optional": "a ezporzh an holl daolennoù. Ouzhpennit",
     "for selected boards.": "evit ezporzhiañ an taolennoù-se hepken."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Goubredañ ar c’havlec’h ha restroù dre strolladoù",
+    "Use": "Digorit",
+    "with the server URL, an access token and": "ha lakait URL an dafariad, ur jedouer haeziñ ha",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Diuzit an titl hag an deskrivadur. Gweredekait munudoù ar c’hudennoù evit kaout an tikedennoù, ar stad hag an evezhiadennoù. Evit lakaat ar priziadennoù, ar sprintoù, an embannadurioù hag an izili da glotañ ez eus ezhomm eus ar roadennoù hag an aotreoù a zere. Distag eo kennaskañ ouzh ar c’havlec’h diouzh enporzhiañ restroù.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Diuzit an titl hag an deskrivadur. Gweredekait munudoù ar c’hudennoù evit kaout an tikedennoù, ar stad hag an evezhiadennoù. Evit lakaat an embannadurioù hag an izili da glotañ ez eus ezhomm eus ar roadennoù hag an aotreoù a zere. Distag eo kennaskañ ouzh ar c’havlec’h diouzh enporzhiañ restroù.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Evit meur a gavlec’h, enporzhiit restroù JSON ar c’hudennoù a-gevret. An ezporzhiañ dre strolladoù a bellgarg un diell ZIP gant ar restroù-se. Ne grou kavlec’h ebet ha ne eila ket istor Git. Goubredet hon eus div wech ur c’havlec’h prevez e Docker, gwiriet e oa ur gudenn hag hec’h evezhiadenn ur wech hepken ha kavet titl ar gudenn en diell ZIP. Gwelit",
+    "test coverage": "golo an arnodennoù"
   }
 }

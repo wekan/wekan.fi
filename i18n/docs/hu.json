@@ -496,5 +496,14 @@
     "as its text.": "szövegként.",
     "exports all boards, with an optional": "az összes táblát exportálja. Adja hozzá a következőt",
     "for selected boards.": "ha csak ezeket a táblákat szeretné exportálni."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Tárolók szinkronizálása és fájlok kötegelt kezelése",
+    "Use": "Nyissa meg ezt a menüpontot",
+    "with the server URL, an access token and": "és adja meg a kiszolgáló URL-jét, a hozzáférési tokent és az útvonalat",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Válassza ki a címet és a leírást. A címkék, az állapot és a hozzászólások átvételéhez engedélyezze a jegyek részleteit. A megfelelő adatok és jogosultságok szükségesek a becslések, sprintek, a kiadások és a tagok hozzárendeléséhez. A tárolóhoz való csatlakozás független a fájlok importálásától.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Válassza ki a címet és a leírást. A címkék, az állapot és a hozzászólások átvételéhez engedélyezze a jegyek részleteit. A megfelelő adatok és jogosultságok szükségesek a kiadások és a tagok hozzárendeléséhez. A tárolóhoz való csatlakozás független a fájlok importálásától.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Több tároló esetén egyszerre importálja a feladatok JSON-fájljait. A csoportos exportálás ZIP-archívumban tölti le a feladatfájlokat. Nem hoz létre tárolókat és nem másolja át a Git-előzményeket. Kétszer szinkronizáltunk egy privát tárolót Dockerben, ellenőriztük, hogy a feladat és a hozzászólása csak egyszer jelent meg, majd megtaláltuk a feladat címét a ZIP-archívumban. Lásd még a következőt",
+    "test coverage": "tesztlefedettség"
   }
 }

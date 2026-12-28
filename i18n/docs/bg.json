@@ -495,5 +495,14 @@
     "as its text.": "като текст.",
     "exports all boards, with an optional": "експортира всички табла. Добавете",
     "for selected boards.": "за да експортирате само тези табла."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Синхронизиране на хранилище и групова обработка на файлове",
+    "Use": "Отворете",
+    "with the server URL, an access token and": "и въведете URL адреса на сървъра, токен за достъп и",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Изберете заглавие и описание. Включете подробностите за задачите, за да получите етикетите, състоянието и коментарите. За съпоставяне на оценки, спринтове, издания и членове са нужни съответните данни и права. Свързването с хранилището е отделно от импортирането на файлове.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Изберете заглавие и описание. Включете подробностите за задачите, за да получите етикетите, състоянието и коментарите. За съпоставяне на издания и членове са нужни съответните данни и права. Свързването с хранилището е отделно от импортирането на файлове.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "За няколко хранилища импортирайте заедно техните JSON файлове със задачи. Груповото експортиране изтегля ZIP с тези файлове. То не създава хранилища и не копира историята на Git. Синхронизирахме два пъти частно хранилище в Docker, проверихме, че задачата и коментарът ѝ се появяват само веднъж, и намерихме заглавието в ZIP архива. Вижте",
+    "test coverage": "покритие на тестовете"
   }
 }

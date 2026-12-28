@@ -495,5 +495,14 @@
     "as its text.": "mar theacsa.",
     "exports all boards, with an optional": "às-phortaichidh seo a h-uile bòrd. Cuir ris",
     "for selected boards.": "gus na bùird sin a-mhàin às-phortadh."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sioncronachadh thasglannan is baidsean de dh’fhaidhlichean",
+    "Use": "Fosgail",
+    "with the server URL, an access token and": "agus cuir a-steach URL an fhrithealaiche, tòcan inntrigidh agus",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tagh an tiotal is an tuairisgeul. Cuir mion-fhiosrachadh nan duilgheadasan an comas airson leubailean, staid is beachdan. Feumaidh tu an dàta agus na ceadan iomchaidh gus tuairmsean, greisean-obrach, sgaoilidhean is buill a cheangal. Tha an ceangal ris an tasglann air leth bho ion-phortadh fhaidhlichean.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tagh an tiotal is an tuairisgeul. Cuir mion-fhiosrachadh nan duilgheadasan an comas airson leubailean, staid is beachdan. Feumaidh tu an dàta agus na ceadan iomchaidh gus sgaoilidhean is buill a cheangal. Tha an ceangal ris an tasglann air leth bho ion-phortadh fhaidhlichean.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Ion-phortaich na faidhlichean JSON aig cùisean à iomadh ionad-tasgaidh còmhla. Luchdaichidh às-phortadh baidse tasglann ZIP de dh’fhaidhlichean nan cùisean a-nuas. Cha chruthaich e ionadan-tasgaidh is cha dèan e lethbhreac dhen eachdraidh Git. Shioncronaich sinn ionad prìobhaideach ann an Docker dà thuras, dhearbh sinn nach do nochd a’ chùis is a beachd ach aon turas agus lorg sinn an tiotal san ZIP. Faic",
+    "test coverage": "còmhdachadh nan deuchainnean"
   }
 }

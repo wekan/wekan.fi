@@ -496,5 +496,14 @@
     "as its text.": "teakstan.",
     "exports all boards, with an optional": "olggosfievrrida buot távvaliid. Lasit",
     "for selected boards.": "vai sáhtát olggosfievrridit dušše daid távvaliid."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Vurkká synkroniseren ja fiillaid joavkágieđahallan",
+    "Use": "Raba",
+    "with the server URL, an access token and": "ja čális bálvvá URL-čujuhusa, beassangilkora ja",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vállje bajilčállaga ja válddahusa. Váldde áššiid dárkilis dieđuid atnui vai oaččut gilkorid, dili ja kommentáraid. Don dárbbašat guoskevaš dieđuid ja vuoigatvuođaid vai sáhtát čatnat árvvoštallamiid, sprinttaid, veršuvnnaid ja miellahtuid. Oktavuohta vurkkái lea sierra fiillaid sisafievrrideamis.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vállje bajilčállaga ja válddahusa. Váldde áššiid dárkilis dieđuid atnui vai oaččut gilkorid, dili ja kommentáraid. Don dárbbašat guoskevaš dieđuid ja vuoigatvuođaid vai sáhtát čatnat veršuvnnaid ja miellahtuid. Oktavuohta vurkkái lea sierra fiillaid sisafievrrideamis.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Buvtte máŋgga vurkká bargguid JSON-fiillaid oktanaga. Joavkoviežžan viežžá ZIP-arkiivva mas leat bargofiillat. Dat ii ráhkat vurkkáid iige máŋge Git-historjjá. Mii synkroniseriimet priváhta vurkká Dockeris guktii, dárkkisteimmet ahte bargu ja dan kommentára oidnojedje dušše oktii ja gávnnaimet barggu bajilčállaga ZIP-arkiivvas. Geahča",
+    "test coverage": "iskosiid gokčan"
   }
 }

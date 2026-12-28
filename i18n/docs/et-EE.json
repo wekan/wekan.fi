@@ -495,5 +495,14 @@
     "as its text.": "tekstina.",
     "exports all boards, with an optional": "ekspordib kõik tahvlid. Lisa",
     "for selected boards.": "ainult nende tahvlite eksportimiseks."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Hoidla sünkroonimine ja failide hulgitöötlus",
+    "Use": "Ava",
+    "with the server URL, an access token and": "ja sisesta serveri URL, pääsutõend ja",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vali pealkiri ja kirjeldus. Siltide, oleku ja kommentaaride lisamiseks lülita sisse ülesannete üksikasjad. Vajalikud andmed ja õigused peavad olema olemas, et seostada hinnanguid, sprinte, väljalaskeid ja liikmeid. Hoidlaga ühendumine on failide importimisest eraldi.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vali pealkiri ja kirjeldus. Siltide, oleku ja kommentaaride lisamiseks lülita sisse ülesannete üksikasjad. Vajalikud andmed ja õigused peavad olema olemas, et seostada väljalaskeid ja liikmeid. Hoidlaga ühendumine on failide importimisest eraldi.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Impordi mitme hoidla ülesannete JSON-failid korraga. Hulgieksport laadib alla ülesandefailidega ZIP-arhiivi. See ei loo hoidlaid ega kopeeri Giti ajalugu. Sünkroonisime Dockeris privaatse hoidla kaks korda, kontrollisime, et ülesanne ja selle kommentaar ilmusid ainult ühe korra, ning leidsime ülesande pealkirja ZIP-arhiivist. Vaata ka",
+    "test coverage": "testide katvus"
   }
 }

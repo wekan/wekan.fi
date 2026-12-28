@@ -493,5 +493,14 @@
     "as its text.": "sco text.",
     "exports all boards, with an optional": "exporta tut las tavlas. Agiuntai",
     "for selected boards.": "per exportar mo questas tabellas."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronisaziun da repositris e datotecas en gruppa",
+    "Use": "Avri",
+    "with the server URL, an access token and": "ed endatai l’URL dal server, in token d’access e",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tschernì il titel e la descripziun. Activai ils detagls dals problems per includer etichettas, status e commentaris. Per colliar stimaziuns, sprints, versiuns e commembers dovri las datas e las permissiuns correspundentas. La connexiun cun il repositri è independenta da l’import da datotecas.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tschernì il titel e la descripziun. Activai ils detagls dals problems per includer etichettas, status e commentaris. Per colliar versiuns e commembers dovri las datas e las permissiuns correspundentas. La connexiun cun il repositri è independenta da l’import da datotecas.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importai ensemen las datotecas JSON cun ils problems da plirs depositaris. L’export en massa telechargia in archiv ZIP cun las datotecas dals problems. El na creescha nagins depositaris e na copiescha betg la cronologia Git. Nus avain sincronisà duas giadas in depositari privat en Docker, verifitgà ch’il problem e ses commentari cumparian mo ina giada e chattà il titel en l’archiv ZIP. Guardai la",
+    "test coverage": "cuverta dals tests"
   }
 }

@@ -495,5 +495,14 @@
     "as its text.": "ako text.",
     "exports all boards, with an optional": "exportuje všetky tabule. Pridajte",
     "for selected boards.": "ak chcete exportovať iba tieto nástenky."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Synchronizácia repozitára a hromadné spracovanie súborov",
+    "Use": "Otvorte",
+    "with the server URL, an access token and": "a zadajte URL servera, prístupový token a",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vyberte názov a opis. Zapnite podrobnosti úloh, aby ste zahrnuli štítky, stav a komentáre. Na priradenie odhadov, šprintov, vydaní a členov potrebujete príslušné údaje a oprávnenia. Pripojenie k repozitáru je nezávislé od importu súborov.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vyberte názov a opis. Zapnite podrobnosti úloh, aby ste zahrnuli štítky, stav a komentáre. Na priradenie vydaní a členov potrebujete príslušné údaje a oprávnenia. Pripojenie k repozitáru je nezávislé od importu súborov.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importujte naraz súbory JSON s úlohami z viacerých repozitárov. Hromadný export stiahne archív ZIP so súbormi úloh. Nevytvára repozitáre ani nekopíruje históriu Git. Dvakrát sme synchronizovali súkromný repozitár v Dockeri, overili sme, že úloha aj komentár sa zobrazili iba raz, a našli sme názov úlohy v archíve ZIP. Pozrite si",
+    "test coverage": "pokrytie testami"
   }
 }

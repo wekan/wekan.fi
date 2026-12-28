@@ -495,5 +495,14 @@
     "as its text.": "као текст.",
     "exports all boards, with an optional": "извози све табле. Додајте",
     "for selected boards.": "да бисте извезли само те табле."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Синхронизација репозиторијума и групна обрада датотека",
+    "Use": "Отворите",
+    "with the server URL, an access token and": "и унесите URL сервера, токен за приступ и",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Изаберите наслов и опис. Укључите детаље пријава да бисте добили ознаке, статус и коментаре. За повезивање процена, спринтова, издања и чланова потребни су одговарајући подаци и дозволе. Повезивање с репозиторијумом је одвојено од увоза датотека.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Изаберите наслов и опис. Укључите детаље пријава да бисте добили ознаке, статус и коментаре. За повезивање издања и чланова потребни су одговарајући подаци и дозволе. Повезивање с репозиторијумом је одвојено од увоза датотека.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Увезите заједно JSON датотеке са задацима из више репозиторијума. Групни извоз преузима ZIP архиву са датотекама задатака. Не прави репозиторијуме и не копира историју Git-а. Двапут смо синхронизовали приватни репозиторијум у Docker-у, проверили да се задатак и његов коментар појављују само једном и нашли наслов задатка у ZIP архиви. Погледајте",
+    "test coverage": "покривеност тестовима"
   }
 }

@@ -495,5 +495,14 @@
     "as its text.": "jako tekst.",
     "exports all boards, with an optional": "eksportuje wszyjske tabule. Przidej",
     "for selected boards.": "żeby eksportować ino te tabule."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Synchronizacyjŏ repozytoriōm i zbiōrczŏ ôbrōbka zbiorōw",
+    "Use": "Ôtwōrz",
+    "with the server URL, an access token and": "i podej URL serwera, żetōn dostympu i drōga",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Ôbier tytuł i ôpis. Włōncz detajle zgłoszyń, coby dostać etykety, sztand i kōmyntŏrze. Do połōnczyniŏ szacunkōw, sprintōw, wydań i człōnkōw trza ôdpednich danych i praw. Połōnczynie z repozytoriōm je ôsobno ôd importu zbiorōw.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Ôbier tytuł i ôpis. Włōncz detajle zgłoszyń, coby dostać etykety, sztand i kōmyntŏrze. Do połōnczyniŏ wydań i człōnkōw trza ôdpednich danych i praw. Połōnczynie z repozytoriōm je ôsobno ôd importu zbiorōw.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Zaimportuj do kupy zbiory JSON ze zgłoszyniami ze poru repozytoriōw. Zbiōrczy eksport pobiyro archiwum ZIP ze zbiorami zgłoszyń. Niystowio repozytoriōw ani niykopiyruje historyje Git. Dwa razy zsynchronizowalimy prywatne repozytoriōm we Dockerze, sprawdzili my, że zgłoszynie i kōmyntorz pokozały sie ino roz, a tytuł zgłoszynio my znojśli we archiwum ZIP. Ôbocz",
+    "test coverage": "pokrycie testami"
   }
 }

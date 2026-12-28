@@ -496,5 +496,14 @@
     "as its text.": "kaip tekstą.",
     "exports all boards, with an optional": "eksportuoja visas lentas. Pridėkite",
     "for selected boards.": "jei norite eksportuoti tik tas lentas."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Saugyklos sinchronizavimas ir masinis failų apdorojimas",
+    "Use": "Atverkite",
+    "with the server URL, an access token and": "ir įveskite serverio URL, prieigos raktą ir kelią",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Pasirinkite pavadinimą ir aprašą. Įjunkite užduočių išsamią informaciją, kad įtrauktumėte žymas, būseną ir komentarus. Norint susieti įverčius, sprintus, laidas ir narius reikia atitinkamų duomenų ir teisių. Prisijungimas prie saugyklos ir failų importavimas yra atskiri veiksmai.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Pasirinkite pavadinimą ir aprašą. Įjunkite užduočių išsamią informaciją, kad įtrauktumėte žymas, būseną ir komentarus. Norint susieti laidas ir narius reikia atitinkamų duomenų ir teisių. Prisijungimas prie saugyklos ir failų importavimas yra atskiri veiksmai.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Kelių saugyklų užduočių JSON failus importuokite kartu. Masinio eksportavimo metu atsisiunčiamas ZIP archyvas su užduočių failais. Saugyklos nekuriamos, Git istorija nekopijuojama. Du kartus sinchronizavome privačią saugyklą Docker aplinkoje, patikrinome, ar užduotis ir jos komentaras pasirodė tik kartą, ir radome užduoties pavadinimą ZIP archyve. Žr. skiltį",
+    "test coverage": "testų aprėptis"
   }
 }

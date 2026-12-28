@@ -492,5 +492,14 @@
     "as its text.": "sciöche test.",
     "exports all boards, with an optional": "esportëia dötes les taules. Zonta",
     "for selected boards.": "por esporté ma chi tofli."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronisaziun dl deposit y files en bloc",
+    "Use": "Daurî",
+    "with the server URL, an access token and": "y scrî l’URL dl server, n token d’azes y",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Chir fora titul y descriziun. Ativëia i detais dles segnalaziuns por ciapé etichetes, stat y comënc. Por lië stimes, sprint, versiuns y mëmbri adoran i dac y i permësc che s’alda. La conescion al deposit é separada dal’importaziun di files.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Chir fora titul y descriziun. Ativëia i detais dles segnalaziuns por ciapé etichetes, stat y comënc. Por lië versiuns y mëmbri adoran i dac y i permësc che s’alda. La conescion al deposit é separada dal’importaziun di files.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importëia deboriada i files JSON dles segnalazions de deplü depoc. L’esportaziun en bloc descarghea n archif ZIP coi files dles segnalazions. Ara ne cria degun depot y ne copieia nia la cronologia Git. I án sincronisé dui iadi n depot privat te Docker, controlé che la segnalaziun y so coment pares fora ma n iade y ciafé le titul tl ZIP. Ciara la",
+    "test coverage": "coertura di tesć"
   }
 }

@@ -534,5 +534,14 @@
     "as its text.": "como texto.",
     "exports all boards, with an optional": "exporta todos os quadros. Adicione",
     "for selected boards.": "para exportar apenas esses quadros."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronização de repositórios e processamento de ficheiros em lote",
+    "Use": "Abra",
+    "with the server URL, an access token and": "e introduza o URL do servidor, um token de acesso e",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selecione o título e a descrição. Ative os detalhes das ocorrências para incluir etiquetas, estado e comentários. Para associar estimativas, sprints, versões e membros são necessários os dados e as permissões correspondentes. A ligação ao repositório é independente da importação de ficheiros.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Selecione o título e a descrição. Ative os detalhes das ocorrências para incluir etiquetas, estado e comentários. Para associar versões e membros são necessários os dados e as permissões correspondentes. A ligação ao repositório é independente da importação de ficheiros.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importe em conjunto os ficheiros JSON com as questões de vários repositórios. A exportação em lote descarrega um arquivo ZIP com os ficheiros das questões. Não cria repositórios nem copia o histórico do Git. Sincronizámos duas vezes um repositório privado no Docker, verificámos que a questão e o respetivo comentário apareceram apenas uma vez e encontrámos o título no ZIP. Consulte a",
+    "test coverage": "cobertura dos testes"
   }
 }

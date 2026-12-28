@@ -495,5 +495,14 @@
     "as its text.": "comme testo.",
     "exports all boards, with an optional": "spòrta tutt’ ’e lavagne. Aggiugne",
     "for selected boards.": "pe spurtà sulo chelle tavule."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sincronizzazzione d’ ’o deposito e file ’n blocco",
+    "Use": "Arape",
+    "with the server URL, an access token and": "e miette ll’URL d’ ’o server, nu token d’accesso e",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sceglie titolo e descrizzione. Attiva ’e dettaglie d’ ’e segnalazione pe’ piglià etichette, stato e cummiente. Pe’ cullegà stime, sprint, versiune e membre ce vonno ’e date e ’e permisse ’e competenza. ’A cunnessione ô deposito è separata ’a ll’mpurtazione d’ ’e file.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sceglie titolo e descrizzione. Attiva ’e dettaglie d’ ’e segnalazione pe’ piglià etichette, stato e cummiente. Pe’ cullegà versiune e membre ce vonno ’e date e ’e permisse ’e competenza. ’A cunnessione ô deposito è separata ’a ll’mpurtazione d’ ’e file.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Mpuorta nzieme ’e file JSON d’ ’e segnalazzione ’e cchiù depuosete. L’esportazzione ’n blocco scarreca nu ZIP cu ’e file d’ ’e segnalazzione. Nun crea depuosete e nun copia ’a storia ’e Git. Avimmo sincronizzato ddoje vote nu depuoseto privato dint’a Docker, cuntrullato ca ’a segnalazzione e ’o cummento suo se vedevano na vota sola e truvato ’o titolo dint’ô ZIP. Vide ’a",
+    "test coverage": "cupertura d’ ’e test"
   }
 }

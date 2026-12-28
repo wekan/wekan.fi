@@ -494,5 +494,14 @@
     "as its text.": "jako tekst.",
     "exports all boards, with an optional": "eksportuje wšě tafle. Přidajće",
     "for selected boards.": "zo byšće jenož tute tafle eksportowali."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Synchronizacija repozitorija a skupinske předźěłanje datajow",
+    "Use": "Wočińće",
+    "with the server URL, an access token and": "a zapodajće URL serwera, přistupny token a",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Wubjerće titul a wopisanje. Zmóžńće podrobnosće problemow za etikety, status a komentary. Za přirjadowanje trochowanjow, sprintow, wudaćow a čłonow trjebaće wotpowědne daty a prawa. Zwisk z repozitorijom je njewotwisny wot importa datajow.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Wubjerće titul a wopisanje. Zmóžńće podrobnosće problemow za etikety, status a komentary. Za přirjadowanje wudaćow a čłonow trjebaće wotpowědne daty a prawa. Zwisk z repozitorijom je njewotwisny wot importa datajow.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importujće JSON-dataje nadawkow z wjacorych składow zhromadnje. Masowy eksport sćehnje ZIP-archiw z datajemi nadawkow. Njewutworja składy a njekopěruje historiju Git. W priwatnym składowanju w Docker smy synchronizaciju dwójce přewjedli, přepruwowali, zo so nadawk a jeho komentar jenož jónu zjewitej, a titul nadawka w ZIP-archiwje namakali. Hlejće",
+    "test coverage": "pokryće z testami"
   }
 }

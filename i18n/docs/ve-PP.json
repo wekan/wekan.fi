@@ -492,5 +492,14 @@
     "as its text.": "tekstaks.",
     "exports all boards, with an optional": "vib kaik laudad. Liža",
     "for selected boards.": "vaiše neniid laudoid veda."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Varaston sinhronizacij da failoiden rühmän käzitelend",
+    "Use": "Avada",
+    "with the server URL, an access token and": "da kirjuta serveran URL-adres, pästmižen token da polku",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vali päkirjute da kirjutus. Pane radode ližatiedod päle, miše sada merkid, tila da kommentad. Arvoiden, sprintoiden, versijoiden da členoiden sidomižeks om tarbiž vastavad tiedod da lubad. Varastoho ühtend on eri asi failoiden tujomizes.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Vali päkirjute da kirjutus. Pane radode ližatiedod päle, miše sada merkid, tila da kommentad. Versijoiden da členoiden sidomižeks om tarbiž vastavad tiedod da lubad. Varastoho ühtend on eri asi failoiden tujomizes.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Tuo monen varaston radode JSON-failad ühtes. Rühmän viimine ladib ZIP-arhivan radode failoidenke. Se ei lugo varastoid eikä kopirui Git-istorijad. Me sinhronizoižim privatan varaston Dockeris kahte kerdad, tarkastižim, miše rad da sen komment nähtihe vaiše üks’ kerd, da löuzim radon päkirjuten ZIP-arhivas. Kacu",
+    "test coverage": "testoiden katend"
   }
 }

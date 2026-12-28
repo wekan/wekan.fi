@@ -495,5 +495,14 @@
     "as its text.": "fel testun.",
     "exports all boards, with an optional": "yn allforio pob bwrdd. Ychwanegwch",
     "for selected boards.": "i allforio’r byrddau hynny yn unig."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Cysoni ystorfeydd a thrin ffeiliau mewn sypiau",
+    "Use": "Agorwch",
+    "with the server URL, an access token and": "a rhowch URL y gweinydd, tocyn mynediad a",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Dewiswch y teitl a’r disgrifiad. Galluogwch fanylion y materion i gynnwys labeli, statws a sylwadau. Mae angen y data a’r caniatadau perthnasol i baru amcangyfrifon, sbrintiau, fersiynau ac aelodau. Mae cysylltu ag ystorfa ar wahân i fewnforio ffeiliau.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Dewiswch y teitl a’r disgrifiad. Galluogwch fanylion y materion i gynnwys labeli, statws a sylwadau. Mae angen y data a’r caniatadau perthnasol i baru fersiynau ac aelodau. Mae cysylltu ag ystorfa ar wahân i fewnforio ffeiliau.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Ar gyfer sawl ystorfa, mewnforiwch eu ffeiliau JSON o faterion gyda’i gilydd. Mae allforio mewn sypiau yn lawrlwytho ZIP o’r ffeiliau hyn. Nid yw’n creu ystorfeydd nac yn copïo hanes Git. Fe wnaethom gysoni ystorfa breifat yn Docker ddwywaith, gwirio mai unwaith yn unig yr ymddangosodd mater a’i sylw, a dod o hyd i’w deitl yn y ZIP. Gweler",
+    "test coverage": "cwmpas y profion"
   }
 }

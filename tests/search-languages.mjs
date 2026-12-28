@@ -612,6 +612,18 @@ try {
       for (const service of ['Forgejo', 'Gitea', 'GitHub', 'GitLab']) {
         const page = formats + service + '/';
         const translate = translator(dictionary, page);
+        if (service !== 'GitHub') {
+          const route = service === 'GitLab' ? 'namespace/project' : 'owner/repository';
+          const details = english['wekan-fi-text-' + (service === 'GitLab' ? '0fe7509419b2b142bf91' : '4fa3c5c057132c7afa1b')];
+          const heading = english['wekan-fi-text-c6fab14b72d21a19be1d'];
+          const bulk = english['wekan-fi-text-88e43c123d2ede4ef1f3'];
+          assert.ok(translate(heading) && translate(heading) !== heading, name + ' ' + service);
+          for (const t of [translate, text => text]) {
+            const setup = [t('Use'), t('List Sync'), t('with the server URL, an access token and'), route].join(' ');
+            check(setup + t(details), localized, name, page);
+            check(t(bulk) + ' ' + t('test coverage'), localized, name, page);
+          }
+        }
         const unit = service === 'GitLab' ? 'project' : 'repository';
         const split = ': each swimlane the import would create becomes its own board, named after that swimlane.' +
           ' A ' + service + ' import always puts every issue in one swimlane,';

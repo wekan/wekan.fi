@@ -495,5 +495,14 @@
     "as its text.": "mar théacs.",
     "exports all boards, with an optional": "easpórtálann sé gach clár. Cuir leis",
     "for selected boards.": "chun na cláir sin amháin a easpórtáil."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sioncrónú stórtha agus baiscphróiseáil comhad",
+    "Use": "Oscail",
+    "with the server URL, an access token and": "agus cuir isteach URL an fhreastalaí, ceadchomhartha rochtana agus",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Roghnaigh an teideal agus an cur síos. Cumasaigh sonraí na bhfadhbanna chun lipéid, stádas agus nótaí tráchta a chur san áireamh. Teastaíonn na sonraí agus na ceadanna cuí chun meastacháin, ráibeanna, eisiúintí agus baill a nascadh. Tá an nasc leis an stór ar leithligh ó iompórtáil comhad.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Roghnaigh an teideal agus an cur síos. Cumasaigh sonraí na bhfadhbanna chun lipéid, stádas agus nótaí tráchta a chur san áireamh. Teastaíonn na sonraí agus na ceadanna cuí chun eisiúintí agus baill a nascadh. Tá an nasc leis an stór ar leithligh ó iompórtáil comhad.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Iompórtáil comhaid JSON na bhfadhbanna ó roinnt stórtha le chéile. Íoslódálann an easpórtáil bhaisc cartlann ZIP de na comhaid sin. Ní chruthaíonn sí stórtha ná ní chóipeálann sí stair Git. Shioncrónaíomar stór príobháideach in Docker faoi dhó, dheimhníomar nach raibh an fhadhb ná an nóta tráchta le feiceáil ach uair amháin agus fuaireamar teideal na faidhbe sa chartlann ZIP. Féach",
+    "test coverage": "cumhdach tástála"
   }
 }

@@ -492,5 +492,14 @@
     "as its text.": "jakno tekst.",
     "exports all boards, with an optional": "ekspòrtëje wszëtczé tablëce. Dodôj",
     "for selected boards.": "żebë eksportowac blós te tôfle."
+  },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Synchronizacëjô repòzëtorium i grëpòwô òbróbka lopków",
+    "Use": "Òtemkni",
+    "with the server URL, an access token and": "i wpisz URL serwera, token przistãpù i",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Wëbierz titel i òpisënk. Włączë detajle zgłoszeniów, żebë dostac etikétë, stón i kòmãtôrze. Do przëpasowaniô òszacowaniów, sprintów, wëdaniów i człónków są pòtrzébné pasowné pòdôwczi i prawa. Sparłãczenié z repòzëtorium je òsóbné òd impòrtu lopków.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Wëbierz titel i òpisënk. Włączë detajle zgłoszeniów, żebë dostac etikétë, stón i kòmãtôrze. Do przëpasowaniô wëdaniów i człónków są pòtrzébné pasowné pòdôwczi i prawa. Sparłãczenié z repòzëtorium je òsóbné òd impòrtu lopków.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Dlô wielnëch repòzëtoriów zaimpòrtuj razã jich lopczi JSON ze zgłoszeniama. Grëpòwi ekspòrt ladëje archiw ZIP z tima lopkama. Nie twòrzi repòzëtoriów ani nie kòpiëje historie Git. Dwa razë zesynchronizowalë më priwatné repòzëtorium w Docker, sprôwdzëlë më, że zgłoszenié i jegò kòmãtôrz pòkôzałë sã leno rôz, i nalézlë titel w ZIP. Òbaczë",
+    "test coverage": "pòkrëcé testama"
   }
 }
