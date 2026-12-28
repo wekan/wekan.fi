@@ -237,6 +237,17 @@ try {
           }
         }
       }
+      const excelPage = formats + 'Excel/';
+      const excel = translator(dictionary, excelPage);
+      const article = localized.get(excelPage).body;
+      const naming = english['wekan-fi-text-369fb01d8146c5023ac5'];
+      const layout = english['wekan-fi-text-9492d51cd262dfd0a6b2'];
+      const workbook = excel('one ') + '.xlsx' + excel(' workbook') + ' ' + excel(layout) + ' .zip';
+      assert.ok(article.includes(workbook.replace(/\s+/gu, ' ')), name + ' ' + workbook);
+      assert.ok(excel(naming).includes('31') && excel(naming).includes('Excel'), name);
+      assert.ok(article.includes(excel('. The ') + '.xlsx.'), name);
+      check(excel(naming), localized, name, excelPage);
+      check(naming, localized, name, excelPage);
       for (const source of exportGuide) {
         const value = guide(source);
         assert.ok(value && value !== source, name + ' missing ' + source);

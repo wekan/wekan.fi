@@ -109,6 +109,7 @@ export function translator(dictionary, page) {
     // After an inline extension, the noun may move before it (French
     // "fichiers .zip.") or form a compound (Finnish ".zip-tiedostoja.").
     const followsExtension = key === 'files.' || key === 'files).' ||
+      (format === 'Excel' && (key === 'file downloads.' || key === 'workbook')) ||
       key === 'that holds them, under' ||
       key.startsWith('that is itself one export (');
     const fileEnding = followsExtension && (value === '.' || value === ').' || /^-\p{L}/u.test(value));

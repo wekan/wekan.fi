@@ -602,3 +602,25 @@ test('search links keep URL language overrides without copying unrelated paramet
     for (const link of links) assert.equal(link.href, '/docs/Import%20test/' + suffix);
   }
 });
+
+test('Excel guide places the localized noun before the file extension only on that page', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const dictionary = JSON.parse(read('i18n/fi.json'));
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const excel = translator(dictionary, base + 'Excel/');
+  assert.equal(excel('. The ') + '.xlsx' + excel(' file downloads.'), '. Tiedosto ladataan muodossa .xlsx.');
+  assert.equal(excel('one ') + '.xlsx' + excel(' workbook'), 'yhden työkirjan muodossa .xlsx.');
+  const asana = translator(dictionary, base + 'Asana/');
+  for (const fragment of ['one', 'workbook', 'Under', 'file downloads.']) {
+    assert.equal(asana(fragment), undefined);
+  }
+});
+
+test('Chuvash Excel worksheet instructions use Cyrillic letters', () => {
+  const {__docs, ...dictionary} = JSON.parse(read('i18n/cv.json'));
+  for (const prefix of ['Each sheet is named', ', are replaced', 'in which each board']) {
+    const text = Object.entries(dictionary).find(([key]) => key.startsWith(prefix))?.[1];
+    assert.match(text, /[ӑӗҫ]/u);
+    assert.doesNotMatch(text, /[ăĕç]/u);
+  }
+});
