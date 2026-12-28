@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the unresolved menu audit status and coordinated disclosure notes on ten Hall of Fame pages for all 88 European catalogs. Check searches in English and each translation. Thanks to xet7.
+
 - Translate the LoginMetadataBleed report in all 88 European website catalogs and check English and translated searches for each passage. Thanks to xet7.
 
 - Translate board deletion and invoice retention conditions in the European personal data inventories. Check that the full conditions are searchable in both languages. Thanks to xet7.

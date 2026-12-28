@@ -849,6 +849,31 @@ try {
           check(original, localized, name, target);
         }
       }
+      const menuAuditPath = '/docs/Features/Menu-Audit-Results/';
+      const unresolved = english['wekan-fi-text-42dc7a6a6d12e02c12dc'];
+      const status = translator(dictionary, menuAuditPath)(unresolved);
+      assert.ok(status, name);
+      assert.ok(localized.get(menuAuditPath).body.includes(status), name);
+      check(status, localized, name, menuAuditPath);
+      check(unresolved, localized, name, menuAuditPath);
+      const disclosures = new Set();
+      for (const [id, slugs] of [
+        ['c4d481d55fff3f0c18f7', ['assigned', 'checklistwrite', 'commentwrite', 'error', 'owner', 'role', 'tokenaudit']],
+        ['28b6bd8166fb473696f9', ['calendar']],
+        ['1b8443265a5fdb381e39', ['import']],
+        ['fc3ae291ae06019b9502', ['tenant']],
+      ]) {
+        const original = english['wekan-fi-text-' + id];
+        for (const slug of slugs) {
+          const target = hall + slug + 'bleed/';
+          const translated = translator(dictionary, target)(original);
+          assert.ok(translated && localized.get(target).body.includes(translated), name + ' ' + slug);
+          disclosures.add(translated);
+          check(translated, localized, name, target);
+          check(original, localized, name, target);
+        }
+      }
+      assert.equal(disclosures.size, 4, name);
       const credit = translator(dictionary, hall);
       const hallText = localized.get(hall).body;
       const rating = [
