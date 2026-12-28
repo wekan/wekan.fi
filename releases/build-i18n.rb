@@ -86,6 +86,21 @@ def build_translations(output)
     menu_keys[part].sort_by! { |key| key == "blockly-SHORTCUTS_DUPLICATE" ? 0 : 1 } if part == "Duplicate"
   end
 
+  # Match only complete advisory labels. Keep the published spelling of
+  # release candidates, ranges and CVSS scores in both the page and search.
+  version = /v\d+(?:\.\d+)+(?:-rc\d+)?/
+  affected = /\A(?<score>CVSS: [\d.]+ — )?Affected WeKan (?<versions>#{version}(?: ?- ?#{version})?)(?<scope> and earlier through the current release| and earlier| and later)?(?:; (?<fix>fixed at(?: the upcoming WeKan release)?))?\z/
+  templates = english.select { |_, value| value.start_with?("Affected WeKan __version__") }.invert
+  advisories = {}
+  variants.each_value do |spellings|
+    spellings.each do |label|
+      match = affected.match(label)
+      next unless match
+      key = templates["Affected WeKan __version__#{match[:scope]}"]
+      advisories[label] = [key, match] if key
+    end
+  end
+
   locales.values.map(&:first).uniq.each do |name|
     next if name.match?(/\Aen(?:[-_]|$)/)
     catalog = JSON.parse(File.read("i18n/data/#{name}.i18n.json"))
@@ -107,6 +122,22 @@ def build_translations(output)
       source = english.fetch(key)
       next if translation.strip.empty? || translation == source
       variants.fetch(source.downcase, []).each { |text| dictionary[text] ||= translation }
+    end
+    # Full hand-translated labels take precedence over a template.
+    advisories.each do |label, (key, match)|
+      next if dictionary.key?(label)
+      pattern = catalog[key]
+      next unless pattern && pattern != english[key] && pattern.scan("__version__").one?
+      text = match[:score].to_s + pattern.sub("__version__", match[:versions])
+      if match[:fix]
+        fix = dictionary[match[:fix].sub(/\Af/, "F")]
+        next unless fix
+        text += ". " + fix
+      end
+      dictionary[label] = text
+    end
+    if variants.key?("fixed for the") && dictionary["Fixed at the"]
+      dictionary["Fixed for the"] ||= dictionary["Fixed at the"]
     end
     # A linked menu name can split a sentence before “choose”. Prefer the
     # translator's mid-sentence wording when case folding copied “Choose”.

@@ -745,6 +745,16 @@ try {
       check(report(sourceLink), localized, name, reportPage);
       check(sourceLink, localized, name, reportPage);
       for (const [slug, source] of [
+        ['userbleed', 'Affected WeKan v0.11.1-rc2 - v1.03'],
+        ['bflableed', 'Affected WeKan v9.20-v9.22'],
+        ['adminbleed', 'Affected WeKan v6.85 and earlier'],
+        ['snowbleed', 'Affected WeKan v8.19'],
+        ['dnsbleed', 'Affected WeKan v8.36 and later'],
+        ['scannerbleed', 'Affected WeKan v9.06 and earlier through the current release'],
+        ['subtaskdepositbleed', english['wekan-fi-text-5e390ae4cad8b1d23ecf']],
+        ['subtaskdepositbleed', english['wekan-fi-text-a1f58b9c95aa83193dc3']],
+        ['oidcinvitebleed', 'Regression tests are in'],
+        ['tokenauditbleed', 'Fixed for the'],
         ['casbleed', 'Privately reported 8 issues reviewed against WeKan v9.95.0. Later submitted as GitHub Security Advisory'],
         ['casbleed', ', with the details, a proof of concept and a suggested fix.'],
         ['casbleed', ') on local self-hosted instances only. Fixed at the'],

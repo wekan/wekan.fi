@@ -1877,3 +1877,21 @@ test('API tables translate permissions and examples without changing routes or o
   assert.equal(translator(sample, '/docs/Features/')('Argument'), undefined);
   assert.equal(translator(sample, '/api/')('Argument'), undefined);
 });
+
+test('European advisory labels preserve version ranges, release candidates and scores', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const labels = Object.values(english).filter(text => /^(?:CVSS: [\d.]+ — )?Affected WeKan v\d/u.test(text));
+  assert.ok(labels.length >= 42);
+  const versions = text => text.match(/CVSS: [\d.]+|v\d+(?:\.\d+)+(?:-rc\d+)?/gu);
+  for (const name of orderedCatalogs(require('../i18n/locales.json')).filter(n => region(n) === 'Europe')) {
+    const dict = JSON.parse(read('i18n/' + name + '.json'));
+    for (const source of labels) {
+      const value = dict[source];
+      assert.ok(value && value.includes('WeKan') && !value.includes('__version__'), name + ' ' + source);
+      assert.deepEqual(versions(value), versions(source), name + ' ' + source);
+    }
+    assert.notEqual(dict['Affected WeKan v8.36 and later'].replace('v8.36', ''),
+      dict['Affected WeKan v8.33 and earlier'].replace('v8.33', ''), name);
+  }
+});
