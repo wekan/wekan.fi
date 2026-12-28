@@ -61,7 +61,13 @@
     "Defer ZIP and Excel initialization until first use": "Scomencé ZIP y Excel al prüm adoramënt",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esporté i schems y le CSV de Notion a plates de schedes (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "La plata dl’importaziun mëna i files a toc söl disc dl servidú y controlëia le spazie lëde y le limit tl panel d’aministraziun",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importaziun di files injuntá (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importaziun di files injuntá (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "L’adressa dl sorvisc y i dac d’acès vëgn adorá ma por chësta importaziun. WeKan ne i salva y ne i scrí nia tl register. I dac va ma al sorvisc imposté ince sce l’esportaziun mostra files d’atri posć. Al scomenciamënt dl’importaziun vëgn le ciamp dl token svödé.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "La proteziun SSRF blochëia les adresses privates, controlëia vigni redireziun y tira demez i dac d’acès sce le servidú muda.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "L’importadú Nextcloud Deck controlëia le servidú y refüda les adresses privates y dötes les redireziuns.",
+    "Files go to": "Le post di files vëgn imposté te",
+    ". If a download fails, the loss report explains why and the import continues.": ". Sce la desćiaria ne vá nia, spliga le raport dles perdites le motiv y l’importaziun vá inant.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Por importé la taora zënza files lascia ödi i ciamps d’acès o tira demez le segn da"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Te",

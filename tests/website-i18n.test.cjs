@@ -1231,3 +1231,35 @@ test('European import guides translate shared commit links and preserve product 
     }
   }
 });
+
+test('European attachment import guides use the configured storage label and distinguish Deck redirects', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const root = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const guides = ['Asana', 'GitLab', 'Jira', 'OpenProject', 'Nextcloud-Deck'].map(format => {
+    const page = root + format + '/';
+    const html = read(page.slice(1) + 'index.html');
+    const start = html.indexOf('<p>The service address and credentials');
+    assert.ok(start > 0, page);
+    const [credentials, redirects, storage, skip] = html.slice(start).split('<p>').slice(1, 5)
+      .map(p => p.split('</p>')[0].split(/<[^>]+>/u));
+    const deck = format === 'Nextcloud-Deck';
+    assert.match(redirects[0], deck ? /rejects private addresses and all redirects/ : /checks each redirect/u);
+    return {page, credentials, redirects, storage, skip, deck};
+  });
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const {page, credentials, redirects, storage, skip, deck} of guides) {
+      const t = translator(dictionary, page);
+      assert.match(t(credentials[0]), /WeKan/u, name);
+      assert.match(t(redirects[0]), deck ? /Nextcloud Deck/u : /SSRF/u, name);
+      assert.match(t(storage[0]), /\S $/u, name);
+      assert.equal(t(storage[1]).split(' → ').at(-1), catalog['default-save-storage'], name);
+      assert.match(t(storage[2]), /^\. \S/u, name);
+      assert.match(t(skip[0]), /\S $/u, name);
+      assert.ok(t(skip[1]), name);
+    }
+  }
+});

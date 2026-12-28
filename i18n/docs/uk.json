@@ -102,7 +102,13 @@
     "Defer ZIP and Excel initialization until first use": "Ініціалізація ZIP та Excel лише під час першого використання",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Експорт структур і CSV з Notion сторінками карток (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Сторінка імпорту потоково передає файли на диск сервера й перевіряє вільне місце та обмеження панелі адміністрування",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Імпорт вкладених файлів (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Імпорт вкладених файлів (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Адреса сервісу й дані для входу потрібні лише для цього імпорту. WeKan не зберігає їх і не записує в журнал. Дані надсилаються лише налаштованому сервісу, навіть якщо експорт посилається на файли деінде. На початку імпорту поле токена очищається.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Захист від SSRF блокує приватні адреси, перевіряє кожне переспрямування й вилучає дані для входу в разі зміни хоста.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Імпортер Nextcloud Deck перевіряє хост і відхиляє приватні адреси та всі переспрямування.",
+    "Files go to": "Місце зберігання файлів задається в розділі",
+    ". If a download fails, the loss report explains why and the import continues.": ". Якщо завантаження не вдається, звіт про втрати пояснює причину, а імпорт триває.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Щоб імпортувати дошку без файлів, залиште поля входу порожніми або зніміть позначку"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "У розділі",

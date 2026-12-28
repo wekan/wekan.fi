@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "ZIP a Excel hakle při prěnim wužiwanju inicializować",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Wobrysy a CSV z Notion po stronach kartow eksportować (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Importowa strona dataje jako prąd na tačel serwera sćele a swobodne rumnišćo kaž tež limit zarjadniskeho pola přepruwuje",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import připojenych datajow (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import připojenych datajow (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Adresa słužby a přizjewjenske daty so jenož za tutón import wužiwaja. WeKan je njeskładuje ani njeprotokoluje. Daty so jenož na nastajenu słužbu sćelu, tež hdyž eksport na dataje druhdźe wotkazuje. Při startowanju importa so polo tokena wuprózdni.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Škit SSRF blokuje priwatne adresy, přepruwuje kóžde dale sposrědkowanje a při změnje serwera přizjewjenske daty wotstronja.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Importer Nextcloud Deck přepruwuje serwer a wotpokazuje priwatne adresy a wšě daleposrědkowanja.",
+    "Files go to": "Składowanišćo datajow so nastaji pod",
+    ". If a download fails, the loss report explains why and the import continues.": ". Jeli so sćehnjenje njeradźi, rozprawa wo zhubach přičinu wujasni a import pokročuje.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Za import tafle bjez datajow wostajće přizjewjenske pola prózdne abo wotwołajće wuběr za"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Pod",

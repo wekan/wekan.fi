@@ -61,7 +61,13 @@
     "Defer ZIP and Excel initialization until first use": "Frumstilla ZIP og Excel við fyrstu notkun",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Flytja út yfirlit og CSV frá Notion eina síðu af spjöldum í einu (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Innflutningssíðan streymir skrám á disk þjónsins og athugar laust pláss og mörk í stjórnborðinu",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Innflutningur viðhengja (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Innflutningur viðhengja (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Vistfang þjónustunnar og innskráningarupplýsingar eru aðeins notuð við þennan innflutning. WeKan vistar þau hvorki né færir í annál. Upplýsingarnar eru aðeins sendar til valinnar þjónustu þótt útflutningurinn vísi á skrár annars staðar. Reitur auðkennislykilsins tæmist þegar innflutningur hefst.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF-vörnin lokar á einkavistföng, athugar hverja tilvísun og fjarlægir innskráningarupplýsingar ef hýsillinn breytist.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Innflutningur frá Nextcloud Deck athugar hýsilinn og hafnar einkavistföngum og öllum tilvísunum.",
+    "Files go to": "Geymslustaður skráa er stilltur undir",
+    ". If a download fails, the loss report explains why and the import continues.": ". Ef niðurhal mistekst sýnir tapskýrslan ástæðuna og innflutningur heldur áfram.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Til að flytja inn töfluna án skráa skaltu hafa innskráningarreitina auða eða taka hakið af"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Undir",

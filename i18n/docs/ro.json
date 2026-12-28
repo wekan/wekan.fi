@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Inițializarea ZIP și Excel la prima utilizare",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Exportul schițelor și al fișierului CSV din Notion pe pagini de carduri (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Pagina de import transmite fișierele în flux pe discul serverului și verifică spațiul liber și limita din panoul de administrare",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importul fișierelor atașate (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importul fișierelor atașate (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Adresa serviciului și datele de autentificare sunt folosite doar pentru acest import. WeKan nu le salvează și nu le scrie în jurnal. Datele sunt trimise numai serviciului configurat, chiar dacă exportul indică fișiere în altă parte. Câmpul tokenului se golește la pornirea importului.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Protecția SSRF blochează adresele private, verifică fiecare redirecționare și elimină datele de autentificare dacă se schimbă gazda.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Importul din Nextcloud Deck verifică gazda și respinge adresele private și toate redirecționările.",
+    "Files go to": "Locul de stocare a fișierelor se stabilește în",
+    ". If a download fails, the loss report explains why and the import continues.": ". Dacă o descărcare eșuează, raportul de pierderi explică motivul și importul continuă.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Pentru a importa tabla fără fișiere, lasă câmpurile de autentificare goale sau debifează"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "La",

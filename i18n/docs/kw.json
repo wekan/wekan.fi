@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Dalleth ZIP hag Excel orth an kynsa devnydh",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esperth an tresow ha CSV Notion dre folennow a gartennow (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "An folen ynperthi a dhanvon restrennow dre fros dhe bladenn an servyer hag a brev an spas rydh ha fin an panel menystrans",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Ynperthi restrennow stag (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Ynperthi restrennow stag (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Trigva an gonis ha manylyon omgelmi a dalv rag an ynperthyans ma hepken. WeKan ny’gas gwith na’gas skrif yn an kovadh. An manylyon a vydh danvenys dhe’n gonis dewisys hepken, kyn fo kevrennow dhe restrennow yn le aral. Park an arwodh a vydh gwag pan dhalleth an ynperthyans.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Gwarez SSRF a lett trigvaow privedh, a brev pub dasheñcha ha kemmer dhe-ves manylyon omgelmi mar chanj an ost.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Ynperthyer Nextcloud Deck a brev an ost hag a nag trigvaow privedh ha pub dasheñcha.",
+    "Files go to": "An restrennow a vydh gwithys yn",
+    ". If a download fails, the loss report explains why and the import continues.": ". Mar kwra iskargans fyllel, derivas koll a dhiskwedh prag hag an ynperthyans a bes.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Rag ynperthi an bord heb restrennow, gas an parkow omgelmi gwag po disdewis"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Yn-dann",

@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Ibda ZIP u Excel mal-ewwel użu",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esporta l-istrutturi u s-CSV ta’ Notion paġna karti kull darba (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Il-paġna tal-importazzjoni tgħaddi l-fajls fi fluss għad-diska tas-server u tiċċekkja l-ispazju ħieles u l-limitu tal-pannell amministrattiv",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importazzjoni ta’ fajls mehmuża (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importazzjoni ta’ fajls mehmuża (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "L-indirizz tas-servizz u l-kredenzjali jintużaw biss għal din l-importazzjoni. WeKan ma jżommhomx u lanqas ma jiktibhom fir-reġistru. Il-kredenzjali jintbagħtu biss lis-servizz issettjat anki jekk l-esportazzjoni torbot ma’ fajls band’oħra. Il-qasam tat-token jitbattal meta tibda l-importazzjoni.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Il-protezzjoni SSRF timblokka indirizzi privati, tiċċekkja kull direzzjoni mill-ġdid u tneħħi l-kredenzjali jekk jinbidel il-host.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "L-importatur ta’ Nextcloud Deck jiċċekkja l-host u jirrifjuta indirizzi privati u kull direzzjoni mill-ġdid.",
+    "Files go to": "Il-post tal-fajls jiġi ssettjat f’din it-taqsima",
+    ". If a download fails, the loss report explains why and the import continues.": ". Jekk it-tniżżil ifalli, ir-rapport tat-telf jispjega għaliex u l-importazzjoni tkompli.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Biex timporta l-bord mingħajr fajls, ħalli l-oqsma tad-dħul vojta jew neħħi l-għażla"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Taħt",

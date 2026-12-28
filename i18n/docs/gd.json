@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Tòisich ZIP agus Excel air a’ chiad chleachdadh",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Às-phortaich geàrr-chunntasan agus CSV Notion duilleag chairtean mu seach (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Sruthaidh an duilleag ion-phortaidh faidhlichean gu diosg an fhrithealaiche agus dearbhaidh i an rùm saor is crìoch pannal na rianachd",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Ion-phortadh fhaidhlichean ceangailte (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Ion-phortadh fhaidhlichean ceangailte (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Cha chleachdar seòladh na seirbheise is am fiosrachadh clàraidh a-steach ach airson an ion-phortaidh seo. Cha shàbhail WeKan iad agus cha chuir e san loga iad. Cha tèid am fiosrachadh ach dhan t-seirbheis a shuidhich thu, fiù ’s ma tha ceanglaichean ri faidhlichean ann an àite eile. Falamhaichear raon an tòcan nuair a thòisicheas an t-ion-phortadh.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Bacaidh dìon SSRF seòlaidhean prìobhaideach, dearbhaidh e gach ath-stiùireadh agus bheir e air falbh am fiosrachadh clàraidh ma dh’atharraicheas an t-òstair.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Dearbhaidh ion-phortair Nextcloud Deck an t-òstair agus diùltaidh e seòlaidhean prìobhaideach is gach ath-stiùireadh.",
+    "Files go to": "Tagh àite-stòraidh nam faidhlichean fo",
+    ". If a download fails, the loss report explains why and the import continues.": ". Ma dh’fhàilligeas luchdadh a-nuas, mìnichidh aithisg a’ chall carson agus leanaidh an t-ion-phortadh air adhart.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Gus am bòrd ion-phortadh gun fhaidhlichean, fàg na raointean clàraidh bàn no dì-thagh"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Fo",

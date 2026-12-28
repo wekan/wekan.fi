@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Aniciar ZIP y Excel nel primer usu",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esportar los esquemes y el CSV de Notion por páxines de tarxetes (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "La páxina d’importación unvia los ficheros per partes al discu del sirvidor y comprueba l’espaciu llibre y la llende del panel d’alministración",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importación de ficheros axuntos (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importación de ficheros axuntos (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "La dirección del serviciu y les credenciales úsense namás nesta importación. WeKan nun les guarda nin les rexistra. Les credenciales únviense namás al serviciu configuráu, anque la esportación enllace ficheros d’otru sitiu. Al aniciar la importación balérase’l campu del token.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "La protección SSRF bloquia les direiciones privaes, comprueba cada redireición y quita les credenciales si cambia’l sirvidor.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "L’importador de Nextcloud Deck comprueba’l sirvidor y refuga les direiciones privaes y toles redireiciones.",
+    "Files go to": "Los ficheros guárdense en",
+    ". If a download fails, the loss report explains why and the import continues.": ". Si falla una descarga, l’informe de perdes esplica’l motivu y la importación sigue.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Pa importar el tableru ensin ficheros, dexa baleros los campos d’accesu o desmarca"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "En",

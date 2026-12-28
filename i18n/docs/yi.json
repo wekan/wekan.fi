@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "אָנהייבן ZIP און Excel ערשט בײַם ערשטן באַניץ",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "עקספּאָרט פֿון אויסלייגונגען און דעם CSV פֿון Notion זײַט נאָך זײַט מיט קאַרטלעך (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "דאָס אימפּאָרט־בלאַט שיקט טעקעס אין אַ שטראָם צום סערווער־דיסק און קאָנטראָלירט דעם פֿרײַען פּלאַץ און די באַגרענעצונג אינעם אַדמיניסטראַציע־פּאַנעל",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "אימפּאָרט פֿון בייגעלייגטע טעקעס (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "אימפּאָרט פֿון בייגעלייגטע טעקעס (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "די אַדרעס פֿונעם דינסט און די אַרײַנגאַנג־דאַטן דינען נאָר פֿאַר דעם אימפּאָרט. WeKan היט זיי נישט אָפּ און שרײַבט זיי נישט אינעם זשורנאַל. די דאַטן ווערן געשיקט נאָר צום באַשטימטן דינסט, אַפֿילו אויב דער עקספּאָרט פֿאַרבינדט מיט טעקעס אַנדערשוווּ. בײַם אָנהייב פֿונעם אימפּאָרט ווערט דאָס טאָקען־פֿעלד אויסגעליידיקט.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "די SSRF־שוץ בלאָקירט פּריוואַטע אַדרעסן, קאָנטראָלירט יעדע ווײַטערפֿירונג און נעמט אַוועק די אַרײַנגאַנג־דאַטן ווען דער סערווער בײַט זיך.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "דער אימפּאָרטירער פֿון Nextcloud Deck קאָנטראָלירט דעם סערווער און ווײַזט אָפּ פּריוואַטע אַדרעסן און אַלע ווײַטערפֿירונגען.",
+    "Files go to": "דעם אָרט פֿאַר די טעקעס באַשטימט מען אין",
+    ". If a download fails, the loss report explains why and the import continues.": ". אויב דאָס אַראָפּלאָדן געלינגט נישט, דערקלערט דער פֿאַרלוסט־באַריכט פֿאַר וואָס און דער אימפּאָרט גייט ווײַטער.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "כּדי צו אימפּאָרטירן דאָס ברעט אָן טעקעס, לאָזט די אַרײַנגאַנג־פֿעלדער ליידיק אָדער נעמט אַוועק דעם צייכן בײַ"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "אונטער",

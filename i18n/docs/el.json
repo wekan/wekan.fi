@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Αρχικοποίηση ZIP και Excel κατά την πρώτη χρήση",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Εξαγωγή των διαρθρώσεων και του CSV του Notion ανά σελίδα καρτών (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Η σελίδα εισαγωγής στέλνει τα αρχεία σε ροή στον δίσκο του διακομιστή και ελέγχει τον ελεύθερο χώρο και το όριο του πίνακα διαχείρισης",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Εισαγωγή συνημμένων αρχείων (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Εισαγωγή συνημμένων αρχείων (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Η διεύθυνση της υπηρεσίας και τα διαπιστευτήρια χρησιμοποιούνται μόνο για αυτή την εισαγωγή. Το WeKan δεν τα αποθηκεύει ούτε τα καταγράφει. Στέλνει τα διαπιστευτήρια μόνο στην καθορισμένη υπηρεσία, ακόμη κι αν η εξαγωγή παραπέμπει σε αρχεία αλλού. Το πεδίο του διακριτικού αδειάζει με την έναρξη της εισαγωγής.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Η προστασία SSRF αποκλείει ιδιωτικές διευθύνσεις, ελέγχει κάθε ανακατεύθυνση και αφαιρεί τα διαπιστευτήρια αν αλλάξει ο υπολογιστής προορισμού.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Η εισαγωγή από το Nextcloud Deck ελέγχει τον υπολογιστή προορισμού και απορρίπτει τις ιδιωτικές διευθύνσεις και όλες τις ανακατευθύνσεις.",
+    "Files go to": "Η αποθήκευση των αρχείων ορίζεται στο",
+    ". If a download fails, the loss report explains why and the import continues.": ". Αν αποτύχει μια λήψη, η αναφορά απωλειών εξηγεί τον λόγο και η εισαγωγή συνεχίζεται.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Για εισαγωγή του πίνακα χωρίς αρχεία, αφήστε κενά τα πεδία σύνδεσης ή καταργήστε την επιλογή"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Στην ενότητα",

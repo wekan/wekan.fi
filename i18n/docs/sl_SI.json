@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Inicializacija ZIP in Excela ob prvi uporabi",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Izvoz orisov in datoteke CSV iz Notiona po straneh kartic (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Stran za uvoz pretaka datoteke na disk strežnika ter preverja prosti prostor in omejitev na skrbniški plošči",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Uvoz priloženih datotek (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Uvoz priloženih datotek (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Naslov storitve in prijavni podatki se uporabljajo le za ta uvoz. WeKan jih ne shrani in jih ne zapiše v dnevnik. Podatke pošlje samo nastavljeni storitvi, tudi če izvoz vsebuje povezave do datotek drugje. Ob začetku uvoza se polje žetona izprazni.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Zaščita SSRF blokira zasebne naslove, preveri vsako preusmeritev in ob spremembi gostitelja odstrani prijavne podatke.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Uvoz iz Nextcloud Deck preveri gostitelja ter zavrne zasebne naslove in vse preusmeritve.",
+    "Files go to": "Mesto shranjevanja datotek nastavite v razdelku",
+    ". If a download fails, the loss report explains why and the import continues.": ". Če prenos ne uspe, poročilo o izgubah navede razlog in uvoz se nadaljuje.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Za uvoz table brez datotek pustite prijavna polja prazna ali počistite možnost"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "V razdelku",

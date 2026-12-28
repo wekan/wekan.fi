@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Инициализиране на ZIP и Excel при първата употреба",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Експорт на структурите и CSV от Notion по страници с карти (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Страницата за импорт предава файловете поточно към диска на сървъра и проверява свободното място и ограничението в администраторския панел",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Импорт на прикачени файлове (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Импорт на прикачени файлове (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Адресът на услугата и данните за вход се използват само за този импорт. WeKan не ги съхранява и не ги записва в дневника. Данните за вход се изпращат само на настроената услуга, дори ако експортът сочи към файлове другаде. При стартиране на импорта полето за токена се изчиства.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Защитата от SSRF блокира частни адреси, проверява всяко пренасочване и премахва данните за вход при смяна на хоста.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Импортът от Nextcloud Deck проверява хоста и отхвърля частни адреси и всички пренасочвания.",
+    "Files go to": "Файловете се записват в",
+    ". If a download fails, the loss report explains why and the import continues.": ". При неуспешно изтегляне отчетът за загубите обяснява причината и импортът продължава.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "За импорт на таблото без файлове оставете полетата за вход празни или махнете отметката от"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "В раздел",

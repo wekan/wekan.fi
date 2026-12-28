@@ -854,7 +854,13 @@
     "Defer ZIP and Excel initialization until first use": "ZIP- ja Excel-toiminnot alustetaan vasta ensimmäisellä käyttökerralla",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Jäsennykset ja Notionin CSV-tiedosto viedään korttisivu kerrallaan (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Tuontisivu siirtää tiedostot virtana palvelimen levylle ja tarkistaa vapaan tilan sekä hallintapaneelissa asetetun rajan",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Liitetiedostojen tuonti (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Liitetiedostojen tuonti (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Palvelun osoitetta ja kirjautumistietoja käytetään vain tässä tuonnissa. WeKan ei tallenna niitä eikä kirjoita niitä lokiin. Kirjautumistiedot lähetetään vain määritettyyn palveluun, vaikka vientitiedostossa olisi linkkejä muualla sijaitseviin tiedostoihin. Tuonnin käynnistäminen tyhjentää tunnistekentän.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF-suojaus estää yksityiset osoitteet, tarkistaa jokaisen uudelleenohjauksen ja poistaa kirjautumistiedot pyynnöstä, jos kohdepalvelin vaihtuu.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deckin tuonti tarkistaa kohdepalvelimen ja hylkää yksityiset osoitteet sekä kaikki uudelleenohjaukset.",
+    "Files go to": "Tiedostojen tallennuspaikka määritetään kohdassa",
+    ". If a download fails, the loss report explains why and the import continues.": ". Jos lataus epäonnistuu, syy näkyy hävikkiraportissa ja tuonti jatkuu.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Voit tuoda taulun ilman tiedostoja jättämällä kirjautumiskentät tyhjiksi tai poistamalla valinnan kohdasta"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Kohdassa",

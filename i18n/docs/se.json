@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Álggat ZIP ja Excel easkka vuosttaš geavaheamis",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Fievrrit struktuvrraid ja Notion CSV-fiilla olggos koarttasiidu háválassii (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Sisafievrridansiidu sádde fiillaid rávdnjin bálvvá skearrui ja dárkkista guorus saji ja hálddašanpanela ráji",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Mielddusfiillaid sisafievrrideapmi (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Mielddusfiillaid sisafievrrideapmi (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Bálvalusa čujuhus ja sisačálihandieđut geavahuvvojit dušše dán sisafievrrideamis. WeKan ii vurke daid iige čále daid loggii. Dieđut sáddejuvvojit dušše meroštallojuvvon bálvalussii vaikko olggosfievrrideamis leat liŋkkat eará sajiid fiillaide. Mearkagieddi guorru go sisafievrrideapmi álgá.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF-suddjen eastada priváhta čujuhusaid, dárkkista juohke ođđasitbagadusa ja váldá sisačálihandieđuid eret go bálvá molsašuvvá.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck sisafievrrideapmi dárkkista bálvvá ja hilgu priváhta čujuhusaid ja buot ođđasitbagadusaid.",
+    "Files go to": "Fiillaid vurkenbáiki meroštallojuvvo dás",
+    ". If a download fails, the loss report explains why and the import continues.": ". Jos viežžan ii lihkostuva, massinraporta čilge manne ja sisafievrrideapmi joatká.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Jos háliidat fievrridit távvala sisa fiillaid haga, guođe sisačálihangiettiid guorusin dahje váldde eret válljema"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Dán vuolde:",

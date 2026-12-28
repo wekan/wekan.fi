@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Inizialisar ZIP ed Excel pir cun l’emprima utilisaziun",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Exportar las structuras ed il CSV da Notion per paginas da cedels (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "La pagina d’import trametta las datotecas sco fluss al disc dal server e controllescha il spazi liber e la limita dal panel d’administraziun",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import da datotecas agiuntadas (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import da datotecas agiuntadas (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "L’adressa dal servetsch e las datas d’annunzia servan mo per quest import. WeKan na las memorisescha ni las protocollisescha. Las datas vegnan tramessas mo al servetsch configurà, era sche l’export rinviescha a datotecas en auters lieus. Il champ dal token vegn svidà a l’entschatta da l’import.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "La protecziun SSRF blochescha adressas privatas, controlla mintga renviament e prenda davent las datas d’annunzia sch’il server mida.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "L’importader da Nextcloud Deck controlla il server e refusescha adressas privatas e tut ils renviaments.",
+    "Files go to": "Il lieu da memorisaziun da las datotecas sa definescha sut",
+    ". If a download fails, the loss report explains why and the import continues.": ". Sche la telechargiada na reussescha betg, declera il rapport da perditas il motiv e l’import cuntinuescha.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Per importar la tavla senza datotecas laschai vids ils champs d’annunzia u desactivai"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sut",

@@ -198,7 +198,13 @@
     "Defer ZIP and Excel initialization until first use": "Inicialización de ZIP y Excel en el primer uso",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Exportación de esquemas y del CSV de Notion por páginas de tarjetas (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "La página de importación transmite los archivos al disco del servidor y comprueba el espacio libre y el límite del panel de administración",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importación de archivos adjuntos (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importación de archivos adjuntos (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "La dirección del servicio y las credenciales se usan solo para esta importación. WeKan no las guarda ni las registra. Las credenciales se envían únicamente al servicio configurado, aunque la exportación enlace a archivos de otros sitios. Al iniciar la importación se vacía el campo del token.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "La protección contra SSRF bloquea las direcciones privadas, comprueba cada redirección y retira las credenciales si cambia el servidor de destino.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "El importador de Nextcloud Deck comprueba el servidor y rechaza las direcciones privadas y todas las redirecciones.",
+    "Files go to": "Los archivos se guardan según la configuración de",
+    ". If a download fails, the loss report explains why and the import continues.": ". Si falla una descarga, el informe de pérdidas indica el motivo y la importación continúa.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Para importar el tablero sin archivos, deja vacíos los campos de acceso o desmarca"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "En el apartado",

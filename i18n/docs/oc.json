@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Inicializar ZIP e Excel al primièr usatge",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Exportar los esquèmas e lo CSV de Notion per paginas de cartas (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "La pagina d’importacion transmet los fichièrs en flux al disc del servidor e verifica l’espaci liure e lo limit del panèl d’administracion",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importacion de fichièrs junts (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importacion de fichièrs junts (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "L’adreça del servici e los identificants servisson sonque per aquesta importacion. WeKan los consèrva pas e los escriu pas dins los jornals. Los identificants van sonque al servici configurat, quitament se l’exportacion apunta cap a de fichièrs endacòm mai. Lo camp del geton se voida al començament de l’importacion.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "La proteccion SSRF blòca las adreças privadas, verifica cada redireccion e retira los identificants se l’òste càmbia.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "L’importador Nextcloud Deck verifica l’òste e refusa las adreças privadas e totas las redireccions.",
+    "Files go to": "Lo luòc dels fichièrs se configura dins",
+    ". If a download fails, the loss report explains why and the import continues.": ". Se un telecargament fracassa, lo rapòrt de pèrdas n’explica la rason e l’importacion contunha.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Per importar lo tablèu sens fichièrs, daissatz voids los camps de connexion o desmarcatz"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Dins",

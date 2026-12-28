@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Túsaigh ZIP agus Excel ar an gcéad úsáid",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Easpórtáil imlínte agus CSV Notion leathanach cártaí ag an am (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Sruthaíonn an leathanach iompórtála comhaid go diosca an fhreastalaí agus seiceálann sé an spás saor agus teorainn an phainéil riaracháin",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Iompórtáil comhad ceangailte (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Iompórtáil comhad ceangailte (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Ní úsáidtear seoladh na seirbhíse ná na sonraí logála isteach ach don iompórtáil seo. Ní shábhálann WeKan iad ná ní scríobhann sé sa loga iad. Ní sheoltar na sonraí ach chuig an tseirbhís atá cumraithe, fiú má nascann an t-easpórtáil le comhaid in áit eile. Glantar réimse an chomhartha ag tús na hiompórtála.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Cuireann cosaint SSRF bac ar sheoltaí príobháideacha, seiceálann sí gach atreorú agus baineann sí sonraí logála isteach má athraíonn an t-óstach.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Seiceálann iompórtálaí Nextcloud Deck an t-óstach agus diúltaíonn sé do sheoltaí príobháideacha agus do gach atreorú.",
+    "Files go to": "Socraítear stóráil na gcomhad faoi",
+    ". If a download fails, the loss report explains why and the import continues.": ". Má theipeann ar íoslódáil, míníonn an tuairisc chaillteanais an chúis agus leanann an t-iompórtáil ar aghaidh.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Chun an clár a iompórtáil gan comhaid, fág na réimsí logála isteach folamh nó díroghnaigh"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Faoi",

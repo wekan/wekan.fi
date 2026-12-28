@@ -410,7 +410,13 @@
     "Defer ZIP and Excel initialization until first use": "Initiera ZIP och Excel först vid första användningen",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Exportera dispositioner och CSV från Notion en sida med kort i taget (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Importsidan strömmar filer till serverns disk och kontrollerar ledigt utrymme och gränsen i administrationspanelen",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import av bifogade filer (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import av bifogade filer (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Tjänstens adress och inloggningsuppgifterna används bara för den här importen. WeKan varken sparar eller loggar dem. Uppgifterna skickas bara till den angivna tjänsten även om exporten länkar till filer på andra platser. Tokenfältet töms när importen startar.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF-skyddet blockerar privata adresser, kontrollerar varje omdirigering och tar bort inloggningsuppgifterna om värden ändras.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Importen från Nextcloud Deck kontrollerar värden och avvisar privata adresser och alla omdirigeringar.",
+    "Files go to": "Lagringsplatsen för filerna anges under",
+    ". If a download fails, the loss report explains why and the import continues.": ". Om en hämtning misslyckas anges orsaken i förlustrapporten och importen fortsätter.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Om du vill importera tavlan utan filer lämnar du inloggningsfälten tomma eller avmarkerar"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Välj",

@@ -61,7 +61,13 @@
     "Defer ZIP and Excel initialization until first use": "Sztart ZIP ë Excel przë pierszim brëkòwanim",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Eksport planów ë CSV z Notion starnama kartów (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Starna importu sële lopczi strugą na disk serwera ë sprôwdzô wòlny plac ë limit w panelu administracji",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import przëłączonëch lopków (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import przëłączonëch lopków (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Adresa ùsłëdżi ë pòdôwczi logòwaniô służą blós do tegò importu. WeKan jich nie zapisëje w dzénnikù ani nie trzëmô. Pòdôwczi są sélóné blós do nastelony ùsłëdżi, nawetka jak eksport wskôzywô lopczi jinszi. Sztart importu czëszczi pòle tokena.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Òchròna SSRF blokùje priwatné adresë, sprôwdzô kòżdé przekierowanié ë rëmô pòdôwczi logòwaniô przë zmianie serwera.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Import Nextcloud Deck sprôwdzô serwer ë òdrzucô priwatné adresë ë wszëtczé przekierowania.",
+    "Files go to": "Lopczi zapisëją sã w",
+    ". If a download fails, the loss report explains why and the import continues.": ". Jak zladowanié sã nie ùdô, rapòrt strat pòdô przëczënã ë import jidze dali.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Bë importowac tôflã bez lopków, òstaw pusté pòla logòwaniô abò òdznaczë"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "W dzélu",

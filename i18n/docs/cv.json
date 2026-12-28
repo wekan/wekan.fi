@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "ZIP тата Excel пӗрремӗш хут усӑ курнӑ чух пуҫланать",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Тытӑмсене тата Notion CSV файла карточкӑсен страницисемпе экспорт тӑвасси (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Импорт страници файлсене сервер дискӗ ҫине юхӑмпа ярать, пушӑ вырӑнпа администраци панелӗнчи чике тӗрӗслет",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Ҫыпӑҫтарнӑ файлсене импорт тӑвасси (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Ҫыпӑҫтарнӑ файлсене импорт тӑвасси (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Служба адресӗпе кӗмелли даннӑйсем ҫак импорт валли ҫеҫ. WeKan вӗсене упрамасть тата журнала ҫырмасть. Экспорт ытти ҫӗрти файлсене кӑтартсан та даннӑйсене майланӑ службӑна ҫеҫ яраҫҫӗ. Импорт пуҫлансан токен уйӗ пушанать.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF сыхлавӗ хӑйсен адресӗсене блоклать, кашни куҫарӑва тӗрӗслет тата сервер улшӑнсан кӗмелли даннӑйсене кӑларать.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck импортӗ сервера тӗрӗслет тата хӑйсен адресӗсемпе пур куҫарӑвӗсене йышӑнмасть.",
+    "Files go to": "Файлсене кунта упраҫҫӗ",
+    ". If a download fails, the loss report explains why and the import continues.": ". Файла туртса илме май килмесен отчёт сӑлтавне кӑтартать тата импорт малалла пырать.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Хӑмана файлсӑр импорт тума кӗмелли уйсене пушӑ хӑварӑр е паллӑна сирӗр"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Пайра",

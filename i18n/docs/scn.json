@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Abbìa ZIP e Excel ô primu usu",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esporta li schemi e u CSV di Notion pi pàggini di schedi (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "A pàggina d’impurtazzioni manna li file a pezzi ô discu dû sirviduri e cuntrolla u spazziu lìbbiru e u lìmiti dû pannellu d’amministrazzioni",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Mpurtazzioni dî file alligati (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Mpurtazzioni dî file alligati (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "U nnirizzu dû sirvizziu e li cridinziali sèrvinu sulu pi sta mpurtazzioni. WeKan nun li sarva e nun li scrivi ntô riggistru. Li cridinziali vannu sulu ô sirvizziu cunfiguratu macari si l’espurtazzioni punta a file d’àutri siti. U campu dû token si svacanta quannu accumincia a mpurtazzioni.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "A prutizzioni SSRF blocca li nnirizzi privati, cuntrolla ogni ridirizzamentu e leva li cridinziali si cancia u sirviduri.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "L’impurtaturi Nextcloud Deck cuntrolla u sirviduri e rifiuta li nnirizzi privati e tutti li ridirizzamenti.",
+    "Files go to": "U postu dî file si scègghi nta",
+    ". If a download fails, the loss report explains why and the import continues.": ". Si u scarricamentu fallisci, u rapportu dî pèrditi spiega picchì e a mpurtazzioni cuntinua.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Pi mpurtari a lavagna senza file, lassa vacanti li campi d’accessu o leva u signu di"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Nta",

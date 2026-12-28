@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Inicializace ZIP a Excelu až při prvním použití",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Export osnov a CSV z Notion po stránkách karet (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Stránka importu přenáší soubory proudem na disk serveru a kontroluje volné místo i limit v panelu správce",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import souborů příloh (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import souborů příloh (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Adresa služby a přihlašovací údaje slouží jen pro tento import. WeKan je neukládá ani nezapisuje do protokolu. Údaje odešle jen nastavené službě, i když export odkazuje na soubory jinde. Spuštěním importu se vymaže pole tokenu.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Ochrana proti SSRF blokuje soukromé adresy, kontroluje každé přesměrování a při změně hostitele odebere přihlašovací údaje.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Importér Nextcloud Deck kontroluje hostitele a odmítá soukromé adresy i všechna přesměrování.",
+    "Files go to": "Soubory se ukládají podle nastavení v nabídce",
+    ". If a download fails, the loss report explains why and the import continues.": ". Pokud se stažení nezdaří, přehled ztrát uvede důvod a import pokračuje.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Pro import nástěnky bez souborů nechte přihlašovací pole prázdná nebo zrušte zaškrtnutí položky"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "V části",

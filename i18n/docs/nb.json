@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Initialiser ZIP og Excel først ved første bruk",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Eksporter disposisjonene og CSV fra Notion én side med kort om gangen (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Importsiden strømmer filer til serverens disk og kontrollerer ledig plass og grensen i administratorpanelet",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import av vedlegg (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import av vedlegg (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Tjenesteadressen og påloggingsopplysningene brukes bare til denne importen. WeKan lagrer eller logger dem ikke. Opplysningene sendes bare til den angitte tjenesten, selv om eksporten lenker til filer andre steder. Tokenfeltet tømmes når importen starter.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF-vernet blokkerer private adresser, kontrollerer hver omdirigering og fjerner påloggingsopplysningene hvis verten endres.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Import fra Nextcloud Deck kontrollerer verten og avviser private adresser og alle omdirigeringer.",
+    "Files go to": "Lagringsstedet for filer angis under",
+    ". If a download fails, the loss report explains why and the import continues.": ". Hvis en nedlasting mislykkes, viser tapsrapporten årsaken og importen fortsetter.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "For å importere tavlen uten filer lar du påloggingsfeltene stå tomme eller fjerner avmerkingen ved"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Velg",

@@ -61,7 +61,13 @@
     "Defer ZIP and Excel initialization until first use": "Inicialització de ZIP i Excel en el primer ús",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Exportació dels esquemes i del CSV de Notion per pàgines de targetes (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "La pàgina d’importació envia els fitxers en flux al disc del servidor i comprova l’espai lliure i el límit del tauler d’administració",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importació de fitxers adjunts (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importació de fitxers adjunts (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "L’adreça del servei i les credencials només s’utilitzen en aquesta importació. WeKan no les desa ni les registra. Les credencials només s’envien al servei configurat encara que l’exportació enllaci fitxers d’altres llocs. En iniciar la importació es buida el camp del testimoni.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "La protecció contra SSRF bloqueja les adreces privades, comprova cada redirecció i retira les credencials si canvia l’amfitrió.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "L’importador de Nextcloud Deck comprova l’amfitrió i rebutja les adreces privades i totes les redireccions.",
+    "Files go to": "Els fitxers es desen a",
+    ". If a download fails, the loss report explains why and the import continues.": ". Si falla una baixada, l’informe de pèrdues n’explica el motiu i la importació continua.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Per importar el tauler sense fitxers, deixeu buits els camps d’accés o desmarqueu"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "A l’apartat",

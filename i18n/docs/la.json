@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "ZIP et Excel primo usu demum parare",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Lineamenta et CSV Notion singulis paginis chartarum exportare (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Pagina importationis fasciculos continuo fluxu in discum ministri mittit et spatium liberum ac limitem in tabula administrationis examinat",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importatio fasciculorum adiunctorum (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importatio fasciculorum adiunctorum (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Inscriptio ministerii et indicia aditus huic tantum importationi serviunt. WeKan ea neque servat neque in acta refert. Indicia soli ministerio constituto mittuntur, etiamsi nexus ad fasciculos alibi sitos ducant. Initio importationis campus tesserae vacuatur.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Praesidium SSRF inscriptiones privatas impedit, singulas redirectiones examinat et indicia aditus aufert si minister mutatur.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Importatio Nextcloud Deck ministrum examinat et inscriptiones privatas omnesque redirectiones recusat.",
+    "Files go to": "Locus fasciculorum hic constituitur",
+    ". If a download fails, the loss report explains why and the import continues.": ". Si fasciculus demitti nequit, relatio de damnis causam explicat et importatio procedit.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Ut tabulam sine fasciculis importes, campos aditus vacuos relinque aut electionem remove"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sub titulo",

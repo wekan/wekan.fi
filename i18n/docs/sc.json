@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Initzializare ZIP e Excel a s’impreu primu",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esportare ischemas e su CSV de Notion pro pàginas de ischedas (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Sa pàgina de importatzione mandat sos archìvios a flussu a su discu de su serbidore e controllat s’ispàtziu lìberu e sa lìmite de su pannellu de amministratzione",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importatzione de archìvios alligados (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importatzione de archìvios alligados (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "S’indiritzu de su servìtziu e sas credentziales serbint pro custa importatzione ebbia. WeKan non los sarvat e non los iscriet in su registru. Sas credentziales andant ebbia a su servìtziu cunfiguradu, fintzas si s’esportatzione ligat archìvios in àteros logos. Su campu de su token si isbòidat a su cumintzu de s’importatzione.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Sa protetzione SSRF blocat indiritzos privados, controllat cada torra-indiritzamentu e bogat sas credentziales si càmbiat su serbidore.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "S’importadore de Nextcloud Deck controllat su serbidore e refudat indiritzos privados e totu sos torra-indiritzamentos.",
+    "Files go to": "Su logu de sos archìvios si cunfigurat in",
+    ". If a download fails, the loss report explains why and the import continues.": ". Si un’iscarrigamentu non andat bene, su raportu de sas pèrdidas nde isplicat su motivu e s’importatzione sighit.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Pro importare sa lavagna chena archìvios, lassa bòidos sos campos de atzessu o boga sa seletzione dae"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "In",

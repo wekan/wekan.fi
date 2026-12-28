@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Inizializâ ZIP e Excel al prin ûs",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esportâ i schemis e il CSV di Notion par pagjinis di schedis (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "La pagjine di importazion e mande i files a flus sul disc dal servidôr e e controle il spazi libar e il limit dal panel di aministrazion",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importazion dai files zontâts (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importazion dai files zontâts (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "La direzion dal servizi e lis credenziâls a coventin dome par cheste importazion. WeKan no lis salve ni lis scrîf tai regjistris. Lis credenziâls a van dome al servizi configurât ancje se la esportazion e ponte a files di altris sîts. Il cjamp dal token si vueide cuant che si invie la importazion.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "La protezion SSRF e bloche lis direzions privadis, e controle ogni indreçament e e gjave lis credenziâls se al cambie il servidôr.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "L’impuartadôr di Nextcloud Deck al controle il servidôr e al refude lis direzions privadis e ducj i indreçaments.",
+    "Files go to": "Il puest dai files si stabilìs in",
+    ". If a download fails, the loss report explains why and the import continues.": ". Se un discjariament al falìs, il rapuart des pierditis al spieghe il motîf e la importazion e continue.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Par impuartâ la lavagne cence files, lasse vueits i cjamps di acès o gjave la selezion di"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "In",

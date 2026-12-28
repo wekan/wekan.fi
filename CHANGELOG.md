@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Clarify attachment credentials, storage and failed downloads in five import guides across 88 European language variants. Distinguish the Nextcloud Deck redirect policy. Thanks to xet7.
+
 - Translate 55 links to shared import and export changes in 88 European language variants, including page-by-page exports, recurring tasks and attachment handling. Thanks to xet7.
 
 - Clarify how board stars, personal page bookmarks and the combined menu count work in 88 European language variants. Thanks to xet7.

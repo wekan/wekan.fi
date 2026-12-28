@@ -352,7 +352,13 @@
     "Defer ZIP and Excel initialization until first use": "ZIP und Excel erst bei der ersten Verwendung initialisieren",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Gliederungen und Notion-CSV seitenweise nach Karten exportieren (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Die Importseite überträgt Dateien als Datenstrom auf die Serverfestplatte und prüft den freien Speicherplatz sowie das Limit im Adminbereich",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import von Dateianhängen (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import von Dateianhängen (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Dienstadresse und Anmeldedaten gelten nur für diesen Import. WeKan speichert und protokolliert sie nicht. Die Anmeldedaten gehen nur an den eingestellten Dienst, auch wenn der Export auf Dateien an anderen Orten verweist. Beim Start des Imports wird das Tokenfeld geleert.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Der SSRF-Schutz blockiert private Adressen, prüft jede Weiterleitung und entfernt bei einem Hostwechsel die Anmeldedaten.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Der Import aus Nextcloud Deck prüft den Host und lehnt private Adressen sowie alle Weiterleitungen ab.",
+    "Files go to": "Die Dateien werden gemäß folgender Einstellung gespeichert",
+    ". If a download fails, the loss report explains why and the import continues.": ". Wenn ein Download fehlschlägt, nennt der Verlustbericht den Grund und der Import läuft weiter.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Um das Board ohne Dateien zu importieren, lassen Sie die Anmeldefelder leer oder entfernen Sie das Häkchen bei"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Unter",

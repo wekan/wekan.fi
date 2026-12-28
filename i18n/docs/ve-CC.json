@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Inisiar ZIP e Excel al primo uzo",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esportar i schemi e el CSV de Notion par pàjine de schede (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Ła pàjina de inportasion manda i file a tochi sul disco del server e controła el spasio łibaro e el łimite del paneło de aministrasion",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Inportasion dei file łigai (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Inportasion dei file łigai (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "L’indiriso del servisio e i dati de aceso i serve soło par sta inportasion. WeKan no i salva e no i scrive inte el rejistro. I dati i va soło al servisio inpostà anca se l’esportasion ła liga file de altri siti. El canpo del token se svoda co scominsia l’inportasion.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Ła protesion SSRF ła bloca i indirisi privai, ła controła ogni rediresion e ła cava i dati de aceso se canbia el server.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "L’inportador Nextcloud Deck el controła el server e el refuda i indirisi privai e tute łe rediresion.",
+    "Files go to": "El posto dei file se inposta in",
+    ". If a download fails, the loss report explains why and the import continues.": ". Se un descargamento no va a bon fin, el raporto de łe pèrdite el spiega el motivo e l’inportasion va vanti.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Par inportar ła łavagna sensa file, łasa vodi i canpi de aceso o cava el segno da"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "In",

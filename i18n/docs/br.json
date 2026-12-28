@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Deraouekaat ZIP hag Excel d’an implij kentañ",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Ezporzh ar steuñvoù hag ar CSV Notion dre bajennoù kartennoù (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Ar bajenn enporzh a dreuzkas ar restroù dre froud war bladenn an dafariad hag a wir al lec’h vak ha bevenn ar banell verañ",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Enporzh ar restroù stag (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Enporzh ar restroù stag (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Chomlec’h ar servij hag an titouroù kevreañ a dalvez evit an enporzh-mañ hepken. WeKan ne vir ket anezho ha n’o skriv ket er c’herzhlevr. Kaset e vez an titouroù kevreañ d’ar servij kefluniet hepken, zoken ma vez ereoù davet restroù e lec’h all. Goullonderet e vez maezienn ar jedouer pa grog an enporzh.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Ar gwarez SSRF a stank ar chomlec’hioù prevez, a wir pep adheñchañ hag a zilem an titouroù kevreañ pa cheñch an ostiz.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Enporzhier Nextcloud Deck a wir an ostiz hag a nac’h ar chomlec’hioù prevez hag an holl adheñchadurioù.",
+    "Files go to": "Enrollet e vez ar restroù e",
+    ". If a download fails, the loss report explains why and the import continues.": ". Ma c’hwit ur pellgargadur e displeg danevell ar c’holloù perak ha kenderc’hel a ra an enporzh.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Evit enporzhiañ an daolenn hep restroù, laoskit ar maeziennoù kevreañ goullo pe diaskit"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Er rann",

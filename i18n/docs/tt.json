@@ -61,7 +61,13 @@
     "Defer ZIP and Excel initialization until first use": "ZIP һәм Excel беренче куллануда гына эшләтеп җибәрелә",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Структураларны һәм Notion CSV файлын карточкалар буенча битләп экспортлау (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Импорт бите файлларны сервер дискына агым белән яза, буш урынны һәм идарә панелендәге чикне тикшерә",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Беркетелгән файлларны импортлау (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Беркетелгән файлларны импортлау (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Хезмәт адресы һәм керү мәгълүматлары шушы импорт өчен генә кулланыла. WeKan аларны сакламый һәм журналга язмый. Экспортта башка урыннардагы файлларга сылтамалар булса да, мәгълүмат көйләнгән хезмәткә генә җибәрелә. Импорт башлангач токен кыры чистартыла.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF саклавы шәхси адресларны тыя, һәр юнәлтүне тикшерә һәм сервер алмашынса керү мәгълүматларын алып ташлый.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck импорты серверны тикшерә, шәхси адресларны һәм барлык юнәлтүләрне кире кага.",
+    "Files go to": "Файлларны саклау урыны монда көйләнә",
+    ". If a download fails, the loss report explains why and the import continues.": ". Йөкләү уңышсыз булса, югалтулар хисабында сәбәбе күрсәтелә һәм импорт дәвам итә.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Тактаны файлларсыз импортлау өчен керү кырларын буш калдырыгыз яки билгене алыгыз"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Монда:",

@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "ZIP an Excel eréischt beim éischte Gebrauch initialiséieren",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Glidderungen an den CSV vun Notion Säit fir Säit mat Kaarten exportéieren (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "D’Importsäit iwwerdréit Dateien als Datestroum op de Serverdisk a kontrolléiert déi fräi Plaz an d’Limitt am Administratiounspanel",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import vun Dateiunhäng (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import vun Dateiunhäng (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "D’Adress vum Service an d’Umelddonnéeë gi just fir dësen Import benotzt. WeKan späichert a protokolléiert se net. D’Umelddonnéeë ginn nëmmen un den agestallte Service geschéckt, och wann den Export op aner Dateie verweist. Beim Start vum Import gëtt d’Tokenfeld eidel gemaach.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Den SSRF-Schutz blockéiert privat Adressen, iwwerpréift all Weiderleedung an hëlt d’Umelddonnéeë bei engem Wiessel vum Host ewech.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Den Import vun Nextcloud Deck iwwerpréift den Host a refuséiert privat Adressen an all Weiderleedungen.",
+    "Files go to": "D’Späicherplaz fir d’Dateie gëtt hei festgeluecht",
+    ". If a download fails, the loss report explains why and the import continues.": ". Wann en Download feelt, erkläert de Verloschtbericht firwat an den Import geet weider.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Fir d’Briet ouni Dateien z’importéieren, loosst d’Umeldfelder eidel oder huelt den Hoke bei"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Ënner",

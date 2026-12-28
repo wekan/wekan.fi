@@ -61,7 +61,13 @@
     "Defer ZIP and Excel initialization until first use": "ZIP en Excel pas by it earste gebrûk inisjalisearje",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Yndielingen en de CSV fan Notion side foar side mei kaarten eksportearje (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "De ymportside stjoert bestannen as gegevensstream nei de skiif fan de tsjinner en kontrolearret de frije romte en de limyt fan it behearpaniel",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Ymport fan taheakken (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Ymport fan taheakken (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "It tsjinstadres en de oanmeldgegevens wurde allinne foar dizze ymport brûkt. WeKan bewarret se net en set se net yn it lochboek. De gegevens geane allinne nei de ynstelde tsjinst, ek as de eksport nei bestannen earne oars ferwiist. By it starten fan de ymport wurdt it tokenfjild leechmakke.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "De SSRF-beskerming blokkearret priveeadressen, kontrolearret elke trochferwizing en hellet oanmeldgegevens fuort as de host feroaret.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "De ymport fan Nextcloud Deck kontrolearret de host en wegeret priveeadressen en alle trochferwizingen.",
+    "Files go to": "It opslachplak foar bestannen wurdt ynsteld ûnder",
+    ". If a download fails, the loss report explains why and the import continues.": ". As it downloaden mislearret, jout it ferliesrapport de reden en giet de ymport fierder.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Lit de oanmeldfjilden leech om it boerd sûnder bestannen te ymportearjen of helje it finkje fuort by"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Kies",

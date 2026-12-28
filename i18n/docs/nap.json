@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Fà partì ZIP e Excel â primma vota ca servono",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esportà ’e schemme e ’o CSV ’e Notion na paggena ’e carte â vota (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "’A paggena ’e mpurtazione manna ’e file a piezze ncopp’ô disco d’ ’o server e cuntrolla ’o spazio libbero e ’o limite d’ ’o pannello ’e amministrazione",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Mpurtazione d’ ’e file allegati (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Mpurtazione d’ ’e file allegati (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Ll’indirizzo d’ ’o servizio e ’e date pe trasì servono sulo pe chest’impurtazione. WeKan nun ’e sarva e nun ’e scrive dint’ô registro. ’E date vanno sulo ô servizio scigliuto pure si ll’esportazione porta a file ’a n’ata parte. Quanno accumencia ll’impurtazione se svacanta ’o campo d’ ’o token.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "’A prutezzione SSRF blocca ll’indirizze private, cuntrolla ogne redirezzione e leva ’e date pe trasì si cagna ’o server.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Ll’impurtatore Nextcloud Deck cuntrolla ’o server e nun accetta ll’indirizze private e nisciuna redirezzione.",
+    "Files go to": "’O posto d’ ’e file se sciglie dinto a",
+    ". If a download fails, the loss report explains why and the import continues.": ". Si nu file nun se scarreca, ’o rapporto d’ ’e perdite spiega pecché e ll’impurtazione va annanze.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Pe ’mpurtà ’a lavagna senza file, lassa vacante ’e campe pe trasì o leva ’o segno ’a"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Dint’a",

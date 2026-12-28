@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Byrja ZIP og Excel við fyrstu nýtslu",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Flyt yvirlit og CSV frá Notion út eina síðu av kortum í senn (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Innflutningssíðan streymar fílur til diskin á ambætaranum og kannar tøkt pláss og markið í umsitingartalvuni",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Innflutningur av viðfestum fílum (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Innflutningur av viðfestum fílum (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Adressan á tænastuni og innritingarupplýsingarnar verða bara brúktar til henda innflutningin. WeKan goymir tær ikki og skrivar tær ikki í loggin. Upplýsingarnar fara bara til ásettu tænastuna, hóast útflutningurin vísir til fílur aðrastaðni. Teknfeltið verður tømt, tá innflutningurin byrjar.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF-verjan steðgar privatum adressum, kannar hvørja umleiðing og tekur innritingarupplýsingarnar burtur, tá verturin broytist.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Innflutningur frá Nextcloud Deck kannar vertin og avvísir privatar adressur og allar umleiðingar.",
+    "Files go to": "Goymslustaðið hjá fílunum verður valt undir",
+    ". If a download fails, the loss report explains why and the import continues.": ". Miseydnast ein niðurtøka, vísir frágreiðingin um tap orsøkina, og innflutningurin heldur fram.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Flyt talvuna inn uttan fílur við at lata innritingarteigarnar standa tómar ella taka merkið burtur við"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Undir",

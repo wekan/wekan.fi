@@ -105,7 +105,13 @@
     "Defer ZIP and Excel initialization until first use": "Инициализация ZIP и Excel при первом использовании",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Постраничный экспорт структуры карточек и CSV из Notion (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Страница импорта передаёт файлы потоком на диск сервера и проверяет свободное место и лимит в панели администратора",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Импорт вложенных файлов (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Импорт вложенных файлов (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Адрес сервиса и данные для входа нужны только для этого импорта. WeKan их не сохраняет и не записывает в журнал. Данные для входа передаются только настроенному сервису, даже если экспорт содержит ссылки на файлы в других местах. При запуске импорта поле токена очищается.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Защита от SSRF блокирует частные адреса, проверяет каждое перенаправление и удаляет данные для входа при смене хоста.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Импорт из Nextcloud Deck проверяет хост и отклоняет частные адреса и любые перенаправления.",
+    "Files go to": "Место хранения файлов задаётся в разделе",
+    ". If a download fails, the loss report explains why and the import continues.": ". Если файл не удалось скачать, причина указывается в отчёте о потерях, а импорт продолжается.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Чтобы импортировать доску без файлов, оставьте поля входа пустыми или снимите флажок"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "В разделе",

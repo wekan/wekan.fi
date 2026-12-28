@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "ZIP ir Excel inicijuojami tik pirmą kartą naudojant",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Struktūrų ir Notion CSV eksportas kortelių puslapiais (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Importo puslapis srautu siunčia failus į serverio diską ir tikrina laisvą vietą bei administravimo skydelyje nustatytą ribą",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Pridėtų failų importas (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Pridėtų failų importas (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Paslaugos adresas ir prisijungimo duomenys naudojami tik šiam importui. WeKan jų nesaugo ir nerašo į žurnalą. Duomenys siunčiami tik nustatytai paslaugai, net jei eksportuotame faile yra nuorodų į kitur esančius failus. Pradėjus importuoti, prieigos rakto laukas išvalomas.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF apsauga blokuoja privačius adresus, tikrina kiekvieną peradresavimą ir pašalina prisijungimo duomenis pasikeitus serveriui.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck importavimo priemonė tikrina serverį ir atmeta privačius adresus bei visus peradresavimus.",
+    "Files go to": "Failų saugojimo vieta nustatoma čia",
+    ". If a download fails, the loss report explains why and the import continues.": ". Jei nepavyksta atsisiųsti failo, praradimų ataskaitoje nurodoma priežastis, o importas tęsiamas.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Norėdami importuoti lentą be failų, palikite prisijungimo laukus tuščius arba atžymėkite"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Skiltyje",

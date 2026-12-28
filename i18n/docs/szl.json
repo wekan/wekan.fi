@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Sztart ZIP i Excel przi piyrszym użyciu",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Eksport planōw i CSV z Notion zajtami kart (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Zajta importu posyło zbiory strumiyniym na dysk serwera i sprawdzo wolny plac i limit we panelu administracyje",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import przidanych zbiorōw (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import przidanych zbiorōw (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Adresa usugi i dane logowanio służōm ino do tego importu. WeKan ich niy zapisuje ani niy dowo do dziynnika. Dane idōm ino do nasztalowanyj usugi, choćby eksport mioł linki do zbiorōw kaj indzij. Sztart importu czyści pole tokena.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Ôchrōna SSRF blokuje prywatne adresy, sprawdzo kożde przekierowanie i wyciepuje dane logowanio przi zmianie hosta.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Importer Nextcloud Deck sprawdzo hosta i ôdciepuje prywatne adresy i wszyjske przekierowania.",
+    "Files go to": "Plac zapisu zbiorōw nasztalujesz we",
+    ". If a download fails, the loss report explains why and the import continues.": ". Jak pobranie sie niy podarzi, raport strat podo prziczyna i import idzie dalij.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Coby importować tabula bez zbiorōw, ôstow pola logowanio prōżne abo ôdznocz"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "We tajli",

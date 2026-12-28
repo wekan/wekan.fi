@@ -30,6 +30,17 @@ const exportChanges = [
   assert.ok(source, prefix);
   return [formats + format + '/', source];
 });
+const attachmentSteps = [
+  ['Jira', 'The service address and credentials are used'],
+  ['Asana', 'The SSRF guard blocks private addresses'],
+  ['Nextcloud-Deck', 'The Nextcloud Deck importer checks'],
+  ['GitLab', 'To import the board without files, leave'],
+  ['OpenProject', 'Admin Panel → Attachments → Default Save Storage'],
+].map(([format, prefix]) => {
+  const source = Object.values(english).find(text => text.startsWith(prefix));
+  assert.ok(source, prefix);
+  return [formats + format + '/', source];
+});
 const bookmarkPrivacy = Object.values(english).find(text => text.startsWith('The site-wide import and export switches'));
 const publicStar = Object.values(english).find(text => text.startsWith('. That board appears in their Bookmarks'));
 assert.ok(bookmarkPrivacy && publicStar);
@@ -220,7 +231,7 @@ try {
         check(text, localized, name, target);
         check(phrase, localized, name, target);
       }
-      for (const [target, source] of exportChanges) {
+      for (const [target, source] of [...exportChanges, ...attachmentSteps]) {
         const label = translator(dictionary, target)(source);
         assert.ok(label && localized.get(target).body.includes(label), name + ' ' + target);
         for (const text of [source, label]) {

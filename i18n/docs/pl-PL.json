@@ -104,7 +104,13 @@
     "Defer ZIP and Excel initialization until first use": "Inicjalizacja ZIP i Excel dopiero przy pierwszym użyciu",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Eksport konspektów i pliku CSV z Notion stronami kart (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Strona importu przesyła pliki strumieniowo na dysk serwera i sprawdza wolne miejsce oraz limit w panelu administracyjnym",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import załączników (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import załączników (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Adres usługi i dane logowania służą tylko do tego importu. WeKan ich nie zapisuje ani nie umieszcza w dzienniku. Dane logowania trafiają wyłącznie do skonfigurowanej usługi, nawet jeśli eksport odsyła do plików w innych miejscach. Rozpoczęcie importu czyści pole tokenu.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Ochrona przed SSRF blokuje adresy prywatne, sprawdza każde przekierowanie i usuwa dane logowania przy zmianie hosta.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Importer Nextcloud Deck sprawdza hosta i odrzuca adresy prywatne oraz wszystkie przekierowania.",
+    "Files go to": "Miejsce zapisu plików ustawia się w sekcji",
+    ". If a download fails, the loss report explains why and the import continues.": ". Jeśli pobieranie się nie uda, raport strat podaje przyczynę, a import trwa dalej.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Aby zaimportować tablicę bez plików, pozostaw pola logowania puste lub odznacz opcję"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "W sekcji",

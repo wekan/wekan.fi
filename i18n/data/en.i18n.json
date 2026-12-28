@@ -86178,5 +86178,12 @@
   "wekan-fi-text-cc6ecba786d0cf3cf890": "at the address",
   "wekan-fi-text-0db9f976d81bdae82b40": ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.",
   "wekan-fi-text-b9d820dde69da71e9402": "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.",
-  "wekan-fi-text-db40bbd700f39386902f": ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too."
+  "wekan-fi-text-db40bbd700f39386902f": ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.",
+  "wekan-fi-text-354b319a157ab3631c57": "Files go to",
+  "wekan-fi-text-399a0310e28c07c3aab1": "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.",
+  "wekan-fi-text-5d925df07012fe71a12f": "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.",
+  "wekan-fi-text-62cca134908fd87651b1": "To import the board without files, leave the sign-in fields empty or deselect",
+  "wekan-fi-text-a64be58eaea55111fc0b": ". If a download fails, the loss report explains why and the import continues.",
+  "wekan-fi-text-c0696fd59a8d3ee78c6e": "Admin Panel → Attachments → Default Save Storage",
+  "wekan-fi-text-e0581534e03aca6901f7": "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects."
 }

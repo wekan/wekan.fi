@@ -64,7 +64,13 @@
     "Defer ZIP and Excel initialization until first use": "Иницијализација ZIP и Excel подршке при првој употреби",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Извоз структура и CSV датотеке из Notion-а по страницама картица (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Страница за увоз преноси датотеке у току на диск сервера и проверава слободан простор и ограничење на администраторском панелу",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Увоз приложених датотека (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Увоз приложених датотека (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Адреса услуге и подаци за пријаву користе се само за овај увоз. WeKan их не чува нити уписује у дневник. Подаци се шаљу само подешеној услузи, чак и ако извоз садржи везе ка датотекама на другим местима. Покретањем увоза празни се поље за токен.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Заштита од SSRF-а блокира приватне адресе, проверава свако преусмеравање и уклања податке за пријаву при промени домаћина.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Увоз из Nextcloud Deck-а проверава домаћина и одбија приватне адресе и сва преусмеравања.",
+    "Files go to": "Место чувања датотека подешава се у одељку",
+    ". If a download fails, the loss report explains why and the import continues.": ". Ако преузимање не успе, извештај о губицима наводи разлог и увоз се наставља.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "За увоз табле без датотека оставите поља за пријаву празна или опозовите избор опције"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "У одељку",

@@ -101,7 +101,13 @@
     "Defer ZIP and Excel initialization until first use": "ZIP en Excel pas bij het eerste gebruik initialiseren",
     "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Overzichten en de CSV van Notion per pagina met kaarten exporteren (Markdown, Obsidian, OPML, Org mode)",
     "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "De importpagina streamt bestanden naar de serverschijf en controleert de vrije ruimte en de limiet in het beheerpaneel",
-    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import van bijlagen (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import van bijlagen (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)",
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Het serviceadres en de aanmeldgegevens worden alleen voor deze import gebruikt. WeKan slaat ze niet op en schrijft ze niet in het logboek. De gegevens gaan alleen naar de ingestelde service, ook als de export naar bestanden elders verwijst. Bij het starten van de import wordt het tokenveld gewist.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "De SSRF-beveiliging blokkeert privéadressen, controleert elke omleiding en verwijdert de aanmeldgegevens als de host verandert.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "De importfunctie voor Nextcloud Deck controleert de host en weigert privéadressen en alle omleidingen.",
+    "Files go to": "De opslaglocatie voor bestanden stel je in onder",
+    ". If a download fails, the loss report explains why and the import continues.": ". Als een download mislukt, vermeldt het verliesrapport de reden en gaat de import verder.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Laat de aanmeldvelden leeg om het bord zonder bestanden te importeren of verwijder het vinkje bij"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Onder",

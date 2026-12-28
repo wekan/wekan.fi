@@ -489,17 +489,19 @@ the import downloads each file with them, as Basic `apikey:<key>`, the way the
 API documents. A work-package collection embeds attachments only when the
 export asks for them.
 
-The address and the sign-in go with that one import: they are sent only to the
-address typed there (an export file names any URL it likes, and one pointing
-an attachment elsewhere gets no sign-in), never stored and never logged, and
-the token field is emptied when Import is pressed. Every download goes through
-the import's SSRF guard, which checks each redirect and drops the sign-in on a
-redirect to another host, and lands in Admin Panel → Attachments → Default
-Storage like any upload. A file that cannot be fetched is on the loss report
-with the reason, and the import goes on. Leaving the fields empty imports the
-board without its files. Unticking **Attachments** under what to include
-leaves them out too. A service on a private address is refused by the same
-guard. `models/lib/importAttachmentAuth.js` decides what is asked of whom.
+The service address and credentials are used only for this import. WeKan
+neither saves nor logs them. Credentials go only to the configured service,
+even if the export links to files elsewhere. Starting the import clears
+the token field.
+
+The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.
+
+Files go to **Admin Panel → Attachments → Default Save Storage**.
+If a download fails, the loss report explains why and the import continues.
+
+To import the board without files, leave the sign-in fields empty or deselect **Attachments**.
+
+`models/lib/importAttachmentAuth.js` decides what is asked of whom.
 Through the REST API (`POST /api/boards/import/<source>`), send the same as
 `"attachmentAuth": { "url": ..., "username": ..., "token": ... }` beside
 `"board"`.
