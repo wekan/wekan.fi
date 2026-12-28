@@ -756,3 +756,46 @@ test('European guides translate shared link and test labels in their page contex
     }
   }
 });
+
+test('European guides translate all card, list and swimlane menu headings and titles', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const headings = [];
+  for (const section of ['Cards', 'Lists', 'Swimlanes']) {
+    const dir = 'docs/Features/' + section;
+    for (const file of fs.readdirSync(dir).filter(name => name.endsWith('.md'))) {
+      const title = fs.readFileSync(dir + '/' + file, 'utf8').split('\n')[0].slice(2);
+      if (title.includes(' menu / ')) headings.push(['/' + dir + '/' + file.slice(0, -3) + '/', title]);
+    }
+  }
+  assert.ok(headings.length >= 19);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const [path, title] of headings) {
+      const t = translator(dictionary, path);
+      const label = t(title);
+      assert.ok(label && t(title + ' · WeKan Docs')?.startsWith(label + ' · '), name + ' ' + title);
+      if (title.includes(', ')) assert.ok(label.includes(', '), name + ' ' + title);
+    }
+    const card = translator(dictionary, '/docs/Features/Cards/Copy-Card/');
+    assert.ok(card("Card menu (☰ in the opened card's header,")?.includes('☰'), name);
+    for (const type of ['List', 'Swimlane']) {
+      const t = translator(dictionary, '/docs/Features/' + type + 's/Star/');
+      assert.ok(t(type + ' menu (☰ in the ' + type.toLowerCase() + ' header) →')?.endsWith(') →'), name);
+    }
+  }
+});
+
+test('paired actions preserve exact translations and leave unknown actions alone', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Cards/Watch-Star/';
+  const dictionary = {'Card menu': 'Kortin valikko', __docs: {'@menu': {Watch: 'Seuraa', Star: 'Merkitse tähdellä'}}};
+  const label = 'Card menu / Watch, Star';
+  assert.equal(translator(dictionary, page)(label), 'Kortin valikko / Seuraa, Merkitse tähdellä');
+  assert.equal(translator(dictionary, page)('Card menu / Watch, Unknown'), undefined);
+  assert.equal(translator(dictionary, page)('Watch, Star'), undefined);
+  assert.equal(translator(dictionary, '/')(label), undefined);
+  dictionary.__docs[page] = {[label]: 'Kortin seuraaminen ja merkitseminen tähdellä'};
+  assert.equal(translator(dictionary, page)(label), dictionary.__docs[page][label]);
+});

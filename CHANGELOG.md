@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate card, list and swimlane menu names and header instructions in European languages. Reuse action labels in guide titles and search, including paired actions. Thanks to xet7.
+
 - Translate links to supported formats and kanban boards, board creation notes and test references in European languages. Verify translated and English searches in the Taiga guide. Thanks to xet7.
 
 - Translate the 3D retry instructions in European languages and explain the timeout in eight more languages. Test search with the translated and English retry button labels. Thanks to xet7.

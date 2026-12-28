@@ -169,6 +169,17 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      for (const [guide, title] of [
+        ['Cards/Watch-Star/', 'Card menu / Watch, Star'],
+        ['Lists/Select-All-Cards/', 'List menu / Select all cards in this list'],
+        ['Swimlanes/Select-Color/', 'Swimlane menu / Select Color'],
+      ]) {
+        const target = '/docs/Features/' + guide;
+        const translated = translator(dictionary, target)(title);
+        assert.ok(translated, name + ' ' + title);
+        check(translated, localized, name, target);
+        check(title, localized, name, target);
+      }
       const taiga = formats + 'Taiga/';
       const taigaLabel = translator(dictionary, taiga);
       for (const phrase of ['format coverage table', 'creates the board.']) {

@@ -52,12 +52,18 @@ export function translator(dictionary, page) {
     if (!value && label.includes(separator)) {
       // The final item in an import path names the format or product.
       const importSource = label.startsWith('All Boards → Add Board → Import → Import board → ');
-      const menu = separator === ' → ' && docs?.['@menu'];
+      const actionMenu = /^(?:Card|List|Swimlane) menu \/ /u.test(label);
+      const menu = (separator === ' → ' || actionMenu) && docs?.['@menu'];
       const item = name => /^[A-Z]{2,}$/.test(name) ? name : heading(name, menu);
       const parts = label.split(separator).map((part, index, path) => {
         if (importSource && index === 4 && path.length === 5) return part;
         const translated = item(part);
-        if (translated || separator !== ' → ' || !part.includes(' / ')) return translated;
+        if (translated) return translated;
+        if (actionMenu && index === 1 && part.includes(', ')) {
+          const actions = part.split(', ').map(item);
+          if (actions.every(Boolean)) return actions.join(', ');
+        }
+        if (separator !== ' → ' || !part.includes(' / ')) return;
         const choices = part.split(' / ').map(item);
         if (choices.every(Boolean)) return choices.join(' / ');
       });

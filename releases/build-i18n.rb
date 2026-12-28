@@ -55,6 +55,10 @@ def build_translations(output)
       next if text.empty?
       folded = text.downcase
       next unless variants[folded].add?(text)
+      # Some actions only appear in headings, sometimes as a pair.
+      if (actions = text[/\A(?:Card|List|Swimlane) menu \/ (.+)\z/, 1])
+        menu_parts.merge(actions.split(", "))
+      end
       if text.include?(" → ") && path.start_with?("#{output}/docs/")
         text.split(%r{ → | / }).each do |part|
           menu_parts << part
@@ -71,6 +75,8 @@ def build_translations(output)
     end
   end
 
+  # A menu name may otherwise occur only in lowercase in running text.
+  ["Card menu", "List menu", "Swimlane menu"].each { |name| variants[name.downcase] << name }
   menu_keys = {}
   menu_parts.each do |part|
     keys = candidates.fetch(part.downcase, nil)
