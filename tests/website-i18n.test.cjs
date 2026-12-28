@@ -1477,12 +1477,12 @@ test('Product backlog fields, multiple releases and page size follow the app cat
   }
 });
 
-test('Sprint setup and planning use the labels of the board and sprint forms', async () => {
+test('Sprint instructions match Scrum forms and the close and cancel confirmations', async () => {
   const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
   const {translator} = await import('../js/translate-text.mjs');
   const page = '/docs/Features/Board-Header/Board-Views/Scrum/Sprints/';
   const article = read(page.slice(1) + 'index.html').split('<article class="documentation">')[1];
-  const steps = article.slice(article.indexOf('Configure the board ('), article.indexOf('Close or cancel a sprint'));
+  const steps = article.slice(article.indexOf('Configure the board ('), article.indexOf('<h2', article.indexOf('Close or cancel a sprint')));
   const en = require('../i18n/data/en.i18n.json');
   const fields = [
     'scrum-settings', 'scrum-enabled', 'scrum-working-days', 'scrum-estimate-source',
@@ -1490,6 +1490,10 @@ test('Sprint setup and planning use the labels of the board and sprint forms', a
     'scrum-completion-policy', 'scrum-policy-dueComplete', 'scrum-policy-doneLists', 'save',
     'scrum-edit-sprint', 'name', 'scrum-sprint-goal', 'start', 'card-end', 'scrum-capacity',
     'scrum-new-sprint', 'scrum-product-backlog', 'scrum-sprint', 'scrum-start-sprint',
+    'scrum-rollover-sprint', 'scrum-close-sprint', 'scrum-confirm-close', 'scrum-cancel-reason',
+    'scrum-cancel-sprint', 'scrum-confirm-cancel', 'scrum-resume-close', 'scrum-releases',
+    'scrum-release', 'add', 'scrum-product-goal', 'status', 'scrum-released-at', 'scrum-notes',
+    'scrum-events', 'scrum-event-kind', 'date', 'scrum-timebox', 'scrum-follow-up-cards', 'history',
   ];
   for (const key of fields) assert.ok(steps.includes('>' + en[key] + '<'), key);
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {

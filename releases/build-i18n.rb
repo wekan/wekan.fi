@@ -142,6 +142,7 @@ def build_translations(output)
                      scrum-edit-sprint name scrum-sprint-goal start card-end scrum-capacity scrum-new-sprint
                      scrum-product-backlog scrum-start-sprint scrum-rollover-sprint scrum-close-sprint
                      scrum-cancel-reason scrum-cancel-sprint scrum-resume-close scrum-releases add
+                     scrum-confirm-close scrum-confirm-cancel scrum-product-goal
                      scrum-release status scrum-released-at scrum-notes scrum-events scrum-event-kind
                      date scrum-timebox scrum-follow-up-cards history]
       elsif guide_name == "Product-Backlog"

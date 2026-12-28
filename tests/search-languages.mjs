@@ -309,7 +309,10 @@ try {
       const sprints = views + 'Scrum/Sprints/';
       const setup = translator(dictionary, sprints);
       for (const source of ['Open the settings at the top of the view or in the board menu.',
-        'Plan and start a sprint', 'Select the planned sprint and start it.']) {
+        'Plan and start a sprint', 'Select the planned sprint and start it.',
+        'Close or cancel a sprint', 'To cancel a planned or active sprint, enter a reason.',
+        'If closing was interrupted, select the sprint and resume.',
+        'Select a sprint, then edit an existing event or add one.']) {
         const value = setup(source);
         assert.ok(value && localized.get(sprints).body.includes(value), name + ' ' + source);
         check(source, localized, name, sprints);

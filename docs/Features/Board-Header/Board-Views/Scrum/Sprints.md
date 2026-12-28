@@ -47,25 +47,34 @@ Scrum accountabilities do not grant additional permissions.
 4. Assign cards in the table under the sprint or in [Product Backlog](Product-Backlog.md).
 5. Select the planned sprint and start it. **Sprint** → **Start sprint**.
 
-**Close or cancel a sprint:**
+**Close or cancel a sprint**
 
-1. Choose the active sprint in **Sprint**.
-2. In **Move unfinished work to**, choose another planned sprint or
-   **Product Backlog**, and click **Close sprint**.
-3. Or write a **Cancellation reason** and click **Cancel sprint**.
-4. If a close was interrupted, choose the sprint and click **Resume
-   interrupted sprint close**.
+- To close the active sprint, move unfinished cards to a planned sprint or the product backlog.
+  **Sprint** → **Move unfinished work to** → **Close sprint**.
 
-**Releases:** in **Releases and increments**, choose **Add** or an existing
-release in **Release**, fill in **Name**, goal, **Start**, **End**,
-**Status**, **Released at** and **Notes and outcomes**, and click **Save**.
+  > Close this sprint and save its results? Unfinished cards will move to the selected destination.
 
-**Sprint events:** with a sprint chosen, choose **Add** or an existing event in
-**Sprint events**, set **Event type**, **Name**, **Date**, **Timebox
-(minutes)**, **Notes and outcomes** and **Follow-up cards**, and click
-**Save**.
+- To cancel a planned or active sprint, enter a reason.
+  **Sprint** → **Cancellation reason** → **Cancel sprint**.
 
-**Undo a Scrum change:** click **History** in the toolbar.
+  > Cancel this sprint? Its cards retain their membership until reassigned.
+
+- If closing was interrupted, select the sprint and resume.
+  **Sprint** → **Resume interrupted sprint close**.
+
+**Releases and increments**
+
+1. Select an existing release or add one. **Release** → **Add**.
+2. **Name**, **Product Goal**, **Start**, **End**, **Status**, **Released at**, **Notes and outcomes**.
+3. **Save**.
+
+**Sprint events**
+
+1. Select a sprint, then edit an existing event or add one. **Sprint** → **Sprint events** → **Add**.
+2. **Event type**, **Name**, **Date**, **Timebox (minutes)**, **Notes and outcomes**, **Follow-up cards**.
+3. **Save**.
+
+To undo a Scrum change, open the history in the toolbar. **History**.
 
 ## How the numbers are calculated
 

@@ -248,6 +248,13 @@
     "Optional fields —": "Nem kötelező mezők —",
     "clears the form for another sprint.": "törli az űrlap tartalmát a következő sprinthez.",
     "Assign cards in the table under the sprint or in": "Rendelje hozzá a kártyákat a sprint alatti táblázatban vagy itt:",
-    "Select the planned sprint and start it.": "Válassza ki a tervezett sprintet, és indítsa el."
+    "Select the planned sprint and start it.": "Válassza ki a tervezett sprintet, és indítsa el.",
+    "Close or cancel a sprint": "Sprint lezárása vagy megszakítása",
+    "To close the active sprint, move unfinished cards to a planned sprint or the product backlog.": "Az aktív sprint lezárásához helyezze át a befejezetlen kártyákat egy tervezett sprintbe vagy a termék feladatlistájára.",
+    "To cancel a planned or active sprint, enter a reason.": "Tervezett vagy aktív sprint megszakításához adja meg az okot.",
+    "If closing was interrupted, select the sprint and resume.": "Ha a lezárás félbeszakadt, válassza ki a sprintet, és folytassa a lezárást.",
+    "Select an existing release or add one.": "Válasszon egy meglévő kiadást, vagy adjon hozzá újat.",
+    "Select a sprint, then edit an existing event or add one.": "Válasszon sprintet, majd szerkesszen egy meglévő eseményt, vagy adjon hozzá újat.",
+    "To undo a Scrum change, open the history in the toolbar.": "Scrum-módosítás visszavonásához nyissa meg az előzményeket az eszköztáron."
   }
 }

@@ -1022,6 +1022,13 @@
     "Optional fields —": "Valinnaiset kentät —",
     "clears the form for another sprint.": "tyhjentää lomakkeen seuraavaa sprinttiä varten.",
     "Assign cards in the table under the sprint or in": "Liitä kortit sprinttiin sen alla olevassa taulukossa tai näkymässä",
-    "Select the planned sprint and start it.": "Valitse suunniteltu sprintti ja käynnistä se."
+    "Select the planned sprint and start it.": "Valitse suunniteltu sprintti ja käynnistä se.",
+    "Close or cancel a sprint": "Sprintin päättäminen tai peruuttaminen",
+    "To close the active sprint, move unfinished cards to a planned sprint or the product backlog.": "Kun päätät käynnissä olevan sprintin, siirrä keskeneräiset kortit suunniteltuun sprinttiin tai tuotteen kehitysjonoon.",
+    "To cancel a planned or active sprint, enter a reason.": "Jos peruutat suunnitellun tai käynnissä olevan sprintin, kirjoita peruutuksen syy.",
+    "If closing was interrupted, select the sprint and resume.": "Jos päättäminen keskeytyi, valitse sprintti ja jatka sen päättämistä.",
+    "Select an existing release or add one.": "Valitse olemassa oleva julkaisu tai lisää uusi.",
+    "Select a sprint, then edit an existing event or add one.": "Valitse sprintti ja muokkaa sitten aiempaa tapahtumaa tai lisää uusi.",
+    "To undo a Scrum change, open the history in the toolbar.": "Jos haluat kumota Scrum-muutoksen, avaa historia työkaluriviltä."
   }
 }
