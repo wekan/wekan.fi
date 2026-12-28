@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Add git pull and git push to the first build.sh menu item. Sync the current branch with origin before pushing and retry once if the push fails. Thanks to xet7.
+
 - Translate passkey setup, device loss and sign-out instructions across Europe. Use the Member Settings help and confirmation in every language and verify bilingual searches. Thanks to xet7.
 
 - Translate password reset and one-time code instructions across Europe. Match form labels in all languages and verify searches for both sign-in guides. Thanks to xet7.
