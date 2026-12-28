@@ -934,3 +934,21 @@ test('European site bookmark steps preserve the URL, protocols, controls and pre
     assert.match(localized[2], / ×,? \S/u, name);
   }
 });
+
+test('European preview instructions keep WeKan and JavaScript names in the rendered paragraphs', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="save-and-open-a-site">')[1].split('</ol>')[1];
+  const [windows, frames] = section.split('<p>').slice(1, 3).map(p => p.split('</p>')[0]);
+  assert.ok(windows.startsWith('You can keep several previews'));
+  assert.ok(frames.startsWith('A site on another origin'));
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    assert.match(t(windows), /WeKan/u, name);
+    if (/^(?:cs|da|de|el|es|et|fi|fr|hr|hu|it|nb|nl|pl|pt|ro|ru|sk|sl|sv|uk|vl)(?:[-_]|$)/u.test(name)) {
+      assert.match(t(frames), /JavaScript.*WeKan/u, name);
+    }
+  }
+});

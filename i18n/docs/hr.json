@@ -144,6 +144,8 @@
     ". Choose": ". Odaberite",
     ". WeKan accepts HTTP and HTTPS addresses without embedded credentials.": ". WeKan prihvaća HTTP i HTTPS adrese bez ugrađenih podataka za prijavu.",
     "Choose the link icon or the site name to open the website inside WeKan. Drag the title bar to move the popup, resize it at the edge, or choose": "Odaberite ikonu poveznice ili naziv web-mjesta da biste ga otvorili u WeKanu. Povucite naslovnu traku za pomicanje skočnog prozora, povucite rub za promjenu veličine ili odaberite",
-    "to close it.": "za zatvaranje."
+    "to close it.": "za zatvaranje.",
+    "You can keep several previews open. Select a title bar to bring that window forward. Closing one leaves the others open. Signing out of WeKan or disabling website bookmarks closes all previews.": "Možete držati otvoreno više prozora za pretpregled. Odaberite naslovnu traku prozora da biste ga postavili u prvi plan. Kad zatvorite jedan, ostali ostaju otvoreni. Odjavom iz WeKana ili isključivanjem zabilješki web-mjesta zatvaraju se svi pretpregledi.",
+    "A site on another origin can run JavaScript and submit its own sign-in form. WeKan filters messages from the previews and their nested frames. Links on the same origin as the main WeKan keep stricter storage and form restrictions. Browsers can limit cookies in embedded sites. If a site blocks embedding or sign-in fails, use the link above the preview to open the site in a separate tab.": "Web-mjesto drugog izvora može pokretati JavaScript i slati vlastiti obrazac za prijavu. WeKan filtrira poruke iz pretpregleda i njihovih ugniježđenih okvira. Za poveznice istog izvora kao glavna instanca WeKana vrijede stroža ograničenja pohrane i obrazaca. Preglednici mogu ograničiti kolačiće na ugrađenim web-mjestima. Ako web-mjesto ne dopušta ugrađivanje ili prijava ne uspije, otvorite ga u zasebnoj kartici putem poveznice iznad pretpregleda."
   }
 }

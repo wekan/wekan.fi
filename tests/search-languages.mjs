@@ -16,6 +16,9 @@ const formats = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
 const asana = formats + 'Asana/';
 const recovery = formats + 'Import-Run-Recovery/';
 const english = read('i18n/data/en.i18n.json');
+const previewSteps = Object.values(english).filter(text =>
+  text.startsWith('You can keep several previews') || text.startsWith('A site on another origin'));
+assert.equal(previewSteps.length, 2);
 // The source links follow these fragments. Translations may reorder numbers or use different group separators.
 const normalizeNumbers = text => text.replace(/(\d)[.,\s](?=\d{3}\b)/gu, '$1');
 const numbers = text => normalizeNumbers(text).match(/\d+/g).sort();
@@ -201,6 +204,14 @@ try {
         assert.ok(label && localized.get(bookmarks).body.includes(label), name + ' ' + phrase);
         check(label, localized, name, bookmarks);
         check(phrase, localized, name, bookmarks);
+      }
+      for (const step of previewSteps) {
+        const label = bookmarkText(step);
+        if (!label && step.startsWith('A site on another origin')) continue;
+        assert.ok(label && localized.get(bookmarks).body.includes(label), name + ' preview');
+        for (const text of [step, label]) {
+          check(text.split(' ').slice(0, 5).join(' '), localized, name, bookmarks);
+        }
       }
       const watch = '/docs/Features/Cards/Watch-Star/';
       const cardStep = translator(dictionary, watch);
