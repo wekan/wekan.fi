@@ -487,5 +487,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". API REST tesseram non accipit. Primum data pete, deinde ea mitte.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Pagina importationis notas a Google petit. Si API REST uteris, eadem tessera notas ipse pete atque mitte.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Data ipse pete per vocationes API supra scriptas aut per programma clientis."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "unam tabulam importat. Mitte archivum",
+    "is sent as": "hac forma",
+    ", a": "aut",
+    "as its text.": "ut textum.",
+    "exports all boards, with an optional": "omnes tabulas exportat. Adde",
+    "for selected boards.": "ut eas tantum tabulas exportes."
   }
 }

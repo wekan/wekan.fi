@@ -488,5 +488,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". API-ja REST nuk pranon token. Fillimisht merrni të dhënat dhe pastaj dërgojini.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Faqja e importimit i merr shënimet nga Google. Me API-në REST, merrini vetë shënimet me të njëjtin token dhe dërgojini.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Merrini vetë të dhënat me thirrjet e mësipërme të API-së ose me klientin."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "importon një tabelë. Dërgoni arkivin",
+    "is sent as": "në formën",
+    ", a": "ose",
+    "as its text.": "si tekst.",
+    "exports all boards, with an optional": "eksporton të gjitha tabelat. Shtoni",
+    "for selected boards.": "për të eksportuar vetëm ato tabela."
   }
 }

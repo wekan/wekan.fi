@@ -486,5 +486,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". L-API REST ma taċċettax token. L-ewwel ġib id-data u mbagħad ibgħatha.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Il-paġna tal-importazzjoni ġġib in-noti minn Google. Bl-API REST, ġib in-noti int stess bl-istess token u ibgħathom.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Ġib id-data int stess bis-sejħiet tal-API ta’ hawn fuq jew bil-klijent."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "jimporta tavla waħda. Ibgħat l-arkivju",
+    "is sent as": "fil-forma",
+    ", a": "jew",
+    "as its text.": "bħala test.",
+    "exports all boards, with an optional": "jesporta t-twavel kollha. Żid",
+    "for selected boards.": "biex tesporta dawk il-bordijiet biss."
   }
 }

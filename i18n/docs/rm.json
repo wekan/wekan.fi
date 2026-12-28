@@ -485,5 +485,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". L’API REST n’accepta nagin token. Emprim retrai las datas e lura las tramettai.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". La pagina d’import retira las notas da Google. Cun l’API REST retrai sezs las notas cun il medem token e las tramettai.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Retrai sezs las datas cun ils cloms API surmenziunads u cun il client."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "importa ina tavla. Tramettai l’archiv",
+    "is sent as": "en la furma",
+    ", a": "u",
+    "as its text.": "sco text.",
+    "exports all boards, with an optional": "exporta tut las tavlas. Agiuntai",
+    "for selected boards.": "per exportar mo questas tabellas."
   }
 }

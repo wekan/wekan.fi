@@ -486,5 +486,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API tekur ikki ímóti atgongdarmerki. Heinta fyrst dáturnar og send tær síðani.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Innflutningssíðan heintar viðmerkingarnar frá Google. Við REST API skalt tú sjálvur heinta tær við sama atgongdarmerki og senda tær.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Heinta sjálvur dáturnar við API-køllunum omanfyri ella við viðskiftaforritinum."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "flytur eina talvu inn. Send savnið",
+    "is sent as": "á forminum",
+    ", a": "ella",
+    "as its text.": "sum tekst.",
+    "exports all boards, with an optional": "flytur allar talvur út. Legg afturat",
+    "for selected boards.": "fyri bert at flyta hesar talvur út."
   }
 }

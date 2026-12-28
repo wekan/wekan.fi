@@ -81,6 +81,8 @@ const importHeadings = [
   [formats + 'Self-Hosted-Imports/', 'Repeating a self-hosted API import'],
 ];
 const importLimits = [
+  [formats + 'Vikunja/', english['wekan-fi-text-f13ff71bcc07b50e53db'], 'DAY'],
+  [formats + 'Vikunja/', english['wekan-fi-text-e99843215632782150cc'], 'POSITION_STEP'],
   [formats + 'Planka/', english['wekan-fi-text-4d160ac28a4618f45578'], 'MAX_COMMENT_PAGES'],
   [formats + 'Trello/', english['wekan-fi-text-699f4334d235cfe55067'], 'MAX_WARNINGS'],
   [formats + 'Pivotal-Tracker/', english['wekan-fi-text-9726f30fea1b486c03a4'], 'MAX_OWNERS'],
@@ -1094,6 +1096,32 @@ try {
         assert.ok(warning?.endsWith('(') && warning !== source, name + ' missing ' + source);
         assert.deepEqual(sizeTokens(warning), sizeTokens(source), name + ' ' + source);
       }
+      for (const service of ['Vikunja', 'Businessmap', 'Teamwork', 'Rules', 'Wrike']) {
+        const target = formats + service + '/';
+        const t = translator(dictionary, target);
+        const slug = service === 'Rules' ? 'wekan' : service.toLowerCase();
+        const command = (...parts) => {
+          const translated = parts.map((part, i) => i % 2 ? t(part) : part);
+          assert.ok(translated.every(Boolean), name + ' ' + service);
+          check(translated.join(''), localized, name, target);
+          check(parts.join(''), localized, name, target);
+        };
+        if (service === 'Vikunja') {
+          command('POST /api/boards/import/vikunja ', 'imports one board. The', ' .zip ',
+            'is sent as', ' { "zipBase64": "…" }', ', a', ' data.json ', 'as its text.');
+        } else if (service !== 'Rules') {
+          command('POST /api/boards/import/' + slug + ' ', 'imports one file.');
+        }
+        if (service !== 'Rules' && service !== 'Wrike') {
+          command('GET /api/boards/:boardId/export/' + slug + '?authToken=… ', 'exports one board.');
+        }
+        if (service !== 'Wrike') {
+          const vikunja = service === 'Vikunja';
+          command('GET /api/export-all-boards/' + slug + '?authToken=… ',
+            vikunja ? 'exports all boards, with an optional' : 'exports all boards you can export; add',
+            ' &boardIds=ID1,ID2 ', vikunja ? 'for selected boards.' : 'to export only those boards.');
+        }
+      }
       for (const [page, source, constant = ''] of importLimits) {
         const limit = translator(dictionary, page)(source);
         assert.ok(limit && limit !== source, name + ' missing import limit on ' + page);
@@ -1101,6 +1129,10 @@ try {
         if (source.startsWith('One Notion database CSV')) assert.deepEqual(sizeTokens(limit), sizeTokens(source), name);
         if (source.includes('N more')) assert.ok(limit.includes('N'), name + ' remaining count');
         assert.ok(limit.endsWith('('), name + ' missing opening parenthesis before source link');
+        if (constant === 'DAY') {
+          assert.match(limit, /^86 400 s = .+, 7 × 86 400 s = .+\. \($/u, name);
+        }
+        if (constant === 'POSITION_STEP') assert.ok(limit.includes('Vikunja'), name);
         if (constant) {
           for (const token of source.match(/Trello|API|\.zip|GB|MB/gu) || []) {
             assert.ok(limit.includes(token), name + ' missing ' + token);

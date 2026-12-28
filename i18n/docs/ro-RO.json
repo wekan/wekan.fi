@@ -486,5 +486,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". Interfața API REST nu acceptă un token. Mai întâi preluați datele, apoi trimiteți-le.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Pagina de import preia notițele de la Google. Dacă folosiți API-ul REST, preluați singuri notițele cu același token și trimiteți-le.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Preluați datele folosind apelurile API de mai sus sau clientul."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "importă un panou. Trimiteți arhiva",
+    "is sent as": "sub forma",
+    ", a": "sau",
+    "as its text.": "ca text.",
+    "exports all boards, with an optional": "exportă toate panourile. Adăugați",
+    "for selected boards.": "pentru a exporta doar acele panouri."
   }
 }

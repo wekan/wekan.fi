@@ -487,5 +487,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". A REST API no accepta o token. Obtiene primero os datos y dimpués ninvia-los.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". A pachina d’importación obtiene as notas de Google. Con a REST API, obtiene-las tu con o mesmo token y ninvia-las.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Obtiene o JSON con as clamadas a l’API d’alto u con o client."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "importa un tablero. Ninvia o fichero",
+    "is sent as": "en a forma",
+    ", a": "u",
+    "as its text.": "como texto.",
+    "exports all boards, with an optional": "exporta totz os tableros. Anyade",
+    "for selected boards.": "ta exportar nomás ixos tableros."
   }
 }

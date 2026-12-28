@@ -487,5 +487,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". Ní ghlacann an API REST le ceadchomhartha. Faigh na sonraí ar dtús agus seol iad ansin.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Faigheann an leathanach iompórtála na nótaí ó Google. Leis an API REST, faigh na nótaí tú féin leis an gceadchomhartha céanna agus seol iad.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Faigh na sonraí tú féin leis na glaonna API thuas nó leis an gcliant."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "iompórtálann sé clár amháin. Seol an chartlann",
+    "is sent as": "san fhoirm",
+    ", a": "nó",
+    "as its text.": "mar théacs.",
+    "exports all boards, with an optional": "easpórtálann sé gach clár. Cuir leis",
+    "for selected boards.": "chun na cláir sin amháin a easpórtáil."
   }
 }

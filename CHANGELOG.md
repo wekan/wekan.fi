@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate Vikunja repeat intervals, position spacing and API instructions in 88 European catalogs. Check full import and export requests in five guides, including optional board selection. Thanks to xet7.
+
 - Translate Planka comment limits, Trello archive and warning limits, Pivotal Tracker owners and Vikunja attribute limits in 88 European website catalogs. Check the numbers and the adjacent source constants in search results. Thanks to xet7.
 
 - Translate how to submit fetched JSON from Google Keep, Google Tasks and Microsoft To Do in 88 European catalogs. Verify that search finds each complete request with its original payload. Thanks to xet7.

@@ -485,5 +485,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST APIak ez du tokenik onartzen. Lehenik eskuratu datuak eta gero bidali.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Inportazio-orriak Google-tik eskuratzen ditu oharrak. REST APIa erabiltzean, eskuratu oharrak zeuk token berarekin eta bidali.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Eskuratu datuak zeuk goiko API-deien bidez edo bezeroarekin."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "taula bat inportatzen du. Bidali artxiboa",
+    "is sent as": "honela",
+    ", a": "edo",
+    "as its text.": "testu gisa.",
+    "exports all boards, with an optional": "taula guztiak esportatzen ditu. Gehitu",
+    "for selected boards.": "taula horiek soilik esportatzeko."
   }
 }

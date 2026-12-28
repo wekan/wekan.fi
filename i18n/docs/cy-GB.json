@@ -487,5 +487,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". Nid yw’r API REST yn derbyn tocyn. Cyrchwch y data yn gyntaf ac yna anfonwch nhw.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Mae’r dudalen fewnforio yn cyrchu’r nodiadau o Google. Gyda’r API REST, cyrchwch y nodiadau eich hun gyda’r un tocyn ac anfonwch nhw.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Cyrchwch y data eich hun gyda’r galwadau API uchod neu gyda’r cleient."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "yn mewnforio un bwrdd. Anfonwch y ffeil",
+    "is sent as": "ar y ffurf",
+    ", a": "neu",
+    "as its text.": "fel testun.",
+    "exports all boards, with an optional": "yn allforio pob bwrdd. Ychwanegwch",
+    "for selected boards.": "i allforio’r byrddau hynny yn unig."
   }
 }

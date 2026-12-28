@@ -487,5 +487,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". Rozhranie REST API neprijíma token. Najprv načítajte údaje a potom ich odošlite.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Stránka importu načíta poznámky zo služby Google. Pri použití REST API načítajte poznámky sami pomocou rovnakého tokenu a odošlite ich.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Načítajte údaje sami pomocou vyššie uvedených volaní API alebo klienta."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "importuje jednu tabuľu. Odošlite archív",
+    "is sent as": "v tvare",
+    ", a": "alebo",
+    "as its text.": "ako text.",
+    "exports all boards, with an optional": "exportuje všetky tabule. Pridajte",
+    "for selected boards.": "ak chcete exportovať iba tieto nástenky."
   }
 }

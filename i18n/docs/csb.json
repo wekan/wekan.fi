@@ -484,5 +484,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API nie przëjimô tokena. Nôprzód zladëjë pòdôwczi, a pòtem je wëslë.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Starńka impòrtu ladëje zôpiszczi z Google. Z REST API zladëjë je sóm z tim samim tokenã i wëslë je.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Zladëjë pòdôwczi sóm przez wëżi pòdóné wëwołania API abò przez klienta."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "impòrtëje jedną tablëcã. Wëslë lopk",
+    "is sent as": "w fòrmie",
+    ", a": "abò",
+    "as its text.": "jakno tekst.",
+    "exports all boards, with an optional": "ekspòrtëje wszëtczé tablëce. Dodôj",
+    "for selected boards.": "żebë eksportowac blós te tôfle."
   }
 }

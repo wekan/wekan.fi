@@ -531,5 +531,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API не принимает токен. Сначала получите данные, затем отправьте их.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Страница импорта загружает заметки из Google. При работе с REST API самостоятельно получите заметки с тем же токеном и отправьте их.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Получите данные самостоятельно с помощью приведённых выше вызовов API или клиента."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "импортирует одну доску. Отправьте архив",
+    "is sent as": "в виде",
+    ", a": "или",
+    "as its text.": "как текст.",
+    "exports all boards, with an optional": "экспортирует все доски. Добавьте",
+    "for selected boards.": "чтобы экспортировать только эти доски."
   }
 }

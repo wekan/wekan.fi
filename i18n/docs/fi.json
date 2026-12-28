@@ -1263,5 +1263,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST-rajapinta ei ota vastaan To Don käyttöoikeustunnusta. Hae tiedot ensin ja lähetä ne sitten.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Tuontisivu hakee muistiinpanot Googlesta. Jos käytät REST-rajapintaa, hae muistiinpanot itse samalla käyttöoikeustunnuksella ja lähetä ne.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Hae tiedot itse yllä olevilla API-kutsuilla tai asiakasohjelmalla."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "tuo yhden taulun. Lähetä arkisto",
+    "is sent as": "muodossa",
+    ", a": "tai",
+    "as its text.": "tekstinä.",
+    "exports all boards, with an optional": "vie kaikki taulut. Lisää",
+    "for selected boards.": "jos haluat viedä vain kyseiset taulut."
   }
 }

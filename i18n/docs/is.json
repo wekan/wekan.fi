@@ -484,5 +484,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API tekur ekki við tákni. Sæktu gögnin fyrst og sendu þau síðan.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Innflutningssíðan sækir glósurnar frá Google. Ef þú notar REST API skaltu sækja glósurnar sjálfur með sama tákni og senda þær.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Sæktu gögnin sjálfur með API-köllunum hér að ofan eða með biðlaranum."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "flytur inn eina töflu. Sendu safnskrána",
+    "is sent as": "á forminu",
+    ", a": "eða",
+    "as its text.": "sem texta.",
+    "exports all boards, with an optional": "flytur út allar töflur. Bættu við",
+    "for selected boards.": "til að flytja aðeins þessar töflur út."
   }
 }

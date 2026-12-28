@@ -488,5 +488,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API nepriima prieigos rakto. Pirmiausia gaukite duomenis, tada juos išsiųskite.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Importavimo puslapis gauna pastabas iš Google. Naudodami REST API patys gaukite pastabas su tuo pačiu prieigos raktu ir jas išsiųskite.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Gaukite duomenis patys naudodami pirmiau pateiktas API užklausas arba kliento programą."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "importuoja vieną lentą. Siųskite archyvą",
+    "is sent as": "tokiu pavidalu",
+    ", a": "arba",
+    "as its text.": "kaip tekstą.",
+    "exports all boards, with an optional": "eksportuoja visas lentas. Pridėkite",
+    "for selected boards.": "jei norite eksportuoti tik tas lentas."
   }
 }

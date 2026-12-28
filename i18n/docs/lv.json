@@ -488,5 +488,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API nepieņem pilnvaru. Vispirms iegūstiet datus un pēc tam tos nosūtiet.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Importēšanas lapa iegūst piezīmes no Google. Ja izmantojat REST API, paši iegūstiet piezīmes ar to pašu pilnvaru un nosūtiet tās.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Iegūstiet datus paši ar iepriekš minētajiem API izsaukumiem vai klientu."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "importē vienu tāfeli. Nosūtiet arhīvu",
+    "is sent as": "šādā formā",
+    ", a": "vai",
+    "as its text.": "kā tekstu.",
+    "exports all boards, with an optional": "eksportē visas tāfeles. Pievienojiet",
+    "for selected boards.": "lai eksportētu tikai šos dēļus."
   }
 }

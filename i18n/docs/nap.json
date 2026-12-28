@@ -487,5 +487,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". L’API REST nun accetta nu token. Primma scarreca ’e date e po’ mànnale.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". ’A paggena ’e mpurtazione scarreca ’e note ’a Google. Cu ll’API REST, scarreca tu ’e note cu ’o stesso token e mànnale.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Scarreca ’e date cu ’e chiamate API ’e ncoppa o cu ’o client."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "mpòrta na lavagna. Manna ll’archivio",
+    "is sent as": "int’ ’a forma",
+    ", a": "o",
+    "as its text.": "comme testo.",
+    "exports all boards, with an optional": "spòrta tutt’ ’e lavagne. Aggiugne",
+    "for selected boards.": "pe spurtà sulo chelle tavule."
   }
 }

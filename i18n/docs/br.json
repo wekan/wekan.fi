@@ -489,5 +489,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". Ne zegemer ket an API REST ur jedouer. Tapit ar roadennoù da gentañ ha kasit anezho da c’houde.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ar bajenn enporzhiañ a dap an notennoù digant Google. Gant an API REST, tapit an notennoù hoc’h-unan gant ar memes jedouer ha kasit anezho.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Tapit ar JSON hoc’h-unan gant galvoù an API a-us pe gant an arval."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "a enporzh un daolenn. Kasit ar restr",
+    "is sent as": "er stumm",
+    ", a": "pe",
+    "as its text.": "evel testenn.",
+    "exports all boards, with an optional": "a ezporzh an holl daolennoù. Ouzhpennit",
+    "for selected boards.": "evit ezporzhiañ an taolennoù-se hepken."
   }
 }

@@ -487,5 +487,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". Cha vel yn API REST goaill rish cowrey. Fow ny fysseree hoshiaght as eisht cur ad ersooyl.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ta duillag y choyrt stiagh geddyn ny noteyn veih Google. Lesh yn API REST, fow ny noteyn oo hene lesh yn chowrey cheddin as cur ad ersooyl.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Fow ny fysseree oo hene lesh ny eamyn API heose ny lesh y chliant."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "t’eh cur stiagh un voayrd. Cur yn tasht-lioar",
+    "is sent as": "ayns y chummey",
+    ", a": "ny",
+    "as its text.": "myr teks.",
+    "exports all boards, with an optional": "t’eh cur magh dy chooilley voayrd. Cur rish",
+    "for selected boards.": "dy chur magh ny boayrdyn shen ynrican."
   }
 }

@@ -484,5 +484,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ei ota tokenad. Ezmäl vaihel sa tiedod, jäl’ges läheta ne.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Tujomisen lehtpol’ sab muštokirjutused Google-päi. REST API:nke sa iče muštokirjutused samal tokenal da läheta ne.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Sa tiedod iče ülähižil API-kucuil vai klientanke."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "tob ühten laudan. Läheta arhiv",
+    "is sent as": "nägel",
+    ", a": "vai",
+    "as its text.": "tekstaks.",
+    "exports all boards, with an optional": "vib kaik laudad. Liža",
+    "for selected boards.": "vaiše neniid laudoid veda."
   }
 }

@@ -487,5 +487,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". L’API REST ùn accetta micca un gettone. Ricuperate prima i dati è dopu mandateli.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". A pagina d’impurtazione ricupereghja e note da Google. Cù l’API REST, ricuperate voi e note cù u listessu gettone è mandatele.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Ricuperate i dati cù e chjame à l’API quì sopra o cù u cliente."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "impurta una tavula. Mandate u schedariu",
+    "is sent as": "in a forma",
+    ", a": "o",
+    "as its text.": "cum’è testu.",
+    "exports all boards, with an optional": "espurta tutte e tavule. Aghjunghjite",
+    "for selected boards.": "per espurtà solu ste tavule."
   }
 }

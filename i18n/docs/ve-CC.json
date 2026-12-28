@@ -487,5 +487,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". L’API REST no aceta token. Prima scariga i dati e dopo màndałi.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ła pàjina de inportasion scariga łe note da Google. Co l’API REST, scariga ti łe note col steso token e màndałe.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Scariga i dati co łe ciamade API de sora o col client."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "inporta na łavagna. Manda l’archivio",
+    "is sent as": "inte ła forma",
+    ", a": "o",
+    "as its text.": "come testo.",
+    "exports all boards, with an optional": "esporta tute łe łavagne. Zonta",
+    "for selected boards.": "par esportar soło quei quadri."
   }
 }

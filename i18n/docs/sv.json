@@ -813,5 +813,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST-API:et tar inte emot någon token. Hämta först uppgifterna och skicka dem sedan.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Importsidan hämtar anteckningarna från Google. När du använder REST-API:et hämtar du själv anteckningarna med samma token och skickar dem.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Hämta själv uppgifterna med API-anropen ovan eller med klienten."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "importerar en tavla. Skicka arkivet",
+    "is sent as": "i formen",
+    ", a": "eller",
+    "as its text.": "som text.",
+    "exports all boards, with an optional": "exporterar alla tavlor. Lägg till",
+    "for selected boards.": "för att bara exportera dessa tavlor."
   }
 }

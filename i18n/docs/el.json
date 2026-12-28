@@ -487,5 +487,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". Το REST API δεν δέχεται διακριτικό. Πρώτα ανακτήστε τα δεδομένα και μετά στείλτε τα.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Η σελίδα εισαγωγής ανακτά τις σημειώσεις από την Google. Όταν χρησιμοποιείτε το REST API, ανακτήστε εσείς τις σημειώσεις με το ίδιο διακριτικό και στείλτε τις.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Ανακτήστε τα δεδομένα με τις παραπάνω κλήσεις API ή με το πρόγραμμα πελάτη."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "εισάγει έναν πίνακα. Στείλτε το αρχείο",
+    "is sent as": "στη μορφή",
+    ", a": "ή",
+    "as its text.": "ως κείμενο.",
+    "exports all boards, with an optional": "εξάγει όλους τους πίνακες. Προσθέστε",
+    "for selected boards.": "για να εξαγάγετε μόνο αυτούς τους πίνακες."
   }
 }

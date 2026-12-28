@@ -488,5 +488,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ii vuostáiváldde beassangilkora. Viečča vuosttaš dieđuid ja sádde daid de.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Sisafievrridansiidu viežžá muitinčállagiid Google:s. Go geavahat REST API, viečča ieš muitinčállagiid seamma beassangilkorin ja sádde daid.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Viečča dieđuid ieš bajábeale API-gohččumiiguin dahje klieanttain."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "sisafievrrida ovtta távvala. Sádde arkiivva",
+    "is sent as": "dán hámis",
+    ", a": "dahje",
+    "as its text.": "teakstan.",
+    "exports all boards, with an optional": "olggosfievrrida buot távvaliid. Lasit",
+    "for selected boards.": "vai sáhtát olggosfievrridit dušše daid távvaliid."
   }
 }

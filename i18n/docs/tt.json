@@ -485,5 +485,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API токен кабул итми. Башта мәгълүматны алыгыз, аннары аны җибәрегез.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Импорт бите язмаларны Google хезмәтеннән ала. REST API кулланганда язмаларны шул ук токен белән үзегез алыгыз һәм җибәрегез.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Мәгълүматны өстәге API чакырулары яки клиент ярдәмендә үзегез алыгыз."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "бер тактаны импортлый. Архивны җибәрегез",
+    "is sent as": "түбәндәге рәвештә",
+    ", a": "яки",
+    "as its text.": "текст итеп.",
+    "exports all boards, with an optional": "барлык такталарны экспортлый. Өстәгез",
+    "for selected boards.": "шул такталарны гына экспортлау өчен."
   }
 }

@@ -487,5 +487,13 @@
     ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ei võta vastu pääsutõendit. Hangi esmalt andmed ja seejärel saada need.",
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Importimisleht hangib märkmed Google’ist. REST API kasutamisel hangi märkmed ise sama pääsutõendiga ja saada need.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Hangi andmed ise ülaltoodud API-kutsete või kliendi abil."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "imports one board. The": "impordib ühe tahvli. Saada arhiiv",
+    "is sent as": "kujul",
+    ", a": "või",
+    "as its text.": "tekstina.",
+    "exports all boards, with an optional": "ekspordib kõik tahvlid. Lisa",
+    "for selected boards.": "ainult nende tahvlite eksportimiseks."
   }
 }
