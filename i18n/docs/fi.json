@@ -860,7 +860,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deckin tuonti tarkistaa kohdepalvelimen ja hylkää yksityiset osoitteet sekä kaikki uudelleenohjaukset.",
     "Files go to": "Tiedostojen tallennuspaikka määritetään kohdassa",
     ". If a download fails, the loss report explains why and the import continues.": ". Jos lataus epäonnistuu, syy näkyy hävikkiraportissa ja tuonti jatkuu.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Voit tuoda taulun ilman tiedostoja jättämällä kirjautumiskentät tyhjiksi tai poistamalla valinnan kohdasta"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Voit tuoda taulun ilman tiedostoja jättämällä kirjautumiskentät tyhjiksi tai poistamalla valinnan kohdasta",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Lisää REST API -pyynnössä vientitiedoston sisältö kenttään board ja kirjautumistiedot kenttään attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Kohdassa",

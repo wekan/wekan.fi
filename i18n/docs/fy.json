@@ -67,7 +67,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "De ymport fan Nextcloud Deck kontrolearret de host en wegeret priveeadressen en alle trochferwizingen.",
     "Files go to": "It opslachplak foar bestannen wurdt ynsteld ûnder",
     ". If a download fails, the loss report explains why and the import continues.": ". As it downloaden mislearret, jout it ferliesrapport de reden en giet de ymport fierder.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Lit de oanmeldfjilden leech om it boerd sûnder bestannen te ymportearjen of helje it finkje fuort by"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Lit de oanmeldfjilden leech om it boerd sûnder bestannen te ymportearjen of helje it finkje fuort by",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Set yn it REST API-fersyk de eksportearre gegevens yn board en de oanmeldgegevens yn attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Kies",

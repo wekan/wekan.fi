@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "S’importadore de Nextcloud Deck controllat su serbidore e refudat indiritzos privados e totu sos torra-indiritzamentos.",
     "Files go to": "Su logu de sos archìvios si cunfigurat in",
     ". If a download fails, the loss report explains why and the import continues.": ". Si un’iscarrigamentu non andat bene, su raportu de sas pèrdidas nde isplicat su motivu e s’importatzione sighit.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Pro importare sa lavagna chena archìvios, lassa bòidos sos campos de atzessu o boga sa seletzione dae"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Pro importare sa lavagna chena archìvios, lassa bòidos sos campos de atzessu o boga sa seletzione dae",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "In sa rechesta a s’API REST, pone sos datos esportados in board e sas credentziales in attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "In",

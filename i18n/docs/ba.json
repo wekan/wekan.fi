@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck импорты серверҙы тикшерә, шәхси адрестарҙы һәм бөтә йүнәлтеүҙәрҙе кире ҡаға.",
     "Files go to": "Файлдар ошо урында һаҡлана",
     ". If a download fails, the loss report explains why and the import continues.": ". Йөкләү уңышһыҙ булһа, юғалтыуҙар отчетында сәбәбе күрһәтелә һәм импорт дауам итә.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Таҡтаны файлһыҙ импортлау өсөн инеү ҡырҙарын буш ҡалдырығыҙ йәки ошо билдәне алығыҙ"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Таҡтаны файлһыҙ импортлау өсөн инеү ҡырҙарын буш ҡалдырығыҙ йәки ошо билдәне алығыҙ",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API һорауында экспорт мәғлүмәттәрен board яланына, ә инеү мәғлүмәттәрен attachmentAuth яланына яҙығыҙ."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Бүлектә",

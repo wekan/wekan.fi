@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Mae mewnforiwr Nextcloud Deck yn gwirio’r gwesteiwr ac yn gwrthod cyfeiriadau preifat a phob ailgyfeiriad.",
     "Files go to": "Caiff ffeiliau eu cadw yn",
     ". If a download fails, the loss report explains why and the import continues.": ". Os bydd lawrlwytho’n methu, mae’r adroddiad colledion yn egluro pam ac mae’r mewnforio’n parhau.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "I fewnforio’r bwrdd heb ffeiliau, gadewch y meysydd mewngofnodi’n wag neu ddad-diciwch"
+    "To import the board without files, leave the sign-in fields empty or deselect": "I fewnforio’r bwrdd heb ffeiliau, gadewch y meysydd mewngofnodi’n wag neu ddad-diciwch",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Yn y cais REST API, rhowch y data a allforiwyd yn board a’r manylion mewngofnodi yn attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "O dan",

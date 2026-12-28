@@ -1245,13 +1245,24 @@ test('European attachment import guides use the configured storage label and dis
       .map(p => p.split('</p>')[0].split(/<[^>]+>/u));
     const deck = format === 'Nextcloud-Deck';
     assert.match(redirects[0], deck ? /rejects private addresses and all redirects/ : /checks each redirect/u);
-    return {page, credentials, redirects, storage, skip, deck};
+    const api = html.slice(start).match(/<p>(In the REST API request,[^<]+)<\/p>([\s\S]*?)<\/pre>/u);
+    assert.ok(api, page);
+    const source = deck ? 'deck' : format.toLowerCase();
+    const example = api[2].replace(/<[^>]+>/gu, '').trim();
+    assert.equal(example.split('\n')[0], 'POST /api/boards/import/' + source);
+    const body = JSON.parse(example.slice(example.indexOf('{')));
+    assert.deepEqual(Object.keys(body), ['board', 'attachmentAuth']);
+    const fields = ['token'];
+    if (source !== 'asana') fields.push('url');
+    if (deck || source === 'jira') fields.push('username');
+    assert.deepEqual(Object.keys(body.attachmentAuth).sort(), fields.sort(), page);
+    return {page, credentials, redirects, storage, skip, deck, instruction: api[1]};
   });
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     if (region(name) !== 'Europe') continue;
     const dictionary = JSON.parse(read('i18n/' + name + '.json'));
     const catalog = require('../i18n/data/' + name + '.i18n.json');
-    for (const {page, credentials, redirects, storage, skip, deck} of guides) {
+    for (const {page, credentials, redirects, storage, skip, deck, instruction} of guides) {
       const t = translator(dictionary, page);
       assert.match(t(credentials[0]), /WeKan/u, name);
       assert.match(t(redirects[0]), deck ? /Nextcloud Deck/u : /SSRF/u, name);
@@ -1260,6 +1271,9 @@ test('European attachment import guides use the configured storage label and dis
       assert.match(t(storage[2]), /^\. \S/u, name);
       assert.match(t(skip[0]), /\S $/u, name);
       assert.ok(t(skip[1]), name);
+      const translated = t(instruction);
+      assert.ok(translated && translated !== instruction, name);
+      assert.deepEqual(translated.match(/attachmentAuth|board/gu), ['board', 'attachmentAuth'], name);
     }
   }
 });

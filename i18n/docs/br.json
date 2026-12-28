@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Enporzhier Nextcloud Deck a wir an ostiz hag a nac’h ar chomlec’hioù prevez hag an holl adheñchadurioù.",
     "Files go to": "Enrollet e vez ar restroù e",
     ". If a download fails, the loss report explains why and the import continues.": ". Ma c’hwit ur pellgargadur e displeg danevell ar c’holloù perak ha kenderc’hel a ra an enporzh.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Evit enporzhiañ an daolenn hep restroù, laoskit ar maeziennoù kevreañ goullo pe diaskit"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Evit enporzhiañ an daolenn hep restroù, laoskit ar maeziennoù kevreañ goullo pe diaskit",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Er reked REST API, lakait ar roadennoù ezporzhiet e board hag ar roadennoù kennaskañ e attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Er rann",

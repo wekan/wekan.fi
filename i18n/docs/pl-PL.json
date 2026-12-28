@@ -110,7 +110,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Importer Nextcloud Deck sprawdza hosta i odrzuca adresy prywatne oraz wszystkie przekierowania.",
     "Files go to": "Miejsce zapisu plików ustawia się w sekcji",
     ". If a download fails, the loss report explains why and the import continues.": ". Jeśli pobieranie się nie uda, raport strat podaje przyczynę, a import trwa dalej.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Aby zaimportować tablicę bez plików, pozostaw pola logowania puste lub odznacz opcję"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Aby zaimportować tablicę bez plików, pozostaw pola logowania puste lub odznacz opcję",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "W żądaniu do API REST umieść wyeksportowane dane w polu board, a dane logowania w polu attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "W sekcji",

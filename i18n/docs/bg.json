@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Импортът от Nextcloud Deck проверява хоста и отхвърля частни адреси и всички пренасочвания.",
     "Files go to": "Файловете се записват в",
     ". If a download fails, the loss report explains why and the import continues.": ". При неуспешно изтегляне отчетът за загубите обяснява причината и импортът продължава.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "За импорт на таблото без файлове оставете полетата за вход празни или махнете отметката от"
+    "To import the board without files, leave the sign-in fields empty or deselect": "За импорт на таблото без файлове оставете полетата за вход празни или махнете отметката от",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "В заявката към REST API поставете експортираните данни в board, а данните за вход в attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "В раздел",

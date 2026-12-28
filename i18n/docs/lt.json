@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck importavimo priemonė tikrina serverį ir atmeta privačius adresus bei visus peradresavimus.",
     "Files go to": "Failų saugojimo vieta nustatoma čia",
     ". If a download fails, the loss report explains why and the import continues.": ". Jei nepavyksta atsisiųsti failo, praradimų ataskaitoje nurodoma priežastis, o importas tęsiamas.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Norėdami importuoti lentą be failų, palikite prisijungimo laukus tuščius arba atžymėkite"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Norėdami importuoti lentą be failų, palikite prisijungimo laukus tuščius arba atžymėkite",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API užklausoje eksportuotus duomenis įrašykite į lauką board, o prisijungimo duomenis į lauką attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Skiltyje",

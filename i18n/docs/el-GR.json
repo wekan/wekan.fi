@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Η εισαγωγή από το Nextcloud Deck ελέγχει τον υπολογιστή προορισμού και απορρίπτει τις ιδιωτικές διευθύνσεις και όλες τις ανακατευθύνσεις.",
     "Files go to": "Η αποθήκευση των αρχείων ορίζεται στο",
     ". If a download fails, the loss report explains why and the import continues.": ". Αν αποτύχει μια λήψη, η αναφορά απωλειών εξηγεί τον λόγο και η εισαγωγή συνεχίζεται.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Για εισαγωγή του πίνακα χωρίς αρχεία, αφήστε κενά τα πεδία σύνδεσης ή καταργήστε την επιλογή"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Για εισαγωγή του πίνακα χωρίς αρχεία, αφήστε κενά τα πεδία σύνδεσης ή καταργήστε την επιλογή",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Στο αίτημα προς το REST API, βάλτε τα δεδομένα εξαγωγής στο πεδίο board και τα στοιχεία σύνδεσης στο πεδίο attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Στην ενότητα",

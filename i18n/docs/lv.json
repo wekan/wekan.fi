@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck importētājs pārbauda resursdatoru un noraida privātas adreses un visu novirzīšanu.",
     "Files go to": "Failu glabāšanas vietu nosaka sadaļā",
     ". If a download fails, the loss report explains why and the import continues.": ". Ja lejupielāde neizdodas, zaudējumu pārskatā ir norādīts iemesls un importēšana turpinās.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Lai importētu dēli bez failiem, atstājiet pieteikšanās laukus tukšus vai noņemiet atzīmi pie"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Lai importētu dēli bez failiem, atstājiet pieteikšanās laukus tukšus vai noņemiet atzīmi pie",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API pieprasījumā ievietojiet eksportētos datus laukā board un pieteikšanās datus laukā attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sadaļā",

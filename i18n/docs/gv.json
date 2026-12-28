@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Ta cur stiagh Nextcloud Deck scrutaghey yn osteyer as gobbal enmyssyn preevaadjagh as dy chooilley aa-enmyssey.",
     "Files go to": "Ta boayl ny coadanyn soit fo",
     ". If a download fails, the loss report explains why and the import continues.": ". My faillys laadey neose, ta coontey y choayl ginsh cre’n-fa as ta’n cur stiagh goll er.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Dy chur stiagh y boayrd gyn coadanyn, faag ny magheryn loggal stiagh follym ny gow yn cowrey ass"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Dy chur stiagh y boayrd gyn coadanyn, faag ny magheryn loggal stiagh follym ny gow yn cowrey ass",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Ayns y yeearree REST API, cur yn fysseree hie er ass-phurtal ayns board as ny mynphoyntyn loggal stiagh ayns attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Fo",

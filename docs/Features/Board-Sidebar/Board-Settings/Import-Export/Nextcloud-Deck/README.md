@@ -302,10 +302,24 @@ If a download fails, the loss report explains why and the import continues.
 
 To import the board without files, leave the sign-in fields empty or deselect **Attachments**.
 
-`models/lib/importAttachmentAuth.js` decides what is asked of whom.
-Through the REST API (`POST /api/boards/import/<source>`), send the same as
-`"attachmentAuth": { "url": ..., "username": ..., "token": ... }` beside
-`"board"`.
+In the REST API request, put the export in board and the credentials in attachmentAuth.
+
+`POST /api/boards/import/deck`
+
+```json
+{
+  "board": {
+    "stacks": []
+  },
+  "attachmentAuth": {
+    "url": "https://deck.example.org",
+    "username": "user@example.org",
+    "token": "<token>"
+  }
+}
+```
+
+`models/lib/importAttachmentAuth.js`
 
 ### How it is built and tested
 

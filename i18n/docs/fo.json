@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Innflutningur frá Nextcloud Deck kannar vertin og avvísir privatar adressur og allar umleiðingar.",
     "Files go to": "Goymslustaðið hjá fílunum verður valt undir",
     ". If a download fails, the loss report explains why and the import continues.": ". Miseydnast ein niðurtøka, vísir frágreiðingin um tap orsøkina, og innflutningurin heldur fram.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Flyt talvuna inn uttan fílur við at lata innritingarteigarnar standa tómar ella taka merkið burtur við"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Flyt talvuna inn uttan fílur við at lata innritingarteigarnar standa tómar ella taka merkið burtur við",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Í REST API-fyrispurninginum skalt tú seta útfluttu dáturnar í board og innritingarupplýsingarnar í attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Undir",

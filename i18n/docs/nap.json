@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Ll’impurtatore Nextcloud Deck cuntrolla ’o server e nun accetta ll’indirizze private e nisciuna redirezzione.",
     "Files go to": "’O posto d’ ’e file se sciglie dinto a",
     ". If a download fails, the loss report explains why and the import continues.": ". Si nu file nun se scarreca, ’o rapporto d’ ’e perdite spiega pecché e ll’impurtazione va annanze.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Pe ’mpurtà ’a lavagna senza file, lassa vacante ’e campe pe trasì o leva ’o segno ’a"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Pe ’mpurtà ’a lavagna senza file, lassa vacante ’e campe pe trasì o leva ’o segno ’a",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Dint’â richiesta a ll’API REST, miette ’e date espurtate dint’a board e ’e credenziale dint’a attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Dint’a",

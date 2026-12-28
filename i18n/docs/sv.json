@@ -416,7 +416,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Importen från Nextcloud Deck kontrollerar värden och avvisar privata adresser och alla omdirigeringar.",
     "Files go to": "Lagringsplatsen för filerna anges under",
     ". If a download fails, the loss report explains why and the import continues.": ". Om en hämtning misslyckas anges orsaken i förlustrapporten och importen fortsätter.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Om du vill importera tavlan utan filer lämnar du inloggningsfälten tomma eller avmarkerar"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Om du vill importera tavlan utan filer lämnar du inloggningsfälten tomma eller avmarkerar",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "I REST API-anropet anger du exporterade data i board och inloggningsuppgifter i attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Välj",

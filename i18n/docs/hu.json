@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "A Nextcloud Deck importálója ellenőrzi a kiszolgálót, és elutasítja a privát címeket és az összes átirányítást.",
     "Files go to": "A fájlok tárolási helye itt állítható be",
     ". If a download fails, the loss report explains why and the import continues.": ". Ha egy letöltés sikertelen, a veszteségjelentés megadja az okát, és az importálás folytatódik.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "A tábla fájlok nélküli importálásához hagyja üresen a bejelentkezési mezőket, vagy törölje a jelölést ennél a beállításnál"
+    "To import the board without files, leave the sign-in fields empty or deselect": "A tábla fájlok nélküli importálásához hagyja üresen a bejelentkezési mezőket, vagy törölje a jelölést ennél a beállításnál",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "A REST API-kérésben az exportált adatokat a board mezőbe, a bejelentkezési adatokat az attachmentAuth mezőbe írja."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Itt:",

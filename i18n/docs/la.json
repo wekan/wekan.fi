@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Importatio Nextcloud Deck ministrum examinat et inscriptiones privatas omnesque redirectiones recusat.",
     "Files go to": "Locus fasciculorum hic constituitur",
     ". If a download fails, the loss report explains why and the import continues.": ". Si fasciculus demitti nequit, relatio de damnis causam explicat et importatio procedit.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Ut tabulam sine fasciculis importes, campos aditus vacuos relinque aut electionem remove"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Ut tabulam sine fasciculis importes, campos aditus vacuos relinque aut electionem remove",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "In petitione ad REST API, pone data exportata in campo board et indicia aditum praebentia in campo attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sub titulo",

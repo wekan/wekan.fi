@@ -67,7 +67,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck import tarkastab serveran da hülgab ičežed adresad da kaik udensuundoitandad.",
     "Files go to": "Failoiden kaitsendpaik sežotadas neciš kohdas",
     ". If a download fails, the loss report explains why and the import continues.": ". Ku ladan ei ozastu, kadondan raport ozutab paksusen da import jatkub.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Taulun importaks failoita jätä sizälekirjutandan pöudod tyhjiks vai heita märk"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Taulun importaks failoita jätä sizälekirjutandan pöudod tyhjiks vai heita märk",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API-küzundas pange eksportiruidud andmusid board-pöudhale da sisenundan andmusid attachmentAuth-pöudhale."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Täs",

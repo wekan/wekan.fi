@@ -67,7 +67,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "L’importador de Nextcloud Deck comprova l’amfitrió i rebutja les adreces privades i totes les redireccions.",
     "Files go to": "Els fitxers es desen a",
     ". If a download fails, the loss report explains why and the import continues.": ". Si falla una baixada, l’informe de pèrdues n’explica el motiu i la importació continua.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Per importar el tauler sense fitxers, deixeu buits els camps d’accés o desmarqueu"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Per importar el tauler sense fitxers, deixeu buits els camps d’accés o desmarqueu",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "A la petició de l’API REST, poseu les dades exportades a board i les credencials a attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "A l’apartat",

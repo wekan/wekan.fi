@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Importuesi Nextcloud Deck kontrollon strehuesin dhe hedh poshtë adresat private dhe të gjitha ridrejtimet.",
     "Files go to": "Vendi i ruajtjes së skedarëve caktohet te",
     ". If a download fails, the loss report explains why and the import continues.": ". Nëse shkarkimi dështon, raporti i humbjeve shpjegon arsyen dhe importimi vazhdon.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Për ta importuar tabelën pa skedarë, lërini bosh fushat e hyrjes ose hiqni shenjën te"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Për ta importuar tabelën pa skedarë, lërini bosh fushat e hyrjes ose hiqni shenjën te",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Në kërkesën për REST API, vendosni të dhënat e eksportuara te board dhe të dhënat e hyrjes te attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Te",

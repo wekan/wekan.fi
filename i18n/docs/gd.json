@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Dearbhaidh ion-phortair Nextcloud Deck an t-òstair agus diùltaidh e seòlaidhean prìobhaideach is gach ath-stiùireadh.",
     "Files go to": "Tagh àite-stòraidh nam faidhlichean fo",
     ". If a download fails, the loss report explains why and the import continues.": ". Ma dh’fhàilligeas luchdadh a-nuas, mìnichidh aithisg a’ chall carson agus leanaidh an t-ion-phortadh air adhart.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Gus am bòrd ion-phortadh gun fhaidhlichean, fàg na raointean clàraidh bàn no dì-thagh"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Gus am bòrd ion-phortadh gun fhaidhlichean, fàg na raointean clàraidh bàn no dì-thagh",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "San iarrtas REST API, cuir an dàta às-phortaichte ann am board agus am fiosrachadh clàraidh a-steach ann an attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Fo",

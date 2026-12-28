@@ -31,6 +31,7 @@ const exportChanges = [
   return [formats + format + '/', source];
 });
 const attachmentSteps = [
+  ['Asana', 'In the REST API request, put the export'],
   ['Jira', 'The service address and credentials are used'],
   ['Asana', 'The SSRF guard blocks private addresses'],
   ['Nextcloud-Deck', 'The Nextcloud Deck importer checks'],

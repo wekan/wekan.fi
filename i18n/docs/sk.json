@@ -70,7 +70,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Importér Nextcloud Deck kontroluje hostiteľa a odmieta súkromné adresy aj všetky presmerovania.",
     "Files go to": "Miesto uloženia súborov sa nastavuje v ponuke",
     ". If a download fails, the loss report explains why and the import continues.": ". Ak sťahovanie zlyhá, prehľad strát uvedie dôvod a import pokračuje.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Ak chcete importovať tabuľu bez súborov, nechajte prihlasovacie polia prázdne alebo zrušte začiarknutie položky"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Ak chcete importovať tabuľu bez súborov, nechajte prihlasovacie polia prázdne alebo zrušte začiarknutie položky",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "V požiadavke na REST API vložte exportované údaje do poľa board a prihlasovacie údaje do poľa attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "V časti",

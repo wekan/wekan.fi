@@ -67,7 +67,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Innflutningur frá Nextcloud Deck athugar hýsilinn og hafnar einkavistföngum og öllum tilvísunum.",
     "Files go to": "Geymslustaður skráa er stilltur undir",
     ". If a download fails, the loss report explains why and the import continues.": ". Ef niðurhal mistekst sýnir tapskýrslan ástæðuna og innflutningur heldur áfram.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Til að flytja inn töfluna án skráa skaltu hafa innskráningarreitina auða eða taka hakið af"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Til að flytja inn töfluna án skráa skaltu hafa innskráningarreitina auða eða taka hakið af",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Í REST API-beiðninni skaltu setja útfluttu gögnin í board og innskráningarupplýsingarnar í attachmentAuth."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Undir",

@@ -67,7 +67,8 @@
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck inportatzaileak ostalaria egiaztatu eta helbide pribatuak eta birbideratze guztiak baztertzen ditu.",
     "Files go to": "Fitxategien biltegia hemen ezartzen da",
     ". If a download fails, the loss report explains why and the import continues.": ". Deskarga batek huts egiten badu, galeren txostenak zergatia azaltzen du eta inportazioak aurrera egiten du.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Taula fitxategirik gabe inportatzeko, utzi saioa hasteko eremuak hutsik edo desmarkatu"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Taula fitxategirik gabe inportatzeko, utzi saioa hasteko eremuak hutsik edo desmarkatu",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST APIaren eskaeran, jarri esportatutako datuak board eremuan eta saioa hasteko datuak attachmentAuth eremuan."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Atal honetan:",
