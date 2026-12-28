@@ -147,7 +147,11 @@
     "Files go to": "De opslaglocatie voor bestanden stel je in onder",
     ". If a download fails, the loss report explains why and the import continues.": ". Als een download mislukt, vermeldt het verliesrapport de reden en gaat de import verder.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Laat de aanmeldvelden leeg om het bord zonder bestanden te importeren of verwijder het vinkje bij",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Zet in het REST API-verzoek de geëxporteerde gegevens in board en de inloggegevens in attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Zet in het REST API-verzoek de geëxporteerde gegevens in board en de inloggegevens in attachmentAuth.",
+    ", tick the parts to export.": "vinkt u de onderdelen aan die u wilt exporteren.",
+    ", choose what to export, then click": "kiest u wat u wilt exporteren en klikt u vervolgens op",
+    ", tick the parts to export. Tick": "vinkt u de onderdelen aan die u wilt exporteren. Vink aan:",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "vinkt u de onderdelen aan die u wilt exporteren. Deze indeling ondersteunt de beschrijving, labels en datums."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Onder",

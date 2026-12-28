@@ -110,7 +110,11 @@
     "Files go to": "Файлы захоўваюцца ў",
     ". If a download fails, the loss report explains why and the import continues.": ". Калі спампоўка не ўдалася, справаздача аб стратах тлумачыць прычыну, а імпарт працягваецца.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Каб імпартаваць дошку без файлаў, пакіньце палі ўваходу пустымі або зніміце пазнаку",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "У запыце REST API змясціце экспартаваныя даныя ў поле board, а ўліковыя даныя ў attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "У запыце REST API змясціце экспартаваныя даныя ў поле board, а ўліковыя даныя ў attachmentAuth.",
+    ", tick the parts to export.": "пазначце часткі для экспарту.",
+    ", choose what to export, then click": "выберыце, што экспартаваць, і націсніце",
+    ", tick the parts to export. Tick": "пазначце часткі для экспарту. Пазначце",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "пазначце часткі для экспарту. Гэты фармат падтрымлівае апісанне, меткі і даты."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "У раздзеле",

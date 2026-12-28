@@ -150,7 +150,11 @@
     "Files go to": "La destinazione dei file si configura in",
     ". If a download fails, the loss report explains why and the import continues.": ". Se un download non riesce, il rapporto sulle perdite ne spiega il motivo e l’importazione continua.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Per importare la bacheca senza file, lascia vuoti i campi di accesso o deseleziona",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Nella richiesta all’API REST, inserisci i dati esportati in board e le credenziali in attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Nella richiesta all’API REST, inserisci i dati esportati in board e le credenziali in attachmentAuth.",
+    ", tick the parts to export.": "seleziona le parti da esportare.",
+    ", choose what to export, then click": "scegli cosa esportare e fai clic su",
+    ", tick the parts to export. Tick": "seleziona le parti da esportare. Seleziona",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "seleziona le parti da esportare. Questo formato supporta descrizione, etichette e date."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "In",

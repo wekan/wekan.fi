@@ -110,7 +110,11 @@
     "Files go to": "Goymslustaðið hjá fílunum verður valt undir",
     ". If a download fails, the loss report explains why and the import continues.": ". Miseydnast ein niðurtøka, vísir frágreiðingin um tap orsøkina, og innflutningurin heldur fram.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Flyt talvuna inn uttan fílur við at lata innritingarteigarnar standa tómar ella taka merkið burtur við",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Í REST API-fyrispurninginum skalt tú seta útfluttu dáturnar í board og innritingarupplýsingarnar í attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Í REST API-fyrispurninginum skalt tú seta útfluttu dáturnar í board og innritingarupplýsingarnar í attachmentAuth.",
+    ", tick the parts to export.": "merk partarnar, tú vilt flyta út.",
+    ", choose what to export, then click": "vel, hvat tú vilt flyta út, og trýst síðani á",
+    ", tick the parts to export. Tick": "merk partarnar, tú vilt flyta út. Merk",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "merk partarnar, tú vilt flyta út. Hetta sniðið stuðlar frágreiðing, frámerkjum og dagfestingum."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Undir",

@@ -110,7 +110,11 @@
     "Files go to": "Mesto shranjevanja datotek nastavite v razdelku",
     ". If a download fails, the loss report explains why and the import continues.": ". Če prenos ne uspe, poročilo o izgubah navede razlog in uvoz se nadaljuje.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Za uvoz table brez datotek pustite prijavna polja prazna ali počistite možnost",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "V zahtevku za REST API vstavite izvožene podatke v polje board in prijavne podatke v polje attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "V zahtevku za REST API vstavite izvožene podatke v polje board in prijavne podatke v polje attachmentAuth.",
+    ", tick the parts to export.": "označite dele za izvoz.",
+    ", choose what to export, then click": "izberite, kaj želite izvoziti, in kliknite",
+    ", tick the parts to export. Tick": "označite dele za izvoz. Označite",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "označite dele za izvoz. Ta oblika podpira opis, oznake in datume."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "V razdelku",

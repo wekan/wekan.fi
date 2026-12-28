@@ -900,7 +900,11 @@
     "Files go to": "Tiedostojen tallennuspaikka määritetään kohdassa",
     ". If a download fails, the loss report explains why and the import continues.": ". Jos lataus epäonnistuu, syy näkyy hävikkiraportissa ja tuonti jatkuu.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Voit tuoda taulun ilman tiedostoja jättämällä kirjautumiskentät tyhjiksi tai poistamalla valinnan kohdasta",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Lisää REST API -pyynnössä vientitiedoston sisältö kenttään board ja kirjautumistiedot kenttään attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Lisää REST API -pyynnössä vientitiedoston sisältö kenttään board ja kirjautumistiedot kenttään attachmentAuth.",
+    ", tick the parts to export.": "merkitse vietävät osat.",
+    ", choose what to export, then click": "valitse vietävät tiedot ja napsauta sitten painiketta",
+    ", tick the parts to export. Tick": "merkitse vietävät osat. Merkitse",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "merkitse vietävät osat. Tämä muoto tukee kuvausta, tunnisteita ja päivämääriä."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Kohdassa",

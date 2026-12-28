@@ -781,6 +781,21 @@ try {
       assert.equal(menuText?.split(' → ').length, 3, name + ' export menu');
       assert.ok(body.includes(menuText), name + ' export menu in Asana');
       const archive = dictionary.__docs['@board-exports'];
+      const section = dictionary.__docs[formats + 'Excel/'].Under || 'Under';
+      for (const [tool, key] of [
+        ['Asana', 'wekan-fi-text-9b16897c49243d02a153'],
+        ['OpenProject', 'wekan-fi-text-7f338977c456aa8eccab'],
+        ['ClickUp', 'wekan-fi-text-30ea7e00e0ca8dc45478'],
+        ['GitHub', 'wekan-fi-text-b44b1853b50f3c7c9ebc'],
+      ]) {
+        const target = formats + tool + '/';
+        const source = english[key];
+        const label = tool === 'Asana' || tool === 'OpenProject' ? 'Select what to include:' : 'Select what to include';
+        const translated = translator(dictionary, target);
+        const instruction = [section, translated(label) || label, archive[source]].join(' ');
+        check(instruction, localized, name, target);
+        check(source, localized, name, target);
+      }
       assert.ok(body.includes('skipped.txt ' + archive['in the'] + ' .zip'), name + ' skipped boards');
       for (const [tool, extension] of [['ClickUp', '.csv'], ['Azure-DevOps', '.csv'],
         ['Focalboard', '.jsonl'], ['monday-com', '.xlsx'], ['Microsoft-Project', '.xml']]) {

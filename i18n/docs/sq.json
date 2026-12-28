@@ -110,7 +110,11 @@
     "Files go to": "Vendi i ruajtjes së skedarëve caktohet te",
     ". If a download fails, the loss report explains why and the import continues.": ". Nëse shkarkimi dështon, raporti i humbjeve shpjegon arsyen dhe importimi vazhdon.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Për ta importuar tabelën pa skedarë, lërini bosh fushat e hyrjes ose hiqni shenjën te",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Në kërkesën për REST API, vendosni të dhënat e eksportuara te board dhe të dhënat e hyrjes te attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Në kërkesën për REST API, vendosni të dhënat e eksportuara te board dhe të dhënat e hyrjes te attachmentAuth.",
+    ", tick the parts to export.": "shënoni pjesët për eksport.",
+    ", choose what to export, then click": "zgjidhni çfarë të eksportoni dhe klikoni mbi",
+    ", tick the parts to export. Tick": "shënoni pjesët për eksport. Shënoni",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "shënoni pjesët për eksport. Ky format mbështet përshkrimin, etiketat dhe datat."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Te",

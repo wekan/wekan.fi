@@ -110,7 +110,11 @@
     "Files go to": "A fájlok tárolási helye itt állítható be",
     ". If a download fails, the loss report explains why and the import continues.": ". Ha egy letöltés sikertelen, a veszteségjelentés megadja az okát, és az importálás folytatódik.",
     "To import the board without files, leave the sign-in fields empty or deselect": "A tábla fájlok nélküli importálásához hagyja üresen a bejelentkezési mezőket, vagy törölje a jelölést ennél a beállításnál",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "A REST API-kérésben az exportált adatokat a board mezőbe, a bejelentkezési adatokat az attachmentAuth mezőbe írja."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "A REST API-kérésben az exportált adatokat a board mezőbe, a bejelentkezési adatokat az attachmentAuth mezőbe írja.",
+    ", tick the parts to export.": "jelölje be az exportálandó részeket.",
+    ", choose what to export, then click": "válassza ki az exportálandó adatokat, majd kattintson ide:",
+    ", tick the parts to export. Tick": "jelölje be az exportálandó részeket. Jelölje be",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "jelölje be az exportálandó részeket. Ez a formátum a leírást, a címkéket és a dátumokat támogatja."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Itt:",

@@ -119,6 +119,15 @@ export function translator(dictionary, page) {
       if (/^Map members\b/u.test(following)) return exports[key];
       return;
     }
+    // Reuse the Excel guide's section preposition only before a menu
+    // label. Search supplies a buffer and offset, the page a sibling node.
+    if (key === 'Under') {
+      const following = typeof next === 'string' ? next.slice(offset, offset + 32) : next?.textContent;
+      if (/^(?:Select what to include|JSON|CSV|iCal)\b/u.test(following)) {
+        return docs[imports + 'Excel/']?.Under;
+      }
+      return;
+    }
     if (key === 'In' || key === 'Go to') {
       const following = typeof next === 'string' ? next.slice(offset, offset + 20) : next?.textContent;
       if (/^All Boards\b/u.test(following)) return lookup('In WeKan, go to');

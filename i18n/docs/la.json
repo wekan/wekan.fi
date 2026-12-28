@@ -110,7 +110,11 @@
     "Files go to": "Locus fasciculorum hic constituitur",
     ". If a download fails, the loss report explains why and the import continues.": ". Si fasciculus demitti nequit, relatio de damnis causam explicat et importatio procedit.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Ut tabulam sine fasciculis importes, campos aditus vacuos relinque aut electionem remove",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "In petitione ad REST API, pone data exportata in campo board et indicia aditum praebentia in campo attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "In petitione ad REST API, pone data exportata in campo board et indicia aditum praebentia in campo attachmentAuth.",
+    ", tick the parts to export.": "nota partes exportandas.",
+    ", choose what to export, then click": "elige quae exportanda sint, deinde preme",
+    ", tick the parts to export. Tick": "nota partes exportandas. Nota",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "nota partes exportandas. Haec forma descriptionem, titulos et dies recipit."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sub titulo",

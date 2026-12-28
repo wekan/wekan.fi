@@ -148,7 +148,11 @@
     "Files go to": "Місце зберігання файлів задається в розділі",
     ". If a download fails, the loss report explains why and the import continues.": ". Якщо завантаження не вдається, звіт про втрати пояснює причину, а імпорт триває.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Щоб імпортувати дошку без файлів, залиште поля входу порожніми або зніміть позначку",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "У запиті до REST API помістіть експортовані дані в поле board, а облікові дані в поле attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "У запиті до REST API помістіть експортовані дані в поле board, а облікові дані в поле attachmentAuth.",
+    ", tick the parts to export.": "позначте частини для експорту.",
+    ", choose what to export, then click": "виберіть, що експортувати, і натисніть",
+    ", tick the parts to export. Tick": "позначте частини для експорту. Позначте",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "позначте частини для експорту. Цей формат підтримує опис, мітки й дати."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "У розділі",

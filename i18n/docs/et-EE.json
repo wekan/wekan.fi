@@ -110,7 +110,11 @@
     "Files go to": "Failide salvestuskoht määratakse menüüs",
     ". If a download fails, the loss report explains why and the import continues.": ". Kui allalaadimine nurjub, näitab kadude aruanne põhjust ja import jätkub.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Tahvli importimiseks ilma failideta jäta sisselogimisväljad tühjaks või tühista valik",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Lisa REST API päringus eksporditud andmed väljale board ja sisselogimisandmed väljale attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Lisa REST API päringus eksporditud andmed väljale board ja sisselogimisandmed väljale attachmentAuth.",
+    ", tick the parts to export.": "märkige eksporditavad osad.",
+    ", choose what to export, then click": "valige eksporditavad andmed ja klõpsake seejärel nuppu",
+    ", tick the parts to export. Tick": "märkige eksporditavad osad. Märkige",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "märkige eksporditavad osad. See vorming toetab kirjeldust, silte ja kuupäevi."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Jaotises",

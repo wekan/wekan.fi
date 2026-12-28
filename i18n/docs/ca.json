@@ -107,7 +107,11 @@
     "Files go to": "Els fitxers es desen a",
     ". If a download fails, the loss report explains why and the import continues.": ". Si falla una baixada, l’informe de pèrdues n’explica el motiu i la importació continua.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Per importar el tauler sense fitxers, deixeu buits els camps d’accés o desmarqueu",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "A la petició de l’API REST, poseu les dades exportades a board i les credencials a attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "A la petició de l’API REST, poseu les dades exportades a board i les credencials a attachmentAuth.",
+    ", tick the parts to export.": "marqueu les parts que voleu exportar.",
+    ", choose what to export, then click": "trieu què voleu exportar i feu clic a",
+    ", tick the parts to export. Tick": "marqueu les parts que voleu exportar. Marqueu",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "marqueu les parts que voleu exportar. Aquest format admet la descripció, les etiquetes i les dates."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "A l’apartat",

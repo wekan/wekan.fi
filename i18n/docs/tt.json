@@ -107,7 +107,11 @@
     "Files go to": "Файлларны саклау урыны монда көйләнә",
     ". If a download fails, the loss report explains why and the import continues.": ". Йөкләү уңышсыз булса, югалтулар хисабында сәбәбе күрсәтелә һәм импорт дәвам итә.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Тактаны файлларсыз импортлау өчен керү кырларын буш калдырыгыз яки билгене алыгыз",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API соравында экспортланган мәгълүматны board кырына, ә керү мәгълүматын attachmentAuth кырына кертегез."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API соравында экспортланган мәгълүматны board кырына, ә керү мәгълүматын attachmentAuth кырына кертегез.",
+    ", tick the parts to export.": "чыгарыласы өлешләрне билгеләгез.",
+    ", choose what to export, then click": "нәрсә чыгарасын сайлагыз һәм шуннан соң басыгыз",
+    ", tick the parts to export. Tick": "чыгарыласы өлешләрне билгеләгез. Билгеләгез",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "чыгарыласы өлешләрне билгеләгез. Бу формат тасвирламаны, тамгаларны һәм даталарны хуплый."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Монда:",

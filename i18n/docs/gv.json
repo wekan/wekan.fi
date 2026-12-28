@@ -110,7 +110,11 @@
     "Files go to": "Ta boayl ny coadanyn soit fo",
     ". If a download fails, the loss report explains why and the import continues.": ". My faillys laadey neose, ta coontey y choayl ginsh cre’n-fa as ta’n cur stiagh goll er.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Dy chur stiagh y boayrd gyn coadanyn, faag ny magheryn loggal stiagh follym ny gow yn cowrey ass",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Ayns y yeearree REST API, cur yn fysseree hie er ass-phurtal ayns board as ny mynphoyntyn loggal stiagh ayns attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Ayns y yeearree REST API, cur yn fysseree hie er ass-phurtal ayns board as ny mynphoyntyn loggal stiagh ayns attachmentAuth.",
+    ", tick the parts to export.": "cur cowrey rish ny ayrnyn ry hoi ass-phurtal.",
+    ", choose what to export, then click": "reih ny ta ry ass-phurtal as crig er",
+    ", tick the parts to export. Tick": "cur cowrey rish ny ayrnyn ry hoi ass-phurtal. Cur cowrey rish",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "cur cowrey rish ny ayrnyn ry hoi ass-phurtal. Ta’n cummey shoh goaill stiagh cur-sheese, lipaidyn as dateyn."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Fo",

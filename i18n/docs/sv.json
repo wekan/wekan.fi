@@ -456,7 +456,11 @@
     "Files go to": "Lagringsplatsen för filerna anges under",
     ". If a download fails, the loss report explains why and the import continues.": ". Om en hämtning misslyckas anges orsaken i förlustrapporten och importen fortsätter.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Om du vill importera tavlan utan filer lämnar du inloggningsfälten tomma eller avmarkerar",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "I REST API-anropet anger du exporterade data i board och inloggningsuppgifter i attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "I REST API-anropet anger du exporterade data i board och inloggningsuppgifter i attachmentAuth.",
+    ", tick the parts to export.": "markera delarna som ska exporteras.",
+    ", choose what to export, then click": "välj vad som ska exporteras och klicka sedan på",
+    ", tick the parts to export. Tick": "markera delarna som ska exporteras. Markera",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "markera delarna som ska exporteras. Formatet stöder beskrivning, etiketter och datum."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Välj",

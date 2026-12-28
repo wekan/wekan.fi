@@ -110,7 +110,11 @@
     "Files go to": "Miesto uloženia súborov sa nastavuje v ponuke",
     ". If a download fails, the loss report explains why and the import continues.": ". Ak sťahovanie zlyhá, prehľad strát uvedie dôvod a import pokračuje.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Ak chcete importovať tabuľu bez súborov, nechajte prihlasovacie polia prázdne alebo zrušte začiarknutie položky",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "V požiadavke na REST API vložte exportované údaje do poľa board a prihlasovacie údaje do poľa attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "V požiadavke na REST API vložte exportované údaje do poľa board a prihlasovacie údaje do poľa attachmentAuth.",
+    ", tick the parts to export.": "začiarknite časti na export.",
+    ", choose what to export, then click": "vyberte, čo chcete exportovať, a kliknite na",
+    ", tick the parts to export. Tick": "začiarknite časti na export. Začiarknite",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "začiarknite časti na export. Tento formát podporuje popis, štítky a dátumy."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "V časti",

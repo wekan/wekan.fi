@@ -110,7 +110,11 @@
     "Files go to": "Caiff ffeiliau eu cadw yn",
     ". If a download fails, the loss report explains why and the import continues.": ". Os bydd lawrlwytho’n methu, mae’r adroddiad colledion yn egluro pam ac mae’r mewnforio’n parhau.",
     "To import the board without files, leave the sign-in fields empty or deselect": "I fewnforio’r bwrdd heb ffeiliau, gadewch y meysydd mewngofnodi’n wag neu ddad-diciwch",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Yn y cais REST API, rhowch y data a allforiwyd yn board a’r manylion mewngofnodi yn attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Yn y cais REST API, rhowch y data a allforiwyd yn board a’r manylion mewngofnodi yn attachmentAuth.",
+    ", tick the parts to export.": "ticiwch y rhannau i’w hallforio.",
+    ", choose what to export, then click": "dewiswch beth i’w allforio ac yna cliciwch ar",
+    ", tick the parts to export. Tick": "ticiwch y rhannau i’w hallforio. Ticiwch",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "ticiwch y rhannau i’w hallforio. Mae’r fformat hwn yn cefnogi disgrifiad, labeli a dyddiadau."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "O dan",

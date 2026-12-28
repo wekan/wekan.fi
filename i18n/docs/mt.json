@@ -110,7 +110,11 @@
     "Files go to": "Il-post tal-fajls jiġi ssettjat f’din it-taqsima",
     ". If a download fails, the loss report explains why and the import continues.": ". Jekk it-tniżżil ifalli, ir-rapport tat-telf jispjega għaliex u l-importazzjoni tkompli.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Biex timporta l-bord mingħajr fajls, ħalli l-oqsma tad-dħul vojta jew neħħi l-għażla",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Fit-talba lill-REST API, qiegħed id-data esportata f’board u l-kredenzjali f’attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Fit-talba lill-REST API, qiegħed id-data esportata f’board u l-kredenzjali f’attachmentAuth.",
+    ", tick the parts to export.": "immarka l-partijiet li trid tesporta.",
+    ", choose what to export, then click": "agħżel x’se tesporta u mbagħad ikklikkja fuq",
+    ", tick the parts to export. Tick": "immarka l-partijiet li trid tesporta. Immarka",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "immarka l-partijiet li trid tesporta. Dan il-format jappoġġja d-deskrizzjoni, it-tikketti u d-dati."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Taħt",

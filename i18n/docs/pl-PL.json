@@ -150,7 +150,11 @@
     "Files go to": "Miejsce zapisu plików ustawia się w sekcji",
     ". If a download fails, the loss report explains why and the import continues.": ". Jeśli pobieranie się nie uda, raport strat podaje przyczynę, a import trwa dalej.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Aby zaimportować tablicę bez plików, pozostaw pola logowania puste lub odznacz opcję",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "W żądaniu do API REST umieść wyeksportowane dane w polu board, a dane logowania w polu attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "W żądaniu do API REST umieść wyeksportowane dane w polu board, a dane logowania w polu attachmentAuth.",
+    ", tick the parts to export.": "zaznacz elementy do wyeksportowania.",
+    ", choose what to export, then click": "wybierz, co wyeksportować, a następnie kliknij",
+    ", tick the parts to export. Tick": "zaznacz elementy do wyeksportowania. Zaznacz",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "zaznacz elementy do wyeksportowania. Ten format obsługuje opis, etykiety i daty."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "W sekcji",

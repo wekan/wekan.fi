@@ -110,7 +110,11 @@
     "Files go to": "Η αποθήκευση των αρχείων ορίζεται στο",
     ". If a download fails, the loss report explains why and the import continues.": ". Αν αποτύχει μια λήψη, η αναφορά απωλειών εξηγεί τον λόγο και η εισαγωγή συνεχίζεται.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Για εισαγωγή του πίνακα χωρίς αρχεία, αφήστε κενά τα πεδία σύνδεσης ή καταργήστε την επιλογή",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Στο αίτημα προς το REST API, βάλτε τα δεδομένα εξαγωγής στο πεδίο board και τα στοιχεία σύνδεσης στο πεδίο attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Στο αίτημα προς το REST API, βάλτε τα δεδομένα εξαγωγής στο πεδίο board και τα στοιχεία σύνδεσης στο πεδίο attachmentAuth.",
+    ", tick the parts to export.": "σημειώστε τα μέρη προς εξαγωγή.",
+    ", choose what to export, then click": "επιλέξτε τι θα εξαγάγετε και πατήστε",
+    ", tick the parts to export. Tick": "σημειώστε τα μέρη προς εξαγωγή. Σημειώστε",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "σημειώστε τα μέρη προς εξαγωγή. Η μορφή αυτή υποστηρίζει περιγραφή, ετικέτες και ημερομηνίες."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Στην ενότητα",

@@ -110,7 +110,11 @@
     "Files go to": "Failų saugojimo vieta nustatoma čia",
     ". If a download fails, the loss report explains why and the import continues.": ". Jei nepavyksta atsisiųsti failo, praradimų ataskaitoje nurodoma priežastis, o importas tęsiamas.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Norėdami importuoti lentą be failų, palikite prisijungimo laukus tuščius arba atžymėkite",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API užklausoje eksportuotus duomenis įrašykite į lauką board, o prisijungimo duomenis į lauką attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API užklausoje eksportuotus duomenis įrašykite į lauką board, o prisijungimo duomenis į lauką attachmentAuth.",
+    ", tick the parts to export.": "pažymėkite eksportuojamas dalis.",
+    ", choose what to export, then click": "pasirinkite, ką eksportuoti, ir spustelėkite",
+    ", tick the parts to export. Tick": "pažymėkite eksportuojamas dalis. Pažymėkite",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "pažymėkite eksportuojamas dalis. Šis formatas palaiko aprašą, etiketes ir datas."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Skiltyje",

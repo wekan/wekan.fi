@@ -693,6 +693,11 @@ test('Excel guide places the localized noun before the file extension only on th
   assert.equal(excel('. The ') + '.xlsx' + excel(' file downloads.'), '. Tiedosto ladataan muodossa .xlsx.');
   assert.equal(excel('one ') + '.xlsx' + excel(' workbook'), 'yhden työkirjan muodossa .xlsx.');
   const asana = translator(dictionary, base + 'Asana/');
+  assert.equal(asana('Under ', {textContent: 'JSON'}), 'Kohdassa ');
+  assert.equal(asana('Under ', 'Under Select what to include:', 6), 'Kohdassa ');
+  assert.equal(asana('Under ', {textContent: 'JSONPath'}), undefined);
+  assert.equal(asana('Under ', {textContent: 'Options'}), undefined);
+  assert.equal(translator(dictionary, '/docs/API/')('Under ', {textContent: 'JSON'}), undefined);
   for (const fragment of ['one', 'workbook', 'Under', 'file downloads.']) {
     assert.equal(asana(fragment), undefined);
   }

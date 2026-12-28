@@ -107,7 +107,11 @@
     "Files go to": "Fitxategien biltegia hemen ezartzen da",
     ". If a download fails, the loss report explains why and the import continues.": ". Deskarga batek huts egiten badu, galeren txostenak zergatia azaltzen du eta inportazioak aurrera egiten du.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Taula fitxategirik gabe inportatzeko, utzi saioa hasteko eremuak hutsik edo desmarkatu",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST APIaren eskaeran, jarri esportatutako datuak board eremuan eta saioa hasteko datuak attachmentAuth eremuan."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST APIaren eskaeran, jarri esportatutako datuak board eremuan eta saioa hasteko datuak attachmentAuth eremuan.",
+    ", tick the parts to export.": "markatu esportatu nahi dituzun zatiak.",
+    ", choose what to export, then click": "aukeratu zer esportatu eta egin klik hemen:",
+    ", tick the parts to export. Tick": "markatu esportatu nahi dituzun zatiak. Markatu",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "markatu esportatu nahi dituzun zatiak. Formatu honek deskribapena, etiketak eta datak onartzen ditu."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Atal honetan:",

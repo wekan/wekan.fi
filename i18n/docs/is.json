@@ -107,7 +107,11 @@
     "Files go to": "Geymslustaður skráa er stilltur undir",
     ". If a download fails, the loss report explains why and the import continues.": ". Ef niðurhal mistekst sýnir tapskýrslan ástæðuna og innflutningur heldur áfram.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Til að flytja inn töfluna án skráa skaltu hafa innskráningarreitina auða eða taka hakið af",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Í REST API-beiðninni skaltu setja útfluttu gögnin í board og innskráningarupplýsingarnar í attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Í REST API-beiðninni skaltu setja útfluttu gögnin í board og innskráningarupplýsingarnar í attachmentAuth.",
+    ", tick the parts to export.": "merktu við þá hluta sem á að flytja út.",
+    ", choose what to export, then click": "veldu hvað á að flytja út og smelltu síðan á",
+    ", tick the parts to export. Tick": "merktu við þá hluta sem á að flytja út. Merktu við",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "merktu við þá hluta sem á að flytja út. Þetta snið styður lýsingu, merki og dagsetningar."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Undir",

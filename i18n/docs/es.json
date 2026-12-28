@@ -244,7 +244,11 @@
     "Files go to": "Los archivos se guardan según la configuración de",
     ". If a download fails, the loss report explains why and the import continues.": ". Si falla una descarga, el informe de pérdidas indica el motivo y la importación continúa.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Para importar el tablero sin archivos, deja vacíos los campos de acceso o desmarca",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "En la solicitud a la API REST, pon los datos exportados en board y las credenciales en attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "En la solicitud a la API REST, pon los datos exportados en board y las credenciales en attachmentAuth.",
+    ", tick the parts to export.": "marca las partes que quieres exportar.",
+    ", choose what to export, then click": "elige qué exportar y haz clic en",
+    ", tick the parts to export. Tick": "marca las partes que quieres exportar. Marca",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "marca las partes que quieres exportar. Este formato admite la descripción, las etiquetas y las fechas."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "En el apartado",

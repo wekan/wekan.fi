@@ -110,7 +110,11 @@
     "Files go to": "Locul de stocare a fișierelor se stabilește în",
     ". If a download fails, the loss report explains why and the import continues.": ". Dacă o descărcare eșuează, raportul de pierderi explică motivul și importul continuă.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Pentru a importa tabla fără fișiere, lasă câmpurile de autentificare goale sau debifează",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "În cererea către API-ul REST, pune datele exportate în board și datele de autentificare în attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "În cererea către API-ul REST, pune datele exportate în board și datele de autentificare în attachmentAuth.",
+    ", tick the parts to export.": "bifați părțile de exportat.",
+    ", choose what to export, then click": "alegeți ce să exportați și faceți clic pe",
+    ", tick the parts to export. Tick": "bifați părțile de exportat. Bifați",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "bifați părțile de exportat. Acest format permite descrierea, etichetele și datele calendaristice."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "La",

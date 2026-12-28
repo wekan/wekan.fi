@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate export selections and supported fields in European versions of the import and export guides. Reuse section names in page text and search results. Thanks to xet7.
+
 - Localize REST API user operations and example requests in European languages while retaining section links. Correct the example user data and account access notes. Thanks to xet7.
 
 - Restore 35 REST API and user reference tables and keep their section links on the page. Translate API column headings and permission requirements for European languages and check bilingual search. Thanks to xet7.

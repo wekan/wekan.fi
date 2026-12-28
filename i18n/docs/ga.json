@@ -110,7 +110,11 @@
     "Files go to": "Socraítear stóráil na gcomhad faoi",
     ". If a download fails, the loss report explains why and the import continues.": ". Má theipeann ar íoslódáil, míníonn an tuairisc chaillteanais an chúis agus leanann an t-iompórtáil ar aghaidh.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Chun an clár a iompórtáil gan comhaid, fág na réimsí logála isteach folamh nó díroghnaigh",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "San iarratas ar an REST API, cuir na sonraí easpórtáilte in board agus na sonraí logála isteach in attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "San iarratas ar an REST API, cuir na sonraí easpórtáilte in board agus na sonraí logála isteach in attachmentAuth.",
+    ", tick the parts to export.": "cuir tic leis na codanna le heaspórtáil.",
+    ", choose what to export, then click": "roghnaigh a bhfuil le heaspórtáil agus cliceáil ar",
+    ", tick the parts to export. Tick": "cuir tic leis na codanna le heaspórtáil. Cuir tic le",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "cuir tic leis na codanna le heaspórtáil. Tacaíonn an fhormáid seo le cur síos, lipéid agus dátaí."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Faoi",

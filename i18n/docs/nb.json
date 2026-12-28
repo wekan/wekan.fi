@@ -110,7 +110,11 @@
     "Files go to": "Lagringsstedet for filer angis under",
     ". If a download fails, the loss report explains why and the import continues.": ". Hvis en nedlasting mislykkes, viser tapsrapporten årsaken og importen fortsetter.",
     "To import the board without files, leave the sign-in fields empty or deselect": "For å importere tavlen uten filer lar du påloggingsfeltene stå tomme eller fjerner avmerkingen ved",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "I REST API-kallet legger du de eksporterte dataene i board og påloggingsopplysningene i attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "I REST API-kallet legger du de eksporterte dataene i board og påloggingsopplysningene i attachmentAuth.",
+    ", tick the parts to export.": "merk delene du vil eksportere.",
+    ", choose what to export, then click": "velg hva du vil eksportere, og klikk deretter på",
+    ", tick the parts to export. Tick": "merk delene du vil eksportere. Merk",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "merk delene du vil eksportere. Formatet støtter beskrivelse, etiketter og datoer."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Velg",

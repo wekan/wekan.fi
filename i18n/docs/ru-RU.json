@@ -151,7 +151,11 @@
     "Files go to": "Место хранения файлов задаётся в разделе",
     ". If a download fails, the loss report explains why and the import continues.": ". Если файл не удалось скачать, причина указывается в отчёте о потерях, а импорт продолжается.",
     "To import the board without files, leave the sign-in fields empty or deselect": "Чтобы импортировать доску без файлов, оставьте поля входа пустыми или снимите флажок",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "В запросе к REST API поместите экспортированные данные в поле board, а данные для входа в поле attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "В запросе к REST API поместите экспортированные данные в поле board, а данные для входа в поле attachmentAuth.",
+    ", tick the parts to export.": "отметьте разделы для экспорта.",
+    ", choose what to export, then click": "выберите, что экспортировать, и нажмите",
+    ", tick the parts to export. Tick": "отметьте разделы для экспорта. Отметьте",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "отметьте разделы для экспорта. Этот формат поддерживает описание, метки и даты."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "В разделе",
