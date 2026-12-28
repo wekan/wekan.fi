@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate board, notification and account menu paths in European guides and search results, including paths with multiple choices. Thanks to xet7.
+
 - Translate import limits for skipped data, uncompressed files and API reads in European guides. Distinguish skipped items from errors that stop the import. Thanks to xet7.
 
 - Translate import and export links and format names in European guides. Check that search finds both original and translated link text and keeps service names and file types intact. Thanks to xet7.

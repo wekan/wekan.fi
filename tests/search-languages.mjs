@@ -193,6 +193,16 @@ try {
           check(label, localized, name, page);
         }
       }
+      for (const [page, label] of [
+        ['/docs/Features/Email/Email-To-Card/', 'Board → hamburger menu → Notification Settings → Email to card'],
+        ['/docs/Features/All-Boards/Templates/', 'Admin Panel → People → Organizations / Teams'],
+        ['/docs/Features/Cards/Scrum/', 'Board View → Scrum → Sprints'],
+      ]) {
+        const menuPath = translator(dictionary, page)(label);
+        assert.ok(menuPath && localized.get(page)?.body.includes(menuPath.replace(/\s+/gu, ' ')), name + ' ' + label);
+        check(menuPath, localized, name, page);
+        check(label, localized, name, page);
+      }
       const folderPage = '/docs/Features/Date/';
       const folder = translator(dictionary, folderPage);
       const folderIntro = folder('The main page of the ') + 'docs/Features/Date' +

@@ -633,3 +633,18 @@ test('the location heading in data inventory does not translate a condition in p
   assert.equal(inventory(' where '), undefined);
   assert.equal(translator(dictionary, '/')('Where'), undefined);
 });
+
+test('guide menu paths preserve product names and require every choice to be known', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const dictionary = JSON.parse(read('i18n/fi.json'));
+  const translate = translator(dictionary, '/docs/');
+  const sprints = 'Board View → Scrum → Sprints';
+  assert.equal(translate(sprints), 'Taulunäkymä → Scrum → Sprintit');
+  assert.equal(translate('Admin Panel → People → Organizations / Teams'),
+    'Hallintapaneeli → Ihmiset → Organisaatiot / Tiimit');
+  assert.equal(translate('All Boards → Duplicate'), 'Kaikki taulut → Monista');
+  assert.equal(translate('Card → Move / Unknown XYZ'), undefined);
+  assert.equal(translator(dictionary, '/')(sprints), undefined);
+  dictionary.__docs['/docs/'] = { [sprints]: 'Sprintit taululla' };
+  assert.equal(translator(dictionary, '/docs/')(sprints), 'Sprintit taululla');
+});

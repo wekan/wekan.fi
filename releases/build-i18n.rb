@@ -38,6 +38,12 @@ def build_translations(output)
   # Resolve duplicate English labels consistently, preferring "lists" to a
   # context-specific key such as "board-view-lists".
   matches = {}
+  menu_parts = Set.new
+  ranked_keys = lambda do |text, keys|
+    keys.sort_by do |key|
+      [english[key] == text ? 0 : 1, key == text.downcase.tr(" ", "-") ? 0 : 1, key.length]
+    end
+  end
   variants = Hash.new { |hash, text| hash[text] = Set.new }
   pages = Dir["#{output}/index.html", "#{output}/*/index.html", "#{output}/docs/**/index.html"]
   (pages | standalone).each do |path|
@@ -48,15 +54,29 @@ def build_translations(output)
       next if text.empty?
       folded = text.downcase
       next unless variants[folded].add?(text)
+      if text.include?(" → ") && path.start_with?("#{output}/docs/")
+        text.split(%r{ → | / }).each do |part|
+          menu_parts << part
+          pair = part.match(/\A([^()]+) \(([^()]+)\)\z/)
+          menu_parts.merge(pair.captures) if pair
+        end
+      end
       next if %w[and or].include?(folded) && text != folded
       keys = candidates.fetch(folded, nil)
       # A trailing colon is often outside the label in the app catalog.
       keys ||= candidates.fetch(folded.delete_suffix(":"), nil) if text.end_with?(":")
       next unless keys
-      matches[text] = keys.sort_by do |key|
-        [english[key] == text ? 0 : 1, key == text.downcase.tr(" ", "-") ? 0 : 1, key.length]
-      end
+      matches[text] = ranked_keys.call(text, keys)
     end
+  end
+
+  menu_keys = {}
+  menu_parts.each do |part|
+    keys = candidates.fetch(part.downcase, nil)
+    next unless keys
+    # In a board menu, Duplicate is the command, not the resulting copy.
+    menu_keys[part] = ranked_keys.call(part, keys)
+    menu_keys[part].sort_by! { |key| key == "blockly-SHORTCUTS_DUPLICATE" ? 0 : 1 } if part == "Duplicate"
   end
 
   locales.values.map(&:first).uniq.each do |name|
@@ -101,6 +121,19 @@ def build_translations(output)
         end
       end
     end
+    # Keep path-only labels (including unchanged names like Scrum) separate
+    # so they never translate ordinary prose outside a menu path.
+    menu = {}
+    menu_keys.each do |text, keys|
+      keys.each do |key|
+        value = catalog[key]
+        next unless value.is_a?(String) && !value.strip.empty?
+        next if value.match?(%r{</?\w|__\S+__|%(?:\d+\$)?[a-zA-Z]})
+        menu[text] = value
+        break
+      end
+    end
+    (dictionary["__docs"] ||= {})["@menu"] = menu
     # Some labels occur only inside menu paths, never as standalone nodes.
     # Include the app's wording even when it coincides with English.
     %w[all-boards add-board import chooseBoardSourcePopup-title boardMenuPopup-title

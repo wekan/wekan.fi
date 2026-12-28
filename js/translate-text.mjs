@@ -24,13 +24,14 @@ export function translator(dictionary, page) {
 
   // Reuse complete labels in documentation menu paths and headings such
   // as "Features / Rules" and "Rules (Automation)". Avoid partial prose.
-  function heading(key) {
-    const value = lookup(key);
+  function heading(key, menu) {
+    const find = text => lookup(text) ?? (menu && Object.hasOwn(menu, text) ? menu[text] : undefined);
+    const value = find(key);
     if (value) return value;
     const pair = key.match(/^([^()]+) \(([^()]+)\)$/u);
     if (!pair) return;
-    const label = lookup(pair[1]);
-    if (label) return label + ' (' + (lookup(pair[2]) || pair[2]) + ')';
+    const label = find(pair[1]);
+    if (label) return label + ' (' + (find(pair[2]) || pair[2]) + ')';
   }
 
   function guideLabel(key) {
@@ -43,9 +44,14 @@ export function translator(dictionary, page) {
     if (!value && label.includes(separator)) {
       // The final item in an import path names the format or product.
       const importSource = label.startsWith('All Boards → Add Board → Import → Import board → ');
+      const menu = separator === ' → ' && docs?.['@menu'];
+      const item = name => /^[A-Z]{2,}$/.test(name) ? name : heading(name, menu);
       const parts = label.split(separator).map((part, index, path) => {
         if (importSource && index === 4 && path.length === 5) return part;
-        return /^[A-Z]{2,}$/.test(part) ? part : heading(part);
+        const translated = item(part);
+        if (translated || separator !== ' → ' || !part.includes(' / ')) return translated;
+        const choices = part.split(' / ').map(item);
+        if (choices.every(Boolean)) return choices.join(' / ');
       });
       if (parts.every(Boolean)) value = parts.join(separator);
     }
