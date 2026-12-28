@@ -11,7 +11,7 @@ the card is moved **away from** that list.
 
 ## Summary
 
-| HTTP Method | Url | Short Description |
+| HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `GET` | `/api/boards/:boardId/rules` | List all automation rules of a board |
 | `GET` | `/api/boards/:boardId/rules/:ruleId` | Get one rule (with its trigger and action) |

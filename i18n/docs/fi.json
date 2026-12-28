@@ -1117,5 +1117,17 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan tallentaa nämä valinnat profiiliisi.",
     "Saving the number closes the popup.": "Kun tallennat luvun, ponnahdusikkuna sulkeutuu."
+  },
+  "@api": {
+    "Argument": "Argumentti",
+    "Example": "Esimerkki",
+    "Requires Auth": "Vaatii tunnistautumisen",
+    "Requires Admin Auth": "Vaatii tunnistautumisen ylläpitäjänä",
+    "Requires Auth (Board access)": "Vaatii tunnistautumisen ja taulun käyttöoikeuden",
+    "Requires Auth (May edit the card)": "Vaatii tunnistautumisen ja kortin muokkausoikeuden",
+    "Parameters": "Parametrit",
+    "API URL / Code Link": "API-osoite / Linkki lähdekoodiin",
+    "Requires Auth (Board admin)": "Vaatii tunnistautumisen taulun ylläpitäjänä",
+    "Requires Auth (GlobalAdmin)": "Vaatii tunnistautumisen pääylläpitäjänä (GlobalAdmin)"
   }
 }

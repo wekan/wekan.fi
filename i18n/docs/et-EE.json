@@ -343,5 +343,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan salvestab need valikud sinu profiili.",
     "Saving the number closes the popup.": "Arvu salvestamisel hüpikaken sulgub."
+  },
+  "@api": {
+    "Example": "Näide",
+    "Requires Auth": "Vajab autentimist",
+    "Requires Admin Auth": "Vajab administraatorina autentimist",
+    "Requires Auth (Board access)": "Vajab autentimist (Juurdepääs tahvlile)",
+    "Requires Auth (May edit the card)": "Vajab autentimist (Kaardi muutmise õigus)",
+    "Parameters": "Parameetrid",
+    "API URL / Code Link": "API aadress / Koodi link"
   }
 }

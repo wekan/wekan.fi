@@ -342,5 +342,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan späichert dës Astellungen an Ärem Profil.",
     "Saving the number closes the popup.": "Wann Dir d’Zuel späichert, geet d’Fënster zou."
+  },
+  "@api": {
+    "Example": "Beispill",
+    "Requires Auth": "Authentifikatioun néideg",
+    "Requires Admin Auth": "Authentifikatioun als Administrateur néideg",
+    "Requires Auth (Board access)": "Authentifikatioun néideg (Zougrëff op d'Tafel)",
+    "Requires Auth (May edit the card)": "Authentifikatioun néideg (Recht fir d'Kaart ze änneren)",
+    "Parameters": "Parameteren",
+    "API URL / Code Link": "API-Adress / Link op de Code"
   }
 }

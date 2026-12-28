@@ -343,5 +343,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan был көйләүҙәрҙе профилегеҙҙә һаҡлай.",
     "Saving the number closes the popup.": "Һанды һаҡлағас, ҡалҡып сыҡҡан тәҙрә ябыла."
+  },
+  "@api": {
+    "Argument": "Аргумент",
+    "Example": "Миҫал",
+    "Requires Auth": "Таныҡланыу кәрәк",
+    "Requires Admin Auth": "Администратор булып таныҡланыу кәрәк",
+    "Requires Auth (Board access)": "Таныҡланыу кәрәк (Таҡтаға инеү хоҡуғы)",
+    "Requires Auth (May edit the card)": "Таныҡланыу кәрәк (Карточканы үҙгәртеү хоҡуғы)",
+    "Parameters": "Параметрҙар",
+    "API URL / Code Link": "API адресы / Кодҡа һылтанма"
   }
 }

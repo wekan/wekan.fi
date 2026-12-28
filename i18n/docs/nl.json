@@ -381,5 +381,13 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan slaat deze keuzes op in je profiel.",
     "Saving the number closes the popup.": "Zodra je het getal opslaat, sluit het pop-upvenster."
+  },
+  "@api": {
+    "Example": "Voorbeeld",
+    "Requires Auth": "Authenticatie vereist",
+    "Requires Admin Auth": "Authenticatie als beheerder vereist",
+    "Requires Auth (Board access)": "Authenticatie vereist (Toegang tot het bord)",
+    "Requires Auth (May edit the card)": "Authenticatie vereist (Recht om de kaart te bewerken)",
+    "API URL / Code Link": "API-URL / Link naar de code"
   }
 }

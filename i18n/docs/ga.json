@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "Sábhálann WeKan na roghanna seo i do phróifíl.",
     "Saving the number closes the popup.": "Dúnann an phreabfhuinneog nuair a shábhálann tú an uimhir."
+  },
+  "@api": {
+    "Argument": "Argóint",
+    "Example": "Sampla",
+    "Requires Auth": "Fíordheimhniú de dhíth",
+    "Requires Admin Auth": "Fíordheimhniú mar riarthóir de dhíth",
+    "Requires Auth (Board access)": "Fíordheimhniú de dhíth (Rochtain ar an gclár)",
+    "Requires Auth (May edit the card)": "Fíordheimhniú de dhíth (Cead an cárta a chur in eagar)",
+    "Parameters": "Paraiméadair",
+    "API URL / Code Link": "URL an API / Nasc leis an gcód"
   }
 }

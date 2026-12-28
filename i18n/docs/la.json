@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan haec optata in pagina tua personali servat.",
     "Saving the number closes the popup.": "Numero servato fenestra clauditur."
+  },
+  "@api": {
+    "Argument": "Argumentum",
+    "Example": "Exemplum",
+    "Requires Auth": "Identitas probanda est",
+    "Requires Admin Auth": "Identitas administratoris probanda est",
+    "Requires Auth (Board access)": "Identitas probanda est (Aditus ad tabulam)",
+    "Requires Auth (May edit the card)": "Identitas probanda est (Licentia schedulam mutandi)",
+    "Parameters": "Parametra",
+    "API URL / Code Link": "Inscriptio API / Nexus ad codicem"
   }
 }

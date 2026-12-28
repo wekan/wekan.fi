@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "Το WeKan αποθηκεύει αυτές τις επιλογές στο προφίλ σας.",
     "Saving the number closes the popup.": "Όταν αποθηκεύσετε τον αριθμό, το αναδυόμενο παράθυρο κλείνει."
+  },
+  "@api": {
+    "Argument": "Όρισμα",
+    "Example": "Παράδειγμα",
+    "Requires Auth": "Απαιτείται έλεγχος ταυτότητας",
+    "Requires Admin Auth": "Απαιτείται έλεγχος ταυτότητας διαχειριστή",
+    "Requires Auth (Board access)": "Απαιτείται έλεγχος ταυτότητας (Πρόσβαση στον πίνακα)",
+    "Requires Auth (May edit the card)": "Απαιτείται έλεγχος ταυτότητας (Δικαίωμα επεξεργασίας της κάρτας)",
+    "Parameters": "Παράμετροι",
+    "API URL / Code Link": "URL του API / Σύνδεσμος προς τον κώδικα"
   }
 }

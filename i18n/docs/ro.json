@@ -342,5 +342,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan salvează aceste opțiuni în profilul tău.",
     "Saving the number closes the popup.": "Când salvezi numărul, fereastra se închide."
+  },
+  "@api": {
+    "Example": "Exemplu",
+    "Requires Auth": "Necesită autentificare",
+    "Requires Admin Auth": "Necesită autentificare ca administrator",
+    "Requires Auth (Board access)": "Necesită autentificare (Acces la panou)",
+    "Requires Auth (May edit the card)": "Necesită autentificare (Permisiunea de a edita cardul)",
+    "Parameters": "Parametri",
+    "API URL / Code Link": "Adresa API / Legătură către cod"
   }
 }

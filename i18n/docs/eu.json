@@ -340,5 +340,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKanek zure profilean gordetzen ditu aukera hauek.",
     "Saving the number closes the popup.": "Zenbakia gordetzean leiho gainerakorra ixten da."
+  },
+  "@api": {
+    "Argument": "Argumentua",
+    "Example": "Adibidea",
+    "Requires Auth": "Autentifikazioa behar da",
+    "Requires Admin Auth": "Administratzaile gisa autentifikatu behar da",
+    "Requires Auth (Board access)": "Autentifikazioa behar da (Taularako sarbidea)",
+    "Requires Auth (May edit the card)": "Autentifikazioa behar da (Txartela editatzeko baimena)",
+    "Parameters": "Parametroak",
+    "API URL / Code Link": "APIaren URLa / Koderako esteka"
   }
 }

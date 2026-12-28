@@ -341,5 +341,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan gemmer disse valg i din profil.",
     "Saving the number closes the popup.": "Når du gemmer tallet, lukkes pop op-vinduet."
+  },
+  "@api": {
+    "Example": "Eksempel",
+    "Requires Auth": "Kræver godkendelse",
+    "Requires Admin Auth": "Kræver godkendelse som administrator",
+    "Requires Auth (Board access)": "Kræver godkendelse (Adgang til tavlen)",
+    "Requires Auth (May edit the card)": "Kræver godkendelse (Tilladelse til at redigere kortet)",
+    "Parameters": "Parametre",
+    "API URL / Code Link": "API-adresse / Link til koden"
   }
 }

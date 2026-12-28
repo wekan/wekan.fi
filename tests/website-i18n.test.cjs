@@ -1833,3 +1833,35 @@ test('Snap examples keep their literal arguments and leave the following documen
     for (const key of keys) assert.equal(t(en[key]), catalog[key], name + ' ' + key);
   }
 });
+
+test('API tables translate permissions and examples without changing routes or other guides', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const grades = ['Board admin', 'GlobalAdmin', 'Board access', 'May edit the card'];
+  const page = '/docs/API/REST-API/';
+  const source = read(page.slice(1) + 'index.html');
+  for (const role of grades) assert.ok(source.includes('>Requires Auth (' + role + ')</th>'), role);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const t = translator(dictionary, page);
+    const roles = grades.map(role => t('Requires Auth (' + role + ')'));
+    assert.equal(new Set(roles).size, grades.length, name);
+    assert.ok(roles.every(Boolean) && roles[1].includes('GlobalAdmin'), name);
+    for (const label of ['HTTP Method', 'Example', 'Requires Auth', 'Requires Admin Auth',
+      'API URL / Code Link', 'Description', 'Required', 'Username', 'Email', 'Password']) {
+      assert.ok(t(label), name + ' ' + label);
+    }
+    for (const [label, translated] of Object.entries(dictionary.__docs['@api'])) {
+      assert.equal(t(label), translated, name + ' ' + label);
+      assert.deepEqual(translationTokens(translated), translationTokens(label), name + ' ' + label);
+    }
+    assert.equal(t('/api/boards/:boardId/domains'), undefined);
+  }
+  const sample = {__docs: {'@api': {Argument: 'Argumentti'}}};
+  assert.equal(translator(sample, page)('Argument'), 'Argumentti');
+  assert.equal(translator(sample, '/docs/API/User/')('Argument'), 'Argumentti');
+  assert.equal(translator(sample, '/docs/Features/')('Argument'), undefined);
+  assert.equal(translator(sample, '/api/')('Argument'), undefined);
+});

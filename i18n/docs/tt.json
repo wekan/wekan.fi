@@ -340,5 +340,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan бу көйләүләрне профилегездә саклый.",
     "Saving the number closes the popup.": "Санны саклагач, калкып чыккан тәрәзә ябыла."
+  },
+  "@api": {
+    "Argument": "Аргумент",
+    "Example": "Мисал",
+    "Requires Auth": "Шәхесне раслау кирәк",
+    "Requires Admin Auth": "Администратор буларак керү кирәк",
+    "Requires Auth (Board access)": "Шәхесне раслау кирәк (Тактага керү хокукы)",
+    "Requires Auth (May edit the card)": "Шәхесне раслау кирәк (Карточканы үзгәртү хокукы)",
+    "Parameters": "Параметрлар",
+    "API URL / Code Link": "API адресы / Кодка сылтама"
   }
 }

@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan zapisuje te nasztalowania w twojim profilu.",
     "Saving the number closes the popup.": "Po zapisaniu liczby ôkno sie zawiyro."
+  },
+  "@api": {
+    "Argument": "Argumynt",
+    "Example": "Przikłŏd",
+    "Requires Auth": "Trza sie zalogować",
+    "Requires Admin Auth": "Trza sie zalogować jako administratōr",
+    "Requires Auth (Board access)": "Trza sie zalogować (Dostymp do tabule)",
+    "Requires Auth (May edit the card)": "Trza sie zalogować (Prawo do edycyje karty)",
+    "Parameters": "Parametry",
+    "API URL / Code Link": "Adresa API / Link do kodu"
   }
 }

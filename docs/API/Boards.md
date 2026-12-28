@@ -16,7 +16,7 @@ curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/users/:id` | `yes` | `PUT` |
+| `/api/users/:id` | Yes | `PUT` |
 
 ```shell
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \

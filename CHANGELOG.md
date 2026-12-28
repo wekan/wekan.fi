@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Restore 35 REST API and user reference tables and keep their section links on the page. Translate API column headings and permission requirements for European languages and check bilingual search. Thanks to xet7.
+
 - Add 1,010 language names to the European translations of the audit report. Keep native names searchable alongside translated and English labels, including Ladin and Nahuatl. Thanks to xet7.
 
 - Speed up Pages builds by searching only the requested page in multilingual guide checks. Compare those results with full-site searches for English and translated text. Thanks to xet7.

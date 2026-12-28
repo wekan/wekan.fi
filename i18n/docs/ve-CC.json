@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan el salva ste selte inte’l to profiło.",
     "Saving the number closes the popup.": "Co te salvi el nùmaro, ła fenestra se sara."
+  },
+  "@api": {
+    "Argument": "Argomento",
+    "Example": "Ezenpio",
+    "Requires Auth": "Serve l’autentegasion",
+    "Requires Admin Auth": "Serve l’autentegasion come aministrador",
+    "Requires Auth (Board access)": "Serve l’autentegasion (Aceso a ła łavagna)",
+    "Requires Auth (May edit the card)": "Serve l’autentegasion (Permeso de modifegar ła scheda)",
+    "Parameters": "Paràmetri",
+    "API URL / Code Link": "URL de l’API / Cołegamento al còdeze"
   }
 }

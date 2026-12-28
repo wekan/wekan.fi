@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "Mae WeKan yn cadw’r dewisiadau hyn yn eich proffil.",
     "Saving the number closes the popup.": "Mae cadw’r rhif yn cau’r ffenestr naid."
+  },
+  "@api": {
+    "Argument": "Argwm",
+    "Example": "Enghraifft",
+    "Requires Auth": "Angen dilysu",
+    "Requires Admin Auth": "Angen dilysu fel gweinyddwr",
+    "Requires Auth (Board access)": "Angen dilysu (Mynediad at y bwrdd)",
+    "Requires Auth (May edit the card)": "Angen dilysu (Caniatâd i olygu'r cerdyn)",
+    "Parameters": "Paramedrau",
+    "API URL / Code Link": "URL yr API / Dolen i'r cod"
   }
 }

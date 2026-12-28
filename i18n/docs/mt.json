@@ -342,5 +342,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan isalva dawn l-għażliet fil-profil tiegħek.",
     "Saving the number closes the popup.": "Meta ssalva n-numru, it-tieqa tingħalaq."
+  },
+  "@api": {
+    "Example": "Eżempju",
+    "Requires Auth": "Tinħtieġ awtentikazzjoni",
+    "Requires Admin Auth": "Tinħtieġ awtentikazzjoni bħala amministratur",
+    "Requires Auth (Board access)": "Tinħtieġ awtentikazzjoni (Aċċess għall-bord)",
+    "Requires Auth (May edit the card)": "Tinħtieġ awtentikazzjoni (Permess biex teditja l-karta)",
+    "Parameters": "Parametri",
+    "API URL / Code Link": "URL tal-API / Ħolqa għall-kodiċi"
   }
 }

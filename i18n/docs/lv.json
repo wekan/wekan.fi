@@ -343,5 +343,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan saglabā šos iestatījumus jūsu profilā.",
     "Saving the number closes the popup.": "Saglabājot skaitli, uznirstošais logs tiek aizvērts."
+  },
+  "@api": {
+    "Argument": "Arguments",
+    "Example": "Piemērs",
+    "Requires Auth": "Nepieciešama autentifikācija",
+    "Requires Admin Auth": "Nepieciešama administratora autentifikācija",
+    "Requires Auth (Board access)": "Nepieciešama autentifikācija (Piekļuve tāfelei)",
+    "Requires Auth (May edit the card)": "Nepieciešama autentifikācija (Tiesības rediģēt kartīti)",
+    "Parameters": "Parametri",
+    "API URL / Code Link": "API adrese / Saite uz kodu"
   }
 }

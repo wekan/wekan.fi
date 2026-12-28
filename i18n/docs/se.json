@@ -343,5 +343,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan vurke dáid válljemiid du profiilii.",
     "Saving the number closes the popup.": "Go vurkket logu, láseš giddejuvvo."
+  },
+  "@api": {
+    "Argument": "Argumeanta",
+    "Example": "Ovdamearka",
+    "Requires Auth": "Dárbbaša duođašteami",
+    "Requires Admin Auth": "Dárbbaša duođašteami hálddašeaddjin",
+    "Requires Auth (Board access)": "Dárbbaša duođašteami (Beassan távvalii)",
+    "Requires Auth (May edit the card)": "Dárbbaša duođašteami (Lohpi rievdadit koartta)",
+    "Parameters": "Paramehterat",
+    "API URL / Code Link": "API-čujuhus / Liŋka kodii"
   }
 }

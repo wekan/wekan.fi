@@ -343,5 +343,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "A WeKan a profiljába menti ezeket a beállításokat.",
     "Saving the number closes the popup.": "A szám mentésekor az előugró ablak bezárul."
+  },
+  "@api": {
+    "Argument": "Argumentum",
+    "Example": "Példa",
+    "Requires Auth": "Hitelesítés szükséges",
+    "Requires Admin Auth": "Rendszergazdai hitelesítés szükséges",
+    "Requires Auth (Board access)": "Hitelesítés szükséges (Hozzáférés a táblához)",
+    "Requires Auth (May edit the card)": "Hitelesítés szükséges (Jogosultság a kártya szerkesztésére)",
+    "Parameters": "Paraméterek",
+    "API URL / Code Link": "API-cím / Hivatkozás a kódra"
   }
 }

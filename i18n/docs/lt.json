@@ -343,5 +343,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "„WeKan“ išsaugo šias parinktis jūsų profilyje.",
     "Saving the number closes the popup.": "Išsaugojus skaičių iškylantysis langas užsidaro."
+  },
+  "@api": {
+    "Argument": "Argumentas",
+    "Example": "Pavyzdys",
+    "Requires Auth": "Reikia patvirtinti tapatybę",
+    "Requires Admin Auth": "Reikia patvirtinti administratoriaus tapatybę",
+    "Requires Auth (Board access)": "Reikia patvirtinti tapatybę (Prieiga prie lentos)",
+    "Requires Auth (May edit the card)": "Reikia patvirtinti tapatybę (Teisė redaguoti kortelę)",
+    "Parameters": "Parametrai",
+    "API URL / Code Link": "API adresas / Nuoroda į kodą"
   }
 }

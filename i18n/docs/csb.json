@@ -339,5 +339,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan zapisëje te wëbiérczi w twòjim profilu.",
     "Saving the number closes the popup.": "Pò zapisanim lëczbë òkno sã zamikô."
+  },
+  "@api": {
+    "Argument": "Argùment",
+    "Example": "Przëmiôr",
+    "Requires Auth": "Wëmôgô zalogòwaniô",
+    "Requires Admin Auth": "Wëmôgô zalogòwaniô jakno administratór",
+    "Requires Auth (Board access)": "Wëmôgô zalogòwaniô (Przistãp do tablëcë)",
+    "Requires Auth (May edit the card)": "Wëmôgô zalogòwaniô (Prawò do editowaniô kartë)",
+    "Parameters": "Paramétrë",
+    "API URL / Code Link": "Adresa API / Lënk do kòdu"
   }
 }

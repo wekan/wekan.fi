@@ -343,5 +343,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan avigljeadzã aleadzirele aeste tu profilulu a tãu.",
     "Saving the number closes the popup.": "Cându avigljedz numirlu, firida s’ãncljidi."
+  },
+  "@api": {
+    "Argument": "Argumentu",
+    "Example": "Exemplu",
+    "Requires Auth": "Lipseaști autentificari",
+    "Requires Admin Auth": "Lipseaști autentificari ca administrator",
+    "Requires Auth (Board access)": "Lipseaști autentificari (Acces la tablă)",
+    "Requires Auth (May edit the card)": "Lipseaști autentificari (Dreptu di schimbari a cartiljei)",
+    "Parameters": "Parametri",
+    "API URL / Code Link": "Adresa API / Ligătură la cod"
   }
 }

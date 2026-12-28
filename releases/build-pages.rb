@@ -90,6 +90,7 @@ legacy["rclone/wekan-admin-panel.png"] = targets["docs/backup/rclone/wekan-admin
 legacy["wekan-admin-panel.png"] = targets["docs/features/login-page/wekan-admin-panel.png"]
 
 def destination(url, file, targets)
+  return url if url.start_with?("#")
   path, suffix = url.split(/(?=[?#])/, 2)
   return url if path.nil? || path.empty?
   if path.start_with?("#{GITHUB}/blob/main/docs", "#{GITHUB}/tree/main/docs")

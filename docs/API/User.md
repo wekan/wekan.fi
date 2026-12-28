@@ -3,17 +3,18 @@
 This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an [issue](https://github.com/wekan/wekan/issues/new).
 
 # User Register
+
 | URL | Requires Auth | HTTP Method |
 | :--- | :--- | :--- |
-| `/users/register` | `no` | `POST` |
+| `/users/register` | No | `POST` |
 
 ## Payload
 
 | Argument | Example | Required | Description |
 | :--- | :--- | :--- | :--- |
-| `username` | `myusername` | Required | Your username |
-| `password` | `my$up3erP@ssw0rd` | Required | Your password |
-| `email` | `my@email.com` | Required | Your email |
+| `username` | `myusername` | Required | Username |
+| `password` | `my$up3erP@ssw0rd` | Required | Password |
+| `email` | `my@email.com` | Required | Email |
 
 * Notes:
  * **You will need to provide the `token` for any of the authenticated methods.**
@@ -52,17 +53,18 @@ curl -H "Content-type:application/json" \
 ```
 
 # User Create
+
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/users` | `yes` | `POST` |
+| `/api/users` | Yes | `POST` |
 
 ## Payload
 
 | Argument | Example | Required | Description |
 | :--- | :--- | :--- | :--- |
-| `username` | `myusername` | Required | Your username |
-| `password` | `my$up3erP@ssw0rd` | Required | Your password |
-| `email` | `my@email.com` | Required | Your email |
+| `username` | `myusername` | Required | Username |
+| `password` | `my$up3erP@ssw0rd` | Required | Password |
+| `email` | `my@email.com` | Required | Email |
 
 * Notes:
  * **You will need to provide the `token` for any of the authenticated methods.**
@@ -146,9 +148,10 @@ Returns the id of the created user.
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/users/:id` | `yes` | `DELETE` |
+| `/api/users/:id` | Yes | `DELETE` |
 
 ## Parameters
+
 | Argument | Example | Required | Description |
 | :--- | :--- | :--- | :--- |
 | `id` | `BsNr28znDkG8aeo7W` | Required | The id of the user to delete. |
@@ -175,7 +178,7 @@ Retrieves information about a user.
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/users/:id` | `yes` | `GET` |
+| `/api/users/:id` | Yes | `GET` |
 
 * Notes:
  * **You will need to provide the `token` for any of the authenticated methods.**
@@ -234,7 +237,7 @@ Retrieves the user list.
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/users` | `yes` | `GET` |
+| `/api/users` | Yes | `GET` |
 
 * Notes:
  * **You will need to provide the `token` for any of the authenticated methods.**
@@ -275,7 +278,7 @@ Retrieves information about a logged-in user with his auth token.
 
 | URL | Requires Auth | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/user` | `yes` | `GET` |
+| `/api/user` | Yes | `GET` |
 
 * Notes:
  * **You will need to provide the `token` for any of the authenticated methods.**
@@ -306,7 +309,7 @@ curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/users/:id` | `yes` | `PUT` |
+| `/api/users/:id` | Yes | `PUT` |
 
 ```shell
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -320,7 +323,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/users/:id` | `yes` | `PUT` |
+| `/api/users/:id` | Yes | `PUT` |
 
 ```shell
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \

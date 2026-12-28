@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan garda estas opcións no teu perfil.",
     "Saving the number closes the popup.": "Ao gardar o número péchase a xanela emerxente."
+  },
+  "@api": {
+    "Argument": "Argumento",
+    "Example": "Exemplo",
+    "Requires Auth": "Require autenticación",
+    "Requires Admin Auth": "Require autenticación como administrador",
+    "Requires Auth (Board access)": "Require autenticación (Acceso ao taboleiro)",
+    "Requires Auth (May edit the card)": "Require autenticación (Permiso para editar a tarxeta)",
+    "Parameters": "Parámetros",
+    "API URL / Code Link": "URL da API / Ligazón ao código"
   }
 }

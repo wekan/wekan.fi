@@ -343,5 +343,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan i ruan këto zgjedhje në profilin tuaj.",
     "Saving the number closes the popup.": "Kur ruani numrin, dritarja mbyllet."
+  },
+  "@api": {
+    "Argument": "Argumenti",
+    "Example": "Shembull",
+    "Requires Auth": "Kërkohet mirëfilltësim",
+    "Requires Admin Auth": "Kërkohet mirëfilltësim si përgjegjës",
+    "Requires Auth (Board access)": "Kërkohet mirëfilltësim (Hyrje te tabela)",
+    "Requires Auth (May edit the card)": "Kërkohet mirëfilltësim (Leje për të përpunuar kartën)",
+    "Parameters": "Parametra",
+    "API URL / Code Link": "URL-ja e API-t / Lidhje te kodi"
   }
 }

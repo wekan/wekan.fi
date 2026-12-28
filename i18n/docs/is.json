@@ -339,5 +339,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan vistar þessar stillingar á notandasíðunni þinni.",
     "Saving the number closes the popup.": "Glugginn lokast þegar þú vistar töluna."
+  },
+  "@api": {
+    "Argument": "Frumbreyta",
+    "Example": "Dæmi",
+    "Requires Auth": "Krefst auðkenningar",
+    "Requires Admin Auth": "Krefst auðkenningar sem stjórnandi",
+    "Requires Auth (Board access)": "Krefst auðkenningar (Aðgangur að töflu)",
+    "Requires Auth (May edit the card)": "Krefst auðkenningar (Heimild til að breyta kortinu)",
+    "Parameters": "Færibreytur",
+    "API URL / Code Link": "Veffang API / Tengill á kóða"
   }
 }

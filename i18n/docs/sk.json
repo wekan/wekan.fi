@@ -343,5 +343,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan uloží tieto voľby do vášho profilu.",
     "Saving the number closes the popup.": "Po uložení čísla sa kontextové okno zatvorí."
+  },
+  "@api": {
+    "Example": "Príklad",
+    "Requires Auth": "Vyžaduje overenie",
+    "Requires Admin Auth": "Vyžaduje overenie správcu",
+    "Requires Auth (Board access)": "Vyžaduje overenie (Prístup k nástenke)",
+    "Requires Auth (May edit the card)": "Vyžaduje overenie (Oprávnenie upraviť kartu)",
+    "Parameters": "Parametre",
+    "API URL / Code Link": "Adresa API / Odkaz na kód"
   }
 }

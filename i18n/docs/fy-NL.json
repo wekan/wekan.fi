@@ -338,5 +338,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan bewarret dizze karren yn jo profyl.",
     "Saving the number closes the popup.": "As jo it getal bewarje, giet it finster ticht."
+  },
+  "@api": {
+    "Argument": "Argumint",
+    "Example": "Foarbyld",
+    "Requires Auth": "Oanmelding fereaske",
+    "Requires Admin Auth": "Oanmelding as behearder fereaske",
+    "Requires Auth (Board access)": "Oanmelding fereaske (Tagong ta it boerd)",
+    "Requires Auth (May edit the card)": "Oanmelding fereaske (Rjocht om de kaart te bewurkjen)",
+    "API URL / Code Link": "API-adres / Keppeling nei de koade"
   }
 }

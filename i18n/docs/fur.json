@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan al salve chestis sieltis tal to profîl.",
     "Saving the number closes the popup.": "Cuant che tu salvis il numar, il barcon si siere."
+  },
+  "@api": {
+    "Argument": "Argoment",
+    "Example": "Esempli",
+    "Requires Auth": "Autenticazion necessarie",
+    "Requires Admin Auth": "Autenticazion come aministradôr necessarie",
+    "Requires Auth (Board access)": "Autenticazion necessarie (Acès ae lavagne)",
+    "Requires Auth (May edit the card)": "Autenticazion necessarie (Permès di modificâ la schede)",
+    "Parameters": "Parametris",
+    "API URL / Code Link": "URL de API / Leam al codiç"
   }
 }

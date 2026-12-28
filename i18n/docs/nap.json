@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan sarva sti scelte dint’ ’o prufilo tujo.",
     "Saving the number closes the popup.": "Quanno sarve ’o nummero, ’a fenesta se chiude."
+  },
+  "@api": {
+    "Argument": "Argummiento",
+    "Example": "Esempio",
+    "Requires Auth": "Ce vo’ ll’autenticazzione",
+    "Requires Admin Auth": "Ce vo’ ll’autenticazzione comme amministratore",
+    "Requires Auth (Board access)": "Ce vo’ ll’autenticazzione (Accesso â lavagna)",
+    "Requires Auth (May edit the card)": "Ce vo’ ll’autenticazzione (Permesso pe cagnà ’a scheda)",
+    "Parameters": "Parametre",
+    "API URL / Code Link": "URL ’e ll’API / Cullegamento ô codice"
   }
 }

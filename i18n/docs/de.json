@@ -670,5 +670,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan speichert diese Einstellungen in Ihrem Profil.",
     "Saving the number closes the popup.": "Wenn Sie die Zahl speichern, schließt sich das Popup."
+  },
+  "@api": {
+    "Example": "Beispiel",
+    "Requires Auth": "Authentifizierung erforderlich",
+    "Requires Admin Auth": "Authentifizierung als Administrator erforderlich",
+    "Requires Auth (Board access)": "Authentifizierung erforderlich (Zugriff auf das Board)",
+    "Requires Auth (May edit the card)": "Authentifizierung erforderlich (Berechtigung zum Bearbeiten der Karte)",
+    "Parameters": "Parameter",
+    "API URL / Code Link": "API-URL / Link zum Code"
   }
 }

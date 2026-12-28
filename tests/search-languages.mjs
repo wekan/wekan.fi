@@ -898,6 +898,15 @@ try {
       assert.ok(translatedImport?.includes('xet7') && translatedImport.includes('WeKan'), name);
       check(translatedImport, localized, name, '/');
       check(homeImport, localized, name, '/');
+      const restGuide = '/docs/API/REST-API/';
+      const apiLabels = translator(dictionary, restGuide);
+      for (const label of ['Requires Auth (Board access)', 'Requires Auth (May edit the card)']) {
+        const value = apiLabels(label);
+        assert.ok(value && localized.get(restGuide).body.includes(value), name + ' ' + label);
+      }
+      check(apiLabels('Requires Auth (May edit the card)'), localized, name, restGuide);
+      check('Requires Auth (May edit the card)', localized, name, restGuide);
+      check(apiLabels('Requires Admin Auth'), localized, name, '/docs/API/User/');
       const translate = translator(dictionary, audit);
       for (const [id, literals] of [
         ['67459c0b4eaeb2b39f70', ['fill-translations']],

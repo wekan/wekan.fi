@@ -28,7 +28,9 @@ export function translator(dictionary, page) {
     'Cards/Watch-Star/', 'Cards/QR-Code/', 'Lists/Select-All-Cards/',
     'Lists/Archive-All-Cards/', 'Lists/Sticky-List-Headers/', 'Lists/Star/', 'Swimlanes/Star/',
   ].some(path => page === '/docs/Features/' + path) && docs['@action-steps'];
-  const sources = [docs?.[page], archivePage && archive, reportMenu, actionSteps, docs?.['*'], dictionary].filter(Boolean);
+  // API arguments and access requirements have a specific meaning in reference tables.
+  const api = page?.startsWith('/docs/API/') && docs?.['@api'];
+  const sources = [docs?.[page], api, archivePage && archive, reportMenu, actionSteps, docs?.['*'], dictionary].filter(Boolean);
 
   function lookup(key) {
     const source = sources.find(entries => Object.hasOwn(entries, key));

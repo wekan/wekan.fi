@@ -111,3 +111,27 @@ rows.each do |table|
   cells = table.css("tbody tr").first.css("td")
   abort "Unexpected translation evidence columns" unless cells.map { |td| td["translate"] } == ["no", nil, "no", "no", "no", nil]
 end
+
+# Without a blank line after a heading Kramdown turns the whole table into
+# a paragraph and the column names disappear from the translation index.
+{"REST-API" => 32, "User" => 11}.each do |guide, count|
+  page = Nokogiri::HTML5(File.read("_site/docs/API/#{guide}/index.html"))
+  tables = page.css("article.documentation table")
+  abort "Missing API tables in #{guide}" unless tables.size == count
+  tables.each do |table|
+    columns = table.css("thead th").size
+    abort "Malformed table in #{guide}" unless columns >= 3 && table.css("tbody tr").all? { |row| row.css("td").size == columns }
+  end
+  next unless guide == "REST-API"
+  anchors = page.css('article.documentation td a[href^="#"]')
+  abort "API summary fragment links left the guide" unless anchors.size == 19
+  anchors.each do |link|
+    abort "Missing API section #{link['href']}" unless page.at_css(link['href'])
+  end
+  page.css('article.documentation td a[href^="/docs/"]').each do |link|
+    path, id = link["href"].split("#", 2)
+    next unless id
+    destination = Nokogiri::HTML5(File.read("_site#{path}index.html"))
+    abort "Missing API target #{link['href']}" unless destination.at_css("##{id}")
+  end
+end

@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "Sàbhalaidh WeKan na roghainnean seo sa phròifil agad.",
     "Saving the number closes the popup.": "Dùinidh an uinneag nuair a shàbhaileas tu an àireamh."
+  },
+  "@api": {
+    "Argument": "Argamaid",
+    "Example": "Eisimpleir",
+    "Requires Auth": "Tha dearbhadh a dhìth",
+    "Requires Admin Auth": "Tha dearbhadh mar rianaire a dhìth",
+    "Requires Auth (Board access)": "Tha dearbhadh a dhìth (Cothrom air a’ bhòrd)",
+    "Requires Auth (May edit the card)": "Tha dearbhadh a dhìth (Cead a’ chairt a dheasachadh)",
+    "Parameters": "Paramadairean",
+    "API URL / Code Link": "URL an API / Ceangal ris a’ chòd"
   }
 }

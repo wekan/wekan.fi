@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "Ta WeKan sauail ny reihyn shoh ayns dty phrofail.",
     "Saving the number closes the popup.": "Tra t’ou sauail yn earroo, ta’n uinnag dooney."
+  },
+  "@api": {
+    "Argument": "Argane",
+    "Example": "Sampleyr",
+    "Requires Auth": "Feme er loggal stiagh",
+    "Requires Admin Auth": "Feme er loggal stiagh myr reireyder",
+    "Requires Auth (Board access)": "Feme er loggal stiagh (Entreilys da'n voayrd)",
+    "Requires Auth (May edit the card)": "Feme er loggal stiagh (Kied y kaart y chaghlaa)",
+    "Parameters": "Parameteryn",
+    "API URL / Code Link": "URL yn API / Kiangley da'n choad"
   }
 }

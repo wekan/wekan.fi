@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan чува ова подешавања на вашем профилу.",
     "Saving the number closes the popup.": "Када сачувате број, искачући прозор се затвара."
+  },
+  "@api": {
+    "Argument": "Аргумент",
+    "Example": "Пример",
+    "Requires Auth": "Потребна је пријава",
+    "Requires Admin Auth": "Потребна је пријава администратора",
+    "Requires Auth (Board access)": "Потребна је пријава (Приступ табли)",
+    "Requires Auth (May edit the card)": "Потребна је пријава (Дозвола за уређивање картице)",
+    "Parameters": "Параметри",
+    "API URL / Code Link": "Адреса API-ја / Веза до кода"
   }
 }

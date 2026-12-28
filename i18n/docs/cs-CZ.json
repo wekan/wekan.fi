@@ -345,5 +345,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan tyto volby uloží do vašeho profilu.",
     "Saving the number closes the popup.": "Po uložení čísla se vyskakovací okno zavře."
+  },
+  "@api": {
+    "Example": "Příklad",
+    "Requires Auth": "Vyžaduje ověření",
+    "Requires Admin Auth": "Vyžaduje ověření správce",
+    "Requires Auth (Board access)": "Vyžaduje ověření (Přístup k nástěnce)",
+    "Requires Auth (May edit the card)": "Vyžaduje ověření (Oprávnění upravit kartu)",
+    "Parameters": "Parametry",
+    "API URL / Code Link": "URL rozhraní API / Odkaz na kód"
   }
 }

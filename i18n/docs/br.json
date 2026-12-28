@@ -344,5 +344,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan a enroll an dibaboù-se en ho profil.",
     "Saving the number closes the popup.": "Pa vez enrollet an niver e serr ar prenestr difoup."
+  },
+  "@api": {
+    "Argument": "Arguzenn",
+    "Example": "Skouer",
+    "Requires Auth": "Ret eo en em anaout",
+    "Requires Admin Auth": "Ret eo en em anaout evel merer",
+    "Requires Auth (Board access)": "Ret eo en em anaout (Digor d'an daolenn)",
+    "Requires Auth (May edit the card)": "Ret eo en em anaout (Aotre da gemmañ ar gartenn)",
+    "Parameters": "Arventennoù",
+    "API URL / Code Link": "URL an API / Ere d'ar c'hod"
   }
 }

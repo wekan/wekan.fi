@@ -340,5 +340,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan panda nece valičendad sinun profilha.",
     "Saving the number closes the popup.": "Konz kirjutad lujun muštho, ikn sulgese."
+  },
+  "@api": {
+    "Example": "Ezimerkk",
+    "Requires Auth": "Pidab kirjuta sisse",
+    "Requires Admin Auth": "Pidab kirjuta sisse administratoran",
+    "Requires Auth (Board access)": "Pidab kirjuta sisse (Pästmine laudale)",
+    "Requires Auth (May edit the card)": "Pidab kirjuta sisse (Oiktus toižetada kartad)",
+    "Parameters": "Parametrad",
+    "API URL / Code Link": "API-adres / Kosketus kodaha"
   }
 }

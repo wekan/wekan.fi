@@ -343,5 +343,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan ҫак суйлавсене сирӗн профильте упрать.",
     "Saving the number closes the popup.": "Хисепе упрасан чӳрече хупӑнать."
+  },
+  "@api": {
+    "Argument": "Аргумент",
+    "Example": "Тӗслӗх",
+    "Requires Auth": "Кӗмелле",
+    "Requires Admin Auth": "Администратор пек кӗмелле",
+    "Requires Auth (Board access)": "Кӗмелле (Хӑма ҫине кӗме ирӗк)",
+    "Requires Auth (May edit the card)": "Кӗмелле (Карточкӑна улӑштарма ирӗк)",
+    "Parameters": "Параметрсем",
+    "API URL / Code Link": "API адресӗ / Код патне каҫӑ"
   }
 }

@@ -339,5 +339,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan desa aquestes opcions al vostre perfil.",
     "Saving the number closes the popup.": "En desar el nombre, es tanca la finestra emergent."
+  },
+  "@api": {
+    "Example": "Exemple",
+    "Requires Auth": "Cal autenticació",
+    "Requires Admin Auth": "Cal autenticar-se com a administrador",
+    "Requires Auth (Board access)": "Cal autenticació (Accés al tauler)",
+    "Requires Auth (May edit the card)": "Cal autenticació (Permís per editar la targeta)",
+    "Parameters": "Paràmetres",
+    "API URL / Code Link": "URL de l’API / Enllaç al codi"
   }
 }

@@ -342,5 +342,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan goymir hesi val í vangamynd tíni.",
     "Saving the number closes the popup.": "Tá ið tú goymir talið, letur gluggin aftur."
+  },
+  "@api": {
+    "Example": "Dømi",
+    "Requires Auth": "Krevur innritan",
+    "Requires Admin Auth": "Krevur innritan sum umsitari",
+    "Requires Auth (Board access)": "Krevur innritan (Atgongd til talvuna)",
+    "Requires Auth (May edit the card)": "Krevur innritan (Loyvi at broyta kortið)",
+    "Parameters": "Parametrar",
+    "API URL / Code Link": "API-adressa / Leinki til kotuna"
   }
 }

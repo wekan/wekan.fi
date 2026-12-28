@@ -386,5 +386,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan сохраняет эти настройки в вашем профиле.",
     "Saving the number closes the popup.": "После сохранения числа всплывающее окно закрывается."
+  },
+  "@api": {
+    "Argument": "Аргумент",
+    "Example": "Пример",
+    "Requires Auth": "Требуется аутентификация",
+    "Requires Admin Auth": "Требуется аутентификация администратора",
+    "Requires Auth (Board access)": "Требуется аутентификация (Доступ к доске)",
+    "Requires Auth (May edit the card)": "Требуется аутентификация (Право редактировать карточку)",
+    "Parameters": "Параметры",
+    "API URL / Code Link": "Адрес API / Ссылка на код"
   }
 }

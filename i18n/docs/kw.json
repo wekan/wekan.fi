@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan a wyth an dewisyow ma yn dha brofil.",
     "Saving the number closes the popup.": "Pan wre’ta gwitha an niver, an fenester a dheu dhe dhegea."
+  },
+  "@api": {
+    "Argument": "Arghment",
+    "Example": "Ensampl",
+    "Requires Auth": "Res yw omgelmi",
+    "Requires Admin Auth": "Res yw omgelmi avel menystrer",
+    "Requires Auth (Board access)": "Res yw omgelmi (Hedhas dhe'n bord)",
+    "Requires Auth (May edit the card)": "Res yw omgelmi (Kummyas da chanjya an gartenn)",
+    "Parameters": "Parametrow",
+    "API URL / Code Link": "Trigva API / Kevrenn dhe'n kod"
   }
 }

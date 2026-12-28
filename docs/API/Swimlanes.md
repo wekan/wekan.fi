@@ -12,7 +12,7 @@ Please somebody add example by looking this:
 
 | API URL / Code Link | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
-| [/api/boards/:boardId/swimlanes](https://github.com/wekan/wekan/blob/main/models/swimlanes.js#L223) | `yes` | `POST` |
+| [/api/boards/:boardId/swimlanes](https://github.com/wekan/wekan/blob/main/models/swimlanes.js#L223) | Yes | `POST` |
 
 ```shell
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -33,7 +33,7 @@ The new swimlane's ID is returned in the format:
 
 | API URL / Code Link | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
-| [/api/boards/:boardId/swimlanes/:swimlaneId](https://github.com/wekan/wekan/blob/main/models/swimlanes.js#L257) | `yes` | `DELETE` |
+| [/api/boards/:boardId/swimlanes/:swimlaneId](https://github.com/wekan/wekan/blob/main/models/swimlanes.js#L257) | Yes | `DELETE` |
 
 ```shell
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \

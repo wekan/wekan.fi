@@ -342,5 +342,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan sprema ove postavke u vaš profil.",
     "Saving the number closes the popup.": "Kada spremite broj, iskačući prozor se zatvara."
+  },
+  "@api": {
+    "Example": "Primjer",
+    "Requires Auth": "Potrebna prijava",
+    "Requires Admin Auth": "Potrebna prijava administratora",
+    "Requires Auth (Board access)": "Potrebna prijava (Pristup tabli)",
+    "Requires Auth (May edit the card)": "Potrebna prijava (Dozvola za uređivanje kartice)",
+    "Parameters": "Parametri",
+    "API URL / Code Link": "URL API-ja / Veza do koda"
   }
 }

@@ -342,5 +342,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan guarda estes opciones nel to perfil.",
     "Saving the number closes the popup.": "Al guardar el númberu zárrase la ventana emerxente."
+  },
+  "@api": {
+    "Argument": "Argumentu",
+    "Example": "Exemplu",
+    "Requires Auth": "Rique autenticación",
+    "Requires Admin Auth": "Rique autenticación d'alministrador",
+    "Requires Auth (Board access)": "Rique autenticación (Accesu al tableru)",
+    "Requires Auth (May edit the card)": "Rique autenticación (Permisu pa editar la tarxeta)",
+    "Parameters": "Parámetros",
+    "API URL / Code Link": "URL de l'API / Enllaz al códigu"
   }
 }

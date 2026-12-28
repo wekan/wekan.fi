@@ -343,5 +343,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan sprema ove postavke u vaš profil.",
     "Saving the number closes the popup.": "Kad spremite broj, skočni se prozor zatvara."
+  },
+  "@api": {
+    "Example": "Primjer",
+    "Requires Auth": "Potrebna je autentifikacija",
+    "Requires Admin Auth": "Potrebna je autentifikacija administratora",
+    "Requires Auth (Board access)": "Potrebna je autentifikacija (Pristup ploči)",
+    "Requires Auth (May edit the card)": "Potrebna je autentifikacija (Dopuštenje za uređivanje kartice)",
+    "Parameters": "Parametri",
+    "API URL / Code Link": "URL API-ja / Poveznica na kôd"
   }
 }

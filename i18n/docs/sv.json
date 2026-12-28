@@ -670,5 +670,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan sparar dessa val i din profil.",
     "Saving the number closes the popup.": "När du sparar talet stängs popupfönstret."
+  },
+  "@api": {
+    "Example": "Exempel",
+    "Requires Auth": "Kräver autentisering",
+    "Requires Admin Auth": "Kräver autentisering som administratör",
+    "Requires Auth (Board access)": "Kräver autentisering (Åtkomst till tavlan)",
+    "Requires Auth (May edit the card)": "Kräver autentisering (Behörighet att redigera kortet)",
+    "Parameters": "Parametrar",
+    "API URL / Code Link": "API-adress / Länk till koden"
   }
 }

@@ -342,5 +342,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan shrani te izbire v vaš profil.",
     "Saving the number closes the popup.": "Ko shranite število, se pojavno okno zapre."
+  },
+  "@api": {
+    "Example": "Primer",
+    "Requires Auth": "Zahteva preverjanje pristnosti",
+    "Requires Admin Auth": "Zahteva preverjanje pristnosti skrbnika",
+    "Requires Auth (Board access)": "Zahteva preverjanje pristnosti (Dostop do table)",
+    "Requires Auth (May edit the card)": "Zahteva preverjanje pristnosti (Dovoljenje za urejanje kartice)",
+    "Parameters": "Parametri",
+    "API URL / Code Link": "Naslov API-ja / Povezava do kode"
   }
 }

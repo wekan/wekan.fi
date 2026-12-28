@@ -343,5 +343,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan захоўвае гэтыя налады ў вашым профілі.",
     "Saving the number closes the popup.": "Пасля захавання ліку ўсплывальнае акно закрываецца."
+  },
+  "@api": {
+    "Argument": "Аргумент",
+    "Example": "Прыклад",
+    "Requires Auth": "Патрабуецца аўтэнтыфікацыя",
+    "Requires Admin Auth": "Патрабуецца аўтэнтыфікацыя адміністратара",
+    "Requires Auth (Board access)": "Патрабуецца аўтэнтыфікацыя (Доступ да дошкі)",
+    "Requires Auth (May edit the card)": "Патрабуецца аўтэнтыфікацыя (Права рэдагаваць картку)",
+    "Parameters": "Параметры",
+    "API URL / Code Link": "Адрас API / Спасылка на код"
   }
 }

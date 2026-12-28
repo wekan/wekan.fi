@@ -26,51 +26,63 @@ When calling a production Wekan server, ensure it is running via HTTPS and has a
 # Summary
 
 ### Authentication
-| HTTP Method | Url | Short Description |
+
+| HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `POST` | `/users/login` | [Authenticate with the REST API.](#login) |
 
 ### Users
-| HTTP Method | Url | Short Description |
+
+| HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `POST` | `/users/register` | [Register a new user.](User.md#user-register) |
 | `POST` | `/api/users` | [Create a new user.](User.md#user-create) |
 | `PUT` | `/api/users/:id` | [Disable an existing user.](User.md#disable-a-user-the-user-is-not-allowed-to-login-and-his-login-tokens-are-purged) |
 | `PUT` | `/api/users/:id` | [Enable an existing user.](User.md#enable-a-user) |
-| `PUT` | `/api/users/:id` | [Admin takes the ownership.](User.md#the-admin-takes-the-ownership-of-all-boards-of-the-user-archived-and-not-archived-where-the-user-is-admin-on) |
+| `PUT` | `/api/users/:id` | [Admin takes the ownership.](Boards.md#the-admin-takes-the-ownership-of-all-boards-of-the-user-archived-and-not-archived-where-the-user-is-admin-on) |
 | `DELETE` | `/api/users/:id` | [Delete an existing user.](User.md#user-delete) ([Warning](https://github.com/wekan/wekan/issues/1289))|
 | `GET` | `/api/users/:id` | [Gets a user's information.](User.md#user-information) |
 | `GET` | `/api/users` | [All of the users.](User.md#user-list) |
 | `GET` | `/api/user` | [Gets a logged-in user.](User.md#user-logged-in) |
+
 ### Cards
-| HTTP Method | Url | Short Description |
+
+| HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `GET` | `/api/boards/:boardId/lists/:listId/cards` | [The active cards of a list, with the fields for syncing.](Cards.md#retrieve-cards-by-list-id) |
 | `GET` | `/api/boards/:boardId/swimlanes/:swimlaneId/cards` | [The active cards of a swimlane, with the fields for syncing.](Cards.md#retrieve-cards-by-swimlane-id) |
 | `POST` | `/api/boards/:boardId/lists/:listId/cards` | [Add a card to a list, board, and swimlane.](Cards.md#add-card-to-list-board-swimlane) |
 | `PUT` | `/api/boards/:boardId/lists/:fromListId/cards/:cardId` | [Update a card.](Cards.md#update-a-card) |
 | `DELETE` | `/api/boards/:boardId/lists/:listId/cards/:cardId` | [Delete a card.](Cards.md#update-a-card) |
+
 ### Rules (Board Automation / IFTTT)
-| HTTP Method | Url | Short Description |
+
+| HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `GET` | `/api/boards/:boardId/rules` | [List all automation rules of a board.](Rules.md#list-rules) |
 | `GET` | `/api/boards/:boardId/rules/:ruleId` | [Get one rule with its trigger and action.](Rules.md#get-one-rule) |
 | `POST` | `/api/boards/:boardId/rules` | [Add an automation rule, e.g. add/remove a member when a card is moved to/from a list (#2674).](Rules.md#add-a-rule) |
 | `PUT` | `/api/boards/:boardId/rules/:ruleId` | [Edit a rule's title, trigger and/or action.](Rules.md#edit-a-rule) |
 | `DELETE` | `/api/boards/:boardId/rules/:ruleId` | [Remove a rule and its trigger and action.](Rules.md#delete-a-rule) |
+
 ### Board Domain Sharing
-| HTTP Method | Url | Short Description |
+
+| HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `GET` | `/api/boards/:boardId/domains` | [List the email domains a board is shared with.](#list-board-domains) |
 | `POST` | `/api/boards/:boardId/domains` | [Share a board with an email domain.](#add-a-board-domain) |
 | `DELETE` | `/api/boards/:boardId/domains/:domain` | [Stop sharing a board with an email domain.](#remove-a-board-domain) |
+
 ### GlobalAdmin Settings
-| HTTP Method | Url | Short Description |
+
+| HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `GET` | `/api/settings` | [Read the Admin Panel global settings.](#get-settings) |
 | `PUT` | `/api/settings` | [Update the Admin Panel global settings.](#update-settings) |
+
 ### Attachments
-| HTTP Method | Url | Short Description |
+
+| HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `GET` | `/api/boards/:boardId/attachments` | List the live attachments of a board. |
 | `GET` | `/api/boards/:boardId/attachments/deleted` | [List the soft-deleted attachments of a board.](#list-deleted-attachments) |
@@ -80,24 +92,32 @@ When calling a production Wekan server, ensure it is running via HTTPS and has a
 | `GET` | `/api/attachment/download/:attachmentId` | Download a card's file: `?raw=1` streams the file itself. See [Attachments.md](./Attachments.md). |
 | `POST` | `/api/attachment/upload-background` | Upload and set a board background, raw or JSON. See [Attachments.md](./Attachments.md). |
 | `GET` | `/api/attachment/download-background/:boardId` | Download a board background, `?raw=1` for the image itself. See [Attachments.md](./Attachments.md). |
+
 ### Board Settings: card field order
-| HTTP Method | Url | Short Description |
+
+| HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `GET` | `/api/boards/:boardId/cardFieldOrder` | [Get the order of the opened card's sections.](#get-the-card-field-order) |
 | `PUT` | `/api/boards/:boardId/cardFieldOrder` | [Set the order of the opened card's sections.](#set-the-card-field-order) |
+
 ### Board Settings: Board View
-| HTTP Method | Url | Short Description |
+
+| HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `GET` | `/api/boards/:boardId/boardViewSettings` | [Get which Board View menu entries a board offers, its defaults and their order.](#get-the-board-view-settings) |
 | `PUT` | `/api/boards/:boardId/boardViewSettings` | [Set which views are offered, which is the default, and the menu order.](#set-the-board-view-settings) |
+
 ### Admin Panel: Problems
-| HTTP Method | Url | Short Description |
+
+| HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `GET` | `/api/admin/problems` | [The Problems status overview and new-problem counts.](#problems-overview) |
 | `GET` | `/api/admin/problems/:stream` | [One page of a problem stream.](#problem-stream) |
 | `POST` | `/api/admin/problems/:stream/acknowledge` | [Acknowledge a stream's new problems.](#acknowledge-a-stream) |
+
 ### Admin Panel: OAuth login providers and passwordless
-| HTTP Method | Url | Short Description |
+
+| HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `GET` | `/api/admin/oauth-providers` | [Which source is in effect for every provider setting.](#get-oauth-provider-settings) |
 | `PUT` | `/api/admin/oauth-providers/:providerKey` | [Update one provider's Admin Panel settings.](#update-an-oauth-provider) |
@@ -107,23 +127,26 @@ When calling a production Wekan server, ensure it is running via HTTPS and has a
 ---
 
 # Login
+
 | URL | Requires Auth | HTTP Method |
 | :--- | :--- | :--- |
-| `/users/login` | `no` | `POST` |
+| `/users/login` | No | `POST` |
 
 ## Payload
 
 ### Authentication with username
+
 | Argument | Example | Required | Description |
 | :--- | :--- | :--- | :--- |
-| `username` | `myusername` | Required | Your username |
-| `password` | `my$up3erP@ssw0rd` | Required | Your password |
+| `username` | `myusername` | Required | Username |
+| `password` | `my$up3erP@ssw0rd` | Required | Password |
 
 ### Authentication with email
+
 | Argument | Example | Required | Description |
 | :--- | :--- | :--- | :--- |
-| `email` | `my@email.com` | Required | Your email |
-| `password` | `my$up3erP@ssw0rd` | Required | Your password |
+| `email` | `my@email.com` | Required | Email |
+| `password` | `my$up3erP@ssw0rd` | Required | Password |
 
 * Notes:
  * **You will need to provide the `token` for any of the authenticated methods.**
@@ -197,9 +220,10 @@ The matching `api.py` commands are `boarddomains`, `addboarddomain` and
 `removeboarddomain`.
 
 ## List board domains
+
 | URL | Requires Auth | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/boards/:boardId/domains` | `yes` | `GET` |
+| `/api/boards/:boardId/domains` | Yes | `GET` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -207,9 +231,10 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 ```
 
 ## Add a board domain
-| URL | Requires Auth (board admin) | HTTP Method |
+
+| URL | Requires Auth (Board admin) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/boards/:boardId/domains` | `yes` | `POST` |
+| `/api/boards/:boardId/domains` | Yes | `POST` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -220,9 +245,10 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 ```
 
 ## Remove a board domain
-| URL | Requires Auth (board admin) | HTTP Method |
+
+| URL | Requires Auth (Board admin) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/boards/:boardId/domains/:domain` | `yes` | `DELETE` |
+| `/api/boards/:boardId/domains/:domain` | Yes | `DELETE` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -245,9 +271,10 @@ returned** by `GET` and are **never writable** by `PUT`.
 The matching `api.py` commands are `getsettings` and `editsettings <field> <value>`.
 
 ## Get settings
-| URL | Requires Auth (global admin) | HTTP Method |
+
+| URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/settings` | `yes` | `GET` |
+| `/api/settings` | Yes | `GET` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -255,9 +282,10 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 ```
 
 ## Update settings
-| URL | Requires Auth (global admin) | HTTP Method |
+
+| URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/settings` | `yes` | `PUT` |
+| `/api/settings` | Yes | `PUT` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -281,9 +309,10 @@ card and the card history use, so the permission check, the cover unset and
 the history row are the ones the UI gets.
 
 ## List deleted attachments
-| URL | Requires Auth (board access) | HTTP Method |
+
+| URL | Requires Auth (Board access) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/boards/:boardId/attachments/deleted` | `yes` | `GET` |
+| `/api/boards/:boardId/attachments/deleted` | Yes | `GET` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -312,9 +341,10 @@ Result:
 The live attachments are listed by `GET /api/boards/:boardId/attachments`.
 
 ## Soft-delete an attachment
-| URL | Requires Auth (may edit the card) | HTTP Method |
+
+| URL | Requires Auth (May edit the card) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/boards/:boardId/attachments/:attachmentId` | `yes` | `DELETE` |
+| `/api/boards/:boardId/attachments/:attachmentId` | Yes | `DELETE` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -327,9 +357,10 @@ Idempotent: an attachment that is already deleted is left as it is. If the
 attachment was the card's cover, the cover is unset.
 
 ## Restore an attachment
-| URL | Requires Auth (may edit the card) | HTTP Method |
+
+| URL | Requires Auth (May edit the card) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/boards/:boardId/attachments/:attachmentId/restore` | `yes` | `POST` |
+| `/api/boards/:boardId/attachments/:attachmentId/restore` | Yes | `POST` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -351,9 +382,10 @@ dropped, duplicates keep their first position, and a missing key is appended in
 its default position.
 
 ## Get the card field order
-| URL | Requires Auth (board access) | HTTP Method |
+
+| URL | Requires Auth (Board access) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/boards/:boardId/cardFieldOrder` | `yes` | `GET` |
+| `/api/boards/:boardId/cardFieldOrder` | Yes | `GET` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -370,9 +402,10 @@ Result:
 ```
 
 ## Set the card field order
-| URL | Requires Auth (board admin) | HTTP Method |
+
+| URL | Requires Auth (Board admin) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/boards/:boardId/cardFieldOrder` | `yes` | `PUT` |
+| `/api/boards/:boardId/cardFieldOrder` | Yes | `PUT` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -494,9 +527,10 @@ The Python CLI fetches the list's current revision for each
 `editlistswimlane` command.
 
 ## Get the Board View settings
-| URL | Requires Auth (board access) | HTTP Method |
+
+| URL | Requires Auth (Board access) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/boards/:boardId/boardViewSettings` | `yes` | `GET` |
+| `/api/boards/:boardId/boardViewSettings` | Yes | `GET` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -521,9 +555,10 @@ Result (shortened):
 ```
 
 ## Set the Board View settings
-| URL | Requires Auth (board admin) | HTTP Method |
+
+| URL | Requires Auth (Board admin) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/boards/:boardId/boardViewSettings` | `yes` | `PUT` |
+| `/api/boards/:boardId/boardViewSettings` | Yes | `PUT` |
 
 The body is any subset of `boardViewSettings`, `defaultPublicBoardView`,
 `defaultPrivateBoardView`, `boardViewOrder`, `autoWidth` and
@@ -574,9 +609,10 @@ summary that accumulates (`count`, `firstAt`..`at`, `actors`), never a row per
 event - see [Problems](../Features/Admin-Panel/Problems/README.md).
 
 ## Problems overview
-| URL | Requires Auth (global admin) | HTTP Method |
+
+| URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/admin/problems` | `yes` | `GET` |
+| `/api/admin/problems` | Yes | `GET` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -595,9 +631,10 @@ Result:
 ```
 
 ## Problem stream
-| URL | Requires Auth (global admin) | HTTP Method |
+
+| URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/admin/problems/:stream` | `yes` | `GET` |
+| `/api/admin/problems/:stream` | Yes | `GET` |
 
 `:stream` is one of `security`, `speed`, `tests`, `cpu`, `database`,
 `integrity` or `api` (the REST API usage report). Query parameters: `limit`
@@ -612,9 +649,10 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 Result: `{ "stream": "database", "total": 1, "limit": 20, "skip": 0, "rows": [ ... ] }`.
 
 ## Acknowledge a stream
-| URL | Requires Auth (global admin) | HTTP Method |
+
+| URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/admin/problems/:stream/acknowledge` | `yes` | `POST` |
+| `/api/admin/problems/:stream/acknowledge` | Yes | `POST` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -639,9 +677,10 @@ variable and takes effect without a restart. **A provider's secret is never
 returned**: it is reported only as `{ "source", "hasValue" }`.
 
 ## Get OAuth provider settings
-| URL | Requires Auth (global admin) | HTTP Method |
+
+| URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/admin/oauth-providers` | `yes` | `GET` |
+| `/api/admin/oauth-providers` | Yes | `GET` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -667,9 +706,10 @@ Result (`source` is `env`, `admin` or `unset`):
 ```
 
 ## Update an OAuth provider
-| URL | Requires Auth (global admin) | HTTP Method |
+
+| URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/admin/oauth-providers/:providerKey` | `yes` | `PUT` |
+| `/api/admin/oauth-providers/:providerKey` | Yes | `PUT` |
 
 `:providerKey` is one of `google`, `github`, `facebook`, `twitter`,
 `meteor-developer`, `weibo`, `meetup`. Body fields, all optional: `enabled`,
@@ -688,9 +728,10 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 Returns the same source report as `GET` - without the secret.
 
 ## Passwordless
-| URL | Requires Auth (global admin) | HTTP Method |
+
+| URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
-| `/api/admin/passwordless` | `yes` | `PUT` |
+| `/api/admin/passwordless` | Yes | `PUT` |
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \

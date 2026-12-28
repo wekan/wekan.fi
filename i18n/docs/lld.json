@@ -339,5 +339,15 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan sàlva chësta lites tl tò profil.",
     "Saving the number closes the popup.": "Canche te sàlves l numer se stluj la finestra."
+  },
+  "@api": {
+    "Argument": "Argumënt",
+    "Example": "Ejëmpl",
+    "Requires Auth": "Al é debojën de s’autentiché",
+    "Requires Admin Auth": "Al é debojën de s’autentiché coche aministradëur",
+    "Requires Auth (Board access)": "Al é debojën de s’autentiché (Azes ala lavagna)",
+    "Requires Auth (May edit the card)": "Al é debojën de s’autentiché (Permëss de mudé la scheda)",
+    "Parameters": "Parametri",
+    "API URL / Code Link": "URL dl’API / Liam al codesc"
   }
 }

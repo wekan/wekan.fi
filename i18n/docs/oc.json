@@ -342,5 +342,14 @@
   "/docs/Features/Member-Settings/Change-Settings/": {
     "WeKan saves these choices to your profile.": "WeKan enrègistra aquestas causidas dins vòstre perfil.",
     "Saving the number closes the popup.": "Quand enregistratz lo nombre, la fenèstra se barra."
+  },
+  "@api": {
+    "Example": "Exemple",
+    "Requires Auth": "Autentificacion necessària",
+    "Requires Admin Auth": "Autentificacion coma administrator necessària",
+    "Requires Auth (Board access)": "Autentificacion necessària (Accès al tablèu)",
+    "Requires Auth (May edit the card)": "Autentificacion necessària (Drech de modificar la carta)",
+    "Parameters": "Paramètres",
+    "API URL / Code Link": "URL de l’API / Ligam cap al còdi"
   }
 }
