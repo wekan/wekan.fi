@@ -420,7 +420,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API määrab iga liikmetunnuse eraldi. See lubab ka kombinatsioone, mida veebiliides ei paku. Vaata jaotist",
     "Disclaimer": "Vastutuse piirang",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Töötajad saavad tahvli piires kaarte liigutada, end täitjaks lisada või täitjate hulgast eemaldada ja kommenteerida.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Nad ei saa muuta teisi täitjaid ega tahvli seadeid, samuti ei saa nad kaarte ega silte luua, muuta ega kustutada."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Nad ei saa muuta teisi täitjaid ega tahvli seadeid, samuti ei saa nad kaarte ega silte luua, muuta ega kustutada.",
+    "Retrieve cards by swimlane id": "Kaartide pärimine ujumisraja ID järgi",
+    "Add Swimlane to Board": "Ujumisraja lisamine tahvlile",
+    "Delete a swimlane": "Ujumisraja kustutamine",
+    "Requires Auth (Board write access)": "Nõuab sisselogimist ja tahvlile kirjutamise õigust",
+    "Deleting a swimlane also removes its cards.": "Ujumisraja kustutamisel kustutatakse ka selle kaardid.",
+    "The response contains the new swimlane ID.": "Vastus sisaldab uue ujumisraja ID-d.",
+    "The response contains the deleted swimlane ID.": "Vastus sisaldab kustutatud ujumisraja ID-d.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Administraator võtab üle kõik kasutaja hallatavad tahvlid, sealhulgas arhiveeritud tahvlid.",
+    "The signed-in user becomes the board owner.": "Sisselogitud kasutajast saab tahvli omanik.",
+    "Boards are private by default. The site may require all boards to stay private.": "Vaikimisi on tahvlid privaatsed. Sait võib nõuda, et kõik tahvlid jääksid privaatseks.",
+    "Board colors": "Tahvli värvid"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

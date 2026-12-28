@@ -1307,6 +1307,24 @@ try {
       assert.ok(translatedImport?.includes('xet7') && translatedImport.includes('WeKan'), name);
       check(translatedImport, localized, name, '/');
       check(homeImport, localized, name, '/');
+      const byLane = 'Retrieve cards by swimlane id';
+      const writeAccess = 'Requires Auth (Board write access)';
+      for (const [guide, keys] of [
+        ['Boards', ['f96b1f3e792982511ca7', '29fad27872605cdac7f3', '416c920167463496e81a']],
+        ['Cards', [byLane, 'Requires Auth (Board access)']],
+        ['Swimlanes', [byLane, 'Add Swimlane to Board', 'Delete a swimlane', writeAccess,
+          'f723ce3e874098d642f6', 'b9a388813cbb558dfd66', '166f9c35ca6cbd6c85e5']],
+      ]) {
+        const page = '/docs/API/' + guide + '/';
+        const label = translator(dictionary, page);
+        for (const key of keys) {
+          const text = english['wekan-fi-text-' + key] || key;
+          const value = label(text);
+          assert.ok(value && !value.includes('Board write access'), name + ' ' + text);
+          check(value, localized, name, page);
+          check(text, localized, name, page);
+        }
+      }
       const roleApi = '/docs/API/Role/';
       const roleGuide = '/docs/Features/Board-Sidebar/Members/Roles/';
       const roleText = translator(dictionary, roleApi);

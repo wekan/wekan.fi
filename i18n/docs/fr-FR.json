@@ -555,7 +555,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "L’API définit chaque indicateur du membre séparément. Elle permet ainsi des combinaisons que l’interface web ne propose pas. Consultez",
     "Disclaimer": "Limitation de responsabilité",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Les intervenants peuvent déplacer les cartes dans le tableau, s’ajouter à la liste des responsables ou s’en retirer et laisser des commentaires.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ils ne peuvent ni modifier les autres responsables ou les paramètres du tableau, ni créer, modifier ou supprimer des cartes ou des étiquettes."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ils ne peuvent ni modifier les autres responsables ou les paramètres du tableau, ni créer, modifier ou supprimer des cartes ou des étiquettes.",
+    "Retrieve cards by swimlane id": "Récupérer les cartes par identifiant de couloir",
+    "Add Swimlane to Board": "Ajouter un couloir au tableau",
+    "Delete a swimlane": "Supprimer un couloir",
+    "Requires Auth (Board write access)": "Authentification et accès en écriture au tableau requis",
+    "Deleting a swimlane also removes its cards.": "La suppression d’un couloir supprime aussi ses cartes.",
+    "The response contains the new swimlane ID.": "La réponse contient l’identifiant du nouveau couloir.",
+    "The response contains the deleted swimlane ID.": "La réponse contient l’identifiant du couloir supprimé.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "L’administrateur devient propriétaire de tous les tableaux administrés par l’utilisateur, y compris les tableaux archivés.",
+    "The signed-in user becomes the board owner.": "L’utilisateur connecté devient propriétaire du tableau.",
+    "Boards are private by default. The site may require all boards to stay private.": "Les tableaux sont privés par défaut. Le site peut imposer que tous les tableaux restent privés.",
+    "Board colors": "Couleurs du tableau"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collection de données",

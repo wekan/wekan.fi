@@ -415,7 +415,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "De API stelt elke lidflagge apart yn. Sa binne kombinaasjes mooglik dy’t de webynterface net biedt. Sjoch",
     "Disclaimer": "Beheining fan oanspraaklikens",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Meiwurkers kinne kaarten op it boerd ferpleatse, harsels as ferantwurdlike tafoegje of fuortsmite en reaksjes pleatse.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Se kinne oare ferantwurdliken of de ynstellingen fan it boerd net feroarje en gjin kaarten of labels oanmeitsje, bewurkje of fuortsmite."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Se kinne oare ferantwurdliken of de ynstellingen fan it boerd net feroarje en gjin kaarten of labels oanmeitsje, bewurkje of fuortsmite.",
+    "Retrieve cards by swimlane id": "Kaarten ophelje op baan-ID",
+    "Add Swimlane to Board": "In baan oan it boerd tafoegje",
+    "Delete a swimlane": "In baan fuortsmite",
+    "Requires Auth (Board write access)": "Oanmelding en skriuwtagong ta it boerd nedich",
+    "Deleting a swimlane also removes its cards.": "As jo in baan fuortsmite, wurde ek de kaarten dêryn fuortsmiten.",
+    "The response contains the new swimlane ID.": "It antwurd befettet de ID fan de nije baan.",
+    "The response contains the deleted swimlane ID.": "It antwurd befettet de ID fan de fuorthelle baan.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "De behearder wurdt eigner fan alle buorden dy’t de brûker beheart, ek de argivearre buorden.",
+    "The signed-in user becomes the board owner.": "De oanmelde brûker wurdt eigner fan it boerd.",
+    "Boards are private by default. The site may require all boards to stay private.": "Buorden binne standert privee. De side kin easkje dat alle buorden privee bliuwe.",
+    "Board colors": "Boerdkleuren"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

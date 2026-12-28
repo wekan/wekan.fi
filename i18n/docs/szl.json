@@ -420,7 +420,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API sztaluje kożdo fana człōnka ôsobno. Bez to idzie robić kōmbinacyje, jakich niy dowŏ interfejs WWW. Ôbocz",
     "Disclaimer": "Ôgraniczynie ôdpowiedzialności",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Robotniki mogōm przesuwać karty na tyj samyj tabuli, dopisać sie do listy wykōnŏwcōw abo wypisać sie z nij i kōmyntować.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Niy mogōm zmiyniać inkszych wykōnŏwcōw ani nasztalowań tabule, tworzić, edytować ani kasować kart abo etyketōw."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Niy mogōm zmiyniać inkszych wykōnŏwcōw ani nasztalowań tabule, tworzić, edytować ani kasować kart abo etyketōw.",
+    "Retrieve cards by swimlane id": "Pobiyranie kart podle ID toru",
+    "Add Swimlane to Board": "Przidŏwanie toru do tabule",
+    "Delete a swimlane": "Kasowanie toru",
+    "Requires Auth (Board write access)": "Trza sie zalogować i mieć prawo do zapisu na tabuli",
+    "Deleting a swimlane also removes its cards.": "Jak skasujesz tor, skasujesz tyż jego karty.",
+    "The response contains the new swimlane ID.": "Ôdpowiydź zawiyrŏ ID nowego toru.",
+    "The response contains the deleted swimlane ID.": "Ôdpowiydź zawiyrŏ ID skasowanego toru.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Administrator przejmuje na włŏsność wszyjske tabule, kerymi zarzōndzŏ używŏcz, tyż te z archiwum.",
+    "The signed-in user becomes the board owner.": "Zalogowany używŏcz ôstŏwŏ włŏścicielym tabule.",
+    "Boards are private by default. The site may require all boards to stay private.": "Tabule sōm wychodnie prywatne. Plac może wymŏgać, coby wszyjske tabule ôstały prywatne.",
+    "Board colors": "Farby tabule"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcyjo",

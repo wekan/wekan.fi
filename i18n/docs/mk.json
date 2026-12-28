@@ -420,7 +420,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API го поставува секое знаменце на членот одделно. Така се можни комбинации што веб-интерфејсот не ги нуди. Видете",
     "Disclaimer": "Одрекување од одговорност",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Работниците можат да преместуваат картички во таблата, да се додаваат или отстрануваат себеси од списокот на извршители и да коментираат.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Не можат да ги менуваат другите извршители или поставките на таблата, ниту да создаваат, уредуваат или бришат картички или ознаки."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Не можат да ги менуваат другите извршители или поставките на таблата, ниту да создаваат, уредуваат или бришат картички или ознаки.",
+    "Retrieve cards by swimlane id": "Преземање картички според идентификаторот на патеката",
+    "Add Swimlane to Board": "Додавање патека на табла",
+    "Delete a swimlane": "Бришење патека",
+    "Requires Auth (Board write access)": "Потребна е најава и дозвола за запишување на таблата",
+    "Deleting a swimlane also removes its cards.": "Со бришењето на патеката се бришат и нејзините картички.",
+    "The response contains the new swimlane ID.": "Одговорот го содржи идентификаторот на новата патека.",
+    "The response contains the deleted swimlane ID.": "Одговорот го содржи идентификаторот на избришаната патека.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Администраторот ја презема сопственоста на сите табли со кои управува корисникот, вклучувајќи ги архивираните.",
+    "The signed-in user becomes the board owner.": "Најавениот корисник станува сопственик на таблата.",
+    "Boards are private by default. The site may require all boards to stay private.": "Таблите стандардно се приватни. Сајтот може да бара сите табли да останат приватни.",
+    "Board colors": "Бои на таблата"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Збирка",

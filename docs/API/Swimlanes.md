@@ -4,15 +4,13 @@ This page tries to be as up to date as possible. If you see something wrong here
 
 # Retrieve cards by swimlane id
 
-Please somebody add example by looking this:
-
-[Issue](https://github.com/wekan/wekan/issues/1934) and [code](https://github.com/wekan/wekan/pull/1944/commits/be42b8d4cbdfa547ca019ab2dc9a590a115cc0e2). Also add to [Cards page](Cards.md)
+[Example request](Cards.md#retrieve-cards-by-swimlane-id) · [Example response](Cards.md#result-example)
 
 # Add Swimlane to Board
 
-| API URL / Code Link | Requires Admin Auth | HTTP Method |
+| API URL / Code Link | Requires Auth (Board write access) | HTTP Method |
 | :--- | :--- | :--- |
-| [/api/boards/:boardId/swimlanes](https://github.com/wekan/wekan/blob/main/models/swimlanes.js#L223) | Yes | `POST` |
+| [/api/boards/:boardId/swimlanes](https://github.com/wekan/wekan/blob/main/server/models/swimlanes.js#L199) | Yes | `POST` |
 
 ```shell
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -22,7 +20,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      -d '{ "title": "Swimlane title text" }'
 ```
 ## Example response {#result-example}
-The new swimlane's ID is returned in the format:
+The response contains the new swimlane ID.
 ```json
 {
     "_id": "W9m9YxQKT6zZrKzRW"
@@ -31,18 +29,20 @@ The new swimlane's ID is returned in the format:
 
 # Delete a swimlane
 
-| API URL / Code Link | Requires Admin Auth | HTTP Method |
+**Deleting a swimlane also removes its cards.**
+
+| API URL / Code Link | Requires Auth (Board write access) | HTTP Method |
 | :--- | :--- | :--- |
-| [/api/boards/:boardId/swimlanes/:swimlaneId](https://github.com/wekan/wekan/blob/main/models/swimlanes.js#L257) | Yes | `DELETE` |
+| [/api/boards/:boardId/swimlanes/:swimlaneId](https://github.com/wekan/wekan/blob/main/server/models/swimlanes.js#L257) | Yes | `DELETE` |
 
 ```shell
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      -H "Content-type:application/json" \
      -X DELETE \
-     http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/lists/PgTuf6sFJsaxto5dC/cards/ssrNX9CvXvPxuC5DE
+     http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/swimlanes/W9m9YxQKT6zZrKzRW
 ```
 ## Example response {#result-example-1}
-The swimlane's ID is returned in the format:
+The response contains the deleted swimlane ID.
 ```json
 {
     "_id": "W9m9YxQKT6zZrKzRW"

@@ -419,7 +419,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API nastavi vsako zastavico člana posebej. To omogoča kombinacije, ki jih spletni vmesnik ne ponuja. Glejte",
     "Disclaimer": "Izjava o omejitvi odgovornosti",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Delavci lahko premikajo kartice znotraj table, se dodajo na seznam izvajalcev ali se z njega odstranijo in komentirajo.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ne morejo spreminjati drugih izvajalcev ali nastavitev table, niti ustvarjati, urejati ali brisati kartic ali oznak."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ne morejo spreminjati drugih izvajalcev ali nastavitev table, niti ustvarjati, urejati ali brisati kartic ali oznak.",
+    "Retrieve cards by swimlane id": "Pridobivanje kartic po ID-ju steze",
+    "Add Swimlane to Board": "Dodajanje steze na tablo",
+    "Delete a swimlane": "Brisanje steze",
+    "Requires Auth (Board write access)": "Zahteva prijavo in pravico do pisanja na tablo",
+    "Deleting a swimlane also removes its cards.": "Z brisanjem steze izbrišete tudi njene kartice.",
+    "The response contains the new swimlane ID.": "Odgovor vsebuje ID nove steze.",
+    "The response contains the deleted swimlane ID.": "Odgovor vsebuje ID izbrisane steze.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Skrbnik prevzame lastništvo vseh tabel, ki jih upravlja uporabnik, tudi arhiviranih.",
+    "The signed-in user becomes the board owner.": "Prijavljeni uporabnik postane lastnik table.",
+    "Boards are private by default. The site may require all boards to stay private.": "Table so privzeto zasebne. Spletišče lahko zahteva, da vse table ostanejo zasebne.",
+    "Board colors": "Barve table"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zbirka",

@@ -420,7 +420,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "A API establece cada indicador do membro por separado. Isto permite combinacións que a interface web non ofrece. Consulta",
     "Disclaimer": "Aviso legal",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Os traballadores poden mover tarxetas dentro do taboleiro, engadirse á lista de responsables ou retirarse dela e comentar.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Non poden cambiar os demais responsables nin a configuración do taboleiro, nin crear, editar ou eliminar tarxetas ou etiquetas."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Non poden cambiar os demais responsables nin a configuración do taboleiro, nin crear, editar ou eliminar tarxetas ou etiquetas.",
+    "Retrieve cards by swimlane id": "Obter tarxetas polo identificador do carril",
+    "Add Swimlane to Board": "Engadir un carril ao taboleiro",
+    "Delete a swimlane": "Eliminar un carril",
+    "Requires Auth (Board write access)": "Require autenticación e permiso de escritura no taboleiro",
+    "Deleting a swimlane also removes its cards.": "Ao eliminar un carril tamén se eliminan as súas tarxetas.",
+    "The response contains the new swimlane ID.": "A resposta contén o identificador do novo carril.",
+    "The response contains the deleted swimlane ID.": "A resposta contén o identificador do carril eliminado.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "O administrador pasa a ser propietario de todos os taboleiros que administra o usuario, incluídos os arquivados.",
+    "The signed-in user becomes the board owner.": "O usuario que iniciou sesión pasa a ser propietario do taboleiro.",
+    "Boards are private by default. The site may require all boards to stay private.": "Os taboleiros son privados por defecto. O sitio pode esixir que todos sigan sendo privados.",
+    "Board colors": "Cores do taboleiro"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

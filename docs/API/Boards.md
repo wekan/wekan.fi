@@ -10,11 +10,11 @@ curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
 
 ## Add/Remove Board Member and Change Role
 
-[Add/Remove Board Member and Change Role admin/normal/nocomments/commentonly](Role.md).
+[Board roles](Role.md).
 
 ## Take ownership of boards {#the-admin-takes-the-ownership-of-all-boards-of-the-user-archived-and-not-archived-where-the-user-is-admin-on}
 
-The admin takes the ownership of ALL boards of the user (archived and not archived) where the user is admin on.
+The administrator takes ownership of all boards the user administers, including archived boards.
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
@@ -30,27 +30,25 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 
 ## Create board
 
-Required:
-- "title":"Board title here"
-- "owner":"ABCDE12345"   <= User ID in Wekan. Not username or email.
+The signed-in user becomes the board owner.
 
-Optional, and defaults:
-- "isAdmin":"true"
-- "isActive":"true"
-- "isNoComments":"false"
-- "isCommentOnly":"false"
-- "permission":"private"   <== Set to "public" if you want public Wekan board
-- "color":"belize"        <== Board color: belize, nephritis, pomegranate, pumpkin, wisteria, midnight.
+Boards are private by default. The site may require all boards to stay private.
 
-<img src="https://wekan.fi/board-colors.png" width="40%" alt="Wekan logo" />
+| Argument | Required | Default | Example |
+| :--- | :--- | :--- | :--- |
+| `title` | Yes | — | `"Board title here"` |
+| `permission` | No | `"private"` | `"public"` |
+| `color` | No | `"belize"` | `"nephritis"`, `"pomegranate"`, `"pumpkin"`, `"wisteria"`, `"midnight"` |
 
-Example:
+<img src="https://wekan.fi/board-colors.png" width="40%" alt="Board colors" />
+
+### Example request
 ```
 curl  -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
       -H "Content-type:application/json" \
       -X POST \
       http://localhost:3000/api/boards \
-      -d '{"title":"Board title here","owner":"ABCDE12345","permission":"private","color":"nephritis"}'
+      -d '{"title":"Board title here","permission":"private","color":"nephritis"}'
 ```
 
 ## Code {#in-wekan-code}

@@ -420,7 +420,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "L’API estableixe cada indicador de miembro por separau. Asinas permite combinacions que a interfaz web no ofreixe. Consulta",
     "Disclaimer": "Aviso legal",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Os treballadors pueden mover tarchetas dentro d’o tablero, asignar-se-las, quitar-se de responsables y comentar.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "No pueden cambiar atros responsables ni a configuración d’o tablero, ni crear, editar u borrar tarchetas u etiquetas."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "No pueden cambiar atros responsables ni a configuración d’o tablero, ni crear, editar u borrar tarchetas u etiquetas.",
+    "Retrieve cards by swimlane id": "Obtener tarchetas por identificador de carril",
+    "Add Swimlane to Board": "Anyadir un carril a o tablero",
+    "Delete a swimlane": "Borrar un carril",
+    "Requires Auth (Board write access)": "Cal autenticar-se y tener permiso d’escritura en o tablero",
+    "Deleting a swimlane also removes its cards.": "En borrar un carril, tamién se borran as suyas tarchetas.",
+    "The response contains the new swimlane ID.": "A respuesta contiene l’identificador d’o nuevo carril.",
+    "The response contains the deleted swimlane ID.": "A respuesta contiene l’identificador d’o carril borrau.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "L’administrador pasa a estar o propietario de totz os tableros que l’usuario administra, incluyius os archivaus.",
+    "The signed-in user becomes the board owner.": "L’usuario que ha encetau a sesión pasa a estar o propietario d’o tablero.",
+    "Boards are private by default. The site may require all boards to stay private.": "Os tableros son privaus por defecto. O puesto puede exichir que totz sigan privaus.",
+    "Board colors": "Colors d’o tablero"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

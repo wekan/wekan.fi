@@ -422,7 +422,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "An API a laka pep banniel ezel a-ziforc’h. Gallout a reer evel-se ober kenaozadurioù na ginnig ket an etrefas web. Gwelit",
     "Disclaimer": "Disteurel atebegezh",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Ar vicherourien a c’hell dilec’hiañ kartennoù war an daolenn, ouzhpennañ pe lemel o anv eus roll ar re garget ha skrivañ evezhiadennoù.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ne c’hellont ket kemmañ ar re all karget na kefluniadur an daolenn, na krouiñ, aozañ pe zilemel kartennoù pe skritelligoù."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ne c’hellont ket kemmañ ar re all karget na kefluniadur an daolenn, na krouiñ, aozañ pe zilemel kartennoù pe skritelligoù.",
+    "Retrieve cards by swimlane id": "Kaout ar c’hartennoù dre anaouder an trepas",
+    "Add Swimlane to Board": "Ouzhpennañ un trepas d’an daolenn",
+    "Delete a swimlane": "Dilemel un trepas",
+    "Requires Auth (Board write access)": "Ret eo bezañ dilesaet ha kaout gwir da skrivañ war an daolenn",
+    "Deleting a swimlane also removes its cards.": "Pa zilemit un trepas e vez dilamet e gartennoù ivez.",
+    "The response contains the new swimlane ID.": "Anaouder an trepas nevez zo er respont.",
+    "The response contains the deleted swimlane ID.": "Anaouder an trepas dilamet zo er respont.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Ar merour a zeu da vezañ perc’henn war an holl daolennoù meret gant an implijer, re an dielloù en o zouez.",
+    "The signed-in user becomes the board owner.": "An implijer kevreet a zeu da vezañ perc’henn war an daolenn.",
+    "Boards are private by default. The site may require all boards to stay private.": "Prevez eo an taolennoù dre ziouer. Gallout a ra al lec’hienn goulenn ma chomo prevez an holl daolennoù.",
+    "Board colors": "Livioù an daolenn"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

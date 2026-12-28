@@ -421,7 +421,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API ҡатнашыусының һәр билдәһен айырым ҡуя. Шуға күрә веб-интерфейста булмаған берләшмәләрҙе лә ҡулланырға мөмкин. Ошо бүлекте ҡарағыҙ",
     "Disclaimer": "Яуаплылыҡты сикләү",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Хеҙмәткәрҙәр таҡта эсендә карточкаларҙы күсерә, үҙҙәрен башҡарыусы итеп тәғәйенләй, был вазифанан сыға һәм аңлатма яҙа ала.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Улар башҡа башҡарыусыларҙы йәки таҡта көйләүҙәрен үҙгәртә, карточка йәки тамғаларҙы булдыра, мөхәррирләй йәки юя алмай."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Улар башҡа башҡарыусыларҙы йәки таҡта көйләүҙәрен үҙгәртә, карточка йәки тамғаларҙы булдыра, мөхәррирләй йәки юя алмай.",
+    "Retrieve cards by swimlane id": "Юл идентификаторы буйынса карточкаларҙы алыу",
+    "Add Swimlane to Board": "Таҡтаға юл өҫтәү",
+    "Delete a swimlane": "Юлды юйыу",
+    "Requires Auth (Board write access)": "Системаға инеү һәм таҡтаға яҙыу хоҡуғы кәрәк",
+    "Deleting a swimlane also removes its cards.": "Юлды юйғанда уның карточкалары ла юйыла.",
+    "The response contains the new swimlane ID.": "Яуапта яңы юлдың идентификаторы бар.",
+    "The response contains the deleted swimlane ID.": "Яуапта юйылған юлдың идентификаторы бар.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Администратор ҡулланыусы идара иткән бөтә таҡталарға, шул иҫәптән архивтағыларына ла, хужа була.",
+    "The signed-in user becomes the board owner.": "Системаға ингән ҡулланыусы таҡтаның хужаһы була.",
+    "Boards are private by default. The site may require all boards to stay private.": "Ғәҙәттә таҡталар шәхси була. Сайт бөтә таҡталарҙың шәхси булып ҡалыуын талап итә ала.",
+    "Board colors": "Таҡта төҫтәре"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

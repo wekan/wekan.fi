@@ -420,7 +420,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "Mae’r API yn gosod pob baner aelodaeth ar wahân. Mae hyn yn caniatáu cyfuniadau nad yw’r rhyngwyneb gwe yn eu cynnig. Gweler",
     "Disclaimer": "Ymwadiad",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Gall gweithwyr symud cardiau o fewn y bwrdd, ychwanegu eu hunain at y rhestr o bobl gyfrifol neu dynnu eu hunain oddi arni a gwneud sylwadau.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ni allant newid y bobl gyfrifol eraill na gosodiadau’r bwrdd, na chreu, golygu na dileu cardiau neu labeli."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Ni allant newid y bobl gyfrifol eraill na gosodiadau’r bwrdd, na chreu, golygu na dileu cardiau neu labeli.",
+    "Retrieve cards by swimlane id": "Nôl cardiau yn ôl dynodwr y lôn",
+    "Add Swimlane to Board": "Ychwanegu lôn at fwrdd",
+    "Delete a swimlane": "Dileu lôn",
+    "Requires Auth (Board write access)": "Mae angen dilysu a chaniatâd i ysgrifennu ar y bwrdd",
+    "Deleting a swimlane also removes its cards.": "Mae dileu lôn hefyd yn dileu ei chardiau.",
+    "The response contains the new swimlane ID.": "Mae’r ymateb yn cynnwys dynodwr y lôn newydd.",
+    "The response contains the deleted swimlane ID.": "Mae’r ymateb yn cynnwys dynodwr y lôn a ddilëwyd.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Mae’r gweinyddwr yn cymryd perchnogaeth o bob bwrdd y mae’r defnyddiwr yn ei weinyddu, gan gynnwys byrddau wedi’u harchifo.",
+    "The signed-in user becomes the board owner.": "Y defnyddiwr sydd wedi mewngofnodi fydd perchennog y bwrdd.",
+    "Boards are private by default. The site may require all boards to stay private.": "Mae byrddau’n breifat yn ddiofyn. Gall y wefan fynnu bod pob bwrdd yn aros yn breifat.",
+    "Board colors": "Lliwiau’r bwrdd"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

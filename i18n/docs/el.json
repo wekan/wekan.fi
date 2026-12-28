@@ -420,7 +420,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "Το API ορίζει κάθε σημαία μέλους ξεχωριστά. Έτσι επιτρέπει συνδυασμούς που δεν προσφέρει η διεπαφή ιστού. Δείτε την ενότητα",
     "Disclaimer": "Αποποίηση ευθύνης",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Οι εργαζόμενοι μπορούν να μετακινούν κάρτες στον ίδιο πίνακα, να προσθέτουν ή να αφαιρούν τον εαυτό τους από τους υπευθύνους και να σχολιάζουν.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Δεν μπορούν να αλλάζουν άλλους υπευθύνους ή τις ρυθμίσεις του πίνακα, ούτε να δημιουργούν, να επεξεργάζονται ή να διαγράφουν κάρτες ή ετικέτες."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Δεν μπορούν να αλλάζουν άλλους υπευθύνους ή τις ρυθμίσεις του πίνακα, ούτε να δημιουργούν, να επεξεργάζονται ή να διαγράφουν κάρτες ή ετικέτες.",
+    "Retrieve cards by swimlane id": "Ανάκτηση καρτών με το αναγνωριστικό της λωρίδας",
+    "Add Swimlane to Board": "Προσθήκη λωρίδας στον πίνακα",
+    "Delete a swimlane": "Διαγραφή λωρίδας",
+    "Requires Auth (Board write access)": "Απαιτείται σύνδεση και δικαίωμα εγγραφής στον πίνακα",
+    "Deleting a swimlane also removes its cards.": "Η διαγραφή μιας λωρίδας διαγράφει και τις κάρτες της.",
+    "The response contains the new swimlane ID.": "Η απάντηση περιέχει το αναγνωριστικό της νέας λωρίδας.",
+    "The response contains the deleted swimlane ID.": "Η απάντηση περιέχει το αναγνωριστικό της διαγραμμένης λωρίδας.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Ο διαχειριστής αναλαμβάνει την κυριότητα όλων των πινάκων που διαχειρίζεται ο χρήστης, ακόμη και των αρχειοθετημένων.",
+    "The signed-in user becomes the board owner.": "Ο συνδεδεμένος χρήστης γίνεται κάτοχος του πίνακα.",
+    "Boards are private by default. The site may require all boards to stay private.": "Οι πίνακες είναι ιδιωτικοί από προεπιλογή. Ο ιστότοπος μπορεί να απαιτεί να παραμένουν ιδιωτικοί όλοι οι πίνακες.",
+    "Board colors": "Χρώματα πίνακα"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

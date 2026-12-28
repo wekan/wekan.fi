@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate board creation, ownership and swimlane API instructions in 88 European catalogs. Correct the swimlane deletion example, identify the required access and document who owns a newly created board. Thanks to xet7.
+
 - Clarify Worker permissions and link the API role guide directly to known gaps. Translate these instructions in 88 European catalogs and check both the link text and its destination in search. Thanks to xet7.
 
 - Keep an explicit language choice when following internal documentation links, including when browser storage is unavailable. Thanks to xet7.

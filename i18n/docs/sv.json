@@ -746,7 +746,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API:et anger varje medlemsflagga separat. Det gör det möjligt att använda kombinationer som webbgränssnittet inte erbjuder. Se",
     "Disclaimer": "Ansvarsfriskrivning",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Medarbetare kan flytta kort inom tavlan, lägga till eller ta bort sig själva som ansvariga och kommentera.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "De kan inte ändra andra ansvariga eller tavlans inställningar och inte heller skapa, redigera eller ta bort kort eller etiketter."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "De kan inte ändra andra ansvariga eller tavlans inställningar och inte heller skapa, redigera eller ta bort kort eller etiketter.",
+    "Retrieve cards by swimlane id": "Hämta kort efter banans ID",
+    "Add Swimlane to Board": "Lägg till en bana på tavlan",
+    "Delete a swimlane": "Ta bort en bana",
+    "Requires Auth (Board write access)": "Kräver inloggning och skrivbehörighet på tavlan",
+    "Deleting a swimlane also removes its cards.": "När du tar bort en bana tas även korten i den bort.",
+    "The response contains the new swimlane ID.": "Svaret innehåller den nya banans ID.",
+    "The response contains the deleted swimlane ID.": "Svaret innehåller den borttagna banans ID.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Administratören tar över ägarskapet för alla tavlor som användaren administrerar, även arkiverade tavlor.",
+    "The signed-in user becomes the board owner.": "Den inloggade användaren blir tavlans ägare.",
+    "Boards are private by default. The site may require all boards to stay private.": "Tavlor är privata som standard. Webbplatsen kan kräva att alla tavlor förblir privata.",
+    "Board colors": "Tavlans färger"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

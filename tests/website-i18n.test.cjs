@@ -1943,3 +1943,18 @@ test('documentation navigation carries only an explicit valid language override'
     assert.deepEqual(links.slice(1).map(link => link.href), urls.slice(1));
   }
 });
+
+test('swimlane removal targets the example lane and board creation uses the signed-in owner', () => {
+  const lanes = fs.readFileSync('docs/API/Swimlanes.md', 'utf8');
+  const id = lanes.match(/"_id": "([^"]+)"/)[1];
+  const deletion = lanes.split('# Delete a swimlane')[1];
+  assert.ok(deletion.includes('Deleting a swimlane also removes its cards.'));
+  assert.match(deletion, /-X DELETE/);
+  assert.ok(deletion.includes('/swimlanes/' + id));
+  assert.doesNotMatch(deletion, /\/cards\//);
+  assert.equal(lanes.match(/Requires Auth \(Board write access\)/g).length, 2);
+  const create = fs.readFileSync('docs/API/Boards.md', 'utf8').split('## Create board')[1];
+  assert.ok(create.includes('The signed-in user becomes the board owner.'));
+  assert.doesNotMatch(create, /"(owner|isAdmin|isActive|isNoComments|isCommentOnly)"/);
+  assert.match(create, /-X POST/);
+});

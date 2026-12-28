@@ -420,7 +420,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "Ll’API mette ogne indicatore d’ ’o membro pe cunto suo. Accussì se ponno fà cumbinazziune ca ’a nterfaccia web nun offre. Vide",
     "Disclaimer": "Limitazzione ’e rispunsabilità",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "’E faticature ponno spustà ’e schede dint’â tavula, se ponno aggiognere o levà d’ ’a lista ’e ll’incaricate e ponno cummentà.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Nun ponno cagnà ll’ate incaricate o ll’mpustazziune d’ ’a tavula, né crià, cagnà o scancellà schede o etichette."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Nun ponno cagnà ll’ate incaricate o ll’mpustazziune d’ ’a tavula, né crià, cagnà o scancellà schede o etichette.",
+    "Retrieve cards by swimlane id": "Piglià ’e schede cu ll’ID d’ ’a corsia",
+    "Add Swimlane to Board": "Aggiognere na corsia â tavula",
+    "Delete a swimlane": "Scancellà na corsia",
+    "Requires Auth (Board write access)": "Ce vò ll’accesso e ’o permesso ’e scrivere ncopp’â tavula",
+    "Deleting a swimlane also removes its cards.": "Quanno scancielle na corsia, se scancellano pure ’e schede soje.",
+    "The response contains the new swimlane ID.": "’A risposta tene ll’ID d’ ’a corsia nova.",
+    "The response contains the deleted swimlane ID.": "’A risposta tene ll’ID d’ ’a corsia scancellata.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "L’ammenistratore addeventa patrone ’e tutt’ ’e tavule ammenistrate ’a ll’utente, pure chelle archiviate.",
+    "The signed-in user becomes the board owner.": "L’utente ca è trasuto addeventa patrone d’ ’a tavula.",
+    "Boards are private by default. The site may require all boards to stay private.": "’E tavule so’ private ’e solito. ’O sito pò vulé ca tutt’ ’e tavule restano private.",
+    "Board colors": "Culure d’ ’a tavula"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

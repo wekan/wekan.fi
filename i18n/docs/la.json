@@ -420,7 +420,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API singula sodalis signa separatim constituit. Ita coniunctiones quoque fieri possunt quas interfacies interretialis non praebet. Vide",
     "Disclaimer": "Exceptio responsabilitatis",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Operarii schedulas intra tabulam movere, se in numerum eorum quibus opus mandatum est addere vel ex eo removere et commentarios scribere possunt.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Neque alios quibus opus mandatum est neque optiones tabulae mutare possunt, neque schedulas aut pittacia creare, emendare aut delere."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Neque alios quibus opus mandatum est neque optiones tabulae mutare possunt, neque schedulas aut pittacia creare, emendare aut delere.",
+    "Retrieve cards by swimlane id": "Schedulas secundum identificatorem ordinis petere",
+    "Add Swimlane to Board": "Ordinem tabulae addere",
+    "Delete a swimlane": "Ordinem delere",
+    "Requires Auth (Board write access)": "Aditus comprobatus et ius scribendi in tabula requiruntur",
+    "Deleting a swimlane also removes its cards.": "Ordine deleto schedulae quoque eius delentur.",
+    "The response contains the new swimlane ID.": "Responsum identificatorem novi ordinis continet.",
+    "The response contains the deleted swimlane ID.": "Responsum identificatorem ordinis deleti continet.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Administrator dominium omnium tabularum quas usor administrat suscipit, etiam earum quae in archivo sunt.",
+    "The signed-in user becomes the board owner.": "Usor qui accessit dominus tabulae fit.",
+    "Boards are private by default. The site may require all boards to stay private.": "Tabulae initio privatae sunt. Situs postulare potest ut omnes tabulae privatae maneant.",
+    "Board colors": "Colores tabulae"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

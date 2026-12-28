@@ -420,7 +420,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API задава всеки флаг на члена поотделно. Това позволява комбинации, които уеб интерфейсът не предлага. Вижте",
     "Disclaimer": "Отказ от отговорност",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Работниците могат да местят карти в таблото, да се добавят или премахват като изпълнители и да коментират.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Не могат да променят другите изпълнители или настройките на таблото, нито да създават, редактират или изтриват карти или етикети."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Не могат да променят другите изпълнители или настройките на таблото, нито да създават, редактират или изтриват карти или етикети.",
+    "Retrieve cards by swimlane id": "Извличане на карти по идентификатор на пътека",
+    "Add Swimlane to Board": "Добавяне на пътека към таблото",
+    "Delete a swimlane": "Изтриване на пътека",
+    "Requires Auth (Board write access)": "Изисква удостоверяване и право за запис в таблото",
+    "Deleting a swimlane also removes its cards.": "При изтриване на пътека се изтриват и картите в нея.",
+    "The response contains the new swimlane ID.": "Отговорът съдържа идентификатора на новата пътека.",
+    "The response contains the deleted swimlane ID.": "Отговорът съдържа идентификатора на изтритата пътека.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Администраторът става собственик на всички табла, които потребителят администрира, включително архивираните.",
+    "The signed-in user becomes the board owner.": "Влезлият потребител става собственик на таблото.",
+    "Boards are private by default. The site may require all boards to stay private.": "По подразбиране таблата са частни. Сайтът може да изисква всички табла да останат частни.",
+    "Board colors": "Цветове на таблото"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекция",

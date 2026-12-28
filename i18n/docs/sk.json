@@ -420,7 +420,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API nastavuje každý príznak člena samostatne. Umožňuje tak aj kombinácie, ktoré webové rozhranie neponúka. Pozrite si časť",
     "Disclaimer": "Vylúčenie zodpovednosti",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Pracovníci môžu presúvať karty v rámci nástenky, pridávať sa medzi riešiteľov, odoberať sa z ich zoznamu a komentovať.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Nemôžu meniť ostatných riešiteľov ani nastavenia nástenky, vytvárať, upravovať ani odstraňovať karty alebo štítky."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Nemôžu meniť ostatných riešiteľov ani nastavenia nástenky, vytvárať, upravovať ani odstraňovať karty alebo štítky.",
+    "Retrieve cards by swimlane id": "Načítanie kariet podľa ID plaveckej dráhy",
+    "Add Swimlane to Board": "Pridanie plaveckej dráhy na nástenku",
+    "Delete a swimlane": "Odstránenie plaveckej dráhy",
+    "Requires Auth (Board write access)": "Vyžaduje prihlásenie a právo zápisu na nástenku",
+    "Deleting a swimlane also removes its cards.": "Odstránením plaveckej dráhy sa odstránia aj jej karty.",
+    "The response contains the new swimlane ID.": "Odpoveď obsahuje ID novej plaveckej dráhy.",
+    "The response contains the deleted swimlane ID.": "Odpoveď obsahuje ID odstránenej plaveckej dráhy.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Správca prevezme vlastníctvo všetkých násteniek, ktoré používateľ spravuje, vrátane archivovaných.",
+    "The signed-in user becomes the board owner.": "Vlastníkom nástenky sa stane prihlásený používateľ.",
+    "Boards are private by default. The site may require all boards to stay private.": "Nástenky sú predvolene súkromné. Lokalita môže vyžadovať, aby všetky nástenky zostali súkromné.",
+    "Board colors": "Farby nástenky"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcia",

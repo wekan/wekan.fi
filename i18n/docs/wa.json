@@ -421,7 +421,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "L’ API reguele tchaeke drapea do mimbe tot seu. Ça permet des combinåcions ki l’ eterface waibe ni propôze nén. Veyoz",
     "Disclaimer": "Limitåcion del responsabilisté",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Les ovrîs polèt bodjî les cwåtes sol minme tåvlea, si radjouter ou s’ oister del djivêye des responsåves et fé des rawetes.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "I n’ polèt nén candjî les ôtes responsåves ou les apontiaedjes do tåvlea, ni ahiver, candjî ou disfacer des cwåtes ou des etiketes."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "I n’ polèt nén candjî les ôtes responsåves ou les apontiaedjes do tåvlea, ni ahiver, candjî ou disfacer des cwåtes ou des etiketes.",
+    "Retrieve cards by swimlane id": "Riprinde les cwåtes pa ID do couloe",
+    "Add Swimlane to Board": "Radjouter on couloe å tåvlea",
+    "Delete a swimlane": "Disfacer on couloe",
+    "Requires Auth (Board write access)": "I fåt s’ raloyî et aveur li droet d’ scrire sol tåvlea",
+    "Deleting a swimlane also removes its cards.": "Disfacer on couloe disface ossu ses cwåtes.",
+    "The response contains the new swimlane ID.": "Li response contént l’ ID do novea couloe.",
+    "The response contains the deleted swimlane ID.": "Li response contént l’ ID do couloe disfacé.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Li manaedjeu divént prôpietaire di tos les tåvleas ki l’ uzeu manaedje, minme les cis e l’ årtchive.",
+    "The signed-in user becomes the board owner.": "L’ uzeu raloyî divént prôpietaire do tåvlea.",
+    "Boards are private by default. The site may require all boards to stay private.": "Les tåvleas sont privés por vosse prumî tchoes. Li site pout dimander ki tos les tåvleas dmorèt privés.",
+    "Board colors": "Coleurs do tåvlea"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

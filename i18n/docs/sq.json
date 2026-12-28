@@ -421,7 +421,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API-ja cakton veçmas çdo tregues të anëtarit. Kjo lejon kombinime që ndërfaqja ueb nuk i ofron. Shihni",
     "Disclaimer": "Kufizimi i përgjegjësisë",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Punonjësit mund të lëvizin kartat brenda tabelës, të shtojnë ose heqin veten nga lista e përgjegjësve dhe të komentojnë.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Nuk mund të ndryshojnë përgjegjësit e tjerë ose cilësimet e tabelës, as të krijojnë, redaktojnë apo fshijnë karta ose etiketa."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Nuk mund të ndryshojnë përgjegjësit e tjerë ose cilësimet e tabelës, as të krijojnë, redaktojnë apo fshijnë karta ose etiketa.",
+    "Retrieve cards by swimlane id": "Merrni kartat sipas ID-së së korsisë",
+    "Add Swimlane to Board": "Shtoni një korsi në tabelë",
+    "Delete a swimlane": "Fshini një korsi",
+    "Requires Auth (Board write access)": "Kërkohet hyrja dhe e drejta për të shkruar në tabelë",
+    "Deleting a swimlane also removes its cards.": "Kur fshini një korsi, fshihen edhe kartat e saj.",
+    "The response contains the new swimlane ID.": "Përgjigjja përmban ID-në e korsisë së re.",
+    "The response contains the deleted swimlane ID.": "Përgjigjja përmban ID-në e korsisë së fshirë.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Administratori merr pronësinë e të gjitha tabelave që administron përdoruesi, përfshirë ato të arkivuara.",
+    "The signed-in user becomes the board owner.": "Përdoruesi që ka hyrë bëhet pronar i tabelës.",
+    "Boards are private by default. The site may require all boards to stay private.": "Si parazgjedhje tabelat janë private. Sajti mund të kërkojë që të gjitha tabelat të mbeten private.",
+    "Board colors": "Ngjyrat e tabelës"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Koleksioni",

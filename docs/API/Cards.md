@@ -4,9 +4,9 @@ This page tries to be as up to date as possible. If you see something wrong here
 
 # Retrieve cards by swimlane id
 
-| API URL / Code Link | Requires Admin Auth | HTTP Method |
+| API URL / Code Link | Requires Auth (Board access) | HTTP Method |
 | :--- | :--- | :--- |
-| [/api/boards/:boardId/swimlanes/:swimlaneId/cards](https://github.com/wekan/wekan/blob/c115046a7c86b30ab5deb8762d3ef7a5ea3f4f90/models/cards.js#L487) | Yes | `GET` |
+| [/api/boards/:boardId/swimlanes/:swimlaneId/cards](https://github.com/wekan/wekan/blob/main/server/models/cards.js#L1529) | Yes | `GET` |
 
 ```shell
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \

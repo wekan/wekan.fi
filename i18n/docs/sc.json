@@ -420,7 +420,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "S’API definit cada indicadore de su membru a parte. Gasi si podent fàghere cumbinatziones chi s’interfache web non oferit. Consulta",
     "Disclaimer": "Limitatzione de responsabilidade",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Sos traballadores podent mòvere sas ischedas in sa tàula, s’agiùnghere a sa lista de sos responsàbiles o si nde bogare e cummentare.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Non podent cambiare sos àteros responsàbiles o sas impostatziones de sa tàula, nen creare, modificare o cantzellare ischedas o etichetas."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Non podent cambiare sos àteros responsàbiles o sas impostatziones de sa tàula, nen creare, modificare o cantzellare ischedas o etichetas.",
+    "Retrieve cards by swimlane id": "Recuperare sas ischedas cun s’ID de sa corsia",
+    "Add Swimlane to Board": "Agiùnghere una corsia a sa tàula",
+    "Delete a swimlane": "Cantzellare una corsia",
+    "Requires Auth (Board write access)": "Serbint s’autenticatzione e su permissu de iscrìere in sa tàula",
+    "Deleting a swimlane also removes its cards.": "Si cantzellas una corsia cantzellas fintzas sas ischedas suas.",
+    "The response contains the new swimlane ID.": "Sa risposta cuntenet s’ID de sa corsia noa.",
+    "The response contains the deleted swimlane ID.": "Sa risposta cuntenet s’ID de sa corsia cantzellada.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "S’amministradore diventat mere de totu sas tàulas amministradas dae s’utente, fintzas sas archiviadas.",
+    "The signed-in user becomes the board owner.": "S’utente connessu diventat mere de sa tàula.",
+    "Boards are private by default. The site may require all boards to stay private.": "Sas tàulas sunt privadas pro impostatzione predefinida. Su situ podet pretèndere chi totu sas tàulas abarrent privadas.",
+    "Board colors": "Colores de sa tàula"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colletzione",

@@ -464,7 +464,18 @@
     "The API sets each member flag separately. This allows combinations that the web interface does not offer. See": "API задаёт каждый флаг участника отдельно. Это позволяет использовать сочетания, недоступные в веб-интерфейсе. См. раздел",
     "Disclaimer": "Отказ от ответственности",
     "Workers can move cards within the board, add or remove themselves as assignees and comment.": "Исполнители могут перемещать карточки в пределах доски, добавлять себя в список ответственных и удалять себя из него, а также оставлять комментарии.",
-    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Они не могут менять других ответственных или настройки доски, создавать, редактировать или удалять карточки и метки."
+    "They cannot change other assignees or board settings, or create, edit or delete cards or labels.": "Они не могут менять других ответственных или настройки доски, создавать, редактировать или удалять карточки и метки.",
+    "Retrieve cards by swimlane id": "Получение карточек по идентификатору дорожки",
+    "Add Swimlane to Board": "Добавление дорожки на доску",
+    "Delete a swimlane": "Удаление дорожки",
+    "Requires Auth (Board write access)": "Требуются вход в систему и право записи на доску",
+    "Deleting a swimlane also removes its cards.": "При удалении дорожки удаляются и все её карточки.",
+    "The response contains the new swimlane ID.": "Ответ содержит идентификатор новой дорожки.",
+    "The response contains the deleted swimlane ID.": "Ответ содержит идентификатор удалённой дорожки.",
+    "The administrator takes ownership of all boards the user administers, including archived boards.": "Администратор становится владельцем всех досок, которыми управляет пользователь, включая архивные.",
+    "The signed-in user becomes the board owner.": "Владельцем доски становится пользователь, вошедший в систему.",
+    "Boards are private by default. The site may require all boards to stay private.": "По умолчанию доски закрытые. Настройки сайта могут требовать, чтобы все доски оставались закрытыми.",
+    "Board colors": "Цвета доски"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",
