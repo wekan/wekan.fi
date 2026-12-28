@@ -682,3 +682,15 @@ test('language links accept every WeKan catalog filename and distinguish vec and
     assert.deepEqual(page.requests, expected, parameter);
   }
 });
+
+test('the importer phrase applies only before the EXTERNAL_PARSERS identifier', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const translate = translator(JSON.parse(read('i18n/fi.json')),
+    '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Markdown/');
+  const phrase = ', through ';
+  assert.equal(translate(phrase, {textContent: 'EXTERNAL_PARSERS'}), ', jossa käytetään ');
+  assert.equal(translate(phrase, phrase + 'EXTERNAL_PARSERS in models/', phrase.length), ', jossa käytetään ');
+  assert.equal(translate(phrase, {textContent: 'EXTERNAL_PARSERS_OTHER'}), undefined);
+  assert.equal(translate(phrase, 'the browser'), undefined);
+  assert.equal(translate(phrase), undefined);
+});

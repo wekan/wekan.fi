@@ -160,6 +160,22 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      const markdownPage = formats + 'Markdown/';
+      const markdown = translator(dictionary, markdownPage);
+      const swimlane = english['wekan-fi-text-061f0e152891a96a452c'];
+      const effect = ', so for Markdown the option makes no difference.';
+      const defaultLane = markdown('Default');
+      const splitStep = markdown(swimlane) + ' ' + defaultLane + markdown(effect);
+      assert.ok(markdown(swimlane)?.includes('Markdown') && markdown(effect)?.includes('Markdown'), name);
+      assert.ok(localized.get(markdownPage).body.includes(splitStep.replace(/\s+/gu, ' ')), name + ' split step');
+      const archived = 'Archived cards and archived lists are not exported.';
+      assert.ok(markdown(archived), name + ' missing archive exclusion');
+      check(markdown(archived), localized, name, markdownPage);
+      check(archived, localized, name, markdownPage);
+      const csv = 'Open the CSV file in a text editor and copy all of it.';
+      const csvPage = formats + 'Todoist/';
+      const csvText = translator(dictionary, csvPage)(csv);
+      assert.ok(csvText?.includes('CSV') && localized.get(csvPage).body.includes(csvText), name + ' CSV');
       assert.equal(guide('choose'), guide(', choose').replace(/^, /u, ''), name);
       assert.ok(localized.get(formats + 'Kanri/').body.includes('JSON ' + guide('choose') + ' Kanri'), name);
       const problems = '/docs/Features/Admin-Panel/Problems/';

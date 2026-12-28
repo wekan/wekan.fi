@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate import requirements, project and swimlane options, member mapping, CSV instructions and archive exclusions in European guides. Thanks to xet7.
+
 - Translate recurring language, writing system and JSON checks in the translation audit and label the related commits in European languages. Thanks to xet7.
 
 - Translate sign-in steps, user menu instructions and navigation to 13 administrative reports in European languages. Language links also accept WeKan catalog names and browser aliases such as vec and vep. Thanks to xet7.

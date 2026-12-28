@@ -79,9 +79,11 @@ export function translator(dictionary, page) {
   // text and the end offset, so read ahead only for these ambiguous words.
   function sourceFileLabel(key, next, offset) {
     const labels = docs?.['@source-file'];
-    if (!labels || !next || (key !== 'in' && key !== '), which')) return;
+    if (!labels || !next || (key !== 'in' && key !== '), which' && key !== ', through')) return;
     const following = typeof next === 'string' ? next.slice(offset, offset + 160) : next.textContent;
-    if (key === '), which') {
+    if (key === ', through') {
+      if (/^EXTERNAL_PARSERS\b/u.test(following)) return labels[key];
+    } else if (key === '), which') {
       if (following?.startsWith('models/kanboardCreator.js')) return labels[key];
     } else if (/^(?:models|server|client|tests)\/[\w./-]+\.(?:js|mjs|cjs)\b/u.test(following)) {
       return labels[key];
