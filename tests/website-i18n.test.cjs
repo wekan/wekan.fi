@@ -648,3 +648,37 @@ test('guide menu paths preserve product names and require every choice to be kno
   dictionary.__docs['/docs/'] = { [sprints]: 'Sprintit taululla' };
   assert.equal(translator(dictionary, '/docs/')(sprints), 'Sprintit taululla');
 });
+
+test('report instructions join bold labels without changing unrelated scan controls', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const dictionary = JSON.parse(read('i18n/fi.json'));
+  const root = '/docs/Features/Admin-Panel/Problems/';
+  const translate = translator(dictionary, root + 'Recovery/');
+  const sentence = (...parts) => parts.map(text => translate(text) || text).join('');
+  assert.equal(sentence('Click the ', 'Problems', ' tab.'), 'Valitse välilehti Ongelmat.');
+  assert.equal(sentence('In the left menu, under ', 'Reports', ', click ', 'API'),
+    'Valitse vasemman reunan valikosta kohta Raportit ja napsauta kohtaa API');
+  const scan = translator(dictionary, root + 'Data-Health/');
+  assert.equal(scan(', click '), undefined);
+  assert.equal(scan('Click the '), undefined);
+});
+
+test('Venetian and Veps use distinct administrator instructions despite the shared ve prefix', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const login = locale => translator(JSON.parse(read('i18n/' + locale + '.json')),
+    '/docs/Features/Admin-Panel/Problems/RAM-usage/')('Log in as a site administrator.');
+  assert.equal(login('ve-CC'), 'Intra cofà aministrador del sito.');
+  assert.equal(login('ve-PP'), 'Kirjutagas sizo saitan administratoran.');
+});
+
+test('language links accept every WeKan catalog filename and distinguish vec and vep', async () => {
+  const catalogs = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const links = [...catalogs].map(name => [name, name]);
+  links.push(['vec', 've-CC'], ['vep', 've-PP']);
+  for (const [parameter, name] of links) {
+    const search = '?lang=' + encodeURIComponent(parameter);
+    const page = await render(['fi'], null, '/', undefined, {search, saved: 'sv'});
+    const expected = /^en([-_]|$)/.test(name) ? [] : ['/i18n/' + name + '.json'];
+    assert.deepEqual(page.requests, expected, parameter);
+  }
+});

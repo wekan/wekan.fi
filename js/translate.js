@@ -4,18 +4,23 @@ globalThis.wekanTranslation = (async () => {
   const locales = /* generated locales */ {};
   // Standard browser tags for catalogs with historical WeKan identifiers.
   const aliases = {
-    vep: 've-pp', vec: 've-cc', vls: 'vl-ss', war: 'wa-rr', 'es-419': 'es-la',
+    'ja-hi': 'ja-hira', vep: 've-pp', vec: 've-cc', vls: 'vl-ss', war: 'wa-rr', 'es-419': 'es-la',
     'be-by': 'be-be', 'uz-arab': 'uz-ar', 'uz-latn': 'uz-la', iw: 'he', ji: 'yi',
     in: 'id', no: 'nb', yue: 'yue-cn', wuu: 'wuu-hans', 'zh-mo': 'zh-hant',
   };
+  function knownLocale(tag) {
+    if (Object.hasOwn(locales, tag)) return tag;
+    if (Object.hasOwn(aliases, tag) && Object.hasOwn(locales, aliases[tag])) return aliases[tag];
+  }
+  const normalize = tag => tag.toLowerCase().replace(/[_@]/g, '-');
   function preferredLocale() {
     const preferences = navigator.languages?.length ? navigator.languages : [navigator.language];
     for (const preference of preferences) {
-      let tag = preference.toLowerCase().replace(/[_@]/g, '-');
+      let tag = normalize(preference);
       while (tag) {
         if (tag === 'en' || tag.startsWith('en-')) return;
-        if (Object.hasOwn(locales, tag)) return tag;
-        if (Object.hasOwn(aliases, tag) && Object.hasOwn(locales, aliases[tag])) return aliases[tag];
+        const known = knownLocale(tag);
+        if (known) return known;
         tag = tag.split('-').slice(0, -1).join('-');
       }
     }
@@ -25,15 +30,15 @@ globalThis.wekanTranslation = (async () => {
   const parameter = 'lang';
   let choice = '';
   try {
-    choice = localStorage.getItem(storageKey) || '';
+    choice = knownLocale(normalize(localStorage.getItem(storageKey) || '')) || '';
   } catch {
     // The page can still be translated when browser storage is disabled.
   }
   if (location.search) {
     const requested = new URLSearchParams(location.search).get(parameter);
-    if (requested === '' || (requested && Object.hasOwn(locales, requested))) choice = requested;
+    if (requested === '') choice = '';
+    else if (requested) choice = knownLocale(normalize(requested)) || choice;
   }
-  if (!Object.hasOwn(locales, choice)) choice = '';
 
   const picker = document.getElementById?.('site-language');
   if (picker) {

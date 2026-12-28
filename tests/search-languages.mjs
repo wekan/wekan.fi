@@ -203,6 +203,14 @@ try {
         check(menuPath, localized, name, page);
         check(label, localized, name, page);
       }
+      const reportGuide = '/docs/Features/Admin-Panel/Problems/API/';
+      const step = translator(dictionary, reportGuide);
+      const englishStep = 'In the left menu, under Reports, click API.';
+      const reportStep = ['In the left menu, under ', 'Reports', ', click ', 'API', '.']
+        .map(part => step(part) || part).join('');
+      assert.notEqual(reportStep, englishStep, name);
+      check(reportStep, localized, name, reportGuide);
+      check(englishStep, localized, name, reportGuide);
       const folderPage = '/docs/Features/Date/';
       const folder = translator(dictionary, folderPage);
       const folderIntro = folder('The main page of the ') + 'docs/Features/Date' +

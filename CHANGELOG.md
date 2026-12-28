@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate sign-in steps, user menu instructions and navigation to 13 administrative reports in European languages. Language links also accept WeKan catalog names and browser aliases such as vec and vep. Thanks to xet7.
+
 - Translate board, notification and account menu paths in European guides and search results, including paths with multiple choices. Thanks to xet7.
 
 - Translate import limits for skipped data, uncompressed files and API reads in European guides. Distinguish skipped items from errors that stop the import. Thanks to xet7.

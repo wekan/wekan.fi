@@ -14,7 +14,15 @@ export function translator(dictionary, page) {
     'OpenProject/', 'Trello/', 'ZenKit/', 'CSV/', 'Excel/', 'Forgejo/', 'GitHub/',
     'GitLab/', 'Gitea/', 'Redmine/', 'Super-Productivity/',
   ].includes(page.slice(imports.length));
-  const sources = [docs?.[page], archivePage && archive, docs?.['*'], dictionary].filter(Boolean);
+  // The report guides split the same two steps around bold menu labels.
+  // Other Problems pages use ", click" for unrelated actions such as starting a scan.
+  const reports = '/docs/Features/Admin-Panel/Problems/';
+  const reportMenu = docs?.['@report-menu'] && page.startsWith(reports) && [
+    'API/', 'Boards-Report/', 'Broken-Cards/', 'CPU-usage/', 'Cards-Report/',
+    'Database-problems/', 'Disk-usage/', 'RAM-usage/', 'Recovery/', 'Rules-Report/',
+    'Security-Report/', 'Speed/', 'Tests/',
+  ].includes(page.slice(reports.length)) && docs['@report-menu'];
+  const sources = [docs?.[page], archivePage && archive, reportMenu, docs?.['*'], dictionary].filter(Boolean);
 
   function lookup(key) {
     const source = sources.find(entries => Object.hasOwn(entries, key));
@@ -119,7 +127,7 @@ export function translator(dictionary, page) {
       key === 'that holds them, under' ||
       key.startsWith('that is itself one export (');
     const fileEnding = followsExtension && (value === '.' || value === ').' || /^-\p{L}/u.test(value));
-    const joinsPrevious = isGuide && (fileEnding || /^[.,]\s/u.test(value));
+    const joinsPrevious = isGuide && (fileEnding || (reportMenu && key === 'tab.' && value === '.') || /^[.,]\s/u.test(value));
     // When the translation drops a comma after an inline label, retain
     // the space that separated the next word from the English comma.
     const needsSpace = isGuide && /^,\s/u.test(original) && /^\p{L}/u.test(value);
