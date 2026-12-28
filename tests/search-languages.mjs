@@ -203,6 +203,29 @@ try {
         assert.ok(globalMenu && body.includes('_global (' + globalMenu + ')'), name + ' global webhooks');
         assert.ok(body.includes(text('Trusted CA certificate for TLS') + ' · WEBHOOK_TLS_CA_CERT'), name);
         assert.ok(body.includes(text('Webhook settings dialog') + ' · outgoingWebhooksPopup'), name);
+        if (suffix === 'WebHook-And-CA' || suffix === 'Matrix/Outgoing-Webhook-to-Matrix') continue;
+        const step = id => {
+          const label = text(english['wekan-fi-text-' + id]);
+          assert.ok(label, name + ' webhook setup ' + id);
+          return label;
+        };
+        const steps = [
+          step('2b214a06f9fea9d88aeb') + ' ' + text('Board Settings → Outgoing Webhooks') +
+            step('aa54c3a346890b87f0be') + ' ' + globalMenu + '.',
+          step('e4321ac67dbfea58eb85') + text('Webhook Name') + ', ' + (text('URL') || 'URL') + ')',
+          step('0b869c228890b0b09f1f') + text('Token (Optional for Authentication)') + ')',
+          step('a19201a3e5f16684d7b4') + text('Outgoing Webhooks') + ' → ' + text('Create') + ')',
+          step('44391f271c77f6d3c9c7') + text('Send this webhook:') + ')',
+          text('Every activity') + ' ' + step('8d182ba24d46e25ed92b'),
+          text('Disable This Webhook') + ' ' + step('c590817c7f50c066d598'),
+          text('Save') + ' ' + step('a1ba4becfbdb23d40b80'),
+        ];
+        let position = 0;
+        for (const instruction of steps) {
+          const index = body.indexOf(instruction, position);
+          assert.ok(index >= 0, name + ' ' + page + ' ' + instruction);
+          position = index + instruction.length;
+        }
 
       }
       const mattermost = hooks + 'Chat/Mattermost/';
@@ -211,6 +234,9 @@ try {
       const dialog = 'Webhook settings dialog';
       check(translator(dictionary, mattermost)(dialog), localized, name, mattermost);
       check(dialog, localized, name, mattermost);
+      const selection = english['wekan-fi-text-8d182ba24d46e25ed92b'];
+      check(translator(dictionary, mattermost)(selection), localized, name, mattermost);
+      check(selection, localized, name, mattermost);
       for (const service of ['Forgejo', 'Gitea', 'GitHub', 'GitLab']) {
         const page = formats + service + '/';
         const translate = translator(dictionary, page);

@@ -8349,5 +8349,14 @@
   "wekan-fi-text-46a9c0e6a53923eb19fa": "Cuando se produce un evento en el tablero, WeKan crea el cuerpo de la solicitud en formato JSON y lo envía por POST a través del filtro de solicitudes salientes. (",
   "wekan-fi-text-c79ecf52b131994a5434": ") El filtro bloquea las direcciones privadas, de bucle local y de enlace local, salvo que el administrador las permita expresamente en el panel de administración.",
   "wekan-fi-text-0732287d5e5034c39a88": "Certificado de CA de confianza para TLS",
-  "wekan-fi-text-48343f2e53d1fd8b9635": "Cuadro de configuración del webhook"
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Cuadro de configuración del webhook",
+  "wekan-fi-text-2b214a06f9fea9d88aeb": "Para un solo tablero, abre la barra lateral derecha como administrador del tablero y elige",
+  "wekan-fi-text-aa54c3a346890b87f0be": ". Para todos los tableros, usa",
+  "wekan-fi-text-e4321ac67dbfea58eb85": "Asigna un nombre al webhook e introduce la dirección que te ha facilitado el receptor. (",
+  "wekan-fi-text-0b869c228890b0b09f1f": "Introduce un token solo si el receptor lo exige. (",
+  "wekan-fi-text-a19201a3e5f16684d7b4": "Elige el tipo de webhook saliente y crea el webhook. (",
+  "wekan-fi-text-44391f271c77f6d3c9c7": "Vuelve a abrir el webhook guardado para elegir las actividades que se enviarán. (",
+  "wekan-fi-text-8d182ba24d46e25ed92b": "· Para enviar solo determinados grupos, desmarca esta opción y elige los grupos. Si no seleccionas nada, se enviarán todas las actividades.",
+  "wekan-fi-text-c590817c7f50c066d598": "· Marca esta opción para detener los envíos sin eliminar el webhook.",
+  "wekan-fi-text-a1ba4becfbdb23d40b80": "· Guarda los cambios del webhook."
 }

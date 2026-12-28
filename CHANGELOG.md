@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Correct and translate webhook setup in seven guides. Choose activity groups after creating the webhook, and use the disable option to pause delivery. Thanks to xet7.
+
 - Translate webhook storage, permissions, reply handling and request filtering in nine European-language guides. Reuse the application’s menu labels. Thanks to xet7.
 
 - Translate outgoing webhook timeouts, delivery queues, retries and internal destination limits across ten guides in European languages. Thanks to xet7.

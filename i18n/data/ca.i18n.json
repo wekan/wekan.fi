@@ -8350,5 +8350,14 @@
   "wekan-fi-text-46a9c0e6a53923eb19fa": "Quan es produeix un esdeveniment al tauler, WeKan prepara el cos JSON de la petició i l’envia mitjançant POST a través del filtre de peticions de sortida. (",
   "wekan-fi-text-c79ecf52b131994a5434": ") El filtre bloqueja les adreces privades, de bucle local i d’enllaç local, tret que l’administrador les permeti explícitament al tauler d’administració.",
   "wekan-fi-text-0732287d5e5034c39a88": "Certificat de CA de confiança per a TLS",
-  "wekan-fi-text-48343f2e53d1fd8b9635": "Diàleg de configuració del webhook"
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Diàleg de configuració del webhook",
+  "wekan-fi-text-2b214a06f9fea9d88aeb": "Per a un sol tauler, obriu la barra lateral dreta com a administrador del tauler i trieu",
+  "wekan-fi-text-aa54c3a346890b87f0be": ". Per a tots els taulers, feu servir",
+  "wekan-fi-text-e4321ac67dbfea58eb85": "Doneu un nom al webhook i introduïu l’adreça que us ha facilitat el receptor. (",
+  "wekan-fi-text-0b869c228890b0b09f1f": "Introduïu un testimoni només si el receptor ho exigeix. (",
+  "wekan-fi-text-a19201a3e5f16684d7b4": "Trieu el tipus de webhook de sortida i creeu el webhook. (",
+  "wekan-fi-text-44391f271c77f6d3c9c7": "Torneu a obrir el webhook desat per triar les activitats que voleu enviar. (",
+  "wekan-fi-text-8d182ba24d46e25ed92b": "· Per enviar només certs grups, desmarqueu aquesta opció i trieu els grups. Si no seleccioneu res, s’envien totes les activitats.",
+  "wekan-fi-text-c590817c7f50c066d598": "· Marqueu aquesta opció per aturar els enviaments sense suprimir el webhook.",
+  "wekan-fi-text-a1ba4becfbdb23d40b80": "· Deseu els canvis del webhook."
 }

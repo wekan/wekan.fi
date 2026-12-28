@@ -8271,5 +8271,14 @@
   "wekan-fi-text-46a9c0e6a53923eb19fa": "Bei einem Ereignis auf dem Board erstellt WeKan den Inhalt der Anfrage im JSON-Format und sendet ihn per POST über den Filter für ausgehende Anfragen. (",
   "wekan-fi-text-c79ecf52b131994a5434": ") Der Filter sperrt private, Loopback- und linklokale Adressen, sofern der Administrator sie nicht ausdrücklich im Administrationsbereich zulässt.",
   "wekan-fi-text-0732287d5e5034c39a88": "Vertrauenswürdiges CA-Zertifikat für TLS",
-  "wekan-fi-text-48343f2e53d1fd8b9635": "Dialog für Webhook-Einstellungen"
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Dialog für Webhook-Einstellungen",
+  "wekan-fi-text-2b214a06f9fea9d88aeb": "Öffnen Sie für ein einzelnes Board als Board-Administrator die rechte Seitenleiste und wählen Sie",
+  "wekan-fi-text-aa54c3a346890b87f0be": ". Für alle Boards verwenden Sie",
+  "wekan-fi-text-e4321ac67dbfea58eb85": "Geben Sie dem Webhook einen Namen und tragen Sie die Adresse des Empfängers ein. (",
+  "wekan-fi-text-0b869c228890b0b09f1f": "Geben Sie nur dann ein Token ein, wenn der Empfänger es verlangt. (",
+  "wekan-fi-text-a19201a3e5f16684d7b4": "Wählen Sie den Typ für ausgehende Webhooks und erstellen Sie den Webhook. (",
+  "wekan-fi-text-44391f271c77f6d3c9c7": "Öffnen Sie den gespeicherten Webhook erneut und wählen Sie die zu sendenden Aktivitäten aus. (",
+  "wekan-fi-text-8d182ba24d46e25ed92b": "· Deaktivieren Sie diese Option und wählen Sie die gewünschten Gruppen aus, um nur diese zu senden. Bei leerer Auswahl werden alle Aktivitäten gesendet.",
+  "wekan-fi-text-c590817c7f50c066d598": "· Aktivieren Sie diese Option, um den Versand anzuhalten, ohne den Webhook zu löschen.",
+  "wekan-fi-text-a1ba4becfbdb23d40b80": "· Speichern Sie die Änderungen am Webhook."
 }

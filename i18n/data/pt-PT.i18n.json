@@ -8350,5 +8350,14 @@
   "wekan-fi-text-46a9c0e6a53923eb19fa": "Quando ocorre um evento no quadro, o WeKan prepara o corpo do pedido em JSON e envia-o por POST através do filtro de pedidos de saída. (",
   "wekan-fi-text-c79ecf52b131994a5434": ") O filtro bloqueia endereços privados, de retorno e de ligação local, exceto os que o administrador permitir expressamente no painel de administração.",
   "wekan-fi-text-0732287d5e5034c39a88": "Certificado de CA fidedigno para TLS",
-  "wekan-fi-text-48343f2e53d1fd8b9635": "Janela de configuração do webhook"
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Janela de configuração do webhook",
+  "wekan-fi-text-2b214a06f9fea9d88aeb": "Para um só quadro, abra a barra lateral direita como administrador do quadro e escolha",
+  "wekan-fi-text-aa54c3a346890b87f0be": ". Para todos os quadros, use",
+  "wekan-fi-text-e4321ac67dbfea58eb85": "Dê um nome ao webhook e introduza o endereço fornecido pelo destinatário. (",
+  "wekan-fi-text-0b869c228890b0b09f1f": "Introduza um token apenas se o destinatário o exigir. (",
+  "wekan-fi-text-a19201a3e5f16684d7b4": "Escolha o tipo de webhook de saída e crie o webhook. (",
+  "wekan-fi-text-44391f271c77f6d3c9c7": "Volte a abrir o webhook guardado para escolher as atividades a enviar. (",
+  "wekan-fi-text-8d182ba24d46e25ed92b": "· Para enviar apenas determinados grupos, desmarque esta opção e selecione os grupos. Se não selecionar nada, serão enviadas todas as atividades.",
+  "wekan-fi-text-c590817c7f50c066d598": "· Marque esta opção para interromper os envios sem eliminar o webhook.",
+  "wekan-fi-text-a1ba4becfbdb23d40b80": "· Guarde as alterações ao webhook."
 }

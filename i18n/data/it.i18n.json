@@ -8355,5 +8355,14 @@
   "wekan-fi-text-46a9c0e6a53923eb19fa": "Quando si verifica un evento nella bacheca, WeKan prepara il corpo della richiesta in formato JSON e lo invia tramite POST attraverso il filtro delle richieste in uscita. (",
   "wekan-fi-text-c79ecf52b131994a5434": ") Il filtro blocca gli indirizzi privati, di loopback e di collegamento locale, salvo quelli espressamente consentiti dall’amministratore nel pannello di amministrazione.",
   "wekan-fi-text-0732287d5e5034c39a88": "Certificato CA attendibile per TLS",
-  "wekan-fi-text-48343f2e53d1fd8b9635": "Finestra delle impostazioni del webhook"
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Finestra delle impostazioni del webhook",
+  "wekan-fi-text-2b214a06f9fea9d88aeb": "Per una sola bacheca, apri la barra laterale destra come amministratore della bacheca e scegli",
+  "wekan-fi-text-aa54c3a346890b87f0be": ". Per tutte le bacheche usa",
+  "wekan-fi-text-e4321ac67dbfea58eb85": "Assegna un nome al webhook e inserisci l’indirizzo fornito dal destinatario. (",
+  "wekan-fi-text-0b869c228890b0b09f1f": "Inserisci un token solo se il destinatario lo richiede. (",
+  "wekan-fi-text-a19201a3e5f16684d7b4": "Scegli il tipo di webhook in uscita e crea il webhook. (",
+  "wekan-fi-text-44391f271c77f6d3c9c7": "Riapri il webhook salvato per scegliere le attività da inviare. (",
+  "wekan-fi-text-8d182ba24d46e25ed92b": "· Per inviare solo determinati gruppi, deseleziona questa opzione e scegli i gruppi. Se non selezioni nulla, verranno inviate tutte le attività.",
+  "wekan-fi-text-c590817c7f50c066d598": "· Seleziona questa opzione per interrompere gli invii senza eliminare il webhook.",
+  "wekan-fi-text-a1ba4becfbdb23d40b80": "· Salva le modifiche al webhook."
 }

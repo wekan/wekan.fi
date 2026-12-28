@@ -8355,5 +8355,14 @@
   "wekan-fi-text-46a9c0e6a53923eb19fa": "Gdy na tablicy wystąpi zdarzenie, WeKan przygotowuje treść żądania w formacie JSON i wysyła ją metodą POST przez filtr żądań wychodzących. (",
   "wekan-fi-text-c79ecf52b131994a5434": ") Filtr blokuje adresy prywatne, adresy pętli zwrotnej i adresy lokalne łącza, chyba że administrator wyraźnie zezwoli na nie w panelu administracyjnym.",
   "wekan-fi-text-0732287d5e5034c39a88": "Zaufany certyfikat CA dla TLS",
-  "wekan-fi-text-48343f2e53d1fd8b9635": "Okno ustawień webhooka"
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Okno ustawień webhooka",
+  "wekan-fi-text-2b214a06f9fea9d88aeb": "Dla jednej tablicy otwórz jako jej administrator prawy panel boczny i wybierz",
+  "wekan-fi-text-aa54c3a346890b87f0be": ". Dla wszystkich tablic użyj",
+  "wekan-fi-text-e4321ac67dbfea58eb85": "Nadaj webhookowi nazwę i wpisz adres podany przez odbiorcę. (",
+  "wekan-fi-text-0b869c228890b0b09f1f": "Wpisz token tylko wtedy, gdy odbiorca go wymaga. (",
+  "wekan-fi-text-a19201a3e5f16684d7b4": "Wybierz typ wychodzącego webhooka i utwórz go. (",
+  "wekan-fi-text-44391f271c77f6d3c9c7": "Otwórz ponownie zapisany webhook, aby wybrać wysyłane działania. (",
+  "wekan-fi-text-8d182ba24d46e25ed92b": "· Aby wysyłać tylko wybrane grupy, odznacz tę opcję i zaznacz grupy. Jeśli niczego nie zaznaczysz, będą wysyłane wszystkie działania.",
+  "wekan-fi-text-c590817c7f50c066d598": "· Zaznacz tę opcję, aby wstrzymać wysyłanie bez usuwania webhooka.",
+  "wekan-fi-text-a1ba4becfbdb23d40b80": "· Zapisz zmiany webhooka."
 }

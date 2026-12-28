@@ -8303,5 +8303,14 @@
   "wekan-fi-text-46a9c0e6a53923eb19fa": "Bij een gebeurtenis op het bord maakt WeKan de inhoud van het verzoek aan in JSON en verstuurt deze met POST via het filter voor uitgaande verzoeken. (",
   "wekan-fi-text-c79ecf52b131994a5434": ") Het filter blokkeert privé-, loopback- en linklokale adressen, tenzij de beheerder ze uitdrukkelijk toestaat in het beheerpaneel.",
   "wekan-fi-text-0732287d5e5034c39a88": "Vertrouwd CA-certificaat voor TLS",
-  "wekan-fi-text-48343f2e53d1fd8b9635": "Dialoogvenster met webhookinstellingen"
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Dialoogvenster met webhookinstellingen",
+  "wekan-fi-text-2b214a06f9fea9d88aeb": "Open voor één bord als bordbeheerder de rechterzijbalk en kies",
+  "wekan-fi-text-aa54c3a346890b87f0be": ". Gebruik voor alle borden",
+  "wekan-fi-text-e4321ac67dbfea58eb85": "Geef de webhook een naam en voer het adres in dat u van de ontvanger hebt gekregen. (",
+  "wekan-fi-text-0b869c228890b0b09f1f": "Voer alleen een token in als de ontvanger dit vereist. (",
+  "wekan-fi-text-a19201a3e5f16684d7b4": "Kies het type voor uitgaande webhooks en maak de webhook aan. (",
+  "wekan-fi-text-44391f271c77f6d3c9c7": "Open de opgeslagen webhook opnieuw om de te verzenden activiteiten te kiezen. (",
+  "wekan-fi-text-8d182ba24d46e25ed92b": "· Schakel deze optie uit en selecteer de gewenste groepen om alleen die groepen te verzenden. Zonder selectie worden alle activiteiten verzonden.",
+  "wekan-fi-text-c590817c7f50c066d598": "· Vink deze optie aan om het verzenden te stoppen zonder de webhook te verwijderen.",
+  "wekan-fi-text-a1ba4becfbdb23d40b80": "· Sla de wijzigingen aan de webhook op."
 }

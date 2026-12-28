@@ -8353,5 +8353,14 @@
   "wekan-fi-text-46a9c0e6a53923eb19fa": "Lorsqu’un événement se produit sur le tableau, WeKan compose le corps de la requête au format JSON et l’envoie par POST via le filtre des requêtes sortantes. (",
   "wekan-fi-text-c79ecf52b131994a5434": ") Le filtre bloque les adresses privées, de bouclage et de liaison locale, sauf si l’administrateur les autorise explicitement dans le panneau d’administration.",
   "wekan-fi-text-0732287d5e5034c39a88": "Certificat CA de confiance pour TLS",
-  "wekan-fi-text-48343f2e53d1fd8b9635": "Fenêtre de configuration du webhook"
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Fenêtre de configuration du webhook",
+  "wekan-fi-text-2b214a06f9fea9d88aeb": "Pour un seul tableau, ouvrez la barre latérale droite en tant qu’administrateur du tableau et choisissez",
+  "wekan-fi-text-aa54c3a346890b87f0be": ". Pour tous les tableaux, utilisez",
+  "wekan-fi-text-e4321ac67dbfea58eb85": "Nommez le webhook et saisissez l’adresse fournie par le destinataire. (",
+  "wekan-fi-text-0b869c228890b0b09f1f": "Saisissez un jeton uniquement si le destinataire l’exige. (",
+  "wekan-fi-text-a19201a3e5f16684d7b4": "Choisissez le type de webhook sortant, puis créez le webhook. (",
+  "wekan-fi-text-44391f271c77f6d3c9c7": "Rouvrez le webhook enregistré pour choisir les activités à envoyer. (",
+  "wekan-fi-text-8d182ba24d46e25ed92b": "· Pour n’envoyer que certains groupes, décochez cette option et sélectionnez les groupes. Si vous ne sélectionnez rien, toutes les activités sont envoyées.",
+  "wekan-fi-text-c590817c7f50c066d598": "· Cochez cette option pour suspendre les envois sans supprimer le webhook.",
+  "wekan-fi-text-a1ba4becfbdb23d40b80": "· Enregistrez les modifications du webhook."
 }

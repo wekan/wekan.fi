@@ -32,15 +32,14 @@ https://discordapp.com/api/webhooks/12345/abcde/slack
 
 The steps of the WeKan form are those of every outgoing webhook:
 
-1. Open the board, its right sidebar, then **Board Settings → Outgoing
-   Webhooks** (board admins; for every board at once, Admin Panel → Settings
-   → Global Webhooks).
-2. Write the **Webhook Name**, the **URL** the receiver gave you and, when the
-   receiver wants one, the **Token (Optional for Authentication)**.
-3. Choose the type (**Outgoing Webhooks**) and under **Send this webhook:**
-   either **Every activity** or the activities to send.
-4. Click **Create**. A saved webhook can be changed and saved again, or turned
-   off with **Disable This Webhook**.
+1. For one board, open the right sidebar as a board administrator and choose **Board Settings → Outgoing Webhooks**. For all boards, use **Admin Panel → Settings → Global Webhooks**.
+2. Give the webhook a name and enter the address supplied by the receiver. (**Webhook Name**, **URL**)
+3. Enter a token only if the receiver requires one. (**Token (Optional for Authentication)**)
+4. Choose the outgoing webhook type, then create the webhook. (**Outgoing Webhooks** → **Create**)
+5. Reopen the saved webhook to choose which activities to send. (**Send this webhook:**)
+6. **Every activity** · To send only specific groups, clear this option and select the groups. An empty selection sends all activities.
+7. **Disable This Webhook** · Select this option to stop sending without deleting the webhook.
+8. **Save** · Save your changes to the webhook.
 
 Wekan Outgoing Webhook URLs are in Slack/Rocket.Chat/Discord format.
 

@@ -8348,5 +8348,14 @@
   "wekan-fi-text-46a9c0e6a53923eb19fa": "Ha esemény történik a táblán, a WeKan JSON formátumban összeállítja a kérés törzsét, majd POST metódussal elküldi a kimenő kérések szűrőjén keresztül. (",
   "wekan-fi-text-c79ecf52b131994a5434": ") A szűrő letiltja a privát, visszacsatolási és helyi kapcsolati címeket, kivéve, ha a rendszergazda kifejezetten engedélyezi őket az adminisztrációs panelen.",
   "wekan-fi-text-0732287d5e5034c39a88": "Megbízható CA-tanúsítvány a TLS-hez",
-  "wekan-fi-text-48343f2e53d1fd8b9635": "A webhook beállítási ablaka"
+  "wekan-fi-text-48343f2e53d1fd8b9635": "A webhook beállítási ablaka",
+  "wekan-fi-text-2b214a06f9fea9d88aeb": "Egyetlen táblához a tábla rendszergazdájaként nyissa meg a jobb oldalsávot, és válassza a következő menüpontot",
+  "wekan-fi-text-aa54c3a346890b87f0be": ". Az összes táblához használja ezt a menüpontot",
+  "wekan-fi-text-e4321ac67dbfea58eb85": "Nevezze el a webhookot, és adja meg a fogadótól kapott címet. (",
+  "wekan-fi-text-0b869c228890b0b09f1f": "Csak akkor adjon meg tokent, ha a fogadó megköveteli. (",
+  "wekan-fi-text-a19201a3e5f16684d7b4": "Válassza ki a kimenő webhook típusát, majd hozza létre a webhookot. (",
+  "wekan-fi-text-44391f271c77f6d3c9c7": "Nyissa meg újra a mentett webhookot, és válassza ki a küldendő tevékenységeket. (",
+  "wekan-fi-text-8d182ba24d46e25ed92b": "· Ha csak bizonyos csoportokat küldene el, törölje a jelölést, és válassza ki a csoportokat. Ha semmit sem jelöl ki, a rendszer minden tevékenységet elküld.",
+  "wekan-fi-text-c590817c7f50c066d598": "· Jelölje be ezt a lehetőséget a küldés leállításához a webhook törlése nélkül.",
+  "wekan-fi-text-a1ba4becfbdb23d40b80": "· Mentse a webhook módosításait."
 }

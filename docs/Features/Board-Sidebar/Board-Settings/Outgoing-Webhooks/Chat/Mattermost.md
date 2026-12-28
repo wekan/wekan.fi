@@ -23,15 +23,14 @@ is also sent to its members and assignees as a Mattermost direct message.
 1. In Mattermost, create an incoming webhook for the channel and copy its
    address.
 
-2. In WeKan, open the board, its right sidebar, then **Board Settings → Outgoing
-   Webhooks** (board admins; for every board at once, Admin Panel → Settings
-   → Global Webhooks).
-3. Write the **Webhook Name**, the **URL** the receiver gave you and, when the
-   receiver wants one, the **Token (Optional for Authentication)**.
-4. Choose the type (**Outgoing Webhooks**) and under **Send this webhook:**
-   either **Every activity** or the activities to send.
-5. Click **Create**. A saved webhook can be changed and saved again, or turned
-   off with **Disable This Webhook**.
+2. For one board, open the right sidebar as a board administrator and choose **Board Settings → Outgoing Webhooks**. For all boards, use **Admin Panel → Settings → Global Webhooks**.
+3. Give the webhook a name and enter the address supplied by the receiver. (**Webhook Name**, **URL**)
+4. Enter a token only if the receiver requires one. (**Token (Optional for Authentication)**)
+5. Choose the outgoing webhook type, then create the webhook. (**Outgoing Webhooks** → **Create**)
+6. Reopen the saved webhook to choose which activities to send. (**Send this webhook:**)
+7. **Every activity** · To send only specific groups, clear this option and select the groups. An empty selection sends all activities.
+8. **Disable This Webhook** · Select this option to stop sending without deleting the webhook.
+9. **Save** · Save your changes to the webhook.
 
 ### Direct messages to the card's people
 
