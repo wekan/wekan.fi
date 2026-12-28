@@ -103,11 +103,13 @@ python3 api.py exportallboards leo boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/leo` with the file's text as `board`;
-- `GET /api/boards/:boardId/export/leo?authToken=…` returns the file as
-  `application/xml`;
-- `GET /api/export-all-boards/leo?authToken=…` returns the `.zip`; add
-  `&boardIds=ID1,ID2` for only those boards.
+- `POST /api/boards/import/leo` — **Request body** · `board` = **File contents** (**Text**)
+- `GET /api/boards/:boardId/export/leo?authToken=…` — **Format** · `application/xml`
+- `GET /api/export-all-boards/leo?authToken=…` — **Format** · `.zip`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

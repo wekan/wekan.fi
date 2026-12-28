@@ -59,7 +59,7 @@ python3 api.py importboardsfrom onenote FILE_OR_DIR ...
 
 ### How to export
 
-1. Open the board, then **Board Settings → Export**, and choose **Microsoft
+1. Open the board, then **Board Settings → Export**. Choose **Microsoft
    OneNote**. The board downloads as `<board>.zip`.
 2. The `.zip` has a page per card under `<notebook>/<section>/`, each in the
    XHTML Graph's **create page** takes (`POST /me/onenote/sections/{id}/pages`),

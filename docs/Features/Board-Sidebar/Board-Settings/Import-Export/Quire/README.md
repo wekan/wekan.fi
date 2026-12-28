@@ -130,8 +130,11 @@ The HTTP routes:
 
 - `POST /api/boards/import/quire`
 - `GET /api/boards/:boardId/export/quire?authToken=…`
-- `GET /api/export-all-boards/quire?authToken=…`, with an optional
-  `&boardIds=ID1,ID2` to export only those boards.
+- `GET /api/export-all-boards/quire?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

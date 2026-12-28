@@ -141,7 +141,7 @@ too. See
 
 #### Directly into Trello, through Trello's API
 
-1. Open the board, then **Board Settings → Export**, and choose **Trello**
+1. Open the board, then **Board Settings → Export**. Choose **Trello**
    under the formats written for other tools.
 2. In **Export to Trello**, enter your Trello API key and token, unless they
    are already saved by the import above. On Sandstorm, click **Allow access to

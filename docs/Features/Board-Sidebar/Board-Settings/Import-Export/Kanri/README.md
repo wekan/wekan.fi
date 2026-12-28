@@ -123,11 +123,13 @@ python3 api.py exportallboards kanri boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/kanri` with the file's JSON as `board`;
-- `GET /api/boards/:boardId/export/kanri?authToken=…` returns the board as
-  JSON;
-- `GET /api/export-all-boards/kanri?authToken=…` returns the `.zip`; add
-  `&boardIds=ID1,ID2` for only those boards.
+- `POST /api/boards/import/kanri` — **Request body** · `board` = **File contents** (JSON)
+- `GET /api/boards/:boardId/export/kanri?authToken=…` — **Format** · JSON
+- `GET /api/export-all-boards/kanri?authToken=…` — **Format** · `.zip`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

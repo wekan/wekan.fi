@@ -109,11 +109,13 @@ python3 api.py exportallboards nullboard boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/nullboard` with the file's text as `board`;
-- `GET /api/boards/:boardId/export/nullboard?authToken=…` returns the file as
-  `application/json`;
-- `GET /api/export-all-boards/nullboard?authToken=…` returns the `.zip`; add
-  `&boardIds=ID1,ID2` for only those boards.
+- `POST /api/boards/import/nullboard` — **Request body** · `board` = **File contents** (**Text**)
+- `GET /api/boards/:boardId/export/nullboard?authToken=…` — **Format** · `application/json`
+- `GET /api/export-all-boards/nullboard?authToken=…` — **Format** · `.zip`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

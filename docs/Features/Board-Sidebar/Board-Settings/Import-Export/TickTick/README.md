@@ -74,7 +74,7 @@ The arguments are files, directories of files, or `.zip` files.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **TickTick**. This downloads `<board>.csv`. The TickTick export is for a
+   **TickTick**. The board downloads as `<board>.csv`. The TickTick export is for a
    whole board; it is not offered for one swimlane or one list.
 3. In TickTick's web version, open **Settings → Account → Backup & Import**
    and choose **Import backup**, then choose the CSV file. The board becomes
@@ -107,10 +107,13 @@ python3 api.py exportallboards ticktick boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/ticktick`: the body is `{"board": "<CSV text>"}`.
+- `POST /api/boards/import/ticktick` — **Request body** `{"board": "<CSV text>"}`
 - `GET /api/boards/:boardId/export/ticktick?authToken=…`
-- `GET /api/export-all-boards/ticktick?authToken=…`, with
-  `&boardIds=ID1,ID2` for selected boards only.
+- `GET /api/export-all-boards/ticktick?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

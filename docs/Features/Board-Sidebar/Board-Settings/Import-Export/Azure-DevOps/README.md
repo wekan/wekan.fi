@@ -55,7 +55,7 @@ python3 api.py importboardsfrom azuredevops FILE_OR_DIR ...
 
 ### How to export
 
-1. Open the board, then **Board Settings → Export**, and choose **Azure DevOps
+1. Open the board, then **Board Settings → Export**. Choose **Azure DevOps
    Boards**. The board downloads as `<board>.csv`.
 2. In Azure DevOps, open **Boards → Work items → Import from CSV** and choose
    the file.

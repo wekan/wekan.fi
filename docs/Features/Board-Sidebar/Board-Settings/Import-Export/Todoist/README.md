@@ -67,7 +67,7 @@ The arguments are files, directories of files, or `.zip` files.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **Todoist**. This downloads `<board>.csv`. The Todoist export is for a whole
+   **Todoist**. The board downloads as `<board>.csv`. The Todoist export is for a whole
    board; it is not offered for one swimlane or one list.
 3. In Todoist, create a new project or open one, click the **three dots icon**
    at the top right, choose **Manage data** and then **Import from CSV**. Drag
@@ -99,10 +99,13 @@ python3 api.py exportallboards todoist boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/todoist`: the body is `{"board": "<CSV text>"}`.
+- `POST /api/boards/import/todoist` — **Request body** `{"board": "<CSV text>"}`
 - `GET /api/boards/:boardId/export/todoist?authToken=…`
-- `GET /api/export-all-boards/todoist?authToken=…`, with
-  `&boardIds=ID1,ID2` for selected boards only.
+- `GET /api/export-all-boards/todoist?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

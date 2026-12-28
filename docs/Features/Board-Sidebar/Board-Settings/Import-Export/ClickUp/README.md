@@ -77,7 +77,7 @@ The arguments are files, directories of files, or `.zip` files.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **ClickUp**. This downloads `<board>.csv`. The ClickUp export is for a whole
+   **ClickUp**. The board downloads as `<board>.csv`. The ClickUp export is for a whole
    board; it is not offered for one swimlane or one list.
 3. In ClickUp, open **Imports / Exports**, choose **Import items**, then
    **Spreadsheet** as the source. Choose the Space, Folder or List to import
@@ -111,10 +111,13 @@ python3 api.py exportallboards clickup boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/clickup`: the body is `{"board": "<CSV text>"}`.
+- `POST /api/boards/import/clickup` — **Request body** `{"board": "<CSV text>"}`
 - `GET /api/boards/:boardId/export/clickup?authToken=…`
-- `GET /api/export-all-boards/clickup?authToken=…`, with
-  `&boardIds=ID1,ID2` for selected boards only.
+- `GET /api/export-all-boards/clickup?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

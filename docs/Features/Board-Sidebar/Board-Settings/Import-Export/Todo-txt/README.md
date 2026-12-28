@@ -104,11 +104,13 @@ python3 api.py exportallboards todotxt boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/todotxt` with the file's text as `board`;
-- `GET /api/boards/:boardId/export/todotxt?authToken=…` returns the file as
-  `text/plain`;
-- `GET /api/export-all-boards/todotxt?authToken=…` returns the `.zip`; add
-  `&boardIds=ID1,ID2` for only those boards.
+- `POST /api/boards/import/todotxt` — **Request body** · `board` = **File contents** (**Text**)
+- `GET /api/boards/:boardId/export/todotxt?authToken=…` — **Format** · `text/plain`
+- `GET /api/export-all-boards/todotxt?authToken=…` — **Format** · `.zip`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

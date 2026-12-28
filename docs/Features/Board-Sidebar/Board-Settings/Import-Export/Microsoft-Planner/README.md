@@ -144,7 +144,7 @@ The arguments are files, directories of files, or `.zip` files.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **Microsoft Planner**. This downloads `<board>.xlsx`. The Planner export is
+   **Microsoft Planner**. The board downloads as `<board>.xlsx`. The Planner export is
    for a whole board; it is not offered for one swimlane or one list.
 3. Planner has no import of this workbook: Microsoft documents only the
    export. The file opens in Excel and other spreadsheet programs, and WeKan
@@ -178,11 +178,13 @@ python3 api.py exportallboards planner boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/planner`: the body is
-  `{"board": {"excelBase64": "<the .xlsx file in base64>"}}`.
+- `POST /api/boards/import/planner` — **Request body** `{"board": {"excelBase64": "<the .xlsx file in base64>"}}`
 - `GET /api/boards/:boardId/export/planner?authToken=…`
-- `GET /api/export-all-boards/planner?authToken=…`, with
-  `&boardIds=ID1,ID2` for selected boards only.
+- `GET /api/export-all-boards/planner?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

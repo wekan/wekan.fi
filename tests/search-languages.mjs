@@ -131,7 +131,7 @@ const selectionSteps = [
   ['Excel', 'exports only those boards.'],
   ['Notion', 'To export only some boards: open'],
   ['CSV', 'To export only some boards:'],
-  ['Notion', 'to export only those boards'],
+  ['Notion', english['wekan-fi-text-6ce18364b50c91e301c5']],
   ['Businessmap', 'to export only those boards.'],
   ['Businessmap', 'To export only some boards, choose'],
   ['ClickUp', 'in the All Boards sidebar, select the boards, then click'],
@@ -781,6 +781,21 @@ try {
       assert.equal(menuText?.split(' → ').length, 3, name + ' export menu');
       assert.ok(body.includes(menuText), name + ' export menu in Asana');
       const archive = dictionary.__docs['@board-exports'];
+      const filterNote = english['wekan-fi-text-6ce18364b50c91e301c5'];
+      const markdownText = localized.get(markdownPage).body;
+      for (const key of ['Request body', 'File contents', 'Choose what to include, then under',
+        '. The board downloads as']) {
+        const value = markdown(key);
+        assert.ok(value && markdownText.includes(value.replace(/\s+/gu, ' ')), name + ' ' + key);
+      }
+      assert.equal(markdown('Request body'), dictionary.__docs['@api']['Request body'], name);
+      for (const [tool, filename] of [['Markdown', '<board>.md'], ['ClickUp', '<board>.csv']]) {
+        const target = formats + tool + '/';
+        const text = localized.get(target).body;
+        assert.ok(text.includes(filename) && text.includes('&boardIds=ID1,ID2'), name + ' ' + tool);
+        check(archive[filterNote], localized, name, target);
+        check(filterNote, localized, name, target);
+      }
       const section = dictionary.__docs[formats + 'Excel/'].Under || 'Under';
       for (const [tool, key] of [
         ['Asana', 'wekan-fi-text-9b16897c49243d02a153'],

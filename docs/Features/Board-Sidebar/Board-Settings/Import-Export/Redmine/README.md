@@ -150,12 +150,15 @@ python3 api.py exportboardformat BOARDID redmine board.csv     # GET /api/boards
 python3 api.py exportallboards redmine boards.zip              # GET /api/export-all-boards/redmine?authToken=...
 ```
 
-The routes:
+The HTTP routes:
 
 - `POST /api/boards/import/redmine`
 - `GET /api/boards/:boardId/export/redmine?authToken=…`
-- `GET /api/export-all-boards/redmine?authToken=…`, with an optional
-  `&boardIds=ID1,ID2` for selected boards.
+- `GET /api/export-all-boards/redmine?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

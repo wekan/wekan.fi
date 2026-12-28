@@ -104,11 +104,13 @@ python3 api.py exportallboards markdown boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/markdown` with the file's text as `board`;
-- `GET /api/boards/:boardId/export/markdown?authToken=…` returns the file as
-  `text/markdown`;
-- `GET /api/export-all-boards/markdown?authToken=…` returns the `.zip`; add
-  `&boardIds=ID1,ID2` for only those boards.
+- `POST /api/boards/import/markdown` — **Request body** · `board` = **File contents** (**Text**)
+- `GET /api/boards/:boardId/export/markdown?authToken=…` — **Format** · `text/markdown`
+- `GET /api/export-all-boards/markdown?authToken=…` — **Format** · `.zip`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

@@ -103,7 +103,7 @@ The arguments are files, directories of files, or `.zip` files.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **MeisterTask**. This downloads `<board>.csv`. The MeisterTask export is for
+   **MeisterTask**. The board downloads as `<board>.csv`. The MeisterTask export is for
    a whole board; it is not offered for one swimlane or one list.
 3. In MeisterTask, on the Home page, click the **(+)** next to **Projects** on
    the left and choose **Import**, then choose the CSV file. MeisterTask's CSV
@@ -138,11 +138,13 @@ python3 api.py exportallboards meistertask boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/meistertask`: the body is
-  `{"board": "<CSV text>"}`.
+- `POST /api/boards/import/meistertask` — **Request body** `{"board": "<CSV text>"}`
 - `GET /api/boards/:boardId/export/meistertask?authToken=…`
-- `GET /api/export-all-boards/meistertask?authToken=…`, with
-  `&boardIds=ID1,ID2` for selected boards only.
+- `GET /api/export-all-boards/meistertask?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

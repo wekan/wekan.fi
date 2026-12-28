@@ -121,12 +121,15 @@ python3 api.py exportboardformat BOARDID monday board.xlsx
 python3 api.py exportallboards monday boards.zip
 ```
 
-The HTTP routes are:
+The HTTP routes:
 
 - `POST /api/boards/import/monday`
 - `GET /api/boards/:boardId/export/monday?authToken=…`
-- `GET /api/export-all-boards/monday?authToken=…`, with an optional
-  `&boardIds=ID1,ID2` to export only those boards.
+- `GET /api/export-all-boards/monday?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

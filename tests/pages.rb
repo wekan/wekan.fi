@@ -44,6 +44,21 @@ pages.each do |path|
   end
 end
 
+# Keep query parameters and example routes intact when translating their descriptions.
+formats = "_site/docs/Features/Board-Sidebar/Board-Settings/Import-Export"
+%w[ClickUp Focalboard Kanri Leo Linear Markdown MeisterTask Microsoft-Planner Notion
+   Nullboard OPML Obsidian-Kanban Org-mode Pivotal-Tracker Quire Redmine Super-Productivity
+   Tasks-org Taskwarrior TickTick Todo-txt Todoist monday-com].each do |tool|
+  article = Nokogiri::HTML5(File.read("#{formats}/#{tool}/index.html")).at_css("article.documentation")
+  code = article.css("code").map(&:text)
+  path = code.find { |value| value.start_with?("POST /api/boards/import/") }
+  endpoint = path&.split("/")&.last
+  abort "Missing import or export route for #{tool}" unless endpoint &&
+    code.include?("GET /api/boards/:boardId/export/#{endpoint}?authToken=…") &&
+    code.include?("GET /api/export-all-boards/#{endpoint}?authToken=…") &&
+    code.include?("&boardIds=ID1,ID2")
+end
+
 # The menu groups related guides without moving their published URLs.
 tree = Nokogiri::HTML5(File.read("_site/docs/index.html")).at_css(".docs-menu")
 {

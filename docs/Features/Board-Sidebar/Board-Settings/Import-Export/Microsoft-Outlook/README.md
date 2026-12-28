@@ -49,7 +49,7 @@ python3 api.py importboardsfrom outlook FILE_OR_DIR ...
 
 ### How to export
 
-1. Open the board, then **Board Settings → Export**, and choose **Microsoft
+1. Open the board, then **Board Settings → Export**. Choose **Microsoft
    Outlook (.eml)**. The board downloads as `<board>.zip`.
 2. Unpack it and open an `.eml` in Outlook, or drag the files into an Outlook
    folder.

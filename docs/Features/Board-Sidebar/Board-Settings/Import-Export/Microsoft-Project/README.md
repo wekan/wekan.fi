@@ -47,7 +47,7 @@ python3 api.py importboardsfrom msproject FILE_OR_DIR ...
 
 ### How to export
 
-1. Open the board, then **Board Settings → Export**, and choose **Microsoft
+1. Open the board, then **Board Settings → Export**. Choose **Microsoft
    Project (XML)**. The board downloads as `<board>.xml`.
 2. In Microsoft Project, choose **File → Open**, and open the file as **XML
    Format**.

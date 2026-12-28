@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate board downloads and selected-board exports in European languages. Keep REST request bodies and file formats alongside their routes in 23 guides. Thanks to xet7.
+
 - Translate export selections and supported fields in European versions of the import and export guides. Reuse section names in page text and search results. Thanks to xet7.
 
 - Localize REST API user operations and example requests in European languages while retaining section links. Correct the example user data and account access notes. Thanks to xet7.

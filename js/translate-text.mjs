@@ -112,6 +112,11 @@ export function translator(dictionary, page) {
   const format = exports && page.startsWith(imports) ? page.slice(imports.length, -1) : '';
   function exportLabel(key, next, offset) {
     if (!format) return;
+    if (key === 'Request body') return docs['@api']?.[key];
+    if (key === '. Choose') {
+      const action = lookup('Choose');
+      if (action) return '. ' + action;
+    }
     // The article in “A Map members step” is a separate node before
     // the bold menu label. Other sentences beginning with A are unrelated.
     if (key === '. A') {

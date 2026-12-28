@@ -73,7 +73,7 @@ The arguments are files, directories of files, or `.zip` files.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **Linear**. This downloads `<board>.csv`. The Linear export is for a whole
+   **Linear**. The board downloads as `<board>.csv`. The Linear export is for a whole
    board; it is not offered for one swimlane or one list.
 3. Linear imports through its in-product import assistants and its CLI
    importer; Linear's open-source CLI importer has a Linear CSV importer that
@@ -107,10 +107,13 @@ python3 api.py exportallboards linear boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/linear`: the body is `{"board": "<CSV text>"}`.
+- `POST /api/boards/import/linear` — **Request body** `{"board": "<CSV text>"}`
 - `GET /api/boards/:boardId/export/linear?authToken=…`
-- `GET /api/export-all-boards/linear?authToken=…`, with
-  `&boardIds=ID1,ID2` for selected boards only.
+- `GET /api/export-all-boards/linear?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

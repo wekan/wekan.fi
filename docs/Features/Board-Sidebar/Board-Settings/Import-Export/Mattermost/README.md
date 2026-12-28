@@ -46,7 +46,7 @@ python3 api.py importboardsfrom mattermost FILE_OR_DIR ...
 
 ### How to export
 
-1. Open the board, then **Board Settings → Export**, and choose **Mattermost**.
+1. Open the board, then **Board Settings → Export**. Choose **Mattermost**.
    The board downloads as `<board>.jsonl`.
 2. Zip it and import it on the Mattermost server with `mmctl import upload`
    and `mmctl import process`.

@@ -113,7 +113,7 @@ The arguments are files, directories of files, or `.zip` files.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **Focalboard**. This downloads `<board>.jsonl`. The Focalboard export is
+   **Focalboard**. The board downloads as `<board>.jsonl`. The Focalboard export is
    for a whole board; it is not offered for one swimlane or one list.
 3. In Focalboard, click the **gear icon** next to your profile picture and
    choose **Import archive**, then choose the `.jsonl` file (use **Select all
@@ -148,10 +148,13 @@ python3 api.py exportallboards focalboard boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/focalboard`: the body is `{"board": "<text>"}`.
+- `POST /api/boards/import/focalboard` — **Request body** `{"board": "<text>"}`
 - `GET /api/boards/:boardId/export/focalboard?authToken=…`
-- `GET /api/export-all-boards/focalboard?authToken=…`, with
-  `&boardIds=ID1,ID2` for selected boards only.
+- `GET /api/export-all-boards/focalboard?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

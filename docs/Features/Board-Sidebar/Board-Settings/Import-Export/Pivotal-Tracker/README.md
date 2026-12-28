@@ -70,7 +70,7 @@ The arguments are files, directories of files, or `.zip` files.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **Pivotal Tracker**. This downloads `<board>.csv`. The Pivotal Tracker
+   **Pivotal Tracker**. The board downloads as `<board>.csv`. The Pivotal Tracker
    export is for a whole board; it is not offered for one swimlane or one
    list.
 3. Pivotal Tracker no longer runs, so there is nothing to import the file
@@ -106,10 +106,13 @@ python3 api.py exportallboards pivotal boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/pivotal`: the body is `{"board": "<CSV text>"}`.
+- `POST /api/boards/import/pivotal` — **Request body** `{"board": "<CSV text>"}`
 - `GET /api/boards/:boardId/export/pivotal?authToken=…`
-- `GET /api/export-all-boards/pivotal?authToken=…`, with
-  `&boardIds=ID1,ID2` for selected boards only.
+- `GET /api/export-all-boards/pivotal?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

@@ -106,8 +106,11 @@ The HTTP routes:
 
 - `POST /api/boards/import/superproductivity`
 - `GET /api/boards/:boardId/export/superproductivity?authToken=…`
-- `GET /api/export-all-boards/superproductivity?authToken=…`, with an optional
-  `&boardIds=ID1,ID2` for selected boards
+- `GET /api/export-all-boards/superproductivity?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

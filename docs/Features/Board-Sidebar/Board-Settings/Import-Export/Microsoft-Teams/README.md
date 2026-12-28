@@ -62,7 +62,7 @@ python3 api.py importboardsfrom teams FILE_OR_DIR ...
 
 ### How to export
 
-1. Open the board, then **Board Settings → Export**, and choose **Microsoft
+1. Open the board, then **Board Settings → Export**. Choose **Microsoft
    Teams**. The board downloads as `<board>.json`.
 2. Teams has no file import: a script sends the messages with Teams' migration
    API (`POST /teams/{id}/channels/{id}/messages` with the channel in migration

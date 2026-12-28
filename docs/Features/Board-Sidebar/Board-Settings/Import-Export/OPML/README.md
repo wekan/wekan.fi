@@ -117,11 +117,13 @@ python3 api.py exportallboards opml boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/opml` with the file's text as `board`;
-- `GET /api/boards/:boardId/export/opml?authToken=…` returns the file as
-  `text/x-opml`;
-- `GET /api/export-all-boards/opml?authToken=…` returns the `.zip`; add
-  `&boardIds=ID1,ID2` for only those boards.
+- `POST /api/boards/import/opml` — **Request body** · `board` = **File contents** (**Text**)
+- `GET /api/boards/:boardId/export/opml?authToken=…` — **Format** · `text/x-opml`
+- `GET /api/export-all-boards/opml?authToken=…` — **Format** · `.zip`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

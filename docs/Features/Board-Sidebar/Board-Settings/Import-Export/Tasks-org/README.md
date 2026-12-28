@@ -151,8 +151,11 @@ The HTTP routes:
 
 - `POST /api/boards/import/tasksorg`
 - `GET /api/boards/:boardId/export/tasksorg?authToken=…`
-- `GET /api/export-all-boards/tasksorg?authToken=…`, with an optional
-  `&boardIds=ID1,ID2` to export only those boards
+- `GET /api/export-all-boards/tasksorg?authToken=…`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

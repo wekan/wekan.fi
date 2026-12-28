@@ -112,11 +112,13 @@ python3 api.py exportallboards obsidian boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/obsidian` with the file's text as `board`;
-- `GET /api/boards/:boardId/export/obsidian?authToken=…` returns the file as
-  `text/markdown`;
-- `GET /api/export-all-boards/obsidian?authToken=…` returns the `.zip`; add
-  `&boardIds=ID1,ID2` for only those boards.
+- `POST /api/boards/import/obsidian` — **Request body** · `board` = **File contents** (**Text**)
+- `GET /api/boards/:boardId/export/obsidian?authToken=…` — **Format** · `text/markdown`
+- `GET /api/export-all-boards/obsidian?authToken=…` — **Format** · `.zip`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

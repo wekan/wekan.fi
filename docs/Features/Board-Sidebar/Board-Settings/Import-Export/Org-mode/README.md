@@ -101,11 +101,13 @@ python3 api.py exportallboards orgmode boards.zip
 
 The HTTP routes:
 
-- `POST /api/boards/import/orgmode` with the file's text as `board`;
-- `GET /api/boards/:boardId/export/orgmode?authToken=…` returns the file as
-  `text/x-org`;
-- `GET /api/export-all-boards/orgmode?authToken=…` returns the `.zip`; add
-  `&boardIds=ID1,ID2` for only those boards.
+- `POST /api/boards/import/orgmode` — **Request body** · `board` = **File contents** (**Text**)
+- `GET /api/boards/:boardId/export/orgmode?authToken=…` — **Format** · `text/x-org`
+- `GET /api/export-all-boards/orgmode?authToken=…` — **Format** · `.zip`
+
+To export only the selected boards, add this parameter to the URL.
+
+`&boardIds=ID1,ID2`
 
 ## How the numbers are calculated
 

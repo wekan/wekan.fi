@@ -119,7 +119,7 @@ serve these files through a signed Active Storage disk redirect.
 
 ### How to export
 
-1. Open the board, then **Board Settings → Export**, and choose **Fizzy**. The
+1. Open the board, then **Board Settings → Export**. Choose **Fizzy**. The
    board downloads as `<board>.zip`.
 2. In Fizzy, make a new account from the zip with its account import
    (**Import** when signing up an account, or `script/import-account` on a
