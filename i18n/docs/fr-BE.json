@@ -91,7 +91,9 @@
     "On the sign-in page, click": "Sur la page de connexion, cliquez sur",
     "Restart WeKan or save the settings in the Admin Panel.": "Redémarrez WeKan ou enregistrez les paramètres dans le panneau d’administration.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "pour consulter des exemples d’identités, les contrôles de requêtes et de réponses réelles, les cas d’échec et les limites du déploiement.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vous redirige vers cette adresse. Si vous ouvrez WeKan à une autre adresse, la page de connexion vous avertit que la connexion ne pourra pas aboutir."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vous redirige vers cette adresse. Si vous ouvrez WeKan à une autre adresse, la page de connexion vous avertit que la connexion ne pourra pas aboutir.",
+    "Testing login with local identity servers": "Tester la connexion avec des serveurs d’identité locaux",
+    "Brute force protection: accounts lockout": "Verrouillage des comptes contre les attaques par force brute"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Ouvrir les règles depuis le menu",
@@ -412,5 +414,20 @@
     "Select an existing release or add one.": "Sélectionnez une version existante ou ajoutez-en une.",
     "Select a sprint, then edit an existing event or add one.": "Sélectionnez un sprint, puis modifiez un événement existant ou ajoutez-en un.",
     "To undo a Scrum change, open the history in the toolbar.": "Pour annuler une modification Scrum, ouvrez l’historique dans la barre d’outils."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "La page de connexion permet de se connecter, de s’inscrire et de réinitialiser un mot de passe oublié.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Les administrateurs choisissent les méthodes de connexion. Seules les méthodes configurées apparaissent.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Choisissez une méthode ci-dessous. Son guide décrit la configuration, les limites, les valeurs par défaut, la mise en œuvre et les modifications de code associées.",
+    "Signing in on the page": "Connexion sur la page",
+    "Identity providers": "Fournisseurs d’identité",
+    "Accounts and sessions": "Comptes et sessions",
+    "Method": "Méthode",
+    "Provider": "Fournisseur",
+    "Implementation": "Mise en œuvre",
+    "OIDC examples": "Exemples OIDC",
+    "Reverse-proxy header": "En-tête du proxy inverse",
+    "One-time code by email": "Code à usage unique par e-mail",
+    "Automatic sign-in": "Connexion automatique"
   }
 }

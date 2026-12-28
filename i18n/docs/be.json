@@ -52,7 +52,9 @@
     "On the sign-in page, click": "На старонцы ўваходу націсніце",
     "Restart WeKan or save the settings in the Admin Panel.": "Перазапусціце WeKan або захавайце налады ў панэлі адміністратара.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "з прыкладамі ўліковых запісаў, праверкамі рэальных запытаў і адказаў, выпадкамі збояў і абмежаваннямі разгортвання.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google вяртае вас на гэты адрас. Калі адкрыць WeKan па іншым адрасе, старонка ўваходу папярэдзіць, што завяршыць уваход немагчыма."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google вяртае вас на гэты адрас. Калі адкрыць WeKan па іншым адрасе, старонка ўваходу папярэдзіць, што завяршыць уваход немагчыма.",
+    "Testing login with local identity servers": "Праверка ўваходу з лакальнымі серверамі ідэнтыфікацыі",
+    "Brute force protection: accounts lockout": "Блакіроўка ўліковых запісаў для абароны ад перабору пароляў"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Можна перадаць файлы, каталогі з файламі або некалькі",
@@ -276,5 +278,20 @@
     "Select an existing release or add one.": "Выберыце існы выпуск або дадайце новы.",
     "Select a sprint, then edit an existing event or add one.": "Выберыце спрынт, затым змяніце існую падзею або дадайце новую.",
     "To undo a Scrum change, open the history in the toolbar.": "Каб адмяніць змену ў Scrum, адкрыйце гісторыю на панэлі інструментаў."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "На старонцы ўваходу можна ўвайсці ў сістэму, зарэгістравацца і скінуць забыты пароль.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Адміністратары выбіраюць спосабы ўваходу. Паказваюцца толькі наладжаныя спосабы.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Выберыце спосаб ніжэй. Дапаможнік апісвае наладжванне, абмежаванні, прадвызначаныя значэнні, рэалізацыю і звязаныя змены кода.",
+    "Signing in on the page": "Уваход на старонцы",
+    "Identity providers": "Пастаўшчыкі ідэнтыфікацыі",
+    "Accounts and sessions": "Уліковыя запісы і сеансы",
+    "Method": "Спосаб",
+    "Provider": "Пастаўшчык",
+    "Implementation": "Рэалізацыя",
+    "OIDC examples": "Прыклады OIDC",
+    "Reverse-proxy header": "Загаловак зваротнага проксі",
+    "One-time code by email": "Аднаразовы код праз электронную пошту",
+    "Automatic sign-in": "Аўтаматычны ўваход"
   }
 }

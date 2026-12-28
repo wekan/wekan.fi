@@ -79,7 +79,9 @@
     "On the sign-in page, click": "На сторінці входу натисніть",
     "Restart WeKan or save the settings in the Admin Panel.": "Перезапустіть WeKan або збережіть налаштування на панелі адміністратора.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "з прикладами облікових записів, перевірками реальних запитів і відповідей, випадками збоїв та обмеженнями розгортання.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google повертає вас на цю адресу. Якщо відкрити WeKan за іншою адресою, сторінка входу попередить, що завершити вхід неможливо."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google повертає вас на цю адресу. Якщо відкрити WeKan за іншою адресою, сторінка входу попередить, що завершити вхід неможливо.",
+    "Testing login with local identity servers": "Перевірка входу з локальними серверами ідентифікації",
+    "Brute force protection: accounts lockout": "Блокування облікових записів для захисту від перебору паролів"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Відкрийте правила в меню",
@@ -316,5 +318,20 @@
     "Select an existing release or add one.": "Виберіть наявний випуск або додайте новий.",
     "Select a sprint, then edit an existing event or add one.": "Виберіть спринт, потім відредагуйте наявну подію або додайте нову.",
     "To undo a Scrum change, open the history in the toolbar.": "Щоб скасувати зміну в Scrum, відкрийте історію на панелі інструментів."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "На сторінці входу можна ввійти в систему, зареєструватися та скинути забутий пароль.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Адміністратори вибирають способи входу. На сторінці видно лише налаштовані способи.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Виберіть спосіб нижче. У посібнику описано налаштування, обмеження, типові значення, реалізацію та пов’язані зміни коду.",
+    "Signing in on the page": "Вхід на сторінці",
+    "Identity providers": "Постачальники ідентифікаційних даних",
+    "Accounts and sessions": "Облікові записи та сеанси",
+    "Method": "Спосіб",
+    "Provider": "Постачальник",
+    "Implementation": "Реалізація",
+    "OIDC examples": "Приклади OIDC",
+    "Reverse-proxy header": "Заголовок зворотного проксі-сервера",
+    "One-time code by email": "Одноразовий код електронною поштою",
+    "Automatic sign-in": "Автоматичний вхід"
   }
 }

@@ -78,7 +78,9 @@
     "On the sign-in page, click": "Nella pagina di accesso, fai clic su",
     "Restart WeKan or save the settings in the Admin Panel.": "Riavvia WeKan o salva le impostazioni nel pannello di amministrazione.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "per esempi di identità, verifiche di richieste e risposte reali, casi di errore e limiti di distribuzione.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ti riporta a questo indirizzo. Se apri WeKan a un altro indirizzo, la pagina di accesso ti avvisa che non potrai completare l’accesso."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ti riporta a questo indirizzo. Se apri WeKan a un altro indirizzo, la pagina di accesso ti avvisa che non potrai completare l’accesso.",
+    "Testing login with local identity servers": "Prove di accesso con server di identità locali",
+    "Brute force protection: accounts lockout": "Blocco degli account contro gli attacchi di forza bruta"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Apri le regole dal menu",
@@ -317,5 +319,20 @@
     "Select an existing release or add one.": "Seleziona una versione esistente o aggiungine una.",
     "Select a sprint, then edit an existing event or add one.": "Seleziona uno sprint, poi modifica un evento esistente o aggiungine uno.",
     "To undo a Scrum change, open the history in the toolbar.": "Per annullare una modifica Scrum, apri la cronologia nella barra degli strumenti."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Nella pagina di accesso puoi accedere, registrarti e reimpostare una password dimenticata.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Gli amministratori scelgono i metodi di accesso. Sono visibili solo quelli configurati.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Scegli un metodo qui sotto. La guida descrive configurazione, limiti, valori predefiniti, implementazione e modifiche al codice correlate.",
+    "Signing in on the page": "Accesso dalla pagina",
+    "Identity providers": "Fornitori di identità",
+    "Accounts and sessions": "Account e sessioni",
+    "Method": "Metodo",
+    "Provider": "Fornitore",
+    "Implementation": "Implementazione",
+    "OIDC examples": "Esempi di OIDC",
+    "Reverse-proxy header": "Intestazione del proxy inverso",
+    "One-time code by email": "Codice monouso via e-mail",
+    "Automatic sign-in": "Accesso automatico"
   }
 }

@@ -78,7 +78,9 @@
     "On the sign-in page, click": "Na stronie logowania kliknij",
     "Restart WeKan or save the settings in the Admin Panel.": "Uruchom ponownie WeKan lub zapisz ustawienia w panelu administratora.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "z przykładowymi tożsamościami, weryfikacją rzeczywistych żądań i odpowiedzi, przypadkami błędów oraz ograniczeniami wdrożenia.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google przekieruje Cię z powrotem na ten adres. Jeśli otworzysz WeKan pod innym adresem, strona logowania ostrzeże, że nie można dokończyć logowania."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google przekieruje Cię z powrotem na ten adres. Jeśli otworzysz WeKan pod innym adresem, strona logowania ostrzeże, że nie można dokończyć logowania.",
+    "Testing login with local identity servers": "Testowanie logowania z lokalnymi serwerami tożsamości",
+    "Brute force protection: accounts lockout": "Blokada kont w celu ochrony przed odgadywaniem haseł"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Otwórz reguły w menu",
@@ -318,5 +320,20 @@
     "Select an existing release or add one.": "Wybierz istniejące wydanie lub dodaj nowe.",
     "Select a sprint, then edit an existing event or add one.": "Wybierz sprint, a następnie edytuj istniejące wydarzenie lub dodaj nowe.",
     "To undo a Scrum change, open the history in the toolbar.": "Aby cofnąć zmianę w Scrumie, otwórz historię na pasku narzędzi."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Na stronie logowania możesz się zalogować, zarejestrować i zresetować zapomniane hasło.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Administratorzy wybierają metody logowania. Widoczne są tylko skonfigurowane metody.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Wybierz metodę poniżej. Przewodnik opisuje konfigurację, ograniczenia, wartości domyślne, implementację i powiązane zmiany w kodzie.",
+    "Signing in on the page": "Logowanie na stronie",
+    "Identity providers": "Dostawcy tożsamości",
+    "Accounts and sessions": "Konta i sesje",
+    "Method": "Metoda",
+    "Provider": "Dostawca",
+    "Implementation": "Implementacja",
+    "OIDC examples": "Przykłady OIDC",
+    "Reverse-proxy header": "Nagłówek odwrotnego serwera proxy",
+    "One-time code by email": "Kod jednorazowy wysyłany e-mailem",
+    "Automatic sign-in": "Automatyczne logowanie"
   }
 }

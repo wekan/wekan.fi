@@ -90,7 +90,9 @@
     "On the sign-in page, click": "En la página de inicio de sesión, haz clic en",
     "Restart WeKan or save the settings in the Admin Panel.": "Reinicia WeKan o guarda la configuración en el panel de administración.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "para ver ejemplos de identidades, comprobaciones de solicitudes y respuestas reales, casos de error y limitaciones del despliegue.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google te devuelve a esta dirección. Si abres WeKan en otra dirección, la página de inicio de sesión te advierte de que no podrás completar el acceso."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google te devuelve a esta dirección. Si abres WeKan en otra dirección, la página de inicio de sesión te advierte de que no podrás completar el acceso.",
+    "Testing login with local identity servers": "Pruebas de inicio de sesión con servidores de identidad locales",
+    "Brute force protection: accounts lockout": "Bloqueo de cuentas para evitar ataques de fuerza bruta"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Abrir las reglas desde el menú",
@@ -411,5 +413,20 @@
     "Select an existing release or add one.": "Selecciona una versión existente o añade una nueva.",
     "Select a sprint, then edit an existing event or add one.": "Selecciona un sprint y luego edita un evento existente o añade uno nuevo.",
     "To undo a Scrum change, open the history in the toolbar.": "Para deshacer un cambio de Scrum, abre el historial en la barra de herramientas."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "En la página de inicio de sesión puedes entrar, registrarte y restablecer una contraseña olvidada.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Los administradores eligen los métodos de inicio de sesión. Solo aparecen los configurados.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Elige un método a continuación. Su guía describe la configuración, los límites, los valores predeterminados, la implementación y los cambios de código relacionados.",
+    "Signing in on the page": "Inicio de sesión en la página",
+    "Identity providers": "Proveedores de identidad",
+    "Accounts and sessions": "Cuentas y sesiones",
+    "Method": "Método",
+    "Provider": "Proveedor",
+    "Implementation": "Implementación",
+    "OIDC examples": "Ejemplos de OIDC",
+    "Reverse-proxy header": "Cabecera del proxy inverso",
+    "One-time code by email": "Código de un solo uso por correo electrónico",
+    "Automatic sign-in": "Inicio de sesión automático"
   }
 }

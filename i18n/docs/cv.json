@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Кĕрÿ страници çинче çакна пусăр",
     "Restart WeKan or save the settings in the Admin Panel.": "WeKan программине тепĕр хут ĕçлеттерĕр е йĕркелĕвсене администратор панелĕнче упрар.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "пайра тĕслĕхсем, чăн ыйтусемпе хуравсене тĕрĕслени, йăнăшсем тата вырнаçтару чиккисем пур.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google çак адрес çине тавăрать. WeKan урăх адресра уçсан кĕрÿ страници кĕрсе пĕтерме май çуккине асăрхаттарать."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google çак адрес çине тавăрать. WeKan урăх адресра уçсан кĕрÿ страници кĕрсе пĕтерме май çуккине асăрхаттарать.",
+    "Testing login with local identity servers": "Вырăнти идентификаци серверĕсемпе кĕрĕве тĕрĕслесси",
+    "Brute force protection: accounts lockout": "Пароль суйласа тупасран аккаунтсене хупни"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Файлсем, файллӑ каталогсем е",
@@ -276,5 +278,20 @@
     "Select an existing release or add one.": "Пур кăларăма суйлăр е çĕннине хушăр.",
     "Select a sprint, then edit an existing event or add one.": "Спринта суйлăр, унтан пур пулăма улăштарăр е çĕннине хушăр.",
     "To undo a Scrum change, open the history in the toolbar.": "Scrum улшăнăвне каялла тавăрма хатĕрсен панелĕнче историне уçăр."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Кĕрÿ страници çинче кĕме, регистрациленме тата маннă пароле улăштарма пулать.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Кĕрÿ мелĕсене администраторсем суйлаççĕ. Йĕркеленĕ мелсем кăна курăнаççĕ.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Аялта кĕрÿ мелне суйлăр. Кăтартура йĕркелĕвсем, чикĕсем, малтанхи пĕлтерĕшсем, пурнăçлани тата код улшăнăвĕсем çинчен çырнă.",
+    "Signing in on the page": "Страница çинче кĕни",
+    "Identity providers": "Кам иккенне çирĕплетекен службăсем",
+    "Accounts and sessions": "Аккаунтсем тата сеанссем",
+    "Method": "Мел",
+    "Provider": "Служба",
+    "Implementation": "Пурнăçлани",
+    "OIDC examples": "OIDC тĕслĕхĕсем",
+    "Reverse-proxy header": "Кайри прокси пуçĕ",
+    "One-time code by email": "Электронлă почта урлă пĕр хутлăх код",
+    "Automatic sign-in": "Хăй тĕллĕн кĕни"
   }
 }

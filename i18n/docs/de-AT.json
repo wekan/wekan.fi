@@ -137,7 +137,9 @@
     "On the sign-in page, click": "Klicken Sie auf der Anmeldeseite auf",
     "Restart WeKan or save the settings in the Admin Panel.": "Starten Sie WeKan neu oder speichern Sie die Einstellungen in der Administration.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "für Beispielidentitäten, Prüfungen tatsächlicher Anfragen und Antworten, Fehlerfälle und Einschränkungen bei der Bereitstellung.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google leitet Sie an diese Adresse zurück. Wenn Sie WeKan unter einer anderen Adresse öffnen, weist die Anmeldeseite darauf hin, dass Sie die Anmeldung nicht abschließen können."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google leitet Sie an diese Adresse zurück. Wenn Sie WeKan unter einer anderen Adresse öffnen, weist die Anmeldeseite darauf hin, dass Sie die Anmeldung nicht abschließen können.",
+    "Testing login with local identity servers": "Anmeldung mit lokalen Identitätsservern testen",
+    "Brute force protection: accounts lockout": "Kontosperre zum Schutz vor Brute-Force-Angriffen"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Regeln im Menü öffnen",
@@ -547,5 +549,20 @@
     "Select an existing release or add one.": "Wählen Sie ein vorhandenes Release aus oder fügen Sie ein neues hinzu.",
     "Select a sprint, then edit an existing event or add one.": "Wählen Sie einen Sprint aus und bearbeiten Sie dann ein vorhandenes Ereignis oder fügen Sie ein neues hinzu.",
     "To undo a Scrum change, open the history in the toolbar.": "Öffnen Sie den Verlauf in der Symbolleiste, um eine Scrum-Änderung rückgängig zu machen."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Auf der Anmeldeseite können Sie sich anmelden, registrieren und ein vergessenes Passwort zurücksetzen.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Administratoren wählen die Anmeldeverfahren aus. Nur eingerichtete Verfahren werden angezeigt.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Wählen Sie unten ein Verfahren aus. Die Anleitung beschreibt Einrichtung, Grenzwerte, Standardwerte, Implementierung und zugehörige Commits.",
+    "Signing in on the page": "Anmeldung auf der Seite",
+    "Identity providers": "Identitätsanbieter",
+    "Accounts and sessions": "Konten und Sitzungen",
+    "Method": "Verfahren",
+    "Provider": "Anbieter",
+    "Implementation": "Implementierung",
+    "OIDC examples": "OIDC-Beispiele",
+    "Reverse-proxy header": "Header des Reverse-Proxys",
+    "One-time code by email": "Einmalcode per E-Mail",
+    "Automatic sign-in": "Automatische Anmeldung"
   }
 }

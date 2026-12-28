@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Ntâ pàggina d’accessu, ammacca",
     "Restart WeKan or save the settings in the Admin Panel.": "Fai pàrtiri arrè WeKan o sarva li mpustazzioni ntô pannellu d’amministrazzioni.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "pi esempi d’idintità, cuntrolli di richiesti e risposti veri, casi d’erruri e lìmiti di stallazzioni.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ti riporta a st’indirizzu. Si grapi WeKan a n’autru indirizzu, la pàggina d’accessu t’avvisa ca nun po’ finiri l’accessu."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ti riporta a st’indirizzu. Si grapi WeKan a n’autru indirizzu, la pàggina d’accessu t’avvisa ca nun po’ finiri l’accessu.",
+    "Testing login with local identity servers": "Pruvari l’accessu cu sirvidura lucali d’idintità",
+    "Brute force protection: accounts lockout": "Bloccu dî cunti contra li tintativi di nzirtari li password"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accetta file, cartelli cu file o file",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Scegghi na virsioni chi c’è già o agghiuncìnni una.",
     "Select a sprint, then edit an existing event or add one.": "Scegghi nu sprint, poi cancia n’eventu chi c’è già o agghiuncìnni unu.",
     "To undo a Scrum change, open the history in the toolbar.": "Pi annullari na canciata Scrum, grapi la crunuluggìa ntâ barra di l’arnisi."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Ntâ pàggina d’accessu po’ tràsiri, riggistràriti e canciari na password scurdata.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "L’amministratura scègghinu li mètudi d’accessu. Si vìdinu sulu chiddi cunfigurati.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Scegghi nu mètudu ccà sutta. La guida spiega la cunfigurazzioni, li lìmiti, li valuri pridifinuti, la rializzazzioni e li canciamenti di còdici currilati.",
+    "Signing in on the page": "Accessu ntâ pàggina",
+    "Identity providers": "Furnituri d’idintità",
+    "Accounts and sessions": "Cunti e sissioni",
+    "Method": "Mètudu",
+    "Provider": "Furnituri",
+    "Implementation": "Rializzazzioni",
+    "OIDC examples": "Esempi OIDC",
+    "Reverse-proxy header": "Ntistazzioni dû proxy mmèrsu",
+    "One-time code by email": "Còdici pi na vota sula pi posta elittrònica",
+    "Automatic sign-in": "Accessu autumàticu"
   }
 }

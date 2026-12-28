@@ -52,7 +52,9 @@
     "On the sign-in page, click": "На страници за пријаву кликните на",
     "Restart WeKan or save the settings in the Admin Panel.": "Поново покрените WeKan или сачувајте подешавања на администраторској табли.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "за примере идентитета, провере стварних захтева и одговора, случајеве грешака и ограничења при постављању.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google вас враћа на ову адресу. Ако отворите WeKan на другој адреси, страница за пријаву вас упозорава да не можете довршити пријаву."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google вас враћа на ову адресу. Ако отворите WeKan на другој адреси, страница за пријаву вас упозорава да не можете довршити пријаву.",
+    "Testing login with local identity servers": "Тестирање пријаве с локалним серверима идентитета",
+    "Brute force protection: accounts lockout": "Закључавање налога ради заштите од погађања лозинки"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Прихвата датотеке, директоријуме са датотекама или више",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Изаберите постојеће издање или додајте ново.",
     "Select a sprint, then edit an existing event or add one.": "Изаберите спринт, па уредите постојећи догађај или додајте нови.",
     "To undo a Scrum change, open the history in the toolbar.": "Да бисте поништили промену у Скраму, отворите историју на траци са алаткама."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "На страници за пријаву можете се пријавити, регистровати и поново поставити заборављену лозинку.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Администратори бирају начине пријаве. Приказују се само подешени начини.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Изаберите начин у наставку. Водич описује подешавање, ограничења, подразумеване вредности, реализацију и повезане измене кода.",
+    "Signing in on the page": "Пријава на страници",
+    "Identity providers": "Добављачи идентитета",
+    "Accounts and sessions": "Налози и сесије",
+    "Method": "Начин",
+    "Provider": "Добављач",
+    "Implementation": "Реализација",
+    "OIDC examples": "Примери за OIDC",
+    "Reverse-proxy header": "Заглавље обрнутог посредничког сервера",
+    "One-time code by email": "Једнократни код е-поштом",
+    "Automatic sign-in": "Аутоматска пријава"
   }
 }

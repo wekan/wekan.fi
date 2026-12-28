@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Ar y dudalen fewngofnodi, cliciwch",
     "Restart WeKan or save the settings in the Admin Panel.": "Ailgychwynnwch WeKan neu cadwch y gosodiadau yn y panel gweinyddu.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "am enghreifftiau o hunaniaethau, gwiriadau ceisiadau ac ymatebion go iawn, achosion o fethiant a chyfyngiadau defnyddio.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Mae Google yn eich dychwelyd i’r cyfeiriad hwn. Os agorwch WeKan yn rhywle arall, bydd y dudalen fewngofnodi yn eich rhybuddio na allwch orffen mewngofnodi."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Mae Google yn eich dychwelyd i’r cyfeiriad hwn. Os agorwch WeKan yn rhywle arall, bydd y dudalen fewngofnodi yn eich rhybuddio na allwch orffen mewngofnodi.",
+    "Testing login with local identity servers": "Profi mewngofnodi gyda gweinyddion hunaniaeth lleol",
+    "Brute force protection: accounts lockout": "Cloi cyfrifon i atal ymosodiadau grym noeth"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Mae’n derbyn ffeiliau, cyfeiriaduron o ffeiliau neu ffeiliau",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Dewiswch ryddhad presennol neu ychwanegwch un.",
     "Select a sprint, then edit an existing event or add one.": "Dewiswch sbrint, yna golygwch ddigwyddiad presennol neu ychwanegwch un.",
     "To undo a Scrum change, open the history in the toolbar.": "I ddadwneud newid Scrum, agorwch yr hanes yn y bar offer."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Ar y dudalen fewngofnodi gallwch fewngofnodi, cofrestru ac ailosod cyfrinair anghofiedig.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Gweinyddwyr sy’n dewis y dulliau mewngofnodi. Dim ond y dulliau wedi’u ffurfweddu sy’n ymddangos.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Dewiswch ddull isod. Mae’r canllaw yn disgrifio’r ffurfweddiad, y terfynau, y rhagosodiadau, y gweithrediad a’r newidiadau cod cysylltiedig.",
+    "Signing in on the page": "Mewngofnodi ar y dudalen",
+    "Identity providers": "Darparwyr hunaniaeth",
+    "Accounts and sessions": "Cyfrifon a sesiynau",
+    "Method": "Dull",
+    "Provider": "Darparwr",
+    "Implementation": "Gweithrediad",
+    "OIDC examples": "Enghreifftiau OIDC",
+    "Reverse-proxy header": "Pennyn dirprwy gwrthdro",
+    "One-time code by email": "Cod untro drwy e-bost",
+    "Automatic sign-in": "Mewngofnodi awtomatig"
   }
 }

@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Klickt op der Umeldungssäit op",
     "Restart WeKan or save the settings in the Admin Panel.": "Start WeKan nei oder späichert d’Astellungen am Administratiounspanel.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "fir Beispillidentitéiten, Kontrolle vu richtegen Ufroen an Äntwerten, Feelerfäll an Aschränkunge bei der Installatioun.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google féiert Iech op dës Adress zeréck. Wann Dir WeKan op enger anerer Adress opmaacht, warnt d’Umeldungssäit Iech, datt d’Umeldung net ofgeschloss ka ginn."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google féiert Iech op dës Adress zeréck. Wann Dir WeKan op enger anerer Adress opmaacht, warnt d’Umeldungssäit Iech, datt d’Umeldung net ofgeschloss ka ginn.",
+    "Testing login with local identity servers": "Umeldung mat lokalen Identitéitsserveren testen",
+    "Brute force protection: accounts lockout": "Kontespär géint d’Rode vu Passwierder"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "De Kommando akzeptéiert Fichieren, Dossiere mat Fichieren oder",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Wielt eng bestoend Versioun oder setzt eng nei derbäi.",
     "Select a sprint, then edit an existing event or add one.": "Wielt e Sprint a beaarbecht dann e bestoend Evenement oder setzt en neit derbäi.",
     "To undo a Scrum change, open the history in the toolbar.": "Fir eng Scrum-Ännerung réckgängeg ze maachen, maacht den Historique an der Geschierleescht op."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Op der Umeldungssäit kënnt Dir Iech umellen, registréieren an e vergiessent Passwuert zerécksetzen.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "D’Administrateure wielen d’Umeldungsmethoden. Nëmmen ageriichte Methode ginn ugewisen.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Wielt hei ënnen eng Method. D’Uleedung beschreift d’Ariichtung, d’Grenzen, d’Standardwäerter, d’Ëmsetzung an déi zougehéiereg Codeännerungen.",
+    "Signing in on the page": "Umeldung op der Säit",
+    "Identity providers": "Identitéitsubidder",
+    "Accounts and sessions": "Konten a Sëtzungen",
+    "Method": "Method",
+    "Provider": "Ubidder",
+    "Implementation": "Ëmsetzung",
+    "OIDC examples": "OIDC-Beispiller",
+    "Reverse-proxy header": "Header vum ëmgedréinte Proxy",
+    "One-time code by email": "Eemolege Code per E-Mail",
+    "Automatic sign-in": "Automatesch Umeldung"
   }
 }

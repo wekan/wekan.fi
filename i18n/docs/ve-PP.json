@@ -49,7 +49,9 @@
     "On the sign-in page, click": "Sissekirjutandan lehtel paina",
     "Restart WeKan or save the settings in the Admin Panel.": "Augota WeKan udesti vai panda sädlused muistho haldijan panelis.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "kus om identitetoiden ezimerkid, toden küsundoiden da vastusiden tarkastused, vigad da asentandan rajoitused.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google otab sinda tagaze necehe adresaha. Ku avad WeKan toižes adresas, sissekirjutandan leht sanub, mi sissekirjutandad ei voi lopetta."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google otab sinda tagaze necehe adresaha. Ku avad WeKan toižes adresas, sissekirjutandan leht sanub, mi sissekirjutandad ei voi lopetta.",
+    "Testing login with local identity servers": "Sissekirjutandan koitus paikaližiden identitetan serveroidenke",
+    "Brute force protection: accounts lockout": "Tilojen lukičend salasanan arvandad vasta"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Voit anda failad, papkad failoidenke vai",
@@ -273,5 +275,20 @@
     "Select an existing release or add one.": "Valiče olij ülessadand vai ližä uz’.",
     "Select a sprint, then edit an existing event or add one.": "Valiče sprint, möhemba muuta olij tapahtum vai ližä uz’.",
     "To undo a Scrum change, open the history in the toolbar.": "Scrum-muutoksen tagazin andamhe ava istorii azegiden rivispäi."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Sissekirjutandan lehtel void kirjutadas sisse, registriroidas da uzišta unohtud salasanan.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Haldijad valičeba sissekirjutandan modad. Nägub vai sädetud modad.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Valiče moda alemban. Opaskirj ozutab sädlused, rajad, augotižed arvot, tegemizen da sidotud kodan muutuksed.",
+    "Signing in on the page": "Sissekirjutand lehtel",
+    "Identity providers": "Identitetan andajad",
+    "Accounts and sessions": "Kävitajan tilad da sessijad",
+    "Method": "Moda",
+    "Provider": "Andai",
+    "Implementation": "Tegemine",
+    "OIDC examples": "OIDC-ezimerkid",
+    "Reverse-proxy header": "Vastaližen proxy-palvelejan pälik",
+    "One-time code by email": "Ühten kerdan kod e-poštal",
+    "Automatic sign-in": "Avtomatine sissekirjutand"
   }
 }

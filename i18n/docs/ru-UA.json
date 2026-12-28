@@ -79,7 +79,9 @@
     "On the sign-in page, click": "На странице входа нажмите",
     "Restart WeKan or save the settings in the Admin Panel.": "Перезапустите WeKan или сохраните настройки в панели администратора.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "с примерами учётных записей, проверками реальных запросов и ответов, случаями сбоев и ограничениями развёртывания.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google возвращает вас на этот адрес. Если открыть WeKan по другому адресу, на странице входа появится предупреждение о том, что завершить вход невозможно."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google возвращает вас на этот адрес. Если открыть WeKan по другому адресу, на странице входа появится предупреждение о том, что завершить вход невозможно.",
+    "Testing login with local identity servers": "Проверка входа с локальными серверами идентификации",
+    "Brute force protection: accounts lockout": "Блокировка учётных записей для защиты от перебора паролей"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Откройте правила в меню",
@@ -319,5 +321,20 @@
     "Select an existing release or add one.": "Выберите существующий релиз или добавьте новый.",
     "Select a sprint, then edit an existing event or add one.": "Выберите спринт, затем измените существующее событие или добавьте новое.",
     "To undo a Scrum change, open the history in the toolbar.": "Чтобы отменить изменение в Scrum, откройте историю на панели инструментов."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "На странице входа можно войти в систему, зарегистрироваться и сбросить забытый пароль.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Администраторы выбирают способы входа. Отображаются только настроенные способы.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Выберите способ ниже. В руководстве описаны настройка, ограничения, значения по умолчанию, реализация и связанные изменения кода.",
+    "Signing in on the page": "Вход на странице",
+    "Identity providers": "Поставщики удостоверений",
+    "Accounts and sessions": "Учётные записи и сеансы",
+    "Method": "Способ",
+    "Provider": "Поставщик",
+    "Implementation": "Реализация",
+    "OIDC examples": "Примеры OIDC",
+    "Reverse-proxy header": "Заголовок обратного прокси-сервера",
+    "One-time code by email": "Одноразовый код по электронной почте",
+    "Automatic sign-in": "Автоматический вход"
   }
 }

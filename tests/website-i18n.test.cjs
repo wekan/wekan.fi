@@ -1552,3 +1552,36 @@ test('Login guides keep deployment variables and localize the OAuth2 menu and pr
     }
   }
 });
+
+test('European login index translates the instructions, headings and guide links', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Login-Page/';
+  const article = read(page.slice(1) + 'index.html').split('<article class="documentation">')[1].split('</article>')[0];
+  const body = article.slice(article.indexOf('<h2 id="what-it-is">')).replace(/<code[^>]*>[\s\S]*?<\/code>/gu, '');
+  const labels = new Set(body.split(/<[^>]+>/gu).map(s => s.trim().replace(/\s+/gu, ' ')).filter(s => /[a-z]/iu.test(s)));
+  const names = new Set(['TOTP', 'Meteor ,', 'OAuth2 / OIDC', 'OAuth2',
+    'Google, GitHub, Facebook, Twitter, Meteor, Weibo, Meetup', 'Google Cloud',
+    'ADFS', 'Apple', 'Authelia', 'Azure', 'B2C', 'Keycloak', 'Nextcloud', 'Oracle Identity Cloud',
+    'Oracle OIM', 'Zitadel', 'LDAP / Active Directory', 'LDAP', 'CAS', 'SAML', 'SQRL',
+    'Windows SSO (Kerberos / NTLM)']);
+  assert.ok(labels.has('One-time code by email') && labels.has('Accounts and sessions'));
+  assert.ok(article.includes('href="' + page + 'Passkeys/#how-to-use-it">Log out everywhere</a>'));
+  for (const locale of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(locale) !== 'Europe') continue;
+    const dictionary = JSON.parse(read('i18n/' + locale + '.json'));
+    const t = translator(dictionary, page);
+    for (const label of labels) {
+      if (names.has(label)) continue;
+      // These translations have the same spelling as English.
+      if ((label === 'Guide' && /^fr(?:-|$)/u.test(locale)) ||
+          (label === 'Method' && locale === 'lb') ||
+          (label === 'Provider' && ['nl', 'nl-NL', 'vl-SS'].includes(locale))) continue;
+      assert.ok(t(label), locale + ' ' + label);
+    }
+    for (const [guide, label] of [['Testing', 'Testing login with local identity servers'],
+      ['Accounts-Lockout', 'Brute force protection: accounts lockout']]) {
+      assert.equal(t(label), translator(dictionary, page + guide + '/')(label), locale);
+    }
+  }
+});

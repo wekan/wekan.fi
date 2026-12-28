@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Fil-paġna tad-dħul, ikklikkja",
     "Restart WeKan or save the settings in the Admin Panel.": "Erġa’ ħaddem WeKan jew issejvja s-settings fil-pannell amministrattiv.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "għal eżempji ta’ identitajiet, verifiki ta’ talbiet u tweġibiet reali, każijiet ta’ falliment u limitazzjonijiet tal-implimentazzjoni.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google jerġa’ jibagħtek f’dan l-indirizz. Jekk tiftaħ WeKan xi mkien ieħor, il-paġna tad-dħul tavżak li ma tistax tlesti d-dħul."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google jerġa’ jibagħtek f’dan l-indirizz. Jekk tiftaħ WeKan xi mkien ieħor, il-paġna tad-dħul tavżak li ma tistax tlesti d-dħul.",
+    "Testing login with local identity servers": "Ittestjar tad-dħul b’servers lokali tal-identità",
+    "Brute force protection: accounts lockout": "Imblukkar tal-kontijiet kontra tentattivi ripetuti biex tinstab il-password"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Jaċċetta fajls, direttorji bil-fajls jew fajls",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Agħżel verżjoni eżistenti jew żid waħda ġdida.",
     "Select a sprint, then edit an existing event or add one.": "Agħżel sprint, imbagħad editja avveniment eżistenti jew żid wieħed ġdid.",
     "To undo a Scrum change, open the history in the toolbar.": "Biex treġġa’ lura bidla fi Scrum, iftaħ il-kronoloġija fl-istrixxa tal-għodda."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Fil-paġna tad-dħul tista’ tidħol, tirreġistra u terġa’ tissettja password li nsejt.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "L-amministraturi jagħżlu l-metodi tad-dħul. Jidhru biss dawk ikkonfigurati.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Agħżel metodu hawn taħt. Il-gwida tispjega l-konfigurazzjoni, il-limiti, il-valuri prestabbiliti, l-implimentazzjoni u l-bidliet relatati fil-kodiċi.",
+    "Signing in on the page": "Dħul mill-paġna",
+    "Identity providers": "Fornituri tal-identità",
+    "Accounts and sessions": "Kontijiet u sessjonijiet",
+    "Method": "Metodu",
+    "Provider": "Fornitur",
+    "Implementation": "Implimentazzjoni",
+    "OIDC examples": "Eżempji ta’ OIDC",
+    "Reverse-proxy header": "Intestatura tal-proxy invers",
+    "One-time code by email": "Kodiċi ta’ darba bl-email",
+    "Automatic sign-in": "Dħul awtomatiku"
   }
 }

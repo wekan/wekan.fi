@@ -49,7 +49,9 @@
     "On the sign-in page, click": "A la pàgina d’inici de sessió, feu clic a",
     "Restart WeKan or save the settings in the Admin Panel.": "Reinicieu WeKan o deseu la configuració al tauler d’administració.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "per veure identitats d’exemple, comprovacions de peticions i respostes reals, casos d’error i limitacions del desplegament.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google us retorna a aquesta adreça. Si obriu WeKan en una altra adreça, la pàgina d’inici de sessió us avisa que no podreu completar l’accés."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google us retorna a aquesta adreça. Si obriu WeKan en una altra adreça, la pàgina d’inici de sessió us avisa que no podreu completar l’accés.",
+    "Testing login with local identity servers": "Proves d’inici de sessió amb servidors d’identitat locals",
+    "Brute force protection: accounts lockout": "Bloqueig de comptes per protegir-se dels atacs de força bruta"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Admet fitxers, directoris amb fitxers o fitxers",
@@ -272,5 +274,20 @@
     "Select an existing release or add one.": "Seleccioneu una versió existent o afegiu-ne una.",
     "Select a sprint, then edit an existing event or add one.": "Seleccioneu un esprint i després editeu un esdeveniment existent o afegiu-ne un.",
     "To undo a Scrum change, open the history in the toolbar.": "Per desfer un canvi de Scrum, obriu l’historial a la barra d’eines."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "A la pàgina d’inici de sessió podeu entrar, registrar-vos i restablir una contrasenya oblidada.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Els administradors trien els mètodes d’inici de sessió. Només es mostren els configurats.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Trieu un mètode a continuació. La guia en descriu la configuració, els límits, els valors per defecte, la implementació i els canvis de codi relacionats.",
+    "Signing in on the page": "Inici de sessió a la pàgina",
+    "Identity providers": "Proveïdors d’identitat",
+    "Accounts and sessions": "Comptes i sessions",
+    "Method": "Mètode",
+    "Provider": "Proveïdor",
+    "Implementation": "Implementació",
+    "OIDC examples": "Exemples d’OIDC",
+    "Reverse-proxy header": "Capçalera del servidor intermediari invers",
+    "One-time code by email": "Codi d’un sol ús per correu electrònic",
+    "Automatic sign-in": "Inici de sessió automàtic"
   }
 }

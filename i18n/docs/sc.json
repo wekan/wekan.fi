@@ -52,7 +52,9 @@
     "On the sign-in page, click": "In sa pàgina de atzessu, incarca",
     "Restart WeKan or save the settings in the Admin Panel.": "Torra a aviare WeKan o sarva sas cunfiguratziones in su pannellu de amministratzione.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "pro esempros de identidade, controllos de rechestas e rispostas reales, casos de errore e lìmites de installatzione.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ti torrat a custu indiritzu. Si aberis WeKan in un’àteru indiritzu, sa pàgina de atzessu t’avisat chi no podes acabare s’atzessu."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ti torrat a custu indiritzu. Si aberis WeKan in un’àteru indiritzu, sa pàgina de atzessu t’avisat chi no podes acabare s’atzessu.",
+    "Testing login with local identity servers": "Proare s’atzessu cun serbidores de identidade locales",
+    "Brute force protection: accounts lockout": "Blocu de sos contos pro evitare provas ripetidas de craes"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Atzetat archìvios, cartellas cun archìvios o archìvios",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Sèbera una versione esistente o agiunghe·nde una.",
     "Select a sprint, then edit an existing event or add one.": "Sèbera unu sprint, a pustis modifica un’eventu esistente o agiunghe·nde unu.",
     "To undo a Scrum change, open the history in the toolbar.": "Pro annullare una modìfica Scrum, aberi sa cronologia in sa barra de sas ainas."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "In sa pàgina de atzessu podes intrare, ti registrare e torrare a impostare una crae ismentigada.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Sos amministradores sèberant sos mètodos de atzessu. Si bidint petzi cuddos cunfigurados.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Sèbera unu mètodu in bàsciu. Sa ghia descriet sa cunfiguratzione, sos lìmites, sos valores predefinidos, sa realizatzione e sas modìficas de còdighe ligadas.",
+    "Signing in on the page": "Atzessu in sa pàgina",
+    "Identity providers": "Fornidores de identidade",
+    "Accounts and sessions": "Contos e sessiones",
+    "Method": "Mètodu",
+    "Provider": "Fornidore",
+    "Implementation": "Realizatzione",
+    "OIDC examples": "Esempros OIDC",
+    "Reverse-proxy header": "Intestatzione de su proxy inversu",
+    "One-time code by email": "Còdighe de un’impreu petzi pro posta eletrònica",
+    "Automatic sign-in": "Atzessu automàticu"
   }
 }

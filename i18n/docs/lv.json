@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Pieteikšanās lapā noklikšķiniet uz",
     "Restart WeKan or save the settings in the Admin Panel.": "Restartējiet WeKan vai saglabājiet iestatījumus administrēšanas panelī.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "ar identitāšu piemēriem, reālu pieprasījumu un atbilžu pārbaudēm, kļūmju gadījumiem un ieviešanas ierobežojumiem.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google jūs novirza atpakaļ uz šo adresi. Ja atvērsiet WeKan citā adresē, pieteikšanās lapa brīdinās, ka pieteikšanos nevar pabeigt."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google jūs novirza atpakaļ uz šo adresi. Ja atvērsiet WeKan citā adresē, pieteikšanās lapa brīdinās, ka pieteikšanos nevar pabeigt.",
+    "Testing login with local identity servers": "Pieteikšanās pārbaude ar vietējiem identitātes serveriem",
+    "Brute force protection: accounts lockout": "Kontu bloķēšana aizsardzībai pret paroļu minēšanu"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Var norādīt failus, mapes ar failiem vai",
@@ -276,5 +278,20 @@
     "Select an existing release or add one.": "Atlasiet esošu laidienu vai pievienojiet jaunu.",
     "Select a sprint, then edit an existing event or add one.": "Atlasiet sprintu un pēc tam rediģējiet esošu notikumu vai pievienojiet jaunu.",
     "To undo a Scrum change, open the history in the toolbar.": "Lai atsauktu Scrum izmaiņas, rīkjoslā atveriet vēsturi."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Pieteikšanās lapā varat pieteikties, reģistrēties un atiestatīt aizmirstu paroli.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Administratori izvēlas pieteikšanās veidus. Redzami tikai konfigurētie veidi.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Izvēlieties veidu tālāk. Pamācībā aprakstīta iestatīšana, ierobežojumi, noklusējuma vērtības, īstenošana un saistītās koda izmaiņas.",
+    "Signing in on the page": "Pieteikšanās lapā",
+    "Identity providers": "Identitātes nodrošinātāji",
+    "Accounts and sessions": "Konti un sesijas",
+    "Method": "Veids",
+    "Provider": "Nodrošinātājs",
+    "Implementation": "Īstenošana",
+    "OIDC examples": "OIDC piemēri",
+    "Reverse-proxy header": "Reversā starpniekservera galvene",
+    "One-time code by email": "Vienreizējs kods e-pastā",
+    "Automatic sign-in": "Automātiska pieteikšanās"
   }
 }

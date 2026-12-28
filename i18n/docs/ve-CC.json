@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Inte ła pàjina de aceso, fà clic su",
     "Restart WeKan or save the settings in the Admin Panel.": "Fà partir da novo WeKan o salva łe inpostasion inte el paneło de aministrasion.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "par esenpi de identità, controłi de domande e risposte vere, caxi de eror e łimiti de instałasion.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google te porta indrìo a sto indiriso. Se te verzi WeKan a n’altro indiriso, ła pàjina de aceso ła te avisa che no te pol finir l’aceso."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google te porta indrìo a sto indiriso. Se te verzi WeKan a n’altro indiriso, ła pàjina de aceso ła te avisa che no te pol finir l’aceso.",
+    "Testing login with local identity servers": "Provar l’aceso co server de identità łocałi",
+    "Brute force protection: accounts lockout": "Bloco dei conti par evitar che i indovina łe password"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "El aceta file, cartełe co file o file",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Sernisi na version che ghe xe za o zóntaghene una.",
     "Select a sprint, then edit an existing event or add one.": "Sernisi un sprint, po canbia un evento che ghe xe za o zóntaghene un.",
     "To undo a Scrum change, open the history in the toolbar.": "Par desfar un canbiamento Scrum, verzi ła cronołozìa inte ła bara dei strumenti."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Inte ła pàjina de aceso te pol entrar, rejistrarte e canbiar na password desmentegà.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "I aministradori i sernise i mòdi de aceso. Se vede soło cuełi configurài.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Sernisi un modo cuà soto. Ła guida ła spiega ła configurasion, i łimiti, i vałori predefenìi, ła reałizasion e i canbiamenti de còdeze łigài.",
+    "Signing in on the page": "Aceso da ła pàjina",
+    "Identity providers": "Fornidori de identità",
+    "Accounts and sessions": "Conti e sesion",
+    "Method": "Modo",
+    "Provider": "Fornidor",
+    "Implementation": "Reałizasion",
+    "OIDC examples": "Esenpi OIDC",
+    "Reverse-proxy header": "Intestasion del proxy inverso",
+    "One-time code by email": "Còdeze da doparar na volta soła via e-mail",
+    "Automatic sign-in": "Aceso automàtego"
   }
 }

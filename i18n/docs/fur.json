@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Te pagjine di acès, frache su",
     "Restart WeKan or save the settings in the Admin Panel.": "Torne invie WeKan o salve lis impostazions tal panel di aministrazion.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "par esemplis di identitâts, verifichis di richiestis e rispuestis reâls, câs di erôr e limits de instalazion.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ti torne a mandâ a cheste direzion. Se tu vierzis WeKan di une altre bande, la pagjine di acès ti vise che no si pues completâ l’acès."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ti torne a mandâ a cheste direzion. Se tu vierzis WeKan di une altre bande, la pagjine di acès ti vise che no si pues completâ l’acès.",
+    "Testing login with local identity servers": "Provâ l’acès cun servidôrs di identitât locâi",
+    "Brute force protection: accounts lockout": "Bloc dai conts par protezisi dai atacs di fuarce brute"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Al acete files, cartelis cun files o files",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Selezione une version esistente o zontin une.",
     "Select a sprint, then edit an existing event or add one.": "Selezione un sprint, po modifiche un event esistent o zontin un.",
     "To undo a Scrum change, open the history in the toolbar.": "Par disfâ une modifiche Scrum, vierç la cronologjie te sbare dai imprescj."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Te pagjine di acès tu puedis jentrâ, regjistrâti e tornâ a impostâ une password dismenteade.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "I aministradôrs a sielzin i metodis di acès. Si viodin dome chei configurâts.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Sielç un metodi ca sot. La vuide e spieghe la configurazion, i limits, i valôrs predefinîts, la implementazion e lis modifichis dal codiç colegadis.",
+    "Signing in on the page": "Acès te pagjine",
+    "Identity providers": "Furnidôrs di identitât",
+    "Accounts and sessions": "Conts e sessions",
+    "Method": "Metodi",
+    "Provider": "Furnidôr",
+    "Implementation": "Implementazion",
+    "OIDC examples": "Esemplis OIDC",
+    "Reverse-proxy header": "Intestazion dal proxy inviers",
+    "One-time code by email": "Codiç di doprâ une volte par pueste eletroniche",
+    "Automatic sign-in": "Acès automatic"
   }
 }

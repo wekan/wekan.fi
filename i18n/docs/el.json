@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Στη σελίδα σύνδεσης, πατήστε",
     "Restart WeKan or save the settings in the Admin Panel.": "Επανεκκινήστε το WeKan ή αποθηκεύστε τις ρυθμίσεις στον πίνακα διαχείρισης.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "για παραδείγματα ταυτοτήτων, ελέγχους πραγματικών αιτημάτων και αποκρίσεων, περιπτώσεις αποτυχίας και περιορισμούς εγκατάστασης.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Η Google σας επιστρέφει σε αυτή τη διεύθυνση. Αν ανοίξετε το WeKan αλλού, η σελίδα σύνδεσης σας προειδοποιεί ότι η σύνδεση δεν μπορεί να ολοκληρωθεί."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Η Google σας επιστρέφει σε αυτή τη διεύθυνση. Αν ανοίξετε το WeKan αλλού, η σελίδα σύνδεσης σας προειδοποιεί ότι η σύνδεση δεν μπορεί να ολοκληρωθεί.",
+    "Testing login with local identity servers": "Δοκιμή σύνδεσης με τοπικούς διακομιστές ταυτότητας",
+    "Brute force protection: accounts lockout": "Κλείδωμα λογαριασμών για προστασία από διαδοχικές δοκιμές κωδικών"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Δέχεται αρχεία, καταλόγους με αρχεία ή αρχεία",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Επιλέξτε υπάρχουσα έκδοση ή προσθέστε νέα.",
     "Select a sprint, then edit an existing event or add one.": "Επιλέξτε σπριντ και έπειτα επεξεργαστείτε υπάρχον συμβάν ή προσθέστε νέο.",
     "To undo a Scrum change, open the history in the toolbar.": "Για να αναιρέσετε μια αλλαγή στο Scrum, ανοίξτε το ιστορικό στη γραμμή εργαλείων."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Στη σελίδα σύνδεσης μπορείτε να συνδεθείτε, να εγγραφείτε και να επαναφέρετε έναν ξεχασμένο κωδικό πρόσβασης.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Οι διαχειριστές επιλέγουν τις μεθόδους σύνδεσης. Εμφανίζονται μόνο οι ρυθμισμένες μέθοδοι.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Επιλέξτε μια μέθοδο παρακάτω. Ο οδηγός περιγράφει τη ρύθμιση, τα όρια, τις προεπιλογές, την υλοποίηση και τις σχετικές αλλαγές κώδικα.",
+    "Signing in on the page": "Σύνδεση στη σελίδα",
+    "Identity providers": "Πάροχοι ταυτότητας",
+    "Accounts and sessions": "Λογαριασμοί και συνεδρίες",
+    "Method": "Μέθοδος",
+    "Provider": "Πάροχος",
+    "Implementation": "Υλοποίηση",
+    "OIDC examples": "Παραδείγματα OIDC",
+    "Reverse-proxy header": "Κεφαλίδα αντίστροφου διακομιστή μεσολάβησης",
+    "One-time code by email": "Κωδικός μίας χρήσης μέσω email",
+    "Automatic sign-in": "Αυτόματη σύνδεση"
   }
 }

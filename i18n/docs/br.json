@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Er bajenn gevreañ, klikit war",
     "Restart WeKan or save the settings in the Admin Panel.": "Adloc’hit WeKan pe enrollit an arventennoù er banell verañ.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "evit skouerioù identelezhioù, gwiriadurioù goulennoù ha respontoù gwirion, degouezhioù c’hwitañ ha bevennoù an dispakañ.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google a gas ac’hanoc’h en-dro d’ar chomlec’h-mañ. Ma tigorit WeKan e lec’h all e viot kemennet gant ar bajenn gevreañ ne vo ket tu da echuiñ ar gevreadenn."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google a gas ac’hanoc’h en-dro d’ar chomlec’h-mañ. Ma tigorit WeKan e lec’h all e viot kemennet gant ar bajenn gevreañ ne vo ket tu da echuiñ ar gevreadenn.",
+    "Testing login with local identity servers": "Amprouiñ ar c’hevreañ gant servijerioù identelezh lec’hel",
+    "Brute force protection: accounts lockout": "Prennañ ar c’hontoù evit en em zifenn ouzh an taolioù dre nerzh"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Degemer a ra restroù, kavlec’hioù restroù pe restroù",
@@ -277,5 +279,20 @@
     "Select an existing release or add one.": "Dibabit ur stumm a zo anezhañ pe ouzhpennit unan.",
     "Select a sprint, then edit an existing event or add one.": "Dibabit ur sprint, ha goude kemmit un darvoud a zo anezhañ pe ouzhpennit unan.",
     "To undo a Scrum change, open the history in the toolbar.": "Evit dizober ur c’hemm Scrum, digorit ar roll istor er varrenn ostilhoù."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Er bajenn gevreañ e c’hallit kevreañ, en em enskrivañ hag adderaouekaat ur ger-tremen ankouaet.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Ar verourien a zibab an doareoù kevreañ. N’eus nemet an doareoù kefluniet o tiskouez.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Dibabit un doare amañ dindan. Ar sturlevr a zispleg ar c’hefluniañ, ar bevennoù, an talvoudoù dre ziouer, ar sevenadur hag ar c’hemmoù kod liammet.",
+    "Signing in on the page": "Kevreañ war ar bajenn",
+    "Identity providers": "Pourvezerien identelezh",
+    "Accounts and sessions": "Kontoù ha dalc’hoù",
+    "Method": "Doare",
+    "Provider": "Pourvezer",
+    "Implementation": "Sevenadur",
+    "OIDC examples": "Skouerioù OIDC",
+    "Reverse-proxy header": "Talbenn ar proksi gin",
+    "One-time code by email": "Kod da implijout ur wech dre bostel",
+    "Automatic sign-in": "Kevreañ emgefreek"
   }
 }

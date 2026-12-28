@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Na strōnie logowanio kliknij",
     "Restart WeKan or save the settings in the Admin Panel.": "Sztartnij WeKan zaś abo zapisz sztelōnki we panelu administratora.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "ze przikładowymi tożsamościami, sprawdzaniym prŏwdziwych żōndań i ôdpowiedzi, przipadkami felerōw i ôgraniczyniami wdrażanio.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google przekieruje cie nazŏd na ta adresa. Jak ôtworzisz WeKan kaj indzij, strōna logowanio ôstrzeże cie, że logowanio niy idzie dokōńczyć."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google przekieruje cie nazŏd na ta adresa. Jak ôtworzisz WeKan kaj indzij, strōna logowanio ôstrzeże cie, że logowanio niy idzie dokōńczyć.",
+    "Testing login with local identity servers": "Testowanie logowanio z lokalnymi serwerami tożsamości",
+    "Brute force protection: accounts lockout": "Blokada kōnt przeciw zgadowaniu haseł"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Przijmuje zbiory, katalogi ze zbiorami abo pora",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Ôbier istniyjōnce wydanie abo przidej nowe.",
     "Select a sprint, then edit an existing event or add one.": "Ôbier sprint, a potym edytuj istniyjōnce zdarzynie abo przidej nowe.",
     "To undo a Scrum change, open the history in the toolbar.": "Żeby cofnōńć zmiana w Scrum, ôtwōrz historyjo na posku nŏczyń."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Na strōnie logowanio możesz sie zalogować, zaregistrować i nasztalować zaś zapōmniane hasło.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Administratory ôbiyrajōm sposoby logowanio. Widać ino te nasztalowane.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Ôbier sposōb niżyj. Przewodnik ôpisuje sztelōnki, granice, wychodne werty, wykōnanie i powiōnzane zmiany kodu.",
+    "Signing in on the page": "Logowanie na strōnie",
+    "Identity providers": "Dostowcy tożsamości",
+    "Accounts and sessions": "Kōnta i sesyje",
+    "Method": "Sposōb",
+    "Provider": "Dostowca",
+    "Implementation": "Wykōnanie",
+    "OIDC examples": "Przikłady OIDC",
+    "Reverse-proxy header": "Nagłōwek ôdwrotnego proxy",
+    "One-time code by email": "Jednorazowy kod e-mailym",
+    "Automatic sign-in": "Autōmatyczne logowanie"
   }
 }

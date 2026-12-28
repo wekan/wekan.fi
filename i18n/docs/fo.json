@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Á innritingarsíðuni skalt tú trýsta á",
     "Restart WeKan or save the settings in the Admin Panel.": "Byrja WeKan av nýggjum ella goym stillingarnar í umsitaraborðinum.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "fyri dømi um samleikar, eftirlit við veruligum fyrispurningum og svarum, villustøður og avmarkingar við uppseting.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google sendir teg aftur á hesa adressuna. Letur tú WeKan upp aðrastaðni, sigur innritingarsíðan frá, at innritingin ikki kann fullførast."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google sendir teg aftur á hesa adressuna. Letur tú WeKan upp aðrastaðni, sigur innritingarsíðan frá, at innritingin ikki kann fullførast.",
+    "Testing login with local identity servers": "Roynd av innriting við staðbundnum samleikaambætarum",
+    "Brute force protection: accounts lockout": "Læsing av kontum fyri at forða fyri giting av loyniorðum"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Boðið tekur ímóti fílum, mappum við fílum ella fleiri",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Vel eina útgávu ella legg eina nýggja afturat.",
     "Select a sprint, then edit an existing event or add one.": "Vel eina sprint og broyt síðani eitt tiltak ella legg eitt nýtt afturat.",
     "To undo a Scrum change, open the history in the toolbar.": "Lat søguna upp í amboðsbjálkanum fyri at angra eina Scrum-broyting."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Á innritingarsíðuni kanst tú rita inn, skráseta teg og endurstilla eitt gloymt loyniorð.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Umsitarar velja innritingarhættirnar. Bert uppsettir hættir síggjast.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Vel ein hátt niðanfyri. Vegleiðingin lýsir uppseting, mørk, standardvirði, íverksetan og viðkomandi broytingar í kotuni.",
+    "Signing in on the page": "Innriting á síðuni",
+    "Identity providers": "Samleikaveitarar",
+    "Accounts and sessions": "Kontur og setur",
+    "Method": "Háttur",
+    "Provider": "Veitari",
+    "Implementation": "Íverksetan",
+    "OIDC examples": "OIDC-dømi",
+    "Reverse-proxy header": "Yvirskrift frá øvutum proxy",
+    "One-time code by email": "Einnota kota við telduposti",
+    "Automatic sign-in": "Sjálvvirkin innriting"
   }
 }

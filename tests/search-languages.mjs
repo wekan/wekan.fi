@@ -227,6 +227,16 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      const loginIndex = '/docs/Features/Login-Page/';
+      const loginLabel = translator(dictionary, loginIndex);
+      for (const key of ['00666ed2531a8b9fb4ff', 'b5b3991de7d1c9faa47a', '02f865a6cf7af20d2ee1',
+        '0bb872b5e6833785cbb7', 'a6dfe059c61dc6dabcd4']) {
+        const text = english['wekan-fi-text-' + key];
+        const value = loginLabel(text);
+        assert.ok(value, name + ' ' + text);
+        check(text, localized, name, loginIndex);
+        check(value, localized, name, loginIndex);
+      }
       for (const [provider, text] of [
         ['Keycloak', 'Click the OIDC button on the sign-in page.'],
         ['Google-login', english['wekan-fi-text-4dd0d37d08377e6e2a37']],

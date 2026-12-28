@@ -49,7 +49,9 @@
     "On the sign-in page, click": "Klik op de oanmeldside op",
     "Restart WeKan or save the settings in the Admin Panel.": "Start WeKan opnij of bewarje de ynstellingen yn it behearpaniel.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "foar foarbyldidentiteiten, kontrôles fan echte fersiken en antwurden, flatersituaasjes en beheiningen by de ynset.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google stjoert jo werom nei dit adres. As jo WeKan earne oars iepenje, warskôget de oanmeldside dat jo it oanmelden net ôfmeitsje kinne."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google stjoert jo werom nei dit adres. As jo WeKan earne oars iepenje, warskôget de oanmeldside dat jo it oanmelden net ôfmeitsje kinne.",
+    "Testing login with local identity servers": "Oanmelden teste mei lokale identiteitstsjinsten",
+    "Brute force protection: accounts lockout": "Akkounts beskoattelje tsjin it rieden fan wachtwurden"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "It kommando akseptearret bestannen, mappen mei bestannen of",
@@ -271,5 +273,20 @@
     "Select an existing release or add one.": "Kies in besteande ferzje of foegje in nije ta.",
     "Select a sprint, then edit an existing event or add one.": "Kies in sprint en bewurkje dan in besteand barren of foegje in nij ta.",
     "To undo a Scrum change, open the history in the toolbar.": "Iepenje de skiednis yn de arkbalke om in Scrum-wiziging ûngedien te meitsjen."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Op de oanmeldside kinne jo jo oanmelde, registrearje en in fergetten wachtwurd opnij ynstelle.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Behearders kieze de oanmeldmetoaden. Allinnich ynstelde metoaden binne sichtber.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Kies hjirûnder in metoade. De hantlieding beskriuwt de ynstellingen, grinzen, standertwearden, útfiering en byhearrende koadeferoarings.",
+    "Signing in on the page": "Oanmelde op de side",
+    "Identity providers": "Identiteitsoanbieders",
+    "Accounts and sessions": "Akkounts en sesjes",
+    "Method": "Metoade",
+    "Provider": "Oanbieder",
+    "Implementation": "Utfiering",
+    "OIDC examples": "OIDC-foarbylden",
+    "Reverse-proxy header": "Koptekst fan de omkearde proxy",
+    "One-time code by email": "Ienmalige koade fia e-mail",
+    "Automatic sign-in": "Automatysk oanmelde"
   }
 }

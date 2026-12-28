@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Na páxina d’aniciu de sesión, calca",
     "Restart WeKan or save the settings in the Admin Panel.": "Reanicia WeKan o guarda los axustes nel panel d’alministración.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "pa ver identidaes d’exemplu, comprobaciones reales de peticiones y rempuestes, casos de fallu y llendes del despliegue.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vuelve a esta direición. Si abres WeKan n’otra, la páxina d’aniciu de sesión avísate de que nun vas poder completar l’accesu."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vuelve a esta direición. Si abres WeKan n’otra, la páxina d’aniciu de sesión avísate de que nun vas poder completar l’accesu.",
+    "Testing login with local identity servers": "Probar l’aniciu de sesión con sirvidores llocales d’identidá",
+    "Brute force protection: accounts lockout": "Proteición escontra la fuercia bruto col bloquéu de cuentes"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Acepta ficheros, direutorios con ficheros o ficheros",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Escueyi una versión esistente o amiesta una.",
     "Select a sprint, then edit an existing event or add one.": "Escueyi un sprint y dempués edita un eventu esistente o amiesta unu.",
     "To undo a Scrum change, open the history in the toolbar.": "Pa desfacer un cambéu de Scrum, abre l’historial na barra de ferramientes."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Na páxina d’aniciu de sesión pues entrar, rexistrate y restablecer una contraseña escaecida.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Los alministradores escueyen los métodos d’aniciu de sesión. Namás apaecen los configuraos.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Escueyi un métodu d’abaxo. La guía esplica la configuración, les llendes, los valores predeterminaos, la implementación y los cambeos rellacionaos.",
+    "Signing in on the page": "Aniciu de sesión na páxina",
+    "Identity providers": "Proveedores d’identidá",
+    "Accounts and sessions": "Cuentes y sesiones",
+    "Method": "Métodu",
+    "Provider": "Proveedor",
+    "Implementation": "Implementación",
+    "OIDC examples": "Exemplos d’OIDC",
+    "Reverse-proxy header": "Testera del proxy inversu",
+    "One-time code by email": "Códigu d’un solu usu per corréu electrónicu",
+    "Automatic sign-in": "Aniciu de sesión automáticu"
   }
 }

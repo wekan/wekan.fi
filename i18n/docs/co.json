@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Nant’à a pagina di cunnessione, cliccate nant’à",
     "Restart WeKan or save the settings in the Admin Panel.": "Rilanciate WeKan o arregistrate i paràmetri in u pannellu d’amministrazione.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "per esempii d’identità, verifiche di dumande è risposte vere, casi di fiascu è limiti di messa in opera.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vi rimanda à st’indirizzu. S’è vo aprite WeKan à un altru indirizzu, a pagina di cunnessione vi prevene chì a cunnessione ùn pò compiesi."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vi rimanda à st’indirizzu. S’è vo aprite WeKan à un altru indirizzu, a pagina di cunnessione vi prevene chì a cunnessione ùn pò compiesi.",
+    "Testing login with local identity servers": "Pruvà a cunnessione cù servitori d’identità lucali",
+    "Brute force protection: accounts lockout": "Bluccamentu di i conti contr’à l’attacchi di forza bruta"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accetta schedarii, cartulari cù schedarii o schedarii",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Sceglite una versione esistente o aghjunghjitene una.",
     "Select a sprint, then edit an existing event or add one.": "Sceglite un sprint, po mudificate un avvenimentu esistente o aghjunghjitene unu.",
     "To undo a Scrum change, open the history in the toolbar.": "Per annullà un cambiamentu Scrum, aprite a cronolugia in a barra d’arnesi."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Nant’à a pagina di cunnessione pudete entre, iscrivevi è ristabilisce una parolla d’intesa scurdata.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "L’amministratori sceglienu i metudi di cunnessione. Solu quelli cunfigurati si vedenu.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Sceglite un metudu quì sottu. A guida spiega a cunfigurazione, i limiti, i valori predefiniti, a messa in opera è i cambiamenti di codice assuciati.",
+    "Signing in on the page": "Cunnessione nant’à a pagina",
+    "Identity providers": "Furnidori d’identità",
+    "Accounts and sessions": "Conti è sessioni",
+    "Method": "Metudu",
+    "Provider": "Furnidore",
+    "Implementation": "Messa in opera",
+    "OIDC examples": "Esempii OIDC",
+    "Reverse-proxy header": "Intestazione di u proxy inversu",
+    "One-time code by email": "Codice à usu unicu per posta elettronica",
+    "Automatic sign-in": "Cunnessione automatica"
   }
 }

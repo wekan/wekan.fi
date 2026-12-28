@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Prisijungimo puslapyje spustelėkite",
     "Restart WeKan or save the settings in the Admin Panel.": "Paleiskite WeKan iš naujo arba išsaugokite nuostatas administravimo skydelyje.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "ir susipažinkite su tapatybių pavyzdžiais, tikrų užklausų ir atsakymų patikromis, klaidų atvejais ir diegimo apribojimais.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google grąžina jus šiuo adresu. Jei atversite WeKan kitu adresu, prisijungimo puslapyje bus įspėjama, kad prisijungti nepavyks."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google grąžina jus šiuo adresu. Jei atversite WeKan kitu adresu, prisijungimo puslapyje bus įspėjama, kad prisijungti nepavyks.",
+    "Testing login with local identity servers": "Prisijungimo tikrinimas naudojant vietinius tapatybės serverius",
+    "Brute force protection: accounts lockout": "Paskyrų užrakinimas nuo slaptažodžių spėjimo"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Galima pateikti failus, aplankus su failais arba",
@@ -276,5 +278,20 @@
     "Select an existing release or add one.": "Pasirinkite esamą leidimą arba pridėkite naują.",
     "Select a sprint, then edit an existing event or add one.": "Pasirinkite sprintą, tada redaguokite esamą įvykį arba pridėkite naują.",
     "To undo a Scrum change, open the history in the toolbar.": "Norėdami atšaukti „Scrum“ pakeitimą, įrankių juostoje atverkite istoriją."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Prisijungimo puslapyje galite prisijungti, užsiregistruoti ir iš naujo nustatyti pamirštą slaptažodį.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Prisijungimo būdus parenka administratoriai. Rodomi tik sukonfigūruoti būdai.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Toliau pasirinkite būdą. Vadove aprašoma sąranka, ribos, numatytosios reikšmės, įgyvendinimas ir susiję kodo pakeitimai.",
+    "Signing in on the page": "Prisijungimas puslapyje",
+    "Identity providers": "Tapatybės teikėjai",
+    "Accounts and sessions": "Paskyros ir seansai",
+    "Method": "Būdas",
+    "Provider": "Teikėjas",
+    "Implementation": "Įgyvendinimas",
+    "OIDC examples": "OIDC pavyzdžiai",
+    "Reverse-proxy header": "Atvirkštinio tarpinio serverio antraštė",
+    "One-time code by email": "Vienkartinis kodas el. paštu",
+    "Automatic sign-in": "Automatinis prisijungimas"
   }
 }

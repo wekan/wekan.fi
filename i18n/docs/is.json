@@ -49,7 +49,9 @@
     "On the sign-in page, click": "Á innskráningarsíðunni skaltu smella á",
     "Restart WeKan or save the settings in the Admin Panel.": "Endurræstu WeKan eða vistaðu stillingarnar á stjórnborðinu.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "fyrir dæmi um auðkenni, prófanir á raunverulegum beiðnum og svörum, villutilvik og takmarkanir við uppsetningu.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vísar þér aftur á þessa slóð. Ef þú opnar WeKan annars staðar varar innskráningarsíðan þig við að ekki sé hægt að ljúka innskráningu."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vísar þér aftur á þessa slóð. Ef þú opnar WeKan annars staðar varar innskráningarsíðan þig við að ekki sé hægt að ljúka innskráningu.",
+    "Testing login with local identity servers": "Prófun innskráningar með staðbundnum auðkennisþjónum",
+    "Brute force protection: accounts lockout": "Læsing reikninga til varnar ágiskunum á lykilorð"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Skipunin tekur við skrám, möppum með skrám eða skrám á sniðinu",
@@ -272,5 +274,20 @@
     "Select an existing release or add one.": "Veldu fyrirliggjandi útgáfu eða bættu við nýrri.",
     "Select a sprint, then edit an existing event or add one.": "Veldu sprett og breyttu svo viðburði eða bættu við nýjum.",
     "To undo a Scrum change, open the history in the toolbar.": "Opnaðu ferilinn á tækjastikunni til að afturkalla breytingu í Scrum."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Á innskráningarsíðunni geturðu skráð þig inn, stofnað reikning og endurstillt gleymt lykilorð.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Stjórnendur velja innskráningarleiðir. Aðeins uppsettar leiðir sjást.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Veldu leið hér að neðan. Leiðbeiningarnar fjalla um uppsetningu, takmörk, sjálfgefin gildi, útfærslu og tengdar kóðabreytingar.",
+    "Signing in on the page": "Innskráning á síðunni",
+    "Identity providers": "Auðkennisveitur",
+    "Accounts and sessions": "Reikningar og setur",
+    "Method": "Aðferð",
+    "Provider": "Veita",
+    "Implementation": "Útfærsla",
+    "OIDC examples": "Dæmi um OIDC",
+    "Reverse-proxy header": "Haus frá öfugum milliþjóni",
+    "One-time code by email": "Einnota kóði í tölvupósti",
+    "Automatic sign-in": "Sjálfvirk innskráning"
   }
 }

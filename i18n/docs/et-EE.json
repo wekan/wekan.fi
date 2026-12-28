@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Klõpsa sisselogimislehel nuppu",
     "Restart WeKan or save the settings in the Admin Panel.": "Taaskäivita WeKan või salvesta sätted halduspaneelil.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "näidiskontode, tegelike päringute ja vastuste kontrollide, tõrkejuhtude ja juurutuspiirangute kohta.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google suunab sind tagasi sellele aadressile. Kui avad WeKani mujal, hoiatab sisselogimisleht, et sisselogimist ei saa lõpule viia."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google suunab sind tagasi sellele aadressile. Kui avad WeKani mujal, hoiatab sisselogimisleht, et sisselogimist ei saa lõpule viia.",
+    "Testing login with local identity servers": "Sisselogimise testimine kohalike identiteediserveritega",
+    "Brute force protection: accounts lockout": "Kontode lukustamine paroolide äraarvamise vastu"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Sisendiks võib anda faile, failidega kaustu või mitu",
@@ -276,5 +278,20 @@
     "Select an existing release or add one.": "Vali olemasolev väljalase või lisa uus.",
     "Select a sprint, then edit an existing event or add one.": "Vali sprint ja seejärel muuda olemasolevat sündmust või lisa uus.",
     "To undo a Scrum change, open the history in the toolbar.": "Scrumi muudatuse tagasivõtmiseks ava tööriistaribal ajalugu."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Sisselogimislehel saad sisse logida, registreeruda ja ununenud parooli lähtestada.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Administraatorid valivad sisselogimisviisid. Kuvatakse ainult seadistatud viisid.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Vali allpool sobiv viis. Juhend kirjeldab seadistamist, piiranguid, vaikeväärtusi, teostust ja seotud koodimuudatusi.",
+    "Signing in on the page": "Sisselogimine lehel",
+    "Identity providers": "Identiteedipakkujad",
+    "Accounts and sessions": "Kontod ja seansid",
+    "Method": "Viis",
+    "Provider": "Pakkuja",
+    "Implementation": "Teostus",
+    "OIDC examples": "OIDC näited",
+    "Reverse-proxy header": "Pöördpuhverserveri päis",
+    "One-time code by email": "Ühekordne kood e-postiga",
+    "Automatic sign-in": "Automaatne sisselogimine"
   }
 }

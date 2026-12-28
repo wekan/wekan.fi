@@ -49,7 +49,9 @@
     "On the sign-in page, click": "Saioa hasteko orrian, egin klik hemen:",
     "Restart WeKan or save the settings in the Admin Panel.": "Berrabiarazi WeKan edo gorde ezarpenak administrazio-panelean.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "identitateen adibideak, benetako eskaeren eta erantzunen egiaztapenak, hutsegiteak eta hedapenaren mugak ezagutzeko.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google-k helbide honetara itzultzen zaitu. WeKan beste nonbait irekitzen baduzu, saioa hasteko orriak ohartaraziko dizu ezin duzula saioa hasi."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google-k helbide honetara itzultzen zaitu. WeKan beste nonbait irekitzen baduzu, saioa hasteko orriak ohartaraziko dizu ezin duzula saioa hasi.",
+    "Testing login with local identity servers": "Saioa hasteko probak tokiko identitate-zerbitzariekin",
+    "Brute force protection: accounts lockout": "Kontuak blokeatzea indar gordineko erasoen aurka"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Fitxategiak, fitxategiak dituzten direktorioak edo hainbat",
@@ -273,5 +275,20 @@
     "Select an existing release or add one.": "Hautatu lehendik dagoen bertsio bat edo gehitu berri bat.",
     "Select a sprint, then edit an existing event or add one.": "Hautatu sprint bat eta, ondoren, editatu lehendik dagoen gertaera bat edo gehitu berri bat.",
     "To undo a Scrum change, open the history in the toolbar.": "Scrum aldaketa bat desegiteko, ireki historia tresna-barran."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Saioa hasteko orrian saioa hasi, erregistratu eta ahaztutako pasahitza berrezar dezakezu.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Administratzaileek saioa hasteko metodoak aukeratzen dituzte. Konfiguratutakoak soilik agertzen dira.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Hautatu beheko metodo bat. Gidak konfigurazioa, mugak, balio lehenetsiak, inplementazioa eta lotutako kode-aldaketak azaltzen ditu.",
+    "Signing in on the page": "Saioa orrian hastea",
+    "Identity providers": "Identitate-hornitzaileak",
+    "Accounts and sessions": "Kontuak eta saioak",
+    "Method": "Metodoa",
+    "Provider": "Hornitzailea",
+    "Implementation": "Inplementazioa",
+    "OIDC examples": "OIDC adibideak",
+    "Reverse-proxy header": "Alderantzizko proxyaren goiburua",
+    "One-time code by email": "Erabilera bakarreko kodea posta elektronikoz",
+    "Automatic sign-in": "Saio-hasiera automatikoa"
   }
 }

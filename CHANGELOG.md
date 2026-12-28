@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the login guide index across Europe, including sign-in methods, identity providers, account lockout and test links. Check the visible text and bilingual search results. Thanks to xet7.
+
 - Translate shared sign-in instructions and local protocol test references across Europe. Use the application’s OAuth2 menu path in all languages and check bilingual search for login guides. Thanks to xet7.
 
 - Translate recurring documentation links, headings and table columns across Europe. Check that English and translated searches reach the same guides. Thanks to xet7.

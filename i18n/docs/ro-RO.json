@@ -52,7 +52,9 @@
     "On the sign-in page, click": "În pagina de autentificare, faceți clic pe",
     "Restart WeKan or save the settings in the Admin Panel.": "Reporniți WeKan sau salvați setările în panoul de administrare.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "pentru exemple de identități, verificări ale cererilor și răspunsurilor reale, cazuri de eroare și limite de implementare.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vă redirecționează la această adresă. Dacă deschideți WeKan la altă adresă, pagina de autentificare vă avertizează că autentificarea nu se poate încheia."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vă redirecționează la această adresă. Dacă deschideți WeKan la altă adresă, pagina de autentificare vă avertizează că autentificarea nu se poate încheia.",
+    "Testing login with local identity servers": "Testarea autentificării cu servere locale de identitate",
+    "Brute force protection: accounts lockout": "Blocarea conturilor împotriva atacurilor prin forță brută"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Acceptă fișiere, directoare cu fișiere sau fișiere",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Selectați o versiune existentă sau adăugați una nouă.",
     "Select a sprint, then edit an existing event or add one.": "Selectați un sprint, apoi editați un eveniment existent sau adăugați unul nou.",
     "To undo a Scrum change, open the history in the toolbar.": "Pentru a anula o modificare Scrum, deschideți istoricul din bara de instrumente."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Pe pagina de autentificare vă puteți conecta, înregistra și reseta parola uitată.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Administratorii aleg metodele de autentificare. Apar doar metodele configurate.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Alegeți o metodă mai jos. Ghidul descrie configurarea, limitele, valorile implicite, implementarea și modificările de cod aferente.",
+    "Signing in on the page": "Autentificarea pe pagină",
+    "Identity providers": "Furnizori de identitate",
+    "Accounts and sessions": "Conturi și sesiuni",
+    "Method": "Metodă",
+    "Provider": "Furnizor",
+    "Implementation": "Implementare",
+    "OIDC examples": "Exemple OIDC",
+    "Reverse-proxy header": "Antet de la un proxy invers",
+    "One-time code by email": "Cod de unică folosință prin e-mail",
+    "Automatic sign-in": "Autentificare automată"
   }
 }

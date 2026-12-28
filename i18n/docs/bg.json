@@ -52,7 +52,9 @@
     "On the sign-in page, click": "На страницата за вход натиснете",
     "Restart WeKan or save the settings in the Admin Panel.": "Рестартирайте WeKan или запазете настройките в административния панел.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "за примерни самоличности, проверки на реални заявки и отговори, случаи на грешки и ограничения при внедряване.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ви връща на този адрес. Ако отворите WeKan на друг адрес, страницата за вход ще ви предупреди, че входът не може да завърши."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ви връща на този адрес. Ако отворите WeKan на друг адрес, страницата за вход ще ви предупреди, че входът не може да завърши.",
+    "Testing login with local identity servers": "Тестване на входа с локални сървъри за идентичност",
+    "Brute force protection: accounts lockout": "Защита от налучкване на пароли чрез заключване на профили"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Приема файлове, директории с файлове или няколко",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Изберете съществуваща версия или добавете нова.",
     "Select a sprint, then edit an existing event or add one.": "Изберете спринт, след което редактирайте съществуващо събитие или добавете ново.",
     "To undo a Scrum change, open the history in the toolbar.": "За да отмените промяна в Scrum, отворете историята в лентата с инструменти."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "На страницата за вход можете да влезете, да се регистрирате или да зададете нова парола, ако сте я забравили.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Администраторите избират методите за вход. Виждат се само настроените методи.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Изберете метод по-долу. Ръководството описва настройките, ограниченията, стойностите по подразбиране, реализацията и свързаните промени в кода.",
+    "Signing in on the page": "Вход от страницата",
+    "Identity providers": "Доставчици на идентичност",
+    "Accounts and sessions": "Профили и сесии",
+    "Method": "Метод",
+    "Provider": "Доставчик",
+    "Implementation": "Реализация",
+    "OIDC examples": "Примери за OIDC",
+    "Reverse-proxy header": "Заглавка от обратен прокси",
+    "One-time code by email": "Еднократен код по имейл",
+    "Automatic sign-in": "Автоматичен вход"
   }
 }

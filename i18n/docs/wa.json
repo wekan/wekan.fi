@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Sol pådje d’ elodjaedje, clitchîz so",
     "Restart WeKan or save the settings in the Admin Panel.": "Renondez WeKan ou schapez les apontiaedjes el tåvlea d’ manaedje.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "po des egzimples d’ idintités, des controles di vraiyès dimandes et responses, des cas d’ aroke et les limites di l’ astalaedje.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vos ramoenne a ciste adresse. Si vos drovoz WeKan ôte på, li pådje d’ elodjaedje vos dit ki vos n’ poloz nén fini d’ vos elodjî."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vos ramoenne a ciste adresse. Si vos drovoz WeKan ôte på, li pådje d’ elodjaedje vos dit ki vos n’ poloz nén fini d’ vos elodjî.",
+    "Testing login with local identity servers": "Sayer l’ elodjaedje avou des sierveus locås d’ idintité",
+    "Brute force protection: accounts lockout": "Blocaedje des contes po-z espaitchî d’ adviner les screts"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "I prind des fitchîs, des ridants avou des fitchîs ou des fitchîs",
@@ -275,5 +277,21 @@
     "Select an existing release or add one.": "Tchoezixhoz ene modêye k’ i gn a ddja ou radjoutez è ene.",
     "Select a sprint, then edit an existing event or add one.": "Tchoezixhoz on sprint, adon candjîz èn evenmint k’ i gn a ddja ou radjoutez è onk.",
     "To undo a Scrum change, open the history in the toolbar.": "Po disfè on candjmint Scrum, drovoz l’ istwere el bår ås usteyes."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Sol pådje d’ elodjaedje vos vs poloz elodjî, eredjistrer et rimete on scret ki vs avoz rovyî.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Les manaedjeus tchoezixhèt les manires di s’ elodjî. On n’ voet ki les cis k’ ont stî apontieyes.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Tchoezixhoz ene manire chal pa dzo. Li guide esplike l’ apontiaedje, les limites, les prémetowès valixhances, li metaedje en ouve et les candjmints do côde ki vont avou.",
+    "Signing in on the page": "Elodjaedje sol pådje",
+    "Identity providers": "Fornisseus d’ idintité",
+    "Accounts and sessions": "Contes et sessions",
+    "Method": "Manire",
+    "Provider": "Fornisseu",
+    "Implementation": "Metaedje en ouve",
+    "OIDC examples": "Egzimples OIDC",
+    "Reverse-proxy header": "Tiestire do proxy årvier",
+    "One-time code by email": "Côde a siervi on côp pa emile",
+    "Automatic sign-in": "Elodjaedje otomatike",
+    "Guide": "Guide d’ aidance"
   }
 }

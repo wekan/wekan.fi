@@ -52,7 +52,9 @@
     "On the sign-in page, click": "На страницата за најавување кликнете на",
     "Restart WeKan or save the settings in the Admin Panel.": "Повторно стартувајте го WeKan или зачувајте ги поставките во административниот панел.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "за примери на идентитети, проверки на вистински барања и одговори, случаи на грешки и ограничувања при поставувањето.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ве враќа на оваа адреса. Ако го отворите WeKan на друга адреса, страницата за најавување ве предупредува дека најавувањето не може да заврши."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ве враќа на оваа адреса. Ако го отворите WeKan на друга адреса, страницата за најавување ве предупредува дека најавувањето не може да заврши.",
+    "Testing login with local identity servers": "Тестирање на најавувањето со локални сервери за идентитет",
+    "Brute force protection: accounts lockout": "Заклучување на сметките за заштита од погодување лозинки"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Прифаќа датотеки, папки со датотеки или",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Изберете постојно издание или додајте ново.",
     "Select a sprint, then edit an existing event or add one.": "Изберете спринт, па уредете постоен настан или додајте нов.",
     "To undo a Scrum change, open the history in the toolbar.": "За да поништите промена во Scrum, отворете ја историјата во лентата со алатки."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "На страницата за најавување може да се најавите, да се регистрирате и да поставите нова лозинка ако сте ја заборавиле.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Администраторите ги избираат начините за најавување. Се прикажуваат само поставените начини.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Изберете начин подолу. Упатството ги опишува поставувањето, ограничувањата, стандардните вредности, реализацијата и поврзаните промени во кодот.",
+    "Signing in on the page": "Најавување на страницата",
+    "Identity providers": "Даватели на идентитет",
+    "Accounts and sessions": "Сметки и сесии",
+    "Method": "Начин",
+    "Provider": "Давател",
+    "Implementation": "Реализација",
+    "OIDC examples": "Примери за OIDC",
+    "Reverse-proxy header": "Заглавие од обратен посредник",
+    "One-time code by email": "Еднократен код преку е-пошта",
+    "Automatic sign-in": "Автоматско најавување"
   }
 }

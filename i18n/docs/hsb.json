@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Klikńće na přizjewjenskej stronje na",
     "Restart WeKan or save the settings in the Admin Panel.": "Startujće WeKan znowa abo składujće nastajenja w administratorowym polu.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "za přikłady identitow, pruwowanja woprawdźitych naprašowanjow a wotmołwow, zmylkowe pady a wobmjezowanja při instalaciji.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google was na tutu adresu wróći. Jeli WeKan druhdźe wočiniće, přizjewjenska strona was warnuje, zo přizjewjenje njedá so dokónčić."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google was na tutu adresu wróći. Jeli WeKan druhdźe wočiniće, přizjewjenska strona was warnuje, zo přizjewjenje njedá so dokónčić.",
+    "Testing login with local identity servers": "Testowanje přizjewjenja z lokalnymi serwerami identity",
+    "Brute force protection: accounts lockout": "Zawrjenje kontow přeći wuhódanju hesłow"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Přijimuje dataje, zapisy z datajemi abo",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Wubjerće eksistowace wudaće abo přidajće nowe.",
     "Select a sprint, then edit an existing event or add one.": "Wubjerće sprint a wobdźěłajće potom eksistowacy podawk abo přidajće nowy.",
     "To undo a Scrum change, open the history in the toolbar.": "Zo byšće změnu w Scrum cofnyli, wočińće historiju w nastrojowej lajsće."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Na přizjewjenskej stronje móžeće so přizjewić, registrować a zabyte hesło wróćo stajić.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Administratorojo wuběraja přizjewjenske metody. Jenož připrawjene metody so pokazuja.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Wubjerće deleka metodu. Nawod wopisuje zarjadowanje, hranicy, standardne hódnoty, zwoprawdźenje a přisłušne změny koda.",
+    "Signing in on the page": "Přizjewjenje na stronje",
+    "Identity providers": "Poskićowarjo identity",
+    "Accounts and sessions": "Konta a posedźenja",
+    "Method": "Metoda",
+    "Provider": "Poskićowar",
+    "Implementation": "Zwoprawdźenje",
+    "OIDC examples": "Přikłady OIDC",
+    "Reverse-proxy header": "Hłowa nawopačneho proksyja",
+    "One-time code by email": "Jónkrótny kod přez e-mejl",
+    "Automatic sign-in": "Awtomatiske přizjewjenje"
   }
 }

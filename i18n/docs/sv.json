@@ -138,7 +138,9 @@
     "On the sign-in page, click": "Klicka på följande knapp på inloggningssidan:",
     "Restart WeKan or save the settings in the Admin Panel.": "Starta om WeKan eller spara inställningarna i administratörspanelen.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "för exempel på identiteter, kontroller av verkliga förfrågningar och svar, felsituationer och begränsningar vid driftsättning.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google skickar dig tillbaka till den här adressen. Om du öppnar WeKan på en annan adress varnar inloggningssidan för att du inte kan slutföra inloggningen."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google skickar dig tillbaka till den här adressen. Om du öppnar WeKan på en annan adress varnar inloggningssidan för att du inte kan slutföra inloggningen.",
+    "Testing login with local identity servers": "Testa inloggning med lokala identitetsservrar",
+    "Brute force protection: accounts lockout": "Kontolåsning som skydd mot upprepade lösenordsgissningar"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Öppna reglerna i menyn",
@@ -603,5 +605,20 @@
     "Select an existing release or add one.": "Välj en befintlig utgåva eller lägg till en ny.",
     "Select a sprint, then edit an existing event or add one.": "Välj en sprint och redigera sedan en befintlig händelse eller lägg till en ny.",
     "To undo a Scrum change, open the history in the toolbar.": "Öppna historiken i verktygsfältet för att ångra en Scrum-ändring."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "På inloggningssidan kan du logga in, registrera dig och återställa ett glömt lösenord.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Administratörerna väljer inloggningsmetoder. Bara de metoder som har konfigurerats visas.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Välj en metod nedan. Guiden beskriver inställningar, gränser, standardvärden, hur metoden har implementerats och tillhörande kodändringar.",
+    "Signing in on the page": "Inloggning på sidan",
+    "Identity providers": "Identitetsleverantörer",
+    "Accounts and sessions": "Konton och sessioner",
+    "Method": "Metod",
+    "Provider": "Leverantör",
+    "Implementation": "Implementering",
+    "OIDC examples": "OIDC-exempel",
+    "Reverse-proxy header": "Huvudfält från omvänd proxy",
+    "One-time code by email": "Engångskod via e-post",
+    "Automatic sign-in": "Automatisk inloggning"
   }
 }

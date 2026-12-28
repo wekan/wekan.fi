@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Na prihlasovacej stránke kliknite na",
     "Restart WeKan or save the settings in the Admin Panel.": "Reštartujte WeKan alebo uložte nastavenia na paneli správcu.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "s príkladmi identít, kontrolami skutočných požiadaviek a odpovedí, prípadmi zlyhania a obmedzeniami nasadenia.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vás vráti na túto adresu. Ak otvoríte WeKan na inej adrese, prihlasovacia stránka vás upozorní, že prihlásenie nemožno dokončiť."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vás vráti na túto adresu. Ak otvoríte WeKan na inej adrese, prihlasovacia stránka vás upozorní, že prihlásenie nemožno dokončiť.",
+    "Testing login with local identity servers": "Testovanie prihlásenia s lokálnymi servermi identity",
+    "Brute force protection: accounts lockout": "Uzamknutie účtov na ochranu pred hádaním hesiel"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Prijíma súbory, priečinky so súbormi alebo súbory",
@@ -276,5 +278,20 @@
     "Select an existing release or add one.": "Vyberte existujúce vydanie alebo pridajte nové.",
     "Select a sprint, then edit an existing event or add one.": "Vyberte šprint a potom upravte existujúcu udalosť alebo pridajte novú.",
     "To undo a Scrum change, open the history in the toolbar.": "Ak chcete vrátiť zmenu v Scrume, otvorte históriu na paneli nástrojov."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Na prihlasovacej stránke sa môžete prihlásiť, zaregistrovať a obnoviť zabudnuté heslo.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Spôsoby prihlásenia vyberajú správcovia. Zobrazujú sa iba nastavené spôsoby.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Nižšie vyberte spôsob. Návod opisuje nastavenie, obmedzenia, predvolené hodnoty, implementáciu a súvisiace zmeny kódu.",
+    "Signing in on the page": "Prihlásenie na stránke",
+    "Identity providers": "Poskytovatelia identity",
+    "Accounts and sessions": "Účty a relácie",
+    "Method": "Spôsob",
+    "Provider": "Poskytovateľ",
+    "Implementation": "Implementácia",
+    "OIDC examples": "Príklady OIDC",
+    "Reverse-proxy header": "Hlavička reverzného proxy servera",
+    "One-time code by email": "Jednorazový kód e-mailom",
+    "Automatic sign-in": "Automatické prihlásenie"
   }
 }

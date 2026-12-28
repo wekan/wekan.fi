@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Na strani za prijavo kliknite",
     "Restart WeKan or save the settings in the Admin Panel.": "Znova zaženite WeKan ali shranite nastavitve v skrbniški plošči.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "za primere identitet, preverjanja dejanskih zahtev in odgovorov, primere napak in omejitve pri uvedbi.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vas vrne na ta naslov. Če odprete WeKan na drugem naslovu, vas prijavna stran opozori, da prijave ni mogoče dokončati."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vas vrne na ta naslov. Če odprete WeKan na drugem naslovu, vas prijavna stran opozori, da prijave ni mogoče dokončati.",
+    "Testing login with local identity servers": "Preizkušanje prijave z lokalnimi strežniki identitete",
+    "Brute force protection: accounts lockout": "Zaklepanje računov za zaščito pred ugibanjem gesel"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Sprejme datoteke, mape z datotekami ali več",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Izberite obstoječo izdajo ali dodajte novo.",
     "Select a sprint, then edit an existing event or add one.": "Izberite sprint, nato uredite obstoječi dogodek ali dodajte novega.",
     "To undo a Scrum change, open the history in the toolbar.": "Če želite razveljaviti spremembo v Scrumu, v orodni vrstici odprite zgodovino."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Na prijavni strani se lahko prijavite, registrirate in ponastavite pozabljeno geslo.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Skrbniki izberejo načine prijave. Prikazani so samo nastavljeni načini.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Spodaj izberite način. Vodnik opisuje nastavitev, omejitve, privzete vrednosti, izvedbo in povezane spremembe kode.",
+    "Signing in on the page": "Prijava na strani",
+    "Identity providers": "Ponudniki identitete",
+    "Accounts and sessions": "Računi in seje",
+    "Method": "Način",
+    "Provider": "Ponudnik",
+    "Implementation": "Izvedba",
+    "OIDC examples": "Primeri OIDC",
+    "Reverse-proxy header": "Glava povratnega posredniškega strežnika",
+    "One-time code by email": "Enkratna koda po e-pošti",
+    "Automatic sign-in": "Samodejna prijava"
   }
 }

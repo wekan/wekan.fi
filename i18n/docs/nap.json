@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Ncopp’â paggena d’ ’o trasimento, clicca",
     "Restart WeKan or save the settings in the Admin Panel.": "Fa’ partì n’ata vota WeKan o sarva ’e mpustazzione dint’ô pannello ’e ll’amministratore.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "pe vedé esempie d’identità, cuntrolle ’e richieste e risposte overe, case d’errore e limite ’e ll’installazzione.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google te porta n’ata vota a st’indirizzo. Si arape WeKan a n’ato indirizzo, ’a paggena t’avvisa ca nun puó fernì ’o trasimento."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google te porta n’ata vota a st’indirizzo. Si arape WeKan a n’ato indirizzo, ’a paggena t’avvisa ca nun puó fernì ’o trasimento.",
+    "Testing login with local identity servers": "Pruvà ’o trasimento cu server lucale d’identità",
+    "Brute force protection: accounts lockout": "Blocco d’ ’e cunte pe nun fà ’nduvinà ’e password"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accetta file, cartelle cu file o file",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Sceglie na versione ca ce sta già o aggiùngene n’ata.",
     "Select a sprint, then edit an existing event or add one.": "Sceglie nu sprint, po cagna n’evento ca ce sta già o aggiùngene n’ato.",
     "To undo a Scrum change, open the history in the toolbar.": "Pe annullà nu cagnamento Scrum, arape ’a cronologgia dint’â barra d’ ’e strumente."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Ncopp’â paggena d’ ’o trasimento puó trasì, registrarte e cagnà na password scurdata.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Ll’amministrature sceglieno ’e manere pe trasì. Se vedeno sulo chelle cunfigurate.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Sceglie na manera ccà sotto. ’A guida spiega ’a cunfigurazzione, ’e limite, ’e valure ’e partenza, ’a realizzazzione e ’e cagnamente d’ ’o còdece cullegate.",
+    "Signing in on the page": "Trasimento dâ paggena",
+    "Identity providers": "Furniture d’identità",
+    "Accounts and sessions": "Cunte e sessione",
+    "Method": "Manera",
+    "Provider": "Furnitore",
+    "Implementation": "Realizzazzione",
+    "OIDC examples": "Esempie OIDC",
+    "Reverse-proxy header": "Intestazzione d’ ’o proxy ammèrzo",
+    "One-time code by email": "Còdece pe na vota sola pe posta elettroneca",
+    "Automatic sign-in": "Trasimento automatico"
   }
 }

@@ -49,7 +49,9 @@
     "On the sign-in page, click": "Керү битендә шушы төймәгә басыгыз",
     "Restart WeKan or save the settings in the Admin Panel.": "WeKan-ны яңадан эшләтегез яки көйләүләрне идарә панелендә саклагыз.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "бүлегендә үрнәк хисап язмалары, чын сорауларны һәм җавапларны тикшерү, хата очраклары һәм урнаштыру чикләүләре бар.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google сезне кире шушы адреска кайтара. WeKan-ны башка адреста ачсагыз, керү битендә керүне тәмамлап булмавы турында кисәтү чыга."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google сезне кире шушы адреска кайтара. WeKan-ны башка адреста ачсагыз, керү битендә керүне тәмамлап булмавы турында кисәтү чыга.",
+    "Testing login with local identity servers": "Җирле шәхесне раслау серверлары белән керүне сынау",
+    "Brute force protection: accounts lockout": "Серсүзне сайлап табудан саклау өчен хисап язмаларын бикләү"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Файлларны, файллары булган каталогларны яки",
@@ -273,5 +275,20 @@
     "Select an existing release or add one.": "Булган чыгарылышны сайлагыз яки яңасын өстәгез.",
     "Select a sprint, then edit an existing event or add one.": "Спринтны сайлагыз, аннары булган вакыйганы үзгәртегез яки яңасын өстәгез.",
     "To undo a Scrum change, open the history in the toolbar.": "Scrum үзгәрешен кире кайтару өчен кораллар панелендә тарихны ачыгыз."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Керү битендә системага керергә, теркәлергә һәм онытылган серсүзне яңартырга мөмкин.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Керү ысулларын администраторлар сайлый. Көйләнгән ысуллар гына күренә.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Түбәндә ысул сайлагыз. Кулланмада көйләү, чикләүләр, башлангыч кыйммәтләр, гамәлгә ашыру һәм бәйле код үзгәрешләре аңлатыла.",
+    "Signing in on the page": "Биттә системага керү",
+    "Identity providers": "Шәхесне раслау хезмәтләре",
+    "Accounts and sessions": "Хисап язмалары һәм сеанслар",
+    "Method": "Ысул",
+    "Provider": "Хезмәт күрсәтүче",
+    "Implementation": "Гамәлгә ашыру",
+    "OIDC examples": "OIDC мисаллары",
+    "Reverse-proxy header": "Кире прокси башламы",
+    "One-time code by email": "Электрон почта аша бер тапкыр кулланыла торган код",
+    "Automatic sign-in": "Автоматик керү"
   }
 }

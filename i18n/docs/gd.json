@@ -52,7 +52,9 @@
     "On the sign-in page, click": "Air duilleag a’ chlàraidh a-steach, briog air",
     "Restart WeKan or save the settings in the Admin Panel.": "Ath-thòisich WeKan no sàbhail na roghainnean sa phanail rianachd.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "airson eisimpleirean de dhearbh-aithne, dearbhadh iarrtasan is fhreagairtean fìor, cùisean fàilligidhe agus cuingealachaidhean an stàlaidh.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Tillidh Google thu dhan t-seòladh seo. Ma dh’fhosglas tu WeKan an àite eile, bheir an duilleag rabhadh dhut nach gabh an clàradh a-steach a chrìochnachadh."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Tillidh Google thu dhan t-seòladh seo. Ma dh’fhosglas tu WeKan an àite eile, bheir an duilleag rabhadh dhut nach gabh an clàradh a-steach a chrìochnachadh.",
+    "Testing login with local identity servers": "Deuchainn air clàradh a-steach le frithealaichean dearbh-aithne ionadail",
+    "Brute force protection: accounts lockout": "Glasadh chunntasan gus stad a chur air tomhas fhaclan-faire"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Gabhaidh e ri faidhlichean, pasganan fhaidhlichean no faidhlichean",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "Tagh sgaoileadh a tha ann no cuir fear ùr ris.",
     "Select a sprint, then edit an existing event or add one.": "Tagh sprint, an uair sin deasaich tachartas no cuir fear ùr ris.",
     "To undo a Scrum change, open the history in the toolbar.": "Airson atharrachadh Scrum a neo-dhèanamh, fosgail an eachdraidh sa bhàr-inneal."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "Air duilleag a’ chlàraidh a-steach faodaidh tu clàradh a-steach, cunntas a chruthachadh agus facal-faire air dhìochuimhne ath-shuidheachadh.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "Taghaidh rianairean na dòighean clàraidh a-steach. Chan fhaic thu ach na dòighean a chaidh a rèiteachadh.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "Tagh dòigh gu h-ìosal. Mìnichidh an stiùireadh an rèiteachadh, crìochan, bun-roghainnean, buileachadh agus atharraichean còd co-cheangailte.",
+    "Signing in on the page": "Clàradh a-steach air an duilleag",
+    "Identity providers": "Solaraichean dearbh-aithne",
+    "Accounts and sessions": "Cunntasan is seiseanan",
+    "Method": "Dòigh",
+    "Provider": "Solaraiche",
+    "Implementation": "Buileachadh",
+    "OIDC examples": "Eisimpleirean OIDC",
+    "Reverse-proxy header": "Bann-cinn progsaidh air ais",
+    "One-time code by email": "Còd aon-uaire air post-d",
+    "Automatic sign-in": "Clàradh a-steach fèin-obrachail"
   }
 }

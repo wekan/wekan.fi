@@ -52,7 +52,9 @@
     "On the sign-in page, click": "אויפֿן אַרײַנשרײַבבלאַט קליקט אויף",
     "Restart WeKan or save the settings in the Admin Panel.": "הייבט WeKan אָן פֿון דאָס נײַ אָדער היט אָפּ די אײַנשטעלונגען אינעם פֿאַרוואַלטונגספּאַנעל.",
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "פֿאַר בײַשפּילן פֿון אידענטיטעטן, קאָנטראָלן פֿון אמתע בקשות און ענטפֿערס, פֿאַלן פֿון דורכפֿאַל און באַגרענעצונגען בײַם אײַנשטעלן.",
-    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ברענגט אײַך צוריק צו דער אַדרעס. אויב איר עפֿנט WeKan בײַ אַן אַנדער אַדרעס, וואָרנט דאָס אַרײַנשרײַבבלאַט אַז איר קענט נישט פֿאַרענדיקן דאָס אַרײַנשרײַבן."
+    "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ברענגט אײַך צוריק צו דער אַדרעס. אויב איר עפֿנט WeKan בײַ אַן אַנדער אַדרעס, וואָרנט דאָס אַרײַנשרײַבבלאַט אַז איר קענט נישט פֿאַרענדיקן דאָס אַרײַנשרײַבן.",
+    "Testing login with local identity servers": "פּרוּוון דאָס אַרײַנשרײַבן מיט אָרטיקע אידענטיטעט־סערווערס",
+    "Brute force protection: accounts lockout": "פֿאַרשליסן קאָנטעס כּדי צו פֿאַרהיטן דאָס טרעפֿן פּאַראָלן"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "מע קען געבן טעקעס, טעקעס־פּאַפּקעס אָדער",
@@ -275,5 +277,20 @@
     "Select an existing release or add one.": "קלײַבט אויס אַן עקזיסטירנדיקע ווערסיע אָדער לייגט צו אַ נײַע.",
     "Select a sprint, then edit an existing event or add one.": "קלײַבט אויס אַ ספּרינט, דערנאָך רעדאַקטירט אַן עקזיסטירנדיקע געשעעניש אָדער לייגט צו אַ נײַע.",
     "To undo a Scrum change, open the history in the toolbar.": "כּדי צוריקצונעמען אַ Scrum־ענדערונג, עפֿנט די געשיכטע אויף דער מכשירים־פּאַס."
+  },
+  "/docs/Features/Login-Page/": {
+    "The login page lets you sign in, register and reset a forgotten password.": "אויפֿן אַרײַנשרײַבבלאַט קענט איר זיך אַרײַנשרײַבן, זיך רעגיסטרירן און באַשטימען אַ נײַ פּאַראָל אַנשטאָט אַ פֿאַרגעסענעם.",
+    "Administrators choose the sign-in methods. Only configured methods appear.": "די פֿאַרוואַלטער קלײַבן די אַרײַנשרײַבמעטאָדן. מע זעט נאָר די מעטאָדן וואָס מע האָט אײַנגעשטעלט.",
+    "Choose a method below. Its guide covers setup, limits, defaults, implementation and related commits.": "קלײַבט אונטן אַ מעטאָד. דער וועגווײַזער דערקלערט די אײַנשטעלונג, גרענעצן, פֿעליקייטן, אויספֿירונג און פֿאַרבונדענע ענדערונגען אינעם קאָד.",
+    "Signing in on the page": "אַרײַנשרײַבן אויפֿן בלאַט",
+    "Identity providers": "אידענטיטעט־צושטעלער",
+    "Accounts and sessions": "קאָנטעס און סעסיעס",
+    "Method": "מעטאָד",
+    "Provider": "צושטעלער",
+    "Implementation": "אויספֿירונג",
+    "OIDC examples": "OIDC־בײַשפּילן",
+    "Reverse-proxy header": "קעפּל פֿונעם פֿאַרקערטן פּראָקסי",
+    "One-time code by email": "איינמאָליקער קאָד דורך בליצפּאָסט",
+    "Automatic sign-in": "אויטאָמאַטיש אַרײַנשרײַבן"
   }
 }
