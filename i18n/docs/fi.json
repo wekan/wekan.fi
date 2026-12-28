@@ -1255,5 +1255,13 @@
     "for the": "kun tiedostomuoto on",
     ", or": "tai",
     "The fetched JSON can be imported like an export file:": "Voit tuoda haetut JSON-tiedot vientitiedoston tavoin:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP-reitti on",
+    "with the fetched JSON (": "– lähetä haetut JSON-tiedot (",
+    ") as": ") kentässä",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST-rajapinta ei ota vastaan To Don käyttöoikeustunnusta. Hae tiedot ensin ja lähetä ne sitten.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Tuontisivu hakee muistiinpanot Googlesta. Jos käytät REST-rajapintaa, hae muistiinpanot itse samalla käyttöoikeustunnuksella ja lähetä ne.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Hae tiedot itse yllä olevilla API-kutsuilla tai asiakasohjelmalla."
   }
 }

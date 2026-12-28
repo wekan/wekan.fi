@@ -479,5 +479,13 @@
     "for the": "par i file",
     ", or": "o",
     "The fetched JSON can be imported like an export file:": "Te pol inportar el JSON scarigà cofà un file de esportasion:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "El parcorso HTTP el xe",
+    "with the fetched JSON (": "– manda el JSON scarigà (",
+    ") as": ") inte’l canpo",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". L’API REST no aceta token. Prima scariga i dati e dopo màndałi.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ła pàjina de inportasion scariga łe note da Google. Co l’API REST, scariga ti łe note col steso token e màndałe.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Scariga i dati co łe ciamade API de sora o col client."
   }
 }

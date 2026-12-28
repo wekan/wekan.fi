@@ -480,5 +480,13 @@
     "for the": "dán fiilašlája várás",
     ", or": "dahje",
     "The fetched JSON can be imported like an export file:": "Sáhtát sisafievrridit viežžon JSON-dieđuid nugo olggosfievrridanfiilla:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP-geaidnu lea",
+    "with the fetched JSON (": "– sádde viežžon JSON-dieđuid (",
+    ") as": ") giettis",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ii vuostáiváldde beassangilkora. Viečča vuosttaš dieđuid ja sádde daid de.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Sisafievrridansiidu viežžá muitinčállagiid Google:s. Go geavahat REST API, viečča ieš muitinčállagiid seamma beassangilkorin ja sádde daid.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Viečča dieđuid ieš bajábeale API-gohččumiiguin dahje klieanttain."
   }
 }

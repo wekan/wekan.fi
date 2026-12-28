@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate how to submit fetched JSON from Google Keep, Google Tasks and Microsoft To Do in 88 European catalogs. Verify that search finds each complete request with its original payload. Thanks to xet7.
+
 - Translate Microsoft OneNote, Outlook and Teams request examples and the To Do JSON import introduction in 88 European catalogs. Check searches for complete requests with their original file types and fields. Thanks to xet7.
 
 - Translate REST API request examples in 11 ZIP import guides across the 88 European catalogs. Keep inline code intact and test searches across code and prose. Thanks to xet7.

@@ -477,5 +477,13 @@
     "for the": "til filer af typen",
     ", or": "eller",
     "The fetched JSON can be imported like an export file:": "Du kan importere de hentede JSON-data som en eksportfil:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP-ruten er",
+    "with the fetched JSON (": "– send de hentede JSON-data (",
+    ") as": ") i feltet",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST-API’et accepterer ikke et token. Hent først dataene, og send dem derefter.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Importsiden henter noterne fra Google. Når du bruger REST-API’et, skal du selv hente noterne med det samme token og sende dem.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Hent selv dataene med ovenstående API-kald eller med klienten."
   }
 }

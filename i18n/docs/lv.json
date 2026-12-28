@@ -480,5 +480,13 @@
     "for the": "šāda veida failiem",
     ", or": "vai",
     "The fetched JSON can be imported like an export file:": "Iegūtos JSON datus var importēt tāpat kā eksporta failu:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP maršruts ir",
+    "with the fetched JSON (": "– nosūtiet iegūtos JSON datus (",
+    ") as": ") laukā",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API nepieņem pilnvaru. Vispirms iegūstiet datus un pēc tam tos nosūtiet.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Importēšanas lapa iegūst piezīmes no Google. Ja izmantojat REST API, paši iegūstiet piezīmes ar to pašu pilnvaru un nosūtiet tās.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Iegūstiet datus paši ar iepriekš minētajiem API izsaukumiem vai klientu."
   }
 }

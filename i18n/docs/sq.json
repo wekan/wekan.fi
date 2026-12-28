@@ -480,5 +480,13 @@
     "for the": "për skedarët",
     ", or": "ose",
     "The fetched JSON can be imported like an export file:": "Mund t’i importoni të dhënat JSON të marra si një skedar eksporti:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Rruga HTTP është",
+    "with the fetched JSON (": "– dërgoni të dhënat JSON të marra (",
+    ") as": ") në fushën",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". API-ja REST nuk pranon token. Fillimisht merrni të dhënat dhe pastaj dërgojini.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Faqja e importimit i merr shënimet nga Google. Me API-në REST, merrini vetë shënimet me të njëjtin token dhe dërgojini.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Merrini vetë të dhënat me thirrjet e mësipërme të API-së ose me klientin."
   }
 }

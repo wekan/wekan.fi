@@ -479,5 +479,13 @@
     "for the": "rag restrennow a’n eghen",
     ", or": "po",
     "The fetched JSON can be imported like an export file:": "Y hyll’ta ynperthi an JSON kerys avel restren esperth:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "An hyns HTTP yw",
+    "with the fetched JSON (": "– danvon an JSON kerys (",
+    ") as": ") y’n park",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". Ny gemmer an API REST tokyn. Kergh an data kyns oll ha’y dhanvon wosa henna.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Folen an ynporth a gerg an notennow dhyworth Google. Gans an API REST, kergh an notennow ty dha honan gans an keth tokyn ha’ga danvon.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Kergh an data ty dha honan gans an galwennow API a-ugh po gans an arwolyas."
   }
 }

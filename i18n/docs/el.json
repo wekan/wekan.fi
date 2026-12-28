@@ -479,5 +479,13 @@
     "for the": "για αρχεία",
     ", or": "ή",
     "The fetched JSON can be imported like an export file:": "Μπορείτε να εισαγάγετε το JSON που ανακτήσατε όπως ένα αρχείο εξαγωγής:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Η διαδρομή HTTP είναι",
+    "with the fetched JSON (": "– στείλτε τα δεδομένα JSON που ανακτήσατε (",
+    ") as": ") στο πεδίο",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". Το REST API δεν δέχεται διακριτικό. Πρώτα ανακτήστε τα δεδομένα και μετά στείλτε τα.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Η σελίδα εισαγωγής ανακτά τις σημειώσεις από την Google. Όταν χρησιμοποιείτε το REST API, ανακτήστε εσείς τις σημειώσεις με το ίδιο διακριτικό και στείλτε τις.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Ανακτήστε τα δεδομένα με τις παραπάνω κλήσεις API ή με το πρόγραμμα πελάτη."
   }
 }

@@ -480,5 +480,13 @@
     "for the": "ошондай файлдар өсөн",
     ", or": "йәки",
     "The fetched JSON can be imported like an export file:": "Алынған JSON мәғлүмәтен экспорт файлы кеүек импортларға мөмкин:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP юлы",
+    "with the fetched JSON (": "– алынған JSON мәғлүмәтен ебәрегеҙ (",
+    ") as": ") был яланда",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API токен ҡабул итмәй. Тәүҙә мәғлүмәтте алығыҙ, шунан уны ебәрегеҙ.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Импорт бите яҙмаларҙы Google аша ала. REST API ҡулланғанда шул уҡ токен менән яҙмаларҙы үҙегеҙ алығыҙ һәм ебәрегеҙ.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". JSON мәғлүмәтен үрҙәге API һорауҙары йәки клиент ярҙамында үҙегеҙ алығыҙ."
   }
 }

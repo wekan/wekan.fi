@@ -479,5 +479,13 @@
     "for the": "per i schedarii",
     ", or": "o",
     "The fetched JSON can be imported like an export file:": "Pudete impurtà u JSON ricuperatu cum’è un schedariu d’espurtazione:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "U percorsu HTTP hè",
+    "with the fetched JSON (": "– mandate u JSON ricuperatu (",
+    ") as": ") in u campu",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". L’API REST ùn accetta micca un gettone. Ricuperate prima i dati è dopu mandateli.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". A pagina d’impurtazione ricupereghja e note da Google. Cù l’API REST, ricuperate voi e note cù u listessu gettone è mandatele.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Ricuperate i dati cù e chjame à l’API quì sopra o cù u cliente."
   }
 }

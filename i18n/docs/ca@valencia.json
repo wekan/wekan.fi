@@ -475,5 +475,13 @@
     "for the": "per als fitxers",
     ", or": "o",
     "The fetched JSON can be imported like an export file:": "Pots importar el JSON obtingut com un fitxer d’exportació:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "La ruta HTTP és",
+    "with the fetched JSON (": "– envia el JSON obtingut (",
+    ") as": ") al camp",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". L’API REST no accepta cap testimoni. Primer obtén les dades i després envia-les.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". La pàgina d’importació obté les notes de Google. Si fas servir l’API REST, obtén les notes tu mateix amb el mateix testimoni i envia-les.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Obtén les dades amb les crides a l’API anteriors o amb el client."
   }
 }

@@ -476,5 +476,13 @@
     "for the": "fyrir skrár af gerðinni",
     ", or": "eða",
     "The fetched JSON can be imported like an export file:": "Þú getur flutt sóttu JSON-gögnin inn eins og útflutningsskrá:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP-slóðin er",
+    "with the fetched JSON (": "– sendu sóttu JSON-gögnin (",
+    ") as": ") í reitnum",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API tekur ekki við tákni. Sæktu gögnin fyrst og sendu þau síðan.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Innflutningssíðan sækir glósurnar frá Google. Ef þú notar REST API skaltu sækja glósurnar sjálfur með sama tákni og senda þær.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Sæktu gögnin sjálfur með API-köllunum hér að ofan eða með biðlaranum."
   }
 }

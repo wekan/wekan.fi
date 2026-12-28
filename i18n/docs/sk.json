@@ -479,5 +479,13 @@
     "for the": "pre súbory",
     ", or": "alebo",
     "The fetched JSON can be imported like an export file:": "Získané údaje JSON môžete importovať rovnako ako exportovaný súbor:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Cesta HTTP je",
+    "with the fetched JSON (": "– odošlite získané údaje JSON (",
+    ") as": ") v poli",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". Rozhranie REST API neprijíma token. Najprv načítajte údaje a potom ich odošlite.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Stránka importu načíta poznámky zo služby Google. Pri použití REST API načítajte poznámky sami pomocou rovnakého tokenu a odošlite ich.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Načítajte údaje sami pomocou vyššie uvedených volaní API alebo klienta."
   }
 }

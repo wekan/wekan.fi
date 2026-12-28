@@ -480,5 +480,13 @@
     "for the": "po les fitchîs",
     ", or": "ou",
     "The fetched JSON can be imported like an export file:": "Vos ploz abaguer les dnêyes JSON rapexhêyes come on fitchî d’ ebagaedje:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Li tchmin HTTP c’ est",
+    "with the fetched JSON (": "– evoyîz les dnêyes JSON rapexhêyes (",
+    ") as": ") el tchamp",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". L’ API REST n’ accepte nén di djeton. Rapexhîz les dnêyes d’ abôrd et evoyîz les après.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Li pådje d’ abagaedje rapexhe les notes di Google. Avou l’ API REST, rapexhîz vos-minmes les notes avou l’ minme djeton et evoyîz les.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Rapexhîz vos-minmes les dnêyes avou les houcaedjes API chal å dzeu ou avou l’ cliyint."
   }
 }

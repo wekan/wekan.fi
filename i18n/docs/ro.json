@@ -478,5 +478,13 @@
     "for the": "pentru fișiere",
     ", or": "sau",
     "The fetched JSON can be imported like an export file:": "Puteți importa datele JSON preluate la fel ca un fișier de export:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Ruta HTTP este",
+    "with the fetched JSON (": "– trimiteți datele JSON preluate (",
+    ") as": ") în câmpul",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". Interfața API REST nu acceptă un token. Mai întâi preluați datele, apoi trimiteți-le.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Pagina de import preia notițele de la Google. Dacă folosiți API-ul REST, preluați singuri notițele cu același token și trimiteți-le.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Preluați datele folosind apelurile API de mai sus sau clientul."
   }
 }

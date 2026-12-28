@@ -477,5 +477,13 @@
     "for the": "per datotecas",
     ", or": "u",
     "The fetched JSON can be imported like an export file:": "Vus pudais importar las datas JSON retschavidas sco ina datoteca d’export:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "La via HTTP è",
+    "with the fetched JSON (": "– tramettai las datas JSON retschavidas (",
+    ") as": ") en il champ",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". L’API REST n’accepta nagin token. Emprim retrai las datas e lura las tramettai.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". La pagina d’import retira las notas da Google. Cun l’API REST retrai sezs las notas cun il medem token e las tramettai.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Retrai sezs las datas cun ils cloms API surmenziunads u cun il client."
   }
 }

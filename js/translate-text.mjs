@@ -30,7 +30,12 @@ export function translator(dictionary, page) {
   ].some(path => page === '/docs/Features/' + path) && docs['@action-steps'];
   // API arguments and access requirements have a specific meaning in reference tables.
   const api = page?.startsWith('/docs/API/') && docs?.['@api'];
-  const sources = [docs?.[page], api, archivePage && archive, reportMenu, actionSteps, docs?.['*'], dictionary].filter(Boolean);
+  // These three POST examples wrap inline JSON and the board field.
+  // Keep the fragment ") as" out of unrelated instructions.
+  const fetched = docs?.['@fetched-json'] && page.startsWith(imports) &&
+    ['Google-Keep/', 'Google-Tasks/', 'Microsoft-To-Do/'].includes(page.slice(imports.length)) &&
+    docs['@fetched-json'];
+  const sources = [docs?.[page], api, archivePage && archive, reportMenu, actionSteps, fetched, docs?.['*'], dictionary].filter(Boolean);
 
   function lookup(key) {
     const source = sources.find(entries => Object.hasOwn(entries, key));

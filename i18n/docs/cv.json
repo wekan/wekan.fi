@@ -480,5 +480,13 @@
     "for the": "ҫак файлсем валли",
     ", or": "е",
     "The fetched JSON can be imported like an export file:": "Илнӗ JSON даннӑйӗсене экспорт файлӗ пек импортлама пулать:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP ҫулӗ",
+    "with the fetched JSON (": "– илнӗ JSON даннӑйӗсене ярӑр (",
+    ") as": ") ҫак хирте",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API токен йышӑнмасть. Малтан даннӑйсене илӗр, унтан вӗсене ярӑр.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Импорт страници асӑрхаттарусене Google системинчен илет. REST API усӑ курсан ҫав токенпах вӗсене хӑвӑр илӗр те ярӑр.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Даннӑйсене ҫӳлерех кӑтартнӑ API ыйтӑвӗсем е клиент пулӑшнипе хӑвӑр илӗр."
   }
 }

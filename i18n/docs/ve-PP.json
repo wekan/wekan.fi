@@ -476,5 +476,13 @@
     "for the": "nägeziš failoiš",
     ", or": "vai",
     "The fetched JSON can be imported like an export file:": "Sadud JSON-tiedod sab tuoda kuti vidud failan:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP-polku om",
+    "with the fetched JSON (": "– läheta sadud JSON-tiedod (",
+    ") as": ") kentäs",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ei ota tokenad. Ezmäl vaihel sa tiedod, jäl’ges läheta ne.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Tujomisen lehtpol’ sab muštokirjutused Google-päi. REST API:nke sa iče muštokirjutused samal tokenal da läheta ne.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Sa tiedod iče ülähižil API-kucuil vai klientanke."
   }
 }

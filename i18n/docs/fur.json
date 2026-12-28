@@ -479,5 +479,13 @@
     "for the": "pai files",
     ", or": "o",
     "The fetched JSON can be imported like an export file:": "Tu puedis impuartâ il JSON otignût come un file di esportazion:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Il percors HTTP al è",
+    "with the fetched JSON (": "– mande il JSON otignût (",
+    ") as": ") tal cjamp",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". La API REST no acete un token. Prime recupere i dâts e dopo mandiju.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". La pagjine di importazion e recupere lis notis di Google. Cu la API REST, recupere tu lis notis cul stes token e mandilis.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Recupere tu i dâts cu lis clamadis API parsore o cul client."
   }
 }

@@ -480,5 +480,13 @@
     "for the": "šio tipo failams",
     ", or": "arba",
     "The fetched JSON can be imported like an export file:": "Gautus JSON duomenis galite importuoti kaip eksportuotą failą:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP maršrutas yra",
+    "with the fetched JSON (": "– siųskite gautus JSON duomenis (",
+    ") as": ") lauke",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API nepriima prieigos rakto. Pirmiausia gaukite duomenis, tada juos išsiųskite.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Importavimo puslapis gauna pastabas iš Google. Naudodami REST API patys gaukite pastabas su tuo pačiu prieigos raktu ir jas išsiųskite.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Gaukite duomenis patys naudodami pirmiau pateiktas API užklausas arba kliento programą."
   }
 }

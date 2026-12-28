@@ -478,5 +478,13 @@
     "for the": "għal fajls tat-tip",
     ", or": "jew",
     "The fetched JSON can be imported like an export file:": "Tista’ timporta l-JSON miksub bħal fajl ta’ esportazzjoni:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Ir-rotta HTTP hija",
+    "with the fetched JSON (": "– ibgħat il-JSON miksub (",
+    ") as": ") fil-kamp",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". L-API REST ma taċċettax token. L-ewwel ġib id-data u mbagħad ibgħatha.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Il-paġna tal-importazzjoni ġġib in-noti minn Google. Bl-API REST, ġib in-noti int stess bl-istess token u ibgħathom.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Ġib id-data int stess bis-sejħiet tal-API ta’ hawn fuq jew bil-klijent."
   }
 }

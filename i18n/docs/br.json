@@ -481,5 +481,13 @@
     "for the": "evit ar restroù",
     ", or": "pe",
     "The fetched JSON can be imported like an export file:": "Gallout a rit enporzhiañ ar JSON tapet evel ur restr ezporzhiañ:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "An hent HTTP eo",
+    "with the fetched JSON (": "– kasit ar JSON tapet (",
+    ") as": ") er vaezienn",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". Ne zegemer ket an API REST ur jedouer. Tapit ar roadennoù da gentañ ha kasit anezho da c’houde.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ar bajenn enporzhiañ a dap an notennoù digant Google. Gant an API REST, tapit an notennoù hoc’h-unan gant ar memes jedouer ha kasit anezho.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Tapit ar JSON hoc’h-unan gant galvoù an API a-us pe gant an arval."
   }
 }

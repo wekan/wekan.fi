@@ -479,5 +479,13 @@
     "for the": "pro archìvios",
     ", or": "o",
     "The fetched JSON can be imported like an export file:": "Podes importare su JSON otentu comente un’archìviu de esportatzione:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Su percursu HTTP est",
+    "with the fetched JSON (": "– imbia su JSON otentu (",
+    ") as": ") in su campu",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". S’API REST no atzetat perunu token. Prima otène sos datos e pustis imbia·los.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Sa pàgina de importatzione otènet sas notas dae Google. Cun s’API REST, otène tue sas notas cun su matessi token e imbia·las.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Otène sos datos cun sas cramadas API de subra o cun su cliente."
   }
 }

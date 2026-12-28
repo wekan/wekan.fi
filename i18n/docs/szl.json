@@ -479,5 +479,13 @@
     "for the": "do zbiorōw",
     ", or": "abo",
     "The fetched JSON can be imported like an export file:": "Sebrane dane JSON idzie zaimportować jak wyeksportowany zbiōr:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Drōga HTTP to",
+    "with the fetched JSON (": "– poślij sebrane dane JSON (",
+    ") as": ") we polu",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API niy przijmuje żetōnu. Nojprzōd sebier dane, a potym je poślij.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Strōna importu bierze notatki z Google. Jak używŏsz REST API, sebier notatki sōm tym samym żetōnym i poślij je.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Sebier dane sōm bez wywołania API wyżyj abo bez klijynta."
   }
 }

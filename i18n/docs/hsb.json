@@ -478,5 +478,13 @@
     "for the": "za dataje",
     ", or": "abo",
     "The fetched JSON can be imported like an export file:": "Wotwołany JSON móžeće kaž eksportowanu dataju importować:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP-šćežka je",
+    "with the fetched JSON (": "– pósćelće wotwołany JSON (",
+    ") as": ") w polu",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API token njepřijima. Wotwołajće najprjedy daty a pósćelće je potom.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Importna strona wotwołuje noticy z Google. Z REST API wotwołajće noticy sami ze samsnym tokenom a pósćelće je.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Wotwołajće daty sami z horjeka podatej wuwołanjemi API abo z klientom."
   }
 }

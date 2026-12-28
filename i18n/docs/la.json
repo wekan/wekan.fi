@@ -479,5 +479,13 @@
     "for the": "pro fasciculis formae",
     ", or": "aut",
     "The fetched JSON can be imported like an export file:": "Data JSON accepta sicut fasciculus exportatus importari possunt:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Via HTTP est",
+    "with the fetched JSON (": "– mitte data JSON accepta (",
+    ") as": ") in campo",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". API REST tesseram non accipit. Primum data pete, deinde ea mitte.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Pagina importationis notas a Google petit. Si API REST uteris, eadem tessera notas ipse pete atque mitte.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Data ipse pete per vocationes API supra scriptas aut per programma clientis."
   }
 }

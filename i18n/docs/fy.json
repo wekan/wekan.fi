@@ -474,5 +474,13 @@
     "for the": "foar bestannen fan it type",
     ", or": "of",
     "The fetched JSON can be imported like an export file:": "Jo kinne de ophelle JSON-gegevens ymportearje lykas in eksportbestân:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "De HTTP-rûte is",
+    "with the fetched JSON (": "– stjoer de ophelle JSON-gegevens (",
+    ") as": ") yn it fjild",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". De REST-API akseptearret gjin token. Helje earst de gegevens op en stjoer se dêrnei.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". De ymportside hellet de notysjes fan Google op. Mei de REST-API helje jo sels de notysjes mei itselde token op en stjoere jo se.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Helje sels de gegevens op mei de boppesteande API-oanroppen of mei de kliïnt."
   }
 }

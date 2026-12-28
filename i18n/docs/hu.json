@@ -480,5 +480,13 @@
     "for the": "ennél a fájltípusnál",
     ", or": "vagy",
     "The fetched JSON can be imported like an export file:": "A lekért JSON-adatok ugyanúgy importálhatók, mint egy exportfájl:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "A HTTP-útvonal",
+    "with the fetched JSON (": "– küldje el a lekért JSON-adatokat (",
+    ") as": ") ebben a mezőben",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". A REST API nem fogad el tokent. Először kérje le, majd küldje el az adatokat.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Az importálási oldal lekéri a jegyzeteket a Google-tól. A REST API használatakor ugyanazzal a tokennel kérje le saját maga a jegyzeteket, majd küldje el őket.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Kérje le az adatokat a fenti API-hívásokkal vagy a klienssel."
   }
 }

@@ -477,5 +477,13 @@
     "for the": "fitxategi mota honetarako",
     ", or": "edo",
     "The fetched JSON can be imported like an export file:": "Eskuratutako JSONa esportazio-fitxategi bat bezala inporta dezakezu:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP bidea hau da",
+    "with the fetched JSON (": "– bidali eskuratutako JSONa (",
+    ") as": ") eremu honetan",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST APIak ez du tokenik onartzen. Lehenik eskuratu datuak eta gero bidali.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Inportazio-orriak Google-tik eskuratzen ditu oharrak. REST APIa erabiltzean, eskuratu oharrak zeuk token berarekin eta bidali.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Eskuratu datuak zeuk goiko API-deien bidez edo bezeroarekin."
   }
 }

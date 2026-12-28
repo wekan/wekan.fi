@@ -479,5 +479,13 @@
     "for the": "pe ’e file",
     ", or": "o",
     "The fetched JSON can be imported like an export file:": "Puó mpurtà ’o JSON scarrecato comme a nu file ’e spurtazione:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "’O percorso HTTP è",
+    "with the fetched JSON (": "– manna ’o JSON scarrecato (",
+    ") as": ") dint’ ’o campo",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". L’API REST nun accetta nu token. Primma scarreca ’e date e po’ mànnale.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". ’A paggena ’e mpurtazione scarreca ’e note ’a Google. Cu ll’API REST, scarreca tu ’e note cu ’o stesso token e mànnale.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Scarreca ’e date cu ’e chiamate API ’e ncoppa o cu ’o client."
   }
 }

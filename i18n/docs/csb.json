@@ -476,5 +476,13 @@
     "for the": "dlô lopków",
     ", or": "abò",
     "The fetched JSON can be imported like an export file:": "Zladërowóny JSON mòżesz zaimpòrtowac jak wëekspòrtowóny lopk:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Stegna HTTP to",
+    "with the fetched JSON (": "– wëslë zladërowóny JSON (",
+    ") as": ") w pòlu",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API nie przëjimô tokena. Nôprzód zladëjë pòdôwczi, a pòtem je wëslë.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Starńka impòrtu ladëje zôpiszczi z Google. Z REST API zladëjë je sóm z tim samim tokenã i wëslë je.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Zladëjë pòdôwczi sóm przez wëżi pòdóné wëwołania API abò przez klienta."
   }
 }

@@ -479,5 +479,13 @@
     "for the": "פֿאַר טעקעס פֿונעם טיפּ",
     ", or": "אָדער",
     "The fetched JSON can be imported like an export file:": "מע קען אימפּאָרטירן די באַקומעןע JSON־דאַטן ווי אַן עקספּאָרט־טעקע:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "דער HTTP־וועג איז",
+    "with the fetched JSON (": "– שיקט די באַקומעןע JSON־דאַטן (",
+    ") as": ") אינעם פֿעלד",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". דער REST API נעמט נישט אָן קיין זשעטאָן. נעמט קודם די דאַטן און שיקט זיי דערנאָך.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". דער אימפּאָרט־בלאַט נעמט די נאָטיצן פֿון Google. בײַם ניצן דעם REST API נעמט אַליין די נאָטיצן מיטן זעלבן זשעטאָן און שיקט זיי.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". נעמט אַליין די דאַטן מיט די אויבנדערמאָנטע API־אויפֿרופֿן אָדער מיטן קליענט."
   }
 }

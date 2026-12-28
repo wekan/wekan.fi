@@ -479,5 +479,13 @@
     "for the": "за файлове",
     ", or": "или",
     "The fetched JSON can be imported like an export file:": "Полученият JSON може да се импортира като файл за експортиране:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP маршрутът е",
+    "with the fetched JSON (": "– изпратете получените данни в JSON (",
+    ") as": ") в полето",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API не приема токен. Първо извлечете данните и след това ги изпратете.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Страницата за импортиране извлича бележките от Google. При работа с REST API сами извлечете бележките със същия токен и ги изпратете.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Извлечете данните сами чрез горните извиквания на API или чрез клиента."
   }
 }

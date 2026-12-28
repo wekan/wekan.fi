@@ -523,5 +523,13 @@
     "for the": "для файлов",
     ", or": "или",
     "The fetched JSON can be imported like an export file:": "Полученные данные JSON можно импортировать так же, как файл экспорта:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Маршрут HTTP",
+    "with the fetched JSON (": "– отправьте полученные данные JSON (",
+    ") as": ") в поле",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API не принимает токен. Сначала получите данные, затем отправьте их.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Страница импорта загружает заметки из Google. При работе с REST API самостоятельно получите заметки с тем же токеном и отправьте их.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Получите данные самостоятельно с помощью приведённых выше вызовов API или клиента."
   }
 }

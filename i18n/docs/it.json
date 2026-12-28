@@ -520,5 +520,13 @@
     "for the": "per i file",
     ", or": "oppure",
     "The fetched JSON can be imported like an export file:": "Puoi importare il JSON recuperato come un file di esportazione:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "Il percorso HTTP è",
+    "with the fetched JSON (": "– invia il JSON recuperato (",
+    ") as": ") nel campo",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". L’API REST non accetta un token. Prima recupera i dati e poi inviali.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". La pagina di importazione recupera le note da Google. Se usi l’API REST, recupera le note con lo stesso token e inviale.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Recupera i dati con le chiamate API indicate sopra o con il client."
   }
 }

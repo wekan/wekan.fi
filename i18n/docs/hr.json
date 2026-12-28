@@ -479,5 +479,13 @@
     "for the": "za datoteke",
     ", or": "ili",
     "The fetched JSON can be imported like an export file:": "Dohvaćeni JSON možete uvesti kao izvezenu datoteku:"
+  },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP putanja je",
+    "with the fetched JSON (": "– pošaljite dohvaćeni JSON (",
+    ") as": ") u polju",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ne prihvaća token. Najprije dohvatite podatke, a zatim ih pošaljite.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Stranica za uvoz dohvaća bilješke s Googlea. Ako upotrebljavate REST API, sami dohvatite bilješke istim tokenom i pošaljite ih.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Sami dohvatite podatke prethodno navedenim API pozivima ili klijentom."
   }
 }
