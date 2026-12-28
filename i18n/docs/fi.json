@@ -240,7 +240,11 @@
     "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Valikkokohta on piilotettu Sandstorm- ja OAuth2/OIDC-tileiltä.",
     "Site administrators only.": "Vain sivuston ylläpitäjille.",
     "Search is case-insensitive.": "Haku ei erottele isoja ja pieniä kirjaimia.",
-    "The pane is read-only.": "Tämän näkymän tietoja voi vain lukea."
+    "The pane is read-only.": "Tämän näkymän tietoja voi vain lukea.",
+    "Off by default.": "Oletuksena pois käytöstä.",
+    "Organization administrators see only the colour picker.": "Organisaation ylläpitäjälle näkyy vain värivalitsin.",
+    "Organization administrators see only members of the organizations they manage.": "Organisaation ylläpitäjä näkee vain hallinnoimiensa organisaatioiden jäsenet.",
+    "Organization administrators see only the organizations they manage.": "Organisaation ylläpitäjä näkee vain hallinnoimansa organisaatiot."
   },
   "/docs/Security/": {
     "Protect your account": "Suojaa tilisi",

@@ -61,7 +61,11 @@
     "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Zëri i menusë është i fshehur për llogaritë Sandstorm dhe OAuth2/OIDC.",
     "Site administrators only.": "Vetëm për administratorët e sajtit.",
     "Search is case-insensitive.": "Kërkimi nuk bën dallim mes shkronjave të mëdha dhe të vogla.",
-    "The pane is read-only.": "Ky panel është vetëm për lexim."
+    "The pane is read-only.": "Ky panel është vetëm për lexim.",
+    "Off by default.": "Çaktivizuar si parazgjedhje.",
+    "Organization administrators see only the colour picker.": "Administratorët e organizatave shohin vetëm përzgjedhësin e ngjyrave.",
+    "Organization administrators see only members of the organizations they manage.": "Administratorët e organizatave shohin vetëm anëtarët e organizatave që administrojnë.",
+    "Organization administrators see only the organizations they manage.": "Administratorët e organizatave shohin vetëm organizatat që administrojnë."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Pranon skedarë, drejtori me skedarë ose skedarë",

@@ -58,12 +58,9 @@ See the pages above.
 
 ### What it is
 
-Every user on the instance: username, e-mail, whether they are an admin, the
-feature profile that applies to them, whether the account is active, which
-countries they sign in from, lockout status, when they were last active, and
-when the account was created. It is where a site administrator creates, edits,
-deactivates, unlocks, impersonates, anonymizes and deletes accounts, and puts
-people into teams.
+People lists every account on this WeKan with its email, admin status, feature profile, active state, sign-in countries, lock status, last activity and creation date. It is where you create, edit, deactivate, unlock, impersonate, anonymize and delete accounts.
+
+**Organization administrators see only members of the organizations they manage.** `/admin/people/people`
 
 ### Read more
 
@@ -82,6 +79,8 @@ people into teams.
 - [Table page](../../Table.md) - the shared table this pane uses.
 
 ### How to use it
+
+Search by username, name or email and press Enter, and narrow with Show and Team. Click New to create a user and Edit to change one. Click the active sign to deactivate or activate, and the red lock or Unlock All to unlock. The row menu has impersonate, anonymize and delete; tick several people and click Teams to change their teams.
 
 **Find people**
 

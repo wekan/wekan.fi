@@ -2,10 +2,9 @@
 
 ## What it is
 
-Custom translation strings: a language, the string to replace, and what it
-should say instead. They override the built-in translations for this instance,
-for example to use your organization's own word for "board" or to correct a
-string before the fix arrives from Transifex.
+Custom translation strings override WeKan's built-in texts on this instance, per language, for example to use your organization's own word for board or to correct a string before a fixed translation arrives.
+
+**Site administrators only.** `/admin/settings/translation`
 
 A string is stored per language, so the same string can be overridden
 differently in each. WeKan's own translations are not edited here — they come
@@ -21,6 +20,8 @@ from [Transifex](https://explore.transifex.com/wekan/wekan/).
   with.
 
 ## How to use it
+
+Press New, choose the language, enter the key of the string to replace (not the English sentence) and the text to show instead, then Save. Only the translation text of an existing row can be edited, and a row can be deleted from its menu. The overrides apply to text the server makes, such as emails; in the browser they currently show only for site administrators.
 
 **Add a string**
 

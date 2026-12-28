@@ -2,12 +2,11 @@
 
 ## What it is
 
-Every e-mail domain in use across the instance, with the number of users on it. A
-read-only [table page](../../Table.md): search on Enter, a total,
-`page X / N`, prev/next, one page at a time from the server.
+Domains lists every email domain used by accounts on this WeKan, with how many users each has. It is a quick way to see which organizations are on the instance and to spot an unexpected domain without reading the whole user list.
 
-It answers "who is on this instance, by organization" without reading the user list,
-and is the quickest way to spot an unexpected domain.
+**Site administrators only.** `/admin/people/domains`
+
+[Table page](../../Table.md) · **The pane is read-only.**
 
 ## Read more
 
@@ -23,10 +22,10 @@ and is the quickest way to spot an unexpected domain.
 1. Sign in as a site administrator.
 2. Open **Admin Panel**, **People**, then **Domains** in the left menu
    (`/admin/people/domains`). It sits beside **E-mail** and **Notifications**.
-3. Read the table: one row per domain, with how many users have it.
-4. To find one domain, type part of it into the search box and press Enter.
-5. Move between pages with the previous / next buttons; the total and
-   `page X / N` are shown with them.
+
+Read the table, one row per domain with its user count. Type part of a domain in the search box and press Enter to find it, and move between pages with the previous and next buttons. Nothing is stored; the table is counted fresh each time it is shown.
+
+`page X / N`
 
 ## How the numbers are calculated
 

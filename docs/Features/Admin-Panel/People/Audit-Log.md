@@ -2,13 +2,9 @@
 
 ## What it is
 
-`/admin/people/audit-log`, site administrators only.
+The audit log is the trail of what site administrators did, newest first: when, who, which action, whether it succeeded, its details and the address it came from. It answers who changed something and when for people, login, storage and backup settings.
 
-The audit log is the trail of what site administrators did: every
-administrative action, newest first, one row each - when, who, which action,
-whether it succeeded (a refused call is shown too, with its error), its
-arguments and the address it came from. It answers "who changed this, and
-when" for people, login, storage and backup changes.
+**Site administrators only.** `/admin/people/audit-log`
 
 ## Read more
 
@@ -26,11 +22,10 @@ when" for people, login, storage and backup changes.
 1. Sign in as a site administrator.
 2. Open **Admin Panel**, then **People**, then **Audit log** in the left menu
    (`/admin/people/audit-log`).
-3. The table shows **When**, **Administrator**, **Action**, **Details** (the
-   recorded arguments) and **IP**. A failed call is marked and its error is
-   shown beside the action.
-4. Use the **‹** and **›** buttons under the table to move between pages; the
-   line between them shows `page / pages (total)`.
+
+Read the table of When, Administrator, Action, Details and IP; a refused action is marked with its error. Type in the search box to narrow the rows by administrator, action or details, and use the arrows under the table to move between pages.
+
+**‹** `page / pages (total)` **›**
 
 **Data access**
 

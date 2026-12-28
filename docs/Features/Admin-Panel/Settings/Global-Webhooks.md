@@ -2,10 +2,9 @@
 
 ## What it is
 
-Outgoing webhooks for the whole instance, added and edited with the same form a
-board uses for its own webhooks — the difference is only that these fire for
-every board. A webhook is an address WeKan sends an HTTP POST to when something
-happens, so a chat, an automation server or another tool can react.
+Global webhooks send a message to another address, such as a chat or an automation server, whenever something happens on any board of this WeKan. They use the same form as a board's own webhooks. The pane also lists the internal hosts webhooks may reach and the login and registration webhook.
+
+**Site administrators only.** `/admin/settings/global-webhooks`
 
 Each webhook has a URL, a type, and the token used to sign the request.
 
@@ -28,6 +27,8 @@ network that any webhook may reach, and the
   and [Notification delivery](../../Notifications/Notification-Delivery.md).
 
 ## How to use it
+
+Fill in the empty form with a name, the address, an optional token and the type, one-way or two-way, and press Create. On a saved webhook you can disable it, choose which activities it sends and how it delivers, then Save. List hosts on WeKan's own network under Internal destinations, one per line, so webhooks are allowed to reach them.
 
 **Add a global webhook**
 

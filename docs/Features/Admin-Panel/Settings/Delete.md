@@ -2,13 +2,13 @@
 
 ## What it is
 
-Whether deleted content can be destroyed for good. Address:
-`/admin/settings/delete`. Site administrators only.
+Deleting in WeKan normally only marks lists, cards and attachments as deleted so they can be restored. This pane holds the one switch that lets a site administrator destroy such content for good.
 
-Deleting in WeKan is a **soft delete**: a deleted list, card or attachment is
-marked deleted and can be restored (undo, the card or list History, Admin Panel /
-Problems / Recovery). Nothing is destroyed in ordinary use. This pane is the one
-switch that lets a Global Admin remove such content physically.
+**Site administrators only.** `/admin/settings/delete`
+
+Off by default.
+
+**Undo** · **History** · [Admin Panel / Problems / Recovery](../Problems/Recovery.md)
 
 Until 2026-11-19 this pane was Admin Panel / Problems / Delete;
 `/admin/problems/delete` redirects here.
@@ -26,13 +26,9 @@ Until 2026-11-19 this pane was Admin Panel / Problems / Delete;
 
 ## How to use it
 
-1. Open **Admin Panel / Settings / Delete**.
-2. Tick **Enable permanent delete for Global Admin**. It is saved at once,
-   off by default, and turning it on deletes nothing by itself.
-3. A Global Admin now sees a delete icon where permanent delete is offered -
-   for example a list in the recycle bin, or an archived board together with
-   its attachments in the All Boards archive.
-4. Untick it again when you are done; the delete icons disappear.
+**Admin Panel / Settings / Delete** → **Enable permanent delete for Global Admin**
+
+Tick Enable permanent delete for Global Admin; it saves at once and deletes nothing by itself. Delete icons then appear where permanent delete is offered, such as a list in the recycle bin or an archived board in the All Boards archive. Every setting change and permanent delete attempt is recorded in Recovery. Untick it when you are done.
 
 GDPR account erasure is a separate path and does not depend on this switch.
 

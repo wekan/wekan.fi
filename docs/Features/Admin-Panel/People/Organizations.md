@@ -2,12 +2,9 @@
 
 ## What it is
 
-The organizations on this instance, and one restriction that belongs with them.
-An Organization groups users - by company, department or customer - so that
-boards can be shared with all of them at once, template boards can be shared
-with them, their members can be kept in step with a directory such as LDAP, and,
-with multitenancy on, one Organization can be a tenant of its own with its own
-domains, branding and administrators.
+Organizations group users by company, department or customer so boards and template boards can be shared with all of them, their members can be kept in step with a directory such as LDAP, and, with multitenancy, an organization can have its own domains, branding and admins.
+
+**Organization administrators see only the organizations they manage.** `/admin/people/organizations`
 
 ## Read more
 
@@ -25,6 +22,8 @@ domains, branding and administrators.
   groups.
 
 ## How to use it
+
+Click New in the first column's header to create one, Edit to change a row, and the row menu to delete it or appoint organization admins. Row switches for shared templates, adding members to boards and syncing members from the login provider save at once. Tick Add board members only from the same Organization to limit who can be added to boards.
 
 **Restrict who can be added to a board**
 

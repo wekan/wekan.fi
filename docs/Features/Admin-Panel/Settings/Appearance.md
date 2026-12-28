@@ -2,10 +2,9 @@
 
 ## What it is
 
-How this WeKan looks: what All Boards shows, dates, how wide a card opens, the
-URLs it links to, its product name, colours and logos. Address:
-`/admin/settings/appearance`. Every group except Change color is for site
-administrators; an Organization's own admin sees only Change color.
+Appearance decides how this WeKan looks and what All Boards shows: hidden parts such as public boards or board activities, who may create boards, the date format, how wide card details open, link addresses, the external issue tracker autolink, the product name, colours and logos.
+
+**Organization administrators see only the colour picker.** `/admin/settings/appearance`
 
 Until 2026-11-19 this pane was **Visibility**, and it also held which features
 the instance offers. Those are [Features](Features.md) and
@@ -32,10 +31,9 @@ redirects here.
 
 ## How to use it
 
-Open **Admin Panel / Settings / Appearance**. Each group has its own **Save**
-directly above the rule that closes it. A Save writes only its own group's
-fields, so saving one cannot carry half-typed edits from another. Change color
-has no Save.
+**Admin Panel / Settings / Appearance**
+
+Change the fields of one group and press that group's own Save, which stores only that group. Ticks under All Boards: Hide mean the thing is hidden, except boards every signed-in user can edit, which is ticked when allowed. Change color saves without a Save button and is the only group an organization's own admin sees.
 
 ### All Boards: Hide
 

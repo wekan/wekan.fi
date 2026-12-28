@@ -2,12 +2,11 @@
 
 ## What it is
 
-Outgoing email and two account settings: how WeKan sends mail (its own
-`MAIL_URL` environment setting, or a provider configured here), which e-mail
-domain may invite people when self-registration is off, and whether users may
-change their own address. The same pane also holds what WeKan does with mail
-that bounces, and the optional templates of the invite and activity e-mails.
-It is the pane Admin Panel / People opens on (`/admin/people/email`).
+The E-mail pane sets how WeKan sends mail, either through the server's own mail settings or through a provider configured here, and holds related settings: which email domain may invite people when self-registration is off, whether users may change their address, what to do with bounced mail, and the invite and activity email templates.
+
+**Site administrators only.** `/admin/people/email`
+
+**Admin Panel / People** → **E-mail**
 
 ## Read more
 
@@ -22,6 +21,8 @@ It is the pane Admin Panel / People opens on (`/admin/people/email`).
 - [Invite People](../../Member-Settings/Invite-People.md)
 
 ## How to use it
+
+Tick Enable below email settings, choose SMTP or a built-in provider, fill in its username, password and sender address and press Save; a saved password is kept when the field is left blank. Send a test email to yourself to check it works. Without the tick, the server's own mail settings stay in use. Empty template fields keep the built-in emails.
 
 **Send mail through a provider configured here**
 

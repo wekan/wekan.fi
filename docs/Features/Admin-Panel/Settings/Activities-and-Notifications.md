@@ -2,11 +2,13 @@
 
 ## What it is
 
-Three server-wide switches for deployments that must limit activity tracking
-([#5820](https://github.com/wekan/wekan/issues/5820)): stop recording who did
-what, stop sending notifications about it, or turn off watching. Address:
-`/admin/settings/activities`. Site administrators only. Each switch is saved as
-soon as it is ticked and is off by default.
+Three server-wide switches for sites that must limit activity tracking: stop recording who did what, stop sending notifications about activities, or stop users from watching boards, lists and cards.
+
+**Site administrators only.** `/admin/settings/activities`
+
+Off by default.
+
+[#5820](https://github.com/wekan/wekan/issues/5820)
 
 Until 2026-11-19 this pane was Admin Panel / Problems / Notifications;
 `/admin/problems/notifications` redirects here. It is not Admin Panel / People /
@@ -23,6 +25,8 @@ Notifications, which is about email notifications.
   notifications are sent when they are on.
 
 ## How to use it
+
+Tick a switch and it is saved at once. With activities off, nothing new is recorded and existing entries are no longer shown. With notifications off, no in-app, email or other notifications are sent. With watch off, nobody can change a watch level. Untick to turn it back on; activities not recorded meanwhile do not come back.
 
 1. Open **Admin Panel / Settings / Activities and notifications**.
 2. Tick the switch you need; it is saved at once:

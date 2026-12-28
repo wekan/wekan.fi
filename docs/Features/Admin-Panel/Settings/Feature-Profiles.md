@@ -2,12 +2,11 @@
 
 ## What it is
 
-A **feature profile** gives chosen users a smaller WeKan: it hides some of the
-optional features from the users, teams and organizations it is assigned to.
-Everybody else keeps seeing everything.
-[#6837](https://github.com/wekan/wekan/issues/6837).
+A feature profile gives chosen users, teams or organizations a smaller WeKan by hiding some optional features from them, while everybody else keeps seeing everything. It can hide the same features the Features pane can switch off.
 
-Only a **site administrator** sees and edits feature profiles.
+**Site administrators only.** `/admin/settings/feature-profiles`
+
+[#6837](https://github.com/wekan/wekan/issues/6837)
 
 ## Read more
 
@@ -20,6 +19,8 @@ Only a **site administrator** sees and edits feature profiles.
   [Organizations](../People/Organizations.md) in WeKan.
 
 ## How to use it
+
+Press Add profile, give it a name, tick the features it hides and list its users, teams and organizations, then press the pane's Save. Names that matched nobody are reported after saving and are not stored. Profiles are tried in page order, and the user's member menu tells them which profile hides how many features.
 
 ### Where
 

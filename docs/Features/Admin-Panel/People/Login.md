@@ -2,15 +2,9 @@
 
 ## What it is
 
-The Login pane decides what is allowed at sign-in - forgot password,
-self-registration, username change, self-deletion, the method selector - and
-holds every login setting that an environment variable configures, so a site
-administrator can override them without a restart: password login, the default
-method, how long a login lasts, automatic and idle logout, password rules,
-compulsory two-factor authentication, Windows single sign-on and
-Strict-Transport-Security. The menu entries under it (SAML, LDAP, OAuth2, CAS,
-Header login, OAuth login providers, Passwordless login) do the same for each
-login method.
+Login decides what is allowed at sign-in, such as forgot password, self-registration, username change, deleting one's own account and the method selector. It also lets you override the server's login settings without a restart, for example password login, the default method, session length, automatic logout, password rules and compulsory two-factor authentication.
+
+**Site administrators only.** `/admin/people/login`
 
 It was the **Registration** pane of Settings.
 
@@ -41,6 +35,8 @@ It was the **Registration** pane of Settings.
 - [Password length](../Problems/Password-length.md)
 
 ## How to use it
+
+Tick or untick the Login: Allow checkboxes; each saves on click. With self-registration off, use Invite People to invite addresses to chosen boards. In the settings form each field says which value is in effect; type or choose a value and save, or leave it empty or choose Default to fall back to the server's settings. Each login method has its own pane in the People menu.
 
 **What is allowed at sign-in**
 

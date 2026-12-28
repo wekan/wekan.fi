@@ -61,7 +61,11 @@
     "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Valið í valmyndini er fjalt fyri Sandstorm- og OAuth2/OIDC-kontur.",
     "Site administrators only.": "Bert fyri fyrisitarar av síðuni.",
     "Search is case-insensitive.": "Leitingin ger ikki mun á stórum og smáum bókstavum.",
-    "The pane is read-only.": "Henda rútin er bert til lesingar."
+    "The pane is read-only.": "Henda rútin er bert til lesingar.",
+    "Off by default.": "Sløkt sum standard.",
+    "Organization administrators see only the colour picker.": "Felagsskaparfyrisitarar síggja bara litveljaran.",
+    "Organization administrators see only members of the organizations they manage.": "Felagsskaparfyrisitarar síggja bara limir í felagsskapunum, sum teir fyrisita.",
+    "Organization administrators see only the organizations they manage.": "Felagsskaparfyrisitarar síggja bara felagsskapirnar, sum teir fyrisita."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Boðið tekur ímóti fílum, mappum við fílum ella fleiri",

@@ -2,10 +2,9 @@
 
 ## What it is
 
-Users' shareable template boards, browsable **by scope**: Organization, Team or
-e-mail Domain. The checkboxes choose which of those scopes are offered: which
-group kinds a template board may be shared with in All Boards / Templates, and
-which groupings this pane lists.
+Shared templates lets you browse users' shareable template boards by organization, team or email domain. The ticks also decide which kinds of group a template board may be shared with from All Boards / Templates.
+
+**Site administrators only.** `/admin/people/shared-templates`
 
 A board is shared into a scope by its owner; the per-organization and per-team
 **Shared Templates** switches in [Organizations](Organizations.md) and
@@ -23,6 +22,8 @@ pane is the instance-wide list of scopes to browse by.
   [Domains](Domains.md).
 
 ## How to use it
+
+Tick Organizations, Teams or Domains; each tick saves at once for the whole instance. Under each ticked scope you see every group, its users and their template boards, and clicking a template board opens it. Whether one group's templates reach its members is set per organization and team in their own panes.
 
 1. Open **Admin Panel**, **People**, **Shared templates**
    (`/admin/people/shared-templates`).

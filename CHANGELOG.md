@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Localize 23 Settings and People guides with shared application help. Describe organization administrator access and default settings across Europe, and test the translated search results. Thanks to xet7.
+
 - Translate the introductions and usage guidance for 22 Problems reports using WeKan’s help text. Include direct administrator URLs and check the translated search index. Thanks to xet7.
 
 - Use translated WeKan help and menu labels in twelve Member Settings guides. Check the translated search index for all twelve and search for language selection in English and the selected language. Thanks to xet7.

@@ -1,5 +1,6 @@
 // Exercise the deployed search engine using one language at a time.
 import assert from 'node:assert/strict';
+import administratorGuides from '../tests/administrator-guides.cjs';
 import { readFileSync } from 'node:fs';
 import { gunzipSync } from 'node:zlib';
 import init from '@sqlite.org/sqlite-wasm';
@@ -16,7 +17,6 @@ const formats = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
 const asana = formats + 'Asana/';
 const recovery = formats + 'Import-Run-Recovery/';
 const english = read('i18n/data/en.i18n.json');
-const reportGuides = Object.entries(read('tests/admin-report-guides.json'));
 const exportChanges = [
   ['Asana', 'JSON exports whose cards'],
   ['ClickUp', 'Ten more exports are written'],
@@ -219,22 +219,23 @@ try {
         }
       }
     }
-    for (const [guide, id] of reportGuides) {
-      const target = '/docs/Features/Admin-Panel/Problems/' + guide + '/';
-      const t = translator(dictionary, target);
-      for (const part of ['what-it-is', 'how-it-works']) {
-        const key = 'help-admin-problems-' + id + '-' + part + '-description';
+    for (const {page, keys, labels, id} of administratorGuides) {
+      const t = translator(dictionary, page);
+      const body = localized.get(page).body;
+      for (const key of keys) {
         const source = english[key];
         const value = t(source);
-        assert.ok(value && localized.get(target).body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + key);
-        if (id === 'broken-cards' && part === 'what-it-is') {
-          check(value, localized, name, target);
-          check(source, localized, name, target);
+        assert.ok(value && body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + key);
+        if (['problems-broken-cards', 'feature-profiles', 'domains'].includes(id) && key === keys[0]) {
+          check(value, localized, name, page);
+          check(source, localized, name, page);
         }
       }
       if (region(name) === 'Europe') {
-        const access = t('Site administrators only.');
-        assert.ok(access && localized.get(target).body.includes(access), name + ' ' + guide);
+        for (const label of labels) {
+          const value = t(label);
+          assert.ok(value && body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + page + ' ' + label);
+        }
       }
     }
     const sponsorship = '/sponsor/';

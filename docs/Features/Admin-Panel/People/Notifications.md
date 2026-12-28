@@ -2,11 +2,9 @@
 
 ## What it is
 
-The site-wide default for every notification WeKan can send: which notification
-services - the in-app **Notification tray** and **Email** - are on or off by
-default for everyone, and how each channel (e-mail, tray, webhooks) delivers by
-default: what a notification shows, how several are grouped, and when they are
-sent.
+The site-wide default for notifications: whether the in-app notification tray and email are on or off for everyone, and how email, the tray and outgoing webhooks deliver by default. Board settings and each member's own settings can override it for their own scope.
+
+**Site administrators only.** `/admin/people/notifications`
 
 This is the top of a 3-tier precedence chain: **Admin Panel default** → **Board
 override** → **Member override**. A board's Board Settings and a member's own
@@ -23,6 +21,8 @@ turned off here is off everywhere nothing more specific overrides it.
 - [E-mail](E-mail.md) - how the notification e-mails are sent.
 
 ## How to use it
+
+Choose Yes or No for Notification tray and for Email; the choice saves at once. Open a channel to set its layout, what it shows, how notifications are grouped and when they are sent, each saved at once. Board admins and members can pick Default to fall back to what you set here. The email-to-card settings are in the same pane.
 
 1. Open **Admin Panel**, **People**, **Notifications**
    (`/admin/people/notifications`), right below **E-mail** in the menu.

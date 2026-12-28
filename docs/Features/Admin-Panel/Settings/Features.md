@@ -2,14 +2,11 @@
 
 ## What it is
 
-What this WeKan offers. Address: `/admin/settings/features`. Site administrators
-only. A site administrator turns optional features - board views, helpers,
-Kanban and Scrum tools, card fields, SQRL, ActivityPub, read-only Rules and the
-Optional APIs - on or off for the whole instance. An unticked feature is hidden,
-and its server paths refuse it too
-([Settings enforced on the server](../Settings-Enforced-On-Server.md)); it is
-never deleted, and no permission changes. Until 2026-11-19 these groups were
-part of Settings / Visibility (now [Appearance](Appearance.md)).
+Features is where a site administrator turns optional parts of WeKan on or off for the whole instance: board views, helpers, Kanban and Scrum tools, card fields, Workload and capacity, Budget and billing, SQRL, ActivityPub, read-only Rules and the optional compatible APIs. Swimlanes and lists are always there.
+
+**Site administrators only.** `/admin/settings/features`
+
+Turning a feature off preserves permissions. See [Settings enforced on the server](../Settings-Enforced-On-Server.md). Until 2026-11-19 these groups were part of Settings / Visibility (now [Appearance](Appearance.md)).
 
 The pane has four groups, top to bottom: **Features**, **Rules** and **Optional
 APIs**, plus the two optional sign-in and publishing features below the Features
@@ -37,6 +34,8 @@ Save. Who among your users sees a feature is decided one level down, by
   and [Optional APIs](../../../API/Optional-APIs.md).
 
 ## How to use it
+
+Untick what this WeKan should not offer, including card fields no board should show, and press Save. An unticked feature disappears from everyone's interface and the server refuses it too, but its data is kept. You can require approval for features that a WeKan update adds, and name pilot users who still see features that are off.
 
 **Choose the features**
 

@@ -2,10 +2,11 @@
 
 ## What it is
 
-Labels used to belong to one board each. **Shared labels** (\#2761, \#4698) are
-kept in catalogs that boards use beside their own labels, so the same label -
-`Urgent`, `Customer`, `Bug` - has one name and one colour on every board that
-uses it:
+Shared labels give a label one name and one colour on many boards at once: on every board, on the boards of an organization, or on the boards of a team. Use them for labels such as Urgent or Customer that should look the same everywhere.
+
+**Site administrators only.** `/admin/settings/labels`
+
+\#2761 · \#4698
 
 | Catalog | Where it can be used |
 | --- | --- |
@@ -22,6 +23,8 @@ uses it:
   the groups a catalog can belong to.
 
 ## How to use it
+
+Add a label in the last row with a name, colour and catalog, then press Add shared label; each row saves or deletes on its own. On a card's labels, board members see the shared labels their board may use and click one to add it. Renaming or recolouring here changes it on every board, and deleting it leaves it on those boards as their own label.
 
 **Keep the catalogs (site admin)**
 

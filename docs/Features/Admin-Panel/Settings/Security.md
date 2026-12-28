@@ -2,10 +2,11 @@
 
 ## What it is
 
-Server-wide switches for what rich text may do and what may be imported or
-exported. Address: `/admin/settings/security`. Site administrators only. Each
-switch is saved as soon as it is ticked, is off by default, and is enforced on
-the server - hiding a menu item is never the only thing it does.
+Security holds server-wide switches for what rich text may do and what may be imported or exported. Use them to stop clickable links, show all formatted text as plain source, block imports or exports, limit the import size, leave out avatars, or replace real user identities with anonymous names.
+
+**Site administrators only.** `/admin/settings/security`
+
+Off by default.
 
 Until 2026-11-19 this pane was Admin Panel / Problems / Security;
 `/admin/problems/security` redirects here. It is a setting, not a report.
@@ -25,9 +26,9 @@ Until 2026-11-19 this pane was Admin Panel / Problems / Security;
 
 ## How to use it
 
-1. Open **Admin Panel / Settings / Security**.
-2. Tick the switches you need. Each is saved at once; **Largest import (MB)** is
-   saved when you leave the field.
+**Admin Panel / Settings / Security**
+
+Tick a switch and it is saved at once; the largest import size is saved when you leave the field, and an empty value means no limit. Every switch is off by default and is enforced by the server, so a turned-off import or export is refused even if someone calls it directly.
 
 **Rich text**
 

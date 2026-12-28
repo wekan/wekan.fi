@@ -2,8 +2,9 @@
 
 ## What it is
 
-Which board roles are allowed to perform each action — a checkbox list, not a table.
-Admin Panel users (global admins) always have every right, whatever is ticked here.
+Roles decides which board roles may invite people to a board, lets you build custom roles from what a board member may do, and shows what every role may do. Site administrators always have every right.
+
+**Site administrators only.** `/admin/people/roles`
 
 Today there is one action, **Allow Invite to Board**: which of the nine per-board
 roles may invite someone to a board they are on. Below it, **Custom roles** lets
@@ -22,6 +23,8 @@ Everything a role may do *inside* a board is described in
 - [Invite People](../../Member-Settings/Invite-People.md)
 
 ## How to use it
+
+Under Allow Invite to Board, tick the roles that may invite and press Save. Under Custom roles, type a name, tick what the role may do and press Add role; each row saves or deletes on its own, and board admins can then give the role to members. The Roles Status table shows the result of your ticks, even before you save.
 
 **Who may invite to a board**
 

@@ -2,11 +2,11 @@
 
 ## What it is
 
-The teams on this instance, and one restriction that belongs with them. A Team
-groups users who work together, so that a board can be shared with the whole
-team, template boards can be shared with it, its members can be kept in step
-with a directory such as LDAP, and the People list can be narrowed to one team.
-Teams work like [Organizations](Organizations.md), without the tenant part.
+Teams group users who work together so a board or template boards can be shared with the whole team, members can be kept in step with a directory such as LDAP, and the People list can be narrowed to one team. They work like organizations without the tenant part.
+
+**Site administrators only.** `/admin/people/teams`
+
+[Organizations](Organizations.md)
 
 ## Read more
 
@@ -21,6 +21,8 @@ Teams work like [Organizations](Organizations.md), without the tenant part.
 - [LDAP](../../Login-Page/LDAP.md) - syncing Teams from directory groups.
 
 ## How to use it
+
+Click New in the first column's header to create a team, Edit to change it, or the row menu to delete it. Row switches save at once. To put people into teams, tick them in Admin Panel / People / People and click Teams. Tick Add board members only from the same Team to limit who can be added to boards.
 
 **Restrict who can be added to a board**
 

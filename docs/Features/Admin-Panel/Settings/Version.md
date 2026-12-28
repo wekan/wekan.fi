@@ -2,11 +2,9 @@
 
 ## What it is
 
-The **first** pane of Settings, and the one that opens with the Admin Panel: what
-this WeKan is running - the WeKan version, how it was installed, the operating
-system, Meteor, the database and Node.js. It is what an admin usually comes here
-to read, or to paste into an issue. A **Check Version** button compares it with
-the newest released versions.
+The Version pane shows what this WeKan is running: the WeKan version and how it was installed, the operating system, Meteor, the database and Node.js. It is the first pane of Admin Panel / Settings and the information to copy into a bug report when asking for help.
+
+**Site administrators only.** `/admin/settings/version`
 
 It used to be a tab of its own in the Admin Panel bar, with a one-entry left menu.
 A page whose menu had a single entry was a page in name only, so it became this
@@ -29,6 +27,8 @@ pane; the old `/information` URL redirects to Settings.
   reason pages are slow.
 
 ## How to use it
+
+Read the table, which is grouped into Platform, OS, Meteor, Database and Node. Press Check Version to compare with the newest released WeKan, FerretDB, Meteor, Node and NPM versions; while it runs it says it is loading, and if the check fails you see one failure message instead.
 
 **Read what this WeKan is running**
 

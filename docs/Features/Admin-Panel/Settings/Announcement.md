@@ -2,14 +2,11 @@
 
 ## What it is
 
-One instance-wide banner: a checkbox to show it, and the text. A site
-administrator uses it to tell every signed-in user something at once - a
-maintenance break, a new address, a policy change.
+A site-wide banner for telling every signed-in user something at once, such as a maintenance break, a new address or a policy change. It is separate from a board's own announcement.
 
-The banner can be **dismissed permanently per user** — closing it stores the
-current announcement version on that user, so it does not come back on reload
-or when switching boards. Editing the text changes its version, and the banner
-reappears for everyone.
+**Site administrators only.** `/admin/settings/announcement`
+
+Off by default.
 
 This is not a board's own announcement, which a board admin writes for one
 board in the board menu, **Board announcement**.
@@ -24,19 +21,11 @@ board in the board menu, **Board announcement**.
 
 ## How to use it
 
-**Show an announcement**
+**Admin Panel / Settings / Announcement** → **Active System-Wide Announcement** → **Announcement from Administrator** → **Save**
 
-1. Open **Admin Panel / Settings / Announcement**
-   (`/admin/settings/announcement`).
-2. Tick **Active System-Wide Announcement**. The text box appears; the tick is
-   saved at once.
-3. Type the message under **Announcement from Administrator**.
-4. Press **Save**.
+Tick Active System-Wide Announcement, type the message and press Save. The banner appears at the top of Home, All Boards and the boards users are members of. A user can close it, and it stays closed for them until you change the text. Untick the checkbox to take it down for everybody.
 
-**Take it down**
-
-1. Untick **Active System-Wide Announcement**. The banner disappears for
-   everybody.
+The checkbox saves immediately. Changing the message creates a new version.
 
 **As a user**
 

@@ -2,9 +2,11 @@
 
 ## What it is
 
-Brute-force protection: how many failed sign-in attempts lock an account out,
-for how long, and within which time window the failures are counted. The pane
-is titled **Brute Force Protection Settings**.
+Brute force protection locks an account after too many failed sign-ins. This pane sets how many failures trigger a lockout, how long it lasts and the time window in which failures are counted, separately for existing usernames and for usernames that do not exist.
+
+**Site administrators only.** `/admin/people/locked-users`
+
+**Brute Force Protection Settings**
 
 Separate limits are kept for **known users** (an existing account: correct
 username, wrong password) and **unknown users** (a username with no account),
@@ -27,6 +29,8 @@ pane itself shows only the settings; it no longer lists the locked accounts.)
   shown in Admin Panel / Problems.
 
 ## How to use it
+
+Fill in the failures, lockout period and window, in seconds, for known and unknown users and press Save; the new values apply at once without a restart. To see and release locked accounts, open Admin Panel / People / People, choose Locked Users Only and click a red lock, or Unlock All.
 
 **Change the limits**
 

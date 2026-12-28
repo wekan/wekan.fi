@@ -2,10 +2,11 @@
 
 ## What it is
 
-What a browser reads about the app itself: extra tags in every page's `<head>`,
-the web manifest that lets WeKan be installed as a Progressive Web App, and the
-`assetlinks.json` that lets an Android app open WeKan links. WeKan installs as
-a PWA from the browser, with separate phone and desktop layouts.
+The PWA pane controls what browsers and phones read about WeKan itself: extra meta and link tags in every page, the web manifest used when WeKan is installed as an app, and the Android app links file that lets an Android app open WeKan links.
+
+**Site administrators only.** `/admin/settings/pwa`
+
+WeKan installs from the browser with separate phone and desktop layouts.
 
 The pane was called **Layout**. Everything that was in it about branding and
 All Boards moved to [Appearance](Appearance.md); what is left is:
@@ -29,6 +30,8 @@ All Boards moved to [Appearance](Appearance.md); what is left is:
   what `assetlinks.json` is for.
 
 ## How to use it
+
+Tick the part you want to customize, which saves at once, paste your tags or JSON and press Save. Invalid JSON is refused and nothing is saved. Meta tags are added only as meta elements, so scripts, styles and page-refreshing tags are dropped. With a switch off, WeKan uses its built-in defaults.
 
 **Custom head tags and the web manifest**
 
