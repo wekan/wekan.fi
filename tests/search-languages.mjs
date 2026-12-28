@@ -226,7 +226,7 @@ try {
         const source = english[key];
         const value = t(source);
         assert.ok(value && body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + key);
-        if (['problems-broken-cards', 'feature-profiles', 'domains'].includes(id) && key === keys[0]) {
+        if (['problems-broken-cards', 'feature-profiles', 'domains', 'ldap', 'backup'].includes(id) && key === keys[0]) {
           check(value, localized, name, page);
           check(source, localized, name, page);
         }
@@ -235,6 +235,10 @@ try {
         for (const label of labels) {
           const value = t(label);
           assert.ok(value && body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + page + ' ' + label);
+          if (label.startsWith('Leave enough free space')) {
+            check(value, localized, name, page);
+            check(label, localized, name, page);
+          }
         }
       }
     }

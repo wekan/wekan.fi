@@ -91,7 +91,11 @@
     "Off by default.": "Domyślnie wyłączone.",
     "Organization administrators see only the colour picker.": "Administratorzy organizacji widzą tylko narzędzie wyboru koloru.",
     "Organization administrators see only members of the organizations they manage.": "Administratorzy organizacji widzą tylko członków organizacji, którymi zarządzają.",
-    "Organization administrators see only the organizations they manage.": "Administratorzy organizacji widzą tylko organizacje, którymi zarządzają."
+    "Organization administrators see only the organizations they manage.": "Administratorzy organizacji widzą tylko organizacje, którymi zarządzają.",
+    "Compacting the database": "Kompaktowanie bazy danych",
+    "Back up the database first.": "Najpierw utwórz kopię zapasową bazy danych.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Zostaw wystarczająco dużo wolnego miejsca na drugą kopię. Podczas kompaktowania zapis jest wstrzymany.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Administratorzy organizacji mogą tworzyć kopie zapasowe tylko tablic organizacji, którymi zarządzają."
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Otwórz reguły w menu",

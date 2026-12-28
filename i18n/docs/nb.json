@@ -65,7 +65,11 @@
     "Off by default.": "Av som standard.",
     "Organization administrators see only the colour picker.": "Organisasjonsadministratorer ser bare fargevelgeren.",
     "Organization administrators see only members of the organizations they manage.": "Organisasjonsadministratorer ser bare medlemmer av organisasjonene de administrerer.",
-    "Organization administrators see only the organizations they manage.": "Organisasjonsadministratorer ser bare organisasjonene de administrerer."
+    "Organization administrators see only the organizations they manage.": "Organisasjonsadministratorer ser bare organisasjonene de administrerer.",
+    "Compacting the database": "Komprimering av databasen",
+    "Back up the database first.": "Ta en sikkerhetskopi av databasen først.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "La det være nok ledig plass til en kopi til. Skriving settes på pause under komprimeringen.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Organisasjonsadministratorer kan bare sikkerhetskopiere tavlene til organisasjonene de administrerer."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Kommandoen tar imot filer, mapper med filer eller",

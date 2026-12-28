@@ -65,7 +65,11 @@
     "Off by default.": "Podrazumijevano isključeno.",
     "Organization administrators see only the colour picker.": "Administratori organizacija vide samo birač boja.",
     "Organization administrators see only members of the organizations they manage.": "Administratori organizacija vide samo članove organizacija kojima upravljaju.",
-    "Organization administrators see only the organizations they manage.": "Administratori organizacija vide samo organizacije kojima upravljaju."
+    "Organization administrators see only the organizations they manage.": "Administratori organizacija vide samo organizacije kojima upravljaju.",
+    "Compacting the database": "Sažimanje baze podataka",
+    "Back up the database first.": "Prvo napravite sigurnosnu kopiju baze podataka.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Ostavite dovoljno slobodnog prostora za drugu kopiju. Upisivanje se zaustavlja tokom sažimanja.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Administratori organizacija mogu praviti sigurnosne kopije samo ploča organizacija kojima upravljaju."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Prihvata datoteke, direktorije s datotekama ili više",

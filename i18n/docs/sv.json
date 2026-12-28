@@ -151,7 +151,11 @@
     "Off by default.": "Avstängt som standard.",
     "Organization administrators see only the colour picker.": "Organisationsadministratörer ser bara färgväljaren.",
     "Organization administrators see only members of the organizations they manage.": "Organisationsadministratörer ser bara medlemmar i de organisationer de administrerar.",
-    "Organization administrators see only the organizations they manage.": "Organisationsadministratörer ser bara de organisationer de administrerar."
+    "Organization administrators see only the organizations they manage.": "Organisationsadministratörer ser bara de organisationer de administrerar.",
+    "Compacting the database": "Komprimering av databasen",
+    "Back up the database first.": "Säkerhetskopiera databasen först.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Lämna tillräckligt med ledigt utrymme för en andra kopia. Skrivningar pausas under komprimeringen.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Organisationsadministratörer kan bara säkerhetskopiera tavlor som tillhör de organisationer de administrerar."
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Öppna reglerna i menyn",

@@ -65,7 +65,11 @@
     "Off by default.": "Sløkt sum standard.",
     "Organization administrators see only the colour picker.": "Felagsskaparfyrisitarar síggja bara litveljaran.",
     "Organization administrators see only members of the organizations they manage.": "Felagsskaparfyrisitarar síggja bara limir í felagsskapunum, sum teir fyrisita.",
-    "Organization administrators see only the organizations they manage.": "Felagsskaparfyrisitarar síggja bara felagsskapirnar, sum teir fyrisita."
+    "Organization administrators see only the organizations they manage.": "Felagsskaparfyrisitarar síggja bara felagsskapirnar, sum teir fyrisita.",
+    "Compacting the database": "Samanseting av dátugrunninum",
+    "Back up the database first.": "Tak fyrst eitt trygdaravrit av dátugrunninum.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Lat nóg mikið av plássi vera tøkt til eitt avrit afturat. Skrivingin steðgar, meðan dátugrunnurin verður trýstur saman.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Felagsskaparfyrisitarar kunnu bara taka trygdaravrit av talvunum hjá felagsskapunum, sum teir fyrisita."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Boðið tekur ímóti fílum, mappum við fílum ella fleiri",

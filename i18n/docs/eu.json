@@ -62,7 +62,11 @@
     "Off by default.": "Berez desgaituta.",
     "Organization administrators see only the colour picker.": "Erakundeetako administratzaileek kolore-hautatzailea soilik ikusten dute.",
     "Organization administrators see only members of the organizations they manage.": "Erakundeetako administratzaileek kudeatzen dituzten erakundeetako kideak soilik ikusten dituzte.",
-    "Organization administrators see only the organizations they manage.": "Erakundeetako administratzaileek kudeatzen dituzten erakundeak soilik ikusten dituzte."
+    "Organization administrators see only the organizations they manage.": "Erakundeetako administratzaileek kudeatzen dituzten erakundeak soilik ikusten dituzte.",
+    "Compacting the database": "Datu-basea trinkotzea",
+    "Back up the database first.": "Egin lehenik datu-basearen babeskopia.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Utzi bigarren kopia baterako adina leku libre. Idazketak eten egiten dira trinkotzean.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Erakundeetako administratzaileek kudeatzen dituzten erakundeetako taulen babeskopiak soilik egin ditzakete."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Fitxategiak, fitxategiak dituzten direktorioak edo hainbat",

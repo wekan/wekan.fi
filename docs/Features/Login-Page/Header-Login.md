@@ -2,11 +2,9 @@
 
 ## What it is
 
-WeKan can delegate authentication to a trusted reverse proxy that performs SSO and
-passes the authenticated identity to WeKan in HTTP request headers ("header login",
-e.g. SiteMinder). When enabled, a request arriving through the trusted proxy with the
-configured identity header is logged in without a password. The account is
-created at the first such login.
+Header login lets a trusted reverse proxy that already did single sign-on tell WeKan who the user is, so the user is signed in without a password and the account is created at the first visit.
+
+HTTP · SiteMinder · SSO
 
 ## Read more
 
@@ -20,6 +18,10 @@ created at the first such login.
   [local login protocol tests](Testing.md)
 
 ## How to use it
+
+**Site administrators only.** **The pane is read-only.** `/admin/people/header-login`
+
+These settings are shown read-only here and cannot be saved from the Admin Panel, because a trusted proxy can sign in as anybody; they are set in the server's settings with a restart. The proxy must authenticate the user, send the identity headers and remove any such headers sent by clients, and only the listed proxy addresses are trusted.
 
 1. Configure the reverse proxy to authenticate the user and to send the
    identity in a header, for example `X-Auth-User`. The proxy must remove

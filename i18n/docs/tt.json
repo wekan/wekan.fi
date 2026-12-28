@@ -62,7 +62,11 @@
     "Off by default.": "Килешү буенча сүндерелгән.",
     "Organization administrators see only the colour picker.": "Оешма администраторлары төс сайлау коралын гына күрә.",
     "Organization administrators see only members of the organizations they manage.": "Оешма администраторлары үзләре идарә иткән оешмаларның әгъзаларын гына күрә.",
-    "Organization administrators see only the organizations they manage.": "Оешма администраторлары үзләре идарә иткән оешмаларны гына күрә."
+    "Organization administrators see only the organizations they manage.": "Оешма администраторлары үзләре идарә иткән оешмаларны гына күрә.",
+    "Compacting the database": "Мәгълүмат базасын тыгызлау",
+    "Back up the database first.": "Башта мәгълүмат базасының резерв күчермәсен ясагыз.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Икенче күчермә өчен җитәрлек буш урын калдырыгыз. Тыгызлау вакытында язу тукталып тора.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Оешма администраторлары үзләре идарә иткән оешмаларның такталарының гына резерв күчермәсен ясый ала."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Файлларны, файллары булган каталогларны яки",

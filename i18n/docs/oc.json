@@ -65,7 +65,11 @@
     "Off by default.": "Desactivat per defaut.",
     "Organization administrators see only the colour picker.": "Los administrators d’organizacions veson sonque lo selector de colors.",
     "Organization administrators see only members of the organizations they manage.": "Los administrators d’organizacions veson sonque los membres de las organizacions que gerisson.",
-    "Organization administrators see only the organizations they manage.": "Los administrators d’organizacions veson sonque las organizacions que gerisson."
+    "Organization administrators see only the organizations they manage.": "Los administrators d’organizacions veson sonque las organizacions que gerisson.",
+    "Compacting the database": "Compactatge de la basa de donadas",
+    "Back up the database first.": "Fasètz d’en primièr una còpia de seguretat de la basa de donadas.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Daissatz pro d’espaci liure per una segonda còpia. Las escrituras s’arrèstan pendent lo compactatge.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Los administrators d’organizacions pòdon far una còpia de seguretat sonque dels tablèus de las organizacions que gerisson."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accepta de fichièrs, de repertòris amb de fichièrs o de fichièrs",

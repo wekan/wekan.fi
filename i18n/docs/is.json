@@ -62,7 +62,11 @@
     "Off by default.": "Sjálfgefið er slökkt á þessu.",
     "Organization administrators see only the colour picker.": "Stjórnendur stofnana sjá aðeins litavalið.",
     "Organization administrators see only members of the organizations they manage.": "Stjórnendur stofnana sjá aðeins meðlimi stofnananna sem þeir stjórna.",
-    "Organization administrators see only the organizations they manage.": "Stjórnendur stofnana sjá aðeins þær stofnanir sem þeir stjórna."
+    "Organization administrators see only the organizations they manage.": "Stjórnendur stofnana sjá aðeins þær stofnanir sem þeir stjórna.",
+    "Compacting the database": "Þjöppun gagnagrunnsins",
+    "Back up the database first.": "Taktu fyrst öryggisafrit af gagnagrunninum.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Hafðu nóg pláss fyrir annað afrit. Skrif í gagnagrunninn stöðvast á meðan þjöppun stendur yfir.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Stjórnendur stofnana geta aðeins tekið öryggisafrit af töflum stofnananna sem þeir stjórna."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Skipunin tekur við skrám, möppum með skrám eða skrám á sniðinu",

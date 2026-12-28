@@ -2,6 +2,8 @@
 
 ## What it is
 
+These are the ready-made social login buttons: Google, GitHub, Facebook, Twitter, Meteor Developer, Weibo and Meetup. Each needs only the app id and secret the provider gives you, and they can be used alongside the generic OAuth2 login.
+
 Meteor's accounts system ships a login package for each of these providers
 (`accounts-google`, `accounts-github`, `accounts-facebook`, `accounts-twitter`,
 `accounts-meteor-developer`, `accounts-weibo`, `accounts-meetup`). WeKan wires
@@ -44,6 +46,10 @@ app id and the secret. Both kinds can be on at the same time.
 
 
 ## How to use it
+
+**Site administrators only.** `/admin/people/oauth`
+
+Create an app on the provider's developer site with WeKan's callback address, then enter its id and secret here and turn the provider on; a value saved here wins over the server's settings. A Sign in with button for that provider then appears on the sign-in page.
 
 ### Register the app at the provider
 

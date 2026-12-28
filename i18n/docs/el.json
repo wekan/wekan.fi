@@ -65,7 +65,11 @@
     "Off by default.": "Απενεργοποιημένο από προεπιλογή.",
     "Organization administrators see only the colour picker.": "Οι διαχειριστές οργανισμών βλέπουν μόνο τον επιλογέα χρώματος.",
     "Organization administrators see only members of the organizations they manage.": "Οι διαχειριστές οργανισμών βλέπουν μόνο τα μέλη των οργανισμών που διαχειρίζονται.",
-    "Organization administrators see only the organizations they manage.": "Οι διαχειριστές οργανισμών βλέπουν μόνο τους οργανισμούς που διαχειρίζονται."
+    "Organization administrators see only the organizations they manage.": "Οι διαχειριστές οργανισμών βλέπουν μόνο τους οργανισμούς που διαχειρίζονται.",
+    "Compacting the database": "Συμπύκνωση της βάσης δεδομένων",
+    "Back up the database first.": "Δημιουργήστε πρώτα αντίγραφο ασφαλείας της βάσης δεδομένων.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Αφήστε αρκετό ελεύθερο χώρο για δεύτερο αντίγραφο. Οι εγγραφές διακόπτονται προσωρινά κατά τη συμπύκνωση.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Οι διαχειριστές οργανισμών μπορούν να δημιουργούν αντίγραφα ασφαλείας μόνο για τους πίνακες των οργανισμών που διαχειρίζονται."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Δέχεται αρχεία, καταλόγους με αρχεία ή αρχεία",

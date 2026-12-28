@@ -65,7 +65,11 @@
     "Off by default.": "Alapértelmezés szerint kikapcsolva.",
     "Organization administrators see only the colour picker.": "A szervezeti rendszergazdák csak a színválasztót látják.",
     "Organization administrators see only members of the organizations they manage.": "A szervezeti rendszergazdák csak az általuk kezelt szervezetek tagjait látják.",
-    "Organization administrators see only the organizations they manage.": "A szervezeti rendszergazdák csak az általuk kezelt szervezeteket látják."
+    "Organization administrators see only the organizations they manage.": "A szervezeti rendszergazdák csak az általuk kezelt szervezeteket látják.",
+    "Compacting the database": "Az adatbázis tömörítése",
+    "Back up the database first.": "Először készítsen biztonsági másolatot az adatbázisról.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Hagyjon elég szabad helyet egy második példánynak. A tömörítés alatt az írás szünetel.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "A szervezeti rendszergazdák csak az általuk kezelt szervezetek tábláiról készíthetnek biztonsági másolatot."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Megadhat fájlokat, fájlokat tartalmazó könyvtárakat vagy több",

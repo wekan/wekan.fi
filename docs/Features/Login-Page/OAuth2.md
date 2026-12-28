@@ -2,13 +2,11 @@
 
 ## What it is
 
-OAuth2 / OpenID Connect (OIDC) login lets people sign in to WeKan with an
-account of another service, the identity provider, instead of a WeKan
-password: the sign-in page gets a **Sign in with Oidc** button (its text is
-set in Admin Panel / People / Login, **OIDC button text**), the provider asks
-who they are, and WeKan creates or finds the matching account. Unlike the
-fixed [OAuth providers](OAuth-Providers.md) (Google, GitHub, ...), this is
-generic: you give WeKan the provider's address and endpoints.
+OAuth2 and OpenID Connect login lets people sign in with an account at another service, such as Keycloak, Authelia or GitLab, instead of a WeKan password. Unlike the fixed social login providers, you point it at any provider by giving its addresses.
+
+**Admin Panel / People / Login** → **OIDC button text** → **Sign in with Oidc**
+
+[OAuth providers](OAuth-Providers.md)
 
 You can use some OAuth2 providers for logging into Wekan, for example:
 - [Auth0](./OAuth2.md#auth0) - works
@@ -38,6 +36,10 @@ You can ask your identity provider (LDAP, SAML etc) do they support adding OAuth
   [Zitadel](Zitadel.md)
 
 ## How to use it
+
+**Site administrators only.** `/admin/people/oidc`
+
+Register WeKan as an application at the provider, then enter its client id, secret, server address, endpoints and how its user fields map to WeKan here; a value saved here wins over the server's settings and applies at the next login without a restart. The sign-in page then shows a sign-in button whose text is set in the Login pane.
 
 1. At the identity provider, register WeKan as an application (client) and
    set its redirect URI to your `ROOT_URL` followed by `/_oauth/oidc`, for

@@ -65,7 +65,11 @@
     "Off by default.": "Изключено по подразбиране.",
     "Organization administrators see only the colour picker.": "Администраторите на организации виждат само инструмента за избор на цвят.",
     "Organization administrators see only members of the organizations they manage.": "Администраторите на организации виждат само членовете на организациите, които управляват.",
-    "Organization administrators see only the organizations they manage.": "Администраторите на организации виждат само организациите, които управляват."
+    "Organization administrators see only the organizations they manage.": "Администраторите на организации виждат само организациите, които управляват.",
+    "Compacting the database": "Уплътняване на базата данни",
+    "Back up the database first.": "Първо направете резервно копие на базата данни.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Оставете достатъчно свободно място за второ копие. Записването спира временно по време на уплътняването.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Администраторите на организации могат да архивират само таблата на организациите, които управляват."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Приема файлове, директории с файлове или няколко",

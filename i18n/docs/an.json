@@ -65,7 +65,11 @@
     "Off by default.": "Desactivau por defecto.",
     "Organization administrators see only the colour picker.": "Os administradors d'organizacions nomás veyen o selector de colors.",
     "Organization administrators see only members of the organizations they manage.": "Os administradors d'organizacions nomás veyen os miembros d'as organizacions que administran.",
-    "Organization administrators see only the organizations they manage.": "Os administradors d'organizacions nomás veyen as organizacions que administran."
+    "Organization administrators see only the organizations they manage.": "Os administradors d'organizacions nomás veyen as organizacions que administran.",
+    "Compacting the database": "Compactar a base de datos",
+    "Back up the database first.": "Fe primero una copia de seguranza d'a base de datos.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Deixa prou espacio libre pa una segunda copia. As escrituras s'aturan entre que se compacta.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Os administradors d'organizacions nomás pueden fer copias de seguranza d'os tablers d'as organizacions que administran."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accepta fichers, directorios con fichers u fichers",

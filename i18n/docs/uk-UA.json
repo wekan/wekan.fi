@@ -92,7 +92,11 @@
     "Off by default.": "За замовчуванням вимкнено.",
     "Organization administrators see only the colour picker.": "Адміністратори організацій бачать лише засіб вибору кольору.",
     "Organization administrators see only members of the organizations they manage.": "Адміністратори організацій бачать лише учасників тих організацій, якими вони керують.",
-    "Organization administrators see only the organizations they manage.": "Адміністратори організацій бачать лише ті організації, якими вони керують."
+    "Organization administrators see only the organizations they manage.": "Адміністратори організацій бачать лише ті організації, якими вони керують.",
+    "Compacting the database": "Ущільнення бази даних",
+    "Back up the database first.": "Спочатку створіть резервну копію бази даних.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Залиште достатньо вільного місця для другої копії. На час ущільнення запис призупиняється.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Адміністратори організацій можуть створювати резервні копії лише дощок тих організацій, якими вони керують."
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Відкрийте правила в меню",

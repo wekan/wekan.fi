@@ -65,7 +65,11 @@
     "Off by default.": "Ve výchozím nastavení vypnuto.",
     "Organization administrators see only the colour picker.": "Správci organizací vidí pouze výběr barvy.",
     "Organization administrators see only members of the organizations they manage.": "Správci organizací vidí pouze členy organizací, které spravují.",
-    "Organization administrators see only the organizations they manage.": "Správci organizací vidí pouze organizace, které spravují."
+    "Organization administrators see only the organizations they manage.": "Správci organizací vidí pouze organizace, které spravují.",
+    "Compacting the database": "Zhutnění databáze",
+    "Back up the database first.": "Nejprve databázi zálohujte.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Ponechte dostatek volného místa pro druhou kopii. Během zhutňování se zápis pozastaví.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Správci organizací mohou zálohovat pouze nástěnky organizací, které spravují."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Přijímá soubory, adresáře se soubory nebo soubory",

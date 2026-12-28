@@ -2,16 +2,16 @@
 
 ## What it is
 
+SAML login lets people sign in through your organization's identity provider instead of a WeKan password. The provider confirms who they are with a signed message and WeKan signs them in, creating the account at the first login.
+
+SAML 2.0 · Security Assertion Markup Language
+
 WeKan has SP-initiated SAML 2.0 login, built on the actively-maintained,
 MIT-licensed [`@node-saml/node-saml`](https://github.com/node-saml/node-saml)
 library (it does all SAML protocol / XML-signature handling; WeKan only wires
 it into Meteor's accounts system - see the `wekan-accounts-saml` package under
 `packages/wekan-accounts-saml/`).
 
-SAML (Security Assertion Markup Language) is the XML-based single sign-on
-standard many company identity providers speak: the user signs in at the
-identity provider (IdP), which sends WeKan a signed assertion saying who they
-are, and WeKan signs them in without a WeKan password. Original issue:
 [\#708](https://github.com/wekan/wekan/issues/708).
 
 ## Read more
@@ -79,6 +79,10 @@ configuration is in `server/saml.js` and `models/lib/samlConfig.js`.
 - https://github.com/github/securitylab
 
 ## How to use it
+
+**Site administrators only.** `/admin/people/saml`
+
+Enter the identity provider's sign-in address and signing certificate, this WeKan's issuer name and the other options in this pane, or in the server's settings; a value saved here wins over the server's. Once enabled, the sign-in page shows a Sign In with SAML button that takes the user to the identity provider and back.
 
 ### How to enable it
 

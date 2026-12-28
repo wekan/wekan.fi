@@ -65,7 +65,11 @@
     "Off by default.": "Pēc noklusējuma izslēgts.",
     "Organization administrators see only the colour picker.": "Organizāciju administratori redz tikai krāsu izvēlni.",
     "Organization administrators see only members of the organizations they manage.": "Organizāciju administratori redz tikai to organizāciju dalībniekus, kuras viņi pārvalda.",
-    "Organization administrators see only the organizations they manage.": "Organizāciju administratori redz tikai tās organizācijas, kuras viņi pārvalda."
+    "Organization administrators see only the organizations they manage.": "Organizāciju administratori redz tikai tās organizācijas, kuras viņi pārvalda.",
+    "Compacting the database": "Datubāzes saspiešana",
+    "Back up the database first.": "Vispirms izveidojiet datubāzes rezerves kopiju.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Atstājiet pietiekami daudz brīvas vietas otrai kopijai. Saspiešanas laikā rakstīšana tiek apturēta.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Organizāciju administratori var veidot rezerves kopijas tikai to organizāciju tāfelēm, kuras viņi pārvalda."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Var norādīt failus, mapes ar failiem vai",

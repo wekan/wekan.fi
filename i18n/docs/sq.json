@@ -65,7 +65,11 @@
     "Off by default.": "Çaktivizuar si parazgjedhje.",
     "Organization administrators see only the colour picker.": "Administratorët e organizatave shohin vetëm përzgjedhësin e ngjyrave.",
     "Organization administrators see only members of the organizations they manage.": "Administratorët e organizatave shohin vetëm anëtarët e organizatave që administrojnë.",
-    "Organization administrators see only the organizations they manage.": "Administratorët e organizatave shohin vetëm organizatat që administrojnë."
+    "Organization administrators see only the organizations they manage.": "Administratorët e organizatave shohin vetëm organizatat që administrojnë.",
+    "Compacting the database": "Ngjeshja e bazës së të dhënave",
+    "Back up the database first.": "Së pari krijoni një kopje rezervë të bazës së të dhënave.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Lini hapësirë të mjaftueshme për një kopje të dytë. Shkrimi pezullohet gjatë ngjeshjes.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Administratorët e organizatave mund të krijojnë kopje rezervë vetëm për tabelat e organizatave që administrojnë."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Pranon skedarë, drejtori me skedarë ose skedarë",

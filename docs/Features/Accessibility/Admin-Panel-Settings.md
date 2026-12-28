@@ -2,9 +2,9 @@
 
 ## What it is
 
-Whether the accessibility page is enabled, and its title and content. The page
-at `/accessibility` is where this WeKan tells its users how accessible it is -
-an accessibility statement - and who to contact about a barrier.
+The accessibility page is where this WeKan tells its users how accessible it is and whom to contact about a barrier. This pane turns that page on and sets its title and content.
+
+[Accessibility](README.md) · `/accessibility`
 
 For what WeKan does about accessibility in general — keyboard use, screen readers,
 contrast, right-to-left languages — see
@@ -22,8 +22,11 @@ contrast, right-to-left languages — see
 
 ## How to use it
 
-1. Open **Admin Panel / Settings / Accessibility**
-   (`/admin/settings/accessibility`). The first row, **Accessibility**, is a
+**Site administrators only.** `/admin/settings/accessibility`
+
+Tick Accessibility page enabled, which saves at once, then write the title and content and press Save. The content is formatted like a card description. Board members then find an Accessibility link in the board's right sidebar. Untick it to hide the link again.
+
+1. Open **Admin Panel / Settings / Accessibility**. The first row, **Accessibility**, is a
    link to the page itself.
 2. Tick **Accessibility page enabled**. The tick is saved at once, and the
    two text boxes appear.

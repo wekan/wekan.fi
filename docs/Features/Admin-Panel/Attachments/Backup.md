@@ -6,11 +6,7 @@ Backup pane without joining those boards.
 
 ## What it is
 
-Admin Panel / Attachments / Backup takes a backup archive of this WeKan now or
-on a schedule: the database text data, the attachments and the avatars, each a
-checkbox. A site admin backs up the whole instance; an Organization's admin
-backs up only that Organization's boards. The archives can be listed and
-restored from the same pane.
+Backup takes an archive of this WeKan now or on a schedule, with the text data, attachments and avatars as separate choices, and restores it. A site administrator backs up the whole instance or one organization; an organization's own admin backs up only its boards. Continuous backup instead streams every change so you can restore to any moment.
 
 Use [Backup and restore](../../../Backup/Backup.md) for the current illustrated
 guide: immediate and scheduled backups, instance/Organization scope, storage
@@ -33,6 +29,10 @@ different data. Choose the method and verify its restore before relying on it.
   [Attachments tab](README.md#backup).
 
 ## How to use it
+
+**Organization administrators can back up only the boards of the organizations they manage.** `/admin/attachments/backup`
+
+Choose the scope, tick what to include and press Backup now; a complete backup needs all three and the whole instance. Set a daily, weekly or monthly schedule and Save. Press List backups and restore one, either adding only missing data or replacing everything. In Continuous backup, set the target folder, contents and retention, then pick a restore point.
 
 **Take a backup now:**
 

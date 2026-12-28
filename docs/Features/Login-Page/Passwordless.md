@@ -2,12 +2,9 @@
 
 ## What it is
 
-Meteor's `accounts-passwordless` package lets a user sign in with a code that
-WeKan emails them, instead of a password. WeKan wires it in behind one switch,
-`PASSWORDLESS_ENABLED`. The email is a login factor, so this is only as strong
-as the user's mailbox. It is a convenience for people who forget passwords,
-not a second factor; for that see
-[Two-Factor Authentication](Two-Factor-Authentication.md).
+Passwordless login lets a user sign in with a one-time code that WeKan emails them, instead of a password. It is a convenience for people who forget passwords, not a second factor, and is only as safe as the user's mailbox.
+
+Meteor `accounts-passwordless` · `PASSWORDLESS_ENABLED` · [Two-Factor Authentication](Two-Factor-Authentication.md)
 
 ## Read more
 
@@ -18,6 +15,10 @@ not a second factor; for that see
 - [Forgot Password](Forgot-Password.md), which uses the same outgoing email
 
 ## How to use it
+
+**Site administrators only.** `/admin/people/passwordless`
+
+Make sure outgoing email works, then turn it on here; a value saved here wins over the server's settings. The sign-in page then offers to email a sign-in code: the user types their address, receives a code valid for a short time, enters it and is signed in.
 
 **Turn it on (administrator)**
 

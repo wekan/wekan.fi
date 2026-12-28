@@ -65,7 +65,11 @@
     "Off by default.": "Initio inactivum.",
     "Organization administrators see only the colour picker.": "Administratores sodalitatum solum instrumentum coloris eligendi vident.",
     "Organization administrators see only members of the organizations they manage.": "Administratores sodalitatum solos sodales earum sodalitatum quas administrant vident.",
-    "Organization administrators see only the organizations they manage.": "Administratores sodalitatum eas tantum sodalitates quas administrant vident."
+    "Organization administrators see only the organizations they manage.": "Administratores sodalitatum eas tantum sodalitates quas administrant vident.",
+    "Compacting the database": "Compactionem datorum efficere",
+    "Back up the database first.": "Primum exemplar subsidiarium datorum fac.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Spatium liberum satis amplum alteri exemplari relinque. Dum data comprimuntur, scriptio intermittitur.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Administratores sodalitatum exemplaria subsidiaria tabularum earum tantum sodalitatum quas administrant facere possunt."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accipit fasciculos, directoria fasciculorum aut fasciculos",

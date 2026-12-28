@@ -2,24 +2,22 @@
 
 ## Compacting the database
 
-Open **Admin Panel → Attachments → MongoDB GridFS Storage**
-(`/admin/attachments/gridfs`). A site administrator connected to the bundled
-FerretDB SQLite backend sees **Compact SQLite** here. WeKan checks the backend
-again when you confirm. It asks FerretDB to run one full compact operation
-on the application database. This runs SQLite VACUUM once for the entire file.
+**Site administrators only.** `/admin/attachments/gridfs`
 
-Back up the database first. Schedule downtime for writes and leave free disk
-space for a second copy of the database. Deleting [problem report ZIPs](../Problems/All-Logs.md)
-releases their storage for reuse. Compacting can return unused space to the
-filesystem. On MongoDB the existing compact action targets GridFS collections.
+**Admin Panel** → **Attachments** → **MongoDB GridFS Storage** → **Compact SQLite**
+
+Back up the database first.
+
+Leave enough free space for a second copy. Writes pause during compaction.
+
+With the bundled FerretDB SQLite backend, WeKan checks the backend again when you confirm and runs `VACUUM` once for the whole application database. On MongoDB the compact action targets GridFS collections.
+
+Deleting [problem report ZIPs](../Problems/All-Logs.md) releases their storage for reuse. Compacting can return unused space to the filesystem.
 
 ## What it is
 
-The Attachments tab of the Admin Panel says where files live, how big they may
-be, how they move between storages, and how they are backed up. Attachments are
-the files added to cards; avatars are the users' pictures; both can be kept in
-the filesystem, in MongoDB GridFS or in cloud storage (S3/MinIO, Azure Blob,
-Google Cloud Storage, WebDAV). One heading per menu entry below, in menu order.
+The Attachments panes decide where card attachments and avatars are stored, how big they may be, how long they are kept and how they move between storages. Files can be kept on the server's disk, in the database or in cloud storage such as S3, MinIO, Azure, Google Cloud Storage or WebDAV.
+
 **Backup** is first and is the pane that opens; arriving there also asks once
 whether a backup is already running, so an in-progress backup shows its status.
 
@@ -41,11 +39,15 @@ whether a backup is already running, so an in-progress backup shows its status.
 
 ## How to use it
 
-Open your member menu (top right) → **Admin Panel** → **Attachments**, then pick
-a pane from the left menu. Every pane has its own address,
-`/admin/attachments/<slug>` (the table at the end). A site admin sees every
-pane; an Organization's own admin sees only **Backup**, scoped to their
-Organizations. On Sandstorm, **Database migration** is not in the menu.
+**Default save storage** `/admin/attachments/default-save-storage`
+
+Organization administrators can back up only the boards of the organizations they manage.
+
+Pick a pane from the left menu. Set the storage new files go to, configure each storage with its own read and write switches, and move attachments or avatars from one storage to another. Limits sets upload and download sizes, Retention deletes old attachments after a number of days, and Database migration moves text data between MongoDB and FerretDB.
+
+**Admin Panel** → **Attachments** · `/admin/attachments/<slug>`
+
+Organization administrators see only **Backup**. On Sandstorm, **Database migration** is not in the menu.
 
 ### Backup
 

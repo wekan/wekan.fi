@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Localize administrator guidance for sign-in methods, accessibility, hosting, file storage and backups. Translate SQLite compaction precautions and organization backup limits across Europe and verify search results. Thanks to xet7.
+
 - Localize 23 Settings and People guides with shared application help. Describe organization administrator access and default settings across Europe, and test the translated search results. Thanks to xet7.
 
 - Translate the introductions and usage guidance for 22 Problems reports using WeKan’s help text. Include direct administrator URLs and check the translated search index. Thanks to xet7.

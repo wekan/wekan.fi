@@ -150,7 +150,11 @@
     "Off by default.": "Standardmäßig deaktiviert.",
     "Organization administrators see only the colour picker.": "Organisationsadministratoren sehen nur die Farbauswahl.",
     "Organization administrators see only members of the organizations they manage.": "Organisationsadministratoren sehen nur Mitglieder der von ihnen verwalteten Organisationen.",
-    "Organization administrators see only the organizations they manage.": "Organisationsadministratoren sehen nur die von ihnen verwalteten Organisationen."
+    "Organization administrators see only the organizations they manage.": "Organisationsadministratoren sehen nur die von ihnen verwalteten Organisationen.",
+    "Compacting the database": "Datenbank komprimieren",
+    "Back up the database first.": "Sichern Sie zuerst die Datenbank.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Lassen Sie genug freien Speicherplatz für eine zweite Kopie. Während der Komprimierung werden Schreibvorgänge angehalten.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Organisationsadministratoren können nur die Boards der von ihnen verwalteten Organisationen sichern."
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Regeln im Menü öffnen",

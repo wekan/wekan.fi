@@ -2,11 +2,9 @@
 
 ## What it is
 
-CAS (Central Authentication Service) is a single sign-on protocol: the user
-logs in once on the organization's CAS server, and applications such as WeKan
-trust the ticket the CAS server gives back. In WeKan, CAS signs the user in on
-the CAS server's own login page, so WeKan never sees the password. Please send
-pull requests if CAS login does not work.
+CAS is a single sign-on system: people log in once on your organization's CAS server, and WeKan trusts the ticket it gives back, so WeKan never sees the password.
+
+Central Authentication Service (CAS)
 
 ## Read more
 
@@ -19,6 +17,10 @@ pull requests if CAS login does not work.
   [local login protocol tests](Testing.md)
 
 ## How to use it
+
+**Site administrators only.** `/admin/people/cas`
+
+Enter the CAS server's base, login and validation addresses here and turn it on; a value saved here wins over the server's settings. Choose CAS as the default method in the Login pane, or let users pick it from the method selector. Signing in takes the browser to the CAS login page and back to WeKan, signed in.
 
 1. Set the CAS settings for your platform, or in **Admin Panel / People /
    CAS** (`/admin/people/cas`), where a saved value wins over the environment

@@ -65,7 +65,11 @@
     "Off by default.": "Vaikimisi välja lülitatud.",
     "Organization administrators see only the colour picker.": "Organisatsioonide administraatorid näevad ainult värvivalijat.",
     "Organization administrators see only members of the organizations they manage.": "Organisatsioonide administraatorid näevad ainult nende hallatavate organisatsioonide liikmeid.",
-    "Organization administrators see only the organizations they manage.": "Organisatsioonide administraatorid näevad ainult enda hallatavaid organisatsioone."
+    "Organization administrators see only the organizations they manage.": "Organisatsioonide administraatorid näevad ainult enda hallatavaid organisatsioone.",
+    "Compacting the database": "Andmebaasi tihendamine",
+    "Back up the database first.": "Tee esmalt andmebaasist varukoopia.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Jäta piisavalt vaba ruumi teise koopia jaoks. Tihendamise ajaks kirjutamine peatub.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Organisatsioonide administraatorid saavad varundada ainult enda hallatavate organisatsioonide tahvleid."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Sisendiks võib anda faile, failidega kaustu või mitu",

@@ -2,12 +2,9 @@
 
 ## What it is
 
-LDAP login lets people sign in to WeKan with the username and password they
-already have in the organization's directory: Active Directory, OpenLDAP,
-FreeIPA, 389 DS, Univention and others. WeKan checks the password against the
-directory, creates the WeKan account at the first login, and can keep names,
-emails, admin status, Organizations and Teams in step with the directory's
-users and groups, also by a background sync while nobody logs in.
+LDAP login lets people sign in with the username and password they already have in your directory, such as Active Directory or OpenLDAP. WeKan checks the password against the directory, creates the account at the first login and can keep names, emails, admin status, organizations and teams in step with the directory.
+
+The background sync also runs between sign-ins. Other directory options include FreeIPA, 389 DS and Univention.
 
 ## Read more
 
@@ -37,6 +34,10 @@ users and groups, also by a background sync while nobody logs in.
   [Teams](../Admin-Panel/People/Teams.md)
 
 ## How to use it
+
+**Site administrators only.** `/admin/people/ldap`
+
+Fill in the directory's address, port, encryption, base and how users are searched, then save; a saved value wins over the server's settings and Default gives the server's value back. Press Test LDAP Connection to try the settings in effect, and Sync LDAP users now to run the background sync at once. Choose LDAP as the default method in the Login pane.
 
 1. Set at least `LDAP_ENABLE=true`, `LDAP_HOST`, `LDAP_PORT`,
    `LDAP_ENCRYPTION` and `LDAP_BASEDN`, and how users are found

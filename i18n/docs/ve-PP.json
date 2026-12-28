@@ -62,7 +62,11 @@
     "Off by default.": "Algus om kändtud poi.",
     "Organization administrators see only the colour picker.": "Organizaciižiden administratorad nägeba vai karvan valičendan.",
     "Organization administrators see only members of the organizations they manage.": "Organizaciižiden administratorad nägeba vai niiden organizaciižiden členad, kudambid hö juhtaba.",
-    "Organization administrators see only the organizations they manage.": "Organizaciižiden administratorad nägeba vai nece organizaciižed, kudambid hö juhtaba."
+    "Organization administrators see only the organizations they manage.": "Organizaciižiden administratorad nägeba vai nece organizaciižed, kudambid hö juhtaba.",
+    "Compacting the database": "Tiedobazan tihedaks tegemo",
+    "Back up the database first.": "Tege edel tiedobazaspäi varakopii.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Jäta äijäl vabad sijad tošt kopijad varten. Kirjutamine peštaib tihedaks tegemon aigan.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Organizaciižiden administratorad voi teha varakopijad vai niiden organizaciižiden laudoispäi, kudambid hö juhtaba."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Voit anda failad, papkad failoidenke vai",

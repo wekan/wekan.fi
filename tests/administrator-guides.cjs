@@ -36,21 +36,46 @@ const exceptions = {
   organizations: 'Organization administrators see only the organizations they manage.',
 };
 
-module.exports = Object.entries(panes).map(([file, id]) => {
+const otherGuides = {
+  'Login-Page/SAML': ['saml', 'people/saml'],
+  'Login-Page/LDAP': ['ldap', 'people/ldap'],
+  'Login-Page/OAuth2': ['oauth2', 'people/oidc'],
+  'Login-Page/CAS': ['cas', 'people/cas'],
+  'Login-Page/Header-Login': ['header-login', 'people/header-login'],
+  'Login-Page/OAuth-Providers': ['oauth-providers', 'people/oauth'],
+  'Login-Page/Passwordless': ['passwordless', 'people/passwordless'],
+  'Admin-Panel/Attachments': ['attachments', 'attachments/default-save-storage'],
+  'Admin-Panel/Attachments/Backup': ['backup', 'attachments/backup'],
+  'Admin-Panel/Cloud-Panel': ['cloud', 'cloud/domains'],
+  'Accessibility/Admin-Panel-Settings': ['accessibility', 'settings/accessibility'],
+};
+
+const guides = Object.entries(panes).map(([file, id]) => {
   const section = file.split('/')[0].toLowerCase();
   const slug = {
     'shared-labels': 'labels', 'problems-security': 'security-report', 'problems-offices': 'office',
   }[id] || id.replace(/^problems-/, '');
-  const labels = [exceptions[id] || 'Site administrators only.'];
+  return ['Admin-Panel/' + file, [id, section + '/' + slug]];
+});
+
+module.exports = [...guides, ...Object.entries(otherGuides)].map(([file, [id, route]]) => {
+  const labels = ['cloud', 'backup'].includes(id) ? [] : [exceptions[id] || 'Site administrators only.'];
+  if (id === 'attachments' || id === 'backup') {
+    labels.push('Organization administrators can back up only the boards of the organizations they manage.');
+  }
+  if (id === 'attachments') {
+    labels.push('Compacting the database', 'Back up the database first.',
+      'Leave enough free space for a second copy. Writes pause during compaction.');
+  }
   if (['security', 'activities', 'delete', 'announcement'].includes(id)) labels.push('Off by default.');
   if (['problems-broken-cards', 'problems-rules', 'problems-cards', 'problems-boards'].includes(id)) {
     labels.push('Search is case-insensitive.');
   }
-  if (['domains', 'problems-cards', 'problems-boards'].includes(id)) labels.push('The pane is read-only.');
+  if (['domains', 'header-login', 'problems-cards', 'problems-boards'].includes(id)) labels.push('The pane is read-only.');
   return {
     id, labels,
-    page: '/docs/Features/Admin-Panel/' + file + '/',
-    route: '/admin/' + section + '/' + slug,
+    page: '/docs/Features/' + file + '/',
+    route: '/admin/' + route,
     keys: ['what-it-is', 'how-it-works'].map(part => 'help-admin-' + id + '-' + part + '-description'),
   };
 });

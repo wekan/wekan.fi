@@ -65,7 +65,11 @@
     "Off by default.": "Dezactivat în mod implicit.",
     "Organization administrators see only the colour picker.": "Administratorii de organizații văd doar selectorul de culori.",
     "Organization administrators see only members of the organizations they manage.": "Administratorii de organizații văd doar membrii organizațiilor pe care le gestionează.",
-    "Organization administrators see only the organizations they manage.": "Administratorii de organizații văd doar organizațiile pe care le gestionează."
+    "Organization administrators see only the organizations they manage.": "Administratorii de organizații văd doar organizațiile pe care le gestionează.",
+    "Compacting the database": "Compactarea bazei de date",
+    "Back up the database first.": "Mai întâi fă o copie de siguranță a bazei de date.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Lasă suficient spațiu liber pentru o a doua copie. Scrierea se suspendă în timpul compactării.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Administratorii de organizații pot face copii de siguranță numai pentru panourile organizațiilor pe care le gestionează."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Acceptă fișiere, directoare cu fișiere sau fișiere",

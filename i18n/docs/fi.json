@@ -244,7 +244,11 @@
     "Off by default.": "Oletuksena pois käytöstä.",
     "Organization administrators see only the colour picker.": "Organisaation ylläpitäjälle näkyy vain värivalitsin.",
     "Organization administrators see only members of the organizations they manage.": "Organisaation ylläpitäjä näkee vain hallinnoimiensa organisaatioiden jäsenet.",
-    "Organization administrators see only the organizations they manage.": "Organisaation ylläpitäjä näkee vain hallinnoimansa organisaatiot."
+    "Organization administrators see only the organizations they manage.": "Organisaation ylläpitäjä näkee vain hallinnoimansa organisaatiot.",
+    "Compacting the database": "Tietokannan tiivistäminen",
+    "Back up the database first.": "Varmuuskopioi tietokanta ensin.",
+    "Leave enough free space for a second copy. Writes pause during compaction.": "Varaa riittävästi vapaata levytilaa toiselle kopiolle. Tietokantaan kirjoittaminen keskeytyy tiivistyksen ajaksi.",
+    "Organization administrators can back up only the boards of the organizations they manage.": "Organisaation ylläpitäjä voi varmuuskopioida vain hallinnoimiensa organisaatioiden taulut."
   },
   "/docs/Security/": {
     "Protect your account": "Suojaa tilisi",

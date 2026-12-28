@@ -1,7 +1,8 @@
 # Cloud Panel
 
-The Cloud Panel is the hosting operator's page for many WeKan customer
-domains: `customer1.wekan.team`, `wekan.customer.com`, ... It is on a domain of
+The Cloud Panel is a hosting operator's page for managing many customer WeKan domains from one place: their dates, databases, invoices, support tickets and chat, DNS records and web server routes. It exists only when the server's settings turn it on for its own domain, and only site administrators there, the Cloud Admins, see it.
+
+Customer domains include `customer1.wekan.team`, `wekan.customer.com`, ... It is on a domain of
 its own (for example `cloud.wekan.fi`), and it looks like the Admin Panel: a
 left menu and a pane beside it.
 
@@ -49,6 +50,8 @@ At the `CLOUD` address a Cloud Admin has **Admin Panel / Cloud**
 Problems, shown only when `CLOUD` is set and only to a Cloud Admin at that
 address. The front page `/` opens it. Every method checks the host again on the
 server, so a customer domain never shows the panel, whoever is signed in.
+
+Add customer domains with their dates and whether each has its own WeKan and database or shares this one, test the database connection, and record invoices. Each domain gets a support board for tickets and chat. Check and update DNS records, load the web server routes, and list allowed addresses to limit where Cloud Admins may sign in. Customers sign in to see their own domain.
 
 ### Domains
 
