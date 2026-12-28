@@ -559,6 +559,19 @@
     "199 collections": "199 collections de données",
     ", 136 of them with personal data.": ", dont 136 contenant des données personnelles.",
     "Health data": "Données de santé",
-    "Financial data": "Données financières"
+    "Financial data": "Données financières",
+    "until changed": "jusqu’à modification",
+    "until migrated or deleted": "jusqu’à la migration ou la suppression",
+    "card lifetime": "pendant toute la durée de vie de la carte",
+    "instance lifetime": "pendant toute la durée de vie de l’instance",
+    "attachment lifetime": "pendant toute la durée de vie de la pièce jointe",
+    "list lifetime": "pendant toute la durée de vie de la liste",
+    "until deleted (no TTL by design)": "jusqu’à la suppression (sans TTL par choix)",
+    "TTL at expiresAt": "TTL défini par expiresAt",
+    "one row, overwritten": "une seule ligne réécrite à chaque mise à jour",
+    "not stored": "aucun stockage",
+    "single document": "un seul document",
+    "permanent": "conservation permanente",
+    "1 day": "1 jour"
   }
 }

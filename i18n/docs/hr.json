@@ -424,6 +424,19 @@
     "199 collections": "199 zbirki",
     ", 136 of them with personal data.": ", od kojih 136 sadrži osobne podatke.",
     "Health data": "Zdravstveni podaci",
-    "Financial data": "Financijski podaci"
+    "Financial data": "Financijski podaci",
+    "until changed": "do izmjene",
+    "until migrated or deleted": "do migracije ili brisanja",
+    "card lifetime": "dok postoji kartica",
+    "instance lifetime": "dok postoji instanca",
+    "attachment lifetime": "dok postoji privitak",
+    "list lifetime": "dok postoji popis",
+    "until deleted (no TTL by design)": "do brisanja (namjerno bez TTL-a)",
+    "TTL at expiresAt": "TTL prema expiresAt",
+    "one row, overwritten": "jedan redak koji se prepisuje",
+    "not stored": "ne pohranjuje se",
+    "single document": "jedan dokument",
+    "permanent": "trajno",
+    "1 day": "1 dan"
   }
 }

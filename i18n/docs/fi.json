@@ -1200,6 +1200,19 @@
     "199 collections": "199 kokoelmaa",
     ", 136 of them with personal data.": ", joista 136 sisältää henkilötietoja.",
     "Health data": "Terveystiedot",
-    "Financial data": "Taloustiedot"
+    "Financial data": "Taloustiedot",
+    "until changed": "muuttamiseen asti",
+    "until migrated or deleted": "siirtoon tai poistamiseen asti",
+    "card lifetime": "kortin elinkaaren ajan",
+    "instance lifetime": "palvelinasennuksen elinkaaren ajan",
+    "attachment lifetime": "liitetiedoston elinkaaren ajan",
+    "list lifetime": "listan elinkaaren ajan",
+    "until deleted (no TTL by design)": "poistamiseen asti (TTL-arvo on jätetty tarkoituksella asettamatta)",
+    "TTL at expiresAt": "TTL määräytyy expiresAt-kentästä",
+    "one row, overwritten": "yksi rivi, jonka sisältö korvataan",
+    "not stored": "ei tallenneta",
+    "single document": "yksi dokumentti",
+    "permanent": "pysyvästi",
+    "1 day": "1 päivä"
   }
 }

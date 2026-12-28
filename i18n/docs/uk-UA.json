@@ -465,6 +465,19 @@
     "199 collections": "199 колекцій",
     ", 136 of them with personal data.": ", з них 136 із персональними даними.",
     "Health data": "Дані про здоров’я",
-    "Financial data": "Фінансові дані"
+    "Financial data": "Фінансові дані",
+    "until changed": "до зміни",
+    "until migrated or deleted": "до перенесення або видалення",
+    "card lifetime": "доки існує картка",
+    "instance lifetime": "доки існує екземпляр",
+    "attachment lifetime": "доки існує вкладення",
+    "list lifetime": "доки існує список",
+    "until deleted (no TTL by design)": "до видалення (TTL навмисно не встановлено)",
+    "TTL at expiresAt": "TTL за полем expiresAt",
+    "one row, overwritten": "один рядок, що перезаписується",
+    "not stored": "не зберігається",
+    "single document": "один документ",
+    "permanent": "постійно",
+    "1 day": "1 день"
   }
 }

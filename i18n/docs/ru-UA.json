@@ -468,6 +468,19 @@
     "199 collections": "199 коллекций",
     ", 136 of them with personal data.": ", из них 136 с персональными данными.",
     "Health data": "Данные о здоровье",
-    "Financial data": "Финансовые данные"
+    "Financial data": "Финансовые данные",
+    "until changed": "до изменения",
+    "until migrated or deleted": "до переноса или удаления",
+    "card lifetime": "пока существует карточка",
+    "instance lifetime": "пока существует экземпляр",
+    "attachment lifetime": "пока существует вложение",
+    "list lifetime": "пока существует список",
+    "until deleted (no TTL by design)": "до удаления (TTL намеренно не задан)",
+    "TTL at expiresAt": "TTL по полю expiresAt",
+    "one row, overwritten": "одна перезаписываемая строка",
+    "not stored": "не хранится",
+    "single document": "один документ",
+    "permanent": "постоянно",
+    "1 day": "1 день"
   }
 }

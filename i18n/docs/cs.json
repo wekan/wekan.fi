@@ -426,6 +426,19 @@
     "199 collections": "199 kolekcí",
     ", 136 of them with personal data.": ", z toho 136 s osobními údaji.",
     "Health data": "Zdravotní údaje",
-    "Financial data": "Finanční údaje"
+    "Financial data": "Finanční údaje",
+    "until changed": "do změny",
+    "until migrated or deleted": "do migrace nebo smazání",
+    "card lifetime": "po dobu existence karty",
+    "instance lifetime": "po dobu existence instance",
+    "attachment lifetime": "po dobu existence přílohy",
+    "list lifetime": "po dobu existence seznamu",
+    "until deleted (no TTL by design)": "do smazání (záměrně bez TTL)",
+    "TTL at expiresAt": "TTL podle expiresAt",
+    "one row, overwritten": "jeden přepisovaný řádek",
+    "not stored": "neukládá se",
+    "single document": "jeden dokument",
+    "permanent": "trvale",
+    "1 day": "1 den"
   }
 }

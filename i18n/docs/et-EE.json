@@ -424,6 +424,19 @@
     "199 collections": "199 kogumit",
     ", 136 of them with personal data.": ", neist 136 sisaldavad isikuandmeid.",
     "Health data": "Terviseandmed",
-    "Financial data": "Finantsandmed"
+    "Financial data": "Finantsandmed",
+    "until changed": "kuni muutmiseni",
+    "until migrated or deleted": "kuni üleviimise või kustutamiseni",
+    "card lifetime": "kuni kaart on olemas",
+    "instance lifetime": "kuni instants on olemas",
+    "attachment lifetime": "kuni manus on olemas",
+    "list lifetime": "kuni loend on olemas",
+    "until deleted (no TTL by design)": "kuni kustutamiseni (tahtlikult ilma TTL-ita)",
+    "TTL at expiresAt": "TTL välja expiresAt järgi",
+    "one row, overwritten": "üks ülekirjutatav rida",
+    "not stored": "ei salvestata",
+    "single document": "üks dokument",
+    "permanent": "püsivalt",
+    "1 day": "1 päev"
   }
 }

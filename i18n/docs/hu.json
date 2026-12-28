@@ -425,6 +425,19 @@
     "199 collections": "199 gyűjtemény",
     ", 136 of them with personal data.": ", ebből 136 tartalmaz személyes adatokat.",
     "Health data": "Egészségügyi adatok",
-    "Financial data": "Pénzügyi adatok"
+    "Financial data": "Pénzügyi adatok",
+    "until changed": "módosításig",
+    "until migrated or deleted": "átköltöztetésig vagy törlésig",
+    "card lifetime": "a kártya fennállásáig",
+    "instance lifetime": "a példány fennállásáig",
+    "attachment lifetime": "a melléklet fennállásáig",
+    "list lifetime": "a lista fennállásáig",
+    "until deleted (no TTL by design)": "törlésig (szándékosan nincs TTL)",
+    "TTL at expiresAt": "az expiresAt mező szerinti TTL",
+    "one row, overwritten": "egy felülírt sor",
+    "not stored": "nincs tárolva",
+    "single document": "egyetlen dokumentum",
+    "permanent": "véglegesen",
+    "1 day": "1 nap"
   }
 }

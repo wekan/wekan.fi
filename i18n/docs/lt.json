@@ -425,6 +425,19 @@
     "199 collections": "199 rinkiniai",
     ", 136 of them with personal data.": ", iš jų 136 su asmens duomenimis.",
     "Health data": "Sveikatos duomenys",
-    "Financial data": "Finansiniai duomenys"
+    "Financial data": "Finansiniai duomenys",
+    "until changed": "iki pakeitimo",
+    "until migrated or deleted": "iki perkėlimo arba ištrynimo",
+    "card lifetime": "kol egzistuoja kortelė",
+    "instance lifetime": "kol egzistuoja sistemos egzempliorius",
+    "attachment lifetime": "kol egzistuoja priedas",
+    "list lifetime": "kol egzistuoja sąrašas",
+    "until deleted (no TTL by design)": "iki ištrynimo (TTL tyčia nenustatytas)",
+    "TTL at expiresAt": "TTL pagal expiresAt",
+    "one row, overwritten": "viena perrašoma eilutė",
+    "not stored": "nesaugoma",
+    "single document": "vienas dokumentas",
+    "permanent": "visam laikui",
+    "1 day": "1 diena"
   }
 }

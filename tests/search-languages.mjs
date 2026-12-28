@@ -715,6 +715,18 @@ try {
       check('The main page of the docs/Features/Date folder', localized, name, folderPage);
       const field = translator(dictionary, inventory);
       const inventoryText = localized.get(inventory).body;
+      const lifetimes = ['card lifetime', 'instance lifetime', 'attachment lifetime', 'list lifetime'];
+      assert.equal(new Set(lifetimes.map(field)).size, lifetimes.length, name + ' distinct lifetimes');
+      const noExpiry = 'until deleted (no TTL by design)';
+      const expiry = 'TTL at expiresAt';
+      assert.ok(field(noExpiry).includes('TTL') && !field(noExpiry).includes('no TTL by design'), name);
+      assert.ok(field(expiry).includes('TTL') && field(expiry).includes('expiresAt'), name);
+      for (const term of [...lifetimes, noExpiry, expiry, 'until changed', 'until migrated or deleted',
+        'one row, overwritten', 'not stored', 'single document', 'permanent', '1 day']) {
+        assert.ok(field(term) && inventoryText.includes(field(term)), name + ' ' + term);
+        check(field(term), localized, name, inventory);
+        check(term, localized, name, inventory);
+      }
       const inventoryStart = english['wekan-fi-text-951a20bf48774e54499e'];
       const processingRecord = english['wekan-fi-text-16dcd802b51accab693f'];
       const operatorRole = english['wekan-fi-text-ec94a57c2c8dffb49c3f'];

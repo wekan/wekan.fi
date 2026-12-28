@@ -465,6 +465,19 @@
     "199 collections": "199 kolekcji",
     ", 136 of them with personal data.": ", w tym 136 z danymi osobowymi.",
     "Health data": "Dane o zdrowiu",
-    "Financial data": "Dane finansowe"
+    "Financial data": "Dane finansowe",
+    "until changed": "do zmiany",
+    "until migrated or deleted": "do migracji lub usunięcia",
+    "card lifetime": "przez czas istnienia karty",
+    "instance lifetime": "przez czas istnienia instancji",
+    "attachment lifetime": "przez czas istnienia załącznika",
+    "list lifetime": "przez czas istnienia listy",
+    "until deleted (no TTL by design)": "do usunięcia (celowo bez TTL)",
+    "TTL at expiresAt": "TTL według pola expiresAt",
+    "one row, overwritten": "jeden nadpisywany wiersz",
+    "not stored": "nie jest przechowywane",
+    "single document": "jeden dokument",
+    "permanent": "na stałe",
+    "1 day": "1 dzień"
   }
 }

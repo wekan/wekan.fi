@@ -422,6 +422,19 @@
     "199 collections": "199 samlinger",
     ", 136 of them with personal data.": ", hvorav 136 med personopplysninger.",
     "Health data": "Helseopplysninger",
-    "Financial data": "Finansielle opplysninger"
+    "Financial data": "Finansielle opplysninger",
+    "until changed": "til endring",
+    "until migrated or deleted": "til migrering eller sletting",
+    "card lifetime": "så lenge kortet finnes",
+    "instance lifetime": "så lenge instansen finnes",
+    "attachment lifetime": "så lenge vedlegget finnes",
+    "list lifetime": "så lenge listen finnes",
+    "until deleted (no TTL by design)": "til sletting (bevisst uten TTL)",
+    "TTL at expiresAt": "TTL angitt av expiresAt",
+    "one row, overwritten": "én rad som overskrives",
+    "not stored": "lagres ikke",
+    "single document": "ett dokument",
+    "permanent": "varig",
+    "1 day": "1 dag"
   }
 }
