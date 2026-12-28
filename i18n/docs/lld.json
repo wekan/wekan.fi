@@ -94,7 +94,8 @@
     "Version history": "Storia dles versiuns",
     "Upgrade to Meteor 3.0": "Atualisaziun a Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Chësc sistem é gnü tut demez. Chëstes notes spliega co ch’al funzionâ dant.",
-    "Lists belong to the board and appear in every swimlane.": "Les listes é dla taora y se mostra te vigni corsia."
+    "Lists belong to the board and appear in every swimlane.": "Les listes é dla taora y se mostra te vigni corsia.",
+    "Change Role at Web UI and API": "Mudé le rol tl’interfacia web y cun l’API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Al tol sö files, carteles cun files o files",
@@ -404,7 +405,13 @@
     "Per-assignee effort": "Laûr por vigni incariché",
     "Update cards in bulk": "Ajorné plü schëdes deboriada",
     "Add New Board Member with Role": "Injunté n mëmber nü cun n rol ala taola",
-    "Remove Member from Board": "Tó ia n mëmber dala taola"
+    "Remove Member from Board": "Tó ia n mëmber dala taola",
+    "Change Role at Web UI": "Mudé le rol tl’interfacia web",
+    "Change Role with API": "Mudé le rol cun l’API",
+    "Change Role of Existing Board Member": "Mudé le rol de n mëmber bele sön la taola",
+    "Login to API": "Azès a l’API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "L’aministradëur dla taola pó mudé le rol de n utënt. Tl bar lateral dërch fej clic sön so avatar y chir fora n rol sciöche «Aministradëur» o «Normel».",
+    "This example adds with normal role. See examples below for other roles.": "Chësc ejëmpl injunta n mëmber cun le rol «Normel». Plü jö ciafes ejëmpli por i atri roi."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

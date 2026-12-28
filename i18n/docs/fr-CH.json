@@ -136,7 +136,8 @@
     "Version history": "Historique des versions",
     "Upgrade to Meteor 3.0": "Mise à niveau vers Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Ce système a été supprimé. Ces notes décrivent son ancien fonctionnement.",
-    "Lists belong to the board and appear in every swimlane.": "Les listes appartiennent au tableau et apparaissent dans chaque couloir."
+    "Lists belong to the board and appear in every swimlane.": "Les listes appartiennent au tableau et apparaissent dans chaque couloir.",
+    "Change Role at Web UI and API": "Changer de rôle dans l’interface web et via l’API"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Ouvrir les règles depuis le menu",
@@ -542,7 +543,13 @@
     "Per-assignee effort": "Charge de travail par personne assignée",
     "Update cards in bulk": "Mettre à jour plusieurs cartes à la fois",
     "Add New Board Member with Role": "Ajouter un nouveau membre au tableau et lui attribuer un rôle",
-    "Remove Member from Board": "Retirer un membre du tableau"
+    "Remove Member from Board": "Retirer un membre du tableau",
+    "Change Role at Web UI": "Changer de rôle dans l’interface web",
+    "Change Role with API": "Changer de rôle via l’API",
+    "Change Role of Existing Board Member": "Modifier le rôle d’un membre actuel du tableau",
+    "Login to API": "Connexion à l’API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "L’administrateur du tableau peut modifier le rôle d’un utilisateur. Dans la barre latérale droite, cliquez sur son avatar et choisissez un rôle, par exemple « Administrateur » ou « Habituel ».",
+    "This example adds with normal role. See examples below for other roles.": "Cet exemple ajoute un membre avec le rôle « Habituel ». Vous trouverez ci-dessous des exemples pour les autres rôles."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collection de données",

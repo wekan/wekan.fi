@@ -94,7 +94,8 @@
     "Version history": "Ferzjeskiednis",
     "Upgrade to Meteor 3.0": "Opwurdearje nei Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Dit systeem is fuorthelle. Dizze notysjes beskriuwe hoe’t it earder wurke.",
-    "Lists belong to the board and appear in every swimlane.": "De listen hearre by it boerd en steane yn elke baan."
+    "Lists belong to the board and appear in every swimlane.": "De listen hearre by it boerd en steane yn elke baan.",
+    "Change Role at Web UI and API": "Rol feroarje yn de webynterface en fia de API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "It kommando akseptearret bestannen, mappen mei bestannen of",
@@ -402,7 +403,13 @@
     "Per-assignee effort": "Ynspanning per tawiisde persoan",
     "Update cards in bulk": "Mear kaarten tagelyk bywurkje",
     "Add New Board Member with Role": "In nij lid mei in rol oan it boerd tafoegje",
-    "Remove Member from Board": "In lid fan it boerd fuortsmite"
+    "Remove Member from Board": "In lid fan it boerd fuortsmite",
+    "Change Role at Web UI": "Rol feroarje yn de webynterface",
+    "Change Role with API": "Rol feroarje fia de API",
+    "Change Role of Existing Board Member": "De rol fan in besteand boerdlid feroarje",
+    "Login to API": "Oanmelde by de API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "De boerdbehearder kin de rol fan in brûker feroarje. Klik yn de rjochter sydbalke op de avatar fan de brûker en kies in rol lykas ‘Behearder’ of ‘Normaal’.",
+    "This example adds with normal role. See examples below for other roles.": "Dit foarbyld foeget in lid ta mei de rol ‘Normaal’. Sjoch hjirûnder foar foarbylden fan oare rollen."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

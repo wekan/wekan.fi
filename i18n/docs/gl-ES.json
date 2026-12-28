@@ -97,7 +97,8 @@
     "Version history": "Historial de versións",
     "Upgrade to Meteor 3.0": "Actualización a Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Este sistema eliminouse. Estas notas explican como funcionaba antes.",
-    "Lists belong to the board and appear in every swimlane.": "As listas pertencen ao taboleiro e aparecen en cada carril."
+    "Lists belong to the board and appear in every swimlane.": "As listas pertencen ao taboleiro e aparecen en cada carril.",
+    "Change Role at Web UI and API": "Cambiar o rol na interface web e coa API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Acepta ficheiros, directorios con ficheiros ou ficheiros",
@@ -407,7 +408,13 @@
     "Per-assignee effort": "Esforzo por responsable",
     "Update cards in bulk": "Actualizar tarxetas en lote",
     "Add New Board Member with Role": "Engadir un novo membro ao taboleiro cun rol",
-    "Remove Member from Board": "Retirar un membro do taboleiro"
+    "Remove Member from Board": "Retirar un membro do taboleiro",
+    "Change Role at Web UI": "Cambiar o rol na interface web",
+    "Change Role with API": "Cambiar o rol coa API",
+    "Change Role of Existing Board Member": "Cambiar o rol dun membro actual do taboleiro",
+    "Login to API": "Iniciar sesión na API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "O administrador do taboleiro pode cambiar o rol dun usuario. Na barra lateral dereita, preme no seu avatar e escolle un rol, como «Administrador» ou «Habitual».",
+    "This example adds with normal role. See examples below for other roles.": "Este exemplo engade un membro co rol «Habitual». Máis abaixo atoparás exemplos dos outros roles."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

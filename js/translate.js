@@ -36,8 +36,19 @@ globalThis.wekanTranslation = (async () => {
   }
   if (location.search) {
     const requested = new URLSearchParams(location.search).get(parameter);
-    if (requested === '') choice = '';
-    else if (requested) choice = knownLocale(normalize(requested)) || choice;
+    const override = requested === '' ? '' : requested && knownLocale(normalize(requested));
+    if (override || requested === '') {
+      choice = override;
+      // Preserve a URL-only choice (including automatic detection) in the
+      // generated docs navigation without changing the saved preference.
+      for (const link of document.querySelectorAll('a[href^="/docs/"]:not([download])')) {
+        const target = new URL(link.href);
+        if (target.origin !== location.origin || !target.pathname.startsWith('/docs/') ||
+            !target.pathname.endsWith('/') || target.searchParams.has(parameter)) continue;
+        target.searchParams.set(parameter, choice);
+        link.href = target.href;
+      }
+    }
   }
 
   const picker = document.getElementById?.('site-language');

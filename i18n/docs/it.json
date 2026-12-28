@@ -123,7 +123,8 @@
     "Version history": "Cronologia delle versioni",
     "Upgrade to Meteor 3.0": "Aggiornamento a Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Questo sistema è stato rimosso. Queste note descrivono come funzionava.",
-    "Lists belong to the board and appear in every swimlane.": "Gli elenchi appartengono alla bacheca e compaiono in ogni corsia."
+    "Lists belong to the board and appear in every swimlane.": "Gli elenchi appartengono alla bacheca e compaiono in ogni corsia.",
+    "Change Role at Web UI and API": "Cambiare ruolo nell’interfaccia web e tramite API"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Apri le regole dal menu",
@@ -448,7 +449,13 @@
     "Per-assignee effort": "Impegno per assegnatario",
     "Update cards in bulk": "Aggiornare le schede in blocco",
     "Add New Board Member with Role": "Aggiungere un nuovo membro alla bacheca con un ruolo",
-    "Remove Member from Board": "Rimuovere un membro dalla bacheca"
+    "Remove Member from Board": "Rimuovere un membro dalla bacheca",
+    "Change Role at Web UI": "Cambiare ruolo nell’interfaccia web",
+    "Change Role with API": "Cambiare ruolo tramite API",
+    "Change Role of Existing Board Member": "Cambiare il ruolo di un membro esistente della bacheca",
+    "Login to API": "Accedere all’API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "L’amministratore della bacheca può cambiare il ruolo di un utente. Nella barra laterale destra, fai clic sul suo avatar e scegli un ruolo, ad esempio «Amministratore» o «Normale».",
+    "This example adds with normal role. See examples below for other roles.": "Questo esempio aggiunge un membro con il ruolo «Normale». Di seguito trovi esempi per gli altri ruoli."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Raccolta",

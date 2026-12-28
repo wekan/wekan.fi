@@ -97,7 +97,8 @@
     "Version history": "Zgodovina različic",
     "Upgrade to Meteor 3.0": "Nadgradnja na Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Ta sistem je bil odstranjen. Tu je opisano, kako je deloval prej.",
-    "Lists belong to the board and appear in every swimlane.": "Seznami pripadajo tabli in so prikazani v vsaki stezi."
+    "Lists belong to the board and appear in every swimlane.": "Seznami pripadajo tabli in so prikazani v vsaki stezi.",
+    "Change Role at Web UI and API": "Sprememba vloge v spletnem vmesniku in prek API-ja"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Sprejme datoteke, mape z datotekami ali več",
@@ -406,7 +407,13 @@
     "Per-assignee effort": "Obseg dela po izvajalcu",
     "Update cards in bulk": "Skupinska posodobitev kartic",
     "Add New Board Member with Role": "Dodajanje novega člana z vlogo na tablo",
-    "Remove Member from Board": "Odstranitev člana s table"
+    "Remove Member from Board": "Odstranitev člana s table",
+    "Change Role at Web UI": "Sprememba vloge v spletnem vmesniku",
+    "Change Role with API": "Sprememba vloge prek API-ja",
+    "Change Role of Existing Board Member": "Sprememba vloge obstoječega člana table",
+    "Login to API": "Prijava v API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Skrbnik table lahko spremeni vlogo uporabnika. V desni stranski vrstici kliknite uporabnikovo sliko in izberite vlogo, na primer »Administrator« ali »Normalno«.",
+    "This example adds with normal role. See examples below for other roles.": "Ta primer doda člana z vlogo »Normalno«. Spodaj so primeri za druge vloge."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zbirka",

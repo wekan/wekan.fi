@@ -97,7 +97,8 @@
     "Version history": "Hanes y fersiynau",
     "Upgrade to Meteor 3.0": "Uwchraddio i Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Mae’r system hon wedi’i dileu. Mae’r nodiadau hyn yn disgrifio sut roedd yn gweithio.",
-    "Lists belong to the board and appear in every swimlane.": "Mae’r rhestrau’n perthyn i’r bwrdd ac yn ymddangos ym mhob lôn."
+    "Lists belong to the board and appear in every swimlane.": "Mae’r rhestrau’n perthyn i’r bwrdd ac yn ymddangos ym mhob lôn.",
+    "Change Role at Web UI and API": "Newid rôl yn y rhyngwyneb gwe a thrwy’r API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Mae’n derbyn ffeiliau, cyfeiriaduron o ffeiliau neu ffeiliau",
@@ -407,7 +408,13 @@
     "Per-assignee effort": "Ymdrech fesul person cyfrifol",
     "Update cards in bulk": "Diweddaru cardiau mewn swp",
     "Add New Board Member with Role": "Ychwanegu aelod newydd â rôl at y bwrdd",
-    "Remove Member from Board": "Tynnu aelod oddi ar y bwrdd"
+    "Remove Member from Board": "Tynnu aelod oddi ar y bwrdd",
+    "Change Role at Web UI": "Newid rôl yn y rhyngwyneb gwe",
+    "Change Role with API": "Newid rôl drwy’r API",
+    "Change Role of Existing Board Member": "Newid rôl aelod presennol o’r bwrdd",
+    "Login to API": "Mewngofnodi i’r API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Gall gweinyddwr y bwrdd newid rôl defnyddiwr. Yn y bar ochr ar y dde, cliciwch ar avatar y defnyddiwr a dewiswch rôl fel “Gweinyddol” neu “Arferol”.",
+    "This example adds with normal role. See examples below for other roles.": "Mae’r enghraifft hon yn ychwanegu aelod â’r rôl “Arferol”. Gweler yr enghreifftiau isod ar gyfer y rolau eraill."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

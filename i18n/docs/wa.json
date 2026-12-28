@@ -97,7 +97,8 @@
     "Version history": "Istwere des modêyes",
     "Upgrade to Meteor 3.0": "Mete a djoû viè Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Ci sistinme ci a stî oisté. Ces notes ci mostrèt comint ç’ ki ça roteut dvant.",
-    "Lists belong to the board and appear in every swimlane.": "Les djivêyes sont do tåvlea et s’ mostrèt dins tchaeke cwereu."
+    "Lists belong to the board and appear in every swimlane.": "Les djivêyes sont do tåvlea et s’ mostrèt dins tchaeke cwereu.",
+    "Change Role at Web UI and API": "Candjî l’ role dins l’ eterface waibe et avou l’ API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "I prind des fitchîs, des ridants avou des fitchîs ou des fitchîs",
@@ -408,7 +409,13 @@
     "Per-assignee effort": "Ovradje pa responsåve",
     "Update cards in bulk": "Mete a djoû sacwantès cwåtes eshonne",
     "Add New Board Member with Role": "Radjouter on novea mimbe avou on role å tåvlea",
-    "Remove Member from Board": "Oister on mimbe do tåvlea"
+    "Remove Member from Board": "Oister on mimbe do tåvlea",
+    "Change Role at Web UI": "Candjî l’ role dins l’ eterface waibe",
+    "Change Role with API": "Candjî l’ role avou l’ API",
+    "Change Role of Existing Board Member": "Candjî l’ role d’ on mimbe dedja sol tåvlea",
+    "Login to API": "Si raloyî a l’ API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Li manaedjeu do tåvlea sait candjî l’ role d’ èn uzeu. El bår di costé a droete, clitchîz so si avatar et tchoezixhoz on role come «Manaedjeu» ou «Normål».",
+    "This example adds with normal role. See examples below for other roles.": "Ci egzimpe ci radjoute on mimbe avou l’ role «Normål». Veyoz pus bas les egzimps po les ôtes roles."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

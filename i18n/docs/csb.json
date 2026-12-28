@@ -94,7 +94,8 @@
     "Version history": "Historëjô wersjów",
     "Upgrade to Meteor 3.0": "Aktualizacjô do Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Nen system òstôł rëmniãti. Ne zôpiszczi òpisëją, jak òn przódë dzejôł.",
-    "Lists belong to the board and appear in every swimlane.": "Lëstë przënôlégają do tablëcë i są widzec w kòżdi dróżce."
+    "Lists belong to the board and appear in every swimlane.": "Lëstë przënôlégają do tablëcë i są widzec w kòżdi dróżce.",
+    "Change Role at Web UI and API": "Zmiana rolë w interfejsu WWW i przez API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Przëjimô lopczi, katalogòwé z lopkama abò czile",
@@ -404,7 +405,13 @@
     "Per-assignee effort": "Robòta na wëkònôwcã",
     "Update cards in bulk": "Gromadnô aktualizacjô kôrtów",
     "Add New Board Member with Role": "Dodôwanié nowégò człónka tôflë z rolą",
-    "Remove Member from Board": "Rëmanié człónka z tôflë"
+    "Remove Member from Board": "Rëmanié człónka z tôflë",
+    "Change Role at Web UI": "Zmiana rolë w interfejsu WWW",
+    "Change Role with API": "Zmiana rolë przez API",
+    "Change Role of Existing Board Member": "Zmiana rolë òbecnégò człónka tôflë",
+    "Login to API": "Logòwanié do API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Administrator tôflë mòże zmienic rolã brëkòwnika. Na prawi bòczny lëstwie klëkni na jegò awatara i wëbierzë rolã, na przëmiôr „Administrator” abò „Zwëczajny”.",
+    "This example adds with normal role. See examples below for other roles.": "Nen przëmiôr dodôwô człónka z rolą „Zwëczajny”. Niżi są przëmiarë jinszich rolów."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kòlekcjô",

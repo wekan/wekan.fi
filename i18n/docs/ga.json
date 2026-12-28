@@ -97,7 +97,8 @@
     "Version history": "Stair na leaganacha",
     "Upgrade to Meteor 3.0": "Uasghrádú go Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Baineadh an córas seo. Míníonn na nótaí seo conas a d’oibrigh sé roimhe seo.",
-    "Lists belong to the board and appear in every swimlane.": "Baineann na liostaí leis an gclár agus taispeántar iad i ngach lána."
+    "Lists belong to the board and appear in every swimlane.": "Baineann na liostaí leis an gclár agus taispeántar iad i ngach lána.",
+    "Change Role at Web UI and API": "Ról a athrú sa chomhéadan gréasáin agus leis an API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Glacann sé le comhaid, comhadlanna ina bhfuil comhaid nó comhaid",
@@ -407,7 +408,13 @@
     "Per-assignee effort": "Iarracht de réir sannaí",
     "Update cards in bulk": "Cártaí a nuashonrú ina mbaisceanna",
     "Add New Board Member with Role": "Ball nua le ról a chur leis an mbord",
-    "Remove Member from Board": "Ball a bhaint den bhord"
+    "Remove Member from Board": "Ball a bhaint den bhord",
+    "Change Role at Web UI": "Ról a athrú sa chomhéadan gréasáin",
+    "Change Role with API": "Ról a athrú leis an API",
+    "Change Role of Existing Board Member": "Ról ball atá ar an mbord cheana a athrú",
+    "Login to API": "Logáil isteach san API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Is féidir le riarthóir an bhoird ról úsáideora a athrú. Cliceáil ar abhatár an úsáideora sa bharra taoibh ar dheis agus roghnaigh ról amhail “Riarthóir” nó “Gnáth”.",
+    "This example adds with normal role. See examples below for other roles.": "Cuireann an sampla seo ball leis an ról “Gnáth” ar an mbord. Féach thíos le haghaidh samplaí de na róil eile."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bailiúchán",

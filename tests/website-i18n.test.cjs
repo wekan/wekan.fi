@@ -22,15 +22,16 @@ async function render(languages, fetchResult, pathname = '/', texts, settings = 
   nodes.at(-1).parentElement.closest = skip => skip.includes('code');
   let i = 0;
   await script.runInNewContext({
-    URLSearchParams,
-    location: {pathname, search: settings.search},
+    URL, URLSearchParams,
+    location: {pathname, origin: 'https://wekan.fi', search: settings.search},
     localStorage: {getItem: () => settings.saved},
     navigator: {languages, language: 'fi-FI'},
     NodeFilter: {SHOW_TEXT: 4},
     document: {
       documentElement: root,
       createTreeWalker: () => ({nextNode: () => nodes[i++]}),
-      querySelectorAll: selector => selector.startsWith('pre,') ? [code] : [label],
+      querySelectorAll: selector => selector.startsWith('a[href') ? settings.links || [] :
+        selector.startsWith('pre,') ? [code] : [label],
     },
     fetch: async url => {
       requests.push(url);
@@ -1921,5 +1922,24 @@ test('European sync journals use translated actions and resolve the action place
       if (full && full !== source) assert.equal(value, full);
       else for (const key of keys) assert.ok(value.includes(catalog[key]), name + ' ' + key);
     }
+  }
+});
+
+test('documentation navigation carries only an explicit valid language override', async () => {
+  for (const [search, expected] of [
+    ['?lang=fi&other=private', '&lang=fi'], ['?lang=', '&lang='], ['?lang=en', '&lang=en'],
+    ['?lang=../bad', ''], ['?other=private', ''],
+  ]) {
+    const urls = [
+      'https://wekan.fi/docs/API/Role/?mode=full#admin',
+      'https://wekan.fi/docs/API/?lang=sv',
+      'https://wekan.fi/docs/API/example.json',
+      'https://wekan.fi/elsewhere/',
+      'https://example.org/docs/API/',
+    ];
+    const links = urls.map(href => ({href}));
+    await render(['fi'], null, '/docs/', undefined, {search, saved: 'de', links});
+    assert.equal(links[0].href, urls[0].replace('#admin', expected + '#admin'));
+    assert.deepEqual(links.slice(1).map(link => link.href), urls.slice(1));
   }
 });

@@ -97,7 +97,8 @@
     "Version history": "Historija wersijow",
     "Upgrade to Meteor 3.0": "Aktualizacija na Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Tutón system je so wotstronił. Tute přispomnjenki wopisuja, kak je prjedy fungował.",
-    "Lists belong to the board and appear in every swimlane.": "Lisćiny słušeja k tafli a pokazuja so na kóždej čarje."
+    "Lists belong to the board and appear in every swimlane.": "Lisćiny słušeja k tafli a pokazuja so na kóždej čarje.",
+    "Change Role at Web UI and API": "Rólu we webpowjerchu a přez API změnić"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Přijimuje dataje, zapisy z datajemi abo",
@@ -406,7 +407,13 @@
     "Per-assignee effort": "Dźěłowy nakład na zamołwitu wosobu",
     "Update cards in bulk": "Wjacore karty naraz aktualizować",
     "Add New Board Member with Role": "Noweho čłona z rólu tafli přidać",
-    "Remove Member from Board": "Čłona z tafle wotstronić"
+    "Remove Member from Board": "Čłona z tafle wotstronić",
+    "Change Role at Web UI": "Rólu we webpowjerchu změnić",
+    "Change Role with API": "Rólu přez API změnić",
+    "Change Role of Existing Board Member": "Rólu eksistowaceho čłona tafle změnić",
+    "Login to API": "Při API přizjewić",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Administrator tafle móže rólu wužiwarja změnić. Klikńće w prawej bóčnicy na jeho awatar a wubjerće rólu kaž „Administrator“ abo „Normalny“.",
+    "This example adds with normal role. See examples below for other roles.": "Tutón přikład čłona z rólu „Normalny“ přidawa. Přikłady za druhe róle namakaće deleka."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zběrka",

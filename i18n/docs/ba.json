@@ -97,7 +97,8 @@
     "Version history": "Версиялар тарихы",
     "Upgrade to Meteor 3.0": "Meteor 3.0 версияһына яңыртыу",
     "This system has been removed. These notes describe how it used to work.": "Был система бөтөрөлдө. Был яҙмаларҙа уның элек нисек эшләүе аңлатыла.",
-    "Lists belong to the board and appear in every swimlane.": "Исемлектәр таҡтаға ҡарай һәм һәр юлда күренә."
+    "Lists belong to the board and appear in every swimlane.": "Исемлектәр таҡтаға ҡарай һәм һәр юлда күренә.",
+    "Change Role at Web UI and API": "Веб-интерфейста һәм API аша ролде үҙгәртеү"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Файлдарҙы, файлдар булған каталогтарҙы йәки",
@@ -408,7 +409,13 @@
     "Per-assignee effort": "Һәр башҡарыусының хеҙмәт күләме",
     "Update cards in bulk": "Карточкаларҙы бер юлы яңыртыу",
     "Add New Board Member with Role": "Яңы ҡатнашыусыға роль биреп таҡтаға өҫтәү",
-    "Remove Member from Board": "Ҡатнашыусыны таҡтанан сығарыу"
+    "Remove Member from Board": "Ҡатнашыусыны таҡтанан сығарыу",
+    "Change Role at Web UI": "Веб-интерфейста ролде үҙгәртеү",
+    "Change Role with API": "API аша ролде үҙгәртеү",
+    "Change Role of Existing Board Member": "Таҡталағы ҡатнашыусының ролен үҙгәртеү",
+    "Login to API": "API-ға инеү",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Таҡта администраторы ҡулланыусының ролен үҙгәртә ала. Уң яҡ панелдә уның аватарына баҫығыҙ һәм «Администратор» йәки «Ғәҙәти» кеүек ролде һайлағыҙ.",
+    "This example adds with normal role. See examples below for other roles.": "Был миҫалда ҡатнашыусы «Ғәҙәти» роле менән өҫтәлә. Башҡа ролдәрҙең миҫалдары түбәндә бирелгән."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

@@ -97,7 +97,8 @@
     "Version history": "Historie verzí",
     "Upgrade to Meteor 3.0": "Aktualizace na Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Tento systém byl odstraněn. Tyto poznámky popisují, jak dříve fungoval.",
-    "Lists belong to the board and appear in every swimlane.": "Seznamy patří k nástěnce a zobrazují se v každé dráze."
+    "Lists belong to the board and appear in every swimlane.": "Seznamy patří k nástěnce a zobrazují se v každé dráze.",
+    "Change Role at Web UI and API": "Změna role ve webovém rozhraní a přes API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Přijímá soubory, adresáře se soubory nebo soubory",
@@ -409,7 +410,13 @@
     "Per-assignee effort": "Pracnost podle řešitele",
     "Update cards in bulk": "Hromadná aktualizace karet",
     "Add New Board Member with Role": "Přidání nového člena nástěnky s rolí",
-    "Remove Member from Board": "Odebrání člena z nástěnky"
+    "Remove Member from Board": "Odebrání člena z nástěnky",
+    "Change Role at Web UI": "Změna role ve webovém rozhraní",
+    "Change Role with API": "Změna role přes API",
+    "Change Role of Existing Board Member": "Změna role stávajícího člena nástěnky",
+    "Login to API": "Přihlášení k API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Správce nástěnky může změnit roli uživatele. V pravém postranním panelu klikněte na jeho avatar a vyberte roli, například „Administrátor“ nebo „Normální“.",
+    "This example adds with normal role. See examples below for other roles.": "Tento příklad přidá člena s rolí „Normální“. Příklady dalších rolí najdete níže."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

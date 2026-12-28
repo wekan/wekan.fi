@@ -183,7 +183,8 @@
     "Version history": "Versionshistorik",
     "Upgrade to Meteor 3.0": "Uppgradering till Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Det här systemet har tagits bort. Anteckningarna beskriver hur det fungerade tidigare.",
-    "Lists belong to the board and appear in every swimlane.": "Listorna tillhör tavlan och visas i varje bana."
+    "Lists belong to the board and appear in every swimlane.": "Listorna tillhör tavlan och visas i varje bana.",
+    "Change Role at Web UI and API": "Ändra roll i webbgränssnittet och via API:et"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Öppna reglerna i menyn",
@@ -733,7 +734,13 @@
     "Per-assignee effort": "Arbetsinsats per ansvarig",
     "Update cards in bulk": "Uppdatera flera kort samtidigt",
     "Add New Board Member with Role": "Lägg till en ny medlem med en roll på tavlan",
-    "Remove Member from Board": "Ta bort en medlem från tavlan"
+    "Remove Member from Board": "Ta bort en medlem från tavlan",
+    "Change Role at Web UI": "Ändra roll i webbgränssnittet",
+    "Change Role with API": "Ändra roll via API:et",
+    "Change Role of Existing Board Member": "Ändra rollen för en befintlig medlem på tavlan",
+    "Login to API": "Logga in på API:et",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Tavlans administratör kan ändra en användares roll. Klicka på användarens avatar i det högra sidofältet och välj en roll, till exempel ”Administratör” eller ”Vanlig”.",
+    "This example adds with normal role. See examples below for other roles.": "Det här exemplet lägger till en medlem med rollen ”Vanlig”. Nedan finns exempel på andra roller."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

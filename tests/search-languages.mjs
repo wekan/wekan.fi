@@ -1307,6 +1307,27 @@ try {
       assert.ok(translatedImport?.includes('xet7') && translatedImport.includes('WeKan'), name);
       check(translatedImport, localized, name, '/');
       check(homeImport, localized, name, '/');
+      const roleApi = '/docs/API/Role/';
+      const roleGuide = '/docs/Features/Board-Sidebar/Members/Roles/';
+      const roleText = translator(dictionary, roleApi);
+      const instructions = english['wekan-fi-text-820b50fb6ac95fcef58a'];
+      const example = english['wekan-fi-text-bb38f8b10ed185525c7b'];
+      for (const role of ['Admin', 'Normal']) {
+        assert.ok(roleText(instructions)?.includes(roleText(role) || role), name + ' ' + role);
+      }
+      assert.ok(roleText(example)?.includes(roleText('Normal') || 'Normal'), name);
+      for (const [page, labels] of [
+        [roleApi, ['Change Role at Web UI', 'Change Role with API', 'Change Role of Existing Board Member',
+          'Login to API', instructions, example]],
+        [roleGuide, ['Change Role at Web UI and API']],
+      ]) {
+        const label = translator(dictionary, page);
+        for (const key of labels) {
+          assert.ok(label(key), name + ' ' + key);
+          check(label(key), localized, name, page);
+          check(key, localized, name, page);
+        }
+      }
       const apiNotice = english['wekan-fi-text-df0ff0047ed8b874bd19'];
       for (const guide of ['Boards', 'Cards', 'Role', 'Swimlanes', 'User']) {
         const page = '/docs/API/' + guide + '/';

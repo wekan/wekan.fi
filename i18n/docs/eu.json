@@ -94,7 +94,8 @@
     "Version history": "Bertsio-historia",
     "Upgrade to Meteor 3.0": "Meteor 3.0 bertsiora eguneratzea",
     "This system has been removed. These notes describe how it used to work.": "Sistema hau kendu egin da. Ohar hauek lehen nola funtzionatzen zuen azaltzen dute.",
-    "Lists belong to the board and appear in every swimlane.": "Zerrendak taularenak dira eta errei guztietan agertzen dira."
+    "Lists belong to the board and appear in every swimlane.": "Zerrendak taularenak dira eta errei guztietan agertzen dira.",
+    "Change Role at Web UI and API": "Aldatu rola web-interfazean eta APIaren bidez"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Fitxategiak, fitxategiak dituzten direktorioak edo hainbat",
@@ -405,7 +406,13 @@
     "Per-assignee effort": "Lan-karga arduradun bakoitzeko",
     "Update cards in bulk": "Eguneratu hainbat txartel batera",
     "Add New Board Member with Role": "Gehitu kide berri bat rol batekin taulara",
-    "Remove Member from Board": "Kendu kide bat taulatik"
+    "Remove Member from Board": "Kendu kide bat taulatik",
+    "Change Role at Web UI": "Aldatu rola web-interfazean",
+    "Change Role with API": "Aldatu rola APIaren bidez",
+    "Change Role of Existing Board Member": "Aldatu taulako kide baten rola",
+    "Login to API": "Hasi saioa APIan",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Taulako administratzaileak erabiltzaile baten rola alda dezake. Eskuineko alboko barran, egin klik erabiltzailearen avatarrean eta hautatu rol bat, adibidez «Kudeatzailea» edo «Arrunta».",
+    "This example adds with normal role. See examples below for other roles.": "Adibide honek «Arrunta» rola duen kide bat gehitzen du. Ikusi behean gainerako rolen adibideak."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

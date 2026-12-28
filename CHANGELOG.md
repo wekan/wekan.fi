@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Keep an explicit language choice when following internal documentation links, including when browser storage is unavailable. Thanks to xet7.
+
+- Translate board role changes in the web interface and API guides in 88 European catalogs. Match the examples to the role labels and sync the corrected Swedish and Occitan administrator spellings. Thanks to xet7.
+
 - Translate eight board, card and role headings, the API documentation correction notice and its GitHub issue link in 88 European catalogs. Check the complete notice in both languages on five API pages. Thanks to xet7.
 
 - Translate repository synchronization and bulk issue files in the Forgejo, Gitea and GitLab guides in 88 European catalogs. Check search in English and the selected language. Thanks to xet7.

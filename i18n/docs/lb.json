@@ -97,7 +97,8 @@
     "Version history": "Versiounsverlaf",
     "Upgrade to Meteor 3.0": "Aktualiséierung op Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Dëse System gouf ewechgeholl. Dës Notize beschreiwen, wéi e fréier funktionéiert huet.",
-    "Lists belong to the board and appear in every swimlane.": "D’Lëschte gehéieren zur Tafel a ginn an all Bunn ugewisen."
+    "Lists belong to the board and appear in every swimlane.": "D’Lëschte gehéieren zur Tafel a ginn an all Bunn ugewisen.",
+    "Change Role at Web UI and API": "Roll an der Webuewerfläch an iwwer d’API änneren"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "De Kommando akzeptéiert Fichieren, Dossiere mat Fichieren oder",
@@ -406,7 +407,13 @@
     "Per-assignee effort": "Opwand pro zougewisener Persoun",
     "Update cards in bulk": "Méi Kaarte gläichzäiteg aktualiséieren",
     "Add New Board Member with Role": "En neie Member mat enger Roll um Briet derbäisetzen",
-    "Remove Member from Board": "E Member vum Briet ewechhuelen"
+    "Remove Member from Board": "E Member vum Briet ewechhuelen",
+    "Change Role at Web UI": "Roll an der Webuewerfläch änneren",
+    "Change Role with API": "Roll iwwer d’API änneren",
+    "Change Role of Existing Board Member": "Roll vun engem bestoende Member vum Briet änneren",
+    "Login to API": "Bei der API umellen",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Den Administrateur vum Briet kann d’Roll vun engem Benotzer änneren. Klickt an der rietser Säiteläischt op säin Avatar a wielt eng Roll wéi „Administrateur“ oder „Normal Roll“.",
+    "This example adds with normal role. See examples below for other roles.": "Dëst Beispill setzt e Member mat der Roll „Normal Roll“ derbäi. Beispiller fir aner Rolle fannt Dir hei drënner."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

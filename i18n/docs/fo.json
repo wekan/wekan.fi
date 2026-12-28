@@ -97,7 +97,8 @@
     "Version history": "Útgávusøga",
     "Upgrade to Meteor 3.0": "Dagføring til Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Henda skipanin er tikin burtur. Her verður greitt frá, hvussu hon virkaði fyrr.",
-    "Lists belong to the board and appear in every swimlane.": "Listarnir hoyra til talvuna og síggjast í hvørjari breyt."
+    "Lists belong to the board and appear in every swimlane.": "Listarnir hoyra til talvuna og síggjast í hvørjari breyt.",
+    "Change Role at Web UI and API": "Broyt leiklut á vevmarkamótinum og við API’inum"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Boðið tekur ímóti fílum, mappum við fílum ella fleiri",
@@ -406,7 +407,13 @@
     "Per-assignee effort": "Arbeiðsbyrða hjá hvørjum ábyrgdarfólki",
     "Update cards in bulk": "Dagfør fleiri kort í senn",
     "Add New Board Member with Role": "Legg nýggjan lim við leikluti afturat talvuni",
-    "Remove Member from Board": "Tak lim av talvuni"
+    "Remove Member from Board": "Tak lim av talvuni",
+    "Change Role at Web UI": "Broyt leiklut á vevmarkamótinum",
+    "Change Role with API": "Broyt leiklut við API’inum",
+    "Change Role of Existing Board Member": "Broyt leiklut hjá verandi limi á talvuni",
+    "Login to API": "Rita inn á API’ið",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Talvuumsitarin kann broyta leiklutin hjá einum brúkara. Trýst á vangamyndina hjá brúkaranum í høgru síðustiku og vel ein leiklut, til dømis „Umsitari“ ella „Vanligur“.",
+    "This example adds with normal role. See examples below for other roles.": "Hetta dømið leggur ein lim afturat við leiklutinum „Vanligur“. Sí dømi um aðrar leiklutir niðanfyri."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

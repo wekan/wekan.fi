@@ -97,7 +97,8 @@
     "Version history": "Historia versionum",
     "Upgrade to Meteor 3.0": "Transitus ad Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Hoc systema sublatum est. Hae notae exponunt quomodo olim operaretur.",
-    "Lists belong to the board and appear in every swimlane.": "Indices ad tabulam pertinent et in singulis viis apparent."
+    "Lists belong to the board and appear in every swimlane.": "Indices ad tabulam pertinent et in singulis viis apparent.",
+    "Change Role at Web UI and API": "Munus in interfacie interretiali et per API mutare"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accipit fasciculos, directoria fasciculorum aut fasciculos",
@@ -407,7 +408,13 @@
     "Per-assignee effort": "Labor cuique assignatus",
     "Update cards in bulk": "Plures schedulas simul renovare",
     "Add New Board Member with Role": "Novum sodalem cum munere tabulae addere",
-    "Remove Member from Board": "Sodalem e tabula amovere"
+    "Remove Member from Board": "Sodalem e tabula amovere",
+    "Change Role at Web UI": "Munus in interfacie interretiali mutare",
+    "Change Role with API": "Munus per API mutare",
+    "Change Role of Existing Board Member": "Munus sodalis qui iam in tabula est mutare",
+    "Login to API": "Ad API accedere",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Administrator tabulae munus usoris mutare potest. In margine dextro imaginem usoris preme et munus elige, velut «Administrator» aut «Normalis».",
+    "This example adds with normal role. See examples below for other roles.": "Hoc exemplum sodalem munere «Normalis» addit. Exempla aliorum munerum infra vide."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

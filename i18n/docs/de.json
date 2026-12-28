@@ -182,7 +182,8 @@
     "Version history": "Versionsverlauf",
     "Upgrade to Meteor 3.0": "Upgrade auf Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Dieses System wurde entfernt. Diese Notizen beschreiben, wie es früher funktionierte.",
-    "Lists belong to the board and appear in every swimlane.": "Listen gehören zum Board und erscheinen in jeder Swimlane."
+    "Lists belong to the board and appear in every swimlane.": "Listen gehören zum Board und erscheinen in jeder Swimlane.",
+    "Change Role at Web UI and API": "Rolle in der Weboberfläche und per API ändern"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Regeln im Menü öffnen",
@@ -733,7 +734,13 @@
     "Per-assignee effort": "Aufwand pro zugewiesener Person",
     "Update cards in bulk": "Mehrere Karten gleichzeitig aktualisieren",
     "Add New Board Member with Role": "Neues Boardmitglied mit einer Rolle hinzufügen",
-    "Remove Member from Board": "Mitglied aus dem Board entfernen"
+    "Remove Member from Board": "Mitglied aus dem Board entfernen",
+    "Change Role at Web UI": "Rolle in der Weboberfläche ändern",
+    "Change Role with API": "Rolle per API ändern",
+    "Change Role of Existing Board Member": "Rolle eines bestehenden Boardmitglieds ändern",
+    "Login to API": "Bei der API anmelden",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Als Boardadministrator können Sie die Rolle eines Benutzers ändern. Klicken Sie in der rechten Seitenleiste auf dessen Avatar und wählen Sie eine Rolle wie „Administrator“ oder „Gewöhnlich“.",
+    "This example adds with normal role. See examples below for other roles.": "Dieses Beispiel fügt ein Mitglied mit der Rolle „Gewöhnlich“ hinzu. Beispiele für weitere Rollen finden Sie unten."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

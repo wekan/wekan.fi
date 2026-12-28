@@ -97,7 +97,8 @@
     "Version history": "Cronologjie des versions",
     "Upgrade to Meteor 3.0": "Inzornament a Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Chest sisteme al è stât gjavât. Chestis notis a spieghin cemût che al funzionave prime.",
-    "Lists belong to the board and appear in every swimlane.": "Lis listis a son de lavagne e a vignin fûr in ogni corsie."
+    "Lists belong to the board and appear in every swimlane.": "Lis listis a son de lavagne e a vignin fûr in ogni corsie.",
+    "Change Role at Web UI and API": "Cambiâ il rûl te interface web e cu la API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Al acete files, cartelis cun files o files",
@@ -407,7 +408,13 @@
     "Per-assignee effort": "Impegn par incaricât",
     "Update cards in bulk": "Inzornâ lis schedis in bloc",
     "Add New Board Member with Role": "Zontâ un gnûf membri cuntun rûl ae lavagne",
-    "Remove Member from Board": "Gjavâ un membri de lavagne"
+    "Remove Member from Board": "Gjavâ un membri de lavagne",
+    "Change Role at Web UI": "Cambiâ il rûl te interface web",
+    "Change Role with API": "Cambiâ il rûl cu la API",
+    "Change Role of Existing Board Member": "Cambiâ il rûl di un membri esistent de lavagne",
+    "Login to API": "Jentrâ te API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "L’aministradôr de lavagne al pues cambiâ il rûl di un utent. Te sbare laterâl di diestre, fasêt clic sul so avatar e sielzêt un rûl come «Aministradôr» o «Normâl».",
+    "This example adds with normal role. See examples below for other roles.": "Chest esempli al zonte un membri cul rûl «Normâl». Plui in bas o cjatais esemplis pai altris rûi."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

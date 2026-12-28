@@ -97,7 +97,8 @@
     "Version history": "Historial de versiones",
     "Upgrade to Meteor 3.0": "Anovar a Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Esti sistema eliminóse. Estes notes espliquen cómo funcionaba.",
-    "Lists belong to the board and appear in every swimlane.": "Les llistes pertenecen al tableru y apaecen en cada carril."
+    "Lists belong to the board and appear in every swimlane.": "Les llistes pertenecen al tableru y apaecen en cada carril.",
+    "Change Role at Web UI and API": "Cambiar el rol na interfaz web y cola API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Acepta ficheros, direutorios con ficheros o ficheros",
@@ -407,7 +408,13 @@
     "Per-assignee effort": "Esfuerzu por responsable",
     "Update cards in bulk": "Actualizar tarxetes en llote",
     "Add New Board Member with Role": "Amestar un miembru nuevu al tableru con un rol",
-    "Remove Member from Board": "Quitar un miembru del tableru"
+    "Remove Member from Board": "Quitar un miembru del tableru",
+    "Change Role at Web UI": "Cambiar el rol na interfaz web",
+    "Change Role with API": "Cambiar el rol cola API",
+    "Change Role of Existing Board Member": "Cambiar el rol d’un miembru actual del tableru",
+    "Login to API": "Aniciar sesión na API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "L’alministrador del tableru pue cambiar el rol d’un usuariu. Na barra llateral derecha, calca nel so avatar y escueyi un rol, como «Administrador» o «Habitual».",
+    "This example adds with normal role. See examples below for other roles.": "Esti exemplu amiesta un miembru col rol «Habitual». Más abaxo hai exemplos de los demás roles."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleición",

@@ -97,7 +97,8 @@
     "Version history": "Cronologia de sas versiones",
     "Upgrade to Meteor 3.0": "Agiornamentu a Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Custu sistema est istadu bogadu. Custas notas ispiegant comente funtzionaiat in antis.",
-    "Lists belong to the board and appear in every swimlane.": "Sas listas sunt de sa lavagna e si mustrant in cada corsia."
+    "Lists belong to the board and appear in every swimlane.": "Sas listas sunt de sa lavagna e si mustrant in cada corsia.",
+    "Change Role at Web UI and API": "Cambiare su ròlu in s’interfache web e cun s’API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Atzetat archìvios, cartellas cun archìvios o archìvios",
@@ -407,7 +408,13 @@
     "Per-assignee effort": "Impinnu pro cada responsàbile",
     "Update cards in bulk": "Agiornare ischedas in brocu",
     "Add New Board Member with Role": "Agiùnghere unu membru nou cun unu ròlu a sa tàula",
-    "Remove Member from Board": "Bogare unu membru dae sa tàula"
+    "Remove Member from Board": "Bogare unu membru dae sa tàula",
+    "Change Role at Web UI": "Cambiare su ròlu in s’interfache web",
+    "Change Role with API": "Cambiare su ròlu cun s’API",
+    "Change Role of Existing Board Member": "Cambiare su ròlu de unu membru giai presente in sa tàula",
+    "Login to API": "Intrare in s’API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "S’amministradore de sa tàula podet cambiare su ròlu de un’utente. In sa barra laterale de dereta, incarca in s’avatar suo e sèbera unu ròlu comente «Amministradore» o «Normale».",
+    "This example adds with normal role. See examples below for other roles.": "Custu esempru agiunghet unu membru cun su ròlu «Normale». In bàsciu agatas esempros pro sos àteros ròlos."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colletzione",

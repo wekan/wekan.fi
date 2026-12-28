@@ -97,7 +97,8 @@
     "Version history": "Shennaghys ny lhiaghtyn",
     "Upgrade to Meteor 3.0": "Hoshiaght dys Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Va’n corys shoh er ny scughey. Ta ny noteyn shoh ginsh kys v’eh gobbraghey roie.",
-    "Lists belong to the board and appear in every swimlane.": "Ta ny rolleyghyn lesh y voayrd as t’ad ry akin ayns dy chooilley lane."
+    "Lists belong to the board and appear in every swimlane.": "Ta ny rolleyghyn lesh y voayrd as t’ad ry akin ayns dy chooilley lane.",
+    "Change Role at Web UI and API": "Caghlaa paart ayns yn eddyr-oaie eddyr-voggyl as lesh yn API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "T’eh goaill coadanyn, coodaghyn lesh coadanyn ny coadanyn",
@@ -407,7 +408,13 @@
     "Per-assignee effort": "Obbyr son dagh fer currit er",
     "Update cards in bulk": "Noaaghey ymmodee kaartyn ry-cheilley",
     "Add New Board Member with Role": "Cur oltey noa lesh paart er y voayrd",
-    "Remove Member from Board": "Gow oltey ersooyl veih’n voayrd"
+    "Remove Member from Board": "Gow oltey ersooyl veih’n voayrd",
+    "Change Role at Web UI": "Caghlaa paart ayns yn eddyr-oaie eddyr-voggyl",
+    "Change Role with API": "Caghlaa paart lesh yn API",
+    "Change Role of Existing Board Member": "Caghlaa paart oltey t’er y voayrd hannah",
+    "Login to API": "Loggal stiagh ayns yn API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Foddee reireyder y vuird paart ymmydeyr y chaghlaa. Crig er jalloo yn ymmydeyr ayns y varrey lhiattee er y yesh as reih paart myr “Reireyder” ny “Cadjin”.",
+    "This example adds with normal role. See examples below for other roles.": "Ta’n sampleyr shoh cur oltey er lesh y phaart “Cadjin”. Jeeagh heese er sampleyryn jeh ny paartyn elley."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Chaglym",

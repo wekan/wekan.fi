@@ -97,7 +97,8 @@
     "Version history": "Historija verzija",
     "Upgrade to Meteor 3.0": "Nadogradnja na Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Ovaj sistem je uklonjen. Ove bilješke opisuju kako je ranije radio.",
-    "Lists belong to the board and appear in every swimlane.": "Liste pripadaju ploči i prikazuju se u svakoj stazi."
+    "Lists belong to the board and appear in every swimlane.": "Liste pripadaju ploči i prikazuju se u svakoj stazi.",
+    "Change Role at Web UI and API": "Promjena uloge u web sučelju i putem API-ja"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Prihvata datoteke, direktorije s datotekama ili više",
@@ -406,7 +407,13 @@
     "Per-assignee effort": "Rad po izvršiocu",
     "Update cards in bulk": "Grupno ažuriranje kartica",
     "Add New Board Member with Role": "Dodavanje novog člana table s ulogom",
-    "Remove Member from Board": "Uklanjanje člana s table"
+    "Remove Member from Board": "Uklanjanje člana s table",
+    "Change Role at Web UI": "Promjena uloge u web sučelju",
+    "Change Role with API": "Promjena uloge putem API-ja",
+    "Change Role of Existing Board Member": "Promjena uloge postojećeg člana table",
+    "Login to API": "Prijava na API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Administrator table može promijeniti ulogu korisnika. Na desnoj bočnoj traci kliknite na avatar korisnika i odaberite ulogu, npr. „Administrator“ ili „Normalno“.",
+    "This example adds with normal role. See examples below for other roles.": "Ovaj primjer dodaje člana s ulogom „Normalno“. Primjeri za ostale uloge nalaze se ispod."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

@@ -97,7 +97,8 @@
     "Version history": "Ιστορικό εκδόσεων",
     "Upgrade to Meteor 3.0": "Αναβάθμιση σε Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Αυτό το σύστημα έχει καταργηθεί. Οι σημειώσεις περιγράφουν πώς λειτουργούσε παλαιότερα.",
-    "Lists belong to the board and appear in every swimlane.": "Οι λίστες ανήκουν στον πίνακα και εμφανίζονται σε κάθε λωρίδα."
+    "Lists belong to the board and appear in every swimlane.": "Οι λίστες ανήκουν στον πίνακα και εμφανίζονται σε κάθε λωρίδα.",
+    "Change Role at Web UI and API": "Αλλαγή ρόλου στη διεπαφή ιστού και μέσω API"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Δέχεται αρχεία, καταλόγους με αρχεία ή αρχεία",
@@ -407,7 +408,13 @@
     "Per-assignee effort": "Φόρτος εργασίας ανά υπεύθυνο",
     "Update cards in bulk": "Μαζική ενημέρωση καρτών",
     "Add New Board Member with Role": "Προσθήκη νέου μέλους με ρόλο στον πίνακα",
-    "Remove Member from Board": "Αφαίρεση μέλους από τον πίνακα"
+    "Remove Member from Board": "Αφαίρεση μέλους από τον πίνακα",
+    "Change Role at Web UI": "Αλλαγή ρόλου στη διεπαφή ιστού",
+    "Change Role with API": "Αλλαγή ρόλου μέσω API",
+    "Change Role of Existing Board Member": "Αλλαγή ρόλου υπάρχοντος μέλους του πίνακα",
+    "Login to API": "Σύνδεση στο API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "Ο διαχειριστής του πίνακα μπορεί να αλλάξει τον ρόλο ενός χρήστη. Στη δεξιά πλαϊνή γραμμή, κάντε κλικ στο άβαταρ του χρήστη και επιλέξτε ρόλο, όπως «Διαχειριστής» ή «Κανονικό».",
+    "This example adds with normal role. See examples below for other roles.": "Αυτό το παράδειγμα προσθέτει μέλος με ρόλο «Κανονικό». Παρακάτω θα βρείτε παραδείγματα για άλλους ρόλους."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

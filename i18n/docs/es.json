@@ -135,7 +135,8 @@
     "Version history": "Historial de versiones",
     "Upgrade to Meteor 3.0": "Actualización a Meteor 3.0",
     "This system has been removed. These notes describe how it used to work.": "Este sistema se ha eliminado. Estas notas explican cómo funcionaba antes.",
-    "Lists belong to the board and appear in every swimlane.": "Las listas pertenecen al tablero y aparecen en cada carril."
+    "Lists belong to the board and appear in every swimlane.": "Las listas pertenecen al tablero y aparecen en cada carril.",
+    "Change Role at Web UI and API": "Cambiar el rol en la interfaz web y con la API"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Abrir las reglas desde el menú",
@@ -542,7 +543,13 @@
     "Per-assignee effort": "Esfuerzo por responsable",
     "Update cards in bulk": "Actualizar tarjetas en lote",
     "Add New Board Member with Role": "Añadir un nuevo miembro al tablero con un rol",
-    "Remove Member from Board": "Quitar un miembro del tablero"
+    "Remove Member from Board": "Quitar un miembro del tablero",
+    "Change Role at Web UI": "Cambiar el rol en la interfaz web",
+    "Change Role with API": "Cambiar el rol con la API",
+    "Change Role of Existing Board Member": "Cambiar el rol de un miembro actual del tablero",
+    "Login to API": "Iniciar sesión en la API",
+    "BoardAdmin can change role of user at right sidebar / click avatar / select role like Admin, Normal, etc.": "El administrador del tablero puede cambiar el rol de un usuario. En la barra lateral derecha, haz clic en su avatar y elige un rol, por ejemplo, «Administrador» o «Estándar».",
+    "This example adds with normal role. See examples below for other roles.": "Este ejemplo añade un miembro con el rol «Estándar». Más abajo encontrarás ejemplos de los demás roles."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",
