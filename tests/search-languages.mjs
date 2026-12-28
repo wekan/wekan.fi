@@ -16,6 +16,8 @@ const formats = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
 const asana = formats + 'Asana/';
 const recovery = formats + 'Import-Run-Recovery/';
 const english = read('i18n/data/en.i18n.json');
+const bookmarkPrivacy = Object.values(english).find(text => text.startsWith('The site-wide import and export switches'));
+assert.ok(bookmarkPrivacy);
 const bookmarkSteps = Object.values(english).filter(text =>
   text.startsWith('You can keep several previews') || text.startsWith('A site on another origin') ||
   text.startsWith('requests playback from 65 seconds') || text.startsWith('For other services, use the address') ||
@@ -216,6 +218,10 @@ try {
         check(phrase, localized, name, bookmarks);
       }
       check('bookmarks.html', localized, name, bookmarks);
+      for (const warning of [bookmarkPrivacy, bookmarkText(bookmarkPrivacy)]) {
+        // Search the privacy warning at the end, not just the first sentence about settings.
+        check(warning.split(' ').slice(-6).join(' '), localized, name, bookmarks);
+      }
       for (const step of bookmarkSteps) {
         const label = bookmarkText(step);
         assert.ok(label && localized.get(bookmarks).body.includes(label), name + ' ' + step);

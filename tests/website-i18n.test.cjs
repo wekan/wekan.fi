@@ -1138,3 +1138,20 @@ test('European browser exchange instructions keep menu paths, UTC, URLs and the 
     assert.match(t(download[4]), /^\. .*HTML/u, name);
   }
 });
+
+test('European bookmark transfer guides retain the interruption and privacy notice', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="exchange-bookmarks-with-firefox-or-chrome">')[1];
+  const warning = section.split('</ol>')[1].split('<p>')[1].split('</p>')[0];
+  assert.match(warning, /completed\s+batches remain saved/u);
+  assert.match(warning, /private paths and query parameters\.$/u);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const notice = t(warning);
+    assert.match(notice, /WeKan.*HTML/u, name);
+    if (name === 'fi') assert.match(notice, /valmiit erät säilyvät.*yksityisiä polkuja ja kyselyparametreja/u);
+  }
+});
