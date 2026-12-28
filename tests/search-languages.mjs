@@ -191,7 +191,9 @@ const sharedGuides = [
 ];
 function check(query, localized, locale, target = path) {
   const input = query.trim().replace(/\s+/gu, ' ');
-  const results = search(db, input, localized).filter(hit => hit.path === target);
+  // Each assertion checks one page. Avoid rebuilding every archived API
+  // document for every query in every language.
+  const results = search(db, input, localized, target);
   assert.equal(results.length, 1, locale + ' ' + query);
   assert.ok(results[0].snippet.toLowerCase().includes(input.toLowerCase()), locale + ' ' + query);
 }
@@ -886,7 +888,7 @@ try {
       const translatedTitle = translator(dictionary, advisory)(advisoryTitle);
       assert.ok(translatedTitle?.endsWith(' / AdminBleed'), name);
       for (const title of [advisoryTitle, translatedTitle]) {
-        const hit = search(db, title, localized).find(result => result.path === advisory);
+        const [hit] = search(db, title, localized, advisory);
         assert.equal(hit?.title, title, name + ' ' + title);
       }
       const bulkHeading = translator(dictionary, asana)(bulkImport);

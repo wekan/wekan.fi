@@ -54,7 +54,7 @@ export function localize(db, dictionary) {
   return pages;
 }
 
-export function search(db, query, localized = new Map()) {
+export function search(db, query, localized = new Map(), pathFilter) {
   // Literal Unicode search also handles one-character terms, punctuation
   // and scripts for which SQLite's built-in lower() has no case mapping.
   const pattern = new RegExp(searchText(query).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'iu');
@@ -65,7 +65,8 @@ export function search(db, query, localized = new Map()) {
               SELECT content FROM parts JOIN texts ON texts.id = parts.text_id
               WHERE parts.page = pages.id ORDER BY position
             )
-          ) FROM pages`,
+          ) FROM pages${pathFilter === undefined ? '' : ' WHERE path = ?'}`,
+    bind: pathFilter === undefined ? [] : [pathFilter],
     rowMode: 'array',
     callback([path, title, body]) {
       const translated = localized.get(path);

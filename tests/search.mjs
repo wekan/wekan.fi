@@ -13,6 +13,10 @@ try {
   assert.throws(() => db.exec("UPDATE pages SET title = 'test'"), /readonly/i);
   const fi = localize(db, JSON.parse(readFileSync('_site/i18n/fi.json', 'utf8')));
   const docs = query => search(db, query, fi).filter(hit => hit.path === '/docs/');
+  for (const query of ['Home', 'Kotisivu', 'Example', 'missing text']) {
+    assert.deepEqual(search(db, query, fi, '/docs/'), docs(query));
+  }
+  assert.deepEqual(search(db, 'Home', fi, '/missing/'), []);
   assert.equal(docs('KOTISIVU ja Example').length, 1);
   assert.match(docs('kotisivu')[0].snippet, /🌍 Kotisivu ja Example/);
   assert.match(docs('Home and Example')[0].snippet, /🌍 Home and Example/);
