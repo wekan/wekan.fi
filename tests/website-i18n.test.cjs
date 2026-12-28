@@ -1476,3 +1476,32 @@ test('Product backlog fields, multiple releases and page size follow the app cat
     }
   }
 });
+
+test('Sprint setup and planning use the labels of the board and sprint forms', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Board-Header/Board-Views/Scrum/Sprints/';
+  const article = read(page.slice(1) + 'index.html').split('<article class="documentation">')[1];
+  const steps = article.slice(article.indexOf('Configure the board ('), article.indexOf('Close or cancel a sprint'));
+  const en = require('../i18n/data/en.i18n.json');
+  const fields = [
+    'scrum-settings', 'scrum-enabled', 'scrum-working-days', 'scrum-estimate-source',
+    'scrum-source-poker', 'scrum-source-customField', 'custom-fields', 'scrum-estimate-unit',
+    'scrum-completion-policy', 'scrum-policy-dueComplete', 'scrum-policy-doneLists', 'save',
+    'scrum-edit-sprint', 'name', 'scrum-sprint-goal', 'start', 'card-end', 'scrum-capacity',
+    'scrum-new-sprint', 'scrum-product-backlog', 'scrum-sprint', 'scrum-start-sprint',
+  ];
+  for (const key of fields) assert.ok(steps.includes('>' + en[key] + '<'), key);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of fields) assert.equal(t(en[key]) || en[key], catalog[key], name + ' ' + key);
+    if (region(name) !== 'Europe') continue;
+    for (const part of steps.split(/<[^>]+>/gu)) {
+      const phrase = part.trim();
+      if (/[a-z]/iu.test(phrase) && !fields.some(key => en[key] === phrase)) {
+        assert.ok(t(phrase), name + ' ' + phrase);
+      }
+    }
+  }
+});

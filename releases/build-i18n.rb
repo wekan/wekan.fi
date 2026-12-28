@@ -130,12 +130,21 @@ def build_translations(output)
     end
     # Match the actual Scrum fields. Other views use the same English
     # labels for different concepts, such as a size instead of an estimate.
-    %w[Product-Backlog Sprint-Reports].each do |guide_name|
+    %w[Product-Backlog Sprint-Reports Sprints].each do |guide_name|
       page = "/docs/Features/Board-Header/Board-Views/Scrum/#{guide_name}/"
       next unless File.file?("#{output}#{page}index.html")
       entries = ((dictionary["__docs"] ||= {})[page] ||= {})
       fields = %w[scrum-estimate scrum-sprint]
-      if guide_name == "Product-Backlog"
+      if guide_name == "Sprints"
+        fields += %w[scrum-sprints scrum-settings scrum-enabled scrum-working-days scrum-estimate-source
+                     scrum-source-poker scrum-source-customField custom-fields scrum-estimate-unit
+                     scrum-completion-policy scrum-policy-dueComplete scrum-policy-doneLists save
+                     scrum-edit-sprint name scrum-sprint-goal start card-end scrum-capacity scrum-new-sprint
+                     scrum-product-backlog scrum-start-sprint scrum-rollover-sprint scrum-close-sprint
+                     scrum-cancel-reason scrum-cancel-sprint scrum-resume-close scrum-releases add
+                     scrum-release status scrum-released-at scrum-notes scrum-events scrum-event-kind
+                     date scrum-timebox scrum-follow-up-cards history]
+      elsif guide_name == "Product-Backlog"
         fields += %w[card scrum-backlog-rank scrum-release actions scrum-product-backlog
                      scrum-issue-type scrum-acceptance-criteria save]
         # Render the example count in the same position as the live button.

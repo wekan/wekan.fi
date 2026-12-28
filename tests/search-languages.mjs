@@ -306,6 +306,15 @@ try {
         check(label, localized, name, target);
         check(translated, localized, name, target);
       }
+      const sprints = views + 'Scrum/Sprints/';
+      const setup = translator(dictionary, sprints);
+      for (const source of ['Open the settings at the top of the view or in the board menu.',
+        'Plan and start a sprint', 'Select the planned sprint and start it.']) {
+        const value = setup(source);
+        assert.ok(value && localized.get(sprints).body.includes(value), name + ' ' + source);
+        check(source, localized, name, sprints);
+        check(value, localized, name, sprints);
+      }
       const backlog = views + 'Scrum/Product-Backlog/';
       const plan = translator(dictionary, backlog);
       for (const key of ['d1f67bfd6e957e8766d8', '1440fae3599601ff09fb', '32e70930e1ed57f60ce0', '3f6db64df9aea22710b9']) {

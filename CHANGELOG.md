@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate sprint setup and planning across Europe. Match the options and field names in the Scrum forms and check English and translated searches. Thanks to xet7.
+
 - Translate product backlog card planning and paging instructions across Europe. Use the application’s column names, release selection help and localized card count in all languages. Thanks to xet7.
 
 - Translate sprint report and velocity instructions across Europe. Match the Estimate selector to the Scrum view in both the report and product backlog guides in all languages. Thanks to xet7.

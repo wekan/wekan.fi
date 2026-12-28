@@ -28,24 +28,24 @@ Scrum accountabilities do not grant additional permissions.
 
 ## How to use it
 
-**Set the board up (board administrator):**
+**Configure the board (board administrator)**
 
 1. Open the board, then **Board View → Scrum → Sprints**.
-2. Open **Scrum settings** at the top of the view (also in the board menu as
-   **Scrum settings**). Tick **Enable Scrum planning**, choose the
-   **Estimate source** (Planning Poker or a number custom field in **Custom
-   Fields**), the **Estimate unit**, the **Completion policy** (**Card marked
-   complete** or **Card in a Done-category list**) and the **Working days**,
-   and click **Save**.
+2. Open the settings at the top of the view or in the board menu.
+   **Scrum settings** → **Enable Scrum planning**.
+3. **Working days**.
+4. **Estimate source** — **Planning poker estimate** or **Numeric custom field** (**Custom Fields**).
+5. **Estimate unit**.
+6. **Completion policy** — **Card marked complete** or **Card in a Done-category list**.
+7. **Save**.
 
-**Plan and start a sprint:**
+**Plan and start a sprint**
 
-1. Open **Create or edit a planned sprint**, fill in **Name**, **Sprint Goal**,
-   **Start**, **End**, and optionally **Capacity** and its **Estimate unit**.
-   Click **Save** (**New sprint** clears the form for another one).
-2. Assign cards to it in the [Product Backlog](Product-Backlog.md) or in the
-   card table under the sprint.
-3. Choose the sprint in **Sprint** and click **Start sprint**.
+1. **Create or edit a planned sprint** → **Name**, **Sprint Goal**, **Start**, **End**.
+2. Optional fields — **Capacity**, **Estimate unit**.
+3. **Save**. **New sprint** clears the form for another sprint.
+4. Assign cards in the table under the sprint or in [Product Backlog](Product-Backlog.md).
+5. Select the planned sprint and start it. **Sprint** → **Start sprint**.
 
 **Close or cancel a sprint:**
 
