@@ -1046,3 +1046,23 @@ test('European WeKan preview instructions keep distinct hosts and the trusted or
     assert.ok(t(restart[0]), name);
   }
 });
+
+test('European bookmark guides use the app folder button and explain both drop targets', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="organize-bookmarks">')[1].split('</ul>')[0];
+  const intro = section.split('<p>')[1].split('</p>')[0].split(/<[^>]+>/u);
+  const [folder, drag] = section.split('<li>').slice(1, 3).map(p => p.split('</li>')[0].split(/<[^>]+>/u));
+  assert.equal(folder[3], '+');
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    assert.equal(t(folder[1]), '+ ' + catalog['webdav-folder'], name);
+    assert.match(t(intro[2]), /^\. .*WeKan/u, name);
+    for (const part of [...intro, ...folder, ...drag]) {
+      if (part !== '+') assert.ok(t(part), name + ' ' + part);
+    }
+  }
+});

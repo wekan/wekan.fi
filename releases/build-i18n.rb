@@ -152,6 +152,12 @@ def build_translations(output)
       shared = scopes["*"] ||= {}
       shared[label] ||= dictionary[label] || value
     end
+    # Use the same label as the folder button in favoriteBookmarks.
+    if (folder = catalog["webdav-folder"]) && !folder.empty?
+      scopes = dictionary["__docs"] ||= {}
+      bookmarks = scopes["/docs/Features/Pages/Starred/"] ||= {}
+      bookmarks["+ Folder"] ||= "+ #{folder}"
+    end
     # The board settings guide uses title case for the app's export menu.
     if catalog["menu-group-export"]
       scopes = dictionary["__docs"] ||= {}

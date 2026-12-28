@@ -175,6 +175,11 @@
     "embedded": "уграђеном",
     "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "серверу дозволите порекло инсталације WeKan-а која отвара прозоре за преглед. Ако је главна инсталација WeKan-а на адреси",
     ", set": ", подесите следеће вредности",
-    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Наведите и порт ако није стандардни. После измене подешавања поново покрените уграђени сервер. Његов обрнути прокси такође мора да дозволи уграђивање. Када је правило укључено, а поуздано порекло недостаје или је погрешно, друго порекло не може да угради страницу."
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Наведите и порт ако није стандардни. После измене подешавања поново покрените уграђени сервер. Његов обрнути прокси такође мора да дозволи уграђивање. Када је правило укључено, а поуздано порекло недостаје или је погрешно, друго порекло не може да угради страницу.",
+    ". Lines connect folders to their contents. Click the folder icon to expand or collapse a branch. Click the star to visit a WeKan page. Website bookmarks always show a link icon. Click it to open the preview without first selecting the row.": ". Линије повезују фасцикле са садржајем. Кликните на икону фасцикле да бисте проширили или скупили грану. Кликните на звездицу да посетите страницу WeKan. Обележивачи веб-сајтова увек имају икону везе. Кликните на њу да отворите преглед без претходног избора реда.",
+    "Use": "За фасциклу највишег нивоа користите",
+    "for a top-level folder or the": "или за потфасциклу кликните на знак",
+    "on the selected folder to create a subfolder.": "поред изабране фасцикле.",
+    "Drag the selected row by its handle. This works the same regardless of the general drag handle setting. Drop at the top or bottom of a row to place it before or after that row. Drop on the middle of a folder to move it inside.": "Превуците изабрани ред помоћу ручице. Ово ради без обзира на опште подешавање ручица. Отпустите га на горњој или доњој ивици другог реда да бисте га поставили испред или иза тог реда. Отпустите га на средини фасцикле да бисте га преместили у њу."
   }
 }

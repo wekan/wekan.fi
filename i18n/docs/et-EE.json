@@ -175,6 +175,11 @@
     "embedded": "manustatud",
     "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "serveris luba eelvaateid avava WeKani päritolu. Kui põhiline WeKan asub aadressil",
     ", set": ", määra järgmised sätted",
-    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Kui kasutad tavapärasest erinevat porti, lisa ka see. Pärast sätete muutmist taaskäivita manustatud server. Ka selle pöördpuhverserver peab manustamist lubama. Kui reegel on lubatud ja usaldatud päritolu puudub või on vale, ei saa teise päritoluga sait lehte manustada."
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Kui kasutad tavapärasest erinevat porti, lisa ka see. Pärast sätete muutmist taaskäivita manustatud server. Ka selle pöördpuhverserver peab manustamist lubama. Kui reegel on lubatud ja usaldatud päritolu puudub või on vale, ei saa teise päritoluga sait lehte manustada.",
+    ". Lines connect folders to their contents. Click the folder icon to expand or collapse a branch. Click the star to visit a WeKan page. Website bookmarks always show a link icon. Click it to open the preview without first selecting the row.": ". Jooned ühendavad kaustu nende sisuga. Haru avamiseks või sulgemiseks klõpsa kaustaikoonil. WeKani lehele minekuks klõpsa tärnil. Veebisaitide järjehoidjatel on alati lingiikoon. Sellel klõpsates saad avada eelvaate ilma rida esmalt valimata.",
+    "Use": "Vali",
+    "for a top-level folder or the": "ülemise taseme kausta loomiseks või nupp",
+    "on the selected folder to create a subfolder.": "valitud kaustal alamkausta loomiseks.",
+    "Drag the selected row by its handle. This works the same regardless of the general drag handle setting. Drop at the top or bottom of a row to place it before or after that row. Drop on the middle of a folder to move it inside.": "Lohista valitud rida pidemest. See toimib sõltumata lohistamispidemete üldsättest. Enne või pärast teist rida paigutamiseks lase lahti selle rea üla- või alaserval. Kausta sisse viimiseks lase lahti kausta keskel."
   }
 }

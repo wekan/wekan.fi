@@ -172,6 +172,11 @@
     "embedded": "innfelldum",
     "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "þjóni skaltu leyfa uppruna þeirrar uppsetningar WeKan sem opnar forskoðunargluggana. Ef aðaluppsetning WeKan er á vistfanginu",
     ", set": "skaltu stilla eftirfarandi gildi",
-    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Taktu gáttina með ef hún er önnur en sjálfgefna gáttin. Endurræstu innfellda þjóninn eftir að þú breytir stillingunum. Öfugi milliþjónninn þarf einnig að leyfa innfellingu. Þegar reglan er virk og traustan uppruna vantar eða hann er rangur getur annar uppruni ekki fellt síðuna inn."
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Taktu gáttina með ef hún er önnur en sjálfgefna gáttin. Endurræstu innfellda þjóninn eftir að þú breytir stillingunum. Öfugi milliþjónninn þarf einnig að leyfa innfellingu. Þegar reglan er virk og traustan uppruna vantar eða hann er rangur getur annar uppruni ekki fellt síðuna inn.",
+    ". Lines connect folders to their contents. Click the folder icon to expand or collapse a branch. Click the star to visit a WeKan page. Website bookmarks always show a link icon. Click it to open the preview without first selecting the row.": ". Línur tengja möppur við innihald þeirra. Smelltu á möpputáknið til að opna eða loka grein. Smelltu á stjörnuna til að fara á WeKan-síðu. Bókamerki fyrir vefsvæði sýna alltaf tengiltákn. Smelltu á það til að opna forskoðun án þess að velja línuna fyrst.",
+    "Use": "Notaðu",
+    "for a top-level folder or the": "fyrir möppu á efsta stigi eða hnappinn",
+    "on the selected folder to create a subfolder.": "á valinni möppu til að búa til undirmöppu.",
+    "Drag the selected row by its handle. This works the same regardless of the general drag handle setting. Drop at the top or bottom of a row to place it before or after that row. Drop on the middle of a folder to move it inside.": "Dragðu valda línu með handfanginu. Almenna stillingin fyrir handföng breytir engu hér. Slepptu efst eða neðst á annarri línu til að setja hana á undan eða eftir henni. Slepptu á miðri möppu til að færa hana inn í möppuna."
   }
 }

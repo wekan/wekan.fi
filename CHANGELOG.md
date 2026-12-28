@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate bookmark folders, previews and drag targets for 88 European language variants. Use the same folder button label as WeKan. Thanks to xet7.
+
 - Complete the embedded WeKan server settings in the remaining 50 European language variants and require both English and translated search results for the restart instructions. Thanks to xet7.
 
 - Explain separate hostnames and shared cookies for WeKan previews in 88 European language variants and embedded server settings in 38 variants. Check the trusted origin example and bilingual search. Thanks to xet7.

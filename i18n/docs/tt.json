@@ -172,6 +172,11 @@
     "embedded": "урнаштырылган",
     "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "серверда алдан карау тәрәзәләрен ачучы WeKan чыганагына рөхсәт бирегез. Төп WeKan адресы",
     ", set": "булса, түбәндәге кыйммәтләрне куегыз",
-    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Порт стандарттан аерылса, аны да күрсәтегез. Көйләүләрне үзгәрткәч, урнаштырылган серверны яңадан эшләтеп җибәрегез. Аның кире проксие дә урнаштыруны рөхсәт итәргә тиеш. Кагыйдә гамәлдә булганда, ышанычлы чыганак күрсәтелмәсә яки дөрес булмаса, башка чыганак битне урнаштыра алмый."
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Порт стандарттан аерылса, аны да күрсәтегез. Көйләүләрне үзгәрткәч, урнаштырылган серверны яңадан эшләтеп җибәрегез. Аның кире проксие дә урнаштыруны рөхсәт итәргә тиеш. Кагыйдә гамәлдә булганда, ышанычлы чыганак күрсәтелмәсә яки дөрес булмаса, башка чыганак битне урнаштыра алмый.",
+    ". Lines connect folders to their contents. Click the folder icon to expand or collapse a branch. Click the star to visit a WeKan page. Website bookmarks always show a link icon. Click it to open the preview without first selecting the row.": ". Сызыклар папкаларны эчтәлекләре белән тоташтыра. Ботакны ачу яки җыю өчен папка билгесенә басыгыз. WeKan битенә күчү өчен йолдызга басыгыз. Сайт кыстыргычларында һәрвакыт сылтама билгесе күренә. Юлны алдан сайламыйча гына карау өчен шул билгегә басыгыз.",
+    "Use": "Югары дәрәҗәдәге папка төзү өчен",
+    "for a top-level folder or the": "төймәсенә, ә эчке папка төзү өчен",
+    "on the selected folder to create a subfolder.": "билгесенә сайланган папка янында басыгыз.",
+    "Drag the selected row by its handle. This works the same regardless of the general drag handle setting. Drop at the top or bottom of a row to place it before or after that row. Drop on the middle of a folder to move it inside.": "Сайланган юлны тоткасыннан сөйрәгез. Бу тоткаларның гомуми көйләнешенә бәйле түгел. Башка юл алдыннан яки аннан соң урнаштыру өчен шул юлның өске яки аскы кырыенда җибәрегез. Папка эченә күчерү өчен аның уртасында җибәрегез."
   }
 }

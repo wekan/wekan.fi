@@ -175,6 +175,11 @@
     "embedded": "vdelanem",
     "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "strežniku dovolite izvor namestitve WeKana, ki odpira predoglede. Če je glavna namestitev WeKana na naslovu",
     ", set": ", nastavite naslednje vrednosti",
-    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Če vrata niso privzeta, jih vključite v naslov. Po spremembi nastavitev znova zaženite vdelani strežnik. Tudi njegov povratni posredniški strežnik mora dovoliti vdelavo. Če je pravilnik omogočen in zaupanja vreden izvor manjka ali je napačen, drug izvor ne more vdelati strani."
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Če vrata niso privzeta, jih vključite v naslov. Po spremembi nastavitev znova zaženite vdelani strežnik. Tudi njegov povratni posredniški strežnik mora dovoliti vdelavo. Če je pravilnik omogočen in zaupanja vreden izvor manjka ali je napačen, drug izvor ne more vdelati strani.",
+    ". Lines connect folders to their contents. Click the folder icon to expand or collapse a branch. Click the star to visit a WeKan page. Website bookmarks always show a link icon. Click it to open the preview without first selecting the row.": ". Črte povezujejo mape z njihovo vsebino. Kliknite ikono mape, da razširite ali strnete vejo. Kliknite zvezdico za obisk strani WeKan. Zaznamki spletnih mest imajo vedno ikono povezave. Kliknite jo za predogled brez predhodne izbire vrstice.",
+    "Use": "Za mapo na najvišji ravni uporabite",
+    "for a top-level folder or the": "ali za podmapo kliknite",
+    "on the selected folder to create a subfolder.": "ob izbrani mapi.",
+    "Drag the selected row by its handle. This works the same regardless of the general drag handle setting. Drop at the top or bottom of a row to place it before or after that row. Drop on the middle of a folder to move it inside.": "Povlecite izbrano vrstico za ročico. To deluje ne glede na splošno nastavitev ročic. Spustite jo ob zgornjem ali spodnjem robu druge vrstice, da jo vstavite pred njo ali za njo. Spustite jo na sredino mape, da jo premaknete vanjo."
   }
 }

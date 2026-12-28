@@ -175,6 +175,11 @@
     "embedded": "beágyazott",
     "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "kiszolgálón engedélyezd az előnézeteket megnyitó WeKan-példány eredetét. Ha a fő WeKan-példány címe",
     ", set": ", a következőket állítsd be",
-    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Ha a port eltér az alapértelmezettől, azt is add meg. A módosítás után indítsd újra a beágyazott kiszolgálót. A fordított proxynak is engedélyeznie kell a beágyazást. Ha a szabály aktív, és a megbízható eredet hiányzik vagy hibás, más eredetű oldal nem ágyazhatja be a lapot."
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Ha a port eltér az alapértelmezettől, azt is add meg. A módosítás után indítsd újra a beágyazott kiszolgálót. A fordított proxynak is engedélyeznie kell a beágyazást. Ha a szabály aktív, és a megbízható eredet hiányzik vagy hibás, más eredetű oldal nem ágyazhatja be a lapot.",
+    ". Lines connect folders to their contents. Click the folder icon to expand or collapse a branch. Click the star to visit a WeKan page. Website bookmarks always show a link icon. Click it to open the preview without first selecting the row.": ". A vonalak a mappákat kötik össze a tartalmukkal. A mappa ikonjára kattintva kinyithatod vagy összecsukhatod az ágat. A csillagra kattintva a WeKan oldalára jutsz. A webhelyek könyvjelzőin mindig hivatkozásikon látható. Erre kattintva a sor kijelölése nélkül is megnyithatod az előnézetet.",
+    "Use": "A legfelső szintű mappát a",
+    "for a top-level folder or the": "gombbal, az almappát pedig a kijelölt mappán lévő",
+    "on the selected folder to create a subfolder.": "gombbal hozhatod létre.",
+    "Drag the selected row by its handle. This works the same regardless of the general drag handle setting. Drop at the top or bottom of a row to place it before or after that row. Drop on the middle of a folder to move it inside.": "A kijelölt sort a fogantyújánál húzd. Ez a fogantyúk általános beállításától függetlenül működik. Ejtsd egy másik sor felső vagy alsó szélére, hogy elé vagy mögé kerüljön. A mappa közepére ejtve a mappába helyezheted."
   }
 }

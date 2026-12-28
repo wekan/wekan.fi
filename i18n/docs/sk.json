@@ -175,6 +175,11 @@
     "embedded": "vloženom",
     "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "serveri povoľte pôvod inštancie WeKanu, ktorá otvára náhľady. Ak je hlavný WeKan na adrese",
     ", set": ", nastavte tieto hodnoty",
-    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Ak používate neštandardný port, uveďte ho tiež. Po zmene nastavení reštartujte vložený server. Vloženie musí povoliť aj jeho reverzný proxy server. Ak je pravidlo zapnuté a dôveryhodný pôvod chýba alebo je nesprávny, stránku nemožno vložiť z iného pôvodu."
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Ak používate neštandardný port, uveďte ho tiež. Po zmene nastavení reštartujte vložený server. Vloženie musí povoliť aj jeho reverzný proxy server. Ak je pravidlo zapnuté a dôveryhodný pôvod chýba alebo je nesprávny, stránku nemožno vložiť z iného pôvodu.",
+    ". Lines connect folders to their contents. Click the folder icon to expand or collapse a branch. Click the star to visit a WeKan page. Website bookmarks always show a link icon. Click it to open the preview without first selecting the row.": ". Čiary spájajú priečinky s ich obsahom. Kliknutím na ikonu priečinka rozbalíte alebo zbalíte vetvu. Kliknutím na hviezdičku otvoríte stránku WeKan. Záložky webových stránok majú vždy ikonu odkazu. Kliknutím na ňu otvoríte ukážku bez toho, aby ste najprv vybrali riadok.",
+    "Use": "Priečinok na najvyššej úrovni vytvoríte tlačidlom",
+    "for a top-level folder or the": "alebo vytvorte podpriečinok kliknutím na",
+    "on the selected folder to create a subfolder.": "pri vybratom priečinku.",
+    "Drag the selected row by its handle. This works the same regardless of the general drag handle setting. Drop at the top or bottom of a row to place it before or after that row. Drop on the middle of a folder to move it inside.": "Potiahnite vybratý riadok za úchyt. Funguje to bez ohľadu na všeobecné nastavenie úchytov. Pustite ho na hornom alebo dolnom okraji iného riadka, aby ste ho vložili pred alebo za tento riadok. Pustením uprostred priečinka ho presuniete dovnútra."
   }
 }
