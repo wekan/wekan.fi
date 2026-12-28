@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain how public board stars work for non-members and what happens when a board becomes private in 88 European language variants. Thanks to xet7.
+
 - Explain interrupted bookmark imports, discarded markup and private information in downloaded files in 88 European language variants. Thanks to xet7.
 
 - Translate browser bookmark import and export steps in 88 European language variants, including duplicate handling and the UTC import folder. Thanks to xet7.

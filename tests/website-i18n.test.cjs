@@ -1155,3 +1155,24 @@ test('European bookmark transfer guides retain the interruption and privacy noti
     if (name === 'fi') assert.match(notice, /valmiit erät säilyvät.*yksityisiä polkuja ja kyselyparametreja/u);
   }
 });
+
+test('European guides join public board membership and access text across the bold label', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="two-kinds-of-starred-thing">')[1];
+  const title = section.split('</h3>')[0];
+  const parts = section.split('<p>')[2].split('</p>')[0].split(/<[^>]+>/u);
+  assert.equal(parts[1], 'public board they do not belong to');
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const [reader, board, access] = parts.map(part => t(part));
+    assert.ok(t(title) && board, name);
+    assert.match(reader, /\S $/u, name);
+    assert.match(access, /^\. \S/u, name);
+    if (name === 'fi') {
+      assert.match(reader + board + access, /myös julkisen taulun, jonka jäsen hän ei ole\. .*ei anna pääsyä/u);
+    }
+  }
+});

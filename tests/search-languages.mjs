@@ -17,7 +17,8 @@ const asana = formats + 'Asana/';
 const recovery = formats + 'Import-Run-Recovery/';
 const english = read('i18n/data/en.i18n.json');
 const bookmarkPrivacy = Object.values(english).find(text => text.startsWith('The site-wide import and export switches'));
-assert.ok(bookmarkPrivacy);
+const publicStar = Object.values(english).find(text => text.startsWith('. That board appears in their Bookmarks'));
+assert.ok(bookmarkPrivacy && publicStar);
 const bookmarkSteps = Object.values(english).filter(text =>
   text.startsWith('You can keep several previews') || text.startsWith('A site on another origin') ||
   text.startsWith('requests playback from 65 seconds') || text.startsWith('For other services, use the address') ||
@@ -205,7 +206,8 @@ try {
       }
       const bookmarks = '/docs/Features/Pages/Starred/';
       const bookmarkText = translator(dictionary, bookmarks);
-      for (const phrase of ['Find a bookmark', 'Exchange bookmarks with Firefox or Chrome',
+      for (const phrase of ['Two kinds of starred thing', 'public board they do not belong to',
+        'Find a bookmark', 'Exchange bookmarks with Firefox or Chrome',
         'Type part of a name or address in', 'Star a board or a page', 'Open something you starred',
         'Manage the bookmark tiles', 'Drag a bookmark tile past another to reorder it.',
         'using the caret next to the header star.', 'Team kanban', 'Save and open a site',
@@ -218,8 +220,8 @@ try {
         check(phrase, localized, name, bookmarks);
       }
       check('bookmarks.html', localized, name, bookmarks);
-      for (const warning of [bookmarkPrivacy, bookmarkText(bookmarkPrivacy)]) {
-        // Search the privacy warning at the end, not just the first sentence about settings.
+      // Both the download warning and the effect of making a board private come last.
+      for (const warning of [bookmarkPrivacy, bookmarkText(bookmarkPrivacy), publicStar, bookmarkText(publicStar)]) {
         check(warning.split(' ').slice(-6).join(' '), localized, name, bookmarks);
       }
       for (const step of bookmarkSteps) {
