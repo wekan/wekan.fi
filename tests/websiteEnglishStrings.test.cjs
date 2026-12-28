@@ -264,3 +264,26 @@ test('European webhook guides retain protocol names and punctuation around sourc
     }
   }
 });
+
+test('European audit language names keep the native label and distinguish language variants', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const keys = new Map(Object.entries(english).map(([key, text]) => [text, key]));
+  const labels = require('./audit-names.cjs');
+  // These names have the same spelling in English and some of the target languages.
+  const shared = new Set(['Esperanto', 'Thai', 'Odia (India)', 'Tok Pisin', 'Venda', 'Wolof',
+    'Volapük', 'Inuktitut', 'Klingon', 'Romansh', 'Breton', 'Veps']);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const [prefix, native] of labels) {
+      const suffix = native ? ' (' + native + ')' : '';
+      const source = prefix + suffix;
+      const key = keys.get(source);
+      assert.ok(key?.startsWith('wekan-fi-text-'), source);
+      const value = catalog[key];
+      if (!value && shared.has(prefix)) continue;
+      assert.ok(value && value !== source && value.endsWith(suffix), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name + ' ' + source);
+    }
+  }
+});

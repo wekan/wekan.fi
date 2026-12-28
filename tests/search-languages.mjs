@@ -1,5 +1,6 @@
 // Exercise the deployed search engine using one language at a time.
 import assert from 'node:assert/strict';
+import auditNames from '../tests/audit-names.cjs';
 import featureGuides from '../tests/feature-guides.cjs';
 import boardViewGuides from '../tests/board-view-guides.cjs';
 import administratorGuides from '../tests/administrator-guides.cjs';
@@ -939,8 +940,16 @@ try {
       }
       check(translate(columns[1]), localized, name, audit);
       check(columns[1], localized, name, audit);
-      const language = 'Asturian (Spain) (Español de Asturias)';
-      if (translate(language)) check(translate(language), localized, name, audit);
+      const auditText = localized.get(audit).body;
+      for (const [prefix, native] of auditNames) {
+        const source = native ? prefix + ' (' + native + ')' : prefix;
+        const value = translate(source) || source;
+        assert.ok(auditText.includes(value), name + ' ' + source);
+        if (['Asturian (Spain)', 'lld', 'nah'].includes(prefix)) {
+          check(value, localized, name, audit);
+          check(source, localized, name, audit);
+        }
+      }
     }
     const guideTitle = translator(dictionary, languageGuide)(languageTitle);
     if (guideTitle) {

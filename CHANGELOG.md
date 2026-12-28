@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Add 1,010 language names to the European translations of the audit report. Keep native names searchable alongside translated and English labels, including Ladin and Nahuatl. Thanks to xet7.
+
 - Keep Snap commands together so the security reference tables and developer steps render and can be searched. Link the translated sign-in, lockout and security report guides. Thanks to xet7.
 
 - Translate introductions and instructions in 65 board and card guides. Add pages for card activities, descriptions, dependencies, history, custom field setup and subtask settings. Check the translated guides in search. Thanks to xet7.
