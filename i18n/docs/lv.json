@@ -219,5 +219,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Joslas, sarakstus un kartītes atzīmē pēc ID to izvēlnēs (",
     "), each in its own profile array.": "). Katram veidam profilā ir savs saraksts.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Izvēlnē saskaita visus ar zvaigznīti atzīmētos dēļus, lapas, joslas, sarakstus un kartītes. Piemēram, 2 dēļi un 3 lapu grāmatzīmes kopā ir 5 vienumi."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Redzēsiet dēļa aprakstu, aktīvos sarakstus, dalībniekus un 10 jaunākās darbības, ja dēlī tiek rādītas darbības. Katram sarakstam tiek rādīts aktīvo kartīšu skaits visās joslās un iesākto darbu ierobežojums, ja tas ir iespējots. Serveris skaita tikai kartītes, kuras drīkstat redzēt, arī tās, kas vēl nav ielādētas. Lai atjauninātu skaitļus, atveriet skatu vēlreiz."
   }
 }

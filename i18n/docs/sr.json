@@ -218,5 +218,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Стазе, листе и картице означавају се према ID-у из сопствених менија (",
     "), each in its own profile array.": "). Свака врста има посебну листу у профилу.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Мени заједно броји табле, странице, стазе, листе и картице са звездицом. На пример, 2 табле и 3 обележивача страница дају укупно 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Видећете опис табле, активне листе, чланове и последњих 10 активности ако табла приказује активности. Свака листа приказује укупан број активних картица у свим стазама и ограничење рада у току ако је укључено. Сервер броји само картице које смете да видите, укључујући и оне које још нису учитане. Поново отворите приказ да бисте освежили бројеве."
   }
 }

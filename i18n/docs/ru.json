@@ -262,5 +262,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Дорожки, списки и карточки отмечаются по ID через собственные меню (",
     "), each in its own profile array.": "). У каждого типа свой список в профиле.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Меню суммирует отмеченные звездой доски, страницы, дорожки, списки и карточки. Например, 2 доски и 3 закладки страниц дают в сумме 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Вы увидите описание доски, активные списки, участников и последние 10 действий, если на доске включён показ действий. Для каждого списка указано общее число активных карточек на всех дорожках и ограничение на объём незавершённой работы, если оно включено. Сервер учитывает только доступные вам карточки, в том числе ещё не загруженные. Чтобы обновить данные, снова откройте обзор."
   }
 }

@@ -490,5 +490,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Swimlanes, Listen und Karten markieren Sie anhand ihrer ID im jeweiligen Menü (",
     "), each in its own profile array.": "). Für jeden Typ gibt es eine eigene Liste im Profil.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Das Menü zählt markierte Boards, Seiten, Swimlanes, Listen und Karten zusammen. Zum Beispiel ergeben 2 Boards und 3 Seitenlesezeichen insgesamt 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Sie sehen die Boardbeschreibung, aktive Listen, Mitglieder und die letzten 10 Aktivitäten, sofern das Board Aktivitäten anzeigt. Jede Liste zeigt die Anzahl aktiver Karten über alle Swimlanes hinweg und gegebenenfalls das Limit für laufende Arbeiten. Der Server zählt nur Karten, die Sie sehen dürfen, auch wenn sie noch nicht geladen sind. Öffnen Sie die Ansicht erneut, um die Zahlen zu aktualisieren."
   }
 }

@@ -221,5 +221,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Plavecké dráhy, seznamy a karty se označují podle ID ve vlastních nabídkách (",
     "), each in its own profile array.": "). Každý typ má v profilu samostatný seznam.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Nabídka počítá dohromady nástěnky, stránky, plavecké dráhy, seznamy a karty s hvězdičkou. Například 2 nástěnky a 3 záložky stránek dávají celkem 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Zobrazí se popis tabule, aktivní seznamy, členové a posledních 10 aktivit, pokud se na tabuli aktivity zobrazují. U každého seznamu vidíte počet aktivních karet ze všech drah a případně zapnutý limit rozpracované práce. Server počítá jen karty, které smíte vidět, včetně těch, které se ještě nenačetly. Počty obnovíte opětovným otevřením přehledu."
   }
 }

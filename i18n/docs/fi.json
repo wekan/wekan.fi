@@ -993,5 +993,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Uimaradat, listat ja kortit merkitään tähdellä tunnisteen (ID) perusteella niiden omista valikoista (",
     "), each in its own profile array.": "). Jokaisella kohdetyypillä on profiilissa oma luettelonsa.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Valikko laskee yhteen tähdellä merkityt taulut, sivut, uimaradat, listat ja kortit. Esimerkiksi 2 taulua ja 3 sivukirjanmerkkiä tekevät yhteensä 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Näet taulun kuvauksen, aktiiviset listat ja jäsenet. Jos taululla näytetään tapahtumat, näet myös 10 viimeisintä tapahtumaa. Kunkin listan kohdalla näkyy aktiivisten korttien yhteismäärä kaikilta uimaradoilta sekä keskeneräisten töiden raja, jos se on käytössä. Palvelin laskee vain kortit, joita sinulla on oikeus katsella. Mukana ovat myös kortit, joita ei ole vielä ladattu. Päivitä lukumäärät avaamalla näkymä uudelleen."
   }
 }

@@ -218,5 +218,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Steze, sezname in kartice označite po ID-ju v njihovih menijih (",
     "), each in its own profile array.": "). Vsaka vrsta ima v profilu svoj seznam.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Meni skupaj šteje table, strani, steze, sezname in kartice z zvezdico. Na primer, 2 tabli in 3 zaznamki strani dajo skupaj 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Videli boste opis table, aktivne sezname, člane in zadnjih 10 dejavnosti, če tabla prikazuje dejavnosti. Vsak seznam prikazuje skupno število aktivnih kartic na vseh stezah in omejitev dela v teku, če je vklopljena. Strežnik šteje samo kartice, ki jih smete videti, tudi tiste, ki se še niso naložile. Za osvežitev številk znova odprite pogled."
   }
 }

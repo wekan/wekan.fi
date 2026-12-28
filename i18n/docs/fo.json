@@ -218,5 +218,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Breytir, listar og kort verða stjørnumerkt eftir ID í egnum valmyndum (",
     "), each in its own profile array.": "). Hvørt slag hevur sín egna lista í vanganum.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Valmyndin telur stjørnumerktar talvur, síður, breytir, listar og kort saman. Til dømis geva 2 talvur og 3 bókamerki til síður til samans 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Tú sært lýsingina av talvuni, virkar listar, limir og 10 tær seinastu hendingarnar, um talvan vísir hendingar. Hvør listi vísir talið á virknum kortum á øllum breytum og markið fyri arbeiði í gongd, um tað er sett til. Ambætarin telur bert kort, sum tú hevur loyvi at síggja, eisini tey, ið ikki eru lisin inn enn. Lat sýnið upp aftur fyri at dagføra tølini."
   }
 }

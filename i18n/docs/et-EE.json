@@ -219,5 +219,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Ujumisrajad, loendid ja kaardid märgitakse ID järgi nende enda menüüst (",
     "), each in its own profile array.": "). Igal liigil on profiilis oma loend.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Menüü loeb kokku tärniga tahvlid, lehed, ujumisrajad, loendid ja kaardid. Näiteks 2 tahvlit ja 3 lehe järjehoidjat annavad kokku 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Näed tahvli kirjeldust, aktiivseid loendeid, liikmeid ja 10 viimast tegevust, kui tahvel kuvab tegevusi. Iga loend näitab aktiivsete kaartide koguarvu kõigil radadel ning pooleliolevate tööde piirangut, kui see on lubatud. Server loendab ainult sulle nähtavaid kaarte, sealhulgas neid, mida pole veel laaditud. Arvude värskendamiseks ava vaade uuesti."
   }
 }

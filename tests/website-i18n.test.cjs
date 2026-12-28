@@ -1359,3 +1359,21 @@ test('European attachment import guides use the configured storage label and dis
     }
   }
 });
+
+test('European board overview guides translate the full paragraph and both menu levels', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Board-Header/Board-Views/Overview/';
+  const html = read(page.slice(1) + 'index.html');
+  const [, menu, body] = html.match(/<p>Choose <strong>([^<]+)<\/strong>([^<]+)<\/p>/u);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const heading = t('Overview');
+    assert.ok(heading && t('Choose'), name);
+    assert.deepEqual(t(menu).split(' → ').slice(1), [heading, heading], name);
+    assert.match(t(body), /^\. .+10 .+/u, name);
+    assert.equal(t(body).includes('Reopen the view'), false, name);
+    if (name === 'yi') assert.ok(t(menu).startsWith('ברעט־אָנבליק → '));
+  }
+});

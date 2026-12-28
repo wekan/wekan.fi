@@ -283,6 +283,15 @@ try {
         check(phrase, localized, name, taiga);
       }
       const views = '/docs/Features/Board-Header/Board-Views/';
+      const overviewPage = views + 'Overview/';
+      const overviewLabel = translator(dictionary, overviewPage);
+      const overviewSource = english['wekan-fi-text-b801cdea0cc36e3c999c'];
+      const overviewIntro = overviewLabel('Choose ') + overviewLabel('Board View → Overview → Overview') +
+        overviewLabel(' ' + overviewSource);
+      assert.ok(localized.get(overviewPage).body.includes(overviewIntro), name + ' board overview');
+      for (const phrase of [overviewSource, overviewLabel(' ' + overviewSource).slice(2)]) {
+        check(phrase.split(' ').slice(0, 8).join(' '), localized, name, overviewPage);
+      }
       const indexLabel = translator(dictionary, views);
       for (const label of ['Gantt chart', 'Board View Settings popup', 'Board-view titles', 'Board View / Statistics']) {
         const value = indexLabel(label);

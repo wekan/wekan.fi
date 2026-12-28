@@ -218,5 +218,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Rhoddir seren ar lonydd, rhestrau a chardiau yn ôl ID o’u dewislenni eu hunain (",
     "), each in its own profile array.": "). Pob math mewn rhestr ar wahân yn y proffil.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Mae’r ddewislen yn cyfrif byrddau, tudalennau, lonydd, rhestrau a chardiau â seren gyda’i gilydd. Er enghraifft, mae 2 fwrdd a 3 nod tudalen yn gwneud 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Fe welwch ddisgrifiad y bwrdd, y rhestrau gweithredol, yr aelodau a’r 10 gweithgaredd diweddaraf os yw’r bwrdd yn dangos gweithgarwch. Mae pob rhestr yn dangos cyfanswm y cardiau gweithredol ym mhob lôn a’r terfyn gwaith ar y gweill os yw wedi’i alluogi. Dim ond y cardiau y cewch eu gweld y mae’r gweinydd yn eu cyfrif, gan gynnwys rhai sydd heb eu llwytho eto. Ailagorwch yr olwg i ddiweddaru’r niferoedd."
   }
 }

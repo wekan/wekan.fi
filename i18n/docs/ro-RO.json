@@ -218,5 +218,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Culoarele, listele și cardurile se marchează după ID din meniurile lor (",
     "), each in its own profile array.": "). Fiecare tip are o listă separată în profil.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Meniul numără împreună tablele, paginile, culoarele, listele și cardurile cu stea. De exemplu, 2 table și 3 marcaje de pagini dau în total 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Vei vedea descrierea panoului, listele active, membrii și ultimele 10 activități dacă panoul afișează activitățile. Fiecare listă arată numărul total de carduri active de pe toate culoarele și limita de lucru în curs, dacă este activată. Serverul numără doar cardurile pe care ai dreptul să le vezi, inclusiv pe cele care nu s-au încărcat încă. Redeschide vizualizarea pentru a actualiza numerele."
   }
 }

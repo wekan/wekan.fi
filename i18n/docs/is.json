@@ -215,5 +215,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Brautir, listar og spjöld eru stjörnumerkt eftir auðkenni (ID) í eigin valmyndum (",
     "), each in its own profile array.": "). Hver tegund á sinn lista í notandasniðinu.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Valmyndin telur saman stjörnumerktar töflur, síður, brautir, lista og spjöld. Til dæmis gefa 2 töflur og 3 bókamerki fyrir síður samtals 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Þú sérð lýsingu töflunnar, virka lista, meðlimi og 10 nýjustu aðgerðirnar ef taflan sýnir aðgerðir. Hver listi sýnir fjölda virkra spjalda á öllum brautum og hámark verka í vinnslu ef það er virkt. Netþjónninn telur aðeins spjöld sem þú mátt sjá, líka þau sem ekki hafa verið sótt enn. Opnaðu yfirlitið aftur til að uppfæra tölurnar."
   }
 }

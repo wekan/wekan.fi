@@ -217,5 +217,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Baner, lister og kort stjernemarkeres efter ID fra deres egne menuer (",
     "), each in its own profile array.": "). Hver type har sin egen liste i profilen.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Menuen tæller stjernemarkerede tavler, sider, baner, lister og kort sammen. For eksempel giver 2 tavler og 3 sidebogmærker i alt 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Du ser tavlens beskrivelse, aktive lister, medlemmer og de seneste 10 aktiviteter, hvis tavlen viser aktiviteter. Hver liste viser antallet af aktive kort på tværs af baner og grænsen for igangværende arbejde, hvis den er slået til. Serveren tæller kun kort, du har adgang til, også dem, der endnu ikke er indlæst. Åbn visningen igen for at opdatere tallene."
   }
 }

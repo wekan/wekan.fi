@@ -219,5 +219,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "A sávok, listák és kártyák a saját menüjükből azonosító (ID) alapján csillagozhatók meg (",
     "), each in its own profile array.": "). A profil minden típushoz külön listát tárol.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "A menü összesíti a csillagozott táblákat, oldalakat, sávokat, listákat és kártyákat. Például 2 tábla és 3 oldalkönyvjelző összesen 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Megjelenik a tábla leírása, az aktív listák és a tagok, valamint a 10 legutóbbi tevékenység, ha a tábla megjeleníti a tevékenységeket. Minden listán látható az összes sáv aktív kártyáinak száma és a folyamatban lévő munka korlátja, ha engedélyezve van. A kiszolgáló csak az Ön számára látható kártyákat számolja, beleértve a még be nem töltötteket is. A számok frissítéséhez nyissa meg újra a nézetet."
   }
 }

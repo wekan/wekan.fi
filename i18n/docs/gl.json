@@ -218,5 +218,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Os carrís, as listas e as tarxetas márcanse por ID desde os seus menús (",
     "), each in its own profile array.": "). Cada tipo ten unha lista propia no perfil.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "O menú suma os taboleiros, as páxinas, os carrís, as listas e as tarxetas con estrela. Por exemplo, 2 taboleiros e 3 marcadores de páxinas suman 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Verás a descrición do taboleiro, as listas activas, os membros e as 10 últimas actividades se o taboleiro amosa a actividade. Cada lista indica o total de tarxetas activas de todos os carrís e o límite de traballo en curso se está activado. O servidor só conta as tarxetas que tes permiso para ver, incluídas as que aínda non se cargaron. Volve abrir a vista para actualizar as cifras."
   }
 }

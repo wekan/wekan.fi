@@ -215,5 +215,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Els carrils, les llistes i les targetes es marquen per ID des dels seus menús (",
     "), each in its own profile array.": "). Cada tipus en una llista pròpia del perfil.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "El menú suma els taulers, les pàgines, els carrils, les llistes i les targetes amb estrella. Per exemple, 2 taulers i 3 adreces d’interès de pàgines sumen 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Veureu la descripció del tauler, les llistes actives, els membres i les 10 darreres activitats si el tauler mostra l’activitat. Cada llista mostra el total de targetes actives de tots els carrils i el límit de treball en curs si està activat. El servidor només compta les targetes que podeu veure, incloses les que encara no s’han carregat. Torneu a obrir la vista per actualitzar els recomptes."
   }
 }

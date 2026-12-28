@@ -218,5 +218,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Los corredors, las listas e las cartas se marcan per ID dempuèi lors menús (",
     "), each in its own profile array.": "). Cada tipe a sa pròpria lista dins lo perfil.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Lo menú compta amassa los tablèus, paginas, corredors, listas e cartas amb estela. Per exemple, 2 tablèus e 3 marcapaginas fan 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Veiretz la descripcion del tablèu, las listas activas, los membres e las 10 darrièras activitats se lo tablèu aficha las activitats. Cada lista indica lo nombre de cartas activas dins totes los corredors e lo limit del trabalh en cors s’es activat. Lo servidor compta sonque las cartas qu’avètz lo drech de veire, inclusas las qu’encara son pas cargadas. Tornatz dobrir la vista per actualizar los nombres."
   }
 }

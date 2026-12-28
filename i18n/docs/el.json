@@ -218,5 +218,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Οι λωρίδες, οι λίστες και οι κάρτες επισημαίνονται βάσει ID από το μενού τους (",
     "), each in its own profile array.": "). Κάθε τύπος έχει ξεχωριστή λίστα στο προφίλ.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Το μενού μετρά μαζί πίνακες, σελίδες, λωρίδες, λίστες και κάρτες με αστέρι. Για παράδειγμα, 2 πίνακες και 3 σελιδοδείκτες σελίδων δίνουν σύνολο 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Θα δείτε την περιγραφή του πίνακα, τις ενεργές λίστες, τα μέλη και τις 10 πιο πρόσφατες δραστηριότητες, αν ο πίνακας εμφανίζει δραστηριότητες. Κάθε λίστα δείχνει το πλήθος των ενεργών καρτών σε όλες τις λωρίδες και το όριο εργασιών σε εξέλιξη, αν έχει ενεργοποιηθεί. Ο διακομιστής μετρά μόνο τις κάρτες που επιτρέπεται να δείτε, ακόμη και όσες δεν έχουν φορτωθεί. Ανοίξτε ξανά την προβολή για να ενημερωθούν οι αριθμοί."
   }
 }

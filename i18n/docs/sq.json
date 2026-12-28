@@ -219,5 +219,8 @@
     "Swimlanes, lists and cards are starred by id from their own menus (": "Korsitë, listat dhe kartelat shënohen sipas ID-së nga menutë e tyre (",
     "), each in its own profile array.": "). Secili lloj ka listën e vet në profil.",
     "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Menuja numëron bashkë tabelat, faqet, korsitë, listat dhe kartelat me yll. Për shembull, 2 tabela dhe 3 faqerojtës japin gjithsej 5."
+  },
+  "/docs/Features/Board-Header/Board-Views/Overview/": {
+    "to see the board description, active lists, members and the ten most recent activities when the board shows activities. Each list shows its active card count across swimlanes and its work-in-progress limit when enabled. The server counts only cards visible to you, including cards outside the current loading window. Reopen the view to refresh the counts.": ". Do të shihni përshkrimin e tabelës, listat aktive, anëtarët dhe 10 veprimtaritë e fundit nëse tabela shfaq veprimtaritë. Çdo listë tregon numrin e kartelave aktive në të gjitha korsitë dhe kufirin e punës në kryerje nëse është aktivizuar. Shërbyesi numëron vetëm kartelat që keni leje të shihni, edhe ato që ende nuk janë ngarkuar. Rihapni pamjen për të rifreskuar shifrat."
   }
 }
