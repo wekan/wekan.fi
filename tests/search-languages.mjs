@@ -22,8 +22,9 @@ const bookmarkSteps = Object.values(english).filter(text =>
   text.startsWith('Use distinct hostnames for each WeKan') || text.startsWith('Include the port if it is nonstandard') ||
   text.startsWith('. Lines connect folders') || text.startsWith('Drag the selected row by its handle.') ||
   text.startsWith('to highlight one row.') || text.startsWith('Use the pencil to edit a name') ||
-  text.startsWith('. Keep internal page addresses relative'));
-assert.equal(bookmarkSteps.length, 11);
+  text.startsWith('. Keep internal page addresses relative') || text.startsWith('Use the trash icon to remove a bookmark') ||
+  text.startsWith('at the right end of the row. Confirm'));
+assert.equal(bookmarkSteps.length, 13);
 // The source links follow these fragments. Translations may reorder numbers or use different group separators.
 const normalizeNumbers = text => text.replace(/(\d)[.,\s](?=\d{3}\b)/gu, '$1');
 const numbers = text => normalizeNumbers(text).match(/\d+/g).sort();

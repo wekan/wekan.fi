@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain folder removal and the scope of Delete all, including bookmarks outside the current search, in 88 European language variants. Thanks to xet7.
+
 - Translate bookmark selection and editing steps in 88 European language variants, including how to use relative links. Thanks to xet7.
 
 - Translate bookmark folders, previews and drag targets for 88 European language variants. Use the same folder button label as WeKan. Thanks to xet7.

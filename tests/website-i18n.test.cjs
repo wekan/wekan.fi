@@ -1091,3 +1091,29 @@ test('European selection and editing steps preserve spacing, Save and the relati
     if (name === 'et-EE') assert.match(parts.join(''), /nimel\. Nime/u);
   }
 });
+
+test('European guides translate the folder and full bookmark deletion warnings around both controls', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="organize-bookmarks">')[1];
+  const folder = section.split('<li>')[4].split('</li>')[0];
+  const [title, body] = section.split('id="delete-all-bookmarks">')[1].split('</p>')[0].split('</h3>');
+  const parts = body.split('<p>')[1].split(/<[^>]+>/u);
+  assert.deepEqual([parts[1], parts[3]], ['Search', 'Delete all']);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    assert.ok(t(title) && t(folder), name);
+    const translated = parts.map(part => t(part));
+    assert.match(translated[0], /\S $/u, name);
+    assert.ok(translated[1], name);
+    assert.equal(translated[3], require('../i18n/data/' + name + '.i18n.json')['delete-all'], name);
+    assert.match(translated[2], /^\. \S.* $/u, name);
+    assert.match(translated[4], /^ \S/u, name);
+    if (name === 'fi') {
+      assert.match(t(folder), /piilossa olevat alikansiot ja linkit/u);
+      assert.match(translated.join(''), /Poista kaikki rivin oikeasta reunasta.*hakutulosten ulkopuolelta.*uimaradat säilyvät/u);
+    }
+  }
+});
