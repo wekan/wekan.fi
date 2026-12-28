@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate per-assignee effort instructions in 88 European catalogs and show how individual estimates add up in the card API. Thanks to xet7.
+
 - Translate board card synchronization in 88 European catalogs and test searches for changes, removed cards, full refreshes and conditional requests. Thanks to xet7.
 
 - Translate card actions, response descriptions and revision instructions in 88 European catalogs. Correct the REST deletion link and show how to read the card before updating it with If-Match. Thanks to xet7.

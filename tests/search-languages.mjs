@@ -1310,6 +1310,7 @@ try {
       const cardsApi = '/docs/API/Cards/';
       const cardLabel = translator(dictionary, cardsApi);
       for (const [id, literals] of [
+        ['795789f010f6aa6de7ff', ['assigneeEffort']],
         ['056e3a98254528a86d7c', ['listId', 'swimlaneId', 'createdAt', 'userId']],
         ['4dd8a361364b974c6bc4', ['modifiedSince', 'ISO']],
         ['b4a196d303c05e9894e6', ['cards', 'removedIds']],
@@ -1327,6 +1328,7 @@ try {
         assert.ok(cardLabel(cardRevision)?.includes(token), name + ' ' + token);
       }
       for (const id of [
+        '5c708309ce20064adba7', '74c25e06694472834a60', 'bdc6c4b30b1153b11db7',
         '76b61966ca16d60978f3', '0946686c1767134ed962', '0b3f517db4aa37b3df25', '25854d60829e3b2f6beb',
         'f0758a78516ee46ab785', '5a3a50cf5480402e645a', '74ca24fcaf096c36cafb', '4bdc422009c8bfd778c9',
         'ab2885f3d988ada07f30', 'a44a52015d6f89ffbff4',

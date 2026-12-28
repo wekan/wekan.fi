@@ -86569,5 +86569,9 @@
   "wekan-fi-text-4dd8a361364b974c6bc4": "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.",
   "wekan-fi-text-917d5bf283f9f9693a82": "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.",
   "wekan-fi-text-a536e23696a73dba5ad2": "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.",
-  "wekan-fi-text-b4a196d303c05e9894e6": "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again."
+  "wekan-fi-text-b4a196d303c05e9894e6": "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.",
+  "wekan-fi-text-5c708309ce20064adba7": "The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.",
+  "wekan-fi-text-74c25e06694472834a60": "To clear this person’s estimate, send this instead.",
+  "wekan-fi-text-795789f010f6aa6de7ff": "When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.",
+  "wekan-fi-text-bdc6c4b30b1153b11db7": "Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours."
 }

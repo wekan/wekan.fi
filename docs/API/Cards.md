@@ -160,15 +160,32 @@ Board, list and swimlane card queries return an ETag. Send its value in If-None-
 
 ## Per-assignee effort
 
-A board with per-assignee estimates enabled includes `assigneeEffort` in card
-and card-list responses. It contains the board's `unit` (`hours` or `days`),
-an `assignees` array with `userId`, `estimated` and `remaining`, and `totals`
-with the two sums. A day represents eight hours.
+When the board uses individual estimates, responses for a card or a list of cards include assigneeEffort. The totals cover all assignees.
 
-Send `PUT /api/boards/:boardId/cards/:cardId/assignee-effort/:assigneeId`
-with `{"estimated":15,"remaining":4}` in the board's unit, or
-`{"clear":true}` to clear the row. The person must be assigned to the card.
-The board chooses which users with card write access can save an entry.
+```json
+{
+  "assigneeEffort": {
+    "unit": "hours",
+    "assignees": [
+      { "userId": "user-1", "estimated": 15, "remaining": 4 },
+      { "userId": "user-2", "estimated": 8, "remaining": 3 }
+    ],
+    "totals": { "estimated": 23, "remaining": 7 }
+  }
+}
+```
+
+The person must be assigned to the card. Board settings determine who can save estimates among users with write access to the card.
+
+`PUT /api/boards/:boardId/cards/:cardId/assignee-effort/:assigneeId`
+
+Send the estimated and remaining work in the board’s unit, hours or days. One day equals eight hours.
+
+`{"estimated":15,"remaining":4}`
+
+To clear this person’s estimate, send this instead.
+
+`{"clear":true}`
 
 ## Update cards in bulk
 
