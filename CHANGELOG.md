@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate private report credits and the WeKan v9.95.0 review of eight issues in 88 European language variants. Verify names, version numbers and search across linked text. Thanks to xet7.
+
 - Translate coordinated disclosure notices and private report credits in 88 European language variants. Verify reporter names, GHSA identifiers, spacing before links and bilingual search results. Thanks to xet7.
 
 - Translate recurring Hall of Fame reporter credits, severity, report details and fix headings in 88 European language variants. Check all six phrases in English and translated search results. Thanks to xet7.

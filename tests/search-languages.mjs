@@ -503,6 +503,11 @@ try {
       check(report(sourceLink), localized, name, reportPage);
       check(sourceLink, localized, name, reportPage);
       for (const [slug, source] of [
+        ['casbleed', 'Privately reported 8 issues reviewed against WeKan v9.95.0. Later submitted as GitHub Security Advisory'],
+        ['casbleed', ', with the details, a proof of concept and a suggested fix.'],
+        ['oidcracebleed', '), who reviewed 8 issues against WeKan'],
+        ['casbleed', 'Reported privately by meifukun ('],
+        ['unassignedattachbleed', 'Reported privately by Javier García Herrera through GitHub Security Advisory'],
         ['avatarmimebleed', '(CVE requested) was reported by'],
         ['templatepointerbleed', 'How the fix works'],
         ['templatepointerbleed', 'Moderate severity. Fix prepared for the upcoming release.'],

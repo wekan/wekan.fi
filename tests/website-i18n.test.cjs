@@ -484,6 +484,30 @@ test('European disclosure credits preserve reporter names, advisory IDs and link
   }
 });
 
+test('European private reports retain names and the reviewed version around links', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), '/hall-of-fame/');
+    const summary = t('Privately reported 8 issues reviewed against WeKan v9.95.0. Later submitted as GitHub Security Advisory ');
+    assert.match(summary, /\b8\b/u, name);
+    assert.match(summary, /WeKan v9\.95\.0.*GitHub Security Advisory $/u, name);
+    assert.match(t(', with the details, a proof of concept and a suggested fix.'), /^[.,] .+\.$/u, name);
+    assert.match(t(', with a suggested fix'), /^, .+/u, name);
+    assert.match(t('), who reviewed 8 issues against WeKan '), /^\).*\b8\b.*WeKan $/u, name);
+    for (const user of ['meifukun', 'koyokr']) {
+      const phrase = t('Reported privately by ' + user + ' (');
+      assert.ok(phrase?.endsWith(user + ' ('), name);
+    }
+    for (const user of ['tsurutanmen', 'Javier García Herrera', 'ccsimplyspolit', 'bhaswanthc', 'zachariah-mithani']) {
+      const phrase = t('Reported privately by ' + user + ' through GitHub Security Advisory ');
+      assert.equal(phrase.split(user).length, 2, name + ' ' + user);
+      assert.ok(phrase.endsWith('GitHub Security Advisory '), name);
+    }
+  }
+});
+
 test('European Hall of Fame pages keep advisory names and CVE identifiers', async () => {
   const {region} = await import('../releases/translation-regions.mjs');
   const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
