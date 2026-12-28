@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "per veire d’exemples d’identitats, de verificacions de requèstas e responsas realas, de cases d’error e de limits del desplegament.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vos torna a aquesta adreça. Se dobrissètz WeKan endacòm mai, la pagina de connexion vos avertís que la connexion se pòt pas acabar.",
     "Testing login with local identity servers": "Provar la connexion amb de servidors d’identitat locals",
-    "Brute force protection: accounts lockout": "Blocatge dels comptes contra las atacas per fòrça bruta"
+    "Brute force protection: accounts lockout": "Blocatge dels comptes contra las atacas per fòrça bruta",
+    "Click your avatar to open": "Clicatz sus vòstre avatar per dobrir"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accepta de fichièrs, de repertòris amb de fichièrs o de fichièrs",
@@ -311,10 +312,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Connectatz-vos amb l’emprenta digitala, la reconeissença faciala, lo blocatge de l’ecran o una clau de seguretat. WeKan consèrva sonque la clau publica.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Se perdètz un aparelh, levatz sa clau d’accès e desconnectatz-vos de pertot.",
     "Add a passkey": "Ajustar una clau d’accès",
-    "Click your avatar to open": "Clicatz sus vòstre avatar per dobrir",
     "You can add a passkey on each device, up to 20 per account.": "Podètz ajustar una clau d’accès sus cada aparelh, fins a 20 per compte.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Causissètz dins lo navigador una clau d’accès per aqueste site. Podètz vos connectar sens nom d’utilizaire.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Confirmatz per tampar totas las sessions. Vòstras claus d’accès, vòstre senhal e vòstres paramètres demòran incambiats.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gerís la connexion, doncas WeKan i prepausa pas de claus d’accès."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Lo còdi es demandat sonque quand vos connectatz amb un senhal de WeKan.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "L’entrada del menú es amagada pels comptes Sandstorm e OAuth2/OIDC.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Se l’administrator exigís l’autentificacion de dos factors, configuratz-la abans de contunhar. La podètz pas desactivar tant qu’es obligatòria."
   }
 }

@@ -238,6 +238,9 @@ try {
         check(value, localized, name, loginIndex);
       }
       for (const [provider, text] of [
+        ['Two-Factor-Authentication', english['wekan-fi-text-9224443b26974d58905a']],
+        ['Two-Factor-Authentication', english['wekan-fi-text-63b58058c6101652b929']],
+        ['Two-Factor-Authentication', english['twoFactorAuth-enabled']],
         ['Passkeys', 'Passkeys / Log out everywhere'],
         ['Passkeys', english['wekan-fi-text-1ab16279868f58e41aec']],
         ['Passkeys', english['wekan-fi-text-a96d2d799f18574029b8']],

@@ -80,7 +80,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "z przykładowymi tożsamościami, weryfikacją rzeczywistych żądań i odpowiedzi, przypadkami błędów oraz ograniczeniami wdrożenia.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google przekieruje Cię z powrotem na ten adres. Jeśli otworzysz WeKan pod innym adresem, strona logowania ostrzeże, że nie można dokończyć logowania.",
     "Testing login with local identity servers": "Testowanie logowania z lokalnymi serwerami tożsamości",
-    "Brute force protection: accounts lockout": "Blokada kont w celu ochrony przed odgadywaniem haseł"
+    "Brute force protection: accounts lockout": "Blokada kont w celu ochrony przed odgadywaniem haseł",
+    "Click your avatar to open": "Kliknij swój awatar, aby otworzyć"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Otwórz reguły w menu",
@@ -354,10 +355,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Zaloguj się odciskiem palca, rozpoznawaniem twarzy, blokadą ekranu lub kluczem bezpieczeństwa. WeKan przechowuje tylko klucz publiczny.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Jeśli zgubisz urządzenie, usuń jego klucz dostępu i wyloguj się wszędzie.",
     "Add a passkey": "Dodawanie klucza dostępu",
-    "Click your avatar to open": "Kliknij swój awatar, aby otworzyć",
     "You can add a passkey on each device, up to 20 per account.": "Możesz dodać klucz dostępu na każdym urządzeniu, do 20 na konto.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "W przeglądarce wybierz klucz dostępu do tej witryny. Możesz zalogować się bez nazwy użytkownika.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Potwierdź zakończenie wszystkich sesji. Klucze dostępu, hasło i ustawienia pozostaną bez zmian.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm sam obsługuje logowanie, więc WeKan nie oferuje tam kluczy dostępu."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Kod jest wymagany tylko podczas logowania hasłem WeKan.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Pozycja menu jest ukryta dla kont Sandstorm i OAuth2/OIDC.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Jeśli administrator wymaga uwierzytelniania dwuskładnikowego, skonfiguruj je przed kontynuowaniem. Nie możesz go wyłączyć, dopóki jest wymagane."
   }
 }

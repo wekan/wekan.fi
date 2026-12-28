@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "gos leat ovdamearkkat identitehtain, duohta jearaldagaid ja vástádusaid dárkkisteamit, meattáhusat ja geavahussaváldima ráddjehusat.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google stivre du ruovttoluotta dán čujuhussii. Jos rabat WeKan eará čujuhusas, sisačálihansiidu váruha ahte it sáhte ollašuhttit sisačáliheami.",
     "Testing login with local identity servers": "Sisačáliheami geahččaleapmi báikkálaš identitehtabálvváiguin",
-    "Brute force protection: accounts lockout": "Konttuid lohkkadeapmi beassansáni árvidemiid vuostá"
+    "Brute force protection: accounts lockout": "Konttuid lohkkadeapmi beassansáni árvidemiid vuostá",
+    "Click your avatar to open": "Deaddil iežat profiilagova vai sáhtát rahpat"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Sáhtát addit fiillaid, máhpaid main leat fiillat dahje máŋga",
@@ -312,10 +313,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Čálihit sisa suorbmaluottain, ámadovdamiin, šearbmalohkain dahje dorvočoavdagiin. WeKan vurke dušše almmolaš čoavdaga.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Jus láhppát ovttadaga, váldde eret dan beassančoavdaga ja čálihit iežat olggos juohke sajis.",
     "Add a passkey": "Lasit beassančoavdaga",
-    "Click your avatar to open": "Deaddil iežat profiilagova vai sáhtát rahpat",
     "You can add a passkey on each device, up to 20 per account.": "Sáhtát lasihit beassančoavdaga juohke ovttadahkii, eanemustá 20 juohke kontui.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Vállje fierpmádatloganis beassančoavdaga dán siidui. Sáhtát čálihit sisa geavaheaddjinama haga.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Nanne vai buot bargobottut loahpahuvvojit. Beassančoavddat, beassansátni ja heivehusat eai rievdda.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm hálddaša ieš sisačáliheami, nu ahte WeKan ii fála doppe beassančoavdagiid."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Koda dárbbašat dušše go čálihuvat sisa WeKan-beassansániin.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Fállologu válljen lea čihkojuvvon Sandstorm- ja OAuth2/OIDC-konttuin.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Jus hálddašeaddji gáibida guovtteoasáš duođašteami, heivet dan ovdal go joatkkát. It sáhte dan jáddadit nu guhká go dat lea bákkolaš."
   }
 }

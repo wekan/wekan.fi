@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "għal eżempji ta’ identitajiet, verifiki ta’ talbiet u tweġibiet reali, każijiet ta’ falliment u limitazzjonijiet tal-implimentazzjoni.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google jerġa’ jibagħtek f’dan l-indirizz. Jekk tiftaħ WeKan xi mkien ieħor, il-paġna tad-dħul tavżak li ma tistax tlesti d-dħul.",
     "Testing login with local identity servers": "Ittestjar tad-dħul b’servers lokali tal-identità",
-    "Brute force protection: accounts lockout": "Imblukkar tal-kontijiet kontra tentattivi ripetuti biex tinstab il-password"
+    "Brute force protection: accounts lockout": "Imblukkar tal-kontijiet kontra tentattivi ripetuti biex tinstab il-password",
+    "Click your avatar to open": "Ikklikkja l-avatar tiegħek biex tiftaħ"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Jaċċetta fajls, direttorji bil-fajls jew fajls",
@@ -311,10 +312,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Idħol bil-marki tas-swaba’, bir-rikonoxximent tal-wiċċ, bis-serratura tal-iskrin jew b’ċavetta tas-sigurtà. WeKan iżomm biss iċ-ċavetta pubblika.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Jekk titlef apparat, neħħi ċ-ċavetta tad-dħul tiegħu u oħroġ minn kullimkien.",
     "Add a passkey": "Żid ċavetta tad-dħul",
-    "Click your avatar to open": "Ikklikkja l-avatar tiegħek biex tiftaħ",
     "You can add a passkey on each device, up to 20 per account.": "Tista’ żżid ċavetta tad-dħul fuq kull apparat, sa 20 għal kull kont.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Agħżel ċavetta tad-dħul għal dan is-sit fil-brawżer. Tista’ tidħol mingħajr isem tal-utent.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Ikkonferma biex ittemm is-sessjonijiet kollha. Iċ-ċwievet, il-password u s-settings jibqgħu l-istess.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm jieħu ħsieb id-dħul hu stess, għalhekk WeKan ma joffrix ċwievet tad-dħul hemmhekk."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Il-kodiċi jintalab biss meta tidħol b’password ta’ WeKan.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "L-għażla fil-menu hija moħbija għall-kontijiet ta’ Sandstorm u OAuth2/OIDC.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Jekk l-amministratur jeħtieġ awtentikazzjoni b’żewġ fatturi, ikkonfiguraha qabel tkompli. Ma tistax titfiha sakemm tkun obbligatorja."
   }
 }

@@ -80,7 +80,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "para ver exemplos de identidades, verificações de pedidos e respostas reais, casos de falha e limitações da implementação.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "O Google redireciona-o para este endereço. Se abrir o WeKan noutro endereço, a página de início de sessão avisa que não será possível concluir o acesso.",
     "Testing login with local identity servers": "Testar o início de sessão com servidores de identidade locais",
-    "Brute force protection: accounts lockout": "Bloqueio de contas contra ataques de força bruta"
+    "Brute force protection: accounts lockout": "Bloqueio de contas contra ataques de força bruta",
+    "Click your avatar to open": "Clique no seu avatar para abrir"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Abrir as regras pelo menu",
@@ -351,10 +352,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Inicie sessão com a impressão digital, o reconhecimento facial, o bloqueio do ecrã ou uma chave de segurança. O WeKan guarda apenas a chave pública.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Se perder um dispositivo, remova a respetiva chave de acesso e termine a sessão em todo o lado.",
     "Add a passkey": "Adicionar uma chave de acesso",
-    "Click your avatar to open": "Clique no seu avatar para abrir",
     "You can add a passkey on each device, up to 20 per account.": "Pode adicionar uma chave de acesso em cada dispositivo, até 20 por conta.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Escolha no navegador uma chave de acesso para este site. Pode iniciar sessão sem nome de utilizador.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Confirme para terminar todas as sessões. As chaves de acesso, a palavra-passe e as definições mantêm-se.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "O Sandstorm gere o início de sessão, pelo que o WeKan não disponibiliza chaves de acesso nesse ambiente."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "O código só é pedido ao iniciar sessão com uma palavra-passe do WeKan.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "A opção do menu está oculta para as contas Sandstorm e OAuth2/OIDC.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Se o administrador exigir a autenticação de dois fatores, configure-a antes de continuar. Não pode desativá-la enquanto for obrigatória."
   }
 }

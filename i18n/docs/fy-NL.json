@@ -51,7 +51,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "foar foarbyldidentiteiten, kontrôles fan echte fersiken en antwurden, flatersituaasjes en beheiningen by de ynset.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google stjoert jo werom nei dit adres. As jo WeKan earne oars iepenje, warskôget de oanmeldside dat jo it oanmelden net ôfmeitsje kinne.",
     "Testing login with local identity servers": "Oanmelden teste mei lokale identiteitstsjinsten",
-    "Brute force protection: accounts lockout": "Akkounts beskoattelje tsjin it rieden fan wachtwurden"
+    "Brute force protection: accounts lockout": "Akkounts beskoattelje tsjin it rieden fan wachtwurden",
+    "Click your avatar to open": "Klik op jo avatar om dit te iepenjen:"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "It kommando akseptearret bestannen, mappen mei bestannen of",
@@ -307,10 +308,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Meld jo oan mei in fingerôfdruk, gesichtsherkenning, skermbeskoatteling of in befeiligingskaai. WeKan bewarret allinnich de iepenbiere kaai.",
     "If you lose a device, remove its passkey and sign out everywhere.": "As jo in apparaat kwytreitsje, ferwiderje dan de wachtkaai en meld jo oeral ôf.",
     "Add a passkey": "In wachtkaai tafoegje",
-    "Click your avatar to open": "Klik op jo avatar om dit te iepenjen:",
     "You can add a passkey on each device, up to 20 per account.": "Jo kinne op elk apparaat in wachtkaai tafoegje, oant 20 per akkount.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Kies yn jo browser in wachtkaai foar dizze side. Jo kinne jo sûnder brûkersnamme oanmelde.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Befêstigje om alle sesjes te beëinigjen. Jo wachtkaaien, wachtwurd en ynstellingen bliuwe itselde.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm regelet sels it oanmelden, dêrom biedt WeKan dêr gjin wachtkaaien oan."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "De koade is allinnich nedich as jo oanmelde mei in WeKan-wachtwurd.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "De menu-opsje is ferburgen foar Sandstorm- en OAuth2/OIDC-akkounts.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "As de behearder twafaktorautentikaasje ferplichtet, stel dy dan yn foardat jo fierdergeane. Jo kinne dy net útsette salang’t dy ferplichte is."
   }
 }

@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "za přikłady identitow, pruwowanja woprawdźitych naprašowanjow a wotmołwow, zmylkowe pady a wobmjezowanja při instalaciji.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google was na tutu adresu wróći. Jeli WeKan druhdźe wočiniće, přizjewjenska strona was warnuje, zo přizjewjenje njedá so dokónčić.",
     "Testing login with local identity servers": "Testowanje přizjewjenja z lokalnymi serwerami identity",
-    "Brute force protection: accounts lockout": "Zawrjenje kontow přeći wuhódanju hesłow"
+    "Brute force protection: accounts lockout": "Zawrjenje kontow přeći wuhódanju hesłow",
+    "Click your avatar to open": "Klikńće na swój awatar, zo byšće wočinili"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Přijimuje dataje, zapisy z datajemi abo",
@@ -311,10 +312,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Přizjewće so z palcowym wotćišćom, spóznaćom wobliča, zawěru wobrazowki abo wěstotnym klučom. WeKan jenož zjawny kluč składuje.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Jeli grat zhubiće, wotstrońće jeho přistupny kluč a wotzjewće so wšudźe.",
     "Add a passkey": "Přistupny kluč přidać",
-    "Click your avatar to open": "Klikńće na swój awatar, zo byšće wočinili",
     "You can add a passkey on each device, up to 20 per account.": "Móžeće na kóždym graće přistupny kluč přidać, hač do 20 za konto.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Wubjerće we wobhladowaku přistupny kluč za tute sydło. Móžeće so bjez wužiwarskeho mjena přizjewić.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Wobkrućće zakónčenje wšěch posedźenjow. Přistupne kluče, hesło a nastajenja so njezměnja.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm sam přizjewjenje rjaduje, tohodla WeKan tam přistupne kluče njeposkića."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Kod je jenož při přizjewjenju z hesłom WeKan trěbny.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Zapisk menija je za konta Sandstorm a OAuth2/OIDC schowany.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Jeli administrator dwufaktorowu awtentifikaciju žada, zarjadujće ju, prjedy hač pokročujeće. Njemóžeće ju znjemóžnić, dołhož je winowata."
   }
 }

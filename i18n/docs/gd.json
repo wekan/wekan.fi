@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "airson eisimpleirean de dhearbh-aithne, dearbhadh iarrtasan is fhreagairtean fìor, cùisean fàilligidhe agus cuingealachaidhean an stàlaidh.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Tillidh Google thu dhan t-seòladh seo. Ma dh’fhosglas tu WeKan an àite eile, bheir an duilleag rabhadh dhut nach gabh an clàradh a-steach a chrìochnachadh.",
     "Testing login with local identity servers": "Deuchainn air clàradh a-steach le frithealaichean dearbh-aithne ionadail",
-    "Brute force protection: accounts lockout": "Glasadh chunntasan gus stad a chur air tomhas fhaclan-faire"
+    "Brute force protection: accounts lockout": "Glasadh chunntasan gus stad a chur air tomhas fhaclan-faire",
+    "Click your avatar to open": "Briog air an avatar agad gus seo fhosgladh:"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Gabhaidh e ri faidhlichean, pasganan fhaidhlichean no faidhlichean",
@@ -311,10 +312,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Clàraich a-steach le lorg-meòir, aithneachadh aodainn, glas sgrìn no iuchair tèarainteachd. Cha ghlèidh WeKan ach an iuchair phoblach.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Ma chailleas tu uidheam, thoir air falbh an iuchair-fhaire aige agus clàraich a-mach às gach àite.",
     "Add a passkey": "Iuchair-fhaire a chur ris",
-    "Click your avatar to open": "Briog air an avatar agad gus seo fhosgladh:",
     "You can add a passkey on each device, up to 20 per account.": "Faodaidh tu iuchair-fhaire a chur ri gach uidheam, suas ri 20 sa chunntas.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Tagh iuchair-fhaire airson na làraich seo sa bhrabhsair. Faodaidh tu clàradh a-steach gun ainm-cleachdaiche.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Dearbh gus crìoch a chur air a h-uile seisean. Cha bhi atharrachadh air na h-iuchraichean-faire, am facal-faire no na roghainnean agad.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Tha Sandstorm fhèin a’ stiùireadh a’ chlàraidh a-steach, mar sin chan eil WeKan a’ tabhann iuchraichean-faire an sin."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Chan eil feum air a’ chòd ach nuair a chlàraicheas tu a-steach le facal-faire WeKan.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Tha roghainn a’ chlàir-thaice falaichte airson cunntasan Sandstorm is OAuth2/OIDC.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Ma dh’iarras an rianaire agad dearbhadh dà-fhactaraidh, suidhich e mus lean thu air adhart. Chan urrainn dhut a chur dheth fhad ’s a tha e riatanach."
   }
 }

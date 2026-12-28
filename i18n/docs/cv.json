@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "пайра тĕслĕхсем, чăн ыйтусемпе хуравсене тĕрĕслени, йăнăшсем тата вырнаçтару чиккисем пур.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google çак адрес çине тавăрать. WeKan урăх адресра уçсан кĕрÿ страници кĕрсе пĕтерме май çуккине асăрхаттарать.",
     "Testing login with local identity servers": "Вырăнти идентификаци серверĕсемпе кĕрĕве тĕрĕслесси",
-    "Brute force protection: accounts lockout": "Пароль суйласа тупасран аккаунтсене хупни"
+    "Brute force protection: accounts lockout": "Пароль суйласа тупасран аккаунтсене хупни",
+    "Click your avatar to open": "Аватар çине пусса уçăр"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Файлсем, файллӑ каталогсем е",
@@ -312,10 +313,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Пÿрне йĕрĕ, çамкана паллани, экрана хупни е хăрушсăрлăх уҫҫи урлă кĕрĕр. WeKan уçă уҫҫа кăна упрать.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Аппарата çухатсан ун кĕмелли уҫҫине кăларăр та пур çĕртен те тухăр.",
     "Add a passkey": "Кĕмелли уҫă хушасси",
-    "Click your avatar to open": "Аватар çине пусса уçăр",
     "You can add a passkey on each device, up to 20 per account.": "Кашни аппаратра кĕмелли уҫă хушма пулать, пĕр аккаунта 20 таран.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Браузерта çак сайт валли кĕмелли уҫă суйлăр. Уса куракан ячĕсĕр кĕме пулать.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Пур сеанса та вĕçлеме çирĕплетĕр. Кĕмелли уҫăсем, пароль тата йĕркелĕвсем улшăнмаççĕ.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm кĕрĕве хăй ертсе пырать, çавăнпа WeKan унта кĕмелли уҫăсем сĕнмест."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Код WeKan паролӗпе кӗнӗ чух кӑна кирлӗ.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Sandstorm тата OAuth2/OIDC аккаунчӗсем валли меню пунктне пытаракан.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Администратор икӗ факторлӑ аутентификаци ыйтсан, малалла каяс умӗн ӑна майлаштарӑр. Вӑл тивӗҫлӗ пулнӑ чух ӑна сӳнтерме юрамасть."
   }
 }

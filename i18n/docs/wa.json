@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "po des egzimples d’ idintités, des controles di vraiyès dimandes et responses, des cas d’ aroke et les limites di l’ astalaedje.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google vos ramoenne a ciste adresse. Si vos drovoz WeKan ôte på, li pådje d’ elodjaedje vos dit ki vos n’ poloz nén fini d’ vos elodjî.",
     "Testing login with local identity servers": "Sayer l’ elodjaedje avou des sierveus locås d’ idintité",
-    "Brute force protection: accounts lockout": "Blocaedje des contes po-z espaitchî d’ adviner les screts"
+    "Brute force protection: accounts lockout": "Blocaedje des contes po-z espaitchî d’ adviner les screts",
+    "Click your avatar to open": "Clitchîz so voste avatar po drovi"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "I prind des fitchîs, des ridants avou des fitchîs ou des fitchîs",
@@ -312,10 +313,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Elodjîz vos avou l’ trace do doet, li rconoxhance del tiesse, li seraedje del waitroûle ou ene clé di såvrité. WeKan wåde seulmint li clé publike.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Si vos pierdoz èn aparey, oistez si clé d’ accès et dislodjîz vos tot avå.",
     "Add a passkey": "Radjouter ene clé d’ accès",
-    "Click your avatar to open": "Clitchîz so voste avatar po drovi",
     "You can add a passkey on each device, up to 20 per account.": "Vos ploz radjouter ene clé d’ accès so tchaeke aparey, disk’a 20 pa conte.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Tchoezixhoz ene clé d’ accès po ç’ site ci dins vosse betchteu. Vos vs poloz elodjî sins no d’ uzeu.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Acertinez po clôre totes les sessions. Vos clés, vosse scret et vos apontiaedjes ni candjèt nén.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm s’ocupe lu-minme di l’ elodjaedje, adon WeKan n’ ofrixhe nén di clés d’ accès la."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Li côde est dmandé seulmint cwand vos vos elodjîz avou on scret di WeKan.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Li tchoes do menu est catchî po les contes Sandstorm et OAuth2/OIDC.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Si l’ aministråveu dimande l’ autentifiaedje a deus facteus, apontyîz l’ divant d’ continouwer. Vos n’ el poloz nén dismete tant k’ elle est oblidjeye."
   }
 }

@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "fyri dømi um samleikar, eftirlit við veruligum fyrispurningum og svarum, villustøður og avmarkingar við uppseting.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google sendir teg aftur á hesa adressuna. Letur tú WeKan upp aðrastaðni, sigur innritingarsíðan frá, at innritingin ikki kann fullførast.",
     "Testing login with local identity servers": "Roynd av innriting við staðbundnum samleikaambætarum",
-    "Brute force protection: accounts lockout": "Læsing av kontum fyri at forða fyri giting av loyniorðum"
+    "Brute force protection: accounts lockout": "Læsing av kontum fyri at forða fyri giting av loyniorðum",
+    "Click your avatar to open": "Trýst á vangamyndina fyri at lata upp"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Boðið tekur ímóti fílum, mappum við fílum ella fleiri",
@@ -311,10 +312,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Rita inn við fingramerki, andlitskenning, skíggjalási ella trygdarlykli. WeKan goymir bara almenna lykilin.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Missir tú eitt tól, strika atgongulykilin hjá tí og rita út allastaðni.",
     "Add a passkey": "Legg ein atgongulykil afturat",
-    "Click your avatar to open": "Trýst á vangamyndina fyri at lata upp",
     "You can add a passkey on each device, up to 20 per account.": "Tú kanst leggja ein atgongulykil afturat á hvørjum tóli, í mesta lagi 20 fyri hvørja kontu.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Vel ein atgongulykil til hesa heimasíðuna í kaganum. Tú kanst rita inn uttan brúkaranavn.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Vátta fyri at enda allar setur. Atgongulyklar, loyniorð og stillingar verða ikki broytt.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm tekur sær av innritingini, so WeKan bjóðar ikki atgongulyklar har."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Kotan krevst bert, tá ið tú ritar inn við einum WeKan-loyniorði.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Valið í valmyndini er fjalt fyri Sandstorm- og OAuth2/OIDC-kontur.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Um fyrisitarin krevur tveyfaldan samleikaprógvan, set hann upp, áðrenn tú heldur fram. Tú kanst ikki sløkkja fyri honum, meðan hann er kravdur."
   }
 }

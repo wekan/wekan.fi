@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "ar identitāšu piemēriem, reālu pieprasījumu un atbilžu pārbaudēm, kļūmju gadījumiem un ieviešanas ierobežojumiem.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google jūs novirza atpakaļ uz šo adresi. Ja atvērsiet WeKan citā adresē, pieteikšanās lapa brīdinās, ka pieteikšanos nevar pabeigt.",
     "Testing login with local identity servers": "Pieteikšanās pārbaude ar vietējiem identitātes serveriem",
-    "Brute force protection: accounts lockout": "Kontu bloķēšana aizsardzībai pret paroļu minēšanu"
+    "Brute force protection: accounts lockout": "Kontu bloķēšana aizsardzībai pret paroļu minēšanu",
+    "Click your avatar to open": "Noklikšķiniet uz sava avatara, lai atvērtu"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Var norādīt failus, mapes ar failiem vai",
@@ -312,10 +313,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Piesakieties ar pirksta nospiedumu, sejas atpazīšanu, ekrāna bloķēšanu vai drošības atslēgu. WeKan glabā tikai publisko atslēgu.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Ja pazaudējat ierīci, noņemiet tās piekļuves atslēgu un izrakstieties visur.",
     "Add a passkey": "Piekļuves atslēgas pievienošana",
-    "Click your avatar to open": "Noklikšķiniet uz sava avatara, lai atvērtu",
     "You can add a passkey on each device, up to 20 per account.": "Varat pievienot piekļuves atslēgu katrā ierīcē, līdz 20 vienam kontam.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Pārlūkā izvēlieties šīs vietnes piekļuves atslēgu. Varat pieteikties bez lietotājvārda.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Apstipriniet visu sesiju beigšanu. Piekļuves atslēgas, parole un iestatījumi nemainīsies.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm pats pārvalda pieteikšanos, tāpēc WeKan tur nepiedāvā piekļuves atslēgas."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Kods ir nepieciešams tikai tad, ja piesakāties ar WeKan paroli.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Sandstorm un OAuth2/OIDC kontiem šis izvēlnes vienums ir paslēpts.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Ja administrators pieprasa divfaktoru autentifikāciju, iestatiet to pirms turpināšanas. Kamēr tā ir obligāta, to nevar izslēgt."
   }
 }

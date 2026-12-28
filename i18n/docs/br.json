@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "evit skouerioù identelezhioù, gwiriadurioù goulennoù ha respontoù gwirion, degouezhioù c’hwitañ ha bevennoù an dispakañ.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google a gas ac’hanoc’h en-dro d’ar chomlec’h-mañ. Ma tigorit WeKan e lec’h all e viot kemennet gant ar bajenn gevreañ ne vo ket tu da echuiñ ar gevreadenn.",
     "Testing login with local identity servers": "Amprouiñ ar c’hevreañ gant servijerioù identelezh lec’hel",
-    "Brute force protection: accounts lockout": "Prennañ ar c’hontoù evit en em zifenn ouzh an taolioù dre nerzh"
+    "Brute force protection: accounts lockout": "Prennañ ar c’hontoù evit en em zifenn ouzh an taolioù dre nerzh",
+    "Click your avatar to open": "Klikit war hoc’h avatar evit digeriñ"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Degemer a ra restroù, kavlec’hioù restroù pe restroù",
@@ -313,10 +314,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Kevreit gant roudenn ho piz, anavezadur ho tremm, prenn ar skramm pe un alc’hwez surentez. N’eus nemet an alc’hwez foran a vez miret gant WeKan.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Ma kollit un trevnad, dilamit e alc’hwez-tremen ha digennaskit e pep lec’h.",
     "Add a passkey": "Ouzhpennañ un alc’hwez-tremen",
-    "Click your avatar to open": "Klikit war hoc’h avatar evit digeriñ",
     "You can add a passkey on each device, up to 20 per account.": "Gallout a rit ouzhpennañ un alc’hwez-tremen war bep trevnad, betek 20 dre gont.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Dibabit en ho merdeer un alc’hwez-tremen evit al lec’hienn-mañ. Gallout a rit kevreañ hep anv arveriad.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Kadarnait evit klozañ an holl zalc’hoù. Ne cheñcho ket hoc’h alc’hwezioù-tremen, ho ker-tremen nag hoc’h arventennoù.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm a ver ar c’hevreañ e-unan, neuze ne ginnig ket WeKan alc’hwezioù-tremen eno."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Goulennet e vez ar c'hod pa gevreit gant ur ger-tremen WeKan hepken.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Kuzhet eo elfenn al lañser evit ar c'hontoù Sandstorm hag OAuth2/OIDC.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Ma c'houlenn ar merour un dilesa gant daou faktor, kefluniit anezhañ a-raok kenderc'hel. N'hallit ket e ziweredekaat keit ma'z eo ret."
   }
 }

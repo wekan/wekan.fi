@@ -2,14 +2,11 @@
 
 ## What it is
 
-Opt-in per-user two-factor authentication (TOTP - the same standard used by
-Google Authenticator, Authy, etc.), added for
-[\#3058](https://github.com/wekan/wekan/issues/3058). After the password,
-signing in also asks for a 6-digit code from an authenticator app, so a
-stolen password alone is not enough. An administrator can also make it
-compulsory with `REQUIRE_2FA`. It is built on Meteor's official `accounts-2fa`
-package - WeKan only draws the QR code and enable/disable buttons; the secret
-generation and code verification is done by Meteor itself.
+Two-factor authentication makes signing in ask for a 6-digit code from an authenticator app on your phone after your password, so a stolen password alone is not enough to get into your account.
+
+The code is required only when signing in with a WeKan password.
+
+[\#3058](https://github.com/wekan/wekan/issues/3058)
 
 ## Read more
 
@@ -21,67 +18,34 @@ generation and code verification is done by Meteor itself.
 
 ## How to use it
 
-Click your **avatar/name → Two-Factor Authentication**, in the member menu
-(Member Settings).
+Click your avatar to open **Member Settings** → **Two-Factor Authentication**.
 
-```
-┌ (your avatar) ▾ ─────────────┐
-│ Change Settings              │
-│ Change Color                 │
-│ Notifications                │
-│ Change Font                  │
-│ Change Avatar                │
-│ Change Password              │
-│ ▸ Two-Factor Authentication  │  <- here
-│ Hidden boards, Passkeys, ... │
-│ Change Language              │
-└─────────────────────────────────┘
+Click Enable Two-Factor Authentication, then scan the QR code with an authenticator app or type the code shown under it into the app. Enter the 6-digit code the app shows and click Confirm and Enable. From then on signing in asks for a code, and the same popup can turn it off again unless your administrator requires it.
 
-┌ Two-Factor Authentication ───────────┐
-│  Scan this QR code with your         │
-│  authenticator app:                  │
-│   ┌───────────┐                      │
-│   │ ▓▓  ▓  ▓▓ │                      │
-│   │ ▓ ▓▓▓▓ ▓  │   or enter manually: │
-│   │ ▓▓  ▓  ▓▓ │   ABCD-EFGH-1234     │
-│   └───────────┘                      │
-│  Code: [______]  [Confirm] [Cancel]  │
-└─────────────────────────────────────────┘
-```
+1. **Enable Two-Factor Authentication**
+2. Scan this QR code with an authenticator app (e.g. Google Authenticator, Authy), then enter the 6-digit code it shows to confirm.
+3. **Enter your 6-digit authentication code** → **Confirm and Enable**
 
-**Turn it on**
+> Two-factor authentication is enabled for your account.
 
-1. Open your member menu and click **Two-Factor Authentication**.
-2. Click **Enable Two-Factor Authentication** to start activation.
-3. Scan the shown QR code with an authenticator app (Google Authenticator,
-   Authy, etc.), or type the manual-entry secret shown under it ("Or enter
-   this code manually") into the app by hand.
-4. Enter the 6-digit code the app now generates into **Enter your 6-digit
-   authentication code** and click **Confirm and Enable**.
-5. Once confirmed, the popup shows "Two-factor authentication is enabled for
-   your account." and a **Disable Two-Factor Authentication** button; from
-   then on, logging in also asks for a 6-digit code.
+**Login**
 
-**Sign in with it**: after the user name and password, the sign-in page asks
-**Enter your 6-digit authentication code**; type it and click **Verify**.
+- **Enter your 6-digit authentication code** → **Verify**
+- *Invalid authentication code. Please try again.*
 
-**Make it compulsory (administrator)**: Admin Panel / People / Login, or the
-environment variable `REQUIRE_2FA` = `off` (default), `admins` or `all`. A
-covered account without 2FA can still sign in, but sees only "Set up
-two-factor authentication" until it has done so, and cannot switch it off
-again while it is required.
+**Disable Two-Factor Authentication**
 
-Prerequisites:
+If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.
 
-- An authenticator app on a phone/device able to scan a QR code or accept a
-  manual TOTP secret.
-- Not available when logged in via Sandstorm, and the menu entry is hidden
-  for OAuth2/OIDC accounts (Google/Azure/OIDC/etc. logins manage their own
-  second factor, if any). Meteor asks for the code only on a **password**
-  login, so for LDAP, SAML and CAS accounts it has no effect either, and
-  `REQUIRE_2FA` covers only accounts that sign in with a WeKan password.
-  (The old text said the entry appears only for password accounts; the code
-  hides it only on Sandstorm and for `authenticationMethod` `oauth2`.)
+**Admin Panel / People / Login**
+
+`REQUIRE_2FA` → `off` (**Default**), `admins`, `all`
+
+> **Set up two-factor authentication**
+>
+> This site requires two-factor authentication for your account. Set it up to continue.
+
+The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.
 
 ## How the numbers are calculated
 
@@ -95,6 +59,10 @@ Prerequisites:
   and `type: 'otp'`, the same test `accounts-2fa` makes.
 
 ## How it works in WeKan
+
+Meteor's `accounts-2fa` generates the secret and verifies the code. WeKan
+draws the QR code and provides the setup controls. LDAP, SAML and CAS logins
+use their own authentication mechanisms.
 
 - [client/components/users/userHeader.jade](https://github.com/wekan/wekan/blob/main/client/components/users/userHeader.jade)
   and `userHeader.js` - the `twoFactorAuthPopup`, calling

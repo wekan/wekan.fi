@@ -86237,5 +86237,9 @@
   "wekan-fi-text-3fe2a9e1ade05725ef9e": "Passkeys / Log out everywhere",
   "wekan-fi-text-9ce56d0f77fd4a28bebb": "Passkeys / Log out everywhere · WeKan Docs",
   "wekan-fi-text-a96d2d799f18574029b8": "You can add a passkey on each device, up to 20 per account.",
-  "wekan-fi-text-c09d417d5f222da99756": "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key."
+  "wekan-fi-text-c09d417d5f222da99756": "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.",
+  "wekan-fi-text-3fc36c28e58828ea67b4": "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.",
+  "wekan-fi-text-63b58058c6101652b929": "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.",
+  "wekan-fi-text-8000bb965e12acfcfde2": "generates the secret and verifies the code. WeKan draws the QR code and provides the setup controls. LDAP, SAML and CAS logins use their own authentication mechanisms.",
+  "wekan-fi-text-9224443b26974d58905a": "The code is required only when signing in with a WeKan password."
 }

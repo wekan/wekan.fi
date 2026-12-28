@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "per exempels d’identitads, controllas da dumondas e respostas realas, cas d’errur e limitaziuns da l’installaziun.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google ta maina enavos a questa adressa. Sche ti avras WeKan insanua auter, ta renda la pagina d’annunzia attent che ti na pos betg terminar l’annunzia.",
     "Testing login with local identity servers": "Testar l’annunzia cun servers d’identitad locals",
-    "Brute force protection: accounts lockout": "Bloccada dals contos cunter l’emprova repetida da pleds-clav"
+    "Brute force protection: accounts lockout": "Bloccada dals contos cunter l’emprova repetida da pleds-clav",
+    "Click your avatar to open": "Clicca sin tes avatar per avrir"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Il cumond accepta datotecas, ordinaturs cun datotecas u datotecas",
@@ -311,10 +312,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "T’annunzia cun l’impronta dal det, la reconuschientscha da la fatscha, il bloc dal visur u ina clav da segirezza. WeKan memorisescha mo la clav publica.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Sche ti perdas in apparat, allontanescha sia clav d’access e t’annunzia giu dapertut.",
     "Add a passkey": "Agiuntar ina clav d’access",
-    "Click your avatar to open": "Clicca sin tes avatar per avrir",
     "You can add a passkey on each device, up to 20 per account.": "Ti pos agiuntar ina clav d’access sin mintga apparat, fin a 20 per conto.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Tscherna en il navigatur ina clav d’access per questa website. Ti pos t’annunziar senza num d’utilisader.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Conferma per terminar tut las sesidas. Las clavs, il pled-clav e las configuraziuns restan invariads.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm administrescha sez l’annunzia, perquai na porscha WeKan là naginas clavs d’access."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Il code vegn dumandà mo cura che ti t’annunzias cun in pled-clav da WeKan.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "L’element dal menu è zuppà per contos da Sandstorm ed OAuth2/OIDC.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Sche l’administratur pretenda l’autentificaziun cun dus facturs, endrizza ella avant che cuntinuar. Ti na pos betg la deactivar uschè ditg ch’ella è obligatorica."
   }
 }

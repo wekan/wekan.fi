@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "з прыкладамі ўліковых запісаў, праверкамі рэальных запытаў і адказаў, выпадкамі збояў і абмежаваннямі разгортвання.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google вяртае вас на гэты адрас. Калі адкрыць WeKan па іншым адрасе, старонка ўваходу папярэдзіць, што завяршыць уваход немагчыма.",
     "Testing login with local identity servers": "Праверка ўваходу з лакальнымі серверамі ідэнтыфікацыі",
-    "Brute force protection: accounts lockout": "Блакіроўка ўліковых запісаў для абароны ад перабору пароляў"
+    "Brute force protection: accounts lockout": "Блакіроўка ўліковых запісаў для абароны ад перабору пароляў",
+    "Click your avatar to open": "Націсніце на свой аватар, каб адкрыць"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Можна перадаць файлы, каталогі з файламі або некалькі",
@@ -312,10 +313,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Увайдзіце з дапамогай адбітка пальца, распазнавання твару, блакіроўкі экрана або ключа бяспекі. WeKan захоўвае толькі адкрыты ключ.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Калі страціце прыладу, выдаліце яе ключ доступу і выйдзіце з сістэмы паўсюль.",
     "Add a passkey": "Дадаць ключ доступу",
-    "Click your avatar to open": "Націсніце на свой аватар, каб адкрыць",
     "You can add a passkey on each device, up to 20 per account.": "Можна дадаць ключ доступу на кожнай прыладзе, да 20 на ўліковы запіс.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Выберыце ў браўзеры ключ доступу да гэтага сайта. Можна ўвайсці без імя карыстальніка.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Пацвердзіце завяршэнне ўсіх сеансаў. Ключы доступу, пароль і налады не зменяцца.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm сам кіруе ўваходам, таму WeKan не прапануе там ключоў доступу."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Код патрабуецца толькі пры ўваходзе з паролем WeKan.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Для ўліковых запісаў Sandstorm і OAuth2/OIDC пункт меню схаваны.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Калі адміністратар патрабуе двухфактарную аўтэнтыфікацыю, наладзьце яе, перш чым працягнуць. Яе нельга адключыць, пакуль яна абавязковая."
   }
 }

@@ -1651,3 +1651,33 @@ test('Passkey guide uses Member Settings help, account limit and sign-out confir
     assert.deepEqual(limit.match(/\d+/gu), ['20'], name);
   }
 });
+
+test('Two-factor setup matches the login forms and identifies password-only enforcement', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Login-Page/Two-Factor-Authentication/';
+  const article = read(page.slice(1) + 'index.html').split('<article class="documentation">')[1];
+  const en = require('../i18n/data/en.i18n.json');
+  const fields = [
+    'memberMenuPopup-title', 'twoFactorAuthPopup-title', 'help-member-two-factor-what-it-is-description',
+    'help-member-two-factor-how-it-works-description', 'twoFactorAuth-enable', 'twoFactorAuth-confirm',
+    'twoFactorAuth-enabled', 'twoFactorAuth-disable', 'twoFactorCode-prompt', 'twoFactorCode-submit',
+    'twoFactorCode-invalid', 'two-factor-required-title', 'two-factor-required-text', 'login',
+    'default', 'twoFactorAuth-scan-instructions',
+  ];
+  const details = [
+    en['wekan-fi-text-9224443b26974d58905a'], en['wekan-fi-text-63b58058c6101652b929'],
+    en['wekan-fi-text-3fc36c28e58828ea67b4'], 'Click your avatar to open',
+  ];
+  for (const key of fields) assert.ok(article.includes('>' + en[key] + '<'), key);
+  for (const text of details) assert.ok(article.includes(text), text);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of fields) assert.equal(t(en[key]) || en[key], catalog[key], name + ' ' + key);
+    if (region(name) !== 'Europe') continue;
+    for (const text of details) assert.ok(t(text), name + ' ' + text);
+    assert.ok(t(details[0]).includes('WeKan'), name);
+    assert.ok(t(details[1]).includes('Sandstorm') && t(details[1]).includes('OAuth2/OIDC'), name);
+  }
+});

@@ -195,6 +195,15 @@ def build_translations(output)
     end
     # Keep form labels, help text and confirmations in sync with the app.
     {
+      "Two-Factor-Authentication" => %w[memberMenuPopup-title twoFactorAuthPopup-title
+                                      help-member-two-factor-what-it-is-description
+                                      help-member-two-factor-how-it-works-description
+                                      twoFactorAuth-scan-instructions
+                                      twoFactorAuth-enable twoFactorAuth-confirm
+                                      twoFactorAuth-enabled twoFactorAuth-disable
+                                      twoFactorCode-prompt twoFactorCode-submit
+                                      twoFactorCode-invalid two-factor-required-title
+                                      two-factor-required-text login default],
       "Passkeys" => %w[memberMenuPopup-title passkeysPopup-title passkey-sign-in
                        help-member-passkeys-how-it-works-description log-out-everywhere
                        log-out-everywhere-confirm],

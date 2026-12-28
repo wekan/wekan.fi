@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "ad exempla identitatum, probationes petitionum responsorumque verorum, casus erroris et fines institutionis inspiciendos.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google te ad hanc inscriptionem reducit. Si WeKan alibi aperis, pagina monet te sessionem inire non posse.",
     "Testing login with local identity servers": "Probatio aditus cum servis identitatis localibus",
-    "Brute force protection: accounts lockout": "Rationes claudendae adversus crebras coniecturas tesserae"
+    "Brute force protection: accounts lockout": "Rationes claudendae adversus crebras coniecturas tesserae",
+    "Click your avatar to open": "Preme imaginem tuam ut aperias"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accipit fasciculos, directoria fasciculorum aut fasciculos",
@@ -311,10 +312,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Ini sessionem vestigio digiti, agnitione vultus, sera scrinii aut clave securitatis. WeKan solam clavem publicam servat.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Si instrumentum amittis, eius clavem aditus remove et ubique exi.",
     "Add a passkey": "Clavem aditus addere",
-    "Click your avatar to open": "Preme imaginem tuam ut aperias",
     "You can add a passkey on each device, up to 20 per account.": "In unoquoque instrumento clavem aditus addere potes, usque ad 20 in una ratione.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "Elige in navigatro clavem aditus huius situs. Sine nomine usoris sessionem inire potes.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Confirma ut omnes sessiones finias. Claves aditus, tessera ac praeferentiae immutatae manent.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm ipsum aditum administrat, itaque WeKan ibi claves aditus non praebet."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Codex tum tantum requiritur cum tessera WeKan uteris ad intrandum.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Haec optio in indice rationibus Sandstorm et OAuth2/OIDC non ostenditur.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Si administrator comprobationem duplicem postulat, eam institue antequam pergas. Dum necessaria est, eam exstinguere non potes."
   }
 }

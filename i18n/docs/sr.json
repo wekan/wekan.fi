@@ -54,7 +54,8 @@
     "for example identities, actual request/response checks, failure cases and deployment limitations.": "за примере идентитета, провере стварних захтева и одговора, случајеве грешака и ограничења при постављању.",
     "Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.": "Google вас враћа на ову адресу. Ако отворите WeKan на другој адреси, страница за пријаву вас упозорава да не можете довршити пријаву.",
     "Testing login with local identity servers": "Тестирање пријаве с локалним серверима идентитета",
-    "Brute force protection: accounts lockout": "Закључавање налога ради заштите од погађања лозинки"
+    "Brute force protection: accounts lockout": "Закључавање налога ради заштите од погађања лозинки",
+    "Click your avatar to open": "Кликните на свој аватар да бисте отворили"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Прихвата датотеке, директоријуме са датотекама или више",
@@ -311,10 +312,14 @@
     "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Пријавите се отиском прста, препознавањем лица, закључавањем екрана или безбедносним кључем. WeKan чува само јавни кључ.",
     "If you lose a device, remove its passkey and sign out everywhere.": "Ако изгубите уређај, уклоните његов приступни кључ и одјавите се свуда.",
     "Add a passkey": "Додавање приступног кључа",
-    "Click your avatar to open": "Кликните на свој аватар да бисте отворили",
     "You can add a passkey on each device, up to 20 per account.": "На сваком уређају можете додати приступни кључ, највише 20 по налогу.",
     "Choose a passkey for this site in your browser. You can sign in without a username.": "У прегледачу изаберите приступни кључ за овај сајт. Можете се пријавити без корисничког имена.",
     "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Потврдите завршетак свих сесија. Приступни кључеви, лозинка и подешавања остају непромењени.",
     "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm сам управља пријавом, па WeKan тамо не нуди приступне кључеве."
+  },
+  "/docs/Features/Login-Page/Two-Factor-Authentication/": {
+    "The code is required only when signing in with a WeKan password.": "Код је потребан само при пријави лозинком за WeKan.",
+    "The menu entry is hidden for Sandstorm and OAuth2/OIDC accounts.": "Ставка менија је скривена за налоге Sandstorm и OAuth2/OIDC.",
+    "If your administrator requires two-factor authentication, set it up before continuing. You cannot turn it off while it is required.": "Ако администратор захтева двофакторску потврду идентитета, подесите је пре него што наставите. Не можете да је искључите док је обавезна."
   }
 }
