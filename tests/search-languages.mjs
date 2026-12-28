@@ -81,6 +81,14 @@ const importHeadings = [
   [formats + 'Self-Hosted-Imports/', 'Repeating a self-hosted API import'],
 ];
 const importLimits = [
+  [formats + 'Planka/', english['wekan-fi-text-4d160ac28a4618f45578'], 'MAX_COMMENT_PAGES'],
+  [formats + 'Trello/', english['wekan-fi-text-699f4334d235cfe55067'], 'MAX_WARNINGS'],
+  [formats + 'Pivotal-Tracker/', english['wekan-fi-text-9726f30fea1b486c03a4'], 'MAX_OWNERS'],
+  [formats + 'Vikunja/', english['wekan-fi-text-d402715fe0ee4cf80bc8'], 'MAX_ATTRIBUTES_CHARS'],
+  [formats + 'Trello/', english['wekan-fi-text-00f40bc49684ef834c56'], 'DEFAULT_TOTAL_UNCOMPRESSED'],
+  [formats + 'Trello/', english['wekan-fi-text-68109e578d12382250f0'], 'MAX_FILE_BYTES'],
+  [formats + 'Planka/', english['wekan-fi-text-606b3518b00762580ce0'], 'MAX_COMMENT_CARDS'],
+  [formats + 'Planka/', english['wekan-fi-text-286d49eec29542bb7db7'], 'PAGE'],
   [formats + 'Notion/', english['wekan-fi-text-4901b26b3efc52e4e0f5']],
   [formats + 'Discord/', english['wekan-fi-text-5d7d589c72a486d236e0']],
   [formats + 'Discord/', english['wekan-fi-text-a0a5867e6b33af6d926e']],
@@ -1086,15 +1094,20 @@ try {
         assert.ok(warning?.endsWith('(') && warning !== source, name + ' missing ' + source);
         assert.deepEqual(sizeTokens(warning), sizeTokens(source), name + ' ' + source);
       }
-      for (const [page, source] of importLimits) {
+      for (const [page, source, constant = ''] of importLimits) {
         const limit = translator(dictionary, page)(source);
         assert.ok(limit && limit !== source, name + ' missing import limit on ' + page);
         assert.deepEqual(numbers(limit), numbers(source), name + ' import limits');
         if (source.startsWith('One Notion database CSV')) assert.deepEqual(sizeTokens(limit), sizeTokens(source), name);
         if (source.includes('N more')) assert.ok(limit.includes('N'), name + ' remaining count');
         assert.ok(limit.endsWith('('), name + ' missing opening parenthesis before source link');
-        check(limit, localized, name, page);
-        check(source, localized, name, page);
+        if (constant) {
+          for (const token of source.match(/Trello|API|\.zip|GB|MB/gu) || []) {
+            assert.ok(limit.includes(token), name + ' missing ' + token);
+          }
+        }
+        check(limit + constant, localized, name, page);
+        check(source + constant, localized, name, page);
       }
       const access = importAccess.map(source => guide(source));
       const body = localized.get(asana).body;

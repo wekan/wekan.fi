@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate Planka comment limits, Trello archive and warning limits, Pivotal Tracker owners and Vikunja attribute limits in 88 European website catalogs. Check the numbers and the adjacent source constants in search results. Thanks to xet7.
+
 - Translate how to submit fetched JSON from Google Keep, Google Tasks and Microsoft To Do in 88 European catalogs. Verify that search finds each complete request with its original payload. Thanks to xet7.
 
 - Translate Microsoft OneNote, Outlook and Teams request examples and the To Do JSON import introduction in 88 European catalogs. Check searches for complete requests with their original file types and fields. Thanks to xet7.
