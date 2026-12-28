@@ -1811,3 +1811,25 @@ test('Board and card guides use the translated application help on the correct p
     }
   }
 });
+
+test('Snap examples keep their literal arguments and leave the following documentation translatable', async () => {
+  const page = '/docs/Security/Security-Settings/';
+  const article = url => read(url.slice(1) + 'index.html').split('<article class="documentation">')[1];
+  const security = article(page);
+  const developer = article('/docs/DeveloperDocs/Adding-new-Snap-settings-to-code/');
+  assert.match(security, />sudo snap set wekan &lt;key&gt;=&lt;value&gt;<\/code>/u);
+  assert.match(developer, />snap set wekan &lt;key&gt;='&lt;value&gt;'<\/code>/u);
+  assert.doesNotMatch(security + developer, /<(?:key|value)>/iu);
+  assert.equal(security.match(/<table>/gu)?.length, 2);
+  assert.equal(developer.match(/<h2 /gu)?.length, 5);
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const en = require('../i18n/data/en.i18n.json');
+  const keys = ['login', 'locked-users', 'problems-security'].map(id => 'help-admin-' + id + '-what-it-is-description');
+  for (const key of keys) assert.ok(security.includes('<p>' + en[key] + '</p>'), key);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) assert.equal(t(en[key]), catalog[key], name + ' ' + key);
+  }
+});

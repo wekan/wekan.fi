@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Keep Snap commands together so the security reference tables and developer steps render and can be searched. Link the translated sign-in, lockout and security report guides. Thanks to xet7.
+
 - Translate introductions and instructions in 65 board and card guides. Add pages for card activities, descriptions, dependencies, history, custom field setup and subtask settings. Check the translated guides in search. Thanks to xet7.
 
 - Group 29 board views by task, translate their summaries and instructions using the application help, and add a Website view guide. Check translated search results for these guides. Thanks to xet7.

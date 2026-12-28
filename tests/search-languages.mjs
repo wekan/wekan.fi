@@ -200,11 +200,18 @@ try {
   check(menu, undefined, 'en', asana);
   const bulkImport = 'How to import many boards at once';
   check(bulkImport, undefined, 'en', asana);
+  const security = '/docs/Security/Security-Settings/';
+  const lockout = english['help-admin-locked-users-what-it-is-description'];
+  check(lockout, undefined, 'en', security);
+  check('Minimum password length, in characters', undefined, 'en', security);
+  check('A plain setting is read from the environment', undefined, 'en',
+    '/docs/DeveloperDocs/Adding-new-Snap-settings-to-code/');
   for (const name of names) {
     const dictionary = read('_site/i18n/' + name + '.json');
     const translated = translator(dictionary, path)('What it is');
     assert.ok(translated, 'Missing heading in ' + name);
     const localized = localize(db, dictionary);
+    check(translator(dictionary, security)(lockout), localized, name, security);
     const memberGuides = '/docs/Features/Member-Settings/';
     for (const guide of ['', 'Change-Avatar', 'Change-Font', 'Change-Language', 'Change-Password',
       'Change-Settings', 'Date', 'Edit-Profile', 'Hidden-Boards', 'Invite-People', 'Passkeys', 'SQRL']) {

@@ -1,15 +1,24 @@
 # Security settings
 
 Settings an administrator can turn on to harden a WeKan site. Every one of them
-is an environment variable on every platform (Snap: `sudo snap set wekan
-<key>=<value>`, Docker: `docker-compose.yml`, `start-wekan.sh`,
+is an environment variable on every platform (Snap:
+`sudo snap set wekan <key>=<value>`, Docker: `docker-compose.yml`, `start-wekan.sh`,
 `start-wekan.bat`, the Helm chart's `values.yaml`), and the ones marked
 **Admin Panel** can also be set there, where the value wins over the variable.
 
-For sign-in controls, open **Admin Panel → People → Login**. Configure
-failed attempts under **People → Locked Users**. Review blocked events
-under **Problems → Security Report**. Expand the reference below for
-environment variables, Snap keys and defaults.
+### Admin Panel → People → [Login](../Features/Admin-Panel/People/Login.md)
+
+Login decides what is allowed at sign-in, such as forgot password, self-registration, username change, deleting one's own account and the method selector. It also lets you override the server's login settings without a restart, for example password login, the default method, session length, automatic logout, password rules and compulsory two-factor authentication.
+
+### Admin Panel → People → [Locked Users](../Features/Admin-Panel/People/Locked-Users.md)
+
+Brute force protection locks an account after too many failed sign-ins. This pane sets how many failures trigger a lockout, how long it lasts and the time window in which failures are counted, separately for existing usernames and for usernames that do not exist.
+
+### Admin Panel → Problems → [Security Report](../Features/Admin-Panel/Problems/Security-Report.md)
+
+Every attempt that a security guard refused or noticed: what it was, how severe, who tried it, from where and how many times. It shows that somebody tried, not only that the hole is closed. The security switches themselves are in Admin Panel / Settings / Security.
+
+Expand the reference below for environment variables, Snap keys and defaults.
 
 ## How it works in WeKan
 

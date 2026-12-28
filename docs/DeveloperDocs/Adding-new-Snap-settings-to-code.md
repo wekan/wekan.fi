@@ -1,7 +1,7 @@
 # Adding a new Snap setting to code
 
-A WeKan setting is an environment variable. The snap turns `snap set wekan
-<key>='<value>'` into that variable, so a new setting needs the server code,
+A WeKan setting is an environment variable. The snap turns
+`snap set wekan <key>='<value>'` into that variable, so a new setting needs the server code,
 the snap's `config` and `wekan-help`, and the other platforms' settings files.
 
 Also see [Snap Developer Docs](https://github.com/wekan/wekan-snap/wiki/Snap-Developer-Docs).
