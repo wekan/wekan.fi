@@ -396,5 +396,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Керү тыелгач, кулланучының керү токеннары гамәлдән чыгарыла.",
     "Warning": "Кисәтү",
     "Use JSON for sign-in requests.": "Керү сораулары өчен JSON кулланыгыз."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Коллекция",
+    "Categories": "Төркемнәр",
+    "Subject field": "Мәгълүмат субъекты кыры",
+    "Purpose": "Максат",
+    "Legal basis hint": "Мөмкин булган хокукый нигез",
+    "identity": "шәхес",
+    "contact": "элемтә мәгълүматлары",
+    "network": "челтәр мәгълүматлары",
+    "usage": "куллану мәгълүматлары",
+    "content": "эчтәлек",
+    "health": "сәламәтлек мәгълүматлары",
+    "financial": "финанс мәгълүматлары",
+    "auth": "аутентификация",
+    "none": "шәхси мәгълүмат юк",
+    "anonymize": "шәхессезләндерү",
+    "consent": "ризалык",
+    "legal obligation": "хокукый бурыч",
+    "Erasure": "Бетерү",
+    "n/a": "кулланылмый"
   }
 }

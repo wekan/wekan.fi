@@ -439,5 +439,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Wyłączenie logowania unieważnia tokeny logowania użytkownika.",
     "Warning": "Ostrzeżenie",
     "Use JSON for sign-in requests.": "W żądaniach logowania używaj formatu JSON."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Kolekcja",
+    "Categories": "Kategorie",
+    "Subject field": "Pole osoby, której dotyczą dane",
+    "Purpose": "Cel",
+    "Legal basis hint": "Możliwa podstawa prawna",
+    "identity": "tożsamość",
+    "contact": "dane kontaktowe",
+    "network": "dane sieciowe",
+    "usage": "dane o użytkowaniu",
+    "content": "treść",
+    "health": "dane o zdrowiu",
+    "financial": "dane finansowe",
+    "auth": "uwierzytelnianie",
+    "none": "brak danych osobowych",
+    "anonymize": "anonimizuj",
+    "consent": "zgoda",
+    "legal obligation": "obowiązek prawny",
+    "Erasure": "Usuwanie",
+    "n/a": "nie dotyczy"
   }
 }

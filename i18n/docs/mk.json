@@ -398,5 +398,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Со оневозможување на најавата се поништуваат токените за најава на корисникот.",
     "Warning": "Предупредување",
     "Use JSON for sign-in requests.": "За барањата за најава користете JSON."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Збирка",
+    "Categories": "Категории",
+    "Subject field": "Поле за субјектот на податоците",
+    "Purpose": "Цел",
+    "Legal basis hint": "Можна правна основа",
+    "identity": "идентитет",
+    "contact": "податоци за контакт",
+    "network": "мрежни податоци",
+    "usage": "податоци за користење",
+    "content": "содржина",
+    "health": "здравствени податоци",
+    "financial": "финансиски податоци",
+    "auth": "автентикација",
+    "none": "нема лични податоци",
+    "anonymize": "анонимизирање",
+    "consent": "согласност",
+    "legal obligation": "законска обврска",
+    "Erasure": "Бришење",
+    "n/a": "не е применливо"
   }
 }

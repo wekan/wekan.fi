@@ -724,5 +724,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Om du inaktiverar inloggning återkallas användarens inloggningstoken.",
     "Warning": "Varning",
     "Use JSON for sign-in requests.": "Använd JSON för inloggningsbegäranden."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Samling",
+    "Categories": "Kategorier",
+    "Subject field": "Fält för den registrerade",
+    "Purpose": "Ändamål",
+    "Legal basis hint": "Möjlig rättslig grund",
+    "identity": "identitet",
+    "contact": "kontaktuppgifter",
+    "network": "nätverksdata",
+    "usage": "användningsdata",
+    "content": "innehåll",
+    "health": "hälsouppgifter",
+    "financial": "ekonomiska uppgifter",
+    "auth": "autentisering",
+    "none": "inga personuppgifter",
+    "anonymize": "anonymisera",
+    "consent": "samtycke",
+    "legal obligation": "rättslig förpliktelse",
+    "Erasure": "Radering",
+    "n/a": "ej tillämpligt"
   }
 }

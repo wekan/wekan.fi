@@ -397,5 +397,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Tá ið innritan verður sløkt, verða innritanarlyklarnir hjá brúkaranum ógildaðir.",
     "Warning": "Ávaring",
     "Use JSON for sign-in requests.": "Brúka JSON til innritanarumbønir."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Savning",
+    "Categories": "Bólkar",
+    "Subject field": "Teigur hjá skrásetta persóninum",
+    "Purpose": "Endamál",
+    "Legal basis hint": "Møgulig lógarheimild",
+    "identity": "samleiki",
+    "contact": "sambandsupplýsingar",
+    "network": "netupplýsingar",
+    "usage": "nýtsluupplýsingar",
+    "content": "innihald",
+    "health": "heilsuupplýsingar",
+    "financial": "fíggjarupplýsingar",
+    "auth": "váttan av samleika",
+    "none": "ongar persónsupplýsingar",
+    "anonymize": "dulnevna",
+    "consent": "samtykki",
+    "legal obligation": "lógarásett skylda",
+    "Erasure": "Striking",
+    "n/a": "ikki viðkomandi"
   }
 }

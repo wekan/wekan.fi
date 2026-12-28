@@ -211,6 +211,11 @@ try {
     '/docs/DeveloperDocs/Adding-new-Snap-settings-to-code/');
   const inventory = '/docs/Compliance/Data-Inventory/';
   const inventoryHtml = readFileSync('_site' + inventory + 'index.html', 'utf8');
+  const inventoryHeaders = [...inventoryHtml.matchAll(/<th>([^<]+)<\/th>/gu)].map(match => match[1]);
+  assert.equal(inventoryHeaders.length, 9);
+  const categories = new Set([...inventoryHtml.matchAll(/<tr>\s*<td>.*?<\/td>\s*<td>(.*?)<\/td>/gu)]
+    .map(match => match[1].replace(/<\/?strong>/gu, '')));
+  assert.ok(categories.has('financial, identity, contact') && categories.has('usage, financial'));
   const journals = Object.values(english).filter(text => text.startsWith('Durable, replay-safe journal of a Sync rule '));
   assert.equal(journals.length, 12);
   const storageNotes = [
@@ -710,6 +715,19 @@ try {
       check('The main page of the docs/Features/Date folder', localized, name, folderPage);
       const field = translator(dictionary, inventory);
       const inventoryText = localized.get(inventory).body;
+      for (const key of [...inventoryHeaders, 'consent', 'legal obligation', 'n/a', 'anonymize']) {
+        assert.ok(field(key) && inventoryText.includes(field(key)), name + ' inventory ' + key);
+      }
+      for (const list of categories) {
+        const labels = list.split(', ').map(key => field(key));
+        assert.ok(labels.every(Boolean), name + ' ' + list);
+        const combined = labels.join(', ');
+        assert.ok(inventoryText.includes(combined), name + ' ' + combined);
+        if (list.includes('financial') || list.includes('health')) {
+          check(combined, localized, name, inventory);
+          check(list, localized, name, inventory);
+        }
+      }
       assert.equal(new Set(journals.map(field)).size, journals.length, name + ' distinct journal actions');
       for (const { label, literals, cells } of storageNotes) {
         const note = field(label);

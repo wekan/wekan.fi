@@ -397,5 +397,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Desactivar la connexion revòca los getons de connexion de l’utilizaire.",
     "Warning": "Avertiment",
     "Use JSON for sign-in requests.": "Utilizatz JSON per las requèstas de connexion."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Colleccion",
+    "Categories": "Categorias",
+    "Subject field": "Camp de la persona concernida",
+    "Purpose": "Finalitat",
+    "Legal basis hint": "Basa juridica possibla",
+    "identity": "identitat",
+    "contact": "coordenadas",
+    "network": "donadas de ret",
+    "usage": "donadas d’utilizacion",
+    "content": "contengut",
+    "health": "donadas de santat",
+    "financial": "donadas financièras",
+    "auth": "autentificacion",
+    "none": "sens donadas personalas",
+    "anonymize": "anonimizar",
+    "consent": "consentiment",
+    "legal obligation": "obligacion legala",
+    "Erasure": "Supression",
+    "n/a": "s'aplica pas"
   }
 }

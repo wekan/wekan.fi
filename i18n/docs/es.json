@@ -533,5 +533,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Al desactivar el inicio de sesión se revocan los tokens de acceso del usuario.",
     "Warning": "Advertencia",
     "Use JSON for sign-in requests.": "Usa JSON para las solicitudes de inicio de sesión."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Colección",
+    "Categories": "Categorías",
+    "Subject field": "Campo del interesado",
+    "Purpose": "Finalidad",
+    "Legal basis hint": "Posible base jurídica",
+    "identity": "identidad",
+    "contact": "datos de contacto",
+    "network": "datos de red",
+    "usage": "datos de uso",
+    "content": "contenido",
+    "health": "datos de salud",
+    "financial": "datos financieros",
+    "auth": "autenticación",
+    "none": "sin datos personales",
+    "anonymize": "anonimizar",
+    "consent": "consentimiento",
+    "legal obligation": "obligación legal",
+    "Erasure": "Supresión",
+    "n/a": "no procede"
   }
 }

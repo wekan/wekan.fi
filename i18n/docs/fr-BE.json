@@ -533,5 +533,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "La désactivation de la connexion révoque les jetons de connexion de l’utilisateur.",
     "Warning": "Avertissement",
     "Use JSON for sign-in requests.": "Utilisez JSON pour les requêtes de connexion."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Collection de données",
+    "Categories": "Catégories",
+    "Subject field": "Champ de la personne concernée",
+    "Purpose": "Finalité",
+    "Legal basis hint": "Base juridique possible",
+    "identity": "identité",
+    "contact": "coordonnées",
+    "network": "données réseau",
+    "usage": "données d’utilisation",
+    "content": "contenu",
+    "health": "données de santé",
+    "financial": "données financières",
+    "auth": "authentification",
+    "none": "aucune donnée personnelle",
+    "anonymize": "anonymiser",
+    "consent": "consentement",
+    "legal obligation": "obligation légale",
+    "Erasure": "Effacement",
+    "n/a": "sans objet"
   }
 }

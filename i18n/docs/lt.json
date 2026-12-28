@@ -399,5 +399,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Uždraudus prisijungti, naudotojo prisijungimo prieigos raktai nustoja galioti.",
     "Warning": "Įspėjimas",
     "Use JSON for sign-in requests.": "Prisijungimo užklausoms naudokite JSON."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Rinkinys",
+    "Categories": "Kategorijos",
+    "Subject field": "Duomenų subjekto laukas",
+    "Purpose": "Tikslas",
+    "Legal basis hint": "Galimas teisinis pagrindas",
+    "identity": "tapatybė",
+    "contact": "kontaktiniai duomenys",
+    "network": "tinklo duomenys",
+    "usage": "naudojimo duomenys",
+    "content": "turinys",
+    "health": "sveikatos duomenys",
+    "financial": "finansiniai duomenys",
+    "auth": "tapatumo nustatymas",
+    "none": "asmens duomenų nėra",
+    "anonymize": "nuasmeninti",
+    "consent": "sutikimas",
+    "legal obligation": "teisinė prievolė",
+    "Erasure": "Ištrynimas",
+    "n/a": "netaikoma"
   }
 }

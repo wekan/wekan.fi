@@ -396,5 +396,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Saio-hasiera desgaitzean erabiltzailearen saioa hasteko tokenak baliogabetzen dira.",
     "Warning": "Abisua",
     "Use JSON for sign-in requests.": "Erabili JSON saioa hasteko eskaeretan."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Bilduma",
+    "Categories": "Kategoriak",
+    "Subject field": "Interesdunaren eremua",
+    "Purpose": "Helburua",
+    "Legal basis hint": "Balizko oinarri juridikoa",
+    "identity": "nortasuna",
+    "contact": "harremanetarako datuak",
+    "network": "sareko datuak",
+    "usage": "erabilera-datuak",
+    "content": "edukia",
+    "health": "osasun-datuak",
+    "financial": "finantza-datuak",
+    "auth": "autentifikazioa",
+    "none": "datu pertsonalik ez",
+    "anonymize": "anonimizatu",
+    "consent": "baimena",
+    "legal obligation": "legezko betebeharra",
+    "Erasure": "Ezabatzea",
+    "n/a": "ez dagokio"
   }
 }

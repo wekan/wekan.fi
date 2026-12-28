@@ -395,5 +395,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Þegar slökkt er á innskráningu eru innskráningartákn notandans afturkölluð.",
     "Warning": "Viðvörun",
     "Use JSON for sign-in requests.": "Notaðu JSON fyrir innskráningarbeiðnir."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Safn",
+    "Categories": "Flokkar",
+    "Subject field": "Reitur hins skráða",
+    "Purpose": "Tilgangur",
+    "Legal basis hint": "Möguleg lagaheimild",
+    "identity": "auðkenni",
+    "contact": "samskiptaupplýsingar",
+    "network": "netgögn",
+    "usage": "notkunargögn",
+    "content": "efni",
+    "health": "heilsufarsupplýsingar",
+    "financial": "fjárhagsupplýsingar",
+    "auth": "auðkenning",
+    "none": "engar persónuupplýsingar",
+    "anonymize": "gera ópersónugreinanlegt",
+    "consent": "samþykki",
+    "legal obligation": "lagaskylda",
+    "Erasure": "Eyðing",
+    "n/a": "á ekki við"
   }
 }

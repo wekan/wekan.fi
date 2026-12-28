@@ -398,5 +398,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Mae analluogi mewngofnodi yn dirymu tocynnau mewngofnodi'r defnyddiwr.",
     "Warning": "Rhybudd",
     "Use JSON for sign-in requests.": "Defnyddiwch JSON ar gyfer ceisiadau mewngofnodi."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Casgliad",
+    "Categories": "Categorïau",
+    "Subject field": "Maes gwrthrych y data",
+    "Purpose": "Diben",
+    "Legal basis hint": "Sail gyfreithiol bosibl",
+    "identity": "hunaniaeth",
+    "contact": "manylion cyswllt",
+    "network": "data rhwydwaith",
+    "usage": "data defnydd",
+    "content": "cynnwys",
+    "health": "data iechyd",
+    "financial": "data ariannol",
+    "auth": "dilysu",
+    "none": "dim data personol",
+    "anonymize": "gwneud yn ddienw",
+    "consent": "cydsyniad",
+    "legal obligation": "rhwymedigaeth gyfreithiol",
+    "Erasure": "Dileu",
+    "n/a": "amherthnasol"
   }
 }

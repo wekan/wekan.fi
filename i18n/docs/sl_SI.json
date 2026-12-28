@@ -397,5 +397,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Če onemogočite prijavo, se uporabnikovi prijavni žetoni prekličejo.",
     "Warning": "Opozorilo",
     "Use JSON for sign-in requests.": "Za zahteve za prijavo uporabite JSON."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Zbirka",
+    "Categories": "Kategorije",
+    "Subject field": "Polje posameznika, na katerega se nanašajo podatki",
+    "Purpose": "Namen",
+    "Legal basis hint": "Možna pravna podlaga",
+    "identity": "identiteta",
+    "contact": "kontaktni podatki",
+    "network": "omrežni podatki",
+    "usage": "podatki o uporabi",
+    "content": "vsebina",
+    "health": "zdravstveni podatki",
+    "financial": "finančni podatki",
+    "auth": "preverjanje pristnosti",
+    "none": "brez osebnih podatkov",
+    "anonymize": "anonimiziraj",
+    "consent": "privolitev",
+    "legal obligation": "zakonska obveznost",
+    "Erasure": "Izbris",
+    "n/a": "ni relevantno"
   }
 }

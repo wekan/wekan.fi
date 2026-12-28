@@ -439,5 +439,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Disabilitando l’accesso si revocano i token di accesso dell’utente.",
     "Warning": "Avviso",
     "Use JSON for sign-in requests.": "Usa JSON per le richieste di accesso."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Raccolta",
+    "Categories": "Categorie",
+    "Subject field": "Campo dell’interessato",
+    "Purpose": "Finalità",
+    "Legal basis hint": "Possibile base giuridica",
+    "identity": "identità",
+    "contact": "dati di contatto",
+    "network": "dati di rete",
+    "usage": "dati di utilizzo",
+    "content": "contenuto",
+    "health": "dati sanitari",
+    "financial": "dati finanziari",
+    "auth": "autenticazione",
+    "none": "nessun dato personale",
+    "anonymize": "anonimizza",
+    "consent": "consenso",
+    "legal obligation": "obbligo legale",
+    "Erasure": "Cancellazione",
+    "n/a": "non applicabile"
   }
 }

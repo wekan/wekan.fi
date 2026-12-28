@@ -398,5 +398,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Sisselogimise keelamine tühistab kasutaja sisselogimistõendid.",
     "Warning": "Hoiatus",
     "Use JSON for sign-in requests.": "Kasuta sisselogimispäringutes JSON-vormingut."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Kogum",
+    "Categories": "Kategooriad",
+    "Subject field": "Andmesubjekti väli",
+    "Purpose": "Eesmärk",
+    "Legal basis hint": "Võimalik õiguslik alus",
+    "identity": "identiteet",
+    "contact": "kontaktandmed",
+    "network": "võrguandmed",
+    "usage": "kasutusandmed",
+    "content": "sisu",
+    "health": "terviseandmed",
+    "financial": "finantsandmed",
+    "auth": "autentimine",
+    "none": "isikuandmed puuduvad",
+    "anonymize": "anonüümista",
+    "consent": "nõusolek",
+    "legal obligation": "juriidiline kohustus",
+    "Erasure": "Kustutamine",
+    "n/a": "ei kohaldu"
   }
 }

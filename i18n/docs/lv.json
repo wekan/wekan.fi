@@ -399,5 +399,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Aizliedzot pieteikšanos, lietotāja pieteikšanās pilnvaras tiek atsauktas.",
     "Warning": "Brīdinājums",
     "Use JSON for sign-in requests.": "Pieteikšanās pieprasījumiem izmantojiet JSON."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Kolekcija",
+    "Categories": "Kategorijas",
+    "Subject field": "Datu subjekta lauks",
+    "Purpose": "Nolūks",
+    "Legal basis hint": "Iespējamais tiesiskais pamats",
+    "identity": "identitāte",
+    "contact": "kontaktinformācija",
+    "network": "tīkla dati",
+    "usage": "lietošanas dati",
+    "content": "saturs",
+    "health": "veselības dati",
+    "financial": "finanšu dati",
+    "auth": "autentifikācija",
+    "none": "nav personas datu",
+    "anonymize": "anonimizēt",
+    "consent": "piekrišana",
+    "legal obligation": "juridisks pienākums",
+    "Erasure": "Dzēšana",
+    "n/a": "nav attiecināms"
   }
 }

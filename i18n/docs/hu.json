@@ -399,5 +399,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "A bejelentkezés letiltása érvényteleníti a felhasználó bejelentkezési tokenjeit.",
     "Warning": "Figyelmeztetés",
     "Use JSON for sign-in requests.": "A bejelentkezési kérésekhez használjon JSON-formátumot."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Gyűjtemény",
+    "Categories": "Kategóriák",
+    "Subject field": "Az érintett mezője",
+    "Purpose": "Cél",
+    "Legal basis hint": "Lehetséges jogalap",
+    "identity": "személyazonosság",
+    "contact": "elérhetőségek",
+    "network": "hálózati adatok",
+    "usage": "használati adatok",
+    "content": "tartalom",
+    "health": "egészségügyi adatok",
+    "financial": "pénzügyi adatok",
+    "auth": "hitelesítés",
+    "none": "nincs személyes adat",
+    "anonymize": "anonimizálás",
+    "consent": "hozzájárulás",
+    "legal obligation": "jogi kötelezettség",
+    "Erasure": "Törlés",
+    "n/a": "nem alkalmazható"
   }
 }

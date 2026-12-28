@@ -394,5 +394,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "En desactivar l’inici de sessió es revoquen els testimonis d’accés de l’usuari.",
     "Warning": "Avís",
     "Use JSON for sign-in requests.": "Feu servir JSON per a les sol·licituds d’inici de sessió."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Col·lecció",
+    "Categories": "Categories de dades",
+    "Subject field": "Camp de la persona interessada",
+    "Purpose": "Finalitat",
+    "Legal basis hint": "Possible base jurídica",
+    "identity": "identitat",
+    "contact": "dades de contacte",
+    "network": "dades de xarxa",
+    "usage": "dades d'ús",
+    "content": "contingut",
+    "health": "dades de salut",
+    "financial": "dades financeres",
+    "auth": "autenticació",
+    "none": "sense dades personals",
+    "anonymize": "anonimitza",
+    "consent": "consentiment",
+    "legal obligation": "obligació legal",
+    "Erasure": "Supressió",
+    "n/a": "no escau"
   }
 }

@@ -1174,5 +1174,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Kirjautumisen estäminen mitätöi käyttäjän kirjautumistunnisteet.",
     "Warning": "Varoitus",
     "Use JSON for sign-in requests.": "Käytä kirjautumispyynnöissä JSON-muotoa."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Kokoelma",
+    "Categories": "Tietoluokat",
+    "Subject field": "Rekisteröidyn tunnistekenttä",
+    "Purpose": "Käyttötarkoitus",
+    "Legal basis hint": "Mahdollinen oikeusperuste",
+    "identity": "henkilöllisyys",
+    "contact": "yhteystiedot",
+    "network": "verkkotiedot",
+    "usage": "käyttötiedot",
+    "content": "sisältö",
+    "health": "terveystiedot",
+    "financial": "taloustiedot",
+    "auth": "tunnistautumistiedot",
+    "none": "ei henkilötietoja",
+    "anonymize": "anonymisoi",
+    "consent": "suostumus",
+    "legal obligation": "lakisääteinen velvoite",
+    "Erasure": "Poisto",
+    "n/a": "ei sovellu"
   }
 }

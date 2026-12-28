@@ -398,5 +398,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Забраната за вход обезсилва токените за вход на потребителя.",
     "Warning": "Предупреждение",
     "Use JSON for sign-in requests.": "Използвайте JSON за заявките за вход."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Колекция",
+    "Categories": "Категории",
+    "Subject field": "Поле за субекта на данните",
+    "Purpose": "Цел",
+    "Legal basis hint": "Възможно правно основание",
+    "identity": "самоличност",
+    "contact": "данни за контакт",
+    "network": "мрежови данни",
+    "usage": "данни за използването",
+    "content": "съдържание",
+    "health": "здравни данни",
+    "financial": "финансови данни",
+    "auth": "удостоверяване",
+    "none": "няма лични данни",
+    "anonymize": "анонимизиране",
+    "consent": "съгласие",
+    "legal obligation": "законово задължение",
+    "Erasure": "Изтриване",
+    "n/a": "не е приложимо"
   }
 }

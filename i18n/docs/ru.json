@@ -442,5 +442,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "При запрете входа токены входа пользователя отзываются.",
     "Warning": "Предупреждение",
     "Use JSON for sign-in requests.": "Для запросов на вход используйте JSON."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Коллекция",
+    "Categories": "Категории",
+    "Subject field": "Поле субъекта данных",
+    "Purpose": "Цель",
+    "Legal basis hint": "Возможное правовое основание",
+    "identity": "личность",
+    "contact": "контактные данные",
+    "network": "сетевые данные",
+    "usage": "данные об использовании",
+    "content": "содержимое",
+    "health": "данные о здоровье",
+    "financial": "финансовые данные",
+    "auth": "аутентификация",
+    "none": "нет персональных данных",
+    "anonymize": "обезличить",
+    "consent": "согласие",
+    "legal obligation": "юридическая обязанность",
+    "Erasure": "Удаление",
+    "n/a": "неприменимо"
   }
 }

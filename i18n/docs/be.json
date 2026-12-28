@@ -399,5 +399,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Забарона ўваходу анулюе токены ўваходу карыстальніка.",
     "Warning": "Папярэджанне",
     "Use JSON for sign-in requests.": "Для запытаў уваходу выкарыстоўвайце JSON."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Калекцыя",
+    "Categories": "Катэгорыі",
+    "Subject field": "Поле суб’екта даных",
+    "Purpose": "Мэта",
+    "Legal basis hint": "Магчымая прававая падстава",
+    "identity": "ідэнтыфікацыйныя даныя",
+    "contact": "кантактныя даныя",
+    "network": "сеткавыя даныя",
+    "usage": "даныя выкарыстання",
+    "content": "змесціва",
+    "health": "даныя пра здароўе",
+    "financial": "фінансавыя даныя",
+    "auth": "аўтэнтыфікацыя",
+    "none": "няма персанальных даных",
+    "anonymize": "ананімізаваць",
+    "consent": "згода",
+    "legal obligation": "прававы абавязак",
+    "Erasure": "Выдаленне",
+    "n/a": "не ўжываецца"
   }
 }

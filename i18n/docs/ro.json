@@ -397,5 +397,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Dezactivarea autentificării revocă tokenurile de autentificare ale utilizatorului.",
     "Warning": "Avertisment",
     "Use JSON for sign-in requests.": "Folosiți JSON pentru cererile de autentificare."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Colecție",
+    "Categories": "Categorii",
+    "Subject field": "Câmpul persoanei vizate",
+    "Purpose": "Scop",
+    "Legal basis hint": "Posibil temei juridic",
+    "identity": "identitate",
+    "contact": "date de contact",
+    "network": "date de rețea",
+    "usage": "date de utilizare",
+    "content": "conținut",
+    "health": "date privind sănătatea",
+    "financial": "date financiare",
+    "auth": "autentificare",
+    "none": "fără date personale",
+    "anonymize": "anonimizare",
+    "consent": "consimțământ",
+    "legal obligation": "obligație legală",
+    "Erasure": "Ștergere",
+    "n/a": "nu se aplică"
   }
 }

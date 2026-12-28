@@ -400,5 +400,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Zákaz přihlášení zneplatní přihlašovací tokeny uživatele.",
     "Warning": "Upozornění",
     "Use JSON for sign-in requests.": "Pro požadavky na přihlášení použijte JSON."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Kolekce",
+    "Categories": "Kategorie",
+    "Subject field": "Pole subjektu údajů",
+    "Purpose": "Účel",
+    "Legal basis hint": "Možný právní základ",
+    "identity": "totožnost",
+    "contact": "kontaktní údaje",
+    "network": "síťové údaje",
+    "usage": "údaje o používání",
+    "content": "obsah",
+    "health": "zdravotní údaje",
+    "financial": "finanční údaje",
+    "auth": "ověření totožnosti",
+    "none": "bez osobních údajů",
+    "anonymize": "anonymizovat",
+    "consent": "souhlas",
+    "legal obligation": "právní povinnost",
+    "Erasure": "Výmaz",
+    "n/a": "nelze použít"
   }
 }

@@ -101,6 +101,17 @@ def build_translations(output)
     end
   end
 
+  # Bold health and financial categories split some comma-separated cells
+  # into several text nodes. Keep the separators on their original sides.
+  inventory = "/docs/Compliance/Data-Inventory/"
+  category_lists = {}
+  variants.each_value do |spellings|
+    spellings.each do |text|
+      next unless text.include?(",") && text.match?(/\A(?:, )?(?:identity|contact|network|usage|content|auth)(?:, (?:identity|contact|network|usage|content|auth))*,?\z/)
+      category_lists[text] = text.scan(/[a-z]+/)
+    end
+  end
+
   locales.values.map(&:first).uniq.each do |name|
     next if name.match?(/\Aen(?:[-_]|$)/)
     catalog = JSON.parse(File.read("i18n/data/#{name}.i18n.json"))
@@ -176,6 +187,12 @@ def build_translations(output)
     guide = "i18n/docs/#{name}.json"
     if File.file?(guide)
       dictionary["__docs"] = JSON.parse(File.read(guide))
+      if (fields = dictionary["__docs"][inventory])
+        category_lists.each do |text, parts|
+          next unless parts.all? { |part| fields.key?(part) }
+          fields[text] ||= text.gsub(/[a-z]+/) { |part| fields.fetch(part) }
+        end
+      end
       # Match capitalization for shared multiword documentation labels. Never
       # choose between conflicting translations or replace an exact match.
       if (entries = dictionary["__docs"]["*"])

@@ -398,5 +398,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Nuair a chuireas tu clàradh a-steach à comas, thèid tòcanan clàraidh a-steach a’ chleachdaiche a chùl-ghairm.",
     "Warning": "Rabhadh",
     "Use JSON for sign-in requests.": "Cleachd JSON airson iarrtasan clàraidh a-steach."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Cruinneachadh",
+    "Categories": "Roinnean",
+    "Subject field": "Raon neach an dàta",
+    "Purpose": "Adhbhar",
+    "Legal basis hint": "Bunait laghail a dh’fhaodadh a bhith ann",
+    "identity": "dearbh-aithne",
+    "contact": "fiosrachadh conaltraidh",
+    "network": "dàta lìonraidh",
+    "usage": "dàta cleachdaidh",
+    "content": "susbaint",
+    "health": "dàta slàinte",
+    "financial": "dàta ionmhais",
+    "auth": "dearbhadh",
+    "none": "gun dàta pearsanta",
+    "anonymize": "dèan gun urra",
+    "consent": "cead",
+    "legal obligation": "dleastanas laghail",
+    "Erasure": "Dubhadh às",
+    "n/a": "chan eil seo iomchaidh"
   }
 }

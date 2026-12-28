@@ -437,5 +437,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Desativar o início de sessão invalida os tokens de início de sessão do utilizador.",
     "Warning": "Aviso",
     "Use JSON for sign-in requests.": "Utilize JSON nos pedidos de início de sessão."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Coleção",
+    "Categories": "Categorias",
+    "Subject field": "Campo do titular dos dados",
+    "Purpose": "Finalidade",
+    "Legal basis hint": "Possível fundamento jurídico",
+    "identity": "identidade",
+    "contact": "dados de contacto",
+    "network": "dados de rede",
+    "usage": "dados de utilização",
+    "content": "conteúdo",
+    "health": "dados de saúde",
+    "financial": "dados financeiros",
+    "auth": "autenticação",
+    "none": "sem dados pessoais",
+    "anonymize": "anonimizar",
+    "consent": "consentimento",
+    "legal obligation": "obrigação legal",
+    "Erasure": "Apagamento",
+    "n/a": "não aplicável"
   }
 }

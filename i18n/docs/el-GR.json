@@ -398,5 +398,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Η απενεργοποίηση της σύνδεσης ανακαλεί τα διακριτικά σύνδεσης του χρήστη.",
     "Warning": "Προειδοποίηση",
     "Use JSON for sign-in requests.": "Χρησιμοποιήστε JSON για τα αιτήματα σύνδεσης."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Συλλογή",
+    "Categories": "Κατηγορίες",
+    "Subject field": "Πεδίο υποκειμένου των δεδομένων",
+    "Purpose": "Σκοπός",
+    "Legal basis hint": "Πιθανή νομική βάση",
+    "identity": "ταυτότητα",
+    "contact": "στοιχεία επικοινωνίας",
+    "network": "δεδομένα δικτύου",
+    "usage": "δεδομένα χρήσης",
+    "content": "περιεχόμενο",
+    "health": "δεδομένα υγείας",
+    "financial": "οικονομικά δεδομένα",
+    "auth": "έλεγχος ταυτότητας",
+    "none": "χωρίς προσωπικά δεδομένα",
+    "anonymize": "ανωνυμοποίηση",
+    "consent": "συγκατάθεση",
+    "legal obligation": "νομική υποχρέωση",
+    "Erasure": "Διαγραφή",
+    "n/a": "δεν εφαρμόζεται"
   }
 }

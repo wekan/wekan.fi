@@ -439,5 +439,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Заборона входу відкликає токени входу користувача.",
     "Warning": "Попередження",
     "Use JSON for sign-in requests.": "Для запитів на вхід використовуйте JSON."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Колекція",
+    "Categories": "Категорії",
+    "Subject field": "Поле суб’єкта даних",
+    "Purpose": "Мета",
+    "Legal basis hint": "Можлива правова підстава",
+    "identity": "особа",
+    "contact": "контактні дані",
+    "network": "мережеві дані",
+    "usage": "дані про використання",
+    "content": "вміст",
+    "health": "дані про здоров’я",
+    "financial": "фінансові дані",
+    "auth": "автентифікація",
+    "none": "немає персональних даних",
+    "anonymize": "знеособити",
+    "consent": "згода",
+    "legal obligation": "правовий обов’язок",
+    "Erasure": "Видалення",
+    "n/a": "не застосовується"
   }
 }

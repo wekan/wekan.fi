@@ -395,5 +395,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Sissekirjutandan kel’domine mitatab kävutajan sissekirjutandan tokenad.",
     "Warning": "Varoituz",
     "Use JSON for sign-in requests.": "Kävuta JSON-formatoid sissekirjutandan küzundoiš."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Kogomuz",
+    "Categories": "Kategorijad",
+    "Subject field": "Hengen pöud",
+    "Purpose": "Tarkotuz",
+    "Legal basis hint": "Voimaline zakonpištuz",
+    "identity": "hengtedod",
+    "contact": "kontaktantedod",
+    "network": "verkon tedod",
+    "usage": "kävutandantedod",
+    "content": "südäimišt",
+    "health": "tervhuden tedod",
+    "financial": "rahan tedod",
+    "auth": "tundmine",
+    "none": "ei ole hengtedoid",
+    "anonymize": "tehta nimetomaks",
+    "consent": "soplend",
+    "legal obligation": "zakonan velg",
+    "Erasure": "Pühkimine",
+    "n/a": "ei kävü"
   }
 }

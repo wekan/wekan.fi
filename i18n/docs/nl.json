@@ -434,5 +434,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Bij het uitschakelen van aanmelden worden de aanmeldtokens van de gebruiker ingetrokken.",
     "Warning": "Waarschuwing",
     "Use JSON for sign-in requests.": "Gebruik JSON voor aanmeldverzoeken."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Verzameling",
+    "Categories": "Categorieën",
+    "Subject field": "Veld van de betrokkene",
+    "Purpose": "Doel",
+    "Legal basis hint": "Mogelijke rechtsgrond",
+    "identity": "identiteit",
+    "contact": "contactgegevens",
+    "network": "netwerkgegevens",
+    "usage": "gebruiksgegevens",
+    "content": "inhoud",
+    "health": "gezondheidsgegevens",
+    "financial": "financiële gegevens",
+    "auth": "authenticatie",
+    "none": "geen persoonsgegevens",
+    "anonymize": "anonimiseren",
+    "consent": "toestemming",
+    "legal obligation": "wettelijke verplichting",
+    "Erasure": "Wissing",
+    "n/a": "niet van toepassing"
   }
 }

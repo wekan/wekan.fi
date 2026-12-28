@@ -398,5 +398,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Interdicto aditu, tesserae ingressus usoris irritae fiunt.",
     "Warning": "Monitum",
     "Use JSON for sign-in requests.": "Ad petitiones ingressus forma JSON utere."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Collectio",
+    "Categories": "Genera",
+    "Subject field": "Campus personae cuius data sunt",
+    "Purpose": "Finis",
+    "Legal basis hint": "Fundamentum iuris possibile",
+    "identity": "identitas",
+    "contact": "notitiae ad contactum",
+    "network": "data retis",
+    "usage": "data usus",
+    "content": "argumentum",
+    "health": "data de valetudine",
+    "financial": "data pecuniaria",
+    "auth": "authenticatio",
+    "none": "nulla data personalia",
+    "anonymize": "sine nomine reddere",
+    "consent": "consensus",
+    "legal obligation": "obligatio legalis",
+    "Erasure": "Deletio",
+    "n/a": "non pertinet"
   }
 }

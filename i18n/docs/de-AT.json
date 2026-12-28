@@ -668,5 +668,26 @@
     "Disabling sign-in revokes the user’s login tokens.": "Beim Deaktivieren der Anmeldung werden die Anmeldetoken des Benutzers widerrufen.",
     "Warning": "Warnung",
     "Use JSON for sign-in requests.": "Verwenden Sie JSON für Anmeldeanfragen."
+  },
+  "/docs/Compliance/Data-Inventory/": {
+    "Collection": "Sammlung",
+    "Categories": "Kategorien",
+    "Subject field": "Feld der betroffenen Person",
+    "Purpose": "Zweck",
+    "Legal basis hint": "Mögliche Rechtsgrundlage",
+    "identity": "Identität",
+    "contact": "Kontaktdaten",
+    "network": "Netzwerkdaten",
+    "usage": "Nutzungsdaten",
+    "content": "Inhalt",
+    "health": "Gesundheitsdaten",
+    "financial": "Finanzdaten",
+    "auth": "Authentifizierung",
+    "none": "keine personenbezogenen Daten",
+    "anonymize": "anonymisieren",
+    "consent": "Einwilligung",
+    "legal obligation": "rechtliche Verpflichtung",
+    "Erasure": "Löschung",
+    "n/a": "nicht zutreffend"
   }
 }
