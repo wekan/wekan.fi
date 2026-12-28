@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate card list fields and move requirements in 88 European catalogs. Explain which queries return counts, full checklists and comments. Thanks to xet7.
+
 - Translate bulk card updates in 88 European catalogs, including revision errors and per-card results after HTTP 200. Thanks to xet7.
 
 - Translate per-assignee effort instructions in 88 European catalogs and show how individual estimates add up in the card API. Thanks to xet7.

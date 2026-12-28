@@ -458,7 +458,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "In fields aduprate i listessi nomi chè per una sola carta. In customFields includite solu i cambiamenti di i campi persunalizati esistenti. L’altri valori sò cunservati.",
     "To use api.py, save the request body as updates.json and run the following command.": "Per aduprà api.py, arregistrate u corpu di a dumanda cum’è updates.json è lanciate u cumandu seguente.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Ancu dopu à HTTP 200, verificate results in l’ordine di a dumanda. Ogni carta hà u so status è u so indicatore updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "U codice 412 vole dì chì revision hè vechja, 428 ch’ella manca. L’aghjurnamenti riesciuti sò arregistrati à parte è cumpariscenu in u registru d’attività."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "U codice 412 vole dì chì revision hè vechja, 428 ch’ella manca. L’aghjurnamenti riesciuti sò arregistrati à parte è cumpariscenu in u registru d’attività.",
+    "The list query returns swimlaneId instead of listId.": "A dumanda per lista rende swimlaneId invece di listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "E duie dumande includenu labelIds è members (identificatori d’utilizatori). Paragunate modifiedAt è dateLastActivity per saltà e carte senza cambiamenti.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "In customFields, solu l’amministratori di u tavulone vedenu i valori riservati à l’amministratori. L’altri ricevenu null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "E duie dumande rendenu u numeru di cummenti, allegati è elementi di e liste di cuntrollu. Dumandate una carta sola per e liste cumplette.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Quandu spiazzate una carta, includite e date è i campi persunalizati richiesti da a lista di destinazione in a listessa dumanda cù cuntrollu di versione.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "S’ellu manca dati, a carta ferma à a so piazza. Verificate u statu 422 è missingFields in a risposta o in u risultatu individuale d’un aghjurnamentu in gruppu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

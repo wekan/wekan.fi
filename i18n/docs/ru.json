@@ -502,7 +502,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "В fields используйте те же имена, что и для одной карточки. В customFields укажите только изменения существующих пользовательских полей. Остальные значения сохраняются.",
     "To use api.py, save the request body as updates.json and run the following command.": "Чтобы использовать api.py, сохраните тело запроса в файле updates.json и выполните следующую команду.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Даже после ответа HTTP 200 проверьте results в порядке запроса. У каждой карточки свои значения status и флага updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Код 412 означает, что значение revision устарело, а 428 — что оно отсутствует. Успешные обновления сохраняются независимо друг от друга и отображаются в журнале действий."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Код 412 означает, что значение revision устарело, а 428 — что оно отсутствует. Успешные обновления сохраняются независимо друг от друга и отображаются в журнале действий.",
+    "The list query returns swimlaneId instead of listId.": "Запрос по списку возвращает swimlaneId вместо listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Оба запроса включают labelIds и members (идентификаторы пользователей). Сравните modifiedAt и dateLastActivity, чтобы пропустить неизменённые карточки.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "В customFields только администраторы доски видят значения, предназначенные для администраторов. Остальные получают null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Оба запроса возвращают количество комментариев, вложений и пунктов контрольных списков. Для получения полных списков запросите отдельную карточку.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "При перемещении карточки укажите обязательные для целевого списка даты и пользовательские поля в том же запросе с проверкой версии.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Если данных не хватает, карточка остаётся на месте. Проверьте статус 422 и missingFields в ответе или в результате для этой карточки при массовом обновлении."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

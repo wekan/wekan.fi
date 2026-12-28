@@ -459,7 +459,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Lauke fields naudokite tuos pačius pavadinimus kaip vienai kortelei. Į customFields įtraukite tik esamų pasirinktinių laukų pakeitimus. Kitos reikšmės išsaugomos.",
     "To use api.py, save the request body as updates.json and run the following command.": "Norėdami naudoti api.py, įrašykite užklausos turinį į updates.json ir vykdykite šią komandą.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Net gavę HTTP 200 patikrinkite results įrašus užklausos tvarka. Kiekviena kortelė turi savo status reikšmę ir žymą updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kodas 412 reiškia, kad revision reikšmė pasenusi, o 428 – kad jos nėra. Sėkmingi atnaujinimai įrašomi atskirai ir rodomi veiklos žurnale."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kodas 412 reiškia, kad revision reikšmė pasenusi, o 428 – kad jos nėra. Sėkmingi atnaujinimai įrašomi atskirai ir rodomi veiklos žurnale.",
+    "The list query returns swimlaneId instead of listId.": "Užklausa pagal sąrašą grąžina swimlaneId vietoj listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Abi užklausos apima labelIds ir members (naudotojų ID). Palyginkite modifiedAt ir dateLastActivity, kad praleistumėte nepakeistas korteles.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "Lauke customFields tik lentos administratoriai mato administratoriams skirtas reikšmes. Kiti gauna null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Abi užklausos grąžina komentarų, priedų ir kontrolinių sąrašų punktų skaičius. Norėdami gauti visus kontrolinius sąrašus, užklauskite atskiros kortelės.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Perkeldami kortelę į tą pačią užklausą su versijos patikra įtraukite paskirties sąraše reikalaujamas datas ir pasirinktinius laukus.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jei trūksta duomenų, kortelė lieka vietoje. Patikrinkite būseną 422 ir missingFields atsakyme arba atskirame masinio atnaujinimo rezultate."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

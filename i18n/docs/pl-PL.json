@@ -499,7 +499,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "W fields użyj tych samych nazw co dla pojedynczej karty. W customFields uwzględnij tylko zmiany istniejących pól niestandardowych. Pozostałe wartości zostaną zachowane.",
     "To use api.py, save the request body as updates.json and run the following command.": "Aby użyć api.py, zapisz treść żądania jako updates.json i wykonaj poniższe polecenie.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Nawet po otrzymaniu HTTP 200 sprawdź results w kolejności z żądania. Każda karta ma własny status i znacznik updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kod 412 oznacza, że wartość revision jest nieaktualna, a 428 oznacza jej brak. Udane aktualizacje są zapisywane niezależnie i widoczne w dzienniku aktywności."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kod 412 oznacza, że wartość revision jest nieaktualna, a 428 oznacza jej brak. Udane aktualizacje są zapisywane niezależnie i widoczne w dzienniku aktywności.",
+    "The list query returns swimlaneId instead of listId.": "Zapytanie według listy zwraca swimlaneId zamiast listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Oba zapytania zawierają labelIds i members (identyfikatory użytkowników). Porównaj modifiedAt i dateLastActivity, aby pominąć niezmienione karty.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "W customFields tylko administratorzy tablicy widzą wartości zastrzeżone dla administratorów. Pozostali otrzymują null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Oba zapytania zwracają liczbę komentarzy, załączników i pozycji list kontrolnych. Aby uzyskać pełne listy kontrolne, pobierz pojedynczą kartę.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Przenosząc kartę, uwzględnij daty i pola niestandardowe wymagane przez listę docelową w tym samym żądaniu z kontrolą wersji.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jeśli brakuje danych, karta pozostaje na miejscu. Sprawdź status 422 i missingFields w odpowiedzi lub w wyniku dla danej karty przy aktualizacji zbiorczej."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcja",

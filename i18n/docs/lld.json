@@ -455,7 +455,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Te fields adrova i medemi inuemes coche per na cherta sola. Te customFields tol ite mé i mudamënc ai ciamps persunalisés che ie bele. I autri valores resta.",
     "To use api.py, save the request body as updates.json and run the following command.": "Per adoré api.py, salva l corp dla domanda coche updates.json y fej l comand ca sot.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Nce do HTTP 200, controlea results tl orden dla domanda. Vigni cherta à sie status y sie sëni updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "L codesc 412 uel dì che revision ie vedl, 428 che al mancia. I ajornamënc reuscì vën salvé a pert y se vëij tl register dl ativité."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "L codesc 412 uel dì che revision ie vedl, 428 che al mancia. I ajornamënc reuscì vën salvé a pert y se vëij tl register dl ativité.",
+    "The list query returns swimlaneId instead of listId.": "La domanda per lista dà swimlaneId en post de listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Tramendoi les demandes tol ite labelIds y members (identificatours di utënc). Confronta modifiedAt y dateLastActivity per salté les chertes zënza mudamënc.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "Te customFields vëij mé i aministradours dla tabela i valores reservés ai aministradours. I autri ciafa null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Tramendoi les demandes dà l numer di comënc, di alegac y di elemënc dles listes de control. Ciafa na cherta sola per avëi les listes intieres.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Canche te spostes na cherta, tol ite les dates y i ciamps persunalisés che la lista de destinazion damana tla medema domanda cun control de verscion.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Se al mancia dac, la cherta resta a sie post. Controlea l stat 422 y missingFields tla resposta o tl resultat singul de n ajornamënt de grup."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

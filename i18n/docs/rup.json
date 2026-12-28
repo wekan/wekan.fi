@@ -459,7 +459,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Tu fields ufiliseashti idzli numa ca ti ună singură cartă. Tu customFields bagă mași alăxirli a câmpurilor personalizati tsi suntu. Alanti valori s-alăsescu.",
     "To use api.py, save the request body as updates.json and run the following command.": "Ti s-ufilisești api.py, alăseashti corpul a țirearil’ei ca updates.json și lucreadză cumanda di ma gios.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Și după HTTP 200, controleadză results tu aradha a țirearil’ei. Cadă cartă ari status a l’ei și semnul updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Codlu 412 înseamnă că revision easti veacl’i, 428 că lipseashti. Actualizărlì arâșiti s-alăsescu ahoryea și s-ved tu registrul di activitati."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Codlu 412 înseamnă că revision easti veacl’i, 428 că lipseashti. Actualizărlì arâșiti s-alăsescu ahoryea și s-ved tu registrul di activitati.",
+    "The list query returns swimlaneId instead of listId.": "Țirearea după listă da swimlaneId tu loclu a listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Amãndoauli țireri au labelIds și members (identificatori di ufilisitori). Aseamãnă modifiedAt și dateLastActivity ti s-treț di cartsil’i fărã alãxiri.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "Tu customFields mași administratoril’i a tablăl’ei ved valorli țãnuti ti administratori. Alantsã primescu null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Amãndoauli țireri dau numirlu di comentarii, atașamenti și elementi di listi di control. Țeri ună singură cartă ti listili întregi.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Cãndu muț ună cartă, bagă datili și câmpurli personalizati țiruti di lista di destinație tu idzã țireri cu control di versiuni.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Cara lipsescu dati, carta armãni la loclu a l’ei. Controleadză starea 422 și missingFields tu apandisi ică tu rezultatlu individual di actualizari di grup."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

@@ -458,7 +458,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "In fields dòpara i stessi nomi de na scheda soła. In customFields meti soło i canbiamenti ai canpi personałizà che ghe xe za. I altri vałori i resta.",
     "To use api.py, save the request body as updates.json and run the following command.": "Par doparar api.py, salva el corpo de ła richiesta cofà updates.json e fa partir el comando chi soto.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Anca dopo HTTP 200, controła results inte l’órdine de ła richiesta. Ogni scheda ła ga el so status e el so segnałe updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "El còdeze 412 vol dir che revision ła xe vecia, 428 che ła manca. I ajornamenti reusìi i se salva separai e i se vede inte’l rejistro de łe atività."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "El còdeze 412 vol dir che revision ła xe vecia, 428 che ła manca. I ajornamenti reusìi i se salva separai e i se vede inte’l rejistro de łe atività.",
+    "The list query returns swimlaneId instead of listId.": "Ła domanda par łista ła torna swimlaneId al posto de listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Tute do łe domande łe ga labelIds e members (identifegadori dei utenti). Confronta modifiedAt e dateLastActivity par saltar łe schede sensa canbiamenti.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "In customFields soło i aministradori de ła łavagna i vede i vałori riservà ai aministradori. I altri i riseve null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Tute do łe domande łe torna el nùmaro de comenti, ałegà e ełementi de łe łiste de controło. Ciapa na scheda soła par aver łe łiste conplete.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Co te sposti na scheda, meti łe date e i canpi personałizà che domanda ła łista de destinasion inte ła stessa richiesta co controło de version.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Se manca dati, ła scheda ła resta al so posto. Controła el stato 422 e missingFields inte ła risposta o inte’l risultato sìngoło de un ajornamento de grupo."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cołesion",

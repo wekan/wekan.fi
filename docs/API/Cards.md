@@ -51,22 +51,23 @@ curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      http://localhost:3000/api/boards/YRgy7Ku6uLFv2pYwZ/lists/RPRtDTQMKpShpgqoj/cards
 ```
 
-The same fields as by swimlane, with `swimlaneId` in place of `listId`.
+The list query returns swimlaneId instead of listId.
 
 ## Fields for syncing
 
-Both card lists carry what a client needs to keep a copy of a board without
-a `GET` per card ([#6928](https://github.com/wekan/wekan/issues/6928)):
+Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.
 
-- `modifiedAt` and `dateLastActivity` - a card whose values did not change
-  since the last sync can be skipped;
-- `labelIds` - the board's label ids, as in `GET /api/boards/:boardId`;
-- `members` - user ids;
-- `customFields` - `[{ "_id": "<custom field id>", "value": ... }]`. The value
-  of an **admin-only** custom field is `null` unless the caller is an admin of
-  the board, exactly as in the single-card `GET`.
+[#6928](https://github.com/wekan/wekan/issues/6928) · `GET /api/boards/:boardId`
 
-Checklists, comments and attachments are still only in the single-card `GET`.
+In customFields, only board administrators can see administrator-only values. Others receive null.
+
+`[{ "_id": "<custom field id>", "value": null }]`
+
+Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.
+
+`GET /api/cards/:cardId`
+
+`GET /api/boards/:boardId/cards/:cardId/comments`
 
 # Add Card to List-Board-Swimlane
 
@@ -222,8 +223,8 @@ Code 412 means the revision is outdated, 428 means it is missing. Successful upd
 
 ### Required fields when moving into a list
 
-If the destination has an entry rule, a single-card update can supply the
-required dates or custom field values in the same revision-protected request.
-A refusal returns HTTP 422 with `code: "list-entry-requirements"` and a
-`missingFields` array. The card stays in its current list. Bulk updates report
-the same status and missing fields on the affected card's result.
+When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.
+
+If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.
+
+`code: "list-entry-requirements"`

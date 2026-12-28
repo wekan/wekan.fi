@@ -456,7 +456,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "fields өчен бер карточкадагы кебек үк исемнәр кулланыгыз. customFields эченә булган өстәмә кырларның үзгәрешләрен генә кертегез. Башка кыйммәтләр саклана.",
     "To use api.py, save the request body as updates.json and run the following command.": "api.py куллану өчен сорау эчтәлеген updates.json файлына саклагыз һәм түбәндәге боерыкны үтәгез.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "HTTP 200 булса да, results эчтәлеген сораудагы тәртиптә тикшерегез. Һәр карточканың үз status кыйммәте һәм updated билгесе бар.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "412 коды revision кыйммәтенең искерүен, 428 аның булмавын аңлата. Уңышлы яңартулар аерым саклана һәм гамәлләр журналында күренә."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "412 коды revision кыйммәтенең искерүен, 428 аның булмавын аңлата. Уңышлы яңартулар аерым саклана һәм гамәлләр журналында күренә.",
+    "The list query returns swimlaneId instead of listId.": "Исемлек буенча сорау listId урынына swimlaneId кайтара.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Ике сорауда да labelIds һәм members (кулланучы идентификаторлары) бар. Үзгәрмәгән карточкаларны үткәреп җибәрү өчен modifiedAt һәм dateLastActivity кыйммәтләрен чагыштырыгыз.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "customFields эчендә администраторларга гына билгеләнгән кыйммәтләрне такта администраторлары гына күрә. Башкалар null ала.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Ике сорау да аңлатмалар, беркетмәләр һәм тикшерү исемлеге пунктлары санын кайтара. Тулы исемлекләр өчен аерым карточканы сорагыз.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Карточканы күчергәндә, яңа исемлек таләп иткән даталарны һәм өстәмә кырларны версияне тикшерүче шул ук сорауга кертегез.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Мәгълүмат җитмәсә, карточка урынында кала. Җавапта яки төркемләп яңартканда аерым нәтиҗәдә 422 статусын һәм missingFields кырын тикшерегез."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

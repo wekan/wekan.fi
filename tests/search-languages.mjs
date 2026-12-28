@@ -1310,6 +1310,10 @@ try {
       const cardsApi = '/docs/API/Cards/';
       const cardLabel = translator(dictionary, cardsApi);
       for (const [id, literals] of [
+        ['0ee2a4f388f49ac0f535', ['swimlaneId', 'listId']],
+        ['6abb0d1c14a53bcdd427', ['labelIds', 'members', 'modifiedAt', 'dateLastActivity']],
+        ['73fad5faa5b5369cfd74', ['customFields', 'null']],
+        ['316006ac8f5d4a11011e', ['422', 'missingFields']],
         ['c09f518938f0e5e3e55a', ['1', '500', 'revision']],
         ['00088611a004135b194e', ['fields', 'customFields']],
         ['171ac9a33bc0d0ba4f59', ['api.py', 'updates.json']],
@@ -1333,6 +1337,7 @@ try {
         assert.ok(cardLabel(cardRevision)?.includes(token), name + ' ' + token);
       }
       for (const id of [
+        '628a18836f5bb2238cf3', 'abf9782c0bed2cc6eeb3',
         '5c708309ce20064adba7', '74c25e06694472834a60', 'bdc6c4b30b1153b11db7',
         '76b61966ca16d60978f3', '0946686c1767134ed962', '0b3f517db4aa37b3df25', '25854d60829e3b2f6beb',
         'f0758a78516ee46ab785', '5a3a50cf5480402e645a', '74ca24fcaf096c36cafb', '4bdc422009c8bfd778c9',

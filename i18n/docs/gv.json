@@ -458,7 +458,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Ayns fields jean ymmyd jeh ny h-enmyn cheddin as son un chaart. Ayns customFields cur stiagh ynrican caghlaaghyn da ny magheryn custymagh t’ayn hannah. Ta ny leaghyn elley er nyn goadey.",
     "To use api.py, save the request body as updates.json and run the following command.": "Dy yannoo ymmyd jeh api.py, sauail corp yn aghin myr updates.json as roie yn sarey shoh.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Eer lurg HTTP 200, scrutee results ayns oardagh yn aghin. Ta status as brattagh updated echey hene ec dagh kaart.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Ta coad 412 dy ghra dy vel revision ass date, as 428 dy vel eh dy laccal. Ta ny noaaghyn speeideil er nyn sauail er lheh as t’ad ry-akin ayns lioar ny jannooyn."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Ta coad 412 dy ghra dy vel revision ass date, as 428 dy vel eh dy laccal. Ta ny noaaghyn speeideil er nyn sauail er lheh as t’ad ry-akin ayns lioar ny jannooyn.",
+    "The list query returns swimlaneId instead of listId.": "Ta’n feysht rere rolley cur swimlaneId er ash ayns ynnyd listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Ta labelIds as members (enney yn ymmydeyr) ayns y daa eysht. Jean cosoylaghey modifiedAt as dateLastActivity dy lhiggey shaghey kaartyn gyn chaghlaa.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "Ayns customFields cha vaik agh reireyderyn y voayrd ny leaghyn freilt da reireyderyn. Ta feallagh elley geddyn null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Ta’n daa eysht cur er ash earroo ny barelyn, ny cochianglaghyn as ny nheeghyn er rolley scrutaghey. Fow un chaart son ny rolleyghyn slane.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Tra t’ou gleashaghey kaart, cur stiagh ny dateyn as ny magheryn custymagh t’eh feme ec y rolley noa ayns yn un aghin ta scrutaghey yn lhieggan.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "My ta fysseree dy laccal, ta’n kaart tannaghtyn ayns e ynnyd. Scrutee stayd 422 as missingFields ayns y freggyrt ny ayns eiyrtys y chaart ayns noaaghey ry-cheilley."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Chaglym",

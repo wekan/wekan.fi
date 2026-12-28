@@ -459,7 +459,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Geavat fields-giettis seamma namaid go ovtta koartta várás. Bija customFields-gieddái dušše rievdadusaid dálá heivehuvvon gittiide. Eará árvvut seailluhuvvojit.",
     "To use api.py, save the request body as updates.json and run the following command.": "Jus geavahat api.py, vurke jearaldaga sisdoalu updates.json-nammageavahusain ja vuoje čuovvovaš gohččuma.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Dárkkis results jearaldaga ortnegis maiddái HTTP 200 maŋŋá. Juohke koarttas lea sierra status ja updated-mearka.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Koda 412 mearkkaša ahte revision lea boarásmuvvan ja 428 ahte dat váilu. Lihkostuvvan ođasmahttimat vurkejuvvojit sierra ja oidnojit doaibmaloggas."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Koda 412 mearkkaša ahte revision lea boarásmuvvan ja 428 ahte dat váilu. Lihkostuvvan ođasmahttimat vurkejuvvojit sierra ja oidnojit doaibmaloggas.",
+    "The list query returns swimlaneId instead of listId.": "Listtu mielde jearran máhcaha swimlaneId dan sadjái go listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Goappašat jearaldagain leat labelIds ja members (geavaheddjiid dovddaldagat). Buohtastahtte modifiedAt ja dateLastActivity vai sáhtát guođđit rievdatkeahtes koarttaid badjel.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "Giettis customFields dušše távvala hálddašeaddjit oidnet hálddašeaddjiide várrejuvvon árvvuid. Earát ožžot árvvu null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Goappašat jearaldagat máhcahit kommentáraid, mildosiid ja dárkkistanlisttu čuoggáid logu. Viečča ovtta koartta oažžun dihte olles dárkkistanlisttuid.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Go sirddát koartta, bija ođđa listtu gáibidan dáhtoniid ja heivehuvvon gittiid seamma jearaldahkii mas veršuvdna dárkkistuvvo.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jus dieđut váilot, koarta báhcá sajistis. Dárkkis stáhtusa 422 ja missingFields vástádusas dahje máŋgga koartta ođasmahttima ovttaskas bohtosis."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Čoakkáldat",

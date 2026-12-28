@@ -455,7 +455,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Kävuta fields-kentäs samad nimed kut üht kartad varten. Pane customFields-kentha vai olijiden omiden kentiden toižetused. Toižed arvot jääba.",
     "To use api.py, save the request body as updates.json and run the following command.": "Miše kävutada api.py, pane küzelusen südäimišt updates.json-failha da aja nece käsk.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Ka HTTP 200 jäl’ghe kacasta results küzelusen järges. Joga kartal om oma status da updated-merk.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kod 412 ozutab, miše revision om vanhentunu, 428 miše se puutub. Hüvin mennu udistused pandase muitohon eriči da ne näguba tegolistan päle."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kod 412 ozutab, miše revision om vanhentunu, 428 miše se puutub. Hüvin mennu udistused pandase muitohon eriči da ne näguba tegolistan päle.",
+    "The list query returns swimlaneId instead of listId.": "Listan jäl’ghe küzeluz andab swimlaneId listId sijaha.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Kahtehes küzeluses om labelIds da members (kävutajiden tundused). Rinnasta modifiedAt da dateLastActivity, miše jättämata toižetamat kartad.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "customFields-kentäs vai taulun valičijad nägeba valičijoile varatud arvot. Toižed sada null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Kahtehes küzeluses andase kommentoišden, ližoišden da tarkistuslistan kohtiden lugun. Küzu üht kartad, miše sada täuded tarkistuslistad.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Konz sirdad kartan, pane uden listan küzhutud päevmäroita da omid kentid samha küzelushe, kus tarkistadas versijad.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Ku andmid ei ole, kart jääb sijale. Kacasta 422-tila da missingFields vastuses vai ühtesen udistusen eriči tulemuses."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

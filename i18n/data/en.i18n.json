@@ -86578,5 +86578,11 @@
   "wekan-fi-text-171ac9a33bc0d0ba4f59": "To use api.py, save the request body as updates.json and run the following command.",
   "wekan-fi-text-237dfd208263372c6b61": "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.",
   "wekan-fi-text-7eb212861a7e8d53dfcf": "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.",
-  "wekan-fi-text-c09f518938f0e5e3e55a": "Send 1 to 500 updates per request. First get the revision of each card with the following query."
+  "wekan-fi-text-c09f518938f0e5e3e55a": "Send 1 to 500 updates per request. First get the revision of each card with the following query.",
+  "wekan-fi-text-0ee2a4f388f49ac0f535": "The list query returns swimlaneId instead of listId.",
+  "wekan-fi-text-316006ac8f5d4a11011e": "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.",
+  "wekan-fi-text-628a18836f5bb2238cf3": "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.",
+  "wekan-fi-text-6abb0d1c14a53bcdd427": "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.",
+  "wekan-fi-text-73fad5faa5b5369cfd74": "In customFields, only board administrators can see administrator-only values. Others receive null.",
+  "wekan-fi-text-abf9782c0bed2cc6eeb3": "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request."
 }

@@ -458,7 +458,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "In fields dopre i stes nons di une schede singule. In customFields met dome lis modifichis ai cjamps personalizâts esistents. I altris valôrs a restin.",
     "To use api.py, save the request body as updates.json and run the following command.": "Par doprâ api.py, salve il cuarp de domande tant che updates.json e eseguìs il comant chi sot.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Ancje dopo HTTP 200, controle results tal ordin de domande. Ogni schede e à il so status e il so indicadôr updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Il codiç 412 al vûl dî che revision e je vecje, 428 che e mancje. I inzornaments lâts a bon fin si salvin separâts e si viodin tal regjistri des ativitâts."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Il codiç 412 al vûl dî che revision e je vecje, 428 che e mancje. I inzornaments lâts a bon fin si salvin separâts e si viodin tal regjistri des ativitâts.",
+    "The list query returns swimlaneId instead of listId.": "La interogazion par liste e torne swimlaneId invezit di listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Dutis dôs lis interogazions a includin labelIds e members (identificadôrs dai utents). Confronte modifiedAt e dateLastActivity par saltâ lis schedis no modificadis.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "In customFields dome i aministradôrs de lavagne a viodin i valôrs riservâts ai aministradôrs. Chei altris a ricevin null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Dutis dôs lis interogazions a tornin il numar di coments, zontis e elements des listis di control. Cjape une schede singule par vê lis listis completis.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Se tu spostis une schede, met lis datis e i cjamps personalizâts domandâts de liste di destinazion te stesse domande cun control di version.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Se a mancjin dâts, la schede e reste al so puest. Controle il stât 422 e missingFields te rispueste o tal risultât singul di un inzornament di grup."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

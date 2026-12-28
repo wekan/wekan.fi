@@ -457,7 +457,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Í fields skalt tú brúka somu nøvn sum fyri eitt einstakt kort. Tak bara broytingar í verandi tillagaðum teigum við í customFields. Onnur virði verða varðveitt.",
     "To use api.py, save the request body as updates.json and run the following command.": "Fyri at brúka api.py skalt tú goyma innihaldið í umbønini sum updates.json og koyra hesa skipan.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Kanna results í somu raðfylgju sum í umbønini, eisini eftir HTTP 200. Hvørt kort hevur egið status og egið updated-merki.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kota 412 merkir, at revision er ov gomul, og 428 at hon manglar. Væl eydnaðar dagføringar verða goymdar hvør sær og síggjast í virksemisskránni."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kota 412 merkir, at revision er ov gomul, og 428 at hon manglar. Væl eydnaðar dagføringar verða goymdar hvør sær og síggjast í virksemisskránni.",
+    "The list query returns swimlaneId instead of listId.": "Fyrispurningurin eftir lista gevur swimlaneId í staðin fyri listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Báðir fyrispurningar hava labelIds og members (brúkaraeyðkenni). Samanber modifiedAt og dateLastActivity fyri at leypa óbroytt kort um.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "Í customFields síggja bert umsjónarfólk á talvuni virði, ið eru ætlað umsjónarfólki. Onnur fáa null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Báðir fyrispurningar geva talið á viðmerkingum, viðfestum fílum og punktum á eftirlitslistum. Heinta eitt kort fyri at fáa heilar eftirlitslistar.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Tá ið tú flytur eitt kort, tak dagfestingar og tillagaðar teigar, sum nýggi listin krevur, við í somu umbøn við útgávueftirliti.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Vanta upplýsingar, verður kortið verandi á staðnum. Kanna støðu 422 og missingFields í svarinum ella í úrslitinum fyri kortið í einari felags dagføring."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

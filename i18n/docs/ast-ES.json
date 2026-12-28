@@ -458,7 +458,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "En fields usa los mesmos nomes que pa una sola tarxeta. En customFields inclúi namái los cambeos de los campos personalizaos esistentes. Los demás valores caltiénense.",
     "To use api.py, save the request body as updates.json and run the following command.": "Pa usar api.py, guarda’l cuerpu de la solicitú como updates.json y executa la orde siguiente.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Anque recibas HTTP 200, revisa results nel orde de la solicitú. Cada tarxeta tien el so status y l’indicador updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "El códigu 412 indica que revision ta caducada y el 428 que falta. Les actualizaciones correutes guárdense por separao y apaecen nel rexistru d’actividá."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "El códigu 412 indica que revision ta caducada y el 428 que falta. Les actualizaciones correutes guárdense por separao y apaecen nel rexistru d’actividá.",
+    "The list query returns swimlaneId instead of listId.": "La consulta por llista devuelve swimlaneId en cuenta de listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Dambes consultes inclúin labelIds y members (identificadores d’usuariu). Compara modifiedAt y dateLastActivity pa saltar les tarxetes ensin cambeos.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "En customFields, namái los alministradores del tableru ven los valores reservaos. Los demás reciben null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Dambes consultes devuelven el númberu de comentarios, axuntos y elementos de les llistes de comprobación. Consulta una tarxeta pa obtener les llistes completes.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Al mover una tarxeta, inclúi les feches y los campos personalizaos qu’esixa la llista de destín na mesma solicitú con control de versión.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si falten datos, la tarxeta queda nel so sitiu. Revisa l’estáu 422 y missingFields na respuesta o nel resultáu individual d’una actualización masiva."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleición",

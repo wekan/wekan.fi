@@ -458,7 +458,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "En fields use os mesmos nomes que para unha soa tarxeta. En customFields inclúa só cambios nos campos personalizados existentes. Consérvanse os demais valores.",
     "To use api.py, save the request body as updates.json and run the following command.": "Para usar api.py, garde o corpo da solicitude como updates.json e execute a seguinte orde.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Mesmo con HTTP 200, revise results na orde da solicitude. Cada tarxeta ten o seu propio status e o indicador updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "O código 412 indica que o valor de revision está desactualizado e o 428 que falta. As actualizacións correctas gárdanse por separado e aparecen no rexistro de actividade."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "O código 412 indica que o valor de revision está desactualizado e o 428 que falta. As actualizacións correctas gárdanse por separado e aparecen no rexistro de actividade.",
+    "The list query returns swimlaneId instead of listId.": "A consulta por lista devolve swimlaneId en lugar de listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Ambas as consultas inclúen labelIds e members (identificadores de usuario). Compare modifiedAt e dateLastActivity para omitir as tarxetas sen cambios.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "En customFields, só os administradores do taboleiro ven os valores reservados aos administradores. Os demais reciben null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Ambas as consultas devolven o número de comentarios, anexos e elementos das listas de comprobación. Consulte unha soa tarxeta para obter as listas completas.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Ao mover unha tarxeta, inclúa as datas e os campos personalizados esixidos pola lista de destino na mesma solicitude con control de versión.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Se faltan datos, a tarxeta queda no seu sitio. Comprobe o estado 422 e missingFields na resposta ou no resultado individual dunha actualización masiva."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

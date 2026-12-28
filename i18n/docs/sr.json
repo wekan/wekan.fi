@@ -458,7 +458,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "У fields користите исте називе као за једну картицу. У customFields укључите само измене постојећих прилагођених поља. Остале вредности се задржавају.",
     "To use api.py, save the request body as updates.json and run the following command.": "Да бисте користили api.py, сачувајте тело захтева као updates.json и покрените следећу наредбу.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Чак и након HTTP 200 проверите results редоследом из захтева. Свака картица има свој status и ознаку updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Код 412 значи да је вредност revision застарела, а 428 да недостаје. Успешна ажурирања се чувају засебно и приказују у дневнику активности."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Код 412 значи да је вредност revision застарела, а 428 да недостаје. Успешна ажурирања се чувају засебно и приказују у дневнику активности.",
+    "The list query returns swimlaneId instead of listId.": "Упит по списку враћа swimlaneId уместо listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Оба упита укључују labelIds и members (идентификаторе корисника). Упоредите modifiedAt и dateLastActivity да бисте прескочили неизмењене картице.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "У customFields само администратори табле виде вредности намењене администраторима. Остали добијају null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Оба упита враћају број коментара, прилога и ставки контролних спискова. За потпуне спискове преузмите појединачну картицу.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "При премештању картице укључите датуме и прилагођена поља која захтева одредишни списак у исти захтев с провером верзије.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Ако недостају подаци, картица остаје на месту. Проверите статус 422 и missingFields у одговору или у појединачном резултату групног ажурирања."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Збирка",

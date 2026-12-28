@@ -459,7 +459,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Dins fields eployîz les minmes nos ki po ene seule cåte. Dins customFields metoz rén ki les candjmints des tchamps da vosse k’ egzistèt ddja. Les ôtès valixhances dimorèt.",
     "To use api.py, save the request body as updates.json and run the following command.": "Po eployî api.py, schapez l’ coir del dimande come updates.json et enondez l’ comande ci dzo.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Minme après HTTP 200, verifyîz results dins l’ ôre del dimande. Tchaeke cåte a si status et si sinne updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Li côde 412 vout dire ki revision est trop vijhe, 428 k’ ele måke. Les metaedjes a djoû reussis sont schapés a pårt et aparexhnut dins l’ djournå des activités."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Li côde 412 vout dire ki revision est trop vijhe, 428 k’ ele måke. Les metaedjes a djoû reussis sont schapés a pårt et aparexhnut dins l’ djournå des activités.",
+    "The list query returns swimlaneId instead of listId.": "Li dmande pa djivêye ritoûne swimlaneId el plaece di listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Les deus dmandes contnèt labelIds et members (idintifiants des uzeus). Acomparer modifiedAt et dateLastActivity po passer les cåtes sins candjmint.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "Dins customFields, i gn a ki les manaedjeus do tåvlea ki veyèt les valixhances wårdêyes ås manaedjeus. Les ôtes riçuvèt null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Les deus dmandes ritoûnèt l’ nombe di comintaires, di pièces adjointes et di cayets des djivêyes di controle. Cwerîz ene seule cåte po les djivêyes etires.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Cwand vos bodjîz ene cåte, metoz les dates et les tchamps da vosse dimandés pal djivêye d’ arivêye dins l’ minme dimande avou controle del modêye.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "S’ i måke des dnêyes, li cåte dimore a s’ plaece. Verifyîz l’ estat 422 et missingFields dins l’ response ou dins l’ rizultat a pårt d’ on metaedje a djoû e groupe."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

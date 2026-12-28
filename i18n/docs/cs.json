@@ -460,7 +460,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Ve fields použijte stejné názvy jako u jedné karty. Do customFields zahrňte pouze změny stávajících vlastních polí. Ostatní hodnoty zůstanou zachovány.",
     "To use api.py, save the request body as updates.json and run the following command.": "Chcete-li použít api.py, uložte tělo požadavku jako updates.json a spusťte následující příkaz.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "I po odpovědi HTTP 200 zkontrolujte results v pořadí požadavku. Každá karta má vlastní status a příznak updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kód 412 znamená, že hodnota revision je zastaralá, kód 428 znamená, že chybí. Úspěšné aktualizace se ukládají samostatně a zobrazí se v protokolu aktivit."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kód 412 znamená, že hodnota revision je zastaralá, kód 428 znamená, že chybí. Úspěšné aktualizace se ukládají samostatně a zobrazí se v protokolu aktivit.",
+    "The list query returns swimlaneId instead of listId.": "Dotaz podle seznamu vrací swimlaneId místo listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Oba dotazy zahrnují labelIds a members (identifikátory uživatelů). Porovnejte modifiedAt a dateLastActivity, abyste přeskočili nezměněné karty.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "V customFields vidí hodnoty vyhrazené správcům pouze správci nástěnky. Ostatní dostanou null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Oba dotazy vracejí počty komentářů, příloh a položek kontrolních seznamů. Úplné seznamy získáte načtením jednotlivé karty.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Při přesunu karty zahrňte data a vlastní pole vyžadovaná cílovým seznamem do stejného požadavku s kontrolou verze.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Pokud údaje chybějí, karta zůstane na místě. Zkontrolujte stav 422 a missingFields v odpovědi nebo v jednotlivém výsledku hromadné aktualizace."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

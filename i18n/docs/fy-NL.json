@@ -453,7 +453,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "Brûk yn fields deselde nammen as foar ien kaart. Nim yn customFields allinnich feroarings oan besteande oanpaste fjilden op. Oare wearden bliuwe bewarre.",
     "To use api.py, save the request body as updates.json and run the following command.": "Om api.py te brûken, bewarje de ynhâld fan it fersyk as updates.json en fier it folgjende kommando út.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Kontrolearje ek nei HTTP 200 de results yn de folchoarder fan it fersyk. Elke kaart hat in eigen status en in eigen updated-markearring.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Koade 412 betsjut dat revision ferâldere is en 428 dat dy ûntbrekt. Slagge fernijingen wurde apart bewarre en binne te sjen yn it aktiviteiteloch."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Koade 412 betsjut dat revision ferâldere is en 428 dat dy ûntbrekt. Slagge fernijingen wurde apart bewarre en binne te sjen yn it aktiviteiteloch.",
+    "The list query returns swimlaneId instead of listId.": "De fraach per list jout swimlaneId werom yn stee fan listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Beide fragen befetsje labelIds en members (brûkers-ID’s). Ferlykje modifiedAt en dateLastActivity om ûnferoare kaarten oer te slaan.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "Yn customFields sjogge allinnich boerdbehearders de wearden dy’t foar behearders ornearre binne. Oaren krije null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Beide fragen jouwe it tal reaksjes, taheakken en punten op kontrôlelisten. Helje ien kaart op foar de folsleine kontrôlelisten.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Nim by it ferpleatsen fan in kaart de datums en oanpaste fjilden dy’t de doellist fereasket op yn itselde fersyk mei ferzjekontrôle.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "As gegevens ûntbrekke, bliuwt de kaart op syn plak. Kontrolearje status 422 en missingFields yn it antwurd of yn it resultaat foar de kaart by in groepsfernijing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

@@ -460,7 +460,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "E fields implij an hevelep anvioù hag evit ur gartenn hepken. E customFields laka hepken kemmoù ar maeziennoù personelaet a zo anezho. Miret e vez an talvoudoù all.",
     "To use api.py, save the request body as updates.json and run the following command.": "Evit implijout api.py, enroll korf ar reked dindan an anv updates.json ha lañs an urzhiad da-heul.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Zoken goude HTTP 200, gwiriañ results hervez urzh ar reked. Pep kartenn he deus he status hag he merk updated dezhi hec’h-unan.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Ar c’hod 412 a dalvez eo diamzeret revision, 428 e vank. Enrollet e vez an hizivadennoù deuet da benn pep hini a-ziforc’h ha diskouezet e vezont e kerzhlevr an obererezh."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Ar c’hod 412 a dalvez eo diamzeret revision, 428 e vank. Enrollet e vez an hizivadennoù deuet da benn pep hini a-ziforc’h ha diskouezet e vezont e kerzhlevr an obererezh.",
+    "The list query returns swimlaneId instead of listId.": "Ar reked dre listenn a zistro swimlaneId e-lec’h listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "An daou reked a endalc’h labelIds hag members (anaouderioù an implijerien). Keñveriañ modifiedAt ha dateLastActivity evit tremen ar c’hartennoù digemm.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "E customFields ne wel nemet merourien an daolenn an talvoudoù miret d’ar verourien. An dud all a resev null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "An daou reked a zistro niver an evezhiadennoù, ar pezhioù kevret hag elfennoù ar rolloù gwiriañ. Goulenn ur gartenn hec’h-unan evit ar rolloù klok.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Pa zilec’hier ur gartenn, laka an deiziadoù hag ar maeziennoù personelaet goulennet gant ar roll pal er memes reked gant gwiriadur an handelv.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Ma vank roadennoù e chom ar gartenn en he flas. Gwiriañ ar stad 422 ha missingFields er respont pe en disoc’h hiniennel evit un hizivadenn a-stroll."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

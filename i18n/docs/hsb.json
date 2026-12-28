@@ -457,7 +457,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "W fields wužiwajće samsne mjena kaž za jednotliwu kartu. Do customFields zapřijmiće jenož změny eksistowacych swójskich polow. Druhe hódnoty so wobchowaja.",
     "To use api.py, save the request body as updates.json and run the following command.": "Zo byšće api.py wužiwali, składujće wobsah naprašowanja jako updates.json a wuwjedźće slědowacy přikaz.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Tež po HTTP 200 přepruwujće results w porjedźe naprašowanja. Kóžda karta ma swójski status a znamjo updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kod 412 woznamjenja, zo revision je zestarjena, a 428, zo faluje. Wuspěšne aktualizacije so jednotliwje składuja a w protokolu aktiwitow jewja."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Kod 412 woznamjenja, zo revision je zestarjena, a 428, zo faluje. Wuspěšne aktualizacije so jednotliwje składuja a w protokolu aktiwitow jewja.",
+    "The list query returns swimlaneId instead of listId.": "Wotprašowanje po lisćinje wróći swimlaneId město listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Wobě wotprašowani wobsahujetej labelIds a members (identifikatory wužiwarjow). Přirunajće modifiedAt a dateLastActivity, zo byšće njezměnjene karty přeskočili.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "W customFields widźa jenož administratorojo tafle hódnoty za administratorow. Druzy dóstanu null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Wobě wotprašowani wróćitej ličbu komentarow, přiwěškow a zapiskow kontrolnych lisćinow. Wotwołajće jednotliwu kartu za dospołne lisćiny.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Hdyž kartu přesunjeće, zapřijmiće trěbne datumy a swójske pola ciloweje lisćiny do samsneho naprašowanja z kontrolu wersije.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jeli daty faluja, karta na městnje wostanje. Přepruwujće status 422 a missingFields we wotmołwje abo w jednotliwym wuslědku skupinskeje aktualizacije."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zběrka",

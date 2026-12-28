@@ -457,7 +457,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "În fields folosiți aceleași nume ca pentru un singur card. În customFields includeți doar modificările câmpurilor personalizate existente. Celelalte valori se păstrează.",
     "To use api.py, save the request body as updates.json and run the following command.": "Pentru a folosi api.py, salvați corpul cererii ca updates.json și executați următoarea comandă.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Chiar și după HTTP 200, verificați results în ordinea cererii. Fiecare card are propriul status și indicatorul updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Codul 412 înseamnă că valoarea revision este învechită, iar 428 că lipsește. Actualizările reușite se salvează separat și apar în jurnalul de activitate."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Codul 412 înseamnă că valoarea revision este învechită, iar 428 că lipsește. Actualizările reușite se salvează separat și apar în jurnalul de activitate.",
+    "The list query returns swimlaneId instead of listId.": "Interogarea după listă returnează swimlaneId în loc de listId.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Ambele interogări includ labelIds și members (identificatorii utilizatorilor). Comparați modifiedAt și dateLastActivity pentru a omite cardurile nemodificate.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "În customFields doar administratorii panoului văd valorile rezervate administratorilor. Ceilalți primesc null.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Ambele interogări returnează numărul de comentarii, atașamente și elemente din listele de verificare. Solicitați un singur card pentru listele complete.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Când mutați un card, includeți datele și câmpurile personalizate cerute de lista de destinație în aceeași cerere cu verificarea versiunii.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Dacă lipsesc date, cardul rămâne pe loc. Verificați starea 422 și missingFields în răspuns sau în rezultatul individual al unei actualizări în masă."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

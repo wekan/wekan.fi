@@ -458,7 +458,13 @@
     "In fields, use the same names as for a single card. In customFields, include only changes to existing custom fields. Other values are preserved.": "In fields iisdem nominibus utere ac pro una schedula. In customFields solas mutationes camporum propriorum iam exstantium insere. Ceteri valores servantur.",
     "To use api.py, save the request body as updates.json and run the following command.": "Ut api.py adhibeas, corpus petitionis sub nomine updates.json serva et hoc mandatum exsequere.",
     "Even after HTTP 200, check results in request order. Each card has its own status and updated flag.": "Etiam post HTTP 200 examina results ordine petitionis. Sua sunt cuique schedulae et status et nota updated.",
-    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Codex 412 significat valorem revision obsoletum esse, 428 eum deesse. Mutationes prospere factae singillatim servantur et in actis apparent."
+    "Code 412 means the revision is outdated, 428 means it is missing. Successful updates are saved independently and appear in the activity log.": "Codex 412 significat valorem revision obsoletum esse, 428 eum deesse. Mutationes prospere factae singillatim servantur et in actis apparent.",
+    "The list query returns swimlaneId instead of listId.": "Interrogatio per indicem swimlaneId pro listId reddit.",
+    "Both queries include labelIds and members (user IDs). Compare modifiedAt and dateLastActivity to skip unchanged cards.": "Utraque interrogatio labelIds et members (signa usorum) continet. Compara modifiedAt et dateLastActivity ut schedulas immutatas praetereas.",
+    "In customFields, only board administrators can see administrator-only values. Others receive null.": "In customFields soli administratores tabulae valores administratoribus reservatos vident. Ceteri null accipiunt.",
+    "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Utraque interrogatio numeros commentariorum, adnexorum et rerum in indicibus inspiciendarum reddit. Pete unam schedulam ut indices integros accipias.",
+    "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Cum schedulam moves, dies et campos proprios quos index novus requirit eadem petitione qua versio probatur mitte.",
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si quid deest, schedula loco suo manet. Inspice statum 422 et missingFields in responso vel in singulo exitu mutationis plurium schedularum."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",
