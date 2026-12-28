@@ -18,8 +18,9 @@ const recovery = formats + 'Import-Run-Recovery/';
 const english = read('i18n/data/en.i18n.json');
 const previewSteps = Object.values(english).filter(text =>
   text.startsWith('You can keep several previews') || text.startsWith('A site on another origin') ||
-  text.startsWith('requests playback from 65 seconds') || text.startsWith('For other services, use the address'));
-assert.equal(previewSteps.length, 4);
+  text.startsWith('requests playback from 65 seconds') || text.startsWith('For other services, use the address') ||
+  text.startsWith('Use distinct hostnames for each WeKan') || text.startsWith('Include the port if it is nonstandard'));
+assert.equal(previewSteps.length, 6);
 // The source links follow these fragments. Translations may reorder numbers or use different group separators.
 const normalizeNumbers = text => text.replace(/(\d)[.,\s](?=\d{3}\b)/gu, '$1');
 const numbers = text => normalizeNumbers(text).match(/\d+/g).sort();
@@ -211,6 +212,7 @@ try {
       }
       for (const step of previewSteps) {
         const label = bookmarkText(step);
+        if (!label && step.startsWith('Include the port')) continue;
         assert.ok(label && localized.get(bookmarks).body.includes(label), name + ' preview');
         for (const text of [step, label]) {
           check(text.split(' ').slice(0, 5).join(' '), localized, name, bookmarks);

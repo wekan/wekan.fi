@@ -165,6 +165,8 @@
     ". A time such as": ". Znanka czasu jak",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": "żąda naczãcô òdtwôrzaniô òd 65. sekùndë pò nacësniãcym knąpë òdtwôrzaniô. Òsadzoné przezérniczi mògą dostac zdrzódło serwera WeKan bez stegnë stronë i parametrów zapëtaniô. Pòzwòlenia na dzélenié i żądania logòwaniô dali òbòwiązywają.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Dlô jinëch ùsłëgów brëkùj adresë z kòdu òsadzaniô dôwcë. Skòpiérëj blós URL z atribùtu",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "elemeńtu iframe. Czej strona nie pòzwôlô na òsadzanié, òtemkni jã w kôrce przez pierszi lënk nad pòdzérkã. Zapisónô załóżka i wëeksportowóny HTML wiedno trzëmôją òriginalną adresã."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "elemeńtu iframe. Czej strona nie pòzwôlô na òsadzanié, òtemkni jã w kôrce przez pierszi lënk nad pòdzérkã. Zapisónô załóżka i wëeksportowóny HTML wiedno trzëmôją òriginalną adresã.",
+    "Use distinct hostnames for each WeKan, for example": "Brëkùj jinégò miona hòsta dlô kòżdégò WeKan, na przëmiôr",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Rozmajité pòrtë tegò samégò miona hòsta dzelą kùszczi cookie. Dlôte pò zalogòwanim na jeden serwer jegò sesëjô mòże zastãpic sesëjã jinégò serwera przë znowicznym wczëtanim pòdzérkù."
   }
 }

@@ -168,6 +168,8 @@
     ". A time such as": ". Ta cowrey traa myr",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": "shirrey dy ghleashaghey veih 65 grig tra t’ou broo er Cloie. Foddee ny jeeagheyderyn currit stiagh bun dty cherver WeKan y gheddyn fegooish raad yn duillag ny yn feysht. Ta ny kiedyn rheynn as ny redyn ry-yannoo dy gholl stiagh foast ayn.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Son shirveishyn elley, jean ymmyd jeh’n enmys ayns coad cur stiagh y chiarteyder. Jean coip ynrycan jeh’n URL ayns tro",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "yn iframe. Mannagh lhig yn ynnyd da cur stiagh, foshil eh ayns tab lesh y chied chiangley erskyn yn roie-hilley. Ta’n cowrey lioar freilt as yn HTML currit magh dy kinjagh freayll yn chied enmys."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "yn iframe. Mannagh lhig yn ynnyd da cur stiagh, foshil eh ayns tab lesh y chied chiangley erskyn yn roie-hilley. Ta’n cowrey lioar freilt as yn HTML currit magh dy kinjagh freayll yn chied enmys.",
+    "Use distinct hostnames for each WeKan, for example": "Jean ymmyd jeh ennym oasteyr er lheh son dagh WeKan, myr sampleyr",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Ta puirt anchasley er yn un ennym oasteyr rheynn cookieyn. My hed oo stiagh er un cherver, foddee yn seshoon shen goaill ynnyd seshoon server elley tra t’ou laadey roie-hilley reesht."
   }
 }

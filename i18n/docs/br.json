@@ -169,6 +169,9 @@
     ". A time such as": ". Ur merk amzer evel",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": "a c’houlenn kregiñ gant al lenn adalek an 65 eilenn pa bouezit war Lenn. Gallout a ra ar gwelerioù enframmet resev orin ho servijer WeKan hep hent ar bajenn na parametroù ar reked. Talvoudus e chom an aotreoù rannañ hag an divizoù kennaskañ.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Evit ar servijoù all, implijit ar chomlec’h e kod enframmañ ar pourchaser. Eilit an URL hepken eus doareenn",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "an elfenn iframe. Ma nac’h al lec’hienn an enframmañ, digorit anezhi en un ivinell gant an ere orin a-us d’ar rakwel. Mirout a ra ar sined enrollet hag an HTML ezporzhiet ar chomlec’h orin atav."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "an elfenn iframe. Ma nac’h al lec’hienn an enframmañ, digorit anezhi en un ivinell gant an ere orin a-us d’ar rakwel. Mirout a ra ar sined enrollet hag an HTML ezporzhiet ar chomlec’h orin atav.",
+    "Use distinct hostnames for each WeKan, for example": "Implijit un anv ostiz disheñvel evit pep staliadur WeKan, da skouer",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Rannañ a ra porzhioù disheñvel an hevelep anv ostiz an hevelep toupinoù. Goude kennaskañ ouzh ur servijer e c’hall e zalc’h kemer plas dalc’h ur servijer all pa adkargit ar rakwel.",
+    "and": "ha"
   }
 }

@@ -208,6 +208,13 @@
     ". A time such as": ". Часова позначка, наприклад",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": ", запитує відтворення з 65-ї секунди після натискання кнопки відтворення. Вбудовані засоби перегляду можуть отримати дані про походження вашого сервера WeKan без шляху до сторінки та параметрів запиту. Дозволи на поширення та вимоги до входу залишаються чинними.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Для інших сервісів використовуйте адресу з коду вбудовування від постачальника. Скопіюйте лише URL з атрибута",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "елемента iframe. Якщо сайт забороняє вбудовування, відкрийте його у вкладці за початковим посиланням над вікном попереднього перегляду. Збережена закладка та експортований файл HTML завжди містять початкову адресу."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "елемента iframe. Якщо сайт забороняє вбудовування, відкрийте його у вкладці за початковим посиланням над вікном попереднього перегляду. Збережена закладка та експортований файл HTML завжди містять початкову адресу.",
+    "Use distinct hostnames for each WeKan, for example": "Використовуйте окреме ім’я хоста для кожного екземпляра WeKan, наприклад",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Різні порти одного імені хоста використовують спільні файли cookie. Тому після входу на один сервер його сеанс може замінити сеанс іншого сервера, коли ви перезавантажите вікно попереднього перегляду.",
+    "On each": "На кожному",
+    "embedded": "вбудованому",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "сервері дозвольте походження того екземпляра WeKan, який відкриває вікна попереднього перегляду. Якщо основний екземпляр WeKan доступний за адресою",
+    ", set": ", задайте такі значення",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Укажіть порт, якщо він відрізняється від стандартного. Після зміни налаштувань перезапустіть вбудований сервер. Його зворотний проксі також має дозволяти вбудовування. Якщо політику ввімкнено, а довірене походження відсутнє або неправильне, інше походження не зможе вбудувати сторінку."
   }
 }

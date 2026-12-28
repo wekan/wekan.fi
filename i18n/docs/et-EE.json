@@ -168,6 +168,13 @@
     ". A time such as": ". Ajatähis nagu",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": "annab mängijale korralduse alustada esitusnupu vajutamisel 65. sekundist. Manustatud vaaturid võivad saada WeKani serveri päritolu ilma lehe tee ja päringuparameetriteta. Jagamisõigused ja sisselogimisnõuded kehtivad endiselt.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Muude teenuste korral kasuta teenusepakkuja manustamiskoodis olevat aadressi. Kopeeri ainult elemendi iframe atribuudi",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "URL. Kui sait ei luba manustamist, ava see vahekaardil eelvaate kohal oleva algse lingi kaudu. Salvestatud järjehoidjas ja eksporditud HTML-failis säilib alati algne aadress."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "URL. Kui sait ei luba manustamist, ava see vahekaardil eelvaate kohal oleva algse lingi kaudu. Salvestatud järjehoidjas ja eksporditud HTML-failis säilib alati algne aadress.",
+    "Use distinct hostnames for each WeKan, for example": "Kasuta iga WeKani jaoks erinevat hostinime, näiteks",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Sama hostinime eri pordid jagavad küpsiseid. Seetõttu võib ühte serverisse sisselogimisel loodud seanss eelvaate uuesti laadimisel asendada teise serveri seansi.",
+    "On each": "Igas",
+    "embedded": "manustatud",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "serveris luba eelvaateid avava WeKani päritolu. Kui põhiline WeKan asub aadressil",
+    ", set": ", määra järgmised sätted",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Kui kasutad tavapärasest erinevat porti, lisa ka see. Pärast sätete muutmist taaskäivita manustatud server. Ka selle pöördpuhverserver peab manustamist lubama. Kui reegel on lubatud ja usaldatud päritolu puudub või on vale, ei saa teise päritoluga sait lehte manustada."
   }
 }

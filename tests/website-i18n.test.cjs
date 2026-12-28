@@ -1024,3 +1024,27 @@ test('European sharing instructions preserve playback time and iframe address sy
     for (const token of ['iframe', 'URL']) assert.ok(embed.includes(token), name + ' ' + token);
   }
 });
+
+test('European WeKan preview instructions keep distinct hosts and the trusted origin example', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="preview-another-wekan-server">')[1].split('id="organize-bookmarks">')[0];
+  const [hosts, origin, restart] = section.split('<p>').slice(1).map(p => p.split('</p>')[0].split(/<[^>]+>/u));
+  assert.deepEqual([hosts[1], hosts[3], hosts[5]], ['home.example.org', 'team.example.org', 'projects.example.org']);
+  assert.equal(origin[3], 'https://home.example.org');
+  assert.match(section.replace(/<[^>]+>/gu, ''), /BROWSER_POLICY_ENABLED=true\nTRUSTED_URL=https:\/\/home\.example\.org\n/u);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    assert.match(t(hosts[0]), /WeKan.* $/u, name);
+    assert.match(t(hosts[4]), /^ \S+ $/u, name);
+    assert.match(t(hosts[6]), /^\. \S/u, name);
+    if (/^(?:cs|da|de|el|es|et|fi|fr|hr|hu|it|nb|nl|pl|pt|ro|ru|sk|sl|sv|uk|vl)(?:[-_]|$)/u.test(name)) {
+      for (const i of [0, 1, 2, 4]) assert.ok(t(origin[i]), name + ' ' + origin[i]);
+      assert.match(t(origin[2]), /WeKan.* $/u, name);
+      assert.match(t(origin[4]), /^,? \S/u, name);
+      assert.ok(t(restart[0]), name);
+    }
+  }
+});

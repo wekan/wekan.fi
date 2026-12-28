@@ -168,6 +168,8 @@
     ". A time such as": ". Časowa marka kaž",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": "žada, zo so wothrawanje při tłóčenju na Wothrać wot 65. sekundy započina. Zasadźene pokazowaki móža pochad wašeho serwera WeKan bjez šćežki strony a parametrow naprašowanja dóstać. Prawa za dźělenje a žadanja za přizjewjenje dale płaća.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Za druhe słužby wužiwajće adresu z koda poskićowarja za zasadźenje. Kopěrujće jenož URL z atributa",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "elementa iframe. Jeli websydło zasadźenje njedowoli, wočińće jo w rajtarku z prěnjotnym wotkazom nad předhladom. Składowana zapołožka a eksportowana HTML-dataja přeco prěnjotnu adresu wobchowatej."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "elementa iframe. Jeli websydło zasadźenje njedowoli, wočińće jo w rajtarku z prěnjotnym wotkazom nad předhladom. Składowana zapołožka a eksportowana HTML-dataja přeco prěnjotnu adresu wobchowatej.",
+    "Use distinct hostnames for each WeKan, for example": "Wužiwajće za kóždu instalaciju WeKan druhe serwerowe mjeno, na přikład",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Rozdźělne porty samsneho serweroweho mjena placki dźěla. Hdyž so na jednym serwerje přizjewiće, móže jeho posedźenje při znowazačitanju předhlada posedźenje druheho serwera narunać."
   }
 }

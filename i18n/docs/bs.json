@@ -168,6 +168,8 @@
     ". A time such as": ". Vremenska oznaka poput",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": "traži da reprodukcija počne od 65. sekunde kad pritisnete dugme za reprodukciju. Ugrađeni preglednici mogu primiti podatak o porijeklu vašeg WeKan servera bez putanje stranice i parametara upita. Dozvole za dijeljenje i zahtjevi za prijavu i dalje važe.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Za druge usluge koristite adresu iz koda za ugrađivanje koji daje pružalac usluge. Kopirajte samo URL iz atributa",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "elementa iframe. Ako stranica ne dopušta ugrađivanje, otvorite je u kartici pomoću izvorne veze iznad pregleda. Sačuvana zabilješka i izvezeni HTML uvijek zadržavaju izvornu adresu."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "elementa iframe. Ako stranica ne dopušta ugrađivanje, otvorite je u kartici pomoću izvorne veze iznad pregleda. Sačuvana zabilješka i izvezeni HTML uvijek zadržavaju izvornu adresu.",
+    "Use distinct hostnames for each WeKan, for example": "Koristite različita imena hostova za svaku instalaciju WeKana, naprimjer",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Različiti portovi istog imena hosta dijele kolačiće. Zato nakon prijave na jedan server njegova sesija može zamijeniti sesiju drugog servera kad ponovo učitate pregled."
   }
 }

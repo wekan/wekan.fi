@@ -167,6 +167,13 @@
     ". A time such as": ". En tidsangivelse som",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": "ber spilleren starte 65 sekunder inn i videoen når du trykker på Spill av. Innebygde visningsprogrammer kan motta opprinnelsen til WeKan-tjeneren din uten sidebanen eller spørringsparameterne. Delingstillatelser og krav til pålogging gjelder fortsatt.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "For andre tjenester bruker du adressen i leverandørens innebyggingskode. Kopier bare URL-en fra attributtet",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "i iframe-elementet. Hvis nettstedet ikke tillater innebygging, åpner du det i en fane med den opprinnelige lenken over forhåndsvisningen. Det lagrede bokmerket og den eksporterte HTML-filen beholder alltid den opprinnelige adressen."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "i iframe-elementet. Hvis nettstedet ikke tillater innebygging, åpner du det i en fane med den opprinnelige lenken over forhåndsvisningen. Det lagrede bokmerket og den eksporterte HTML-filen beholder alltid den opprinnelige adressen.",
+    "Use distinct hostnames for each WeKan, for example": "Bruk et eget vertsnavn for hver WeKan-installasjon, for eksempel",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Ulike porter på samme vertsnavn deler informasjonskapsler. Når du logger på én tjener, kan økten derfor erstatte økten på en annen tjener når du laster en forhåndsvisning på nytt.",
+    "On each": "På hver",
+    "embedded": "innebygd",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "tjener må du tillate opprinnelsen til WeKan-installasjonen som åpner forhåndsvisningene. Hvis hovedinstallasjonen av WeKan har adressen",
+    ", set": ", angir du følgende",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Ta med porten hvis den avviker fra standardporten. Start den innebygde tjeneren på nytt etter endringene. Den omvendte mellomtjeneren må også tillate innebygging. Når regelen er aktiv og den klarerte opprinnelsen mangler eller er feil, kan ikke en annen opprinnelse bygge inn siden."
   }
 }

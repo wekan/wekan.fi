@@ -210,6 +210,13 @@
     ". A time such as": ". Un’indicazione temporale come",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": "chiede al lettore di iniziare dal secondo 65 quando premi Riproduci. I visualizzatori incorporati possono ricevere l’origine del server WeKan senza il percorso della pagina né i parametri della richiesta. Restano validi i permessi di condivisione e i requisiti di accesso.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Per gli altri servizi usa l’indirizzo contenuto nel codice di incorporamento del fornitore. Copia solo l’URL dell’attributo",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "dell’elemento iframe. Se il sito non permette l’incorporamento, aprilo in una scheda con il link originale sopra l’anteprima. Il segnalibro salvato e il file HTML esportato conservano sempre l’indirizzo originale."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "dell’elemento iframe. Se il sito non permette l’incorporamento, aprilo in una scheda con il link originale sopra l’anteprima. Il segnalibro salvato e il file HTML esportato conservano sempre l’indirizzo originale.",
+    "Use distinct hostnames for each WeKan, for example": "Usa un nome host diverso per ogni istanza di WeKan, ad esempio",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Porte diverse dello stesso nome host condividono i cookie. Quando accedi a un server, la sua sessione può quindi sostituire quella di un altro server al successivo caricamento dell’anteprima.",
+    "On each": "Su ogni server",
+    "embedded": "incorporato",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "autorizza l’origine dell’istanza di WeKan che apre le anteprime. Se l’istanza principale di WeKan si trova all’indirizzo",
+    ", set": ", imposta i seguenti valori",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Includi la porta se è diversa da quella predefinita. Riavvia il server incorporato dopo aver modificato le impostazioni. Anche il suo proxy inverso deve consentire l’incorporamento. Se il criterio è attivo e l’origine attendibile manca o è errata, un’altra origine non può incorporare la pagina."
   }
 }

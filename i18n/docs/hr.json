@@ -168,6 +168,13 @@
     ". A time such as": ". Vremenska oznaka poput",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": "traži da reprodukcija započne od 65. sekunde kad pritisnete gumb za reprodukciju. Ugrađeni preglednici mogu primiti podatak o izvoru vašeg poslužitelja WeKan bez putanje stranice i parametara upita. Dopuštenja za dijeljenje i zahtjevi za prijavu i dalje vrijede.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Za ostale usluge upotrijebite adresu iz koda za ugradnju koji daje pružatelj usluge. Kopirajte samo URL iz atributa",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "elementa iframe. Ako web-mjesto ne dopušta ugradnju, otvorite ga u kartici putem izvorne poveznice iznad pretpregleda. Spremljena zabilješka i izvezena HTML datoteka uvijek zadržavaju izvornu adresu."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "elementa iframe. Ako web-mjesto ne dopušta ugradnju, otvorite ga u kartici putem izvorne poveznice iznad pretpregleda. Spremljena zabilješka i izvezena HTML datoteka uvijek zadržavaju izvornu adresu.",
+    "Use distinct hostnames for each WeKan, for example": "Za svaku instalaciju WeKana upotrijebite zaseban naziv računala, primjerice",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Različiti priključci istog naziva računala dijele kolačiće. Zato nakon prijave na jedan poslužitelj njegova sesija može zamijeniti sesiju drugog poslužitelja kad ponovno učitate pretpregled.",
+    "On each": "Na svakom",
+    "embedded": "ugrađenom",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "poslužitelju dopustite izvor instalacije WeKana koja otvara pretpreglede. Ako je glavna instalacija WeKana na adresi",
+    ", set": ", postavite sljedeće",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Navedite i priključak ako nije zadan. Nakon promjene postavki ponovno pokrenite ugrađeni poslužitelj. Njegov obrnuti proxy također mora dopustiti ugradnju. Ako je pravilo uključeno, a pouzdani izvor nedostaje ili je netočan, drugi izvor ne može ugraditi stranicu."
   }
 }

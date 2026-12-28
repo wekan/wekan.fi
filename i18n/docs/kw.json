@@ -168,6 +168,8 @@
     ". A time such as": ". Merk amser avel",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": "a wovyn dalleth seni dhe 65 eylenn pan wres ta gwaska Seni. An weloryon ynworrys a yll degemeres dalleth dha servellor WeKan heb hyns an folen na’n govyn. An kummyasyow ranna hag an erghadow omgelmi a drig yn nerth.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Rag servisys erel devnydh an drigva yn kod ynworras an provier. Kopia an URL hepken dhyworth gnas",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "an elven iframe. Mars yw ynworras lettys gans an wiasva, ygor hi yn tab gans an gevren wredhek a-ugh an ragwel. An lyververk gwithys ha’n HTML esperthys a with pub prys an drigva wredhek."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "an elven iframe. Mars yw ynworras lettys gans an wiasva, ygor hi yn tab gans an gevren wredhek a-ugh an ragwel. An lyververk gwithys ha’n HTML esperthys a with pub prys an drigva wredhek.",
+    "Use distinct hostnames for each WeKan, for example": "Devnydh hanow ost diblans rag pub WeKan, rag ensampel",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Porthow dyffrans war an keth hanow ost a rann kokis. Rag henna, mar te’ta dhe omgelmi orth unn servellor, an esedhek ma a yll kemeres tyller esedhek servellor aral pan wres ta karga ragwel arta."
   }
 }

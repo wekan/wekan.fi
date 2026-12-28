@@ -168,6 +168,13 @@
     ". A time such as": ". Ha az időjelzés például",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": ", a lejátszás gomb megnyomásakor a lejátszó azt a kérést kapja, hogy a 65. másodperctől induljon. A beágyazott megjelenítők megkaphatják a WeKan-kiszolgáló eredetét az oldal elérési útja és a lekérdezési paraméterek nélkül. A megosztási engedélyek és a bejelentkezési követelmények továbbra is érvényesek.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Más szolgáltatásoknál használd a szolgáltató beágyazási kódjában található címet. Csak az iframe elem",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "attribútumában lévő URL-t másold ki. Ha a webhely tiltja a beágyazást, nyisd meg egy lapon az előnézet feletti eredeti hivatkozással. A mentett könyvjelző és az exportált HTML-fájl mindig megőrzi az eredeti címet."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": "attribútumában lévő URL-t másold ki. Ha a webhely tiltja a beágyazást, nyisd meg egy lapon az előnézet feletti eredeti hivatkozással. A mentett könyvjelző és az exportált HTML-fájl mindig megőrzi az eredeti címet.",
+    "Use distinct hostnames for each WeKan, for example": "Minden WeKan-példányhoz használj külön gépnevet, például",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Az azonos gépnévhez tartozó különböző portok ugyanazokat a sütiket használják. Ha bejelentkezel az egyik kiszolgálóra, az új munkamenet az előnézet újratöltésekor felválthatja egy másik kiszolgáló munkamenetét.",
+    "On each": "Minden",
+    "embedded": "beágyazott",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "kiszolgálón engedélyezd az előnézeteket megnyitó WeKan-példány eredetét. Ha a fő WeKan-példány címe",
+    ", set": ", a következőket állítsd be",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Ha a port eltér az alapértelmezettől, azt is add meg. A módosítás után indítsd újra a beágyazott kiszolgálót. A fordított proxynak is engedélyeznie kell a beágyazást. Ha a szabály aktív, és a megbízható eredet hiányzik vagy hibás, más eredetű oldal nem ágyazhatja be a lapot."
   }
 }

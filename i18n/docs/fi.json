@@ -942,6 +942,13 @@
     ". A time such as": ". Aikamerkintä, kuten",
     "requests playback from 65 seconds when you press Play. Embedded viewers can receive the origin of your WeKan server without its page path or query. Sharing permissions and sign-in requirements still apply.": ", pyytää soitinta aloittamaan videon 65 sekunnin kohdalta, kun painat toistopainiketta. Upotetut katseluohjelmat voivat saada WeKan-palvelimesi alkuperätiedon ilman sivun polkua tai kyselyparametreja. Jakamisoikeudet ja kirjautumisvaatimukset ovat edelleen voimassa.",
     "For other services, use the address from the provider's embed code. Copy only the URL in the iframe's": "Käytä muissa palveluissa palveluntarjoajan upotuskoodista löytyvää osoitetta. Kopioi vain URL-osoite iframe-elementin määritteestä",
-    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": ". Jos sivusto estää upottamisen, avaa se välilehteen esikatselun yläpuolella olevasta alkuperäisestä linkistä. Alkuperäinen osoite säilyy aina tallennetussa kirjanmerkissä ja viedyssä HTML-tiedostossa."
+    "attribute. If the site refuses embedding, use the original link above the preview to open it in a tab. The saved bookmark and exported HTML always keep the original address.": ". Jos sivusto estää upottamisen, avaa se välilehteen esikatselun yläpuolella olevasta alkuperäisestä linkistä. Alkuperäinen osoite säilyy aina tallennetussa kirjanmerkissä ja viedyssä HTML-tiedostossa.",
+    "Use distinct hostnames for each WeKan, for example": "Käytä jokaiselle WeKanille eri palvelinnimeä, esimerkiksi",
+    ". Different ports on one hostname share cookies, so signing in to one server can replace another server's session when you reload a preview.": ". Saman palvelinnimen eri portit käyttävät samoja evästeitä. Kun kirjaudut yhdelle palvelimelle, uusi istunto voi siksi korvata toisen palvelimen istunnon, kun lataat esikatselun uudelleen.",
+    "On each": "Salli jokaisella",
+    "embedded": "upotettavalla",
+    "server, allow the origin of the WeKan that opens the previews. For a main WeKan at": "palvelimella sen WeKanin alkuperä, joka avaa esikatselut. Jos ensisijaisen WeKanin osoite on",
+    ", set": ", määritä seuraavat asetukset",
+    "Include the port if it is nonstandard. Restart the embedded server after changing these settings. Its reverse proxy must also allow embedding. With the policy enabled, a missing or incorrect trusted origin prevents another origin from embedding the page.": "Lisää osoitteeseen myös portti, jos se poikkeaa oletusportista. Käynnistä upotettava palvelin uudelleen muutosten jälkeen. Myös sen käänteisen välityspalvelimen pitää sallia upotus. Kun käytäntö on käytössä, puuttuva tai virheellinen luotetun alkuperän määritys estää sivun upottamisen toisesta alkuperästä."
   }
 }
