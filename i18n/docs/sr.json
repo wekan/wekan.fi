@@ -146,6 +146,15 @@
     "Choose the link icon or the site name to open the website inside WeKan. Drag the title bar to move the popup, resize it at the edge, or choose": "Изаберите икону везе или назив сајта да бисте га отворили у WeKan-у. Превуците насловну траку да померите прозор, повуците ивицу да промените величину или изаберите",
     "to close it.": "да га затворите.",
     "You can keep several previews open. Select a title bar to bring that window forward. Closing one leaves the others open. Signing out of WeKan or disabling website bookmarks closes all previews.": "Можете држати отворено више прозора за преглед. Изаберите насловну траку прозора да бисте га довели у први план. Када затворите један прозор, остали остају отворени. Одјавом из WeKan-а или искључивањем обележивача сајтова затварате све прозоре за преглед.",
-    "A site on another origin can run JavaScript and submit its own sign-in form. WeKan filters messages from the previews and their nested frames. Links on the same origin as the main WeKan keep stricter storage and form restrictions. Browsers can limit cookies in embedded sites. If a site blocks embedding or sign-in fails, use the link above the preview to open the site in a separate tab.": "Сајт другог порекла може да извршава JavaScript и пошаље сопствени образац за пријаву. WeKan филтрира поруке из прозора за преглед и угнежђених оквира у њима. За везе истог порекла као главна инсталација WeKan-а важе строжа ограничења за чување података и обрасце. Прегледачи могу да ограниче колачиће на уграђеним сајтовима. Ако сајт не дозвољава уграђивање или пријава не успе, отворите сајт на засебној картици помоћу везе изнад прегледа."
+    "A site on another origin can run JavaScript and submit its own sign-in form. WeKan filters messages from the previews and their nested frames. Links on the same origin as the main WeKan keep stricter storage and form restrictions. Browsers can limit cookies in embedded sites. If a site blocks embedding or sign-in fails, use the link above the preview to open the site in a separate tab.": "Сајт другог порекла може да извршава JavaScript и пошаље сопствени образац за пријаву. WeKan филтрира поруке из прозора за преглед и угнежђених оквира у њима. За везе истог порекла као главна инсталација WeKan-а важе строжа ограничења за чување података и обрасце. Прегледачи могу да ограниче колачиће на уграђеним сајтовима. Ако сајт не дозвољава уграђивање или пријава не успе, отворите сајт на засебној картици помоћу везе изнад прегледа.",
+    "Save the normal sharing link as a website bookmark. WeKan recognizes these link formats and loads the provider's embedded viewer.": "Сачувајте уобичајену везу за дељење као обележивач сајта. WeKan препознаје ове формате веза и учитава уграђени прегледач пружаоца услуге.",
+    "Service": "Услуга",
+    "Supported links": "Подржане везе",
+    "Watch, Shorts, live, playlist, embed and": "Везе за гледање, Shorts, преносе уживо, листе за репродукцију и уграђивање, као и везе са домена",
+    "Individual videos, including": "Појединачни видео-снимци, укључујући везе са домена",
+    "links": ".",
+    "Video recordings and clips": "Видео-снимци и исечци",
+    "followed by the full video UUID": "а затим цео UUID видео-снимка",
+    "Shared recordings, talks and item details": "Дељени снимци, предавања и детаљи о ставкама"
   }
 }

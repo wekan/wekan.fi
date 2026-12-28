@@ -146,6 +146,15 @@
     "Choose the link icon or the site name to open the website inside WeKan. Drag the title bar to move the popup, resize it at the edge, or choose": "Saidi avamiseks WeKanis vali lingiikoon või saidi nimi. Hüpikakna liigutamiseks lohista seda tiitliribast, suuruse muutmiseks servast ja sulgemiseks vali",
     "to close it.": "akna nurgas.",
     "You can keep several previews open. Select a title bar to bring that window forward. Closing one leaves the others open. Signing out of WeKan or disabling website bookmarks closes all previews.": "Korraga võib avatud olla mitu eelvaadet. Akna esiplaanile toomiseks vali selle tiitliriba. Ühe akna sulgemisel jäävad teised avatuks. Kui logid WeKanist välja või keelad veebisaitide järjehoidjad, sulguvad kõik eelvaated.",
-    "A site on another origin can run JavaScript and submit its own sign-in form. WeKan filters messages from the previews and their nested frames. Links on the same origin as the main WeKan keep stricter storage and form restrictions. Browsers can limit cookies in embedded sites. If a site blocks embedding or sign-in fails, use the link above the preview to open the site in a separate tab.": "Teise päritoluga sait saab käivitada JavaScripti ja saata oma sisselogimisvormi. WeKan filtreerib eelvaadetest ja nende sisemistest raamidest tulevaid sõnumeid. WeKani põhiaknaga sama päritolu linkide puhul kehtivad andmete salvestamisele ja vormidele rangemad piirangud. Brauser võib piirata manustatud saitide küpsiseid. Kui sait ei luba manustamist või sisselogimine nurjub, ava sait eraldi vahekaardil eelvaate kohal oleva lingi kaudu."
+    "A site on another origin can run JavaScript and submit its own sign-in form. WeKan filters messages from the previews and their nested frames. Links on the same origin as the main WeKan keep stricter storage and form restrictions. Browsers can limit cookies in embedded sites. If a site blocks embedding or sign-in fails, use the link above the preview to open the site in a separate tab.": "Teise päritoluga sait saab käivitada JavaScripti ja saata oma sisselogimisvormi. WeKan filtreerib eelvaadetest ja nende sisemistest raamidest tulevaid sõnumeid. WeKani põhiaknaga sama päritolu linkide puhul kehtivad andmete salvestamisele ja vormidele rangemad piirangud. Brauser võib piirata manustatud saitide küpsiseid. Kui sait ei luba manustamist või sisselogimine nurjub, ava sait eraldi vahekaardil eelvaate kohal oleva lingi kaudu.",
+    "Save the normal sharing link as a website bookmark. WeKan recognizes these link formats and loads the provider's embedded viewer.": "Salvesta tavaline jagamislink veebisaidi järjehoidjana. WeKan tunneb need lingivormingud ära ja laadib teenusepakkuja manustatud vaaturi.",
+    "Service": "Teenus",
+    "Supported links": "Toetatud lingid",
+    "Watch, Shorts, live, playlist, embed and": "Vaatamise, Shortsi, otseülekannete, esitusloendite ja manustamise lingid ning",
+    "Individual videos, including": "Üksikud videod, sealhulgas",
+    "links": "lingid",
+    "Video recordings and clips": "Videosalvestised ja klipid",
+    "followed by the full video UUID": "ja selle järel video täielik UUID",
+    "Shared recordings, talks and item details": "Jagatud salvestised, ettekanded ja üksuste üksikasjad"
   }
 }

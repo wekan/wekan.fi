@@ -150,7 +150,11 @@ export function translator(dictionary, page) {
     const fileEnding = followsExtension && (value === '.' || value === ').' || /^-\p{L}/u.test(value));
     const closingPeriod = value === '.' && ((reportMenu && key === 'tab.') ||
       (key === 'view.' && docs?.[page]?.[key] === value));
-    const joinsPrevious = isGuide && (fileEnding || closingPeriod || /^[.,]\s/u.test(value));
+    // The short domains in the bookmark table can end a sentence or form
+    // a compound like youtu.be-linkit when the noun follows the domain.
+    const domainEnding = page === '/docs/Features/Pages/Starred/' && key === 'links' &&
+      (value === '.' || /^-\p{L}/u.test(value));
+    const joinsPrevious = isGuide && (domainEnding || fileEnding || closingPeriod || /^[.,]\s/u.test(value));
     // When the translation drops a comma after an inline label, retain
     // the space that separated the next word from the English comma.
     // A Neapolitan sentence can begin with an elided article such as ’O.

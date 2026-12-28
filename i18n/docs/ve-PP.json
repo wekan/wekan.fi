@@ -143,6 +143,15 @@
     "Choose the link icon or the site name to open the website inside WeKan. Drag the title bar to move the popup, resize it at the edge, or choose": "Valiče sidoksen kuv vai saitan nimi, miše avada sait WeKan-an südäimes. Vedä päkirjutan rivi, miše siirtä iken, vedä ärel, miše vaihetada surust, vai valiče",
     "to close it.": "salpata iken.",
     "You can keep several previews open. Select a title bar to bring that window forward. Closing one leaves the others open. Signing out of WeKan or disabling website bookmarks closes all previews.": "Voit pidad avatuina monta edelkäceluzikenad. Valiče iknan päkirjutan rivi, miše tuoda iken edehe. Ku salpad üht, toižed jääba avatuiks. Kaik edelkäceluzikenad salpatas, konz lähted WeKan-aspäi vai otad saitoiden kirjamerkid poiš kävütamispäi.",
-    "A site on another origin can run JavaScript and submit its own sign-in form. WeKan filters messages from the previews and their nested frames. Links on the same origin as the main WeKan keep stricter storage and form restrictions. Browsers can limit cookies in embedded sites. If a site blocks embedding or sign-in fails, use the link above the preview to open the site in a separate tab.": "Toižesta alglähthest sait voib kävütada JavaScript-kodad da oigeta ičeze siseaundan formad. WeKan siivilöičeb tedot edelkäceluziknoispäi da niidensüdäimižispäi raamoispäi. Sidoksil, kudambil om sama alglähte kut pä-WeKan-al, om kovembad rajad tiedoiden panda muštho da formiden kävütamha. Kačelijad voiba rajoitada cookie-failoid lehtpol’he pandud saitoil. Ku sait ei anna panda ičez lehtpol’he vai et voi astta sisäle, avada sait eri lehtpolel edelkäceluziknan üläpuolel oleval sidoksel."
+    "A site on another origin can run JavaScript and submit its own sign-in form. WeKan filters messages from the previews and their nested frames. Links on the same origin as the main WeKan keep stricter storage and form restrictions. Browsers can limit cookies in embedded sites. If a site blocks embedding or sign-in fails, use the link above the preview to open the site in a separate tab.": "Toižesta alglähthest sait voib kävütada JavaScript-kodad da oigeta ičeze siseaundan formad. WeKan siivilöičeb tedot edelkäceluziknoispäi da niidensüdäimižispäi raamoispäi. Sidoksil, kudambil om sama alglähte kut pä-WeKan-al, om kovembad rajad tiedoiden panda muštho da formiden kävütamha. Kačelijad voiba rajoitada cookie-failoid lehtpol’he pandud saitoil. Ku sait ei anna panda ičez lehtpol’he vai et voi astta sisäle, avada sait eri lehtpolel edelkäceluziknan üläpuolel oleval sidoksel.",
+    "Save the normal sharing link as a website bookmark. WeKan recognizes these link formats and loads the provider's embedded viewer.": "Pane muštho tavaline jagandsidoks saitan kirjamerkikš. WeKan tundeb necid sidoksen formoid da ladib andajan südäimižen kačelijan.",
+    "Service": "Palveluz",
+    "Supported links": "Tuetud sidoksed",
+    "Watch, Shorts, live, playlist, embed and": "Kačelun, Shorts, sogen lähetusen, soitandnimiston, südäimehe panendan da",
+    "Individual videos, including": "Eriližed videod, ka",
+    "links": "-sidoksed",
+    "Video recordings and clips": "Videokirjutused da palad",
+    "followed by the full video UUID": "da sen jäl’ges videon kaik UUID",
+    "Shared recordings, talks and item details": "Jagatud kirjutused, paginad da azjoiden tarkad tedod"
   }
 }

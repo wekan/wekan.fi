@@ -950,3 +950,31 @@ test('European preview instructions keep WeKan and JavaScript names in the rende
     assert.match(t(frames), /JavaScript.*WeKan/u, name);
   }
 });
+
+test('European video bookmark rows preserve short domains, paths and identifiers', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="open-videos-maps-and-shared-documents">')[1].split('</table>')[0];
+  const intro = section.split('<p>')[1].split('</p>')[0];
+  const rows = section.split('<tbody>')[1].split('<tr>').slice(1, 6)
+    .map(row => row.split('<td>')[2].split('</td>')[0].split(/<[^>]+>/u));
+  assert.deepEqual(rows.flatMap(row => row.length === 3 ? [row[1]] : []), ['youtu.be', 'dai.ly', '/videos/watch/']);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    assert.match(t(intro), /WeKan/u, name);
+    for (const key of ['Service', 'Supported links']) assert.ok(t(key), name);
+    const cells = rows.map(row => row.map((part, i) => {
+      if (!part || i === 1) return part;
+      assert.ok(t(part), name + ' ' + part);
+      return t(part);
+    }).join(''));
+    assert.match(cells[0], /Shorts.* youtu\.be/u, name);
+    assert.match(cells[1], / dai\.ly/u, name);
+    assert.match(cells[3], /^\/videos\/watch\/ .*UUID/u, name);
+    for (const cell of cells.slice(0, 2)) assert.doesNotMatch(cell, / (?:\.|-\p{L})/u, name);
+    if (name === 'fi') assert.ok(cells[0].endsWith('youtu.be-linkit'));
+    if (name === 'fr') assert.ok(cells[1].endsWith('liens dai.ly.'));
+  }
+});

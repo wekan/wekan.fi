@@ -199,7 +199,8 @@ try {
       for (const phrase of ['Find a bookmark', 'Exchange bookmarks with Firefox or Chrome',
         'Type part of a name or address in', 'Star a board or a page', 'Open something you starred',
         'Manage the bookmark tiles', 'Drag a bookmark tile past another to reorder it.',
-        'using the caret next to the header star.', 'Team kanban', 'Save and open a site']) {
+        'using the caret next to the header star.', 'Team kanban', 'Save and open a site',
+        'Supported links', 'Video recordings and clips', 'Shared recordings, talks and item details']) {
         const label = bookmarkText(phrase);
         assert.ok(label && localized.get(bookmarks).body.includes(label), name + ' ' + phrase);
         check(label, localized, name, bookmarks);
