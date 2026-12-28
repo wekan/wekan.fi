@@ -306,5 +306,15 @@
     "To enter a different email address, click": "Да бисте унели другу адресу е-поште, кликните на",
     "Enter your email address and request a code.": "Унесите адресу е-поште и затражите код.",
     ". Open the email and enter the code.": ". Отворите поруку и унесите код."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Пријавите се отиском прста, препознавањем лица, закључавањем екрана или безбедносним кључем. WeKan чува само јавни кључ.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Ако изгубите уређај, уклоните његов приступни кључ и одјавите се свуда.",
+    "Add a passkey": "Додавање приступног кључа",
+    "Click your avatar to open": "Кликните на свој аватар да бисте отворили",
+    "You can add a passkey on each device, up to 20 per account.": "На сваком уређају можете додати приступни кључ, највише 20 по налогу.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "У прегледачу изаберите приступни кључ за овај сајт. Можете се пријавити без корисничког имена.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Потврдите завршетак свих сесија. Приступни кључеви, лозинка и подешавања остају непромењени.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm сам управља пријавом, па WeKan тамо не нуди приступне кључеве."
   }
 }

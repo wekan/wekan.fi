@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate passkey setup, device loss and sign-out instructions across Europe. Use the Member Settings help and confirmation in every language and verify bilingual searches. Thanks to xet7.
+
 - Translate password reset and one-time code instructions across Europe. Match form labels in all languages and verify searches for both sign-in guides. Thanks to xet7.
 
 - Translate the login guide index across Europe, including sign-in methods, identity providers, account lockout and test links. Check the visible text and bilingual search results. Thanks to xet7.

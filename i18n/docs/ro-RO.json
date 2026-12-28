@@ -306,5 +306,15 @@
     "To enter a different email address, click": "Pentru a introduce altă adresă de e-mail, faceți clic pe",
     "Enter your email address and request a code.": "Introduceți adresa de e-mail și solicitați un cod.",
     ". Open the email and enter the code.": ". Deschideți e-mailul și introduceți codul."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Autentificați-vă cu amprenta, recunoașterea facială, blocarea ecranului sau o cheie de securitate. WeKan păstrează doar cheia publică.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Dacă pierdeți un dispozitiv, eliminați cheia lui de acces și deconectați-vă de peste tot.",
+    "Add a passkey": "Adăugarea unei chei de acces",
+    "Click your avatar to open": "Faceți clic pe avatar pentru a deschide",
+    "You can add a passkey on each device, up to 20 per account.": "Puteți adăuga o cheie de acces pe fiecare dispozitiv, maximum 20 pe cont.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Alegeți în browser o cheie de acces pentru acest site. Vă puteți autentifica fără nume de utilizator.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Confirmați pentru a încheia toate sesiunile. Cheile de acces, parola și setările rămân neschimbate.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestionează autentificarea, așa că WeKan nu oferă chei de acces acolo."
   }
 }

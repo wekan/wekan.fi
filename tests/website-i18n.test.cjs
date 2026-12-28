@@ -1621,3 +1621,33 @@ test('Email reset and one-time sign-in guides use the corresponding form labels'
     }
   }
 });
+
+test('Passkey guide uses Member Settings help, account limit and sign-out confirmation', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Login-Page/Passkeys/';
+  const article = read(page.slice(1) + 'index.html').split('<article class="documentation">')[1];
+  const intro = article.split('<h2 id="what-it-is">')[1].split('<h2 id="read-more">')[0];
+  const steps = article.split('<h2 id="how-to-use-it">')[1].split('<h2')[0];
+  const en = require('../i18n/data/en.i18n.json');
+  const fields = ['memberMenuPopup-title', 'passkeysPopup-title', 'passkey-sign-in',
+    'help-member-passkeys-how-it-works-description', 'log-out-everywhere', 'log-out-everywhere-confirm'];
+  const heading = 'Passkeys / Log out everywhere';
+  assert.ok(article.includes('>' + heading + '</h1>'));
+  for (const key of fields) assert.ok(steps.includes('>' + en[key] + '<'), key);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of fields) assert.equal(t(en[key]) || en[key], catalog[key], name + ' ' + key);
+    const title = catalog['passkeysPopup-title'] + ' / ' + catalog['log-out-everywhere'];
+    assert.equal(t(heading) || heading, title, name);
+    assert.ok(t(heading + ' · WeKan Docs').startsWith(title + ' · '), name);
+    if (region(name) !== 'Europe') continue;
+    for (const text of (intro + steps).split(/<[^>]+>/gu).map(s => s.trim())) {
+      if (!/[a-z]/iu.test(text) || fields.some(key => en[key] === text)) continue;
+      assert.ok(t(text), name + ' ' + text);
+    }
+    const limit = t(en['wekan-fi-text-a96d2d799f18574029b8']);
+    assert.deepEqual(limit.match(/\d+/gu), ['20'], name);
+  }
+});

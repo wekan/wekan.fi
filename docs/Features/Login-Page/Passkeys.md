@@ -1,13 +1,12 @@
-# Passkeys, and Log out everywhere
+# Passkeys / Log out everywhere
 
 ## What it is
 
-A passkey signs you in with your device's fingerprint, face, screen lock or a
-security key, instead of a password. It is made on your device and never
-leaves it; WeKan keeps only its public key. **Log out everywhere** ends every
-session of your account at once, for when a device was lost or you stayed
-signed in somewhere you should not have. Both came with
-[\#5847](https://github.com/wekan/wekan/issues/5847).
+Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.
+
+If you lose a device, remove its passkey and sign out everywhere.
+
+[\#5847](https://github.com/wekan/wekan/issues/5847)
 
 ## Read more
 
@@ -22,29 +21,25 @@ signed in somewhere you should not have. Both came with
 
 **Add a passkey**
 
-1. Click your avatar to open **Member Settings** and choose **Passkeys**.
-2. Give it a name (like "My phone").
-3. Click **Add a passkey on this device**. Your browser asks you to confirm
-   with your screen lock.
-4. Add one on each device you use; up to 20.
+Click your avatar to open **Member Settings** → **Passkeys**.
+
+Type a name such as My phone and click Add a passkey on this device, then confirm with your screen lock when the browser asks. Your passkeys are listed with their names and dates, and the trash icon removes one. If the browser cannot make passkeys, the popup says so.
+
+You can add a passkey on each device, up to 20 per account.
 
 **Sign in with a passkey**
 
-1. On the sign-in page click **Sign in with a passkey**.
-2. The browser offers the passkeys it has for this WeKan; no user name is
-   needed.
-
-**Remove a passkey** in the same Passkeys popup, for example when a phone is
-lost.
+1. On the sign-in page, click **Sign in with a passkey**.
+2. Choose a passkey for this site in your browser. You can sign in without a username.
 
 **Log out everywhere**
 
-1. Member Settings → **Log out everywhere**.
-2. Confirm. It ends every session of your account - other browsers, phones,
-   the desktop app - and this one. Your passkeys, password and settings are
-   unchanged.
+1. **Member Settings** → **Log out everywhere**.
+2. Confirm to end all sessions. Your passkeys, password and settings stay the same.
 
-Passkeys are not offered on Sandstorm, where Sandstorm signs you in.
+> This logs you out on every browser, phone and app where you are logged in, including this one.
+
+Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.
 
 ## How the numbers are calculated
 

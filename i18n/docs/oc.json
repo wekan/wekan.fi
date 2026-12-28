@@ -306,5 +306,15 @@
     "To enter a different email address, click": "Per picar una autra adreça electronica, clicatz sus",
     "Enter your email address and request a code.": "Picatz vòstra adreça electronica e demandatz un còdi.",
     ". Open the email and enter the code.": ". Dobrissètz lo corrièr e picatz lo còdi."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Connectatz-vos amb l’emprenta digitala, la reconeissença faciala, lo blocatge de l’ecran o una clau de seguretat. WeKan consèrva sonque la clau publica.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Se perdètz un aparelh, levatz sa clau d’accès e desconnectatz-vos de pertot.",
+    "Add a passkey": "Ajustar una clau d’accès",
+    "Click your avatar to open": "Clicatz sus vòstre avatar per dobrir",
+    "You can add a passkey on each device, up to 20 per account.": "Podètz ajustar una clau d’accès sus cada aparelh, fins a 20 per compte.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Causissètz dins lo navigador una clau d’accès per aqueste site. Podètz vos connectar sens nom d’utilizaire.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Confirmatz per tampar totas las sessions. Vòstras claus d’accès, vòstre senhal e vòstres paramètres demòran incambiats.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gerís la connexion, doncas WeKan i prepausa pas de claus d’accès."
   }
 }

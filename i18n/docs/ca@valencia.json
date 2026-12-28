@@ -303,5 +303,15 @@
     "To enter a different email address, click": "Per introduir una altra adreça electrònica, feu clic a",
     "Enter your email address and request a code.": "Introduïu l’adreça electrònica i demaneu un codi.",
     ". Open the email and enter the code.": ". Obriu el correu i introduïu el codi."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Inicieu la sessió amb l’empremta digital, el reconeixement facial, el bloqueig de pantalla o una clau de seguretat. WeKan només desa la clau pública.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Si perdeu un dispositiu, suprimiu-ne la clau d’accés i tanqueu la sessió a tot arreu.",
+    "Add a passkey": "Afegir una clau d’accés",
+    "Click your avatar to open": "Feu clic a l’avatar per obrir",
+    "You can add a passkey on each device, up to 20 per account.": "Podeu afegir una clau d’accés a cada dispositiu, fins a 20 per compte.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Trieu al navegador una clau d’accés per a aquest lloc. Podeu iniciar la sessió sense nom d’usuari.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Confirmeu per tancar totes les sessions. Les claus d’accés, la contrasenya i la configuració no canvien.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm gestiona l’inici de sessió i per això WeKan no hi ofereix claus d’accés."
   }
 }

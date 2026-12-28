@@ -306,5 +306,15 @@
     "To enter a different email address, click": "Ut aliam inscriptionem electronicam inscribas, preme",
     "Enter your email address and request a code.": "Inscribe inscriptionem electronicam tuam et pete codicem.",
     ". Open the email and enter the code.": ". Aperi epistulam et inscribe codicem."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Ini sessionem vestigio digiti, agnitione vultus, sera scrinii aut clave securitatis. WeKan solam clavem publicam servat.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Si instrumentum amittis, eius clavem aditus remove et ubique exi.",
+    "Add a passkey": "Clavem aditus addere",
+    "Click your avatar to open": "Preme imaginem tuam ut aperias",
+    "You can add a passkey on each device, up to 20 per account.": "In unoquoque instrumento clavem aditus addere potes, usque ad 20 in una ratione.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Elige in navigatro clavem aditus huius situs. Sine nomine usoris sessionem inire potes.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Confirma ut omnes sessiones finias. Claves aditus, tessera ac praeferentiae immutatae manent.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm ipsum aditum administrat, itaque WeKan ibi claves aditus non praebet."
   }
 }

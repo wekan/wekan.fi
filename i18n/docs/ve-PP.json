@@ -304,5 +304,15 @@
     "To enter a different email address, click": "Toižen e-poštan adresan kirjutamhe paina",
     "Enter your email address and request a code.": "Kirjuta e-poštan adres da küzy kodad.",
     ". Open the email and enter the code.": ". Ava kirjhiń da kirjuta kod."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Tule sišä sormen jälgen, kasvoiden tundmižen, ekranan lukun vai turva-avadimen abul. WeKan panda muistho vai avonedan avadimen.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Ku kadodad laiten, heita sen sišätulendan avadin da lähte ulos kaikiš päi.",
+    "Add a passkey": "Ližata sišätulendan avadin",
+    "Click your avatar to open": "Paina oma kuva avadakseš",
+    "You can add a passkey on each device, up to 20 per account.": "Void ližata sišätulendan avadimen kaikučele laittele, kuni 20 ühtel tilal.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Valiče selainas necen saitan sišätulendan avadin. Void tulda sišä kävitajan nimetpäi.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Vahvista kaikiden sessijoiden lopetand. Avadimed, salasana da sädlused jääba endižikš.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm iče ohjab sišätulendad, sikš WeKan ei anda sigä sišätulendan avadimid."
   }
 }

@@ -304,5 +304,15 @@
     "To enter a different email address, click": "Beste helbide elektroniko bat sartzeko, egin klik hemen:",
     "Enter your email address and request a code.": "Idatzi zure helbide elektronikoa eta eskatu kodea.",
     ". Open the email and enter the code.": ". Ireki mezua eta sartu kodea."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Hasi saioa hatz-markarekin, aurpegi-ezagutzarekin, pantaila-blokeoarekin edo segurtasun-giltzarekin. WeKanek gako publikoa soilik gordetzen du.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Gailu bat galtzen baduzu, kendu haren sarbide-gakoa eta itxi saioa toki guztietan.",
+    "Add a passkey": "Sarbide-gako bat gehitzea",
+    "Click your avatar to open": "Egin klik zure avatarrean hau irekitzeko:",
+    "You can add a passkey on each device, up to 20 per account.": "Gailu bakoitzean sarbide-gako bat gehi dezakezu, gehienez 20 kontu bakoitzeko.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Aukeratu gune honetako sarbide-gako bat nabigatzailean. Erabiltzaile-izenik gabe has dezakezu saioa.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Berretsi saio guztiak amaitzeko. Sarbide-gakoak, pasahitza eta ezarpenak ez dira aldatuko.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstormek berak kudeatzen du saio-hasiera, eta horregatik WeKanek ez du han sarbide-gakorik eskaintzen."
   }
 }

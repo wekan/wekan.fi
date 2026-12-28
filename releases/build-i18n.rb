@@ -193,9 +193,11 @@ def build_translations(output)
       shared = (dictionary["__docs"] ||= {})["*"] ||= {}
       shared[path] ||= labels.join(" / ")
     end
-    # The sign-in forms share labels with other features. Use the actual
-    # form keys so "Email address" matches the passwordless form.
+    # Keep form labels, help text and confirmations in sync with the app.
     {
+      "Passkeys" => %w[memberMenuPopup-title passkeysPopup-title passkey-sign-in
+                       help-member-passkeys-how-it-works-description log-out-everywhere
+                       log-out-everywhere-confirm],
       "Forgot-Password" => %w[forgot-password login-allow edit password],
       "Passwordless" => %w[passwordless-email passwordless-login passwordless-code-sent
                            passwordless-enter-code passwordless-sign-in cancel],

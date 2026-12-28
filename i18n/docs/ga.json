@@ -306,5 +306,15 @@
     "To enter a different email address, click": "Chun seoladh ríomhphoist eile a chur isteach, cliceáil",
     "Enter your email address and request a code.": "Cuir isteach do sheoladh ríomhphoist agus iarr cód.",
     ". Open the email and enter the code.": ". Oscail an ríomhphost agus cuir isteach an cód."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Logáil isteach le méarlorg, aithint aghaidhe, glas scáileáin nó eochair shlándála. Ní stórálann WeKan ach an eochair phoiblí.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Má chailleann tú gléas, bain a eochair rochtana agus logáil amach i ngach áit.",
+    "Add a passkey": "Eochair rochtana a chur leis",
+    "Click your avatar to open": "Cliceáil d’abhatár chun é seo a oscailt:",
+    "You can add a passkey on each device, up to 20 per account.": "Is féidir leat eochair rochtana a chur le gach gléas, suas le 20 in aghaidh an chuntais.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Roghnaigh eochair rochtana don suíomh seo i do bhrabhsálaí. Is féidir leat logáil isteach gan ainm úsáideora.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Deimhnigh chun gach seisiún a chríochnú. Ní athrófar d’eochracha rochtana, do phasfhocal ná do shocruithe.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Láimhseálann Sandstorm an logáil isteach féin, mar sin ní thairgeann WeKan eochracha rochtana ansin."
   }
 }

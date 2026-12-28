@@ -347,5 +347,15 @@
     "To enter a different email address, click": "Щоб ввести іншу адресу електронної пошти, натисніть",
     "Enter your email address and request a code.": "Введіть адресу електронної пошти й запросіть код.",
     ". Open the email and enter the code.": ". Відкрийте лист і введіть код."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Увійдіть за допомогою відбитка пальця, розпізнавання обличчя, блокування екрана або ключа безпеки. WeKan зберігає лише відкритий ключ.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Якщо ви втратили пристрій, видаліть його ключ доступу й вийдіть із системи на всіх пристроях.",
+    "Add a passkey": "Додавання ключа доступу",
+    "Click your avatar to open": "Натисніть свій аватар, щоб відкрити",
+    "You can add a passkey on each device, up to 20 per account.": "На кожному пристрої можна додати ключ доступу, загалом до 20 на обліковий запис.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Виберіть у браузері ключ доступу для цього сайту. Можна ввійти без імені користувача.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Підтвердьте завершення всіх сеансів. Ключі доступу, пароль і налаштування залишаться без змін.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Входом керує сам Sandstorm, тому WeKan там не пропонує ключів доступу."
   }
 }

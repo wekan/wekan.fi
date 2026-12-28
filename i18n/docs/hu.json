@@ -307,5 +307,15 @@
     "To enter a different email address, click": "Másik e-mail-cím megadásához kattintson erre:",
     "Enter your email address and request a code.": "Adja meg az e-mail-címét, és kérjen kódot.",
     ". Open the email and enter the code.": ". Nyissa meg az e-mailt, és írja be a kódot."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Jelentkezzen be ujjlenyomattal, arcfelismeréssel, képernyőzárral vagy biztonsági kulccsal. A WeKan csak a nyilvános kulcsot tárolja.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Ha elveszít egy eszközt, távolítsa el az azonosítókulcsát, és jelentkezzen ki mindenhonnan.",
+    "Add a passkey": "Azonosítókulcs hozzáadása",
+    "Click your avatar to open": "Kattintson a profilképére, majd válassza ezt:",
+    "You can add a passkey on each device, up to 20 per account.": "Minden eszközön hozzáadhat egy azonosítókulcsot, fiókonként legfeljebb 20-at.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Válasszon a böngészőben egy azonosítókulcsot ehhez a webhelyhez. Felhasználónév nélkül is bejelentkezhet.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Erősítse meg az összes munkamenet lezárását. Az azonosítókulcsok, a jelszó és a beállítások változatlanok maradnak.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "A bejelentkezést a Sandstorm kezeli, így a WeKan ott nem kínál azonosítókulcsokat."
   }
 }

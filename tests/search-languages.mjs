@@ -238,6 +238,10 @@ try {
         check(value, localized, name, loginIndex);
       }
       for (const [provider, text] of [
+        ['Passkeys', 'Passkeys / Log out everywhere'],
+        ['Passkeys', english['wekan-fi-text-1ab16279868f58e41aec']],
+        ['Passkeys', english['wekan-fi-text-a96d2d799f18574029b8']],
+        ['Passkeys', english['log-out-everywhere-confirm']],
         ['Forgot-Password', 'Reset your password by email'],
         ['Forgot-Password', 'Open the link in the email and set a new password.'],
         ['Passwordless', 'Use a one-time sign-in code'],

@@ -306,5 +306,15 @@
     "To enter a different email address, click": "I roi cyfeiriad e-bost arall, cliciwch",
     "Enter your email address and request a code.": "Rhowch eich cyfeiriad e-bost a gofynnwch am god.",
     ". Open the email and enter the code.": ". Agorwch yr e-bost a rhowch y cod."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Mewngofnodwch ag ôl bys, adnabyddiaeth wyneb, clo sgrin neu allwedd ddiogelwch. Dim ond yr allwedd gyhoeddus y mae WeKan yn ei chadw.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Os collwch ddyfais, tynnwch ei hallwedd mynediad ac allgofnodwch ym mhobman.",
+    "Add a passkey": "Ychwanegu allwedd mynediad",
+    "Click your avatar to open": "Cliciwch eich rhithffurf i agor",
+    "You can add a passkey on each device, up to 20 per account.": "Gallwch ychwanegu allwedd mynediad ar bob dyfais, hyd at 20 fesul cyfrif.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Dewiswch allwedd mynediad ar gyfer y wefan hon yn eich porwr. Gallwch fewngofnodi heb enw defnyddiwr.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Cadarnhewch i ddod â phob sesiwn i ben. Bydd eich allweddi mynediad, cyfrinair a gosodiadau yn aros yr un fath.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Mae Sandstorm yn rheoli’r mewngofnodi ei hun, felly nid yw WeKan yn cynnig allweddi mynediad yno."
   }
 }

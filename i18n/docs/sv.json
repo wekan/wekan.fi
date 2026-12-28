@@ -634,5 +634,15 @@
     "To enter a different email address, click": "Om du vill ange en annan e-postadress klickar du på",
     "Enter your email address and request a code.": "Ange din e-postadress och begär en kod.",
     ". Open the email and enter the code.": ". Öppna mejlet och ange koden."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Logga in med fingeravtryck, ansiktsigenkänning, skärmlås eller en säkerhetsnyckel. WeKan sparar bara den offentliga nyckeln.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Om du tappar bort en enhet tar du bort dess lösennyckel och loggar ut överallt.",
+    "Add a passkey": "Lägg till en lösennyckel",
+    "Click your avatar to open": "Klicka på din profilbild för att öppna",
+    "You can add a passkey on each device, up to 20 per account.": "Du kan lägga till en lösennyckel på varje enhet, högst 20 per konto.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Välj en lösennyckel för den här webbplatsen i webbläsaren. Du kan logga in utan användarnamn.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Bekräfta för att avsluta alla sessioner. Dina lösennycklar, ditt lösenord och dina inställningar ändras inte.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm sköter inloggningen, så WeKan erbjuder inga lösennycklar där."
   }
 }

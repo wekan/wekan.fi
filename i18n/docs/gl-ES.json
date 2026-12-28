@@ -306,5 +306,15 @@
     "To enter a different email address, click": "Para introducir outro enderezo de correo, preme en",
     "Enter your email address and request a code.": "Escribe o teu enderezo de correo e solicita un código.",
     ". Open the email and enter the code.": ". Abre o correo e introduce o código."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Inicia sesión coa pegada dixital, o recoñecemento facial, o bloqueo da pantalla ou unha chave de seguridade. WeKan só garda a chave pública.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Se perdes un dispositivo, elimina a súa chave de acceso e pecha a sesión en todas partes.",
+    "Add a passkey": "Engadir unha chave de acceso",
+    "Click your avatar to open": "Preme no teu avatar para abrir",
+    "You can add a passkey on each device, up to 20 per account.": "Podes engadir unha chave de acceso en cada dispositivo, ata 20 por conta.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Escolle no navegador unha chave de acceso para este sitio. Podes entrar sen nome de usuario.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Confirma para pechar todas as sesións. As chaves de acceso, o contrasinal e os axustes non cambian.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm xestiona o inicio de sesión, polo que WeKan non ofrece chaves de acceso alí."
   }
 }

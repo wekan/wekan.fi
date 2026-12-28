@@ -306,5 +306,15 @@
     "To enter a different email address, click": "Για να δώσετε άλλη διεύθυνση email, πατήστε",
     "Enter your email address and request a code.": "Πληκτρολογήστε τη διεύθυνση email σας και ζητήστε κωδικό.",
     ". Open the email and enter the code.": ". Ανοίξτε το email και πληκτρολογήστε τον κωδικό."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Συνδεθείτε με δακτυλικό αποτύπωμα, αναγνώριση προσώπου, κλείδωμα οθόνης ή κλειδί ασφαλείας. Το WeKan αποθηκεύει μόνο το δημόσιο κλειδί.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Αν χάσετε μια συσκευή, αφαιρέστε το κλειδί πρόσβασής της και αποσυνδεθείτε από παντού.",
+    "Add a passkey": "Προσθήκη κλειδιού πρόσβασης",
+    "Click your avatar to open": "Πατήστε την εικόνα προφίλ σας για να ανοίξετε",
+    "You can add a passkey on each device, up to 20 per account.": "Μπορείτε να προσθέσετε ένα κλειδί πρόσβασης σε κάθε συσκευή, έως 20 ανά λογαριασμό.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Επιλέξτε στο πρόγραμμα περιήγησης ένα κλειδί πρόσβασης για αυτόν τον ιστότοπο. Μπορείτε να συνδεθείτε χωρίς όνομα χρήστη.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Επιβεβαιώστε για να τερματίσετε όλες τις συνεδρίες. Τα κλειδιά πρόσβασης, ο κωδικός και οι ρυθμίσεις σας παραμένουν ίδια.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Το Sandstorm διαχειρίζεται τη σύνδεση, οπότε το WeKan δεν προσφέρει κλειδιά πρόσβασης εκεί."
   }
 }

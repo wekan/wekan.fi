@@ -304,5 +304,15 @@
     "To enter a different email address, click": "Башка электрон почта адресын кертү өчен шушы төймәгә басыгыз",
     "Enter your email address and request a code.": "Электрон почта адресыгызны языгыз һәм код сорагыз.",
     ". Open the email and enter the code.": ". Хатны ачыгыз һәм кодны кертегез."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Бармак эзе, йөзне тану, экран йозагы яки иминлек ачкычы ярдәмендә керегез. WeKan ачык ачкычны гына саклый.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Җайланманы югалтсагыз, аның керү ачкычын бетерегез һәм бөтен җирдә дә системадан чыгыгыз.",
+    "Add a passkey": "Керү ачкычы өстәү",
+    "Click your avatar to open": "Ачу өчен аватарыгызга басыгыз",
+    "You can add a passkey on each device, up to 20 per account.": "Һәр җайланмада керү ачкычы өсти аласыз. Бер хисап язмасына 20 гә кадәр ачкыч рөхсәт ителә.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Браузерда бу сайт өчен керү ачкычын сайлагыз. Кулланучы исеменнән башка кереп була.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Барлык сеансларны тәмамлауны раслагыз. Керү ачкычлары, серсүз һәм көйләүләр үзгәрми.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm үзе керү белән идарә итә, шуңа күрә WeKan анда керү ачкычларын тәкъдим итми."
   }
 }

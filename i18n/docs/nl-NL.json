@@ -345,5 +345,15 @@
     "To enter a different email address, click": "Om een ander e-mailadres in te voeren, klik je op",
     "Enter your email address and request a code.": "Voer je e-mailadres in en vraag een code aan.",
     ". Open the email and enter the code.": ". Open de e-mail en voer de code in."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Meld je aan met een vingerafdruk, gezichtsherkenning, schermvergrendeling of beveiligingssleutel. WeKan bewaart alleen de openbare sleutel.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Als je een apparaat verliest, verwijder dan de toegangssleutel ervan en meld je overal af.",
+    "Add a passkey": "Een toegangssleutel toevoegen",
+    "Click your avatar to open": "Klik op je avatar om dit te openen:",
+    "You can add a passkey on each device, up to 20 per account.": "Je kunt op elk apparaat een toegangssleutel toevoegen, tot 20 per account.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "Kies in je browser een toegangssleutel voor deze site. Je kunt je zonder gebruikersnaam aanmelden.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Bevestig om alle sessies te beëindigen. Je toegangssleutels, wachtwoord en instellingen blijven ongewijzigd.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Sandstorm regelt zelf het aanmelden. Daarom biedt WeKan daar geen toegangssleutels aan."
   }
 }

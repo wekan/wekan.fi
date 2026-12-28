@@ -309,5 +309,15 @@
     "To enter a different email address, click": "Chcete-li zadat jinou e-mailovou adresu, klikněte na",
     "Enter your email address and request a code.": "Zadejte svou e-mailovou adresu a vyžádejte si kód.",
     ". Open the email and enter the code.": ". Otevřete e-mail a zadejte kód."
+  },
+  "/docs/Features/Login-Page/Passkeys/": {
+    "Sign in with a fingerprint, face recognition, a screen lock or a security key. WeKan stores only the public key.": "Přihlaste se otiskem prstu, rozpoznáním obličeje, zámkem obrazovky nebo bezpečnostním klíčem. WeKan ukládá jen veřejný klíč.",
+    "If you lose a device, remove its passkey and sign out everywhere.": "Pokud zařízení ztratíte, odeberte jeho přístupový klíč a odhlaste se všude.",
+    "Add a passkey": "Přidání přístupového klíče",
+    "Click your avatar to open": "Kliknutím na svůj avatar otevřete",
+    "You can add a passkey on each device, up to 20 per account.": "Na každém zařízení můžete přidat přístupový klíč, nejvýše 20 na účet.",
+    "Choose a passkey for this site in your browser. You can sign in without a username.": "V prohlížeči vyberte přístupový klíč pro tento web. Můžete se přihlásit bez uživatelského jména.",
+    "Confirm to end all sessions. Your passkeys, password and settings stay the same.": "Potvrďte ukončení všech relací. Přístupové klíče, heslo a nastavení zůstanou beze změny.",
+    "Sandstorm handles sign-in itself, so WeKan does not offer passkeys there.": "Přihlášení spravuje přímo Sandstorm, takže tam WeKan přístupové klíče nenabízí."
   }
 }
