@@ -694,6 +694,18 @@ try {
         folder(' folder: it lists what the folder holds.');
       check(folderIntro, localized, name, folderPage);
       check('The main page of the docs/Features/Date folder', localized, name, folderPage);
+      const inventory = '/docs/Compliance/Data-Inventory/';
+      const field = translator(dictionary, inventory);
+      const inventoryText = localized.get(inventory).body;
+      for (const label of ['defined:', '; retention:', '; erasure:', '; erasure: n/a',
+        'legitimate interest', 'board lifetime', 'until deleted', 'until deleted (no retention)']) {
+        assert.ok(field(label) && inventoryText.includes(field(label)), name + ' ' + label);
+      }
+      // The Romanian and Romansh word for "contract" has the English spelling.
+      assert.ok(inventoryText.includes(field('contract') || 'contract'), name);
+      check(field('until deleted (no retention)'), localized, name, inventory);
+      check('until deleted (no retention)', localized, name, inventory);
+      check(field('defined:') + ' models/actions.js', localized, name, inventory);
       const hall = '/hall-of-fame/';
       const credit = translator(dictionary, hall);
       const hallText = localized.get(hall).body;

@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the data inventory’s legal bases, retention periods and source references in European languages. Thanks to xet7.
+
 - Localize affected version ranges and verification notes in the European Hall of Fame pages. Keep exact release numbers and CVSS scores searchable. Thanks to xet7.
 
 - Translate Hall of Fame reporting instructions and star criteria in European languages. Keep linked reporter headings together so they translate as a phrase. Thanks to xet7.
