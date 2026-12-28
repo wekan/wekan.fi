@@ -418,6 +418,12 @@
     "consent": "consensus",
     "legal obligation": "obligatio legalis",
     "Erasure": "Deletio",
-    "n/a": "non pertinet"
+    "n/a": "non pertinet",
+    "Categories: identity (who a person is), contact (e-mail and other addresses), network (IP addresses, devices), usage (what a person did and when), content (what a person wrote or uploaded),": "Genera — identitas (quis sit homo), notitiae ad contactum (inscriptiones electronicae et aliae), data retis (inscriptiones IP et instrumenta), data usus (quid et quando homo fecerit), argumentum (quid homo scripserit vel imposuerit),",
+    ", auth (credentials, tokens, keys), none (no personal data). Erasure: delete, anonymize, keep-pseudonymous (kept, linked only by an id) or n/a.": ", authenticatio (documenta aditus, tesserae et claves), nulla data personalia. Deletio — Dele, sine nomine reddere, sub nomine ficto servare (keep-pseudonymous, data servantur et solo identificatore conectuntur), non pertinet.",
+    "199 collections": "199 collectiones",
+    ", 136 of them with personal data.": ", quarum 136 data personalia continent.",
+    "Health data": "Data de valetudine",
+    "Financial data": "Data pecuniaria"
   }
 }

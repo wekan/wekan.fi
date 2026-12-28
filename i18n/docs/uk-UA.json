@@ -459,6 +459,12 @@
     "consent": "згода",
     "legal obligation": "правовий обов’язок",
     "Erasure": "Видалення",
-    "n/a": "не застосовується"
+    "n/a": "не застосовується",
+    "Categories: identity (who a person is), contact (e-mail and other addresses), network (IP addresses, devices), usage (what a person did and when), content (what a person wrote or uploaded),": "Категорії — особа (хто ця людина), контактні дані (адреси електронної пошти та інші адреси), мережеві дані (IP-адреси та пристрої), дані про використання (що й коли робила людина), вміст (що людина написала або завантажила),",
+    ", auth (credentials, tokens, keys), none (no personal data). Erasure: delete, anonymize, keep-pseudonymous (kept, linked only by an id) or n/a.": ", автентифікація (облікові дані, токени й ключі), немає персональних даних. Видалення — Видалити, знеособити, зберігати під псевдонімом (keep-pseudonymous, дані зберігаються та пов’язуються з людиною лише за ідентифікатором), не застосовується.",
+    "199 collections": "199 колекцій",
+    ", 136 of them with personal data.": ", з них 136 із персональними даними.",
+    "Health data": "Дані про здоров’я",
+    "Financial data": "Фінансові дані"
   }
 }

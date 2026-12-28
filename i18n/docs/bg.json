@@ -418,6 +418,12 @@
     "consent": "съгласие",
     "legal obligation": "законово задължение",
     "Erasure": "Изтриване",
-    "n/a": "не е приложимо"
+    "n/a": "не е приложимо",
+    "Categories: identity (who a person is), contact (e-mail and other addresses), network (IP addresses, devices), usage (what a person did and when), content (what a person wrote or uploaded),": "Категории — самоличност (кое е лицето), данни за контакт (имейл и други адреси), мрежови данни (IP адреси и устройства), данни за използването (какво е направило лицето и кога), съдържание (какво е написало или качило лицето),",
+    ", auth (credentials, tokens, keys), none (no personal data). Erasure: delete, anonymize, keep-pseudonymous (kept, linked only by an id) or n/a.": ", удостоверяване (данни за вход, токени и ключове), няма лични данни. Изтриване — Изтрий, анонимизиране, запазване под псевдоним (keep-pseudonymous, данните се пазят и се свързват само чрез идентификатор), не е приложимо.",
+    "199 collections": "199 колекции",
+    ", 136 of them with personal data.": ", 136 от тях с лични данни.",
+    "Health data": "Здравни данни",
+    "Financial data": "Финансови данни"
   }
 }

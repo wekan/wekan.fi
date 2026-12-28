@@ -715,6 +715,21 @@ try {
       check('The main page of the docs/Features/Date folder', localized, name, folderPage);
       const field = translator(dictionary, inventory);
       const inventoryText = localized.get(inventory).body;
+      const categoryIntro = english['wekan-fi-text-1b49e3af76763df4e7f4'];
+      const erasureOptions = english['wekan-fi-text-a6bb722903a467f0dc60'];
+      const legend = translate => translate(categoryIntro) + ' ' + translate('health') + ', ' +
+        translate('financial') + translate(erasureOptions);
+      assert.ok(field(categoryIntro).includes('IP') && field(erasureOptions).includes('keep-pseudonymous'), name);
+      for (const key of ['Health data', 'Financial data']) {
+        assert.ok(field(key) && inventoryText.includes(field(key)), name + ' ' + key);
+      }
+      const total = '199 collections';
+      const personal = ', 136 of them with personal data.';
+      assert.ok(field(total).includes('199') && field(personal).includes('136'), name);
+      check(field(total) + field(personal), localized, name, inventory);
+      check(total + personal, localized, name, inventory);
+      check(legend(field), localized, name, inventory);
+      check(legend(text => text), localized, name, inventory);
       for (const key of [...inventoryHeaders, 'consent', 'legal obligation', 'n/a', 'anonymize']) {
         assert.ok(field(key) && inventoryText.includes(field(key)), name + ' inventory ' + key);
       }

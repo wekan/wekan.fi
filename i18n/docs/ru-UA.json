@@ -462,6 +462,12 @@
     "consent": "согласие",
     "legal obligation": "юридическая обязанность",
     "Erasure": "Удаление",
-    "n/a": "неприменимо"
+    "n/a": "неприменимо",
+    "Categories: identity (who a person is), contact (e-mail and other addresses), network (IP addresses, devices), usage (what a person did and when), content (what a person wrote or uploaded),": "Категории — личность (кто этот человек), контактные данные (электронная почта и другие адреса), сетевые данные (IP-адреса и устройства), данные об использовании (что и когда делал человек), содержимое (что человек написал или загрузил),",
+    ", auth (credentials, tokens, keys), none (no personal data). Erasure: delete, anonymize, keep-pseudonymous (kept, linked only by an id) or n/a.": ", аутентификация (учётные данные, токены и ключи), нет персональных данных. Удаление — Удалить, обезличить, хранить под псевдонимом (keep-pseudonymous, данные сохраняются и связываются с человеком только по идентификатору), неприменимо.",
+    "199 collections": "199 коллекций",
+    ", 136 of them with personal data.": ", из них 136 с персональными данными.",
+    "Health data": "Данные о здоровье",
+    "Financial data": "Финансовые данные"
   }
 }

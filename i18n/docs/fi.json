@@ -1194,6 +1194,12 @@
     "consent": "suostumus",
     "legal obligation": "lakisääteinen velvoite",
     "Erasure": "Poisto",
-    "n/a": "ei sovellu"
+    "n/a": "ei sovellu",
+    "Categories: identity (who a person is), contact (e-mail and other addresses), network (IP addresses, devices), usage (what a person did and when), content (what a person wrote or uploaded),": "Tietoluokat — henkilöllisyys (kuka henkilö on), yhteystiedot (sähköposti- ja muut osoitteet), verkkotiedot (IP-osoitteet ja laitteet), käyttötiedot (mitä henkilö teki ja milloin), sisältö (mitä henkilö kirjoitti tai latasi palveluun),",
+    ", auth (credentials, tokens, keys), none (no personal data). Erasure: delete, anonymize, keep-pseudonymous (kept, linked only by an id) or n/a.": ", tunnistautumistiedot (kirjautumistiedot, tunnisteet ja avaimet), ei henkilötietoja. Poisto — Poista, anonymisoi, säilytetään pseudonymisoituna (keep-pseudonymous, tiedot säilyvät ja ne yhdistetään henkilöön vain tunnisteen avulla), ei sovellu.",
+    "199 collections": "199 kokoelmaa",
+    ", 136 of them with personal data.": ", joista 136 sisältää henkilötietoja.",
+    "Health data": "Terveystiedot",
+    "Financial data": "Taloustiedot"
   }
 }

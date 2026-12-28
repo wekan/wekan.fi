@@ -415,6 +415,12 @@
     "consent": "samþykki",
     "legal obligation": "lagaskylda",
     "Erasure": "Eyðing",
-    "n/a": "á ekki við"
+    "n/a": "á ekki við",
+    "Categories: identity (who a person is), contact (e-mail and other addresses), network (IP addresses, devices), usage (what a person did and when), content (what a person wrote or uploaded),": "Flokkar — auðkenni (hver einstaklingurinn er), samskiptaupplýsingar (netföng og önnur heimilisföng), netgögn (IP-tölur og tæki), notkunargögn (hvað einstaklingurinn gerði og hvenær), efni (hvað einstaklingurinn skrifaði eða hlóð upp),",
+    ", auth (credentials, tokens, keys), none (no personal data). Erasure: delete, anonymize, keep-pseudonymous (kept, linked only by an id) or n/a.": ", auðkenning (innskráningarupplýsingar, tókar og lyklar), engar persónuupplýsingar. Eyðing — Eyða, gera ópersónugreinanlegt, varðveita undir dulnefni (keep-pseudonymous, gögnin eru varðveitt og aðeins tengd með auðkenni), á ekki við.",
+    "199 collections": "199 söfn",
+    ", 136 of them with personal data.": ", þar af 136 með persónuupplýsingum.",
+    "Health data": "Heilsufarsupplýsingar",
+    "Financial data": "Fjárhagsupplýsingar"
   }
 }

@@ -419,6 +419,12 @@
     "consent": "hozzájárulás",
     "legal obligation": "jogi kötelezettség",
     "Erasure": "Törlés",
-    "n/a": "nem alkalmazható"
+    "n/a": "nem alkalmazható",
+    "Categories: identity (who a person is), contact (e-mail and other addresses), network (IP addresses, devices), usage (what a person did and when), content (what a person wrote or uploaded),": "Kategóriák — személyazonosság (ki az adott személy), elérhetőségek (e-mail-címek és egyéb címek), hálózati adatok (IP-címek és eszközök), használati adatok (mit és mikor tett a személy), tartalom (mit írt vagy töltött fel a személy),",
+    ", auth (credentials, tokens, keys), none (no personal data). Erasure: delete, anonymize, keep-pseudonymous (kept, linked only by an id) or n/a.": ", hitelesítés (belépési adatok, tokenek és kulcsok), nincs személyes adat. Törlés — Törlés, anonimizálás, megőrzés álnéven (keep-pseudonymous, az adatok megmaradnak, és csak azonosító kapcsolja őket a személyhez), nem alkalmazható.",
+    "199 collections": "199 gyűjtemény",
+    ", 136 of them with personal data.": ", ebből 136 tartalmaz személyes adatokat.",
+    "Health data": "Egészségügyi adatok",
+    "Financial data": "Pénzügyi adatok"
   }
 }

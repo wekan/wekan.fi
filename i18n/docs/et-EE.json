@@ -418,6 +418,12 @@
     "consent": "nõusolek",
     "legal obligation": "juriidiline kohustus",
     "Erasure": "Kustutamine",
-    "n/a": "ei kohaldu"
+    "n/a": "ei kohaldu",
+    "Categories: identity (who a person is), contact (e-mail and other addresses), network (IP addresses, devices), usage (what a person did and when), content (what a person wrote or uploaded),": "Kategooriad — identiteet (kes inimene on), kontaktandmed (e-posti aadressid ja muud aadressid), võrguandmed (IP-aadressid ja seadmed), kasutusandmed (mida ja millal inimene tegi), sisu (mida inimene kirjutas või üles laadis),",
+    ", auth (credentials, tokens, keys), none (no personal data). Erasure: delete, anonymize, keep-pseudonymous (kept, linked only by an id) or n/a.": ", autentimine (sisselogimisandmed, pääsmed ja võtmed), isikuandmed puuduvad. Kustutamine — Kustuta, anonüümista, säilitatakse pseudonüümi all (keep-pseudonymous, andmed säilitatakse seotuna ainult tunnuse kaudu), ei kohaldu.",
+    "199 collections": "199 kogumit",
+    ", 136 of them with personal data.": ", neist 136 sisaldavad isikuandmeid.",
+    "Health data": "Terviseandmed",
+    "Financial data": "Finantsandmed"
   }
 }

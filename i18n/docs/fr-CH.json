@@ -553,6 +553,12 @@
     "consent": "consentement",
     "legal obligation": "obligation légale",
     "Erasure": "Effacement",
-    "n/a": "sans objet"
+    "n/a": "sans objet",
+    "Categories: identity (who a person is), contact (e-mail and other addresses), network (IP addresses, devices), usage (what a person did and when), content (what a person wrote or uploaded),": "Catégories — identité (qui est la personne), coordonnées (adresses électroniques et autres adresses), données réseau (adresses IP et appareils), données d’utilisation (ce que la personne a fait et quand), contenu (ce que la personne a écrit ou téléversé),",
+    ", auth (credentials, tokens, keys), none (no personal data). Erasure: delete, anonymize, keep-pseudonymous (kept, linked only by an id) or n/a.": ", authentification (identifiants, jetons et clés), aucune donnée personnelle. Effacement — Supprimer, anonymiser, conservation sous pseudonyme (keep-pseudonymous, données conservées et reliées uniquement par un identifiant), sans objet.",
+    "199 collections": "199 collections de données",
+    ", 136 of them with personal data.": ", dont 136 contenant des données personnelles.",
+    "Health data": "Données de santé",
+    "Financial data": "Données financières"
   }
 }

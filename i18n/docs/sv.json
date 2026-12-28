@@ -744,6 +744,12 @@
     "consent": "samtycke",
     "legal obligation": "rättslig förpliktelse",
     "Erasure": "Radering",
-    "n/a": "ej tillämpligt"
+    "n/a": "ej tillämpligt",
+    "Categories: identity (who a person is), contact (e-mail and other addresses), network (IP addresses, devices), usage (what a person did and when), content (what a person wrote or uploaded),": "Kategorier — identitet (vem personen är), kontaktuppgifter (e-postadresser och andra adresser), nätverksdata (IP-adresser och enheter), användningsdata (vad personen gjorde och när), innehåll (vad personen skrev eller laddade upp),",
+    ", auth (credentials, tokens, keys), none (no personal data). Erasure: delete, anonymize, keep-pseudonymous (kept, linked only by an id) or n/a.": ", autentisering (inloggningsuppgifter, token och nycklar), inga personuppgifter. Radering — Ta bort, anonymisera, behåll i pseudonymiserad form (keep-pseudonymous, uppgifterna sparas och kopplas endast via ett id), ej tillämpligt.",
+    "199 collections": "199 samlingar",
+    ", 136 of them with personal data.": ", varav 136 med personuppgifter.",
+    "Health data": "Hälsouppgifter",
+    "Financial data": "Ekonomiska uppgifter"
   }
 }

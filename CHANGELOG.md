@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the personal data inventory summary and category explanations in European languages. Check searches across the collection counts and emphasized terms. Thanks to xet7.
+
 - Translate the data inventory headers, personal data categories, legal bases and erasure options in European languages. Search combined categories across bold text. Thanks to xet7.
 
 - Translate all twelve synchronization rule journal descriptions in the European data inventories using the board’s current action names. Thanks to xet7.

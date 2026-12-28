@@ -416,6 +416,12 @@
     "consent": "samtykke",
     "legal obligation": "rettslig forpliktelse",
     "Erasure": "Sletting",
-    "n/a": "ikke aktuelt"
+    "n/a": "ikke aktuelt",
+    "Categories: identity (who a person is), contact (e-mail and other addresses), network (IP addresses, devices), usage (what a person did and when), content (what a person wrote or uploaded),": "Kategorier — identitet (hvem personen er), kontaktopplysninger (e-postadresser og andre adresser), nettverksdata (IP-adresser og enheter), bruksdata (hva personen gjorde og når), innhold (hva personen skrev eller lastet opp),",
+    ", auth (credentials, tokens, keys), none (no personal data). Erasure: delete, anonymize, keep-pseudonymous (kept, linked only by an id) or n/a.": ", autentisering (påloggingsinformasjon, tokener og nøkler), ingen personopplysninger. Sletting — Slett, anonymiser, behold under pseudonym (keep-pseudonymous, opplysningene beholdes og knyttes bare til en ID), ikke aktuelt.",
+    "199 collections": "199 samlinger",
+    ", 136 of them with personal data.": ", hvorav 136 med personopplysninger.",
+    "Health data": "Helseopplysninger",
+    "Financial data": "Finansielle opplysninger"
   }
 }
