@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the document, design, code and map link rows in the bookmark guide across 88 European language variants. Verify service names, map parameters and bilingual searches. Thanks to xet7.
+
 - Translate the sharing link introduction, table headings and video bookmark formats in 88 European language variants. Check bilingual search and spacing around short video links. Thanks to xet7.
 
 - Complete the embedded sign-in and browser restrictions paragraph in the remaining 50 European language variants. Require translated preview instructions and bilingual search results for all 88 European catalogs. Thanks to xet7.

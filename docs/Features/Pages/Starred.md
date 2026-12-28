@@ -118,7 +118,7 @@ these link formats and loads the provider's embedded viewer.
 | Figma, Canva | Designs, Figma boards and prototypes, Canva view links |
 | CodePen, JSFiddle | Pens and fiddles |
 | OpenStreetMap | Map links with `#map=zoom/latitude/longitude` and optional markers |
-| Google Maps | Searches with `q` or `query` on `www.google.com/maps` |
+| Google Maps | Searches with `q` or `query` at the address `www.google.com/maps` |
 
 YouTube uses `www.youtube-nocookie.com`. A time such as `?t=1m5s`
 requests playback from 65 seconds when you press Play. Embedded

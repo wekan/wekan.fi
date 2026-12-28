@@ -200,7 +200,9 @@ try {
         'Type part of a name or address in', 'Star a board or a page', 'Open something you starred',
         'Manage the bookmark tiles', 'Drag a bookmark tile past another to reorder it.',
         'using the caret next to the header star.', 'Team kanban', 'Save and open a site',
-        'Supported links', 'Video recordings and clips', 'Shared recordings, talks and item details']) {
+        'Supported links', 'Video recordings and clips', 'Shared recordings, talks and item details',
+        'Document edit and view links, published form links and file views',
+        'Designs, Figma boards and prototypes, Canva view links', 'Pens and fiddles', 'Map links with']) {
         const label = bookmarkText(phrase);
         assert.ok(label && localized.get(bookmarks).body.includes(label), name + ' ' + phrase);
         check(label, localized, name, bookmarks);

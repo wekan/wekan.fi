@@ -978,3 +978,28 @@ test('European video bookmark rows preserve short domains, paths and identifiers
     if (name === 'fr') assert.ok(cells[1].endsWith('liens dai.ly.'));
   }
 });
+
+test('European document and map bookmark rows retain service names and map parameters', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="open-videos-maps-and-shared-documents">')[1].split('</table>')[0];
+  const rows = section.split('<tbody>')[1].split('<tr>').slice(6)
+    .map(row => row.split('<td>').slice(1).map(cell => cell.split('</td>')[0].replaceAll('<wbr>', '').split(/<[^>]+>/u)));
+  assert.equal(rows.length, 5);
+  const codes = ['#map=zoom/latitude/longitude', 'q', 'query', 'www.google.com/maps'];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    assert.match(t(rows[0][0][0]), /Google Docs, Sheets, Slides, Forms .+ Drive/u, name);
+    const cells = rows.map(([, parts]) => parts.map(part => {
+      if (!part || codes.includes(part)) return part;
+      assert.ok(t(part), name + ' ' + part);
+      return t(part);
+    }).join(''));
+    assert.match(cells[1], /Figma.*Canva/u, name);
+    assert.match(cells[2], /CodePen.*JSFiddle/u, name);
+    assert.ok(cells[3].includes(' ' + codes[0] + ' '), name);
+    assert.ok(cells[4].endsWith(' q ' + t('or') + ' query ' + t('at the address') + ' ' + codes[3]), name);
+  }
+});
