@@ -123,6 +123,34 @@ def build_translations(output)
       next if translation.strip.empty? || translation == source
       variants.fetch(source.downcase, []).each { |text| dictionary[text] ||= translation }
     end
+    # Reuse the board's action labels when a whole sync journal description
+    # has no translation. Only emit complete descriptions found on the site.
+    journal = catalog["wekan-fi-text-c6c12fa14e4c051dd715"]
+    if journal && journal.scan("__action__").one?
+      actions = {
+        "add-swimlane" => catalog["add-swimlane"],
+        "copy-card" => catalog["copyCardPopup-title"],
+        "create-card" => catalog["add-card"],
+        "link-card" => catalog["linkCardPopup-title"],
+        "move-card" => catalog["moveCardPopup-title"],
+        "move-card-to-board" => catalog["wekan-fi-text-2c43b5ac07d2244e6545"],
+        "move-all-cards" => catalog["wekan-fi-text-8a3c23af45bd25d9486d"],
+        "move-all-cards-to-board" => catalog["wekan-fi-text-5e90967798d28a63290a"],
+        "sort-list" => catalog["listsortPopup-title"],
+        "checklist item" => catalog["wekan-fi-text-f2525fa212f5b81eada3"],
+      }
+      checklist = catalog.values_at("add-checklist", "r-d-remove-checklist")
+      actions["checklist add/remove"] = checklist.join(" / ") if checklist.all? { |part| !part.to_s.strip.empty? }
+      fields = catalog.values_at("card-field-visibility", "members", "assignees", "labels", "notification-delivery-part-dates")
+      if fields.all? { |part| !part.to_s.strip.empty? }
+        actions["card field (members, assignees, labels, dates)"] = "#{fields.first} (#{fields.drop(1).join(', ')})"
+      end
+      actions.each do |action, label|
+        next if label.to_s.strip.empty?
+        source = "Durable, replay-safe journal of a Sync rule #{action} action."
+        dictionary[source] ||= journal.sub("__action__") { label } if variants.key?(source.downcase)
+      end
+    end
     # Full hand-translated labels take precedence over a template.
     advisories.each do |label, (key, match)|
       next if dictionary.key?(label)

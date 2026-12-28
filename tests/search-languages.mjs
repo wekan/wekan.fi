@@ -211,7 +211,10 @@ try {
     '/docs/DeveloperDocs/Adding-new-Snap-settings-to-code/');
   const inventory = '/docs/Compliance/Data-Inventory/';
   const inventoryHtml = readFileSync('_site' + inventory + 'index.html', 'utf8');
+  const journals = Object.values(english).filter(text => text.startsWith('Durable, replay-safe journal of a Sync rule '));
+  assert.equal(journals.length, 12);
   const storageNotes = [
+    ...journals.map(text => [text, []]),
     ['keep-pseudonymous', ['keep-pseudonymous']],
     [english['wekan-fi-text-08771b15adaafab8d9d8'], ['90', 'SYNC_RECEIPT_METADATA_DAYS']],
     [english['wekan-fi-text-50e726f6537f2c83a6cf'], ['activities']],
@@ -707,6 +710,7 @@ try {
       check('The main page of the docs/Features/Date folder', localized, name, folderPage);
       const field = translator(dictionary, inventory);
       const inventoryText = localized.get(inventory).body;
+      assert.equal(new Set(journals.map(field)).size, journals.length, name + ' distinct journal actions');
       for (const { label, literals, cells } of storageNotes) {
         const note = field(label);
         assert.ok(note && note !== label, name + ' ' + label);

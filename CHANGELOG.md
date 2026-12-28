@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate all twelve synchronization rule journal descriptions in the European data inventories using the board’s current action names. Thanks to xet7.
+
 - Translate synchronization log retention, pseudonymous storage and compaction notes in the European data inventories. Preserve searchable configuration names. Thanks to xet7.
 
 - Translate the data inventory’s legal bases, retention periods and source references in European languages. Thanks to xet7.

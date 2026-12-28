@@ -1895,3 +1895,31 @@ test('European advisory labels preserve version ranges, release candidates and s
       dict['Affected WeKan v8.33 and earlier'].replace('v8.33', ''), name);
   }
 });
+
+test('European sync journals use translated actions and resolve the action placeholder', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const template = 'wekan-fi-text-c6c12fa14e4c051dd715';
+  const journalKeys = new Map(Object.entries(english)
+    .filter(([, text]) => text.startsWith('Durable, replay-safe journal of a Sync rule '))
+    .map(([key, text]) => [text, key]));
+  for (const name of orderedCatalogs(require('../i18n/locales.json')).filter(n => region(n) === 'Europe')) {
+    const catalog = JSON.parse(fs.readFileSync('i18n/data/' + name + '.i18n.json', 'utf8'));
+    const dict = JSON.parse(read('i18n/' + name + '.json'));
+    assert.deepEqual(translationTokens(catalog[template]), translationTokens(english[template]), name);
+    for (const [action, keys] of [
+      ['move-card', ['moveCardPopup-title']],
+      ['checklist add/remove', ['add-checklist', 'r-d-remove-checklist']],
+      ['card field (members, assignees, labels, dates)',
+        ['card-field-visibility', 'members', 'assignees', 'labels', 'notification-delivery-part-dates']],
+    ]) {
+      const source = 'Durable, replay-safe journal of a Sync rule ' + action + ' action.';
+      const value = dict[source];
+      assert.ok(value && !value.includes('__action__'), name + ' ' + source);
+      const full = catalog[journalKeys.get(source)];
+      if (full && full !== source) assert.equal(value, full);
+      else for (const key of keys) assert.ok(value.includes(catalog[key]), name + ' ' + key);
+    }
+  }
+});
