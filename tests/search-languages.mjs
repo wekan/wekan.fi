@@ -392,6 +392,26 @@ try {
       check(translatedImport, localized, name, '/');
       check(homeImport, localized, name, '/');
       const translate = translator(dictionary, audit);
+      for (const [id, literals] of [
+        ['67459c0b4eaeb2b39f70', ['fill-translations']],
+        ['ce05ab8f293013019e17', []],
+        ['975352cc23a899fc05e9', []],
+        ['1073c6df410e05391d7b', ['JSON', 'title', 'description']],
+        ['3952a00ca1db1b4105c6', ['JSON', 'title', 'description']],
+        ['d6819fe6d10e3f08ccf5', ['JSON', 'title', 'description']],
+        ['a271aebbd5b235f3c97d', []],
+        ['08bcf702e338e4883c34', []],
+      ]) {
+        const source = english['wekan-fi-text-' + id];
+        const page = source === 'Source commit' ? '/docs/Features/Translations/Aromanian-Review/' : audit;
+        const text = translator(dictionary, page)(source);
+        assert.ok(text && localized.get(page)?.body.includes(text.replace(/\s+/gu, ' ')), name + ' ' + source);
+        for (const literal of literals) assert.ok(text.includes(literal), name + ' ' + literal);
+        if (id === '1073c6df410e05391d7b') {
+          check(text, localized, name, page);
+          check(source, localized, name, page);
+        }
+      }
       const translatedMatch = translate(exactMatch);
       assert.ok(translatedMatch, 'Missing explanation of identical translations in ' + name);
       check(translatedMatch, localized, name, audit);
