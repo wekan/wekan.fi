@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate table headings and values in administration reports, import guides, API references and platform comparisons across European languages. Check searches for translated card fields and pagination labels. Thanks to xet7.
+
 - Translate documentation folder introductions, related page links and security advisory headings across European languages. Test English and translated searches for both documentation and advisories. Thanks to xet7.
 
 - Translate Excel export steps, workbook layout and worksheet naming rules in European guides. Keep file extensions and translated text together in search results. Thanks to xet7.

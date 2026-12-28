@@ -147,6 +147,22 @@ try {
     if (region(name) === 'Europe') {
       assert.equal(guide('choose'), guide(', choose').replace(/^, /u, ''), name);
       assert.ok(localized.get(formats + 'Kanri/').body.includes('JSON ' + guide('choose') + ' Kanri'), name);
+      const problems = '/docs/Features/Admin-Panel/Problems/';
+      for (const [page, label] of [
+        [problems + 'Boards-Report/', 'Rows per page'],
+        [problems + 'RAM-usage/', 'How it is computed'],
+        [problems + 'CPU-usage/', 'What it does'],
+        [asana, 'Card title, description'],
+        [asana, 'Creation date'],
+        ['/docs/Platforms/FOSS/OS/OS-future-alternatives/AIX/', 'Auto/Internet mechanism'],
+      ]) {
+        const value = translator(dictionary, page)(label);
+        assert.ok(value && localized.get(page)?.body.includes(value), name + ' ' + label);
+        if (label === 'Rows per page' || label === 'Card title, description') {
+          check(value, localized, name, page);
+          check(label, localized, name, page);
+        }
+      }
       const folderPage = '/docs/Features/Date/';
       const folder = translator(dictionary, folderPage);
       const folderIntro = folder('The main page of the ') + 'docs/Features/Date' +

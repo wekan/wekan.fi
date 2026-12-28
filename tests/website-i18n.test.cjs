@@ -624,3 +624,12 @@ test('Chuvash Excel worksheet instructions use Cyrillic letters', () => {
     assert.doesNotMatch(text, /[ăĕç]/u);
   }
 });
+
+test('the location heading in data inventory does not translate a condition in prose', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const dictionary = JSON.parse(read('i18n/fi.json'));
+  const inventory = translator(dictionary, '/docs/Compliance/Data-Inventory/');
+  assert.equal(inventory('Where'), 'Missä');
+  assert.equal(inventory(' where '), undefined);
+  assert.equal(translator(dictionary, '/')('Where'), undefined);
+});
