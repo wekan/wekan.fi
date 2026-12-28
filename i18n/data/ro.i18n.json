@@ -8517,5 +8517,11 @@
   "wekan-fi-text-e731f3ad54d73da4d3c4": "categorie specială conform art. 9):",
   "wekan-fi-text-951a20bf48774e54499e": "Inventarul arată ce date personale păstrează fiecare colecție MongoDB, de ce, pentru cât timp și ce se întâmplă cu ele când se șterge persoana (vezi",
   "wekan-fi-text-16dcd802b51accab693f": "). Este punctul de plecare al evidenței activităților de prelucrare (",
-  "wekan-fi-text-ec94a57c2c8dffb49c3f": "art. 30 alin. (1)). Operatorul instanței completează evidența și stabilește temeiul juridic. Coloana este orientativă. Destinatarii depind de serviciile activate (server de e-mail, stocarea fișierelor, webhookuri și integrări)."
+  "wekan-fi-text-ec94a57c2c8dffb49c3f": "art. 30 alin. (1)). Operatorul instanței completează evidența și stabilește temeiul juridic. Coloana este orientativă. Destinatarii depind de serviciile activate (server de e-mail, stocarea fișierelor, webhookuri și integrări).",
+  "wekan-fi-text-0512eb07761bdfc13fdb": "verifică profilurile partajate și membrii importați.",
+  "wekan-fi-text-408c2fdedcc8eee72e7b": "Un utilizator autentificat putea vedea metoda de autentificare și ora ultimei conectări a altui cont.",
+  "wekan-fi-text-52fc2d67842f05dc38ee": "WeKan omite ambele câmpuri din profilurile partajate. Panourile identifică înregistrările provizorii importate pentru Remap User fără a dezvălui cum se autentifică membrii reali.",
+  "wekan-fi-text-5869cffb9fd3551ab03c": "Serverul alege câmpurile la fiecare solicitare de profil. Solicitările obișnuite nu se pot deosebi de încercările de a citi câmpurile omise.",
+  "wekan-fi-text-e2736ded910929e65061": "Previzualizările profilurilor afișau date de autentificare chiar și persoanelor fără permisiune. Profilurile membrilor panoului dezvăluiau și metoda de autentificare.",
+  "wekan-fi-text-e79f741634352d38ff7a": "ch-ammar-abid a raportat problema în privat prin GitHub și a arătat cum se reproduce."
 }

@@ -8522,5 +8522,11 @@
   "wekan-fi-text-e731f3ad54d73da4d3c4": "categoria particolare ai sensi dell’art. 9):",
   "wekan-fi-text-951a20bf48774e54499e": "L’inventario indica quali dati personali conserva ogni raccolta MongoDB, perché, per quanto tempo e che cosa accade ai dati quando si elimina una persona (vedi",
   "wekan-fi-text-16dcd802b51accab693f": "). È la base del registro delle attività di trattamento (",
-  "wekan-fi-text-ec94a57c2c8dffb49c3f": "art. 30(1)). Il gestore dell’istanza completa il registro e determina la base giuridica. La colonna è indicativa. I destinatari dipendono dai servizi attivi (server di posta, archiviazione dei file, webhook e integrazioni)."
+  "wekan-fi-text-ec94a57c2c8dffb49c3f": "art. 30(1)). Il gestore dell’istanza completa il registro e determina la base giuridica. La colonna è indicativa. I destinatari dipendono dai servizi attivi (server di posta, archiviazione dei file, webhook e integrazioni).",
+  "wekan-fi-text-0512eb07761bdfc13fdb": "verifica i profili condivisi e i membri importati.",
+  "wekan-fi-text-408c2fdedcc8eee72e7b": "Un utente autenticato poteva vedere il metodo di accesso e l’ora dell’ultima connessione di un altro account.",
+  "wekan-fi-text-52fc2d67842f05dc38ee": "WeKan omette entrambi i campi nei profili condivisi. Le bacheche identificano i segnaposto importati per Remap User senza rivelare come accedono i membri reali.",
+  "wekan-fi-text-5869cffb9fd3551ab03c": "Il server seleziona i campi a ogni richiesta del profilo. Le richieste ordinarie sono indistinguibili dai tentativi di leggere i campi omessi.",
+  "wekan-fi-text-e2736ded910929e65061": "Le anteprime dei profili mostravano informazioni di accesso anche a chi non era autorizzato a vederle. Anche i profili dei membri della bacheca rivelavano il metodo di accesso.",
+  "wekan-fi-text-e79f741634352d38ff7a": "ch-ammar-abid ha segnalato il problema privatamente su GitHub e ha mostrato come riprodurlo."
 }

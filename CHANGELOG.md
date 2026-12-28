@@ -1,6 +1,6 @@
 # Upcoming wekan.fi release
 
-- Add Finnish, German and Swedish translations of the LoginMetadataBleed report. Thanks to xet7.
+- Translate the LoginMetadataBleed report in all 88 European website catalogs and check English and translated searches for each passage. Thanks to xet7.
 
 - Translate board deletion and invoice retention conditions in the European personal data inventories. Check that the full conditions are searchable in both languages. Thanks to xet7.
 

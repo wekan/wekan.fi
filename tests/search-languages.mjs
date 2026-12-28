@@ -835,8 +835,11 @@ try {
       check('until deleted (no retention)', localized, name, inventory);
       check(field('defined:') + ' models/actions.js', localized, name, inventory);
       const hall = '/hall-of-fame/';
-      if (['fi', 'de', 'de_DE', 'de-AT', 'de-CH', 'sv'].includes(name)) {
+      {
         const target = hall + 'loginmetadatableed/';
+        for (const token of ['WeKan', 'Remap User', 'GitHub', 'ch-ammar-abid', 'tests/loginMetadataBleed.test.cjs']) {
+          assert.ok(localized.get(target).body.includes(token), name + ' ' + token);
+        }
         const report = translator(dictionary, target);
         for (const id of ['0512eb07761bdfc13fdb', '408c2fdedcc8eee72e7b', '52fc2d67842f05dc38ee',
           '5869cffb9fd3551ab03c', 'e2736ded910929e65061', 'e79f741634352d38ff7a']) {
