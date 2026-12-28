@@ -437,6 +437,22 @@
     "not stored": "не се съхранява",
     "single document": "един документ",
     "permanent": "постоянно",
-    "1 day": "1 ден"
+    "1 day": "1 ден",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 дни (при 0 данните се пазят) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "докато съществува таблото — маркираните като изтрити се изтриват окончателно след срока за съхранение (при 0 данните се пазят) (ATTACHMENTS_RETENTION_DAYS (Администраторски панел / Прикачени файлове / Срок на съхранение))",
+    "400 days (HISTORY_DAYS)": "400 дни (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 дни (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "както при „Одитен журнал“ — 365 дни (при 0 данните се пазят) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 дни (TTL според at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 дни (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "валидност 24 часа, почистване всеки час",
+    "30 days (TTL on startedAt)": "30 дни (TTL според startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 дни (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "уплътняване след 30 дни (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "текстът се изтрива при изпращане или отказ. Метаданни — уплътняване след 30 дни (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 най-нови записа за всеки потребител и табло",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "до изтриване на акаунта — записи за адресите при вход (365 дни (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "до изтриване на акаунта",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "както при „Прикачени файлове“ (ATTACHMENTS_RETENTION_DAYS (Администраторски панел / Прикачени файлове / Срок на съхранение))"
   }
 }

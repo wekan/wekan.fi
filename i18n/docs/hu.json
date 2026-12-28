@@ -438,6 +438,22 @@
     "not stored": "nincs tárolva",
     "single document": "egyetlen dokumentum",
     "permanent": "véglegesen",
-    "1 day": "1 nap"
+    "1 day": "1 nap",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 nap (0 esetén az adatok megmaradnak) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "a tábla fennállásáig — a töröltként megjelölt mellékletek a megőrzési idő letelte után végleg törlődnek (0 esetén az adatok megmaradnak) (ATTACHMENTS_RETENTION_DAYS (Adminisztrációs panel / Mellékletek / Megőrzés))",
+    "400 days (HISTORY_DAYS)": "400 nap (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 nap (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "a(z) „Ellenőrzési napló” szerint — 365 nap (0 esetén az adatok megmaradnak) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 nap (az at mező szerinti TTL)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 nap (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "24 óráig érvényes, óránkénti tisztítás",
+    "30 days (TTL on startedAt)": "30 nap (az startedAt mező szerinti TTL)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 nap (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "tömörítés 30 nap után (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "az üzenet törzse küldéskor vagy megszakításkor törlődik. Metaadatok — tömörítés 30 nap után (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "a legutóbbi 1000 bejegyzés felhasználónként és táblánként",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "a fiók törléséig — bejelentkezési címek bejegyzései (365 nap (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "a fiók törléséig",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "a(z) „Mellékletek” szerint (ATTACHMENTS_RETENTION_DAYS (Adminisztrációs panel / Mellékletek / Megőrzés))"
   }
 }

@@ -436,6 +436,22 @@
     "not stored": "pas enregistrat",
     "single document": "un sol document",
     "permanent": "de manièra permanenta",
-    "1 day": "1 jorn"
+    "1 day": "1 jorn",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 jorns (0 consèrva las donadas) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "tant que lo tablèu existís — los fichièrs junts marcats coma suprimits son escafats definitivament après lo periòde de conservacion (0 consèrva las donadas) (ATTACHMENTS_RETENTION_DAYS (Interfàcia d’admin / Pèças jonchas / Conservacion))",
+    "400 days (HISTORY_DAYS)": "400 jorns (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 jorns (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "coma dins «Jornal d’auditoria» — 365 jorns (0 consèrva las donadas) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 jorns (TTL segon at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 jorns (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "valid 24 oras, netejatge cada ora",
+    "30 days (TTL on startedAt)": "30 jorns (TTL segon startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 jorns (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "compactatge après 30 jorns (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "lo còs del messatge es suprimit a l’enviament o a l’anullacion. Metadonadas — compactatge après 30 jorns (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "las 1000 entradas mai recentas per utilizaire e tablèu",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "fins a la supression del compte — enregistraments de las adreças de connexion (365 jorns (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "fins a la supression del compte",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "coma dins «Pèças jonchas» (ATTACHMENTS_RETENTION_DAYS (Interfàcia d’admin / Pèças jonchas / Conservacion))"
   }
 }

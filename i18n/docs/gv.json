@@ -437,6 +437,22 @@
     "not stored": "cha nel eh er ny reayll",
     "single document": "un docamad",
     "permanent": "dy beayn",
-    "1 day": "1 laa"
+    "1 day": "1 laa",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 laa (ta 0 freayll yn fysseree) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "choud as ta'n boayrd ayn — ta coadanyn ceanglt cowrit myr scrysst er nyn scryssey son dy bragh lurg y traa freayll (ta 0 freayll yn fysseree) (ATTACHMENTS_RETENTION_DAYS (Panney reireyder / Coyrtyn / Freayll))",
+    "400 days (HISTORY_DAYS)": "400 laa (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 laa (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "myr ayns Lioar scrutaght — 365 laa (ta 0 freayll yn fysseree) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 laa (TTL rere at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 laa (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "mie son 24 oor, glenney dagh oor",
+    "30 days (TTL on startedAt)": "30 laa (TTL rere startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 laa (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "jeant ny sloo lurg 30 laa (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ta corp y chaghteraght er ny scryssey ec cur ny cur ass. Meta-fysseree — jeant ny sloo lurg 30 laa (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ny 1000 recortyssyn s'noa dagh ymmydeyr as boayrd",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "derrey vees y coontys scrysst — recortyssyn ennaidyn entreilys (365 laa (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "derrey vees y coontys scrysst",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "myr ayns Coyrtyn (ATTACHMENTS_RETENTION_DAYS (Panney reireyder / Coyrtyn / Freayll))"
   }
 }

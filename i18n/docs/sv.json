@@ -763,6 +763,22 @@
     "not stored": "lagras inte",
     "single document": "ett enda dokument",
     "permanent": "permanent lagring",
-    "1 day": "1 dag"
+    "1 day": "1 dag",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dagar (0 behåller uppgifterna) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "så länge tavlan finns — bilagor som markerats som borttagna raderas permanent efter lagringstiden (0 behåller uppgifterna) (ATTACHMENTS_RETENTION_DAYS (Administratörspanel / Bilagor / Lagringstid))",
+    "400 days (HISTORY_DAYS)": "400 dagar (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dagar (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "som under ”Granskningslogg” — 365 dagar (0 behåller uppgifterna) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dagar (TTL enligt at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dagar (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "giltig i 24 timmar, rensas varje timme",
+    "30 days (TTL on startedAt)": "30 dagar (TTL enligt startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dagar (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "komprimering efter 30 dagar (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "meddelandetexten tas bort när meddelandet skickas eller avbryts. Metadata — komprimering efter 30 dagar (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "de 1000 senaste posterna per användare och tavla",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "tills kontot tas bort — poster för inloggningsadresser (365 dagar (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "tills kontot tas bort",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "som under ”Bilagor” (ATTACHMENTS_RETENTION_DAYS (Administratörspanel / Bilagor / Lagringstid))"
   }
 }

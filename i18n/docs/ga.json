@@ -437,6 +437,22 @@
     "not stored": "ní stóráiltear é",
     "single document": "doiciméad amháin",
     "permanent": "go buan",
-    "1 day": "1 lá"
+    "1 day": "1 lá",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 lá (coimeádann 0 na sonraí) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "fad a bhíonn an clár ann — scriostar ceangaltáin atá marcáilte mar scriosta go buan tar éis na tréimhse coinneála (coimeádann 0 na sonraí) (ATTACHMENTS_RETENTION_DAYS (Painéal an Riarthóra / Ceangaltáin / Coinneáil))",
+    "400 days (HISTORY_DAYS)": "400 lá (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 lá (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "mar atá faoi “Loga iniúchta” — 365 lá (coimeádann 0 na sonraí) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 lá (TTL de réir at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 lá (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "bailí ar feadh 24 uair an chloig, glanadh gach uair",
+    "30 days (TTL on startedAt)": "30 lá (TTL de réir startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 lá (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "dlúthú tar éis 30 lá (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "scriostar corp na teachtaireachta nuair a sheoltar nó a chealaítear í. Meiteashonraí — dlúthú tar éis 30 lá (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "na 1000 iontráil is déanaí in aghaidh an úsáideora agus an chláir",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "go dtí go scriostar an cuntas — taifid ar sheoltaí sínithe isteach (365 lá (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "go dtí go scriostar an cuntas",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "mar atá faoi “Ceangaltáin” (ATTACHMENTS_RETENTION_DAYS (Painéal an Riarthóra / Ceangaltáin / Coinneáil))"
   }
 }

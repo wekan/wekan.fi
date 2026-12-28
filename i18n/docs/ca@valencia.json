@@ -433,6 +433,22 @@
     "not stored": "no es desa",
     "single document": "un sol document",
     "permanent": "permanentment",
-    "1 day": "1 dia"
+    "1 day": "1 dia",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dies (0 conserva les dades) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "mentre existeixi el tauler — els elements marcats com a suprimits s'eliminen definitivament quan acaba el termini de conservació (0 conserva les dades) (ATTACHMENTS_RETENTION_DAYS (Tauler d'administració / Adjunts / Retenció))",
+    "400 days (HISTORY_DAYS)": "400 dies (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dies (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "com a «Registre d'auditoria» — 365 dies (0 conserva les dades) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dies (TTL segons at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dies (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "vàlid durant 24 hores, neteja cada hora",
+    "30 days (TTL on startedAt)": "30 dies (TTL segons startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dies (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "compactació al cap de 30 dies (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "el cos del missatge s'elimina en enviar-lo o cancel·lar-lo. Metadades — compactació al cap de 30 dies (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "les 1000 entrades més recents per usuari i tauler",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "fins que se suprimeixi el compte — registres d'adreces d'inici de sessió (365 dies (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "fins que se suprimeixi el compte",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "com a «Adjunts» (ATTACHMENTS_RETENTION_DAYS (Tauler d'administració / Adjunts / Retenció))"
   }
 }

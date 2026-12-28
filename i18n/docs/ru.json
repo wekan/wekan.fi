@@ -481,6 +481,22 @@
     "not stored": "не хранится",
     "single document": "один документ",
     "permanent": "постоянно",
-    "1 day": "1 день"
+    "1 day": "1 день",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 дней (при 0 данные сохраняются) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "пока существует доска — помеченные как удалённые вложения удаляются окончательно по истечении срока хранения (при 0 данные сохраняются) (ATTACHMENTS_RETENTION_DAYS (Административная Панель / Вложения / Срок хранения))",
+    "400 days (HISTORY_DAYS)": "400 дней (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 дня (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "как в разделе «Журнал аудита» — 365 дней (при 0 данные сохраняются) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 дней (TTL по полю at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 дней (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "срок действия 24 часа, очистка каждый час",
+    "30 days (TTL on startedAt)": "30 дней (TTL по полю startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 дней (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "уплотнение через 30 дней (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "текст сообщения удаляется при отправке или отмене. Метаданные — уплотнение через 30 дней (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 последних записей для каждого пользователя и доски",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "до удаления учётной записи — записи адресов входа (365 дней (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "до удаления учётной записи",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "как в разделе «Вложения» (ATTACHMENTS_RETENTION_DAYS (Административная Панель / Вложения / Срок хранения))"
   }
 }

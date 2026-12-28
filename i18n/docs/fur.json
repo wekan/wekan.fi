@@ -437,6 +437,22 @@
     "not stored": "nol ven salvât",
     "single document": "un sôl document",
     "permanent": "in maniere permanente",
-    "1 day": "1 dì"
+    "1 day": "1 dì",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dîs (0 al conserve i dâts) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "fin che e esist la lavagne — i zontâts segnâts come eliminâts a vegnin eliminâts par simpri dopo dal timp di conservazion (0 al conserve i dâts) (ATTACHMENTS_RETENTION_DAYS (Panel di aministratôr / Alegâts / Conservazion))",
+    "400 days (HISTORY_DAYS)": "400 dîs (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dîs (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "come in «Regjistri di revision» — 365 dîs (0 al conserve i dâts) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dîs (TTL secont at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dîs (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "valit par 24 oris, netisie ogni ore",
+    "30 days (TTL on startedAt)": "30 dîs (TTL secont startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dîs (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "compatazion dopo di 30 dîs (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "il cuarp dal messaç al ven eliminât al inviament o al anulament. Metadâts — compatazion dopo di 30 dîs (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "lis 1000 vôs plui resintis par utent e lavagne",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "fin ae eliminazion dal account — regjistrazions des direzions di acès (365 dîs (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "fin ae eliminazion dal account",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "come in «Alegâts» (ATTACHMENTS_RETENTION_DAYS (Panel di aministratôr / Alegâts / Conservazion))"
   }
 }

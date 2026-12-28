@@ -437,6 +437,22 @@
     "not stored": "ווערט נישט אויפֿגעהיט",
     "single document": "איין דאָקומענט",
     "permanent": "אויף שטענדיק",
-    "1 day": "1 טאָג"
+    "1 day": "1 טאָג",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 טעג (0 היט אויף די דאַטן) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "אַזוי לאַנג ווי דאָס ברעט עקזיסטירט — בײַלאַגעס וואָס מע האָט באַצייכנט ווי אויסגעמעקט ווערן אויסגעמעקט אויף שטענדיק נאָכן אויפֿהיטונגס־טערמין (0 היט אויף די דאַטן) (ATTACHMENTS_RETENTION_DAYS (אַדמין פּאַנעל / אַטאַטשמאַנץ / אָפּהאַלטונג))",
+    "400 days (HISTORY_DAYS)": "400 טעג (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 טעג (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "ווי אין „אויפֿזיכט־זשורנאַל“ — 365 טעג (0 היט אויף די דאַטן) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 טעג (TTL לויט at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 טעג (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "גילטיק אויף 24 שעה, רייניקונג יעדע שעה",
+    "30 days (TTL on startedAt)": "30 טעג (TTL לויט startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 טעג (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "צונויפֿגעדריקט נאָך 30 טעג (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "דער טעקסט פֿון דער מעלדונג ווערט אויסגעמעקט בײַם שיקן אָדער אָפּזאָגן. מעטאַדאַטן — צונויפֿגעדריקט נאָך 30 טעג (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "די 1000 נײַסטע רעקאָרדס פֿאַר יעדן באַניצער און ברעט",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ביז מע מעקט אויס דעם חשבון — רעקאָרדס פֿון אַרײַנשרײַב־אַדרעסן (365 טעג (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "ביז מע מעקט אויס דעם חשבון",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ווי אין „אַטאַטשמאַנץ“ (ATTACHMENTS_RETENTION_DAYS (אַדמין פּאַנעל / אַטאַטשמאַנץ / אָפּהאַלטונג))"
   }
 }

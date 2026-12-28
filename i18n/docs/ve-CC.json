@@ -437,6 +437,22 @@
     "not stored": "no vien salvà",
     "single document": "un documento soło",
     "permanent": "par senpre",
-    "1 day": "1 dì"
+    "1 day": "1 dì",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dì (0 conserva i dati) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "fin che ghe xe ła toła — i ałegài segnài come scancełài se cava par senpre dopo el periodo de conservasion (0 conserva i dati) (ATTACHMENTS_RETENTION_DAYS (Paneło de aministrasion / Ałegati / Retensi))",
+    "400 days (HISTORY_DAYS)": "400 dì (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dì (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "come in «Rejistro de verìfega» — 365 dì (0 conserva i dati) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dì (TTL secondo at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dì (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "vàłido 24 ore, pułisia ogni ora",
+    "30 days (TTL on startedAt)": "30 dì (TTL secondo startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dì (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "se conpata dopo 30 dì (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "el testo del mesajio se scanceła co se manda o se anuła. Metadati — se conpata dopo 30 dì (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "łe 1000 voxe pì resenti par utente e toła",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "fin a ła scancelasion del conto — rejistri dei indirisi de aceso (365 dì (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "fin a ła scancelasion del conto",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "come in «Ałegati» (ATTACHMENTS_RETENTION_DAYS (Paneło de aministrasion / Ałegati / Retensi))"
   }
 }

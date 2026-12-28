@@ -437,6 +437,22 @@
     "not stored": "ùn hè micca arregistratu",
     "single document": "un solu ducumentu",
     "permanent": "in permanenza",
-    "1 day": "1 ghjornu"
+    "1 day": "1 ghjornu",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 ghjorni (0 cunserva i dati) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "finch'è u tavulone esiste — l'elementi marcati cum'è squassati sò eliminati definitivamente dopu à u periodu di cunservazione (0 cunserva i dati) (ATTACHMENTS_RETENTION_DAYS (Pannellu d'amministratore / Alligati / Cunservazione))",
+    "400 days (HISTORY_DAYS)": "400 ghjorni (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 ghjorni (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "cum'è in «Registru d'audit» — 365 ghjorni (0 cunserva i dati) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 ghjorni (TTL secondu at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 ghjorni (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "validu 24 ore, pulizia ogni ora",
+    "30 days (TTL on startedAt)": "30 ghjorni (TTL secondu startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 ghjorni (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "cumpattazione dopu à 30 ghjorni (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "u corpu di u messagiu hè squassatu à l'inviu o à l'annullamentu. Metadati — cumpattazione dopu à 30 ghjorni (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "e 1000 entrate più recente per utilizatore è tavulone",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "finu à a squassatura di u contu — registri di l'indirizzi di cunnessione (365 ghjorni (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "finu à a squassatura di u contu",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "cum'è in «Alligati» (ATTACHMENTS_RETENTION_DAYS (Pannellu d'amministratore / Alligati / Cunservazione))"
   }
 }

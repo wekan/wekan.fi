@@ -437,6 +437,22 @@
     "not stored": "δεν αποθηκεύεται",
     "single document": "ένα έγγραφο",
     "permanent": "μόνιμα",
-    "1 day": "1 ημέρα"
+    "1 day": "1 ημέρα",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 ημέρες (το 0 διατηρεί τα δεδομένα) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "όσο υπάρχει ο πίνακας — τα συνημμένα που έχουν επισημανθεί ως διαγραμμένα αφαιρούνται οριστικά μετά την περίοδο διατήρησης (το 0 διατηρεί τα δεδομένα) (ATTACHMENTS_RETENTION_DAYS (Πίνακας διαχείρισης / Συνημμένα / Διατήρηση))",
+    "400 days (HISTORY_DAYS)": "400 ημέρες (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 ημέρες (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "όπως στο «Αρχείο ελέγχου» — 365 ημέρες (το 0 διατηρεί τα δεδομένα) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 ημέρες (TTL σύμφωνα με το at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 ημέρες (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "ισχύει για 24 ώρες, καθαρισμός κάθε ώρα",
+    "30 days (TTL on startedAt)": "30 ημέρες (TTL σύμφωνα με το startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 ημέρες (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "σύμπτυξη μετά από 30 ημέρες (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "το σώμα του μηνύματος διαγράφεται κατά την αποστολή ή την ακύρωση. Μεταδεδομένα — σύμπτυξη μετά από 30 ημέρες (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "οι 1000 πιο πρόσφατες εγγραφές ανά χρήστη και πίνακα",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "μέχρι τη διαγραφή του λογαριασμού — εγγραφές διευθύνσεων σύνδεσης (365 ημέρες (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "μέχρι τη διαγραφή του λογαριασμού",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "όπως στο «Συνημμένα» (ATTACHMENTS_RETENTION_DAYS (Πίνακας διαχείρισης / Συνημμένα / Διατήρηση))"
   }
 }

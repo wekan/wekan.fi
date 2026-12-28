@@ -476,6 +476,22 @@
     "not stored": "não é armazenado",
     "single document": "um único documento",
     "permanent": "permanente",
-    "1 day": "1 dia"
+    "1 day": "1 dia",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dias (0 mantém os dados) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "enquanto o quadro existir — os anexos marcados como eliminados são removidos definitivamente após o período de conservação (0 mantém os dados) (ATTACHMENTS_RETENTION_DAYS (Painel Administrativo / Anexos / Retenção))",
+    "400 days (HISTORY_DAYS)": "400 dias (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dias (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "como em «Registo de auditoria» — 365 dias (0 mantém os dados) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dias (TTL segundo at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dias (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "validade de 24 horas, limpeza a cada hora",
+    "30 days (TTL on startedAt)": "30 dias (TTL segundo startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dias (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "compactação após 30 dias (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "o corpo da mensagem é removido no envio ou cancelamento. Metadados — compactação após 30 dias (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "as 1000 entradas mais recentes por utilizador e quadro",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "até à eliminação da conta — registos de endereços de início de sessão (365 dias (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "até à eliminação da conta",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "como em «Anexos» (ATTACHMENTS_RETENTION_DAYS (Painel Administrativo / Anexos / Retenção))"
   }
 }

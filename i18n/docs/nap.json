@@ -437,6 +437,22 @@
     "not stored": "nun se sarva",
     "single document": "nu documento sulo",
     "permanent": "pe sempe",
-    "1 day": "1 juorno"
+    "1 day": "1 juorno",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 juorne (0 conserva 'e date) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "finché ce sta 'a lavagna — ll'allegate signate comme scancellate se levano pe sempe doppo 'o tiempo 'e cunservazione (0 conserva 'e date) (ATTACHMENTS_RETENTION_DAYS (Pannello 'e ll'ammenistratore / Allegate / Cunservazione))",
+    "400 days (HISTORY_DAYS)": "400 juorne (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 juorne (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "comme dint'a «Registro 'e cuntrollo» — 365 juorne (0 conserva 'e date) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 juorne (TTL secunno at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 juorne (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "vale 24 ore, pulizzia ogne ora",
+    "30 days (TTL on startedAt)": "30 juorne (TTL secunno startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 juorne (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "se cumpatta doppo 30 juorne (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "'o cuorpo d'o messaggio se scancella quanno se manna o s'annulla. Metadate — se cumpatta doppo 30 juorne (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "'e 1000 vvoce cchiù recente pe utente e lavagna",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "fino â scancellazione d'o cunto — reggistre 'e ll'indirizze d'accesso (365 juorne (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "fino â scancellazione d'o cunto",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "comme dint'a «Allegate» (ATTACHMENTS_RETENTION_DAYS (Pannello 'e ll'ammenistratore / Allegate / Cunservazione))"
   }
 }

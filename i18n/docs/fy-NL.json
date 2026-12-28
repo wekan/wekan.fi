@@ -432,6 +432,22 @@
     "not stored": "wurdt net bewarre",
     "single document": "ien dokumint",
     "permanent": "bliuwend",
-    "1 day": "1 dei"
+    "1 day": "1 dei",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dagen (0 behâldt de gegevens) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "salang't it boerd bestiet — taheakken markearre as wiske wurde nei de bewarperioade foargoed wiske (0 behâldt de gegevens) (ATTACHMENTS_RETENTION_DAYS (Adminpaniel / Taheaksels / Bewarring))",
+    "400 days (HISTORY_DAYS)": "400 dagen (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dagen (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "lykas by ‘Kontrôlelochboek’ — 365 dagen (0 behâldt de gegevens) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dagen (TTL neffens at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dagen (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "24 oeren jildich, elk oere skjinmakke",
+    "30 days (TTL on startedAt)": "30 dagen (TTL neffens startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dagen (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "komprimearje nei 30 dagen (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "de berjochtynhâld wurdt wiske by ferstjoeren of annulearjen. Metadata — komprimearje nei 30 dagen (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "de 1000 nijste yngongen per brûker en boerd",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "oant it akkount wiske wurdt — registraasjes fan oanmeldadressen (365 dagen (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "oant it akkount wiske wurdt",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "lykas by ‘Taheaksels’ (ATTACHMENTS_RETENTION_DAYS (Adminpaniel / Taheaksels / Bewarring))"
   }
 }

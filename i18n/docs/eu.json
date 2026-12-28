@@ -435,6 +435,22 @@
     "not stored": "ez da gordetzen",
     "single document": "dokumentu bakarra",
     "permanent": "betiko",
-    "1 day": "1 egun"
+    "1 day": "1 egun",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 egun (0 balioak datuak gordetzen ditu) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "taula dagoen bitartean — ezabatutzat markatutako eranskinak betiko ezabatzen dira kontserbazio-epea amaitzean (0 balioak datuak gordetzen ditu) (ATTACHMENTS_RETENTION_DAYS (Kudeaketa panela / Eranskinak / Atxikipena))",
+    "400 days (HISTORY_DAYS)": "400 egun (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 egun (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "«Auditoria-erregistroa» atalean bezala — 365 egun (0 balioak datuak gordetzen ditu) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 egun (TTL at eremuaren arabera)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 egun (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "24 orduko balioa, garbiketa orduro",
+    "30 days (TTL on startedAt)": "30 egun (TTL startedAt eremuaren arabera)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 egun (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "30 egunen buruan trinkotzen da (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "mezuaren gorputza bidaltzean edo bertan behera uztean ezabatzen da. Metadatuak — 30 egunen buruan trinkotzen da (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "erabiltzaile eta taula bakoitzeko azken 1000 sarrerak",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "kontua ezabatu arte — saioa hasteko helbideen erregistroak (365 egun (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "kontua ezabatu arte",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "«Eranskinak» atalean bezala (ATTACHMENTS_RETENTION_DAYS (Kudeaketa panela / Eranskinak / Atxikipena))"
   }
 }

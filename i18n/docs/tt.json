@@ -435,6 +435,22 @@
     "not stored": "сакланмый",
     "single document": "бер документ",
     "permanent": "даими",
-    "1 day": "1 көн"
+    "1 day": "1 көн",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 көн (0 булса мәгълүмат саклана) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "такта булган вакытта — бетерелгән дип билгеләнгән файллар саклау вакыты үткәч бөтенләй бетерелә (0 булса мәгълүмат саклана) (ATTACHMENTS_RETENTION_DAYS (Идарәче панеле / Кушымталар / Саклау вакыты))",
+    "400 days (HISTORY_DAYS)": "400 көн (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 көн (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "«Аудит журналы» бүлегендәге кебек — 365 көн (0 булса мәгълүмат саклана) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 көн (TTL at кыры буенча)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 көн (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "24 сәгать гамәлдә, һәр сәгать чистартыла",
+    "30 days (TTL on startedAt)": "30 көн (TTL startedAt кыры буенча)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 көн (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "30 көннән соң тыгызлана (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "хәбәр тексты җибәргәндә яки кире какканда бетерелә. Метамәгълүмат — 30 көннән соң тыгызлана (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "һәр кулланучы һәм такта өчен соңгы 1000 язма",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "хисап язмасы бетерелгәнче — системага керү адреслары язмалары (365 көн (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "хисап язмасы бетерелгәнче",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "«Кушымталар» бүлегендәге кебек (ATTACHMENTS_RETENTION_DAYS (Идарәче панеле / Кушымталар / Саклау вакыты))"
   }
 }

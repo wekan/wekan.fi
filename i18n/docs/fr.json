@@ -572,6 +572,22 @@
     "not stored": "aucun stockage",
     "single document": "un seul document",
     "permanent": "conservation permanente",
-    "1 day": "1 jour"
+    "1 day": "1 jour",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 jours (0 conserve les données) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "pendant toute la durée de vie du tableau — les pièces jointes marquées comme supprimées sont effacées définitivement à la fin de la durée de conservation (0 conserve les données) (ATTACHMENTS_RETENTION_DAYS (Panneau d'administration / Pièces jointes / Conservation))",
+    "400 days (HISTORY_DAYS)": "400 jours (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 jours (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "comme dans « Journal d'audit » — 365 jours (0 conserve les données) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 jours (TTL défini par at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 jours (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "validité de 24 heures, nettoyage toutes les heures",
+    "30 days (TTL on startedAt)": "30 jours (TTL défini par startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 jours (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "compactage après 30 jours (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "le corps du message est supprimé lors de l’envoi ou de l’annulation. Métadonnées — compactage après 30 jours (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "les 1000 entrées les plus récentes par utilisateur et par tableau",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "jusqu’à la suppression du compte — adresses de connexion enregistrées (365 jours (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "jusqu’à la suppression du compte",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "comme dans « Pièces jointes » (ATTACHMENTS_RETENTION_DAYS (Panneau d'administration / Pièces jointes / Conservation))"
   }
 }

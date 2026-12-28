@@ -436,6 +436,22 @@
     "not stored": "so njeskładuje",
     "single document": "jedyn dokument",
     "permanent": "trajnće",
-    "1 day": "1 dźeń"
+    "1 day": "1 dźeń",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dnjow (0 wobchowa daty) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "dotal, zo tafla eksistuje — přiwěški woznamjenjene jako zhašene so po składowanskej dobje na přeco zhašeja (0 wobchowa daty) (ATTACHMENTS_RETENTION_DAYS (Administraciski panel / Přiwěški / Składowanje))",
+    "400 days (HISTORY_DAYS)": "400 dnjow (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dnjej (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "kaž pod „Rewiziski protokol“ — 365 dnjow (0 wobchowa daty) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dnjow (TTL po at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dnjow (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "24 hodźin płaćiwe, čisćenje kóždu hodźinu",
+    "30 days (TTL on startedAt)": "30 dnjow (TTL po startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dnjow (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "zhusćenje po 30 dnjach (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "tekst powěsće so při wotpósłanju abo přetorhnjenju zhaša. Metadaty — zhusćenje po 30 dnjach (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 najnowšich zapiskow za kóždeho wužiwarja a taflu",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "hač do hašenja konta — zapiski přizjewjenskich adresow (365 dnjow (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "hač do hašenja konta",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kaž pod „Přiwěški“ (ATTACHMENTS_RETENTION_DAYS (Administraciski panel / Přiwěški / Składowanje))"
   }
 }

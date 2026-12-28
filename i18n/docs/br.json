@@ -439,6 +439,22 @@
     "not stored": "ne vez ket enrollet",
     "single document": "un teul hepken",
     "permanent": "da viken",
-    "1 day": "1 devezh"
+    "1 day": "1 devezh",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 devezh (0 a vir ar roadennoù) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "keit ha ma vo an daolenn — ar re merket da vezañ diverket a vez diverket da vat goude an amzer mirout (0 a vir ar roadennoù) (ATTACHMENTS_RETENTION_DAYS (Bord d'arontre / Stagadennoù / Mirerezh))",
+    "400 days (HISTORY_DAYS)": "400 devezh (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 zevezh (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "evel e Marilh aodit — 365 devezh (0 a vir ar roadennoù) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 devezh (TTL hervez at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 devezh (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "talvoudek e-pad 24 eur, naetaat bep eur",
+    "30 days (TTL on startedAt)": "30 devezh (TTL hervez startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 devezh (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "gwaskañ goude 30 devezh (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "diverket e vez korf ar gemennadenn pa vez kaset pe nullet. Metaroadennoù — gwaskañ goude 30 devezh (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "an 1000 enmoned nevesañ dre implijer ha taolenn",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "betek ma vo diverket ar gont — enrolladennoù ar chomlec’hioù kevreañ (365 devezh (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "betek ma vo diverket ar gont",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "evel e Stagadennoù (ATTACHMENTS_RETENTION_DAYS (Bord d'arontre / Stagadennoù / Mirerezh))"
   }
 }

@@ -437,6 +437,22 @@
     "not stored": "no s'alza",
     "single document": "un solo documento",
     "permanent": "permanentmén",
-    "1 day": "1 día"
+    "1 day": "1 día",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 días (0 conserva os datos) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "mientres exista o tablero — os marcaus como eliminaus se borran definitivament dimpués d'o plazo de conservación (0 conserva os datos) (ATTACHMENTS_RETENTION_DAYS (Panel d'administrador / Adchuntos / Retención))",
+    "400 days (HISTORY_DAYS)": "400 días (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 días (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "igual que en Rechistro d'auditoría — 365 días (0 conserva os datos) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 días (TTL seguntes at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 días (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "valido 24 horas, limpieza cada hora",
+    "30 days (TTL on startedAt)": "30 días (TTL seguntes startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 días (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "compactación dimpués de 30 días (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "se borra o cuerpo en ninviar u cancelar. Metadatos — compactación dimpués de 30 días (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "as 1000 dentradas mas recients por usuario y tablero",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "dica que s'elimine a cuenta — rechistros d'adrezas d'acceso (365 días (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "dica que s'elimine a cuenta",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "igual que en Adchuntos (ATTACHMENTS_RETENTION_DAYS (Panel d'administrador / Adchuntos / Retención))"
   }
 }

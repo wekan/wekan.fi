@@ -437,6 +437,22 @@
     "not stored": "ny vydh gwithys",
     "single document": "unn skrifen",
     "permanent": "bys vykken",
-    "1 day": "1 dydh"
+    "1 day": "1 dydh",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dydh (0 a with an data) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "hed ma'n bord ow pos — an restrennow stag merkys rag dilea a vydh dileys bys vykken wosa an termen gwithans (0 a with an data) (ATTACHMENTS_RETENTION_DAYS (Panel an menystrer / Stagellow / Gwitha))",
+    "400 days (HISTORY_DAYS)": "400 dydh (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dydh (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "kepar hag yn Kovnotennow checkyans — 365 dydh (0 a with an data) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dydh (TTL herwydh at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dydh (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "gwir rag 24 eur, glanhe pub eur",
+    "30 days (TTL on startedAt)": "30 dydh (TTL herwydh startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dydh (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "kelmys yn tynn wosa 30 dydh (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "korf an messach a vydh dileys orth danvon po hedhya. Metadata — kelmys yn tynn wosa 30 dydh (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "an 1000 desedhek nowyttha pub usyer ha bord",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "bys diw dhe vos dileys an akont — kovadhow trigvaow omgelmi (365 dydh (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "bys diw dhe vos dileys an akont",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kepar hag yn Stagellow (ATTACHMENTS_RETENTION_DAYS (Panel an menystrer / Stagellow / Gwitha))"
   }
 }

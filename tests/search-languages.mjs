@@ -216,6 +216,11 @@ try {
   const categories = new Set([...inventoryHtml.matchAll(/<tr>\s*<td>.*?<\/td>\s*<td>(.*?)<\/td>/gu)]
     .map(match => match[1].replace(/<\/?strong>/gu, '')));
   assert.ok(categories.has('financial, identity, contact') && categories.has('usage, financial'));
+  const numericRetention = new Set([...inventoryHtml.matchAll(/<tr>([\s\S]*?)<\/tr>/gu)]
+    .map(row => [...row[1].matchAll(/<td>(.*?)<\/td>/gu)][5]?.[1])
+    .filter(text => text && /\d/u.test(text)));
+  assert.ok(numericRetention.has('2 days (collectionTTL 172800 s)'));
+  assert.ok(numericRetention.has('365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)'));
   const journals = Object.values(english).filter(text => text.startsWith('Durable, replay-safe journal of a Sync rule '));
   assert.equal(journals.length, 12);
   const storageNotes = [
@@ -715,6 +720,19 @@ try {
       check('The main page of the docs/Features/Date folder', localized, name, folderPage);
       const field = translator(dictionary, inventory);
       const inventoryText = localized.get(inventory).body;
+      for (const source of numericRetention) {
+        const value = field(source);
+        assert.ok(value && inventoryText.includes(value), name + ' ' + source);
+        assert.deepEqual(value.match(/\d+/gu), source.match(/\d+/gu), name + ' ' + source);
+        for (const token of source.match(/\b(?:[A-Z_]{3,}|collectionTTL|startedAt|at)\b/gu) || []) {
+          assert.ok(value.includes(token), name + ' ' + token);
+        }
+        check(value, localized, name, inventory);
+        check(source, localized, name, inventory);
+      }
+      for (const key of ['until account erasure', english['wekan-fi-text-51d850f407960c6f6fda']]) {
+        assert.ok(field(key) && inventoryText.includes(field(key)), name + ' ' + key);
+      }
       const lifetimes = ['card lifetime', 'instance lifetime', 'attachment lifetime', 'list lifetime'];
       assert.equal(new Set(lifetimes.map(field)).size, lifetimes.length, name + ' distinct lifetimes');
       const noExpiry = 'until deleted (no TTL by design)';

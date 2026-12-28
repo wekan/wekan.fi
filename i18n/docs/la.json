@@ -437,6 +437,22 @@
     "not stored": "non servatur",
     "single document": "unum documentum",
     "permanent": "in perpetuum",
-    "1 day": "1 dies"
+    "1 day": "1 dies",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dies (0 data servat) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "dum tabula exstat — documenta adnexa ad deletionem notata post tempus conservationis omnino delentur (0 data servat) (ATTACHMENTS_RETENTION_DAYS (Tabula administratoris / Adiuncta / Retentio))",
+    "400 days (HISTORY_DAYS)": "400 dies (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dies (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "ut in «Acta recognitionis» — 365 dies (0 data servat) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dies (TTL secundum at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dies (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "valet 24 horas, purgatur singulis horis",
+    "30 days (TTL on startedAt)": "30 dies (TTL secundum startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dies (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "contrahitur post 30 dies (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "corpus nuntii deletur cum mittitur vel revocatur. Metadata — contrahitur post 30 dies (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 inscriptiones novissimae pro quoque utente et quaque tabula",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "donec ratio utentis deleatur — inscriptiones adituum (365 dies (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "donec ratio utentis deleatur",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ut in «Adiuncta» (ATTACHMENTS_RETENTION_DAYS (Tabula administratoris / Adiuncta / Retentio))"
   }
 }

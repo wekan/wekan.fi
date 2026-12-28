@@ -437,6 +437,22 @@
     "not stored": "ei salvestata",
     "single document": "üks dokument",
     "permanent": "püsivalt",
-    "1 day": "1 päev"
+    "1 day": "1 päev",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 päeva (0 jätab andmed alles) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kuni tahvel on olemas — kustutatuks märgitud manused eemaldatakse jäädavalt pärast säilitustähtaja lõppu (0 jätab andmed alles) (ATTACHMENTS_RETENTION_DAYS (Administraatori paneel / Lisad / Säilitamine))",
+    "400 days (HISTORY_DAYS)": "400 päeva (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 päeva (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "nagu jaotises „Auditilogi“ — 365 päeva (0 jätab andmed alles) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 päeva (TTL välja at järgi)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 päeva (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "kehtib 24 tundi, puhastus iga tund",
+    "30 days (TTL on startedAt)": "30 päeva (TTL välja startedAt järgi)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 päeva (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "tihendamine 30 päeva pärast (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "sõnumi sisu kustutatakse saatmisel või tühistamisel. Metaandmed — tihendamine 30 päeva pärast (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 uusimat kirjet kasutaja ja tahvli kohta",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "kuni konto kustutamiseni — sisselogimisaadresside kirjed (365 päeva (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "kuni konto kustutamiseni",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "nagu jaotises „Lisad“ (ATTACHMENTS_RETENTION_DAYS (Administraatori paneel / Lisad / Säilitamine))"
   }
 }

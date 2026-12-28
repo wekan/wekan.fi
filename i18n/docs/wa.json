@@ -438,6 +438,22 @@
     "not stored": "nén wårdé",
     "single document": "on seu documint",
     "permanent": "po todi",
-    "1 day": "1 djoû"
+    "1 day": "1 djoû",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 djoûs (0 wåde les dnêyes) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "tant ki l' tåvlea egzistêye — les pîces atatchêyes markêyes come disfacêyes sont oistêyes po todi après l' termene di wårdaedje (0 wåde les dnêyes) (ATTACHMENTS_RETENTION_DAYS (Panel administratife / Pîces djondowes / Wårdaedje))",
+    "400 days (HISTORY_DAYS)": "400 djoûs (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 djoûs (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "come dins «Djournå d' controle» — 365 djoûs (0 wåde les dnêyes) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 djoûs (TTL sorlon at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 djoûs (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "valåbe 24 eures, rinaedje totes les eures",
+    "30 days (TTL on startedAt)": "30 djoûs (TTL sorlon startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 djoûs (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "rasseré après 30 djoûs (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "li coir do messaedje est disfacé a l' evoyaedje ou a l' anulåcion. Metadnêyes — rasseré après 30 djoûs (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "les 1000 dierinnès intrêyes pa uzeu et pa tåvlea",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "djusqu' å disfaçaedje do conte — intrêyes des adresses d'intrêye (365 djoûs (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "djusqu' å disfaçaedje do conte",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "come dins «Pîces djondowes» (ATTACHMENTS_RETENTION_DAYS (Panel administratife / Pîces djondowes / Wårdaedje))"
   }
 }

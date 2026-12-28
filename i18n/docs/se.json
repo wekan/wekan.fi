@@ -438,6 +438,22 @@
     "not stored": "ii vurkejuvvo",
     "single document": "okta dokumeanta",
     "permanent": "bistevaččat",
-    "1 day": "1 beaivi"
+    "1 day": "1 beaivi",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 beaivvi (0 seailluha dieđuid) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "nu guhká go távval lea — mielddusat mat leat merkejuvvon sihkkojuvvon sihkkojuvvojit áibbas seailluhanáiggi maŋŋá (0 seailluha dieđuid) (ATTACHMENTS_RETENTION_DAYS (Hálddašeaddjipanela / Mildosat / Seailluheapmi))",
+    "400 days (HISTORY_DAYS)": "400 beaivvi (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 beaivvi (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "nugo oasis «Dárkkistanloggen» — 365 beaivvi (0 seailluha dieđuid) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 beaivvi (TTL at mielde)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 beaivvi (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "fámus 24 diimmu, buhtisteapmi juohke diimmu",
+    "30 days (TTL on startedAt)": "30 beaivvi (TTL startedAt mielde)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 beaivvi (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "čoahkkáigeassu 30 beaivvi maŋŋá (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "dieđu teaksta sihkkojuvvo go dat sáddejuvvo dahje gaskkalduhttojuvvo. Metadieđut — čoahkkáigeassu 30 beaivvi maŋŋá (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 ođđaseamos merkejumi juohke geavaheaddjái ja távvalii",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "konta sihkkuma rádjái — sisačálihančujuhusaid merkemat (365 beaivvi (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "konta sihkkuma rádjái",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "nugo oasis «Mildosat» (ATTACHMENTS_RETENTION_DAYS (Hálddašeaddjipanela / Mildosat / Seailluheapmi))"
   }
 }

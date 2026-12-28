@@ -436,6 +436,22 @@
     "not stored": "gëtt net gespäichert",
     "single document": "een Dokument",
     "permanent": "dauerhaft",
-    "1 day": "1 Dag"
+    "1 day": "1 Dag",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 Deeg (0 behält d'Donnéeën) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "soulaang den Tableau besteet — als geläscht markéiert Unhäng ginn nom Oflaf vun der Späicherfrist definitiv geläscht (0 behält d'Donnéeën) (ATTACHMENTS_RETENTION_DAYS (Admin-Panel / Unhäng / Opbewahrung))",
+    "400 days (HISTORY_DAYS)": "400 Deeg (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 Deeg (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "wéi ënner „Audit-Protokoll“ — 365 Deeg (0 behält d'Donnéeën) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 Deeg (TTL no at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 Deeg (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "24 Stonne gülteg, all Stonn gëtt opgeraumt",
+    "30 days (TTL on startedAt)": "30 Deeg (TTL no startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 Deeg (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "Kompriméierung no 30 Deeg (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "de Messageinhalt gëtt beim Schécken oder Ofbrieche geläscht. Metadaten — Kompriméierung no 30 Deeg (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "déi 1000 neisten Entréeë pro Benotzer an Tableau",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "bis de Kont geläscht gëtt — Entréeë vun Umeldungsadressen (365 Deeg (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "bis de Kont geläscht gëtt",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "wéi ënner „Unhäng“ (ATTACHMENTS_RETENTION_DAYS (Admin-Panel / Unhäng / Opbewahrung))"
   }
 }

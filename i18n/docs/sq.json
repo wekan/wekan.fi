@@ -438,6 +438,22 @@
     "not stored": "nuk ruhet",
     "single document": "një dokument i vetëm",
     "permanent": "përgjithmonë",
-    "1 day": "1 ditë"
+    "1 day": "1 ditë",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 ditë (0 i ruan të dhënat) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "për sa kohë ekziston tabela — bashkëngjitjet e shënuara si të fshira hiqen përgjithmonë pas afatit të ruajtjes (0 i ruan të dhënat) (ATTACHMENTS_RETENTION_DAYS (Paneli i administratorit / Bashkëngjitjet / Ruajtja))",
+    "400 days (HISTORY_DAYS)": "400 ditë (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 ditë (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "si te “Regjistri i auditimit” — 365 ditë (0 i ruan të dhënat) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 ditë (TTL sipas at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 ditë (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "vlen 24 orë, pastrim çdo orë",
+    "30 days (TTL on startedAt)": "30 ditë (TTL sipas startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 ditë (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ngjeshje pas 30 ditësh (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "trupi i mesazhit hiqet kur dërgohet ose anulohet. Metatëdhëna — ngjeshje pas 30 ditësh (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 zërat më të rinj për përdorues dhe tabelë",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "deri në fshirjen e llogarisë — regjistrime të adresave të hyrjes (365 ditë (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "deri në fshirjen e llogarisë",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "si te “Bashkëngjitjet” (ATTACHMENTS_RETENTION_DAYS (Paneli i administratorit / Bashkëngjitjet / Ruajtja))"
   }
 }

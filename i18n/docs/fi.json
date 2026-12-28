@@ -1213,6 +1213,22 @@
     "not stored": "ei tallenneta",
     "single document": "yksi dokumentti",
     "permanent": "pysyvästi",
-    "1 day": "1 päivä"
+    "1 day": "1 päivä",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 päivää (0 säilyttää tiedot) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "taulun elinkaaren ajan — poistetuiksi merkityt liitetiedostot poistetaan pysyvästi säilytysajan päätyttyä (0 säilyttää tiedot) (ATTACHMENTS_RETENTION_DAYS (Hallintapaneeli / Liitetiedostot / Säilytysaika))",
+    "400 days (HISTORY_DAYS)": "400 päivää (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 päivää (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "kuten kohdassa ”Tarkastusloki” — 365 päivää (0 säilyttää tiedot) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 päivää (TTL määräytyy at-kentästä)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 päivää (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "voimassa 24 tuntia, siivous tunnin välein",
+    "30 days (TTL on startedAt)": "30 päivää (TTL määräytyy startedAt-kentästä)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 päivää (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "tiivistetään 30 päivän kuluttua (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "viestin sisältö poistetaan, kun viesti lähetetään tai lähetys perutaan. Metatiedot — tiivistetään 30 päivän kuluttua (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 uusinta merkintää käyttäjää ja taulua kohden",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "tilin poistamiseen asti — kirjautumisosoitteiden merkinnät (365 päivää (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "tilin poistamiseen asti",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kuten kohdassa ”Liitetiedostot” (ATTACHMENTS_RETENTION_DAYS (Hallintapaneeli / Liitetiedostot / Säilytysaika))"
   }
 }

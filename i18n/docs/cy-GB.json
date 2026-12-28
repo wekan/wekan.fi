@@ -437,6 +437,22 @@
     "not stored": "ni chaiff ei storio",
     "single document": "un ddogfen",
     "permanent": "yn barhaol",
-    "1 day": "1 diwrnod"
+    "1 day": "1 diwrnod",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 diwrnod (mae 0 yn cadw'r data) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "tra bo'r bwrdd yn bodoli — dilëir yr eitemau sydd wedi'u marcio i'w dileu yn barhaol ar ôl y cyfnod cadw (mae 0 yn cadw'r data) (ATTACHMENTS_RETENTION_DAYS (Panel Gweinyddol / Ymlyniadau / Cadw))",
+    "400 days (HISTORY_DAYS)": "400 diwrnod (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 ddiwrnod (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "fel yn “Log archwilio” — 365 diwrnod (mae 0 yn cadw'r data) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 diwrnod (TTL yn ôl at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 diwrnod (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "yn ddilys am 24 awr, glanhau bob awr",
+    "30 days (TTL on startedAt)": "30 diwrnod (TTL yn ôl startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 diwrnod (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "cywasgu ar ôl 30 diwrnod (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "dilëir corff y neges wrth anfon neu ganslo. Metadata — cywasgu ar ôl 30 diwrnod (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "y 1000 cofnod diweddaraf fesul defnyddiwr a bwrdd",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "nes dileu'r cyfrif — cofnodion cyfeiriadau mewngofnodi (365 diwrnod (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "nes dileu'r cyfrif",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "fel yn “Ymlyniadau” (ATTACHMENTS_RETENTION_DAYS (Panel Gweinyddol / Ymlyniadau / Cadw))"
   }
 }

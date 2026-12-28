@@ -435,6 +435,22 @@
     "not stored": "lagres ikke",
     "single document": "ett dokument",
     "permanent": "varig",
-    "1 day": "1 dag"
+    "1 day": "1 dag",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dager (0 beholder dataene) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "så lenge tavlen finnes — vedlegg som er merket som slettet, fjernes permanent etter lagringsperioden (0 beholder dataene) (ATTACHMENTS_RETENTION_DAYS (Admin-panel / Vedlegg / Oppbevaring))",
+    "400 days (HISTORY_DAYS)": "400 dager (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dager (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "som under «Revisjonslogg» — 365 dager (0 beholder dataene) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dager (TTL angitt av at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dager (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "gyldig i 24 timer, opprydding hver time",
+    "30 days (TTL on startedAt)": "30 dager (TTL angitt av startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dager (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "komprimering etter 30 dager (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "meldingsteksten fjernes ved sending eller avbrudd. Metadata — komprimering etter 30 dager (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "de 1000 nyeste oppføringene per bruker og tavle",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "til kontoen slettes — oppføringer for påloggingsadresser (365 dager (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "til kontoen slettes",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "som under «Vedlegg» (ATTACHMENTS_RETENTION_DAYS (Admin-panel / Vedlegg / Oppbevaring))"
   }
 }

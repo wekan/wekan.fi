@@ -2,6 +2,8 @@
 
 - Match the Release All configuration to the website changelog heading so version preparation can proceed. Thanks to xet7.
 
+- Translate the remaining numeric retention periods and limits in European data inventories. Check that the search index preserves each duration, field name and configuration variable. Thanks to xet7.
+
 - Translate retention periods in the European personal data inventories. Distinguish records with no TTL from those that expire at the time in expiresAt. Thanks to xet7.
 
 - Translate the personal data inventory introduction in European languages and check bilingual searches across the Compliance and GDPR links. Thanks to xet7.

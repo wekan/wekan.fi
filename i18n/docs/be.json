@@ -438,6 +438,22 @@
     "not stored": "не захоўваецца",
     "single document": "адзін дакумент",
     "permanent": "пастаянна",
-    "1 day": "1 дзень"
+    "1 day": "1 дзень",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 дзён (0 захоўвае даныя) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "пакуль існуе дошка — пазначаныя як выдаленыя знішчаюцца пасля заканчэння тэрміну захоўвання (0 захоўвае даныя) (ATTACHMENTS_RETENTION_DAYS (Панэль адміністратара / Укладанні / Тэрмін захоўвання))",
+    "400 days (HISTORY_DAYS)": "400 дзён (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 дні (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "як у раздзеле «Журнал аўдыту» — 365 дзён (0 захоўвае даныя) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 дзён (TTL паводле at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 дзён (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "дзейнічае 24 гадзіны, ачыстка штогадзіны",
+    "30 days (TTL on startedAt)": "30 дзён (TTL паводле startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 дзён (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ушчыльненне праз 30 дзён (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "тэкст паведамлення выдаляецца пры адпраўцы або скасаванні. Метаданыя — ушчыльненне праз 30 дзён (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 апошніх запісаў для кожнага карыстальніка і дошкі",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "да выдалення ўліковага запісу — запісы адрасоў уваходу (365 дзён (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "да выдалення ўліковага запісу",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "як у раздзеле «Укладанні» (ATTACHMENTS_RETENTION_DAYS (Панэль адміністратара / Укладанні / Тэрмін захоўвання))"
   }
 }

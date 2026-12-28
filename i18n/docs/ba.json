@@ -438,6 +438,22 @@
     "not stored": "һаҡланмай",
     "single document": "бер документ",
     "permanent": "даими",
-    "1 day": "1 көн"
+    "1 day": "1 көн",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 көн (0 булһа мәғлүмәт һаҡлана) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "таҡта булған саҡта — юйылған тип билдәләнгәндәр һаҡлау ваҡыты үткәс бөтөнләй юйыла (0 булһа мәғлүмәт һаҡлана) (ATTACHMENTS_RETENTION_DAYS (Идарасы панеле / Ҡушымталар / Һаҡлау срогы))",
+    "400 days (HISTORY_DAYS)": "400 көн (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 көн (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "Аудит журналы кеүек — 365 көн (0 булһа мәғлүмәт һаҡлана) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 көн (TTL at буйынса)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 көн (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "24 сәғәт ғәмәлдә, һәр сәғәт таҙартыла",
+    "30 days (TTL on startedAt)": "30 көн (TTL startedAt буйынса)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 көн (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "30 көндән һуң ҡыҫҡартыла (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "хәбәр тексы ебәргәндә йәки кире ҡаҡҡанда юйыла. Метамәғлүмәт — 30 көндән һуң ҡыҫҡартыла (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "һәр ҡулланыусы һәм таҡта өсөн һуңғы 1000 яҙма",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "иҫәп яҙмаһы юйылғанға тиклем — системаға инеү адрестары яҙмалары (365 көн (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "иҫәп яҙмаһы юйылғанға тиклем",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "Ҡушымталар кеүек (ATTACHMENTS_RETENTION_DAYS (Идарасы панеле / Ҡушымталар / Һаҡлау срогы))"
   }
 }

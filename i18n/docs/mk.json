@@ -437,6 +437,22 @@
     "not stored": "не се чува",
     "single document": "еден документ",
     "permanent": "трајно",
-    "1 day": "1 ден"
+    "1 day": "1 ден",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 дена (0 ги задржува податоците) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "додека постои таблата — прилозите означени како избришани се бришат трајно по истекот на рокот за чување (0 ги задржува податоците) (ATTACHMENTS_RETENTION_DAYS (Администраторски панел / Прикачени датотеки / Задржување))",
+    "400 days (HISTORY_DAYS)": "400 дена (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 дена (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "како во „Ревизиски дневник“ — 365 дена (0 ги задржува податоците) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 дена (TTL според at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 дена (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "важи 24 часа, чистење секој час",
+    "30 days (TTL on startedAt)": "30 дена (TTL според startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 дена (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "збивање по 30 дена (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "телото на пораката се брише при испраќање или откажување. Метаподатоци — збивање по 30 дена (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 најнови записи по корисник и табла",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "до бришење на сметката — записи за адресите при најава (365 дена (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "до бришење на сметката",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "како во „Прикачени датотеки“ (ATTACHMENTS_RETENTION_DAYS (Администраторски панел / Прикачени датотеки / Задржување))"
   }
 }

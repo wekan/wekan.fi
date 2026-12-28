@@ -437,6 +437,22 @@
     "not stored": "cha dèid a stòradh",
     "single document": "aon sgrìobhainn",
     "permanent": "gu buan",
-    "1 day": "1 latha"
+    "1 day": "1 latha",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 latha (gleidhidh 0 an dàta) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "fhad 's a bhios am bòrd ann — thèid ceanglachain comharraichte mar fheadhainn air an dubhadh às a thoirt air falbh gu buan às dèidh na h-ùine glèidhidh (gleidhidh 0 an dàta) (ATTACHMENTS_RETENTION_DAYS (Panail rianachd / Ceanglachain / Glèidheadh))",
+    "400 days (HISTORY_DAYS)": "400 latha (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 latha (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "mar ann an “Loga sgrùdaidh” — 365 latha (gleidhidh 0 an dàta) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 latha (TTL a rèir at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 latha (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "dligheach fad 24 uair a thìde, glanadh gach uair",
+    "30 days (TTL on startedAt)": "30 latha (TTL a rèir startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 latha (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "dùmhlachadh an dèidh 30 latha (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "thèid corp na teachdaireachd a dhubhadh às nuair a chuirear no a sguirear dhi. Meata-dàta — dùmhlachadh an dèidh 30 latha (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "na 1000 clàr as ùire gach cleachdaiche is bòrd",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "gus an dèid an cunntas a dhubhadh às — clàran sheòlaidhean clàraidh a-steach (365 latha (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "gus an dèid an cunntas a dhubhadh às",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "mar ann an “Ceanglachain” (ATTACHMENTS_RETENTION_DAYS (Panail rianachd / Ceanglachain / Glèidheadh))"
   }
 }

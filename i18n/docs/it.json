@@ -478,6 +478,22 @@
     "not stored": "non memorizzato",
     "single document": "un solo documento",
     "permanent": "permanente",
-    "1 day": "1 giorno"
+    "1 day": "1 giorno",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 giorni (0 conserva i dati) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "per tutta la durata della bacheca — gli allegati contrassegnati come eliminati vengono rimossi definitivamente al termine del periodo di conservazione (0 conserva i dati) (ATTACHMENTS_RETENTION_DAYS (Pannello dell'amministratore / Allegati / Conservazione))",
+    "400 days (HISTORY_DAYS)": "400 giorni (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 giorni (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "come in «Registro di controllo» — 365 giorni (0 conserva i dati) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 giorni (TTL definito da at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 giorni (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "validità di 24 ore, pulizia ogni ora",
+    "30 days (TTL on startedAt)": "30 giorni (TTL definito da startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 giorni (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "compattazione dopo 30 giorni (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "il corpo del messaggio viene rimosso all’invio o all’annullamento. Metadati — compattazione dopo 30 giorni (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "le 1000 voci più recenti per utente e bacheca",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "fino alla cancellazione dell’account — registrazioni degli indirizzi di accesso (365 giorni (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "fino alla cancellazione dell’account",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "come in «Allegati» (ATTACHMENTS_RETENTION_DAYS (Pannello dell'amministratore / Allegati / Conservazione))"
   }
 }

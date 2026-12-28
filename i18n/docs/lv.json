@@ -438,6 +438,22 @@
     "not stored": "netiek glabāts",
     "single document": "viens dokuments",
     "permanent": "pastāvīgi",
-    "1 day": "1 diena"
+    "1 day": "1 diena",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dienas (0 saglabā datus) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kamēr pastāv tāfele — par dzēstiem atzīmētos pielikumus neatgriezeniski noņem pēc glabāšanas termiņa beigām (0 saglabā datus) (ATTACHMENTS_RETENTION_DAYS (Administratora panelis / Faili / Glabāšana))",
+    "400 days (HISTORY_DAYS)": "400 dienas (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dienas (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "kā sadaļā “Audita žurnāls” — 365 dienas (0 saglabā datus) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dienas (TTL pēc at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dienas (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "derīgs 24 stundas, tīrīšana reizi stundā",
+    "30 days (TTL on startedAt)": "30 dienas (TTL pēc startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dienas (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "sablīvē pēc 30 dienām (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ziņojuma teksts tiek dzēsts pēc nosūtīšanas vai atcelšanas. Metadati — sablīvē pēc 30 dienām (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 jaunākie ieraksti katram lietotājam un tāfelei",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "līdz konta dzēšanai — pieteikšanās adrešu ieraksti (365 dienas (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "līdz konta dzēšanai",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kā sadaļā “Faili” (ATTACHMENTS_RETENTION_DAYS (Administratora panelis / Faili / Glabāšana))"
   }
 }

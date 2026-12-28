@@ -434,6 +434,22 @@
     "not stored": "ne vën nia salvé",
     "single document": "n document sëul",
     "permanent": "per dagnora",
-    "1 day": "1 di"
+    "1 day": "1 di",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dis (0 conserva i dac) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "tan che la tabela esista — i alegac segnëi sciche scanceléi vën scanceléi per dagnora do l tëmp de conservazion (0 conserva i dac) (ATTACHMENTS_RETENTION_DAYS (Panel d'aministrazion / Injuntes / Conservazion))",
+    "400 days (HISTORY_DAYS)": "400 dis (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dis (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "sciche te «Register de control» — 365 dis (0 conserva i dac) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dis (TTL aladô de at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dis (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "valabl per 24 ores, netezia vigni ora",
+    "30 days (TTL on startedAt)": "30 dis (TTL aladô de startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dis (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "cumpaté do 30 dis (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "l test dl messaje vën scancelé canche un manda o anulea. Metadac — cumpaté do 30 dis (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "les 1000 vos plu nueves per utënt y tabela",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "nscin ala scancelazion dl cunt — registres dles adresses de azes (365 dis (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "nscin ala scancelazion dl cunt",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "sciche te «Injuntes» (ATTACHMENTS_RETENTION_DAYS (Panel d'aministrazion / Injuntes / Conservazion))"
   }
 }

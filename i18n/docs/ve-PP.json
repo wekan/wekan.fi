@@ -434,6 +434,22 @@
     "not stored": "ei kaitta",
     "single document": "üks dokument",
     "permanent": "alaz",
-    "1 day": "1 päiv"
+    "1 day": "1 päiv",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 päiväd (0 kaitseb tedod) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kunnes laud om — pühktu da märktud ližafailad pühkitas lopuližikš kaitsendaigan jäl'ghe (0 kaitseb tedod) (ATTACHMENTS_RETENTION_DAYS (Administratoran panel’ / Tartutadud failad / Retensi))",
+    "400 days (HISTORY_DAYS)": "400 päiväd (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 päiväd (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "kut «Auditan žurnal» — 365 päiväd (0 kaitseb tedod) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 päiväd (TTL at mödhe)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 päiväd (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "kelbab 24 časud, puhtastuz kaiku čas",
+    "30 days (TTL on startedAt)": "30 päiväd (TTL startedAt mödhe)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 päiväd (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "tihedambaks tehtas 30 päiväd jäl'ghe (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "sanan südäimišt pühkitas oigendal vai heitandal. Metatedod — tihedambaks tehtas 30 päiväd jäl'ghe (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 udembad kirjutust kaiku kävutajal da laudal",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "tilin pühkmisehe sai — sisemizen adresoiden kirjutused (365 päiväd (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "tilin pühkmisehe sai",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kut «Tartutadud failad» (ATTACHMENTS_RETENTION_DAYS (Administratoran panel’ / Tartutadud failad / Retensi))"
   }
 }

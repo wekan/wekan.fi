@@ -438,6 +438,22 @@
     "not stored": "nesaugoma",
     "single document": "vienas dokumentas",
     "permanent": "visam laikui",
-    "1 day": "1 diena"
+    "1 day": "1 diena",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dienų (0 išsaugo duomenis) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kol lenta egzistuoja — pažymėti kaip ištrinti priedai visam laikui pašalinami pasibaigus saugojimo laikotarpiui (0 išsaugo duomenis) (ATTACHMENTS_RETENTION_DAYS (Administratoriaus skydelis / Priedai / Saugojimas))",
+    "400 days (HISTORY_DAYS)": "400 dienų (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dienos (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "kaip skiltyje „Audito žurnalas“ — 365 dienų (0 išsaugo duomenis) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dienų (TTL pagal at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dienų (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "galioja 24 valandas, valoma kas valandą",
+    "30 days (TTL on startedAt)": "30 dienų (TTL pagal startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dienų (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "sutankinama po 30 dienų (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "pranešimo tekstas pašalinamas išsiuntus arba atšaukus. Metaduomenys — sutankinama po 30 dienų (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 naujausių įrašų kiekvienam naudotojui ir lentai",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "iki paskyros ištrynimo — prisijungimo adresų įrašai (365 dienų (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "iki paskyros ištrynimo",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kaip skiltyje „Priedai“ (ATTACHMENTS_RETENTION_DAYS (Administratoriaus skydelis / Priedai / Saugojimas))"
   }
 }

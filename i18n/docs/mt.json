@@ -436,6 +436,22 @@
     "not stored": "ma jinħażinx",
     "single document": "dokument wieħed",
     "permanent": "b’mod permanenti",
-    "1 day": "jum 1"
+    "1 day": "jum 1",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 jum (0 iżomm id-data) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "sakemm jeżisti l-bord — l-annessi mmarkati bħala mħassra jitneħħew għalkollox wara l-perjodu ta’ żamma (0 iżomm id-data) (ATTACHMENTS_RETENTION_DAYS (Panel tal-Amministratur / Mehmużin / Żamma))",
+    "400 days (HISTORY_DAYS)": "400 jum (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 ijiem (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "bħal fit-taqsima “Reġistru tal-verifika” — 365 jum (0 iżomm id-data) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 jum (TTL skont at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 jum (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "validu għal 24 siegħa, tindif kull siegħa",
+    "30 days (TTL on startedAt)": "30 jum (TTL skont startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 jum (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "jiġi kkompattat wara 30 jum (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "il-kontenut tal-messaġġ jitneħħa meta jintbagħat jew jiġi kkanċellat. Metadata — jiġi kkompattat wara 30 jum (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "l-aħħar 1000 entrata għal kull utent u bord",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "sat-tħassir tal-kont — entrati tal-indirizzi tad-dħul (365 jum (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "sat-tħassir tal-kont",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "bħal fit-taqsima “Mehmużin” (ATTACHMENTS_RETENTION_DAYS (Panel tal-Amministratur / Mehmużin / Żamma))"
   }
 }

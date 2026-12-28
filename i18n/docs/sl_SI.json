@@ -436,6 +436,22 @@
     "not stored": "se ne shrani",
     "single document": "en dokument",
     "permanent": "trajno",
-    "1 day": "1 dan"
+    "1 day": "1 dan",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dni (0 ohrani podatke) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "dokler tabla obstaja — priloge, označene kot izbrisane, se trajno odstranijo po preteku roka hrambe (0 ohrani podatke) (ATTACHMENTS_RETENTION_DAYS (Skrbniška plošča / Priponke / Hramba))",
+    "400 days (HISTORY_DAYS)": "400 dni (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dneva (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "kot v razdelku »Revizijski dnevnik« — 365 dni (0 ohrani podatke) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dni (TTL glede na at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dni (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "velja 24 ur, čiščenje vsako uro",
+    "30 days (TTL on startedAt)": "30 dni (TTL glede na startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dni (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "strnitev po 30 dneh (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "telo sporočila se odstrani ob pošiljanju ali preklicu. Metapodatki — strnitev po 30 dneh (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 najnovejših vnosov na uporabnika in tablo",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "do izbrisa računa — zapisi prijavnih naslovov (365 dni (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "do izbrisa računa",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kot v razdelku »Priponke« (ATTACHMENTS_RETENTION_DAYS (Skrbniška plošča / Priponke / Hramba))"
   }
 }

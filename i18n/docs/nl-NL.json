@@ -473,6 +473,22 @@
     "not stored": "wordt niet opgeslagen",
     "single document": "één document",
     "permanent": "blijvend",
-    "1 day": "1 dag"
+    "1 day": "1 dag",
+    "365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "365 dagen (0 bewaart de gegevens) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "zolang het bord bestaat — als verwijderd gemarkeerde bijlagen worden na de bewaartermijn definitief gewist (0 bewaart de gegevens) (ATTACHMENTS_RETENTION_DAYS (Administrator paneel / Bijlagen / Bewaartermijn))",
+    "400 days (HISTORY_DAYS)": "400 dagen (HISTORY_DAYS)",
+    "2 days (collectionTTL 172800 s)": "2 dagen (collectionTTL 172800 s)",
+    "as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)": "zoals bij ‘Auditlogboek’ — 365 dagen (0 bewaart de gegevens) (ADMIN_AUDIT_RETENTION_DAYS)",
+    "30 days (TTL on at)": "30 dagen (TTL volgens at)",
+    "90 days (EVENTLOG_RETENTION_DAYS)": "90 dagen (EVENTLOG_RETENTION_DAYS)",
+    "valid for 24 hours and cleaned up hourly": "24 uur geldig, elk uur opgeschoond",
+    "30 days (TTL on startedAt)": "30 dagen (TTL volgens startedAt)",
+    "365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "365 dagen (LOGIN_ADDRESS_RETENTION_DAYS)",
+    "compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "verdichting na 30 dagen (EMAIL_RECEIPT_METADATA_DAYS)",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "de berichttekst wordt verwijderd bij verzenden of annuleren. Metagegevens — verdichting na 30 dagen (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "de 1000 nieuwste vermeldingen per gebruiker en bord",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "tot verwijdering van het account — registraties van aanmeldadressen (365 dagen (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "until account erasure": "tot verwijdering van het account",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "zoals bij ‘Bijlagen’ (ATTACHMENTS_RETENTION_DAYS (Administrator paneel / Bijlagen / Bewaartermijn))"
   }
 }
