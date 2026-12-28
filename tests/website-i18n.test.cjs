@@ -864,3 +864,24 @@ test('European bookmark headings preserve product names and search instructions 
     assert.ok(t('to open the full page (').endsWith('('), name);
   }
 });
+
+test('European guides translate the three steps for starring a board and separate the tooltip from the counter', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="how-to-use-it">')[1].split('</ol>')[0];
+  const steps = section.split('<li>').slice(1).map(step => step.split('</li>')[0]);
+  assert.equal(steps.length, 3);
+  const fragments = steps.flatMap(step => step.split(/<[^>]+>/u)).filter(part => part.trim());
+  assert.equal(fragments.length, 5);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    for (const part of [...fragments, 'Star a board or a page', 'Open something you starred', 'Manage the bookmark tiles']) {
+      assert.ok(t(part), name + ' ' + part);
+    }
+    assert.ok(t(fragments[1]).endsWith(' '), name);
+    assert.equal(t(fragments[2]), t('Remove this bookmark.'), name);
+    assert.match(t(fragments[3]), /^ [’']?\p{L}/u, name);
+  }
+});

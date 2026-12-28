@@ -194,7 +194,8 @@ try {
       const bookmarks = '/docs/Features/Pages/Starred/';
       const bookmarkText = translator(dictionary, bookmarks);
       for (const phrase of ['Find a bookmark', 'Exchange bookmarks with Firefox or Chrome',
-        'Type part of a name or address in']) {
+        'Type part of a name or address in', 'Star a board or a page', 'Open something you starred',
+        'Manage the bookmark tiles']) {
         const label = bookmarkText(phrase);
         assert.ok(label && localized.get(bookmarks).body.includes(label), name + ' ' + phrase);
         check(label, localized, name, bookmarks);

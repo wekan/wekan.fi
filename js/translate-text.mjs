@@ -153,7 +153,8 @@ export function translator(dictionary, page) {
     const joinsPrevious = isGuide && (fileEnding || closingPeriod || /^[.,]\s/u.test(value));
     // When the translation drops a comma after an inline label, retain
     // the space that separated the next word from the English comma.
-    const needsSpace = isGuide && /^,\s/u.test(original) && /^\p{L}/u.test(value);
+    // A Neapolitan sentence can begin with an elided article such as ’O.
+    const needsSpace = isGuide && /^,\s/u.test(original) && /^[’']?\p{L}/u.test(value);
     const leading = original.slice(0, original.length - original.trimStart().length);
     const prefix = joinsPrevious ? '' : needsSpace ? ' ' : leading;
     if (format && value === exports[key]) {
