@@ -729,3 +729,30 @@ test('European 3D guides retain direction arrows, localized menu paths and image
     assert.equal(translator(dictionary, '/docs/')('Speech bubbles'), undefined, name);
   }
 });
+
+test('European guides translate shared link and test labels in their page context', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const admin = '/docs/Features/Admin-Panel/';
+  const examples = [
+    ['/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Taiga/',
+      'See also the', 'format coverage table', 'creates the board.'],
+    [admin + 'Problems/Boards-Report/', 'Kanban board'],
+    [admin + 'Admin-Panel-URLs/', 'Node test'],
+    [admin + 'People/E-mail/', 'and the browser test'],
+    [admin + 'People/Login/', 'and the browser tests'],
+    ['/hall-of-fame/archivebleed/', 'Unit tests in'],
+  ];
+  for (const [path, ...labels] of examples) {
+    const html = read(path.slice(1) + 'index.html').replace(/\s+/gu, ' ');
+    for (const label of labels) assert.ok(html.includes(label), path + ' ' + label);
+  }
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const [path, ...labels] of examples) {
+      const translate = translator(dictionary, path);
+      for (const label of labels) assert.ok(translate(label), name + ' ' + label);
+    }
+  }
+});

@@ -169,6 +169,14 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      const taiga = formats + 'Taiga/';
+      const taigaLabel = translator(dictionary, taiga);
+      for (const phrase of ['format coverage table', 'creates the board.']) {
+        const label = taigaLabel(phrase);
+        assert.ok(label && localized.get(taiga).body.includes(label), name + ' ' + phrase);
+        check(label, localized, name, taiga);
+        check(phrase, localized, name, taiga);
+      }
       const views = '/docs/Features/Board-Header/Board-Views/';
       const indexLabel = translator(dictionary, views);
       for (const label of ['Gantt chart', 'Board View Settings popup', 'Board-view titles', 'Board View / Statistics']) {

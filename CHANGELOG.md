@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate links to supported formats and kanban boards, board creation notes and test references in European languages. Verify translated and English searches in the Taiga guide. Thanks to xet7.
+
 - Translate the 3D retry instructions in European languages and explain the timeout in eight more languages. Test search with the translated and English retry button labels. Thanks to xet7.
 
 - Translate board view links, the 3D introduction, room controls and section headings in European languages. Include the 3D view in translated menu paths and search. Thanks to xet7.
