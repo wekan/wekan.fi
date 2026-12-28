@@ -462,7 +462,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "En customFields vesan mo ils administraturs da la tavla las valurs reservadas als administraturs. Ils auters survegnan null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Omaduas dumondas returnan il dumber da commentaris, agiuntas ed elements da las glistas da controlla. Cloma ina singula carta per las glistas cumplettas.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Cun spustar ina carta, inditgescha las datas ed ils champs persunalisads pretendids da la glista da destinaziun en la medema dumonda cun controlla da versiun.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Sche datas mancan, resta la carta a ses lieu. Controllescha il status 422 e missingFields en la resposta u en il resultat singul d’ina actualisaziun collectiva."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Sche datas mancan, resta la carta a ses lieu. Controllescha il status 422 e missingFields en la resposta u en il resultat singul d’ina actualisaziun collectiva.",
+    "These examples show an older API. See the current implementation below.": "Quests exempels mussan ina versiun pli veglia da l’API. Guarda l’implementaziun actuala qua sut.",
+    "Archive and restore a list": "Archivar e restabilir ina glista",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Dovra archive per ina glista activa ed unarchive per ina glista archivada. Omaduas operaziuns pretendan il dretg da scriver sin la tavla ed en la glista. In stadi fallà returna HTTP 404.",
+    "Checklist Items": "Elements da la glista da controlla",
+    "Checklist dates and ordering": "Datas e successiun da las glistas da controlla",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET returna las glistas en successiun ascendenta tenor sort. Las datas startAt e dueAt che mancan han la valur null. Mintga element ha ses agen termin.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Trametta cun POST u PUT datas ISO 8601 cun zona d’uras. Dovra null per stizzar ina data. PUT mantegna ils champs omess.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Datas nunvalaivlas u in cumenzament suenter il termin returnan HTTP 400 era sche mo ina data mida.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST agiunta per ordinari la glista a la fin, cumenzond cun zero. Inditgescha sort en POST u PUT per tscherner la posiziun. L’exempel inserescha ina glista tranter 1 e 2 senza renumerar las duas.",
+    "In WeKan code": "En il code da WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collecziun",

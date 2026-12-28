@@ -1,8 +1,10 @@
-## In Wekan code
+<p id="in-wekan-code"><strong>In WeKan code</strong></p>
 
-## 1) Checklists
+These examples show an older API. See the current implementation below.
 
-wekan/models/checklists.js at bottom:
+<h2 id="1-checklists">Checklists</h2>
+
+[server/models/checklists.js](https://github.com/wekan/wekan/blob/main/server/models/checklists.js)
 
 ```
   JsonRoutes.add('GET', '/api/boards/:boardId/cards/:cardId/checklists', function (req, res) {
@@ -94,9 +96,9 @@ wekan/models/checklists.js at bottom:
   });
 ```
 
-### 2) Checklist Items
+<h3 id="2-checklist-items">Checklist Items</h3>
 
-wekan/models/checklistItems.js at bottom:
+[server/models/checklistItems.js](https://github.com/wekan/wekan/blob/main/server/models/checklistItems.js)
 
 ```
 JsonRoutes.add('GET', '/api/boards/:boardId/cards/:cardId/checklists/:checklistId/items/:itemId', function (req, res) {
@@ -149,18 +151,14 @@ JsonRoutes.add('GET', '/api/boards/:boardId/cards/:cardId/checklists/:checklistI
 
 ## Checklist dates and ordering
 
-Card, checklist list and single checklist GET responses include checklist
-`startAt`, `dueAt` and `sort`. Lists are ordered by ascending `sort`.
-Missing dates are `null`. Items retain their independent `dueAt`.
+GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.
 
-Checklist POST and PUT accept either date as an ISO 8601 timestamp with
-a timezone, such as `2026-09-15T12:30:00Z`. Use `null` to clear a date.
-PUT preserves omitted fields. Invalid dates and a start later than the
-due date return HTTP 400, including when only one endpoint changes.
+With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.
 
-POST appends after the highest sort value on the card, starting at zero.
-Supply a numeric `sort` on POST or PUT to choose a position. For example,
-PUT with `{"sort": 1.5}` moves a checklist between positions 1 and 2
-without renumbering its neighbors.
+`2026-09-15T12:30:00Z`
 
-The older source examples above describe historical API versions.
+Invalid dates or a start after the due date return HTTP 400, even when changing just one date.
+
+POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.
+
+`{"sort": 1.5}`

@@ -465,7 +465,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Dins customFields, i gn a ki les manaedjeus do tåvlea ki veyèt les valixhances wårdêyes ås manaedjeus. Les ôtes riçuvèt null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Les deus dmandes ritoûnèt l’ nombe di comintaires, di pièces adjointes et di cayets des djivêyes di controle. Cwerîz ene seule cåte po les djivêyes etires.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Cwand vos bodjîz ene cåte, metoz les dates et les tchamps da vosse dimandés pal djivêye d’ arivêye dins l’ minme dimande avou controle del modêye.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "S’ i måke des dnêyes, li cåte dimore a s’ plaece. Verifyîz l’ estat 422 et missingFields dins l’ response ou dins l’ rizultat a pårt d’ on metaedje a djoû e groupe."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "S’ i måke des dnêyes, li cåte dimore a s’ plaece. Verifyîz l’ estat 422 et missingFields dins l’ response ou dins l’ rizultat a pårt d’ on metaedje a djoû e groupe.",
+    "These examples show an older API. See the current implementation below.": "Ces egzimps ci mostrèt ene pus vîye API. Veyoz l’ côde d’ asteure chal pa dzo.",
+    "Archive and restore a list": "Mete ene djivêye ås årtchives et l’ rimete",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Eployîz archive po ene djivêye active et unarchive po ene djivêye årtchivêye. I fåt l’ droet di scrire sol tåvlea et sol djivêye. On mwais estat ritoûne HTTP 404.",
+    "Checklist Items": "Cayets del djivêye di controle",
+    "Checklist dates and ordering": "Dates et ôre des djivêyes di controle",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET ritoûne les djivêyes dins l’ ôre crexhant di sort. Les dates startAt et dueAt ki måkèt valèt null. Tchaeke cayet a si date limite.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Avou POST ou PUT evoyîz des dates ISO 8601 avou l’ fuzô oråre. Eployîz null po disfacer ene date. PUT wåde les tchamps leyîs d’ costé.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Des dates nén valåbes ou on cominçmint après l’ limite ritoûnèt HTTP 400 minme si vos n’ candjîz k’ ene date.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST radjoute li djivêye al difén pa prémetowe valixhance, a pårti d’ zero. Metoz sort dins POST ou PUT po tchoezi l’ plaece. L’ egzimpe sititche ene djivêye etur 1 et 2 sins candjî leus limeros.",
+    "In WeKan code": "Dins l’ côde di WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

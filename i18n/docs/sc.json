@@ -464,7 +464,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "In customFields isceti sos amministradores de sa tàula bident sos valores riservados a sos amministradores. Sos àteros retzint null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Totu e duas sas dimandas torrant su nùmeru de cummentos, alliongiados e elementos de sas listas de controllu. Pregunta un’ischeda ebbia pro tènnere sas listas cumpletas.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Cando mòves un’ischeda, include sas datas e sos campos personalizados rechèdidos dae sa lista de destinatzione in sa matessi dimanda cun controllu de versione.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si mancant datos, s’ischeda abarrat in su logu suo. Controlla s’istadu 422 e missingFields in sa risposta o in su risultadu individuale de un’agiornamentu de grupu."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si mancant datos, s’ischeda abarrat in su logu suo. Controlla s’istadu 422 e missingFields in sa risposta o in su risultadu individuale de un’agiornamentu de grupu.",
+    "These examples show an older API. See the current implementation below.": "Custos esempros mustrant una versione prus antiga de s’API. Abbàida su còdighe atuale in bàsciu.",
+    "Archive and restore a list": "Archiviare e ripristinare una lista",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Imprea archive pro una lista ativa e unarchive pro una archiviada. B’at bisòngiu de su permissu de iscrìere in sa tàula e in sa lista. Un’istadu isballiadu torrat HTTP 404.",
+    "Checklist Items": "Elementos de sa lista de controllu",
+    "Checklist dates and ordering": "Datas e òrdine de sas listas de controllu",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET torrat sas listas in òrdine creschente de sort. Sas datas startAt e dueAt chi mancant balent null. Cada elementu tenet sa cadèntzia sua.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Cun POST o PUT imbia datas ISO 8601 cun fusu oràriu. Imprea null pro cantzellare una data. PUT mantenet sos campos omìtidos.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Datas non bàlidas o unu cumintzu a pustis de sa cadèntzia torrant HTTP 400 fintzas si càmbiat una data ebbia.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST de règula annanghet sa lista in fine, cumintzende dae zero. Indita sort in POST o PUT pro ischertare sa positzione. S’esempru inserit una lista intre 1 e 2 chene cambiare sos nùmeros.",
+    "In WeKan code": "In su còdighe de WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colletzione",

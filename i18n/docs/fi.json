@@ -1240,7 +1240,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Vain taulun ylläpitäjät näkevät customFields-kentässä ylläpitäjille rajatut arvot. Muut saavat arvon null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Molemmat haut palauttavat kommenttien, liitteiden ja tarkistuslistojen kohtien lukumäärät. Hae yksittäinen kortti, niin saat tarkistuslistat kokonaisina.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Kun siirrät kortin, sisällytä kohdelistan vaatimat päivämäärät ja mukautetut kentät samaan pyyntöön, jossa kortin versio tarkistetaan.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jos tietoja puuttuu, kortti pysyy paikallaan. Tarkista tilakoodi 422 ja missingFields vastauksesta tai joukkopäivityksen korttikohtaisesta tuloksesta."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jos tietoja puuttuu, kortti pysyy paikallaan. Tarkista tilakoodi 422 ja missingFields vastauksesta tai joukkopäivityksen korttikohtaisesta tuloksesta.",
+    "These examples show an older API. See the current implementation below.": "Näissä esimerkeissä käytetään vanhempaa API-versiota. Alla on linkki nykyiseen toteutukseen.",
+    "Archive and restore a list": "Listan arkistointi ja palauttaminen",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Arkistoi aktiivinen lista toiminnolla archive ja palauta arkistoitu lista toiminnolla unarchive. Molemmat vaativat kirjoitusoikeuden tauluun ja listaan. Jos listan tila on väärä, vastaus on HTTP 404.",
+    "Checklist Items": "Tarkistuslistan kohdat",
+    "Checklist dates and ordering": "Tarkistuslistojen päivämäärät ja järjestys",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET palauttaa tarkistuslistat sort-arvon mukaan nousevassa järjestyksessä. Puuttuvien startAt- ja dueAt-päivämäärien arvo on null. Jokaisella kohdalla on oma määräaikansa.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Lähetä päivämäärät POST- tai PUT-pyynnössä ISO 8601 -muodossa aikavyöhykkeen kanssa. Tyhjennä päivämäärä arvolla null. PUT säilyttää pyynnöstä pois jätetyt kentät.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Virheelliset päivämäärät tai määräajan jälkeinen aloitus tuottavat vastauksen HTTP 400, vaikka vain toinen päivämäärä muuttuisi.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST lisää tarkistuslistan oletuksena loppuun. Numerointi alkaa nollasta. Valitse paikka POST- tai PUT-pyynnön sort-kentällä. Esimerkki lisää listan kohtien 1 ja 2 väliin muuttamatta niiden numeroita.",
+    "In WeKan code": "WeKanin lähdekoodissa"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kokoelma",

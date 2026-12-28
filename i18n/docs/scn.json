@@ -464,7 +464,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Nta customFields sulu l’amministratura dâ lavagna vìdinu i valura risirvati a l’amministratura. L’autri ricìvinu null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Tutti dui i dumanni tornanu u nùmmuru di cummenti, allegati e elementi dî listi di cuntrollu. Pigghia na scheda sula p’aviri i listi cumpleti.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Quannu sposti na scheda, metti i dati e i campi pirsunalizzati richiesti dâ lista di distinazzioni ntâ stissa richiesta cu cuntrollu di virsioni.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si màncanu dati, a scheda resta ô so postu. Cuntrolla u statu 422 e missingFields ntâ risposta o ntô risurtatu sìngulu di n’attualizzazzioni di gruppu."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si màncanu dati, a scheda resta ô so postu. Cuntrolla u statu 422 e missingFields ntâ risposta o ntô risurtatu sìngulu di n’attualizzazzioni di gruppu.",
+    "These examples show an older API. See the current implementation below.": "St’esempi ammùstranu na virsioni cchiù vecchia di l’API. Talìa u còdici attuali ccà sutta.",
+    "Archive and restore a list": "Archiviari e ripigghiari na lista",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Usa archive pi na lista attiva e unarchive pi una archiviata. Ci voli u pirmissu di scrìviri ntâ lavagna e ntâ lista. Nu statu sbagghiatu torna HTTP 404.",
+    "Checklist Items": "Elementi dâ lista di cuntrollu",
+    "Checklist dates and ordering": "Dati e òrdini dî listi di cuntrollu",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET torna i listi n’òrdini criscenti di sort. I dati startAt e dueAt chi màncanu vàlinu null. Ogni elementu havi a so scadenza.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Cu POST o PUT manna dati ISO 8601 cu fusu orariu. Usa null pi cancillari na data. PUT manteni i campi lassati fora.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Dati sbagghiati o un principiu doppu a scadenza tornanu HTTP 400 puru si cancia na data sula.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST di sòlitu agghiunci a lista â fini partennu di zeru. Metti sort nta POST o PUT pi scègghiri u postu. L’esempiu metti na lista tra 1 e 2 senza canciari i nùmmura.",
+    "In WeKan code": "Ntô còdici di WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullizzioni",

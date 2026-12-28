@@ -1,6 +1,8 @@
-## In Wekan code
+## In WeKan code
 
-wekan/models/lists.js at bottom:
+These examples show an older API. See the current implementation below.
+
+[server/models/lists.js](https://github.com/wekan/wekan/blob/main/server/models/lists.js)
 ```
   JsonRoutes.add('GET', '/api/boards/:boardId/lists', function (req, res) {
     try {
@@ -90,10 +92,13 @@ wekan/models/lists.js at bottom:
 
 ## Archive and restore a list
 
-`POST /api/boards/:boardId/lists/:listId/archive` moves a live list to the
-archive, and `POST /api/boards/:boardId/lists/:listId/unarchive` restores an
-archived one, as the board's list menu does (#2906). Both need write access to
-the board and answer `404` when the list is not in the expected state.
+Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.
+
+`POST /api/boards/:boardId/lists/:listId/archive`
+
+`POST /api/boards/:boardId/lists/:listId/unarchive`
+
+[#2906](https://github.com/wekan/wekan/issues/2906)
 
 ```bash
 curl -X POST -H "Authorization: Bearer $TOKEN" \

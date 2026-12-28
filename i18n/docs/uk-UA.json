@@ -505,7 +505,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "У customFields лише адміністратори дошки бачать значення, призначені для адміністраторів. Решта отримує null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Обидва запити повертають кількість коментарів, вкладень і пунктів контрольних списків. Щоб отримати повні списки, запитайте окрему картку.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Під час переміщення картки вкажіть обов’язкові для цільового списку дати й користувацькі поля в тому самому запиті з перевіркою версії.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Якщо даних бракує, картка залишається на місці. Перевірте статус 422 і missingFields у відповіді або в окремому результаті картки під час масового оновлення."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Якщо даних бракує, картка залишається на місці. Перевірте статус 422 і missingFields у відповіді або в окремому результаті картки під час масового оновлення.",
+    "These examples show an older API. See the current implementation below.": "У цих прикладах використано старішу версію API. Нижче наведено посилання на поточну реалізацію.",
+    "Archive and restore a list": "Архівування та відновлення списку",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Використовуйте archive для активного списку й unarchive для архівного. Потрібне право запису на дошку й у список. Невідповідний стан списку повертає HTTP 404.",
+    "Checklist Items": "Пункти контрольного списку",
+    "Checklist dates and ordering": "Дати й порядок контрольних списків",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET повертає списки за зростанням sort. Відсутні дати startAt і dueAt мають значення null. Кожен пункт має власний термін.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "У POST або PUT надсилайте дати у форматі ISO 8601 із часовим поясом. Щоб очистити дату, вкажіть null. PUT зберігає пропущені поля.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Некоректні дати або початок після кінцевого терміну повертають HTTP 400, навіть якщо змінено лише одну дату.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "За замовчуванням POST додає список у кінець, нумерація починається з нуля. Задайте sort у POST або PUT для вибору позиції. Приклад вставляє список між 1 і 2 без зміни їхніх номерів.",
+    "In WeKan code": "У коді WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекція",

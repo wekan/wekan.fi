@@ -463,7 +463,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "A customFields gesinn nëmmen d’Administrateure vun der Tafel déi fir Administrateure reservéiert Wäerter. Anerer kréien null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Béid Ufroe liwweren d’Zuel vun de Kommentaren, Unhäng a Punkten op de Kontrolllëschten. Rufft eng eenzel Kaart of fir déi komplett Lëschten ze kréien.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Wann Dir eng Kaart verréckelt, gitt d’Datumer an déi personaliséiert Felder, déi d’Zillëscht verlaangt, an därselwechter Ufro mat Versiounskontroll un.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Wa Date feelen, bleift d’Kaart op hirer Plaz. Préift de Status 422 an missingFields an der Äntwert oder am eenzele Resultat vun enger Sammelaktualiséierung."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Wa Date feelen, bleift d’Kaart op hirer Plaz. Préift de Status 422 an missingFields an der Äntwert oder am eenzele Resultat vun enger Sammelaktualiséierung.",
+    "These examples show an older API. See the current implementation below.": "Dës Beispiller weisen eng méi al API. Déi aktuell Ëmsetzung fannt Dir hei drënner.",
+    "Archive and restore a list": "Eng Lëscht archivéieren a restauréieren",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Benotzt archive fir eng aktiv Lëscht an unarchive fir eng archivéiert Lëscht. Dir braucht Schreifrecht op der Tafel an der Lëscht. E falschen Zoustand liwwert HTTP 404.",
+    "Checklist Items": "Punkten op der Kontrolllëscht",
+    "Checklist dates and ordering": "Datumer a Reiefolleg vun de Kontrolllëschten",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET liwwert d’Kontrolllëschten opsteigend no sort. Feelend Datumer startAt an dueAt hunn de Wäert null. All Punkt huet säin eegene Fällegkeetsdatum.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Schéckt mat POST oder PUT Datumer am ISO 8601-Format mat Zäitzon. Benotzt null fir en Datum ze läschen. PUT behält ausgeloosse Felder bäi.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Ongülteg Datumer oder en Ufank no der Fällegkeet liwweren HTTP 400, och wann nëmmen een Datum geännert gëtt.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST setzt d’Kontrolllëscht standardméisseg hannen un a fänkt bei null un. Setzt sort a POST oder PUT fir d’Positioun ze wielen. D’Beispill setzt eng Lëscht tëscht 1 an 2 ouni nei ze nummeréieren.",
+    "In WeKan code": "Am WeKan-Quellcode"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

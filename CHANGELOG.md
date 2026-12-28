@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate list archiving, checklist scheduling and ordering in 88 European catalogs. Mark historical API examples and link to current source on four pages. Thanks to xet7.
+
 - Translate card list fields and move requirements in 88 European catalogs. Explain which queries return counts, full checklists and comments. Thanks to xet7.
 
 - Translate bulk card updates in 88 European catalogs, including revision errors and per-card results after HTTP 200. Thanks to xet7.

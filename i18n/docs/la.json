@@ -464,7 +464,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "In customFields soli administratores tabulae valores administratoribus reservatos vident. Ceteri null accipiunt.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Utraque interrogatio numeros commentariorum, adnexorum et rerum in indicibus inspiciendarum reddit. Pete unam schedulam ut indices integros accipias.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Cum schedulam moves, dies et campos proprios quos index novus requirit eadem petitione qua versio probatur mitte.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si quid deest, schedula loco suo manet. Inspice statum 422 et missingFields in responso vel in singulo exitu mutationis plurium schedularum."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si quid deest, schedula loco suo manet. Inspice statum 422 et missingFields in responso vel in singulo exitu mutationis plurium schedularum.",
+    "These examples show an older API. See the current implementation below.": "Haec exempla antiquiorem API formam ostendunt. Codicem hodiernum infra vide.",
+    "Archive and restore a list": "Indicem in tabularium condere et restituere",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Utere archive pro indice activo et unarchive pro condito. Ad utrumque necesse est in tabula et indice scribere licere. Status falsus reddit HTTP 404.",
+    "Checklist Items": "Res inspiciendae",
+    "Checklist dates and ordering": "Dies et ordo indicum rerum inspiciendarum",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET indices ordine crescente secundum sort reddit. Si dies startAt et dueAt desunt, valor est null. Cuique rei suus dies ultimus est.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Per POST aut PUT mitte dies forma ISO 8601 cum zona horaria. Utere null ad diem delendum. PUT campos omissos servat.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Dies invalidi vel initium post diem ultimum reddunt HTTP 400, etiam si unus tantum dies mutatur.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST indicem plerumque in fine addit, a nihilo incipiens. Define sort in POST aut PUT ad locum eligendum. Exemplum indicem inter 1 et 2 inserit sine mutatione numerorum.",
+    "In WeKan code": "In codice WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

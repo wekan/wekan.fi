@@ -464,7 +464,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Väljal customFields näevad halduritele mõeldud väärtusi ainult tahvli haldurid. Teised saavad väärtuseks null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Mõlemad päringud tagastavad kommentaaride, manuste ja kontrollnimekirja kirjetega seotud arvud. Terviklike kontrollnimekirjade jaoks laadige üksik kaart.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Kaardi teisaldamisel lisage sihtloendi nõutavad kuupäevad ja kohandatud väljad samasse versioonikontrolliga päringusse.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Kui andmed puuduvad, jääb kaart paigale. Kontrollige olekut 422 ja välja missingFields vastuses või hulgiuuenduse korral kaardi tulemuses."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Kui andmed puuduvad, jääb kaart paigale. Kontrollige olekut 422 ja välja missingFields vastuses või hulgiuuenduse korral kaardi tulemuses.",
+    "These examples show an older API. See the current implementation below.": "Need näited tutvustavad vanemat API versiooni. Praegust teostust vaadake allpool.",
+    "Archive and restore a list": "Loendi arhiivimine ja taastamine",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Kasutage aktiivse loendi puhul archive ja arhiivitud loendi puhul unarchive. Mõlemad nõuavad tahvlile ja loendisse kirjutamise õigust. Vale oleku korral tagastatakse HTTP 404.",
+    "Checklist Items": "Kontrollnimekirja kirjed",
+    "Checklist dates and ordering": "Kontrollnimekirjade kuupäevad ja järjestus",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET tagastab kontrollnimekirjad välja sort järgi kasvavas järjekorras. Puuduvate kuupäevade startAt ja dueAt väärtus on null. Igal kirjel on oma tähtaeg.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Saatke POST või PUT päringus kuupäevad ISO 8601 vormingus koos ajavööndiga. Kuupäeva tühjendamiseks kasutage null. PUT säilitab väljajäetud väljad.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Vigased kuupäevad või tähtajast hilisem algus annavad vastuseks HTTP 400 ka ainult ühe kuupäeva muutmisel.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST lisab kontrollnimekirja vaikimisi lõppu, alustades nullist. Asukoha valimiseks määrake POST või PUT päringus sort. Näites lisatakse nimekiri 1 ja 2 vahele neid ümber nummerdamata.",
+    "In WeKan code": "WeKani lähtekoodis"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

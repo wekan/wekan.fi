@@ -462,7 +462,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "customFields eremuan, taulako administratzaileek soilik ikus ditzakete administratzaileentzako balioak. Besteek null jasotzen dute.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Bi kontsultek iruzkinen, eranskinen eta kontrol-zerrendetako elementuen kopuruak itzultzen dituzte. Eskuratu txartel bakarra kontrol-zerrenda osoak lortzeko.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Txartela mugitzean, sartu helburuko zerrendak eskatzen dituen datak eta eremu pertsonalizatuak bertsioa egiaztatzen duen eskaera berean.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Datuak falta badira, txartela bere lekuan geratzen da. Egiaztatu 422 egoera eta missingFields erantzunean edo eguneratze masiboaren banakako emaitzan."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Datuak falta badira, txartela bere lekuan geratzen da. Egiaztatu 422 egoera eta missingFields erantzunean edo eguneratze masiboaren banakako emaitzan.",
+    "These examples show an older API. See the current implementation below.": "Adibide hauek API zaharrago bat erakusten dute. Ikusi behean egungo inplementazioa.",
+    "Archive and restore a list": "Zerrenda artxibatu eta leheneratu",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Erabili archive zerrenda aktiborako eta unarchive artxibaturako. Biek taulan eta zerrendan idazteko baimena behar dute. Egoera okerrak HTTP 404 itzultzen du.",
+    "Checklist Items": "Kontrol-zerrendako elementuak",
+    "Checklist dates and ordering": "Kontrol-zerrenden datak eta ordena",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET eskaerak kontrol-zerrendak sort balioaren arabera gorantz ordenatuta itzultzen ditu. Falta diren startAt eta dueAt datek null balioa dute. Elementu bakoitzak bere epemuga du.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "POST edo PUT erabiliz, bidali datak ISO 8601 formatuan ordu-eremuarekin. Erabili null data ezabatzeko. PUT eskaerak bidali gabeko eremuak mantentzen ditu.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Data baliogabeek edo epemugaren ondorengo hasierak HTTP 400 itzultzen dute, data bakarra aldatuta ere.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST eskaerak kontrol-zerrenda amaieran eransten du lehenespenez, zerotik hasita. Ezarri sort POST edo PUT eskaeran kokapena hautatzeko. Adibideak zerrenda bat txertatzen du 1 eta 2 artean zenbakiak aldatu gabe.",
+    "In WeKan code": "WeKan-en kodean"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

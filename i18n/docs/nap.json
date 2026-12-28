@@ -464,7 +464,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Dinto a customFields sulo ll’amministrature d’ ’a lavagna vedono ’e valure riservate a ll’amministrature. Ll’ate riceveno null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Tutt’e ddoje ’e ddumanne tornano ’o nummero ’e cummente, allegate e puonte d’ ’e liste ’e cuntrollo. Pigliate na scheda sola p’avé ’e liste sane.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Quanno spuste na scheda, miette ’e ddate e ’e campe personalizzate ca vo’ ’a lista ’e destinazione int’ ’a stessa richiesta cu cuntrollo ’e versione.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si mancano date, ’a scheda resta ô posto sujo. Cuntrolla ’o stato 422 e missingFields dint’ ’a risposta o int’ ’o risultato singulo ’e n’aggiornamento ’e gruppo."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si mancano date, ’a scheda resta ô posto sujo. Cuntrolla ’o stato 422 e missingFields dint’ ’a risposta o int’ ’o risultato singulo ’e n’aggiornamento ’e gruppo.",
+    "These examples show an older API. See the current implementation below.": "St’esempie fanno vedé na versione cchiù vecchia ’e ll’API. Vide ’o codice attuale ccà sotto.",
+    "Archive and restore a list": "Archivià e ricuperà na lista",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Usa archive pe na lista attiva e unarchive pe una archiviata. Ce vo’ ’o permesso ’e scrivere ncopp’â lavagna e â lista. Nu stato sbagliato torna HTTP 404.",
+    "Checklist Items": "Punte d’ ’a lista ’e cuntrollo",
+    "Checklist dates and ordering": "Date e ordine d’ ’e liste ’e cuntrollo",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET torna ’e liste pe ordine crescente ’e sort. ’E ddate startAt e dueAt ca mancano valeno null. Ogne punto tene ’a scadenza soja.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Cu POST o PUT manna date ISO 8601 cu ’o fuso orario. Usa null pe scancellà na data. PUT mantene ’e campe lassate fora.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Date sbagliate o n’inizio doppo â scadenza tornano HTTP 400 pure si cagna na data sola.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST mette ’a lista â fine pe solito, accumincianno ’a zero. Miette sort dint’a POST o PUT pe sceglie ’o posto. L’esempio mette na lista ’mmiez’a 1 e 2 senza cagnà ’e nummere.",
+    "In WeKan code": "Dint’ô codice ’e WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

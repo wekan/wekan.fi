@@ -463,7 +463,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "În customFields doar administratorii panoului văd valorile rezervate administratorilor. Ceilalți primesc null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Ambele interogări returnează numărul de comentarii, atașamente și elemente din listele de verificare. Solicitați un singur card pentru listele complete.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Când mutați un card, includeți datele și câmpurile personalizate cerute de lista de destinație în aceeași cerere cu verificarea versiunii.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Dacă lipsesc date, cardul rămâne pe loc. Verificați starea 422 și missingFields în răspuns sau în rezultatul individual al unei actualizări în masă."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Dacă lipsesc date, cardul rămâne pe loc. Verificați starea 422 și missingFields în răspuns sau în rezultatul individual al unei actualizări în masă.",
+    "These examples show an older API. See the current implementation below.": "Aceste exemple arată o versiune mai veche a API-ului. Vedeți implementarea actuală mai jos.",
+    "Archive and restore a list": "Arhivarea și restaurarea unei liste",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Folosiți archive pentru o listă activă și unarchive pentru una arhivată. Ambele necesită drept de scriere pe panou și în listă. O stare greșită returnează HTTP 404.",
+    "Checklist Items": "Elementele listei de verificare",
+    "Checklist dates and ordering": "Datele și ordinea listelor de verificare",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET returnează listele în ordine crescătoare după sort. Datele startAt și dueAt lipsă au valoarea null. Fiecare element are propriul termen.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Prin POST sau PUT trimiteți date ISO 8601 cu fus orar. Folosiți null pentru a șterge o dată. PUT păstrează câmpurile omise.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Datele nevalide sau un început după termen returnează HTTP 400 chiar și când se modifică o singură dată.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "Implicit, POST adaugă lista la sfârșit, începând de la zero. Setați sort în POST sau PUT pentru a alege poziția. Exemplul inserează o listă între 1 și 2 fără a le renumerota.",
+    "In WeKan code": "În codul WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

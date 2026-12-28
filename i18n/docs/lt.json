@@ -465,7 +465,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Lauke customFields tik lentos administratoriai mato administratoriams skirtas reikšmes. Kiti gauna null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Abi užklausos grąžina komentarų, priedų ir kontrolinių sąrašų punktų skaičius. Norėdami gauti visus kontrolinius sąrašus, užklauskite atskiros kortelės.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Perkeldami kortelę į tą pačią užklausą su versijos patikra įtraukite paskirties sąraše reikalaujamas datas ir pasirinktinius laukus.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jei trūksta duomenų, kortelė lieka vietoje. Patikrinkite būseną 422 ir missingFields atsakyme arba atskirame masinio atnaujinimo rezultate."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jei trūksta duomenų, kortelė lieka vietoje. Patikrinkite būseną 422 ir missingFields atsakyme arba atskirame masinio atnaujinimo rezultate.",
+    "These examples show an older API. See the current implementation below.": "Šie pavyzdžiai rodo senesnę API versiją. Dabartinę realizaciją rasite toliau.",
+    "Archive and restore a list": "Sąrašo archyvavimas ir atkūrimas",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Aktyviam sąrašui naudokite archive, archyvuotam – unarchive. Reikia teisės rašyti lentoje ir sąraše. Jei sąrašo būsena netinkama, grąžinama HTTP 404.",
+    "Checklist Items": "Kontrolinio sąrašo punktai",
+    "Checklist dates and ordering": "Kontrolinių sąrašų datos ir tvarka",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET grąžina sąrašus didėjimo tvarka pagal sort. Nenurodytų datų startAt ir dueAt reikšmė yra null. Kiekvienas punktas turi savo terminą.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "POST arba PUT užklausoje siųskite datas ISO 8601 formatu su laiko juosta. Data ištrinama naudojant null. PUT išsaugo praleistus laukus.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Netinkamos datos ar pradžia po termino grąžina HTTP 400, net jei keičiama tik viena data.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST pagal numatytąsias nuostatas prideda sąrašą gale, pradedant nuo nulio. Vietai pasirinkti nurodykite sort užklausoje POST arba PUT. Pavyzdyje sąrašas įterpiamas tarp 1 ir 2 jų nepernumeruojant.",
+    "In WeKan code": "WeKan kode"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

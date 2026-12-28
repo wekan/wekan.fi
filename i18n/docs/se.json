@@ -465,7 +465,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Giettis customFields dušše távvala hálddašeaddjit oidnet hálddašeaddjiide várrejuvvon árvvuid. Earát ožžot árvvu null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Goappašat jearaldagat máhcahit kommentáraid, mildosiid ja dárkkistanlisttu čuoggáid logu. Viečča ovtta koartta oažžun dihte olles dárkkistanlisttuid.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Go sirddát koartta, bija ođđa listtu gáibidan dáhtoniid ja heivehuvvon gittiid seamma jearaldahkii mas veršuvdna dárkkistuvvo.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jus dieđut váilot, koarta báhcá sajistis. Dárkkis stáhtusa 422 ja missingFields vástádusas dahje máŋgga koartta ođasmahttima ovttaskas bohtosis."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jus dieđut váilot, koarta báhcá sajistis. Dárkkis stáhtusa 422 ja missingFields vástádusas dahje máŋgga koartta ođasmahttima ovttaskas bohtosis.",
+    "These examples show an older API. See the current implementation below.": "Dát ovdamearkkat čájehit boarrásat API-veršuvnna. Geahča dálá koda vuolábealde.",
+    "Archive and restore a list": "Arkiivre ja máhcat listtu",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Geavat archive aktiivvalaš listui ja unarchive arkiiverejuvvon listui. Goappašagat gáibidit čállinvuoigatvuođa távvalii ja listui. Boastu dilli máhcaha HTTP 404.",
+    "Checklist Items": "Dárkkistanlisttu čuoggát",
+    "Checklist dates and ordering": "Dárkkistanlisttuid dáhtonat ja ortnet",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET máhcaha listtuid lassáneaddji ortnegis sort mielde. Váilovaš startAt ja dueAt dáhtoniid árvu lea null. Juohke čuoggás lea iežas áigemearri.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Sádde POST dahje PUT bokte dáhtoniid ISO 8601 hámis áigeavádagain. Geavat null sihkkut dáhtona. PUT seailluha gittiid mat eai leat mielde.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Gustohis dáhtonat dahje álgu áigemeari maŋŋá máhcahit HTTP 400 vaikko rievdadat dušše ovtta dáhtona.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST lasiha dábálaččat listtu lohppii, álggášuvvan nollas. Bija sort POST dahje PUT jearaldahkii válljet saji. Ovdamearka lasiha listtu 1 ja 2 gaskii rievdatkeahttá daid loguid.",
+    "In WeKan code": "WeKan-kodas"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Čoakkáldat",

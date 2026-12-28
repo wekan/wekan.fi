@@ -790,7 +790,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "I customFields kan bara tavlans administratörer se värden som är förbehållna administratörer. Övriga får null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Båda frågorna returnerar antalet kommentarer, bilagor och punkter i checklistor. Hämta ett enskilt kort för att få fullständiga checklistor.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "När du flyttar ett kort ska du ange de datum och anpassade fält som mållistan kräver i samma begäran med versionskontroll.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Om uppgifter saknas ligger kortet kvar. Kontrollera status 422 och missingFields i svaret eller i resultatet för det enskilda kortet vid en massuppdatering."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Om uppgifter saknas ligger kortet kvar. Kontrollera status 422 och missingFields i svaret eller i resultatet för det enskilda kortet vid en massuppdatering.",
+    "These examples show an older API. See the current implementation below.": "Exemplen visar en äldre version av API:et. Se den nuvarande implementationen nedan.",
+    "Archive and restore a list": "Arkivera och återställ en lista",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Använd archive för en aktiv lista och unarchive för en arkiverad lista. Båda kräver skrivbehörighet till tavlan och listan. Fel liststatus ger HTTP 404.",
+    "Checklist Items": "Punkter i checklistan",
+    "Checklist dates and ordering": "Datum och ordning för checklistor",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET returnerar checklistorna i stigande ordning efter sort. Saknade datum för startAt och dueAt har värdet null. Varje punkt har ett eget förfallodatum.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Skicka datum i ISO 8601-format med tidszon vid POST eller PUT. Använd null för att rensa ett datum. PUT behåller utelämnade fält.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Ogiltiga datum eller en start efter förfallodatumet ger HTTP 400 även när bara ett datum ändras.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST lägger som standard till checklistan sist, med början på noll. Ange sort i POST eller PUT för att välja plats. Exemplet infogar en lista mellan 1 och 2 utan att numrera om dem.",
+    "In WeKan code": "I WeKan-koden"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

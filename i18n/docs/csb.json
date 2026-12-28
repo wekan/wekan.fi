@@ -461,7 +461,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "W customFields blós sprôwnicë tôflë widzą wôrtnotë przeznaczoné dlô sprôwników. Jinszi dostôwają null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Òba pëtania zwrôcają wielënã kòmãtérzów, przëdôwków i elementów lëstów kòntrolë. Pòbierz jednã kartã dlô całownëch lëstów.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Przë przenôszanim kartë dodôj datë i swòjé pòla żądóné òd célowi lëstë do tegò samégò żądaniô z kòntrolą wersëji.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jak felëje pòdôwków, karta òstôwô na môlu. Sprôwdzë stón 422 i missingFields w òdpòwiedzë abò w òsóbnym wëniku grëpòwégò ùterôźnieniô."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jak felëje pòdôwków, karta òstôwô na môlu. Sprôwdzë stón 422 i missingFields w òdpòwiedzë abò w òsóbnym wëniku grëpòwégò ùterôźnieniô.",
+    "These examples show an older API. See the current implementation below.": "Te przëmiarë pòkôzëją starszą wersëjã API. Òbaczë terôczasny kòd niżi.",
+    "Archive and restore a list": "Archiwizacëjô i przëwrócenié lëstë",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Brëkùjë archive dlô aktiwny lëstë a unarchive dlô archiwalny. Je nót prawa zapisënkù na tôflë i lësce. Lëchi stón lëstë zwrôcô HTTP 404.",
+    "Checklist Items": "Elementë lëstë kòntrolë",
+    "Checklist dates and ordering": "Datë i pòsobicô lëstów kòntrolë",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET zwrôcô lëstë rosnąco wedle sort. Felëjącé datë startAt i dueAt mają wôrtnotã null. Kòżdi element mô swój termin.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "W POST abò PUT wëslë datë ISO 8601 ze strefą czasu. Brëkùjë null do rëmniãcô datë. PUT òstôwiô òminiãté pòla.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Lëché datë abò zaczątk pò terminie zwrôcają HTTP 400, nawet przë zmianie jedny datë.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST dodôwô lëstã na kùńcu, zaczinając òd zera. Pòdôj sort w POST abò PUT dlô wëbraniô môlu. Przëmiar wstôwiô lëstã midzë 1 i 2 bez zmianë numerów.",
+    "In WeKan code": "W kòdze WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kòlekcjô",

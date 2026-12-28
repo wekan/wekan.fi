@@ -460,7 +460,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "A customFields, només els administradors del tauler veuen els valors reservats als administradors. La resta rep null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Totes dues consultes retornen el nombre de comentaris, fitxers adjunts i elements de les llistes de comprovació. Consulteu una targeta per obtenir les llistes completes.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "En moure una targeta, incloeu les dates i els camps personalitzats que exigeix la llista de destinació a la mateixa sol·licitud amb control de versió.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si falten dades, la targeta es queda al seu lloc. Comproveu l’estat 422 i missingFields a la resposta o al resultat individual d’una actualització massiva."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si falten dades, la targeta es queda al seu lloc. Comproveu l’estat 422 i missingFields a la resposta o al resultat individual d’una actualització massiva.",
+    "These examples show an older API. See the current implementation below.": "Aquests exemples mostren una versió anterior de l’API. Consulteu la implementació actual a continuació.",
+    "Archive and restore a list": "Arxivar i restaurar una llista",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Utilitzeu archive per a una llista activa i unarchive per a una d’arxivada. Cal permís d’escriptura al tauler i a la llista. Un estat incorrecte de la llista retorna HTTP 404.",
+    "Checklist Items": "Elements de la llista de comprovació",
+    "Checklist dates and ordering": "Dates i ordre de les llistes de comprovació",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET retorna les llistes en ordre ascendent de sort. Les dates startAt i dueAt absents valen null. Cada element té la seva data límit.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Amb POST o PUT envieu dates en format ISO 8601 amb fus horari. Utilitzeu null per esborrar una data. PUT conserva els camps omesos.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Les dates no vàlides o un inici posterior al venciment retornen HTTP 400, encara que només canviï una data.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "Per defecte POST afegeix la llista al final, començant per zero. Indiqueu sort a POST o PUT per triar la posició. L’exemple insereix una llista entre 1 i 2 sense renumerar-les.",
+    "In WeKan code": "Al codi de WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Col·lecció",

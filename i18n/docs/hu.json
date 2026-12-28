@@ -465,7 +465,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "A customFields mezőben csak a tábla rendszergazdái látják a nekik fenntartott értékeket. Mások null értéket kapnak.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Mindkét lekérdezés visszaadja a hozzászólások, mellékletek és ellenőrzőlista-elemek számát. A teljes ellenőrzőlistákhoz kérjen le egyetlen kártyát.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Kártya áthelyezésekor ugyanabban a verzióellenőrzéssel védett kérésben adja meg a céllista által megkövetelt dátumokat és egyéni mezőket.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Hiányzó adatok esetén a kártya a helyén marad. Ellenőrizze a 422-es állapotkódot és a missingFields mezőt a válaszban vagy tömeges frissítéskor a kártya saját eredményében."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Hiányzó adatok esetén a kártya a helyén marad. Ellenőrizze a 422-es állapotkódot és a missingFields mezőt a válaszban vagy tömeges frissítéskor a kártya saját eredményében.",
+    "These examples show an older API. See the current implementation below.": "A példák az API korábbi változatát mutatják. A jelenlegi megvalósítást alább találja.",
+    "Archive and restore a list": "Lista archiválása és visszaállítása",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Aktív listához az archive, archiválthoz az unarchive műveletet használja. Mindkettőhöz írási jog kell a táblán és a listán. Hibás listaállapot esetén a válasz HTTP 404.",
+    "Checklist Items": "Ellenőrzőlista elemei",
+    "Checklist dates and ordering": "Ellenőrzőlisták dátumai és sorrendje",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "A GET a sort szerint növekvő sorrendben adja vissza a listákat. A hiányzó startAt és dueAt dátumok értéke null. Minden elemnek saját határideje van.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "POST vagy PUT esetén a dátumokat ISO 8601 formátumban, időzónával küldje el. A null törli a dátumot. A PUT megőrzi a kihagyott mezőket.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Érvénytelen dátum vagy határidő utáni kezdés esetén a válasz HTTP 400, egyetlen dátum módosításakor is.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "A POST alapból a végére teszi a listát, a számozás nulláról indul. A helyet a POST vagy PUT sort mezőjével adja meg. A példa az 1 és 2 közé szúr be listát átszámozás nélkül.",
+    "In WeKan code": "A WeKan forráskódjában"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

@@ -1307,6 +1307,33 @@ try {
       assert.ok(translatedImport?.includes('xet7') && translatedImport.includes('WeKan'), name);
       check(translatedImport, localized, name, '/');
       check(homeImport, localized, name, '/');
+      for (const section of ['Checklists', 'Integrations', 'Custom-Fields', 'Lists']) {
+        const url = '/docs/API/' + section + '/';
+        const label = translator(dictionary, url);
+        const examples = [
+          ['180898cbdf9d76e70c69', ['API']],
+          ['67ee3c7b4ef767b8c401', ['WeKan']],
+        ];
+        if (section === 'Lists') examples.push(
+          ['120f959376b6710dcdaf', []],
+          ['8cb61d6ffe88ed348197', ['archive', 'unarchive', 'HTTP 404']],
+        );
+        if (section === 'Checklists') examples.push(
+          ['f999521ccfa864a3a04d', []],
+          ['4a6b7c251fd13917d501', []],
+          ['f15b6fb4b0140e3cb9d4', ['GET', 'sort', 'startAt', 'dueAt', 'null']],
+          ['77dbfbfb6e0d91f5e901', ['POST', 'PUT', 'ISO 8601', 'null']],
+          ['9d3e7cf837eba2cd88ae', ['HTTP 400']],
+          ['bd3663539efbd71e9796', ['POST', 'sort', 'PUT', '1', '2']],
+        );
+        for (const [id, literals] of examples) {
+          const source = english['wekan-fi-text-' + id];
+          const value = label(source);
+          assert.ok(value && literals.every(token => value.includes(token)), name + ' ' + source);
+          check(source, localized, name, url);
+          check(value, localized, name, url);
+        }
+      }
       const cardsApi = '/docs/API/Cards/';
       const cardLabel = translator(dictionary, cardsApi);
       for (const [id, literals] of [

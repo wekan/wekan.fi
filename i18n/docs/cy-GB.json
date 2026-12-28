@@ -464,7 +464,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Yn customFields, dim ond gweinyddwyr y bwrdd sy’n gweld gwerthoedd a gedwir i weinyddwyr. Mae eraill yn cael null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Mae’r ddau ymholiad yn dychwelyd nifer y sylwadau, atodiadau ac eitemau rhestr wirio. Nôl un cerdyn i gael y rhestrau gwirio llawn.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Wrth symud cerdyn, cynhwyswch y dyddiadau a’r meysydd personol sy’n ofynnol gan y rhestr gyrchfan yn yr un cais â gwiriad fersiwn.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Os oes data ar goll, bydd y cerdyn yn aros yn ei le. Gwiriwch statws 422 a missingFields yn yr ymateb neu yn y canlyniad unigol ar gyfer diweddariad swp."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Os oes data ar goll, bydd y cerdyn yn aros yn ei le. Gwiriwch statws 422 a missingFields yn yr ymateb neu yn y canlyniad unigol ar gyfer diweddariad swp.",
+    "These examples show an older API. See the current implementation below.": "Mae’r enghreifftiau hyn yn dangos API hŷn. Gweler y gweithrediad presennol isod.",
+    "Archive and restore a list": "Archifo ac adfer rhestr",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Defnyddiwch archive ar gyfer rhestr weithredol ac unarchive ar gyfer rhestr wedi’i harchifo. Mae angen hawl i ysgrifennu ar y bwrdd a’r rhestr. Mae cyflwr anghywir yn dychwelyd HTTP 404.",
+    "Checklist Items": "Eitemau rhestr wirio",
+    "Checklist dates and ordering": "Dyddiadau a threfn rhestrau gwirio",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "Mae GET yn dychwelyd rhestrau gwirio yn nhrefn esgynnol sort. Gwerth dyddiadau startAt a dueAt coll yw null. Mae gan bob eitem ei dyddiad dyledus ei hun.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Gyda POST neu PUT anfonwch ddyddiadau ISO 8601 gyda chylchfa amser. Defnyddiwch null i glirio dyddiad. Mae PUT yn cadw meysydd a hepgorwyd.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Mae dyddiadau annilys neu ddechrau ar ôl y dyddiad dyledus yn dychwelyd HTTP 400 hyd yn oed wrth newid un dyddiad yn unig.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "Mae POST yn atodi rhestr wirio yn ddiofyn gan ddechrau ar sero. Gosodwch sort yn POST neu PUT i ddewis safle. Mae’r enghraifft yn mewnosod rhestr rhwng 1 a 2 heb eu hailrifo.",
+    "In WeKan code": "Yng nghod WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

@@ -599,7 +599,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "En customFields, solo los administradores del tablero ven los valores reservados a los administradores. Los demás reciben null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Ambas consultas devuelven el número de comentarios, archivos adjuntos y elementos de las listas de verificación. Consulte una tarjeta individual para obtener las listas completas.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Al mover una tarjeta, incluya las fechas y los campos personalizados que exige la lista de destino en la misma solicitud con control de versión.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si faltan datos, la tarjeta permanece en su sitio. Compruebe el estado 422 y missingFields en la respuesta o en el resultado individual de una actualización masiva."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Si faltan datos, la tarjeta permanece en su sitio. Compruebe el estado 422 y missingFields en la respuesta o en el resultado individual de una actualización masiva.",
+    "These examples show an older API. See the current implementation below.": "Estos ejemplos muestran una versión anterior de la API. Consulte la implementación actual a continuación.",
+    "Archive and restore a list": "Archivar y restaurar una lista",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Use archive para una lista activa y unarchive para una archivada. Ambas operaciones requieren permiso de escritura en el tablero y la lista. Un estado incorrecto devuelve HTTP 404.",
+    "Checklist Items": "Elementos de la lista de verificación",
+    "Checklist dates and ordering": "Fechas y orden de las listas de verificación",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET devuelve las listas en orden ascendente de sort. Las fechas startAt y dueAt ausentes tienen el valor null. Cada elemento tiene su propio vencimiento.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Con POST o PUT envíe fechas en formato ISO 8601 con zona horaria. Use null para borrar una fecha. PUT conserva los campos omitidos.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Las fechas no válidas o un inicio posterior al vencimiento devuelven HTTP 400 aunque solo cambie una fecha.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "Por defecto POST añade la lista al final, empezando en cero. Indique sort en POST o PUT para elegir la posición. El ejemplo inserta una lista entre 1 y 2 sin renumerarlas.",
+    "In WeKan code": "En el código de WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

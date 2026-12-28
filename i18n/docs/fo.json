@@ -463,7 +463,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Í customFields síggja bert umsjónarfólk á talvuni virði, ið eru ætlað umsjónarfólki. Onnur fáa null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Báðir fyrispurningar geva talið á viðmerkingum, viðfestum fílum og punktum á eftirlitslistum. Heinta eitt kort fyri at fáa heilar eftirlitslistar.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Tá ið tú flytur eitt kort, tak dagfestingar og tillagaðar teigar, sum nýggi listin krevur, við í somu umbøn við útgávueftirliti.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Vanta upplýsingar, verður kortið verandi á staðnum. Kanna støðu 422 og missingFields í svarinum ella í úrslitinum fyri kortið í einari felags dagføring."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Vanta upplýsingar, verður kortið verandi á staðnum. Kanna støðu 422 og missingFields í svarinum ella í úrslitinum fyri kortið í einari felags dagføring.",
+    "These examples show an older API. See the current implementation below.": "Hesi dømi vísa eitt eldri API. Sí núverandi loysn niðanfyri.",
+    "Archive and restore a list": "Legg ein lista í savnið og endurles hann",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Brúka archive til virknan lista og unarchive til lista í savninum. Bæði krevja skrivirætt til talvuna og listan. Skeiv støða gevur HTTP 404.",
+    "Checklist Items": "Punkt á eftirlitslista",
+    "Checklist dates and ordering": "Dagfestingar og raðfylgja á eftirlitslistum",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET gevur eftirlitslistar í vaksandi raðfylgju eftir sort. Vanta startAt ella dueAt, er virðið null. Hvørt punkt hevur sína egnu freist.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Send dagfestingar í ISO 8601 við tíðarøki í POST ella PUT. Brúka null til at strika eina dagfesting. PUT varðveitir teigar, ið ikki eru við.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Ógildugar dagfestingar ella byrjan eftir freistina geva HTTP 400, eisini tá bara ein dagfesting broytist.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST leggur vanliga listan aftast, við byrjan á nulli. Set sort í POST ella PUT fyri at velja pláss. Dømið setur ein lista millum 1 og 2 uttan at broyta teirra tøl.",
+    "In WeKan code": "Í kotuni hjá WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

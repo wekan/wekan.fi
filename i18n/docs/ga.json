@@ -464,7 +464,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "In customFields ní fheiceann ach riarthóirí an chláir na luachanna atá curtha in áirithe do riarthóirí. Faigheann daoine eile null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Tugann an dá cheist líon na dtuairimí, na n-iatán agus na míreanna seicliosta ar ais. Aisghabh cárta amháin chun na seicliostaí iomlána a fháil.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Agus cárta á bhogadh agat, cuir na dátaí agus na réimsí saincheaptha a éilíonn an spriocliosta san iarratas céanna ina seiceáiltear an leagan.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Má tá sonraí in easnamh, fanann an cárta ina áit. Seiceáil stádas 422 agus missingFields sa fhreagra nó sa toradh aonair i gcás nuashonrú baisce."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Má tá sonraí in easnamh, fanann an cárta ina áit. Seiceáil stádas 422 agus missingFields sa fhreagra nó sa toradh aonair i gcás nuashonrú baisce.",
+    "These examples show an older API. See the current implementation below.": "Léiríonn na samplaí seo leagan níos sine den API. Féach an cur chun feidhme reatha thíos.",
+    "Archive and restore a list": "Liosta a chartlannú agus a athbhunú",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Úsáid archive do liosta gníomhach agus unarchive do liosta cartlannaithe. Teastaíonn cead scríofa ar an gclár agus ar an liosta. Má tá an liosta sa staid mhícheart faightear HTTP 404.",
+    "Checklist Items": "Míreanna seicliosta",
+    "Checklist dates and ordering": "Dátaí agus ord na seicliostaí",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "Tugann GET na seicliostaí in ord ardaitheach sort. Tá luach null ag dátaí startAt agus dueAt atá ar iarraidh. Tá spriocdháta dá chuid féin ag gach mír.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Le POST nó PUT seol dátaí ISO 8601 le crios ama. Úsáid null chun dáta a ghlanadh. Coinníonn PUT na réimsí a fágadh ar lár.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Faightear HTTP 400 má tá dáta neamhbhailí nó má tá an tús tar éis an spriocdháta, fiú mura n-athraítear ach dáta amháin.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "Cuireann POST seicliosta leis ag an deireadh de réir réamhshocraithe, ag tosú ag náid. Socraigh sort in POST nó PUT chun suíomh a roghnú. Cuireann an sampla liosta idir 1 agus 2 gan iad a athuimhriú.",
+    "In WeKan code": "I gcód WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bailiúchán",

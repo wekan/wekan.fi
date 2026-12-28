@@ -464,7 +464,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Στο customFields μόνο οι διαχειριστές του πίνακα βλέπουν τις τιμές που προορίζονται για διαχειριστές. Οι υπόλοιποι λαμβάνουν null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Και τα δύο ερωτήματα επιστρέφουν το πλήθος σχολίων, συνημμένων και στοιχείων λιστών ελέγχου. Ανακτήστε μία κάρτα για τις πλήρεις λίστες ελέγχου.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Κατά τη μετακίνηση κάρτας, συμπεριλάβετε τις ημερομηνίες και τα προσαρμοσμένα πεδία που απαιτεί η λίστα προορισμού στο ίδιο αίτημα με έλεγχο έκδοσης.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Αν λείπουν δεδομένα, η κάρτα παραμένει στη θέση της. Ελέγξτε την κατάσταση 422 και το missingFields στην απάντηση ή στο αντίστοιχο αποτέλεσμα της μαζικής ενημέρωσης."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Αν λείπουν δεδομένα, η κάρτα παραμένει στη θέση της. Ελέγξτε την κατάσταση 422 και το missingFields στην απάντηση ή στο αντίστοιχο αποτέλεσμα της μαζικής ενημέρωσης.",
+    "These examples show an older API. See the current implementation below.": "Τα παραδείγματα δείχνουν παλαιότερο API. Δείτε την τρέχουσα υλοποίηση παρακάτω.",
+    "Archive and restore a list": "Αρχειοθέτηση και επαναφορά λίστας",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Χρησιμοποιήστε archive για ενεργή λίστα και unarchive για αρχειοθετημένη. Απαιτείται δικαίωμα εγγραφής στον πίνακα και στη λίστα. Λάθος κατάσταση λίστας επιστρέφει HTTP 404.",
+    "Checklist Items": "Στοιχεία λίστας ελέγχου",
+    "Checklist dates and ordering": "Ημερομηνίες και σειρά λιστών ελέγχου",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "Το GET επιστρέφει λίστες ελέγχου κατά αύξουσα σειρά sort. Οι ημερομηνίες startAt και dueAt που λείπουν έχουν τιμή null. Κάθε στοιχείο έχει δική του προθεσμία.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Με POST ή PUT στείλτε ημερομηνίες ISO 8601 με ζώνη ώρας. Χρησιμοποιήστε null για διαγραφή ημερομηνίας. Το PUT διατηρεί τα πεδία που παραλείπονται.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Μη έγκυρες ημερομηνίες ή έναρξη μετά την προθεσμία επιστρέφουν HTTP 400 ακόμη και αν αλλάζει μόνο μία ημερομηνία.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "Το POST προσθέτει λίστα ελέγχου στο τέλος από προεπιλογή, ξεκινώντας από το μηδέν. Ορίστε το sort σε POST ή PUT για επιλογή θέσης. Το παράδειγμα εισάγει λίστα μεταξύ 1 και 2 χωρίς αλλαγή της αρίθμησής τους.",
+    "In WeKan code": "Στον κώδικα του WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

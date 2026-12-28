@@ -464,7 +464,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Ayns customFields cha vaik agh reireyderyn y voayrd ny leaghyn freilt da reireyderyn. Ta feallagh elley geddyn null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Ta’n daa eysht cur er ash earroo ny barelyn, ny cochianglaghyn as ny nheeghyn er rolley scrutaghey. Fow un chaart son ny rolleyghyn slane.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Tra t’ou gleashaghey kaart, cur stiagh ny dateyn as ny magheryn custymagh t’eh feme ec y rolley noa ayns yn un aghin ta scrutaghey yn lhieggan.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "My ta fysseree dy laccal, ta’n kaart tannaghtyn ayns e ynnyd. Scrutee stayd 422 as missingFields ayns y freggyrt ny ayns eiyrtys y chaart ayns noaaghey ry-cheilley."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "My ta fysseree dy laccal, ta’n kaart tannaghtyn ayns e ynnyd. Scrutee stayd 422 as missingFields ayns y freggyrt ny ayns eiyrtys y chaart ayns noaaghey ry-cheilley.",
+    "These examples show an older API. See the current implementation below.": "Ta ny sampleyryn shoh soilshaghey API ny shinney. Jeeagh er y choad t’ayn nish heese.",
+    "Archive and restore a list": "Freill rolley ayns yn tasht as cur er ash eh",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Jean ymmyd jeh archive son rolley bio as unarchive son rolley ayns yn tasht. Shegin daue kied screeuee er y voayrd as er y rolley. Ta stayd neu-chiart cur HTTP 404 er ash.",
+    "Checklist Items": "Nheeghyn er rolley scrutaghey",
+    "Checklist dates and ordering": "Dateyn as oardagh ny rolleyghyn scrutaghey",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "Ta GET cur rolleyghyn er ash rere sort voish beg dys mooar. Ta null ec startAt as dueAt mannagh vel date ayn. Ta date jerree echey hene ec dagh nhee.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Lesh POST ny PUT cur dateyn ISO 8601 lesh cryss hraa. Jean ymmyd jeh null dy ghlenney date. Ta PUT freayll magheryn faagit magh.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Ta dateyn neu-chiart ny toshiaght lurg y date jerree cur HTTP 400 er ash eer my ta un date caghlaa.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "Ta POST cur rolley rish ec y jerrey, goaill toshiaght ec neunhee. Soieaghey sort ayns POST ny PUT dy reih ynnyd. Ta’n sampleyr cur rolley eddyr 1 as 2 gyn caghlaa ny earrooyn oc.",
+    "In WeKan code": "Ayns coad WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Chaglym",

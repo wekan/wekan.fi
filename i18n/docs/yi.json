@@ -464,7 +464,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "אין customFields זעען נאָר די ברעט־אַדמיניסטראַטאָרן די ווערטן וואָס זענען באַשטימט פֿאַר אַדמיניסטראַטאָרן. די אַנדערע באַקומען null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "ביידע אָנפֿרעגן געבן צוריק די צאָל באַמערקונגען, בײַלאַגעס און פּונקטן אין קאָנטראָל־רשימות. בעט אַ באַזונדער קאַרטל פֿאַר די גאַנצע רשימות.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "בײַם אַריבערפֿירן אַ קאַרטל, נעמט אַרײַן די דאַטעס און צוגעפּאַסטע פֿעלדער וואָס די נײַע רשימה פֿאָדערט אין דער זעלבער בקשה מיט ווערסיע־קאָנטראָל.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "אויב עס פֿעלן דאַטן, בלײַבט דאָס קאַרטל אויפֿן אָרט. קאָנטראָלירט דעם סטאַטוס 422 און missingFields אינעם ענטפֿער אָדער אינעם באַזונדערן רעזולטאַט בײַ אַ גרופּע־דערהײַנטיקונג."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "אויב עס פֿעלן דאַטן, בלײַבט דאָס קאַרטל אויפֿן אָרט. קאָנטראָלירט דעם סטאַטוס 422 און missingFields אינעם ענטפֿער אָדער אינעם באַזונדערן רעזולטאַט בײַ אַ גרופּע־דערהײַנטיקונג.",
+    "These examples show an older API. See the current implementation below.": "די בײַשפּילן ווײַזן אַן עלטערע ווערסיע פֿונעם API. זעט אונטן דעם איצטיקן קאָד.",
+    "Archive and restore a list": "אַרכיווירן און צוריקשטעלן אַ רשימה",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "ניצט archive פֿאַר אַן אַקטיווע רשימה און unarchive פֿאַר אַן אַרכיווירטער. ביידע דאַרפֿן שרײַברעכט אויפֿן ברעט און אויף דער רשימה. אַ פֿאַלשער צושטאַנד גיט צוריק HTTP 404.",
+    "Checklist Items": "פּונקטן אין דער קאָנטראָל־רשימה",
+    "Checklist dates and ordering": "דאַטעס און סדר פֿון קאָנטראָל־רשימות",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET גיט צוריק די רשימות אין שטײַגנדיקן סדר לויט sort. פֿעלנדיקע דאַטעס startAt און dueAt האָבן דעם ווערט null. יעדער פּונקט האָט זײַן אייגענעם טערמין.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "שיקט מיט POST אָדער PUT דאַטעס אין פֿאָרמאַט ISO 8601 מיט אַ צײַטזאָנע. ניצט null אויסצומעקן אַ דאַטע. PUT היט אָפּ אויסגעלאָזענע פֿעלדער.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "אומגילטיקע דאַטעס אָדער אַן אָנהייב נאָכן טערמין געבן צוריק HTTP 400 אַפֿילו ווען נאָר איין דאַטע בײַט זיך.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "געוויינטלעך לייגט POST צו אַ רשימה צום סוף, אָנהייבנדיק מיט נול. שטעלט sort אין POST אָדער PUT צו קלײַבן אַ פּלאַץ. דאָס בײַשפּיל שטעלט אַרײַן אַ רשימה צווישן 1 און 2 אָן צו בײַטן זייערע נומערן.",
+    "In WeKan code": "אינעם קאָד פֿון WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "זאַמלונג",

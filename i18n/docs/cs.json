@@ -466,7 +466,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "V customFields vidí hodnoty vyhrazené správcům pouze správci nástěnky. Ostatní dostanou null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Oba dotazy vracejí počty komentářů, příloh a položek kontrolních seznamů. Úplné seznamy získáte načtením jednotlivé karty.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Při přesunu karty zahrňte data a vlastní pole vyžadovaná cílovým seznamem do stejného požadavku s kontrolou verze.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Pokud údaje chybějí, karta zůstane na místě. Zkontrolujte stav 422 a missingFields v odpovědi nebo v jednotlivém výsledku hromadné aktualizace."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Pokud údaje chybějí, karta zůstane na místě. Zkontrolujte stav 422 a missingFields v odpovědi nebo v jednotlivém výsledku hromadné aktualizace.",
+    "These examples show an older API. See the current implementation below.": "Tyto příklady ukazují starší verzi API. Aktuální implementaci najdete níže.",
+    "Archive and restore a list": "Archivace a obnovení seznamu",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Pro aktivní seznam použijte archive a pro archivovaný unarchive. Potřebujete právo zápisu na nástěnku i do seznamu. Při nesprávném stavu seznamu se vrátí HTTP 404.",
+    "Checklist Items": "Položky kontrolního seznamu",
+    "Checklist dates and ordering": "Data a pořadí kontrolních seznamů",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET vrací seznamy vzestupně podle sort. Chybějící data startAt a dueAt mají hodnotu null. Každá položka má vlastní termín.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "V POST nebo PUT posílejte data ve formátu ISO 8601 s časovým pásmem. Datum vymažete hodnotou null. PUT zachová vynechaná pole.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Neplatná data nebo začátek po termínu vrátí HTTP 400 i při změně jediného data.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST standardně přidá seznam na konec, číslování začíná nulou. Pozici určíte pomocí sort v POST nebo PUT. Příklad vloží seznam mezi 1 a 2 bez přečíslování.",
+    "In WeKan code": "V kódu WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

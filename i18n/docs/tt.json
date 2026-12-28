@@ -462,7 +462,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "customFields эчендә администраторларга гына билгеләнгән кыйммәтләрне такта администраторлары гына күрә. Башкалар null ала.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Ике сорау да аңлатмалар, беркетмәләр һәм тикшерү исемлеге пунктлары санын кайтара. Тулы исемлекләр өчен аерым карточканы сорагыз.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Карточканы күчергәндә, яңа исемлек таләп иткән даталарны һәм өстәмә кырларны версияне тикшерүче шул ук сорауга кертегез.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Мәгълүмат җитмәсә, карточка урынында кала. Җавапта яки төркемләп яңартканда аерым нәтиҗәдә 422 статусын һәм missingFields кырын тикшерегез."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Мәгълүмат җитмәсә, карточка урынында кала. Җавапта яки төркемләп яңартканда аерым нәтиҗәдә 422 статусын һәм missingFields кырын тикшерегез.",
+    "These examples show an older API. See the current implementation below.": "Бу мисалларда API-ның искерәк версиясе күрсәтелгән. Хәзерге кодны түбәндә карагыз.",
+    "Archive and restore a list": "Исемлекне архивлау һәм кире кайтару",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Актив исемлек өчен archive, архивланган исемлек өчен unarchive кулланыгыз. Тактага һәм исемлеккә язу хокукы кирәк. Исемлекнең халәте туры килмәсә, HTTP 404 кайтарыла.",
+    "Checklist Items": "Тикшерү исемлеге пунктлары",
+    "Checklist dates and ordering": "Тикшерү исемлекләренең даталары һәм тәртибе",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET исемлекләрне sort үсү тәртибендә кайтара. startAt һәм dueAt даталары булмаса, кыйммәте null. Һәр пунктның үз вакыты бар.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "POST яки PUT белән даталарны вакыт поясын күрсәтеп ISO 8601 форматында җибәрегез. Датаны бетерү өчен null кулланыгыз. PUT җибәрелмәгән кырларны саклый.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Яраксыз даталар яки башлану вакыты тәмамланудан соң булса, бер генә дата үзгәргәндә дә HTTP 400 кайтарыла.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST исемлекне ахырга өсти, санау нульдән башлана. Урын сайлау өчен POST яки PUT соравында sort күрсәтегез. Мисалда исемлек 1 белән 2 арасына аларның саннарын үзгәртмичә өстәлә.",
+    "In WeKan code": "WeKan кодында"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

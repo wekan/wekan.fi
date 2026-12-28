@@ -505,7 +505,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "W customFields tylko administratorzy tablicy widzą wartości zastrzeżone dla administratorów. Pozostali otrzymują null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Oba zapytania zwracają liczbę komentarzy, załączników i pozycji list kontrolnych. Aby uzyskać pełne listy kontrolne, pobierz pojedynczą kartę.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Przenosząc kartę, uwzględnij daty i pola niestandardowe wymagane przez listę docelową w tym samym żądaniu z kontrolą wersji.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jeśli brakuje danych, karta pozostaje na miejscu. Sprawdź status 422 i missingFields w odpowiedzi lub w wyniku dla danej karty przy aktualizacji zbiorczej."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Jeśli brakuje danych, karta pozostaje na miejscu. Sprawdź status 422 i missingFields w odpowiedzi lub w wyniku dla danej karty przy aktualizacji zbiorczej.",
+    "These examples show an older API. See the current implementation below.": "Te przykłady pokazują starszą wersję API. Poniżej znajdziesz obecną implementację.",
+    "Archive and restore a list": "Archiwizowanie i przywracanie listy",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Użyj archive dla aktywnej listy i unarchive dla zarchiwizowanej. Obie operacje wymagają prawa zapisu na tablicy i liście. Niewłaściwy stan listy powoduje odpowiedź HTTP 404.",
+    "Checklist Items": "Pozycje listy kontrolnej",
+    "Checklist dates and ordering": "Daty i kolejność list kontrolnych",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET zwraca listy rosnąco według sort. Brakujące daty startAt i dueAt mają wartość null. Każda pozycja ma własny termin.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "W POST lub PUT wyślij daty w formacie ISO 8601 ze strefą czasową. Aby wyczyścić datę, użyj null. PUT zachowuje pominięte pola.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Nieprawidłowe daty lub początek po terminie powodują odpowiedź HTTP 400 nawet przy zmianie jednej daty.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST domyślnie dodaje listę na końcu, zaczynając od zera. Ustaw sort w POST lub PUT, aby wybrać pozycję. Przykład wstawia listę między 1 a 2 bez zmiany ich numerów.",
+    "In WeKan code": "W kodzie WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcja",

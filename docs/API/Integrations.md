@@ -1,6 +1,8 @@
-## In Wekan code
+<p id="in-wekan-code"><strong>In WeKan code</strong></p>
 
-wekan/models/integrations.js at bottom
+These examples show an older API. See the current implementation below.
+
+[server/models/integrations.js](https://github.com/wekan/wekan/blob/main/server/models/integrations.js)
 
 ```
   // Get all integrations in board

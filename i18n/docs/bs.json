@@ -463,7 +463,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "U customFields samo administratori ploče vide vrijednosti namijenjene administratorima. Ostali dobijaju null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Oba upita vraćaju broj komentara, priloga i stavki kontrolnih lista. Za potpune liste dohvatite pojedinačnu karticu.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Pri premještanju kartice uključite datume i prilagođena polja koja zahtijeva odredišna lista u isti zahtjev s provjerom verzije.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Ako nedostaju podaci, kartica ostaje na mjestu. Provjerite status 422 i missingFields u odgovoru ili u pojedinačnom rezultatu grupne izmjene."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Ako nedostaju podaci, kartica ostaje na mjestu. Provjerite status 422 i missingFields u odgovoru ili u pojedinačnom rezultatu grupne izmjene.",
+    "These examples show an older API. See the current implementation below.": "Ovi primjeri prikazuju stariju verziju API-ja. Trenutnu implementaciju pogledajte ispod.",
+    "Archive and restore a list": "Arhiviranje i vraćanje liste",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Koristite archive za aktivnu listu i unarchive za arhiviranu. Potrebno je pravo pisanja na ploči i listi. Pogrešno stanje liste vraća HTTP 404.",
+    "Checklist Items": "Stavke kontrolne liste",
+    "Checklist dates and ordering": "Datumi i redoslijed kontrolnih lista",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET vraća liste uzlazno prema sort. Datumi startAt i dueAt koji nedostaju imaju vrijednost null. Svaka stavka ima svoj rok.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Uz POST ili PUT pošaljite datume u formatu ISO 8601 s vremenskom zonom. Za brisanje datuma koristite null. PUT zadržava izostavljena polja.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Neispravni datumi ili početak nakon roka vraćaju HTTP 400 čak i pri promjeni samo jednog datuma.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST standardno dodaje listu na kraj, počevši od nule. Zadajte sort u POST ili PUT za izbor položaja. Primjer umeće listu između 1 i 2 bez promjene njihovih brojeva.",
+    "In WeKan code": "U kodu WeKan-a"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

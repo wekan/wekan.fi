@@ -12,6 +12,18 @@ pages.each do |path|
   page = Nokogiri::HTML5(File.read(path))
   abort "Missing theme on #{path}" unless page.at_css("header [aria-current]")&.text == "Docs" &&
     page.at_css('link[href$="css/bootstrap.min.css"]') && page.at_css("article > nav.docs-index")
+  if path.match?(%r{/docs/API/(Checklists|Integrations)/index.html$})
+    article = page.at_css("article")
+    abort "Wrong API page title on #{path}" unless article.at_css("h1")&.text == File.basename(File.dirname(path))
+    note = article.at_css("#in-wekan-code + p")
+    abort "Historical example warning hidden on #{path}" unless note && note.ancestors("details").empty? &&
+      note.text.include?("older API") && (note <=> article.at_css("pre")) == -1
+    if path.include?("/Checklists/")
+      %w[1-checklists 2-checklist-items].each do |id|
+        abort "Missing checklist anchor #{id}" unless article.at_css(%([id="#{id}"]))
+      end
+    end
+  end
   tree = page.at_css(".docs-menu > nav") or abort "Missing tree on #{path}"
   abort "Duplicate menu above article on #{path}" if page.at_css("article > nav.docs-index ul, article > nav.docs-index details")
   abort "Section links in sidebar on #{path}" if tree.at_css(".docs-sections")

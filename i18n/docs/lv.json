@@ -465,7 +465,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Laukā customFields tikai tāfeles administratori redz administratoriem paredzētās vērtības. Pārējie saņem null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Abi vaicājumi atgriež komentāru, pielikumu un kontrolsarakstu punktu skaitu. Lai iegūtu pilnus kontrolsarakstus, pieprasiet atsevišķu kartīti.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Pārvietojot kartīti, iekļaujiet mērķa sarakstā prasītos datumus un pielāgotos laukus tajā pašā pieprasījumā ar versijas pārbaudi.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Ja trūkst datu, kartīte paliek vietā. Pārbaudiet statusu 422 un missingFields atbildē vai atsevišķajā masveida atjauninājuma rezultātā."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Ja trūkst datu, kartīte paliek vietā. Pārbaudiet statusu 422 un missingFields atbildē vai atsevišķajā masveida atjauninājuma rezultātā.",
+    "These examples show an older API. See the current implementation below.": "Piemēros redzama vecāka API versija. Pašreizējo īstenojumu skatiet tālāk.",
+    "Archive and restore a list": "Saraksta arhivēšana un atjaunošana",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Aktīvam sarakstam izmantojiet archive, arhivētam – unarchive. Vajadzīgas rakstīšanas tiesības tāfelē un sarakstā. Nepareizs saraksta stāvoklis atgriež HTTP 404.",
+    "Checklist Items": "Kontrolsaraksta punkti",
+    "Checklist dates and ordering": "Kontrolsarakstu datumi un secība",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET atgriež kontrolsarakstus augošā secībā pēc sort. Trūkstošo datumu startAt un dueAt vērtība ir null. Katram punktam ir savs termiņš.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Ar POST vai PUT sūtiet datumus ISO 8601 formātā ar laika joslu. Izmantojiet null datuma dzēšanai. PUT saglabā izlaistos laukus.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Nederīgi datumi vai sākums pēc termiņa atgriež HTTP 400, pat mainot tikai vienu datumu.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST pēc noklusējuma pievieno kontrolsarakstu beigās, sākot no nulles. Norādiet sort pieprasījumā POST vai PUT, lai izvēlētos vietu. Piemērā sarakstu ievieto starp 1 un 2, nemainot to numurus.",
+    "In WeKan code": "WeKan kodā"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

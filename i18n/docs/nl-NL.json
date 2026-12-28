@@ -500,7 +500,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "In customFields zien alleen bordbeheerders de waarden die voor beheerders zijn gereserveerd. Anderen ontvangen null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Beide query’s geven het aantal reacties, bijlagen en controlelijstitems terug. Haal één kaart op voor de volledige controlelijsten.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Neem bij het verplaatsen van een kaart de datums en aangepaste velden die de doellijst vereist op in hetzelfde verzoek met versiecontrole.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Als gegevens ontbreken, blijft de kaart op haar plaats. Controleer status 422 en missingFields in het antwoord of in het afzonderlijke resultaat van een bulkupdate."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Als gegevens ontbreken, blijft de kaart op haar plaats. Controleer status 422 en missingFields in het antwoord of in het afzonderlijke resultaat van een bulkupdate.",
+    "These examples show an older API. See the current implementation below.": "Deze voorbeelden tonen een oudere API. Zie hieronder voor de huidige implementatie.",
+    "Archive and restore a list": "Een lijst archiveren en herstellen",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Gebruik archive voor een actieve lijst en unarchive voor een gearchiveerde lijst. Beide vereisen schrijfrechten op het bord en de lijst. Een onjuiste lijststatus geeft HTTP 404.",
+    "Checklist Items": "Controlelijstitems",
+    "Checklist dates and ordering": "Datums en volgorde van controlelijsten",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET geeft de controlelijsten in oplopende volgorde van sort terug. Ontbrekende datums voor startAt en dueAt hebben de waarde null. Elk item heeft een eigen vervaldatum.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Stuur met POST of PUT datums in ISO 8601-formaat met tijdzone. Gebruik null om een datum te wissen. PUT behoudt weggelaten velden.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Ongeldige datums of een begin na de vervaldatum geven HTTP 400, ook als maar één datum verandert.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST voegt standaard een controlelijst achteraan toe, beginnend bij nul. Stel sort in bij POST of PUT om de positie te kiezen. Het voorbeeld voegt een lijst tussen 1 en 2 in zonder ze te hernummeren.",
+    "In WeKan code": "In de WeKan-code"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Verzameling",

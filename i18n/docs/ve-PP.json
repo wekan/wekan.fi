@@ -461,7 +461,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "customFields-kentäs vai taulun valičijad nägeba valičijoile varatud arvot. Toižed sada null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "Kahtehes küzeluses andase kommentoišden, ližoišden da tarkistuslistan kohtiden lugun. Küzu üht kartad, miše sada täuded tarkistuslistad.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Konz sirdad kartan, pane uden listan küzhutud päevmäroita da omid kentid samha küzelushe, kus tarkistadas versijad.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Ku andmid ei ole, kart jääb sijale. Kacasta 422-tila da missingFields vastuses vai ühtesen udistusen eriči tulemuses."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Ku andmid ei ole, kart jääb sijale. Kacasta 422-tila da missingFields vastuses vai ühtesen udistusen eriči tulemuses.",
+    "These examples show an older API. See the current implementation below.": "Necil ozutesil om vanhemb API. Kacu nügüdläšt kodad alahan.",
+    "Archive and restore a list": "Panda lista arhivha da pörtta se",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Kävuta archive aktivizel listal da unarchive arhivan listal. Pidab olda kirjutamižen oiktus taulule da listale. Vär listaštatus andab HTTP 404.",
+    "Checklist Items": "Tarkistuslistan kohtad",
+    "Checklist dates and ordering": "Tarkistuslistoiden päevmärad da järgend",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET andab listad sort arvon kazvadal järgel. Ku startAt da dueAt puutuba, arvo om null. Joga kohtal om oma märaig.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Oigenda POST vai PUT abul päiväižed ISO 8601 muodoižes aigvöhünke. Kävuta null, miše čutta päevmär. PUT jätab oigendamattomad kentad.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Värad päiväižed vai augotiž märaigan jäl’ghe andaba HTTP 400, ku toižetadas vai üks’ päivmär.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST ližadab listan lopupäha, augotades nollaspäi. Pane sort POST vai PUT küzelushe, miše valita sija. Ozutes ližadab listan 1 da 2 välihe toižetamatta niid luguid.",
+    "In WeKan code": "WeKan-kodas"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

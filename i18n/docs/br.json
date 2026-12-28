@@ -466,7 +466,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "E customFields ne wel nemet merourien an daolenn an talvoudoù miret d’ar verourien. An dud all a resev null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "An daou reked a zistro niver an evezhiadennoù, ar pezhioù kevret hag elfennoù ar rolloù gwiriañ. Goulenn ur gartenn hec’h-unan evit ar rolloù klok.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Pa zilec’hier ur gartenn, laka an deiziadoù hag ar maeziennoù personelaet goulennet gant ar roll pal er memes reked gant gwiriadur an handelv.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Ma vank roadennoù e chom ar gartenn en he flas. Gwiriañ ar stad 422 ha missingFields er respont pe en disoc’h hiniennel evit un hizivadenn a-stroll."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Ma vank roadennoù e chom ar gartenn en he flas. Gwiriañ ar stad 422 ha missingFields er respont pe en disoc’h hiniennel evit un hizivadenn a-stroll.",
+    "These examples show an older API. See the current implementation below.": "Diskouez a ra ar skouerioù-mañ un API koshoc’h. Gwelit ar c’hod bremañ amañ dindan.",
+    "Archive and restore a list": "Diellañ hag adsevel ur roll",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Implij archive evit ur roll oberiant hag unarchive evit ur roll diellaouet. Ret eo gallout skrivañ war an daolenn hag er roll. Ur stad fall a zistro HTTP 404.",
+    "Checklist Items": "Elfennoù ar roll gwiriañ",
+    "Checklist dates and ordering": "Deiziadoù hag urzh ar rolloù gwiriañ",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET a zistro ar rolloù hervez urzh kreskus sort. Talvoudoù startAt ha dueAt a vank a zo null. Pep elfenn he deus he deiziad termen.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Gant POST pe PUT kas deiziadoù ISO 8601 gant gwerzhid-eur. Implij null evit dilemel un deiziad. PUT a vir ar maeziennoù lezet a-gostez.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Deiziadoù direizh pe un deroù goude an termen a zistro HTTP 400, zoken ma kemm un deiziad hepken.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST a ouzhpenn ur roll e dibenn dre ziouer, adalek mann. Laka sort e POST pe PUT evit dibab al lec’h. Er skouer e lakaer ur roll etre 1 ha 2 hep adniverrenniñ anezho.",
+    "In WeKan code": "E kod WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

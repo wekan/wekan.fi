@@ -464,7 +464,17 @@
     "In customFields, only board administrators can see administrator-only values. Others receive null.": "Yn customFields ny wel marnas menystroryon an bord an talvosogethow gwithys rag menystroryon. Erill a dhegemmer null.",
     "Both queries return counts for comments, attachments and checklist items. Fetch a single card for full checklists.": "An dhew govyn a dhelivr niver an kampollow, stagansow hag elvennow a rolyow gwirhe. Kemmerr unn garten rag rolyow dien.",
     "When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.": "Pan wre’ta movya karten, gor an dedhyow ha’n parkow personel a vynn an rol nowydh yn an keth govyn gans gwirhe an versyon.",
-    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Mar fyll data, an garten a wra triga yn hy le. Checkya stat 422 ha missingFields yn an gorthyp po yn an sewyans unnplek a nowedhyans a-dus."
+    "If data is missing, the card stays in place. Check status 422 and missingFields in the response or in the individual result for a bulk update.": "Mar fyll data, an garten a wra triga yn hy le. Checkya stat 422 ha missingFields yn an gorthyp po yn an sewyans unnplek a nowedhyans a-dus.",
+    "These examples show an older API. See the current implementation below.": "An ensamplow ma a dhiskwedh API kottha. Gweler an kod a-lemmyn a-woles.",
+    "Archive and restore a list": "Archiva ha dasdhegemmer rol",
+    "Use archive for an active list and unarchive for an archived list. Both require write access to the board and list. The wrong list state returns HTTP 404.": "Usya archive rag rol bewek hag unarchive rag rol archivys. Res yw gwir skrifa war an bord hag an rol. Stat kamm a dhelivr HTTP 404.",
+    "Checklist Items": "Elvennow rol wirhe",
+    "Checklist dates and ordering": "Dedhyow hag aray rolyow gwirhe",
+    "GET returns checklists in ascending sort order. Missing startAt and dueAt dates are null. Each item has its own due date.": "GET a dhelivr rolyow yn aray kressyn sort. Dedhyow startAt ha dueAt a fyll yw null. Pub elvenn a’s teves hy dedh fin hy honan.",
+    "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Gans POST po PUT danvon dedhyow ISO 8601 gans parth termyn. Usya null rag dilea dedh. PUT a with parkow gesys yn-mes.",
+    "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Dedhyow anewn po dalleth wosa an fin a dhelivr HTTP 400 kyn chanj unn dedh hepken.",
+    "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST a wor rol orth an diwedh dre dhefowt, ow talleth orth mann. Gor sort yn POST po PUT rag dewis le. An ensampel a wor rol ynter 1 ha 2 heb chanjya aga niverow.",
+    "In WeKan code": "Yn kod WeKan"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",

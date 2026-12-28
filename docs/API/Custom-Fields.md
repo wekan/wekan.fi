@@ -14,9 +14,11 @@ https://wekan.fi/api/v4.42/#put_board_list_card
 5) For other types of Custom Fields, you can look at Custom Field structure from MongoDB database with [nosqlbooster](https://nosqlbooster.com/downloads) that can also login through ssh to server Wekan snap MongoDB port 27019
 
 
-## In Wekan code (old)
+## In WeKan code {#in-wekan-code-old}
 
-wekan/models/customFields.js , at bottom
+These examples show an older API. See the current implementation below.
+
+[server/models/customFields.js](https://github.com/wekan/wekan/blob/main/server/models/customFields.js)
 
 ```
 //CUSTOM FIELD REST API
