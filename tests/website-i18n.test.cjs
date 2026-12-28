@@ -910,3 +910,27 @@ test('European bookmark tiles and website instructions use the local command to 
     }
   }
 });
+
+test('European site bookmark steps preserve the URL, protocols, controls and preview close button', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="save-and-open-a-site">')[1].split('</ol>')[0];
+  const steps = section.split('<li>').slice(1).map(step => step.split('</li>')[0].split(/<[^>]+>/u));
+  assert.equal(steps.length, 3);
+  const url = 'https://kanban.example.org/';
+  assert.ok(steps[1].includes(url) && steps[2].includes('×'));
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const localized = steps.map(parts => parts.map(part => {
+      if (part === url || part === '×') return part;
+      assert.ok(t(part), name + ' ' + part);
+      return t(part);
+    }).join('').replace(/\s+/gu, ' '));
+    assert.ok(localized[1].includes(url + t('. Choose') + ' ' + t('Save') + '. '), name);
+    assert.deepEqual(localized[1].match(/\bHTTPS?\b/gu), ['HTTP', 'HTTPS'], name);
+    assert.ok(localized[1].includes('WeKan') && localized[2].includes('WeKan'), name);
+    assert.match(localized[2], / ×,? \S/u, name);
+  }
+});
