@@ -478,7 +478,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Intra cun JSON. Include su getone Bearer in cada dimanda.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Faghe sa lista de sos campos de sa tàula. Su matessi campu tenet su matessi _id in s’ischeda. Imprea sa segunda dimanda pro controllare su tipu e sas cunfiguratziones.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Pro cambiare unu valore ebbia, imprea POST. Si su campu no est ligadu a s’ischeda, su serbidore torrat HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "S’agiornamentu de un’ischeda cun PUT sostituit totu sa matritze customFields. Include totu sas boghes chi boles mantènnere."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "S’agiornamentu de un’ischeda cun PUT sostituit totu sa matritze customFields. Include totu sas boghes chi boles mantènnere.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE cantzellat su contu. Pro blocare s’atzessu pro unu pagu de tempus, disativa s’intrada de s’àteru utente.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Sa cantzelladura de su contu tuo torrat HTTP 403 si est disativada o si ses s’ùrtimu amministradore. Un’identificadore de utente disconnotu torrat HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colletzione",

@@ -479,7 +479,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Piesakieties ar JSON. Katrā pieprasījumā iekļaujiet Bearer marķieri.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Iegūstiet tāfeles lauku sarakstu. Tam pašam laukam kartītē ir tāds pats _id. Ar otro vaicājumu pārbaudiet tā tipu un iestatījumus.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Lai mainītu vienu vērtību, izmantojiet POST. Ja lauks nav piesaistīts kartītei, serveris atgriež HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Atjauninot kartīti ar PUT, tiek aizstāts viss masīvs customFields. Iekļaujiet visus ierakstus, kurus vēlaties saglabāt."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Atjauninot kartīti ar PUT, tiek aizstāts viss masīvs customFields. Iekļaujiet visus ierakstus, kurus vēlaties saglabāt.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE dzēš kontu. Lai uz laiku bloķētu piekļuvi, atspējojiet otra lietotāja pierakstīšanos.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Dzēšot savu kontu, tiek atgriezts HTTP 403, ja šī iespēja ir atspējota vai esat pēdējais administrators. Nezināma lietotāja ID gadījumā tiek atgriezts HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

@@ -477,7 +477,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Prijavite se pomoću JSON-a. U svaki zahtjev uključite token Bearer.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Prikažite polja ploče. Isto polje ima isti _id na kartici. Drugim upitom provjerite njegov tip i postavke.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Za promjenu jedne vrijednosti koristite POST. Ako polje nije povezano s karticom, server vraća HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Ažuriranje kartice putem PUT zamjenjuje cijeli niz customFields. Uključite svaki unos koji želite zadržati."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Ažuriranje kartice putem PUT zamjenjuje cijeli niz customFields. Uključite svaki unos koji želite zadržati.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE briše račun. Za privremenu blokadu pristupa onemogućite prijavu drugom korisniku.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Brisanje vlastitog računa vraća HTTP 403 ako to nije dozvoljeno ili ste posljednji administrator. Nepoznat korisnički identifikator vraća HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

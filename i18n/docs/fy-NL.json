@@ -473,7 +473,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Meld dy oan mei JSON. Nim it Bearer-token op yn elk fersyk.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Freegje de fjilden fan it boerd op. Itselde fjild hat op de kaart deselde _id. Brûk de twadde fraach om it type en de ynstellingen te kontrolearjen.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Brûk POST om ien wearde te feroarjen. As it fjild net oan de kaart keppele is, jout de tsjinner HTTP 409 werom.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "In fernijing fan in kaart mei PUT ferfangt de hiele rige customFields. Nim alle yngongen op dy’tst behâlde wolst."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "In fernijing fan in kaart mei PUT ferfangt de hiele rige customFields. Nim alle yngongen op dy’tst behâlde wolst.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE wisket it akkount. Skeakelje it oanmelden fan de oare brûker út om de tagong tydlik te blokkearjen.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "It wiskjen fan dyn eigen akkount jout HTTP 403 as dat útskeakele is of ast de lêste behearder bist. In ûnbekende brûkers-ID jout HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

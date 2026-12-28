@@ -478,7 +478,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Clàraich a-steach le JSON. Cuir an tòcan Bearer anns gach iarrtas.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Seall liosta de raointean a’ bhùird. Tha an aon _id aig an aon raon air a’ chairt. Cleachd an dàrna ceist gus sùil a thoirt air a sheòrsa is a roghainnean.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Cleachd POST gus aon luach atharrachadh. Mur eil an raon ceangailte ris a’ chairt, tillidh am frithealaiche HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Cuiridh ùrachadh cairt le PUT luachan ùra an àite an arraigh customFields air fad. Gabh a-steach gach innteart a tha thu airson a chumail."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Cuiridh ùrachadh cairt le PUT luachan ùra an àite an arraigh customFields air fad. Gabh a-steach gach innteart a tha thu airson a chumail.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "Sguabaidh DELETE às an cunntas. Gus inntrigeadh a bhacadh rè ùine, cuir clàradh a-steach an neach-cleachdaidh eile à comas.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Tillidh sguabadh às a’ chunntais agad fhèin HTTP 403 ma tha sin à comas no mas tusa an rianaire mu dheireadh. Tillidh ID cleachdaiche neo-aithnichte HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cruinneachadh",

@@ -478,7 +478,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Logige sisse JSON-i abil. Lisage igale päringule Bearer-pääsutõend.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Kuvage tahvli väljade loend. Samal väljal on kaardil sama _id. Kontrollige välja tüüpi ja sätteid teise päringuga.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Ühe väärtuse muutmiseks kasutage POST-päringut. Kui väli pole kaardiga seotud, tagastab server HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Kaardi uuendamine PUT-päringuga asendab kogu massiivi customFields. Lisage kõik kirjed, mida soovite säilitada."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Kaardi uuendamine PUT-päringuga asendab kogu massiivi customFields. Lisage kõik kirjed, mida soovite säilitada.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE kustutab konto. Juurdepääsu ajutiseks blokeerimiseks keelake teise kasutaja sisselogimine.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Oma konto kustutamine tagastab HTTP 403, kui see on keelatud või olete viimane haldur. Tundmatu kasutajatunnuse korral tagastatakse HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

@@ -475,7 +475,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Zalogùjë sã przez JSON. Dodôj żetón Bearer do kòżdégò żądaniô.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Wëskrzëni pòla tôflë. To samò pòle mô na karce to samò _id. Drëdżim pëtanim sprôwdzë tip i nastôwë pòla.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Do zmianë jedny wôrtnotë brëkùjë POST. Jeżlë pòle nie je przëłączoné do kartë, serwer zwrôcô HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Ùterôźnienié kartë przez PUT zastãpùje całowną tablëcã customFields. Dodôj wszëtczé wpisënczi, jaczé chcesz zatrzëmac."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Ùterôźnienié kartë przez PUT zastãpùje całowną tablëcã customFields. Dodôj wszëtczé wpisënczi, jaczé chcesz zatrzëmac.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE rëmô kònto. Żebë na sztót zablokòwac przistãp, wëłączë logòwanié drëdżémù brëkòwnikòwi.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Rëmanié swòjégò kònta zwrôcô HTTP 403, jeżlë je zakôzóné abò jes òstatnym sprôwnikã. Nieznóny identifikator brëkòwnika zwrôcô HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kòlekcjô",

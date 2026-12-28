@@ -1469,6 +1469,27 @@ try {
       check(apiLabels('Requires Admin Auth'), localized, name, '/docs/API/User/');
       const userGuide = '/docs/API/User/';
       const userLabels = translator(dictionary, userGuide);
+      if (name === 've-PP') {
+        assert.equal(userLabels('Delete Account'), 'Heitä akkaunt');
+        check('Heitä akkaunt', localized, name, userGuide);
+        check('Heitä akkaunt', localized, name, restGuide);
+      }
+      for (const [id, literals] of [
+        ['66675ea5dc167cec5101', ['DELETE']],
+        ['c83e034bd3dca23410cd', ['HTTP 403', 'HTTP 404']],
+      ]) {
+        const source = english['wekan-fi-text-' + id];
+        const value = userLabels(source);
+        assert.ok(value && literals.every(token => value.includes(token)), name + ' ' + source);
+        check(source, localized, name, userGuide);
+        check(value, localized, name, userGuide);
+      }
+      for (const label of ['Synchronize the cards on a board', 'Update cards in bulk',
+        'Per-assignee effort', 'Custom Fields', 'Archive', 'Restore']) {
+        assert.ok(apiLabels(label), name + ' ' + label);
+        check(label, localized, name, restGuide);
+        check(apiLabels(label), localized, name, restGuide);
+      }
       for (const label of ['Disable sign-in', 'Enable sign-in', 'User Information', 'Signed-in user',
         'Example request (Form data)', 'Example response', 'Request body']) {
         const value = userLabels(label);

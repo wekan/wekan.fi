@@ -480,7 +480,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Kevreañ gant JSON. Laka ar jedouer Bearer e pep reked.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Rollañ maeziennoù an daolenn. An hevelep _id en deus ar memes maez war ar gartenn. Implij an eil reked evit gwiriañ e seurt hag e arventennoù.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Evit kemmañ un talvoud, implij POST. Ma n’eo ket stag ar maez ouzh ar gartenn e tistro ar servijer HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Pa vez hizivaet ur gartenn gant PUT e vez erlec’hiet an daolennad customFields a-bezh. Laka kement enankad a fell dit mirout."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Pa vez hizivaet ur gartenn gant PUT e vez erlec’hiet an daolennad customFields a-bezh. Laka kement enankad a fell dit mirout.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE a zilam ar gont. Evit stankañ an haeziñ evit ur pennad, diweredekait kevreañ an implijer all.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Dilemel ho kont hoc’h-unan a zistro HTTP 403 ma’z eo difennet pe mard oc’h ar merour diwezhañ. Un anaouder implijer dianav a zistro HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

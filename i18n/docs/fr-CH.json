@@ -613,7 +613,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Connectez-vous avec JSON. Incluez le jeton Bearer dans chaque requête.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Listez les champs du tableau. Un même champ a le même _id sur la carte. Utilisez la deuxième requête pour vérifier son type et ses paramètres.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Pour modifier une seule valeur, utilisez POST. Si le champ n’est pas associé à la carte, le serveur renvoie HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "La mise à jour d’une carte avec PUT remplace tout le tableau customFields. Incluez toutes les entrées que vous souhaitez conserver."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "La mise à jour d’une carte avec PUT remplace tout le tableau customFields. Incluez toutes les entrées que vous souhaitez conserver.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE supprime le compte. Pour bloquer temporairement l’accès, désactivez la connexion de l’autre utilisateur.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "La suppression de votre propre compte renvoie HTTP 403 si cette option est désactivée ou si vous êtes le dernier administrateur. Un identifiant utilisateur inconnu renvoie HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collection de données",

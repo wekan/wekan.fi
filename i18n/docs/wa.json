@@ -479,7 +479,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Elodjîz vs avou JSON. Metoz l’ djeton Bearer dins tchaeke dimande.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Fijhoz l’ djivêye des tchamps do tåvlea. Li minme tchamp a l’ minme _id sol cåte. Eployîz l’ deujhinme dimande po verifyî s’ sôre et ses apontiaedjes.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Po candjî ene seule valixhance, eployîz POST. Si l’ tchamp n’ est nén loyî al cåte, li sierveu ritoûne HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Li metaedje a djoû d’ ene cåte avou PUT rimplace tot l’ tåvlea customFields. Metoz totes les intrêyes ki vs voloz wårder."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Li metaedje a djoû d’ ene cåte avou PUT rimplace tot l’ tåvlea customFields. Metoz totes les intrêyes ki vs voloz wårder.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE disface li conte. Po bloker l’ accès po on tins, dismetoz l’ elodjaedje di l’ ôte uzeu.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Disfacer vosse prôpe conte ritoûne HTTP 403 si c’ est dismetou ou si vs estoz l’ dierin manaedjeu. On idintifiant d’ uzeu nén cnoxhou ritoûne HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

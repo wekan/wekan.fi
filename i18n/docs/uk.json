@@ -519,7 +519,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Увійдіть за допомогою JSON. Додавайте токен Bearer до кожного запиту.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Отримайте список полів дошки. Те саме поле має на картці той самий _id. Другим запитом перевірте тип і налаштування поля.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Щоб змінити одне значення, використовуйте POST. Якщо поле не прикріплено до картки, сервер повертає HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Оновлення картки методом PUT замінює весь масив customFields. Включіть усі записи, які хочете зберегти."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Оновлення картки методом PUT замінює весь масив customFields. Включіть усі записи, які хочете зберегти.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE видаляє обліковий запис. Щоб тимчасово заблокувати доступ, забороніть вхід іншому користувачеві.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Спроба видалити власний обліковий запис повертає HTTP 403, якщо цю можливість вимкнено або ви останній адміністратор. Невідомий ідентифікатор користувача повертає HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекція",

@@ -479,7 +479,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Jelentkezzen be JSON formátumú kéréssel. Minden kérésben küldje el a Bearer tokent.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Listázza a tábla mezőit. Ugyanannak a mezőnek a kártyán is azonos az _id értéke. A második lekérdezéssel ellenőrizze a típusát és a beállításait.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Egyetlen érték módosításához használjon POST kérést. Ha a mező nincs a kártyához kapcsolva, a kiszolgáló HTTP 409 választ ad.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "A kártya PUT kéréssel történő frissítése a teljes customFields tömböt lecseréli. Adjon meg minden megtartandó bejegyzést."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "A kártya PUT kéréssel történő frissítése a teljes customFields tömböt lecseréli. Adjon meg minden megtartandó bejegyzést.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "A DELETE törli a fiókot. A hozzáférés ideiglenes letiltásához tiltsa le a másik felhasználó bejelentkezését.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Saját fiókja törlésekor HTTP 403 választ kap, ha ez a lehetőség le van tiltva, vagy ön az utolsó rendszergazda. Ismeretlen felhasználói azonosító esetén a válasz HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

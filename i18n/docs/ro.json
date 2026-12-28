@@ -477,7 +477,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Autentificați-vă cu JSON. Includeți jetonul Bearer în fiecare cerere.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Listați câmpurile panoului. Același câmp are același _id pe card. Folosiți a doua interogare pentru a verifica tipul și setările câmpului.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Pentru a modifica o singură valoare, folosiți POST. Dacă acel câmp nu este atașat cardului, serverul returnează HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Actualizarea unui card cu PUT înlocuiește întregul tablou customFields. Includeți toate înregistrările pe care doriți să le păstrați."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Actualizarea unui card cu PUT înlocuiește întregul tablou customFields. Includeți toate înregistrările pe care doriți să le păstrați.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE șterge contul. Pentru a bloca temporar accesul, dezactivați autentificarea celuilalt utilizator.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Ștergerea propriului cont returnează HTTP 403 dacă opțiunea este dezactivată sau sunteți ultimul administrator. Un identificator de utilizator necunoscut returnează HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

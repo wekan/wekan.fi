@@ -478,7 +478,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Intra co JSON. Meti el token Bearer in ogni richiesta.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Fa ła łista dei canpi de ła łavagna. El stesso canpo el ga el stesso _id su ła scheda. Dòpara ła seconda domanda par controłar el tipo e łe inpostasion.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Par canbiar un vałor soło, dòpara POST. Se el canpo no xe łigà a ła scheda, el server el torna HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "L’ajornamento de na scheda co PUT el sostituise tuto el vetor customFields. Meti tute łe voze che te vol tegnir."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "L’ajornamento de na scheda co PUT el sostituise tuto el vetor customFields. Meti tute łe voze che te vol tegnir.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE scanceła el conto. Par błocar l’aceso par un fià de tenpo, dezativa l’intrada de cheł’altro utente.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Scancełar el to conto dà HTTP 403 se sta opsion ła xe dezativà o se te sì l’ùltimo aministrador. Un identifegador de utente sconosesto dà HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cołesion",

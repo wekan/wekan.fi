@@ -42,7 +42,7 @@ When calling a production Wekan server, ensure it is running via HTTPS and has a
 | `PUT` | `/api/users/:id` | [Disable sign-in](User.md#disable-a-user-the-user-is-not-allowed-to-login-and-his-login-tokens-are-purged) |
 | `PUT` | `/api/users/:id` | [Enable sign-in](User.md#enable-a-user) |
 | `PUT` | `/api/users/:id` | [Take ownership of boards](Boards.md#the-admin-takes-the-ownership-of-all-boards-of-the-user-archived-and-not-archived-where-the-user-is-admin-on) |
-| `DELETE` | `/api/users/:id` | [Delete Account](User.md#user-delete) ([Warning](https://github.com/wekan/wekan/issues/1289))|
+| `DELETE` | `/api/users/:id` | [Delete Account](User.md#user-delete) ([Warning](User.md#user-delete)) |
 | `GET` | `/api/users/:id` | [User Information](User.md#user-information) |
 | `GET` | `/api/users` | [All Users](User.md#user-list) |
 | `GET` | `/api/user` | [Signed-in user](User.md#user-logged-in) |
@@ -56,6 +56,17 @@ When calling a production Wekan server, ensure it is running via HTTPS and has a
 | `POST` | `/api/boards/:boardId/lists/:listId/cards` | [Add a card to a list, board, and swimlane.](Cards.md#add-card-to-list-board-swimlane) |
 | `PUT` | `/api/boards/:boardId/lists/:fromListId/cards/:cardId` | [Update a card.](Cards.md#update-a-card) |
 | `DELETE` | `/api/boards/:boardId/lists/:listId/cards/:cardId` | [Delete a card.](Cards.md#delete-a-card) |
+| `GET` | `/api/boards/:boardId/cards` | [Synchronize the cards on a board](Cards.md#synchronize-the-cards-on-a-board) |
+| `PUT` | `/api/boards/:boardId/cards/bulk` | [Update cards in bulk](Cards.md#update-cards-in-bulk) |
+| `PUT` | `/api/boards/:boardId/cards/:cardId/assignee-effort/:assigneeId` | [Per-assignee effort](Cards.md#per-assignee-effort) |
+| `POST` | `/api/boards/:boardId/lists/:listId/cards/:cardId/customFields/:customFieldId` | [Custom Fields](Custom-Fields.md#update-a-card) |
+
+### Lists
+
+| HTTP Method | URL | Description |
+| :--- | :--- | :--- |
+| `POST` | `/api/boards/:boardId/lists/:listId/archive` | [Archive](Lists.md#archive-and-restore-a-list) |
+| `POST` | `/api/boards/:boardId/lists/:listId/unarchive` | [Restore](Lists.md#archive-and-restore-a-list) |
 
 ### Rules (Board Automation / IFTTT)
 

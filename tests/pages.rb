@@ -207,7 +207,7 @@ end
 
 # Without a blank line after a heading Kramdown turns the whole table into
 # a paragraph and the column names disappear from the translation index.
-{"REST-API" => 32, "User" => 11}.each do |guide, count|
+{"REST-API" => 33, "User" => 11}.each do |guide, count|
   page = Nokogiri::HTML5(File.read("_site/docs/API/#{guide}/index.html"))
   tables = page.css("article.documentation table")
   abort "Missing API tables in #{guide}" unless tables.size == count
@@ -219,6 +219,20 @@ end
     examples = page.css("article.documentation pre code").map(&:text).join
     abort "Sensitive user fields in examples" if examples.match?(/"services"|"bcrypt"|"loginTokens"/)
     next
+  end
+  api_routes = page.css("article.documentation tbody tr").map do |row|
+    method, url, link = row.css("td")
+    [method.text, url.text, link.at_css("a")&.[]("href")]
+  end
+  [
+    ["GET", "cards", "Cards/#synchronize-the-cards-on-a-board"],
+    ["PUT", "cards/bulk", "Cards/#update-cards-in-bulk"],
+    ["PUT", "cards/:cardId/assignee-effort/:assigneeId", "Cards/#per-assignee-effort"],
+    ["POST", "lists/:listId/cards/:cardId/customFields/:customFieldId", "Custom-Fields/#update-a-card"],
+    ["POST", "lists/:listId/archive", "Lists/#archive-and-restore-a-list"],
+    ["POST", "lists/:listId/unarchive", "Lists/#archive-and-restore-a-list"],
+  ].each do |method, route, target|
+    abort "Missing API route #{method} #{route}" unless api_routes.include?([method, "/api/boards/:boardId/#{route}", "/docs/API/#{target}"])
   end
   %w[User Boards].each do |target|
     guide_page = Nokogiri::HTML5(File.read("_site/docs/API/#{target}/index.html"))

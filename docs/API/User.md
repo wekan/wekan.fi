@@ -67,7 +67,7 @@ curl -H "Content-type:application/json" \
 
 ## Example request (Form data) {#example-call---as-form-data-1}
 ```bash
-curl  -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
+curl  -H "Authorization: Bearer $WEKAN_API_TOKEN" \
       -X POST \
       http://localhost:3000/api/users \
       -d "username=myusername&password=mypassword&email=my@email.com"
@@ -75,7 +75,7 @@ curl  -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
 
 ## Example request (JSON) {#example-call---as-json-1}
 ```bash
-curl  -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
+curl  -H "Authorization: Bearer $WEKAN_API_TOKEN" \
       -H "Content-type:application/json" \
       -X POST \
       http://localhost:3000/api/users \
@@ -101,7 +101,7 @@ curl https://example.com/users/login \
 **2.** **New User** · **Site administrators only.**
 
 ```
-curl  -H "Authorization: Bearer YOUR-TOKEN-HERE" \
+curl  -H "Authorization: Bearer $WEKAN_API_TOKEN" \
       -H "Content-type:application/json" \
       -X POST \
       https://example.com/api/users \
@@ -117,7 +117,7 @@ curl  -H "Authorization: Bearer YOUR-TOKEN-HERE" \
 **3.** **User Information**
 
 ```
-curl -H "Authorization: Bearer YOUR-TOKEN-HERE" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
       https://example.com/api/users/NEW-USER-ID-HERE
 ```
 
@@ -141,7 +141,13 @@ curl -H "Authorization: Bearer YOUR-TOKEN-HERE" \
 
 # Delete Account {#user-delete}
 
-> IMPORTANT : Should not be used as long as [this bug](https://github.com/wekan/wekan/issues/1289) exists. 
+> **Warning**
+>
+> DELETE removes the account. To block access temporarily, disable sign-in for the other user.
+>
+> [Disable sign-in](#disable-a-user-the-user-is-not-allowed-to-login-and-his-login-tokens-are-purged) · [#1289](https://github.com/wekan/wekan/issues/1289)
+
+Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.
 
 | URL | Requires Admin Auth | HTTP Method |
 | :--- | :--- | :--- |
@@ -151,11 +157,11 @@ curl -H "Authorization: Bearer YOUR-TOKEN-HERE" \
 
 | Argument | Example | Required | Description |
 | :--- | :--- | :--- | :--- |
-| `id` | `BsNr28znDkG8aeo7W` | Required | User ID |
+| `id` | `EnhMbvxh65Hr7YvtG` | Required | User ID |
 
 ## Example request {#example-call}
 ```bash
-curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
       -X DELETE \
       http://localhost:3000/api/users/EnhMbvxh65Hr7YvtG    
 ```
@@ -180,7 +186,7 @@ curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
 
 ## Example request {#example-call-1}
 ```bash
-curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
       http://localhost:3000/api/users/XQMZgynx9M79qTtQc
 ```
 
@@ -210,7 +216,7 @@ curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
 
 ## Example request {#example-call-2}
 ```bash
-curl -H "Authorization: Bearer cwUZ3ZsTaE6ni2R3ppSkYd-KrDvxsLcBIkSVfOCfIkA" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
       http://localhost:3000/api/users
 ```
 
@@ -246,7 +252,7 @@ curl -H "Authorization: Bearer cwUZ3ZsTaE6ni2R3ppSkYd-KrDvxsLcBIkSVfOCfIkA" \
 
 ## Example request {#example-call-3}
 ```bash
-curl -H "Authorization: Bearer a6DM_gOPRwBdynfXaGBaiiEwTiAuigR_Fj_81QmNpnf" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
       http://localhost:3000/api/user
 ```
 
@@ -275,7 +281,7 @@ Disabling sign-in revokes the user’s login tokens.
 | `/api/users/:id` | Yes | `PUT` |
 
 ```shell
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      -H "Content-type:application/json" \
      -X PUT \
      http://localhost:3000/api/users/ztKvBTzCqmyJ77on8 \
@@ -289,7 +295,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 | `/api/users/:id` | Yes | `PUT` |
 
 ```shell
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      -H "Content-type:application/json" \
      -X PUT \
      http://localhost:3000/api/users/ztKvBTzCqmyJ77on8 \

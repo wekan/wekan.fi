@@ -477,7 +477,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Přizjewće so z JSON. Zapřijmiće token Bearer do kóždeho naprašowanja.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Nalistujće pola tafle. Samsne polo ma na karće samsny _id. Wužiwajće druhe wotprašowanje za přepruwowanje typa a nastajenjow pola.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Zo byšće jednu hódnotu změnili, wužiwajće POST. Jeli polo z kartu zwjazane njeje, serwer wróći HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Aktualizacija karty z PUT cyłu tabelu customFields naruna. Zapřijmiće wšě zapiski, kotrež chceće wobchować."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Aktualizacija karty z PUT cyłu tabelu customFields naruna. Zapřijmiće wšě zapiski, kotrež chceće wobchować.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE konto zhaša. Zo byšće přistup nachwilu blokowali, znjemóžńće přizjewjenje druhemu wužiwarjej.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Zhašenje swójskeho konta wróći HTTP 403, jeli je zakazane abo sće posledni administrator. Njeznaty identifikator wužiwarja wróći HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zběrka",

@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Sync corrected Veps account, import, bookmark and storage labels from WeKan and test account deletion searches in Veps. Thanks to xet7.
+
+- Explain account deletion and temporary sign-in restrictions in 88 European catalogs. Link the REST summary to the translated card and list operations. Thanks to xet7.
+
 - Translate the custom fields API guide in 88 European catalogs. Show how to read field settings and distinguish a single value update from replacing the full array. Thanks to xet7.
 
 - Translate list archiving, checklist scheduling and ordering in 88 European catalogs. Mark historical API examples and link to current source on four pages. Thanks to xet7.

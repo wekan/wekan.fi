@@ -477,7 +477,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Rita inn við JSON. Tak Bearer-teknið við í hvørjari umbøn.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Heinta ein lista við teigunum á talvuni. Sami teigur hevur sama _id á kortinum. Kanna slag og stillingar við næsta fyrispurningi.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Brúka POST til at broyta eitt virði. Er teigurin ikki knýttur at kortinum, svarar ambætarin við HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Dagføring av einum korti við PUT skiftir alt fylkið customFields út. Tak allar skrásetingar við, sum tú vilt varðveita."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Dagføring av einum korti við PUT skiftir alt fylkið customFields út. Tak allar skrásetingar við, sum tú vilt varðveita.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE strikar kontuna. Sløkk fyri innritan hjá hinum brúkaranum fyri at steingja atgongdina fyribils.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Striking av egnari kontu gevur HTTP 403, um hetta er óvirkið ella tú ert seinasta umsjónarfólkið. Eitt ókent brúkaraeyðkenni gevur HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

@@ -1254,7 +1254,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Kirjaudu sisään JSON-muotoisella pyynnöllä. Liitä Bearer-tunniste jokaiseen pyyntöön.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Hae taulun kentät. Samalla kentällä on kortissa sama _id kuin taululla. Tarkista kentän tyyppi ja asetukset toisella kyselyllä.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Muuta yksittäistä arvoa POST-pyynnöllä. Jos kenttää ei ole liitetty korttiin, palvelin palauttaa tilakoodin HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Kortin päivittäminen PUT-pyynnöllä korvaa koko customFields-taulukon. Sisällytä siihen kaikki säilytettävät tiedot."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Kortin päivittäminen PUT-pyynnöllä korvaa koko customFields-taulukon. Sisällytä siihen kaikki säilytettävät tiedot.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE poistaa tilin. Jos haluat estää pääsyn väliaikaisesti, estä toisen käyttäjän kirjautuminen.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Oman tilin poistopyyntö palauttaa tilakoodin HTTP 403, jos oman tilin poistaminen on estetty tai olet viimeinen ylläpitäjä. Tuntematon käyttäjätunniste palauttaa tilakoodin HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kokoelma",

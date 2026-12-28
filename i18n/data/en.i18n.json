@@ -86597,5 +86597,7 @@
   "wekan-fi-text-79cc544a866af096d7b4": "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.",
   "wekan-fi-text-c3c6272c0d66312d6df0": "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.",
   "wekan-fi-text-cd2d00c203464cd534d9": "Sign in with JSON. Include the Bearer token in each request.",
-  "wekan-fi-text-eafc82e97c9426f048cd": "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings."
+  "wekan-fi-text-eafc82e97c9426f048cd": "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.",
+  "wekan-fi-text-66675ea5dc167cec5101": "DELETE removes the account. To block access temporarily, disable sign-in for the other user.",
+  "wekan-fi-text-c83e034bd3dca23410cd": "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404."
 }

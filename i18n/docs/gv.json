@@ -478,7 +478,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Log stiagh lesh JSON. Cur yn cowrey Bearer ayns dagh aghin.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Jean rolley jeh magheryn y voayrd. Ta’n _id cheddin ec y vagher cheddin er y chaart. Jean ymmyd jeh’n nah eysht dy scrutaghey e ghooie as e hoieaghyn.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Dy chaghlaa un leagh, jean ymmyd jeh POST. Mannagh vel y magher kianglt rish y chaart, ta’n shirveishagh cur HTTP 409 er ash.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Ta noaaghey kaart lesh PUT cur rolley noa ayns ynnyd customFields ooilley. Cur stiagh dagh nhee ta meean ayd dy reayll."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Ta noaaghey kaart lesh PUT cur rolley noa ayns ynnyd customFields ooilley. Cur stiagh dagh nhee ta meean ayd dy reayll.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "Ta DELETE scryssey yn coontys. Dy lhiettal entreilys son tammylt, cur loggal stiagh yn ymmydeyr elley ass bree.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Ta scryssey dty choontys hene cur HTTP 403 er ash my t’eh ass bree ny my she uss yn reireyder s’jerree. Ta ID ymmydeyr gyn enney cur HTTP 404 er ash."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Chaglym",

@@ -478,7 +478,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Sínigh isteach le JSON. Cuir an comhartha Bearer i ngach iarratas.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Liostaigh réimsí an chláir. Tá an _id céanna ag an réimse céanna ar an gcárta. Úsáid an dara ceist chun a chineál agus a shocruithe a sheiceáil.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Chun luach amháin a athrú, úsáid POST. Mura bhfuil an réimse ceangailte leis an gcárta, seolann an freastalaí HTTP 409 ar ais.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Cuirtear eagar iomlán customFields in ionad an tseaneagair nuair a nuashonraíonn tú cárta le PUT. Cuir gach iontráil is mian leat a choinneáil san áireamh."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Cuirtear eagar iomlán customFields in ionad an tseaneagair nuair a nuashonraíonn tú cárta le PUT. Cuir gach iontráil is mian leat a choinneáil san áireamh.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "Scriosann DELETE an cuntas. Chun rochtain a bhac go sealadach, díchumasaigh síniú isteach don úsáideoir eile.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Faightear HTTP 403 agus do chuntas féin á scriosadh má tá an rogha sin díchumasaithe nó más tusa an riarthóir deireanach. Faightear HTTP 404 má tá an t-aitheantóir úsáideora anaithnid."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bailiúchán",

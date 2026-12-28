@@ -804,7 +804,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Logga in med JSON. Skicka med Bearer-token i varje begäran.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Lista tavlans fält. Samma fält har samma _id på kortet. Kontrollera fältets typ och inställningar med den andra frågan.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Använd POST för att ändra ett enskilt värde. Om fältet inte är kopplat till kortet returnerar servern HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "När du uppdaterar ett kort med PUT ersätts hela arrayen customFields. Ta med alla poster som du vill behålla."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "När du uppdaterar ett kort med PUT ersätts hela arrayen customFields. Ta med alla poster som du vill behålla.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE tar bort kontot. Inaktivera den andra användarens inloggning för att tillfälligt blockera åtkomsten.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Om du försöker ta bort ditt eget konto får du HTTP 403 om funktionen är avstängd eller om du är den sista administratören. Ett okänt användar-ID ger HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

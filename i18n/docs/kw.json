@@ -478,7 +478,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Omgelmys gans JSON. Gor an tokyn Bearer yn pub govyn.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Rolya parkow an bord. Yma an keth _id dhe’n keth park war an garten. Usya an nessa govyn rag gwirhe y eghen ha’y settyansow.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Rag chanjya unn dalvosogeth, usya POST. Mars nag yw an park kelmys dhe’n garten, an servyer a dhelivr HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Nowedhi karten gans PUT a gemmer le an aray customFields dien. Gor yn-mysk pub enskrifans a vynnyth gwitha."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Nowedhi karten gans PUT a gemmer le an aray customFields dien. Gor yn-mysk pub enskrifans a vynnyth gwitha.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE a dhilea an akont. Rag lettya hedhas dres termyn berr, diallosega omgelmi an usyor aral.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Dilea dha akont dha honan a dhelivr HTTP 403 mars yw diallosek po mars os ta an menystror diwettha. ID usyor ankoth a dhelivr HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",

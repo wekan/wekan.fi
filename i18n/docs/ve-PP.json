@@ -475,7 +475,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Kirjutadas sizzä JSON abul. Liža Bearer-tundus joga küzelushe.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Ota taulun kentiden lista. Samal kentäl om sama _id kartas. Toižel küzeluzel kacasta sen tip da sätdused.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Miše toižetada üht arvod, kävuta POST. Ku kent ei ole sidotud kartanke, server andab HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Kartan udistus PUT abul toižetab kaiken customFields-rivin. Pane mugaha kaik kirjutused, kudambid tahtod pidada."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Kartan udistus PUT abul toižetab kaiken customFields-rivin. Pane mugaha kaik kirjutused, kudambid tahtod pidada.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE čuttab tilin. Miše salbata päzund märaigaks, kela toižen kävutajan sizzäkirjutand.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Oman tilin čutmine andab HTTP 403, ku se om kelatud vai oled jälgmäine valičii. Tundmatoi kävutajan tundus andab HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

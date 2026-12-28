@@ -479,7 +479,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Hyni me JSON. Përfshini shenjën Bearer në çdo kërkesë.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Listoni fushat e tabelës. E njëjta fushë ka të njëjtin _id në kartë. Përdorni kërkesën e dytë për të kontrolluar llojin dhe cilësimet e saj.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Për të ndryshuar një vlerë të vetme, përdorni POST. Nëse fusha nuk është e lidhur me kartën, shërbyesi kthen HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Përditësimi i një karte me PUT zëvendëson gjithë vargun customFields. Përfshini të gjitha hyrjet që doni të mbani."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Përditësimi i një karte me PUT zëvendëson gjithë vargun customFields. Përfshini të gjitha hyrjet që doni të mbani.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE fshin llogarinë. Për ta bllokuar përkohësisht hyrjen, çaktivizoni identifikimin e përdoruesit tjetër.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Fshirja e llogarisë suaj kthen HTTP 403 nëse kjo mundësi është çaktivizuar ose jeni administratori i fundit. Një identifikues i panjohur përdoruesi kthen HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Koleksioni",

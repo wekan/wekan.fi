@@ -478,7 +478,9 @@
     "Sign in with JSON. Include the Bearer token in each request.": "Најавете се преку JSON. Вклучете го токенот Bearer во секое барање.",
     "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Прикажете ги полињата на таблата. Истото поле има ист _id на картичката. Со второто барање проверете ги неговиот тип и поставките.",
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "За да промените една вредност, користете POST. Ако полето не е поврзано со картичката, серверот враќа HTTP 409.",
-    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Ажурирањето на картичката со PUT ја заменува целата низа customFields. Вклучете ги сите записи што сакате да ги задржите."
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Ажурирањето на картичката со PUT ја заменува целата низа customFields. Вклучете ги сите записи што сакате да ги задржите.",
+    "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE ја брише сметката. За привремено блокирање на пристапот, оневозможете го најавувањето на другиот корисник.",
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Бришењето на сопствената сметка враќа HTTP 403 ако е забрането или сте последниот администратор. Непознат идентификатор на корисник враќа HTTP 404."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Збирка",
