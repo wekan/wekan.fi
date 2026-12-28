@@ -1314,6 +1314,14 @@ try {
           ['180898cbdf9d76e70c69', ['API']],
           ['67ee3c7b4ef767b8c401', ['WeKan']],
         ];
+        if (section === 'Custom-Fields') examples.push(
+          ['cd2d00c203464cd534d9', ['JSON', 'Bearer']],
+          ['eafc82e97c9426f048cd', ['_id']],
+          ['a44a52015d6f89ffbff4', ['ETag', 'If-Match']],
+          ['73fad5faa5b5369cfd74', ['customFields', 'null']],
+          ['c3c6272c0d66312d6df0', ['POST', 'HTTP 409']],
+          ['79cc544a866af096d7b4', ['PUT', 'customFields']],
+        );
         if (section === 'Lists') examples.push(
           ['120f959376b6710dcdaf', []],
           ['8cb61d6ffe88ed348197', ['archive', 'unarchive', 'HTTP 404']],

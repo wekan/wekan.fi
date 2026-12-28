@@ -474,7 +474,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Με POST ή PUT στείλτε ημερομηνίες ISO 8601 με ζώνη ώρας. Χρησιμοποιήστε null για διαγραφή ημερομηνίας. Το PUT διατηρεί τα πεδία που παραλείπονται.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Μη έγκυρες ημερομηνίες ή έναρξη μετά την προθεσμία επιστρέφουν HTTP 400 ακόμη και αν αλλάζει μόνο μία ημερομηνία.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "Το POST προσθέτει λίστα ελέγχου στο τέλος από προεπιλογή, ξεκινώντας από το μηδέν. Ορίστε το sort σε POST ή PUT για επιλογή θέσης. Το παράδειγμα εισάγει λίστα μεταξύ 1 και 2 χωρίς αλλαγή της αρίθμησής τους.",
-    "In WeKan code": "Στον κώδικα του WeKan"
+    "In WeKan code": "Στον κώδικα του WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Συνδεθείτε με JSON. Συμπεριλάβετε το διακριτικό Bearer σε κάθε αίτημα.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Ανακτήστε τα πεδία του πίνακα. Το ίδιο πεδίο έχει το ίδιο _id στην κάρτα. Ελέγξτε τον τύπο και τις ρυθμίσεις του με το δεύτερο ερώτημα.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Για να αλλάξετε μία τιμή, χρησιμοποιήστε POST. Αν το πεδίο δεν είναι συνδεδεμένο με την κάρτα, ο διακομιστής επιστρέφει HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Η ενημέρωση κάρτας με PUT αντικαθιστά ολόκληρο τον πίνακα customFields. Συμπεριλάβετε κάθε εγγραφή που θέλετε να διατηρήσετε."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

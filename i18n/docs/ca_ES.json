@@ -470,7 +470,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Amb POST o PUT envieu dates en format ISO 8601 amb fus horari. Utilitzeu null per esborrar una data. PUT conserva els camps omesos.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Les dates no vàlides o un inici posterior al venciment retornen HTTP 400, encara que només canviï una data.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "Per defecte POST afegeix la llista al final, començant per zero. Indiqueu sort a POST o PUT per triar la posició. L’exemple insereix una llista entre 1 i 2 sense renumerar-les.",
-    "In WeKan code": "Al codi de WeKan"
+    "In WeKan code": "Al codi de WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Inicieu la sessió amb JSON. Incloeu el testimoni Bearer en cada sol·licitud.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Llisteu els camps del tauler. El mateix camp té el mateix _id a la targeta. Comproveu-ne el tipus i la configuració amb la segona consulta.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Per canviar un sol valor, utilitzeu POST. Si el camp no està vinculat a la targeta, el servidor retorna HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "L’actualització d’una targeta amb PUT substitueix tota la matriu customFields. Incloeu-hi totes les entrades que vulgueu conservar."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Col·lecció",

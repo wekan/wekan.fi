@@ -474,7 +474,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Cun POST o PUT invie datis ISO 8601 cul fûs orari. Dopre null par cancelâ une date. PUT al manten i cjamps ometûts.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Datis no validis o un inizi dopo de scjadince a tornin HTTP 400 ancje se si cambie dome une date.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST al zonte la liste in code di norme, tacant di zero. Met sort in POST o PUT par sielzi il puest. L’esempli al inserìs une liste tra 1 e 2 cence tornâ a numerâlis.",
-    "In WeKan code": "Tal codiç di WeKan"
+    "In WeKan code": "Tal codiç di WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Jentre cun JSON. Inclût il token Bearer in ogni domande.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Liste i cjamps de lavagne. Il stes cjamp al à il stes _id su la schede. Dopre la seconde interogazion par controlâ il gjenar e lis impostazions.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Par cambiâ un sôl valôr, dopre POST. Se il cjamp nol è leât ae schede, il servidôr al torne HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "L’inzornament di une schede cun PUT al sostituìs dut l’array customFields. Inclût dutis lis vôs che tu vuelis mantignî."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

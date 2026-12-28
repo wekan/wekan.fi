@@ -1,18 +1,44 @@
-1) Login as Admin user as Form Data to get Bearer token
-[REST API](REST-API.md#example-call---as-form-data)
+## [Login to API](REST-API.md#example-call---as-json)
 
-2) There needs to be Custom Field added to board
-https://wekan.fi/api/v4.42/#wekan-rest-api-customfields
+Sign in with JSON. Include the Bearer token in each request.
 
-3) Custom Field at board and card will have same `_id`
-https://wekan.fi/api/v4.42/#put_board_list_card
+`Authorization: Bearer $WEKAN_API_TOKEN`
 
-4) When writing Custom Field value to card, like text field, content type needs to be "application/json" and the string needs to be an array:
+List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.
+
+`GET /api/boards/:boardId/custom-fields`
+
+`GET /api/boards/:boardId/custom-fields/:customFieldId`
+
+## Update a card
+
+Read the card first. Send the ETag value, including its quotes, in the If-Match header.
+
+`GET /api/cards/:cardId`
+
+In customFields, only board administrators can see administrator-only values. Others receive null.
+
+To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.
+
+```text
+POST /api/boards/:boardId/lists/:listId/cards/:cardId/customFields/:customFieldId
+Authorization: Bearer $WEKAN_API_TOKEN
+Content-Type: application/json
+If-Match: $CARD_ETAG
+
+{"value":"foobar"}
 ```
--d '{ "customFields" : [ { "_id" : "oZHkpcaxDHnbkbqGo", "value" : "foobar" } ] }'
-```
-5) For other types of Custom Fields, you can look at Custom Field structure from MongoDB database with [nosqlbooster](https://nosqlbooster.com/downloads) that can also login through ssh to server Wekan snap MongoDB port 27019
 
+A card update with PUT replaces the entire customFields array. Include every entry you want to keep.
+
+```text
+PUT /api/boards/:boardId/lists/:listId/cards/:cardId
+Authorization: Bearer $WEKAN_API_TOKEN
+Content-Type: application/json
+If-Match: $CARD_ETAG
+
+{"customFields":[{"_id":"oZHkpcaxDHnbkbqGo","value":"foobar"}]}
+```
 
 ## In WeKan code {#in-wekan-code-old}
 

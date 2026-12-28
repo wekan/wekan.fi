@@ -473,7 +473,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "B’POST jew PUT ibgħat dati ISO 8601 biż-żona tal-ħin. Uża null biex tħassar data. PUT iżomm l-oqsma li tħallew barra.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Dati invalidi jew bidu wara l-iskadenza jirritornaw HTTP 400 anki meta tinbidel data waħda biss.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST normalment iżid lista fl-aħħar, jibda minn żero. Issettja sort f’POST jew PUT biex tagħżel il-pożizzjoni. L-eżempju jdaħħal lista bejn 1 u 2 mingħajr ma jibdel in-numri tagħhom.",
-    "In WeKan code": "Fil-kodiċi ta’ WeKan"
+    "In WeKan code": "Fil-kodiċi ta’ WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Idħol b’JSON. Inkludi t-token Bearer f’kull talba.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Elenka l-oqsma tal-bord. L-istess qasam għandu l-istess _id fuq il-kard. Uża t-tieni talba biex tiċċekkja t-tip u s-settings tiegħu.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Biex tibdel valur wieħed, uża POST. Jekk il-qasam ma jkunx marbut mal-kard, is-server jirritorna HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "L-aġġornament ta’ kard b’PUT jissostitwixxi l-firxa customFields kollha. Inkludi kull entrata li trid iżżomm."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",

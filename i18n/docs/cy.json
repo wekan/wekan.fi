@@ -474,7 +474,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Gyda POST neu PUT anfonwch ddyddiadau ISO 8601 gyda chylchfa amser. Defnyddiwch null i glirio dyddiad. Mae PUT yn cadw meysydd a hepgorwyd.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Mae dyddiadau annilys neu ddechrau ar ôl y dyddiad dyledus yn dychwelyd HTTP 400 hyd yn oed wrth newid un dyddiad yn unig.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "Mae POST yn atodi rhestr wirio yn ddiofyn gan ddechrau ar sero. Gosodwch sort yn POST neu PUT i ddewis safle. Mae’r enghraifft yn mewnosod rhestr rhwng 1 a 2 heb eu hailrifo.",
-    "In WeKan code": "Yng nghod WeKan"
+    "In WeKan code": "Yng nghod WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Mewngofnodwch gyda JSON. Cynhwyswch y tocyn Bearer ym mhob cais.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Rhestrwch feysydd y bwrdd. Mae gan yr un maes yr un _id ar y cerdyn. Defnyddiwch yr ail ymholiad i wirio ei fath a’i osodiadau.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "I newid un gwerth, defnyddiwch POST. Os nad yw’r maes ynghlwm wrth y cerdyn, mae’r gweinydd yn dychwelyd HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Mae diweddaru cerdyn gyda PUT yn disodli’r arae customFields gyfan. Cynhwyswch bob cofnod rydych am ei gadw."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

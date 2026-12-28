@@ -473,7 +473,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Z POST abo PUT pósćelće datumy ISO 8601 z časowym pasom. Wužiwajće null za zhašenje datuma. PUT wuwostajene pola wobchowa.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Njepłaćiwe datumy abo spočatk po terminje wróća HTTP 400, tež při změnje jenož jednoho datuma.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST standardnje lisćinu na kóncu přida, započinajo z nulu. Postajće sort w POST abo PUT za wuběr pozicije. Přikład zasunje lisćinu mjez 1 a 2 bjez noweho čisłowanja.",
-    "In WeKan code": "W kodźe WeKan"
+    "In WeKan code": "W kodźe WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Přizjewće so z JSON. Zapřijmiće token Bearer do kóždeho naprašowanja.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Nalistujće pola tafle. Samsne polo ma na karće samsny _id. Wužiwajće druhe wotprašowanje za přepruwowanje typa a nastajenjow pola.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Zo byšće jednu hódnotu změnili, wužiwajće POST. Jeli polo z kartu zwjazane njeje, serwer wróći HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Aktualizacija karty z PUT cyłu tabelu customFields naruna. Zapřijmiće wšě zapiski, kotrež chceće wobchować."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zběrka",

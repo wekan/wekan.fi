@@ -469,7 +469,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Stjoer by POST of PUT datums yn ISO 8601 mei tiidsône. Brûk null om in datum te wiskjen. PUT behâldt weilitten fjilden.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Unjildige datums of in begjin nei de ferfaldatum jouwe HTTP 400, ek by feroaring fan mar ien datum.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST foeget standert efteroan in list ta, begjinnend by nul. Stel sort yn by POST of PUT om it plak te kiezen. It foarbyld set in list tusken 1 en 2 sûnder se opnij te nûmerjen.",
-    "In WeKan code": "Yn de koade fan WeKan"
+    "In WeKan code": "Yn de koade fan WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Meld dy oan mei JSON. Nim it Bearer-token op yn elk fersyk.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Freegje de fjilden fan it boerd op. Itselde fjild hat op de kaart deselde _id. Brûk de twadde fraach om it type en de ynstellingen te kontrolearjen.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Brûk POST om ien wearde te feroarjen. As it fjild net oan de kaart keppele is, jout de tsjinner HTTP 409 werom.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "In fernijing fan in kaart mei PUT ferfangt de hiele rige customFields. Nim alle yngongen op dy’tst behâlde wolst."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

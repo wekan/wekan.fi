@@ -476,7 +476,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Gant POST pe PUT kas deiziadoù ISO 8601 gant gwerzhid-eur. Implij null evit dilemel un deiziad. PUT a vir ar maeziennoù lezet a-gostez.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Deiziadoù direizh pe un deroù goude an termen a zistro HTTP 400, zoken ma kemm un deiziad hepken.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST a ouzhpenn ur roll e dibenn dre ziouer, adalek mann. Laka sort e POST pe PUT evit dibab al lec’h. Er skouer e lakaer ur roll etre 1 ha 2 hep adniverrenniñ anezho.",
-    "In WeKan code": "E kod WeKan"
+    "In WeKan code": "E kod WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Kevreañ gant JSON. Laka ar jedouer Bearer e pep reked.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Rollañ maeziennoù an daolenn. An hevelep _id en deus ar memes maez war ar gartenn. Implij an eil reked evit gwiriañ e seurt hag e arventennoù.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Evit kemmañ un talvoud, implij POST. Ma n’eo ket stag ar maez ouzh ar gartenn e tistro ar servijer HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Pa vez hizivaet ur gartenn gant PUT e vez erlec’hiet an daolennad customFields a-bezh. Laka kement enankad a fell dit mirout."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

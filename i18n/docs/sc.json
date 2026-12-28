@@ -474,7 +474,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Cun POST o PUT imbia datas ISO 8601 cun fusu oràriu. Imprea null pro cantzellare una data. PUT mantenet sos campos omìtidos.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Datas non bàlidas o unu cumintzu a pustis de sa cadèntzia torrant HTTP 400 fintzas si càmbiat una data ebbia.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST de règula annanghet sa lista in fine, cumintzende dae zero. Indita sort in POST o PUT pro ischertare sa positzione. S’esempru inserit una lista intre 1 e 2 chene cambiare sos nùmeros.",
-    "In WeKan code": "In su còdighe de WeKan"
+    "In WeKan code": "In su còdighe de WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Intra cun JSON. Include su getone Bearer in cada dimanda.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Faghe sa lista de sos campos de sa tàula. Su matessi campu tenet su matessi _id in s’ischeda. Imprea sa segunda dimanda pro controllare su tipu e sas cunfiguratziones.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Pro cambiare unu valore ebbia, imprea POST. Si su campu no est ligadu a s’ischeda, su serbidore torrat HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "S’agiornamentu de un’ischeda cun PUT sostituit totu sa matritze customFields. Include totu sas boghes chi boles mantènnere."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colletzione",

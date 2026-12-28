@@ -474,7 +474,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Gans POST po PUT danvon dedhyow ISO 8601 gans parth termyn. Usya null rag dilea dedh. PUT a with parkow gesys yn-mes.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Dedhyow anewn po dalleth wosa an fin a dhelivr HTTP 400 kyn chanj unn dedh hepken.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST a wor rol orth an diwedh dre dhefowt, ow talleth orth mann. Gor sort yn POST po PUT rag dewis le. An ensampel a wor rol ynter 1 ha 2 heb chanjya aga niverow.",
-    "In WeKan code": "Yn kod WeKan"
+    "In WeKan code": "Yn kod WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Omgelmys gans JSON. Gor an tokyn Bearer yn pub govyn.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Rolya parkow an bord. Yma an keth _id dhe’n keth park war an garten. Usya an nessa govyn rag gwirhe y eghen ha’y settyansow.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Rag chanjya unn dalvosogeth, usya POST. Mars nag yw an park kelmys dhe’n garten, an servyer a dhelivr HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Nowedhi karten gans PUT a gemmer le an aray customFields dien. Gor yn-mysk pub enskrifans a vynnyth gwitha."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",

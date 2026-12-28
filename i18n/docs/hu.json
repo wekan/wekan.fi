@@ -475,7 +475,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "POST vagy PUT esetén a dátumokat ISO 8601 formátumban, időzónával küldje el. A null törli a dátumot. A PUT megőrzi a kihagyott mezőket.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Érvénytelen dátum vagy határidő utáni kezdés esetén a válasz HTTP 400, egyetlen dátum módosításakor is.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "A POST alapból a végére teszi a listát, a számozás nulláról indul. A helyet a POST vagy PUT sort mezőjével adja meg. A példa az 1 és 2 közé szúr be listát átszámozás nélkül.",
-    "In WeKan code": "A WeKan forráskódjában"
+    "In WeKan code": "A WeKan forráskódjában",
+    "Sign in with JSON. Include the Bearer token in each request.": "Jelentkezzen be JSON formátumú kéréssel. Minden kérésben küldje el a Bearer tokent.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Listázza a tábla mezőit. Ugyanannak a mezőnek a kártyán is azonos az _id értéke. A második lekérdezéssel ellenőrizze a típusát és a beállításait.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Egyetlen érték módosításához használjon POST kérést. Ha a mező nincs a kártyához kapcsolva, a kiszolgáló HTTP 409 választ ad.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "A kártya PUT kéréssel történő frissítése a teljes customFields tömböt lecseréli. Adjon meg minden megtartandó bejegyzést."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

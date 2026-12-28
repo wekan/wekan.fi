@@ -471,7 +471,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Oigenda POST vai PUT abul päiväižed ISO 8601 muodoižes aigvöhünke. Kävuta null, miše čutta päevmär. PUT jätab oigendamattomad kentad.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Värad päiväižed vai augotiž märaigan jäl’ghe andaba HTTP 400, ku toižetadas vai üks’ päivmär.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST ližadab listan lopupäha, augotades nollaspäi. Pane sort POST vai PUT küzelushe, miše valita sija. Ozutes ližadab listan 1 da 2 välihe toižetamatta niid luguid.",
-    "In WeKan code": "WeKan-kodas"
+    "In WeKan code": "WeKan-kodas",
+    "Sign in with JSON. Include the Bearer token in each request.": "Kirjutadas sizzä JSON abul. Liža Bearer-tundus joga küzelushe.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Ota taulun kentiden lista. Samal kentäl om sama _id kartas. Toižel küzeluzel kacasta sen tip da sätdused.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Miše toižetada üht arvod, kävuta POST. Ku kent ei ole sidotud kartanke, server andab HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Kartan udistus PUT abul toižetab kaiken customFields-rivin. Pane mugaha kaik kirjutused, kudambid tahtod pidada."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

@@ -471,7 +471,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Cun POST o PUT manda dates ISO 8601 cun zona orara. Adrova null per scancelé na data. PUT varda i ciamps lascés fora.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Dates nia valides o n scumenciamënt do l termin dà HTTP 400 nce sce al muda mé na data.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST met de regula la lista ala fin, scumencian da zero. Met sort te POST o PUT per lité l post. L ejëmpl met na lista danter 1 y 2 zënza mudé i numeri.",
-    "In WeKan code": "Tl codesc de WeKan"
+    "In WeKan code": "Tl codesc de WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Va ite cun JSON. Tol ite l token Bearer te vigni domanda.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Fà la lista di ciamps dla tabela. L medemo ciamp à l medemo _id sun la cherta. Adrova la segunda domanda per controlé l tipo y les impostazions.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Per mudé n valor su, adrova POST. Se l ciamp ne ie nia coleghé ala cherta, dà l server HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "L ajornamënt dla cherta cun PUT sostituësc dut l array customFields. Tol ite dutes les usc che te vos vardé."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

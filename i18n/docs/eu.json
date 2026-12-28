@@ -472,7 +472,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "POST edo PUT erabiliz, bidali datak ISO 8601 formatuan ordu-eremuarekin. Erabili null data ezabatzeko. PUT eskaerak bidali gabeko eremuak mantentzen ditu.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Data baliogabeek edo epemugaren ondorengo hasierak HTTP 400 itzultzen dute, data bakarra aldatuta ere.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST eskaerak kontrol-zerrenda amaieran eransten du lehenespenez, zerotik hasita. Ezarri sort POST edo PUT eskaeran kokapena hautatzeko. Adibideak zerrenda bat txertatzen du 1 eta 2 artean zenbakiak aldatu gabe.",
-    "In WeKan code": "WeKan-en kodean"
+    "In WeKan code": "WeKan-en kodean",
+    "Sign in with JSON. Include the Bearer token in each request.": "Hasi saioa JSON bidez. Sartu Bearer tokena eskaera bakoitzean.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Zerrendatu taulako eremuak. Eremu berak _id bera du txartelean. Erabili bigarren kontsulta mota eta ezarpenak egiaztatzeko.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Balio bakarra aldatzeko, erabili POST. Eremua txartelari lotuta ez badago, zerbitzariak HTTP 409 itzultzen du.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Txartela PUT bidez eguneratzean customFields array osoa ordezten da. Sartu mantendu nahi dituzun sarrera guztiak."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

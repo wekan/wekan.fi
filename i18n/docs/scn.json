@@ -474,7 +474,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Cu POST o PUT manna dati ISO 8601 cu fusu orariu. Usa null pi cancillari na data. PUT manteni i campi lassati fora.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Dati sbagghiati o un principiu doppu a scadenza tornanu HTTP 400 puru si cancia na data sula.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST di sòlitu agghiunci a lista â fini partennu di zeru. Metti sort nta POST o PUT pi scègghiri u postu. L’esempiu metti na lista tra 1 e 2 senza canciari i nùmmura.",
-    "In WeKan code": "Ntô còdici di WeKan"
+    "In WeKan code": "Ntô còdici di WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Trasi cu JSON. Metti u token Bearer nta ogni richiesta.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Fa’ a lista dî campi dâ lavagna. U stissu campu havi u stissu _id ntâ scheda. Usa a secunna dumanna pi cuntrullari u tipu e i mpustazzioni.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Pi canciari un sulu valuri, usa POST. Si u campu nun è lijatu â scheda, u sirvuri torna HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "L’attualizzazzioni di na scheda cu PUT sustituisci tuttu u vetturi customFields. Metti tutti i vuci chi voi mantèniri."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullizzioni",

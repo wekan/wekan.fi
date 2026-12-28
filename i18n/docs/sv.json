@@ -800,7 +800,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Skicka datum i ISO 8601-format med tidszon vid POST eller PUT. Använd null för att rensa ett datum. PUT behåller utelämnade fält.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Ogiltiga datum eller en start efter förfallodatumet ger HTTP 400 även när bara ett datum ändras.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST lägger som standard till checklistan sist, med början på noll. Ange sort i POST eller PUT för att välja plats. Exemplet infogar en lista mellan 1 och 2 utan att numrera om dem.",
-    "In WeKan code": "I WeKan-koden"
+    "In WeKan code": "I WeKan-koden",
+    "Sign in with JSON. Include the Bearer token in each request.": "Logga in med JSON. Skicka med Bearer-token i varje begäran.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Lista tavlans fält. Samma fält har samma _id på kortet. Kontrollera fältets typ och inställningar med den andra frågan.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Använd POST för att ändra ett enskilt värde. Om fältet inte är kopplat till kortet returnerar servern HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "När du uppdaterar ett kort med PUT ersätts hela arrayen customFields. Ta med alla poster som du vill behålla."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

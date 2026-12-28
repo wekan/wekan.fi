@@ -475,7 +475,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Avou POST ou PUT evoyîz des dates ISO 8601 avou l’ fuzô oråre. Eployîz null po disfacer ene date. PUT wåde les tchamps leyîs d’ costé.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Des dates nén valåbes ou on cominçmint après l’ limite ritoûnèt HTTP 400 minme si vos n’ candjîz k’ ene date.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST radjoute li djivêye al difén pa prémetowe valixhance, a pårti d’ zero. Metoz sort dins POST ou PUT po tchoezi l’ plaece. L’ egzimpe sititche ene djivêye etur 1 et 2 sins candjî leus limeros.",
-    "In WeKan code": "Dins l’ côde di WeKan"
+    "In WeKan code": "Dins l’ côde di WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Elodjîz vs avou JSON. Metoz l’ djeton Bearer dins tchaeke dimande.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Fijhoz l’ djivêye des tchamps do tåvlea. Li minme tchamp a l’ minme _id sol cåte. Eployîz l’ deujhinme dimande po verifyî s’ sôre et ses apontiaedjes.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Po candjî ene seule valixhance, eployîz POST. Si l’ tchamp n’ est nén loyî al cåte, li sierveu ritoûne HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Li metaedje a djoû d’ ene cåte avou PUT rimplace tot l’ tåvlea customFields. Metoz totes les intrêyes ki vs voloz wårder."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

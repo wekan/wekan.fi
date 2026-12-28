@@ -475,7 +475,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "POST arba PUT užklausoje siųskite datas ISO 8601 formatu su laiko juosta. Data ištrinama naudojant null. PUT išsaugo praleistus laukus.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Netinkamos datos ar pradžia po termino grąžina HTTP 400, net jei keičiama tik viena data.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST pagal numatytąsias nuostatas prideda sąrašą gale, pradedant nuo nulio. Vietai pasirinkti nurodykite sort užklausoje POST arba PUT. Pavyzdyje sąrašas įterpiamas tarp 1 ir 2 jų nepernumeruojant.",
-    "In WeKan code": "WeKan kode"
+    "In WeKan code": "WeKan kode",
+    "Sign in with JSON. Include the Bearer token in each request.": "Prisijunkite naudodami JSON. Į kiekvieną užklausą įtraukite Bearer prieigos raktą.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Gaukite lentos laukų sąrašą. Tas pats laukas kortelėje turi tą patį _id. Antrąja užklausa patikrinkite jo tipą ir nuostatas.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Norėdami pakeisti vieną reikšmę, naudokite POST. Jei laukas nepriskirtas kortelei, serveris grąžina HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Atnaujinant kortelę su PUT pakeičiamas visas customFields masyvas. Įtraukite visus įrašus, kuriuos norite išsaugoti."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

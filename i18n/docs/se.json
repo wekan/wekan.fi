@@ -475,7 +475,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Sádde POST dahje PUT bokte dáhtoniid ISO 8601 hámis áigeavádagain. Geavat null sihkkut dáhtona. PUT seailluha gittiid mat eai leat mielde.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Gustohis dáhtonat dahje álgu áigemeari maŋŋá máhcahit HTTP 400 vaikko rievdadat dušše ovtta dáhtona.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST lasiha dábálaččat listtu lohppii, álggášuvvan nollas. Bija sort POST dahje PUT jearaldahkii válljet saji. Ovdamearka lasiha listtu 1 ja 2 gaskii rievdatkeahttá daid loguid.",
-    "In WeKan code": "WeKan-kodas"
+    "In WeKan code": "WeKan-kodas",
+    "Sign in with JSON. Include the Bearer token in each request.": "Čális sisa JSON bokte. Bija Bearer-dovddaldaga juohke jearaldahkii.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Viečča listtu távvala gittiid birra. Seamma giettis lea seamma _id koarttas. Dárkkis dan tiippa ja heivehusaid nuppi jearaldagain.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Geavat POST rievdadit ovtta árvvu. Jos gieddi ii leat čadnon koartii, de bálvá máhcaha HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Koartta ođasmahttin PUT bokte buhtte olles customFields-ráiddu. Váldde mielde buot merkejumiid maid háliidat seailluhit."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Čoakkáldat",

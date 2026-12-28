@@ -471,7 +471,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Sendu dagsetningar með tímabelti á ISO 8601 sniði með POST eða PUT. Notaðu null til að hreinsa dagsetningu. PUT varðveitir reiti sem var sleppt.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Ógildar dagsetningar eða upphaf eftir frest skila HTTP 400 jafnvel þegar aðeins einni dagsetningu er breytt.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST bætir sjálfgefið gátlista aftast við og byrjar á núlli. Stilltu sort í POST eða PUT til að velja stað. Dæmið setur lista á milli 1 og 2 án þess að breyta númerum þeirra.",
-    "In WeKan code": "Í kóða WeKan"
+    "In WeKan code": "Í kóða WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Skráðu þig inn með JSON. Láttu Bearer-táknið fylgja hverri beiðni.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Sæktu lista yfir reiti töflunnar. Sami reitur hefur sama _id á spjaldinu. Notaðu seinni fyrirspurnina til að athuga gerð og stillingar reitsins.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Notaðu POST til að breyta einu gildi. Ef reiturinn er ekki tengdur spjaldinu skilar þjónninn HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Uppfærsla spjalds með PUT skiptir út öllu fylkinu customFields. Láttu allar færslur sem þú vilt halda fylgja með."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Safn",

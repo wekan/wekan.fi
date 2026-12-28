@@ -475,7 +475,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Cu POST ică PUT trimiti dati ISO 8601 cu fus orar. Ufiliseashti null ti s-ashterdz ună dată. PUT țãni câmpurli alăsati nafoară.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Dati nițirti ică ahurhiri după termin dau HTTP 400 și cara s-alaxă mași ună dată.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST adavgă lista la bitisită, di la zero. Baga sort tu POST ică PUT ti s-alegdz loclu. Exemplul baga ună listă intră 1 și 2 fărã s-alaxă numirli.",
-    "In WeKan code": "Tu codlu di WeKan"
+    "In WeKan code": "Tu codlu di WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Intră cu JSON. Bagă tokenlu Bearer tu cadă țireri.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Fa lista a câmpurilor di pi tablă. Idzlu câmpu ari idzlu _id pi cartă. Ufiliseashti a doua țireri ti s-controleadză tiplu și arãndãsirli.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Ti s-alaxă ună valoari singură, ufiliseashti POST. Cara câmpul nu easti ligat di cartă, serverlu da HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Actualizarea di ună cartă cu PUT alaxă tut șirlu customFields. Bagă tuti intrărlì cari vrei s-li țãni."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

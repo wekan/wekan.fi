@@ -474,7 +474,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "We POST abo PUT poślij daty ISO 8601 ze strefōm czasu. Użyj null do skasowanio daty. PUT ôstowio ôminiynte pola.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Złe daty abo zaczōntek po terminie dowajōm HTTP 400 nawet przi zmianie jednyj daty.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST dodowo lista na kōńcu, zaczynajōnc ôd zera. Dej sort we POST abo PUT, coby ôbrać plac. Przikłod wstowio lista miyndzy 1 a 2 bez zmiany numerōw.",
-    "In WeKan code": "We kodzie WeKan"
+    "In WeKan code": "We kodzie WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Zaloguj sie bez JSON. Do kożdego żōndanio przidej token Bearer.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Pobier lista pōl tabule. To samo pole mo na karcie tyn sam _id. Drugim pytaniym sprawdź typ i sztelōnki pola.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Do zmiany jednyj wertōści użyj POST. Jak pole niy ma przipiynte do karty, serwer dowo HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Aktualizacyjo karty bez PUT zastympuje cołko tablica customFields. Dej wszyjske wpisy, kere chcesz ôstawić."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcyjo",

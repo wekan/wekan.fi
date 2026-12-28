@@ -474,7 +474,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Le POST no PUT cuir cinn-là ISO 8601 le sòn-tìde. Cleachd null airson ceann-là a ghlanadh. Glèidhidh PUT raointean a chaidh fhàgail às.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Tillidh cinn-là mhì-dhligheach no tòiseachadh às dèidh a’ chinn-ama HTTP 400 fiù ma dh’atharraicheas tu aon cheann-là a-mhàin.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "Cuiridh POST liosta ris aig an deireadh a ghnàth, a’ tòiseachadh aig neoni. Suidhich sort ann am POST no PUT gus àite a thaghadh. Cuiridh an t-eisimpleir liosta eadar 1 is 2 gun na h-àireamhan aca atharrachadh.",
-    "In WeKan code": "Ann an còd WeKan"
+    "In WeKan code": "Ann an còd WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Clàraich a-steach le JSON. Cuir an tòcan Bearer anns gach iarrtas.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Seall liosta de raointean a’ bhùird. Tha an aon _id aig an aon raon air a’ chairt. Cleachd an dàrna ceist gus sùil a thoirt air a sheòrsa is a roghainnean.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Cleachd POST gus aon luach atharrachadh. Mur eil an raon ceangailte ris a’ chairt, tillidh am frithealaiche HTTP 409.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Cuiridh ùrachadh cairt le PUT luachan ùra an àite an arraigh customFields air fad. Gabh a-steach gach innteart a tha thu airson a chumail."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cruinneachadh",

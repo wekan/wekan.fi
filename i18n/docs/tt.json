@@ -472,7 +472,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "POST яки PUT белән даталарны вакыт поясын күрсәтеп ISO 8601 форматында җибәрегез. Датаны бетерү өчен null кулланыгыз. PUT җибәрелмәгән кырларны саклый.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Яраксыз даталар яки башлану вакыты тәмамланудан соң булса, бер генә дата үзгәргәндә дә HTTP 400 кайтарыла.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST исемлекне ахырга өсти, санау нульдән башлана. Урын сайлау өчен POST яки PUT соравында sort күрсәтегез. Мисалда исемлек 1 белән 2 арасына аларның саннарын үзгәртмичә өстәлә.",
-    "In WeKan code": "WeKan кодында"
+    "In WeKan code": "WeKan кодында",
+    "Sign in with JSON. Include the Bearer token in each request.": "JSON ярдәмендә системага керегез. Һәр сорауга Bearer токенын өстәгез.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Такта кырлары исемлеген алыгыз. Шул ук кырның карточкадагы _id кыйммәте бер үк. Икенче сорау белән кырның төрен һәм көйләүләрен тикшерегез.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Бер кыйммәтне үзгәртү өчен POST кулланыгыз. Кыр карточкага беркетелмәгән булса, сервер HTTP 409 кайтара.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Карточканы PUT белән яңарту бөтен customFields массивын алыштыра. Саклап калырга теләгән барлык язмаларны кертегез."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

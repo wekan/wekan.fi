@@ -474,7 +474,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Per POST aut PUT mitte dies forma ISO 8601 cum zona horaria. Utere null ad diem delendum. PUT campos omissos servat.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Dies invalidi vel initium post diem ultimum reddunt HTTP 400, etiam si unus tantum dies mutatur.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "POST indicem plerumque in fine addit, a nihilo incipiens. Define sort in POST aut PUT ad locum eligendum. Exemplum indicem inter 1 et 2 inserit sine mutatione numerorum.",
-    "In WeKan code": "In codice WeKan"
+    "In WeKan code": "In codice WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Intra per JSON. Cuique petitioni signum Bearer adde.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Enumera campos tabulae. Idem campus idem _id in schedula habet. Altera interrogatione genus et optiones eius inspice.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Ad unum valorem mutandum utere POST. Si campus schedulae adiunctus non est, ministrator HTTP 409 reddit.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Mutatio schedulae per PUT totam seriem customFields substituit. Omnes res quas servare vis include."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

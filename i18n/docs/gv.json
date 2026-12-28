@@ -474,7 +474,11 @@
     "With POST or PUT, send dates in ISO 8601 format with a time zone. Use null to clear a date. PUT preserves omitted fields.": "Lesh POST ny PUT cur dateyn ISO 8601 lesh cryss hraa. Jean ymmyd jeh null dy ghlenney date. Ta PUT freayll magheryn faagit magh.",
     "Invalid dates or a start after the due date return HTTP 400, even when changing just one date.": "Ta dateyn neu-chiart ny toshiaght lurg y date jerree cur HTTP 400 er ash eer my ta un date caghlaa.",
     "POST appends a checklist by default, starting at zero. Set sort in POST or PUT to choose a position. The example inserts a checklist between 1 and 2 without renumbering them.": "Ta POST cur rolley rish ec y jerrey, goaill toshiaght ec neunhee. Soieaghey sort ayns POST ny PUT dy reih ynnyd. Ta’n sampleyr cur rolley eddyr 1 as 2 gyn caghlaa ny earrooyn oc.",
-    "In WeKan code": "Ayns coad WeKan"
+    "In WeKan code": "Ayns coad WeKan",
+    "Sign in with JSON. Include the Bearer token in each request.": "Log stiagh lesh JSON. Cur yn cowrey Bearer ayns dagh aghin.",
+    "List the fields on the board. The same field has the same _id on the card. Use the second query to check its type and settings.": "Jean rolley jeh magheryn y voayrd. Ta’n _id cheddin ec y vagher cheddin er y chaart. Jean ymmyd jeh’n nah eysht dy scrutaghey e ghooie as e hoieaghyn.",
+    "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Dy chaghlaa un leagh, jean ymmyd jeh POST. Mannagh vel y magher kianglt rish y chaart, ta’n shirveishagh cur HTTP 409 er ash.",
+    "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Ta noaaghey kaart lesh PUT cur rolley noa ayns ynnyd customFields ooilley. Cur stiagh dagh nhee ta meean ayd dy reayll."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Chaglym",
