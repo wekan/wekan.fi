@@ -445,7 +445,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Vispirms izgūstiet kartīti. Nosūtiet ETag vērtību kopā ar pēdiņām galvenē If-Match.",
     "Add a card to a list, board, and swimlane.": "Kartītes pievienošana sarakstam, tāfelei un joslai.",
     "Update a card.": "Kartītes atjaunināšana.",
-    "Delete a card.": "Kartītes dzēšana."
+    "Delete a card.": "Kartītes dzēšana.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Atbilde ir aktīvo kartīšu masīvs. Papildus saraksta pieprasījumā saņemtajiem laukiem katrā kartītē ir listId, swimlaneId, createdAt un userId.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Lai iegūtu izmaiņas, parametrā modifiedSince norādiet ISO laikspiedolu ar laika joslu. Tiek iekļautas arī tieši tajā brīdī veiktās izmaiņas.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Masīvā cards ir mainītās aktīvās kartītes. Masīvā removedIds ir arhivēto, dzēsto vai uz citu tāfeli pārvietoto kartīšu ID. Kartītes, kas atkal ir aktīvas šajā tāfelē, netiek iekļautas.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Ja pēdējā sinhronizācija bija pirms vecākās saglabātās darbības šajā tāfelē, vēlreiz izgūstiet visas kartītes bez parametra modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Tāfeles, saraksta un joslas kartīšu pieprasījumi atgriež ETag. Atkārtoti pieprasot to pašu URL, nosūtiet šo vērtību galvenē If-None-Match. Ja atbilde nav mainījusies, serveris atgriež HTTP 304 bez satura."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

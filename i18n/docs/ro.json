@@ -443,7 +443,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Mai întâi citiți cardul. Trimiteți valoarea ETag cu tot cu ghilimele în antetul If-Match.",
     "Add a card to a list, board, and swimlane.": "Adăugarea unui card într-o listă, un panou și un culoar.",
     "Update a card.": "Actualizarea unui card.",
-    "Delete a card.": "Ștergerea unui card."
+    "Delete a card.": "Ștergerea unui card.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Răspunsul este o matrice de carduri active. Fiecare card include listId, swimlaneId, createdAt și userId pe lângă câmpurile returnate la interogarea unei liste.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Pentru a obține modificările, setați modifiedSince la un marcaj temporal ISO cu fus orar. Sunt incluse și modificările făcute exact în acel moment.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Matricea cards conține cardurile active modificate. removedIds enumeră ID-urile cardurilor arhivate, șterse sau mutate în alt panou. Nu include cardurile redevenite active în acest panou.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Dacă ultima sincronizare a avut loc înaintea celei mai vechi activități păstrate pentru acest panou, obțineți din nou toate cardurile fără modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Interogările de carduri după panou, listă și culoar returnează un ETag. Trimiteți valoarea sa în If-None-Match când solicitați din nou același URL. Dacă răspunsul nu s-a schimbat, serverul returnează HTTP 304 fără corp."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

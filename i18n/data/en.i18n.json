@@ -86564,5 +86564,10 @@
   "wekan-fi-text-e1afd7c744a7bb437e29": "Board colors",
   "wekan-fi-text-f723ce3e874098d642f6": "Deleting a swimlane also removes its cards.",
   "wekan-fi-text-f96b1f3e792982511ca7": "The administrator takes ownership of all boards the user administers, including archived boards.",
-  "wekan-fi-text-a44a52015d6f89ffbff4": "Read the card first. Send the ETag value, including its quotes, in the If-Match header."
+  "wekan-fi-text-a44a52015d6f89ffbff4": "Read the card first. Send the ETag value, including its quotes, in the If-Match header.",
+  "wekan-fi-text-056e3a98254528a86d7c": "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.",
+  "wekan-fi-text-4dd8a361364b974c6bc4": "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.",
+  "wekan-fi-text-917d5bf283f9f9693a82": "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.",
+  "wekan-fi-text-a536e23696a73dba5ad2": "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.",
+  "wekan-fi-text-b4a196d303c05e9894e6": "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again."
 }

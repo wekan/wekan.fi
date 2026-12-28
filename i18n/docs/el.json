@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Διαβάστε πρώτα την κάρτα. Στείλτε την τιμή ETag μαζί με τα εισαγωγικά στην κεφαλίδα If-Match.",
     "Add a card to a list, board, and swimlane.": "Προσθήκη κάρτας σε λίστα, πίνακα και λωρίδα.",
     "Update a card.": "Ενημέρωση κάρτας.",
-    "Delete a card.": "Διαγραφή κάρτας."
+    "Delete a card.": "Διαγραφή κάρτας.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Η απόκριση είναι ένας πίνακας ενεργών καρτών. Κάθε κάρτα περιλαμβάνει τα listId, swimlaneId, createdAt και userId επιπλέον των πεδίων του ερωτήματος λίστας.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Για να λάβετε αλλαγές, ορίστε στο modifiedSince μια χρονική σήμανση ISO με ζώνη ώρας. Περιλαμβάνονται και οι αλλαγές που έγιναν ακριβώς εκείνη τη στιγμή.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Ο πίνακας cards περιέχει τις τροποποιημένες ενεργές κάρτες. Το removedIds παραθέτει τα αναγνωριστικά καρτών που αρχειοθετήθηκαν, διαγράφηκαν ή μετακινήθηκαν σε άλλον πίνακα. Εξαιρεί όσες είναι ξανά ενεργές σε αυτόν τον πίνακα.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Αν ο τελευταίος συγχρονισμός προηγήθηκε της παλαιότερης αποθηκευμένης δραστηριότητας του πίνακα, ανακτήστε ξανά όλες τις κάρτες χωρίς modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Τα ερωτήματα καρτών ανά πίνακα, λίστα ή λωρίδα επιστρέφουν ETag. Στείλτε την τιμή του στο If-None-Match όταν ζητήσετε ξανά το ίδιο URL. Αν η απόκριση δεν έχει αλλάξει, ο διακομιστής επιστρέφει HTTP 304 χωρίς σώμα."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

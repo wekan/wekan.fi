@@ -445,7 +445,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Малтан карточкӑна вуламалла. ETag пӗлтерӗшне кавычкӑсемпе пӗрле If-Match пуҫламӑшӗнче ярӑр.",
     "Add a card to a list, board, and swimlane.": "Список, хӑма тата йӗр ҫине карточка хушасси.",
     "Update a card.": "Карточкӑна ҫӗнетесси.",
-    "Delete a card.": "Карточкӑна пӗтересси."
+    "Delete a card.": "Карточкӑна пӗтересси.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Хурав активлӑ карточкӑсен массивӗ пулать. Кашни карточкӑра список ыйтӑвӗ тавӑракан уйсемсӗр пуҫне listId, swimlaneId, createdAt тата userId пур.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Улшӑнусене илме modifiedSince параметрта сехет поясӗллӗ ISO вӑхӑт паллине кӑтартӑр. Ҫав вӑхӑтрах тунӑ улшӑнусем те кӗреҫҫӗ.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "cards массивра улшӑннӑ активлӑ карточкӑсем пур. removedIds архивланӑ, пӗтернӗ е ытти хӑма ҫине куҫарнӑ карточкӑсен ID кӑтартать. Ку хӑма ҫинче каллех активлӑ карточкӑсем унта кӗмеҫҫӗ.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Юлашки синхронлав хӑма ҫинче упранакан чи авалхи ӗҫрен маларах пулсан, пур карточкӑсене modifiedSince параметрсӑр каллех илӗр.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Хӑма, список тата йӗр тӑрӑх карточка ыйтӑвӗсем ETag тавӑраҫҫӗ. Ҫав URL адреса тепӗр хут ыйтсан ун пӗлтерӗшне If-None-Match пуҫламӑшӗнче ярӑр. Хурав улшӑнман пулсан сервер HTTP 304 ӑшлӑхсӑр тавӑрать."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекци",

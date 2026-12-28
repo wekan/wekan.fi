@@ -1309,6 +1309,19 @@ try {
       check(homeImport, localized, name, '/');
       const cardsApi = '/docs/API/Cards/';
       const cardLabel = translator(dictionary, cardsApi);
+      for (const [id, literals] of [
+        ['056e3a98254528a86d7c', ['listId', 'swimlaneId', 'createdAt', 'userId']],
+        ['4dd8a361364b974c6bc4', ['modifiedSince', 'ISO']],
+        ['b4a196d303c05e9894e6', ['cards', 'removedIds']],
+        ['917d5bf283f9f9693a82', ['modifiedSince']],
+        ['a536e23696a73dba5ad2', ['ETag', 'If-None-Match', 'URL', 'HTTP 304']],
+      ]) {
+        const source = english['wekan-fi-text-' + id];
+        const value = cardLabel(source);
+        assert.ok(literals.every(token => value?.includes(token)), name + ' ' + source);
+        check(source, localized, name, cardsApi);
+        check(value, localized, name, cardsApi);
+      }
       const cardRevision = english['wekan-fi-text-a44a52015d6f89ffbff4'];
       for (const token of ['ETag', 'If-Match']) {
         assert.ok(cardLabel(cardRevision)?.includes(token), name + ' ' + token);

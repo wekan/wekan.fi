@@ -445,7 +445,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Спачатку прачытайце картку. Перадайце значэнне ETag разам з двукоссямі ў загалоўку If-Match.",
     "Add a card to a list, board, and swimlane.": "Даданне карткі ў спіс, на дошку і дарожку.",
     "Update a card.": "Абнаўленне карткі.",
-    "Delete a card.": "Выдаленне карткі."
+    "Delete a card.": "Выдаленне карткі.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Адказ уяўляе сабой масіў актыўных картак. Кожная картка змяшчае listId, swimlaneId, createdAt і userId у дадатак да палёў, якія вяртае запыт спіса.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Каб атрымаць змены, задайце ў modifiedSince метку часу ISO з часавым поясам. Змены ў гэты самы момант таксама ўлічваюцца.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Масіў cards змяшчае змененыя актыўныя карткі. У removedIds пералічаны ідэнтыфікатары картак, якія заархівавалі, выдалілі або перанеслі на іншую дошку. Карткі, якія зноў актыўныя на гэтай дошцы, не ўключаюцца.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Калі апошняя сінхранізацыя была раней за найстарэйшую захаваную падзею на дошцы, зноў атрымайце ўсе карткі без modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Запыты картак дошкі, спіса і дарожкі вяртаюць ETag. Пры паўторным запыце таго ж URL перадайце яго значэнне ў If-None-Match. Калі адказ не змяніўся, сервер вяртае HTTP 304 без цела адказу."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Калекцыя",

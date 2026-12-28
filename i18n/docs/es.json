@@ -579,7 +579,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Primero lee la tarjeta. Envía el valor de ETag con las comillas incluidas en la cabecera If-Match.",
     "Add a card to a list, board, and swimlane.": "Añadir una tarjeta a una lista, un tablero y un carril.",
     "Update a card.": "Actualizar una tarjeta.",
-    "Delete a card.": "Eliminar una tarjeta."
+    "Delete a card.": "Eliminar una tarjeta.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "La respuesta es un arreglo de tarjetas activas. Además de los campos de la consulta por lista, cada tarjeta incluye listId, swimlaneId, createdAt y userId.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Para obtener los cambios, indica en modifiedSince una marca de tiempo ISO con zona horaria. Se incluyen los cambios de ese instante exacto.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "El arreglo cards contiene las tarjetas activas modificadas. removedIds enumera los identificadores de las tarjetas archivadas, eliminadas o trasladadas a otro tablero. Excluye las que vuelven a estar activas en este tablero.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Si la última sincronización es anterior a la actividad más antigua que se conserva en este tablero, vuelve a obtener todas las tarjetas sin modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Las consultas de tarjetas por tablero, lista o carril devuelven un ETag. Envía su valor en If-None-Match al solicitar de nuevo la misma URL. Si la respuesta no ha cambiado, el servidor devuelve HTTP 304 sin cuerpo."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

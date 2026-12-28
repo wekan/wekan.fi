@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Leugh a’ chairt an toiseach. Cuir luach ETag, na comharran-labhairt nam measg, sa bhann-cinn If-Match.",
     "Add a card to a list, board, and swimlane.": "Cuir cairt ri liosta, bòrd agus làn.",
     "Update a card.": "Ùraich cairt.",
-    "Delete a card.": "Sguab às cairt."
+    "Delete a card.": "Sguab às cairt.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "’S e arraigh de chairtean gnìomhach a th’ anns an fhreagairt. Tha listId, swimlaneId, createdAt agus userId air gach cairt a bharrachd air na raointean a gheibh thu bho cheist liosta.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Airson atharraichean fhaighinn, cuir stampa-tìm ISO le roinn-tìde ann an modifiedSince. Thèid atharraichean aig an dearbh àm sin a ghabhail a-steach.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Tha na cairtean gnìomhach a dh’atharraich ann an cards. Tha removedIds a’ sealltainn ID nan cairtean a chaidh a thasgadh, a sguabadh às no a ghluasad gu bòrd eile. Chan eil cairtean a tha gnìomhach a-rithist air a’ bhòrd seo ann.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Ma bha an sioncronachadh mu dheireadh ron ghnìomhachd as sine a chaidh a chumail air a’ bhòrd, faigh na cairtean uile a-rithist às aonais modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Gheibh thu ETag bho cheistean mu chairtean a rèir bùird, liosta no làin. Cuir a luach ann an If-None-Match an ath thuras a dh’iarras tu an aon URL. Mur do dh’atharraich an fhreagairt, tillidh am frithealaiche HTTP 304 às aonais bodhaig."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cruinneachadh",

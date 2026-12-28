@@ -443,7 +443,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Čitajće najprjedy kartu. Pósćelće hódnotu ETag z pazorkami w hłowowej lince If-Match.",
     "Add a card to a list, board, and swimlane.": "Kartu lisćinje, tafli a čarje přidać.",
     "Update a card.": "Kartu aktualizować.",
-    "Delete a card.": "Kartu zhašeć."
+    "Delete a card.": "Kartu zhašeć.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Wotmołwa je polo aktiwnych kartow. Kóžda karta wobsahuje listId, swimlaneId, createdAt a userId nimo polow, kotrež naprašowanje lisćiny wróći.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Zo byšće změny wotwołali, zapodajće w modifiedSince časowy kołk ISO z časowym pasmom. Změny runje w tym wokomiku so tež započituja.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Polo cards wobsahuje změnjene aktiwne karty. removedIds nalistuje ID archiwowanych, zhašenych abo na druhu taflu přesunjenych kartow. Karty, kotrež su na tutej tafli zaso aktiwne, so wuwostajeja.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Jeli bě poslednja synchronizacija před najstaršej składowanej aktiwitu tafle, wotwołajće wšě karty znowa bjez modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Naprašowanja kartow po tafli, lisćinje abo čarje wróća ETag. Pósćelće jeho hódnotu w If-None-Match, hdyž samsny URL zaso naprašujeće. Jeli so wotmołwa njeje změniła, serwer HTTP 304 bjez wobsaha wróći."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zběrka",

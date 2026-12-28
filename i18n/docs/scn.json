@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Prima leggi a scheda. Manna u valuri di ETag cu i virguletti nta l’intistazzioni If-Match.",
     "Add a card to a list, board, and swimlane.": "Agghiùnciri na scheda a na lista, na tàvula e na cursìa.",
     "Update a card.": "Aggiornari na scheda.",
-    "Delete a card.": "Scancillari na scheda."
+    "Delete a card.": "Scancillari na scheda.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "A risposta è na serî di schedi attivi. Ogni scheda cunteni listId, swimlaneId, createdAt e userId a parti dî campi dâ dumanna pi lista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Pi pigghiari i canciamenti, metti nta modifiedSince na marca di tempu ISO cû fusu orariu. Si cùntanu puru i canciamenti di ddu mumentu esattu.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "A serî cards cunteni i schedi attivi canciati. removedIds elenca l’ID dî schedi archiviati, scancillati o spustati nta n’àutra tàvula. Nun ci sunnu chiddi turnati attivi nta sta tàvula.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Si l’ùrtima sincrunizzazioni fu prima di l’attività cchiù vecchia sarbata pi sta tàvula, pigghia arrè tutti i schedi senza modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "I dumanni di schedi pi tàvula, lista o cursìa rènninu n’ETag. Manna u so valuri nta If-None-Match quannu addumanni arrè u stissu URL. Si a risposta nun cancia, u sirviduri renni HTTP 304 senza corpu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullizzioni",

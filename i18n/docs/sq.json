@@ -445,7 +445,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Së pari lexoni kartën. Dërgoni vlerën e ETag bashkë me thonjëzat në kryen If-Match.",
     "Add a card to a list, board, and swimlane.": "Shtoni një kartë në një listë, tabelë dhe korsi.",
     "Update a card.": "Përditësoni një kartë.",
-    "Delete a card.": "Fshini një kartë."
+    "Delete a card.": "Fshini një kartë.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Përgjigjja është një varg kartash aktive. Çdo kartë përfshin listId, swimlaneId, createdAt dhe userId përveç fushave që kthen kërkesa për një listë.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Për të marrë ndryshimet, caktoni te modifiedSince një vulë kohore ISO me zonë kohore. Përfshihen edhe ndryshimet në atë çast të saktë.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Vargu cards përmban kartat aktive të ndryshuara. removedIds rendit ID-të e kartave të arkivuara, të fshira ose të zhvendosura në një tabelë tjetër. Përjashton kartat që janë sërish aktive në këtë tabelë.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Nëse sinkronizimi i fundit ishte para veprimtarisë më të vjetër të ruajtur për tabelën, merrni sërish të gjitha kartat pa modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Kërkesat për karta sipas tabelës, listës dhe korsisë kthejnë një ETag. Dërgoni vlerën e tij në If-None-Match kur të kërkoni sërish të njëjtën URL. Nëse përgjigjja nuk ka ndryshuar, shërbyesi kthen HTTP 304 pa përmbajtje."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Koleksioni",

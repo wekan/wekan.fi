@@ -445,7 +445,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Viečča álggos koartta. Sádde ETag-árvvu sitáhtamearkkaiguin If-Match-bajilčállagis.",
     "Add a card to a list, board, and swimlane.": "Lasit koartta listui, távvalii ja ráidui.",
     "Update a card.": "Ođasmahte koartta.",
-    "Delete a card.": "Sihko koartta."
+    "Delete a card.": "Sihko koartta.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Vástádus lea aktiivva koarttaid ráidu. Juohke koarttas leat listId, swimlaneId, createdAt ja userId lassin daid gittiide maid listtu jearahus addá.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Jus háliidat viežžat rievdadusaid, bija modifiedSince-paramehterii ISO-áigemearkka áigeavádagain. Rievdadusat mat dahkkojuvvojedje juste dalle leat maiddái mielde.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "cards-ráiddus leat rievdaduvvon aktiivva koarttat. removedIds čájeha koarttaid ID maid leat arkiiveren, sihkkun dahje sirdán eará távvalii. Koarttat mat leat fas aktiivvat dán távvalis eai leat mielde.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Jus maŋimuš synkroniseren lei ovdal boarráseamos vurkejuvvon doaimma távvalis, viečča buot koarttaid ođđasit almmá modifiedSince-paramehtera haga.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Koarttaid jearahusat távvala, listtu ja ráiddu mielde addet ETag-árvvu. Sádde dan If-None-Match-bajilčállagis go jearat seamma URL ođđasit. Jus vástádus ii leat rievdan, bálvá addá HTTP 304 almmá sisdoalu haga."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Čoakkáldat",

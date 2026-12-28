@@ -441,7 +441,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Lî dantadöt la schëda. Manda la valüta de ETag cun les virgoletes tl’intestaziun If-Match.",
     "Add a card to a list, board, and swimlane.": "Injunté na schëda a na lista, na taola y na corsia.",
     "Update a card.": "Ajorné na schëda.",
-    "Delete a card.": "Scancelé na schëda."
+    "Delete a card.": "Scancelé na schëda.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "La resposta é na seria de schëdes atives. Vigni schëda contëgn listId, swimlaneId, createdAt y userId implü di ciampi dla domanda por lista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Por ciafé les mudaziuns, met te modifiedSince n segn de tëmp ISO cun le fus orar. Les mudaziuns de chël momënt precis é ince ite.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "La seria cards contëgn les schëdes atives mudades. removedIds mostra i ID dles schëdes archiviades, scancelades o spostades sön n’atra taola. Les schëdes indô atives sön chësta taola ne vëgn nia tut ite.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Sce l’ultima sincronisaziun é stada dant l’ativité plü vedla salvada por chësta taola, chir indô dötes les schëdes zënza modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Les domandes de schëdes por taola, lista o corsia dá zoruch n ETag. Manda so valur te If-None-Match canche te damanes indô le medemo URL. Sce la resposta ne s’á nia mudé, le server dá zoruch HTTP 304 zënza corp."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

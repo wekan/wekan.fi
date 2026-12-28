@@ -445,7 +445,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Először kérje le a kártyát. Az ETag értékét az idézőjelekkel együtt küldje el az If-Match fejlécben.",
     "Add a card to a list, board, and swimlane.": "Kártya hozzáadása listához, táblához és sávhoz.",
     "Update a card.": "Kártya frissítése.",
-    "Delete a card.": "Kártya törlése."
+    "Delete a card.": "Kártya törlése.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "A válasz az aktív kártyák tömbje. A lista lekérdezésekor kapott mezők mellett minden kártya tartalmazza a listId, swimlaneId, createdAt és userId mezőket.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "A változások lekéréséhez adjon meg időzónát is tartalmazó ISO-időbélyeget a modifiedSince paraméterben. A pontosan akkor történt változások is szerepelnek az eredményben.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "A cards tömb a módosított aktív kártyákat tartalmazza. A removedIds az archivált, törölt vagy más táblára áthelyezett kártyák azonosítóit sorolja fel. A táblán újra aktív kártyák kimaradnak.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Ha az utolsó szinkronizálás megelőzte a tábla legrégebbi megőrzött eseményét, kérje le újra az összes kártyát a modifiedSince paraméter nélkül.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "A tábla, lista és sáv szerinti kártyalekérdezések ETag értéket adnak vissza. Ha ismét ugyanazt az URL-t kéri, küldje el ezt az értéket az If-None-Match fejlécben. Változatlan válasz esetén a kiszolgáló HTTP 304 állapotkódot küld válaszüzenet-törzs nélkül."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

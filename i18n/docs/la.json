@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Primum schedulam lege. Valorem ETag cum signis citationis in capite If-Match mitte.",
     "Add a card to a list, board, and swimlane.": "Schedulam indici, tabulae et ordini addere.",
     "Update a card.": "Schedulam renovare.",
-    "Delete a card.": "Schedulam delere."
+    "Delete a card.": "Schedulam delere.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Responsum est series schedularum activarum. Quaeque schedula praeter campos ex indice acceptos etiam listId, swimlaneId, createdAt et userId continet.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Ad mutationes petendas pone in modifiedSince temporis notam ISO cum zona horaria. Mutationes eo ipso momento factae quoque includuntur.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Series cards schedulas activas mutatas continet. In removedIds sunt identificatores schedularum in archivum conditarum, deletarum vel in aliam tabulam translatarum. Schedulae iterum activae in hac tabula omittuntur.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Si ultima synchronizatio antiquissimum actum in hac tabula servatum antecedit, omnes schedulas sine modifiedSince iterum pete.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Petitiones schedularum secundum tabulam, indicem vel ordinem ETag reddunt. Valorem eius in If-None-Match mitte cum eundem URL iterum petis. Si responsum non mutatum est, minister HTTP 304 sine corpore reddit."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

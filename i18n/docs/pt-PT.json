@@ -483,7 +483,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Obtenha primeiro o cartão. Envie o valor de ETag, incluindo as aspas, no cabeçalho If-Match.",
     "Add a card to a list, board, and swimlane.": "Adicionar um cartão a uma lista, a um quadro e a uma faixa.",
     "Update a card.": "Atualizar um cartão.",
-    "Delete a card.": "Eliminar um cartão."
+    "Delete a card.": "Eliminar um cartão.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "A resposta é uma matriz de cartões ativos. Cada cartão inclui listId, swimlaneId, createdAt e userId além dos campos devolvidos pela consulta por lista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Para obter alterações, indique em modifiedSince uma marca temporal ISO com fuso horário. As alterações nesse instante exato estão incluídas.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "A matriz cards contém os cartões ativos alterados. removedIds lista os identificadores dos cartões arquivados, eliminados ou movidos para outro quadro. Exclui os cartões que voltaram a estar ativos neste quadro.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Se a última sincronização for anterior à atividade mais antiga guardada para este quadro, obtenha novamente todos os cartões sem modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "As consultas de cartões por quadro, lista e faixa devolvem um ETag. Envie o respetivo valor em If-None-Match ao solicitar novamente o mesmo URL. Se a resposta não tiver mudado, o servidor devolve HTTP 304 sem corpo."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleção",

@@ -443,7 +443,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "L-ewwel aqra l-karta. Ibgħat il-valur ta’ ETag bil-virgoletti fl-intestatura If-Match.",
     "Add a card to a list, board, and swimlane.": "Żid karta ma’ lista, bord u korsija.",
     "Update a card.": "Aġġorna karta.",
-    "Delete a card.": "Ħassar karta."
+    "Delete a card.": "Ħassar karta.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "It-tweġiba hija firxa ta’ karti attivi. Kull karta tinkludi listId, swimlaneId, createdAt u userId flimkien mal-oqsma li tirritorna talba għal lista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Biex tikseb il-bidliet, agħti lil modifiedSince timbru tal-ħin ISO biż-żona tal-ħin. Il-bidliet f’dak il-ħin eżatt huma inklużi.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Il-firxa cards fiha l-karti attivi li nbidlu. removedIds telenka l-IDs tal-karti arkivjati, imħassra jew imċaqalqa għal bord ieħor. Tħalli barra l-karti li reġgħu saru attivi fuq dan il-bord.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Jekk l-aħħar sinkronizzazzjoni kienet qabel l-eqdem attività miżmuma għal dan il-bord, erġa’ ġib il-karti kollha mingħajr modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "It-talbiet għall-karti skont il-bord, il-lista jew il-korsija jirritornaw ETag. Ibgħat il-valur tiegħu f’If-None-Match meta terġa’ titlob l-istess URL. Jekk it-tweġiba ma nbidlitx, is-server jirritorna HTTP 304 mingħajr kontenut."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",

@@ -442,7 +442,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Legiai l’emprim la carta. Tramettai la valur dad ETag cun las virgulettas en il chau If-Match.",
     "Add a card to a list, board, and swimlane.": "Agiuntar ina carta ad ina glista, ina tavla ed in vial.",
     "Update a card.": "Actualisar ina carta.",
-    "Delete a card.": "Stizzar ina carta."
+    "Delete a card.": "Stizzar ina carta.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "La resposta è ina seria da cartas activas. Mintga carta cuntegna listId, swimlaneId, createdAt ed userId ultra dals champs che la dumonda per glista returna.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Per retrer midadas, endatai en modifiedSince in bul da temp ISO cun zona d’uras. Las midadas gist da quel mument èn inclusas.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "La seria cards cuntegna las cartas activas modifitgadas. removedIds enumerescha ils ID da las cartas archivadas, stizzadas u spustadas sin in’autra tavla. Cartas puspè activas sin questa tavla èn exclusas.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Sche l’ultima sincronisaziun è stada avant l’activitad la pli veglia memorisada per questa tavla, retrai puspè tut las cartas senza modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Las dumondas da cartas per tavla, glista u vial returnan in ETag. Tramettai sia valur en If-None-Match cura che Vus dumandais puspè il medem URL. Sche la resposta n’è betg sa midada, returna il server HTTP 304 senza cuntegn."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collecziun",

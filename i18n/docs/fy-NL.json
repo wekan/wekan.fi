@@ -439,7 +439,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Helje earst de kaart op. Stjoer de wearde fan ETag mei de oanhellingstekens yn de koptekst If-Match.",
     "Add a card to a list, board, and swimlane.": "In kaart oan in list, in boerd en in baan tafoegje.",
     "Update a card.": "In kaart bywurkje.",
-    "Delete a card.": "In kaart fuortsmite."
+    "Delete a card.": "In kaart fuortsmite.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "It antwurd is in rige aktive kaarten. Elke kaart hat listId, swimlaneId, createdAt en userId neist de fjilden fan in listopfraach.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Jou yn modifiedSince in ISO-tiidstimpel mei tiidsône op om feroarings op te heljen. Feroarings op dat krekte stuit telle ek mei.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "De rige cards befettet de feroare aktive kaarten. removedIds jout de ID’s fan kaarten dy’t argivearre, fuortsmiten of nei in oar boerd ferpleatst binne. Kaarten dy’t hjir wer aktyf binne, steane der net yn.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Is de lêste syngronisaasje âlder as de âldste bewarre aktiviteit op dit boerd, helje dan alle kaarten opnij op sûnder modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Opfragen fan kaarten per boerd, list of baan jouwe in ETag werom. Stjoer de wearde yn If-None-Match as jo deselde URL wer opfreegje. By in ûnferoare antwurd jout de tsjinner HTTP 304 sûnder ynhâld."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

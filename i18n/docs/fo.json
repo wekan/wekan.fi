@@ -443,7 +443,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Heinta fyrst kortið. Send virðið á ETag við gásareygum í If-Match-høvdinum.",
     "Add a card to a list, board, and swimlane.": "Legg kort á lista, talvu og geil.",
     "Update a card.": "Dagfør eitt kort.",
-    "Delete a card.": "Strika eitt kort."
+    "Delete a card.": "Strika eitt kort.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Svarið er eitt fylki av virknum kortum. Hvørt kort hevur listId, swimlaneId, createdAt og userId aftrat teigunum frá eini fyrispurn eftir lista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Fyri at heinta broytingar skalt tú seta modifiedSince til eitt ISO-tíðarstempul við tíðarøki. Broytingar júst tá eru eisini við.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Fylkið cards hevur broytt virk kort. removedIds vísir eyðmerkini á kortum, ið eru savnað, strikað ella flutt á aðra talvu. Kort, ið aftur eru virkin á hesi talvu, eru ikki við.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Var seinasta samstilling áðrenn elsta goymda virksemið á talvuni, heinta so øll kort aftur uttan modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Fyrispurnir um kort eftir talvu, lista ella geil geva eitt ETag. Send virðið í If-None-Match, tá ið tú aftur biður um sama URL. Er svarið óbroytt, gevur ambætarin HTTP 304 uttan innihald."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

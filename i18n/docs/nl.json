@@ -480,7 +480,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Haal eerst de kaart op. Stuur de waarde van ETag inclusief de aanhalingstekens mee in de header If-Match.",
     "Add a card to a list, board, and swimlane.": "Een kaart toevoegen aan een lijst, een bord en een baan.",
     "Update a card.": "Een kaart bijwerken.",
-    "Delete a card.": "Een kaart verwijderen."
+    "Delete a card.": "Een kaart verwijderen.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Het antwoord is een array met actieve kaarten. Naast de velden die je per lijst opvraagt, bevat elke kaart listId, swimlaneId, createdAt en userId.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Geef bij modifiedSince een ISO-tijdstempel met tijdzone op om wijzigingen op te halen. Wijzigingen op dat exacte tijdstip tellen mee.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "De array cards bevat de gewijzigde actieve kaarten. removedIds vermeldt de ID’s van kaarten die zijn gearchiveerd, verwijderd of naar een ander bord verplaatst. Kaarten die weer actief zijn op dit bord, worden weggelaten.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Als de laatste synchronisatie van vóór de oudste bewaarde activiteit op dit bord is, haal je alle kaarten opnieuw op zonder modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Opvragen van kaarten per bord, lijst of baan levert een ETag op. Stuur de waarde in If-None-Match wanneer je dezelfde URL opnieuw opvraagt. Als het antwoord ongewijzigd is, geeft de server HTTP 304 zonder inhoud terug."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Verzameling",

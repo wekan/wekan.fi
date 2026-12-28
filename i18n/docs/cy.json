@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Darllenwch y cerdyn yn gyntaf. Anfonwch werth ETag, gan gynnwys y dyfynodau, ym mhennyn If-Match.",
     "Add a card to a list, board, and swimlane.": "Ychwanegu cerdyn at restr, bwrdd a lôn.",
     "Update a card.": "Diweddaru cerdyn.",
-    "Delete a card.": "Dileu cerdyn."
+    "Delete a card.": "Dileu cerdyn.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Arae o gardiau gweithredol yw’r ymateb. Mae pob cerdyn yn cynnwys listId, swimlaneId, createdAt a userId yn ogystal â’r meysydd a ddychwelir wrth holi rhestr.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "I nôl newidiadau, gosodwch modifiedSince i stamp amser ISO gyda chylchfa amser. Cynhwysir newidiadau a wnaed ar yr union adeg honno.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Mae’r arae cards yn cynnwys y cardiau gweithredol sydd wedi newid. Mae removedIds yn rhestru dynodwyr cardiau a archifwyd, a ddilëwyd neu a symudwyd i fwrdd arall. Nid yw’n cynnwys cardiau sy’n weithredol eto ar y bwrdd hwn.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Os oedd y cysoniad diwethaf cyn y gweithgarwch hynaf a gedwir ar y bwrdd hwn, nôl yr holl gardiau eto heb modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Mae ymholiadau am gardiau yn ôl bwrdd, rhestr a lôn yn dychwelyd ETag. Anfonwch ei werth yn If-None-Match wrth ofyn am yr un URL eto. Os nad yw’r ymateb wedi newid, bydd y gweinydd yn dychwelyd HTTP 304 heb gorff."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

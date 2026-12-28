@@ -442,7 +442,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Hent først kortet. Send værdien af ETag med anførselstegn i headeren If-Match.",
     "Add a card to a list, board, and swimlane.": "Føj et kort til en liste, en tavle og en bane.",
     "Update a card.": "Opdater et kort.",
-    "Delete a card.": "Slet et kort."
+    "Delete a card.": "Slet et kort.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Svaret er en række aktive kort. Hvert kort indeholder listId, swimlaneId, createdAt og userId ud over felterne fra en forespørgsel på en liste.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "For at hente ændringer skal du angive et ISO-tidsstempel med tidszone i modifiedSince. Ændringer på præcis dette tidspunkt medtages.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Arrayet cards indeholder de aktive kort, der er ændret. removedIds viser id’er for kort, der er arkiveret, slettet eller flyttet til en anden tavle. Kort, der igen er aktive på denne tavle, er udeladt.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Hvis den seneste synkronisering ligger før den ældste bevarede aktivitet på tavlen, skal du hente alle kort igen uden modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Forespørgsler på kort efter tavle, liste eller bane returnerer et ETag. Send værdien i If-None-Match, næste gang du anmoder om samme URL. Hvis svaret er uændret, returnerer serveren HTTP 304 uden indhold."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

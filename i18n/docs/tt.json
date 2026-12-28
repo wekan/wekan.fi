@@ -442,7 +442,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Башта карточканы алыгыз. ETag кыйммәтен куштырнаклары белән If-Match башлыгында җибәрегез.",
     "Add a card to a list, board, and swimlane.": "Исемлеккә, тактага һәм юлга карточка өстәү.",
     "Update a card.": "Карточканы яңарту.",
-    "Delete a card.": "Карточканы бетерү."
+    "Delete a card.": "Карточканы бетерү.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Җавап актив карточкалар массивыннан тора. Һәр карточкада исемлек соравы кайтарган кырларга өстәп listId, swimlaneId, createdAt һәм userId бар.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Үзгәрешләрне алу өчен modifiedSince параметрына вакыт поясы күрсәтелгән ISO вакыт тамгасын бирегез. Нәкъ шул мизгелдәге үзгәрешләр дә керә.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "cards массивында үзгәргән актив карточкалар бар. removedIds архивка күчерелгән, бетерелгән яки башка тактага күчерелгән карточкаларның идентификаторларын күрсәтә. Бу тактада яңадан актив булган карточкалар кертелми.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Соңгы синхронлаштыру тактада сакланган иң иске гамәлдән алда булса, барлык карточкаларны modifiedSince параметрын кулланмыйча яңадан алыгыз.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Такта, исемлек һәм юл буенча карточка сораулары ETag кайтара. Шул ук URL адресын кабат сораганда аның кыйммәтен If-None-Match башлыгында җибәрегез. Җавап үзгәрмәсә, сервер HTTP 304 кодын эчтәлексез кайтара."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

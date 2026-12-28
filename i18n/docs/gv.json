@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Lhaih y chaart hoshiaght. Cur leagh ETag marish ny cowraghyn goaill arrane ayns kione If-Match.",
     "Add a card to a list, board, and swimlane.": "Cur kaart er rolley, boayrd as lane.",
     "Update a card.": "Noaaghey kaart.",
-    "Delete a card.": "Scrys kaart."
+    "Delete a card.": "Scrys kaart.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Ta’n freggyrt ny straih dy chaartyn bio. Ta listId, swimlaneId, createdAt as userId er dagh kaart marish ny magheryn voish feysht rolley.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Dy gheddyn caghlaaghyn, cur stampey traa ISO lesh cryss traa ayns modifiedSince. Ta caghlaaghyn ec y traa shen hene coontit.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Ta ny kaartyn bio hie er caghlaa ayns cards. Ta removedIds soilshaghey ID ny kaartyn currit ayns y tasht-lioar, scrysst ny scughit dys boayrd elley. Cha nel kaartyn bio reesht er y voayrd shoh ayn.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "My va’n co-hesheenaghey s’jerree roish yn obbyr shinney freilt er y voayrd shoh, fow ooilley ny kaartyn reesht fegooish modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Ta feyshtyn son kaartyn liorish boayrd, rolley ny lane cur ETag er ash. Cur e leagh ayns If-None-Match tra t’ou shirrey yn URL cheddin reesht. Mannagh vel y freggyrt caghlaait, ta’n shirveishagh cur HTTP 304 er ash gyn corp."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Chaglym",

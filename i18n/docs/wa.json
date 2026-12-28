@@ -445,7 +445,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Léjhoz l’ cwåte po cmincî. Evoyîz l’ valixhance di ETag avou les guirmets dins l’ tiestire If-Match.",
     "Add a card to a list, board, and swimlane.": "Radjouter ene cwåte a ene djivêye, on tåvlea et on couloe.",
     "Update a card.": "Mete a djoû ene cwåte.",
-    "Delete a card.": "Disfacer ene cwåte."
+    "Delete a card.": "Disfacer ene cwåte.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Li response est ene série di cwåtes en alaedje. Tchaeke cwåte a listId, swimlaneId, createdAt et userId di pus ki les tchamps del dimande pa djivêye.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Po riprinde les candjmints, metoz dins modifiedSince ene date et eure ISO avou l’ fuzô oraire. Les candjmints di ç’ moumint la å pus près sont compris.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Li série cards a les cwåtes en alaedje k’ ont candjî. removedIds mostere les ID des cwåtes e l’ årtchive, disfacêyes ou bodjeyes viè èn ôte tåvlea. Les cwåtes rimètowes en alaedje so ç’ tåvlea ci n’ î sont nén.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Si l’ dierin sincronijhaedje est divant l’ pus viye activité wårdêye po ç’ tåvlea ci, riprindoz totes les cwåtes sins modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Les dimandes di cwåtes pa tåvlea, djivêye ou couloe dinèt on ETag. Evoyîz si valixhance dins If-None-Match cwand vos ridimandez l’ minme URL. Si l’ response n’ a nén candjî, li sierveu rinvoye HTTP 304 sins contnou."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

@@ -485,7 +485,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Najpierw pobierz kartę. W nagłówku If-Match wyślij wartość ETag wraz z cudzysłowami.",
     "Add a card to a list, board, and swimlane.": "Dodawanie karty do listy, tablicy i toru.",
     "Update a card.": "Aktualizacja karty.",
-    "Delete a card.": "Usuwanie karty."
+    "Delete a card.": "Usuwanie karty.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Odpowiedź to tablica aktywnych kart. Oprócz pól zwracanych w zapytaniu o listę każda karta zawiera listId, swimlaneId, createdAt i userId.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Aby pobrać zmiany, ustaw modifiedSince na znacznik czasu ISO ze strefą czasową. Wynik obejmuje też zmiany z dokładnie tej chwili.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Tablica cards zawiera zmienione aktywne karty. Tablica removedIds zawiera identyfikatory kart zarchiwizowanych, usuniętych lub przeniesionych na inną tablicę. Pomija karty ponownie aktywne na tej tablicy.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Jeśli ostatnia synchronizacja miała miejsce przed najstarszą zachowaną aktywnością na tej tablicy, pobierz ponownie wszystkie karty bez parametru modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Zapytania o karty według tablicy, listy i toru zwracają ETag. Przy kolejnym żądaniu pod ten sam URL wyślij jego wartość w nagłówku If-None-Match. Jeśli odpowiedź się nie zmieniła, serwer zwróci HTTP 304 bez treści."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcja",

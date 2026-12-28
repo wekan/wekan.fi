@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Najprv načítajte kartu. Hodnotu ETag vrátane úvodzoviek odošlite v hlavičke If-Match.",
     "Add a card to a list, board, and swimlane.": "Pridanie karty do zoznamu, na nástenku a do plaveckej dráhy.",
     "Update a card.": "Aktualizácia karty.",
-    "Delete a card.": "Odstránenie karty."
+    "Delete a card.": "Odstránenie karty.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Odpoveďou je pole aktívnych kariet. Každá karta obsahuje okrem polí vrátených pri dopyte na zoznam aj listId, swimlaneId, createdAt a userId.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Ak chcete načítať zmeny, nastavte modifiedSince na časovú pečiatku ISO s časovým pásmom. Zahrnú sa aj zmeny vykonané presne v tom okamihu.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Pole cards obsahuje zmenené aktívne karty. V poli removedIds sú ID kariet archivovaných, odstránených alebo presunutých na inú nástenku. Karty, ktoré sú na tejto nástenke opäť aktívne, sa vynechajú.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Ak posledná synchronizácia predchádzala najstaršej uloženej aktivite na nástenke, znova načítajte všetky karty bez parametra modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Dopyty na karty podľa nástenky, zoznamu a plaveckej dráhy vracajú ETag. Pri ďalšej požiadavke na rovnakú URL odošlite jeho hodnotu v hlavičke If-None-Match. Ak sa odpoveď nezmenila, server vráti HTTP 304 bez tela odpovede."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcia",

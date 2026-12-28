@@ -443,7 +443,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Prvo pročitajte karticu. U zaglavlju If-Match pošaljite vrijednost ETag zajedno s navodnicima.",
     "Add a card to a list, board, and swimlane.": "Dodaj karticu na listu, tablu i stazu.",
     "Update a card.": "Ažuriraj karticu.",
-    "Delete a card.": "Izbriši karticu."
+    "Delete a card.": "Izbriši karticu.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Odgovor je niz aktivnih kartica. Svaka kartica sadrži listId, swimlaneId, createdAt i userId uz polja koja vraća upit za listu.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Za dohvat promjena postavite modifiedSince na vremensku oznaku u ISO formatu s vremenskom zonom. Uključene su i promjene u tom trenutku.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Niz cards sadrži izmijenjene aktivne kartice. U nizu removedIds su ID-ovi arhiviranih i izbrisanih kartica te onih premještenih na drugu tablu. Kartice ponovo aktivne na ovoj tabli su izostavljene.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Ako je posljednja sinhronizacija bila prije najstarije sačuvane aktivnosti na tabli, ponovo dohvatite sve kartice bez parametra modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Upiti za kartice prema tabli, listi i stazi vraćaju ETag. Pri ponovnom zahtjevu za isti URL pošaljite njegovu vrijednost u zaglavlju If-None-Match. Ako je odgovor nepromijenjen, server vraća HTTP 304 bez tijela odgovora."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

@@ -445,7 +445,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Pirmiausia gaukite kortelę. ETag reikšmę su kabutėmis siųskite antraštėje If-Match.",
     "Add a card to a list, board, and swimlane.": "Kortelės pridėjimas prie sąrašo, lentos ir juostos.",
     "Update a card.": "Kortelės atnaujinimas.",
-    "Delete a card.": "Kortelės šalinimas."
+    "Delete a card.": "Kortelės šalinimas.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Atsakymas yra aktyvių kortelių masyvas. Be sąrašo užklausoje grąžinamų laukų, kiekvienoje kortelėje yra listId, swimlaneId, createdAt ir userId.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Norėdami gauti pakeitimus, parametrui modifiedSince nurodykite ISO laiko žymą su laiko juosta. Įtraukiami ir tą pačią akimirką atlikti pakeitimai.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Masyve cards yra pakeistos aktyvios kortelės. Masyve removedIds pateikiami archyvuotų, pašalintų ar į kitą lentą perkeltų kortelių ID. Šioje lentoje vėl aktyvios kortelės neįtraukiamos.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Jei paskutinis sinchronizavimas įvyko prieš seniausią išsaugotą lentos įvykį, iš naujo gaukite visas korteles be parametro modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Lentos, sąrašo ir juostos kortelių užklausos grąžina ETag. Dar kartą kreipdamiesi tuo pačiu URL siųskite šią reikšmę antraštėje If-None-Match. Jei atsakymas nepasikeitė, serveris grąžina HTTP 304 be turinio."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

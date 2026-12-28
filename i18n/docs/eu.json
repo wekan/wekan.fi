@@ -442,7 +442,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Irakurri txartela lehenik. Bidali ETag balioa komatxoekin batera If-Match goiburuan.",
     "Add a card to a list, board, and swimlane.": "Gehitu txartel bat zerrenda, taula eta errei bati.",
     "Update a card.": "Eguneratu txartel bat.",
-    "Delete a card.": "Ezabatu txartel bat."
+    "Delete a card.": "Ezabatu txartel bat.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Erantzuna txartel aktiboen array bat da. Zerrenda kontsultatzean jasotako eremuez gain, txartel bakoitzak listId, swimlaneId, createdAt eta userId ditu.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Aldaketak lortzeko, ezarri ordu-eremua duen ISO denbora-marka bat modifiedSince parametroan. Une horretan bertan egindako aldaketak ere sartzen dira.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "cards arrayak aldatutako txartel aktiboak ditu. removedIds eremuak artxibatutako, ezabatutako edo beste taula batera eramandako txartelen IDak zerrendatzen ditu. Taula honetan berriz aktibo daudenak kanpoan uzten ditu.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Azken sinkronizazioa taulan gordetako jarduerarik zaharrena baino lehen egin bazen, eskuratu berriro txartel guztiak modifiedSince parametrorik gabe.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Taula, zerrenda eta erreiko txartelen kontsultek ETag bat itzultzen dute. URL bera berriro eskatzean, bidali haren balioa If-None-Match goiburuan. Erantzuna aldatu ez bada, zerbitzariak HTTP 304 itzultzen du gorputzik gabe."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

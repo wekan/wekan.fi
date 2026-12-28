@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "לייענט ערשט דאָס קאַרטל. שיקט דעם ווערט פֿון ETag מיט די גענדזן אין דער קעפּל־שורה If-Match.",
     "Add a card to a list, board, and swimlane.": "צולייגן אַ קאַרטל צו אַ רשימה, אַ ברעט און אַ שטעג.",
     "Update a card.": "דערהײַנטיקן אַ קאַרטל.",
-    "Delete a card.": "אויסמעקן אַ קאַרטל."
+    "Delete a card.": "אויסמעקן אַ קאַרטל.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "דער ענטפֿער איז אַ ריי אַקטיווע קאַרטלעך. יעדעס קאַרטל נעמט אַרײַן listId, swimlaneId, createdAt און userId אַחוץ די פֿעלדער וואָס מע באַקומט בײַ אַ רשימה־אָנפֿרעג.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "צו באַקומען ענדערונגען, שטעלט modifiedSince אויף אַן ISO־צײַטשטעמפּל מיט אַ צײַטזאָנע. ענדערונגען פֿון פּונקט יענעם מאָמענט ווערן אויך אַרײַנגערעכנט.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "די ריי cards אַנטהאַלט די געענדערטע אַקטיווע קאַרטלעך. אין removedIds שטייען די אידענטיפֿיקאַטאָרן פֿון קאַרטלעך וואָס מע האָט אַרכיווירט, אויסגעמעקט אָדער אַריבערגעפֿירט אויף אַן אַנדער ברעט. קאַרטלעך וואָס זײַנען ווידער אַקטיוו אויפֿן ברעט ווערן אויסגעלאָזט.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "אויב די לעצטע סינכראָניזאַציע איז געווען פֿאַר דער עלטסטער געהיטער אַקטיוויטעט אויפֿן ברעט, נעמט ווידער אַלע קאַרטלעך אָן modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "אָנפֿרעגן פֿאַר קאַרטלעך לויט ברעט, רשימה אָדער שטעג געבן צוריק אַן ETag. שיקט דעם ווערט אין If-None-Match בײַ דער קומענדיקער אָנפֿרעג צום זעלבן URL. אויב דער ענטפֿער האָט זיך נישט געענדערט, גיט דער סערווער צוריק HTTP 304 אָן אינהאַלט."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "זאַמלונג",

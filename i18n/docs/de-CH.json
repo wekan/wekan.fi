@@ -714,7 +714,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Rufen Sie zuerst die Karte ab. Senden Sie den Wert von ETag einschließlich der Anführungszeichen im Header If-Match.",
     "Add a card to a list, board, and swimlane.": "Karte zu einer Liste, einem Board und einer Swimlane hinzufügen.",
     "Update a card.": "Karte aktualisieren.",
-    "Delete a card.": "Karte löschen."
+    "Delete a card.": "Karte löschen.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Die Antwort ist ein Array aktiver Karten. Jede Karte enthält neben den Feldern der Listenabfrage auch listId, swimlaneId, createdAt und userId.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Um Änderungen abzurufen, geben Sie in modifiedSince einen ISO-Zeitstempel mit Zeitzone an. Änderungen zu genau diesem Zeitpunkt sind enthalten.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Das Array cards enthält die geänderten aktiven Karten. removedIds listet die IDs archivierter, gelöschter oder auf ein anderes Board verschobener Karten auf. Karten, die auf diesem Board wieder aktiv sind, werden ausgelassen.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Liegt die letzte Synchronisierung vor der ältesten gespeicherten Aktivität dieses Boards, rufen Sie alle Karten erneut ohne modifiedSince ab.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Kartenabfragen nach Board, Liste oder Swimlane liefern einen ETag. Senden Sie dessen Wert bei der nächsten Anfrage an dieselbe URL im Header If-None-Match. Ist die Antwort unverändert, liefert der Server HTTP 304 ohne Inhalt."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

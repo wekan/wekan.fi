@@ -441,7 +441,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Luge edel karta. Oigenda ETag-arvo kacičusmerkoidenke If-Match-päkirjutes.",
     "Add a card to a list, board, and swimlane.": "Kartan ližamine nimikirjha, laudal da radoho.",
     "Update a card.": "Kartan udištamine.",
-    "Delete a card.": "Kartan čutmine."
+    "Delete a card.": "Kartan čutmine.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Vastus om aktiviziin kartoiden rivi. Kaikučes kartas om listId, swimlaneId, createdAt da userId ližaks nimikirjan küzundan kendile.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Miše sada toižetused, pane modifiedSince-parametrha ISO-aigamerk aigavöhönke. Ka täsmale sil aigal tehtud toižetused tuloba müdo.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "cards-rivis oma toižetadud aktivized kartad. removedIds ozutab arhivoidud, čutud vai toizele laudale sirdud kartoiden ID-d. Kartad, kudambad oma udišti aktivized necil laudal, ei ole siel.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Ku jäl’gmäine sinhronizacij oli edel laudan vanhembad varastuidud tegendad, sada kaik kartad udišti ilma modifiedSince-parametrita.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Laudan, nimikirjan da radon kartoiden küzundad andaba ETag-arvon. Oigenda se If-None-Match-päkirjutes, ku küzud samad URL-adresad udišti. Ku vastus ei toižetanu, server andab HTTP 304 ilma südämistota."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

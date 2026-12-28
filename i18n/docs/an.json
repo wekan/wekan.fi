@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Leye primero a tarcheta. Ninvia a valor d’ETag, con as cometas, en a cabecera If-Match.",
     "Add a card to a list, board, and swimlane.": "Anyadir una tarcheta a una lista, un tablero y un carril.",
     "Update a card.": "Actualizar una tarcheta.",
-    "Delete a card.": "Borrar una tarcheta."
+    "Delete a card.": "Borrar una tarcheta.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "A respuesta ye una matriz de tarchetas activas. Cada tarcheta incluye listId, swimlaneId, createdAt y userId amás d’os campos que torna a consulta d’una lista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Pa obtener os cambios, indica en modifiedSince una marca de tiempo ISO con zona horaria. S’incluyen os cambios d’ixe mesmo instante.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "A matriz cards contién as tarchetas activas modificadas. removedIds reculle os identificadors d’as tarchetas archivadas, borradas u movidas a unatro tablero. S’excluyen as que tornan a estar activas en iste tablero.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Si a zaguera sincronización ye anterior a l’actividat mas antiga alzada en iste tablero, torna a obtener totas as tarchetas sin modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "As consultas de tarchetas por tablero, lista u carril tornan un ETag. Ninvia a suya valor en If-None-Match quan tornes a demandar a mesma URL. Si a respuesta no ha cambiau, o servidor torna HTTP 304 sin cuerpo."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

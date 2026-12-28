@@ -445,7 +445,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Башта карточканы уҡығыҙ. ETag ҡиммәтен тырнаҡтары менән бергә If-Match башлығында ебәрегеҙ.",
     "Add a card to a list, board, and swimlane.": "Исемлеккә, таҡтаға һәм юлға карточка өҫтәү.",
     "Update a card.": "Карточканы яңыртыу.",
-    "Delete a card.": "Карточканы юйыу."
+    "Delete a card.": "Карточканы юйыу.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Яуап әүҙем карточкалар массивынан тора. Һәр карточкала исемлек һорауы ҡайтарған ҡырҙарҙан тыш listId, swimlaneId, createdAt һәм userId бар.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Үҙгәрештәрҙе алыу өсөн modifiedSince параметрына ваҡыт бүлкәте күрһәтелгән ISO ваҡыт билдәһен бирегеҙ. Тап шул мәлдәге үҙгәрештәр ҙә инә.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "cards массивында үҙгәргән әүҙем карточкалар бар. removedIds архивҡа күсерелгән, юйылған йәки башҡа таҡтаға күсерелгән карточкаларҙың идентификаторҙарын күрһәтә. Был таҡтала яңынан әүҙем булған карточкалар уға инмәй.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Һуңғы синхронлаштырыу был таҡтала һаҡланған иң иҫке ғәмәлдән алда булһа, бөтә карточкаларҙы modifiedSince параметрын ҡулланмайынса яңынан алығыҙ.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Таҡта, исемлек һәм юл карточкаларына һорауҙар ETag ҡайтара. Шул уҡ URL адресына ҡабат мөрәжәғәт иткәндә уның ҡиммәтен If-None-Match башлығында ебәрегеҙ. Яуап үҙгәрмәһә, сервер HTTP 304 кодын йөкмәткеһеҙ ҡайтара."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

@@ -446,7 +446,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Lennit ar gartenn da gentañ. Kasit talvoud ETag gant an daouaskoù er talbenn If-Match.",
     "Add a card to a list, board, and swimlane.": "Ouzhpennañ ur gartenn d’ur roll, un daolenn hag un trepas.",
     "Update a card.": "Hizivaat ur gartenn.",
-    "Delete a card.": "Dilemel ur gartenn."
+    "Delete a card.": "Dilemel ur gartenn.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Un daolennad kartennoù oberiant eo ar respont. E pep kartenn emañ listId, swimlaneId, createdAt ha userId ouzhpenn ar maeziennoù roet gant ur goulenn dre roll.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Evit kaout ar c’hemmoù, lakait un merk amzer ISO gant ar werzhid-eur e modifiedSince. Ar c’hemmoù graet d’an ampoent-se a vez kontet ivez.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Ar c’hartennoù oberiant kemmet zo en daolennad cards. E removedIds emañ anaouderioù ar c’hartennoù diellaouet, dilamet pe dilec’hiet d’un daolenn all. N’emañ ket enni ar c’hartennoù oberiant en-dro war an daolenn-mañ.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Ma oa ar goubredañ diwezhañ a-raok an oberiadenn goshañ miret evit an daolenn-mañ, adkavit an holl gartennoù hep modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Ur werzh ETag a vez roet gant goulennoù kartennoù dre daolenn, roll pe drepas. Kasit ar werzh e If-None-Match pa c’houlennit an hevelep URL en-dro. Ma n’eo ket bet kemmet ar respont e ro ar servijer HTTP 304 hep korf."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

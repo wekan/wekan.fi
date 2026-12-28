@@ -441,7 +441,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Sæktu spjaldið fyrst. Sendu gildi ETag ásamt gæsalöppunum í hausnum If-Match.",
     "Add a card to a list, board, and swimlane.": "Bæta spjaldi við lista, töflu og braut.",
     "Update a card.": "Uppfæra spjald.",
-    "Delete a card.": "Eyða spjaldi."
+    "Delete a card.": "Eyða spjaldi.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Svarið er fylki virkra spjalda. Hvert spjald inniheldur listId, swimlaneId, createdAt og userId auk reitanna sem fást við fyrirspurn um lista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Til að sækja breytingar skaltu setja ISO-tímastimpil með tímabelti í modifiedSince. Breytingar á nákvæmlega þeim tíma eru teknar með.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Fylkið cards inniheldur breytt virk spjöld. Í removedIds eru auðkenni spjalda sem voru sett í safn, eytt eða færð á aðra töflu. Spjöld sem eru aftur virk á þessari töflu eru undanskilin.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Ef síðasta samstilling var fyrir elstu varðveittu aðgerð á töflunni skaltu sækja öll spjöld aftur án modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Fyrirspurnir um spjöld eftir töflu, lista og braut skila ETag. Sendu gildið í If-None-Match þegar þú sækir sömu URL-slóð aftur. Ef svarið er óbreytt skilar þjónninn HTTP 304 án efnis."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Safn",

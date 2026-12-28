@@ -445,7 +445,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "D’ininti ghivăsiț cartea. Pitriț valoarea di ETag cu ghilimeali tu antetlu If-Match.",
     "Add a card to a list, board, and swimlane.": "Adavgă ună carti tu ună listă, ună tavlă și un culoar.",
     "Update a card.": "Actualizeadză ună carti.",
-    "Delete a card.": "Șteardzi ună carti."
+    "Delete a card.": "Șteardzi ună carti.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Apandasea easti ună siră di cărț activi. Cafi carti ari listId, swimlaneId, createdAt și userId pi lângă câmpurli di la țirerea ti listă.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Ti s’luaț șimbările, puneț tu modifiedSince ună marcă di chiro ISO cu fus orar. Intră și șimbările di atsel moment precis.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Sira cards ari cartili activi șimbati. removedIds arată ID-urli a cartilor arhivati, ștersi ică mutati pi altă tavlă. Nu intră cartili cari suntu iară activi pi aestă tavlă.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Di easti că ultima sincronizari fu ninti di ma veacľea activitati păstrată ti aestă tavlă, luaț iară tuti cartili fără modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Țirerili di cărț după tavlă, listă ică culoar dau un ETag. Pitriț valoarea a lui tu If-None-Match cându țireț iară idyul URL. Di nu s’șimbă apandasea, serverlu da HTTP 304 fără corp."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

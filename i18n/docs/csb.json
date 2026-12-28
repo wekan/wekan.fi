@@ -441,7 +441,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Nôprzód przeczëtôj kôrtã. Wësli wôrtnotã ETag razã z cytownikama w nôdgłówkù If-Match.",
     "Add a card to a list, board, and swimlane.": "Dodôwanié kôrtë do lëstë, tôflë i pasma.",
     "Update a card.": "Aktualizacjô kôrtë.",
-    "Delete a card.": "Rëmanié kôrtë."
+    "Delete a card.": "Rëmanié kôrtë.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Òdpòwiesc je tablicą aktiwnëch kôrtów. Kòżdô kôrta mô listId, swimlaneId, createdAt i userId króm pòlów zwracónëch przë pëtanim ò lëstã.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Żebë pòbrac zmianë, pòdôj w modifiedSince czas w fòrmace ISO ze strefą czasową. Zmianë z tegò dokładno sztërkù téż są wliczoné.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Tablica cards zamëkô w se zmienioné aktiwné kôrtë. W removedIds są ID kôrtów archiwizowónëch, rëmónëch abò przeniosłëch na jinszą tôflã. Kôrtë znowa aktiwné na ti tôfli są òmijóné.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Jeżlë slédnô synchronizacjô bëła przed nôstarszą zapisaną aktiwnoscą tôflë, pòbierzë znowa wszëtczé kôrtë bez modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Pëtania ò kôrtë tôflë, lëstë i pasma zwracają ETag. Przë znowienim żądaniô tegò samégò URL wëslë jegò wôrtnotã w If-None-Match. Jak òdpòwiesc sã nie zmieniła, serwer zwracô HTTP 304 bez zamkłoscë."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kòlekcjô",

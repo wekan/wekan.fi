@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Първо прочетете картата. Изпратете стойността на ETag заедно с кавичките в заглавката If-Match.",
     "Add a card to a list, board, and swimlane.": "Добавяне на карта към списък, табло и пътека.",
     "Update a card.": "Обновяване на карта.",
-    "Delete a card.": "Изтриване на карта."
+    "Delete a card.": "Изтриване на карта.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Отговорът е масив от активни карти. Всяка карта съдържа listId, swimlaneId, createdAt и userId в допълнение към полетата, които връща заявката за списък.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "За да получите промените, задайте в modifiedSince времеви печат по ISO с часова зона. Включват се и промените точно в този момент.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Масивът cards съдържа променените активни карти. В removedIds са идентификаторите на картите, които са архивирани, изтрити или преместени в друго табло. Картите, които отново са активни в това табло, се изключват.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Ако последното синхронизиране е преди най-старото запазено действие в таблото, извлечете отново всички карти без modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Заявките за карти по табло, списък и пътека връщат ETag. При следваща заявка към същия URL изпратете стойността му в If-None-Match. Ако отговорът не се е променил, сървърът връща HTTP 304 без тяло."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекция",

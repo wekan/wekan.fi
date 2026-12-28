@@ -446,7 +446,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Nejprve načtěte kartu. Hodnotu ETag včetně uvozovek odešlete v hlavičce If-Match.",
     "Add a card to a list, board, and swimlane.": "Přidání karty do seznamu, na nástěnku a do plavecké dráhy.",
     "Update a card.": "Aktualizace karty.",
-    "Delete a card.": "Odstranění karty."
+    "Delete a card.": "Odstranění karty.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Odpovědí je pole aktivních karet. Každá karta obsahuje kromě polí vrácených při dotazu na seznam také listId, swimlaneId, createdAt a userId.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Pro načtení změn nastavte modifiedSince na časový údaj ve formátu ISO s časovým pásmem. Zahrnou se i změny provedené přesně v tomto okamžiku.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Pole cards obsahuje změněné aktivní karty. V poli removedIds jsou ID karet archivovaných, odstraněných nebo přesunutých na jinou nástěnku. Karty, které jsou na této nástěnce znovu aktivní, v něm nejsou.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Pokud poslední synchronizace předchází nejstarší uložené aktivitě nástěnky, načtěte všechny karty znovu bez parametru modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Dotazy na karty podle nástěnky, seznamu i plavecké dráhy vracejí ETag. Při dalším požadavku na stejnou URL odešlete jeho hodnotu v hlavičce If-None-Match. Pokud se odpověď nezměnila, server vrátí HTTP 304 bez těla odpovědi."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

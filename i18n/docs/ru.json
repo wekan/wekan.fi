@@ -488,7 +488,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Сначала получите карточку. Передайте значение ETag вместе с кавычками в заголовке If-Match.",
     "Add a card to a list, board, and swimlane.": "Добавление карточки в список, на доску и на дорожку.",
     "Update a card.": "Обновление карточки.",
-    "Delete a card.": "Удаление карточки."
+    "Delete a card.": "Удаление карточки.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Ответ представляет собой массив активных карточек. Помимо полей, возвращаемых при запросе по списку, каждая карточка содержит listId, swimlaneId, createdAt и userId.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Чтобы получить изменения, укажите в modifiedSince метку времени в формате ISO с часовым поясом. Изменения, сделанные ровно в этот момент, тоже учитываются.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Массив cards содержит изменённые активные карточки. В removedIds перечислены идентификаторы карточек, которые архивировали, удалили или переместили на другую доску. Карточки, снова активные на этой доске, в него не входят.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Если последняя синхронизация была раньше самого старого сохранённого события на доске, снова запросите все карточки без параметра modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Запросы карточек по доске, списку и дорожке возвращают ETag. При повторном запросе по тому же URL передайте его значение в заголовке If-None-Match. Если ответ не изменился, сервер вернёт HTTP 304 без тела ответа."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

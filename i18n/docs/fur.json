@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Lei prime la schede. Mande il valôr di ETag, cu lis virgulutis, te intestazion If-Match.",
     "Add a card to a list, board, and swimlane.": "Zontâ une schede a une liste, a une lavagne e a une corsie.",
     "Update a card.": "Inzornâ une schede.",
-    "Delete a card.": "Eliminâ une schede."
+    "Delete a card.": "Eliminâ une schede.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "La rispueste e je un vetôr di schedis ativis. Ogni schede e inclût listId, swimlaneId, createdAt e userId in plui dai cjamps de richieste par liste.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Par recuperâ lis modifichis, met in modifiedSince une marche temporâl ISO cul fûs orari. A son includudis ancje lis modifichis di chel precîs moment.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Il vetôr cards al conten lis schedis ativis modificadis. removedIds al liste i ID des schedis archiviadis, eliminadis o spostadis suntune altre lavagne. Nol inclût lis schedis tornadis ativis su cheste lavagne.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Se la ultime sincronizazion e je prime de ativitât plui vecje conservade pe lavagne, recupere di gnûf dutis lis schedis cence modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Lis richiestis di schedis par lavagne, liste o corsie a tornin un ETag. Mande il so valôr in If-None-Match cuant che tu tornis a domandâ il stes URL. Se la rispueste no je cambiade, il servidôr al torne HTTP 304 cence cuarp."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

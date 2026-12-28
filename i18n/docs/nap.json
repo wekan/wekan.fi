@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Primma liegge ’a scheda. Manna ’o valore ’e ETag cu ’e virgulette dint’â ntestazzione If-Match.",
     "Add a card to a list, board, and swimlane.": "Aggiognere na scheda a na lista, na tavula e na corsia.",
     "Update a card.": "Aggiornà na scheda.",
-    "Delete a card.": "Scancellà na scheda."
+    "Delete a card.": "Scancellà na scheda.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "’A risposta è n’array ’e schede attive. Ogne scheda tene listId, swimlaneId, createdAt e userId ’nzieme ê campe d’ ’a richiesta pe lista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Pe piglià ’e cagnamiente, mette dint’a modifiedSince na marca ’e tiempo ISO c’ ’o fuso orario. Ce stanno pure ’e cagnamiente ’e chillu mumento preciso.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Ll’array cards tene ’e schede attive cagnate. removedIds fa vedé ll’ID d’ ’e schede archiviate, scancellate o spustate a n’ata tavula. Nun ce stanno chelle turnate attive ncopp’a sta tavula.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Si ll’ùrdema sincronizzazzione vene primma ’e ll’attività cchiù vecchia sarvata pe sta tavula, piglia n’ata vota tutt’ ’e schede senza modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "’E richieste ’e schede pe tavula, lista o corsia tornano n’ETag. Manna ’o valore sujo dint’a If-None-Match quanno addimmanne n’ata vota ’o stesso URL. Si ’a risposta nun è cagnata, ’o server torna HTTP 304 senza cuorpo."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

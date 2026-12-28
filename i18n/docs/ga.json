@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Léigh an cárta ar dtús. Seol luach ETag, na comharthaí athfhriotail san áireamh, sa cheanntásc If-Match.",
     "Add a card to a list, board, and swimlane.": "Cuir cárta le liosta, bord agus lána.",
     "Update a card.": "Nuashonraigh cárta.",
-    "Delete a card.": "Scrios cárta."
+    "Delete a card.": "Scrios cárta.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Is eagar de chártaí gníomhacha é an freagra. Tá listId, swimlaneId, createdAt agus userId ar gach cárta sa bhreis ar na réimsí a thugann iarratas ar liosta ar ais.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Chun athruithe a fháil, cuir stampa ama ISO le crios ama in modifiedSince. Áirítear athruithe a rinneadh ag an nóiméad beacht sin.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Tá na cártaí gníomhacha athraithe san eagar cards. Liostaítear in removedIds aitheantais na gcártaí a cuireadh sa chartlann, a scriosadh nó a bogadh go bord eile. Fágtar cártaí atá gníomhach arís ar an mbord seo ar lár.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Má bhí an sioncrónú deireanach roimh an ngníomhaíocht is sine atá coinnithe don bhord seo, faigh na cártaí uile arís gan modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Tugann iarratais ar chártaí de réir boird, liosta nó lána ETag ar ais. Seol a luach in If-None-Match nuair a iarrann tú an URL céanna arís. Mura bhfuil athrú ar an bhfreagra, seolann an freastalaí HTTP 304 gan chorp."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bailiúchán",

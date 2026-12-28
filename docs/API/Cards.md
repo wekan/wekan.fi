@@ -142,19 +142,21 @@ The card's ID is returned in the format:
 [server/models/cards.js](https://github.com/wekan/wekan/blob/main/server/models/cards.js)
 ## Synchronize the cards on a board
 
-`GET /api/boards/:boardId/cards` returns the active cards in one array. Each
-entry includes both placement IDs, `createdAt` and `userId`, plus the fields
-returned by the list-scoped card endpoint.
+`GET /api/boards/:boardId/cards`
 
-Add `?modifiedSince=2026-11-30T12:00:00.000Z` to receive
-`{ "cards": [...], "removedIds": [...] }`. The timestamp is inclusive.
-`removedIds` lists cards that are no longer active on this board after an
-archive, deletion or cross-board move. This delta relies on the board's retained
-activity history. Do a full refresh if the previous sync predates that history.
+The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.
 
-These GET responses and the existing list and swimlane card collections
-return an `ETag`. Send its value in `If-None-Match` on a subsequent request to
-the same URL to receive HTTP 304 when the response is unchanged.
+To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.
+
+`GET /api/boards/:boardId/cards?modifiedSince=2026-11-30T12:00:00.000Z`
+
+`{ "cards": [...], "removedIds": [...] }`
+
+The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.
+
+If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.
+
+Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.
 
 ## Per-assignee effort
 

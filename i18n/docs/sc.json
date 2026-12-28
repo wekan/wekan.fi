@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Leghe prima s’ischeda. Imbia su valore de ETag cun sas vìrgulas dobras in s’intestatzione If-Match.",
     "Add a card to a list, board, and swimlane.": "Agiùnghere un’ischeda a una lista, una tàula e una corsia.",
     "Update a card.": "Agiornare un’ischeda.",
-    "Delete a card.": "Cantzellare un’ischeda."
+    "Delete a card.": "Cantzellare un’ischeda.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Sa risposta est una sèrie de ischedas ativas. Ogni ischeda cuntenet listId, swimlaneId, createdAt e userId in prus de sos campos de sa rechesta pro lista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Pro otènnere sas modìficas, pone in modifiedSince una marca temporale ISO cun fusu oràriu. Si includent fintzas sas modìficas de cussu mumentu pretzisu.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Sa sèrie cards cuntenet sas ischedas ativas modificadas. removedIds elencat sos ID de sas ischedas archiviadas, cantzelladas o mòvidas a un’àtera tàula. Escludet sas ischedas torradas ativas in custa tàula.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Si s’ùrtima sincronizatzione est prima de s’atividade prus antiga sarvada pro custa tàula, recùpera torra totu sas ischedas chene modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Sas rechestas de ischedas pro tàula, lista o corsia torrant un’ETag. Imbia su valore suo in If-None-Match cando pedis torra su matessi URL. Si sa risposta no est cambiada, su serbidore torrat HTTP 304 chene cuntenutu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colletzione",

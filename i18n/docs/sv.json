@@ -770,7 +770,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Hämta kortet först. Skicka värdet för ETag inklusive citattecknen i rubrikfältet If-Match.",
     "Add a card to a list, board, and swimlane.": "Lägg till ett kort i en lista, på en tavla och i en bana.",
     "Update a card.": "Uppdatera ett kort.",
-    "Delete a card.": "Ta bort ett kort."
+    "Delete a card.": "Ta bort ett kort.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Svaret är en array med aktiva kort. Varje kort innehåller listId, swimlaneId, createdAt och userId utöver de fält som returneras vid en listfråga.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Ange en ISO-tidsstämpel med tidszon i modifiedSince för att hämta ändringar. Ändringar som gjordes vid exakt den tidpunkten ingår.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Arrayen cards innehåller ändrade aktiva kort. I removedIds listas ID:n för kort som arkiverats, tagits bort eller flyttats till en annan tavla. Kort som åter är aktiva på den här tavlan ingår inte.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Om den senaste synkroniseringen gjordes före den äldsta sparade aktiviteten på tavlan hämtar du alla kort igen utan modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Frågor om kort per tavla, lista eller bana returnerar en ETag. Skicka värdet i If-None-Match när du begär samma URL igen. Om svaret är oförändrat returnerar servern HTTP 304 utan innehåll."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

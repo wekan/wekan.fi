@@ -442,7 +442,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Hent kortet først. Send verdien av ETag med anførselstegn i If-Match-hodet.",
     "Add a card to a list, board, and swimlane.": "Legg til et kort i en liste, på en tavle og i en bane.",
     "Update a card.": "Oppdater et kort.",
-    "Delete a card.": "Slett et kort."
+    "Delete a card.": "Slett et kort.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Svaret er en tabell med aktive kort. Hvert kort inneholder listId, swimlaneId, createdAt og userId i tillegg til feltene fra et listeoppslag.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "For å hente endringer angir du et ISO-tidsstempel med tidssone i modifiedSince. Endringer på akkurat dette tidspunktet tas med.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Tabellen cards inneholder aktive kort som er endret. removedIds viser ID-ene til kort som er arkivert, slettet eller flyttet til en annen tavle. Kort som er aktive på denne tavlen igjen, utelates.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Hvis forrige synkronisering var før den eldste lagrede aktiviteten på tavlen, henter du alle kortene på nytt uten modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Oppslag av kort etter tavle, liste eller bane gir en ETag. Send verdien i If-None-Match når du ber om samme URL igjen. Hvis svaret er uendret, returnerer serveren HTTP 304 uten innhold."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

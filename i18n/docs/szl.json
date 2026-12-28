@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Nŏprzōd pobier karta. Wyślij wŏrtość ETag razym z cudzysłowami we nagłōwku If-Match.",
     "Add a card to a list, board, and swimlane.": "Przidŏwanie karty do listy, tabule i toru.",
     "Update a card.": "Ôdnowianie karty.",
-    "Delete a card.": "Kasowanie karty."
+    "Delete a card.": "Kasowanie karty.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Ôdpowiydź to tablica aktywnych kart. Kożdo karta mŏ listId, swimlaneId, createdAt i userId ôprōcz pōl z pytanio ô lista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Coby pobrać zmiany, podej we modifiedSince znacznik czasu ISO ze strefōm czasowōm. Zmiany z tego samego mōmyntu tyż sie rachujōm.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Tablica cards zawiyrŏ zmiyniōne aktywne karty. We removedIds sōm ID kart z archiwum, skasowanych abo przeniesiōnych na inkszo tabula. Kart zaś aktywnych na tyj tabuli tam niy ma.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Jak ôstatniŏ synchronizacyjŏ była przed nŏjstarszōm spamiyntanōm aktywnościōm tabule, pobier zaś wszyjske karty bez modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Pytania ô karty podle tabule, listy i toru dowajōm ETag. Jak zaś pytŏsz ô tyn sōm URL, poślij ta wŏrtość we If-None-Match. Jak ôdpowiydź sie niy zmiyniła, serwer dowŏ HTTP 304 bez treści."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcyjo",

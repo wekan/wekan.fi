@@ -443,7 +443,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Legissètz d’en primièr la carta. Mandatz la valor d’ETag amb las verguetas dins l’entèsta If-Match.",
     "Add a card to a list, board, and swimlane.": "Ajustar una carta a una lista, un tablèu e un corredor.",
     "Update a card.": "Metre a jorn una carta.",
-    "Delete a card.": "Suprimir una carta."
+    "Delete a card.": "Suprimir una carta.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "La responsa es una matritz de cartas activas. Cada carta conten listId, swimlaneId, createdAt e userId en mai dels camps tornats per la requèsta d’una lista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Per recuperar las modificacions, indicatz dins modifiedSince una marca temporala ISO amb fus orari. Las modificacions d’aquel instant precís son inclusas.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "La matritz cards conten las cartas activas modificadas. removedIds enumèra los identificadors de las cartas archiviadas, suprimidas o desplaçadas cap a un autre tablèu. Ne son exclusas las cartas tornadas activas sus aqueste tablèu.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Se la darrièra sincronizacion precedís l’activitat mai anciana conservada per aqueste tablèu, recuperatz tornarmai totas las cartas sens modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Las requèstas de cartas per tablèu, lista o corredor tornan un ETag. Mandatz sa valor dins If-None-Match quand demandatz tornarmai lo meteis URL. Se la responsa a pas cambiat, lo servidor torna HTTP 304 sens còs."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colleccion",

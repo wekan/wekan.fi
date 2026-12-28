@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Le primeiro a tarxeta. Envía o valor de ETag, incluídas as comiñas, na cabeceira If-Match.",
     "Add a card to a list, board, and swimlane.": "Engadir unha tarxeta a unha lista, un taboleiro e un carril.",
     "Update a card.": "Actualizar unha tarxeta.",
-    "Delete a card.": "Eliminar unha tarxeta."
+    "Delete a card.": "Eliminar unha tarxeta.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "A resposta é unha matriz de tarxetas activas. Cada tarxeta inclúe listId, swimlaneId, createdAt e userId ademais dos campos da consulta por lista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Para obter os cambios, indica en modifiedSince unha marca de tempo ISO con fuso horario. Inclúense os cambios dese instante exacto.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "A matriz cards contén as tarxetas activas modificadas. removedIds enumera os identificadores das tarxetas arquivadas, eliminadas ou trasladadas a outro taboleiro. Exclúe as que volven estar activas neste taboleiro.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Se a última sincronización é anterior á actividade máis antiga conservada neste taboleiro, volve obter todas as tarxetas sen modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "As consultas de tarxetas por taboleiro, lista ou carril devolven un ETag. Envía o seu valor en If-None-Match ao solicitar de novo o mesmo URL. Se a resposta non cambiou, o servidor devolve HTTP 304 sen corpo."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

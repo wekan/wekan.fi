@@ -440,7 +440,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Llegiu primer la targeta. Envieu el valor d’ETag, amb les cometes, a la capçalera If-Match.",
     "Add a card to a list, board, and swimlane.": "Afegir una targeta a una llista, un tauler i un carril.",
     "Update a card.": "Actualitzar una targeta.",
-    "Delete a card.": "Suprimir una targeta."
+    "Delete a card.": "Suprimir una targeta.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "La resposta és una matriu de targetes actives. Cada targeta inclou listId, swimlaneId, createdAt i userId a més dels camps que retorna la consulta d’una llista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Per obtenir els canvis, indiqueu a modifiedSince una marca de temps ISO amb fus horari. S’inclouen els canvis fets en aquell mateix instant.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "La matriu cards conté les targetes actives modificades. removedIds enumera els identificadors de les targetes arxivades, suprimides o mogudes a un altre tauler. N’exclou les que tornen a estar actives en aquest tauler.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Si la darrera sincronització és anterior a l’activitat més antiga conservada al tauler, torneu a obtenir totes les targetes sense modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Les consultes de targetes per tauler, llista i carril retornen un ETag. Envieu-ne el valor a If-None-Match quan torneu a sol·licitar el mateix URL. Si la resposta no ha canviat, el servidor retorna HTTP 304 sense cos."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Col·lecció",

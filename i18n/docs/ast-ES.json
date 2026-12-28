@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Llei primero la tarxeta. Unvia’l valor d’ETag, coles comines, na testera If-Match.",
     "Add a card to a list, board, and swimlane.": "Amestar una tarxeta a una llista, un tableru y un carril.",
     "Update a card.": "Anovar una tarxeta.",
-    "Delete a card.": "Desaniciar una tarxeta."
+    "Delete a card.": "Desaniciar una tarxeta.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "La respuesta ye una matriz de tarxetes actives. Cada tarxeta inclúi listId, swimlaneId, createdAt y userId amás de los campos que devuelve la consulta d’una llista.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Pa obtener los cambios, indica en modifiedSince una marca de tiempu ISO con fusu horariu. Inclúyense los cambios d’esi mesmu intre.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "La matriz cards contién les tarxetes actives modificaes. removedIds recueye los identificadores de les tarxetes archivaes, desaniciaes o movíes a otru tableru. Esclúi les que vuelven tar actives nesti tableru.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Si la última sincronización ye anterior a l’actividá más antigua que se conserva nesti tableru, vuelve obtener toles tarxetes ensin modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Les consultes de tarxetes por tableru, llista o carril devuelven un ETag. Unvia’l so valor en If-None-Match al solicitar otra vegada la mesma URL. Si la respuesta nun cambió, el sirvidor devuelve HTTP 304 ensin cuerpu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleición",

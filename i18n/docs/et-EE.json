@@ -444,7 +444,12 @@
     "Read the card first. Send the ETag value, including its quotes, in the If-Match header.": "Loe kõigepealt kaart. Saada ETag väärtus koos jutumärkidega päises If-Match.",
     "Add a card to a list, board, and swimlane.": "Kaardi lisamine loendisse, tahvlile ja ujumisrajale.",
     "Update a card.": "Kaardi uuendamine.",
-    "Delete a card.": "Kaardi kustutamine."
+    "Delete a card.": "Kaardi kustutamine.",
+    "The response is an array of active cards. Each card includes listId, swimlaneId, createdAt and userId in addition to the fields returned when querying a list.": "Vastus on aktiivsete kaartide massiiv. Lisaks loendi päringu väljadele sisaldab iga kaart välju listId, swimlaneId, createdAt ja userId.",
+    "To fetch changes, set modifiedSince to an ISO timestamp with a time zone. Changes at that exact time are included.": "Muudatuste pärimiseks määra parameetri modifiedSince väärtuseks ajavööndiga ISO-ajatempel. Kaasatakse ka täpselt sel hetkel tehtud muudatused.",
+    "The cards array contains changed active cards. The removedIds array lists the IDs of cards archived, deleted or moved to another board. It excludes cards that are active on this board again.": "Massiiv cards sisaldab muudetud aktiivseid kaarte. removedIds loetleb arhiveeritud, kustutatud või teisele tahvlile viidud kaartide ID-d. Siin tahvlil taas aktiivseid kaarte selles loendis pole.",
+    "If your last sync predates the oldest activity still stored for this board, fetch all cards again without modifiedSince.": "Kui viimane sünkroonimine toimus enne tahvli vanimat säilinud tegevust, päri kõik kaardid uuesti ilma parameetrita modifiedSince.",
+    "Board, list and swimlane card queries return an ETag. Send its value in If-None-Match when requesting the same URL again. If the response is unchanged, the server returns HTTP 304 without a body.": "Tahvli, loendi ja ujumisraja kaartide päringud tagastavad ETag-väärtuse. Sama URL-i uuesti pärides saada see väärtus päises If-None-Match. Kui vastus pole muutunud, tagastab server HTTP 304 ilma sisuta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",
