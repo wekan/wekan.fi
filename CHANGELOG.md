@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate synchronization log retention, pseudonymous storage and compaction notes in the European data inventories. Preserve searchable configuration names. Thanks to xet7.
+
 - Translate the data inventory’s legal bases, retention periods and source references in European languages. Thanks to xet7.
 
 - Localize affected version ranges and verification notes in the European Hall of Fame pages. Keep exact release numbers and CVSS scores searchable. Thanks to xet7.

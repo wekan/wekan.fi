@@ -209,6 +209,17 @@ try {
   check('Minimum password length, in characters', undefined, 'en', security);
   check('A plain setting is read from the environment', undefined, 'en',
     '/docs/DeveloperDocs/Adding-new-Snap-settings-to-code/');
+  const inventory = '/docs/Compliance/Data-Inventory/';
+  const inventoryHtml = readFileSync('_site' + inventory + 'index.html', 'utf8');
+  const storageNotes = [
+    ['keep-pseudonymous', ['keep-pseudonymous']],
+    [english['wekan-fi-text-08771b15adaafab8d9d8'], ['90', 'SYNC_RECEIPT_METADATA_DAYS']],
+    [english['wekan-fi-text-50e726f6537f2c83a6cf'], ['activities']],
+  ].map(([label, literals]) => {
+    const cells = inventoryHtml.split('<td>' + label + '</td>').length - 1;
+    assert.ok(cells > 0, label);
+    return { label, literals, cells };
+  });
   for (const name of names) {
     const dictionary = read('_site/i18n/' + name + '.json');
     const translated = translator(dictionary, path)('What it is');
@@ -694,9 +705,16 @@ try {
         folder(' folder: it lists what the folder holds.');
       check(folderIntro, localized, name, folderPage);
       check('The main page of the docs/Features/Date folder', localized, name, folderPage);
-      const inventory = '/docs/Compliance/Data-Inventory/';
       const field = translator(dictionary, inventory);
       const inventoryText = localized.get(inventory).body;
+      for (const { label, literals, cells } of storageNotes) {
+        const note = field(label);
+        assert.ok(note && note !== label, name + ' ' + label);
+        for (const literal of literals) assert.ok(note.includes(literal), name + ' ' + literal);
+        assert.equal(inventoryText.split(note).length - 1, cells, name + ' ' + label);
+        check(note, localized, name, inventory);
+        check(label, localized, name, inventory);
+      }
       for (const label of ['defined:', '; retention:', '; erasure:', '; erasure: n/a',
         'legitimate interest', 'board lifetime', 'until deleted', 'until deleted (no retention)']) {
         assert.ok(field(label) && inventoryText.includes(field(label)), name + ' ' + label);
