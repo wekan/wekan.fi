@@ -1066,3 +1066,28 @@ test('European bookmark guides use the app folder button and explain both drop t
     }
   }
 });
+
+test('European selection and editing steps preserve spacing, Save and the relative path', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="organize-bookmarks">')[1].split('</ul>')[0];
+  const selection = section.split('<p>')[2].split('</p>')[0].split(/<[^>]+>/u);
+  const edit = section.split('<li>')[3].split('</li>')[0].split(/<[^>]+>/u);
+  assert.deepEqual([selection[1], edit[1], edit[3]], ['name', 'Save', '/allboards']);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const parts = selection.map(part => t(part));
+    assert.match(parts[0], /\S $/u, name);
+    assert.ok(parts[1], name);
+    assert.match(parts[2], /^[.,]? \S.*WeKan/u, name);
+    assert.match(t(edit[0]), /\S $/u, name);
+    assert.ok(t(edit[1]), name);
+    assert.match(t(edit[2]), /^\. \S.* $/u, name);
+    assert.equal(t(edit[3]), undefined, name);
+    if (name === 'fi') assert.match(parts.join(''), /^Napsauta nimeä korostaaksesi/u);
+    if (name === 'de') assert.match(parts.join(''), /^Klicken Sie auf einen Namen, um/u);
+    if (name === 'et-EE') assert.match(parts.join(''), /nimel\. Nime/u);
+  }
+});

@@ -20,8 +20,10 @@ const bookmarkSteps = Object.values(english).filter(text =>
   text.startsWith('You can keep several previews') || text.startsWith('A site on another origin') ||
   text.startsWith('requests playback from 65 seconds') || text.startsWith('For other services, use the address') ||
   text.startsWith('Use distinct hostnames for each WeKan') || text.startsWith('Include the port if it is nonstandard') ||
-  text.startsWith('. Lines connect folders') || text.startsWith('Drag the selected row by its handle.'));
-assert.equal(bookmarkSteps.length, 8);
+  text.startsWith('. Lines connect folders') || text.startsWith('Drag the selected row by its handle.') ||
+  text.startsWith('to highlight one row.') || text.startsWith('Use the pencil to edit a name') ||
+  text.startsWith('. Keep internal page addresses relative'));
+assert.equal(bookmarkSteps.length, 11);
 // The source links follow these fragments. Translations may reorder numbers or use different group separators.
 const normalizeNumbers = text => text.replace(/(\d)[.,\s](?=\d{3}\b)/gu, '$1');
 const numbers = text => normalizeNumbers(text).match(/\d+/g).sort();
@@ -213,9 +215,9 @@ try {
       }
       for (const step of bookmarkSteps) {
         const label = bookmarkText(step);
-        assert.ok(label && localized.get(bookmarks).body.includes(label), name + ' preview');
+        assert.ok(label && localized.get(bookmarks).body.includes(label), name + ' ' + step);
         for (const text of [step, label]) {
-          check(text.replace(/^\. /u, '').split(' ').slice(0, 5).join(' '), localized, name, bookmarks);
+          check(text.replace(/^[.,] /u, '').split(' ').slice(0, 5).join(' '), localized, name, bookmarks);
         }
       }
       const watch = '/docs/Features/Cards/Watch-Star/';

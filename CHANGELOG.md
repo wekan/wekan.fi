@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate bookmark selection and editing steps in 88 European language variants, including how to use relative links. Thanks to xet7.
+
 - Translate bookmark folders, previews and drag targets for 88 European language variants. Use the same folder button label as WeKan. Thanks to xet7.
 
 - Complete the embedded WeKan server settings in the remaining 50 European language variants and require both English and translated search results for the restart instructions. Thanks to xet7.
