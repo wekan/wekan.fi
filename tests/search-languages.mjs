@@ -715,6 +715,16 @@ try {
       check('The main page of the docs/Features/Date folder', localized, name, folderPage);
       const field = translator(dictionary, inventory);
       const inventoryText = localized.get(inventory).body;
+      const inventoryStart = english['wekan-fi-text-951a20bf48774e54499e'];
+      const processingRecord = english['wekan-fi-text-16dcd802b51accab693f'];
+      const operatorRole = english['wekan-fi-text-ec94a57c2c8dffb49c3f'];
+      const introduction = t => t(inventoryStart) + ' ' + t('Compliance') +
+        t(processingRecord) + 'GDPR ' + t(operatorRole);
+      assert.ok(field(inventoryStart).includes('MongoDB') && field(processingRecord), name);
+      // Some languages cite the paragraph before the article.
+      assert.deepEqual(field(operatorRole).match(/\d+/gu).sort(), ['1', '30'], name);
+      check(introduction(field), localized, name, inventory);
+      check(introduction(text => text), localized, name, inventory);
       const inventoryTitle = 'Personal-data inventory';
       assert.ok(localized.get(inventory).title.includes(field(inventoryTitle)), name + ' inventory title');
       check(field(inventoryTitle), localized, name, inventory);

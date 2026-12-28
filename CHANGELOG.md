@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the personal data inventory introduction in European languages and check bilingual searches across the Compliance and GDPR links. Thanks to xet7.
+
 - Localize the personal data inventory title, health data reference and erasure gap summary across European languages. Verify both original and translated searches. Thanks to xet7.
 
 - Translate the personal data inventory summary and category explanations in European languages. Check searches across the collection counts and emphasized terms. Thanks to xet7.
