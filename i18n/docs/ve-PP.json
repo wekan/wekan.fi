@@ -290,5 +290,19 @@
     "Reverse-proxy header": "Vastaližen proxy-palvelejan pälik",
     "One-time code by email": "Ühten kerdan kod e-poštal",
     "Automatic sign-in": "Avtomatine sissekirjutand"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Salasanan uzištand e-poštan abul",
+    "Enter your email address and submit the form.": "Kirjuta e-poštan adres da sada forma.",
+    "Open the link in the email and set a new password.": "Ava kirjhišen kosketus da pane uz’ salasana.",
+    "To show the reset link, an administrator must enable this option.": "Haldijan pidab pandä nece sädluz kävutuzhe, miše uzištandan kosketus näguis.",
+    "An administrator can also set a new password in the user’s profile.": "Haldii voi pandä uden salasanan ka kävitajan profilihe.",
+    "This requires working outgoing email.": "E-poštan sadandan pidab radda."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Sissekirjutand ühten kerdan kodanke",
+    "To enter a different email address, click": "Toižen e-poštan adresan kirjutamhe paina",
+    "Enter your email address and request a code.": "Kirjuta e-poštan adres da küzy kodad.",
+    ". Open the email and enter the code.": ". Ava kirjhiń da kirjuta kod."
   }
 }

@@ -333,5 +333,19 @@
     "Reverse-proxy header": "Заголовок зворотного проксі-сервера",
     "One-time code by email": "Одноразовий код електронною поштою",
     "Automatic sign-in": "Автоматичний вхід"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Скидання пароля електронною поштою",
+    "Enter your email address and submit the form.": "Введіть адресу електронної пошти й надішліть форму.",
+    "Open the link in the email and set a new password.": "Перейдіть за посиланням у листі й задайте новий пароль.",
+    "To show the reset link, an administrator must enable this option.": "Щоб з’явилося посилання для скидання пароля, адміністратор має ввімкнути цей параметр.",
+    "An administrator can also set a new password in the user’s profile.": "Адміністратор також може задати новий пароль у профілі користувача.",
+    "This requires working outgoing email.": "Для цього має працювати надсилання електронної пошти."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Вхід за одноразовим кодом",
+    "To enter a different email address, click": "Щоб ввести іншу адресу електронної пошти, натисніть",
+    "Enter your email address and request a code.": "Введіть адресу електронної пошти й запросіть код.",
+    ". Open the email and enter the code.": ". Відкрийте лист і введіть код."
   }
 }

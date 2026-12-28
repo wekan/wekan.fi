@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Κεφαλίδα αντίστροφου διακομιστή μεσολάβησης",
     "One-time code by email": "Κωδικός μίας χρήσης μέσω email",
     "Automatic sign-in": "Αυτόματη σύνδεση"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Επαναφορά κωδικού πρόσβασης μέσω email",
+    "Enter your email address and submit the form.": "Πληκτρολογήστε τη διεύθυνση email σας και υποβάλετε τη φόρμα.",
+    "Open the link in the email and set a new password.": "Ανοίξτε τον σύνδεσμο στο email και ορίστε νέο κωδικό πρόσβασης.",
+    "To show the reset link, an administrator must enable this option.": "Για να εμφανιστεί ο σύνδεσμος επαναφοράς, ένας διαχειριστής πρέπει να ενεργοποιήσει αυτή την επιλογή.",
+    "An administrator can also set a new password in the user’s profile.": "Ένας διαχειριστής μπορεί επίσης να ορίσει νέο κωδικό πρόσβασης στο προφίλ του χρήστη.",
+    "This requires working outgoing email.": "Η αποστολή email πρέπει να λειτουργεί."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Σύνδεση με κωδικό μίας χρήσης",
+    "To enter a different email address, click": "Για να δώσετε άλλη διεύθυνση email, πατήστε",
+    "Enter your email address and request a code.": "Πληκτρολογήστε τη διεύθυνση email σας και ζητήστε κωδικό.",
+    ". Open the email and enter the code.": ". Ανοίξτε το email και πληκτρολογήστε τον κωδικό."
   }
 }

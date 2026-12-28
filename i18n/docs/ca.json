@@ -289,5 +289,19 @@
     "Reverse-proxy header": "Capçalera del servidor intermediari invers",
     "One-time code by email": "Codi d’un sol ús per correu electrònic",
     "Automatic sign-in": "Inici de sessió automàtic"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Restablir la contrasenya per correu electrònic",
+    "Enter your email address and submit the form.": "Introduïu l’adreça electrònica i envieu el formulari.",
+    "Open the link in the email and set a new password.": "Obriu l’enllaç del correu i establiu una contrasenya nova.",
+    "To show the reset link, an administrator must enable this option.": "Per mostrar l’enllaç de restabliment, un administrador ha d’activar aquesta opció.",
+    "An administrator can also set a new password in the user’s profile.": "Un administrador també pot establir una contrasenya nova al perfil de l’usuari.",
+    "This requires working outgoing email.": "Cal que funcioni l’enviament de correu electrònic."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Iniciar la sessió amb un codi d’un sol ús",
+    "To enter a different email address, click": "Per introduir una altra adreça electrònica, feu clic a",
+    "Enter your email address and request a code.": "Introduïu l’adreça electrònica i demaneu un codi.",
+    ". Open the email and enter the code.": ". Obriu el correu i introduïu el codi."
   }
 }

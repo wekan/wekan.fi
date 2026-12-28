@@ -238,6 +238,10 @@ try {
         check(value, localized, name, loginIndex);
       }
       for (const [provider, text] of [
+        ['Forgot-Password', 'Reset your password by email'],
+        ['Forgot-Password', 'Open the link in the email and set a new password.'],
+        ['Passwordless', 'Use a one-time sign-in code'],
+        ['Passwordless', 'Enter your email address and request a code.'],
         ['Keycloak', 'Click the OIDC button on the sign-in page.'],
         ['Google-login', english['wekan-fi-text-4dd0d37d08377e6e2a37']],
         ['Nextcloud', english['wekan-fi-text-1b0dc24bcd98823a2a9c']],

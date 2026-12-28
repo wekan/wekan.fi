@@ -293,5 +293,19 @@
     "Reverse-proxy header": "Atvirkštinio tarpinio serverio antraštė",
     "One-time code by email": "Vienkartinis kodas el. paštu",
     "Automatic sign-in": "Automatinis prisijungimas"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Slaptažodžio atkūrimas el. paštu",
+    "Enter your email address and submit the form.": "Įveskite savo el. pašto adresą ir pateikite formą.",
+    "Open the link in the email and set a new password.": "Atverkite laiške pateiktą nuorodą ir nustatykite naują slaptažodį.",
+    "To show the reset link, an administrator must enable this option.": "Kad būtų rodoma atkūrimo nuoroda, administratorius turi įjungti šią parinktį.",
+    "An administrator can also set a new password in the user’s profile.": "Administratorius taip pat gali nustatyti naują slaptažodį naudotojo profilyje.",
+    "This requires working outgoing email.": "Turi veikti el. laiškų siuntimas."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Prisijungimas vienkartiniu kodu",
+    "To enter a different email address, click": "Norėdami įvesti kitą el. pašto adresą, spustelėkite",
+    "Enter your email address and request a code.": "Įveskite savo el. pašto adresą ir paprašykite kodo.",
+    ". Open the email and enter the code.": ". Atverkite laišką ir įveskite kodą."
   }
 }

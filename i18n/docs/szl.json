@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Nagłōwek ôdwrotnego proxy",
     "One-time code by email": "Jednorazowy kod e-mailym",
     "Automatic sign-in": "Autōmatyczne logowanie"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Nasztalowanie hasła zaś bez e-mail",
+    "Enter your email address and submit the form.": "Wpisz swoja adresa e-mail i poślij formularz.",
+    "Open the link in the email and set a new password.": "Ôtwōrz link we wiadomości i nasztaluj nowe hasło.",
+    "To show the reset link, an administrator must enable this option.": "Żeby bōło widać link do zmiany hasła, administratōr musi włōnczyć ta opcyjo.",
+    "An administrator can also set a new password in the user’s profile.": "Administratōr może tyż nasztalować nowe hasło we profilu używŏcza.",
+    "This requires working outgoing email.": "Wysyłanie e-maili musi fungować."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Logowanie jednorazowym kodym",
+    "To enter a different email address, click": "Żeby wpisać inkszo adresa e-mail, kliknij",
+    "Enter your email address and request a code.": "Wpisz swoja adresa e-mail i poproś ô kod.",
+    ". Open the email and enter the code.": ". Ôtwōrz wiadomość i wpisz kod."
   }
 }

@@ -293,5 +293,19 @@
     "Reverse-proxy header": "Krye nga ndërmjetësi i kundërt",
     "One-time code by email": "Kod njëpërdorimësh me email",
     "Automatic sign-in": "Hyrje automatike"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Rivendosja e fjalëkalimit me email",
+    "Enter your email address and submit the form.": "Shkruani adresën e emailit dhe dërgoni formularin.",
+    "Open the link in the email and set a new password.": "Hapni lidhjen në email dhe vendosni një fjalëkalim të ri.",
+    "To show the reset link, an administrator must enable this option.": "Që të shfaqet lidhja e rivendosjes, një administrator duhet ta aktivizojë këtë mundësi.",
+    "An administrator can also set a new password in the user’s profile.": "Administratori mund të vendosë një fjalëkalim të ri edhe në profilin e përdoruesit.",
+    "This requires working outgoing email.": "Dërgimi i emailit duhet të funksionojë."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Hyrja me kod njëpërdorimësh",
+    "To enter a different email address, click": "Për të dhënë një adresë tjetër emaili, klikoni",
+    "Enter your email address and request a code.": "Shkruani adresën e emailit dhe kërkoni një kod.",
+    ". Open the email and enter the code.": ". Hapni emailin dhe shkruani kodin."
   }
 }

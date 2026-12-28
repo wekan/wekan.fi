@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Caput procuratoris inversi",
     "One-time code by email": "Codex semel utendus per cursum electronicum",
     "Automatic sign-in": "Aditus automaticus"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Tesseram per cursum electronicum restituere",
+    "Enter your email address and submit the form.": "Inscribe inscriptionem electronicam tuam et mitte formulam.",
+    "Open the link in the email and set a new password.": "Aperi nexum in epistula et novam tesseram statue.",
+    "To show the reset link, an administrator must enable this option.": "Ut nexus restituendae tesserae appareat, administrator hanc optionem permittere debet.",
+    "An administrator can also set a new password in the user’s profile.": "Administrator etiam in pagina usoris novam tesseram statuere potest.",
+    "This requires working outgoing email.": "Epistulae electronicae mitti posse debent."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Sessionem inire codice semel utendo",
+    "To enter a different email address, click": "Ut aliam inscriptionem electronicam inscribas, preme",
+    "Enter your email address and request a code.": "Inscribe inscriptionem electronicam tuam et pete codicem.",
+    ". Open the email and enter the code.": ". Aperi epistulam et inscribe codicem."
   }
 }

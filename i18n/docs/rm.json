@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Chau dal proxy invers",
     "One-time code by email": "Code unic per e-mail",
     "Automatic sign-in": "Annunzia automatica"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Redefinir il pled-clav per e-mail",
+    "Enter your email address and submit the form.": "Endatescha tia adressa dad e-mail e trametta il formular.",
+    "Open the link in the email and set a new password.": "Avra la colliaziun en l’e-mail e fixescha in nov pled-clav.",
+    "To show the reset link, an administrator must enable this option.": "Per mussar la colliaziun per redefinir il pled-clav sto in administratur activar questa opziun.",
+    "An administrator can also set a new password in the user’s profile.": "In administratur po era fixar in nov pled-clav en il profil da l’utilisader.",
+    "This requires working outgoing email.": "La spediziun dad e-mails sto funcziunar."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "S’annunziar cun in code unic",
+    "To enter a different email address, click": "Per endatar in’autra adressa dad e-mail, clicca sin",
+    "Enter your email address and request a code.": "Endatescha tia adressa dad e-mail e dumonda in code.",
+    ". Open the email and enter the code.": ". Avra l’e-mail ed endatescha il code."
   }
 }

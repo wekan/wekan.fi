@@ -294,5 +294,19 @@
     "Reverse-proxy header": "Talbenn ar proksi gin",
     "One-time code by email": "Kod da implijout ur wech dre bostel",
     "Automatic sign-in": "Kevreañ emgefreek"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Adderaouekaat ho ker-tremen dre bostel",
+    "Enter your email address and submit the form.": "Skrivit ho chomlec’h postel ha kasit ar furmskrid.",
+    "Open the link in the email and set a new password.": "Digorit an ere er postel ha dibabit ur ger-tremen nevez.",
+    "To show the reset link, an administrator must enable this option.": "Ret eo d’ur merour gweredekaat an dibarzh-mañ evit diskouez an ere adderaouekaat.",
+    "An administrator can also set a new password in the user’s profile.": "Gallout a ra ur merour lakaat ur ger-tremen nevez e profil an arveriad ivez.",
+    "This requires working outgoing email.": "Ret eo da gas ar posteloù mont en-dro."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Kevreañ gant ur c’hod da implijout ur wech",
+    "To enter a different email address, click": "Evit skrivañ ur chomlec’h postel all, klikit war",
+    "Enter your email address and request a code.": "Skrivit ho chomlec’h postel ha goulennit ur c’hod.",
+    ". Open the email and enter the code.": ". Digorit ar postel ha skrivit ar c’hod."
   }
 }

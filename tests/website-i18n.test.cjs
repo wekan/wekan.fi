@@ -1585,3 +1585,39 @@ test('European login index translates the instructions, headings and guide links
     }
   }
 });
+
+test('Email reset and one-time sign-in guides use the corresponding form labels', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const en = require('../i18n/data/en.i18n.json');
+  const guides = [
+    ['Forgot-Password', 'Reset your password by email', '<strong>Without email',
+      ['forgot-password', 'login-allow', 'edit', 'password']],
+    ['Passwordless', 'Use a one-time sign-in code', '<pre',
+      ['passwordless-email', 'passwordless-login', 'passwordless-code-sent',
+        'passwordless-enter-code', 'passwordless-sign-in', 'cancel']],
+  ].map(([guide, heading, end, fields]) => {
+    const page = '/docs/Features/Login-Page/' + guide + '/';
+    const html = read(page.slice(1) + 'index.html').split('<article class="documentation">')[1];
+    const start = html.indexOf('<strong>' + heading + '</strong>');
+    const stop = html.indexOf(end, start);
+    assert.ok(start >= 0 && stop > start, guide);
+    const steps = html.slice(start, stop);
+    for (const key of fields) assert.ok(steps.includes('<strong>' + en[key] + '</strong>'), key);
+    return {page, fields, texts: steps.split(/<[^>]+>/gu).map(s => s.trim()).filter(s => /[a-z]/iu.test(s))};
+  });
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const {page, fields, texts} of guides) {
+      const t = translator(dictionary, page);
+      for (const key of fields) assert.equal(t(en[key]) || en[key], catalog[key], name + ' ' + key);
+      if (region(name) !== 'Europe') continue;
+      for (const text of texts) {
+        if (fields.some(key => en[key] === text)) continue;
+        assert.ok(t(text), name + ' ' + text);
+        if (text.startsWith('. ')) assert.ok(t(text).startsWith('. '), name);
+      }
+    }
+  }
+});

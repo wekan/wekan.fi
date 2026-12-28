@@ -22,16 +22,21 @@ brute-force login locks, and making yourself BoardAdmin of boards.
 
 ## How to use it
 
-**With working email: the Forgot password link**
+**Reset your password by email**
+
+This requires working outgoing email.
 
 1. On the sign-in page, click **Forgot password**.
-2. Write your email address and send the form.
-3. Open the email and follow its link; set the new password.
+2. Enter your email address and submit the form.
+3. Open the link in the email and set a new password.
 
-The link is shown only while **Forgot password** is ticked under
-**Login: Allow** in **Admin Panel / People / Login**. An administrator can
-also set anybody's password: **Admin Panel / People / People**, the user's
-**Edit** link, field **Password**.
+To show the reset link, an administrator must enable this option.
+
+**Admin Panel / People / Login** → **Login: Allow** → **Forgot password**
+
+An administrator can also set a new password in the user’s profile.
+
+**Admin Panel / People / People** → **Edit** → **Password**
 
 **Without email: repair it in the database**
 

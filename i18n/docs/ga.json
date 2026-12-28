@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Ceanntásc seachfhreastalaí droim ar ais",
     "One-time code by email": "Cód aonuaire trí ríomhphost",
     "Automatic sign-in": "Logáil isteach uathoibríoch"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Do phasfhocal a athshocrú trí ríomhphost",
+    "Enter your email address and submit the form.": "Cuir isteach do sheoladh ríomhphoist agus seol an fhoirm.",
+    "Open the link in the email and set a new password.": "Oscail an nasc sa ríomhphost agus socraigh pasfhocal nua.",
+    "To show the reset link, an administrator must enable this option.": "Ní mór do riarthóir an rogha seo a chumasú chun an nasc athshocraithe a thaispeáint.",
+    "An administrator can also set a new password in the user’s profile.": "Is féidir le riarthóir pasfhocal nua a shocrú i bpróifíl an úsáideora freisin.",
+    "This requires working outgoing email.": "Ní mór don tseirbhís ríomhphoist amach a bheith ag obair."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Logáil isteach le cód aonuaire",
+    "To enter a different email address, click": "Chun seoladh ríomhphoist eile a chur isteach, cliceáil",
+    "Enter your email address and request a code.": "Cuir isteach do sheoladh ríomhphoist agus iarr cód.",
+    ". Open the email and enter the code.": ". Oscail an ríomhphost agus cuir isteach an cód."
   }
 }

@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Intestazzione d’ ’o proxy ammèrzo",
     "One-time code by email": "Còdece pe na vota sola pe posta elettroneca",
     "Automatic sign-in": "Trasimento automatico"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Cagnà ’a password pe posta elettroneca",
+    "Enter your email address and submit the form.": "Scrive ll’indirizzo tuo ’e posta elettroneca e manna ’o mòdulo.",
+    "Open the link in the email and set a new password.": "Arape ’o cullegamento dint’â mail e miette na password nova.",
+    "To show the reset link, an administrator must enable this option.": "Pe fà vedé ’o cullegamento pe cagnà ’a password, n’amministratore adda attivà st’opzione.",
+    "An administrator can also set a new password in the user’s profile.": "N’amministratore pò mettere na password nova pure dint’ô profilo ’e ll’utente.",
+    "This requires working outgoing email.": "Ll’invio d’ ’a posta elettroneca adda funziunà."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Trasì cu nu còdece pe na vota sola",
+    "To enter a different email address, click": "Pe scrivere n’ato indirizzo ’e posta elettroneca, clicca",
+    "Enter your email address and request a code.": "Scrive ll’indirizzo tuo ’e posta elettroneca e cerca nu còdece.",
+    ". Open the email and enter the code.": ". Arape ’a mail e scrive ’o còdece."
   }
 }

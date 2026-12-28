@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Antet de la un proxy invers",
     "One-time code by email": "Cod de unică folosință prin e-mail",
     "Automatic sign-in": "Autentificare automată"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Resetarea parolei prin e-mail",
+    "Enter your email address and submit the form.": "Introduceți adresa de e-mail și trimiteți formularul.",
+    "Open the link in the email and set a new password.": "Deschideți linkul din e-mail și setați o parolă nouă.",
+    "To show the reset link, an administrator must enable this option.": "Pentru afișarea linkului de resetare, un administrator trebuie să activeze această opțiune.",
+    "An administrator can also set a new password in the user’s profile.": "Un administrator poate seta o parolă nouă și în profilul utilizatorului.",
+    "This requires working outgoing email.": "Trimiterea mesajelor de e-mail trebuie să funcționeze."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Autentificare cu un cod de unică folosință",
+    "To enter a different email address, click": "Pentru a introduce altă adresă de e-mail, faceți clic pe",
+    "Enter your email address and request a code.": "Introduceți adresa de e-mail și solicitați un cod.",
+    ". Open the email and enter the code.": ". Deschideți e-mailul și introduceți codul."
   }
 }

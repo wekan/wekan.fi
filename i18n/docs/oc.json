@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Entèsta del proxy invèrs",
     "One-time code by email": "Còdi d’usatge unic per corrièr electronic",
     "Automatic sign-in": "Connexion automatica"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Reïnicializar lo senhal per corrièr electronic",
+    "Enter your email address and submit the form.": "Picatz vòstra adreça electronica e mandatz lo formulari.",
+    "Open the link in the email and set a new password.": "Dobrissètz lo ligam del corrièr e definissètz un senhal novèl.",
+    "To show the reset link, an administrator must enable this option.": "Per afichar lo ligam de reïnicializacion, un administrator deu activar aquesta opcion.",
+    "An administrator can also set a new password in the user’s profile.": "Un administrator pòt tanben definir un senhal novèl dins lo perfil de l’utilizaire.",
+    "This requires working outgoing email.": "Cal que lo mandadís de corrièr electronic foncione."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Se connectar amb un còdi d’usatge unic",
+    "To enter a different email address, click": "Per picar una autra adreça electronica, clicatz sus",
+    "Enter your email address and request a code.": "Picatz vòstra adreça electronica e demandatz un còdi.",
+    ". Open the email and enter the code.": ". Dobrissètz lo corrièr e picatz lo còdi."
   }
 }

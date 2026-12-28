@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Intestasion del proxy inverso",
     "One-time code by email": "Còdeze da doparar na volta soła via e-mail",
     "Automatic sign-in": "Aceso automàtego"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Canbiar ła password par posta ełetrònega",
+    "Enter your email address and submit the form.": "Scrivi el to indiriso de posta ełetrònega e manda el mòduło.",
+    "Open the link in the email and set a new password.": "Verzi el cołegamento inte ła mail e meti na password nova.",
+    "To show the reset link, an administrator must enable this option.": "Par far védar el cołegamento de riprìstino, un aministrador ga da ativar sta opsion.",
+    "An administrator can also set a new password in the user’s profile.": "Un aministrador pol métar na password nova anca inte el profiło de l’utente.",
+    "This requires working outgoing email.": "L’invìo de posta ełetrònega el ga da funsionar."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Entrar co un còdeze da doparar na volta soła",
+    "To enter a different email address, click": "Par scrìvar n’altro indiriso de posta ełetrònega, fà clic su",
+    "Enter your email address and request a code.": "Scrivi el to indiriso de posta ełetrònega e domanda un còdeze.",
+    ". Open the email and enter the code.": ". Verzi ła mail e scrivi el còdeze."
   }
 }

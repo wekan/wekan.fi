@@ -293,5 +293,19 @@
     "Reverse-proxy header": "Pöördpuhverserveri päis",
     "One-time code by email": "Ühekordne kood e-postiga",
     "Automatic sign-in": "Automaatne sisselogimine"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Parooli lähtestamine e-posti teel",
+    "Enter your email address and submit the form.": "Sisesta oma e-posti aadress ja saada vorm ära.",
+    "Open the link in the email and set a new password.": "Ava kirjas olev link ja määra uus parool.",
+    "To show the reset link, an administrator must enable this option.": "Lähtestamislingi kuvamiseks peab administraator selle valiku lubama.",
+    "An administrator can also set a new password in the user’s profile.": "Administraator saab uue parooli määrata ka kasutaja profiilis.",
+    "This requires working outgoing email.": "Selleks peab e-kirjade saatmine töötama."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Sisselogimine ühekordse koodiga",
+    "To enter a different email address, click": "Teise e-posti aadressi sisestamiseks klõpsa nuppu",
+    "Enter your email address and request a code.": "Sisesta oma e-posti aadress ja küsi koodi.",
+    ". Open the email and enter the code.": ". Ava kiri ja sisesta kood."
   }
 }

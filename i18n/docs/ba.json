@@ -293,5 +293,19 @@
     "Reverse-proxy header": "Кире прокси башлығы",
     "One-time code by email": "Электрон почта аша бер тапҡыр ҡулланыла торған код",
     "Automatic sign-in": "Автоматик инеү"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Серһүҙҙе электрон почта аша яңыртыу",
+    "Enter your email address and submit the form.": "Электрон почта адресығыҙҙы яҙығыҙ һәм форманы ебәрегеҙ.",
+    "Open the link in the email and set a new password.": "Хаттағы һылтанманы асығыҙ һәм яңы серһүҙ ҡуйығыҙ.",
+    "To show the reset link, an administrator must enable this option.": "Һылтанма күренһен өсөн администратор был көйләүҙе тоҡандырырға тейеш.",
+    "An administrator can also set a new password in the user’s profile.": "Администратор ҡулланыусы профилендә лә яңы серһүҙ ҡуя ала.",
+    "This requires working outgoing email.": "Бының өсөн электрон хат ебәреү эшләргә тейеш."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Бер тапҡыр ҡулланыла торған код менән инеү",
+    "To enter a different email address, click": "Башҡа электрон почта адресын яҙыу өсөн ошо төймәгә баҫығыҙ",
+    "Enter your email address and request a code.": "Электрон почта адресығыҙҙы яҙығыҙ һәм код һорағыҙ.",
+    ". Open the email and enter the code.": ". Хатты асығыҙ һәм кодты яҙығыҙ."
   }
 }

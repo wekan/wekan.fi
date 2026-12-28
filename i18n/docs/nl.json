@@ -331,5 +331,19 @@
     "Reverse-proxy header": "Header van de omgekeerde proxy",
     "One-time code by email": "Eenmalige code per e-mail",
     "Automatic sign-in": "Automatisch aanmelden"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Je wachtwoord opnieuw instellen via e-mail",
+    "Enter your email address and submit the form.": "Voer je e-mailadres in en verstuur het formulier.",
+    "Open the link in the email and set a new password.": "Open de link in de e-mail en stel een nieuw wachtwoord in.",
+    "To show the reset link, an administrator must enable this option.": "Een beheerder moet deze optie inschakelen om de herstellink te tonen.",
+    "An administrator can also set a new password in the user’s profile.": "Een beheerder kan ook in het gebruikersprofiel een nieuw wachtwoord instellen.",
+    "This requires working outgoing email.": "Het verzenden van e-mail moet werken."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Aanmelden met een eenmalige code",
+    "To enter a different email address, click": "Om een ander e-mailadres in te voeren, klik je op",
+    "Enter your email address and request a code.": "Voer je e-mailadres in en vraag een code aan.",
+    ". Open the email and enter the code.": ". Open de e-mail en voer de code in."
   }
 }

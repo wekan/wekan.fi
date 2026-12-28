@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Kione proxaidh bun-ry-skyn",
     "One-time code by email": "Coad un cheayrt liorish post-l",
     "Automatic sign-in": "Loggal stiagh hene-obbragh"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Cur dty ockle follit er ash liorish post-l",
+    "Enter your email address and submit the form.": "Scrieu dty enmys post-l as cur y form ersooyl.",
+    "Open the link in the email and set a new password.": "Foshil yn kiangley ayns y phost-l as reih fockle follit noa.",
+    "To show the reset link, an administrator must enable this option.": "Shegin da reireyder cur yn reih shoh er dy hoilshaghey yn kiangley.",
+    "An administrator can also set a new password in the user’s profile.": "Foddee reireyder fockle follit noa y hoiaghey ayns profyl yn ymmydeyr neesht.",
+    "This requires working outgoing email.": "Shegin da’n phost-l magh gobbraghey."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Log stiagh lesh coad un cheayrt",
+    "To enter a different email address, click": "Dy scrieu enmys post-l elley, crig er",
+    "Enter your email address and request a code.": "Scrieu dty enmys post-l as shir coad.",
+    ". Open the email and enter the code.": ". Foshil y post-l as scrieu yn coad."
   }
 }

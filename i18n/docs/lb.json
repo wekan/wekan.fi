@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Header vum ëmgedréinte Proxy",
     "One-time code by email": "Eemolege Code per E-Mail",
     "Automatic sign-in": "Automatesch Umeldung"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Passwuert per E-Mail zerécksetzen",
+    "Enter your email address and submit the form.": "Gitt Är E-Mail-Adress an a schéckt de Formulaire of.",
+    "Open the link in the email and set a new password.": "Maacht de Link an der E-Mail op a leet en neit Passwuert fest.",
+    "To show the reset link, an administrator must enable this option.": "Fir de Link fir d’Zerécksetzen ze weisen, muss en Administrateur dës Optioun aktivéieren.",
+    "An administrator can also set a new password in the user’s profile.": "En Administrateur kann och am Benotzerprofil en neit Passwuert festleeën.",
+    "This requires working outgoing email.": "D’Verschécke vun E-Maile muss funktionéieren."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Mat engem eemolege Code umellen",
+    "To enter a different email address, click": "Fir eng aner E-Mail-Adress anzeginn, klickt op",
+    "Enter your email address and request a code.": "Gitt Är E-Mail-Adress an a frot e Code un.",
+    ". Open the email and enter the code.": ". Maacht d’E-Mail op a gitt de Code an."
   }
 }

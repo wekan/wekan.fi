@@ -620,5 +620,19 @@
     "Reverse-proxy header": "Huvudfält från omvänd proxy",
     "One-time code by email": "Engångskod via e-post",
     "Automatic sign-in": "Automatisk inloggning"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Återställ lösenordet via e-post",
+    "Enter your email address and submit the form.": "Ange din e-postadress och skicka formuläret.",
+    "Open the link in the email and set a new password.": "Öppna länken i mejlet och välj ett nytt lösenord.",
+    "To show the reset link, an administrator must enable this option.": "En administratör måste aktivera det här alternativet för att återställningslänken ska visas.",
+    "An administrator can also set a new password in the user’s profile.": "En administratör kan också ange ett nytt lösenord i användarens profil.",
+    "This requires working outgoing email.": "Det måste gå att skicka e-post."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Logga in med en engångskod",
+    "To enter a different email address, click": "Om du vill ange en annan e-postadress klickar du på",
+    "Enter your email address and request a code.": "Ange din e-postadress och begär en kod.",
+    ". Open the email and enter the code.": ". Öppna mejlet och ange koden."
   }
 }

@@ -293,5 +293,19 @@
     "Reverse-proxy header": "Загаловак зваротнага проксі",
     "One-time code by email": "Аднаразовы код праз электронную пошту",
     "Automatic sign-in": "Аўтаматычны ўваход"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Скід пароля праз электронную пошту",
+    "Enter your email address and submit the form.": "Увядзіце адрас электроннай пошты і адпраўце форму.",
+    "Open the link in the email and set a new password.": "Перайдзіце па спасылцы ў лісце і задайце новы пароль.",
+    "To show the reset link, an administrator must enable this option.": "Каб з’явілася спасылка для скіду пароля, адміністратар павінен уключыць гэты параметр.",
+    "An administrator can also set a new password in the user’s profile.": "Адміністратар таксама можа задаць новы пароль у профілі карыстальніка.",
+    "This requires working outgoing email.": "Для гэтага павінна працаваць адпраўка электроннай пошты."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Уваход з аднаразовым кодам",
+    "To enter a different email address, click": "Каб увесці іншы адрас электроннай пошты, націсніце",
+    "Enter your email address and request a code.": "Увядзіце адрас электроннай пошты і запытайце код.",
+    ". Open the email and enter the code.": ". Адкрыйце ліст і ўвядзіце код."
   }
 }

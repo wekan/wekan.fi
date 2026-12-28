@@ -193,6 +193,24 @@ def build_translations(output)
       shared = (dictionary["__docs"] ||= {})["*"] ||= {}
       shared[path] ||= labels.join(" / ")
     end
+    # The sign-in forms share labels with other features. Use the actual
+    # form keys so "Email address" matches the passwordless form.
+    {
+      "Forgot-Password" => %w[forgot-password login-allow edit password],
+      "Passwordless" => %w[passwordless-email passwordless-login passwordless-code-sent
+                           passwordless-enter-code passwordless-sign-in cancel],
+    }.each do |guide_name, fields|
+      page = "/docs/Features/Login-Page/#{guide_name}/"
+      next unless File.file?("#{output}#{page}index.html")
+      entries = ((dictionary["__docs"] ||= {})[page] ||= {})
+      fields.each do |key|
+        value = catalog[key]
+        entries[english.fetch(key)] ||= value if value.is_a?(String) && !value.strip.empty?
+      end
+      if guide_name == "Forgot-Password" && catalog["admin-panel"] && catalog["people"]
+        entries["Admin Panel / People / People"] ||= [catalog["admin-panel"], catalog["people"], catalog["people"]].join(" / ")
+      end
+    end
     # Use the same label as the folder button in favoriteBookmarks.
     if (folder = catalog["webdav-folder"]) && !folder.empty?
       scopes = dictionary["__docs"] ||= {}

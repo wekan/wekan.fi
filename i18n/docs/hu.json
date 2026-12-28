@@ -293,5 +293,19 @@
     "Reverse-proxy header": "Fordított proxy fejléce",
     "One-time code by email": "Egyszer használatos kód e-mailben",
     "Automatic sign-in": "Automatikus bejelentkezés"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Jelszó visszaállítása e-mailben",
+    "Enter your email address and submit the form.": "Adja meg az e-mail-címét, majd küldje el az űrlapot.",
+    "Open the link in the email and set a new password.": "Nyissa meg az e-mailben kapott hivatkozást, és állítson be új jelszót.",
+    "To show the reset link, an administrator must enable this option.": "A visszaállítási hivatkozás megjelenítéséhez egy rendszergazdának engedélyeznie kell ezt a beállítást.",
+    "An administrator can also set a new password in the user’s profile.": "A rendszergazda a felhasználó profiljában is beállíthat új jelszót.",
+    "This requires working outgoing email.": "Ehhez működnie kell az e-mail-küldésnek."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Bejelentkezés egyszer használatos kóddal",
+    "To enter a different email address, click": "Másik e-mail-cím megadásához kattintson erre:",
+    "Enter your email address and request a code.": "Adja meg az e-mail-címét, és kérjen kódot.",
+    ". Open the email and enter the code.": ". Nyissa meg az e-mailt, és írja be a kódot."
   }
 }

@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Testera del proxy inversu",
     "One-time code by email": "Códigu d’un solu usu per corréu electrónicu",
     "Automatic sign-in": "Aniciu de sesión automáticu"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Restablecer la contraseña per corréu electrónicu",
+    "Enter your email address and submit the form.": "Escribi la to direición de corréu electrónicu y unvia’l formulariu.",
+    "Open the link in the email and set a new password.": "Abre l’enllaz del corréu y afita una contraseña nueva.",
+    "To show the reset link, an administrator must enable this option.": "P’amosar l’enllaz de recuperación, un alministrador tien qu’activar esta opción.",
+    "An administrator can also set a new password in the user’s profile.": "Un alministrador tamién pue afitar una contraseña nueva nel perfil del usuariu.",
+    "This requires working outgoing email.": "Tien de funcionar l’unviu de corréu electrónicu."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Usar un códigu d’aniciu de sesión d’un solu usu",
+    "To enter a different email address, click": "Pa escribir otra direición de corréu, calca",
+    "Enter your email address and request a code.": "Escribi la to direición de corréu y pide un códigu.",
+    ". Open the email and enter the code.": ". Abre’l corréu y escribi’l códigu."
   }
 }

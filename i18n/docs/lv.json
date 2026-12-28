@@ -293,5 +293,19 @@
     "Reverse-proxy header": "Reversā starpniekservera galvene",
     "One-time code by email": "Vienreizējs kods e-pastā",
     "Automatic sign-in": "Automātiska pieteikšanās"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Paroles atiestatīšana pa e-pastu",
+    "Enter your email address and submit the form.": "Ievadiet e-pasta adresi un iesniedziet veidlapu.",
+    "Open the link in the email and set a new password.": "Atveriet e-pastā saņemto saiti un iestatiet jaunu paroli.",
+    "To show the reset link, an administrator must enable this option.": "Lai tiktu rādīta atiestatīšanas saite, administratoram jāiespējo šī opcija.",
+    "An administrator can also set a new password in the user’s profile.": "Administrators var iestatīt jaunu paroli arī lietotāja profilā.",
+    "This requires working outgoing email.": "Jādarbojas e-pasta ziņojumu sūtīšanai."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Pieteikšanās ar vienreizēju kodu",
+    "To enter a different email address, click": "Lai ievadītu citu e-pasta adresi, noklikšķiniet uz",
+    "Enter your email address and request a code.": "Ievadiet e-pasta adresi un pieprasiet kodu.",
+    ". Open the email and enter the code.": ". Atveriet e-pasta ziņojumu un ievadiet kodu."
   }
 }

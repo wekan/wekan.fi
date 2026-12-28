@@ -289,5 +289,19 @@
     "Reverse-proxy header": "Haus frá öfugum milliþjóni",
     "One-time code by email": "Einnota kóði í tölvupósti",
     "Automatic sign-in": "Sjálfvirk innskráning"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Endurstilla lykilorðið með tölvupósti",
+    "Enter your email address and submit the form.": "Sláðu inn netfangið þitt og sendu eyðublaðið.",
+    "Open the link in the email and set a new password.": "Opnaðu tengilinn í tölvupóstinum og veldu nýtt lykilorð.",
+    "To show the reset link, an administrator must enable this option.": "Stjórnandi þarf að virkja þennan valkost til að endurstillingartengillinn sjáist.",
+    "An administrator can also set a new password in the user’s profile.": "Stjórnandi getur einnig stillt nýtt lykilorð á notandasíðunni.",
+    "This requires working outgoing email.": "Sending tölvupósts þarf að virka."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Skrá inn með einnota kóða",
+    "To enter a different email address, click": "Til að slá inn annað netfang skaltu smella á",
+    "Enter your email address and request a code.": "Sláðu inn netfangið þitt og óskaðu eftir kóða.",
+    ". Open the email and enter the code.": ". Opnaðu tölvupóstinn og sláðu inn kóðann."
   }
 }

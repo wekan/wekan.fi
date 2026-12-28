@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Intestazione di u proxy inversu",
     "One-time code by email": "Codice à usu unicu per posta elettronica",
     "Automatic sign-in": "Cunnessione automatica"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Ristabilisce a parolla d’intesa per posta elettronica",
+    "Enter your email address and submit the form.": "Scrivite u vostru indirizzu elettronicu è mandate u furmulariu.",
+    "Open the link in the email and set a new password.": "Aprite a leia di u messagiu è definite una nova parolla d’intesa.",
+    "To show the reset link, an administrator must enable this option.": "Per affissà a leia di ristabilimentu, un amministratore deve attivà st’ozzione.",
+    "An administrator can also set a new password in the user’s profile.": "Un amministratore pò dinù definisce una nova parolla d’intesa in u prufilu di l’utilizatore.",
+    "This requires working outgoing email.": "Ci vole chì a mandata di posta elettronica funziuneghji."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Cunnette si cù un codice à usu unicu",
+    "To enter a different email address, click": "Per scrive un altru indirizzu elettronicu, cliccate nant’à",
+    "Enter your email address and request a code.": "Scrivite u vostru indirizzu elettronicu è dumandate un codice.",
+    ". Open the email and enter the code.": ". Aprite u messagiu è scrivite u codice."
   }
 }

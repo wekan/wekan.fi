@@ -428,5 +428,19 @@
     "Reverse-proxy header": "Cabecera del proxy inverso",
     "One-time code by email": "Código de un solo uso por correo electrónico",
     "Automatic sign-in": "Inicio de sesión automático"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Restablecer la contraseña por correo electrónico",
+    "Enter your email address and submit the form.": "Escribe tu dirección de correo electrónico y envía el formulario.",
+    "Open the link in the email and set a new password.": "Abre el enlace del correo y establece una contraseña nueva.",
+    "To show the reset link, an administrator must enable this option.": "Para mostrar el enlace de restablecimiento, un administrador debe activar esta opción.",
+    "An administrator can also set a new password in the user’s profile.": "Un administrador también puede establecer una contraseña nueva en el perfil del usuario.",
+    "This requires working outgoing email.": "El envío de correo electrónico debe funcionar."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Iniciar sesión con un código de un solo uso",
+    "To enter a different email address, click": "Para introducir otra dirección de correo electrónico, haz clic en",
+    "Enter your email address and request a code.": "Escribe tu dirección de correo electrónico y solicita un código.",
+    ". Open the email and enter the code.": ". Abre el correo e introduce el código."
   }
 }

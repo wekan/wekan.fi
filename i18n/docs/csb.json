@@ -289,5 +289,19 @@
     "Reverse-proxy header": "Nôdpis òbróconégò proxy",
     "One-time code by email": "Jednorazowi kòd e-pòcztą",
     "Automatic sign-in": "Aùtomatné logòwanié"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Òdnowienié hasła e-pòcztą",
+    "Enter your email address and submit the form.": "Wpiszë swòją adresã e-pòcztë ë wësli fòrmùlôr.",
+    "Open the link in the email and set a new password.": "Òtemkni lënk w wiadomòscë ë ùstawi nowé hasło.",
+    "To show the reset link, an administrator must enable this option.": "Żebë pòkôzał sã lënk do òdnowieniô hasła, sprôwnik mùszi włączëc nã òptacëjã.",
+    "An administrator can also set a new password in the user’s profile.": "Sprôwnik mòże téż ùstawic nowé hasło w profilu brëkòwnika.",
+    "This requires working outgoing email.": "Wësëłanié e-pòcztë mùszi dzejac."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Logòwanié jednorazowim kòdã",
+    "To enter a different email address, click": "Żebë wpisac jiną adresã e-pòcztë, klëkni",
+    "Enter your email address and request a code.": "Wpiszë swòją adresã e-pòcztë ë pòproszë ò kòd.",
+    ". Open the email and enter the code.": ". Òtemkni wiadomòsc ë wpiszë kòd."
   }
 }

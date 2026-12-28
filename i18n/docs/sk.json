@@ -293,5 +293,19 @@
     "Reverse-proxy header": "Hlavička reverzného proxy servera",
     "One-time code by email": "Jednorazový kód e-mailom",
     "Automatic sign-in": "Automatické prihlásenie"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Obnovenie hesla e-mailom",
+    "Enter your email address and submit the form.": "Zadajte svoju e-mailovú adresu a odošlite formulár.",
+    "Open the link in the email and set a new password.": "Otvorte odkaz v e-maile a nastavte nové heslo.",
+    "To show the reset link, an administrator must enable this option.": "Aby sa zobrazil odkaz na obnovenie hesla, správca musí zapnúť túto možnosť.",
+    "An administrator can also set a new password in the user’s profile.": "Správca môže nastaviť nové heslo aj v profile používateľa.",
+    "This requires working outgoing email.": "Odosielanie e-mailov musí fungovať."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Prihlásenie jednorazovým kódom",
+    "To enter a different email address, click": "Ak chcete zadať inú e-mailovú adresu, kliknite na",
+    "Enter your email address and request a code.": "Zadajte svoju e-mailovú adresu a vyžiadajte si kód.",
+    ". Open the email and enter the code.": ". Otvorte e-mail a zadajte kód."
   }
 }

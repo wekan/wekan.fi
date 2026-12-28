@@ -42,13 +42,13 @@ not a second factor; for that see
    at all, also set `PASSWORD_LOGIN_ENABLED=false`
    ([Disable Password Login](Disable-Password-Login.md)).
 
-**Sign in with a code (user)**
+**Use a one-time sign-in code**
 
-1. On the sign-in page type your address in **Email address** and click
-   **Email me a sign-in code**.
-2. The page says "We emailed you a sign-in code". Open the email.
-3. Type the code in **Enter the code from the email** and click **Sign in
-   with code**. **Cancel** goes back to the address.
+1. Enter your email address and request a code. **Email address** → **Email me a sign-in code**.
+2. **We emailed you a sign-in code**. Open the email and enter the code.
+3. **Enter the code from the email** → **Sign in with code**.
+
+To enter a different email address, click **Cancel**.
 
 ```
   browser                        WeKan                       mail server

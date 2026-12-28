@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Yvirskrift frá øvutum proxy",
     "One-time code by email": "Einnota kota við telduposti",
     "Automatic sign-in": "Sjálvvirkin innriting"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Endurstilla loyniorðið við telduposti",
+    "Enter your email address and submit the form.": "Skriva teldupostadressuna og send oyðublaðið.",
+    "Open the link in the email and set a new password.": "Lat leinkið í teldupostinum upp og vel eitt nýtt loyniorð.",
+    "To show the reset link, an administrator must enable this option.": "Ein umsitari má seta hetta valið til, so leinkið til endurstilling sæst.",
+    "An administrator can also set a new password in the user’s profile.": "Ein umsitari kann eisini áseta eitt nýtt loyniorð í brúkaravanganum.",
+    "This requires working outgoing email.": "Tað krevur, at teldupostur kann sendast."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Rita inn við einnýtiskotu",
+    "To enter a different email address, click": "Fyri at skriva eina aðra teldupostadressu skalt tú trýsta á",
+    "Enter your email address and request a code.": "Skriva teldupostadressuna og bið um eina kotu.",
+    ". Open the email and enter the code.": ". Lat teldupostin upp og skriva kotuna."
   }
 }

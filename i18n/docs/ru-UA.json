@@ -336,5 +336,19 @@
     "Reverse-proxy header": "Заголовок обратного прокси-сервера",
     "One-time code by email": "Одноразовый код по электронной почте",
     "Automatic sign-in": "Автоматический вход"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Сброс пароля по электронной почте",
+    "Enter your email address and submit the form.": "Введите адрес электронной почты и отправьте форму.",
+    "Open the link in the email and set a new password.": "Перейдите по ссылке в письме и задайте новый пароль.",
+    "To show the reset link, an administrator must enable this option.": "Чтобы появилась ссылка для сброса пароля, администратор должен включить эту настройку.",
+    "An administrator can also set a new password in the user’s profile.": "Администратор также может задать новый пароль в профиле пользователя.",
+    "This requires working outgoing email.": "Для этого должна работать отправка электронной почты."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Вход по одноразовому коду",
+    "To enter a different email address, click": "Чтобы ввести другой адрес электронной почты, нажмите",
+    "Enter your email address and request a code.": "Введите адрес электронной почты и запросите код.",
+    ". Open the email and enter the code.": ". Откройте письмо и введите код."
   }
 }

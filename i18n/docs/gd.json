@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Bann-cinn progsaidh air ais",
     "One-time code by email": "Còd aon-uaire air post-d",
     "Automatic sign-in": "Clàradh a-steach fèin-obrachail"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Ath-shuidhich am facal-faire agad air post-d",
+    "Enter your email address and submit the form.": "Cuir a-steach an seòladh puist-d agad agus cuir am foirm.",
+    "Open the link in the email and set a new password.": "Fosgail an ceangal sa phost-d agus suidhich facal-faire ùr.",
+    "To show the reset link, an administrator must enable this option.": "Feumaidh rianaire an roghainn seo a chur an comas gus an ceangal ath-shuidheachaidh a shealltainn.",
+    "An administrator can also set a new password in the user’s profile.": "Faodaidh rianaire facal-faire ùr a shuidheachadh ann am pròifil a’ chleachdaiche cuideachd.",
+    "This requires working outgoing email.": "Feumaidh cur puist-d a bhith ag obair."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Clàraich a-steach le còd aon-uaire",
+    "To enter a different email address, click": "Airson seòladh puist-d eile a chur a-steach, briog air",
+    "Enter your email address and request a code.": "Cuir a-steach an seòladh puist-d agad agus iarr còd.",
+    ". Open the email and enter the code.": ". Fosgail am post-d agus cuir a-steach an còd."
   }
 }

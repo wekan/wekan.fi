@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Заглавка от обратен прокси",
     "One-time code by email": "Еднократен код по имейл",
     "Automatic sign-in": "Автоматичен вход"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Нулиране на паролата по имейл",
+    "Enter your email address and submit the form.": "Въведете имейл адреса си и изпратете формуляра.",
+    "Open the link in the email and set a new password.": "Отворете връзката в писмото и задайте нова парола.",
+    "To show the reset link, an administrator must enable this option.": "За да се покаже връзката за нулиране, администратор трябва да включи тази опция.",
+    "An administrator can also set a new password in the user’s profile.": "Администратор може да зададе нова парола и в профила на потребителя.",
+    "This requires working outgoing email.": "Изпращането на имейли трябва да работи."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Вход с еднократен код",
+    "To enter a different email address, click": "За да въведете друг имейл адрес, натиснете",
+    "Enter your email address and request a code.": "Въведете имейл адреса си и поискайте код.",
+    ". Open the email and enter the code.": ". Отворете писмото и въведете кода."
   }
 }

@@ -290,5 +290,19 @@
     "Reverse-proxy header": "Alderantzizko proxyaren goiburua",
     "One-time code by email": "Erabilera bakarreko kodea posta elektronikoz",
     "Automatic sign-in": "Saio-hasiera automatikoa"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Pasahitza posta elektronikoz berrezartzea",
+    "Enter your email address and submit the form.": "Idatzi zure helbide elektronikoa eta bidali inprimakia.",
+    "Open the link in the email and set a new password.": "Ireki mezuko esteka eta ezarri pasahitz berri bat.",
+    "To show the reset link, an administrator must enable this option.": "Berrezartzeko esteka erakusteko, administratzaile batek aukera hau gaitu behar du.",
+    "An administrator can also set a new password in the user’s profile.": "Administratzaileak erabiltzailearen profilean ere ezar dezake pasahitz berria.",
+    "This requires working outgoing email.": "Posta elektronikoa bidaltzeko zerbitzuak funtzionatu behar du."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Erabilera bakarreko kodearekin saioa hastea",
+    "To enter a different email address, click": "Beste helbide elektroniko bat sartzeko, egin klik hemen:",
+    "Enter your email address and request a code.": "Idatzi zure helbide elektronikoa eta eskatu kodea.",
+    ". Open the email and enter the code.": ". Ireki mezua eta sartu kodea."
   }
 }

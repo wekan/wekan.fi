@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Заглавие од обратен посредник",
     "One-time code by email": "Еднократен код преку е-пошта",
     "Automatic sign-in": "Автоматско најавување"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Обновување на лозинката преку е-пошта",
+    "Enter your email address and submit the form.": "Внесете ја адресата за е-пошта и испратете го образецот.",
+    "Open the link in the email and set a new password.": "Отворете ја врската во пораката и поставете нова лозинка.",
+    "To show the reset link, an administrator must enable this option.": "За да се прикаже врската за обновување, администраторот мора да ја вклучи оваа опција.",
+    "An administrator can also set a new password in the user’s profile.": "Администраторот може да постави нова лозинка и во профилот на корисникот.",
+    "This requires working outgoing email.": "Испраќањето е-пошта мора да работи."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Најавување со еднократен код",
+    "To enter a different email address, click": "За да внесете друга адреса за е-пошта, кликнете на",
+    "Enter your email address and request a code.": "Внесете ја адресата за е-пошта и побарајте код.",
+    ". Open the email and enter the code.": ". Отворете ја пораката и внесете го кодот."
   }
 }

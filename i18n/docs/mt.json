@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Intestatura tal-proxy invers",
     "One-time code by email": "Kodiċi ta’ darba bl-email",
     "Automatic sign-in": "Dħul awtomatiku"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Issettja l-password mill-ġdid bl-email",
+    "Enter your email address and submit the form.": "Daħħal l-indirizz tal-email tiegħek u ibgħat il-formola.",
+    "Open the link in the email and set a new password.": "Iftaħ il-link fl-email u agħżel password ġdida.",
+    "To show the reset link, an administrator must enable this option.": "Biex tidher il-link għall-issettjar mill-ġdid, amministratur irid jattiva din l-għażla.",
+    "An administrator can also set a new password in the user’s profile.": "Amministratur jista’ wkoll jagħżel password ġdida fil-profil tal-utent.",
+    "This requires working outgoing email.": "Is-servizz biex jintbagħtu l-emails irid ikun qed jaħdem."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Idħol b’kodiċi ta’ darba",
+    "To enter a different email address, click": "Biex iddaħħal indirizz tal-email ieħor, ikklikkja",
+    "Enter your email address and request a code.": "Daħħal l-indirizz tal-email tiegħek u itlob kodiċi.",
+    ". Open the email and enter the code.": ". Iftaħ l-email u daħħal il-kodiċi."
   }
 }

@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Penn proxy gin",
     "One-time code by email": "Kod unnweyth dre ebost",
     "Automatic sign-in": "Omgelmi awtomatek"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Dassettya dha er-tremena dre ebost",
+    "Enter your email address and submit the form.": "Skrif dha drigva ebost ha danvon an furv.",
+    "Open the link in the email and set a new password.": "Ygor an kevren y’n ebost ha gorra ger-tremena nowydh.",
+    "To show the reset link, an administrator must enable this option.": "Res yw dhe venystrer galosegi an dewis ma rag diskwedhes an kevren dassettya.",
+    "An administrator can also set a new password in the user’s profile.": "Menystrer a yll ynwedh gorra ger-tremena nowydh yn profil an usyer.",
+    "This requires working outgoing email.": "Res yw dhe dhanvon ebost oberi."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Omgelmi gans kod unnweyth",
+    "To enter a different email address, click": "Rag skrifa trigva ebost aral, klyck war",
+    "Enter your email address and request a code.": "Skrif dha drigva ebost ha govyn kod.",
+    ". Open the email and enter the code.": ". Ygor an ebost ha skrif an kod."
   }
 }

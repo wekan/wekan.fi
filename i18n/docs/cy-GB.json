@@ -292,5 +292,19 @@
     "Reverse-proxy header": "Pennyn dirprwy gwrthdro",
     "One-time code by email": "Cod untro drwy e-bost",
     "Automatic sign-in": "Mewngofnodi awtomatig"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Ailosod eich cyfrinair drwy e-bost",
+    "Enter your email address and submit the form.": "Rhowch eich cyfeiriad e-bost a chyflwynwch y ffurflen.",
+    "Open the link in the email and set a new password.": "Agorwch y ddolen yn yr e-bost a gosodwch gyfrinair newydd.",
+    "To show the reset link, an administrator must enable this option.": "Rhaid i weinyddwr alluogi’r opsiwn hwn i ddangos y ddolen ailosod.",
+    "An administrator can also set a new password in the user’s profile.": "Gall gweinyddwr hefyd osod cyfrinair newydd ym mhroffil y defnyddiwr.",
+    "This requires working outgoing email.": "Rhaid i’r gwasanaeth anfon e-bost weithio."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Mewngofnodi â chod untro",
+    "To enter a different email address, click": "I roi cyfeiriad e-bost arall, cliciwch",
+    "Enter your email address and request a code.": "Rhowch eich cyfeiriad e-bost a gofynnwch am god.",
+    ". Open the email and enter the code.": ". Agorwch yr e-bost a rhowch y cod."
   }
 }

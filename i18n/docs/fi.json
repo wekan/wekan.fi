@@ -1067,5 +1067,19 @@
     "Reverse-proxy header": "Käänteisen välityspalvelimen otsake",
     "One-time code by email": "Kertakäyttökoodi sähköpostitse",
     "Automatic sign-in": "Automaattinen kirjautuminen"
+  },
+  "/docs/Features/Login-Page/Forgot-Password/": {
+    "Reset your password by email": "Salasanan vaihtaminen sähköpostitse",
+    "Enter your email address and submit the form.": "Kirjoita sähköpostiosoitteesi ja lähetä lomake.",
+    "Open the link in the email and set a new password.": "Avaa sähköpostiviestissä oleva linkki ja aseta uusi salasana.",
+    "To show the reset link, an administrator must enable this option.": "Jotta palautuslinkki näkyy kirjautumissivulla, ylläpitäjän pitää ottaa tämä asetus käyttöön.",
+    "An administrator can also set a new password in the user’s profile.": "Ylläpitäjä voi asettaa uuden salasanan myös käyttäjän profiilissa.",
+    "This requires working outgoing email.": "Tämä edellyttää, että sähköpostin lähetys toimii."
+  },
+  "/docs/Features/Login-Page/Passwordless/": {
+    "Use a one-time sign-in code": "Kirjautuminen kertakäyttökoodilla",
+    "To enter a different email address, click": "Jos haluat antaa toisen sähköpostiosoitteen, valitse",
+    "Enter your email address and request a code.": "Kirjoita sähköpostiosoitteesi ja pyydä koodi.",
+    ". Open the email and enter the code.": ". Avaa sähköpostiviesti ja syötä koodi."
   }
 }
