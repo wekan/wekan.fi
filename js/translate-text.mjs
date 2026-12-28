@@ -65,6 +65,8 @@ export function translator(dictionary, page) {
         if (importSource && index === 4 && path.length === 5) return part;
         const translated = item(part);
         if (translated) return translated;
+        // An unchanged Scrum label must not suppress the rest of the menu path.
+        if (part === 'Scrum') return part;
         if (actionMenu && index === 1 && part.includes(', ')) {
           const actions = part.split(', ').map(item);
           if (actions.every(Boolean)) return actions.join(', ');

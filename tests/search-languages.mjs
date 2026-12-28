@@ -292,6 +292,20 @@ try {
       for (const phrase of [overviewSource, overviewLabel(' ' + overviewSource).slice(2)]) {
         check(phrase.split(' ').slice(0, 8).join(' '), localized, name, overviewPage);
       }
+      for (const [guidePath, label] of [
+        ['Scrum/', 'Board Header / Board Views / Scrum'],
+        ['Charts/Flow-Analytics/', 'Flow analytics'],
+        ['Charts/Time-Issue-Audit/', 'Time and time-tracking issue audit'],
+        ['Scrum/Scrum-Design/', 'Scrum support: source audit and implementation design'],
+        ['Scrum/Scrum-History-Recovery/', 'Resolve a Scrum History undo or redo that stopped on a conflict'],
+        ['Scrum/Sprint-Reports/', 'Sprint Report and Velocity'],
+      ]) {
+        const target = views + guidePath;
+        const translated = translator(dictionary, target)(label);
+        assert.ok(translated && localized.get(target).title.includes(translated), name + ' ' + target);
+        check(label, localized, name, target);
+        check(translated, localized, name, target);
+      }
       const indexLabel = translator(dictionary, views);
       for (const label of ['Gantt chart', 'Board View Settings popup', 'Board-view titles', 'Board View / Statistics']) {
         const value = indexLabel(label);

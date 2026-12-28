@@ -1377,3 +1377,40 @@ test('European board overview guides translate the full paragraph and both menu 
     if (name === 'yi') assert.ok(t(menu).startsWith('ברעט־אָנבליק → '));
   }
 });
+
+test('European chart and Scrum links use the same labels as the destination guides', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const views = '/docs/Features/Board-Header/Board-Views/';
+  const links = [];
+  for (const section of ['Charts/', 'Scrum/']) {
+    const index = views + section;
+    const html = read(index.slice(1) + 'index.html').split('<article class="documentation">')[1];
+    const entries = [...html.matchAll(/<li><a href="([^"]+\/)">([^<]+)<\/a>/gu)];
+    assert.equal(entries.length, 5, index);
+    for (const [, path, label] of entries) {
+      assert.ok(path.startsWith(index), path);
+      assert.ok(read(path.slice(1) + 'index.html').includes('>' + label + '</h1>'), path);
+      links.push({index, path, label});
+    }
+  }
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const scrum = translator(dictionary, views + 'Scrum/');
+    const parent = scrum('Board Header / Board Views');
+    assert.ok(parent, name);
+    assert.equal(scrum('Board Header / Board Views / Scrum'), parent + ' / Scrum', name);
+    assert.equal(scrum('Board Header / Board Views / Scrum · WeKan Docs').split(' · ')[0], parent + ' / Scrum', name);
+    for (const {index, path, label} of links) {
+      const value = translator(dictionary, index)(label);
+      if (label !== 'Sprints') assert.ok(value, name + ' ' + label);
+      assert.equal(translator(dictionary, path)(label), value, name + ' ' + path);
+      if (label.includes('Scrum')) assert.match(value, /Scrum/u, name);
+      if (label === 'Sprint Report and Velocity') {
+        assert.ok(value.includes(dictionary['Sprint Report']), name);
+        assert.ok(value.toLowerCase().includes(dictionary.Velocity.toLowerCase()), name);
+      }
+    }
+  }
+});
