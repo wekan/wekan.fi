@@ -836,7 +836,6 @@ try {
       check(field('defined:') + ' models/actions.js', localized, name, inventory);
       const batchHeading = english['wekan-fi-text-6b8d13b6bbcd52ca2358'];
       const batchAction = english['wekan-fi-text-6b5d7f4c54fbbb87d49a'];
-      const hasSetup = /^(?:de|es|fi|fr|it|nl|pl|ru|sv|uk|vl)(?:[-_]|$)/u.test(name);
       for (const [service, id] of [
         ['Fizzy', 'f5d345c544b551fcee28'], ['Focalboard', '0785b232d028fc8946bd'],
         ['Nextcloud-Deck', '7c6294fee21ca04cb1d0'], ['OpenProject', '24cfe1b696a67974134a'],
@@ -851,12 +850,14 @@ try {
         const instruction = t('Import from API') + t(batchAction);
         check(instruction, localized, name, target);
         check('Import from API' + batchAction, localized, name, target);
-        if (hasSetup) {
-          const setup = english['wekan-fi-text-' + id];
-          assert.ok(t(setup) && body.includes(t(setup) + ' ' + instruction), name + ' ' + service);
-          check(t(setup), localized, name, target);
-          check(setup, localized, name, target);
+        const setup = english['wekan-fi-text-' + id];
+        const connection = t(setup);
+        assert.ok(connection && body.includes(connection + ' ' + instruction), name + ' ' + service);
+        for (const token of setup.match(/URL|API|REST|Redmine|Taiga|Nextcloud|Boards|Plane/gu)) {
+          assert.ok(connection.includes(token), name + ' ' + service + ' ' + token);
         }
+        check(connection, localized, name, target);
+        check(setup, localized, name, target);
       }
       const zipSuffix = english['wekan-fi-text-c9603a1adbac4e48a847'];
       for (const service of ['Discord', 'Evernote', 'Google-Takeout', 'Mail', 'Mattermost', 'Slack', 'Telegram', 'WhatsApp']) {
