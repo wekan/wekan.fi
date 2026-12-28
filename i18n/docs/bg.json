@@ -453,6 +453,14 @@
     "1000 newest entries per user and board": "1000 най-нови записа за всеки потребител и табло",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "до изтриване на акаунта — записи за адресите при вход (365 дни (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "до изтриване на акаунта",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "както при „Прикачени файлове“ (ATTACHMENTS_RETENTION_DAYS (Администраторски панел / Прикачени файлове / Срок на съхранение))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "както при „Прикачени файлове“ (ATTACHMENTS_RETENTION_DAYS (Администраторски панел / Прикачени файлове / Срок на съхранение))",
+    "until the board is deleted": "до изтриване на таблото",
+    "until deleted (not removed with the board)": "до изтриване (не се изтрива с таблото)",
+    "card lifetime; invoiced entries kept": "докато съществува картата — фактурираните записи се пазят",
+    "until deleted (kept after the board is deleted: invoices are records)": "до изтриване (не се изтрива с таблото, фактурите са отчетни документи)",
+    "until deleted (no cleanup found)": "до изтриване (не е открито автоматично почистване)",
+    "until a board admin changes it": "до промяна от администратор на таблото",
+    "until deleted by the member, or with the board": "до изтриване от члена или заедно с таблото",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "докато съществува таблото — фактурираните разходи се пазят за отчетност след изтриване на таблото"
   }
 }

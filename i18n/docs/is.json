@@ -450,6 +450,14 @@
     "1000 newest entries per user and board": "1000 nýjustu færslurnar fyrir hvern notanda og töflu",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "þar til reikningnum er eytt — færslur um innskráningarföng (365 dagar (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "þar til reikningnum er eytt",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "eins og í „Viðhengi“ (ATTACHMENTS_RETENTION_DAYS (Stjórnborð / Viðhengi / Varðveisla))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "eins og í „Viðhengi“ (ATTACHMENTS_RETENTION_DAYS (Stjórnborð / Viðhengi / Varðveisla))",
+    "until the board is deleted": "þar til töflunni er eytt",
+    "until deleted (not removed with the board)": "þar til eytt er (er ekki eytt með töflunni)",
+    "card lifetime; invoiced entries kept": "meðan spjaldið er til — reikningsfærðar færslur eru varðveittar",
+    "until deleted (kept after the board is deleted: invoices are records)": "þar til eytt er (er ekki eytt með töflunni, reikningar eru bókhaldsgögn)",
+    "until deleted (no cleanup found)": "þar til eytt er (engin sjálfvirk hreinsun fannst)",
+    "until a board admin changes it": "þar til stjórnandi töflunnar breytir því",
+    "until deleted by the member, or with the board": "þar til meðlimurinn eyðir því eða töflunni er eytt",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "meðan taflan er til — reikningsfærður kostnaður er varðveittur sem bókhaldsgögn eftir að töflunni er eytt"
   }
 }

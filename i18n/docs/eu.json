@@ -451,6 +451,14 @@
     "1000 newest entries per user and board": "erabiltzaile eta taula bakoitzeko azken 1000 sarrerak",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "kontua ezabatu arte — saioa hasteko helbideen erregistroak (365 egun (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "kontua ezabatu arte",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "«Eranskinak» atalean bezala (ATTACHMENTS_RETENTION_DAYS (Kudeaketa panela / Eranskinak / Atxikipena))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "«Eranskinak» atalean bezala (ATTACHMENTS_RETENTION_DAYS (Kudeaketa panela / Eranskinak / Atxikipena))",
+    "until the board is deleted": "taula ezabatu arte",
+    "until deleted (not removed with the board)": "ezabatu arte (ez da taularekin batera ezabatzen)",
+    "card lifetime; invoiced entries kept": "txartela dagoen bitartean — fakturatutako sarrerak gordetzen dira",
+    "until deleted (kept after the board is deleted: invoices are records)": "ezabatu arte (ez da taularekin batera ezabatzen, fakturak kontabilitate-agiriak dira)",
+    "until deleted (no cleanup found)": "ezabatu arte (ez da garbiketa automatikorik aurkitu)",
+    "until a board admin changes it": "taulako administratzaile batek aldatu arte",
+    "until deleted by the member, or with the board": "kideak ezabatu arte edo taularekin batera ezabatu arte",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "taula dagoen bitartean — fakturatutako gastuak egiaztagiri gisa gordetzen dira taula ezabatu ondoren"
   }
 }

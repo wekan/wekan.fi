@@ -494,6 +494,14 @@
     "1000 newest entries per user and board": "1000 najnowszych wpisów dla każdego użytkownika i tablicy",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "do usunięcia konta — wpisy adresów logowania (365 dni (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "do usunięcia konta",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "jak w sekcji „Załączniki” (ATTACHMENTS_RETENTION_DAYS (Panel administracyjny / Załączniki / Przechowywanie))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "jak w sekcji „Załączniki” (ATTACHMENTS_RETENTION_DAYS (Panel administracyjny / Załączniki / Przechowywanie))",
+    "until the board is deleted": "do usunięcia tablicy",
+    "until deleted (not removed with the board)": "do usunięcia (nie jest usuwane wraz z tablicą)",
+    "card lifetime; invoiced entries kept": "przez czas istnienia karty — zafakturowane wpisy są zachowywane",
+    "until deleted (kept after the board is deleted: invoices are records)": "do usunięcia (nie jest usuwane wraz z tablicą, faktury są dokumentami księgowymi)",
+    "until deleted (no cleanup found)": "do usunięcia (nie znaleziono automatycznego czyszczenia)",
+    "until a board admin changes it": "do zmiany przez administratora tablicy",
+    "until deleted by the member, or with the board": "do usunięcia przez członka lub wraz z tablicą",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "przez czas istnienia tablicy — po usunięciu tablicy zafakturowane wydatki pozostają w ewidencji"
   }
 }

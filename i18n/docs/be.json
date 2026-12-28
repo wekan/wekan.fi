@@ -454,6 +454,14 @@
     "1000 newest entries per user and board": "1000 апошніх запісаў для кожнага карыстальніка і дошкі",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "да выдалення ўліковага запісу — запісы адрасоў уваходу (365 дзён (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "да выдалення ўліковага запісу",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "як у раздзеле «Укладанні» (ATTACHMENTS_RETENTION_DAYS (Панэль адміністратара / Укладанні / Тэрмін захоўвання))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "як у раздзеле «Укладанні» (ATTACHMENTS_RETENTION_DAYS (Панэль адміністратара / Укладанні / Тэрмін захоўвання))",
+    "until the board is deleted": "да выдалення дошкі",
+    "until deleted (not removed with the board)": "да выдалення (не выдаляецца разам з дошкай)",
+    "card lifetime; invoiced entries kept": "пакуль існуе картка — запісы, уключаныя ў рахунак, захоўваюцца",
+    "until deleted (kept after the board is deleted: invoices are records)": "да выдалення (не выдаляецца разам з дошкай, рахункі з’яўляюцца ўліковымі дакументамі)",
+    "until deleted (no cleanup found)": "да выдалення (аўтаматычная ачыстка не знойдзена)",
+    "until a board admin changes it": "да змены адміністратарам дошкі",
+    "until deleted by the member, or with the board": "да выдалення ўдзельнікам або разам з дошкай",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "пакуль існуе дошка — пасля выдалення дошкі выдаткі, уключаныя ў рахунак, захоўваюцца для ўліку"
   }
 }

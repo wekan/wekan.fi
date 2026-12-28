@@ -454,6 +454,14 @@
     "1000 newest entries per user and board": "a legutóbbi 1000 bejegyzés felhasználónként és táblánként",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "a fiók törléséig — bejelentkezési címek bejegyzései (365 nap (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "a fiók törléséig",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "a(z) „Mellékletek” szerint (ATTACHMENTS_RETENTION_DAYS (Adminisztrációs panel / Mellékletek / Megőrzés))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "a(z) „Mellékletek” szerint (ATTACHMENTS_RETENTION_DAYS (Adminisztrációs panel / Mellékletek / Megőrzés))",
+    "until the board is deleted": "a tábla törléséig",
+    "until deleted (not removed with the board)": "törlésig (a tábla törlésekor megmarad)",
+    "card lifetime; invoiced entries kept": "a kártya fennállásáig — a számlázott tételek megmaradnak",
+    "until deleted (kept after the board is deleted: invoices are records)": "törlésig (a tábla törlésekor megmarad, a számlák számviteli bizonylatok)",
+    "until deleted (no cleanup found)": "törlésig (nem található automatikus tisztítás)",
+    "until a board admin changes it": "amíg egy táblagazda nem módosítja",
+    "until deleted by the member, or with the board": "amíg a tag nem törli vagy a táblát nem törlik",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "a tábla fennállásáig — a számlázott költségek a tábla törlése után is megmaradnak bizonylatként"
   }
 }

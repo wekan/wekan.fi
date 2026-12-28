@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Add Finnish, German and Swedish translations of the LoginMetadataBleed report. Thanks to xet7.
+
+- Translate board deletion and invoice retention conditions in the European personal data inventories. Check that the full conditions are searchable in both languages. Thanks to xet7.
+
 - Credit ch-ammar-abid for LoginMetadataBleed and update the published
   advisories for ImportAvatarBleed, SharedFieldBleed and MarkupBleed.
   Thanks to ch-ammar-abid, carfeii, salemalem and xet7 !

@@ -492,6 +492,14 @@
     "1000 newest entries per user and board": "as 1000 entradas mais recentes por utilizador e quadro",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "até à eliminação da conta — registos de endereços de início de sessão (365 dias (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "até à eliminação da conta",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "como em «Anexos» (ATTACHMENTS_RETENTION_DAYS (Painel Administrativo / Anexos / Retenção))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "como em «Anexos» (ATTACHMENTS_RETENTION_DAYS (Painel Administrativo / Anexos / Retenção))",
+    "until the board is deleted": "até à eliminação do quadro",
+    "until deleted (not removed with the board)": "até à eliminação (não é eliminado com o quadro)",
+    "card lifetime; invoiced entries kept": "enquanto o cartão existir — os registos faturados são conservados",
+    "until deleted (kept after the board is deleted: invoices are records)": "até à eliminação (não é eliminado com o quadro, as faturas são documentos contabilísticos)",
+    "until deleted (no cleanup found)": "até à eliminação (não foi encontrada limpeza automática)",
+    "until a board admin changes it": "até um administrador do quadro alterar o valor",
+    "until deleted by the member, or with the board": "até à eliminação pelo membro ou juntamente com o quadro",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "enquanto o quadro existir — as despesas faturadas são conservadas como comprovativos após a eliminação do quadro"
   }
 }

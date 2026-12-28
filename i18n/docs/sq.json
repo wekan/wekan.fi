@@ -454,6 +454,14 @@
     "1000 newest entries per user and board": "1000 zërat më të rinj për përdorues dhe tabelë",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "deri në fshirjen e llogarisë — regjistrime të adresave të hyrjes (365 ditë (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "deri në fshirjen e llogarisë",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "si te “Bashkëngjitjet” (ATTACHMENTS_RETENTION_DAYS (Paneli i administratorit / Bashkëngjitjet / Ruajtja))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "si te “Bashkëngjitjet” (ATTACHMENTS_RETENTION_DAYS (Paneli i administratorit / Bashkëngjitjet / Ruajtja))",
+    "until the board is deleted": "deri në fshirjen e tabelës",
+    "until deleted (not removed with the board)": "deri në fshirje (nuk fshihet bashkë me tabelën)",
+    "card lifetime; invoiced entries kept": "për sa kohë ekziston karta — zërat e faturuar ruhen",
+    "until deleted (kept after the board is deleted: invoices are records)": "deri në fshirje (nuk fshihet bashkë me tabelën, faturat janë dokumente kontabël)",
+    "until deleted (no cleanup found)": "deri në fshirje (nuk u gjet pastrim automatik)",
+    "until a board admin changes it": "derisa ta ndryshojë një administrator i tabelës",
+    "until deleted by the member, or with the board": "derisa ta fshijë anëtari ose të fshihet tabela",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "për sa kohë ekziston tabela — shpenzimet e faturuara ruhen si dokumente pas fshirjes së tabelës"
   }
 }

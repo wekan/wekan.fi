@@ -588,6 +588,14 @@
     "1000 newest entries per user and board": "les 1000 entrées les plus récentes par utilisateur et par tableau",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "jusqu’à la suppression du compte — adresses de connexion enregistrées (365 jours (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "jusqu’à la suppression du compte",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "comme dans « Pièces jointes » (ATTACHMENTS_RETENTION_DAYS (Panneau d'administration / Pièces jointes / Conservation))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "comme dans « Pièces jointes » (ATTACHMENTS_RETENTION_DAYS (Panneau d'administration / Pièces jointes / Conservation))",
+    "until the board is deleted": "jusqu’à la suppression du tableau",
+    "until deleted (not removed with the board)": "jusqu’à la suppression (conservé après la suppression du tableau)",
+    "card lifetime; invoiced entries kept": "pendant toute la durée de vie de la carte — les écritures facturées sont conservées",
+    "until deleted (kept after the board is deleted: invoices are records)": "jusqu’à la suppression (conservé après la suppression du tableau, les factures sont des pièces comptables)",
+    "until deleted (no cleanup found)": "jusqu’à la suppression (aucun nettoyage automatique trouvé)",
+    "until a board admin changes it": "jusqu’à modification par un administrateur du tableau",
+    "until deleted by the member, or with the board": "jusqu’à la suppression par le membre ou avec le tableau",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "pendant toute la durée de vie du tableau — les dépenses facturées sont conservées comme justificatifs après la suppression du tableau"
   }
 }

@@ -1229,6 +1229,14 @@
     "1000 newest entries per user and board": "1000 uusinta merkintää käyttäjää ja taulua kohden",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "tilin poistamiseen asti — kirjautumisosoitteiden merkinnät (365 päivää (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "tilin poistamiseen asti",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kuten kohdassa ”Liitetiedostot” (ATTACHMENTS_RETENTION_DAYS (Hallintapaneeli / Liitetiedostot / Säilytysaika))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kuten kohdassa ”Liitetiedostot” (ATTACHMENTS_RETENTION_DAYS (Hallintapaneeli / Liitetiedostot / Säilytysaika))",
+    "until the board is deleted": "taulun poistamiseen asti",
+    "until deleted (not removed with the board)": "poistamiseen asti (ei poistu taulun mukana)",
+    "card lifetime; invoiced entries kept": "kortin elinkaaren ajan — laskutetut kirjaukset säilytetään",
+    "until deleted (kept after the board is deleted: invoices are records)": "poistamiseen asti (ei poistu taulun mukana, laskut ovat tositteita)",
+    "until deleted (no cleanup found)": "poistamiseen asti (automaattista siivousta ei löytynyt)",
+    "until a board admin changes it": "kunnes taulun ylläpitäjä muuttaa tietoa",
+    "until deleted by the member, or with the board": "kunnes jäsen poistaa tiedon tai taulu poistetaan",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "taulun elinkaaren ajan — laskutetut kulut säilytetään tositteina taulun poistamisen jälkeen"
   }
 }

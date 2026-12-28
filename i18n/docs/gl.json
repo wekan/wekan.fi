@@ -453,6 +453,14 @@
     "1000 newest entries per user and board": "as 1000 entradas máis recentes por persoa usuaria e taboleiro",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ata que se elimine a conta — rexistros de enderezos de inicio de sesión (365 días (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "ata que se elimine a conta",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "como en «Anexos» (ATTACHMENTS_RETENTION_DAYS (Panel de administración / Anexos / Retención))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "como en «Anexos» (ATTACHMENTS_RETENTION_DAYS (Panel de administración / Anexos / Retención))",
+    "until the board is deleted": "ata que se elimine o taboleiro",
+    "until deleted (not removed with the board)": "ata que se elimine (non se elimina co taboleiro)",
+    "card lifetime; invoiced entries kept": "mentres exista a tarxeta — consérvanse as entradas facturadas",
+    "until deleted (kept after the board is deleted: invoices are records)": "ata que se elimine (non se elimina co taboleiro, as facturas son documentos contables)",
+    "until deleted (no cleanup found)": "ata que se elimine (non se atopou limpeza automática)",
+    "until a board admin changes it": "ata que o cambie un administrador do taboleiro",
+    "until deleted by the member, or with the board": "ata que o elimine o membro ou se elimine o taboleiro",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "mentres exista o taboleiro — os gastos facturados consérvanse como xustificantes tras eliminar o taboleiro"
   }
 }

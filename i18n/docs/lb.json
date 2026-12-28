@@ -452,6 +452,14 @@
     "1000 newest entries per user and board": "déi 1000 neisten Entréeë pro Benotzer an Tableau",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "bis de Kont geläscht gëtt — Entréeë vun Umeldungsadressen (365 Deeg (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "bis de Kont geläscht gëtt",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "wéi ënner „Unhäng“ (ATTACHMENTS_RETENTION_DAYS (Admin-Panel / Unhäng / Opbewahrung))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "wéi ënner „Unhäng“ (ATTACHMENTS_RETENTION_DAYS (Admin-Panel / Unhäng / Opbewahrung))",
+    "until the board is deleted": "bis den Tableau geläscht gëtt",
+    "until deleted (not removed with the board)": "bis et geläscht gëtt (gëtt net mam Tableau geläscht)",
+    "card lifetime; invoiced entries kept": "soulaang d'Kaart besteet — verrechent Entréeë bleiwen erhalen",
+    "until deleted (kept after the board is deleted: invoices are records)": "bis et geläscht gëtt (gëtt net mam Tableau geläscht, Rechnunge si Beleeger)",
+    "until deleted (no cleanup found)": "bis et geläscht gëtt (keng automatesch Botzung fonnt)",
+    "until a board admin changes it": "bis en Administrateur vum Tableau et ännert",
+    "until deleted by the member, or with the board": "bis de Member et läscht oder den Tableau geläscht gëtt",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "soulaang den Tableau besteet — verrechent Ausgabe bleiwen nom Läsche vum Tableau als Beleeger erhalen"
   }
 }

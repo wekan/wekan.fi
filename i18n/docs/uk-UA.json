@@ -494,6 +494,14 @@
     "1000 newest entries per user and board": "1000 останніх записів для кожного користувача й дошки",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "до видалення облікового запису — записи адрес входу (365 днів (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "до видалення облікового запису",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "як у розділі «Додатки» (ATTACHMENTS_RETENTION_DAYS (Панель адміністратора / Додатки / Термін зберігання))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "як у розділі «Додатки» (ATTACHMENTS_RETENTION_DAYS (Панель адміністратора / Додатки / Термін зберігання))",
+    "until the board is deleted": "до видалення дошки",
+    "until deleted (not removed with the board)": "до видалення (не видаляється разом із дошкою)",
+    "card lifetime; invoiced entries kept": "доки існує картка — включені до рахунку записи зберігаються",
+    "until deleted (kept after the board is deleted: invoices are records)": "до видалення (не видаляється разом із дошкою, рахунки є обліковими документами)",
+    "until deleted (no cleanup found)": "до видалення (автоматичного очищення не знайдено)",
+    "until a board admin changes it": "до зміни адміністратором дошки",
+    "until deleted by the member, or with the board": "до видалення учасником або разом із дошкою",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "доки існує дошка — після видалення дошки включені до рахунку витрати зберігаються для обліку"
   }
 }

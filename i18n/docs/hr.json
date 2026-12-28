@@ -453,6 +453,14 @@
     "1000 newest entries per user and board": "1000 najnovijih zapisa po korisniku i ploči",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "do brisanja računa — zapisi adresa prijave (365 dana (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "do brisanja računa",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kao u odjeljku „Privitci” (ATTACHMENTS_RETENTION_DAYS (Administratorska ploča / Privitci / Zadržavanje))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kao u odjeljku „Privitci” (ATTACHMENTS_RETENTION_DAYS (Administratorska ploča / Privitci / Zadržavanje))",
+    "until the board is deleted": "do brisanja ploče",
+    "until deleted (not removed with the board)": "do brisanja (ne briše se s pločom)",
+    "card lifetime; invoiced entries kept": "dok postoji kartica — stavke uključene u račun ostaju sačuvane",
+    "until deleted (kept after the board is deleted: invoices are records)": "do brisanja (ne briše se s pločom, računi su knjigovodstvene isprave)",
+    "until deleted (no cleanup found)": "do brisanja (automatsko čišćenje nije pronađeno)",
+    "until a board admin changes it": "dok administrator ploče ne izmijeni podatak",
+    "until deleted by the member, or with the board": "dok član ne izbriše podatak ili se ne izbriše ploča",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "dok postoji ploča — fakturirani troškovi čuvaju se u evidenciji nakon brisanja ploče"
   }
 }

@@ -494,6 +494,14 @@
     "1000 newest entries per user and board": "le 1000 voci più recenti per utente e bacheca",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "fino alla cancellazione dell’account — registrazioni degli indirizzi di accesso (365 giorni (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "fino alla cancellazione dell’account",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "come in «Allegati» (ATTACHMENTS_RETENTION_DAYS (Pannello dell'amministratore / Allegati / Conservazione))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "come in «Allegati» (ATTACHMENTS_RETENTION_DAYS (Pannello dell'amministratore / Allegati / Conservazione))",
+    "until the board is deleted": "fino alla cancellazione della bacheca",
+    "until deleted (not removed with the board)": "fino alla cancellazione (non viene eliminato con la bacheca)",
+    "card lifetime; invoiced entries kept": "per tutta la durata della scheda — le voci fatturate vengono conservate",
+    "until deleted (kept after the board is deleted: invoices are records)": "fino alla cancellazione (non viene eliminato con la bacheca, le fatture sono documenti contabili)",
+    "until deleted (no cleanup found)": "fino alla cancellazione (nessuna pulizia automatica rilevata)",
+    "until a board admin changes it": "finché un amministratore della bacheca non lo modifica",
+    "until deleted by the member, or with the board": "fino alla cancellazione da parte del membro o insieme alla bacheca",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "per tutta la durata della bacheca — le spese fatturate vengono conservate come giustificativi dopo la cancellazione della bacheca"
   }
 }

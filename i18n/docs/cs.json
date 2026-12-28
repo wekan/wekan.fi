@@ -455,6 +455,14 @@
     "1000 newest entries per user and board": "1000 nejnovějších záznamů pro každého uživatele a nástěnku",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "do smazání účtu — záznamy přihlašovacích adres (365 dní (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "do smazání účtu",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "stejně jako u položky „Přílohy“ (ATTACHMENTS_RETENTION_DAYS (Administrátorský panel / Přílohy / Uchovávání))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "stejně jako u položky „Přílohy“ (ATTACHMENTS_RETENTION_DAYS (Administrátorský panel / Přílohy / Uchovávání))",
+    "until the board is deleted": "do smazání nástěnky",
+    "until deleted (not removed with the board)": "do smazání (nesmaže se spolu s nástěnkou)",
+    "card lifetime; invoiced entries kept": "po dobu existence karty — vyfakturované záznamy se zachovají",
+    "until deleted (kept after the board is deleted: invoices are records)": "do smazání (nesmaže se spolu s nástěnkou, faktury jsou účetní doklady)",
+    "until deleted (no cleanup found)": "do smazání (automatické čištění nebylo nalezeno)",
+    "until a board admin changes it": "dokud správce nástěnky neprovede změnu",
+    "until deleted by the member, or with the board": "do smazání členem nebo spolu s nástěnkou",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "po dobu existence nástěnky — po smazání nástěnky zůstanou vyfakturované výdaje v evidenci"
   }
 }

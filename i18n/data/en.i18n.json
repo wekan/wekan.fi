@@ -86541,5 +86541,14 @@
   "wekan-fi-text-c6c12fa14e4c051dd715": "__action__ — Durable journal of a synchronization rule. The action can be replayed safely.",
   "wekan-fi-text-2c43b5ac07d2244e6545": "Move card to board",
   "wekan-fi-text-5e90967798d28a63290a": "Move all cards to board",
-  "wekan-fi-text-a683c5c5349f6f7fb903": "n/a"
+  "wekan-fi-text-a683c5c5349f6f7fb903": "n/a",
+  "wekan-fi-text-0512eb07761bdfc13fdb": "checks shared profiles and imported members.",
+  "wekan-fi-text-408c2fdedcc8eee72e7b": "A signed-in user could see another account’s sign-in method and last connection time.",
+  "wekan-fi-text-52fc2d67842f05dc38ee": "WeKan omits both fields from shared profiles. Boards identify imported placeholders for Remap User without disclosing how real members sign in.",
+  "wekan-fi-text-5869cffb9fd3551ab03c": "The server chooses the fields for every profile lookup. Ordinary lookups are indistinguishable from attempts to read the omitted fields.",
+  "wekan-fi-text-6940dfa2422dccee4d14": "WeKan — Hall of Fame / LoginMetadataBleed",
+  "wekan-fi-text-9f480ff545e938e585ff": "ch-ammar-abid",
+  "wekan-fi-text-d4602862d45308183773": "LoginMetadataBleed",
+  "wekan-fi-text-e2736ded910929e65061": "Profile previews included login information even when the viewer had no permission to see it. Board member profiles also exposed the sign-in method.",
+  "wekan-fi-text-e79f741634352d38ff7a": "ch-ammar-abid reported the issue privately through GitHub and provided a reproduction."
 }

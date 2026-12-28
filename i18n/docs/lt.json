@@ -454,6 +454,14 @@
     "1000 newest entries per user and board": "1000 naujausių įrašų kiekvienam naudotojui ir lentai",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "iki paskyros ištrynimo — prisijungimo adresų įrašai (365 dienų (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "iki paskyros ištrynimo",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kaip skiltyje „Priedai“ (ATTACHMENTS_RETENTION_DAYS (Administratoriaus skydelis / Priedai / Saugojimas))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kaip skiltyje „Priedai“ (ATTACHMENTS_RETENTION_DAYS (Administratoriaus skydelis / Priedai / Saugojimas))",
+    "until the board is deleted": "iki lentos ištrynimo",
+    "until deleted (not removed with the board)": "iki ištrynimo (neištrinama kartu su lenta)",
+    "card lifetime; invoiced entries kept": "kol egzistuoja kortelė — į sąskaitą įtraukti įrašai išsaugomi",
+    "until deleted (kept after the board is deleted: invoices are records)": "iki ištrynimo (neištrinama kartu su lenta, sąskaitos faktūros yra apskaitos dokumentai)",
+    "until deleted (no cleanup found)": "iki ištrynimo (automatinio valymo nerasta)",
+    "until a board admin changes it": "kol lentos administratorius pakeis",
+    "until deleted by the member, or with the board": "kol narys ištrins arba bus ištrinta lenta",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "kol lenta egzistuoja — į sąskaitą įtrauktos išlaidos saugomos apskaitai ir ištrynus lentą"
   }
 }

@@ -779,6 +779,14 @@
     "1000 newest entries per user and board": "de 1000 senaste posterna per användare och tavla",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "tills kontot tas bort — poster för inloggningsadresser (365 dagar (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "tills kontot tas bort",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "som under ”Bilagor” (ATTACHMENTS_RETENTION_DAYS (Administratörspanel / Bilagor / Lagringstid))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "som under ”Bilagor” (ATTACHMENTS_RETENTION_DAYS (Administratörspanel / Bilagor / Lagringstid))",
+    "until the board is deleted": "tills tavlan tas bort",
+    "until deleted (not removed with the board)": "tills uppgifterna tas bort (tas inte bort tillsammans med tavlan)",
+    "card lifetime; invoiced entries kept": "så länge kortet finns — fakturerade poster sparas",
+    "until deleted (kept after the board is deleted: invoices are records)": "tills uppgifterna tas bort (tas inte bort tillsammans med tavlan, fakturor är verifikationer)",
+    "until deleted (no cleanup found)": "tills uppgifterna tas bort (ingen automatisk rensning hittades)",
+    "until a board admin changes it": "tills en taveladministratör ändrar uppgiften",
+    "until deleted by the member, or with the board": "tills medlemmen tar bort uppgiften eller tavlan tas bort",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "så länge tavlan finns — fakturerade utgifter sparas som verifikationer efter att tavlan har tagits bort"
   }
 }

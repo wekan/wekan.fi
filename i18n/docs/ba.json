@@ -454,6 +454,14 @@
     "1000 newest entries per user and board": "һәр ҡулланыусы һәм таҡта өсөн һуңғы 1000 яҙма",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "иҫәп яҙмаһы юйылғанға тиклем — системаға инеү адрестары яҙмалары (365 көн (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "иҫәп яҙмаһы юйылғанға тиклем",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "Ҡушымталар кеүек (ATTACHMENTS_RETENTION_DAYS (Идарасы панеле / Ҡушымталар / Һаҡлау срогы))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "Ҡушымталар кеүек (ATTACHMENTS_RETENTION_DAYS (Идарасы панеле / Ҡушымталар / Һаҡлау срогы))",
+    "until the board is deleted": "таҡта юйылғанға тиклем",
+    "until deleted (not removed with the board)": "юйылғанға тиклем (таҡта менән бергә юйылмай)",
+    "card lifetime; invoiced entries kept": "карточка булған саҡта — иҫәпкә индерелгән яҙмалар һаҡлана",
+    "until deleted (kept after the board is deleted: invoices are records)": "юйылғанға тиклем (таҡта менән бергә юйылмай, иҫәп-фактуралар иҫәп документтары булып тора)",
+    "until deleted (no cleanup found)": "юйылғанға тиклем (автоматик таҙартыу табылманы)",
+    "until a board admin changes it": "таҡта администраторы үҙгәрткәнгә тиклем",
+    "until deleted by the member, or with the board": "ағза юйғанға йәки таҡта юйылғанға тиклем",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "таҡта булған саҡта — иҫәпкә индерелгән сығымдар таҡта юйылғандан һуң да документ булараҡ һаҡлана"
   }
 }

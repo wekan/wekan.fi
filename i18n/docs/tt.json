@@ -451,6 +451,14 @@
     "1000 newest entries per user and board": "һәр кулланучы һәм такта өчен соңгы 1000 язма",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "хисап язмасы бетерелгәнче — системага керү адреслары язмалары (365 көн (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "хисап язмасы бетерелгәнче",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "«Кушымталар» бүлегендәге кебек (ATTACHMENTS_RETENTION_DAYS (Идарәче панеле / Кушымталар / Саклау вакыты))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "«Кушымталар» бүлегендәге кебек (ATTACHMENTS_RETENTION_DAYS (Идарәче панеле / Кушымталар / Саклау вакыты))",
+    "until the board is deleted": "такта бетерелгәнче",
+    "until deleted (not removed with the board)": "бетерелгәнче (такта белән бергә бетерелми)",
+    "card lifetime; invoiced entries kept": "карточка булган вакытта — хисапка кертелгән язмалар саклана",
+    "until deleted (kept after the board is deleted: invoices are records)": "бетерелгәнче (такта белән бергә бетерелми, хисап-фактуралар исәп документлары булып тора)",
+    "until deleted (no cleanup found)": "бетерелгәнче (автоматик чистарту табылмады)",
+    "until a board admin changes it": "такта администраторы үзгәрткәнче",
+    "until deleted by the member, or with the board": "әгъза бетергәнче яки такта бетерелгәнче",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "такта булган вакытта — хисапка кертелгән чыгымнар такта бетерелгәннән соң да документ буларак саклана"
   }
 }

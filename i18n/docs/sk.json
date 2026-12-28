@@ -453,6 +453,14 @@
     "1000 newest entries per user and board": "1000 najnovších záznamov pre každého používateľa a nástenku",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "do vymazania účtu — záznamy prihlasovacích adries (365 dní (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "do vymazania účtu",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ako v časti „Prílohy“ (ATTACHMENTS_RETENTION_DAYS (Administrátorský panel / Prílohy / Uchovávanie))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ako v časti „Prílohy“ (ATTACHMENTS_RETENTION_DAYS (Administrátorský panel / Prílohy / Uchovávanie))",
+    "until the board is deleted": "do vymazania nástenky",
+    "until deleted (not removed with the board)": "do vymazania (nevymaže sa spolu s nástenkou)",
+    "card lifetime; invoiced entries kept": "počas existencie karty — fakturované záznamy sa zachovajú",
+    "until deleted (kept after the board is deleted: invoices are records)": "do vymazania (nevymaže sa spolu s nástenkou, faktúry sú účtovné doklady)",
+    "until deleted (no cleanup found)": "do vymazania (automatické čistenie sa nenašlo)",
+    "until a board admin changes it": "do zmeny správcom nástenky",
+    "until deleted by the member, or with the board": "do vymazania členom alebo spolu s nástenkou",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "počas existencie nástenky — fakturované výdavky zostávajú v evidencii aj po vymazaní nástenky"
   }
 }

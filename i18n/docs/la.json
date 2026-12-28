@@ -453,6 +453,14 @@
     "1000 newest entries per user and board": "1000 inscriptiones novissimae pro quoque utente et quaque tabula",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "donec ratio utentis deleatur — inscriptiones adituum (365 dies (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "donec ratio utentis deleatur",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ut in «Adiuncta» (ATTACHMENTS_RETENTION_DAYS (Tabula administratoris / Adiuncta / Retentio))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ut in «Adiuncta» (ATTACHMENTS_RETENTION_DAYS (Tabula administratoris / Adiuncta / Retentio))",
+    "until the board is deleted": "donec tabula deleatur",
+    "until deleted (not removed with the board)": "usque ad deletionem (non deletur una cum tabula)",
+    "card lifetime; invoiced entries kept": "dum scheda exstat — inscriptiones in rationem relatae servantur",
+    "until deleted (kept after the board is deleted: invoices are records)": "usque ad deletionem (non deletur una cum tabula, rationes sunt documenta accepti et expensi)",
+    "until deleted (no cleanup found)": "usque ad deletionem (nulla purgatio automatica inventa est)",
+    "until a board admin changes it": "donec administrator tabulae id mutet",
+    "until deleted by the member, or with the board": "donec a socio vel una cum tabula deleatur",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "dum tabula exstat — impensae in rationem relatae post deletam tabulam ut documenta servantur"
   }
 }

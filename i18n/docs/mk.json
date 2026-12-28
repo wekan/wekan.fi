@@ -453,6 +453,14 @@
     "1000 newest entries per user and board": "1000 најнови записи по корисник и табла",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "до бришење на сметката — записи за адресите при најава (365 дена (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "до бришење на сметката",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "како во „Прикачени датотеки“ (ATTACHMENTS_RETENTION_DAYS (Администраторски панел / Прикачени датотеки / Задржување))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "како во „Прикачени датотеки“ (ATTACHMENTS_RETENTION_DAYS (Администраторски панел / Прикачени датотеки / Задржување))",
+    "until the board is deleted": "до бришење на таблата",
+    "until deleted (not removed with the board)": "до бришење (не се брише со таблата)",
+    "card lifetime; invoiced entries kept": "додека постои картичката — фактурираните записи се чуваат",
+    "until deleted (kept after the board is deleted: invoices are records)": "до бришење (не се брише со таблата, фактурите се сметководствени документи)",
+    "until deleted (no cleanup found)": "до бришење (не е најдено автоматско чистење)",
+    "until a board admin changes it": "додека администратор на таблата не го промени",
+    "until deleted by the member, or with the board": "до бришење од членот или заедно со таблата",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "додека постои таблата — фактурираните трошоци остануваат во евиденцијата по бришењето на таблата"
   }
 }

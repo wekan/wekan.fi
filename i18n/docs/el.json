@@ -453,6 +453,14 @@
     "1000 newest entries per user and board": "οι 1000 πιο πρόσφατες εγγραφές ανά χρήστη και πίνακα",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "μέχρι τη διαγραφή του λογαριασμού — εγγραφές διευθύνσεων σύνδεσης (365 ημέρες (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "μέχρι τη διαγραφή του λογαριασμού",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "όπως στο «Συνημμένα» (ATTACHMENTS_RETENTION_DAYS (Πίνακας διαχείρισης / Συνημμένα / Διατήρηση))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "όπως στο «Συνημμένα» (ATTACHMENTS_RETENTION_DAYS (Πίνακας διαχείρισης / Συνημμένα / Διατήρηση))",
+    "until the board is deleted": "μέχρι τη διαγραφή του πίνακα",
+    "until deleted (not removed with the board)": "μέχρι τη διαγραφή (δεν διαγράφεται μαζί με τον πίνακα)",
+    "card lifetime; invoiced entries kept": "όσο υπάρχει η κάρτα — οι τιμολογημένες εγγραφές διατηρούνται",
+    "until deleted (kept after the board is deleted: invoices are records)": "μέχρι τη διαγραφή (δεν διαγράφεται μαζί με τον πίνακα, τα τιμολόγια είναι παραστατικά)",
+    "until deleted (no cleanup found)": "μέχρι τη διαγραφή (δεν βρέθηκε αυτόματη εκκαθάριση)",
+    "until a board admin changes it": "μέχρι να γίνει αλλαγή από διαχειριστή του πίνακα",
+    "until deleted by the member, or with the board": "μέχρι τη διαγραφή από το μέλος ή μαζί με τον πίνακα",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "όσο υπάρχει ο πίνακας — οι τιμολογημένες δαπάνες διατηρούνται ως παραστατικά μετά τη διαγραφή του πίνακα"
   }
 }

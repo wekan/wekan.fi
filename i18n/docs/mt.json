@@ -452,6 +452,14 @@
     "1000 newest entries per user and board": "l-aħħar 1000 entrata għal kull utent u bord",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "sat-tħassir tal-kont — entrati tal-indirizzi tad-dħul (365 jum (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "sat-tħassir tal-kont",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "bħal fit-taqsima “Mehmużin” (ATTACHMENTS_RETENTION_DAYS (Panel tal-Amministratur / Mehmużin / Żamma))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "bħal fit-taqsima “Mehmużin” (ATTACHMENTS_RETENTION_DAYS (Panel tal-Amministratur / Mehmużin / Żamma))",
+    "until the board is deleted": "sat-tħassir tal-bord",
+    "until deleted (not removed with the board)": "sat-tħassir (ma jitħassarx mal-bord)",
+    "card lifetime; invoiced entries kept": "sakemm teżisti l-karta — jinżammu l-entrati fatturati",
+    "until deleted (kept after the board is deleted: invoices are records)": "sat-tħassir (ma jitħassarx mal-bord, il-fatturi huma dokumenti tal-kontabbiltà)",
+    "until deleted (no cleanup found)": "sat-tħassir (ma nstabx tindif awtomatiku)",
+    "until a board admin changes it": "sakemm amministratur tal-bord jibdlu",
+    "until deleted by the member, or with the board": "sakemm iħassru l-membru jew jitħassar il-bord",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "sakemm jeżisti l-bord — l-ispejjeż fatturati jinżammu bħala rekords wara t-tħassir tal-bord"
   }
 }

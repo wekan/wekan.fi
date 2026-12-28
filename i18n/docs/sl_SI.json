@@ -452,6 +452,14 @@
     "1000 newest entries per user and board": "1000 najnovejših vnosov na uporabnika in tablo",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "do izbrisa računa — zapisi prijavnih naslovov (365 dni (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "do izbrisa računa",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kot v razdelku »Priponke« (ATTACHMENTS_RETENTION_DAYS (Skrbniška plošča / Priponke / Hramba))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kot v razdelku »Priponke« (ATTACHMENTS_RETENTION_DAYS (Skrbniška plošča / Priponke / Hramba))",
+    "until the board is deleted": "do izbrisa table",
+    "until deleted (not removed with the board)": "do izbrisa (se ne izbriše skupaj s tablo)",
+    "card lifetime; invoiced entries kept": "dokler obstaja kartica — obračunani vnosi se ohranijo",
+    "until deleted (kept after the board is deleted: invoices are records)": "do izbrisa (se ne izbriše skupaj s tablo, računi so knjigovodske listine)",
+    "until deleted (no cleanup found)": "do izbrisa (samodejno čiščenje ni bilo najdeno)",
+    "until a board admin changes it": "dokler skrbnik table ne spremeni podatka",
+    "until deleted by the member, or with the board": "dokler član ne izbriše podatka ali se izbriše tabla",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "dokler tabla obstaja — obračunani stroški ostanejo v evidenci po izbrisu table"
   }
 }

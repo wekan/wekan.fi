@@ -733,6 +733,26 @@ try {
       for (const key of ['until account erasure', english['wekan-fi-text-51d850f407960c6f6fda']]) {
         assert.ok(field(key) && inventoryText.includes(field(key)), name + ' ' + key);
       }
+      const deletionConditions = [
+        'until the board is deleted',
+        'until deleted (not removed with the board)',
+        'card lifetime; invoiced entries kept',
+        'until deleted (kept after the board is deleted: invoices are records)',
+        'until deleted (no cleanup found)',
+        'until a board admin changes it',
+        'until deleted by the member, or with the board',
+        'board lifetime; invoiced ones kept as records after the board is deleted',
+      ];
+      assert.equal(new Set(deletionConditions.map(field)).size, deletionConditions.length, name);
+      for (const source of deletionConditions) {
+        const value = field(source);
+        assert.ok(value && inventoryText.includes(value), name + ' ' + source);
+        // A generic heading translation can leave the entire qualifier in English.
+        const qualifier = source.match(/\((.+)\)$/u);
+        if (qualifier) assert.ok(!value.includes(qualifier[1]), name + ' ' + source);
+        check(value, localized, name, inventory);
+        check(source, localized, name, inventory);
+      }
       const lifetimes = ['card lifetime', 'instance lifetime', 'attachment lifetime', 'list lifetime'];
       assert.equal(new Set(lifetimes.map(field)).size, lifetimes.length, name + ' distinct lifetimes');
       const noExpiry = 'until deleted (no TTL by design)';
@@ -815,6 +835,17 @@ try {
       check('until deleted (no retention)', localized, name, inventory);
       check(field('defined:') + ' models/actions.js', localized, name, inventory);
       const hall = '/hall-of-fame/';
+      if (['fi', 'de', 'de_DE', 'de-AT', 'de-CH', 'sv'].includes(name)) {
+        const target = hall + 'loginmetadatableed/';
+        const report = translator(dictionary, target);
+        for (const id of ['0512eb07761bdfc13fdb', '408c2fdedcc8eee72e7b', '52fc2d67842f05dc38ee',
+          '5869cffb9fd3551ab03c', 'e2736ded910929e65061', 'e79f741634352d38ff7a']) {
+          const original = english['wekan-fi-text-' + id];
+          assert.ok(report(original) && localized.get(target).body.includes(report(original)), name + ' ' + id);
+          check(report(original), localized, name, target);
+          check(original, localized, name, target);
+        }
+      }
       const credit = translator(dictionary, hall);
       const hallText = localized.get(hall).body;
       const rating = [

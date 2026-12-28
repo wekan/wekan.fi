@@ -497,6 +497,14 @@
     "1000 newest entries per user and board": "1000 последних записей для каждого пользователя и доски",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "до удаления учётной записи — записи адресов входа (365 дней (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "до удаления учётной записи",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "как в разделе «Вложения» (ATTACHMENTS_RETENTION_DAYS (Административная Панель / Вложения / Срок хранения))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "как в разделе «Вложения» (ATTACHMENTS_RETENTION_DAYS (Административная Панель / Вложения / Срок хранения))",
+    "until the board is deleted": "до удаления доски",
+    "until deleted (not removed with the board)": "до удаления (не удаляется вместе с доской)",
+    "card lifetime; invoiced entries kept": "пока существует карточка — записи, включённые в счёт, сохраняются",
+    "until deleted (kept after the board is deleted: invoices are records)": "до удаления (не удаляется вместе с доской, счета являются учётными документами)",
+    "until deleted (no cleanup found)": "до удаления (автоматическая очистка не найдена)",
+    "until a board admin changes it": "до изменения администратором доски",
+    "until deleted by the member, or with the board": "до удаления участником или вместе с доской",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "пока существует доска — после удаления доски расходы, включённые в счёт, сохраняются для учёта"
   }
 }

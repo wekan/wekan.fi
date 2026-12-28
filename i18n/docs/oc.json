@@ -452,6 +452,14 @@
     "1000 newest entries per user and board": "las 1000 entradas mai recentas per utilizaire e tablèu",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "fins a la supression del compte — enregistraments de las adreças de connexion (365 jorns (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "fins a la supression del compte",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "coma dins «Pèças jonchas» (ATTACHMENTS_RETENTION_DAYS (Interfàcia d’admin / Pèças jonchas / Conservacion))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "coma dins «Pèças jonchas» (ATTACHMENTS_RETENTION_DAYS (Interfàcia d’admin / Pèças jonchas / Conservacion))",
+    "until the board is deleted": "fins a la supression del tablèu",
+    "until deleted (not removed with the board)": "fins a la supression (se suprimís pas amb lo tablèu)",
+    "card lifetime; invoiced entries kept": "tant que la ficha existís — las entradas facturadas son conservadas",
+    "until deleted (kept after the board is deleted: invoices are records)": "fins a la supression (se suprimís pas amb lo tablèu, las facturas son de pèças comptablas)",
+    "until deleted (no cleanup found)": "fins a la supression (cap de netejatge automatic trobat)",
+    "until a board admin changes it": "fins que l'administrator del tablèu o modifique",
+    "until deleted by the member, or with the board": "fins a la supression pel membre o amb lo tablèu",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "tant que lo tablèu existís — las despensas facturadas son conservadas coma justificatius après la supression del tablèu"
   }
 }

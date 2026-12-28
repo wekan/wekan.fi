@@ -452,6 +452,14 @@
     "1000 newest entries per user and board": "1000 najnovijih zapisa po korisniku i ploči",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "do brisanja računa — zapisi adresa prijave (365 dana (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "do brisanja računa",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kao u odjeljku „Prilozi“ (ATTACHMENTS_RETENTION_DAYS (Administratorski panel / Prilozi / Zadržavanje))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kao u odjeljku „Prilozi“ (ATTACHMENTS_RETENTION_DAYS (Administratorski panel / Prilozi / Zadržavanje))",
+    "until the board is deleted": "do brisanja ploče",
+    "until deleted (not removed with the board)": "do brisanja (ne briše se s pločom)",
+    "card lifetime; invoiced entries kept": "dok postoji kartica — fakturisane stavke se čuvaju",
+    "until deleted (kept after the board is deleted: invoices are records)": "do brisanja (ne briše se s pločom, fakture su dokumenti za evidenciju)",
+    "until deleted (no cleanup found)": "do brisanja (nije pronađeno automatsko čišćenje)",
+    "until a board admin changes it": "dok administrator ploče ne promijeni podatke",
+    "until deleted by the member, or with the board": "do brisanja od strane člana ili zajedno s pločom",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "dok postoji ploča — fakturisani troškovi ostaju u evidenciji nakon brisanja ploče"
   }
 }

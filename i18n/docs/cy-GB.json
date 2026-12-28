@@ -453,6 +453,14 @@
     "1000 newest entries per user and board": "y 1000 cofnod diweddaraf fesul defnyddiwr a bwrdd",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "nes dileu'r cyfrif — cofnodion cyfeiriadau mewngofnodi (365 diwrnod (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "nes dileu'r cyfrif",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "fel yn “Ymlyniadau” (ATTACHMENTS_RETENTION_DAYS (Panel Gweinyddol / Ymlyniadau / Cadw))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "fel yn “Ymlyniadau” (ATTACHMENTS_RETENTION_DAYS (Panel Gweinyddol / Ymlyniadau / Cadw))",
+    "until the board is deleted": "nes dileu'r bwrdd",
+    "until deleted (not removed with the board)": "hyd nes y caiff ei ddileu (ni chaiff ei ddileu gyda'r bwrdd)",
+    "card lifetime; invoiced entries kept": "tra bo y cerdyn yn bodoli — cedwir cofnodion sydd ar anfoneb",
+    "until deleted (kept after the board is deleted: invoices are records)": "hyd nes y caiff ei ddileu (ni chaiff ei ddileu gyda'r bwrdd, mae anfonebau'n gofnodion cyfrifyddu)",
+    "until deleted (no cleanup found)": "hyd nes y caiff ei ddileu (ni chanfuwyd glanhau awtomatig)",
+    "until a board admin changes it": "nes i weinyddwr y bwrdd ei newid",
+    "until deleted by the member, or with the board": "nes i'r aelod ei ddileu neu nes dileu'r bwrdd",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "tra bo'r bwrdd yn bodoli — cedwir treuliau sydd ar anfoneb fel cofnodion ar ôl dileu'r bwrdd"
   }
 }

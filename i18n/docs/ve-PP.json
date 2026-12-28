@@ -450,6 +450,14 @@
     "1000 newest entries per user and board": "1000 udembad kirjutust kaiku kävutajal da laudal",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "tilin pühkmisehe sai — sisemizen adresoiden kirjutused (365 päiväd (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "tilin pühkmisehe sai",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kut «Tartutadud failad» (ATTACHMENTS_RETENTION_DAYS (Administratoran panel’ / Tartutadud failad / Retensi))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kut «Tartutadud failad» (ATTACHMENTS_RETENTION_DAYS (Administratoran panel’ / Tartutadud failad / Retensi))",
+    "until the board is deleted": "laudan pühkmisehe sai",
+    "until deleted (not removed with the board)": "pühkmisehe sai (ei pühkita laudan kel)",
+    "card lifetime; invoiced entries kept": "kunnes kart om — laskuhu pandud kirjutused kaittas",
+    "until deleted (kept after the board is deleted: invoices are records)": "pühkmisehe sai (ei pühkita laudan kel, laskud oma lugun dokumentad)",
+    "until deleted (no cleanup found)": "pühkmisehe sai (avtomatišt puhtastust ei löutud)",
+    "until a board admin changes it": "laudan hoitajan toižetusenhe sai",
+    "until deleted by the member, or with the board": "ühtnikan pühkmisehe sai vai laudan kel",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "kunnes laud om — laskuhu pandud kulud kaittas dokumentoina laudan pühkmisen jäl'ghe"
   }
 }

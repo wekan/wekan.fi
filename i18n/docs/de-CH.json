@@ -723,6 +723,14 @@
     "1000 newest entries per user and board": "die 1000 neuesten Einträge pro Benutzer und Board",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "bis zur Löschung des Kontos — Einträge zu Anmeldeadressen (365 Tage (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "bis zur Löschung des Kontos",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "wie unter „Anhänge“ (ATTACHMENTS_RETENTION_DAYS (Administration / Anhänge / Aufbewahrung))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "wie unter „Anhänge“ (ATTACHMENTS_RETENTION_DAYS (Administration / Anhänge / Aufbewahrung))",
+    "until the board is deleted": "bis zur Löschung des Boards",
+    "until deleted (not removed with the board)": "bis zur Löschung (wird beim Löschen des Boards beibehalten)",
+    "card lifetime; invoiced entries kept": "solange die Karte besteht — abgerechnete Einträge bleiben erhalten",
+    "until deleted (kept after the board is deleted: invoices are records)": "bis zur Löschung (wird beim Löschen des Boards beibehalten, Rechnungen sind Belege)",
+    "until deleted (no cleanup found)": "bis zur Löschung (keine automatische Bereinigung gefunden)",
+    "until a board admin changes it": "bis ein Board-Administrator die Einstellung ändert",
+    "until deleted by the member, or with the board": "bis das Mitglied den Eintrag oder jemand das Board löscht",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "solange das Board besteht — abgerechnete Ausgaben bleiben nach dem Löschen des Boards als Belege erhalten"
   }
 }

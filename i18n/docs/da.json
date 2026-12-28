@@ -451,6 +451,14 @@
     "1000 newest entries per user and board": "de 1000 seneste poster pr. bruger og tavle",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "indtil kontoen slettes — poster med loginadresser (365 dage (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "indtil kontoen slettes",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "som under »Vedhæftninger« (ATTACHMENTS_RETENTION_DAYS (Administrationspanel / Vedhæftninger / Opbevaring))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "som under »Vedhæftninger« (ATTACHMENTS_RETENTION_DAYS (Administrationspanel / Vedhæftninger / Opbevaring))",
+    "until the board is deleted": "indtil tavlen slettes",
+    "until deleted (not removed with the board)": "indtil sletning (slettes ikke sammen med tavlen)",
+    "card lifetime; invoiced entries kept": "så længe kortet findes — fakturerede poster bevares",
+    "until deleted (kept after the board is deleted: invoices are records)": "indtil sletning (slettes ikke sammen med tavlen, fakturaer er regnskabsbilag)",
+    "until deleted (no cleanup found)": "indtil sletning (ingen automatisk oprydning fundet)",
+    "until a board admin changes it": "indtil en tavleadministrator ændrer det",
+    "until deleted by the member, or with the board": "indtil medlemmet sletter det, eller tavlen slettes",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "så længe tavlen findes — fakturerede udgifter bevares som bilag efter sletning af tavlen"
   }
 }

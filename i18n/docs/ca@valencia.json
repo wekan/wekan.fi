@@ -449,6 +449,14 @@
     "1000 newest entries per user and board": "les 1000 entrades més recents per usuari i tauler",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "fins que se suprimeixi el compte — registres d'adreces d'inici de sessió (365 dies (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "fins que se suprimeixi el compte",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "com a «Adjunts» (ATTACHMENTS_RETENTION_DAYS (Tauler d'administració / Adjunts / Retenció))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "com a «Adjunts» (ATTACHMENTS_RETENTION_DAYS (Tauler d'administració / Adjunts / Retenció))",
+    "until the board is deleted": "fins que se suprimeixi el tauler",
+    "until deleted (not removed with the board)": "fins que se suprimeixi (no se suprimeix amb el tauler)",
+    "card lifetime; invoiced entries kept": "mentre existeixi la fitxa — es conserven les entrades facturades",
+    "until deleted (kept after the board is deleted: invoices are records)": "fins que se suprimeixi (no se suprimeix amb el tauler, les factures són documents comptables)",
+    "until deleted (no cleanup found)": "fins que se suprimeixi (no s'ha trobat cap neteja automàtica)",
+    "until a board admin changes it": "fins que ho canviï un administrador del tauler",
+    "until deleted by the member, or with the board": "fins que ho suprimeixi el membre o se suprimeixi el tauler",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "mentre existeixi el tauler — les despeses facturades es conserven com a justificants després de suprimir el tauler"
   }
 }

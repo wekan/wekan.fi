@@ -489,6 +489,14 @@
     "1000 newest entries per user and board": "de 1000 nieuwste vermeldingen per gebruiker en bord",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "tot verwijdering van het account — registraties van aanmeldadressen (365 dagen (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "tot verwijdering van het account",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "zoals bij ‘Bijlagen’ (ATTACHMENTS_RETENTION_DAYS (Administrator paneel / Bijlagen / Bewaartermijn))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "zoals bij ‘Bijlagen’ (ATTACHMENTS_RETENTION_DAYS (Administrator paneel / Bijlagen / Bewaartermijn))",
+    "until the board is deleted": "tot verwijdering van het bord",
+    "until deleted (not removed with the board)": "tot verwijdering (wordt niet met het bord verwijderd)",
+    "card lifetime; invoiced entries kept": "zolang de kaart bestaat — gefactureerde posten blijven bewaard",
+    "until deleted (kept after the board is deleted: invoices are records)": "tot verwijdering (wordt niet met het bord verwijderd, facturen zijn boekhoudstukken)",
+    "until deleted (no cleanup found)": "tot verwijdering (geen automatische opschoning gevonden)",
+    "until a board admin changes it": "tot een bordbeheerder dit wijzigt",
+    "until deleted by the member, or with the board": "tot het lid dit verwijdert of het bord wordt verwijderd",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "zolang het bord bestaat — gefactureerde kosten blijven na verwijdering van het bord als bewijsstukken bewaard"
   }
 }

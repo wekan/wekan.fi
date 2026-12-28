@@ -453,6 +453,14 @@
     "1000 newest entries per user and board": "1000 uusimat kirjet kasutaja ja tahvli kohta",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "kuni konto kustutamiseni — sisselogimisaadresside kirjed (365 päeva (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "kuni konto kustutamiseni",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "nagu jaotises „Lisad“ (ATTACHMENTS_RETENTION_DAYS (Administraatori paneel / Lisad / Säilitamine))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "nagu jaotises „Lisad“ (ATTACHMENTS_RETENTION_DAYS (Administraatori paneel / Lisad / Säilitamine))",
+    "until the board is deleted": "kuni tahvli kustutamiseni",
+    "until deleted (not removed with the board)": "kuni kustutamiseni (ei kustutata koos tahvliga)",
+    "card lifetime; invoiced entries kept": "kuni kaart on olemas — arvele kantud kirjed säilitatakse",
+    "until deleted (kept after the board is deleted: invoices are records)": "kuni kustutamiseni (ei kustutata koos tahvliga, arved on raamatupidamisdokumendid)",
+    "until deleted (no cleanup found)": "kuni kustutamiseni (automaatset puhastust ei leitud)",
+    "until a board admin changes it": "kuni tahvli haldur seda muudab",
+    "until deleted by the member, or with the board": "kuni liige selle kustutab või tahvel kustutatakse",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "kuni tahvel on olemas — arvele kantud kulud säilitatakse pärast tahvli kustutamist raamatupidamises"
   }
 }

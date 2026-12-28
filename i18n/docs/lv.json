@@ -454,6 +454,14 @@
     "1000 newest entries per user and board": "1000 jaunākie ieraksti katram lietotājam un tāfelei",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "līdz konta dzēšanai — pieteikšanās adrešu ieraksti (365 dienas (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "līdz konta dzēšanai",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kā sadaļā “Faili” (ATTACHMENTS_RETENTION_DAYS (Administratora panelis / Faili / Glabāšana))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kā sadaļā “Faili” (ATTACHMENTS_RETENTION_DAYS (Administratora panelis / Faili / Glabāšana))",
+    "until the board is deleted": "līdz tāfeles dzēšanai",
+    "until deleted (not removed with the board)": "līdz dzēšanai (netiek dzēsts kopā ar tāfeli)",
+    "card lifetime; invoiced entries kept": "kamēr pastāv kartīte — rēķinā iekļautie ieraksti tiek saglabāti",
+    "until deleted (kept after the board is deleted: invoices are records)": "līdz dzēšanai (netiek dzēsts kopā ar tāfeli, rēķini ir grāmatvedības dokumenti)",
+    "until deleted (no cleanup found)": "līdz dzēšanai (automātiska tīrīšana nav atrasta)",
+    "until a board admin changes it": "līdz tāfeles administrators to maina",
+    "until deleted by the member, or with the board": "līdz dalībnieks to izdzēš vai tiek dzēsta tāfele",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "kamēr pastāv tāfele — rēķinā iekļautie izdevumi pēc tāfeles dzēšanas tiek saglabāti uzskaitei"
   }
 }

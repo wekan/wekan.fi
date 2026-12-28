@@ -452,6 +452,14 @@
     "1000 newest entries per user and board": "1000 nýggjastu skrásetingarnar fyri hvønn brúkara og hvørja talvu",
     "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "til kontoan verður strikað — skrásetingar av innritingarbústaðum (365 dagar (LOGIN_ADDRESS_RETENTION_DAYS))",
     "until account erasure": "til kontoan verður strikað",
-    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "sum undir „Viðheft“ (ATTACHMENTS_RETENTION_DAYS (Umsitaraborð / Viðheft / Varðveiting))"
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "sum undir „Viðheft“ (ATTACHMENTS_RETENTION_DAYS (Umsitaraborð / Viðheft / Varðveiting))",
+    "until the board is deleted": "til talvan verður strikað",
+    "until deleted (not removed with the board)": "til tað verður strikað (verður ikki strikað saman við talvuni)",
+    "card lifetime; invoiced entries kept": "so leingi kortið er til — faktureraðar skrásetingar verða goymdar",
+    "until deleted (kept after the board is deleted: invoices are records)": "til tað verður strikað (verður ikki strikað saman við talvuni, rokningar eru skjøl)",
+    "until deleted (no cleanup found)": "til tað verður strikað (eingin sjálvvirkandi upprudding funnin)",
+    "until a board admin changes it": "til ein talvufyrisitari broytir tað",
+    "until deleted by the member, or with the board": "til limurin strikar tað ella talvan verður strikað",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "so leingi talvan er til — faktureraðar útreiðslur verða goymdar sum skjøl eftir at talvan er strikað"
   }
 }
