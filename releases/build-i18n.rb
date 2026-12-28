@@ -81,6 +81,12 @@ def build_translations(output)
       next if translation.strip.empty? || translation == source
       variants.fetch(source.downcase, []).each { |text| dictionary[text] ||= translation }
     end
+    # A linked menu name can split a sentence before “choose”. Prefer the
+    # translator's mid-sentence wording when case folding copied “Choose”.
+    if dictionary["choose"] == dictionary["Choose"] && dictionary["choose"] &&
+       dictionary[", choose"]&.start_with?(", ")
+      dictionary["choose"] = dictionary[", choose"].delete_prefix(", ")
+    end
     guide = "i18n/docs/#{name}.json"
     if File.file?(guide)
       dictionary["__docs"] = JSON.parse(File.read(guide))

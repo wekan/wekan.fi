@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate documentation folder introductions, related page links and security advisory headings across European languages. Test English and translated searches for both documentation and advisories. Thanks to xet7.
+
 - Translate Excel export steps, workbook layout and worksheet naming rules in European guides. Keep file extensions and translated text together in search results. Thanks to xet7.
 
 - Translate the All Boards export menu, ZIP contents, membership requirements and skipped board instructions across European guides. Keep format names and file extensions searchable in context. Thanks to xet7.

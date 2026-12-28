@@ -145,6 +145,26 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      assert.equal(guide('choose'), guide(', choose').replace(/^, /u, ''), name);
+      assert.ok(localized.get(formats + 'Kanri/').body.includes('JSON ' + guide('choose') + ' Kanri'), name);
+      const folderPage = '/docs/Features/Date/';
+      const folder = translator(dictionary, folderPage);
+      const folderIntro = folder('The main page of the ') + 'docs/Features/Date' +
+        folder(' folder: it lists what the folder holds.');
+      check(folderIntro, localized, name, folderPage);
+      check('The main page of the docs/Features/Date folder', localized, name, folderPage);
+      const reportPage = '/hall-of-fame/adminfieldbleed/';
+      const report = translator(dictionary, reportPage);
+      const sourceLink = 'Source fix and regression tests';
+      for (const label of ['Detection', 'Verification', sourceLink]) {
+        assert.ok(report(label) && localized.get(reportPage).body.includes(report(label)), name + ' ' + label);
+      }
+      check(report(sourceLink), localized, name, reportPage);
+      check(sourceLink, localized, name, reportPage);
+      const followUp = 'Follow-up fixes (2026-10-02)';
+      const assigned = '/hall-of-fame/assignedbleed/';
+      const followUpHeading = translator(dictionary, assigned)(followUp);
+      assert.ok(followUpHeading?.endsWith('(2026-10-02)') && localized.get(assigned).body.includes(followUpHeading), name);
       for (const [page, source] of importHeadings) {
         const heading = translator(dictionary, page)(source);
         assert.ok(heading && heading !== source, name + ' missing ' + source);
