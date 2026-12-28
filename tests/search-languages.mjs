@@ -502,6 +502,20 @@ try {
       }
       check(report(sourceLink), localized, name, reportPage);
       check(sourceLink, localized, name, reportPage);
+      for (const [slug, source] of [
+        ['avatarmimebleed', '(CVE requested) was reported by'],
+        ['templatepointerbleed', 'How the fix works'],
+        ['templatepointerbleed', 'Moderate severity. Fix prepared for the upcoming release.'],
+        ['readonlybleed', 'Did send detailed report!'],
+        ['tokenbleed', 'Did send detailed report with PoC!'],
+        ['clonebleed', 'Did send detailed report with full PoC!'],
+      ]) {
+        const path = '/hall-of-fame/' + slug + '/';
+        const translated = translator(dictionary, path)(source);
+        assert.ok(translated && localized.get(path).body.includes(translated), name + ' ' + source);
+        check(translated, localized, name, path);
+        check(source, localized, name, path);
+      }
       const followUp = 'Follow-up fixes (2026-10-02)';
       const assigned = '/hall-of-fame/assignedbleed/';
       const followUpHeading = translator(dictionary, assigned)(followUp);

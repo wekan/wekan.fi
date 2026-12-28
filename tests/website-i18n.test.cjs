@@ -466,6 +466,10 @@ test('European Hall of Fame pages keep advisory names and CVE identifiers', asyn
     'upcoming WeKan release', 'Fixed at', 'Responsible Security Disclosure by',
     'Source fix and regression coverage', 'Vulnerability name', 'Responsible Security Disclosure',
     'CVE Hall of Fame', 'WeKan — CVE Hall of Fame', 'Stars', 'Process', 'Vulnerabilities',
+    '(CVE requested) was reported by', 'How the fix works',
+    'Moderate severity. Fix prepared for the upcoming release.',
+    'Did send detailed report!', 'Did send detailed report with PoC!',
+    'Did send detailed report with full PoC!',
   ];
   const tested = new Set();
   for (const [tag, [name]] of Object.entries(locales)) {
@@ -474,10 +478,13 @@ test('European Hall of Fame pages keep advisory names and CVE identifiers', asyn
     const {nodes} = await render([tag], null, page, [...labels, title, 'CVE-2025-1234', title]);
     for (const [i, source] of labels.entries()) {
       assert.notEqual(nodes[i].data, source, name + ' missing ' + source);
+      assert.equal(nodes[i].data.includes('PoC'), source.includes('PoC'), name + ' ' + source);
       for (const term of ['WeKan', 'CVE']) {
         if (source.includes(term)) assert.ok(nodes[i].data.includes(term), name + ' ' + source);
       }
     }
+    const reports = nodes.slice(labels.length - 3, labels.length).map(node => node.data);
+    assert.equal(new Set(reports).size, 3, name + ' must distinguish the three report types');
     assert.equal(nodes.at(-3).data, 'WeKan — ' + JSON.parse(read('i18n/' + name + '.json'))['Hall of Fame'] + ' / AdminBleed');
     assert.equal(nodes.at(-2).data, 'CVE-2025-1234');
     assert.equal(nodes.at(-1).data, title);

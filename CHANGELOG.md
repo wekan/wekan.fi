@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate recurring Hall of Fame reporter credits, severity, report details and fix headings in 88 European language variants. Check all six phrases in English and translated search results. Thanks to xet7.
+
 - Show a REST import request for each of Asana, GitLab, Jira, Nextcloud Deck and OpenProject. Translate the instructions in 88 European language variants and check field names in each translation. Thanks to xet7.
 
 - Clarify attachment credentials, storage and failed downloads in five import guides across 88 European language variants. Distinguish the Nextcloud Deck redirect policy. Thanks to xet7.
