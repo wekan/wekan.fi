@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate how to remove and reorder bookmark tiles and open the bookmarks menu in 88 European language variants. Use the command to open a menu in this guide and check both instructions in search. Thanks to xet7.
+
 - Translate the steps for starring a board or page and the headings for opening and managing bookmarks in all 88 European language variants. Keep the space before a Neapolitan article starting with an apostrophe. Test the localized tooltip and bilingual search. Thanks to xet7.
 
 - Complete the bookmark search instructions in the remaining 62 European language variants and test the search steps in both languages across all 88 European catalogs. Thanks to xet7.

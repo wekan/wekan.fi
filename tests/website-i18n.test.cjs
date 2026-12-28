@@ -885,3 +885,28 @@ test('European guides translate the three steps for starring a board and separat
     assert.match(t(fragments[3]), /^ [’']?\p{L}/u, name);
   }
 });
+
+test('European bookmark tiles and website instructions use the local command to open a menu', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const html = read(page.slice(1) + 'index.html');
+  const tiles = html.split('<strong>Manage the bookmark tiles</strong>')[1].split('</ol>')[0];
+  const caret = html.split('id="save-and-open-a-site">')[1].split('<li>')[1].split('</li>')[0];
+  const parts = (tiles + caret).split(/<[^>]+>/u).map(part => part.trim().replace(/\s+/gu, ' ')).filter(Boolean);
+  assert.equal(parts.length, 8);
+  assert.equal(parts[1], 'All Boards / Bookmarks');
+  assert.equal(parts[6], 'Bookmarks');
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const dict = JSON.parse(read('i18n/' + name + '.json'));
+    const t = translator(dict, page);
+    for (const part of parts) assert.ok(t(part), name + ' ' + part);
+    assert.equal(t('Open '), dict.__docs[page].Open + ' ', name);
+    assert.ok(t(parts[2]).startsWith('. '), name);
+    if (name === 'fi' || name === 'el') {
+      assert.equal(t('Open'), name === 'fi' ? 'Avaa' : 'Ανοίξτε');
+      assert.notEqual(translator(dict, '/docs/')('Open'), t('Open'));
+    }
+  }
+});
