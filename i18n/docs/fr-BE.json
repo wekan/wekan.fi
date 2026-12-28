@@ -252,5 +252,15 @@
   "/docs/Features/Swimlanes/Select-Color/": {
     "Open the board in the": "Ouvrez le tableau dans la vue",
     "view.": "."
+  },
+  "/docs/Features/Pages/Starred/": {
+    "Open the": "Ouvrez le menu",
+    "menu. Choose": ". Choisissez",
+    "to open the full page (": "pour ouvrir la page complète (",
+    "). Search stays at the top as you scroll in either view. A short menu grows to fit its bookmarks. When the menu would overflow, it fills the screen and shows as many columns as fit. Scroll down for more bookmarks.": "). Le champ de recherche reste visible en haut lorsque vous faites défiler le menu ou la page. Le menu grandit avec le nombre de marque-pages. Si la place manque, il occupe tout l’écran et affiche autant de colonnes que possible. Faites défiler le menu vers le bas pour voir la suite.",
+    "Type part of a name or address in": "Saisissez une partie du nom ou de l’adresse dans le champ",
+    "and press": "et appuyez sur",
+    ", just as in Admin Panel → People. For example, enter": ", comme dans Panneau d'administration → Personne. Saisissez par exemple",
+    "to find bookmarks on that server. The search ignores case and treats punctuation literally. It includes bookmarks inside closed folders and bookmarks you have yet to scroll to. Clear the field to return to the previous folder view.": "pour trouver les marque-pages de ce serveur. La recherche ne distingue pas les majuscules des minuscules et traite la ponctuation au sens littéral. Elle inclut les marque-pages des dossiers fermés et ceux que vous n’avez pas encore fait défiler à l’écran. Videz le champ pour revenir à la vue précédente des dossiers."
   }
 }

@@ -888,5 +888,16 @@
   "/docs/Features/Swimlanes/Select-Color/": {
     "Open the board in the": "Avaa taulu näkymässä",
     "view.": "."
+  },
+  "/docs/Features/Pages/Starred/": {
+    "Open the": "Avaa valikko",
+    "menu. Choose": ". Valitse",
+    "to open the full page (": "avataksesi koko sivun (",
+    "). Search stays at the top as you scroll in either view. A short menu grows to fit its bookmarks. When the menu would overflow, it fills the screen and shows as many columns as fit. Scroll down for more bookmarks.": "). Hakukenttä pysyy ylhäällä, kun vierität valikkoa tai sivua. Valikko kasvaa kirjanmerkkien määrän mukaan. Kun tila loppuu, valikko täyttää näytön ja näyttää niin monta saraketta kuin näytölle mahtuu. Näet lisää kirjanmerkkejä vierittämällä alaspäin.",
+    "Type part of a name or address in": "Kirjoita osa nimestä tai osoitteesta kenttään",
+    "and press": "ja paina",
+    ", just as in Admin Panel → People. For example, enter": ", kuten kohdassa Hallintapaneeli → Ihmiset. Kirjoita esimerkiksi",
+    "to find bookmarks on that server. The search ignores case and treats punctuation literally. It includes bookmarks inside closed folders and bookmarks you have yet to scroll to. Clear the field to return to the previous folder view.": "löytääksesi kyseisen palvelimen kirjanmerkit. Haku ei erottele isoja ja pieniä kirjaimia. Välimerkit haetaan sellaisinaan. Haku kattaa myös suljetuissa kansioissa olevat kirjanmerkit ja ne, joiden kohdalle et ole vielä vierittänyt. Palaa aiempaan kansionäkymään tyhjentämällä kenttä.",
+    "Enter": "Enter-näppäintä"
   }
 }

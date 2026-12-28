@@ -837,3 +837,31 @@ test('European action steps preserve the menu icon and scope commands to the rel
   assert.equal(translator(sample, root + 'Cards/QR-Code/')('Click'), 'Napsauta');
   assert.equal(translator(sample, root + 'Cards/')('Click'), 'Napsautus');
 });
+
+test('European bookmark headings preserve product names and search instructions keep the menu path', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="find-a-bookmark">')[1].split('<h2 id="personal-website-bookmarks">')[0];
+  const text = section.split(/<[^>]+>/u).map(part => part.trim().replace(/\s+/gu, ' '));
+  assert.ok(text.includes('kanban.example.org') && text.includes('/starred-items'));
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const t = translator(dictionary, page);
+    for (const heading of ['Find a bookmark', 'Personal website bookmarks', 'Save and open a site',
+      'Open videos, maps and shared documents', 'Organize bookmarks', 'Delete all bookmarks']) {
+      assert.ok(t(heading), name + ' ' + heading);
+    }
+    assert.match(t('Preview another WeKan server'), /WeKan/u, name);
+    assert.match(t('Exchange bookmarks with Firefox or Chrome'), /Firefox.*Chrome/u, name);
+    if (!/^(?:cs|de|es|fi|fr|it|nl|pl|pt|ru|sv|uk|vl)(?:[-_]|$)/u.test(name)) continue;
+    for (const part of text) {
+      if (!part || ['Enter', '/starred-items', 'kanban.example.org'].includes(part)) continue;
+      assert.ok(t(part), name + ' ' + part);
+    }
+    assert.ok(t(', just as in Admin Panel → People. For example, enter').includes(t('Admin Panel → People')), name);
+    assert.equal(t(' menu. Choose ').charAt(0), '.', name);
+    assert.ok(t('to open the full page (').endsWith('('), name);
+  }
+});

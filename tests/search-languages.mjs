@@ -191,6 +191,14 @@ try {
         check(text, localized, name, target);
         check(phrase, localized, name, target);
       }
+      const bookmarks = '/docs/Features/Pages/Starred/';
+      const bookmarkText = translator(dictionary, bookmarks);
+      for (const phrase of ['Find a bookmark', 'Exchange bookmarks with Firefox or Chrome']) {
+        const label = bookmarkText(phrase);
+        assert.ok(label && localized.get(bookmarks).body.includes(label), name + ' ' + phrase);
+        check(label, localized, name, bookmarks);
+        check(phrase, localized, name, bookmarks);
+      }
       const watch = '/docs/Features/Cards/Watch-Star/';
       const cardStep = translator(dictionary, watch);
       for (const phrase of ['Watch a card:', 'Watchers of a card receive notifications of its activities.']) {
