@@ -715,6 +715,19 @@ try {
       check('The main page of the docs/Features/Date folder', localized, name, folderPage);
       const field = translator(dictionary, inventory);
       const inventoryText = localized.get(inventory).body;
+      const inventoryTitle = 'Personal-data inventory';
+      assert.ok(localized.get(inventory).title.includes(field(inventoryTitle)), name + ' inventory title');
+      check(field(inventoryTitle), localized, name, inventory);
+      check(inventoryTitle, localized, name, inventory);
+      const gaps = 'Erasure gaps';
+      const noGaps = english['wekan-fi-text-50abe7e3047526b30166'];
+      const healthRef = 'Art. 9 special category):';
+      assert.deepEqual(field(noGaps).match(/\d+/gu), ['0'], name);
+      assert.deepEqual(field(healthRef).match(/\d+/gu), ['9'], name);
+      check(field(gaps) + ' ' + field(noGaps), localized, name, inventory);
+      check(gaps + ' ' + noGaps, localized, name, inventory);
+      check(field(healthRef) + ' workloadAbsences', localized, name, inventory);
+      check(healthRef + ' workloadAbsences', localized, name, inventory);
       const categoryIntro = english['wekan-fi-text-1b49e3af76763df4e7f4'];
       const erasureOptions = english['wekan-fi-text-a6bb722903a467f0dc60'];
       const legend = translate => translate(categoryIntro) + ' ' + translate('health') + ', ' +
