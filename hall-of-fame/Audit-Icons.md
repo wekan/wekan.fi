@@ -74,6 +74,7 @@ Star methodology: [Audit-Stars.md](Audit-Stars.md).
 | CursorBleed | `fa-database`, `fa-search`, `fa-eye` | database + search + eye | 2 |
 | CustomFieldBleed | `fa-table`, `fa-pencil`, `fa-unlock` | table + pencil + unlock | 2 |
 | DUEBleed | `fa-calendar`, `fa-user`, `fa-eye` | calendar + user + eye | 2 |
+| ImportAvatarBleed | `fa-user-circle`, `fa-upload` | imported profile picture | 2 |
 | MarkupBleed | `fa-code`, `fa-clock-o` | HTML conversion time | 2 |
 | SharedFieldBleed | `fa-table`, `fa-share-alt` | shared custom field | 2 |
 | OidcEmailBleed | `fa-sign-in`, `fa-envelope` | sign-in + envelope | 2 |

@@ -73,6 +73,7 @@ because they are missing from the public catalogue.
 | Entry | Date | Previous | Current | GHSA evidence | Reason / remaining review |
 | --- | --- | ---: | ---: | --- | --- |
 | HistoryScopeBleed (follow-up) | 2026-12-26 | - | 5 | [GHSA-hch8-69p8-ph6v](https://github.com/wekan/wekan/security/advisories/GHSA-hch8-69p8-ph6v) | kats1123 supplied a reproduction and suggested a fix. |
+| ImportAvatarBleed | 2026-12-28 | - | 5 | Pending disclosure | carfeii supplied a reproduction and suggested a fix. |
 | MarkupBleed | 2026-12-27 | - | 5 | GHSA-2xrc-qvc2-7989 | salemalem supplied a reproduction and suggested a fix. |
 | SharedFieldBleed | 2026-12-27 | - | 5 | Pending disclosure | carfeii supplied a reproduction and suggested a fix. |
 | OidcEmailBleed | 2026-12-25 | - | 5 | [GHSA-p623-hwv9-mjfj](https://github.com/wekan/wekan/security/advisories/GHSA-p623-hwv9-mjfj) | inanna-malick supplied a reproduction and suggested a fix. |
