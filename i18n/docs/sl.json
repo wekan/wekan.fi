@@ -69,7 +69,9 @@
     "Compacting the database": "Stiskanje zbirke podatkov",
     "Back up the database first.": "Najprej ustvarite varnostno kopijo zbirke podatkov.",
     "Leave enough free space for a second copy. Writes pause during compaction.": "Pustite dovolj prostora za drugo kopijo. Med stiskanjem je pisanje začasno ustavljeno.",
-    "Organization administrators can back up only the boards of the organizations they manage.": "Skrbniki organizacij lahko varnostno kopirajo samo table organizacij, ki jih upravljajo."
+    "Organization administrators can back up only the boards of the organizations they manage.": "Skrbniki organizacij lahko varnostno kopirajo samo table organizacij, ki jih upravljajo.",
+    "A dark overlay keeps the title readable on the board tile.": "Temna plast olajša branje naslova na ploščici table.",
+    "Each section has its own address to bookmark or share. Opening that address still requires access to the board.": "Vsak razdelek ima svoj naslov, ki ga lahko shranite med zaznamke ali delite z drugimi. Za odpiranje naslova še vedno potrebujete dostop do table."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Sprejme datoteke, mape z datotekami ali več",

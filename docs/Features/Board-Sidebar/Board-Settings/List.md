@@ -2,11 +2,7 @@
 
 ## What it is
 
-The board-wide settings of lists, for a board administrator: whether lists may
-be dragged, whether their width may be resized, whether all lists have the same
-width, which Scrum field a list shows, and the board's Kanban flow policies -
-list policies, lists split into Doing and Done, the commitment point and a WIP
-limit per person.
+List holds the board-wide list settings: whether lists can be dragged, whether their width can be resized, whether every list has the same width, and the Scrum field a list shows. It also turns on the Kanban flow policies: list policies, lists split into Doing and Done, a commitment point and a WIP limit per person.
 
 ## Read more
 
@@ -18,6 +14,8 @@ limit per person.
 - [Flow policies](../../Lists/Flow-Policies.md)
 
 ## How to use it
+
+Tick the switches you need; the Draggable checkbox is in the table at the top. With resizing allowed, drag the handle between lists to change a width. A flow policy row appears only when that feature is turned on for the site, and once on, its details are set from each list's own menu.
 
 **Lock list widths, or give every list the same width:**
 

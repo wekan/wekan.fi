@@ -4,13 +4,11 @@
 
 ## What it is
 
-Custom fields are a board's own extra fields for its cards, beside the
-built-in title, dates, members and labels: a release version, a budget, a
-customer, a checkbox, a choice from a list. A board member who may change
-the board defines a field
-once for the board - its name and type - and then each card can carry a
-value for it, shown on the opened card and, when chosen, on the minicard.
-Number and date fields can also be summed or ranged at the top of each list.
+Custom fields are the board's own extra fields for its cards, beside the built-in ones: a version, a budget, a customer, a checkbox or a choice from a list. They are defined once for the board, and each card can then carry its own value.
+
+[Custom Fields](Settings.md) → **Settings**
+
+List headers can display sums for numbers and ranges for dates.
 
 ## Read more
 
@@ -32,6 +30,8 @@ Number and date fields can also be summed or ranged at the top of each list.
 See other feature for description of Custom [Customize Translations](../../Translations/Customize-Translations.md)
 
 ## How to use it
+
+Here you choose which of the board's custom fields this card uses and fill in their values. New fields are created in Board Settings / Card, in the Custom Fields section, by choosing a name and a type such as Text, Number, Date, Dropdown, Checkbox or Currency. A field can be shown on the minicard too, and number fields can be summed at the top of each list.
 
 The screenshots below are from an older WeKan; the steps under each are the
 current menus.

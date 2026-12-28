@@ -2,12 +2,9 @@
 
 ## What it is
 
-Card menu (☰ in the opened card's header, **Card Actions**) → **Link to
-board** puts a [linked card](Linked-Cards.md) of this card on another,
-existing board ([#4281](https://github.com/wekan/wekan/issues/4281);
-`linkCardToBoardPopup` in `client/components/cards/cardDetails.jade`). The card
-then shows on both boards: the original stays where it is, and the link shows
-its content where you put it.
+Link to board puts a linked card of this card on another existing board. The card then shows on both boards: the original stays where it is, and the link shows its content where you put it.
+
+The original stays on its board. The [linked card](Linked-Cards.md) displays its content on the destination board ([#4281](https://github.com/wekan/wekan/issues/4281), `linkCardToBoardPopup` in `client/components/cards/cardDetails.jade`).
 
 ## Read more
 
@@ -20,6 +17,8 @@ its content where you put it.
   board).
 
 ## How to use it
+
+Choose the board, swimlane and list, then a card and whether the link goes above or below it, and click Done. In an empty list the link goes to the bottom. The original card is not changed, and the labels are not copied. The destination is remembered per board.
 
 1. Open the card and click ☰ in its header (**Card Actions**).
 2. Under **Share and history**, click **Link to board**.

@@ -2,11 +2,10 @@
 
 ## What it is
 
-Card menu (☰ in the opened card's header, **Card Actions**) → **QR code**
-shows the card's link as a QR code, to open the card on a phone or tablet
-([#2015](https://github.com/wekan/wekan/issues/2015); `cardQrCodePopup` in
-`client/components/cards/cardDetails.jade`). Point the phone's camera at the
-screen and the card opens there, without typing its address.
+The QR code shows this card's link as a code you can scan, to open the card on a phone or tablet without typing its address. It changes nothing on the card.
+
+**Card Actions** → **QR code** ([#2015](https://github.com/wekan/wekan/issues/2015); `cardQrCodePopup` in
+`client/components/cards/cardDetails.jade`).
 
 ## Read more
 
@@ -17,6 +16,8 @@ screen and the card opens there, without typing its address.
 - In WeKan: [Board item links](../Board-Item-Links.md).
 
 ## How to use it
+
+Point the phone's camera at the code and open the link; the address is also shown as text below it. The code is drawn in your browser and nothing is sent anywhere. Whoever scans it still has to sign in and have access to the board. A link that is too long for a QR code is reported instead.
 
 1. Open the card and click ☰ in its header (**Card Actions**).
 2. Under **Share and history**, click **QR code**.

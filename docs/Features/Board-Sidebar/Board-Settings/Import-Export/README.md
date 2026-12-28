@@ -2,12 +2,9 @@
 
 ## What it is
 
-**Export** writes this board, or a part of it, to a file: WeKan's own JSON and
-.zip, CSV/TSV, Excel, PDF, HTML, iCal, the card dependencies, and the formats
-of some sixty other tools. **Import** adds supported content to the existing
-board when you have write access. List, swimlane and card menus offer the same
-actions scoped to the selected item. Site security policy can disable
-import/export or restrict included personal information.
+Export writes this board, or part of it, to a file: WeKan's own formats, spreadsheets, PDF, HTML, calendar files and the formats of many other tools. Import adds content from a WeKan export into this board. A board export is not a backup of the whole site.
+
+Formats include JSON, ZIP, CSV, TSV, Excel, iCal and card dependencies. Import requires write access. List, swimlane and card menus limit the operation to the selected item. Site security settings can disable these actions or limit the personal information included.
 
 ## Read more
 
@@ -21,6 +18,8 @@ import/export or restrict included personal information.
 - The [illustrated backup/export guide](../../../../Backup/Backup.md#export-and-import-selected-content).
 
 ## How to use it
+
+In Export, choose what to include first, then click a format and the file downloads. In Import, choose a WeKan export file in json or zip format and its content is added to this board. Import needs write access to the board, and either can be turned off by the site administrator.
 
 **Export the board:**
 

@@ -2,10 +2,7 @@
 
 ## What it is
 
-Sort Cards changes the order the cards are shown in inside each list: by due
-date, by title, by when they were created, by votes or by the board's label
-order. It only changes what **you** see. No card is moved, and turning sorting
-off puts the cards back in the order they were dragged into.
+Sort Cards changes the order cards are shown in inside each list: by due date, title, creation time, votes or the board's label order. It changes only what you see, and no card is moved.
 
 ## Read more
 
@@ -19,6 +16,8 @@ off puts the cards back in the order they were dragged into.
   other ways to narrow or find cards.
 
 ## How to use it
+
+Click Sort Cards in the board header and choose an order; the cards in each list follow it and the button says Sort is on. Click the X beside it to remove the sort and return to the order the cards were dragged into. The choice is kept in your browser across reloads. For Label order, a board admin can change the label order with Move up and Move down when editing a label.
 
 The control after [Watch](Watch.md) in a board's header controls (`fa-sort`).
 Its label and tooltip are **Sort Cards**, or **Sort is on** while a sort is

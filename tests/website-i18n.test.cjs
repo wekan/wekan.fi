@@ -1767,3 +1767,47 @@ test('Board view descriptions link to guides with localized instructions', async
     }
   }
 });
+
+test('Board and card guides use the translated application help on the correct page', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const en = require('../i18n/data/en.i18n.json');
+  const guides = require('./feature-guides.cjs');
+  const linked = {
+    'card-actions': ['card-activities', 'card-description', 'card-history', 'card-dependencies',
+      'board-settings-subtasks', 'sidebar-custom-fields'],
+    'board-settings': ['board-settings-subtasks', 'sidebar-custom-fields'],
+  };
+  const pages = new Map(guides.map(({id, page}) => [id, page]));
+  assert.equal(pages.size, 65);
+  assert.equal(new Set(pages.values()).size, pages.size);
+  for (const {id, page, keys, detail} of guides) {
+    const article = read(page.slice(1) + 'index.html').split('<article class="documentation">')[1];
+    for (const key of keys) assert.ok(article.includes('<p>' + en[key] + '</p>'), key);
+    if (detail) assert.ok(article.includes('<p>' + detail + '</p>'), page);
+    for (const target of linked[id] || []) {
+      assert.ok(article.includes('href="' + pages.get(target) + '"'), id + ' → ' + target);
+    }
+  }
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const {id, page, keys, detail} of guides) {
+      const t = translator(dictionary, page);
+      for (const key of keys) {
+        assert.notEqual(catalog[key], en[key], name + ' ' + key);
+        assert.equal(t(en[key]), catalog[key], name + ' ' + key);
+      }
+      if (region(name) === 'Europe' && detail) {
+        const value = t(detail);
+        assert.ok(value && value !== detail, name + ' ' + page);
+        const tokens = text => (text.match(/__[^_]+__|%(?:\d+\$)?[a-zA-Z]/gu) || []).sort();
+        assert.deepEqual(tokens(value), tokens(detail), name + ' ' + page);
+      }
+      if (region(name) === 'Europe' && linked['card-actions'].includes(id)) {
+        const heading = read(page.slice(1) + 'index.html').match(/<h1[^>]*>([^<]+)<\/h1>/u)[1];
+        assert.ok(t(heading), name + ' ' + heading);
+      }
+    }
+  }
+});

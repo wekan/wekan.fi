@@ -69,7 +69,9 @@
     "Compacting the database": "Az adatbázis tömörítése",
     "Back up the database first.": "Először készítsen biztonsági másolatot az adatbázisról.",
     "Leave enough free space for a second copy. Writes pause during compaction.": "Hagyjon elég szabad helyet egy második példánynak. A tömörítés alatt az írás szünetel.",
-    "Organization administrators can back up only the boards of the organizations they manage.": "A szervezeti rendszergazdák csak az általuk kezelt szervezetek tábláiról készíthetnek biztonsági másolatot."
+    "Organization administrators can back up only the boards of the organizations they manage.": "A szervezeti rendszergazdák csak az általuk kezelt szervezetek tábláiról készíthetnek biztonsági másolatot.",
+    "A dark overlay keeps the title readable on the board tile.": "A sötét réteg jól olvashatóvá teszi a címet a tábla csempéjén.",
+    "Each section has its own address to bookmark or share. Opening that address still requires access to the board.": "Minden szakasznak saját címe van, amelyet könyvjelzőként menthet vagy megoszthat. A cím megnyitásához továbbra is hozzáférés kell a táblához."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Megadhat fájlokat, fájlokat tartalmazó könyvtárakat vagy több",

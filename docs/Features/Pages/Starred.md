@@ -2,12 +2,9 @@
 
 ## What it is
 
-The star group in the first header bar is a **bookmarks menu**: it keeps the
-places you come back to one click away. You can star a board, any other page
-of WeKan (All Boards / Remaining, a workspace, Admin Panel / Settings /
-Version ...), and, from their own menus, a swimlane, a list or a card. The
-stars are yours alone. They are listed in the header's dropdown, as tiles in
-All Boards / Bookmarks, and on the full **Bookmarks** page (`/starred-items`).
+The Bookmarks menu gives you quick access to saved boards, pages, swimlanes, lists and cards. Your bookmarks are private.
+
+Your bookmarks appear in the header menu, on **All Boards / Bookmarks** and on the **Bookmarks** page (`/starred-items`).
 
 The group reads, in order:
 
@@ -34,6 +31,8 @@ You can search your saved pages even when website bookmarks are disabled.
   [list](../Lists/Star.md) and [card](../Cards/Watch-Star.md) menus.
 
 ## How to use it
+
+Click the star to add or remove a bookmark. Open the Bookmarks menu with the arrow or count. Choose Manage bookmarks to see all your bookmarks. In All Boards / Bookmarks, drag page tiles to reorder them.
 
 **Star a board or a page**
 

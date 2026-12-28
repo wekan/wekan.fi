@@ -2,10 +2,9 @@
 
 ## What it is
 
-**Right sidebar / Board Settings / Change color** (`fa-paint-brush`) sets the
-board's own colour theme, which every member sees on this board. The board
-colour owns the board page: the site theme is not applied there, but a user's
-own Member Settings colour is.
+Change color sets this board's own colour theme, which every member sees on this board. It is a way to tell boards apart at a glance. Only board admins can change it.
+
+**Right sidebar / Board Settings / Change color** (`fa-paint-brush`) overrides the site theme. A personal colour selected in Member Settings takes precedence.
 
 ## Read more
 
@@ -18,6 +17,8 @@ own Member Settings colour is.
 - [Change Background Image](Background-Image.md)
 
 ## How to use it
+
+Click a theme swatch; it is applied at once, with no Save button. For the flat and clear themes you can also pick your own colours with the colour wheels and check them in the preview. A colour you set for yourself in Member Settings still takes precedence over the board colour for you.
 
 1. Open the board, its right sidebar, then **Board Settings → Change color**.
    It is in the group after **Scrum settings**, and like the rest of that group

@@ -2,11 +2,9 @@
 
 ## What it is
 
-Member menu → **Budget and billing** (`/billing`) is where a board's admins plan
-and charge for the board's work: its budget, what the work has cost and will
-cost, the hourly rates, and invoices of the hours spent. It builds on the time
-WeKan already tracks - a card's **spent time**, and its **estimated hours**
-(see [Workload](../Workload/README.md)).
+Budget and billing is where board admins plan and charge for a board's work: its budget, what the work has cost and will cost, hourly rates, expenses, fixed fees, quotes and invoices, based on the time tracked on cards.
+
+**Member menu** → **Budget and billing** (`/billing`) uses the **spent time** and **estimated hours** recorded on cards (see [Workload](../Workload/README.md)).
 
 ## Read more
 
@@ -31,6 +29,8 @@ WeKan already tracks - a card's **spent time**, and its **estimated hours**
 - In WeKan: [Workload and capacity](../Workload/README.md).
 
 ## How to use it
+
+Choose a currency and hourly rates per member and a board default, set a budget, and add expenses and fees. Time logged on cards then shows as spent and forecast against the budget. Optionally approve time before invoicing. Fill in your invoicer details once, then create invoices for a period, download them, mark them sent and record payments, or create a quote for the work still to do.
 
 1. Open the member menu (your avatar in the header bar) and choose **Budget and
    billing**. It is there while Admin Panel → Settings → Features keeps the

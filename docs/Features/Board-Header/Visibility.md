@@ -2,12 +2,9 @@
 
 ## What it is
 
-Visibility decides who can see a board: only the people added to it
-(**Private**), every signed-in user of this WeKan (**Signed-in users**), or
-anybody with the link (**Public**). Editing stays with the board's members,
-unless the board admin also lets every signed-in user edit it. The control is
-the first of a board's header controls, after the fold caret, and shows the
-board's current setting.
+Visibility decides who can see the board: only the people added to it (Private), every signed-in user of this WeKan (Signed-in users), or anybody with the link (Public). Editing stays with the board's members unless a board admin allows otherwise.
+
+The first control after the fold caret in the board header shows the current setting.
 
 ## Read more
 
@@ -20,6 +17,8 @@ board's current setting.
   [Board roles](../Board-Sidebar/Members/Roles.md).
 
 ## How to use it
+
+A board admin clicks the visibility button in the board header and chooses Private, Signed-in users or Public; the current choice has a check mark and the button then shows the new setting. On a Signed-in users or Public board, when the administrator allows it, the admin can also tick Everyone signed in can edit. For other people the button only shows the setting.
 
 The control is an icon and the board's current visibility — **Private**,
 **Signed-in users** or **Public**. The label and the tooltip are the same

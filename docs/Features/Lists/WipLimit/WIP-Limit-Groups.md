@@ -2,13 +2,9 @@
 
 ## What it is
 
-A **shared Work-In-Progress limit across two or more lists together**, on top
-of each list's own [per-list WIP limit](README.md)
-([#2489](https://github.com/wekan/wekan/issues/2489)). Useful when "in
-progress" spans several lists (e.g. "Doing" + "Review" + "Testing") and you
-want to cap the combined card count across all of them rather than each list
-separately - or cap an entire swimlane at once
-([#2380](https://github.com/wekan/wekan/issues/2380)).
+A WIP limit group is one work-in-progress limit shared by two or more lists together, on top of each list's own limit. It is useful when work in progress spans several lists, such as Doing, Review and Testing, or when you want to cap a whole swimlane.
+
+See also [per-list WIP limit](README.md), [#2489](https://github.com/wekan/wekan/issues/2489) and [#2380](https://github.com/wekan/wekan/issues/2380).
 
 ## Read more
 
@@ -21,6 +17,8 @@ separately - or cap an entire swimlane at once
   [Board Settings / Swimlane](../../Board-Sidebar/Board-Settings/Swimlane.md).
 
 ## How to use it
+
+Under Add WIP limit group, tick the lists to count together, or choose a swimlane and click Apply to swimlane to tick its lists. Set the limit and click Add WIP limit group. An existing group can be changed with Apply, switched on or off with Enable WIP Limit, or removed with Delete.
 
 **Board sidebar (hamburger menu) → Board Settings → Swimlane → WIP Limit
 Groups.** It is a row of the Swimlane settings popup (board admins only),

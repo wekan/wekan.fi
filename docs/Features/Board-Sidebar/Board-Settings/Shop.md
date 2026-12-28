@@ -2,12 +2,9 @@
 
 ## What it is
 
-**Board Settings → Shop** decides what Board View → [Shop](../../Board-Header/Board-Views/Shop.md)
-sells and how: whether the shop is open, which custom fields of the cards are
-the price, the product code and the stock, which lists are on sale, which
-labels are the categories, where orders are written, which payment methods
-are offered, and whether the Shop is what visitors of the public board see.
-Board admins only.
+Shop turns the board's cards into a web shop shown in the Shop board view. A board admin chooses which custom fields are the price, product code and stock, which lists are on sale, which labels are categories, where orders are written and which payment methods are offered.
+
+**Board View** → [Shop](../../Board-Header/Board-Views/Shop.md)
 
 ## Read more
 
@@ -19,6 +16,8 @@ Board admins only.
   [Board View](Board-View.md).
 
 ## How to use it
+
+Set the rows and click Save; everything is saved together and checked again by the server. A card with a price in a list on sale becomes a product. Orders are written as cards to the Orders list, which must be on a private board, and the buyer can get a confirmation email. You can also make the Shop what visitors of the public board see.
 
 1. Open a board, its right sidebar, then **Board Settings** → **Shop**.
 2. Set the rows below, then **Save**. Everything is saved at once, and the

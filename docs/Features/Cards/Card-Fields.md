@@ -2,6 +2,8 @@
 
 ## What it is
 
+The Card section holds the card's own working fields, such as its dependencies, blocked state, class of service, priority scores, its sorting number and its card buttons. An opened card shows every field the board has chosen to show on cards, empty or not, ready to be filled in.
+
 An opened card shows **every field its board shows on cards** - Board
 Settings / Card's **Show on Card** checkbox of the field's row - **empty or
 not**. An empty Due date, an empty Members, an empty Custom Fields section are
@@ -29,6 +31,8 @@ one place, [Card Settings](Card-Settings.md) - **Board Settings / Card**.
   [Admin Panel / Settings / Features](../Admin-Panel/Settings/Features.md).
 
 ## How to use it
+
+Fill in or change a field directly in this section. What appears here, in which section and in what order is decided for the whole board in Board Settings / Card, in the Show on Card pane: tick or untick a row, or drag it to reorder. The minicard follows the Show on Minicard pane the same way.
 
 1. Open the board's cog menu, **Board Settings**, then **Card** (Card
    Settings).

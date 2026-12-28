@@ -2,11 +2,7 @@
 
 ## What it is
 
-A Kanboard-style setting on a card: automatically create a fresh copy of the
-card, in the same list, on a recurring schedule (daily, weekly or monthly).
-Useful for a card that represents recurring work - a weekly status-report
-card, a monthly invoice card - that would otherwise have to be recreated by
-hand every time it comes around.
+Card recurrence makes WeKan create a fresh copy of this card in the same list on a schedule, for recurring work such as a weekly status report or a monthly invoice that would otherwise be recreated by hand.
 
 Card recurrence reuses the exact same mechanism WeKan already has for a
 checklist's [automatic reset](Checklists.md): a `recurrenceInterval` field on
@@ -30,6 +26,8 @@ already registers a job on, and the same due-date arithmetic pattern -
   [Import and export](../Board-Sidebar/Board-Settings/Import-Export/Format-Coverage.md).
 
 ## How to use it
+
+Pick Daily, Weekly or Monthly, or Off to stop it; Off is the default. The server then makes the copies by itself, with no other setup needed. Archiving the card also stops it from making more copies, even if the interval is still set.
 
 1. Open a card.
 2. Open the card's hamburger menu (**Card Actions**). Under **Move and copy**,

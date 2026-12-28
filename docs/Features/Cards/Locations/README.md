@@ -2,12 +2,7 @@
 
 ## What it is
 
-A card can have **multiple locations**, similar to how it can have multiple
-members: the places the work happens, such as a customer's office, a site or a
-venue. Each location has a name, an address and, when known, its latitude and
-longitude, with an **Open in map** link to the map service you choose. A map
-link pasted into the popup is read for its coordinates, so nobody has to type
-them.
+A card can have several locations, the places where the work happens, such as a customer's office, a site or a venue. Each has a name, an address and, when known, coordinates with an Open in map link.
 
 ## Read more
 
@@ -24,6 +19,8 @@ them.
   and [Board Settings / Card](../../Board-Sidebar/Board-Settings/Card.md).
 
 ## How to use it
+
+Fill in the location name, address, latitude and longitude and click Save. Pasting a map link lets the popup detect the place for you, so nobody has to type coordinates. Clicking a location on the card opens it again to change or delete it, and the cross beside it removes it at once.
 
 With [Geographic map](../../Board-Header/Board-Views/Geographic-Map.md)
 enabled, editors can press **Save · Current location** in the Location

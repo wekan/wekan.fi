@@ -2,10 +2,7 @@
 
 ## What it is
 
-Meeting notes pasted into a comment or a description often end with who does
-what. WeKan finds those lines - by their shape, without AI - and turns them
-into cards, each in the same list as the card the notes are on and linking
-back to it.
+Action items turn the to-do lines of pasted meeting notes into cards. Lines such as TODO: Book the venue, an unticked task line, or a line starting with a mention are found by their shape, without AI.
 
 These lines are action items:
 
@@ -31,6 +28,8 @@ board; otherwise the name stays in the title.
   [Helpers that need no AI](../Assistants/README.md).
 
 ## How to use it
+
+The popup lists the cards that would be made, each with a tick and the member a mention points to. Untick what you do not want and click Create. The new cards go into the same list as this card and link back to it. A mention becomes a member only when that person is an active member of the board.
 
 **From a comment**
 

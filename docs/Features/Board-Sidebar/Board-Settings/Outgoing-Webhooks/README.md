@@ -2,10 +2,11 @@
 
 ## What it is
 
-The main page of the `docs/Features/Board-Sidebar/Board-Settings/Outgoing-Webhooks` folder: it lists what the folder
-holds.
+Outgoing Webhooks send this board's activities to another service, such as a chat tool or your own integration, as they happen. Each webhook posts the activity's text together with the names and links of the board, list, swimlane, card and people involved.
 
 ## How to use it
+
+Write a name, the address the receiving service gave you and, if it wants one, a token, choose the type and click Create. A saved webhook shows more options: which activities it sends, direct messages to card members for Mattermost, and how its messages are grouped and timed. Edit and Save it again, or use Disable This Webhook to stop it.
 
 Open a page:
 

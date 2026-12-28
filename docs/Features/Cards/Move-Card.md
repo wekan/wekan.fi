@@ -2,11 +2,9 @@
 
 ## What it is
 
-Card menu (☰ in the opened card's header, **Card Actions**) → **Move Card**
-moves the card to another place on this board or to another board
-(`moveCardPopup` in `client/components/cards/cardDetails.jade`). It does what
-dragging a card does, also where dragging cannot reach: to another board, or to
-an exact place in a long list.
+Move Card moves the card to another place on this board or to another board. It does what dragging does, also where dragging cannot reach, such as another board or an exact spot in a long list.
+
+**Card Actions** → **Move Card** (`moveCardPopup` in `client/components/cards/cardDetails.jade`).
 
 ## Read more
 
@@ -20,6 +18,8 @@ an exact place in a long list.
   [Moving a card to another board](README.md#moving-a-card-to-another-board).
 
 ## How to use it
+
+Choose the board, swimlane and list, then a card and whether to go above or below it. You can change the title, write an optional move reason, and tick Leave a link at the original location to keep a linked card where it was. Click Done once the destination has loaded. Shift+M opens this popup too, and the destination is remembered per board.
 
 1. Open the card and click ☰ in its header (**Card Actions**). Under **Move and
    copy**, click **Move Card** - or press **Shift+M** on the opened card, or on

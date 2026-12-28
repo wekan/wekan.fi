@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate introductions and instructions in 65 board and card guides. Add pages for card activities, descriptions, dependencies, history, custom field setup and subtask settings. Check the translated guides in search. Thanks to xet7.
+
 - Group 29 board views by task, translate their summaries and instructions using the application help, and add a Website view guide. Check translated search results for these guides. Thanks to xet7.
 
 - Localize administrator guidance for sign-in methods, accessibility, hosting, file storage and backups. Translate SQLite compaction precautions and organization backup limits across Europe and verify search results. Thanks to xet7.

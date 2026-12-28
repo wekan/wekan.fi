@@ -2,14 +2,13 @@
 
 ## What it is
 
-**Board Settings** is the menu of everything that is set for one board: its
-rules, its planning, its look, its views, its lists and cards, its export and
-import, its notifications and webhooks, and its archive. It is one popup,
-`boardMenuPopup` in
-[client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade),
-whose entries are listed below with the page that describes each one.
+Board Settings collects everything that is set for this one board: its rules, planning, colour and background, dates, views, swimlanes, lists and cards, export and import, notifications, webhooks and archive. Most entries are for board admins; your role and the site's settings decide which ones you see.
+
+The menu entries below come from `boardMenuPopup` in [client/components/sidebar/sidebar.jade](https://github.com/wekan/wekan/blob/main/client/components/sidebar/sidebar.jade).
 
 ## How to use it
+
+Open the board's right sidebar with the hamburger menu and click Board Settings. Pick an entry and its own popup or page opens. The entries are grouped: rules first, then the board's look, then how it is drawn, then what goes in and out of it, and last the archive.
 
 1. Open a board, then its right sidebar (the hamburger at the end of your
    username in the header bar).
@@ -56,8 +55,8 @@ Move Board to Archive.
 All Boards, card aging, auto-archive and personal list widths) is below Date,
 for board admins.
 
-Custom Fields are reached from an opened card's menu, then the settings cog.
-Subtasks settings are behind the menu beside an opened card's **Subtasks**
+[Custom Fields](../../Cards/CustomFields/Settings.md) are reached from an opened card's menu, then the settings cog.
+[Subtasks settings](../../Cards/Subtask-Settings.md) are behind the menu beside an opened card's **Subtasks**
 heading. WIP Limit Groups are inside **Swimlane**. Uploaded background choices
 are inside **Change Background Image**.
 

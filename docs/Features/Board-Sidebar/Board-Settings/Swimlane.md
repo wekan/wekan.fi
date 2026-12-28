@@ -2,11 +2,7 @@
 
 ## What it is
 
-The board-wide settings of swimlanes, for a board administrator: whether
-swimlanes may be dragged, whether their height may be resized, whether all
-swimlanes share **One shared list header row**, which Scrum fields a swimlane
-shows, and the **WIP Limit Groups** - work-in-progress limits shared by several
-lists together.
+Swimlane holds the board-wide swimlane settings: whether swimlanes can be dragged, whether their height can be resized, whether all swimlanes share one row of list headers, and which Scrum fields a swimlane shows. WIP Limit Groups, shared work-in-progress limits over several lists, are also here.
 
 ## Read more
 
@@ -17,6 +13,8 @@ lists together.
 - [Swimlanes](../../Swimlanes/README.md)
 
 ## How to use it
+
+Tick the boxes you want; the Draggable checkbox is in the table at the top. One shared list header row shows every swimlane with all of the board's lists under one header row that stays on top, without changing the lists. Click WIP Limit Groups at the bottom to add or edit shared limits.
 
 **Lock or unlock swimlane height resize:**
 

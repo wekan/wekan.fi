@@ -1,5 +1,6 @@
 // Exercise the deployed search engine using one language at a time.
 import assert from 'node:assert/strict';
+import featureGuides from '../tests/feature-guides.cjs';
 import boardViewGuides from '../tests/board-view-guides.cjs';
 import administratorGuides from '../tests/administrator-guides.cjs';
 import { readFileSync } from 'node:fs';
@@ -217,6 +218,25 @@ try {
         if (guide === 'Change-Language' && part === 'how-it-works') {
           check(value, localized, name, target);
           check(source, localized, name, target);
+        }
+      }
+    }
+    for (const {page, keys, id, detail} of featureGuides) {
+      const t = translator(dictionary, page);
+      const body = localized.get(page).body;
+      if (detail && region(name) === 'Europe') {
+        const value = t(detail);
+        assert.ok(value && body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + id);
+        check(value, localized, name, page);
+        check(detail, localized, name, page);
+      }
+      for (const key of keys) {
+        const source = english[key];
+        const value = t(source);
+        assert.ok(value && body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + key);
+        if (key === keys[1] && ['card-description', 'sidebar-filter', 'board-settings-subtasks'].includes(id)) {
+          check(value, localized, name, page);
+          check(source, localized, name, page);
         }
       }
     }

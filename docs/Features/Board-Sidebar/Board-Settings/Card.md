@@ -2,11 +2,9 @@
 
 ## What it is
 
-Choose what the opened card and the minicard show, and in what order - each
-of the two independently (#4448, #6688). Useful when a board relies mostly on
-Description or Custom Fields and wants that section first, right under the
-card title, or wants the minicard to lead with its due date rather than its
-labels.
+Card decides what the minicards and the opened cards of this board show, and in what order, each independently. Use it when a board relies on a few fields, for example to put the description or the custom fields first, or to show the due date first on minicards.
+
+[#4448](https://github.com/wekan/wekan/issues/4448) · [#6688](https://github.com/wekan/wekan/issues/6688)
 
 This is [Card Settings](../../Cards/Card-Settings.md) - the only place it is:
 the opened card has no Card Settings of its own. It has two panes, side by
@@ -33,6 +31,8 @@ minicard does the same for the Show on Minicard pane, without headings.
   [#6688](https://github.com/wekan/wekan/issues/6688), the requests
 
 ## How to use it
+
+The popup has two panes, Show on Minicard and Show on Card. Tick or untick a section or a field to show or hide it, and drag rows to change their order. A few sections have their own menu with more settings, such as Subtasks and the card's dragging options.
 
 ### Where to find it
 

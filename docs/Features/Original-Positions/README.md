@@ -2,11 +2,9 @@
 
 ## What it is
 
-Board hamburger menu → **Original positions** opens a right-sidebar view of
-where each swimlane, list and card was put when it was made, and which have
-moved since. It sits after **Archive** in the same menu and, like it, is open to
-everyone who can see the board; what each reader is shown is decided on the
-server.
+Original positions shows where each swimlane, list and card was put when it was made, and which of them have moved since. It is useful after a big rearrangement, or to see the title a card was created with.
+
+The entry follows **Archive**. Everyone with board access can open it. The server checks which items each reader may see.
 
 It answers "where was this put when it was made, and has it moved?" - useful
 after a big rearrangement, or to see the title a card was created with.
@@ -21,6 +19,8 @@ after a big rearrangement, or to see the title a card was created with.
   security fix of these methods.
 
 ## How to use it
+
+Read the three groups, Swimlanes, Lists and Cards. Each item shows its current name, Moved when it is no longer where it was put, the place it was created in, its original title when that has changed, and when it was made. Click Refresh to read the board's history again. Items made before positions were recorded have no row.
 
 1. Open a board.
 2. Open the board hamburger menu (the right sidebar) and click **Original

@@ -66,7 +66,9 @@
     "Compacting the database": "Compactació de la base de dades",
     "Back up the database first.": "Primer feu una còpia de seguretat de la base de dades.",
     "Leave enough free space for a second copy. Writes pause during compaction.": "Deixeu prou espai lliure per a una segona còpia. Les escriptures s’aturen durant la compactació.",
-    "Organization administrators can back up only the boards of the organizations they manage.": "Els administradors d’organitzacions només poden fer còpies de seguretat dels taulers de les organitzacions que gestionen."
+    "Organization administrators can back up only the boards of the organizations they manage.": "Els administradors d’organitzacions només poden fer còpies de seguretat dels taulers de les organitzacions que gestionen.",
+    "A dark overlay keeps the title readable on the board tile.": "Una capa fosca facilita la lectura del títol a la fitxa del tauler.",
+    "Each section has its own address to bookmark or share. Opening that address still requires access to the board.": "Cada secció té una adreça pròpia que podeu desar als marcadors o compartir. Per obrir-la cal tenir accés al tauler."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Admet fitxers, directoris amb fitxers o fitxers",

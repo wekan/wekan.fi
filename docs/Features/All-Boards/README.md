@@ -2,14 +2,13 @@
 
 ## What it is
 
-**All Boards** is the page that lists the boards you can open, sorted into
-sections in a left menu: Bookmarks, Remaining, Home, Templates, Archive, your
-workspaces and one tab per organization and team you are in. Each section has
-its own address, so it can be bookmarked or sent to a colleague. Access still
-follows board membership and public/private visibility; this page only shows
-what you may already open.
+All Boards is the page that lists your boards. The left menu picks which boards are shown, such as Bookmarks, Remaining, Home, Templates, Archive, a workspace or an organization or team, and the header bar has sort, search, export and Multi-Selection.
+
+Each section has its own address to bookmark or share. Opening that address still requires access to the board.
 
 ## How to use it
+
+Click a section in the left menu and then a board to open it. Use Sort Boards for custom drag order or by title, and the view menu to switch between board icons and a table. Turn on Multi-Selection and tick boards to archive, duplicate, export or set one as your Home board, or drag a board onto Archive.
 
 1. Open **All Boards** from the home control or the username menu.
 2. Select the section, workspace or group in the left menu.

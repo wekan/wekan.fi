@@ -24,14 +24,17 @@ opened card and on the minicard, is [Card Settings](Card-Settings.md) -
 
 | Place or action | Guide |
 | --- | --- |
+| Activities | [Activities](Activities.md) · [History](History.md) |
+| Description | [Description](Description.md) |
+| Dependencies | [Dependencies](Dependencies.md) |
 | New-card title | [Paste several cards or keep one multiline title](../Editor/Multiline.md) |
 | Title, description and labels | [Cards](README.md) and [Markdown](../Editor/Markdown/README.md) |
 | Date section | [Card dates](Dates/Due-Date.md); [display format](../Member-Settings/Date/README.md) is set in Date settings |
 | Checklists | [Checklist items, dates and progress](Checklists.md) |
 | Attachments | [Previews, downloads and storage](Attachments/README.md) |
 | Comments | [Replies and editing restrictions](Comment-Replies-And-Editing-Restriction.md) |
-| Custom Fields in the card menu | [Fields and their settings cog](CustomFields/README.md) |
-| Subtasks heading menu | [Subtasks and their settings](Subtasks.md) |
+| Custom Fields in the card menu | [Custom Fields](CustomFields/README.md) · [Settings](CustomFields/Settings.md) |
+| Subtasks heading menu | [Subtasks](Subtasks.md) · [Settings](Subtask-Settings.md) |
 | Linked cards | [Navigating and linking cards](Linked-Cards.md) |
 | Linked custom fields | [Copy field values between two cards](CustomFields/Linked-Custom-Fields.md) |
 | Card recurrence | [Recurring work](Card-Recurrence.md) |
@@ -55,6 +58,10 @@ navigate within the same tab; use the browser's link controls when you want a
 separate tab.
 
 ## Card menu
+
+The card's hamburger menu, Card Actions, collects everything you can do with the card as a whole, rather than with one of its fields. Which entries appear depends on your role on the board.
+
+Move and copy has Move Card, Copy Card, Save as Template, Copy Template to Many Cards, Card recurrence and moving to the top or bottom of the list. Then come Watch and Star, and Appearance with Set color, Drawing and Create cards from action items. Share has the card link, Link to board, QR code and History, then Export and Import. Archive has Archive card, More and Create board from this card.
 
 Card menu (☰ in the opened card's header, **Card Actions**), in menu order
 (`cardDetailsActionsPopup` in

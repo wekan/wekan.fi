@@ -2,11 +2,7 @@
 
 ## What it is
 
-**Set color** gives one card a background colour of its own, so it stands out
-on the board: urgent work in red, a customer's cards in their colour, or any
-meaning the team agrees on. The colour is either one of WeKan's named colours
-or any custom colour picked from the colour wheel, and the card's text is made
-readable on it automatically.
+Set color gives the card a background colour of its own so it stands out on the board, for example red for urgent work or a customer's own colour. The card's text is made readable on the colour automatically.
 
 ## Read more
 
@@ -22,6 +18,8 @@ readable on it automatically.
   [Board Settings / Card](../Board-Sidebar/Board-Settings/Card.md).
 
 ## How to use it
+
+Click one of the named colours, a custom colour already used on this board, or pick any colour under Custom color, then click Save. Remove takes the colour away. The colour shows on the minicard and in the opened card, unless turned off in Board Settings / Card.
 
 1. Open the card and click the card menu (☰ in the opened card's header,
    **Card Actions**).

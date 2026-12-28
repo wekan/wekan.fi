@@ -2,12 +2,9 @@
 
 ## What it is
 
-Draw or write by hand on a card, with a mouse, a finger or a pen
-([#1178](https://github.com/wekan/wekan/issues/1178),
-[#6802](https://github.com/wekan/wekan/issues/6802)). A drawing is kept on the
-card as its lines, so it can be opened and edited again, and its picture is
-saved as an attachment of the card - a sketch, a diagram, a signature or a
-handwritten note beside the card's text.
+Drawing lets you draw or write by hand on the card with a mouse, a finger or a pen: a sketch, a diagram, a signature or a handwritten note. The drawing stays editable and its picture is also saved as an attachment of the card.
+
+[#1178](https://github.com/wekan/wekan/issues/1178) · [#6802](https://github.com/wekan/wekan/issues/6802)
 
 ## Read more
 
@@ -25,6 +22,8 @@ handwritten note beside the card's text.
 - In WeKan: [Whiteboard](Whiteboard.md), [Cover](Cover/README.md), [Attachments](Attachments/README.md).
 
 ## How to use it
+
+Pick a colour and a line width and draw. Undo steps back, the Eraser removes the lines it touches and Clear removes all. Save keeps the lines on the card and stores the picture as an attachment; a new drawing becomes the card's cover image. Saved drawings are listed here to open and edit again, and Download as SVG saves one as a file.
 
 **Opening it**
 

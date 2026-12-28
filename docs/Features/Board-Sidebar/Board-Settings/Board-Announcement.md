@@ -2,11 +2,9 @@
 
 ## What it is
 
-A message a board administrator writes for everyone on one board (#1566),
-shown in a bar above the board's lists until each member closes it. It is in
-the style of the site-wide
-[Admin Panel announcement](../../Admin-Panel/Settings/Announcement.md) but one
-per board. An edited announcement is shown again to everyone.
+A board announcement is a message a board admin writes for everyone on this board, shown in a bar above the board's lists. Use it for notes every member should see, such as a deadline or a change in how the board is used.
+
+Unlike the site-wide [Admin Panel announcement](../../Admin-Panel/Settings/Announcement.md), this message belongs to one board (#1566). Members can dismiss it. Editing it displays it again for everyone.
 
 ## Read more
 
@@ -14,6 +12,8 @@ per board. An edited announcement is shown again to everyone.
 - [WeKan issue #1566](https://github.com/wekan/wekan/issues/1566), the request
 
 ## How to use it
+
+Write the text, up to 2000 characters of plain text, tick Show it to everyone on this board, and click Save. Members see the bar until they close it with its X, which hides it only for them. When the announcement is edited, it is shown again to everyone.
 
 **Write the announcement:**
 

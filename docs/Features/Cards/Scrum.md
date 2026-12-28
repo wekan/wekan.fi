@@ -6,6 +6,8 @@ See also the [native Scrum source audit and implementation design](../Board-Head
 
 ## What it is
 
+Scrum settings holds the card's place in the board's Scrum planning: its sprint and past sprints, release, issue type, acceptance criteria and backlog rank. The card can also be marked as a Story or a Task, which the sprint and backlog views use.
+
 A reporter asked for tips on running a basic Scrum process on WeKan: cards
 as user stories, story points, acceptance-test checklists, one board per
 sprint, and a separate planning/backlog board. All of that is possible with
@@ -31,6 +33,8 @@ section of its own; see [What WeKan now has built in](#what-wekan-now-has-built-
   [Scrum meetings](../Board-Sidebar/Board-Settings/Scrum-Meetings.md).
 
 ## How to use it
+
+Open Edit under the fields to change them and Save; only those who may change the card can edit. The hamburger in the section heading picks the card kind: none, Story or Task. Sprints themselves are planned, started and closed in the board's Scrum views, and which of these fields show is set in Board Settings / Card.
 
 ### Cards as user stories
 

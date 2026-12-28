@@ -2,12 +2,11 @@
 
 ## What it is
 
-Card menu (☰ in the opened card's header, **Card Actions**) → **Copy
-Template to Many Cards** makes several copies of this card at once, each
-with its own title and description (`copyManyCardsPopup` in
-`client/components/cards/cardDetails.jade`). The card works as a template: its
-checklists, attachments, labels and other fields go to every copy, and only the
-title and the description differ.
+Copy Template to Many Cards makes several copies of this card at once. The card works as a template: its checklists, attachments, labels and other fields go to every copy, and only the title and description differ.
+
+**Card Actions** → **Copy
+Template to Many Cards** (`copyManyCardsPopup` in
+`client/components/cards/cardDetails.jade`).
 
 ## Read more
 
@@ -20,6 +19,8 @@ title and the description differ.
   [Save as Template](../All-Boards/Templates.md).
 
 ## How to use it
+
+In the text box, write one entry per card with its title and description, following the example already filled in. Choose the board, swimlane, list and the place beside a card, then click Done. If the text is not in the right format, nothing is created and the error is shown here.
 
 1. Open the card and click ☰ in its header (**Card Actions**). Under **Move and
    copy**, click **Copy Template to Many Cards**.

@@ -2,13 +2,11 @@
 
 ## What it is
 
-A subtask is a card that belongs to another card, its parent: a big piece of
-work is split into smaller cards that can each be assigned, scheduled and
-moved on their own, while the parent card lists them and counts how many are
-done. A subtask is an ordinary card. It lives on the parent board's subtask
-(deposit) board - by default a board of its own, `^Board name^`, created the
-first time - or on any board chosen in the Subtasks Settings. A card can be a
-subtask of several parent cards.
+Subtasks split a big card into smaller cards that can each be assigned, scheduled and moved on their own, while this parent card lists them and counts how many are done. A subtask is an ordinary card, kept on the board chosen for subtasks.
+
+[Subtasks settings](Subtask-Settings.md)
+
+By default, the first subtask creates a dedicated board named `^Board name^`. You can choose a different board in the settings. A card can have several parents.
 
 ## Read more
 
@@ -21,6 +19,8 @@ subtask of several parent cards.
   [Board Settings / Card](../Board-Sidebar/Board-Settings/Card.md).
 
 ## How to use it
+
+Click the plus, type a title and Save to create a subtask; tick Inherit parent's labels to copy this card's labels onto it. The link icon adds an existing card as a subtask instead. Each subtask's hamburger has View it, Go to Board and, for board admins, Delete. Click a subtask's title to rename it.
 
 **Add a subtask:**
 

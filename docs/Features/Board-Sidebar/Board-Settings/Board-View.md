@@ -2,9 +2,9 @@
 
 ## What it is
 
-Choose which views appear in the **Board View** menu and which view opens
-by default. A board admin can offer a public roadmap to visitors while
-members open the same board in Swimlanes.
+Board View chooses which views, such as Swimlanes, Lists, Table, Calendar, Gantt or the charts, are offered in this board's Board View menu, and which one the board opens in. It is set separately for when the board is public and when it is private.
+
+For example, visitors can open a public roadmap while members start in Swimlanes.
 
 Use the [visibility button in the board header](../../Board-Header/Visibility.md)
 to choose **Private**, **Signed-in users** or **Public**. Changing the
@@ -25,6 +25,8 @@ for how these choices work with the meeting lights.
 - [REST-API.md, Board Settings: Board View](../../../API/REST-API.md#board-settings-board-view)
 
 ## How to use it
+
+The popup has one row per view and four checkboxes: the default view and the shown views for a public board, and the same two for a private board. Tick a view's Show box to offer it in the menu and its Default box to open the board in it.
 
 ### Where to find it
 

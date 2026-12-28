@@ -2,12 +2,9 @@
 
 ## What it is
 
-Member menu → **Workload and capacity** (`/workload`) shows, week by week, how
-much work each person has against the hours they have, across every board you
-work on. It answers the questions a board's Swimlanes per member and the
-board's own *Workload* chart (a count of open cards per person) cannot: who has
-too much in a given week, who could take more, and what a coming project needs
-before anybody is named.
+Workload and capacity shows, week by week, how much work each person has against the hours they have, across every board you work on. It shows who is overloaded, who could take more, and what a coming project needs before anybody is named.
+
+**Member menu** → **Workload and capacity** (`/workload`) compares hours across boards. The Workload chart on one board counts open cards per person.
 
 ## Read more
 
@@ -25,6 +22,8 @@ before anybody is named.
   [Pages](../Pages/README.md).
 
 ## How to use it
+
+Choose the first week, how many weeks and whether to show hours or story points, then click a week to see its cards. Weeks with more work than hours are red. Set your own working time, skills and absences, board admins add allocations and placeholders for roles, and administrators add public holidays.
 
 1. Open the member menu (your avatar in the header bar) and choose **Workload
    and capacity**. It is there while Admin Panel / Settings / Features keeps

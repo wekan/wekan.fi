@@ -2,10 +2,7 @@
 
 ## What it is
 
-Board hamburger menu → **Summary** opens a right-sidebar view of what happened on
-this board, person by person - a standup report that writes itself. It answers
-"what did each of us do yesterday or this week, and what is overdue?" from the
-board's own records, with no AI.
+Summary is a standup report of what happened on the board, person by person, taken from the board's own records. It answers what each of us did in the last day or week, and what is overdue.
 
 ## Read more
 
@@ -17,6 +14,8 @@ board's own records, with no AI.
   [Admin Panel / Settings / Features](../Admin-Panel/Settings/Features.md#features).
 
 ## How to use it
+
+Choose Last day or Last week. Each member who did something or has overdue cards gets groups for cards Done, Moved, Added and Commented, plus their Overdue cards, and each card opens from its link. Click Copy as text to copy the whole summary, ready to paste into a chat or an email.
 
 1. Open a board.
 2. Open the board hamburger menu (the right sidebar) and click **Summary**.

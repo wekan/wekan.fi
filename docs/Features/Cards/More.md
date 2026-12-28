@@ -2,11 +2,9 @@
 
 ## What it is
 
-Card menu (☰ in the opened card's header, **Card Actions**) → **More**
-opens a popup with the card's link, its parent cards and its creation date
-(`cardMorePopup` in `client/components/cards/cardDetails.jade`). It is where a
-card is made a subtask of another card, and where a board admin deletes a card
-for good.
+More shows the card's link, its parent cards and when it was created. It is where the card is made a subtask of another card, and where a board admin deletes the card for good.
+
+**Card Actions** → **More** (`cardMorePopup` in `client/components/cards/cardDetails.jade`).
 
 ## Read more
 
@@ -19,6 +17,8 @@ for good.
   [Archive and Delete](../Board-Sidebar/Archive/Archive-and-Delete.md).
 
 ## How to use it
+
+Copy card link to clipboard copies the card's address. Under Change card's parent, choose a source board and a parent card, or none to make it a top-level card again; Add another parent card adds more parents, and the cross beside one removes it. Delete, for board admins only, removes the card permanently after a confirmation.
 
 1. Open the card and click ☰ in its header (**Card Actions**).
 2. Under **Archive**, click **More**.

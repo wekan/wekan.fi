@@ -2,11 +2,9 @@
 
 ## What it is
 
-A picture behind a board's lists. Board background images can be **stored in
-WeKan** itself, uploaded by a board admin, or given as the address of an image
-on the web. The active background image is also shown as the board's tile
-background on the **All Boards** list page (a dark overlay keeps the board title
-readable).
+A background image is a picture shown behind the board's lists, and also as the board's tile on the All Boards page. It can be an image address on the web or a picture uploaded and stored in WeKan.
+
+A dark overlay keeps the title readable on the board tile.
 
 ## Read more
 
@@ -17,6 +15,8 @@ readable).
 - [Migrating from Trello](Import-Export/Trello/trello/Migrating-from-Trello.md)
 
 ## How to use it
+
+Type an image address in Background Image URL and click Save, or use Remove Background Image to clear it. To store a picture, click Upload background image and choose a file; uploaded pictures are listed below, where clicking one makes it the board's background, and the icons download or delete it.
 
 1. Open the board, its right sidebar, then **Board Settings → Change Background
    Image** (board admins).

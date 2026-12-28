@@ -2,11 +2,9 @@
 
 ## What it is
 
-Stickers are small icons you can add to cards, similar to Trello's stickers.
-They mark a card at a glance - a thumbs up, a bug, a deadline clock, a
-trophy - on the minicard and in the opened card, without a label or a colour.
-They are added and removed directly in WeKan, and every sticker a Trello
-import can produce can also be added by hand.
+Stickers are small icons put on a card, such as a thumbs up, a bug, a clock or a trophy, to mark it at a glance without using a label or a colour. They are shown both on the minicard and in the opened card.
+
+You can also add any sticker supported by the Trello importer by hand.
 
 ## Read more
 
@@ -20,6 +18,8 @@ import can produce can also be added by hand.
   and [Board Settings / Card](../../Board-Sidebar/Board-Settings/Card.md).
 
 ## How to use it
+
+Click a sticker in the picker to add it to the card; a check mark shows it is on the card, and clicking it again takes it off. In the card, the small cross beside a sticker removes it. Adding and removing needs the right to change the card.
 
 ### Adding and removing stickers
 

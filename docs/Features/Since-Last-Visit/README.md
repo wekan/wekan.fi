@@ -2,11 +2,9 @@
 
 ## What it is
 
-Board hamburger menu → **Since your last visit** shows what other people changed
-on this board since you last had it open: new cards, moves, comments, due date
-changes, members added. It is the catch-up list other products write with AI,
-read here from the board's own activities. The menu entry carries the count,
-**Since your last visit (12)**, so it is visible without opening it.
+Since your last visit lists what other people changed on this board since you last had it open: new cards, moves, comments, due date changes and members added. The menu entry shows the number of changes.
+
+**Since your last visit (12)** means there are twelve changes to review.
 
 ## Read more
 
@@ -16,6 +14,8 @@ read here from the board's own activities. The menu entry carries the count,
   [Admin Panel / Settings / Features](../Admin-Panel/Settings/Features.md#features).
 
 ## How to use it
+
+Opening the board records your visit. Open this view to see the changes grouped by card, newest first, and click a row to open that card. Your own changes are not listed. An administrator can hide the feature in Admin Panel / Settings / Features.
 
 1. Open a board. Opening it records this visit.
 2. Open the board hamburger menu (the right sidebar). The entry reads

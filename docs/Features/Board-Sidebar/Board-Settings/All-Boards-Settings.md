@@ -2,11 +2,7 @@
 
 ## What it is
 
-**All Boards Settings** decides what this board's tile shows on the All Boards
-page - the card count of each list and the members' avatars - and three
-behaviours of the board itself: card aging (old cards fade), auto-archive of
-cards nobody has touched for a number of days, and whether list widths are
-personal or shared.
+All Boards Settings decides what this board's tile shows on the All Boards page, such as the card count of each list and the members' avatars. It also sets card aging, automatic archiving of untouched cards, and whether list widths are personal or shared.
 
 ## Read more
 
@@ -18,6 +14,8 @@ personal or shared.
 - [Admin Panel / Settings / Appearance](../../Admin-Panel/Settings/Appearance.md)
 
 ## How to use it
+
+Tick or untick a row and it is saved at once. With card aging on, write three numbers of days after which cards fade in steps. For auto-archive, write how many days without activity a card may stay before it is archived, or leave it empty to turn that off. Templates are never archived.
 
 1. Open the board, its right sidebar, then **Board Settings → All Boards
    Settings** (`fa-id-card-o`), below **Date** (board admins only).

@@ -2,11 +2,9 @@
 
 ## What it is
 
-The board's **Filter** shows only the cards that match what you choose -
-labels, members, assignees, creators, parent cards, dates, custom-field
-comparisons, card text, list age and recorded moves - without changing any
-card or anyone's access. **Global Search** finds cards across all your boards.
-A combination of filters can be saved under a name and applied again.
+The Filter shows only the cards that match what you choose, such as labels, members, assignees, dates, custom field values, card text or how long cards have been in a list. It changes no card and nobody's access, and a combination of filters can be saved under a name and used again.
+
+You can also filter by creator, parent card or recorded moves. **Global Search** finds cards across all your boards.
 
 ## Read more
 
@@ -20,6 +18,8 @@ A combination of filters can be saved under a name and applied again.
   cards in a list
 
 ## How to use it
+
+Choose labels, people, dates or other conditions in the sidebar, and the board shows only the matching cards. Under Labels, OR matches any selected label and AND requires all of them; clicking a selected label again excludes it. Card text applies as you type. Closing the panel keeps the filter on until you clear it. Global Search, also here, finds cards across all your boards.
 
 Open **Filter** in the board header. Each task below has its own steps.
 

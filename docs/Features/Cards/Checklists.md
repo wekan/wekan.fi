@@ -2,12 +2,9 @@
 
 ## What it is
 
-A checklist is a list of items on a card, each ticked when done. This page
-describes the management features of a card's checklists: an **automatic
-reset** interval that unchecks all of a checklist's items on a recurring
-schedule, a **bulk text edit** that lets you rewrite a whole checklist's
-items as one block of plain text instead of editing items one at a time, and
-a checklist's own optional **deadline**.
+A checklist is a list of items on the card, each ticked off when done, for steps, acceptance criteria or a routine. A card can have several, and the minicard can show how many items are done.
+
+You can reset checked items on a schedule, edit the entire checklist as text and give it its own deadline.
 
 ## Read more
 
@@ -22,6 +19,8 @@ a checklist's own optional **deadline**.
   [Due date](Dates/Due-Date.md) and the [Checklists REST API](../../API/Checklists.md).
 
 ## How to use it
+
+Add a checklist with its plus, then add items and tick them as they are done. Each checklist's own hamburger has its actions: edit all items at once as text, export or import, move or copy it, check or uncheck all items, hide checked items, set an automatic reset that unchecks everything on a daily, weekly or monthly schedule, or delete it. A checklist can also have its own deadline.
 
 **Card → a checklist's own hamburger menu (☰, Checklist Actions)** - reset
 interval and bulk text edit are both entries in that menu, for those who may

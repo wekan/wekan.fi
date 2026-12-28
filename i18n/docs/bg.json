@@ -69,7 +69,9 @@
     "Compacting the database": "Уплътняване на базата данни",
     "Back up the database first.": "Първо направете резервно копие на базата данни.",
     "Leave enough free space for a second copy. Writes pause during compaction.": "Оставете достатъчно свободно място за второ копие. Записването спира временно по време на уплътняването.",
-    "Organization administrators can back up only the boards of the organizations they manage.": "Администраторите на организации могат да архивират само таблата на организациите, които управляват."
+    "Organization administrators can back up only the boards of the organizations they manage.": "Администраторите на организации могат да архивират само таблата на организациите, които управляват.",
+    "A dark overlay keeps the title readable on the board tile.": "Тъмният слой прави заглавието върху плочката на таблото четливо.",
+    "Each section has its own address to bookmark or share. Opening that address still requires access to the board.": "Всеки раздел има свой адрес, който можете да запазите в отметките или да споделите. За отварянето му пак е нужен достъп до таблото."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Приема файлове, директории с файлове или няколко",

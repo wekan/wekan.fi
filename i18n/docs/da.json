@@ -69,7 +69,9 @@
     "Compacting the database": "Komprimering af databasen",
     "Back up the database first.": "Tag først en sikkerhedskopi af databasen.",
     "Leave enough free space for a second copy. Writes pause during compaction.": "Sørg for, at der er plads til en ekstra kopi. Skrivning sættes på pause under komprimeringen.",
-    "Organization administrators can back up only the boards of the organizations they manage.": "Organisationsadministratorer kan kun sikkerhedskopiere tavler i de organisationer, de administrerer."
+    "Organization administrators can back up only the boards of the organizations they manage.": "Organisationsadministratorer kan kun sikkerhedskopiere tavler i de organisationer, de administrerer.",
+    "A dark overlay keeps the title readable on the board tile.": "Et mørkt lag gør titlen let at læse på tavlens felt.",
+    "Each section has its own address to bookmark or share. Opening that address still requires access to the board.": "Hver sektion har sin egen adresse, som du kan gemme som bogmærke eller dele. Det kræver stadig adgang til tavlen at åbne adressen."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Den accepterer filer, mapper med filer eller",

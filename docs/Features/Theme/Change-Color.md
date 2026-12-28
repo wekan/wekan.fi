@@ -2,6 +2,8 @@
 
 ## What it is
 
+Change color sets your own colour theme for WeKan. It overrides the site theme everywhere and also the board's own colour on board pages, but only for you.
+
 Change color is the one picker WeKan uses everywhere a theme colour is chosen:
 for a board, for a member's own override, and for the whole site. It shows the
 themes grouped by category, a default row, the custom-colour wheels and a
@@ -17,6 +19,8 @@ says which theme wins when several are set.
   [Multitenancy](../../Design/Multitenancy/Multitenancy.md).
 
 ## How to use it
+
+Click a theme swatch; it is applied at once. For the flat and clear themes you can choose your own colours with the colour wheels and see them in the preview. Choose Default theme to remove your choice and see the board's or the site's colours again.
 
 1. Open **Change color** in Board Settings (a board), Member Settings
    (yourself, everywhere) or Admin Panel / Settings / Appearance (the site).

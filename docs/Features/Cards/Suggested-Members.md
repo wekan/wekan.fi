@@ -2,11 +2,9 @@
 
 ## What it is
 
-The **Members** and **Assignees** popups of a card show, above the full member
-list, up to three **Suggested** members: the people who usually handle cards
-like this one on this board. "Like this one" means sharing labels, the list or
-the swimlane with it. It is what other kanban tools sell as an AI-suggested
-assignee, done here with plain points and no AI service.
+The Members section says who is involved with the card: its members, its assignees, who created it, who requested the work and who assigned it. Requested By and Assigned By can hold board members and also a free text note, for example a name from another tracker.
+
+The **Members** and **Assignees** popups suggest up to three people above the full list. WeKan scores candidates using shared labels, lists and swimlanes.
 
 ## Read more
 
@@ -17,6 +15,8 @@ assignee, done here with plain points and no AI service.
   the other [helpers that need no AI](../Assistants/README.md).
 
 ## How to use it
+
+Click the round plus in a row to open a list of board members and pick people; they are shown as avatars or initials, and clicking an avatar again removes them. Under Requested By and Assigned By, the Add link below the plus writes the free text instead. Which rows appear is chosen in Board Settings / Card.
 
 1. Open a card.
 2. Click **+** beside **Members** (or beside **Assignee**) to open its popup.

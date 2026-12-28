@@ -2,11 +2,9 @@
 
 ## What it is
 
-Planning Poker lets a team estimate a card together: everybody picks a card of
-the deck - 1, 2, 3, 5, 8, 13, 20, 40, 100 or ? - without seeing the others'
-picks, and when the vote ends WeKan shows who chose what and which value won.
-A board admin then sets the card's estimation, which the Scrum board uses as the
-card's estimate.
+Planning Poker lets the team estimate a card together. Everybody picks a value from the deck without seeing the others' picks, and when the vote ends WeKan shows who chose what and which value won, so the estimate is agreed rather than guessed by one person.
+
+The deck contains 1, 2, 3, 5, 8, 13, 20, 40, 100 and ?. A board admin can record the result as the card estimate for Scrum planning.
 
 Click Card => `☰` => `Edit Planning Poker` (now the hamburger of the card's
 **Planning Poker** section).
@@ -23,6 +21,8 @@ Click Card => `☰` => `Edit Planning Poker` (now the hamburger of the card's
 - In WeKan: [Scrum](Scrum.md), [Card Settings](Card-Settings.md).
 
 ## How to use it
+
+Open the section's hamburger, Edit Planning Poker, optionally allow all logged in users and set an end time, and Save. Each voter clicks one value; clicking another changes the vote. A board admin clicks Finish to see the results, types a number and clicks Set Estimation. Replay clears the votes for a new round.
 
 **Start a vote** (whoever may change the card):
 

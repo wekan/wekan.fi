@@ -2,11 +2,10 @@
 
 ## What it is
 
-Card menu (☰ in the opened card's header, **Card Actions**) → **Copy Card**
-makes a copy of the card on this board or another one (`copyCardPopup` in
-`client/components/cards/cardDetails.jade`). The copy is a new, independent
-card: it gets its own number on the destination board and its own comments,
-checklists, attachments and subtasks, copied from the original.
+Copy Card makes a new, independent copy of the card on this board or another one, with its own number and its own copies of the comments, checklists, attachments and subtasks.
+
+**Card Actions** → **Copy Card** (`copyCardPopup` in
+`client/components/cards/cardDetails.jade`).
 
 ## Read more
 
@@ -18,6 +17,8 @@ checklists, attachments and subtasks, copied from the original.
   [List permissions](../Lists/List-Permissions.md).
 
 ## How to use it
+
+Edit the title if you like; an empty title copies nothing. Choose the board, swimlane and list, then a card and whether the copy goes above or below it, and click Done. If the copy is refused, the reason is shown here. Shift+C opens this popup too, and the destination is remembered per board.
 
 1. Open the card and click ☰ in its header (**Card Actions**). Under **Move and
    copy**, click **Copy Card** - or press **Shift+C** on the opened card, or on

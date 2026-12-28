@@ -2,12 +2,9 @@
 
 ## What it is
 
-Search is a **header-bar button that opens the right sidebar** on its search
-view. On a board it finds the cards and lists of that board whose text contains
-what you typed, and shows each card found on the board itself. On All Boards it
-narrows the list of your boards to those whose title contains the text. Both
-pages use the same idea - a button in the first header bar that opens a search
-field in the sidebar - so Search looks and behaves the same everywhere.
+Search finds the cards and lists of this board whose text contains what you type, and shows each card found on the board itself. On All Boards the same button narrows your list of boards by title.
+
+The search button in the header opens the right sidebar on both pages.
 
 ## Read more
 
@@ -22,6 +19,8 @@ field in the sidebar - so Search looks and behaves the same everywhere.
   header and All Boards share.
 
 ## How to use it
+
+Type in the field and press Enter. The sidebar lists matching lists and cards, and the first card opens on the board with a counter under the field. Press Enter again for the next card or Shift+Enter for the previous one; the arrows do the same and wrap around. Click a card or list in the results to show it on the board, and click Search again to close the sidebar.
 
 **Search a board.**
 

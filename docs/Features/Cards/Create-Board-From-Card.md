@@ -2,12 +2,9 @@
 
 ## What it is
 
-Turns the card into a link to a **new board**: WeKan creates a board, and the card
-becomes a linked-board card that opens it. The card itself is converted, not
-copied - its title stays, and nothing else on it changes. It is for a card that
-has grown into a project of its own: the work moves to its own board, and the
-card stays where it was as the way into it
-([#4495](https://github.com/wekan/wekan/issues/4495)).
+Create board from this card turns the card into a link to a new board. It is for a card that has grown into a project of its own: the work moves to its own board, and the card stays where it was as the way into it.
+
+The title and other card details stay in place ([#4495](https://github.com/wekan/wekan/issues/4495)).
 
 ## Read more
 
@@ -18,6 +15,8 @@ card stays where it was as the way into it
   [CreateBleed](https://wekan.fi/hall-of-fame/createbleed/).
 
 ## How to use it
+
+The new board's name is filled in with the card's title; change it if you like and press Create board from this card. The board is created with you as its admin, and the card then opens that board. Nothing else on the card changes. If it is refused, the reason is shown and nothing changes.
 
 1. Open the card, then its hamburger menu (☰, **Card Actions**).
 2. Under **Archive**, click **Create board from this card**. A popup opens with

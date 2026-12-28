@@ -2,6 +2,8 @@
 
 ## What it is
 
+Comments are the card's discussion: questions, answers, updates and decisions, kept with the work they are about. A comment can answer an earlier one, and the answer is shown under it as a thread.
+
 This document describes three related comment features. **Threaded
 replies** let a comment on a card answer a specific earlier comment, shown
 under it. **Restrict comment editing** is a board setting that stops board
@@ -21,6 +23,8 @@ you hover the minicard's comment count.
   and [Cards](README.md).
 
 ## How to use it
+
+Write in the comment field, using Markdown and mentioning people with the at sign, and post it. Click Reply beside a comment to answer it; an In reply to banner shows what you are answering, and closing it makes a normal comment. You can edit or delete your own comments, and on some boards only a comment's author may change it.
 
 **Reply to a comment**
 

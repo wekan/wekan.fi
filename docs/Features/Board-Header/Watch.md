@@ -2,11 +2,9 @@
 
 ## What it is
 
-Watch sets how much you hear about a board: **Watching** notifies you of every
-change on it, **Tracking** only of changes to the cards you created or are a
-member of, and **Muted** of nothing. The setting is your own; other members
-choose theirs. The control is after [Visibility](Visibility.md) in a board's
-header controls and shows your current level.
+Watch sets how much you hear about this board: Watching notifies you of every change, Tracking only of changes to cards you created or are a member of, and Muted of nothing. The setting is your own; other members choose theirs.
+
+The control follows [Visibility](Visibility.md) in the board header and shows your current level.
 
 ## Read more
 
@@ -20,6 +18,8 @@ header controls and shows your current level.
   [watching a card](../Cards/Watch-Star.md).
 
 ## How to use it
+
+Click the watch button in the board header and choose Watching, Tracking or Muted; your current level has a check mark and the button shows the new level. If the change is refused, a message says why and nothing changes. The button is hidden when an administrator has turned watching off.
 
 The button shows your own watch level for this board — **Watching**
 (`fa-eye`), **Tracking** (`fa-bell`) or **Muted** (`fa-bell-slash`) — as its

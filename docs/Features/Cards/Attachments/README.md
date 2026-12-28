@@ -2,13 +2,9 @@
 
 ## What it is
 
-A card can carry files: documents, images, videos, logs, archives. WeKan stores
-these card attachments, and also user avatars and board background images,
-using a pluggable storage backend, managed from **Admin Panel / Attachments**.
-Clicking an attachment opens it in the card's slideshow, which reads only
-what is on the screen, so even a file of gigabytes opens at once. Old
-attachments can be removed automatically for storage limits and data
-minimisation.
+Attachments are files kept with the card: documents, images, videos, logs or archives. An image can also become the cover picture shown on the minicard.
+
+**Admin Panel / Attachments** manages storage for files, avatars and board backgrounds. The slideshow loads the visible portion of a file. Site policy can remove older attachments automatically.
 
 ## Read more
 
@@ -44,6 +40,8 @@ minimisation.
   [Card Cover Image](../Cover/README.md).
 
 ## How to use it
+
+Click the plus to add files from your computer, paste or drop an image, attach another card, or draw a new picture. Any size limit and allowed file types are shown under these choices. Click an attachment to open it in the slideshow, and use the buttons beside it to download, rename or delete it; its hamburger has the cover image choices.
 
 **Adding an attachment to a card:**
 

@@ -2,12 +2,9 @@
 
 ## What it is
 
-Two helpers in the board menu, offline and with no AI
-([models/lib/scrumMeetings.js](https://github.com/wekan/wekan/blob/main/models/lib/scrumMeetings.js)): a
-**Daily standup** timer that gives each member of the board the same timebox,
-and **Retrospective board**, which makes a new board with the lists of a
-Start / Stop / Continue retrospective. Every member of the board sees them,
-next to Summary and Since your last visit.
+Two helpers for Scrum meetings, available to every member of the board. Daily standup is a timer that gives each member the same timebox, and Retrospective board makes a new board for a Start, Stop, Continue retrospective.
+
+Both tools work offline. Find them next to Summary and Since your last visit in the board menu ([models/lib/scrumMeetings.js](https://github.com/wekan/wekan/blob/main/models/lib/scrumMeetings.js)).
 
 ## Read more
 
@@ -19,6 +16,8 @@ next to Summary and Since your last visit.
 - [Scrum settings](Scrum-Settings.md)
 
 ## How to use it
+
+Daily standup lists the board's members in a shuffled order; Start counts down the first person's time, which turns red when it runs over, and Next hands over until the last one. The timer runs only in your browser. Retrospective board creates and opens a new private board with the lists Start doing, Stop doing, Keep doing and Action items.
 
 ### Daily standup
 

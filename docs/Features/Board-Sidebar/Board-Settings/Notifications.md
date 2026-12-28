@@ -2,12 +2,9 @@
 
 ## What it is
 
-A board administrator sets this board's email and in-app notification
-preferences here. **Default** inherits the site setting, while **Yes** or
-**No** overrides it. A member's explicit preference can override this board
-default. The same popup also sets the board's due date reminders, its email to
-card settings and how its notifications are delivered (content, grouping and
-schedule) for email, the in-app tray and webhooks.
+Notifications sets this board's defaults for email and in-app notifications, its due date reminders, email to card, and how notifications are delivered. A member's own explicit choice can still override the board default.
+
+**Default** inherits the site setting. Select **Yes** or **No** to override it. Delivery settings cover content, grouping and schedules for email, the in-app tray and webhooks.
 
 Watching determines which events you subscribe to. Delivery preferences control
 the channels those subscriptions use. See the full
@@ -23,6 +20,8 @@ watching and explicit list/card subscriptions.
 - [Outgoing Webhooks](Outgoing-Webhooks/Webhook-data.md)
 
 ## How to use it
+
+For the in-app tray and email, pick Default to follow the site setting, or Yes or No to override it for this board. Under Due date reminders, write the days to remind on, separated by commas, where 0 is the due day and negative numbers are days after it, then click Save. The delivery sections below set what a notification carries, grouping and timing.
 
 **Turn email or in-app notifications on or off for the board:**
 

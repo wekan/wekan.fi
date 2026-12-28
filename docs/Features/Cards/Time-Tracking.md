@@ -2,14 +2,9 @@
 
 ## What it is
 
-Time tracking records how much time has been spent on a card. Each card has a
-**Spent time (hours)** total, an optional estimate, an **Overtime** flag and a
-**Time by day** log of who logged how many hours on which day. The total is
-what the [Time view](../Board-Header/Board-Views/Time-View.md),
-[Workload](../Workload/README.md) and [Billing](../Billing/README.md) read;
-the [Flowtime and Pomodoro](Flowtime-and-Pomodoro.md) timers add to it.
-External time trackers such as Titra and calendars through iCal can be used
-with WeKan too.
+Time tracking records how many hours have been spent on the card, with an optional estimate, Billable and Overtime flags and a day by day log of who worked how long. The total feeds the board's time, workload and billing views, and the Flowtime and Pomodoro timers here add to it.
+
+The total is what the [Time view](../Board-Header/Board-Views/Time-View.md), [Workload](../Workload/README.md) and [Billing](../Billing/README.md) read; the [Flowtime and Pomodoro](Flowtime-and-Pomodoro.md) timers add to it. External time trackers such as Titra and calendars through iCal can be used with WeKan too.
 
 ## Read more
 
@@ -41,6 +36,8 @@ https://github.com/wekan/wekan/issues/2836
 https://github.com/wekan/wekan-ical-server
 
 ## How to use it
+
+Click the time badge or the hamburger beside Spent time to open Change spent time, enter the hours (decimals allowed), optionally an estimate and the flags, and Save. Under Time by day, pick a date, enter hours and a note and click Log time; you can remove your own entry until it is approved or invoiced. The badge turns red when Overtime is ticked.
 
 **Show the field on the board:** Board sidebar (hamburger menu) → **Board
 Settings** → **Card**, row **Spent time (hours)**: *Show on Card* and *Show on

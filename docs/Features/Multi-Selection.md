@@ -2,10 +2,9 @@
 
 ## What it is
 
-Multi-Selection lets you tick several cards on a board, or several boards on
-All Boards, and then do one thing to all of them at once: set a label or a
-member, change the colour, move, copy or archive cards; star, set as Home,
-archive, duplicate or export boards. The actions are rows of the right sidebar.
+Multi-Selection lets you tick several cards and then do one thing to all of them at once: set a label or member, change the colour, move, copy or archive them. On All Boards it selects boards instead.
+
+Select boards to bookmark, archive, duplicate or export them. You can also set a home board.
 
 ## Read more
 
@@ -17,6 +16,8 @@ archive, duplicate or export boards. The actions are rows of the right sidebar.
   add or remove labels on the selection).
 
 ## How to use it
+
+Turn on Multi-Selection in the board header, then tick the cards' checkboxes, or use Filter to selection in the Filter sidebar to select every card the filter shows. Choose an action in the sidebar, such as Set label for selection, Move selection or Move selection to Archive. Click Turn Multi-Selection off, the X beside the header button, when you are done. You need permission to change the board.
 
 **On a board** (needs permission to change the board):
 

@@ -2,11 +2,7 @@
 
 ## What it is
 
-A board's own date format: a board administrator can make every member see the
-board's dates in one format, overriding the format the Admin Panel sets for
-everyone. The same popup has your own **Show week of year (ISO 8601)** toggle,
-and for board admins the board's calendar sync over CalDAV, which puts the
-cards' due dates in a calendar such as Nextcloud Calendar.
+Date lets a board admin choose one date format for everyone on this board, instead of the format set for the whole site. The same popup has your own week number switch and, for board admins, calendar sync that puts the cards' due dates into a CalDAV calendar such as Nextcloud.
 
 ## Read more
 
@@ -17,6 +13,8 @@ cards' due dates in a calendar such as Nextcloud Calendar.
 - [All three date scopes and the member controls](../../Member-Settings/Date/README.md)
 
 ## How to use it
+
+Tick the board's Date Format, pick a format and click Save; untick it to follow the site setting again. A member's own enabled format in Member Settings still wins. Show week of year switches week numbers on or off for you at once. For calendar sync, enter the calendar address, user name and an app password, tick the sync box and Save.
 
 **Set the board's date format:**
 

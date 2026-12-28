@@ -2,12 +2,7 @@
 
 ## What it is
 
-WeKan points out cards that look like the one you are writing or reading, so a
-second copy of the same task is noticed before it is made. While you type a
-new card's title, the add-card form lists the closest cards of the board; an
-opened card has a **Similar cards** section with the cards most like it. A
-very close match is marked **Possible duplicate**. It needs no AI service: the
-comparison is plain letter arithmetic, done on the server.
+Similar cards lists the cards of this board whose title and description look most like this one, so a second copy of the same task is noticed before work is done twice. A very close match is marked Possible duplicate.
 
 ## Read more
 
@@ -23,6 +18,8 @@ comparison is plain letter arithmetic, done on the server.
   the other [helpers that need no AI](../Assistants/README.md).
 
 ## How to use it
+
+Up to five similar cards are shown here, each with the list it is in, and the heading counts them. Click one to open it. The comparison is plain text matching done by the server, without any AI service. The section can be hidden in Board Settings / Card, row Similar cards, Show on Card.
 
 **While adding a card:**
 

@@ -2,12 +2,13 @@
 
 ## What it is
 
-Board automation, opened from the board's right sidebar → **Board Settings** →
-**Rules** (`client/components/rules/rulesMain.jade`). A rule is a trigger and an
-action; rules run on the server (`server/rulesHelper.js`) for the board they
-belong to.
+Rules automate the board: when something happens, the trigger, WeKan does something, the action. For example, when a card is moved to Done, mark it complete. Rules are made by board admins, and a board can let its members read them.
+
+Open **Board Settings** → **Rules** in the right sidebar (`client/components/rules/rulesMain.jade`). Rules run on the server for their own board (`server/rulesHelper.js`).
 
 ## How to use it
+
+Type a title, pick a trigger and fill in its fields, then pick an action; the rule is saved and runs from then on unless disabled. In the Workflow view you can build rules by dragging a trigger and an action. Rules can be renamed, deleted, exported and imported, and a rule can have more triggers and actions in its details.
 
 Open a board's right sidebar, click **Board Settings**, then **Rules** or one
 of the Rules page's views right below it (**List view**, **Workflow view**,

@@ -69,7 +69,9 @@
     "Compacting the database": "Сажимање базе података",
     "Back up the database first.": "Прво направите резервну копију базе података.",
     "Leave enough free space for a second copy. Writes pause during compaction.": "Оставите довољно слободног простора за другу копију. Уписивање се привремено зауставља током сажимања.",
-    "Organization administrators can back up only the boards of the organizations they manage.": "Администратори организација могу да праве резервне копије само табли организација којима управљају."
+    "Organization administrators can back up only the boards of the organizations they manage.": "Администратори организација могу да праве резервне копије само табли организација којима управљају.",
+    "A dark overlay keeps the title readable on the board tile.": "Тамни слој олакшава читање наслова на плочици табле.",
+    "Each section has its own address to bookmark or share. Opening that address still requires access to the board.": "Сваки одељак има своју адресу коју можете сачувати у обележивачима или поделити. За отварање адресе и даље је потребан приступ табли."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Прихвата датотеке, директоријуме са датотекама или више",
