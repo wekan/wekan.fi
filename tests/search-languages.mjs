@@ -19,8 +19,9 @@ const english = read('i18n/data/en.i18n.json');
 // The source links follow these fragments. Translations may reorder numbers or use different group separators.
 const normalizeNumbers = text => text.replace(/(\d)[.,\s](?=\d{3}\b)/gu, '$1');
 const numbers = text => normalizeNumbers(text).match(/\d+/g).sort();
-const sizeWarnings = Object.values(english).filter(text => text.endsWith('More stops the import with an error. ('));
-assert.ok(sizeWarnings.length >= 49);
+const sizeWarnings = Object.values(english).filter(text => text.endsWith('More stops the import with an error. (') ||
+  text.endsWith('Anything past it is left out. (') || text.startsWith('The unpacked ') && text.endsWith(' MB. ('));
+assert.ok(sizeWarnings.length >= 62);
 function sizeTokens(text) {
   // Retain every group of three digits, even when the last group is not 000.
   return normalizeNumbers(text)
@@ -35,6 +36,8 @@ const importHeadings = [
   [formats + 'Self-Hosted-Imports/', 'Repeating a self-hosted API import'],
 ];
 const importLimits = [
+  [formats + 'Notion/', english['wekan-fi-text-4901b26b3efc52e4e0f5']],
+  [formats + 'Discord/', english['wekan-fi-text-5d7d589c72a486d236e0']],
   [formats + 'Discord/', english['wekan-fi-text-a0a5867e6b33af6d926e']],
   [formats + 'Vikunja/', english['wekan-fi-text-1d20a08a3e2a407f90c7']],
   [asana, english['wekan-fi-text-46fc0de6822b622d4822']],
@@ -218,6 +221,19 @@ try {
           check(source, localized, name, page);
         }
       }
+      for (const tool of ['Basecamp', 'Google-Keep', 'Google-Tasks', 'KanbanFlow',
+        'Microsoft-OneNote', 'Microsoft-Teams', 'Microsoft-To-Do', 'Planka']) {
+        const page = formats + tool + '/';
+        const api = translator(dictionary, page);
+        const title = tool === 'Planka' ? 'Reading API metadata' : "Reading from the service's API";
+        const request = english['wekan-fi-text-9af4c9428edf1b86e728'];
+        const field = english['wekan-fi-text-37a1d15d1d169171783c'];
+        const body = localized.get(page).body;
+        assert.ok(api(title)?.includes('API') && body.includes(api(title) + api(request)), name + ' ' + page);
+        assert.ok(body.includes(api(field)), name + ' ' + page);
+        assert.deepEqual(sizeTokens(api(request)), sizeTokens(request), name);
+        assert.deepEqual(sizeTokens(api(field)), sizeTokens(field), name);
+      }
       for (const source of sizeWarnings) {
         const warning = dictionary[source];
         assert.ok(warning?.endsWith('(') && warning !== source, name + ' missing ' + source);
@@ -227,6 +243,7 @@ try {
         const limit = translator(dictionary, page)(source);
         assert.ok(limit && limit !== source, name + ' missing import limit on ' + page);
         assert.deepEqual(numbers(limit), numbers(source), name + ' import limits');
+        if (source.startsWith('One Notion database CSV')) assert.deepEqual(sizeTokens(limit), sizeTokens(source), name);
         if (source.includes('N more')) assert.ok(limit.includes('N'), name + ' remaining count');
         assert.ok(limit.endsWith('('), name + ' missing opening parenthesis before source link');
         check(limit, localized, name, page);
