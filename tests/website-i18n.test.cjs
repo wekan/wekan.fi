@@ -456,6 +456,34 @@ test('file headings use the file management vocabulary', async () => {
   }
 });
 
+test('European disclosure credits preserve reporter names, advisory IDs and link spacing', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const sources = Object.values(require('../i18n/data/en.i18n.json'));
+  const prefix = 'Coordinated disclosure via GitHub Security Advisory';
+  const numbered = sources.filter(text => text.startsWith(prefix + ' GHSA-'));
+  assert.ok(numbered.length >= 15);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), '/hall-of-fame/');
+    for (const source of numbered) {
+      const result = t(source);
+      assert.ok(result && result !== source, name + ' ' + source);
+      assert.deepEqual(result.match(/GHSA-[a-z0-9-]+/gu), source.match(/GHSA-[a-z0-9-]+/gu), name);
+    }
+    for (const label of [prefix, 'Report received from Char0n1507 through GitHub Security Advisory']) {
+      const text = t(label + ' ');
+      assert.ok(text && text !== label + ' ' && text.endsWith(' '), name);
+      assert.equal(text.includes('Char0n1507'), label.includes('Char0n1507'), name);
+    }
+    for (const user of ['Morro888', 'kinetics-security', 'cybervuln2077']) {
+      const source = user + ' submitted a private security advisory with a reproduction and a suggested fix.';
+      assert.ok(t(source) && t(source) !== source, name);
+      assert.equal(t(source).split(user).length, 2, name + ' ' + user);
+    }
+  }
+});
+
 test('European Hall of Fame pages keep advisory names and CVE identifiers', async () => {
   const {region} = await import('../releases/translation-regions.mjs');
   const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));

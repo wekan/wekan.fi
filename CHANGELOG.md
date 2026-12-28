@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate coordinated disclosure notices and private report credits in 88 European language variants. Verify reporter names, GHSA identifiers, spacing before links and bilingual search results. Thanks to xet7.
+
 - Translate recurring Hall of Fame reporter credits, severity, report details and fix headings in 88 European language variants. Check all six phrases in English and translated search results. Thanks to xet7.
 
 - Show a REST import request for each of Asana, GitLab, Jira, Nextcloud Deck and OpenProject. Translate the instructions in 88 European language variants and check field names in each translation. Thanks to xet7.

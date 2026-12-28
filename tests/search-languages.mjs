@@ -509,6 +509,13 @@ try {
         ['readonlybleed', 'Did send detailed report!'],
         ['tokenbleed', 'Did send detailed report with PoC!'],
         ['clonebleed', 'Did send detailed report with full PoC!'],
+        ['authorbleed', 'Coordinated disclosure via GitHub Security Advisory GHSA-6jr3-42jf-vhm5.'],
+        ['jambleed', 'Coordinated disclosure through a GitHub security advisory.'],
+        ['listlockmovebleed', 'Coordinated disclosure via GitHub Security Advisory'],
+        ['assignedbleed', 'Report received from Char0n1507 through GitHub Security Advisory'],
+        ['groupgrantbleed', 'Morro888 submitted a private security advisory with a reproduction and a suggested fix.'],
+        ['samlreturnbleed', 'kinetics-security submitted a private security advisory with a reproduction and a suggested fix.'],
+        ['peoplebleed', 'cybervuln2077 submitted a private security advisory with a reproduction and a suggested fix.'],
       ]) {
         const path = '/hall-of-fame/' + slug + '/';
         const translated = translator(dictionary, path)(source);
