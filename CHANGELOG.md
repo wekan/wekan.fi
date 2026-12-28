@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Complete the embedded sign-in and browser restrictions paragraph in the remaining 50 European language variants. Require translated preview instructions and bilingual search results for all 88 European catalogs. Thanks to xet7.
+
 - Explain how to manage several bookmark previews in 88 European language variants and how embedded sign-in and browser restrictions work in 38 variants. Check both paragraphs in search. Thanks to xet7.
 
 - Translate how to save a website bookmark and use its preview in 88 European language variants. Verify the example URL, protocols, window controls and localized example names in search. Thanks to xet7.

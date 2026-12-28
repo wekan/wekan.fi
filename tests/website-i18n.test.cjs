@@ -947,8 +947,6 @@ test('European preview instructions keep WeKan and JavaScript names in the rende
     if (region(name) !== 'Europe') continue;
     const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
     assert.match(t(windows), /WeKan/u, name);
-    if (/^(?:cs|da|de|el|es|et|fi|fr|hr|hu|it|nb|nl|pl|pt|ro|ru|sk|sl|sv|uk|vl)(?:[-_]|$)/u.test(name)) {
-      assert.match(t(frames), /JavaScript.*WeKan/u, name);
-    }
+    assert.match(t(frames), /JavaScript.*WeKan/u, name);
   }
 });

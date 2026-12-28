@@ -207,7 +207,6 @@ try {
       }
       for (const step of previewSteps) {
         const label = bookmarkText(step);
-        if (!label && step.startsWith('A site on another origin')) continue;
         assert.ok(label && localized.get(bookmarks).body.includes(label), name + ' preview');
         for (const text of [step, label]) {
           check(text.split(' ').slice(0, 5).join(' '), localized, name, bookmarks);
