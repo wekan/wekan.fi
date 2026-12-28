@@ -184,6 +184,15 @@ def build_translations(output)
       shared = scopes["*"] ||= {}
       shared[label] ||= dictionary[label] || value
     end
+    # OAuth2 is usually unchanged. Keep it in the path so the two
+    # translated menu labels can still be displayed on the login guides.
+    path_keys = %w[admin-panel people oauth2]
+    labels = path_keys.map { |key| catalog[key] }
+    if labels.all? { |label| label.is_a?(String) && !label.strip.empty? }
+      path = path_keys.map { |key| english.fetch(key) }.join(" / ")
+      shared = (dictionary["__docs"] ||= {})["*"] ||= {}
+      shared[path] ||= labels.join(" / ")
+    end
     # Use the same label as the folder button in favoriteBookmarks.
     if (folder = catalog["webdav-folder"]) && !folder.empty?
       scopes = dictionary["__docs"] ||= {}

@@ -31,7 +31,9 @@ user to Authelia and back.
 3. Point WeKan at Authelia's OIDC endpoints with the settings below (they can
    also be overridden in **Admin Panel / People / OAuth2**,
    `/admin/people/oidc`).
-4. Open WeKan at its `ROOT_URL` and click the OIDC button on the sign-in page.
+4. Open WeKan at its `ROOT_URL`.
+
+   Click the OIDC button on the sign-in page.
 
 Authelia's discoverable endpoints (from
 `https://auth.example.com/.well-known/openid-configuration`) are:

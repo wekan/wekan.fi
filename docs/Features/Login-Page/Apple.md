@@ -34,7 +34,9 @@ first two Apple links above are their current pages.
 2. Put the `.p8` file where the WeKan server can read it.
 3. Set the settings below. They can also be overridden in
    **Admin Panel / People / OAuth2** (`/admin/people/oidc`).
-4. Open WeKan at its `ROOT_URL` and click the OIDC button on the sign-in page.
+4. Open WeKan at its `ROOT_URL`.
+
+   Click the OIDC button on the sign-in page.
 
 Apple's fixed, non-discoverable endpoints are:
 - `authorization_endpoint`: `https://appleid.apple.com/auth/authorize`

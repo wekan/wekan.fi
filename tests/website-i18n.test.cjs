@@ -1509,3 +1509,46 @@ test('Sprint instructions match Scrum forms and the close and cancel confirmatio
     }
   }
 });
+
+test('Login guides keep deployment variables and localize the OAuth2 menu and protocol checks', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const base = '/docs/Features/Login-Page/';
+  const oidc = ['ADFS', 'Authelia', 'Apple', 'Azure', 'B2C', 'Keycloak', 'Google-login'];
+  const buttons = ['Nextcloud', 'OAuth2', 'Oracle-OIM', 'Oracle-Identity-Cloud', 'Zitadel'];
+  const protocols = ['CAS', 'Header-Login', 'LDAP', 'OAuth-Providers', 'Passwordless', 'SAML', 'Two-Factor-Authentication'];
+  const en = require('../i18n/data/en.i18n.json');
+  const parts = new Map();
+  for (const guide of [...oidc, ...buttons, ...protocols]) {
+    const page = base + guide + '/';
+    const html = read(page.slice(1) + 'index.html').replace(/\s+/gu, ' ');
+    const texts = [];
+    if (oidc.includes(guide)) {
+      const setting = guide === 'Google-login' ? 'root-url' : 'ROOT_URL';
+      assert.ok(html.includes('Open WeKan at its <code class="language-plaintext highlighter-rouge">' + setting + '</code>'), guide);
+      texts.push('Open WeKan at its', 'Click the OIDC button on the sign-in page.');
+      if (guide === 'Google-login') texts.push(en['wekan-fi-text-4dd0d37d08377e6e2a37']);
+    } else if (buttons.includes(guide)) {
+      assert.ok(html.includes('On the sign-in page, click <strong>Sign in with Oidc</strong>'), guide);
+      texts.push('On the sign-in page, click');
+      if (guide === 'Nextcloud') texts.push(en['wekan-fi-text-1b0dc24bcd98823a2a9c']);
+    } else {
+      assert.ok(html.includes('See <a href="' + base + 'Testing/">local login protocol tests</a>'), guide);
+      texts.push('See', 'local login protocol tests', en['wekan-fi-text-880aa7243d4f6ab049b9']);
+    }
+    for (const text of texts) assert.ok(html.includes(text), guide + ' ' + text);
+    parts.set(page, texts);
+  }
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    const t = translator(dictionary, base + 'ADFS/');
+    const menu = 'Admin Panel / People / OAuth2';
+    assert.equal(t(menu) || menu, [catalog['admin-panel'], catalog.people, catalog.oauth2].join(' / '), name);
+    if (region(name) !== 'Europe') continue;
+    for (const [page, texts] of parts) {
+      const translate = translator(dictionary, page);
+      for (const text of texts) assert.ok(translate(text), name + ' ' + page + ' ' + text);
+    }
+  }
+});

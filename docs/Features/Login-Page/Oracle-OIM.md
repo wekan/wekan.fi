@@ -37,7 +37,7 @@ Both username and email should be mapped to email.
    - ORACLE_OIM_ENABLED=true
    ```
    It is also in Admin Panel / People / OAuth2.
-3. Click **Sign in with Oidc** on the sign-in page.
+3. On the sign-in page, click **Sign in with Oidc**.
 
 ## How the numbers are calculated
 

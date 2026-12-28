@@ -51,7 +51,7 @@ You can ask your identity provider (LDAP, SAML etc) do they support adding OAuth
    (Snap: `sudo snap set wekan oauth2-client-id=...`, and the same for each setting) or in **Admin Panel / People /
    OAuth2**, where a saved value wins over the environment and applies to the
    next login without a restart.
-3. Click **Sign in with Oidc** on the sign-in page. With `DEBUG=true` the
+3. On the sign-in page, click **Sign in with Oidc**. With `DEBUG=true` the
    server log shows the exchange.
 
 The provider examples below show the values for each provider.

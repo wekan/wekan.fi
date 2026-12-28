@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate shared sign-in instructions and local protocol test references across Europe. Use the application’s OAuth2 menu path in all languages and check bilingual search for login guides. Thanks to xet7.
+
 - Translate recurring documentation links, headings and table columns across Europe. Check that English and translated searches reach the same guides. Thanks to xet7.
 
 - Translate sprint closure, cancellation, recovery, releases, events and undo instructions across Europe. Show both confirmation messages in the same words as the application. Thanks to xet7.

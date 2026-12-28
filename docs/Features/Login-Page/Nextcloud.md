@@ -45,8 +45,9 @@ with no WeKan sign-in page at all.
 
    The same lines are commented out under `==== OAUTH2 Nextcloud ====` in
    [docker-compose.yml](https://github.com/wekan/wekan/blob/main/docker-compose.yml).
-3. Restart WeKan (or save in the Admin Panel) and click **Sign in with Oidc**
-   on the sign-in page.
+3. Restart WeKan or save the settings in the Admin Panel.
+
+   On the sign-in page, click **Sign in with Oidc**.
 
 Users of one Nextcloud often share no email domain; give every new OAuth2
 account an organization with `OAUTH2_DEFAULT_ORGANIZATION` (see

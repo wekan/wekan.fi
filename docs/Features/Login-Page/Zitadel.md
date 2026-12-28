@@ -60,7 +60,7 @@ a **Sign in with Oidc** button, and the first login creates the WeKan account.
    ```
 
    **Others**: similar like above Docker, or Admin Panel / People / OAuth2.
-3. Click **Sign in with Oidc** on WeKan's sign-in page.
+3. On the sign-in page, click **Sign in with Oidc**.
 
 Do not turn on `OAUTH2_B2C_ENABLED` for Zitadel: it is for Azure AD B2C, and
 makes WeKan read the claims from the access token and require an `emails`

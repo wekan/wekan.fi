@@ -40,7 +40,9 @@ ends the Keycloak session.
 4. [Outstanding Bug](https://github.com/wekan/wekan/issues/1874#issuecomment-460802250):
    Create the first user (admin) with the regular process. Then the remaining
    users can use the Register with OIDC process.
-5. Open WeKan at its `ROOT_URL` and click the OIDC button.
+5. Open WeKan at its `ROOT_URL`.
+
+   Click the OIDC button on the sign-in page.
 
 NOTE: Is that preffered_username setting wrong? Correct settings should be
 for OIDC login:

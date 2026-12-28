@@ -227,6 +227,18 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      for (const [provider, text] of [
+        ['Keycloak', 'Click the OIDC button on the sign-in page.'],
+        ['Google-login', english['wekan-fi-text-4dd0d37d08377e6e2a37']],
+        ['Nextcloud', english['wekan-fi-text-1b0dc24bcd98823a2a9c']],
+        ['LDAP', english['wekan-fi-text-880aa7243d4f6ab049b9']],
+      ]) {
+        const target = '/docs/Features/Login-Page/' + provider + '/';
+        const translated = translator(dictionary, target)(text);
+        assert.ok(translated, name + ' ' + provider);
+        check(text, localized, name, target);
+        check(translated, localized, name, target);
+      }
       for (const [target, label] of sharedGuides) {
         const value = translator(dictionary, target)(label);
         assert.ok(value && localized.get(target).body.includes(value), name + ' ' + label);

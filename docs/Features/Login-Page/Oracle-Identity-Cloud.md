@@ -31,7 +31,7 @@ login, so there is no Oracle-specific code for it in WeKan.
    `OAUTH2_USERINFO_ENDPOINT`, `OAUTH2_ID_MAP=sub`,
    `OAUTH2_USERNAME_MAP=email`, `OAUTH2_EMAIL_MAP=email`,
    `OAUTH2_REQUEST_PERMISSIONS=openid profile email`.
-4. Click **Sign in with Oidc** on WeKan's sign-in page.
+4. On the sign-in page, click **Sign in with Oidc**.
 
 ## How the numbers are calculated
 

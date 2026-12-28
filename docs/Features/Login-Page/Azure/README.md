@@ -55,7 +55,9 @@ via OpenID Connect (OIDC):
    These old docs do not have all settings listed that the Snap settings
    below have. The same settings can also be overridden in
    **Admin Panel / People / OAuth2** (`/admin/people/oidc`).
-3. Open WeKan at its `ROOT_URL` and click the OIDC button on the sign-in page.
+3. Open WeKan at its `ROOT_URL`.
+
+   Click the OIDC button on the sign-in page.
 
 I also recommend setting DEBUG = true until you have a working configuration.
 It helps.

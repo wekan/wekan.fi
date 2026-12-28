@@ -26,7 +26,9 @@ the first entry of the `emails` array in the token.
 2. Set the settings below for your platform, replacing `B2C_TENANT_NAME` and
    `B2C_POLICY_NAME`. The same settings can be overridden in
    **Admin Panel / People / OAuth2** (`/admin/people/oidc`).
-3. Open WeKan at its `ROOT_URL` and click the OIDC button on the sign-in page.
+3. Open WeKan at its `ROOT_URL`.
+
+   Click the OIDC button on the sign-in page.
 
 **Snap**
 

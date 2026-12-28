@@ -54,7 +54,9 @@ To disable, comment out or remove that line.
 **Admin Panel / People / OAuth2** (`/admin/people/oidc`), where a saved value
 wins over the environment variable and applies to the next login.
 
-4. Open WeKan at its `ROOT_URL` and click the OIDC button on the sign-in page.
+4. Open WeKan at its `ROOT_URL`.
+
+   Click the OIDC button on the sign-in page.
 
 ## How the numbers are calculated
 

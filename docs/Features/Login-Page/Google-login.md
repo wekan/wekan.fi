@@ -48,9 +48,10 @@ sudo snap set wekan oauth2-login-style='redirect'
 ```
    The same settings can be overridden in **Admin Panel / People / OAuth2**
    (`/admin/people/oidc`).
-3. Open WeKan at its `root-url` only: Google returns there, and a login
-   started at any other address cannot finish. The sign-in page says so when
-   it is opened at another address.
+3. Open WeKan at its `root-url`.
+
+   Google returns to this address. If you open WeKan elsewhere, the sign-in page warns you that login cannot finish.
+
 4. Click the OIDC button on the sign-in page.
 
 `redirect` is the default login style; a popup can look closed to WeKan as
