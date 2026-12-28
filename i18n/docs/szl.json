@@ -197,6 +197,11 @@
     "Two kinds of starred thing": "Dwa zorty elymyntōw z gwiozdkōm",
     "A logged-in reader can also star a": "Zalogowany czytocz może tyż ôznaczyć gwiozdkōm",
     "public board they do not belong to": "publiczno tabula, keryj niy ma człōnkym",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Po ôdświyżyniu zajty tabula pokoże sie we przeglōndzie zakłodek i we myni nagōwka. Do listy tabul dochodzi ino ôznaczōno publiczno tabula. Inksze ôstajōm na zajcie publicznych tabul. Jak posiedziciel zrobi tabula prywatno, staro gwiozdka niy do dostympu ani niy zatrzimie tabule we zakłodkach."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Po ôdświyżyniu zajty tabula pokoże sie we przeglōndzie zakłodek i we myni nagōwka. Do listy tabul dochodzi ino ôznaczōno publiczno tabula. Inksze ôstajōm na zajcie publicznych tabul. Jak posiedziciel zrobi tabula prywatno, staro gwiozdka niy do dostympu ani niy zatrzimie tabule we zakłodkach.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Gwiozdka w nagōwku zapisuje ID tabule we twojim profilu. Licznik tabule rachuje tyż gwiozdki inkszych używŏczōw.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Zakłodka zapisuje wzglyndny adres URL i tytuł zamiast ID. Je ino twoja. Zajta niy mo spōlnego licznika gwiozdek.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Tory, listy i karty ôznaczo sie po ID w jejich myni (",
+    "), each in its own profile array.": "). Kożdy zort mo ôsobno lista we profilu.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Myni rachuje do kupy tabule, zajty, tory, listy i karty z gwiozdkōm. Na przikłod 2 tabule i 3 zakłodki zajtōw dajōm do kupy 5."
   }
 }

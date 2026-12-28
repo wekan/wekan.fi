@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Clarify how board stars, personal page bookmarks and the combined menu count work in 88 European language variants. Thanks to xet7.
+
 - Explain how public board stars work for non-members and what happens when a board becomes private in 88 European language variants. Thanks to xet7.
 
 - Explain interrupted bookmark imports, discarded markup and private information in downloaded files in 88 European language variants. Thanks to xet7.

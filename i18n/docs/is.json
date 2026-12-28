@@ -194,6 +194,11 @@
     "Two kinds of starred thing": "Tvenns konar stjörnumerkt atriði",
     "A logged-in reader can also star a": "Innskráður lesandi getur líka stjörnumerkt",
     "public board they do not belong to": "opinbera töflu sem hann á ekki aðild að",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Eftir endurhleðslu birtist taflan í bókamerkjayfirlitinu og valmyndinni efst. Aðeins stjörnumerkta opinbera taflan bætist við töflulista lesandans. Hinar eru áfram á síðunni fyrir opinberar töflur. Ef eigandinn breytir töflunni í einkatöflu veitir fyrri stjarnan hvorki aðgang né heldur töflunni í bókamerkjum."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Eftir endurhleðslu birtist taflan í bókamerkjayfirlitinu og valmyndinni efst. Aðeins stjörnumerkta opinbera taflan bætist við töflulista lesandans. Hinar eru áfram á síðunni fyrir opinberar töflur. Ef eigandinn breytir töflunni í einkatöflu veitir fyrri stjarnan hvorki aðgang né heldur töflunni í bókamerkjum.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Stjarnan í hausnum vistar auðkenni töflunnar (ID) í notandasniðinu þínu. Teljari töflunnar telur líka stjörnur annarra notenda.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Bókamerkið vistar afstæða URL-slóð og titil í stað auðkennis (ID). Það tilheyrir þér einum. Síðan hefur engan sameiginlegan stjörnuteljara.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Brautir, listar og spjöld eru stjörnumerkt eftir auðkenni (ID) í eigin valmyndum (",
+    "), each in its own profile array.": "). Hver tegund á sinn lista í notandasniðinu.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Valmyndin telur saman stjörnumerktar töflur, síður, brautir, lista og spjöld. Til dæmis gefa 2 töflur og 3 bókamerki fyrir síður samtals 5."
   }
 }

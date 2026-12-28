@@ -20,6 +20,8 @@ const bookmarkPrivacy = Object.values(english).find(text => text.startsWith('The
 const publicStar = Object.values(english).find(text => text.startsWith('. That board appears in their Bookmarks'));
 assert.ok(bookmarkPrivacy && publicStar);
 const bookmarkSteps = Object.values(english).filter(text =>
+  text.startsWith('. The header star on a board saves') || text.startsWith('. A page bookmark stores') ||
+  text.startsWith('The menu counts starred boards') || text.startsWith('Swimlanes, lists and cards are starred by id') ||
   text.startsWith('You can keep several previews') || text.startsWith('A site on another origin') ||
   text.startsWith('requests playback from 65 seconds') || text.startsWith('For other services, use the address') ||
   text.startsWith('Use distinct hostnames for each WeKan') || text.startsWith('Include the port if it is nonstandard') ||
@@ -28,7 +30,7 @@ const bookmarkSteps = Object.values(english).filter(text =>
   text.startsWith('. Keep internal page addresses relative') || text.startsWith('Use the trash icon to remove a bookmark') ||
   text.startsWith('at the right end of the row. Confirm') || text.startsWith('and choose the file. Keep the page open') ||
   text.startsWith(". Use the browser's HTML bookmark") || text === 'Export bookmarks as an HTML file from the browser.');
-assert.equal(bookmarkSteps.length, 16);
+assert.equal(bookmarkSteps.length, 20);
 // The source links follow these fragments. Translations may reorder numbers or use different group separators.
 const normalizeNumbers = text => text.replace(/(\d)[.,\s](?=\d{3}\b)/gu, '$1');
 const numbers = text => normalizeNumbers(text).match(/\d+/g).sort();

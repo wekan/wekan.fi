@@ -197,6 +197,11 @@
     "Two kinds of starred thing": "Dos tipos d'elementos con estrella",
     "A logged-in reader can also star a": "Un llector cola sesión aniciada tamién pue marcar con estrella un",
     "public board they do not belong to": "tableru públicu del que nun ye miembru",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Al recargar, el tableru apaez nos marcadores y nel menú de la cabecera. Namás s'amiesta a la so llista'l tableru públicu marcáu. Los demás queden na páxina de tableros públicos. Si'l propietariu lu fai priváu, la estrella anterior nun da accesu nin lu caltién nos marcadores."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Al recargar, el tableru apaez nos marcadores y nel menú de la cabecera. Namás s'amiesta a la so llista'l tableru públicu marcáu. Los demás queden na páxina de tableros públicos. Si'l propietariu lu fai priváu, la estrella anterior nun da accesu nin lu caltién nos marcadores.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". La estrella de la cabecera guarda l’ID del tableru nel perfil. El contador del tableru inclúi tamién les estrelles d’otros usuarios.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". El marcador guarda la URL relativa y el títulu en cuenta d’un ID. Ye namás tuyu. La páxina nun tien contador d’estrelles compartíu.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Marca por ID carriles, llistes y tarxetes dende los sos menús (",
+    "), each in its own profile array.": "). Cada tipu nuna llista propia del perfil.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "El menú suma tableros, páxines, carriles, llistes y tarxetes con estrella. Por exemplu, 2 tableros y 3 marcadores sumen 5."
   }
 }

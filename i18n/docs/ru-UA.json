@@ -241,6 +241,11 @@
     "Two kinds of starred thing": "Два вида элементов со звездой",
     "A logged-in reader can also star a": "Вошедший в систему читатель также может отметить звездой",
     "public board they do not belong to": "публичную доску, участником которой он не является",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". После перезагрузки страницы доска появится в обзоре закладок и в верхнем меню. В список досок добавится только отмеченная публичная доска. Остальные останутся на странице публичных досок. Если владелец сделает доску частной, прежняя звезда не даст доступа и не сохранит доску в закладках."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". После перезагрузки страницы доска появится в обзоре закладок и в верхнем меню. В список досок добавится только отмеченная публичная доска. Остальные останутся на странице публичных досок. Если владелец сделает доску частной, прежняя звезда не даст доступа и не сохранит доску в закладках.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Звезда в заголовке сохраняет ID доски в вашем профиле. Счётчик доски учитывает и звёзды других пользователей.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Закладка сохраняет относительный URL и заголовок вместо ID. Она принадлежит только вам. У страницы нет общего счётчика звёзд.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Дорожки, списки и карточки отмечаются по ID через собственные меню (",
+    "), each in its own profile array.": "). У каждого типа свой список в профиле.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Меню суммирует отмеченные звездой доски, страницы, дорожки, списки и карточки. Например, 2 доски и 3 закладки страниц дают в сумме 5."
   }
 }

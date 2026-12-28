@@ -198,6 +198,11 @@
     "Two kinds of starred thing": "Ҫӑлтӑрпа палӑртнӑ япаласен икӗ тӗсӗ",
     "A logged-in reader can also star a": "Системӑна кӗнӗ вулакан тата",
     "public board they do not belong to": "хӑй член пулман уҫӑ хӑмана ҫӑлтӑрпа палӑртма пултарать",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Страницӑна каллех тиесен хӑма кӗнеке паллисен списӑкӗнче тата ҫӳлти менюра курӑнать. Хӑмасен списӑкне ҫӑлтӑрлӑ уҫӑ хӑма ҫеҫ кӗрет. Ыттисем уҫӑ хӑмасен страницинче юлаҫҫӗ. Хуҫи хӑмана хупӑ тусан кивӗ ҫӑлтӑр кӗме ирӗк памасть тата хӑмана паллӑсем хушшинче упрамасть."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Страницӑна каллех тиесен хӑма кӗнеке паллисен списӑкӗнче тата ҫӳлти менюра курӑнать. Хӑмасен списӑкне ҫӑлтӑрлӑ уҫӑ хӑма ҫеҫ кӗрет. Ыттисем уҫӑ хӑмасен страницинче юлаҫҫӗ. Хуҫи хӑмана хупӑ тусан кивӗ ҫӑлтӑр кӗме ирӗк памасть тата хӑмана паллӑсем хушшинче упрамасть.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Ҫӳлти ҫӑлтӑр хӑма ID паллине сирӗн профильте упрать. Хӑма шутлавӗ ытти усӑ куракансен ҫӑлтӑрӗсене те шутлать.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Кӗнеке палли ID вырӑнне танлаштаруллӑ URL тата ята упрать. Вӑл сире ҫеҫ тивет. Страницӑра пӗрлехи ҫӑлтӑр шутлавӗ ҫук.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Ҫулсене, списоксене тата карточкӑсене хӑйсен менюринче ID тӑрӑх палӑртаҫҫӗ (",
+    "), each in its own profile array.": "). Кашни тӗс профилӗн уйрӑм списӑкӗнче упранать.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Меню ҫӑлтӑрлӑ хӑмасене, страницӑсене, ҫулсене, списоксене тата карточкӑсене пӗрле шутлать. Сӑмахран, 2 хӑма тата 3 кӗнеке палли пӗтӗмпе 5 пулать."
   }
 }

@@ -198,6 +198,11 @@
     "Two kinds of starred thing": "Два віды аб’ектаў з зоркай",
     "A logged-in reader can also star a": "Карыстальнік, які ўвайшоў у сістэму, можа таксама пазначыць зоркай",
     "public board they do not belong to": "публічную дошку, удзельнікам якой не з’яўляецца",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Пасля перазагрузкі старонкі дошка з’явіцца ў аглядзе закладак і ў верхнім меню. У спіс дошак дадаецца толькі пазначаная публічная дошка. Астатнія застаюцца на старонцы публічных дошак. Калі ўладальнік зробіць дошку прыватнай, старая зорка не дасць доступу і не захавае дошку ў закладках."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Пасля перазагрузкі старонкі дошка з’явіцца ў аглядзе закладак і ў верхнім меню. У спіс дошак дадаецца толькі пазначаная публічная дошка. Астатнія застаюцца на старонцы публічных дошак. Калі ўладальнік зробіць дошку прыватнай, старая зорка не дасць доступу і не захавае дошку ў закладках.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Зорка ў загалоўку захоўвае ID дошкі ў вашым профілі. Лічыльнік дошкі ўлічвае і зоркі іншых карыстальнікаў.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Закладка захоўвае адносны URL і назву замест ID. Яна належыць толькі вам. На старонцы няма агульнага лічыльніка зорак.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Дарожкі, спісы і карткі пазначаюцца паводле ID праз іх меню (",
+    "), each in its own profile array.": "). Кожны від мае асобны спіс у профілі.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Меню падлічвае разам дошкі, старонкі, дарожкі, спісы і карткі з зоркай. Напрыклад, 2 дошкі і 3 закладкі старонак разам даюць 5."
   }
 }

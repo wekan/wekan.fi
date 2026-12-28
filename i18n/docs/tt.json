@@ -195,6 +195,11 @@
     "Two kinds of starred thing": "Йолдыз белән билгеләнгән ике төр әйбер",
     "A logged-in reader can also star a": "Системага кергән укучы шулай ук",
     "public board they do not belong to": "үзе әгъза булмаган ачык тактаны йолдыз белән билгели ала",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Битне яңарткач, такта кыстыргычлар исемлегендә һәм өске менюда күренә. Такталар исемлегенә йолдызлы ачык такта гына өстәлә. Калганнары ачык такталар битендә кала. Хуҗасы тактаны ябык итсә, элекке йолдыз керү хокукы бирми һәм тактаны кыстыргычларда сакламый."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Битне яңарткач, такта кыстыргычлар исемлегендә һәм өске менюда күренә. Такталар исемлегенә йолдызлы ачык такта гына өстәлә. Калганнары ачык такталар битендә кала. Хуҗасы тактаны ябык итсә, элекке йолдыз керү хокукы бирми һәм тактаны кыстыргычларда сакламый.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Өске йолдыз тактаның ID номерын профилегездә саклый. Такта санагычы башка кулланучыларның йолдызларын да саный.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Кыстыргыч ID урынына чагыштырмача URL һәм исемне саклый. Ул сезнеке генә. Биттә уртак йолдыз санагычы юк.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Юллар, исемлекләр һәм карточкалар үз менюларыннан ID буенча билгеләнә (",
+    "), each in its own profile array.": "). Һәр төрнең профильдә үз исемлеге бар.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Меню йолдызлы такталарны, битләрне, юлларны, исемлекләрне һәм карточкаларны бергә саный. Мәсәлән, 2 такта һәм 3 бит кыстыргычы барлыгы 5 була."
   }
 }

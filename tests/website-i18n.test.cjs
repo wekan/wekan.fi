@@ -1176,3 +1176,23 @@ test('European guides join public board membership and access text across the bo
     }
   }
 });
+
+test('European guides distinguish board IDs from page URLs and add all starred items', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const page = '/docs/Features/Pages/Starred/';
+  const section = read(page.slice(1) + 'index.html').split('id="two-kinds-of-starred-thing">')[1];
+  const [board, , bookmark, menu, count] = section.split('<p>').slice(1, 6).map(p =>
+    p.split('</p>')[0].split(/<[^>]+>/u).filter(Boolean));
+  assert.deepEqual([board[0], bookmark[0], menu[1], menu[3]], ['Board', 'Page', 'Star', 'Unstar']);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    assert.ok(t(board[0]) && t(bookmark[0]) && t(menu[1]) && t(menu[3]), name);
+    assert.match(t(board[1]), /^\. .*ID/u, name);
+    assert.match(t(bookmark[1]), /^\. .*URL/u, name);
+    assert.match(t(menu[0]), /ID.* \($/u, name);
+    assert.match(t(menu[4]), /^\)\. \S/u, name);
+    assert.deepEqual(t(count[0]).match(/\d+/gu).sort(), ['2', '3', '5'], name);
+  }
+});

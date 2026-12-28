@@ -197,6 +197,11 @@
     "Two kinds of starred thing": "Dous tipos de elementos con estrela",
     "A logged-in reader can also star a": "Un lector que iniciou sesión tamén pode marcar cunha estrela un",
     "public board they do not belong to": "taboleiro público do que non é membro",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Ao volver cargar a páxina, o taboleiro aparece no resumo de marcadores e no menú da cabeceira. Só se engade á súa lista o taboleiro público marcado. Os demais quedan na páxina de taboleiros públicos. Se o propietario o fai privado, a estrela anterior non dá acceso nin o mantén nos marcadores."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Ao volver cargar a páxina, o taboleiro aparece no resumo de marcadores e no menú da cabeceira. Só se engade á súa lista o taboleiro público marcado. Os demais quedan na páxina de taboleiros públicos. Se o propietario o fai privado, a estrela anterior non dá acceso nin o mantén nos marcadores.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". A estrela da cabeceira garda o ID do taboleiro no teu perfil. O contador do taboleiro inclúe tamén as estrelas doutros usuarios.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". O marcador garda o URL relativo e o título en lugar dun ID. Perténceche só a ti. A páxina non ten contador de estrelas compartido.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Os carrís, as listas e as tarxetas márcanse por ID desde os seus menús (",
+    "), each in its own profile array.": "). Cada tipo ten unha lista propia no perfil.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "O menú suma os taboleiros, as páxinas, os carrís, as listas e as tarxetas con estrela. Por exemplo, 2 taboleiros e 3 marcadores de páxinas suman 5."
   }
 }

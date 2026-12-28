@@ -197,6 +197,11 @@
     "Two kinds of starred thing": "Tvey sløg av stjørnumerktum lutum",
     "A logged-in reader can also star a": "Ein innritaður lesari kann eisini seta stjørnu á eina",
     "public board they do not belong to": "almenna talvu, sum hann ikki er limur á",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Tá ið síðan verður lisin inn aftur, sæst talvan í bókamerkjayvirlitinum og valmyndini ovast. Bara tann stjørnumerkta almenna talvan verður løgd afturat talvulistanum. Hinar verða verandi á síðuni við almennum talvum. Ger eigarin talvuna privata, gevur gamla stjørnan ikki atgongd og varðveitir ikki talvuna í bókamerkjunum."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Tá ið síðan verður lisin inn aftur, sæst talvan í bókamerkjayvirlitinum og valmyndini ovast. Bara tann stjørnumerkta almenna talvan verður løgd afturat talvulistanum. Hinar verða verandi á síðuni við almennum talvum. Ger eigarin talvuna privata, gevur gamla stjørnan ikki atgongd og varðveitir ikki talvuna í bókamerkjunum.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Stjørnan ovast goymir ID hjá talvuni í tínum vanga. Teljarin á talvuni telur eisini stjørnur frá øðrum brúkarum.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Bókamerkið goymir lutfalsliga URL-adressu og heiti í staðin fyri ID. Tað er bara títt. Síðan hevur ongan felags stjørnuteljara.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Breytir, listar og kort verða stjørnumerkt eftir ID í egnum valmyndum (",
+    "), each in its own profile array.": "). Hvørt slag hevur sín egna lista í vanganum.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Valmyndin telur stjørnumerktar talvur, síður, breytir, listar og kort saman. Til dømis geva 2 talvur og 3 bókamerki til síður til samans 5."
   }
 }

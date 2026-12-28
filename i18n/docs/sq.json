@@ -198,6 +198,11 @@
     "Two kinds of starred thing": "Dy lloje elementesh me yll",
     "A logged-in reader can also star a": "Një lexues që ka hyrë në llogari mund të shënojë me yll edhe një",
     "public board they do not belong to": "tabelë publike ku nuk është anëtar",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Pas ringarkimit tabela shfaqet në pasqyrën e faqerojtësve dhe në menunë e kreut. Te lista e tabelave të lexuesit shtohet vetëm tabela publike me yll. Të tjerat mbeten në faqen e tabelave publike. Nëse pronari e bën tabelën private, ylli i mëparshëm nuk jep mundësi hyrjeje dhe nuk e mban tabelën te faqerojtësit."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Pas ringarkimit tabela shfaqet në pasqyrën e faqerojtësve dhe në menunë e kreut. Te lista e tabelave të lexuesit shtohet vetëm tabela publike me yll. Të tjerat mbeten në faqen e tabelave publike. Nëse pronari e bën tabelën private, ylli i mëparshëm nuk jep mundësi hyrjeje dhe nuk e mban tabelën te faqerojtësit.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Ylli në krye ruan ID-në e tabelës në profilin tuaj. Numëruesi i tabelës përfshin edhe yjet e përdoruesve të tjerë.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Faqerojtësi ruan URL-në relative dhe titullin në vend të një ID-je. Ju përket vetëm juve. Faqja nuk ka numërues të përbashkët yjesh.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Korsitë, listat dhe kartelat shënohen sipas ID-së nga menutë e tyre (",
+    "), each in its own profile array.": "). Secili lloj ka listën e vet në profil.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Menuja numëron bashkë tabelat, faqet, korsitë, listat dhe kartelat me yll. Për shembull, 2 tabela dhe 3 faqerojtës japin gjithsej 5."
   }
 }

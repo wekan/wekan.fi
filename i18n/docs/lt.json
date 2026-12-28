@@ -198,6 +198,11 @@
     "Two kinds of starred thing": "Dviejų rūšių žvaigždute pažymėti elementai",
     "A logged-in reader can also star a": "Prisijungęs skaitytojas žvaigždute gali pažymėti ir",
     "public board they do not belong to": "viešą lentą, kurios narys jis nėra",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Iš naujo įkėlus puslapį, lenta rodoma adresyno apžvalgoje ir antraštės meniu. Į skaitytojo lentų sąrašą įtraukiama tik pažymėta vieša lenta. Kitos lieka viešų lentų puslapyje. Jei savininkas padaro lentą privačią, anksčiau uždėta žvaigždutė nesuteikia prieigos ir neišlaiko lentos adresyne."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Iš naujo įkėlus puslapį, lenta rodoma adresyno apžvalgoje ir antraštės meniu. Į skaitytojo lentų sąrašą įtraukiama tik pažymėta vieša lenta. Kitos lieka viešų lentų puslapyje. Jei savininkas padaro lentą privačią, anksčiau uždėta žvaigždutė nesuteikia prieigos ir neišlaiko lentos adresyne.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Antraštės žvaigždutė įrašo lentos ID jūsų profilyje. Lentos skaitiklis įtraukia ir kitų naudotojų žvaigždutes.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Žymelė vietoje ID įrašo santykinį URL ir pavadinimą. Ji priklauso tik jums. Puslapis neturi bendro žvaigždučių skaitiklio.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Juostos, sąrašai ir kortelės žymimi pagal ID jų pačių meniu (",
+    "), each in its own profile array.": "). Kiekvienas tipas turi atskirą sąrašą profilyje.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Meniu kartu skaičiuoja žvaigždute pažymėtas lentas, puslapius, juostas, sąrašus ir korteles. Pavyzdžiui, 2 lentos ir 3 puslapių žymelės sudaro 5 elementus."
   }
 }

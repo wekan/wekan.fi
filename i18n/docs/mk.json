@@ -197,6 +197,11 @@
     "Two kinds of starred thing": "Два вида ставки со ѕвезда",
     "A logged-in reader can also star a": "Најавен читател може со ѕвезда да означи и",
     "public board they do not belong to": "јавна табла на која не е член",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". По повторното вчитување таблата се појавува во прегледот на обележувачите и во горното мени. Во списокот со табли се додава само означената јавна табла. Другите остануваат на страницата со јавни табли. Ако сопственикот ја направи таблата приватна, старата ѕвезда не дава пристап и не ја задржува во обележувачите."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". По повторното вчитување таблата се појавува во прегледот на обележувачите и во горното мени. Во списокот со табли се додава само означената јавна табла. Другите остануваат на страницата со јавни табли. Ако сопственикот ја направи таблата приватна, старата ѕвезда не дава пристап и не ја задржува во обележувачите.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Ѕвездата во заглавието го зачувува ID на таблата во вашиот профил. Бројачот на таблата ги вклучува и ѕвездите на другите корисници.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Обележувачот ги зачувува релативната URL-адреса и насловот наместо ID. Тој е само ваш. Страницата нема заеднички бројач на ѕвезди.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Патеките, списоците и картичките се означуваат според ID од нивните менија (",
+    "), each in its own profile array.": "). Секој вид има посебен список во профилот.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Менито ги брои заедно таблите, страниците, патеките, списоците и картичките со ѕвезда. На пример, 2 табли и 3 обележувачи на страници даваат вкупно 5."
   }
 }

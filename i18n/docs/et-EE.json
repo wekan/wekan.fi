@@ -198,6 +198,11 @@
     "Two kinds of starred thing": "Kahte liiki tärniga üksused",
     "A logged-in reader can also star a": "Sisseloginud lugeja saab tärniga märkida ka",
     "public board they do not belong to": "avaliku tahvli, mille liige ta ei ole",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Pärast lehe uuesti laadimist ilmub tahvel järjehoidjate ülevaatesse ja päisemenüüsse. Tahvlite loendisse lisatakse ainult tärniga märgitud avalik tahvel. Teised jäävad avalike tahvlite lehele. Kui omanik muudab tahvli privaatseks, ei anna varasem tärn juurdepääsu ega hoia tahvlit järjehoidjates."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Pärast lehe uuesti laadimist ilmub tahvel järjehoidjate ülevaatesse ja päisemenüüsse. Tahvlite loendisse lisatakse ainult tärniga märgitud avalik tahvel. Teised jäävad avalike tahvlite lehele. Kui omanik muudab tahvli privaatseks, ei anna varasem tärn juurdepääsu ega hoia tahvlit järjehoidjates.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Päises olev täht salvestab tahvli ID sinu profiili. Tahvli loendur arvestab ka teiste kasutajate tähti.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Järjehoidja salvestab ID asemel suhtelise URL-i ja pealkirja. See kuulub ainult sulle. Lehel pole ühist täheloendurit.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Ujumisrajad, loendid ja kaardid märgitakse ID järgi nende enda menüüst (",
+    "), each in its own profile array.": "). Igal liigil on profiilis oma loend.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Menüü loeb kokku tärniga tahvlid, lehed, ujumisrajad, loendid ja kaardid. Näiteks 2 tahvlit ja 3 lehe järjehoidjat annavad kokku 5."
   }
 }

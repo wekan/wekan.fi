@@ -197,6 +197,11 @@
     "Two kinds of starred thing": "Dvije vrste stavki sa zvjezdicom",
     "A logged-in reader can also star a": "Prijavljeni čitalac može zvjezdicom označiti i",
     "public board they do not belong to": "javnu tablu čiji nije član",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Nakon ponovnog učitavanja tabla se pojavljuje u pregledu oznaka i meniju zaglavlja. Na spisak tabli dodaje se samo označena javna tabla. Ostale ostaju na stranici javnih tabli. Ako vlasnik tablu učini privatnom, stara zvjezdica ne daje pristup niti je zadržava u oznakama."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Nakon ponovnog učitavanja tabla se pojavljuje u pregledu oznaka i meniju zaglavlja. Na spisak tabli dodaje se samo označena javna tabla. Ostale ostaju na stranici javnih tabli. Ako vlasnik tablu učini privatnom, stara zvjezdica ne daje pristup niti je zadržava u oznakama.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Zvjezdica u zaglavlju čuva ID table u vašem profilu. Brojač table uključuje i zvjezdice drugih korisnika.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Oznaka čuva relativni URL i naslov umjesto ID-a. Pripada samo vama. Stranica nema zajednički brojač zvjezdica.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Staze, liste i kartice označavaju se po ID-u iz njihovih menija (",
+    "), each in its own profile array.": "). Svaka vrsta ima zasebnu listu u profilu.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Meni zajedno broji table, stranice, staze, liste i kartice sa zvjezdicom. Naprimjer, 2 table i 3 oznake stranica daju ukupno 5."
   }
 }

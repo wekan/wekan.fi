@@ -198,6 +198,11 @@
     "Two kinds of starred thing": "Divu veidu vienumi ar zvaigznīti",
     "A logged-in reader can also star a": "Lasītājs, kas ir pieteicies, ar zvaigznīti var atzīmēt arī",
     "public board they do not belong to": "publisku dēli, kura dalībnieks viņš nav",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Pēc lapas pārlādēšanas dēlis parādās grāmatzīmju pārskatā un galvenes izvēlnē. Lasītāja dēļu sarakstam pievieno tikai atzīmēto publisko dēli. Pārējie paliek publisko dēļu lapā. Ja īpašnieks padara dēli privātu, iepriekšējā zvaigznīte nedod piekļuvi un nesaglabā dēli grāmatzīmēs."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Pēc lapas pārlādēšanas dēlis parādās grāmatzīmju pārskatā un galvenes izvēlnē. Lasītāja dēļu sarakstam pievieno tikai atzīmēto publisko dēli. Pārējie paliek publisko dēļu lapā. Ja īpašnieks padara dēli privātu, iepriekšējā zvaigznīte nedod piekļuvi un nesaglabā dēli grāmatzīmēs.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Zvaigznīte galvenē saglabā dēļa ID jūsu profilā. Dēļa skaitītājs ieskaita arī citu lietotāju zvaigznītes.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Grāmatzīme ID vietā saglabā relatīvo URL un nosaukumu. Tā pieder tikai jums. Lapai nav kopīga zvaigznīšu skaitītāja.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Joslas, sarakstus un kartītes atzīmē pēc ID to izvēlnēs (",
+    "), each in its own profile array.": "). Katram veidam profilā ir savs saraksts.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Izvēlnē saskaita visus ar zvaigznīti atzīmētos dēļus, lapas, joslas, sarakstus un kartītes. Piemēram, 2 dēļi un 3 lapu grāmatzīmes kopā ir 5 vienumi."
   }
 }

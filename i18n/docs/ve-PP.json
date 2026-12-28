@@ -195,6 +195,11 @@
     "Two kinds of starred thing": "Kaks’ tähthudel merkitud azjan lajia",
     "A logged-in reader can also star a": "Sizäle kirjutanu lugii voi merkitä tähthudel ka",
     "public board they do not belong to": "avoimen taulun, kudaman jäzen hän ei ole",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Lehtpolen udišti ladandan jälghe taul nägub kirjanmerkoiden ülekačendas da ülämenus. Lugijan taulunimisthe ližatas vaiše tähthudel merkitud avoin taul. Toižed jääba avoimiden tauluiden lehtpolele. Ku omanik tegeb taulun peittud, vanh tähthut ei anda päzdä taulule ega kaitse sidä kirjanmerkoiš."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Lehtpolen udišti ladandan jälghe taul nägub kirjanmerkoiden ülekačendas da ülämenus. Lugijan taulunimisthe ližatas vaiše tähthudel merkitud avoin taul. Toižed jääba avoimiden tauluiden lehtpolele. Ku omanik tegeb taulun peittud, vanh tähthut ei anda päzdä taulule ega kaitse sidä kirjanmerkoiš.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Ülähaižen tähthut kaitseb taulun ID sinun profilas. Taulun lugii lugob ka toižiden kävutajiden tähthuded.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Kirjanmerk kaitseb suhteližen URL-adresan da nimen ID sijaha. Se om vaiše sinun. Lehtpolel ei ole ühtehišt tähthuden lugijad.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Radad, nimistod da kartad merkitase ID möde ičeze menuiš (",
+    "), each in its own profile array.": "). Kaikul lajil om oma nimisto profilas.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Menu lugob ühthe tähthudel merkitud taulud, lehtpoled, radad, nimistod da kartad. Ezimerks 2 taulud da 3 kirjanmerkid om kaik 5."
   }
 }

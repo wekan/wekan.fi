@@ -197,6 +197,11 @@
     "Two kinds of starred thing": "Два вида елементи със звезда",
     "A logged-in reader can also star a": "Влезлият в профила си читател може да отбележи със звезда и",
     "public board they do not belong to": "публично табло, в което не членува",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". След презареждане таблото се вижда в прегледа на отметките и в горното меню. Към списъка с табла се добавя само отбелязаното публично табло. Останалите остават на страницата с публични табла. Ако собственикът направи таблото частно, старата звезда не дава достъп и не го запазва в отметките."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". След презареждане таблото се вижда в прегледа на отметките и в горното меню. Към списъка с табла се добавя само отбелязаното публично табло. Останалите остават на страницата с публични табла. Ако собственикът направи таблото частно, старата звезда не дава достъп и не го запазва в отметките.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Звездата в заглавната лента запазва ID на таблото в профила ви. Броячът на таблото включва и звездите на други потребители.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Отметката запазва относителния URL и заглавието вместо ID. Тя е само ваша. Страницата няма общ брояч на звездите.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Пътеките, списъците и картите се отбелязват по ID от собствените им менюта (",
+    "), each in its own profile array.": "). Всеки вид има отделен списък в профила.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Менюто брои заедно таблата, страниците, пътеките, списъците и картите със звезда. Например 2 табла и 3 отметки за страници правят общо 5."
   }
 }

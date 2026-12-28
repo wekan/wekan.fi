@@ -525,6 +525,11 @@
     "Two kinds of starred thing": "Två typer av stjärnmärkta objekt",
     "A logged-in reader can also star a": "En inloggad läsare kan också stjärnmärka en",
     "public board they do not belong to": "offentlig tavla som läsaren inte är medlem i",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". När sidan laddas om visas tavlan i bokmärkesöversikten och i menyn högst upp. Bara den stjärnmärkta offentliga tavlan läggs till i läsarens lista över tavlor. De övriga finns kvar på sidan för offentliga tavlor. Om ägaren gör tavlan privat ger den tidigare stjärnan ingen åtkomst och håller inte kvar tavlan bland bokmärkena."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". När sidan laddas om visas tavlan i bokmärkesöversikten och i menyn högst upp. Bara den stjärnmärkta offentliga tavlan läggs till i läsarens lista över tavlor. De övriga finns kvar på sidan för offentliga tavlor. Om ägaren gör tavlan privat ger den tidigare stjärnan ingen åtkomst och håller inte kvar tavlan bland bokmärkena.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Stjärnan i sidhuvudet sparar tavlans ID i din profil. Tavlans räknare tar även med andra användares stjärnor.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Bokmärket sparar en relativ URL och sidans titel i stället för ett ID. Det tillhör bara dig. Sidan har ingen gemensam stjärnräknare.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Simbanor, listor och kort stjärnmärks efter ID i sina egna menyer (",
+    "), each in its own profile array.": "). Varje typ har en egen lista i profilen.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Menyn räknar ihop stjärnmärkta tavlor, sidor, simbanor, listor och kort. Till exempel ger 2 tavlor och 3 sidbokmärken totalt 5."
   }
 }

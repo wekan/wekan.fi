@@ -238,6 +238,11 @@
     "Two kinds of starred thing": "Два види елементів із зірочкою",
     "A logged-in reader can also star a": "Читач, який увійшов у систему, також може позначити зірочкою",
     "public board they do not belong to": "публічну дошку, учасником якої він не є",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Після перезавантаження сторінки дошка з’явиться в огляді закладок і у верхньому меню. До списку дошок додасться лише позначена публічна дошка. Решта залишаться на сторінці публічних дошок. Якщо власник зробить дошку приватною, попередня зірочка не надасть доступу й не збереже дошку в закладках."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Після перезавантаження сторінки дошка з’явиться в огляді закладок і у верхньому меню. До списку дошок додасться лише позначена публічна дошка. Решта залишаться на сторінці публічних дошок. Якщо власник зробить дошку приватною, попередня зірочка не надасть доступу й не збереже дошку в закладках.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Зірочка в заголовку зберігає ID дошки у вашому профілі. Лічильник дошки враховує й зірочки інших користувачів.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Закладка зберігає відносну URL-адресу й заголовок замість ID. Вона належить лише вам. Сторінка не має спільного лічильника зірочок.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Доріжки, списки й картки позначаються за ID у власних меню (",
+    "), each in its own profile array.": "). Кожен тип має окремий список у профілі.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Меню підсумовує позначені зірочкою дошки, сторінки, доріжки, списки й картки. Наприклад, 2 дошки й 3 закладки сторінок разом дають 5."
   }
 }

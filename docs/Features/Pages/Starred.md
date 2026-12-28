@@ -208,9 +208,8 @@ private because addresses can contain private paths and query parameters.
 
 ### Two kinds of starred thing
 
-A **board** is starred by id. That is the star that has always existed, it is
-shared with the board's other members' stars through the board's own counter,
-and on a board page it is the star the group draws.
+**Board**. The header star on a board saves the board ID in your profile.
+The board’s star counter includes stars from other users too.
 
 A logged-in reader can also star a **public board they do not belong to**. That
 board appears in their Bookmarks overview and header menu after a reload. Only
@@ -218,15 +217,14 @@ the starred public board is added to their board list; other public boards stay
 on the Public Boards page. If the owner makes it private, the old star does not
 grant access or keep it in Bookmarks.
 
-A **page** is starred as a **bookmark**: a *relative URL* and a *title*. It has
-no id to star, and there is nothing on the page itself to hang a count from — a
-bookmark belongs to the one person who made it.
+**Page**. A page bookmark stores the relative URL and title instead of an ID.
+It belongs only to you. The page has no shared star counter.
 
 Swimlanes, lists and cards are starred by id from their own menus (**Star** /
 **Unstar**), each in its own profile array.
 
-The group is one list either way, so the **count is all of them**. A count that
-left the bookmarks out would say 2 above a dropdown showing five rows.
+The menu counts starred boards, pages, swimlanes, lists and cards together.
+For example, 2 boards and 3 page bookmarks give a total of 5.
 
 ## How the numbers are calculated
 

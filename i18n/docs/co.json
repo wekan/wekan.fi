@@ -197,6 +197,11 @@
     "Two kinds of starred thing": "Dui tippi d’elementi cù una stella",
     "A logged-in reader can also star a": "Un lettore cunnessu pò ancu mette una stella à un",
     "public board they do not belong to": "tavulone publicu di u quale ùn hè micca membru",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Dopu à a ricarica, u tavulone apparisce in a lista di i segnalibri è in u menù di l’intestatura. Solu u tavulone publicu stellatu hè aghjuntu à a so lista. L’altri fermanu nant’à a pagina di i tavuloni publichi. S’è u pruprietariu u rende privatu, a vechja stella ùn dà accessu nè u mantene in i segnalibri."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Dopu à a ricarica, u tavulone apparisce in a lista di i segnalibri è in u menù di l’intestatura. Solu u tavulone publicu stellatu hè aghjuntu à a so lista. L’altri fermanu nant’à a pagina di i tavuloni publichi. S’è u pruprietariu u rende privatu, a vechja stella ùn dà accessu nè u mantene in i segnalibri.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". A stella di l’intestatura tene l’ID di u tavulone in u vostru prufilu. U cuntadore di u tavulone conta dinù e stelle di l’altri utilizatori.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". U segnalibru tene l’URL relativu è u titulu invece d’un ID. Hè solu vostru. A pagina ùn hà cuntadore di stelle spartutu.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "E corsie, e liste è e carte si marcanu per ID in i so menù (",
+    "), each in its own profile array.": "). Ogni tippu in una lista distinta di u prufilu.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "U menù conta inseme i tavuloni, e pagine, e corsie, e liste è e carte stellate. Per esempiu, 2 tavuloni è 3 segnalibri di pagine facenu 5."
   }
 }

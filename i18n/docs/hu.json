@@ -198,6 +198,11 @@
     "Two kinds of starred thing": "Kétféle csillagozott elem",
     "A logged-in reader can also star a": "A bejelentkezett olvasó olyan táblát is megcsillagozhat, amely",
     "public board they do not belong to": "nyilvános, de ő nem tagja",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Újratöltés után a tábla megjelenik a könyvjelzők áttekintésében és a fejléc menüjében. Csak a megcsillagozott nyilvános tábla kerül a saját táblalistájára. A többi a nyilvános táblák oldalán marad. Ha a tulajdonos priváttá teszi a táblát, a korábbi csillag nem ad hozzáférést, és nem tartja meg a táblát a könyvjelzők között."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Újratöltés után a tábla megjelenik a könyvjelzők áttekintésében és a fejléc menüjében. Csak a megcsillagozott nyilvános tábla kerül a saját táblalistájára. A többi a nyilvános táblák oldalán marad. Ha a tulajdonos priváttá teszi a táblát, a korábbi csillag nem ad hozzáférést, és nem tartja meg a táblát a könyvjelzők között.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". A fejléc csillaga a profiljába menti a tábla azonosítóját (ID). A tábla számlálója más felhasználók csillagait is számolja.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". A könyvjelző az azonosító (ID) helyett a relatív URL-t és a címet menti. Csak az Öné. Az oldalnak nincs közös csillagszámlálója.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "A sávok, listák és kártyák a saját menüjükből azonosító (ID) alapján csillagozhatók meg (",
+    "), each in its own profile array.": "). A profil minden típushoz külön listát tárol.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "A menü összesíti a csillagozott táblákat, oldalakat, sávokat, listákat és kártyákat. Például 2 tábla és 3 oldalkönyvjelző összesen 5."
   }
 }

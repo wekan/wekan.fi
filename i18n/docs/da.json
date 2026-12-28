@@ -196,6 +196,11 @@
     "Two kinds of starred thing": "To slags stjernemarkerede elementer",
     "A logged-in reader can also star a": "En læser, der er logget ind, kan også give en stjerne til en",
     "public board they do not belong to": "offentlig tavle, som læseren ikke er medlem af",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Når siden genindlæses, vises tavlen i bogmærkeoversigten og i menuen øverst. Kun den stjernemarkerede offentlige tavle føjes til læserens tavleliste. De øvrige bliver på siden med offentlige tavler. Hvis ejeren gør tavlen privat, giver den gamle stjerne hverken adgang eller en plads i bogmærkerne."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Når siden genindlæses, vises tavlen i bogmærkeoversigten og i menuen øverst. Kun den stjernemarkerede offentlige tavle føjes til læserens tavleliste. De øvrige bliver på siden med offentlige tavler. Hvis ejeren gør tavlen privat, giver den gamle stjerne hverken adgang eller en plads i bogmærkerne.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Stjernen i toppen gemmer tavlens ID i din profil. Tavlens tæller medregner også andre brugeres stjerner.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Bogmærket gemmer en relativ URL og titlen i stedet for et ID. Det tilhører kun dig. Siden har ingen fælles stjernetæller.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Baner, lister og kort stjernemarkeres efter ID fra deres egne menuer (",
+    "), each in its own profile array.": "). Hver type har sin egen liste i profilen.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Menuen tæller stjernemarkerede tavler, sider, baner, lister og kort sammen. For eksempel giver 2 tavler og 3 sidebogmærker i alt 5."
   }
 }

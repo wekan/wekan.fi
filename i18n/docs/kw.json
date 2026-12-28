@@ -197,6 +197,11 @@
     "Two kinds of starred thing": "Dew eghen a daklen gans steren",
     "A logged-in reader can also star a": "Redyer omgelmys a yll gorra steren ynwedh war",
     "public board they do not belong to": "bord poblek nag yw ev esel anodho",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Wosa daskarga, an bord a omdhiskwedh yn gwel an bookmarkow hag yn rol an penn. An bord poblek gans steren hepken a vydh keworrys dhe’y rol bordow. An re erell a drig war folen an bordow poblek. Mar kwra an perghen an bord privedh, an goth steren ny re entra dhe’n bord na’y with yn an bookmarkow."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Wosa daskarga, an bord a omdhiskwedh yn gwel an bookmarkow hag yn rol an penn. An bord poblek gans steren hepken a vydh keworrys dhe’y rol bordow. An re erell a drig war folen an bordow poblek. Mar kwra an perghen an bord privedh, an goth steren ny re entra dhe’n bord na’y with yn an bookmarkow.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". An steren yn an penn a with ID an bord yn dha brofil. Niverer an bord a niver sterennow devnydhoryon erell ynwedh.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". An bookmark a with an URL kevrennek hag an titel yn le ID. Dhis hepken yw. Nyns eus niverer sterennow kemmyn dhe’n folen.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Hynsow, rollyow ha kartennow a vydh merkys dre ID yn aga rollyow aga honan (",
+    "), each in its own profile array.": "). Pub eghen a’s teves rol dihaval yn an profil.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "An rol a niver bordow, folennow, hynsow, rollyow ha kartennow gans steren war-barth. Rag ensampel, 2 vord ha 3 bookmark folen a wra 5."
   }
 }

@@ -240,6 +240,11 @@
     "Two kinds of starred thing": "Dwa rodzaje elementów z gwiazdką",
     "A logged-in reader can also star a": "Zalogowany czytelnik może też oznaczyć gwiazdką",
     "public board they do not belong to": "tablicę publiczną, której nie jest członkiem",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Po odświeżeniu strony tablica pojawia się w przeglądzie zakładek i w menu nagłówka. Do listy tablic czytelnika trafia tylko oznaczona tablica publiczna. Pozostałe zostają na stronie tablic publicznych. Jeśli właściciel zmieni tablicę na prywatną, wcześniejsza gwiazdka nie zapewni dostępu ani nie zachowa tablicy w zakładkach."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Po odświeżeniu strony tablica pojawia się w przeglądzie zakładek i w menu nagłówka. Do listy tablic czytelnika trafia tylko oznaczona tablica publiczna. Pozostałe zostają na stronie tablic publicznych. Jeśli właściciel zmieni tablicę na prywatną, wcześniejsza gwiazdka nie zapewni dostępu ani nie zachowa tablicy w zakładkach.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Gwiazdka w nagłówku zapisuje ID tablicy w Twoim profilu. Licznik tablicy uwzględnia też gwiazdki innych użytkowników.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Zakładka zapisuje względny adres URL i tytuł zamiast ID. Należy tylko do Ciebie. Strona nie ma wspólnego licznika gwiazdek.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Tory, listy i karty oznacza się według ID w ich własnych menu (",
+    "), each in its own profile array.": "). Każdy typ ma osobną listę w profilu.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Menu zlicza razem tablice, strony, tory, listy i karty z gwiazdką. Na przykład 2 tablice i 3 zakładki stron dają razem 5."
   }
 }

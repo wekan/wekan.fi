@@ -197,6 +197,11 @@
     "Two kinds of starred thing": "Două tipuri de elemente cu stea",
     "A logged-in reader can also star a": "Un cititor autentificat poate marca cu o stea și o",
     "public board they do not belong to": "tablă publică din care nu face parte",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". După reîncărcare, tabla apare în lista de marcaje și în meniul din antet. Doar tabla publică marcată se adaugă în lista sa de table. Celelalte rămân pe pagina tablelor publice. Dacă proprietarul face tabla privată, steaua anterioară nu oferă acces și nu păstrează tabla în marcaje."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". După reîncărcare, tabla apare în lista de marcaje și în meniul din antet. Doar tabla publică marcată se adaugă în lista sa de table. Celelalte rămân pe pagina tablelor publice. Dacă proprietarul face tabla privată, steaua anterioară nu oferă acces și nu păstrează tabla în marcaje.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Steaua din antet salvează ID-ul tablei în profilul tău. Contorul tablei include și stelele altor utilizatori.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Marcajul salvează adresa URL relativă și titlul în locul unui ID. Îți aparține doar ție. Pagina nu are un contor comun de stele.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Culoarele, listele și cardurile se marchează după ID din meniurile lor (",
+    "), each in its own profile array.": "). Fiecare tip are o listă separată în profil.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Meniul numără împreună tablele, paginile, culoarele, listele și cardurile cu stea. De exemplu, 2 table și 3 marcaje de pagini dau în total 5."
   }
 }

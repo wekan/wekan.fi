@@ -198,6 +198,11 @@
     "Two kinds of starred thing": "Dva druhy položiek s hviezdičkou",
     "A logged-in reader can also star a": "Prihlásený čitateľ môže hviezdičkou označiť aj",
     "public board they do not belong to": "verejnú tabuľu, ktorej nie je členom",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Po opätovnom načítaní sa tabuľa zobrazí v prehľade záložiek a v ponuke v hlavičke. Do zoznamu tabúľ sa pridá iba označená verejná tabuľa. Ostatné zostanú na stránke verejných tabúľ. Ak vlastník zmení tabuľu na súkromnú, pôvodná hviezdička nezabezpečí prístup ani zachovanie tabule v záložkách."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Po opätovnom načítaní sa tabuľa zobrazí v prehľade záložiek a v ponuke v hlavičke. Do zoznamu tabúľ sa pridá iba označená verejná tabuľa. Ostatné zostanú na stránke verejných tabúľ. Ak vlastník zmení tabuľu na súkromnú, pôvodná hviezdička nezabezpečí prístup ani zachovanie tabule v záložkách.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Hviezdička v hlavičke uloží ID tabule do vášho profilu. Počítadlo tabule zahŕňa aj hviezdičky ostatných používateľov.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Záložka uloží relatívnu adresu URL a názov namiesto ID. Patrí iba vám. Stránka nemá spoločné počítadlo hviezdičiek.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Dráhy, zoznamy a karty sa označujú podľa ID vo vlastných ponukách (",
+    "), each in its own profile array.": "). Každý typ má v profile vlastný zoznam.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Ponuka počíta spolu tabule, stránky, dráhy, zoznamy a karty s hviezdičkou. Napríklad 2 tabule a 3 záložky stránok dávajú spolu 5."
   }
 }

@@ -197,6 +197,11 @@
     "Two kinds of starred thing": "Duo genera rerum stella signatarum",
     "A logged-in reader can also star a": "Lector qui rationem suam iniit etiam stella signare potest",
     "public board they do not belong to": "tabulam publicam cuius particeps non est",
-    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Pagina iterum onerata, tabula in conspectu notarum et in indice superiore apparet. Sola tabula publica stella signata indici tabularum lectoris additur. Ceterae in pagina tabularum publicarum manent. Si dominus tabulam privatam facit, stella prior neque aditum dat neque tabulam inter notas retinet."
+    ". That board appears in their Bookmarks overview and header menu after a reload. Only the starred public board is added to their board list; other public boards stay on the Public Boards page. If the owner makes it private, the old star does not grant access or keep it in Bookmarks.": ". Pagina iterum onerata, tabula in conspectu notarum et in indice superiore apparet. Sola tabula publica stella signata indici tabularum lectoris additur. Ceterae in pagina tabularum publicarum manent. Si dominus tabulam privatam facit, stella prior neque aditum dat neque tabulam inter notas retinet.",
+    ". The header star on a board saves the board ID in your profile. The board’s star counter includes stars from other users too.": ". Stella in capite tabulae ID tabulae in profilo tuo servat. Numerus stellarum tabulae etiam stellas aliorum usorum complectitur.",
+    ". A page bookmark stores the relative URL and title instead of an ID. It belongs only to you. The page has no shared star counter.": ". Nota inscriptionem URL relativam et titulum pro ID servat. Tibi soli est. Pagina numerum stellarum communem non habet.",
+    "Swimlanes, lists and cards are starred by id from their own menus (": "Viae, indices et chartae secundum ID in propriis indicibus stella notantur (",
+    "), each in its own profile array.": "). Singulis generibus suus index in profilo est.",
+    "The menu counts starred boards, pages, swimlanes, lists and cards together. For example, 2 boards and 3 page bookmarks give a total of 5.": "Index tabulas, paginas, vias, indices et chartas stella signatas una numerat. Exempli gratia, 2 tabulae et 3 notae paginarum summam 5 efficiunt."
   }
 }
