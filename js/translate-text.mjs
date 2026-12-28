@@ -106,6 +106,19 @@ export function translator(dictionary, page) {
     }
   }
 
+  // The POST examples alternate prose with inline code. Match the next
+  // code token in both the DOM and the search index so that short words
+  // like "as" keep their usual meaning elsewhere on the same page.
+  const zipRequest = page?.startsWith(imports) && docs?.['@zip-request'];
+  function zipRequestLabel(key, next, offset) {
+    if (!zipRequest || !next || !Object.hasOwn(zipRequest, key)) return;
+    const following = typeof next === 'string' ? next.slice(offset, offset + 40) : next.textContent;
+    if (!following) return;
+    const matches = key === 'as' ? /^\{ "zipBase64": "\.\.\." \}/u :
+      key.endsWith("'s") ? /^\.json\b/u : /^\.zip\b/u;
+    if (matches.test(following)) return zipRequest[key];
+  }
+
   // These export instructions wrap a file extension in its own code element.
   // Limit short fragments like "One" to guides with the matching ZIP sentence.
   const exports = docs?.['@board-exports'];
@@ -155,7 +168,8 @@ export function translator(dictionary, page) {
     const key = original.trim().replace(/\s+/gu, ' ');
     if (!key) return;
     const value = lookup(key) ?? sourceFileLabel(key, next, offset) ??
-      exportLabel(key, next, offset) ?? (isGuide ? guideLabel(key) : advisoryTitle(key));
+      zipRequestLabel(key, next, offset) ?? exportLabel(key, next, offset) ??
+      (isGuide ? guideLabel(key) : advisoryTitle(key));
     if (!value || value === key) return;
     // A guide translation may start a new sentence after an inline code
     // element, or add a comma after a link where English had only a space.

@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate REST API request examples in 11 ZIP import guides across the 88 European catalogs. Keep inline code intact and test searches across code and prose. Thanks to xet7.
+
 - Complete the connection instructions for eight API import guides in all 88 European website catalogs. Check service names, API terms and searches in both languages. Thanks to xet7.
 
 - Translate batch selection and ZIP instructions in 16 import guides for all 88 European catalogs. Add connection steps for eight services in 22 catalogs and check searches across inline menu labels. Thanks to xet7.

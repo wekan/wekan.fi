@@ -860,12 +860,27 @@ try {
         check(setup, localized, name, target);
       }
       const zipSuffix = english['wekan-fi-text-c9603a1adbac4e48a847'];
-      for (const service of ['Discord', 'Evernote', 'Google-Takeout', 'Mail', 'Mattermost', 'Slack', 'Telegram', 'WhatsApp']) {
+      const zipBody = '{ "zipBase64": "..." }';
+      const zipWords = dictionary.__docs['@zip-request'];
+      for (const service of ['Discord', 'Evernote', 'Google-Takeout', 'Mail', 'Mattermost', 'Slack',
+        'Telegram', 'WhatsApp', 'Fizzy', 'Rocket-Chat', 'Website']) {
         const target = formats + service + '/';
-        const suffix = translator(dictionary, target)(zipSuffix);
-        assert.ok(suffix && suffix.startsWith(', '), name);
-        check(suffix, localized, name, target);
-        check(zipSuffix, localized, name, target);
+        const t = translator(dictionary, target);
+        const item = service === 'Fizzy' ? "with one card's" : service === 'Rocket-Chat' ? "with one room's" : null;
+        const file = service === 'Website' ? "with the file's text, the JSON, or a" : "with the file's text, or a";
+        const lead = item ? item + ' .json text, or a' : file;
+        const translated = item ? zipWords[item] + ' .json ' + zipWords['text, or a'] : zipWords[file];
+        assert.ok(translated && translated !== lead, name + ' ' + service);
+        assert.equal(t(' as ', { textContent: zipBody }), ' ' + zipWords.as + ' ', name);
+        assert.equal(t(' as ', { textContent: '{ "binaryBase64": "..." }' }), undefined, name);
+        check(translated + ' .zip ' + zipWords.as + ' ' + zipBody, localized, name, target);
+        check(lead + ' .zip as ' + zipBody, localized, name, target);
+        if (!item && service !== 'Website') {
+          const suffix = t(zipSuffix);
+          assert.ok(suffix && suffix.startsWith(', '), name);
+          check(suffix, localized, name, target);
+          check(zipSuffix, localized, name, target);
+        }
       }
       const hall = '/hall-of-fame/';
       {
