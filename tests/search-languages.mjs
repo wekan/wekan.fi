@@ -168,6 +168,23 @@ const exactMatch = 'The phrase exactly matches the same key in French in a local
   'Equality alone is not proof: verify language and legitimate shared terminology.';
 const finding = 'The pulled wording contains Spanish vocabulary (“tarjeta”) in the Esperanto locale. ' +
   'Check the full phrase rather than protecting it solely because it is non-English.';
+// Shared headings, table columns and link text on representative pages.
+const sharedGuides = [
+  ['/docs/Features/Admin-Panel/Problems/Boards-Report/', 'Kanban (development)'],
+  ['/docs/Features/Admin-Panel/People/Login/', 'Log in by full-page redirect by default'],
+  ['/docs/Databases/MongoDB/Version-Management/', 'Backward Compatibility'],
+  ['/docs/Features/Admin-Panel/Admin-Panel-Allowed-Addresses/', 'Settings enforced on the server'],
+  ['/docs/Features/Assistants/', 'Helpers that need no AI'],
+  ['/docs/Databases/FerretDB/1/Conformance/', 'What is in it'],
+  ['/docs/FAQ/IRC-FAQ/', 'Troubleshooting Email'],
+  ['/docs/Features/Admin-Panel/People/Audit-Log/', 'Audit trail'],
+  ['/docs/Features/Admin-Panel/Problems/Data-Health/', 'What it shows'],
+  ['/docs/Features/Login-Page/CAS/', 'local login protocol tests'],
+  ['/docs/API/Role/', 'Board roles'],
+  ['/docs/Features/Admin-Panel/People/Roles/', 'Role-based access control'],
+  ['/docs/Features/Admin-Panel/People/', 'Table page'],
+  ['/docs/Features/Board-Header/Board-Views/Scrum/Product-Backlog/', 'The Scrum Guide'],
+];
 function check(query, localized, locale, target = path) {
   const input = query.trim().replace(/\s+/gu, ' ');
   const results = search(db, input, localized).filter(hit => hit.path === target);
@@ -210,6 +227,12 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      for (const [target, label] of sharedGuides) {
+        const value = translator(dictionary, target)(label);
+        assert.ok(value && localized.get(target).body.includes(value), name + ' ' + label);
+        check(label, localized, name, target);
+        check(value, localized, name, target);
+      }
       for (const [guide, title] of [
         ['Cards/Watch-Star/', 'Card menu / Watch, Star'],
         ['Lists/Select-All-Cards/', 'List menu / Select all cards in this list'],

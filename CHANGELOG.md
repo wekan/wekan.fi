@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate recurring documentation links, headings and table columns across Europe. Check that English and translated searches reach the same guides. Thanks to xet7.
+
 - Translate sprint closure, cancellation, recovery, releases, events and undo instructions across Europe. Show both confirmation messages in the same words as the application. Thanks to xet7.
 
 - Translate sprint setup and planning across Europe. Match the options and field names in the Scrum forms and check English and translated searches. Thanks to xet7.
