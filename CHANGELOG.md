@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the 3D retry instructions in European languages and explain the timeout in eight more languages. Test search with the translated and English retry button labels. Thanks to xet7.
+
 - Translate board view links, the 3D introduction, room controls and section headings in European languages. Include the 3D view in translated menu paths and search. Thanks to xet7.
 
 - Correct and translate webhook setup in seven guides. Choose activity groups after creating the webhook, and use the disable option to pause delivery. Thanks to xet7.

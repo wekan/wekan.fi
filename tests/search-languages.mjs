@@ -189,6 +189,11 @@ try {
       check(room(menu3D), localized, name);
       check(menu3D, localized, name);
       check(room('Speech bubbles'), localized, name);
+      const retry = english['room-retry'];
+      const instruction = room(english['wekan-fi-text-a2d71f730581c62d370c']);
+      assert.ok(instruction && roomText.includes(instruction + ' ' + room(retry)), name + ' 3D retry');
+      check(room(retry), localized, name);
+      check(retry, localized, name);
       const hooks = '/docs/Features/Board-Sidebar/Board-Settings/Outgoing-Webhooks/';
       const hookHeading = 'The numbers every outgoing webhook has:';
       const hookPages = [
