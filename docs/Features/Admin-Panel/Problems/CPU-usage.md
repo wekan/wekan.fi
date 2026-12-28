@@ -10,11 +10,11 @@ Admin Panel → Problems.
 
 ## What it is
 
-WeKan and FerretDB running on the same machine can drive CPU high enough to starve
-other software. This subsystem (1) **watches** system-wide CPU and reports sustained
-high-CPU periods in Admin Panel → Problems → **CPU usage**
-(`/admin/problems/cpu`), and (2) lets long operations **slow down** and yield when
-the machine is already busy, and asks FerretDB to do the same.
+Watches the processor load of the whole machine, because WeKan and its database on the same computer can use enough CPU to slow other software. Periods of sustained high CPU are recorded here, and long operations slow down while the machine is busy.
+
+**Site administrators only.** `/admin/problems/cpu`
+
+WeKan also asks FerretDB to slow down when the machine is busy.
 
 The low-load maintenance scheduler and rolling statistics shown in Problems →
 Speed are specified in
@@ -40,6 +40,8 @@ exception.
   monitors), [Speed](Speed.md), [README.md](README.md).
 
 ## How to use it
+
+The top line shows the current CPU usage, the number of cores, the load average, the recent minimum, average and maximum, and what WeKan is doing, refreshed every 5 seconds. The table below lists past busy periods: a start row, at most one row about slowing down, and an end row with the duration, the peak and whether slowing down helped. Search filters as you type. Thresholds, or turning the monitor off, are in the server's settings.
 
 **To see the CPU usage report:**
 

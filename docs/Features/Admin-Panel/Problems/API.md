@@ -2,13 +2,9 @@
 
 ## What it is
 
-**Which REST API endpoints are used, by whom, and how often.**
-Address: `/admin/problems/api`. Site administrators only.
+Shows which REST API endpoints are used, by whom and how often. Other panes say what went wrong; this one says what the server is being asked to do. On a server where the REST API is not turned on, it stays empty.
 
-Every other pane under Problems answers *what went wrong*. This one answers
-*what is being done*: `POST /api/boards` called 34 times by alice last month,
-812 times yesterday by nobody with an account. Without it the only record of API
-use is whatever the reverse proxy happens to keep, and most instances keep none.
+**Site administrators only.** `/admin/problems/api`
 
 The REST API is off unless `WITH_API=true`, so on an instance that never turned
 it on this pane is empty — which is itself the answer.
@@ -29,6 +25,8 @@ it on this pane is empty — which is itself the answer.
   draws with).
 
 ## How to use it
+
+Each row is an account and an endpoint, with the busiest first: the call count, when it was first and last called, and the latest IPv4 and IPv6 addresses with their location. An empty username means calls from somebody without an account, identified by the addresses. Type an endpoint, a method, a username or an address to filter as you type, and page through 10 rows at a time.
 
 **Export CSV** downloads call totals and the first and last observation for
 each route pattern. Totals include calls from all accounts and unauthenticated

@@ -2,11 +2,9 @@
 
 ## What it is
 
-The Rules Report lists every automation rule on the instance, with its board,
-trigger and action, so a site administrator can see in one place what WeKan
-does automatically on every board - for example while looking for a rule that
-moves cards unexpectedly. It shows all boards, not only the administrator's own.
-Address: `/admin/problems/rules`. Site administrators only.
+Lists every automation rule on the server with its board, so you can see in one place what WeKan does automatically on all boards, for example when looking for a rule that moves cards unexpectedly.
+
+**Site administrators only.** `/admin/problems/rules`
 
 ## Read more
 
@@ -25,10 +23,10 @@ Address: `/admin/problems/rules`. Site administrators only.
 4. In the left menu, under **Reports**, click **Rules Report**.
 5. Page with the previous / next buttons; the total and `page X / N` are shown
    beside them.
-6. To find a rule, type part of its title in the search box and press
-   **Enter**. Clear the box and press Enter to see every rule again.
-7. To change a rule, open its board and edit it in the board's rules editor:
-   this pane is read-only.
+
+The table shows the rule title, its board, its action type and its trigger's activity type, 10 rows a page, sorted by board. Type part of a rule title and press Enter to search, and clear the box and press Enter to see all again. The pane is read-only: to change a rule, open its board and edit it in that board's rules.
+
+Search is case-insensitive.
 
 ## How the numbers are calculated
 

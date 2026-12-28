@@ -2,12 +2,9 @@
 
 ## What it is
 
-Whether this server stopped cleanly, what crashed it, and whether the
-continuous backup failed - plus the read-only file status checks. It is the
-place an administrator looks after an unexpected outage: a crash, a quick
-restart without a clean stop, an uncaught error or a broken backup stream each
-leave a row here. Address: `/admin/problems/integrity`. Site administrators
-only.
+Shows whether this server stopped cleanly, what crashed it, and whether the continuous backup failed, together with the same file check buttons as the Files Report. Look here after an unexpected outage.
+
+**Site administrators only.** `/admin/problems/integrity`
 
 ## Read more
 
@@ -26,6 +23,8 @@ only.
   section 13.
 
 ## How to use it
+
+A row is written for a restart without a clean stop, as a quick restart when the server was back within three minutes or a crash when it was down longer, for an uncaught error with its message, and when the continuous backup fails. Rows are newest first, 10 a page, and search filters as you type. The file check buttons at the top change no file or record. Acknowledge or clear it on Problems / Summary.
 
 **Export CSV** downloads the latest check's state, coverage and finding
 counts. The JSON download includes the detailed findings and storage

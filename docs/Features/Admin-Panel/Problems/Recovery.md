@@ -14,6 +14,10 @@ Status: **Implemented for bundled FerretDB SQLite launch paths** · Owner: xet7 
 
 ## What it is
 
+Where you keep the database safe and finish work that stopped half way. It shows the history of database checks, backups and restores, and lets you decide what happens to stuck email, notifications, rule emails, list sync operations and interrupted board imports.
+
+**Site administrators only.** `/admin/problems/recovery`
+
 When WeKan stores its data in FerretDB v1 (SQLite), the text data lives in
 `wekan.sqlite`. Attachments and avatars live on the **filesystem**, not in the
 database. This subsystem keeps that text data safe: it prevents the database from
@@ -53,6 +57,8 @@ recorded in the Recovery table.
   [Delete](../Settings/Delete.md), [File status](File-status.md).
 
 ## How to use it
+
+From the top you see the file check buttons, then sections such as the email delivery queue, pending activity notifications, rule emails, list sync operations and interrupted imports, each with buttons like Pause, Resume, Retry, Discard or Keep. Confirm when asked, and if the work is busy, press Refresh and try again. The table at the bottom records every recovery event and decision; show All, Done, Failed or Deleted and search with Enter.
 
 **Open the pane**
 

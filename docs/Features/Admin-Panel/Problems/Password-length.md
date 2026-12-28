@@ -2,12 +2,9 @@
 
 ## What it is
 
-Who signs in with a password shorter than the minimum length, from where, and
-whether they have changed it since. The URL is
-`/admin/problems/password-length`. A minimum set after people chose their
-passwords would lock them out if it were refused at sign-in; this report shows
-who is affected first, and the minimum can then be enforced for new passwords
-only.
+Shows who signs in with a password shorter than the minimum length, from where, and whether they have changed it since. You can see who would be affected before you enforce a minimum for new passwords.
+
+**Site administrators only.** `/admin/problems/password-length`
 
 ## Read more
 
@@ -20,6 +17,8 @@ only.
   [Security settings](../../../Security/Security-Settings.md).
 
 ## How to use it
+
+Set the Minimum password length, tick Enforce the minimum length to refuse shorter new passwords, and press Save. Sign-in is never refused, but with enforcement on, an account with an old short password is asked to change it first. The table has one row per account with first and last login, addresses, the login count and when it was fixed. Filter by Too short password, Fixed to long enough password or All. Accounts that sign in through LDAP, OAuth2, OIDC, SAML, CAS or Sandstorm are not listed.
 
 **Export CSV** downloads account and login counts grouped by short or
 fixed status, plus the first and last observations for each group. User

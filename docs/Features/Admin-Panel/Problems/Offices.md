@@ -2,12 +2,9 @@
 
 ## What it is
 
-Successful login counts by person and address. Each person's addresses stay
-together, so an administrator can see where each account signs in from, and
-which addresses several accounts share. A shared address may represent an
-office, VPN or NAT; it is not proof that accounts are one person. WeKan does
-not block addresses for this reason: blocking one shared address would lock
-out everybody behind it.
+Counts successful logins by person and address, so you can see where each account signs in from and which addresses several accounts share. A shared address may be an office, a VPN or a shared network connection; it does not prove that the accounts are one person.
+
+**Site administrators only.** `/admin/problems/office`
 
 ## Read more
 
@@ -22,6 +19,8 @@ out everybody behind it.
   [People](../People/README.md).
 
 ## How to use it
+
+People are listed one at a time, each with a row per address: IPv4, IPv6, first and last login, the number of logins, and the location when a proxy in front of WeKan provides one. Type a username, full name, address or location and press Enter to search, and page with the previous and next buttons. Nothing is blocked because of this report, so a shared address never locks people out.
 
 **Export CSV** downloads one row per stored office address, with its
 location, recorded account count, login counts and first and last

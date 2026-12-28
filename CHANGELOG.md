@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the introductions and usage guidance for 22 Problems reports using WeKan’s help text. Include direct administrator URLs and check the translated search index. Thanks to xet7.
+
 - Use translated WeKan help and menu labels in twelve Member Settings guides. Check the translated search index for all twelve and search for language selection in English and the selected language. Thanks to xet7.
 
 - Use menu 1 for Git and menu 6 for Release All and Release All Missing on Unix and Windows. Thanks to xet7.

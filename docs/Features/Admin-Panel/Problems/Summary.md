@@ -2,15 +2,11 @@
 
 ## What it is
 
-The first pane of Admin Panel / Problems, and the one it opens on: what is
-running now, what is wrong now, and how many new problems each problem stream
-has. It is the administrator's daily check: one page that says whether a
-migration is slowing logins down, whether some cards or lists need a repair,
-and which reports have something new, with the buttons to fix or acknowledge
-them. Address: `/admin/problems/summary` (the bare `/admin/problems` and the old
-`/admin-reports` open it too). Site administrators only: the page shows "not
-authorized" to anybody else, and every method behind it refuses a caller who is
-not `isAdmin`. Organization administrators do not see it.
+The first page of Admin Panel / Problems and your daily check of the whole server. It tells you what is running right now, what is wrong right now, and how many new problems each report has collected, with the buttons to fix or acknowledge them.
+
+**Site administrators only.** `/admin/problems/summary` · `/admin/problems` · `/admin-reports`
+
+Organization administrators cannot open this page. The server checks `isAdmin` on every request.
 
 ## Check overall status or run repairs
 
@@ -73,6 +69,8 @@ has its own confirmation and never runs merely because you clicked **Fix all**.
   [Data-Health.md](Data-Health.md), [Repairs.md](Repairs.md).
 
 ## How to use it
+
+Status lists migrations and repairs in progress, which can slow logins, followed by each problem with a count and what to do, and a Repair broken cards, Restore or Repair button where one applies. A repair that deletes data asks you to click Confirm first. Under Data health, Start runs a background scan. Under Problems, tick the reports you have reviewed and press Acknowledge to reset their new count, or Clear to delete their rows.
 
 **Open it**
 

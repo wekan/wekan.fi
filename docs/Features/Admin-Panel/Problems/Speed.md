@@ -2,11 +2,9 @@
 
 ## What it is
 
-The Speed pane lists the HTTP requests that took too long to answer. WeKan
-times every request that is not a static file, and when one takes at least two
-seconds (by default) it records it here, so an administrator can see which
-pages or REST API calls are slow and how often. Address:
-`/admin/problems/speed`. Site administrators only.
+Lists the web page and REST API requests that took too long to answer, so you can see which pages or calls are slow and how often.
+
+**Site administrators only.** `/admin/problems/speed`
 
 ## Read more
 
@@ -20,6 +18,8 @@ pages or REST API calls are slow and how often. Address:
   [Design.md](Design.md).
 
 ## How to use it
+
+Every request except static files is timed, and one that takes two seconds or longer by default is recorded. The same slow request is kept as one row whose count and date go up, and Detail shows the method, the path and how long it took. Search filters as you type, and Problems / Summary acknowledges or clears it. The limit, or turning it off, is set in the server's settings. Live call times of methods and publications are under Instrumentation instead.
 
 **Export CSV** groups recorded speed events by kind, category and severity.
 Each row includes the event count and the first and last observations.

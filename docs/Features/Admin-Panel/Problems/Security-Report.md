@@ -2,14 +2,11 @@
 
 ## What it is
 
-Every attempt a security guard refused or noticed: what it was, how severe,
-who tried it, from where and how many times. When WeKan blocks, cleans,
-rate-limits or detects something that only an attack would do, it writes one
-summary row here, so an administrator can see that somebody tried and not only
-that the hole is closed. Address: `/admin/problems/security-report`. Site
-administrators only. It is called Security Report, not Security, because Admin
-Panel / Settings / [Security](../Settings/Security.md) is the pane of security
-switches.
+Every attempt that a security guard refused or noticed: what it was, how severe, who tried it, from where and how many times. It shows that somebody tried, not only that the hole is closed. The security switches themselves are in Admin Panel / Settings / Security.
+
+**Site administrators only.** `/admin/problems/security-report`
+
+[Admin Panel / Settings / Security](../Settings/Security.md)
 
 ## Read more
 
@@ -28,6 +25,8 @@ switches.
   [Design.md](Design.md), [Summary.md](Summary.md).
 
 ## How to use it
+
+Rows are listed newest first, and a repeated attempt is one row whose Attempts count grows, while Detail says what the guard saw. Type a name, category, source, username or address in the search box to filter as you type, and click a username to open that account. Acknowledge or clear the report on Problems / Summary.
 
 **Read the report**
 

@@ -1718,3 +1718,38 @@ test('Member Settings guides use translated application help and the matching me
     }
   }
 });
+
+test('Problems guides use the application help and preserve the direct administrator URLs', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const en = require('../i18n/data/en.i18n.json');
+  const reports = require('./admin-report-guides.json');
+  const access = 'Site administrators only.';
+  const guides = Object.entries(reports).map(([name, id]) => {
+    const page = '/docs/Features/Admin-Panel/Problems/' + name + '/';
+    const article = read(page.slice(1) + 'index.html').split('<article class="documentation">')[1];
+    const slug = {security: 'security-report', offices: 'office'}[id] || id;
+    assert.ok(article.includes('>/admin/problems/' + slug + '</code>'), page);
+    const keys = ['what-it-is', 'how-it-works'].map(part => 'help-admin-problems-' + id + '-' + part + '-description');
+    for (const key of keys) assert.ok(article.includes('<p>' + en[key] + '</p>'), key);
+    const labels = [access];
+    if (['broken-cards', 'rules', 'cards', 'boards'].includes(id)) labels.push('Search is case-insensitive.');
+    if (['cards', 'boards'].includes(id)) labels.push('The pane is read-only.');
+    for (const text of labels) assert.ok(article.includes('>' + text + '<'), page + ' ' + text);
+    return {page, keys, labels};
+  });
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const {page, keys, labels} of guides) {
+      const t = translator(dictionary, page);
+      for (const key of keys) {
+        assert.notEqual(catalog[key], en[key], name + ' ' + key);
+        assert.equal(t(en[key]), catalog[key], name + ' ' + key);
+      }
+      if (region(name) === 'Europe') {
+        for (const text of labels) assert.ok(t(text) && t(text) !== text, name + ' ' + text);
+      }
+    }
+  }
+});

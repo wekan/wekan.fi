@@ -2,10 +2,9 @@
 
 ## What it is
 
-How WeKan loads a board's cards. Address: `/admin/problems/performance`. Site
-administrators only. The pane is a description, with nothing to click or
-save: it sits beside Speed, Tests and CPU usage because it is what decides how
-much a big board costs to open.
+Explains how WeKan loads the cards of a board, which decides how much a big board costs to open. It is a description only, with nothing to click or save.
+
+**Site administrators only.** `/admin/problems/performance`
 
 ## Read more
 
@@ -22,8 +21,8 @@ much a big board costs to open.
 
 1. Sign in as a site administrator and open **Admin Panel → Problems →
    Performance**.
-2. Read **Card loading**. There is no setting in the Admin Panel: card loading
-   is automatic, per board, by size.
+
+Card loading is automatic for each board: a board with more than 500 cards loads only the cards visible in each list as you scroll, with counts from the server, and a smaller board loads every card. A server operator can force all or lazy loading, or change the card count, in the server's settings and then restart. A board's Statistics view shows which mode it uses.
 
 **Force a mode (operators)**
 

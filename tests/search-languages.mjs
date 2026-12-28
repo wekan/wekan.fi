@@ -16,6 +16,7 @@ const formats = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
 const asana = formats + 'Asana/';
 const recovery = formats + 'Import-Run-Recovery/';
 const english = read('i18n/data/en.i18n.json');
+const reportGuides = Object.entries(read('tests/admin-report-guides.json'));
 const exportChanges = [
   ['Asana', 'JSON exports whose cards'],
   ['ClickUp', 'Ten more exports are written'],
@@ -202,10 +203,10 @@ try {
     const translated = translator(dictionary, path)('What it is');
     assert.ok(translated, 'Missing heading in ' + name);
     const localized = localize(db, dictionary);
-    const members = '/docs/Features/Member-Settings/';
+    const memberGuides = '/docs/Features/Member-Settings/';
     for (const guide of ['', 'Change-Avatar', 'Change-Font', 'Change-Language', 'Change-Password',
       'Change-Settings', 'Date', 'Edit-Profile', 'Hidden-Boards', 'Invite-People', 'Passkeys', 'SQRL']) {
-      const target = members + (guide ? guide + '/' : '');
+      const target = memberGuides + (guide ? guide + '/' : '');
       const t = translator(dictionary, target);
       for (const part of ['what-it-is', 'how-it-works']) {
         const key = 'help-member-' + (guide.toLowerCase() || 'settings') + '-' + part + '-description';
@@ -216,6 +217,24 @@ try {
           check(value, localized, name, target);
           check(source, localized, name, target);
         }
+      }
+    }
+    for (const [guide, id] of reportGuides) {
+      const target = '/docs/Features/Admin-Panel/Problems/' + guide + '/';
+      const t = translator(dictionary, target);
+      for (const part of ['what-it-is', 'how-it-works']) {
+        const key = 'help-admin-problems-' + id + '-' + part + '-description';
+        const source = english[key];
+        const value = t(source);
+        assert.ok(value && localized.get(target).body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + key);
+        if (id === 'broken-cards' && part === 'what-it-is') {
+          check(value, localized, name, target);
+          check(source, localized, name, target);
+        }
+      }
+      if (region(name) === 'Europe') {
+        const access = t('Site administrators only.');
+        assert.ok(access && localized.get(target).body.includes(access), name + ' ' + guide);
       }
     }
     const sponsorship = '/sponsor/';
@@ -247,7 +266,7 @@ try {
         ['Change-Avatar', ['204f6cebed059d772645', '20816510f76bec1e1fb3']],
         ['Change-Settings', ['c7910120a00de5f6b4fa', '039ed49cb53d57f63a20']],
       ]) {
-        const target = members + guide + '/';
+        const target = memberGuides + guide + '/';
         for (const key of keys) {
           const label = english['wekan-fi-text-' + key];
           const value = translator(dictionary, target)(label);

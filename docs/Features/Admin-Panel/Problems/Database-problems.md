@@ -2,12 +2,9 @@
 
 ## What it is
 
-What the database said, read for the administrator: which database said it,
-what it means, and what to do. Address: `/admin/problems/database`. Site
-administrators only. An error message from MongoDB, SQLite, PostgreSQL, MySQL,
-MariaDB or SAP HANA is usually written for the database's own developers; this
-pane classifies it, names the database, and puts a plain explanation and the
-next step beside the original text.
+Explains what the database said. An error from MongoDB, SQLite, PostgreSQL, MySQL, MariaDB or SAP HANA is usually written for its developers, so this pane names the database, sorts the problem into a kind such as disk, login, syntax or timeout, and adds a plain explanation and next step.
+
+**Site administrators only.** `/admin/problems/database`
 
 ## Read more
 
@@ -28,6 +25,8 @@ next step beside the original text.
   database canaries), [REST API](../../../API/REST-API.md#admin-panel-problems).
 
 ## How to use it
+
+Rows are listed newest first. Detail says what the problem means and what to do, followed by the database's own message, and the other columns show the database, the kind, severity, the operation, who and from where when known, and how many times. Search filters as you type, including the database's own words. When it is dealt with, acknowledge or clear it on Problems / Summary.
 
 1. Open your member menu (your avatar at the top right) and click
    **Admin Panel**.

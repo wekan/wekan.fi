@@ -2,12 +2,11 @@
 
 ## What it is
 
-Three read-only check buttons that compare what the database says about every
-attachment and avatar with what is really in storage. They find files whose
-upload metadata is incomplete, files whose type does not match their name,
-missing files, files nobody references, and the history that may explain how
-a file moved or disappeared. The checks never change a file or a record: they
-are evidence for an administrator to review.
+Lists the attachments stored on this server, with buttons that check what the database says about every attachment and avatar against what is really in storage. The checks find missing, unreferenced or mislabelled files and the history that may explain them.
+
+**Site administrators only.** `/admin/problems/files`
+
+The checks include incomplete upload metadata and mismatches between file types and extensions.
 
 ## Read more
 
@@ -25,6 +24,8 @@ are evidence for an administrator to review.
   [Recovery](Recovery.md), [Problems](README.md).
 
 ## How to use it
+
+The table shows a preview, file name, size, type and the ids of the attachment, board and card, with a search box. Check files and history, Check file types and extensions, or Check missing and untracked files starts a check; Cancel check stops it. Afterwards, read the counts, the coverage and the sample of findings, or use Download status summary. The checks never change, move or delete any file or record.
 
 1. Sign in as a site administrator and open **Admin Panel → Problems**.
 2. Open **Files Report**, **Filesystem integrity** or **Recovery**. The same

@@ -9,13 +9,11 @@ Status: **Implemented** (2026-10-17) · Owner: xet7 · Files:
 
 ## What it is
 
-Sibling of the [CPU-usage](CPU-usage.md) and [RAM-usage](RAM-usage.md) monitors. A
-disk that fills up breaks WeKan (and FerretDB/SQLite) hard: uploads fail, the database
-cannot write, and other software on the same machine stops too. This subsystem
-**watches** free disk space on the filesystems WeKan uses and records only the
-**start and end** of each sustained high-usage period to an **Admin Panel → Problems →
-Disk usage** report, so operators get an early, self-describing warning before the
-disk is full — without a flood of rows.
+Watches free space on the disks that hold the database, attachments and uploads. A full disk makes uploads fail and stops the database from writing, so this gives an early warning before that happens.
+
+**Site administrators only.** `/admin/problems/disk`
+
+[CPU usage](CPU-usage.md) · [Memory usage](RAM-usage.md)
 
 ## Read more
 
@@ -35,13 +33,10 @@ disk is full — without a flood of rows.
    **Admin Panel**.
 2. Click the **Problems** tab at the top.
 3. In the left menu, under **Reports**, click **Disk usage**.
-4. Read the live lines at the top: one per filesystem, with **Disk usage** N%,
-   free / total GB, its path and what WeKan keeps there (database, attachments,
-   uploads). They refresh every 30 seconds; a filesystem in a high period is
-   highlighted.
-5. Below them, the table lists past high-usage periods, a start row and an end
-   row for each. Type in the search box to filter as you type.
-6. Acknowledge or clear the stream on [Summary](Summary.md).
+
+One live line per disk shows the percentage used, free and total gigabytes, its location and what WeKan keeps there, refreshed every 30 seconds, and a disk in a high period is highlighted. The table below has a start row and an end row for each period of high use, and search filters as you type. Acknowledge or clear it on Problems / Summary. Other disks to watch can be added in the server's settings.
+
+[Summary](Summary.md)
 
 To watch other paths, such as a database on its own disk, set
 `WEKAN_DISK_WATCH_PATHS` (see [Environment variables](#environment-variables))

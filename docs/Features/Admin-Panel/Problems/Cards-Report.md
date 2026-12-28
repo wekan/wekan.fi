@@ -2,10 +2,9 @@
 
 ## What it is
 
-Every card on the instance, with where it is and who is on it. Address:
-`/admin/problems/cards`. Site administrators only, over every board, whether or
-not the administrator is a member. It answers *where is this card, and who
-are its members and assignees* without opening the boards one by one.
+Lists every card on the server, with where it is and who is on it, over all boards whether or not you are a member. It answers where a card is and who its members and assignees are, without opening boards one by one.
+
+**Site administrators only.** `/admin/problems/cards`
 
 ## Read more
 
@@ -21,9 +20,10 @@ are its members and assignees* without opening the boards one by one.
    **Admin Panel**.
 2. Click the **Problems** tab at the top.
 3. In the left menu, under **Reports**, click **Cards Report**.
-4. To find a card, type part of its title in the search box and press
-   **Enter** (case-insensitive). The list starts again from page 1.
-5. Use the previous / next buttons to page through the cards.
+
+Each row shows the card title, its board, swimlane and list, and the usernames of its members and assignees. Type part of a title and press Enter to search, which starts again from the first page, and page with the previous and next buttons. Nothing can be changed here.
+
+Search is case-insensitive.
 
 The pane is read-only.
 

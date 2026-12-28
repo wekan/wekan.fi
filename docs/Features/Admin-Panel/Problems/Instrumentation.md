@@ -6,11 +6,11 @@ operation counts and timings for the process lifetime.
 
 ## What it is
 
-Live counters of what this WeKan server is doing, from Meteor 3.6's
-instrumentation events: how many DDP connections are open, and how often each
-method and publication is called, how often it fails, and how long it takes.
-It answers "which part of WeKan is busy or failing right now" without a
-separate monitoring tool. Only a site admin can see it.
+Live counters of what this WeKan server is doing: how many connections are open, and how often each method and publication is called, how often it fails and how long it takes. It shows which part of WeKan is busy or failing right now without a separate monitoring tool.
+
+**Site administrators only.** `/admin/problems/instrumentation`
+
+The counters use Meteor 3.6 instrumentation events for DDP connections, methods and publications.
 
 ## Read more
 
@@ -25,19 +25,12 @@ separate monitoring tool. Only a site admin can see it.
 
 1. Sign in as a site administrator and open **Admin Panel → Problems →
    Instrumentation**.
-2. Read the DDP connection line: active, opened and closed connections, and
-   when the counters started.
-3. Above the table, one bar per area of WeKan - Cards, Boards, Lists, Login,
-   People, Notifications, Attachments, Settings, Problems and the rest - gives
-   the whole picture at a glance: beside each bar are the calls, the average
-   duration and the errors.
-4. Click an area to show only its methods and publications in the table;
-   click it again to show all.
-5. Type in the search box to filter the table by type and name. The table has
+
+The top line shows active, opened and closed connections and when counting started. Bars per area, such as Cards, Boards, Login or Attachments, show calls, average time and errors; click an area to show only its rows, and again to show all. The table lists calls, completed, errors, and average and maximum time. It refreshes every five seconds, counts only this server process, and starts again from zero on restart.
+
+Type in the search box to filter the table by type and name. The table has
    10 rows a page with the columns Type, Method or publication, Calls,
    Completed, Errors, Avg ms and Max ms.
-
-The page refreshes every five seconds.
 
 ## How the numbers are calculated
 

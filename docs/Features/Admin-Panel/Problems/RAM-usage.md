@@ -9,12 +9,11 @@ Status: **Implemented** (2026-10-17) · Owner: xet7 · Files:
 
 ## What it is
 
-WeKan watches how much memory (RAM) and swap the whole machine uses, and writes
-down only when a period of high memory use **starts** and when it **ends**. An
-administrator opens Admin Panel → Problems → Memory usage to see when memory
-pressure began, how bad it got and when it cleared, without a flood of rows. It
-is the sibling of the [CPU-usage](CPU-usage.md) monitor and the
-[Disk-usage](Disk-usage.md) monitor.
+Watches how much memory and swap the whole machine uses, and records when a period of high memory use starts and when it ends. Running out of memory, or swapping, slows or crashes WeKan and other software on the same machine.
+
+**Site administrators only.** `/admin/problems/ram`
+
+[CPU usage](CPU-usage.md) · [Disk usage](Disk-usage.md)
 
 WeKan and FerretDB on the same machine can use enough RAM (and push the machine
 into swap) to starve or crash other software — and swapping makes everything
@@ -41,10 +40,8 @@ slow. This report makes that visible.
 3. Click the **Problems** tab at the top.
 4. In the left menu, under **Reports**, click **Memory usage**
    (`/admin/problems/ram`).
-5. The line at the top shows the current RAM use (percentage and used / total
-   GB) and swap when the machine has any. It refreshes every 5 seconds.
-6. Below it, the table lists the start and end rows of every high-memory
-   period, newest first, 10 rows a page. Type in the search box to filter.
+
+The line at the top shows current memory use as a percentage and as used and total gigabytes, plus swap when the machine has any, refreshed every 5 seconds. Below it, the table holds one start row and one end row for each high-memory period, newest first, 10 rows a page, with a search box. Acknowledge or clear it on Problems / Summary. The limits are in the server's settings and are read when the server starts.
 
 **Acknowledge or clear it**
 

@@ -2,12 +2,11 @@
 
 ## What it is
 
-Every time an administrator acted as another user, and why. Impersonation lets
-an administrator see WeKan as one user sees it, for example to export a private
-board; this report is the audit trail of it, so that use of that power is
-visible afterwards. Address: `/admin/problems/impersonation`. Site
-administrators only: the publication sends nothing, and the count method
-refuses, for anybody who is not `isAdmin`.
+The audit trail of administrators acting as other users. Impersonation lets an administrator see WeKan the way one user sees it, for example to export a private board, and this report keeps that power visible afterwards.
+
+**Site administrators only.** `/admin/problems/impersonation`
+
+The publication and count method check `isAdmin`.
 
 ## Read more
 
@@ -17,6 +16,8 @@ refuses, for anybody who is not `isAdmin`.
   [table page](../../Table.md); [REST API](../../../API/REST-API.md).
 
 ## How to use it
+
+A row is written when an administrator chooses Impersonate user in Admin Panel / People, creates a login token for another user through the REST API, or exports a board, card or attachment while impersonating. Each row shows the date, the administrator, the impersonated user, the board and the reason, newest first. Click a name to open that user, and search with Enter. Nothing here changes or deletes a row.
 
 **Export CSV** downloads event timestamps, account and resource IDs,
 and reason codes across all pages. Emergency access notes stay in the

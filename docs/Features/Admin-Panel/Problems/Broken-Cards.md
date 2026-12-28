@@ -2,12 +2,9 @@
 
 ## What it is
 
-Cards that cannot be shown on a board as they are. Address:
-`/admin/problems/broken-cards`. Site administrators only, over every board of
-the instance, whether or not the administrator is a member. A card is placed by
-its board, swimlane and list; when one of those is missing the card exists in
-the database but no board view can reach it, and this pane is where an
-administrator finds those cards.
+Lists cards that no board can show, because the board, swimlane or list they belong to is missing. It covers every board on the server, whether or not you are a member.
+
+**Site administrators only.** `/admin/problems/broken-cards`
 
 ## Read more
 
@@ -26,9 +23,10 @@ administrator finds those cards.
    **Admin Panel**.
 2. Click the **Problems** tab at the top.
 3. In the left menu, under **Reports**, click **Broken Cards**.
-4. To find a card, type part of its title in the search box and press
-   **Enter** (case-insensitive).
-5. Use the previous / next buttons to page through them.
+
+Each row shows the card title, its id, the titles of the board, swimlane and list that still exist, its type and when it was created; an empty cell is the missing part. Type part of a title and press Enter to search, and page with the previous and next buttons. The pane only lists cards: repair them with Repair broken cards on Problems / Summary. Opening a board also repairs its own cards.
+
+Search is case-insensitive.
 
 **Export CSV** downloads the report across pages. It includes full card
 titles and board, list and swimlane IDs. The table search only affects the

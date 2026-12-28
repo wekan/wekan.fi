@@ -2,12 +2,9 @@
 
 ## What it is
 
-Runtime self-checks that failed: the kind of invariant a WeKan unit test
-asserts, checked on the running server without a browser and without
-Playwright. Shortly after the server starts it checks that the database
-answers, that the files directory is writable, that the JavaScript heap has
-room left and that the disk has free space; only a failure is shown here.
-Address: `/admin/problems/tests`. Site administrators only.
+Self-checks of the running server that failed. Shortly after start, WeKan checks that the database answers, that the files directory can be written, that the memory heap has room left and that the disk has free space.
+
+**Site administrators only.** `/admin/problems/tests`
 
 ## Read more
 
@@ -29,9 +26,8 @@ Address: `/admin/problems/tests`. Site administrators only.
 2. Click your avatar or username at the top right and choose **Admin Panel**.
 3. Click the **Problems** tab.
 4. In the left menu, under **Reports**, click **Tests**.
-5. Each row is a check that failed: the Source column names the check, the
-   Detail column is its error message. "No new problems." means no check has
-   failed since the stream was last cleared.
+
+The checks run once, about 15 seconds after the server starts, and only a failure makes a row: Source names the check and Detail gives its error message. No new problems means nothing has failed since the report was last cleared. The pane has no button to run them again, so restart WeKan. Acknowledge or clear it on Problems / Summary.
 
 **Acknowledge or clear the stream**
 

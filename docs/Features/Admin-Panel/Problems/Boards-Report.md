@@ -2,11 +2,9 @@
 
 ## What it is
 
-Every board on the instance, with its visibility, members, organizations and
-teams. Address: `/admin/problems/boards`. Site administrators only, and over
-the whole instance, not only the boards the administrator is a member of. It is
-for answering *which boards exist, who can see each one, and who is on it*
-without opening every board.
+Lists every board on the server with its visibility, members, organizations and teams. It answers which boards exist, who can see each one and who is on it, without opening every board.
+
+**Site administrators only.** `/admin/problems/boards`
 
 ## Read more
 
@@ -23,12 +21,10 @@ without opening every board.
    **Admin Panel**.
 2. Click the **Problems** tab at the top.
 3. In the left menu, under **Reports**, click **Boards Report**.
-4. To find a board by name, type part of its title in the search box and press
-   **Enter**. The search matches the title, case-insensitively, and starts again
-   from page 1.
-5. To see only boards of one visibility, choose it in **Permission**: All,
-   Public, Signed-in users or Private. The list starts again from page 1.
-6. Use the previous / next buttons to page through the boards.
+
+Each row shows the title, id, permission, whether the board is archived, the active members, and the organizations and teams it is shared with. Type part of a title and press Enter to search, or choose All, Public, Signed-in users or Private under Permission; both start again from the first page. Page with the previous and next buttons. Nothing can be changed here.
+
+Search is case-insensitive.
 
 The pane is read-only.
 

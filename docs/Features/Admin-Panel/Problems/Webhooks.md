@@ -2,12 +2,9 @@
 
 ## What it is
 
-A table of every webhook of this WeKan: the webhooks of every board and every
-global webhook, which board each belongs to, which user added it, and what it
-sends. The URL is `/admin/problems/webhooks`. It answers the questions an
-administrator has before turning webhooks off, after an incident, or when a
-board's data is being sent somewhere nobody remembers setting up: *which
-webhooks are there, whose are they, and where do they send?*
+A table of every webhook on the server, both the webhooks of each board and the global ones: which board each belongs to, who added it and where it sends. It helps before turning webhooks off, after an incident, or when data goes somewhere nobody remembers setting up.
+
+**Site administrators only.** `/admin/problems/webhooks`
 
 Tokens are never shown, only whether one is set.
 
@@ -21,6 +18,8 @@ Tokens are never shown, only whether one is set.
   [table page](../../Table.md).
 
 ## How to use it
+
+One row per webhook, newest first, shows the board, owner, name, address, type, whether it is on or off, which activities it sends, whether a token is set, and when it was added. Filter All webhooks, On or Off, and search with Enter. Tokens and passwords are never shown. Click a board title to open the board and change its webhook there, while global webhooks are in Admin Panel / Settings / Global Webhooks.
 
 **Export CSV** lists stored webhook IDs, titles, owner and board IDs, types,
 activity selections and each webhook’s own enabled flag. The global
