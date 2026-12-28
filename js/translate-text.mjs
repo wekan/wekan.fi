@@ -148,7 +148,9 @@ export function translator(dictionary, page) {
       key === 'that holds them, under' ||
       key.startsWith('that is itself one export (');
     const fileEnding = followsExtension && (value === '.' || value === ').' || /^-\p{L}/u.test(value));
-    const joinsPrevious = isGuide && (fileEnding || (reportMenu && key === 'tab.' && value === '.') || /^[.,]\s/u.test(value));
+    const closingPeriod = value === '.' && ((reportMenu && key === 'tab.') ||
+      (key === 'view.' && docs?.[page]?.[key] === value));
+    const joinsPrevious = isGuide && (fileEnding || closingPeriod || /^[.,]\s/u.test(value));
     // When the translation drops a comma after an inline label, retain
     // the space that separated the next word from the English comma.
     const needsSpace = isGuide && /^,\s/u.test(original) && /^\p{L}/u.test(value);

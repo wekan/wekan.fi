@@ -180,6 +180,17 @@ try {
         check(translated, localized, name, target);
         check(title, localized, name, target);
       }
+      for (const [guide, phrase] of [
+        ['Lists/Star/', "Open the starred list from the header's bookmarks dropdown, or from the"],
+        ['Swimlanes/Star/', 'To remove the star, open the menu again and click'],
+        ['Swimlanes/Star/', 'from the member menu.'],
+      ]) {
+        const target = '/docs/Features/' + guide;
+        const text = translator(dictionary, target)(phrase);
+        assert.ok(text && localized.get(target).body.includes(text), name + ' ' + phrase);
+        check(text, localized, name, target);
+        check(phrase, localized, name, target);
+      }
       const watch = '/docs/Features/Cards/Watch-Star/';
       const cardStep = translator(dictionary, watch);
       for (const phrase of ['Watch a card:', 'Watchers of a card receive notifications of its activities.']) {

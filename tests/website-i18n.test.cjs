@@ -818,7 +818,17 @@ test('European action steps preserve the menu icon and scope commands to the rel
     assert.ok(card('Star a card:')?.endsWith(':'), name);
     assert.equal(card(' page ('), ' (', name);
     assert.ok(card('), where a starred card opens in place.')?.startsWith('), '), name);
-    assert.notEqual(list(' page ('), ' (', name);
+    assert.equal(list(' page ('), ' (', name);
+    assert.equal(lane(' view.'), '.', name);
+    assert.equal(lane(' page ('), ' (', name);
+    for (const phrase of ['. Choose', 'to open the', '). You can also open', 'from the member menu.']) {
+      assert.ok(lane(phrase), name + ' ' + phrase);
+    }
+    assert.ok(lane('Open the board in the'), name);
+    assert.ok(list('to remove the bookmark.'), name);
+    assert.ok(list('while the list is starred.'), name);
+    assert.ok(list('), with starred boards, swimlanes and cards. See')?.startsWith('), '), name);
+    assert.notEqual(translator(dictionary, root + 'Lists/')(' page ('), ' (', name);
     assert.ok(list('Click ☰ (')?.endsWith('☰ ('), name);
     assert.ok(list(') in the list header →')?.endsWith(' →'), name);
     assert.ok(lane(') in the swimlane header.')?.startsWith(') '), name);
