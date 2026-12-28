@@ -344,7 +344,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") für jedes Board, das Sie exportieren dürfen. Berücksichtigt werden nur Boards, deren Mitglied Sie sind. Archivierte Boards und Vorlagen sind ausgeschlossen.",
     "file per board you can export.": ") für jedes Board, das Sie exportieren dürfen.",
     "per board you can export.": ") für jedes Board, das Sie exportieren dürfen.",
-    ". A": ". Im nächsten Schritt"
+    ". A": ". Im nächsten Schritt",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Seitenweiser JSON-Export bei einem einzigen Kartenarray (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Zehn weitere Exporte lesen zuerst die Verweise in einem schnellen Durchlauf und schreiben die Karten dann seitenweise",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan übernimmt tägliche, wöchentliche und monatliche Wiederholungen importierter Aufgaben für die Karten",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Export der Abhängigkeiten jeder Karte (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "ZIP und Excel erst bei der ersten Verwendung initialisieren",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Gliederungen und Notion-CSV seitenweise nach Karten exportieren (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Die Importseite überträgt Dateien als Datenstrom auf die Serverfestplatte und prüft den freien Speicherplatz sowie das Limit im Adminbereich",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import von Dateianhängen (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Unter",

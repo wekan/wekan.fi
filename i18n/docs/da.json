@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") for hver tavle, du kan eksportere. Kun tavler, du er medlem af, medtages. Arkiverede tavler og skabeloner udelades.",
     "file per board you can export.": ") for hver tavle, du kan eksportere.",
     "per board you can export.": ") for hver tavle, du kan eksportere.",
-    ". A": ". I næste trin,"
+    ". A": ". I næste trin,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Sidevis JSON-eksport, når kortene ligger i ét array (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Ti andre eksporter skriver én side kort ad gangen efter en hurtig første gennemgang af referencerne",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan bevarer importerede opgavers daglige, ugentlige og månedlige gentagelser på kortene",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Eksport af hvert korts afhængigheder (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Initialiser først ZIP og Excel ved første brug",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Eksportér dispositioner og CSV fra Notion én side kort ad gangen (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Importsiden streamer filer til serverens disk og kontrollerer ledig plads og grænsen i administratorpanelet",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import af vedhæftede filer (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Vælg",

@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") pro každou nástěnku, kterou můžete exportovat. Zahrnuty jsou pouze nástěnky, jichž jste členem a které nejsou archivované ani nejsou šablonami.",
     "file per board you can export.": ") pro každou nástěnku, kterou můžete exportovat.",
     "per board you can export.": ") pro každou nástěnku, kterou můžete exportovat.",
-    ". A": ". V dalším kroku"
+    ". A": ". V dalším kroku",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Export JSON po stránkách, když jsou karty v jediném poli (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Dalších deset exportů zapisuje karty po stránkách po rychlém úvodním načtení odkazů",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan na kartách zachovává denní, týdenní a měsíční opakování importovaných úkolů",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Export závislostí jednotlivých karet (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Inicializace ZIP a Excelu až při prvním použití",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Export osnov a CSV z Notion po stránkách karet (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Stránka importu přenáší soubory proudem na disk serveru a kontroluje volné místo i limit v panelu správce",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import souborů příloh (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "V části",

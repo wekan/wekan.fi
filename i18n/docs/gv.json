@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") ayn son dy chooilley voayrd oddys oo cur magh. Cha nel agh ny boayrdyn t’ou dty oltey jeu er nyn goyrt stiagh. Ta boayrdyn tashtit as cummaghyn faagit magh.",
     "file per board you can export.": ") ayn son dy chooilley voayrd oddys oo cur magh.",
     "per board you can export.": ") ayn son dy chooilley voayrd oddys oo cur magh.",
-    ". A": ". Ayns y chied cheim elley,"
+    ". A": ". Ayns y chied cheim elley,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Cur magh JSON duillag lurg duillag tra ta ny kaartyn ayns un straih (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Ta jeih curyn magh elley lhaih ny imraaghyn dy tappee hoshiaght as scrieu un duillag dy kaartyn ec y traa",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "Ta WeKan freayll aa-yannoo gagh laa, shiaghtin as mee jeh obbraghyn currit stiagh er ny kaartyn",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Cur magh ny ta dagh kaart farkiaght er (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Cur ZIP as Excel er toshiaght ec y chied ymmyd",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Cur magh ny cummaghyn as CSV Notion un duillag dy kaartyn ec y traa (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Ta’n duillag cur stiagh cur coadanyn ayns strooan dys disk y chooidagh as scrutaghey yn ynnyd seyr as crich y phanney reill",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Cur stiagh coadanyn kianglt (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Fo",

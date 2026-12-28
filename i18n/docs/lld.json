@@ -53,7 +53,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") per vigni tabela che te pos esporté. Al vën tut ite mé les tabeles de chëres che t’es mëmber. Tabeles archiviades y modei resta fora.",
     "file per board you can export.": ") per vigni tabela che te pos esporté.",
     "per board you can export.": ") per vigni tabela che te pos esporté.",
-    ". A": ". Tl pass do,"
+    ". A": ". Tl pass do,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Esportaziun JSON plata por plata sce les schedes é te n’unica seria (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Des atres esportaziuns lî dant adalerch i referimënć y scrí spo na plata de schedes al iade",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan mantëgn söles schedes la repetiziun vigni de, vigni edma o vigni mëns dles ativitês importades",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Esportaziun dles dependënzes de vigni scheda (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Scomencé ZIP y Excel al prüm adoramënt",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esporté i schems y le CSV de Notion a plates de schedes (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "La plata dl’importaziun mëna i files a toc söl disc dl servidú y controlëia le spazie lëde y le limit tl panel d’aministraziun",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importaziun di files injuntá (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Te",

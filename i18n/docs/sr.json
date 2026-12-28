@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") за сваку таблу коју можете да извезете. Укључене су само табле чији сте члан. Архивиране табле и шаблони су изостављени.",
     "file per board you can export.": ") за сваку таблу коју можете да извезете.",
     "per board you can export.": ") за сваку таблу коју можете да извезете.",
-    ". A": ". У следећем кораку"
+    ". A": ". У следећем кораку",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Извоз у JSON страницу по страницу када су све картице у једном низу (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Још десет извоза прво брзо чита референце, а затим уписује картице страницу по страницу",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan на картицама задржава дневно, недељно и месечно понављање увезених задатака",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Извоз зависности сваке картице (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Иницијализација ZIP и Excel подршке при првој употреби",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Извоз структура и CSV датотеке из Notion-а по страницама картица (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Страница за увоз преноси датотеке у току на диск сервера и проверава слободан простор и ограничење на администраторском панелу",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Увоз приложених датотека (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "У одељку",

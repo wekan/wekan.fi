@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") za svaku ploču koju možete izvesti. Uključene su samo ploče čiji ste član, koje nisu arhivirane i nisu predlošci.",
     "file per board you can export.": ") za svaku ploču koju možete izvesti.",
     "per board you can export.": ") za svaku ploču koju možete izvesti.",
-    ". A": ". U sljedećem koraku"
+    ". A": ". U sljedećem koraku",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Izvoz u JSON stranicu po stranicu kada su kartice u jednom polju (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Još deset izvoza zapisuje kartice po stranicama nakon brzog prvog čitanja referenci",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan na karticama zadržava dnevno, tjedno i mjesečno ponavljanje uvezenih zadataka",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Izvoz ovisnosti svake kartice (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Inicijalizacija podrške za ZIP i Excel pri prvoj uporabi",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Izvoz struktura i CSV datoteke iz Notiona po stranicama kartica (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Stranica za uvoz struji datoteke na disk poslužitelja te provjerava slobodan prostor i ograničenje u administratorskoj ploči",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Uvoz priloženih datoteka (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "U odjeljku",

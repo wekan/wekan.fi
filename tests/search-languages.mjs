@@ -16,6 +16,20 @@ const formats = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
 const asana = formats + 'Asana/';
 const recovery = formats + 'Import-Run-Recovery/';
 const english = read('i18n/data/en.i18n.json');
+const exportChanges = [
+  ['Asana', 'JSON exports whose cards'],
+  ['ClickUp', 'Ten more exports are written'],
+  ['Taskwarrior', 'Repeating tasks of other tools repeat'],
+  ['Wrike', 'Asana, OpenProject, Obsidian and Wrike exports'],
+  ['Excel', 'Defer ZIP and Excel'],
+  ['Notion', 'The Markdown, Obsidian, OPML'],
+  ['Mail', 'Import page uploads stream'],
+  ['Jira', 'Import: attachment files of'],
+].map(([format, prefix]) => {
+  const source = Object.values(english).find(text => text.startsWith(prefix));
+  assert.ok(source, prefix);
+  return [formats + format + '/', source];
+});
 const bookmarkPrivacy = Object.values(english).find(text => text.startsWith('The site-wide import and export switches'));
 const publicStar = Object.values(english).find(text => text.startsWith('. That board appears in their Bookmarks'));
 assert.ok(bookmarkPrivacy && publicStar);
@@ -205,6 +219,13 @@ try {
         assert.ok(text && localized.get(target).body.includes(text), name + ' ' + phrase);
         check(text, localized, name, target);
         check(phrase, localized, name, target);
+      }
+      for (const [target, source] of exportChanges) {
+        const label = translator(dictionary, target)(source);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + target);
+        for (const text of [source, label]) {
+          check(text.split(' ').slice(0, 5).join(' '), localized, name, target);
+        }
       }
       const bookmarks = '/docs/Features/Pages/Starred/';
       const bookmarkText = translator(dictionary, bookmarks);

@@ -1196,3 +1196,38 @@ test('European guides distinguish board IDs from page URLs and add all starred i
     assert.deepEqual(t(count[0]).match(/\d+/gu).sort(), ['2', '3', '5'], name);
   }
 });
+
+test('European import guides translate shared commit links and preserve product names', async () => {
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const root = 'docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const products = {
+    f293ae40: ['JSON', 'Trello', 'Jira', 'Asana', 'Zenkit', 'OpenProject', 'GitHub'],
+    e2cbbe51: [],
+    '24ac6b2b': ['WeKan'],
+    c9da13b6: ['Asana', 'OpenProject', 'Obsidian', 'Wrike'],
+    '3df146c1': ['ZIP', 'Excel'],
+    ce40b56a: ['Markdown', 'Obsidian', 'OPML', 'Org mode', 'Notion', 'CSV'],
+    '32c24ed8': [],
+    '51238ed8': ['Jira', 'Nextcloud Deck', 'OpenProject', 'Asana', 'GitLab'],
+  };
+  const links = [];
+  for (const entry of fs.readdirSync('_site/' + root, {withFileTypes: true})) {
+    const path = root + entry.name + '/';
+    if (!entry.isDirectory() || !fs.existsSync('_site/' + path + 'index.html')) continue;
+    const pattern = /<a href="https:\/\/github\.com\/wekan\/wekan\/commit\/([a-f0-9]{8})[a-f0-9]{32}">([^<]+)<\/a>/gu;
+    for (const [, hash, label] of read(path + 'index.html').matchAll(pattern)) {
+      if (products[hash]) links.push({page: '/' + path, hash, label});
+    }
+  }
+  assert.deepEqual(new Set(links.map(link => link.hash)), new Set(Object.keys(products)));
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe') continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const {page, hash, label} of links) {
+      const value = translator(dictionary, page)(label);
+      assert.ok(value, name + ' ' + page + ' ' + hash);
+      for (const product of products[hash]) assert.ok(value.includes(product), name + ' ' + product);
+    }
+  }
+});

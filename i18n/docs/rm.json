@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") per mintga tavla che ti pos exportar. I vegnan integradas mo tavlas da las qualas ti es commember. Tavlas archivadas e models vegnan exclus.",
     "file per board you can export.": ") per mintga tavla che ti pos exportar.",
     "per board you can export.": ") per mintga tavla che ti pos exportar.",
-    ". A": ". En il proxim pass,"
+    ". A": ". En il proxim pass,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Export JSON pagina per pagina sch’ils cedels furman ina suletta seria (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Diesch ulteriurs exports legian l’emprim svelt las referenzas e scrivan lura ina pagina da cedels a la giada",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan mantegna sin ils cedels la repetiziun quotidiana, emnila e mensila da las incumbensas importadas",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Export da las dependenzas da mintga cedel (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Inizialisar ZIP ed Excel pir cun l’emprima utilisaziun",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Exportar las structuras ed il CSV da Notion per paginas da cedels (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "La pagina d’import trametta las datotecas sco fluss al disc dal server e controllescha il spazi liber e la limita dal panel d’administraziun",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import da datotecas agiuntadas (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sut",

@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") ar gyfer pob bwrdd y gallwch ei allforio. Dim ond byrddau rydych yn aelod ohonynt sy’n cael eu cynnwys, ac eithrio byrddau wedi’u harchifo a thempledi.",
     "file per board you can export.": ") ar gyfer pob bwrdd y gallwch ei allforio.",
     "per board you can export.": ") ar gyfer pob bwrdd y gallwch ei allforio.",
-    ". A": ". Yn y cam nesaf,"
+    ". A": ". Yn y cam nesaf,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Allforio JSON fesul tudalen pan fo’r cardiau mewn un arae (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Mae deg allforiad arall yn ysgrifennu tudalen o gardiau ar y tro ar ôl darllen y cyfeiriadau’n gyflym yn gyntaf",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "Mae WeKan yn cadw ailadrodd dyddiol, wythnosol neu fisol tasgau a fewnforiwyd ar y cardiau",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Allforio dibyniaethau pob cerdyn (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Cychwyn ZIP ac Excel ar y defnydd cyntaf",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Allforio’r amlinelliadau a CSV Notion fesul tudalen o gardiau (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Mae’r dudalen fewnforio’n ffrydio ffeiliau i ddisg y gweinydd ac yn gwirio’r lle rhydd a therfyn y panel gweinyddu",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Mewnforio ffeiliau atodedig (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "O dan",

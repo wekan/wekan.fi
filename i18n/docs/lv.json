@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") katrai tāfelei, ko varat eksportēt. Iekļautas tikai tās tāfeles, kurās esat dalībnieks. Arhivētās tāfeles un veidnes netiek iekļautas.",
     "file per board you can export.": ") katrai tāfelei, ko varat eksportēt.",
     "per board you can export.": ") katrai tāfelei, ko varat eksportēt.",
-    ". A": ". Nākamajā solī"
+    ". A": ". Nākamajā solī",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "JSON eksportēšana pa lapām, ja visas kartītes ir vienā masīvā (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Vēl desmit eksporta formātos vispirms ātri nolasa atsauces un tad raksta pa vienai kartīšu lapai",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan kartītēs saglabā importēto uzdevumu atkārtošanos katru dienu, nedēļu un mēnesi",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Katras kartītes atkarību eksportēšana (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "ZIP un Excel inicializēšana tikai pirmajā lietošanas reizē",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Struktūru un Notion CSV eksportēšana pa kartīšu lapām (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Importēšanas lapa straumē failus uz servera disku un pārbauda brīvo vietu un administrēšanas paneļa ierobežojumu",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Pievienoto failu importēšana (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sadaļā",

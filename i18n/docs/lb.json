@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") fir all Tableau, deen Dir exportéiere kënnt. Nëmmen Tableauen, vun deenen Dir Member sidd, ginn abegraff. Archivéiert Tableauen a Virlage falen ewech.",
     "file per board you can export.": ") fir all Tableau, deen Dir exportéiere kënnt.",
     "per board you can export.": ") fir all Tableau, deen Dir exportéiere kënnt.",
-    ". A": ". Am nächste Schrëtt"
+    ". A": ". Am nächste Schrëtt",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "JSON-Export Säit fir Säit wann all Kaarten an engem Array stinn (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Zéng weider Exporter liesen d’Referenzen als éischt séier duerch a schreiwen dann eng Säit Kaarte gläichzäiteg",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan behält déi deeglech, wëchentlech a méintlech Widderhuelung vun importéierten Aufgaben op de Kaarten",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Export vun den Ofhängegkeete vun all Kaart (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "ZIP an Excel eréischt beim éischte Gebrauch initialiséieren",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Glidderungen an den CSV vun Notion Säit fir Säit mat Kaarten exportéieren (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "D’Importsäit iwwerdréit Dateien als Datestroum op de Serverdisk a kontrolléiert déi fräi Plaz an d’Limitt am Administratiounspanel",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import vun Dateiunhäng (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Ënner",

@@ -402,7 +402,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") för varje tavla som du får exportera. Bara tavlor som du är medlem i tas med. Arkiverade tavlor och mallar utelämnas.",
     "file per board you can export.": ") för varje tavla som du får exportera.",
     "per board you can export.": ") för varje tavla som du får exportera.",
-    ". A": ". I nästa steg,"
+    ". A": ". I nästa steg,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Sidvis JSON-export när alla kort ligger i en enda array (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Ytterligare tio exporter läser först snabbt igenom referenserna och skriver sedan en sida med kort i taget",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan bevarar importerade uppgifters dagliga, veckovisa och månatliga upprepning på korten",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Export av varje korts beroenden (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Initiera ZIP och Excel först vid första användningen",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Exportera dispositioner och CSV från Notion en sida med kort i taget (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Importsidan strömmar filer till serverns disk och kontrollerar ledigt utrymme och gränsen i administrationspanelen",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import av bifogade filer (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Välj",

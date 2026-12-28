@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") per ogni tavulone chì pudete espurtà. Sò inclusi solu i tavuloni di i quali site membru è chì ùn sò nè archiviati nè mudelli.",
     "file per board you can export.": ") per ogni tavulone chì pudete espurtà.",
     "per board you can export.": ") per ogni tavulone chì pudete espurtà.",
-    ". A": ". À a tappa dopu,"
+    ". A": ". À a tappa dopu,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Espurtazione JSON pagina à pagina quandu e carte sò in una sola tavula (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Dece altre espurtazioni scrivenu e carte per pagine dopu una prima lettura rapida di e riferenze",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan mantene nant’à e carte a ripetizione cutidiana, settimanale o mensile di i compiti impurtati",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Espurtazione di e dipendenze di ogni carta (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Inizializà ZIP è Excel à u primu usu",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Espurtà i schemi è u CSV di Notion per pagine di carte (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "A pagina d’impurtazione manda i schedarii à flussu nant’à u discu di u servore è verifica u spaziu liberu è u limitu di u pannellu d’amministrazione",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Impurtazione di schedarii aghjunti (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "In a sezzione",

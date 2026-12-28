@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") pro cada pannellu chi podes esportare. S’includent isceti sos pannellos de sos cales ses membru. Sos pannellos archiviados e sos modellos abarrant a foras.",
     "file per board you can export.": ") pro cada pannellu chi podes esportare.",
     "per board you can export.": ") pro cada pannellu chi podes esportare.",
-    ". A": ". In su passu imbeniente,"
+    ". A": ". In su passu imbeniente,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Esportatzione JSON pàgina pro pàgina cando sas ischedas sunt in un’array ebbia (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Àteras deghe esportatziones lèghent prima a lestru sas referèntzias e iscrient una pàgina de ischedas a sa borta",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan mantenet in sas ischedas sa repetitzione cada die, chida o mese de sas fainas importadas",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Esportatzione de sas dipendèntzias de cada ischeda (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Initzializare ZIP e Excel a s’impreu primu",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esportare ischemas e su CSV de Notion pro pàginas de ischedas (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Sa pàgina de importatzione mandat sos archìvios a flussu a su discu de su serbidore e controllat s’ispàtziu lìberu e sa lìmite de su pannellu de amministratzione",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importatzione de archìvios alligados (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "In",

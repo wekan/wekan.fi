@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate 55 links to shared import and export changes in 88 European language variants, including page-by-page exports, recurring tasks and attachment handling. Thanks to xet7.
+
 - Clarify how board stars, personal page bookmarks and the combined menu count work in 88 European language variants. Thanks to xet7.
 
 - Explain how public board stars work for non-members and what happens when a board becomes private in 88 European language variants. Thanks to xet7.

@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") por cada tablero que puez exportar. Nomás s’incluyen os tableros d’os quals yes miembro y que no son archivaus ni son plantillas.",
     "file per board you can export.": ") por cada tablero que puez exportar.",
     "per board you can export.": ") por cada tablero que puez exportar.",
-    ". A": ". Dimpués, en o paso"
+    ". A": ". Dimpués, en o paso",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Exportación JSON pachina a pachina quan as tarchetas forman una sola matriz (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Dez exportacions mas escriben una pachina de tarchetas cada vegada dimpués d’una lectura rapida d’as referencias",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan conserva en as tarchetas a repetición diaria, semanal u mensual d’as fayenas importadas",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Exportación d’as dependencias de cada tarcheta (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Inicializar ZIP y Excel en o primer uso",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Exportar os esquemas y o CSV de Notion por pachinas de tarchetas (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "A pachina d’importación ninvia os fichers por partes a lo disco d’o servidor y controla o espacio libre y o limite d’o panel d’administración",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importación de fichers adchuntos (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "En",

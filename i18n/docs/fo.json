@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") fyri hvørja talvu, tú kanst flyta út. Bert talvur, tú ert limur í, verða tiknar við. Arkiveraðar talvur og fyrimyndir verða ikki tiknar við.",
     "file per board you can export.": ") fyri hvørja talvu, tú kanst flyta út.",
     "per board you can export.": ") fyri hvørja talvu, tú kanst flyta út.",
-    ". A": ". Í næsta stigi,"
+    ". A": ". Í næsta stigi,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "JSON-útflutningur síðu fyri síðu, tá øll kort eru í einum fylki (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Tíggju aðrir útflutningar lesa fyrst tilvísingarnar skjótt og skriva síðani eina síðu av kortum í senn",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan varðveitir dagliga, vikuliga og mánaðarliga endurtøku av innfluttum uppgávum á kortunum",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Útflutningur av tí, sum hvørt kort bíðar eftir (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Byrja ZIP og Excel við fyrstu nýtslu",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Flyt yvirlit og CSV frá Notion út eina síðu av kortum í senn (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Innflutningssíðan streymar fílur til diskin á ambætaranum og kannar tøkt pláss og markið í umsitingartalvuni",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Innflutningur av viðfestum fílum (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Undir",

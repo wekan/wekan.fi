@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") zo ennañ evit pep taolenn a c’hallit ezporzhiañ. N’eus ennañ nemet an taolennoù ma’z oc’h ezel anezho, n’int ket bet diellaouet ha n’int ket patromoù.",
     "file per board you can export.": ") zo ennañ evit pep taolenn a c’hallit ezporzhiañ.",
     "per board you can export.": ") zo ennañ evit pep taolenn a c’hallit ezporzhiañ.",
-    ". A": ". Er bazenn da-heul"
+    ". A": ". Er bazenn da-heul",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Ezporzh JSON pajenn ha pajenn pa vez ar c’hartennoù en un daolenn hepken (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Dek ezporzh ouzhpenn a skriv ar c’hartennoù pajenn ha pajenn goude ul lenn buan eus an daveoù",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan a vir adober bemdeziek, sizhuniek pe miziek an trevelloù enporzhiet war ar c’hartennoù",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Ezporzh amzalc’hoù pep kartenn (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Deraouekaat ZIP hag Excel d’an implij kentañ",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Ezporzh ar steuñvoù hag ar CSV Notion dre bajennoù kartennoù (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Ar bajenn enporzh a dreuzkas ar restroù dre froud war bladenn an dafariad hag a wir al lec’h vak ha bevenn ar banell verañ",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Enporzh ar restroù stag (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Er rann",

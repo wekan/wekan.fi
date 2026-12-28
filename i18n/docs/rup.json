@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") trã cathi tablã tsi poți s’u exporțã. S’bagã ma tablili iu eshti membru. Tablili arhivati shi moadilli armãn nafoarã.",
     "file per board you can export.": ") trã cathi tablã tsi poți s’u exporțã.",
     "per board you can export.": ") trã cathi tablã tsi poți s’u exporțã.",
-    ". A": ". Tu paslu di dupã,"
+    ". A": ". Tu paslu di dupã,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Exportu JSON paghinã cu paghinã cându cartili suntu tu unã singurã aradhã (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Alti dzatsi exporturi ghivãsescu ma ninti ahurhu ligãturli shi scriu cãti unã paghinã di cãrț",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan țãni pi cãrț repetarea cada dzuã, siptãmãnã shi lunã a lucrilor importati",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Exportu di atsea tsi aşteaptã cada cartã (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Ahurhiri di ZIP shi Excel la prota ufilisiri",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Exportu di schemi shi CSV di la Notion pi paghini di cãrț (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Paghina di importu pitreatsi fişierli pi pãrț la discul a serverlui shi virificã loclu liber shi limita di tu panelu di administrari",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importu di fişieri adãvgati (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "La",

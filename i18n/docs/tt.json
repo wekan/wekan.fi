@@ -53,7 +53,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") бар. Сез әгъза булган, архивка күчерелмәгән һәм калып булмаган такталар гына кертелә.",
     "file per board you can export.": ") бар.",
     "per board you can export.": ") бар.",
-    ". A": ". Киләсе адымда"
+    ". A": ". Киләсе адымда",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Карточкалар бер массивта булганда JSON форматына битләп экспортлау (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Тагын ун экспорт башта сылтамаларны тиз генә укый, аннары карточкаларны битләп яза",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan импортланган эшләрнең көн саен, атна саен һәм ай саен кабатлануын карточкаларда саклый",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Һәр карточканың бәйлелекләрен экспортлау (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "ZIP һәм Excel беренче куллануда гына эшләтеп җибәрелә",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Структураларны һәм Notion CSV файлын карточкалар буенча битләп экспортлау (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Импорт бите файлларны сервер дискына агым белән яза, буш урынны һәм идарә панелендәге чикне тикшерә",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Беркетелгән файлларны импортлау (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Монда:",

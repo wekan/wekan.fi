@@ -53,7 +53,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") foar elk boerd dat jo eksportearje meie. Allinnich buorden dêr’t jo lid fan binne komme mei. Argivearre buorden en sjabloanen falle derbûten.",
     "file per board you can export.": ") foar elk boerd dat jo eksportearje meie.",
     "per board you can export.": ") foar elk boerd dat jo eksportearje meie.",
-    ". A": ". Yn de folgjende stap"
+    ". A": ". Yn de folgjende stap",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "JSON-eksport side foar side as alle kaarten yn ien array steane (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Noch tsien eksporten lêze earst fluch de ferwizingen en skriuwe de kaarten dan side foar side",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan behâldt op de kaarten de deistige, wyklikse en moanlikse werhelling fan ymportearre taken",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Eksport fan de ôfhinklikheden fan elke kaart (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "ZIP en Excel pas by it earste gebrûk inisjalisearje",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Yndielingen en de CSV fan Notion side foar side mei kaarten eksportearje (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "De ymportside stjoert bestannen as gegevensstream nei de skiif fan de tsjinner en kontrolearret de frije romte en de limyt fan it behearpaniel",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Ymport fan taheakken (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Kies",

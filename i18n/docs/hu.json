@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") tartalmaz. Csak azok a táblák szerepelnek benne, amelyeknek Ön tagja. Az archivált táblák és a sablonok kimaradnak.",
     "file per board you can export.": ") tartalmaz.",
     "per board you can export.": ") tartalmaz.",
-    ". A": ". A következő lépésben, a"
+    ". A": ". A következő lépésben, a",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "JSON-export oldalanként, ha a kártyák egyetlen tömbben vannak (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "További tíz export előbb gyorsan beolvassa a hivatkozásokat, majd oldalanként írja ki a kártyákat",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "A WeKan a kártyákon megőrzi az importált feladatok napi, heti és havi ismétlődését",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Az egyes kártyák függőségeinek exportálása (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "A ZIP és az Excel inicializálása az első használatkor",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "A vázlatok és a Notion CSV-fájljának exportja kártyaoldalanként (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Az importoldal adatfolyamként írja a fájlokat a kiszolgáló lemezére, és ellenőrzi a szabad helyet és az adminisztrációs panelen megadott korlátot",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Csatolt fájlok importálása (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Itt:",

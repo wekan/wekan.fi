@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") για κάθε πίνακα που μπορείτε να εξαγάγετε. Περιλαμβάνονται μόνο οι πίνακες στους οποίους είστε μέλος και οι οποίοι δεν έχουν αρχειοθετηθεί και δεν είναι πρότυπα.",
     "file per board you can export.": ") για κάθε πίνακα που μπορείτε να εξαγάγετε.",
     "per board you can export.": ") για κάθε πίνακα που μπορείτε να εξαγάγετε.",
-    ". A": ". Στο επόμενο βήμα"
+    ". A": ". Στο επόμενο βήμα",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Εξαγωγή JSON ανά σελίδα όταν οι κάρτες βρίσκονται σε έναν πίνακα δεδομένων (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Άλλες δέκα εξαγωγές διαβάζουν πρώτα γρήγορα τις αναφορές και γράφουν μία σελίδα καρτών τη φορά",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "Το WeKan διατηρεί στις κάρτες την ημερήσια, εβδομαδιαία και μηνιαία επανάληψη των εισαγόμενων εργασιών",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Εξαγωγή των εξαρτήσεων κάθε κάρτας (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Αρχικοποίηση ZIP και Excel κατά την πρώτη χρήση",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Εξαγωγή των διαρθρώσεων και του CSV του Notion ανά σελίδα καρτών (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Η σελίδα εισαγωγής στέλνει τα αρχεία σε ροή στον δίσκο του διακομιστή και ελέγχει τον ελεύθερο χώρο και το όριο του πίνακα διαχείρισης",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Εισαγωγή συνημμένων αρχείων (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Στην ενότητα",

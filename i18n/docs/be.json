@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") на кожную дошку, якую можна экспартаваць. Уключаюцца толькі дошкі, удзельнікам якіх вы з’яўляецеся і якія не заархіваваны і не з’яўляюцца шаблонамі.",
     "file per board you can export.": ") на кожную дошку, якую можна экспартаваць.",
     "per board you can export.": ") на кожную дошку, якую можна экспартаваць.",
-    ". A": ". На наступным кроку"
+    ". A": ". На наступным кроку",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Экспарт JSON па старонках, калі карткі ўтвараюць адзін масіў (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Яшчэ дзесяць фарматаў экспарту запісваюць карткі па старонках пасля хуткага прагляду спасылак",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan захоўвае ў картках штодзённы, штотыднёвы і штомесячны паўтор імпартаваных задач",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Экспарт залежнасцяў кожнай карткі (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Ініцыялізацыя ZIP і Excel пры першым выкарыстанні",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Экспарт структур і CSV з Notion па старонках картак (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Старонка імпарту перадае файлы патокам на дыск сервера і правярае вольнае месца ды ліміт панэлі кіравання",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Імпарт укладзеных файлаў (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "У раздзеле",

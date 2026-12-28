@@ -96,7 +96,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") na każdą tablicę, którą możesz wyeksportować. Uwzględniane są tylko tablice, do których należysz. Tablice zarchiwizowane i szablony są pomijane.",
     "file per board you can export.": ") na każdą tablicę, którą możesz wyeksportować.",
     "per board you can export.": ") na każdą tablicę, którą możesz wyeksportować.",
-    ". A": ". W następnym kroku"
+    ". A": ". W następnym kroku",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Eksport JSON stronami, gdy wszystkie karty są w jednej tablicy (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Kolejnych dziesięć formatów eksportu najpierw szybko odczytuje odwołania, a potem zapisuje karty stronami",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan zachowuje na kartach codzienne, cotygodniowe i comiesięczne powtarzanie importowanych zadań",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Eksport zależności każdej karty (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Inicjalizacja ZIP i Excel dopiero przy pierwszym użyciu",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Eksport konspektów i pliku CSV z Notion stronami kart (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Strona importu przesyła pliki strumieniowo na dysk serwera i sprawdza wolne miejsce oraz limit w panelu administracyjnym",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import załączników (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "W sekcji",

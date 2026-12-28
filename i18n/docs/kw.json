@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") rag pub bord a yll’ta eksporthya. An bordow mayth os esel hepken yw synsys. Bordow archifys ha patronyow yw gasa yn-mes.",
     "file per board you can export.": ") rag pub bord a yll’ta eksporthya.",
     "per board you can export.": ") rag pub bord a yll’ta eksporthya.",
-    ". A": ". Y’n kamm nessa,"
+    ". A": ". Y’n kamm nessa,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Esperth JSON folen wosa folen pan vo an kartennow yn unn aray (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Deg esperthyans aral a lenn kyns an daveow yn uskis hag a skrif unn folen a gartennow dhe’n tro",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan a with daswrians pub dydh, seythen po mis a vernigow ynperthys war an kartennow",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Esperth an pyth a wra pub karten gortos anodho (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Dalleth ZIP hag Excel orth an kynsa devnydh",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esperth an tresow ha CSV Notion dre folennow a gartennow (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "An folen ynperthi a dhanvon restrennow dre fros dhe bladenn an servyer hag a brev an spas rydh ha fin an panel menystrans",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Ynperthi restrennow stag (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Yn-dann",

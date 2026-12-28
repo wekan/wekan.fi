@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": "). Kaasa tulevad ainult tahvlid, mille liige oled. Arhiveeritud tahvlid ja mallid jäetakse välja.",
     "file per board you can export.": ").",
     "per board you can export.": ").",
-    ". A": ". Järgmisel sammul"
+    ". A": ". Järgmisel sammul",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "JSON-eksport lehekülje kaupa, kui kõik kaardid on ühes massiivis (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Veel kümme eksporti loevad esmalt kiiresti viited ja kirjutavad seejärel kaardid lehekülje kaupa",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan säilitab kaartidel imporditud ülesannete igapäevase, iganädalase ja igakuise kordumise",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Iga kaardi sõltuvuste eksport (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "ZIP ja Excel käivitatakse alles esimesel kasutamisel",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Liigenduste ja Notioni CSV eksport kaardilehekülgede kaupa (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Impordileht voogedastab failid serveri kettale ning kontrollib vaba ruumi ja halduspaneeli piirangut",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Manusfailide import (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Jaotises",

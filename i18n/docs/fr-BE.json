@@ -191,7 +191,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") par tableau que vous pouvez exporter. Seuls les tableaux dont vous êtes membre sont inclus. Les tableaux archivés et les modèles sont exclus.",
     "file per board you can export.": ") par tableau que vous pouvez exporter.",
     "per board you can export.": ") par tableau que vous pouvez exporter.",
-    ". A": ". À l’étape suivante,"
+    ". A": ". À l’étape suivante,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Export JSON page par page lorsque les cartes forment un seul tableau (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Dix autres exports écrivent les cartes page par page après une première lecture rapide des références",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan conserve sur les cartes la répétition quotidienne, hebdomadaire ou mensuelle des tâches importées",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Export des dépendances de chaque carte (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Initialisation de ZIP et d’Excel à la première utilisation",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Export des plans et du CSV de Notion par pages de cartes (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "La page d’importation transmet les fichiers en continu au disque du serveur et vérifie l’espace libre et la limite du panneau d’administration",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importation des pièces jointes (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sous",

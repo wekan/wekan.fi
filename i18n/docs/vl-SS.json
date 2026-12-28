@@ -93,7 +93,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") per bord dat je mag exporteren. Alleen borden waarvan je lid bent, worden meegenomen. Gearchiveerde borden en sjablonen vallen erbuiten.",
     "file per board you can export.": ") per bord dat je mag exporteren.",
     "per board you can export.": ") per bord dat je mag exporteren.",
-    ". A": ". In de volgende stap"
+    ". A": ". In de volgende stap",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "JSON-export per pagina als alle kaarten in één array staan (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Tien andere exportfuncties lezen eerst snel de verwijzingen en schrijven daarna één pagina kaarten tegelijk",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan bewaart de dagelijkse, wekelijkse en maandelijkse herhaling van geïmporteerde taken op de kaarten",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Export van de afhankelijkheden per kaart (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "ZIP en Excel pas bij het eerste gebruik initialiseren",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Overzichten en de CSV van Notion per pagina met kaarten exporteren (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "De importpagina streamt bestanden naar de serverschijf en controleert de vrije ruimte en de limiet in het beheerpaneel",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import van bijlagen (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Onder",

@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") pi ogni lavagna ca poi espurtari. Si nclùdinu sulu li lavagni unni sì mèmmiru. Li lavagni archiviati e li mudelli rèstanu fora.",
     "file per board you can export.": ") pi ogni lavagna ca poi espurtari.",
     "per board you can export.": ") pi ogni lavagna ca poi espurtari.",
-    ". A": ". Ntô passu appressu,"
+    ". A": ". Ntô passu appressu,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Espurtazzioni JSON pàggina pi pàggina quannu li schedi sunnu nta n’array sulu (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Àutri deci espurtazzioni lègginu prima lesti li rifirimenti e poi scrìvinu na pàggina di schedi â vota",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan manteni ntê schedi a ripitizzioni ogni jornu, simana o misi dî travagghi mpurtati",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Espurtazzioni dî dipinnenzi di ogni scheda (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Abbìa ZIP e Excel ô primu usu",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esporta li schemi e u CSV di Notion pi pàggini di schedi (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "A pàggina d’impurtazzioni manna li file a pezzi ô discu dû sirviduri e cuntrolla u spazziu lìbbiru e u lìmiti dû pannellu d’amministrazzioni",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Mpurtazzioni dî file alligati (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Nta",

@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") inti do gach clár is féidir leat a easpórtáil. Ní chuirtear san áireamh ach cláir a bhfuil tú i do bhall díobh. Fágtar cláir chartlannaithe agus teimpléid ar lár.",
     "file per board you can export.": ") inti do gach clár is féidir leat a easpórtáil.",
     "per board you can export.": ") inti do gach clár is féidir leat a easpórtáil.",
-    ". A": ". Sa chéad chéim eile,"
+    ". A": ". Sa chéad chéim eile,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Easpórtáil JSON leathanach ar leathanach nuair atá na cártaí in aon eagar amháin (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Léann deich n-easpórtáil eile na tagairtí go tapa ar dtús agus scríobhann siad leathanach cártaí ag an am",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "Coinníonn WeKan athrá laethúil, seachtainiúil agus míosúil na dtascanna iompórtáilte ar na cártaí",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Easpórtáil spleáchas gach cárta (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Túsaigh ZIP agus Excel ar an gcéad úsáid",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Easpórtáil imlínte agus CSV Notion leathanach cártaí ag an am (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Sruthaíonn an leathanach iompórtála comhaid go diosca an fhreastalaí agus seiceálann sé an spás saor agus teorainn an phainéil riaracháin",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Iompórtáil comhad ceangailte (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Faoi",

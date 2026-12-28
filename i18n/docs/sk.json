@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") pre každú nástenku, ktorú môžete exportovať. Zahrnuté sú len nástenky, ktorých ste členom. Archivované nástenky a šablóny sa vynechajú.",
     "file per board you can export.": ") pre každú nástenku, ktorú môžete exportovať.",
     "per board you can export.": ") pre každú nástenku, ktorú môžete exportovať.",
-    ". A": ". V ďalšom kroku"
+    ". A": ". V ďalšom kroku",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Export JSON po stránkach, keď sú všetky karty v jednom poli (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Ďalších desať exportov najprv rýchlo načíta odkazy a potom zapíše karty po stránkach",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan zachováva na kartách denné, týždenné a mesačné opakovanie importovaných úloh",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Export závislostí jednotlivých kariet (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Inicializácia ZIP a Excelu až pri prvom použití",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Export osnov a CSV z Notion po stránkach kariet (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Stránka importu prenáša súbory prúdom na disk servera a kontroluje voľné miesto aj limit v paneli správcu",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import súborov príloh (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "V časti",

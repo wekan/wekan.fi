@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") pe ogne lavagna ca puó esportà. Ce stanno sulo ’e llavagne addó si’ membro. ’E llavagne archiviate e ’e mmudelle restano fora.",
     "file per board you can export.": ") pe ogne lavagna ca puó esportà.",
     "per board you can export.": ") pe ogne lavagna ca puó esportà.",
-    ". A": ". Dint’ô passaggio appriesso,"
+    ". A": ". Dint’ô passaggio appriesso,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Esportazione JSON paggena pe paggena quanno ’e carte stanno dint’a n’array sulo (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Ate diece esportaziune se leggeno primma ’e riferimente ampresso e po scriveno na paggena ’e carte â vota",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan mantene ncopp’ê carte ’a ripetizione ogne juorno, semmana o mese d’ ’e fatìche ’mpurtate",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Esportazione ’e chello ca ogne carta aspetta (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Fà partì ZIP e Excel â primma vota ca servono",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esportà ’e schemme e ’o CSV ’e Notion na paggena ’e carte â vota (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "’A paggena ’e mpurtazione manna ’e file a piezze ncopp’ô disco d’ ’o server e cuntrolla ’o spazio libbero e ’o limite d’ ’o pannello ’e amministrazione",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Mpurtazione d’ ’e file allegati (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Dint’a",

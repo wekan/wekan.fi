@@ -96,7 +96,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") por cada quadro que pode exportar. São incluídos apenas os quadros de que é membro. Os quadros arquivados e os modelos ficam de fora.",
     "file per board you can export.": ") por cada quadro que pode exportar.",
     "per board you can export.": ") por cada quadro que pode exportar.",
-    ". A": ". No passo seguinte,"
+    ". A": ". No passo seguinte,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Exportação JSON por páginas quando os cartões formam uma única matriz (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Mais dez exportações escrevem os cartões por páginas após uma primeira leitura rápida das referências",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "O WeKan conserva nos cartões a repetição diária, semanal ou mensal das tarefas importadas",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Exportação das dependências de cada cartão (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Inicializar ZIP e Excel na primeira utilização",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Exportar os esquemas e o CSV do Notion por páginas de cartões (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "A página de importação transmite os ficheiros em fluxo para o disco do servidor e verifica o espaço livre e o limite do painel de administração",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importação de anexos (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Em",

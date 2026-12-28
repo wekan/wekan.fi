@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") za kóždu taflu, kotruž móžeće eksportować. Jenož tafle, kotrychž čłon sće, so zapřijimuja. Archiwowane tafle a předłohi so wuwostajeja.",
     "file per board you can export.": ") za kóždu taflu, kotruž móžeće eksportować.",
     "per board you can export.": ") za kóždu taflu, kotruž móžeće eksportować.",
-    ". A": ". W přichodnym kroku"
+    ". A": ". W přichodnym kroku",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Eksport JSON stronu po stronje, hdyž su karty w jednym polu (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Dalšich dźesać eksportow čita najprjedy spěšnje poćahi a pisa potom karty po stronach",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan na kartach wšědne, tydźenske a měsačne wospjetowanje importowanych nadawkow zachowuje",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Eksport wotwisnosćow kóždeje karty (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "ZIP a Excel hakle při prěnim wužiwanju inicializować",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Wobrysy a CSV z Notion po stronach kartow eksportować (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Importowa strona dataje jako prąd na tačel serwera sćele a swobodne rumnišćo kaž tež limit zarjadniskeho pola přepruwuje",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import připojenych datajow (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Pod",

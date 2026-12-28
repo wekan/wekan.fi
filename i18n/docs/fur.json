@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") par ogni taule che tu puedis espuartâ. A son includudis dome lis taulis che tu sês membri e che no son archiviadis ni modei.",
     "file per board you can export.": ") par ogni taule che tu puedis espuartâ.",
     "per board you can export.": ") par ogni taule che tu puedis espuartâ.",
-    ". A": ". Tal pas sucessîf,"
+    ". A": ". Tal pas sucessîf,",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Esportazion JSON pagjine par pagjine cuant che lis schedis a son intun unic array (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Altris dîs esportazions a scrivin lis schedis une pagjine par volte dopo une prime leture rapide dai riferiments",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan al conserve tes schedis la ripetizion zornaliere, setemanâl o mensîl des ativitâts impuartadis",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Esportazion des dipendencis di ogni schede (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Inizializâ ZIP e Excel al prin ûs",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Esportâ i schemis e il CSV di Notion par pagjinis di schedis (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "La pagjine di importazion e mande i files a flus sul disc dal servidôr e e controle il spazi libar e il limit dal panel di aministrazion",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importazion dai files zontâts (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "In",

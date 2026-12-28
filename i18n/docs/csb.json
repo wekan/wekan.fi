@@ -53,7 +53,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") na kòżdą tôflã, jaką mòżesz ekspòrtowac. Dodóné są blós tôfle, jaczich jes dzélnikã i jaczé nie są zarchiwizowóné ani nie są szablónama.",
     "file per board you can export.": ") na kòżdą tôflã, jaką mòżesz ekspòrtowac.",
     "per board you can export.": ") na kòżdą tôflã, jaką mòżesz ekspòrtowac.",
-    ". A": ". W pòstãpnym krokù"
+    ". A": ". W pòstãpnym krokù",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Eksport JSON starna pò starnie, jak kartë są w jedny tôflë (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Jesz dzesãc eksportów zapisuje kartë starnama pò chùtczim przeczëtanim òdwòłaniów",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan na kartach trzëmô dzénné, tidzénné abò miesãczné pòwtôrzanié importowónëch zadaniów",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Eksport zanôleżnotów kòżdi kartë (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "Sztart ZIP ë Excel przë pierszim brëkòwanim",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Eksport planów ë CSV z Notion starnama kartów (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Starna importu sële lopczi strugą na disk serwera ë sprôwdzô wòlny plac ë limit w panelu administracji",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Import przëłączonëch lopków (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "W dzélu",

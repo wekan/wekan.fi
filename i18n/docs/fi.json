@@ -846,7 +846,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") kutakin vietävissä olevaa taulua kohti. Mukaan tulevat vain taulut, joiden jäsen olet. Arkistoidut taulut ja mallitaulut jäävät pois.",
     "file per board you can export.": ") kutakin vietävissä olevaa taulua kohti.",
     "per board you can export.": ") kutakin vietävissä olevaa taulua kohti.",
-    ". A": ". Seuraavassa vaiheessa"
+    ". A": ". Seuraavassa vaiheessa",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "JSON-vienti kirjoittaa kortit sivu kerrallaan, kun kaikki kortit ovat samassa taulukossa (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Kymmenen muutakin vientitapaa lukee ensin viittaukset kevyellä läpikäynnillä ja kirjoittaa sitten kortit sivu kerrallaan",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan säilyttää tuotujen tehtävien päivittäisen, viikoittaisen ja kuukausittaisen toiston korteilla",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Korttien riippuvuuksien vienti (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "ZIP- ja Excel-toiminnot alustetaan vasta ensimmäisellä käyttökerralla",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Jäsennykset ja Notionin CSV-tiedosto viedään korttisivu kerrallaan (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Tuontisivu siirtää tiedostot virtana palvelimen levylle ja tarkistaa vapaan tilan sekä hallintapaneelissa asetetun rajan",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Liitetiedostojen tuonti (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Kohdassa",

@@ -56,7 +56,15 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") continet pro quaque tabula quam exportare potes. Solum tabulae quarum particeps es includuntur. Tabulae in archivo repositae et exemplaria excluduntur.",
     "file per board you can export.": ") continet pro quaque tabula quam exportare potes.",
     "per board you can export.": ") continet pro quaque tabula quam exportare potes.",
-    ". A": ". In proximo gradu"
+    ". A": ". In proximo gradu",
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub": "Exportatio JSON singulis paginis cum omnes chartae in una serie sint (Trello, Jira, Asana, Zenkit, OpenProject, GitHub)",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass": "Decem aliae exportationes relationes primum celeriter legunt, tum chartas singulis paginis scribunt",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence": "WeKan in chartis servat repetitiones cotidianas, hebdomadales et menstruas operum importatorum",
+    "Asana, OpenProject, Obsidian and Wrike exports carry what each card waits for": "Exportatio eorum quae singulae chartae exspectant (Asana, OpenProject, Obsidian, Wrike)",
+    "Defer ZIP and Excel initialization until first use": "ZIP et Excel primo usu demum parare",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time": "Lineamenta et CSV Notion singulis paginis chartarum exportare (Markdown, Obsidian, OPML, Org mode)",
+    "Import page uploads stream to the server's disk, checked against the free space and an Admin Panel limit": "Pagina importationis fasciculos continuo fluxu in discum ministri mittit et spatium liberum ac limitem in tabula administrationis examinat",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab": "Importatio fasciculorum adiunctorum (Jira, Nextcloud Deck, OpenProject, Asana, GitLab)"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sub titulo",
