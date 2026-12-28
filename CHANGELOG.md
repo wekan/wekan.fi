@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Complete the bookmark search instructions in the remaining 62 European language variants and test the search steps in both languages across all 88 European catalogs. Thanks to xet7.
+
 - Translate eight bookmark guide headings across European languages and explain bookmark search in 26 language variants. Verify searches for translated headings and their English originals. Thanks to xet7.
 
 - Translate list bookmark instructions and the steps for opening swimlane views and removing stars in European languages. Check both guides in search. Thanks to xet7.

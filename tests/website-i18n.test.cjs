@@ -855,7 +855,6 @@ test('European bookmark headings preserve product names and search instructions 
     }
     assert.match(t('Preview another WeKan server'), /WeKan/u, name);
     assert.match(t('Exchange bookmarks with Firefox or Chrome'), /Firefox.*Chrome/u, name);
-    if (!/^(?:cs|de|es|fi|fr|it|nl|pl|pt|ru|sv|uk|vl)(?:[-_]|$)/u.test(name)) continue;
     for (const part of text) {
       if (!part || ['Enter', '/starred-items', 'kanban.example.org'].includes(part)) continue;
       assert.ok(t(part), name + ' ' + part);
