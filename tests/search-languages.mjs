@@ -694,6 +694,30 @@ try {
         folder(' folder: it lists what the folder holds.');
       check(folderIntro, localized, name, folderPage);
       check('The main page of the docs/Features/Date folder', localized, name, folderPage);
+      const hall = '/hall-of-fame/';
+      const credit = translator(dictionary, hall);
+      const hallText = localized.get(hall).body;
+      const avatarNotice = english['wekan-fi-text-de0e7579048021bf07ba'];
+      for (const page of [hall, hall + 'importavatarbleed/']) {
+        check(credit(avatarNotice), localized, name, page);
+        check(avatarNotice, localized, name, page);
+      }
+      const reportsById = [
+        ['GHSA-jw3p-pffx-r44m', 'with a reproduction and a suggested fix.'],
+        ['GHSA-f3jc-rx74-57pg', 'with a local reproduction and a suggested fix.'],
+        ['GHSA-mprq-vg65-wjvw', 'with a code review and a suggested fix.'],
+      ];
+      assert.equal(new Set(reportsById.map(([, detail]) => credit(detail))).size, 3, name);
+      for (const [id, detail] of reportsById) {
+        const sentence = [credit('Reported through'), id, credit(detail)].join(' ');
+        check(sentence, localized, name, hall);
+        check('Reported through ' + id + ' ' + detail, localized, name, hall);
+      }
+      for (const label of ['Fix and verification', 'Source fix', 'Did send detailed report and fix!',
+        '(coordinated disclosure) and', 'Coordinated disclosure through', '. Fixed by xet7.']) {
+        assert.ok(credit(label) && hallText.includes(credit(label).replace(/\s+/gu, ' ')), name + ' ' + label);
+      }
+      assert.ok(credit('. Fixed by xet7.').includes('xet7'), name);
       const reportPage = '/hall-of-fame/adminfieldbleed/';
       const report = translator(dictionary, reportPage);
       const sourceLink = 'Source fix and regression tests';
