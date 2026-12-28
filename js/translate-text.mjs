@@ -119,6 +119,22 @@ export function translator(dictionary, page) {
     if (matches.test(following)) return zipRequest[key];
   }
 
+  // The Microsoft guides describe the same request fields. Only use the
+  // short connecting words before the matching inline payload or extension.
+  const microsoft = page?.startsWith(imports + 'Microsoft-') && docs?.['@microsoft-request'];
+  function microsoftLabel(key, next, offset) {
+    if (!microsoft || !Object.hasOwn(microsoft, key)) return;
+    if (key === 'The fetched JSON can be imported like an export file:') return microsoft[key];
+    const following = typeof next === 'string' ? next.slice(offset, offset + 40) : next?.textContent;
+    if (!following) return;
+    if (key === 'for a' || key === 'for the') {
+      if (/^\.(?:tar|msg|zip)\b/u.test(following)) return microsoft[key];
+      return;
+    }
+    const field = key === ', or' || key === 'with the JSON, or' ? 'zipBase64' : 'binaryBase64';
+    if (following.startsWith('{ "' + field + '": "..." }')) return microsoft[key];
+  }
+
   // These export instructions wrap a file extension in its own code element.
   // Limit short fragments like "One" to guides with the matching ZIP sentence.
   const exports = docs?.['@board-exports'];
@@ -168,7 +184,8 @@ export function translator(dictionary, page) {
     const key = original.trim().replace(/\s+/gu, ' ');
     if (!key) return;
     const value = lookup(key) ?? sourceFileLabel(key, next, offset) ??
-      zipRequestLabel(key, next, offset) ?? exportLabel(key, next, offset) ??
+      zipRequestLabel(key, next, offset) ?? microsoftLabel(key, next, offset) ??
+      exportLabel(key, next, offset) ??
       (isGuide ? guideLabel(key) : advisoryTitle(key));
     if (!value || value === key) return;
     // A guide translation may start a new sentence after an inline code

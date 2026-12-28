@@ -882,6 +882,30 @@ try {
           check(zipSuffix, localized, name, target);
         }
       }
+      const microsoft = dictionary.__docs['@microsoft-request'];
+      const binaryBody = '{ "binaryBase64": "..." }';
+      for (const [service, first, ext] of [
+        ['OneNote', 'with the JSON, or', null],
+        ['Outlook', 'with', '.msg'],
+        ['Teams', 'with the JSON,', '.tar'],
+      ]) {
+        const target = formats + 'Microsoft-' + service + '/';
+        const t = translator(dictionary, target);
+        const route = 'POST /api/boards/import/' + service.toLowerCase();
+        const original = ext ? first + ' ' + binaryBody + ' for a ' + ext + ', or ' + zipBody + ' for a .zip' :
+          first + ' ' + zipBody + ' for the .zip';
+        const localizedRequest = ext ?
+          [microsoft[first], binaryBody, microsoft['for a'], ext, microsoft[', or'], zipBody, microsoft['for a'], '.zip'] :
+          [microsoft[first], zipBody, microsoft['for the'], '.zip'];
+        check(route + ' ' + original, localized, name, target);
+        check(route + ' ' + localizedRequest.join(' '), localized, name, target);
+        assert.equal(t('with', {textContent: zipBody}), undefined, name);
+        assert.equal(t('for a', {textContent: '.txt'}), undefined, name);
+      }
+      const todoImport = formats + 'Microsoft-To-Do/';
+      const fetched = english['wekan-fi-text-f11c35cf733608905955'];
+      check(fetched, localized, name, todoImport);
+      check(microsoft[fetched], localized, name, todoImport);
       const hall = '/hall-of-fame/';
       {
         const target = hall + 'loginmetadatableed/';

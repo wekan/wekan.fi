@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate Microsoft OneNote, Outlook and Teams request examples and the To Do JSON import introduction in 88 European catalogs. Check searches for complete requests with their original file types and fields. Thanks to xet7.
+
 - Translate REST API request examples in 11 ZIP import guides across the 88 European catalogs. Keep inline code intact and test searches across code and prose. Thanks to xet7.
 
 - Complete the connection instructions for eight API import guides in all 88 European website catalogs. Check service names, API terms and searches in both languages. Thanks to xet7.

@@ -20,7 +20,7 @@ collect = lambda do |value|
   # Leave URLs, email addresses, file paths and identifiers alone.
   next if text.match?(%r{\A(?:https?://\S+|\S+@\S+|[./]\S+|v?\d[\d.-]*|(?:GHSA|CVE)-\S+|[0-9a-f]{7,}|(?-i:[A-Z0-9_]+)|WeKan[® ]*|xet7)\z}i)
   next if text.match?(%r{\A[\w.-]+\.(?:com|org|team|fi|net|io|png|pdf|svg|zip|json|sh)(?:/\S*)?\z}i)
-  next if text.match?(/\A(?:and|of|or|on|at|with|for|by|in|to|is|from|a|an|the)\z/i)
+  next if text.match?(/\A(?:and|of|or|on|at|for|by|in|to|is|from|a|an|the)\z/i)
   next unless known.add?(text.downcase)
   # Stable even if an earlier page is inserted or renamed.
   key = "wekan-fi-text-#{Digest::SHA256.hexdigest(text)[0, 20]}"
