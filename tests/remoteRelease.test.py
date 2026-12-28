@@ -30,6 +30,15 @@ class ReleaseTests(unittest.TestCase):
     def tearDown(self):
         self.tmp.cleanup()
 
+    def test_website_release_heading(self):
+        config = json.loads((ROOT / 'releases/remote-release.json').read_text())
+        notes = '# Upcoming wekan.fi release\n\n- Website changes.\n'
+        (self.root / 'CHANGELOG.md').write_text(notes)
+        self.assertEqual(r.notes(self.root, config), notes)
+        (self.root / 'CHANGELOG.md').write_text(notes * 2)
+        with self.assertRaises(ValueError):
+            r.notes(self.root, config)
+
     def test_origin_url_formats(self):
         repo = json.loads((ROOT / 'releases/remote-release.json').read_text())['repo']
         accepted = [prefix + repo + suffix
