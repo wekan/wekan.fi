@@ -96,6 +96,13 @@ export function translator(dictionary, page) {
   const format = exports && page.startsWith(imports) ? page.slice(imports.length, -1) : '';
   function exportLabel(key, next, offset) {
     if (!format) return;
+    // The article in “A Map members step” is a separate node before
+    // the bold menu label. Other sentences beginning with A are unrelated.
+    if (key === '. A') {
+      const following = typeof next === 'string' ? next.slice(offset, offset + 16) : next?.textContent;
+      if (/^Map members\b/u.test(following)) return exports[key];
+      return;
+    }
     if (key === 'In' || key === 'Go to') {
       const following = typeof next === 'string' ? next.slice(offset, offset + 20) : next?.textContent;
       if (/^All Boards\b/u.test(following)) return lookup('In WeKan, go to');

@@ -694,3 +694,15 @@ test('the importer phrase applies only before the EXTERNAL_PARSERS identifier', 
   assert.equal(translate(phrase, 'the browser'), undefined);
   assert.equal(translate(phrase), undefined);
 });
+
+test('the split article before Map members translates only in its import step', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const dictionary = JSON.parse(read('i18n/fi.json'));
+  const guide = translator(dictionary, '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Todoist/');
+  assert.equal(guide('. A ', {textContent: 'Map members'}), '. Seuraavassa vaiheessa ');
+  assert.equal(guide('. A ', '. A Map members step', 4), '. Seuraavassa vaiheessa ');
+  assert.equal(guide('. A ', {textContent: 'Map membership'}), undefined);
+  assert.equal(guide('. A ', 'new board'), undefined);
+  assert.equal(guide('. A '), undefined);
+  assert.equal(translator(dictionary, '/docs/')('. A ', 'Map members'), undefined);
+});

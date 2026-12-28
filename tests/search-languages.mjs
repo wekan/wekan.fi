@@ -160,6 +160,33 @@ try {
       check(timeout, localized, name, asana);
     }
     if (region(name) === 'Europe') {
+      for (const service of ['Forgejo', 'Gitea', 'GitHub', 'GitLab']) {
+        const page = formats + service + '/';
+        const translate = translator(dictionary, page);
+        const unit = service === 'GitLab' ? 'project' : 'repository';
+        const split = ': each swimlane the import would create becomes its own board, named after that swimlane.' +
+          ' A ' + service + ' import always puts every issue in one swimlane,';
+        const files = ', so for ' + service + ' this option makes no difference. To get one board per ' +
+          unit + ', save each ' + unit + "'s issues to its own file and choose all the files. " +
+          'Links (parent cards, dependencies) between cards that end up on different boards are reported in the loss report rather than kept.';
+        assert.ok(translate(split)?.includes(service) && translate(files)?.includes(service), name + ' ' + service);
+        const instructions = translate(split) + ' ' + translate('Default') + translate(files);
+        assert.ok(localized.get(page).body.includes(instructions.replace(/\s+/gu, ' ')), name + ' ' + unit);
+      }
+      const paste = 'Paste the JSON into the text box. Tick the parts to import.';
+      const kanboard = formats + 'Kanboard/';
+      const translatedPaste = translator(dictionary, kanboard)(paste);
+      assert.ok(translatedPaste?.includes('JSON'), name);
+      check(translatedPaste, localized, name, kanboard);
+      check(paste, localized, name, kanboard);
+      const todoist = formats + 'Todoist/';
+      const memberStep = translator(dictionary, todoist);
+      const parts = ['Paste the text into the box and click ', 'Import', '. A ', 'Map members',
+        ' step follows with nobody to map: click ', 'Done', '. (',
+        'Import without mapping members (map later)', ' skips that step.)'];
+      const translatedMemberStep = parts.map((part, i) => memberStep(part, parts[i + 1]) || part).join('');
+      assert.ok(memberStep('. A ', 'Map members') && memberStep(parts[4]) && memberStep(parts[8]), name);
+      assert.ok(localized.get(todoist).body.includes(translatedMemberStep.replace(/\s+/gu, ' ')), name + ' member step');
       const markdownPage = formats + 'Markdown/';
       const markdown = translator(dictionary, markdownPage);
       const swimlane = english['wekan-fi-text-061f0e152891a96a452c'];
