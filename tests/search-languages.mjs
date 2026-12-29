@@ -1357,6 +1357,10 @@ try {
         }
       }
       for (const [source, tokens] of [
+        [english['wekan-fi-text-7f5c9a6fc1a2409e46c2'], ['REST']],
+        [english['wekan-fi-text-bdcbd594a14d815d8aa0'], ['Doing']],
+        [english['r-remove-all'], []],
+        [english['r-remove-all-assignees'], []],
         [english['wekan-fi-text-0d05741a91820a64e1ec'], ['*', 'activityType', 'POST', 'PUT', 'WeKan']],
         [english['wekan-fi-text-bbef252248a3cde079dd'], ['listName', 'oldListName', '*']],
         [english['r-w-assignee-added'], []],
@@ -1371,6 +1375,7 @@ try {
       ]) {
         const value = ruleText(source);
         assert.ok(value && tokens.every(token => value.includes(token)), name + ' ' + source);
+        if (tokens.includes('Doing')) assert.equal(value.split('Doing').length, 3, name + ' ' + source);
         check(source, localized, name, rulesGuide);
         check(value, localized, name, rulesGuide);
       }

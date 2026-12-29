@@ -506,7 +506,9 @@
     "Activity ·": "Actio ·",
     "Action ·": "Actio ·",
     "Activity · activityType": "Actio · activityType",
-    "Action · actionType": "Actio · actionType"
+    "Action · actionType": "Actio · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Quaeque regula REST causam et actionem continet. Causa eventum in tabula indicat, actio quid deinde fiat definit.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prima regula sodalem addit cum scheda in elenchum Doing intrat. Altera eum sodalem removet cum scheda elenchum Doing relinquit."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

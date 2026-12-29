@@ -506,7 +506,9 @@
     "Activity ·": "Gnìomhachd ·",
     "Action ·": "Gnìomh ·",
     "Activity · activityType": "Gnìomhachd · activityType",
-    "Action · actionType": "Gnìomh · actionType"
+    "Action · actionType": "Gnìomh · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Tha trigear is gnìomh anns gach riaghailt REST. Sònraichidh an trigear an tachartas air a’ bhòrd agus suidhichidh an gnìomh dè thachras às a dhèidh.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Cuiridh a’ chiad riaghailt ball ri cairt nuair a thèid i dhan liosta Doing. Bheir an dàrna tè am ball sin air falbh nuair a dh’fhàgas a’ chairt Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cruinneachadh",

@@ -506,7 +506,9 @@
     "Activity ·": "Attività ·",
     "Action ·": "Azzione ·",
     "Activity · activityType": "Attività · activityType",
-    "Action · actionType": "Azzione · actionType"
+    "Action · actionType": "Azzione · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Ogne regola REST tene nu grilletto e n’azzione. ’O grilletto dice che succede ncopp’a lavagna e ll’azzione stabilisce che se fa doppo.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "’A primma regola aggiogne nu membro quanno na scheda trase dint’a lista Doing. ’A secunna leva chillu membro quanno ’a scheda esce ’a Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

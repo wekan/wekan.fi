@@ -545,7 +545,9 @@
     "Activity ·": "Atividade ·",
     "Action ·": "Ação ·",
     "Activity · activityType": "Atividade · activityType",
-    "Action · actionType": "Ação · actionType"
+    "Action · actionType": "Ação · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Cada regra REST inclui um acionador e uma ação. O acionador indica o evento no quadro e a ação define o que acontece a seguir.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "A primeira regra adiciona um membro quando um cartão entra na lista Doing. A segunda remove esse membro quando o cartão sai de Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleção",

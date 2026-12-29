@@ -506,7 +506,9 @@
     "Activity ·": "Actividad ·",
     "Action ·": "acción ·",
     "Activity · activityType": "Actividad · activityType",
-    "Action · actionType": "acción · actionType"
+    "Action · actionType": "acción · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Cada regla REST inclúi un disparador y una aición. El disparador indica’l socesu del tableru y l’aición define lo que pasa dempués.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "La primer regla amiesta un miembru cuando una tarxeta entra en Doing. La segunda quita esi miembru cuando la tarxeta sal de Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleición",

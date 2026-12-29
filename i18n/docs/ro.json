@@ -505,7 +505,9 @@
     "Activity ·": "Activitate ·",
     "Action ·": "Acțiune ·",
     "Activity · activityType": "Activitate · activityType",
-    "Action · actionType": "Acțiune · actionType"
+    "Action · actionType": "Acțiune · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Fiecare regulă REST include un declanșator și o acțiune. Declanșatorul indică evenimentul de pe panou, iar acțiunea stabilește ce urmează.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prima regulă adaugă un membru când un card intră în lista Doing. A doua elimină acel membru când cardul părăsește lista Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

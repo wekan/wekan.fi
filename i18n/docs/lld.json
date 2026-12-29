@@ -503,7 +503,9 @@
     "Activity ·": "Ativité ·",
     "Action ·": "Azion ·",
     "Activity · activityType": "Ativité · activityType",
-    "Action · actionType": "Azion · actionType"
+    "Action · actionType": "Azion · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Vigni regola REST à n ativadëur y n’azion. L ativadëur indichea l avenimënt sun la tabela y l’azion stabilësc cie che sozed do.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "La prima regola jonta n mëmber canche na scheda ruva te lista Doing. La segonda tira ora chël mëmber canche la scheda lascia Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

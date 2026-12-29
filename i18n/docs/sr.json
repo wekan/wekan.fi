@@ -506,7 +506,9 @@
     "Activity ·": "Последња промена ·",
     "Action ·": "Радња ·",
     "Activity · activityType": "Последња промена · activityType",
-    "Action · actionType": "Радња · actionType"
+    "Action · actionType": "Радња · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Свако REST правило садржи окидач и радњу. Окидач одређује догађај на табли, а радња шта ће се затим догодити.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Прво правило додаје члана када картица стигне на листу Doing. Друго уклања тог члана када картица напусти листу Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Збирка",

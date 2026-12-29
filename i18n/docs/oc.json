@@ -505,7 +505,9 @@
     "Activity ·": "Activitat ·",
     "Action ·": "Acció ·",
     "Activity · activityType": "Activitat · activityType",
-    "Action · actionType": "Acció · actionType"
+    "Action · actionType": "Acció · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Cada règla REST conten un desenclavador e una accion. Lo desenclavador precisa l’eveniment sul tablèu e l’accion definís çò que se passa puèi.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "La primièra règla apond un membre quand una carta dintra dins la lista Doing. La segonda tira aquel membre quand la carta quita Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colleccion",

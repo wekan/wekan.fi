@@ -1,13 +1,8 @@
 # Rules (Board Automation / IFTTT) REST API
 
-Board automation rules ("IFTTT rules") link a **trigger** (an event on the
-board) to an **action** (what happens to the card/board). The REST API embeds
-the full trigger and action inline, so a rule is self-contained.
+Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.
 
-This API makes the workflow of
-[issue #2674](https://github.com/wekan/wekan/issues/2674) scriptable: add a
-user to a card when it is moved **to** a list, and remove the user again when
-the card is moved **away from** that list.
+[Example](#full-example-issue-2674-workflow) · [#2674](https://github.com/wekan/wekan/issues/2674)
 
 ## Summary
 
@@ -75,24 +70,37 @@ Use listName to match the destination list and oldListName to match the source. 
 
 `moveCardToTop`, `moveCardToBottom`, `sendEmail`, `setDate`, `updateDate`,
 `removeDate`, `setDateRelative`, `archive`, `unarchive`, `setColor`,
-`addLabel`, `removeLabel`, `addMember`, `removeMember`, `addAssignee`,
+`addLabel`, `removeLabel`, `removeAllLabels`, `addMember`, `removeMember`, `addAssignee`,
 `removeAssignee`, `checkAll`,
 `uncheckAll`, `checkItem`, `uncheckItem`, `addChecklist`, `removeChecklist`,
-`addChecklistWithItems`, `addSwimlane`, `createCard`, `linkCard`,
+`addChecklistWithItems`, `addSwimlane`, `createCard`, `copyCard`, `linkCard`, `addComment`, `dispatchBot`,
 `markCardComplete`, `markCardIncomplete`, `sortList`, `moveAllCardsInList`.
 
-The member actions take a `username`:
+#### Members
 
-* `{"actionType": "addMember", "username": "someuser"}` — add the user to the card
-* `{"actionType": "removeMember", "username": "someuser"}` — remove the user from the card
-* `{"actionType": "removeMember", "username": "*"}` — remove **all** members from the card
+| Action | `actionType` | `username` |
+| :--- | :--- | :--- |
+| Add member | `addMember` | `someuser` |
+| Remove member | `removeMember` | `someuser` |
+| Remove all members from the card | `removeMember` | `*` |
 
-The assignee actions take the same `username` and act on the card's
-assignees instead of its members:
+#### Assignees
 
-* `{"actionType": "addAssignee", "username": "{creator}"}` — make the card's
-  creator its assignee; `{assignees}`, `{members}` and a username work too
-* `{"actionType": "removeAssignee", "username": "*"}` — remove **all** assignees
+| Action | `actionType` | `username` |
+| :--- | :--- | :--- |
+| Add | `addAssignee` | `someuser` |
+| **Add** → **Creator** | `addAssignee` | `{creator}` |
+| **Add** → **Members** | `addAssignee` | `{members}` |
+| Remove | `removeAssignee` | `someuser` |
+| Remove all assignees from the card | `removeAssignee` | `*` |
+
+**Username** → `someuser`, `{creator}`, `{members}`, `{assignees}`, `{customField:Name}`
+
+**Example**
+
+```json
+{"actionType": "addAssignee", "username": "{creator}"}
+```
 
 ## Board rules {#list-rules}
 
@@ -146,10 +154,9 @@ curl -H "Authorization: Bearer TOKEN" \
          }'
 ```
 
-### Full example: issue #2674 workflow
+### Example {#full-example-issue-2674-workflow}
 
-Add the user when a card is moved **to** the list "Doing", remove the user
-again when the card is moved **away from** "Doing":
+The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.
 
 ```shell
 # Rule 1: card moved TO "Doing" -> add member
@@ -167,8 +174,10 @@ curl -H "Authorization: Bearer TOKEN" -H "Content-type: application/json" -X POS
            "action":  { "actionType": "removeMember", "username": "someuser" } }'
 ```
 
-The omitted trigger fields (`listName` in rule 2, `oldListName` in rule 1,
-plus `userId`, `swimlaneName`, `cardTitle`) are stored as `'*'` wildcards.
+| Rule | Trigger | `*` |
+| :--- | :--- | :--- |
+| 1 | `listName` → `Doing` | `oldListName`, `userId`, `swimlaneName`, `cardTitle` |
+| 2 | `oldListName` → `Doing` | `listName`, `userId`, `swimlaneName`, `cardTitle` |
 
 ## Edit rule {#edit-a-rule}
 

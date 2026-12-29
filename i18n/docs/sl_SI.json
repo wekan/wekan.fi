@@ -505,7 +505,9 @@
     "Activity ·": "Aktivnost ·",
     "Action ·": "Dejanje ·",
     "Activity · activityType": "Aktivnost · activityType",
-    "Action · actionType": "Dejanje · actionType"
+    "Action · actionType": "Dejanje · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Vsako pravilo REST vsebuje sprožilec in dejanje. Sprožilec določa dogodek na tabli, dejanje pa, kaj se zgodi potem.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prvo pravilo doda člana, ko kartica pride na seznam Doing. Drugo odstrani tega člana, ko kartica zapusti seznam Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zbirka",

@@ -832,7 +832,9 @@
     "Activity ·": "Aktivitet ·",
     "Action ·": "Åtgärd ·",
     "Activity · activityType": "Aktivitet · activityType",
-    "Action · actionType": "Åtgärd · actionType"
+    "Action · actionType": "Åtgärd · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Varje REST-regel innehåller en utlösare och en åtgärd. Utlösaren anger händelsen på tavlan och åtgärden bestämmer vad som händer sedan.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Den första regeln lägger till en medlem när ett kort flyttas till listan Doing. Den andra tar bort samma medlem när kortet flyttas från Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

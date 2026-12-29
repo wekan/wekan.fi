@@ -507,7 +507,9 @@
     "Activity ·": "Aktiviteti ·",
     "Action ·": "Veprimi ·",
     "Activity · activityType": "Aktiviteti · activityType",
-    "Action · actionType": "Veprimi · actionType"
+    "Action · actionType": "Veprimi · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Çdo rregull REST përmban një nxitës dhe një veprim. Nxitësi përcakton ngjarjen në tabelë dhe veprimi përcakton çfarë ndodh më pas.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Rregulli i parë shton një anëtar kur një kartë hyn në listën Doing. I dyti heq atë anëtar kur karta del nga lista Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Koleksioni",

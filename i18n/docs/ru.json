@@ -550,7 +550,9 @@
     "Activity ·": "Действия участников ·",
     "Action ·": "Действие ·",
     "Activity · activityType": "Действия участников · activityType",
-    "Action · actionType": "Действие · actionType"
+    "Action · actionType": "Действие · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Каждое правило REST содержит триггер и действие. Триггер задаёт событие на доске, а действие определяет, что произойдёт дальше.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Первое правило добавляет участника в карточку, когда она попадает в список Doing. Второе удаляет этого участника из карточки, когда она покидает список Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

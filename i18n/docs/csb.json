@@ -503,7 +503,9 @@
     "Activity ·": "Aktiwnosc ·",
     "Action ·": "Dzejba ·",
     "Activity · activityType": "Aktiwnosc · activityType",
-    "Action · actionType": "Dzejba · actionType"
+    "Action · actionType": "Dzejba · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Kòżdô regla REST mô wëzwòlôcz ë akcëjã. Wëzwòlôcz òpisëje zdarzenié na tôfli, a akcëjô òpisëje, co sã stónie dali.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Pierwszô regla dodôwô człënka, czej karta trafiô na lëstã Doing. Drëgô rëmô tegò człënka, czej karta òpùszczô lëstã Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kòlekcjô",

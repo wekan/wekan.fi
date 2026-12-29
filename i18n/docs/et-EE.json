@@ -506,7 +506,9 @@
     "Activity ·": "Tegevus ·",
     "Action ·": "Tegevus ·",
     "Activity · activityType": "Tegevus · activityType",
-    "Action · actionType": "Tegevus · actionType"
+    "Action · actionType": "Tegevus · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Iga REST-reegel sisaldab päästikut ja toimingut. Päästik määrab tahvlil toimuva sündmuse ja toiming selle, mis juhtub järgmisena.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Esimene reegel lisab liikme, kui kaart liigub loendisse Doing. Teine eemaldab selle liikme, kui kaart lahkub loendist Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

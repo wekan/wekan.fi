@@ -508,7 +508,9 @@
     "Activity ·": "Aktivita ·",
     "Action ·": "Akce ·",
     "Activity · activityType": "Aktivita · activityType",
-    "Action · actionType": "Akce · actionType"
+    "Action · actionType": "Akce · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Každé pravidlo REST obsahuje spouštěč a akci. Spouštěč určuje událost na nástěnce a akce stanoví, co se stane potom.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "První pravidlo přidá člena, když karta vstoupí do seznamu Doing. Druhé tohoto člena odebere, když karta seznam Doing opustí."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

@@ -504,7 +504,9 @@
     "Activity ·": "Aktivitet ·",
     "Action ·": "Handling ·",
     "Activity · activityType": "Aktivitet · activityType",
-    "Action · actionType": "Handling · actionType"
+    "Action · actionType": "Handling · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Hver REST-regel indeholder en udløser og en handling. Udløseren angiver hændelsen på tavlen, og handlingen bestemmer, hvad der sker derefter.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Den første regel tilføjer et medlem, når et kort flyttes til Doing. Den anden fjerner medlemmet, når kortet flyttes fra Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

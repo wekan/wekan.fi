@@ -504,7 +504,9 @@
     "Activity ·": "Jarduera ·",
     "Action ·": "Ekintza ·",
     "Activity · activityType": "Jarduera · activityType",
-    "Action · actionType": "Ekintza · actionType"
+    "Action · actionType": "Ekintza · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "REST arau bakoitzak abiarazle bat eta ekintza bat ditu. Abiarazleak taulako gertaera zehazten du eta ekintzak ondoren zer gertatuko den.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Lehen arauak kide bat gehitzen du txartel bat Doing zerrendan sartzean. Bigarrenak kide hori kentzen du txartela Doing zerrendatik irtetean."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

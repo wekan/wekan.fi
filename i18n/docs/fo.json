@@ -505,7 +505,9 @@
     "Activity ·": "Virksemi ·",
     "Action ·": "Gerð ·",
     "Activity · activityType": "Virksemi · activityType",
-    "Action · actionType": "Gerð · actionType"
+    "Action · actionType": "Gerð · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Hvør REST-regla hevur ein útloysara og eina gerð. Útloysarin tilskilar hendingina á talvuni, og gerðin ásetur, hvat síðan hendir.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Fyrra reglan leggur ein lim afturat, tá ið eitt kort verður flutt til Doing. Seinna reglan tekur limin burtur, tá ið kortið verður flutt úr Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

@@ -505,7 +505,9 @@
     "Activity ·": "Attività ·",
     "Action ·": "Azzjoni ·",
     "Activity · activityType": "Attività · activityType",
-    "Action · actionType": "Azzjoni · actionType"
+    "Action · actionType": "Azzjoni · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Kull regola REST tinkludi grillu u azzjoni. Il-grillu jispeċifika l-avveniment fuq il-bord u l-azzjoni tiddetermina x’jiġri wara.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "L-ewwel regola żżid membru meta karta tidħol fil-lista Doing. It-tieni tneħħi dak il-membru meta l-karta toħroġ minn Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",

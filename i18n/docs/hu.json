@@ -507,7 +507,9 @@
     "Activity ·": "Tevékenység ·",
     "Action ·": "Művelet ·",
     "Activity · activityType": "Tevékenység · activityType",
-    "Action · actionType": "Művelet · actionType"
+    "Action · actionType": "Művelet · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Minden REST-szabály tartalmaz egy indító eseményt és egy műveletet. Az előbbi a táblán bekövetkező eseményt határozza meg, az utóbbi pedig azt, hogy mi történjen ezután.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Az első szabály hozzáad egy tagot, amikor a kártya a Doing listára kerül. A második eltávolítja ezt a tagot, amikor a kártya elhagyja a Doing listát."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

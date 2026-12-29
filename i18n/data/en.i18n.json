@@ -86621,5 +86621,7 @@
   "wekan-fi-text-b4105347ef80aa89aa8a": "Action · actionType",
   "wekan-fi-text-bbef252248a3cde079dd": "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.",
   "wekan-fi-text-bd21a66f7027efeb6e03": "Activity ·",
-  "wekan-fi-text-e9c9f5d960049cc1bfe3": "Action ·"
+  "wekan-fi-text-e9c9f5d960049cc1bfe3": "Action ·",
+  "wekan-fi-text-7f5c9a6fc1a2409e46c2": "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.",
+  "wekan-fi-text-bdcbd594a14d815d8aa0": "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing."
 }

@@ -503,7 +503,9 @@
     "Activity ·": "Tegendad ·",
     "Action ·": "Tegend ·",
     "Activity · activityType": "Tegendad · activityType",
-    "Action · actionType": "Tegend · actionType"
+    "Action · actionType": "Tegend · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Kaik REST-sändod pidädas kävutajan da tegondan. Kävutai ozutab tapatuzed laudal, tegond märitab, mi linneb jäl’ghe.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ezmäine sändo ližadab jäzenen, konz kart tuleb Doing-nimistho. Toine otab necen jäzenen poiš, konz kart läheb Doing-nimistospäi."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

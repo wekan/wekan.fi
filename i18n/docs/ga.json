@@ -506,7 +506,9 @@
     "Activity ·": "Gníomhaíocht ·",
     "Action ·": "Gníomh ·",
     "Activity · activityType": "Gníomhaíocht · activityType",
-    "Action · actionType": "Gníomh · actionType"
+    "Action · actionType": "Gníomh · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Tá truicear agus gníomh i ngach riail REST. Sonraíonn an truicear an teagmhas ar an mbord agus socraíonn an gníomh cad a tharlaíonn ina dhiaidh sin.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Cuireann an chéad riail ball leis an gcárta nuair a théann sé isteach sa liosta Doing. Baineann an dara riail an ball sin den chárta nuair a fhágann sé Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bailiúchán",

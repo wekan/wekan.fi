@@ -223,6 +223,15 @@ end
   abort "Incorrect date fields" unless trigger_fields[kind] == %w[boardId userId]
 end
 
+{"members" => "removeMember", "assignees" => "removeAssignee"}.each do |section, action|
+  rows = rules.css("##{section} + table tbody tr")
+  removals = rows.map { |row| row.css("td code").map(&:text) }.select { |pair| pair.last == "*" }
+  abort "Wrong wildcard removal for #{section}" unless removals == [[action, "*"]]
+end
+example = rules.at_css("#full-example-issue-2674-workflow + p + div pre code")
+abort "Missing card move rules" unless example && example.text.include?('"listName": "Doing"') &&
+  example.text.include?('"oldListName": "Doing"')
+
 # Without a blank line after a heading Kramdown turns the whole table into
 # a paragraph and the column names disappear from the translation index.
 {"REST-API" => 33, "User" => 11, "Attachments" => 2}.each do |guide, count|

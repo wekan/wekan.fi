@@ -505,7 +505,9 @@
     "Activity ·": "Aktivitéit ·",
     "Action ·": "Aktioun ·",
     "Activity · activityType": "Aktivitéit · activityType",
-    "Action · actionType": "Aktioun · actionType"
+    "Action · actionType": "Aktioun · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "All REST-Reegel huet en Ausléiser an eng Aktioun. Den Ausléiser gëtt d’Ereegnes um Tableau un an d’Aktioun bestëmmt, wat duerno geschitt.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Déi éischt Reegel setzt e Member dobäi, wann eng Kaart op d’Lëscht Doing kënnt. Déi zweet hëlt dee Member ewech, wann d’Kaart d’Lëscht Doing verléisst."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

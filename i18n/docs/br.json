@@ -508,7 +508,9 @@
     "Activity ·": "Oberiantiz ·",
     "Action ·": "Ober ·",
     "Activity · activityType": "Oberiantiz · activityType",
-    "Action · actionType": "Ober · actionType"
+    "Action · actionType": "Ober · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Pep reolenn REST a zo enni un dibuner hag ur gwered. An dibuner a resisa darvoud an daolenn hag ar gwered a dermen ar pezh a c’hoarvez da-heul.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ar reolenn gentañ a ouzhpenn un ezel pa erru ur gartenn er roll Doing. An eil a zilam an ezel-se pa guita ar gartenn Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

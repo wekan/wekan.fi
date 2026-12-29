@@ -507,7 +507,9 @@
     "Activity ·": "Darbība ·",
     "Action ·": "Darbība ·",
     "Activity · activityType": "Darbība · activityType",
-    "Action · actionType": "Darbība · actionType"
+    "Action · actionType": "Darbība · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Katrā REST kārtulā ir trigeris un darbība. Trigeris norāda notikumu uz tāfeles, bet darbība nosaka, kas notiek tālāk.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Pirmā kārtula pievieno dalībnieku, kad kartīte nonāk sarakstā Doing. Otrā noņem šo dalībnieku, kad kartīte atstāj sarakstu Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

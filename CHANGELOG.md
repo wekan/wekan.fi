@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the REST rule introduction and card movement example in 88 European catalogs. Separate members and assignees in the action tables and check both wildcard removals. Thanks to xet7.
+
 - Localize rule matching and list moves in 88 European catalogs. Document all 25 activity triggers and their fields using WeKan labels, and separate scheduled triggers from activity matching. Thanks to xet7.
 
 - Use WeKan’s rule controls in the REST index and rule guide, preserve existing section links and explain partial edits, disabling and shared triggers in 88 European catalogs. Thanks to xet7.

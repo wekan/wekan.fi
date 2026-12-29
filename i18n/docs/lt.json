@@ -507,7 +507,9 @@
     "Activity ·": "Veikla ·",
     "Action ·": "Veiksmas ·",
     "Activity · activityType": "Veikla · activityType",
-    "Action · actionType": "Veiksmas · actionType"
+    "Action · actionType": "Veiksmas · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Kiekvieną REST taisyklę sudaro paleidiklis ir veiksmas. Paleidiklis nurodo lentos įvykį, o veiksmas nustato, kas vyksta toliau.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Pirmoji taisyklė prideda narį, kai kortelė patenka į sąrašą Doing. Antroji pašalina tą narį, kai kortelė iškeliama iš sąrašo Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

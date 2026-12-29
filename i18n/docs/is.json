@@ -503,7 +503,9 @@
     "Activity ·": "Virkni ·",
     "Action ·": "Aðgerð ·",
     "Activity · activityType": "Virkni · activityType",
-    "Action · actionType": "Aðgerð · actionType"
+    "Action · actionType": "Aðgerð · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Hver REST-regla inniheldur kveikju og aðgerð. Kveikjan tilgreinir atburð á töflunni og aðgerðin ákvarðar hvað gerist næst.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Fyrri reglan bætir við meðlimi þegar spjald fer á listann Doing. Sú seinni fjarlægir þann meðlim þegar spjaldið fer af listanum Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Safn",

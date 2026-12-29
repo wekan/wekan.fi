@@ -506,7 +506,9 @@
     "Activity ·": "Δραστηριότητα ·",
     "Action ·": "Ενέργεια ·",
     "Activity · activityType": "Δραστηριότητα · activityType",
-    "Action · actionType": "Ενέργεια · actionType"
+    "Action · actionType": "Ενέργεια · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Κάθε κανόνας REST περιλαμβάνει ένα έναυσμα και μια ενέργεια. Το έναυσμα καθορίζει το συμβάν στον πίνακα και η ενέργεια ορίζει τι θα συμβεί μετά.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ο πρώτος κανόνας προσθέτει ένα μέλος όταν μια κάρτα μπαίνει στη λίστα Doing. Ο δεύτερος αφαιρεί αυτό το μέλος όταν η κάρτα βγαίνει από τη λίστα Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

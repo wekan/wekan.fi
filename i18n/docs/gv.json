@@ -506,7 +506,9 @@
     "Activity ·": "Obbyr ·",
     "Action ·": "Jantys ·",
     "Activity · activityType": "Obbyr · activityType",
-    "Action · actionType": "Jantys · actionType"
+    "Action · actionType": "Jantys · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Ta greesaghey as jantys ayns dy chooilley reill REST. Ta’n greesaghey soilshaghey yn taghyrt er y voayrd as ta’n jantys reaghey cre hig ny lurg.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ta’n chied reill cur oltey er kaart tra t’ee goll stiagh ayns rolley Doing. Ta’n nah reill goaill yn oltey shen ersooyl tra ta’n kaart faagail Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Chaglym",

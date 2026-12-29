@@ -507,7 +507,9 @@
     "Activity ·": "Эш ·",
     "Action ·": "Ғәмәл ·",
     "Activity · activityType": "Эш · activityType",
-    "Action · actionType": "Ғәмәл · actionType"
+    "Action · actionType": "Ғәмәл · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Һәр REST ҡағиҙәһендә триггер һәм ғәмәл бар. Триггер таҡталағы ваҡиғаны, ә ғәмәл артабан нимә буласағын билдәләй.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Карточка Doing исемлегенә күскәндә беренсе ҡағиҙә ағза өҫтәй. Карточка Doing исемлегенән сыҡҡанда икенсе ҡағиҙә шул ағзаны алып ташлай."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

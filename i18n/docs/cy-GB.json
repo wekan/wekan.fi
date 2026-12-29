@@ -506,7 +506,9 @@
     "Activity ·": "Gweithgaredd ·",
     "Action ·": "Gweithred ·",
     "Activity · activityType": "Gweithgaredd · activityType",
-    "Action · actionType": "Gweithred · actionType"
+    "Action · actionType": "Gweithred · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Mae pob rheol REST yn cynnwys sbardun a gweithred. Mae’r sbardun yn nodi’r digwyddiad ar y bwrdd a’r weithred yn pennu beth sy’n digwydd nesaf.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Mae’r rheol gyntaf yn ychwanegu aelod pan fydd cerdyn yn mynd i restr Doing. Mae’r ail yn tynnu’r aelod hwnnw pan fydd y cerdyn yn gadael Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

@@ -1282,7 +1282,9 @@
     "Activity ·": "Toiminta ·",
     "Action ·": "Toiminto ·",
     "Activity · activityType": "Toiminta · activityType",
-    "Action · actionType": "Toiminto · actionType"
+    "Action · actionType": "Toiminto · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Jokainen REST-rajapinnan sääntö sisältää liipaisimen ja toiminnon. Liipaisin määrittää taulun tapahtuman ja toiminto sen, mitä tapahtuman jälkeen tehdään.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ensimmäinen sääntö lisää kortille jäsenen, kun kortti siirretään Doing-listalle. Toinen poistaa saman jäsenen kortilta, kun kortti siirretään pois Doing-listalta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kokoelma",

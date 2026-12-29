@@ -507,7 +507,9 @@
     "Activity ·": "Дзейнасць ·",
     "Action ·": "Дзеянне ·",
     "Activity · activityType": "Дзейнасць · activityType",
-    "Action · actionType": "Дзеянне · actionType"
+    "Action · actionType": "Дзеянне · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Кожнае правіла REST змяшчае трыгер і дзеянне. Трыгер задае падзею на дошцы, а дзеянне вызначае, што адбудзецца далей.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Першае правіла дадае ўдзельніка, калі картка трапляе ў спіс Doing. Другое выдаляе гэтага ўдзельніка, калі картка пакідае спіс Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Калекцыя",

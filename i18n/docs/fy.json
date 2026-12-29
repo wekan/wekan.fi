@@ -501,7 +501,9 @@
     "Activity ·": "Aktiviteit ·",
     "Action ·": "Aksje ·",
     "Activity · activityType": "Aktiviteit · activityType",
-    "Action · actionType": "Aksje · actionType"
+    "Action · actionType": "Aksje · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Elke REST-regel hat in trigger en in aksje. De trigger jout it barren op it boerd oan en de aksje bepaalt wat der dêrnei bart.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "De earste regel foeget in lid ta as in kaart op de list Doing komt. De twadde hellet dat lid fuort as de kaart de list Doing ferlit."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

@@ -506,7 +506,9 @@
     "Activity ·": "Gwrythres ·",
     "Action ·": "Ober ·",
     "Activity · activityType": "Gwrythres · activityType",
-    "Action · actionType": "Ober · actionType"
+    "Action · actionType": "Ober · actionType",
+    "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Pub rewlen REST a syns dallether ha gwrians. An dallether a dhispleg an hwarvos war an bord hag an gwrians a dhefin an pyth a hwer wosa henna.",
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "An kynsa rewlen a wra keworra esel pan dheu karten yn rol Doing. An nessa a dhilea an esel na pan dhegh an garten dhyworth Doing."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",
