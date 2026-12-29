@@ -510,7 +510,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prěnje prawidło čłona přidawa, hdyž so karta do lisćiny Doing přesuwa. Druhe tutoho čłona wotstronja, hdyž karta lisćinu Doing wopušća.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Nastajće WEKAN_URL a WEKAN_API_TOKEN w swojim wokolinje. Njeskładujće přizjewjenske daty w api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Wuměńće identifikatoraj tafle a lisćiny w URL. Składujće slědowacy JSON jako card.json z identifikatorom ciloweje čary.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor wobdźěłuje REST-naprašowanja přez WebApp. Začitajće mjezprogram API prjedy hač šćežki registrujeće."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor wobdźěłuje REST-naprašowanja přez WebApp. Začitajće mjezprogram API prjedy hač šćežki registrujeće.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan kóžde naprašowanje z tokenom naprašowarja na swójski REST API dale sćele. Róle na tafli a prawa lisćiny dale płaća. Znjemóžnjene API HTTP 404 wróća.",
+    "Close synced issues in their original tracker.": "Začińće synchronizowane problemy w jich prěnjotnym systemje slědowanja.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skenujće znamjo RFID, zo byšće wotpowědne karty přesunyli. Dajće čitakowi swójske konto WeKan z pisanskimi prawami jenož na trěbnych taflach.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Składujće čisło kóždeho znamjenja jako tekst w polu RFID. Čitak USB zapoda čisło a tłóči Enter. Za serielny čitak wužiwajće jeho biblioteku město standardneho zapodaća."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zběrka",

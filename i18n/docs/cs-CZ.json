@@ -513,7 +513,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "První pravidlo přidá člena, když karta vstoupí do seznamu Doing. Druhé tohoto člena odebere, když karta seznam Doing opustí.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "V prostředí nastavte WEKAN_URL a WEKAN_API_TOKEN. Přihlašovací údaje neukládejte do api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "V URL nahraďte identifikátory nástěnky a seznamu. Následující JSON uložte jako card.json s identifikátorem cílové dráhy.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor zpracovává požadavky REST pomocí WebApp. Před registrací cest načtěte middleware API."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor zpracovává požadavky REST pomocí WebApp. Před registrací cest načtěte middleware API.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan předá každý požadavek svému REST API s tokenem volajícího. Role na nástěnce a oprávnění seznamu nadále platí. Vypnutá API vracejí HTTP 404.",
+    "Close synced issues in their original tracker.": "Synchronizované úlohy zavírejte v původním systému pro sledování úloh.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Načtením štítku RFID přesunete odpovídající karty. Vytvořte pro čtečku samostatný účet WeKan s právem zápisu jen na potřebné nástěnky.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Číslo každého štítku uložte jako text do pole RFID. Čtečka USB zadá číslo a stiskne Enter. U čtečky se sériovým portem použijte místo standardního vstupu její knihovnu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

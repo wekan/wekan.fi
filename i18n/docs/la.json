@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prima regula sodalem addit cum scheda in elenchum Doing intrat. Altera eum sodalem removet cum scheda elenchum Doing relinquit.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "In ambitu tuo variabiles WEKAN_URL et WEKAN_API_TOKEN constitue. Ne indicia accessus in api.py condas.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "In URL indices tabulae et elenchi substitue. Serva haec data JSON in fasciculo card.json cum indice semitae destinatae.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor petitiones REST per WebApp tractat. Programma intermedium API ante inscriptionem viarum onera."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor petitiones REST per WebApp tractat. Programma intermedium API ante inscriptionem viarum onera.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan singulas petitiones ad propriam API REST cum signo petentis mittit. Munera tabulae et licentiae indicis adhuc valent. API inactivae HTTP 404 reddunt.",
+    "Close synced issues in their original tracker.": "Quaestiones synchronizatas in systemate originario claude.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Lege notam RFID ut schedulas congruentes moveas. Da lectori rationem WeKan propriam cum iure scribendi in solis tabulis necessariis.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Serva numerum cuiusque notae ut textum in campo RFID. Lector USB numerum inscribit et clavem Enter premit. Lectori seriali utere eius bibliotheca pro ingressu ordinario."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

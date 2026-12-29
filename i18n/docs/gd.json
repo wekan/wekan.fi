@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Cuiridh a’ chiad riaghailt ball ri cairt nuair a thèid i dhan liosta Doing. Bheir an dàrna tè am ball sin air falbh nuair a dh’fhàgas a’ chairt Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Suidhich WEKAN_URL agus WEKAN_API_TOKEN san àrainneachd agad. Na sàbhail fiosrachadh clàraidh a-steach ann an api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Cuir aithnichearan a’ bhùird agus an liosta an àite nan eisimpleirean san URL. Sàbhail an JSON gu h-ìosal mar card.json le aithnichear sreath a’ chinn-uidhe.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Làimhsichidh Meteor iarrtasan REST tro WebApp. Luchdaich bathar-bog meadhanach an API mus clàraich thu na slighean."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Làimhsichidh Meteor iarrtasan REST tro WebApp. Luchdaich bathar-bog meadhanach an API mus clàraich thu na slighean.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "Cuiridh WeKan gach iarrtas dhan API REST aige fhèin le tòcan an neach-iarrtais. Bidh dreuchdan a’ bhùird is ceadan na liosta fhathast an gnìomh. Tillidh APIan à comas HTTP 404.",
+    "Close synced issues in their original tracker.": "Dùin na cùisean sioncronaichte san t-siostam tracaidh thùsail.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Sganaich taga RFID gus na cairtean co-fhreagarrach a ghluasad. Thoir cunntas WeKan fa leth dhan leughadair le cead sgrìobhaidh air na bùird a dh’fheumas e a-mhàin.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Glèidh àireamh gach taga mar theacsa san raon RFID. Cuiridh leughadair USB an àireamh a-steach agus brùthaidh e Enter. Airson leughadair sreathach cleachd an leabharlann aige an àite an ion-chuir àbhaistich."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cruinneachadh",

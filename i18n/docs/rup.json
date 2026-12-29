@@ -512,7 +512,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prota regulă adavgă un membru cându ună cartă intră tu lista Doing. A doaua scoati ațel membru cându carta iase dit Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Puni WEKAN_URL și WEKAN_API_TOKEN tu mediul a tău. Nu țânea datili di intrari tu api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Ascambă identificatorlji a tablăljei și a listăljei tu URL. Țâni JSON di ma gios ca card.json cu identificatorlu a culualui di agiundziri.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor lucreadză țearirli REST prin WebApp. Ancarcă programlu di mesu a API ninti di s’anghistrești drumurli."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor lucreadză țearirli REST prin WebApp. Ancarcă programlu di mesu a API ninti di s’anghistrești drumurli.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan trimeti cadă țireri la API REST a lui cu tokenlu a tsilui tsi țeari. Rolurli a tablel’ei și permisiunili a listil’ei s-aplică ninti. API-li disactivati tornu HTTP 404.",
+    "Close synced issues in their original tracker.": "Încl’idi problemili sincronizati tu sistemlu di urmăriri di iu vin.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scaneadză ună etichetă RFID ti s-muți cărțâli tsi s-potrivescu. Dă al dghivăsitor un contu WeKan ahoryea cu dreptu di scriari mași pi tablili tsi li trebuie.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Alăseashti numirlu a cadă etichetă ca textu tu câmpul RFID. Un dghivăsitor USB scrie numirlu și apasă Enter. Ti un dghivăsitor serial ufiliseashti biblioteca a lui tu loc di intrarea standard."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

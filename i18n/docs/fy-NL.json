@@ -506,7 +506,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "De earste regel foeget in lid ta as in kaart op de list Doing komt. De twadde hellet dat lid fuort as de kaart de list Doing ferlit.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Stel WEKAN_URL en WEKAN_API_TOKEN yn dyn omjouwing yn. Bewarje gjin oanmeldgegevens yn api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Ferfang de ID’s fan it boerd en de list yn de URL. Bewarje de JSON hjirûnder as card.json mei de ID fan de bestimmingsbaan.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor ferwurket REST-fersiken fia WebApp. Laad de middleware fan de API foar it registrearjen fan de rûtes."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor ferwurket REST-fersiken fia WebApp. Laad de middleware fan de API foar it registrearjen fan de rûtes.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan stjoert elk fersyk mei it token fan de oanfreger troch nei syn eigen REST-API. De boerdrollen en listrjochten bliuwe jilden. Utskeakele API’s jouwe HTTP 404 werom.",
+    "Close synced issues in their original tracker.": "Slút syngronisearre meldingen yn it oarspronklike folchsysteem.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scan in RFID-label om de byhearrende kaarten te ferpleatsen. Jou de lêzer in apart WeKan-akkount mei skriuwrjochten op allinnich de nedige buorden.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Bewarje elk labelnûmer as tekst yn it fjild RFID. In USB-lêzer typt it nûmer en drukt op Enter. Brûk foar in seriële lêzer syn biblioteek ynstee fan standertynfier."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

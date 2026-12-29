@@ -512,7 +512,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Карточка Doing исемлегенә күскәндә беренсе ҡағиҙә ағза өҫтәй. Карточка Doing исемлегенән сыҡҡанда икенсе ҡағиҙә шул ағзаны алып ташлай.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Мөхиттә WEKAN_URL һәм WEKAN_API_TOKEN ҡиммәттәрен ҡуйығыҙ. Инеү мәғлүмәттәрен api.py эсендә һаҡламағыҙ.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "URL эсендә таҡта һәм исемлек идентификаторҙарын алмаштырығыҙ. Түбәндәге JSON мәғлүмәтен маҡсат юлының идентификаторы менән card.json файлына һаҡлағыҙ.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor REST һорауҙарын WebApp аша эшкәртә. Маршруттарҙы теркәгәнсе API аралыҡ программаһын тейәгеҙ."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor REST һорауҙарын WebApp аша эшкәртә. Маршруттарҙы теркәгәнсе API аралыҡ программаһын тейәгеҙ.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan һәр һорауҙы ебәреүсенең токены менән үҙ REST API интерфейсына тапшыра. Таҡталағы ролдәр һәм исемлек хоҡуҡтары ғәмәлдә ҡала. Һүндерелгән API HTTP 404 ҡайтара.",
+    "Close synced issues in their original tracker.": "Синхронлаштырылған мәсьәләләрҙе тәүге күҙәтеү системаһында ябығыҙ.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Тап килгән карточкаларҙы күсереү өсөн RFID тамғаһын уҡытығыҙ. Уҡығысҡа айырым WeKan иҫәбе бирегеҙ һәм кәрәкле таҡталарға ғына яҙырға рөхсәт итегеҙ.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Тамға номерын RFID яланында текст итеп һаҡлағыҙ. USB уҡығыс номерҙы индерә һәм Enter төймәһенә баҫа. Эҙмә-эҙ портлы уҡығыс өсөн стандарт индереү урынына уның китапханаһын ҡулланығыҙ."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

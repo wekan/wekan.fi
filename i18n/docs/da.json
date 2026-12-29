@@ -509,7 +509,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Den første regel tilføjer et medlem, når et kort flyttes til Doing. Den anden fjerner medlemmet, når kortet flyttes fra Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Angiv WEKAN_URL og WEKAN_API_TOKEN i dit miljø. Gem ikke loginoplysninger i api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Udskift tavlens og listens id’er i URL’en. Gem nedenstående JSON som card.json med id’et på destinationsbanen.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor behandler REST-anmodninger via WebApp. Indlæs API’ets middleware, før du registrerer ruter."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor behandler REST-anmodninger via WebApp. Indlæs API’ets middleware, før du registrerer ruter.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan videresender hver anmodning til sit eget REST API med afsenderens token. Tavleroller og listetilladelser gælder stadig. Deaktiverede API’er returnerer HTTP 404.",
+    "Close synced issues in their original tracker.": "Luk synkroniserede sager i deres oprindelige system.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scan et RFID-mærke for at flytte de tilhørende kort. Giv læseren en separat WeKan-konto med skriveadgang til kun de nødvendige tavler.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Gem hvert mærkes nummer som tekst i feltet RFID. En USB-læser indtaster nummeret og trykker på Enter. Brug en seriel læsers eget bibliotek i stedet for standardinput."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

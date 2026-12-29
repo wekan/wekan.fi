@@ -512,7 +512,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Карточка Doing тĕркевне кĕрсен пĕрремĕш правило член хушать. Карточка Doing тĕркевĕнчен тухсан иккĕмĕш правило çав члена кăларать.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Тавралăхра WEKAN_URL тата WEKAN_API_TOKEN лартăр. Кĕмелли кăтартусене api.py çине çырса ан хăварăр.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "URL çинче хăмапа список идентификаторĕсене улăштарăр. Аялти JSON куçас йĕрке идентификаторĕпе card.json файлне çырăр.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor REST ыйтăвĕсене WebApp урлă ĕçлет. Маршрутсене тĕркевличчен API хушăмри программине тиӗр."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor REST ыйтăвĕсене WebApp урлă ĕçлет. Маршрутсене тĕркевличчен API хушăмри программине тиӗр.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan кашни ыйтăва ыйтаканăн токенĕпе хăйĕн REST API патне ярать. Хăма çинчи рольсемпе список ирĕкĕсем вырăнта юлаççĕ. Сӳнтернĕ API HTTP 404 тавăрать.",
+    "Close synced issues in their original tracker.": "Синхронланă ыйтусене малтанхи тĕркев системинче хупăр.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Килĕшекен карточкăсене куçарма RFID паллине вуласа илĕр. Вулакан хатĕре уйрăм WeKan аккаунчĕ парăр, кирлĕ хăмисене кăна çырма ирĕк парăр.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Кашни паллăн номерне RFID хирĕнче текст пек упрар. USB вулакан номерне кĕртет тата Enter пусать. Йĕркеллĕ портлă вулакан валли стандартлă кĕртӳ вырăнне унăн библиотекипе усă курăр."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекци",

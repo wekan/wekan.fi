@@ -508,7 +508,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ezmäine sändo ližadab jäzenen, konz kart tuleb Doing-nimistho. Toine otab necen jäzenen poiš, konz kart läheb Doing-nimistospäi.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Pane WEKAN_URL da WEKAN_API_TOKEN ümbrištoho. Ala säilita kirjautmižen andmusid api.py-failas.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Vaihta laudan da nimiston tunnused URL-adresas. Säilita alahane JSON card.json-failha sihtradan tunnusenke.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor käziteleb REST-küzundoid WebApp:n läbi. Jügutoitta API:n keskprogrammu edel teiden registriruindad."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor käziteleb REST-küzundoid WebApp:n läbi. Jügutoitta API:n keskprogrammu edel teiden registriruindad.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan oigendab jogahize küzelusen omaha REST API:he küzujan tokenan ke. Laudan rolid da listan luvad jääba voimha. Sammutetud API-d andaba HTTP 404.",
+    "Close synced issues in their original tracker.": "Salba sinhronizoidud azjad alguperäižen seirandsisteman sees.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Luge RFID-merk, miše siirda vastavad kartad. Anna lugijal eri WeKan-til’ kirjutandluvanke vai tarbhizile laudoile.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Pane joga merkan nomer tekstanke RFID-kentha. USB-lugii kirjutab nomeran da painab Enter. Sarjaportan lugijanke kävuta sen bibliotekad standardižsen südämensijaha."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

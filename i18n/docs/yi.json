@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "דער ערשטער כּלל לייגט צו אַ מיטגליד ווען אַ קאַרטל קומט אין דער רשימה Doing. דער צווייטער נעמט אַראָפּ דעם מיטגליד ווען דאָס קאַרטל פֿאַרלאָזט Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "שטעלט אײַן WEKAN_URL און WEKAN_API_TOKEN אין אײַער סבֿיבֿה. היט נישט די אַרײַנלאָג־דאַטן אין api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "בײַט די אידענטיפֿיקאַטאָרן פֿונעם ברעט און דער רשימה אינעם URL. היט דעם ווײַטערדיקן JSON ווי card.json מיטן אידענטיפֿיקאַטאָר פֿון דער ציל־שפּור.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor באַהאַנדלט REST־בקשות דורך WebApp. לאָזט אַרײַן די API־צווישנפּראָגראַם איידער איר רעגיסטרירט די רוטעס."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor באַהאַנדלט REST־בקשות דורך WebApp. לאָזט אַרײַן די API־צווישנפּראָגראַם איידער איר רעגיסטרירט די רוטעס.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan שיקט יעדע בקשה ווײַטער צו זײַן אייגענעם REST API מיטן טאָקען פֿונעם בעטער. די ראָלעס אויפֿן ברעט און די דערלויבענישן פֿון דער רשימה בלײַבן גילטיק. אויסגעלאָשענע APIס געבן צוריק HTTP 404.",
+    "Close synced issues in their original tracker.": "פֿאַרמאַכט סינכראָניזירטע פּראָבלעמען אין זייער אָריגינעלן נאָכפֿאָלג־סיסטעם.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "סקאַנירט אַ RFID־צייכן כּדי צו רירן די צופּאַסיקע קאַרטלעך. גיט דעם לייענער אַ באַזונדערן WeKan־קאָנטאָ מיט שרײַבערלויבעניש בלויז אויף די נייטיקע ברעטער.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "היט אָפּ יעדן צייכן־נומער ווי טעקסט אינעם RFID־פֿעלד. אַ USB־לייענער קלאַפּט אַרײַן דעם נומער און דריקט Enter. פֿאַר אַ סעריעלן לייענער ניצט זײַן ביבליאָטעק אַנשטאָט דעם סטאַנדאַרטן אַרײַנגאַנג."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "זאַמלונג",

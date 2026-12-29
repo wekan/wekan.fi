@@ -86633,5 +86633,17 @@
   "wekan-fi-text-f1bf6f5c64aeeec4fb64": "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.",
   "wekan-fi-text-f9aa719f50880e1b4395": "Python 3 · REST API · WeKan Docs",
   "wekan-fi-text-ff05ba21b2680e96a355": "Debian / Ubuntu",
-  "wekan-fi-text-d791739741f4294d3b4e": "Python 3"
+  "wekan-fi-text-d791739741f4294d3b4e": "Python 3",
+  "wekan-fi-text-08c1949fd5d3057674c7": "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.",
+  "wekan-fi-text-1737805181119f82d0c8": "Optional APIs · WeKan Docs",
+  "wekan-fi-text-411c1ab9dc06325dff8a": "· JQL →",
+  "wekan-fi-text-4960fc194841a64ecbe8": "· HTTP",
+  "wekan-fi-text-68245604ac99abe7ae52": "Trello →",
+  "wekan-fi-text-9daa88f182dcf551b6d6": "WeKan · Trello · Jira · GitHub · Gitea",
+  "wekan-fi-text-9f8e4835499483591314": "Close synced issues in their original tracker.",
+  "wekan-fi-text-a312ee7bb4c3602f85ae": "Jira →",
+  "wekan-fi-text-282beece97fc321d8b2e": "RFID · REST API",
+  "wekan-fi-text-5af090ac3e95b70a1ee4": "RFID · REST API · WeKan Docs",
+  "wekan-fi-text-92fca25bdb17e9049ced": "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.",
+  "wekan-fi-text-cb71ee3c42285cabd5a9": "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs."
 }

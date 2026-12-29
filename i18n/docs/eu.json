@@ -509,7 +509,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Lehen arauak kide bat gehitzen du txartel bat Doing zerrendan sartzean. Bigarrenak kide hori kentzen du txartela Doing zerrendatik irtetean.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Ezarri WEKAN_URL eta WEKAN_API_TOKEN ingurunean. Ez gorde kredentzialak api.py fitxategian.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Ordeztu taularen eta zerrendaren identifikatzaileak URLan. Gorde beheko JSON edukia card.json fitxategian helburuko erreiaren identifikatzailearekin.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor-ek REST eskaerak WebApp bidez kudeatzen ditu. Kargatu APIaren bitarteko softwarea bideak erregistratu aurretik."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor-ek REST eskaerak WebApp bidez kudeatzen ditu. Kargatu APIaren bitarteko softwarea bideak erregistratu aurretik.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan-ek eskaera bakoitza bere REST APIra bidaltzen du eskatzailearen tokenarekin. Taularen rolek eta zerrendaren baimenek indarrean jarraitzen dute. Desgaitutako APIek HTTP 404 itzultzen dute.",
+    "Close synced issues in their original tracker.": "Itxi sinkronizatutako gorabeherak jatorrizko jarraipen-sisteman.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Eskaneatu RFID etiketa bat dagozkion txartelak mugitzeko. Eman irakurgailuari WeKan kontu bereizi bat, behar dituen tauletan soilik idazteko baimena duena.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Gorde etiketa bakoitzaren zenbakia testu gisa RFID eremuan. USB irakurgailuak zenbakia idatzi eta Enter sakatzen du. Serieko irakurgailu baterako, erabili haren liburutegia sarrera estandarraren ordez."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

@@ -509,7 +509,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Den første regelen legger til et medlem når et kort flyttes til Doing. Den andre fjerner medlemmet når kortet flyttes fra Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Angi WEKAN_URL og WEKAN_API_TOKEN i miljøet ditt. Ikke lagre påloggingsopplysninger i api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Bytt ut ID-ene for tavlen og listen i URL-en. Lagre JSON-innholdet nedenfor som card.json med ID-en til målbanen.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor behandler REST-forespørsler via WebApp. Last inn API-mellomvaren før du registrerer rutene."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor behandler REST-forespørsler via WebApp. Last inn API-mellomvaren før du registrerer rutene.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan videresender hver forespørsel til sitt eget REST-API med tokenet til den som spør. Tavleroller og listetillatelser gjelder fortsatt. Deaktiverte API-er returnerer HTTP 404.",
+    "Close synced issues in their original tracker.": "Lukk synkroniserte saker i det opprinnelige sakssystemet.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skann en RFID-brikke for å flytte de tilhørende kortene. Gi leseren en egen WeKan-konto med skrivetilgang bare til tavlene den trenger.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Lagre brikkenummeret som tekst i RFID-feltet. En USB-leser skriver inn nummeret og trykker på Enter. For en seriell leser bruker du leserens bibliotek i stedet for standard inndata."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

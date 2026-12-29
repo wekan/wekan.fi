@@ -512,7 +512,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Vuosttaš njuolggadus lasiha lahtu go goarta boahtá Doing-listui. Nubbi váldá dan lahtu eret go goarta vuolgá Doing-listtus.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Bija WEKAN_URL ja WEKAN_API_TOKEN birrasii. Ale vurke sisačálihandieđuid api.py-fiilii.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Lonuhat távvala ja listtu dovddaldagaid URL-čujuhusas. Vurke vuolábeale JSON dieđuid card.json-fiilii ulbmilráiddu dovddaldagain.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor gieđahallá REST-jearaldagaid WebApp bokte. Viečča API gaskaprográmma ovdal go registreret geainnuid."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor gieđahallá REST-jearaldagaid WebApp bokte. Viečča API gaskaprográmma ovdal go registreret geainnuid.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan sirdá juohke jearaldaga iežas REST API:i jearahalli dovddaldagain. Távvala rollat ja listtu vuoigatvuođat leat ain fámus. API:t mat eai leat anus máhcahit HTTP 404.",
+    "Close synced issues in their original tracker.": "Gidde ovttastahtton áššiid álgočuovvunvuogádagas.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Loga RFID-mearkka sirdit vástideaddji koarttaid. Ráhkat lohkái sierra WeKan-konttu mas lea čállinriekti dušše dárbbašlaš távvalaide.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Vurke juohke mearkka nummira teakstan RFID-gieddái. USB-lohkki čállá nummira ja deaddila Enter. Geavat ráidolohkki iežas girjerádjosa standárdasisačállima sajis."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Čoakkáldat",

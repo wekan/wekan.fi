@@ -512,7 +512,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Li prumire rîle radjoute on mimbe cwand ene cwåte mousse el djivêye Doing. Li deujhinme oistêye ci mimbe la cwand l’ cwåte cwite Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Definixhoz WEKAN_URL eyet WEKAN_API_TOKEN dins voste evironmint. Ni såvez nén vos informåcions d’ elodjaedje dins api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Metez les idintifiants do tåvlea et del djivêye el URL. Såvez l’ JSON cial pa dzo dizo l’ no card.json avou l’idintifiant do couloir d’ arivêye.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor trete les dimandes REST avou WebApp. Tcherdjîz l’ programe etermediaire di l’ API divant d’ eredjîstrer les voyes."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor trete les dimandes REST avou WebApp. Tcherdjîz l’ programe etermediaire di l’ API divant d’ eredjîstrer les voyes.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan rîmone tchaeke dimande a si prôpe API REST avou l’ djeton do dmandeû. Les roles do tåvlea et les droets del djivêye valèt todi. Les API dismetowes rindèt HTTP 404.",
+    "Close synced issues in their original tracker.": "Cloyoz les problinmes sincronijhîs dins leu sistinme di shuvance d’ oridjinne.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scanîz ene etikete RFID po bodjî les cåtes ki corespondèt. Dinez å léjheu on conte WeKan a pårt avou l’ droet di scrire seulmint so les tåvleas k’ i fåt.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Schapez l’ limero di tchaeke etikete come tecse el tchampon RFID. On léjheu USB tape li limero et poize so Enter. Po on léjheu sériyel eployîz si livreye el plaece di l’ intrêye sitandård."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

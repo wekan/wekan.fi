@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ta’n chied reill cur oltey er kaart tra t’ee goll stiagh ayns rolley Doing. Ta’n nah reill goaill yn oltey shen ersooyl tra ta’n kaart faagail Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Cur WEKAN_URL as WEKAN_API_TOKEN ayns dty chymmyltaght. Ny freill fys oastys ayns api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Cur enneyderyn y voayrd as y rolley ayns yn URL ayns ynnyd ny sampleyryn. Sauail yn JSON heese myr card.json lesh enneyder raad y chione jurnaa.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Ta Meteor stiurey yeearreeyn REST trooid WebApp. Laad claare meanagh yn API roish co-chlaarey ny raaidyn."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Ta Meteor stiurey yeearreeyn REST trooid WebApp. Laad claare meanagh yn API roish co-chlaarey ny raaidyn.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "Ta WeKan cur dagh aghin gys e API REST hene lesh cowrey yn aghinagh. Ta paartyn y voayrd as kiedyn y rolley foast ayns bree. Ta APIyn ersooyl cur HTTP 404 er ash.",
+    "Close synced issues in their original tracker.": "Dooin ny cooishyn co-hrooit ayns y chorys eiyrtys oc veih’n toshiaght.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Jean scanney er cowrey RFID dy scughey ny kaartyn ta coardail rish. Cur coontys WeKan er lheh da’n lhaihder lesh kied screeuee er ny buird ymmyrchagh ny lomarcan.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Freill earroo dagh cowrey myr teks ayns magher RFID. Ta lhaihder USB screeu yn earroo as broo Enter. Son lhaihder straihagh jean ymmyd jeh e lioar-lann ayns ynnyd yn injys cadjin."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Chaglym",

@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "La prima règula agghiunci un mèmmiru quannu na scheda trasi ntâ lista Doing. La secunna leva ddu mèmmiru quannu la scheda nesci di Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Metti WEKAN_URL e WEKAN_API_TOKEN ntô to ambienti. Nun sarvari li cridinziali nta api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Sustituisci l’identificatura dâ lavagna e dâ lista ntâ URL. Sarva lu JSON ccà sutta comu card.json cu l’identificaturi dâ cursìa di distinazzioni.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor manìa li richiesti REST cu WebApp. Càrrica lu prugramma ntirmediu di l’API prima di riggistrari li pircursi."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor manìa li richiesti REST cu WebApp. Càrrica lu prugramma ntirmediu di l’API prima di riggistrari li pircursi.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan manna ogni richiesta â so API REST cu lu token di cu la fa. Li roli dâ lavagna e li pirmissi dâ lista vàlunu ancora. Li API disattivati tornanu HTTP 404.",
+    "Close synced issues in their original tracker.": "Chiudi li signalazzioni sincrunizzati ntô sistema di tracciamentu origginali.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scansiuna n’etichetta RFID pi mòviri li schedi currispunnenti. Duna ô litturi un cuntu WeKan a parti cu drittu di scrittura sulu ntê lavagni nicissari.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Sarva lu nùmmaru d’ogni etichetta comu testu ntô campu RFID. Un litturi USB scrivi lu nùmmaru e premi Enter. Pi un litturi siriali usa la so libbrarìa ô postu di l’intrata standard."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullizzioni",

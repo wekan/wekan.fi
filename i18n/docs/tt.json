@@ -509,7 +509,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Карточка Doing исемлегенә күчкәндә беренче кагыйдә әгъза өсти. Карточка Doing исемлегеннән чыкканда икенче кагыйдә шул әгъзаны алып ташлый.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Мохиттә WEKAN_URL һәм WEKAN_API_TOKEN кыйммәтләрен куегыз. Керү мәгълүматларын api.py эчендә сакламагыз.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "URL эчендә такта һәм исемлек идентификаторларын алыштырыгыз. Түбәндәге JSON мәгълүматын максат юлының идентификаторы белән card.json файлына саклагыз.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor REST сорауларын WebApp аша эшкәртә. Маршрутларны теркәгәнче API арадаш программасын йөкләгез."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor REST сорауларын WebApp аша эшкәртә. Маршрутларны теркәгәнче API арадаш программасын йөкләгез.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan һәр сорауны җибәрүченең токены белән үз REST API интерфейсына тапшыра. Такта рольләре һәм исемлек рөхсәтләре үз көчендә кала. Сүндерелгән API интерфейслары HTTP 404 кайтара.",
+    "Close synced issues in their original tracker.": "Синхронлаштырылган мәсьәләләрне башлангыч күзәтү системасында ябыгыз.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Туры килгән карточкаларны күчерү өчен RFID тамгасын укытыгыз. Уку җайланмасына аерым WeKan хисап язмасы бирегез һәм кирәкле такталарга гына язарга рөхсәт итегез.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Һәр тамганың номерын RFID кырында текст итеп саклагыз. USB уку җайланмасы номерны кертә һәм Enter төймәсенә баса. Эзлекле портлы җайланма өчен стандарт кертү урынына аның китапханәсен кулланыгыз."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

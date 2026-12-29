@@ -552,7 +552,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Перше правило додає учасника до картки, коли вона потрапляє до списку Doing. Друге видаляє цього учасника з картки, коли вона залишає список Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Задайте змінні середовища WEKAN_URL і WEKAN_API_TOKEN. Не зберігайте облікові дані в api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Замініть ідентифікатори дошки та списку в URL. Укажіть у наведеному нижче JSON ідентифікатор цільової доріжки та збережіть файл як card.json.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor обробляє запити REST через WebApp. Завантажте проміжний обробник API до реєстрації маршрутів."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor обробляє запити REST через WebApp. Завантажте проміжний обробник API до реєстрації маршрутів.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan пересилає кожен запит до власного REST API з токеном відправника. Ролі на дошці та дозволи списку залишаються чинними. Вимкнені API повертають HTTP 404.",
+    "Close synced issues in their original tracker.": "Закривайте синхронізовані завдання в початковій системі відстеження.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Відскануйте мітку RFID, щоб перемістити відповідні картки. Створіть для зчитувача окремий обліковий запис WeKan із правом запису лише на потрібних дошках.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Збережіть номер кожної мітки як текст у полі RFID. USB-зчитувач вводить номер і натискає Enter. Для зчитувача з послідовним портом використовуйте його бібліотеку замість стандартного вводу."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекція",

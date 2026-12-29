@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the optional API and RFID guides in 88 European catalogs, check card revisions before RFID moves and test searches in both languages. Thanks to xet7.
+
 - Update the Python card example to use api.py request and environment variables, document Meteor WebApp routing, and test English and translated search across 88 European catalogs. Thanks to xet7.
 
 - Translate the REST rule introduction and card movement example in 88 European catalogs. Separate members and assignees in the action tables and check both wildcard removals. Thanks to xet7.

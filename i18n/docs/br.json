@@ -513,7 +513,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ar reolenn gentañ a ouzhpenn un ezel pa erru ur gartenn er roll Doing. An eil a zilam an ezel-se pa guita ar gartenn Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Termenit WEKAN_URL ha WEKAN_API_TOKEN en hoc’h endro. Na enrollit ket ho titouroù kennaskañ en api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Erlec’hiit anaouderioù an daolenn hag ar roll en URL. Enrollit ar JSON amañ dindan e card.json gant anaouder an trepas pal.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor a ra war-dro ar rekedoù REST dre WebApp. Kargit poellad etre an API a-raok enrollañ an hentoù."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor a ra war-dro ar rekedoù REST dre WebApp. Kargit poellad etre an API a-raok enrollañ an hentoù.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan a dreuzkas pep reked d’e API REST dezhañ gant jedouer an hini a ra ar goulenn. Gwirioù ar roll ha perzhioù an daolenn a chom e-talvoud. An API diweredekaet a zistro HTTP 404.",
+    "Close synced issues in their original tracker.": "Serrit an tikedoù goubredet en o reizhiad heuliañ orin.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skanit ur merk RFID evit dilec’hiañ ar c’hartennoù a glot gantañ. Roit d’al lenner ur gont WeKan dizalc’h gant gwirioù skrivañ war an taolennoù ret hepken.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Enrollit niverenn pep merk evel testenn er vaezienn RFID. Ul lenner USB a vizskriv an niverenn hag a bouez war Enter. Gant ul lenner dre borzh a-steud implijit e levraoueg e-lec’h an enmont skoueriek."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

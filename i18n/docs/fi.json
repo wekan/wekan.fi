@@ -1287,7 +1287,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ensimmäinen sääntö lisää kortille jäsenen, kun kortti siirretään Doing-listalle. Toinen poistaa saman jäsenen kortilta, kun kortti siirretään pois Doing-listalta.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Aseta ympäristömuuttujat WEKAN_URL ja WEKAN_API_TOKEN. Älä tallenna kirjautumistietoja api.py-tiedostoon.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Vaihda URL-osoitteeseen taulun ja listan tunnisteet. Lisää alla olevaan JSON-esimerkkiin kohdeuimaradan tunniste ja tallenna tiedosto nimellä card.json.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor käsittelee REST-pyynnöt WebAppin kautta. Lataa API:n väliohjelmisto ennen reittien rekisteröintiä."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor käsittelee REST-pyynnöt WebAppin kautta. Lataa API:n väliohjelmisto ennen reittien rekisteröintiä.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan välittää jokaisen pyynnön omaan REST-rajapintaansa kutsujan tunnisteella. Taulun roolit ja listan käyttöoikeudet ovat edelleen voimassa. Käytöstä poistettu rajapinta palauttaa virheen HTTP 404.",
+    "Close synced issues in their original tracker.": "Sulje synkronoidut tiketit niiden alkuperäisessä seurantajärjestelmässä.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Siirrä tunnistetta vastaavat kortit lukemalla RFID-tunniste. Luo lukijalle oma WeKan-tili ja anna sille kirjoitusoikeus vain tarvittaviin tauluihin.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Tallenna kunkin tunnisteen numero tekstinä RFID-kenttään. USB-lukija kirjoittaa numeron ja painaa Enter-näppäintä. Käytä sarjaporttiin liitettävän lukijan omaa kirjastoa vakiosyötteen sijaan."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kokoelma",

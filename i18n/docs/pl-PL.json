@@ -552,7 +552,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Pierwsza reguła dodaje członka, gdy karta trafia na listę Doing. Druga usuwa tego członka, gdy karta opuszcza listę Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Ustaw zmienne środowiskowe WEKAN_URL i WEKAN_API_TOKEN. Nie zapisuj danych logowania w api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Zastąp identyfikatory tablicy i listy w adresie URL. Zapisz poniższy JSON w pliku card.json z identyfikatorem toru docelowego.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor obsługuje żądania REST za pomocą WebApp. Przed zarejestrowaniem tras załaduj warstwę pośrednią API."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor obsługuje żądania REST za pomocą WebApp. Przed zarejestrowaniem tras załaduj warstwę pośrednią API.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan przekazuje każde żądanie do własnego API REST z tokenem wywołującego. Nadal obowiązują role na tablicy i uprawnienia listy. Wyłączone API zwracają HTTP 404.",
+    "Close synced issues in their original tracker.": "Zamknij zsynchronizowane zgłoszenia w ich pierwotnym systemie śledzenia.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Zeskanuj znacznik RFID, aby przenieść pasujące karty. Utwórz dla czytnika osobne konto WeKan z prawem zapisu tylko na potrzebnych tablicach.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Zapisz numer każdego znacznika jako tekst w polu RFID. Czytnik USB wpisuje numer i naciska Enter. W przypadku czytnika szeregowego użyj jego biblioteki zamiast standardowego wejścia."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcja",

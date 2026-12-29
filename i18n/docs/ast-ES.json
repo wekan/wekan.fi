@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "La primer regla amiesta un miembru cuando una tarxeta entra en Doing. La segunda quita esi miembru cuando la tarxeta sal de Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Configura WEKAN_URL y WEKAN_API_TOKEN nel entornu. Nun guardes les credenciales n’api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Sustitúi los identificadores del tableru y la llista na URL. Guarda’l JSON d’abaxo como card.json col identificador del carril de destín.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor xestiona les peticiones REST con WebApp. Carga’l middleware de l’API enantes de rexistrar les rutes."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor xestiona les peticiones REST con WebApp. Carga’l middleware de l’API enantes de rexistrar les rutes.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan reenvía cada petición a la so API REST col token de quien la fai. Siguen aplicándose los roles del tableru y los permisos de la llista. Les API desactivaes devuelven HTTP 404.",
+    "Close synced issues in their original tracker.": "Zarra les incidencies sincronizaes nel so xestor orixinal.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Escania una etiqueta RFID pa mover les tarxetes que coincidan. Da al llector una cuenta WeKan propia con permisu d’escritura namái nos tableros que precise.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Guarda cada númberu como testu nel campu RFID. Un llector USB escribe’l númberu y calca Enter. Pa un llector serie usa la so biblioteca en cuenta de la entrada estándar."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleición",

@@ -1,75 +1,80 @@
-# RFID tags with WeKan's REST API
+# RFID · REST API {#rfid-tags-with-wekans-rest-api}
 
-[#1126](https://github.com/wekan/wekan/issues/1126). WeKan has no RFID support
-of its own, and needs none. A reader next to a door, a workbench or a shelf,
-and a short script, can use the [REST API](REST-API.md) to move a card when a
-tagged thing is scanned. Examples: a tool going out moves its card to *In
-use*, a parcel arriving moves to *Received*, a person checking in adds a
-comment.
+Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.
 
-## What you need
+[REST API](REST-API.md) · [#1126](https://github.com/wekan/wekan/issues/1126)
 
-- WeKan with the REST API on (`WITH_API=true`) and a WeKan user for the
-  reader, member of the board with write access. That user's rights are all
-  the script has.
-- An RFID reader. Most USB readers type the tag's number like a keyboard and
-  press Enter, so a script reads it from standard input. Serial readers (e.g.
-  RC522 or PN532 on a Raspberry Pi) are read with their own library; only
-  the line `tag = ...` below changes.
-- On the board, a [custom field](../Features/Cards/CustomFields) called
-  *RFID*, holding each card's tag number.
+## Requirements {#what-you-need}
 
-## Find a card by its tag, move it
+- [REST API](REST-API.md#example-call---as-json) → `WITH_API=true`
+- [Custom Fields](../Features/Cards/CustomFields) → **Text** → `RFID`
 
-`GET /api/boards/{board}/cardsByCustomField/{field}/{value}` finds the cards
-whose *RFID* field holds the tag, and `PUT
-/api/boards/{board}/lists/{list}/cards/{card}` with `{ "listId": ... }` moves
-one to another list of the board.
+Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.
+
+**USB** → `stdin` · **Raspberry Pi** → `RC522` / `PN532`
+
+**Authentication** → `WEKAN_URL` · `WEKAN_API_TOKEN`
+
+| Python | WeKan | URL |
+| :--- | :--- | :--- |
+| `BOARD` | Board | `/b/{board}/` |
+| `RFID_FIELD` | Custom Fields | `GET /api/boards/{board}/custom-fields` |
+| `TARGET_LIST` | List | `GET /api/boards/{board}/lists` |
+
+## Move Card {#find-a-card-by-its-tag-move-it}
+
+Read the card first. Send the ETag value, including its quotes, in the If-Match header.
 
 ```python
 #!/usr/bin/env python3
-# Moves the card whose RFID custom field holds the scanned tag to TARGET_LIST.
-import json, sys, urllib.request
+import json
+import os
+import sys
+from urllib.parse import quote
+from urllib.request import Request, urlopen
 
-WEKAN = "https://wekan.example.com"
-USER, PASSWORD = "rfid-reader", "a long password"
-BOARD, RFID_FIELD, TARGET_LIST = "<board id>", "<RFID custom field id>", "<list id>"
+WEKAN = os.environ["WEKAN_URL"].rstrip("/")
+TOKEN = os.environ["WEKAN_API_TOKEN"]
+BOARD, RFID_FIELD, TARGET_LIST = "BOARDID", "FIELDID", "LISTID"
 
-def call(method, path, body=None, token=None):
-    req = urllib.request.Request(WEKAN + path, method=method,
-        data=None if body is None else json.dumps(body).encode(),
-        headers={"Content-Type": "application/json",
-                 **({"Authorization": "Bearer " + token} if token else {})})
-    with urllib.request.urlopen(req) as res:
-        return json.load(res)
+def call(path, body=None, etag=None):
+    headers = {"Authorization": "Bearer " + TOKEN}
+    data = None
+    if body is not None:
+        if not etag:
+            raise ValueError("Missing card ETag")
+        headers.update({"Content-Type": "application/json", "If-Match": etag})
+        data = json.dumps(body).encode()
+    req = Request(WEKAN + path, data=data, headers=headers,
+                  method="GET" if body is None else "PUT")
+    with urlopen(req, timeout=30) as response:
+        return json.load(response), response.headers.get("ETag")
 
-token = call("POST", "/users/login", {"username": USER, "password": PASSWORD})["token"]
-for line in sys.stdin:                     # a USB reader types the tag + Enter
+for line in sys.stdin:
     tag = line.strip()
-    if not tag:
+    if not tag or tag in (".", ".."):
         continue
-    cards = call("GET", f"/api/boards/{BOARD}/cardsByCustomField/{RFID_FIELD}/{tag}", token=token)
-    for card in cards:
-        call("PUT", f"/api/boards/{BOARD}/lists/{card['listId']}/cards/{card['_id']}",
-             {"listId": TARGET_LIST}, token=token)
-        print(f"{tag}: moved {card['title']}")
+    path = f"/api/boards/{BOARD}/cardsByCustomField/{RFID_FIELD}/"
+    cards, _ = call(path + quote(tag, safe=""))
     if not cards:
-        print(f"{tag}: no card has this tag")
+        print("No matching card")
+    for match in cards:
+        card, etag = call("/api/cards/" + match["_id"])
+        if card["boardId"] != BOARD or card.get("archived") or card["listId"] == TARGET_LIST:
+            continue
+        if not any(f["_id"] == RFID_FIELD and f.get("value") == tag
+                   for f in card.get("customFields", [])):
+            continue
+        call(f"/api/boards/{BOARD}/lists/{card['listId']}/cards/{card['_id']}",
+             {"listId": TARGET_LIST}, etag)
+        print("Moved", card["_id"])
 ```
 
-The ids are in the board's URL and in `GET /api/boards/{board}/lists` and
-`GET /api/boards/{board}/custom-fields`.
+When moving a card, include any dates and custom fields required by the destination list in the same revision-protected request.
 
-## Other actions
+## Actions {#other-actions}
 
-- Add a comment instead: `POST /api/boards/{board}/cards/{card}/comments`
-  with `{ "comment": "Checked in at the workshop" }`.
-- Create a card for an unknown tag: `POST
-  /api/boards/{board}/lists/{list}/cards` with `{ "title": tag, "swimlaneId":
-  ... }`, then set its *RFID* field.
-- Let a [Rule](../Features/Rules/Rules/README.md) do the rest: "when a card
-  is moved to *In use*, set the due date to 7 days later".
-
-Keep the reader's WeKan password out of the script in shared places, for
-example in an environment variable, and give that user only the boards it
-needs.
+- **Add comment** → `POST /api/boards/{board}/cards/{card}/comments` → `{"comment": "Checked in at the workshop"}`
+- [Create new card](Cards.md#add-card-to-list-board-swimlane) → `POST /api/boards/{board}/lists/{list}/cards` → `{"title": "TAG", "swimlaneId": "SWIMLANEID"}`
+- [Custom Fields](Custom-Fields.md) → `POST /api/boards/{board}/lists/{list}/cards/{card}/customFields/{field}` → `{"value": "TAG"}`
+- [Rule](../Features/Rules/Rules/README.md) → **Moved to** → `In use` → **Due date** → +7 **day(s)**

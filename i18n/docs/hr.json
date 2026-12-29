@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prvo pravilo dodaje člana kada kartica dođe na popis Doing. Drugo uklanja tog člana kada kartica napusti popis Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Postavite WEKAN_URL i WEKAN_API_TOKEN u svojem okruženju. Ne spremajte podatke za prijavu u api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Zamijenite identifikatore ploče i popisa u URL-u. Spremite sljedeći JSON kao card.json s identifikatorom odredišne trake.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor obrađuje REST zahtjeve putem WebApp-a. Učitajte posrednički sloj API-ja prije registracije ruta."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor obrađuje REST zahtjeve putem WebApp-a. Učitajte posrednički sloj API-ja prije registracije ruta.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan prosljeđuje svaki zahtjev vlastitom REST API-ju s tokenom pozivatelja. Uloge na ploči i dozvole popisa i dalje vrijede. Isključeni API-ji vraćaju HTTP 404.",
+    "Close synced issues in their original tracker.": "Sinkronizirane prijave zatvorite u izvornom sustavu praćenja.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skenirajte RFID oznaku za premještanje odgovarajućih kartica. Čitaču dodijelite zaseban WeKan račun s pravom pisanja samo na potrebnim pločama.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Broj svake oznake spremite kao tekst u polje RFID. USB čitač upisuje broj i pritišće Enter. Za serijski čitač upotrijebite njegovu biblioteku umjesto standardnog ulaza."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zbirka",

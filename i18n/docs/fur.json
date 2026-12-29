@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "La prime regule e zonte un membri cuant che une schede e jentre te liste Doing. La seconde e gjave chel membri cuant che la schede e jes di Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Definìs WEKAN_URL e WEKAN_API_TOKEN tal to ambient. No sta salvâ lis credenziâls in api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Sostituìs i identificadôrs de taule e de liste tal URL. Salve il JSON chi sot come card.json cul identificadôr de corsie di destinazion.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor al gjestìs lis richiestis REST vie WebApp. Cjarie il middleware de API prime di regjistrâ i percors."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor al gjestìs lis richiestis REST vie WebApp. Cjarie il middleware de API prime di regjistrâ i percors.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan al mande ogni domande ae sô API REST cul token di cui che le fâs. I rûi de lavagne e i permès de liste a restin in vore. Lis API disativadis a rispuindin cun HTTP 404.",
+    "Close synced issues in their original tracker.": "Siere lis segnalazions sincronizadis tal sisteme di origjin.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Lei une etichete RFID par spostâ lis schedis corispondentis. Da al letôr un account WeKan separât cul dirit di scriture dome su lis lavagnis che a coventin.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Salve il numar di ogni etichete tant che test tal cjamp RFID. Un letôr USB al scrîf il numar e al frache Enter. Par un letôr seriâl dopre la sô librarie invezit de jentrade standard."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

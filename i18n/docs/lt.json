@@ -512,7 +512,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Pirmoji taisyklė prideda narį, kai kortelė patenka į sąrašą Doing. Antroji pašalina tą narį, kai kortelė iškeliama iš sąrašo Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Aplinkoje nustatykite WEKAN_URL ir WEKAN_API_TOKEN. Prisijungimo duomenų nelaikykite faile api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "URL adrese pakeiskite lentos ir sąrašo identifikatorius. Toliau pateiktą JSON įrašykite į card.json nurodę paskirties takelio identifikatorių.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor apdoroja REST užklausas per WebApp. Prieš registruodami maršrutus įkelkite tarpinę API programinę įrangą."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor apdoroja REST užklausas per WebApp. Prieš registruodami maršrutus įkelkite tarpinę API programinę įrangą.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan persiunčia kiekvieną užklausą savo REST API su siuntėjo prieigos raktu. Lentos vaidmenys ir sąrašo leidimai tebegalioja. Išjungtos API grąžina HTTP 404.",
+    "Close synced issues in their original tracker.": "Sinchronizuotas problemas užverkite pradinėje jų stebėjimo sistemoje.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Nuskaitykite RFID žymą, kad perkeltumėte atitinkamas korteles. Skaitytuvui sukurkite atskirą WeKan paskyrą su teise rašyti tik į reikiamas lentas.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Kiekvienos žymos numerį įrašykite kaip tekstą lauke RFID. USB skaitytuvas įveda numerį ir paspaudžia Enter. Nuosekliojo prievado skaitytuvui vietoj standartinės įvesties naudokite jo biblioteką."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

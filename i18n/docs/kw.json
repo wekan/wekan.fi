@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "An kynsa rewlen a wra keworra esel pan dheu karten yn rol Doing. An nessa a dhilea an esel na pan dhegh an garten dhyworth Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Gorra WEKAN_URL ha WEKAN_API_TOKEN yn dha gerghynnedh. Na with kedhlow omgelmi yn api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Chanj aswonydhyon an bord hag an rol y’n URL. Gwith an JSON a-woles avel card.json gans aswonydher hyns an amkan.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor a dhyght govynnow REST dre WebApp. Karga medhelweyth kres an API kyns kovskrifa an hensyow."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor a dhyght govynnow REST dre WebApp. Karga medhelweyth kres an API kyns kovskrifa an hensyow.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan a dhannvon pub govyn dhe’y API REST y honan gans tokyn an govynner. Rolys an bord ha kummyasyow an rol a vydh yn nerth hwath. APIow diallosegys a dhaskorr HTTP 404.",
+    "Close synced issues in their original tracker.": "Dege an materow kettermynys yn aga system holyas dallethow.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skennya merk RFID rag gwaya an kartennow owth omdhesedha. Ro akont WeKan dihaval dhe’n redyer gans kummyas skrifa war an bordys res hepken.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Gwith niver pub merk avel tekst y’n park RFID. Redyer USB a vyssemp an niver hag a bous Enter. Rag redyer a-droes roes devnydhya y lyverva yn le’n ynworrans skwir."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",

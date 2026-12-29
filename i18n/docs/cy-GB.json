@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Mae’r rheol gyntaf yn ychwanegu aelod pan fydd cerdyn yn mynd i restr Doing. Mae’r ail yn tynnu’r aelod hwnnw pan fydd y cerdyn yn gadael Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Gosodwch WEKAN_URL a WEKAN_API_TOKEN yn eich amgylchedd. Peidiwch â chadw manylion mewngofnodi yn api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Disodlwch ddynodwyr y bwrdd a’r rhestr yn yr URL. Cadwch y JSON isod fel card.json gyda dynodwr y lôn gyrchfan.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Mae Meteor yn trin ceisiadau REST drwy WebApp. Llwythwch feddalwedd ganol yr API cyn cofrestru llwybrau."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Mae Meteor yn trin ceisiadau REST drwy WebApp. Llwythwch feddalwedd ganol yr API cyn cofrestru llwybrau.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "Mae WeKan yn anfon pob cais ymlaen i’w API REST ei hun gyda thocyn y galwr. Mae rolau’r bwrdd a chaniatadau’r rhestr yn dal yn berthnasol. Mae APIau anabl yn dychwelyd HTTP 404.",
+    "Close synced issues in their original tracker.": "Caewch gofnodion wedi’u cydamseru yn eu system olrhain wreiddiol.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Sganiwch dag RFID i symud y cardiau cyfatebol. Rhowch gyfrif WeKan ar wahân i’r darllenydd gyda hawl ysgrifennu ar y byrddau angenrheidiol yn unig.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Cadwch rif pob tag fel testun yn y maes RFID. Mae darllenydd USB yn teipio’r rhif ac yn pwyso Enter. Ar gyfer darllenydd cyfresol defnyddiwch ei lyfrgell yn lle’r mewnbwn safonol."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

@@ -547,7 +547,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "De eerste regel voegt een lid toe wanneer een kaart op de lijst Doing komt. De tweede verwijdert dat lid wanneer de kaart de lijst Doing verlaat.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Stel WEKAN_URL en WEKAN_API_TOKEN in als omgevingsvariabelen. Bewaar geen inloggegevens in api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Vervang de ID’s van het bord en de lijst in de URL. Sla de onderstaande JSON op als card.json met de ID van de doelzwembaan.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor verwerkt REST-verzoeken via WebApp. Laad de middleware van de API voordat je de routes registreert."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor verwerkt REST-verzoeken via WebApp. Laad de middleware van de API voordat je de routes registreert.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan stuurt elk verzoek met het token van de aanvrager door naar de eigen REST-API. Bordrollen en lijstrechten blijven van toepassing. Uitgeschakelde API’s geven HTTP 404 terug.",
+    "Close synced issues in their original tracker.": "Sluit gesynchroniseerde meldingen in het oorspronkelijke volgsysteem.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scan een RFID-tag om de bijbehorende kaarten te verplaatsen. Geef de lezer een eigen WeKan-account met alleen schrijftoegang tot de benodigde borden.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Sla elk tagnummer als tekst op in het veld RFID. Een USB-lezer typt het nummer en drukt op Enter. Gebruik bij een seriële lezer de bijbehorende bibliotheek in plaats van de standaardinvoer."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Verzameling",

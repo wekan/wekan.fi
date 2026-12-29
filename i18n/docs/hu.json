@@ -512,7 +512,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Az első szabály hozzáad egy tagot, amikor a kártya a Doing listára kerül. A második eltávolítja ezt a tagot, amikor a kártya elhagyja a Doing listát.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Állítsa be a WEKAN_URL és a WEKAN_API_TOKEN környezeti változókat. Ne tároljon bejelentkezési adatokat az api.py fájlban.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Cserélje ki a tábla és a lista azonosítóját az URL-ben. Mentse az alábbi JSON-adatokat card.json néven a célsáv azonosítójával.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "A Meteor a WebApp segítségével kezeli a REST-kéréseket. Az útvonalak regisztrálása előtt töltse be az API köztes rétegét."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "A Meteor a WebApp segítségével kezeli a REST-kéréseket. Az útvonalak regisztrálása előtt töltse be az API köztes rétegét.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "A WeKan minden kérést a hívó tokenjével továbbít a saját REST API-jának. A táblaszerepkörök és a listaengedélyek továbbra is érvényesek. A letiltott API-k HTTP 404 választ adnak.",
+    "Close synced issues in their original tracker.": "A szinkronizált hibajegyeket az eredeti hibakövetőben zárja le.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "A megfelelő kártyák áthelyezéséhez olvasson be egy RFID-címkét. Hozzon létre az olvasónak külön WeKan-fiókot, amely csak a szükséges táblákra írhat.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Minden címke számát szövegként tárolja az RFID mezőben. Az USB-olvasó beírja a számot és megnyomja az Enter billentyűt. Soros olvasónál a szabványos bemenet helyett az olvasó saját programkönyvtárát használja."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

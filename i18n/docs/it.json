@@ -552,7 +552,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "La prima regola aggiunge un membro quando una scheda entra nell’elenco Doing. La seconda rimuove quel membro quando la scheda esce da Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Imposta WEKAN_URL e WEKAN_API_TOKEN nell’ambiente. Non salvare le credenziali in api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Sostituisci gli identificativi della bacheca e dell’elenco nell’URL. Salva il JSON seguente come card.json con l’identificativo della corsia di destinazione.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor gestisce le richieste REST tramite WebApp. Carica il middleware dell’API prima di registrare le rotte."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor gestisce le richieste REST tramite WebApp. Carica il middleware dell’API prima di registrare le rotte.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan inoltra ogni richiesta alla propria API REST con il token del chiamante. Restano validi i ruoli della bacheca e i permessi della lista. Le API disattivate restituiscono HTTP 404.",
+    "Close synced issues in their original tracker.": "Chiudi le segnalazioni sincronizzate nel sistema di tracciamento originale.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scansiona un tag RFID per spostare le schede corrispondenti. Assegna al lettore un account WeKan separato con accesso in scrittura solo alle bacheche necessarie.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Salva il numero di ogni tag come testo nel campo RFID. Un lettore USB digita il numero e preme Enter. Per un lettore seriale usa la sua libreria al posto dell’ingresso standard."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Raccolta",

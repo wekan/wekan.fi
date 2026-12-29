@@ -510,7 +510,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "L-ewwel regola żżid membru meta karta tidħol fil-lista Doing. It-tieni tneħħi dak il-membru meta l-karta toħroġ minn Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Issettja WEKAN_URL u WEKAN_API_TOKEN fl-ambjent tiegħek. Taħżinx id-dettalji tad-dħul f’api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Ibdel l-identifikaturi tal-bord u tal-lista fil-URL. Issejvja l-JSON hawn taħt bħala card.json bl-identifikatur tal-korsija tad-destinazzjoni.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor jipproċessa t-talbiet REST permezz ta’ WebApp. Tella’ s-softwer intermedjarju tal-API qabel tirreġistra r-rotot."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor jipproċessa t-talbiet REST permezz ta’ WebApp. Tella’ s-softwer intermedjarju tal-API qabel tirreġistra r-rotot.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan jgħaddi kull talba lill-API REST tiegħu stess bit-token ta’ min jagħmel it-talba. Ir-rwoli tal-bord u l-permessi tal-lista jibqgħu japplikaw. L-APIs diżattivati jirritornaw HTTP 404.",
+    "Close synced issues in their original tracker.": "Agħlaq il-kwistjonijiet sinkronizzati fis-sistema ta’ traċċar oriġinali.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skennja tikketta RFID biex iċċaqlaq il-karti li jaqblu magħha. Agħti lill-qarrej kont WeKan separat b’permess li jikteb biss fuq il-bordijiet meħtieġa.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Aħżen in-numru ta’ kull tikketta bħala test fil-qasam RFID. Qarrej USB jittajpja n-numru u jagħfas Enter. Għal qarrej serjali uża l-librerija tiegħu minflok l-input standard."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",

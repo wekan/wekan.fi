@@ -1,79 +1,100 @@
-# Optional APIs: Trello, Jira, GitHub and Gitea compatible
+# Optional APIs {#optional-apis-trello-jira-github-and-gitea-compatible}
 
-Admin Panel → Settings → Features → **Optional APIs** turns on REST APIs in
-the shape of other trackers' APIs (#4930). An app or script written for Trello,
-Jira, GitHub or Gitea can then use this WeKan as its backend: what it saves is
-stored in WeKan's database, on WeKan boards, and is seen in WeKan like any
-other change.
+**Admin Panel** → **Settings** → **Features** → **Optional APIs** → **Save**
 
-| Tick | Server address for the client | Signs in with |
-| --- | --- | --- |
-| Trello-compatible API | `https://<wekan>/api/compat/trello` (paths `/1/...`) | `?token=<WeKan token>` (`?key=` is ignored), or `Authorization: Bearer` / `OAuth oauth_token="..."` |
-| Jira-compatible API | `https://<wekan>/api/compat/jira` (paths `/rest/api/2/...`) | Basic authentication with the WeKan token as the password (any user name), or `Bearer` |
-| GitHub-compatible API | `https://<wekan>/api/compat/github` | `Authorization: token <WeKan token>` or `Bearer` |
-| Gitea-compatible API | `https://<wekan>/api/compat/gitea/api/v1` | `Authorization: token <WeKan token>`, `Bearer`, or `?token=` |
+REST APIs in the shape of other trackers' APIs, so that their apps and scripts can use this WeKan as their backend: what they save is stored in WeKan, on WeKan boards. Each one is off until ticked here. None has rights of its own: a client signs in with a WeKan API token and can see and change only what that person can see and change in WeKan. All of them need the WeKan REST API to be on (WITH_API=true). The address under each is what a client uses as its server.
 
-The token is a WeKan API token: the `token` from `POST /users/login`, as in the
-[REST API](REST-API.md).
+[REST API](REST-API.md#example-call---as-json) · [#4930](https://github.com/wekan/wekan/issues/4930)
 
-## What they may do: exactly what the person may do
+`POST /users/login` → `token` → `Authorization: Bearer <token>`
 
-**None of these APIs has rights of its own.** Each one is a translator: a
-request in Trello's, Jira's, GitHub's or Gitea's shape becomes the matching
-request to WeKan's own REST API, made with the caller's own token, and WeKan's
-answer is turned into the other tracker's JSON. So:
+| API | URL | Authentication |
+| :--- | :--- | :--- |
+| Trello-compatible API | `https://<wekan>/api/compat/trello/1` | `Bearer` · `?token=<token>` · `Authorization: OAuth oauth_token="<token>"` |
+| Jira-compatible API | `https://<wekan>/api/compat/jira/rest/api/2` | `Bearer` · `Basic base64(username:token)` |
+| GitHub-compatible API | `https://<wekan>/api/compat/github` | `Bearer` · `Authorization: token <token>` |
+| Gitea-compatible API | `https://<wekan>/api/compat/gitea/api/v1` | `Bearer` · `Authorization: token <token>` · `?token=<token>` · `?access_token=<token>` |
 
-- a client sees only the boards its person may see, and writes only where that
-  person may write: board roles, read-only and comment-only members,
-  assigned-only members, list permissions and every other WeKan permission
-  apply unchanged;
-- whatever WeKan's REST API refuses, these APIs refuse;
-- WeKan's REST API must be on (`WITH_API=true`): with it off, every optional API
-  is off too;
-- an API that is not ticked answers 404, as if it did not exist.
+- Trello → **Ignore** → `?key=`
+- Jira → **Username** → `*` · **Password** → `token`
 
-`tests/optionalApis.test.cjs` fails if any file of `server/compatApi/` writes
-to a collection, calls a method, or makes a request anywhere except WeKan's
-own REST API on the loopback address.
+## Permissions {#what-they-may-do-exactly-what-the-person-may-do}
 
-## What maps to what
+WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.
 
-| | Trello | Jira | GitHub, Gitea |
-| --- | --- | --- | --- |
-| Board | board | project (key = the [board key](../Features/Header-Bar/Board-Title/Board-Key.md)) | repository `owner/<board key or id>` |
-| List | list | status; a transition moves the card | the open / closed list |
-| Card | card | issue `KEY-7` | issue `#7`, open or closed as in [Version Control](../Features/Board-Header/Board-Views/Version-Control-View.md) |
-| Labels | labels and `idLabels` | `labels` | labels; a label with a due date is a milestone |
-| Comments | `commentCard` actions | `/issue/{key}/comment` | `/issues/{n}/comments` |
-| Checklists | checklists | - | - |
-| Delete | archives the card (restorable) | archives the issue | - |
+**Roles** → **Read Only** · **Comment only** · **Assigned only**
 
-The endpoints:
+## WeKan · Trello · Jira · GitHub · Gitea {#what-maps-to-what}
 
-- **Trello**: `members/me` and its `boards`; `boards/{id}`, its `lists`,
-  `cards`, `labels` and `members`; `POST boards/{id}/labels`; `lists/{id}/cards`
-  (with `?idBoard=`), `POST lists` and `PUT lists/{id}`; `GET`, `POST`, `PUT` and
-  `DELETE cards/{id}`; `cards/{id}/actions` and `POST
-  cards/{id}/actions/comments`; `POST` and `DELETE cards/{id}/idLabels`;
-  `cards/{id}/checklists` and `POST checklists`.
-- **Jira**: `myself`; `project` and `project/{key}` with its `statuses`;
-  `search` by GET or POST with simple JQL (`project`, `status`, `assignee =
-  currentUser()`, `text ~`, `key`, `AND`, `ORDER BY created|updated|key`);
-  `GET`, `POST`, `PUT` and `DELETE issue/{key}`; `issue/{key}/comment`;
-  `issue/{key}/transitions`. JQL WeKan does not answer is an error, not a
-  different answer.
-- **GitHub and Gitea**: `user`, `user/repos`; `repos/{owner}/{repo}`; its
-  `issues` (with `state`, `labels`, `page`, `per_page`, and `Link` and
-  `X-Total-Count` headers), `POST` an issue, `GET` and `PATCH issues/{n}`
-  (title, body, state, labels), `issues/{n}/comments`, `labels` and
-  `milestones`. A synced issue is closed in its own tracker.
+| WeKan | Trello | Jira | GitHub / Gitea |
+| :--- | :--- | :--- | :--- |
+| Board | `board` | **Project** · [Board key](../Features/Header-Bar/Board-Title/Board-Key.md) | **Repository** · `owner/{boardKey}` · `owner/{boardId}` |
+| List | `list` | **Status** · `transitions` | **Open** / **Closed** |
+| Card | `card` | `issue KEY-7` | `issue #7` · [Version Control](../Features/Board-Header/Board-Views/Version-Control-View.md) |
+| Labels | `labels` · `idLabels` | `labels` | `labels` + **Due date** → `milestones` |
+| Comments | `commentCard` | `/issue/{key}/comment` | `/issues/{n}/comments` |
+| Checklists | `checklists` | — | — |
+| Delete | **Archive** → **Restore** | Archive | — |
+
+### Trello-compatible API
+
+Apps and scripts written for Trello's REST API (for example Trellinator) work with WeKan: boards, lists, cards, labels, members, comments and checklists. The Trello token is a WeKan API token. Deleting a card archives it in WeKan.
+
+| HTTP Method | URL |
+| :--- | :--- |
+| `GET` | `members/me` · `members/me/boards` · `boards/{id}` |
+| `GET` | `boards/{id}/lists` · `boards/{id}/cards` · `boards/{id}/labels` · `boards/{id}/members` |
+| `POST` | `boards/{id}/labels` · `lists` · `cards` · `checklists` |
+| `GET` | `lists/{id}/cards?idBoard={boardId}` |
+| `PUT` | `lists/{id}` |
+| `GET` · `PUT` · `DELETE` | `cards/{id}` |
+| `GET` | `cards/{id}/actions` · `cards/{id}/checklists` |
+| `POST` | `cards/{id}/actions/comments` · `cards/{id}/idLabels` |
+| `DELETE` | `cards/{id}/idLabels/{labelId}` |
+
+### Jira-compatible API
+
+Clients of Jira's REST API v2 work with WeKan: a project is a board (its key is the board key), an issue is a card (DEV-7), a status is a list, and a transition moves the card. Search takes simple JQL: project, status, assignee = currentUser(), text and ORDER BY. Sign in with a WeKan API token as the password. Deleting an issue archives it.
+
+| HTTP Method | URL |
+| :--- | :--- |
+| `GET` | `myself` · `project` · `project/{key}` · `project/{key}/statuses` |
+| `GET` · `POST` | `search` · `issue/{key}/comment` · `issue/{key}/transitions` |
+| `POST` | `issue` |
+| `GET` · `PUT` · `DELETE` | `issue/{key}` |
+
+**Search** · JQL → `project`, `status`, `assignee = currentUser()`, `text ~`, `key`, `AND`, `ORDER BY created|updated|key`
+
+**Error** · JQL → `HTTP 400`
+
+### GitHub-compatible API
+
+Clients of GitHub's REST API for issues work with WeKan: a repository is a board, an issue is a card, with labels, milestones (labels with a due date), comments, and open or closed as in Board View / Version Control. The token is a WeKan API token.
+
+### Gitea-compatible API
+
+Clients of Gitea's and Forgejo's REST API for issues work with WeKan, the same way as the GitHub-compatible API: a repository is a board and an issue is a card. The token is a WeKan API token.
+
+### GitHub / Gitea
+
+Close synced issues in their original tracker.
+
+| HTTP Method | URL | Parameters |
+| :--- | :--- | :--- |
+| `GET` | `user` · `user/repos` · `repos/{owner}/{repo}` | — |
+| `GET` | `repos/{owner}/{repo}/issues` | `state`, `labels`, `page`, `per_page` → `Link`, `X-Total-Count` |
+| `POST` | `repos/{owner}/{repo}/issues` | — |
+| `GET` · `PATCH` | `repos/{owner}/{repo}/issues/{n}` | `PATCH` → `title`, `body`, `state`, `labels` |
+| `GET` · `POST` | `repos/{owner}/{repo}/issues/{n}/comments` | — |
+| `GET` | `repos/{owner}/{repo}/labels` · `repos/{owner}/{repo}/milestones` | — |
 
 ## Files
 
-| File | |
-| --- | --- |
-| `models/lib/optionalApis.js` | The catalog, the switch and each client's way of sending the token |
-| `models/lib/trelloCompatApi.js`, `jiraCompatApi.js`, `githubCompatApi.js` | The shapes, both ways. No Meteor code |
-| `server/compatApi/core.js` | The switch, and the calls to WeKan's REST API as the caller |
-| `server/compatApi/trello.js`, `jira.js`, `githubLike.js` | The routes |
-| `tests/optionalApis.test.cjs`, `server/lib/tests/compatApi.tests.js` | The tests; the second over real HTTP |
+| File | Description |
+| :--- | :--- |
+| `models/lib/optionalApis.js` | **Settings** · **Authentication** |
+| `models/lib/trelloCompatApi.js`, `jiraCompatApi.js`, `githubCompatApi.js` | `JSON` ↔ `WeKan` |
+| `server/compatApi/core.js` | **Permissions** · `127.0.0.1` → `REST API` |
+| `server/compatApi/trello.js`, `jira.js`, `githubLike.js` | URL |
+| `tests/optionalApis.test.cjs` | **Tests** · `server/compatApi/` → `127.0.0.1` |
+| `server/lib/tests/compatApi.tests.js` | **Tests** · HTTP |

@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Esimene reegel lisab liikme, kui kaart liigub loendisse Doing. Teine eemaldab selle liikme, kui kaart lahkub loendist Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Määra oma keskkonnas WEKAN_URL ja WEKAN_API_TOKEN. Ära salvesta sisselogimisandmeid faili api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Asenda URL-is tahvli ja loendi ID-d. Salvesta allolev JSON koos sihtraja ID-ga faili card.json.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor töötleb REST-päringuid WebAppi kaudu. Laadi API vahevara enne marsruutide registreerimist."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor töötleb REST-päringuid WebAppi kaudu. Laadi API vahevara enne marsruutide registreerimist.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan edastab iga päringu oma REST API-le koos kutsuja pääsutõendiga. Tahvli rollid ja loendi õigused kehtivad endiselt. Keelatud API-d tagastavad HTTP 404.",
+    "Close synced issues in their original tracker.": "Sulge sünkroonitud ülesanded nende algses jälgimissüsteemis.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Vastavate kaartide teisaldamiseks skanni RFID-märgist. Loo lugejale eraldi WeKani konto, millel on kirjutusõigus ainult vajalikel tahvlitel.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Salvesta iga märgise number tekstina väljale RFID. USB-lugeja sisestab numbri ja vajutab klahvi Enter. Jadapordiga lugeja puhul kasuta standardsisendi asemel lugeja teeki."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

@@ -512,7 +512,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Rregulli i parë shton një anëtar kur një kartë hyn në listën Doing. I dyti heq atë anëtar kur karta del nga lista Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Vendosni WEKAN_URL dhe WEKAN_API_TOKEN në mjedisin tuaj. Mos ruani të dhënat e hyrjes në api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Zëvendësoni identifikuesit e tabelës dhe të listës në URL. Ruani JSON më poshtë si card.json me identifikuesin e korsisë së destinacionit.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor trajton kërkesat REST përmes WebApp. Ngarkoni shtresën ndërmjetëse të API-së para se të regjistroni rrugët."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor trajton kërkesat REST përmes WebApp. Ngarkoni shtresën ndërmjetëse të API-së para se të regjistroni rrugët.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan përcjell çdo kërkesë tek API-ja e vet REST me kodin e kërkuesit. Rolet e tabelës dhe lejet e listës mbeten në fuqi. API-të e çaktivizuara kthejnë HTTP 404.",
+    "Close synced issues in their original tracker.": "Mbyllni çështjet e sinkronizuara në sistemin fillestar të ndjekjes.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skanoni një etiketë RFID për të lëvizur kartat përkatëse. Jepini lexuesit një llogari të veçantë WeKan me leje shkrimi vetëm në tabelat e nevojshme.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Ruajeni numrin e çdo etikete si tekst në fushën RFID. Një lexues USB shtyp numrin dhe pastaj Enter. Për një lexues serial përdorni bibliotekën e tij në vend të hyrjes standarde."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Koleksioni",

@@ -510,7 +510,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Déi éischt Reegel setzt e Member dobäi, wann eng Kaart op d’Lëscht Doing kënnt. Déi zweet hëlt dee Member ewech, wann d’Kaart d’Lëscht Doing verléisst.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Setzt WEKAN_URL an WEKAN_API_TOKEN an Ärem Ëmfeld. Späichert keng Umeldungsdaten an api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Ersetzt d’IDe vum Tableau a vun der Lëscht an der URL. Späichert de JSON hei drënner als card.json mat der ID vun der Zilspuer.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor verschafft REST-Ufroen iwwer WebApp. Luet d’Middleware vun der API, ier Dir d’Route registréiert."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor verschafft REST-Ufroen iwwer WebApp. Luet d’Middleware vun der API, ier Dir d’Route registréiert.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan leet all Ufro mam Token vum Ufroende weider un seng eege REST-API. D’Rollen um Tableau an d’Lëschterechter gëlle weider. Desaktivéiert APIe ginn HTTP 404 zeréck.",
+    "Close synced issues in their original tracker.": "Maach synchroniséiert Meldungen am urspréngleche System zou.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scann en RFID-Tag fir déi passend Kaarten ze verréckelen. Gëff dem Lieser en eegene WeKan-Kont mat Schreifrecht nëmmen op den néidegen Tableauen.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Späicher d’Nummer vun all Tag als Text am Feld RFID. En USB-Lieser tippt d’Nummer an an dréckt op Enter. Benotz bei engem serielle Lieser seng Bibliothéik amplaz vun der Standardagab."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

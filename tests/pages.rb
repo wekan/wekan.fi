@@ -215,6 +215,14 @@ abort "Outdated Python setup" unless commands.include?("python -m pip install re
 abort "Missing card example" unless commands.include?("python api.py request POST /api/boards/BOARDID/lists/LISTID/cards --json-file card.json")
 abort "Missing swimlane ID" unless commands.include?('"swimlaneId": "SWIMLANEID"')
 
+rfid = Nokogiri::HTML5(File.read("_site/docs/API/RFID/index.html"))
+reader = rfid.css("article pre code").map(&:text).join
+['os.environ["WEKAN_API_TOKEN"]', 'quote(tag, safe="")', 'if not etag:', '"If-Match": etag'].each do |part|
+  abort "Missing RFID example step #{part}" unless reader.include?(part)
+end
+optional = Nokogiri::HTML5(File.read("_site/docs/API/Optional-APIs/index.html"))
+abort "Missing Trello label removal path" unless optional.css("article code").any? { |el| el.text.include?("cards/{id}/idLabels/{labelId}") }
+
 rules = Nokogiri::HTML5(File.read("_site/docs/API/Rules/index.html"))
 trigger_rows = rules.css("#trigger-activitytype-values + table tbody tr")
 abort "Expected 25 activity triggers" unless trigger_rows.size == 25

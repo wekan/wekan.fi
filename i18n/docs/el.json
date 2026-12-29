@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ο πρώτος κανόνας προσθέτει ένα μέλος όταν μια κάρτα μπαίνει στη λίστα Doing. Ο δεύτερος αφαιρεί αυτό το μέλος όταν η κάρτα βγαίνει από τη λίστα Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Ορίστε τις μεταβλητές WEKAN_URL και WEKAN_API_TOKEN στο περιβάλλον σας. Μην αποθηκεύετε διαπιστευτήρια στο api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Αντικαταστήστε τα αναγνωριστικά του πίνακα και της λίστας στο URL. Αποθηκεύστε το παρακάτω JSON ως card.json με το αναγνωριστικό της λωρίδας προορισμού.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Το Meteor χειρίζεται αιτήματα REST μέσω του WebApp. Φορτώστε το ενδιάμεσο λογισμικό του API πριν καταχωρίσετε τις διαδρομές."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Το Meteor χειρίζεται αιτήματα REST μέσω του WebApp. Φορτώστε το ενδιάμεσο λογισμικό του API πριν καταχωρίσετε τις διαδρομές.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "Το WeKan προωθεί κάθε αίτημα στο δικό του REST API με το διακριτικό του καλούντος. Οι ρόλοι του πίνακα και τα δικαιώματα της λίστας εξακολουθούν να ισχύουν. Τα απενεργοποιημένα API επιστρέφουν HTTP 404.",
+    "Close synced issues in their original tracker.": "Κλείστε τα συγχρονισμένα ζητήματα στο αρχικό σύστημα παρακολούθησης.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Σαρώστε μια ετικέτα RFID για να μετακινήσετε τις αντίστοιχες κάρτες. Δώστε στη συσκευή ανάγνωσης ξεχωριστό λογαριασμό WeKan με δικαίωμα εγγραφής μόνο στους απαραίτητους πίνακες.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Αποθηκεύστε τον αριθμό κάθε ετικέτας ως κείμενο στο πεδίο RFID. Η συσκευή USB πληκτρολογεί τον αριθμό και πατά Enter. Για σειριακή συσκευή χρησιμοποιήστε τη βιβλιοθήκη της αντί για την τυπική είσοδο."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

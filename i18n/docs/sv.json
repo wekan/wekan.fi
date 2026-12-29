@@ -837,7 +837,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Den första regeln lägger till en medlem när ett kort flyttas till listan Doing. Den andra tar bort samma medlem när kortet flyttas från Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Ange miljövariablerna WEKAN_URL och WEKAN_API_TOKEN. Spara inga inloggningsuppgifter i api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Byt ut tavlans och listans ID:n i URL:en. Spara följande JSON som card.json med målbanans ID.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor hanterar REST-anrop via WebApp. Läs in API:ets mellanprogram innan du registrerar rutterna."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor hanterar REST-anrop via WebApp. Läs in API:ets mellanprogram innan du registrerar rutterna.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan vidarebefordrar varje begäran till sitt eget REST-API med anroparens token. Tavlans roller och listans behörigheter gäller fortfarande. Inaktiverade API:er returnerar HTTP 404.",
+    "Close synced issues in their original tracker.": "Stäng synkroniserade ärenden i det ursprungliga ärendehanteringssystemet.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skanna en RFID-tagg för att flytta motsvarande kort. Ge läsaren ett eget WeKan-konto med skrivbehörighet endast på de tavlor den behöver.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Spara varje taggnummer som text i RFID-fältet. En USB-läsare skriver numret och trycker på Enter. Använd en seriell läsares eget bibliotek i stället för standardindata."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prvé pravidlo pridá člena, keď sa karta presunie do zoznamu Doing. Druhé odstráni tohto člena, keď karta opustí zoznam Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Nastavte premenné prostredia WEKAN_URL a WEKAN_API_TOKEN. Prihlasovacie údaje neukladajte do api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "V URL nahraďte identifikátory nástenky a zoznamu. Nasledujúci JSON uložte ako card.json s identifikátorom cieľovej dráhy.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor spracúva požiadavky REST cez WebApp. Pred registráciou ciest načítajte sprostredkujúcu vrstvu API."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor spracúva požiadavky REST cez WebApp. Pred registráciou ciest načítajte sprostredkujúcu vrstvu API.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan prepošle každú požiadavku vlastnému REST API s tokenom volajúceho. Roly na tabuli a oprávnenia zoznamu naďalej platia. Vypnuté rozhrania API vracajú HTTP 404.",
+    "Close synced issues in their original tracker.": "Synchronizované hlásenia zatvorte v pôvodnom systéme sledovania.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Načítaním štítka RFID presuniete príslušné karty. Vytvorte pre čítačku samostatný účet WeKan s právom zápisu iba na potrebné tabule.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Číslo každého štítka uložte ako text do poľa RFID. Čítačka USB zadá číslo a stlačí Enter. Pri čítačke so sériovým portom použite namiesto štandardného vstupu jej knižnicu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcia",

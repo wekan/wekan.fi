@@ -509,7 +509,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "L’emprima regla agiunta in commember cura ch’ina carta arriva en la glista Doing. La segunda allontanescha quel commember cura che la carta banduna Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Defini WEKAN_URL e WEKAN_API_TOKEN en Voss ambient. Na memorisai betg las datas d’annunzia en api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Remplazzai ils identificaturs da la tabella e da la glista en l’URL. Memorisai il JSON sutvart sco card.json cun l’identificatur dal vial da destinaziun.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor elavura las dumondas REST cun WebApp. Chargiai il program intermediar da l’API avant da registrar las rutas."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor elavura las dumondas REST cun WebApp. Chargiai il program intermediar da l’API avant da registrar las rutas.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan transmetta mintga dumonda a sia atgna API REST cun il token dal petent. Las rollas da la tavla e las autorisaziuns da la glista valan vinavant. Las API deactivadas returnan HTTP 404.",
+    "Close synced issues in their original tracker.": "Serra ils problems sincronisads en lur sistem da persecuziun original.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scannescha in’etichetta RFID per spustar las cartas correspundentas. Dà al lectur in agen conto WeKan cun dretg da scriver mo sin las tavlas necessarias.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Memorisescha il numer da mintga etichetta sco text en il champ RFID. In lectur USB endatescha il numer e smatga Enter. Per in lectur serial dovra sia biblioteca empè da l’endataziun da standard."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collecziun",

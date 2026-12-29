@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Cuireann an chéad riail ball leis an gcárta nuair a théann sé isteach sa liosta Doing. Baineann an dara riail an ball sin den chárta nuair a fhágann sé Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Socraigh WEKAN_URL agus WEKAN_API_TOKEN i do thimpeallacht. Ná stóráil sonraí logála isteach in api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Cuir aitheantóirí an bhoird agus an liosta san URL in áit na samplaí. Sábháil an JSON thíos mar card.json le haitheantóir an sprioclána.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Láimhseálann Meteor iarratais REST trí WebApp. Lódáil meánearraí an API sula gcláraíonn tú na bealaí."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Láimhseálann Meteor iarratais REST trí WebApp. Lódáil meánearraí an API sula gcláraíonn tú na bealaí.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "Seolann WeKan gach iarratas chuig a API REST féin le comhartha an iarrthóra. Tá róil an chláir agus ceadanna an liosta fós i bhfeidhm. Tugann APIanna díchumasaithe HTTP 404 ar ais.",
+    "Close synced issues in their original tracker.": "Dún fadhbanna sioncronaithe sa chóras rianaithe bunaidh.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scan clib RFID chun na cártaí meaitseála a bhogadh. Tabhair cuntas WeKan ar leith don léitheoir le cead scríofa ar na cláir riachtanacha amháin.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Stóráil uimhir gach clibe mar théacs sa réimse RFID. Clóscríobhann léitheoir USB an uimhir agus brúnn sé Enter. I gcás léitheora shrathaigh bain úsáid as a leabharlann in ionad an ionchuir chaighdeánaigh."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bailiúchán",

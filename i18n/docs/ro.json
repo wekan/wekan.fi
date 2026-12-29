@@ -510,7 +510,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prima regulă adaugă un membru când un card intră în lista Doing. A doua elimină acel membru când cardul părăsește lista Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Setați variabilele de mediu WEKAN_URL și WEKAN_API_TOKEN. Nu salvați datele de autentificare în api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Înlocuiți identificatorii panoului și listei din URL. Salvați conținutul JSON de mai jos în card.json cu identificatorul culoarului de destinație.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor procesează cererile REST prin WebApp. Încărcați stratul intermediar al API înainte de înregistrarea rutelor."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor procesează cererile REST prin WebApp. Încărcați stratul intermediar al API înainte de înregistrarea rutelor.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan transmite fiecare cerere către propriul API REST cu jetonul solicitantului. Rolurile de pe panou și permisiunile listei se aplică în continuare. API-urile dezactivate returnează HTTP 404.",
+    "Close synced issues in their original tracker.": "Închideți problemele sincronizate în sistemul de urmărire inițial.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scanați o etichetă RFID pentru a muta cardurile corespunzătoare. Creați pentru cititor un cont WeKan separat cu drept de scriere doar pe panourile necesare.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Salvați numărul fiecărei etichete ca text în câmpul RFID. Un cititor USB tastează numărul și apasă Enter. Pentru un cititor serial folosiți biblioteca acestuia în locul intrării standard."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

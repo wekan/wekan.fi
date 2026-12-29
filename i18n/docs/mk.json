@@ -511,7 +511,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Првото правило додава член кога картичка влегува во списокот Doing. Второто го отстранува тој член кога картичката го напушта списокот Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Поставете ги WEKAN_URL и WEKAN_API_TOKEN во вашата околина. Не чувајте податоци за најава во api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Заменете ги идентификаторите на таблата и списокот во URL-адресата. Зачувајте го следниот JSON како card.json со идентификаторот на целната лента.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor ги обработува барањата REST преку WebApp. Вчитајте го посредничкиот софтвер на API пред да ги регистрирате патеките."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor ги обработува барањата REST преку WebApp. Вчитајте го посредничкиот софтвер на API пред да ги регистрирате патеките.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan го препраќа секое барање до сопствениот REST API со токенот на повикувачот. Улогите на таблата и дозволите на списокот сè уште важат. Исклучените API враќаат HTTP 404.",
+    "Close synced issues in their original tracker.": "Затворете ги синхронизираните пријави во изворниот систем за следење.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Скенирајте RFID ознака за да ги преместите соодветните картички. Дајте му на читачот посебна сметка на WeKan со право на запишување само на потребните табли.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Зачувајте го бројот на секоја ознака како текст во полето RFID. USB читачот го внесува бројот и притиска Enter. За сериски читач користете ја неговата библиотека наместо стандардниот влез."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Збирка",

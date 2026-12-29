@@ -510,7 +510,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Fyrra reglan leggur ein lim afturat, tá ið eitt kort verður flutt til Doing. Seinna reglan tekur limin burtur, tá ið kortið verður flutt úr Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Áset WEKAN_URL og WEKAN_API_TOKEN í umhvørvinum. Goym ikki innritingarupplýsingar í api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Skift samleikarnar hjá talvuni og listanum í URL-adressuni. Goym JSON niðanfyri sum card.json við samleikanum hjá móttøkubreytini.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor viðger REST-fyrispurningar um WebApp. Les millumritið hjá API inn, áðrenn tú skrásetur ruturnar."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor viðger REST-fyrispurningar um WebApp. Les millumritið hjá API inn, áðrenn tú skrásetur ruturnar.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan sendir hvønn fyrispurning víðari til sítt egna REST API við tekninum hjá tí, sum spyr. Leiklutir á talvuni og rættindi á listanum galda framvegis. Óvirkin API svara við HTTP 404.",
+    "Close synced issues in their original tracker.": "Lat samstillað mál aftur í upprunaligu skipanini.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Les eitt RFID-merki fyri at flyta samsvarandi kort. Gev lesaranum eina serstaka WeKan-kontu við skrivirætti bert á neyðugu talvunum.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Goym nummarið á hvørjum merki sum tekst í RFID-teiginum. Ein USB-lesari skrivar nummarið og trýstir á Enter. Brúka savnið hjá einum seriellum lesara í staðin fyri vanliga inntakið."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

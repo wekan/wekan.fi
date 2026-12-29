@@ -510,7 +510,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "La primièra règla apond un membre quand una carta dintra dins la lista Doing. La segonda tira aquel membre quand la carta quita Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Definissètz WEKAN_URL e WEKAN_API_TOKEN dins vòstre environament. Enregistratz pas vòstres identificants dins api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Remplaçatz los identificants del tablèu e de la lista dins l’URL. Enregistratz lo JSON çaijós dins card.json amb l’identificant del corredor de destinacion.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor tracta las requèstas REST amb WebApp. Cargatz lo logicial intermediari de l’API abans d’enregistrar las rotas."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor tracta las requèstas REST amb WebApp. Cargatz lo logicial intermediari de l’API abans d’enregistrar las rotas.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan transmet cada requèsta a son API REST amb lo geton de l’apelant. Los ròtles del tablèu e las autorizacions de la lista demòran valables. Las API desactivadas tornan HTTP 404.",
+    "Close synced issues in their original tracker.": "Tampatz los incidents sincronizats dins lor sistèma de seguiment d’origina.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Escanatz una etiqueta RFID per desplaçar las cartas correspondentas. Donatz al lector un compte WeKan separat amb drech d’escritura sonque suls tablèus necessaris.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Enregistratz lo numèro de cada etiqueta coma tèxte dins lo camp RFID. Un lector USB pica lo numèro e quicha sus Enter. Per un lector de pòrt seria utilizatz sa bibliotèca al luòc de l’entrada estandarda."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colleccion",

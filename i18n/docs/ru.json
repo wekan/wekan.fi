@@ -555,7 +555,11 @@
     "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Первое правило добавляет участника в карточку, когда она попадает в список Doing. Второе удаляет этого участника из карточки, когда она покидает список Doing.",
     "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Задайте переменные окружения WEKAN_URL и WEKAN_API_TOKEN. Не храните учётные данные в api.py.",
     "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Замените идентификаторы доски и списка в URL. Укажите в приведённом ниже JSON идентификатор целевой дорожки и сохраните файл как card.json.",
-    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor обрабатывает запросы REST через WebApp. Загрузите промежуточный обработчик API до регистрации маршрутов."
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor обрабатывает запросы REST через WebApp. Загрузите промежуточный обработчик API до регистрации маршрутов.",
+    "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan передаёт каждый запрос своему REST API с токеном отправителя. Роли на доске и права доступа к списку по-прежнему действуют. Отключённые API возвращают HTTP 404.",
+    "Close synced issues in their original tracker.": "Закрывайте синхронизированные задачи в исходной системе отслеживания.",
+    "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Отсканируйте метку RFID, чтобы переместить соответствующие карточки. Создайте для считывателя отдельную учётную запись WeKan с правом записи только на нужных досках.",
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Сохраните номер каждой метки как текст в поле RFID. USB-считыватель вводит номер и нажимает Enter. Для считывателя с последовательным портом используйте его библиотеку вместо стандартного ввода."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",
