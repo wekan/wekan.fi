@@ -481,7 +481,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Norėdami pakeisti vieną reikšmę, naudokite POST. Jei laukas nepriskirtas kortelei, serveris grąžina HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Atnaujinant kortelę su PUT pakeičiamas visas customFields masyvas. Įtraukite visus įrašus, kuriuos norite išsaugoti.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE pašalina paskyrą. Norėdami laikinai užblokuoti prieigą, išjunkite kito naudotojo prisijungimą.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Šalinant savo paskyrą grąžinama HTTP 403, jei tai draudžiama arba esate paskutinis administratorius. Jei naudotojo ID nežinomas, grąžinama HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Šalinant savo paskyrą grąžinama HTTP 403, jei tai draudžiama arba esate paskutinis administratorius. Jei naudotojo ID nežinomas, grąžinama HTTP 404.",
+    "Attachments over the REST API": "Priedai per REST API",
+    "Upload a file to a card": "Įkelti failą į kortelę",
+    "Download a card's file": "Atsisiųsti failą iš kortelės",
+    "Upload a board background": "Įkelti lentos foną",
+    "Download a board background": "Atsisiųsti lentos foną",
+    "From a script": "Naudojant scenarijų",
+    "Board administrators and global administrators can change the background.": "Lentos administratoriai ir visuotiniai administratoriai gali keisti foną."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

@@ -479,7 +479,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Benotzt POST fir een eenzege Wäert ze änneren. Wann d’Feld net mat der Kaart verbonnen ass, liwwert de Server HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Eng Aktualiséierung vun der Kaart mat PUT ersetzt de ganzen Array customFields. Huelt all Entrée mat, déi Dir behale wëllt.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE läscht de Kont. Fir den Zougang zäitweileg ze spären, deaktivéiert d’Umeldung fir deen anere Benotzer.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Wann Dir Ären eegene Kont läsche wëllt, kritt Dir HTTP 403, wann dat ausgeschalt ass oder Dir de leschten Administrateur sidd. Eng onbekannt Benotzer-ID liwwert HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Wann Dir Ären eegene Kont läsche wëllt, kritt Dir HTTP 403, wann dat ausgeschalt ass oder Dir de leschten Administrateur sidd. Eng onbekannt Benotzer-ID liwwert HTTP 404.",
+    "Attachments over the REST API": "Unhäng iwwer d’REST-API",
+    "Upload a file to a card": "E Fichier op eng Kaart eroplueden",
+    "Download a card's file": "E Fichier vun enger Kaart eroflueden",
+    "Upload a board background": "En Hannergrond fir en Tableau eroplueden",
+    "Download a board background": "Den Hannergrond vun engem Tableau eroflueden",
+    "From a script": "Aus engem Skript",
+    "Board administrators and global administrators can change the background.": "D’Administrateure vum Tableau an déi global Administrateure kënnen den Hannergrond änneren."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

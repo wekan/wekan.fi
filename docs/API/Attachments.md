@@ -11,7 +11,7 @@ REST API in two forms:
   existing scripts and small files; the whole file and its base64 copy are held
   in memory on both ends.
 
-Every request needs a login token: `Authorization: Bearer TOKEN`.
+**Requires Auth** → `Authorization: Bearer TOKEN`.
 
 ## Upload a file to a card
 
@@ -47,14 +47,17 @@ With `raw=1` the answer is the file itself, served as a download (it cannot
 run in WeKan's origin). Without it the answer is JSON with `base64Data`. Board
 members may download; the API download limit applies to both.
 
-## Board background
+## Upload a board background {#board-background}
 
-The same two forms, board admins only for upload:
+Board administrators and global administrators can change the background.
 
 - `POST /api/attachment/upload-background?boardId=B&fileName=bg.png` with the
   image as the body (or the JSON `{ boardId, fileData, fileName, fileType }`)
   stores it and makes it the board's background.
-- `GET /api/attachment/download-background/BOARD_ID?raw=1` downloads it.
+
+## Download a board background
+
+`GET /api/attachment/download-background/BOARD_ID?raw=1`
 
 ## From a script
 

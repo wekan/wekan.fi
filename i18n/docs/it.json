@@ -521,7 +521,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Per cambiare un solo valore, usa POST. Se il campo non è associato alla scheda, il server restituisce HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "L’aggiornamento di una scheda con PUT sostituisce l’intero array customFields. Includi tutte le voci che vuoi conservare.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE elimina l’account. Per bloccare temporaneamente l’accesso, disabilita l’accesso dell’altro utente.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "L’eliminazione del proprio account restituisce HTTP 403 se l’opzione è disabilitata o se sei l’ultimo amministratore. Un ID utente sconosciuto restituisce HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "L’eliminazione del proprio account restituisce HTTP 403 se l’opzione è disabilitata o se sei l’ultimo amministratore. Un ID utente sconosciuto restituisce HTTP 404.",
+    "Attachments over the REST API": "Allegati tramite l’API REST",
+    "Upload a file to a card": "Caricare un file su una scheda",
+    "Download a card's file": "Scaricare un file da una scheda",
+    "Upload a board background": "Caricare lo sfondo di una bacheca",
+    "Download a board background": "Scaricare lo sfondo di una bacheca",
+    "From a script": "Da uno script",
+    "Board administrators and global administrators can change the background.": "Gli amministratori della bacheca e gli amministratori globali possono modificare lo sfondo."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Raccolta",

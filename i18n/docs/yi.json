@@ -480,7 +480,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "כּדי צו ענדערן איין ווערט, ניצט POST. אויב דאָס פֿעלד איז נישט פֿאַרבונדן מיטן קאַרטל, גיט דער סערווער צוריק HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "בײַם דערהײַנטיקן אַ קאַרטל מיט PUT ווערט די גאַנצע ריי customFields פֿאַרביטן. נעמט אַרײַן אַלע איינטראָגן וואָס איר ווילט האַלטן.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE מעקט אויס דעם קאָנטאָ. כּדי צו פֿאַרשפּאַרן דעם צוטריט צײַטווײַליק, שאַלט אויס דאָס אַרײַנשרײַבן פֿאַרן אַנדערן באַניצער.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "אויסמעקן דעם אייגענעם קאָנטאָ גיט צוריק HTTP 403 אויב מע טאָר דאָס נישט טאָן אָדער אויב איר זענט דער לעצטער אַדמיניסטראַטאָר. אַן אומבאַקאַנטער באַניצער־אידענטיפֿיקאַטאָר גיט צוריק HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "אויסמעקן דעם אייגענעם קאָנטאָ גיט צוריק HTTP 403 אויב מע טאָר דאָס נישט טאָן אָדער אויב איר זענט דער לעצטער אַדמיניסטראַטאָר. אַן אומבאַקאַנטער באַניצער־אידענטיפֿיקאַטאָר גיט צוריק HTTP 404.",
+    "Attachments over the REST API": "בײַלאַגעס דורך דער REST API",
+    "Upload a file to a card": "אַרויפֿלאָדן אַ טעקע אויף אַ קאַרטל",
+    "Download a card's file": "אַראָפּלאָדן אַ טעקע פֿון אַ קאַרטל",
+    "Upload a board background": "אַרויפֿלאָדן אַ הינטערגרונט פֿאַר אַ ברעט",
+    "Download a board background": "אַראָפּלאָדן דעם הינטערגרונט פֿון אַ ברעט",
+    "From a script": "פֿון אַ סקריפּט",
+    "Board administrators and global administrators can change the background.": "די פֿאַרוואַלטער פֿונעם ברעט און די אַלגעמיינע פֿאַרוואַלטער קענען ענדערן דעם הינטערגרונט."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "זאַמלונג",

@@ -480,7 +480,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Pe cagnà nu valore sulo, usa POST. Si ’o campo nun è attaccato â scheda, ’o server torna HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "L’aggiornamento d’ ’a scheda cu PUT cagna tutt’ ’o vettore customFields. Miette tutt’ ’e vvoce ca vuó tené.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE scancella ’o cunto. Pe bluccà ll’accesso pe nu poco ’e tiempo, disattiva ’a trasuta ’e ll’ato utente.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Si scancielle ’o cunto tujo, torna HTTP 403 si chesta cosa nun è permessa o si’ ll’urdemo amministratore. N’ID utente scunusciuto torna HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Si scancielle ’o cunto tujo, torna HTTP 403 si chesta cosa nun è permessa o si’ ll’urdemo amministratore. N’ID utente scunusciuto torna HTTP 404.",
+    "Attachments over the REST API": "Allegate cu ll’API REST",
+    "Upload a file to a card": "Carrecà nu file ncopp’a na scheda",
+    "Download a card's file": "Scarrecà nu file ’a na scheda",
+    "Upload a board background": "Carrecà nu funnale d’a lavagna",
+    "Download a board background": "Scarrecà nu funnale d’a lavagna",
+    "From a script": "’A nu script",
+    "Board administrators and global administrators can change the background.": "Ll’amministrature d’a lavagna e ll’amministrature globale ponno cagnà ’o funnale."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

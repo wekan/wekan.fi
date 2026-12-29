@@ -478,7 +478,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Бер кыйммәтне үзгәртү өчен POST кулланыгыз. Кыр карточкага беркетелмәгән булса, сервер HTTP 409 кайтара.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Карточканы PUT белән яңарту бөтен customFields массивын алыштыра. Саклап калырга теләгән барлык язмаларны кертегез.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE хисап язмасын бетерә. Керүне вакытлыча тыю өчен икенче кулланучының системага керүен сүндерегез.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Үз хисап язмагызны бетерү тыелса яки сез соңгы администратор булсагыз, аны бетерү соравы HTTP 403 кайтара. Билгесез кулланучы идентификаторы HTTP 404 кайтара."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Үз хисап язмагызны бетерү тыелса яки сез соңгы администратор булсагыз, аны бетерү соравы HTTP 403 кайтара. Билгесез кулланучы идентификаторы HTTP 404 кайтара.",
+    "Attachments over the REST API": "REST API аша кушымталар",
+    "Upload a file to a card": "Карточкага файл йөкләү",
+    "Download a card's file": "Карточкадан файлны йөкләп алу",
+    "Upload a board background": "Такта фонын йөкләү",
+    "Download a board background": "Такта фонын йөкләп алу",
+    "From a script": "Скрипт аша",
+    "Board administrators and global administrators can change the background.": "Такта администраторлары һәм глобаль администраторлар фонны үзгәртә ала."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

@@ -480,7 +480,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Rag chanjya unn dalvosogeth, usya POST. Mars nag yw an park kelmys dhe’n garten, an servyer a dhelivr HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Nowedhi karten gans PUT a gemmer le an aray customFields dien. Gor yn-mysk pub enskrifans a vynnyth gwitha.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE a dhilea an akont. Rag lettya hedhas dres termyn berr, diallosega omgelmi an usyor aral.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Dilea dha akont dha honan a dhelivr HTTP 403 mars yw diallosek po mars os ta an menystror diwettha. ID usyor ankoth a dhelivr HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Dilea dha akont dha honan a dhelivr HTTP 403 mars yw diallosek po mars os ta an menystror diwettha. ID usyor ankoth a dhelivr HTTP 404.",
+    "Attachments over the REST API": "Stagow dre an API REST",
+    "Upload a file to a card": "Ughkarga restren dhe garten",
+    "Download a card's file": "Iskarga restren dhyworth karten",
+    "Upload a board background": "Ughkarga kilva bord",
+    "Download a board background": "Iskarga kilva bord",
+    "From a script": "Dhyworth skript",
+    "Board administrators and global administrators can change the background.": "Sodhowrion an bord ha sodhowrion ollvysel a yll chanjya an gilva."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",

@@ -480,7 +480,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "I newid un gwerth, defnyddiwch POST. Os nad yw’r maes ynghlwm wrth y cerdyn, mae’r gweinydd yn dychwelyd HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Mae diweddaru cerdyn gyda PUT yn disodli’r arae customFields gyfan. Cynhwyswch bob cofnod rydych am ei gadw.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "Mae DELETE yn dileu’r cyfrif. I rwystro mynediad dros dro, analluogwch fewngofnodi i’r defnyddiwr arall.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Mae dileu eich cyfrif eich hun yn dychwelyd HTTP 403 os yw hynny wedi’i analluogi neu os mai chi yw’r gweinyddwr olaf. Mae dynodwr defnyddiwr anhysbys yn dychwelyd HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Mae dileu eich cyfrif eich hun yn dychwelyd HTTP 403 os yw hynny wedi’i analluogi neu os mai chi yw’r gweinyddwr olaf. Mae dynodwr defnyddiwr anhysbys yn dychwelyd HTTP 404.",
+    "Attachments over the REST API": "Atodiadau drwy’r API REST",
+    "Upload a file to a card": "Llwytho ffeil i fyny i gerdyn",
+    "Download a card's file": "Lawrlwytho ffeil o gerdyn",
+    "Upload a board background": "Llwytho cefndir bwrdd i fyny",
+    "Download a board background": "Lawrlwytho cefndir bwrdd",
+    "From a script": "O sgript",
+    "Board administrators and global administrators can change the background.": "Gall gweinyddwyr y bwrdd a gweinyddwyr byd-eang newid y cefndir."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

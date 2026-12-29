@@ -478,7 +478,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Per midar ina suletta valur, dovra POST. Sch’il champ n’è betg collià cun la carta, returna il server HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Ina actualisaziun da la carta cun PUT remplazza l’entir array customFields. Inditgescha tut las endataziuns che ti vuls tegnair.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE stizza il conto. Per bloccar temporarmain l’access, deactivescha l’annunzia da l’auter utilisader.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Stizzar l’agen conto returna HTTP 403 sche quai è deactivà u sche ti es l’ultim administratur. In identificatur d’utilisader nunenconuschent returna HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Stizzar l’agen conto returna HTTP 403 sche quai è deactivà u sche ti es l’ultim administratur. In identificatur d’utilisader nunenconuschent returna HTTP 404.",
+    "Attachments over the REST API": "Agiuntas sur l’API REST",
+    "Upload a file to a card": "Chargiar ina datoteca sin ina carta",
+    "Download a card's file": "Telechargiar ina datoteca d’ina carta",
+    "Upload a board background": "Chargiar in fund da tavla",
+    "Download a board background": "Telechargiar in fund da tavla",
+    "From a script": "Cun in script",
+    "Board administrators and global administrators can change the background.": "Ils administraturs da la tavla ed ils administraturs globals pon midar il fund."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collecziun",

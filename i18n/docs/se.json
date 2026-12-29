@@ -481,7 +481,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Geavat POST rievdadit ovtta árvvu. Jos gieddi ii leat čadnon koartii, de bálvá máhcaha HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Koartta ođasmahttin PUT bokte buhtte olles customFields-ráiddu. Váldde mielde buot merkejumiid maid háliidat seailluhit.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE sihkku konttu. Jos háliidat hehttet beassama gaskaboddosaččat, eastte nuppi geavaheaddji sisačáliheami.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Iežat konttu sihkkun máhcaha HTTP 403 jos dat ii leat lohpi dahje don leat maŋimuš hálddašeaddji. Amas geavaheaddjedovddaldat máhcaha HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Iežat konttu sihkkun máhcaha HTTP 403 jos dat ii leat lohpi dahje don leat maŋimuš hálddašeaddji. Amas geavaheaddjedovddaldat máhcaha HTTP 404.",
+    "Attachments over the REST API": "Mielddusat REST API bokte",
+    "Upload a file to a card": "Viežža fiilla bajás goartii",
+    "Download a card's file": "Viežža fiilla vulos goarttas",
+    "Upload a board background": "Viežža távvala duogáža bajás",
+    "Download a board background": "Viežža távvala duogáža vulos",
+    "From a script": "Skriptas",
+    "Board administrators and global administrators can change the background.": "Távvala hálddašeaddjit ja oppalaš hálddašeaddjit sáhttet rievdadit duogáža."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Čoakkáldat",

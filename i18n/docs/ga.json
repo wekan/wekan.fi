@@ -480,7 +480,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Chun luach amháin a athrú, úsáid POST. Mura bhfuil an réimse ceangailte leis an gcárta, seolann an freastalaí HTTP 409 ar ais.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Cuirtear eagar iomlán customFields in ionad an tseaneagair nuair a nuashonraíonn tú cárta le PUT. Cuir gach iontráil is mian leat a choinneáil san áireamh.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "Scriosann DELETE an cuntas. Chun rochtain a bhac go sealadach, díchumasaigh síniú isteach don úsáideoir eile.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Faightear HTTP 403 agus do chuntas féin á scriosadh má tá an rogha sin díchumasaithe nó más tusa an riarthóir deireanach. Faightear HTTP 404 má tá an t-aitheantóir úsáideora anaithnid."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Faightear HTTP 403 agus do chuntas féin á scriosadh má tá an rogha sin díchumasaithe nó más tusa an riarthóir deireanach. Faightear HTTP 404 má tá an t-aitheantóir úsáideora anaithnid.",
+    "Attachments over the REST API": "Ceangaltáin tríd an API REST",
+    "Upload a file to a card": "Comhad a uaslódáil chuig cárta",
+    "Download a card's file": "Comhad a íoslódáil ó chárta",
+    "Upload a board background": "Cúlra boird a uaslódáil",
+    "Download a board background": "Cúlra boird a íoslódáil",
+    "From a script": "Ó script",
+    "Board administrators and global administrators can change the background.": "Is féidir le riarthóirí an bhoird agus le riarthóirí domhanda an cúlra a athrú."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bailiúchán",

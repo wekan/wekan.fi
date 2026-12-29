@@ -482,7 +482,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Ke změně jedné hodnoty použijte POST. Pokud pole není připojeno ke kartě, server vrátí HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Aktualizace karty pomocí PUT nahradí celé pole customFields. Zahrňte všechny položky, které chcete zachovat.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE smaže účet. Chcete-li dočasně zablokovat přístup, zakažte druhému uživateli přihlášení.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Při mazání vlastního účtu dostanete HTTP 403, pokud je tato možnost zakázána nebo jste poslední správce. Neznámý identifikátor uživatele vrátí HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Při mazání vlastního účtu dostanete HTTP 403, pokud je tato možnost zakázána nebo jste poslední správce. Neznámý identifikátor uživatele vrátí HTTP 404.",
+    "Attachments over the REST API": "Přílohy přes REST API",
+    "Upload a file to a card": "Nahrání souboru na kartu",
+    "Download a card's file": "Stažení souboru z karty",
+    "Upload a board background": "Nahrání pozadí nástěnky",
+    "Download a board background": "Stažení pozadí nástěnky",
+    "From a script": "Ze skriptu",
+    "Board administrators and global administrators can change the background.": "Správci nástěnky a globální správci mohou měnit pozadí."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

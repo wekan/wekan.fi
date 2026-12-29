@@ -477,7 +477,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Per mudé n valor su, adrova POST. Se l ciamp ne ie nia coleghé ala cherta, dà l server HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "L ajornamënt dla cherta cun PUT sostituësc dut l array customFields. Tol ite dutes les usc che te vos vardé.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE scancelëia l cunt. Per bloché l azès per n tëmp, desativea l azès dl auter utënt.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Scancelé l propr cunt dà HTTP 403 se chësta opzion ie desativada o se te ies l ultim aministradour. N identificatour de utënt nia cunescù dà HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Scancelé l propr cunt dà HTTP 403 se chësta opzion ie desativada o se te ies l ultim aministradour. N identificatour de utënt nia cunescù dà HTTP 404.",
+    "Attachments over the REST API": "Alegac tres l’API REST",
+    "Upload a file to a card": "Ciarië n file sun na scheda",
+    "Download a card's file": "Descarië n file da na scheda",
+    "Upload a board background": "Ciarië n sfond de tabela",
+    "Download a board background": "Descarië n sfond de tabela",
+    "From a script": "Da n script",
+    "Board administrators and global administrators can change the background.": "I aministradëures dla tabela y i aministradëures globai pò mudé l sfond."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

@@ -1342,6 +1342,28 @@ try {
           check(value, localized, name, url);
         }
       }
+      const attachmentGuide = '/docs/API/Attachments/';
+      const fileLabel = translator(dictionary, attachmentGuide);
+      const fileIndex = '/docs/API/REST-API/';
+      const fileIndexLabel = translator(dictionary, fileIndex);
+      for (const [id, linked] of [
+        ['d55471c2abee34c9d11e', false],
+        ['2d2df49b96b587f802e5', true],
+        ['5cbb0630a4a7a22b6524', true],
+        ['3525bff21b5e6e5dc978', true],
+        ['5db27afaa82b79257809', true],
+        ['d3ae1a0ed7e04b39d91a', false],
+        ['8e7e628dc35af9194632', false],
+      ]) {
+        const source = english['wekan-fi-text-' + id];
+        const value = fileLabel(source);
+        assert.ok(value && value !== source, name + ' ' + source);
+        if (linked) assert.equal(fileIndexLabel(source), value, name + ' ' + source);
+        for (const query of [source, value]) {
+          check(query, localized, name, attachmentGuide);
+          if (linked) check(query, localized, name, fileIndex);
+        }
+      }
       const cardsApi = '/docs/API/Cards/';
       const cardLabel = translator(dictionary, cardsApi);
       for (const [id, literals] of [

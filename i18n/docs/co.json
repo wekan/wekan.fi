@@ -480,7 +480,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Per cambià un solu valore, aduprate POST. S’è u campu ùn hè micca ligatu à a carta, u servore rende HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "L’aghjurnamentu d’una carta cù PUT rimpiazza tutta a tavula customFields. Includite tutte e voci chì vulete cunservà.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE sguassa u contu. Per bluccà l’accessu per un tempu, disattivate a cunnessione di l’altru utilizatore.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "A suppressione di u vostru contu rende HTTP 403 s’ella hè disattivata o sì site l’ultimu amministratore. Un identificatore d’utilizatore scunnisciutu rende HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "A suppressione di u vostru contu rende HTTP 403 s’ella hè disattivata o sì site l’ultimu amministratore. Un identificatore d’utilizatore scunnisciutu rende HTTP 404.",
+    "Attachments over the REST API": "Allegati cù l’API REST",
+    "Upload a file to a card": "Caricà un schedariu nant’à una carta",
+    "Download a card's file": "Scaricà un schedariu da una carta",
+    "Upload a board background": "Caricà un fondu di tavulone",
+    "Download a board background": "Scaricà un fondu di tavulone",
+    "From a script": "Da un script",
+    "Board administrators and global administrators can change the background.": "L’amministratori di u tavulone è l’amministratori glubali ponu cambià u fondu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

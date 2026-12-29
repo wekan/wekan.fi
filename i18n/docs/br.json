@@ -482,7 +482,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Evit kemmañ un talvoud, implij POST. Ma n’eo ket stag ar maez ouzh ar gartenn e tistro ar servijer HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Pa vez hizivaet ur gartenn gant PUT e vez erlec’hiet an daolennad customFields a-bezh. Laka kement enankad a fell dit mirout.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE a zilam ar gont. Evit stankañ an haeziñ evit ur pennad, diweredekait kevreañ an implijer all.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Dilemel ho kont hoc’h-unan a zistro HTTP 403 ma’z eo difennet pe mard oc’h ar merour diwezhañ. Un anaouder implijer dianav a zistro HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Dilemel ho kont hoc’h-unan a zistro HTTP 403 ma’z eo difennet pe mard oc’h ar merour diwezhañ. Un anaouder implijer dianav a zistro HTTP 404.",
+    "Attachments over the REST API": "Pezhioù stag dre an API REST",
+    "Upload a file to a card": "Kas ur restr d’ur gartenn",
+    "Download a card's file": "Pellgargañ ur restr eus ur gartenn",
+    "Upload a board background": "Kas ur skeudenn drekleur evit un daolenn",
+    "Download a board background": "Pellgargañ drekleur un daolenn",
+    "From a script": "Dre ur skript",
+    "Board administrators and global administrators can change the background.": "Merourien an daolenn ha merourien hollek a c’hall cheñch an drekleur."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

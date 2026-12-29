@@ -477,7 +477,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Notaðu POST til að breyta einu gildi. Ef reiturinn er ekki tengdur spjaldinu skilar þjónninn HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Uppfærsla spjalds með PUT skiptir út öllu fylkinu customFields. Láttu allar færslur sem þú vilt halda fylgja með.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE eyðir reikningnum. Slökktu á innskráningu hins notandans til að loka aðgangi tímabundið.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Eyðing eigin reiknings skilar HTTP 403 ef hún er óheimil eða þú ert síðasti stjórnandinn. Óþekkt notandaauðkenni skilar HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Eyðing eigin reiknings skilar HTTP 403 ef hún er óheimil eða þú ert síðasti stjórnandinn. Óþekkt notandaauðkenni skilar HTTP 404.",
+    "Attachments over the REST API": "Viðhengi í gegnum REST API",
+    "Upload a file to a card": "Hlaða skrá upp á spjald",
+    "Download a card's file": "Sækja skrá af spjaldi",
+    "Upload a board background": "Hlaða upp bakgrunni töflu",
+    "Download a board background": "Sækja bakgrunn töflu",
+    "From a script": "Úr skriftu",
+    "Board administrators and global administrators can change the background.": "Stjórnendur töflunnar og kerfisstjórar geta breytt bakgrunninum."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Safn",

@@ -481,7 +481,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Пĕр пĕлтерĕше улăштарма POST усă курăр. Хир карточкăна çыпăçман пулсан сервер HTTP 409 тавăрать.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Карточкăна PUT урлă çĕнетни пĕтĕм customFields массивне улăштарать. Упраса хăварас пур çырăва та кĕртĕр.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE учёт çырăвне кăларса пăрахать. Кĕме вăхăтлăха чарма тепĕр усă кураканăн кĕмелли майне сӳнтерĕр.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Хăвăр учёт çырăвне пĕтерме юрамасан е эсир юлашки администратор пулсан, ăна пĕтернĕ чухне HTTP 403 таврăнать. Усă куракан идентификаторĕ паллă мар пулсан HTTP 404 таврăнать."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Хăвăр учёт çырăвне пĕтерме юрамасан е эсир юлашки администратор пулсан, ăна пĕтернĕ чухне HTTP 403 таврăнать. Усă куракан идентификаторĕ паллă мар пулсан HTTP 404 таврăнать.",
+    "Attachments over the REST API": "REST API урлă çыпăнтарнă файлсем",
+    "Upload a file to a card": "Карточкăна файл тиесси",
+    "Download a card's file": "Карточкăран файл туртса илесси",
+    "Upload a board background": "Хăма фонне тиесси",
+    "Download a board background": "Хăма фонне туртса илесси",
+    "From a script": "Скрипт урлă",
+    "Board administrators and global administrators can change the background.": "Хăма администраторĕсем тата глобаллă администраторсем фона улăштарма пултараççĕ."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекци",

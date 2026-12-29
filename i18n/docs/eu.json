@@ -478,7 +478,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Balio bakarra aldatzeko, erabili POST. Eremua txartelari lotuta ez badago, zerbitzariak HTTP 409 itzultzen du.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Txartela PUT bidez eguneratzean customFields array osoa ordezten da. Sartu mantendu nahi dituzun sarrera guztiak.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE eskaerak kontua ezabatzen du. Sarbidea aldi baterako blokeatzeko, desgaitu beste erabiltzailearen saio-hasiera.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Zeure kontua ezabatzean HTTP 403 jasoko duzu aukera hori desgaituta badago edo azken administratzailea bazara. Erabiltzailearen ID ezezagun batek HTTP 404 itzultzen du."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Zeure kontua ezabatzean HTTP 403 jasoko duzu aukera hori desgaituta badago edo azken administratzailea bazara. Erabiltzailearen ID ezezagun batek HTTP 404 itzultzen du.",
+    "Attachments over the REST API": "Eranskinak REST APIaren bidez",
+    "Upload a file to a card": "Igo fitxategi bat txartel batera",
+    "Download a card's file": "Deskargatu fitxategi bat txartel batetik",
+    "Upload a board background": "Igo taularen atzeko planoa",
+    "Download a board background": "Deskargatu taularen atzeko planoa",
+    "From a script": "Script batetik",
+    "Board administrators and global administrators can change the background.": "Taularen administratzaileek eta administratzaile orokorrek atzeko planoa alda dezakete."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

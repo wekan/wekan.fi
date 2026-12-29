@@ -479,7 +479,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Per cambiar una sola valor, utilizatz POST. Se lo camp es pas ligat a la carta, lo servidor renvia HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "La mesa a jorn d’una carta amb PUT remplaça tot lo tablèu customFields. Inclutz totas las entradas que volètz conservar.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE suprimís lo compte. Per blocar temporàriament l’accès, desactivatz la connexion de l’autre utilizaire.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "La supression de vòstre pròpri compte renvia HTTP 403 se l’opcion es desactivada o se sètz lo darrièr administrator. Un identificant d’utilizaire desconegut renvia HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "La supression de vòstre pròpri compte renvia HTTP 403 se l’opcion es desactivada o se sètz lo darrièr administrator. Un identificant d’utilizaire desconegut renvia HTTP 404.",
+    "Attachments over the REST API": "Pèças juntas amb l’API REST",
+    "Upload a file to a card": "Mandar un fichièr sus una carta",
+    "Download a card's file": "Telecargar un fichièr d’una carta",
+    "Upload a board background": "Mandar un fons de tablèu",
+    "Download a board background": "Telecargar un fons de tablèu",
+    "From a script": "Dempuèi un escript",
+    "Board administrators and global administrators can change the background.": "Los administrators del tablèu e los administrators globals pòdon cambiar lo fons."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colleccion",

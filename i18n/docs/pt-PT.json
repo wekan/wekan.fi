@@ -519,7 +519,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Para alterar um único valor, utilize POST. Se o campo não estiver associado ao cartão, o servidor devolve HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "A atualização de um cartão com PUT substitui todo o conjunto customFields. Inclua todas as entradas que pretende manter.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE elimina a conta. Para bloquear temporariamente o acesso, desative o início de sessão do outro utilizador.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "A eliminação da própria conta devolve HTTP 403 se esta opção estiver desativada ou se for o último administrador. Um identificador de utilizador desconhecido devolve HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "A eliminação da própria conta devolve HTTP 403 se esta opção estiver desativada ou se for o último administrador. Um identificador de utilizador desconhecido devolve HTTP 404.",
+    "Attachments over the REST API": "Anexos pela API REST",
+    "Upload a file to a card": "Enviar um ficheiro para um cartão",
+    "Download a card's file": "Descarregar um ficheiro de um cartão",
+    "Upload a board background": "Enviar um fundo de quadro",
+    "Download a board background": "Descarregar um fundo de quadro",
+    "From a script": "A partir de um script",
+    "Board administrators and global administrators can change the background.": "Os administradores do quadro e os administradores globais podem alterar o fundo."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleção",

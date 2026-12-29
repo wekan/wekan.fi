@@ -481,7 +481,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Lai mainītu vienu vērtību, izmantojiet POST. Ja lauks nav piesaistīts kartītei, serveris atgriež HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Atjauninot kartīti ar PUT, tiek aizstāts viss masīvs customFields. Iekļaujiet visus ierakstus, kurus vēlaties saglabāt.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE dzēš kontu. Lai uz laiku bloķētu piekļuvi, atspējojiet otra lietotāja pierakstīšanos.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Dzēšot savu kontu, tiek atgriezts HTTP 403, ja šī iespēja ir atspējota vai esat pēdējais administrators. Nezināma lietotāja ID gadījumā tiek atgriezts HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Dzēšot savu kontu, tiek atgriezts HTTP 403, ja šī iespēja ir atspējota vai esat pēdējais administrators. Nezināma lietotāja ID gadījumā tiek atgriezts HTTP 404.",
+    "Attachments over the REST API": "Pielikumi ar REST API",
+    "Upload a file to a card": "Augšupielādēt failu kartītē",
+    "Download a card's file": "Lejupielādēt failu no kartītes",
+    "Upload a board background": "Augšupielādēt tāfeles fonu",
+    "Download a board background": "Lejupielādēt tāfeles fonu",
+    "From a script": "No skripta",
+    "Board administrators and global administrators can change the background.": "Tāfeles administratori un globālie administratori var mainīt fonu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

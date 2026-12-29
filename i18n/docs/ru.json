@@ -524,7 +524,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Чтобы изменить одно значение, используйте POST. Если поле не прикреплено к карточке, сервер возвращает HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Обновление карточки методом PUT заменяет весь массив customFields. Включите все записи, которые хотите сохранить.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE удаляет учётную запись. Чтобы временно заблокировать доступ, запретите вход другому пользователю.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "При удалении своей учётной записи вы получите HTTP 403, если эта возможность отключена или вы последний администратор. Неизвестный идентификатор пользователя даёт HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "При удалении своей учётной записи вы получите HTTP 403, если эта возможность отключена или вы последний администратор. Неизвестный идентификатор пользователя даёт HTTP 404.",
+    "Attachments over the REST API": "Вложения через REST API",
+    "Upload a file to a card": "Загрузка файла на карточку",
+    "Download a card's file": "Скачивание файла с карточки",
+    "Upload a board background": "Загрузка фона доски",
+    "Download a board background": "Скачивание фона доски",
+    "From a script": "Из скрипта",
+    "Board administrators and global administrators can change the background.": "Администраторы доски и глобальные администраторы могут менять фон."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

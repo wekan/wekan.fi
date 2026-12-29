@@ -480,7 +480,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Ühe väärtuse muutmiseks kasutage POST-päringut. Kui väli pole kaardiga seotud, tagastab server HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Kaardi uuendamine PUT-päringuga asendab kogu massiivi customFields. Lisage kõik kirjed, mida soovite säilitada.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE kustutab konto. Juurdepääsu ajutiseks blokeerimiseks keelake teise kasutaja sisselogimine.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Oma konto kustutamine tagastab HTTP 403, kui see on keelatud või olete viimane haldur. Tundmatu kasutajatunnuse korral tagastatakse HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Oma konto kustutamine tagastab HTTP 403, kui see on keelatud või olete viimane haldur. Tundmatu kasutajatunnuse korral tagastatakse HTTP 404.",
+    "Attachments over the REST API": "Manused REST API kaudu",
+    "Upload a file to a card": "Faili üleslaadimine kaardile",
+    "Download a card's file": "Faili allalaadimine kaardilt",
+    "Upload a board background": "Tahvli tausta üleslaadimine",
+    "Download a board background": "Tahvli tausta allalaadimine",
+    "From a script": "Skripti kaudu",
+    "Board administrators and global administrators can change the background.": "Tahvli administraatorid ja üldadministraatorid saavad tausta muuta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

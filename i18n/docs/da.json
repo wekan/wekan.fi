@@ -478,7 +478,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Brug POST til at ændre én værdi. Hvis feltet ikke er knyttet til kortet, returnerer serveren HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "Når du opdaterer et kort med PUT, erstattes hele arrayet customFields. Medtag alle de poster, du vil beholde.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE sletter kontoen. Deaktivér den anden brugers login for at blokere adgangen midlertidigt.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Forsøg på at slette din egen konto giver HTTP 403, hvis det er slået fra, eller du er den sidste administrator. Et ukendt bruger-id giver HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "Forsøg på at slette din egen konto giver HTTP 403, hvis det er slået fra, eller du er den sidste administrator. Et ukendt bruger-id giver HTTP 404.",
+    "Attachments over the REST API": "Vedhæftede filer via REST API",
+    "Upload a file to a card": "Upload en fil til et kort",
+    "Download a card's file": "Hent en fil fra et kort",
+    "Upload a board background": "Upload en baggrund til en tavle",
+    "Download a board background": "Hent baggrunden fra en tavle",
+    "From a script": "Fra et script",
+    "Board administrators and global administrators can change the background.": "Tavlens administratorer og globale administratorer kan ændre baggrunden."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

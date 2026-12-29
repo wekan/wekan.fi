@@ -480,7 +480,14 @@
     "To change one value, use POST. If the field is not attached to the card, the server returns HTTP 409.": "Par cambiâ un sôl valôr, dopre POST. Se il cjamp nol è leât ae schede, il servidôr al torne HTTP 409.",
     "A card update with PUT replaces the entire customFields array. Include every entry you want to keep.": "L’inzornament di une schede cun PUT al sostituìs dut l’array customFields. Inclût dutis lis vôs che tu vuelis mantignî.",
     "DELETE removes the account. To block access temporarily, disable sign-in for the other user.": "DELETE al elimine il cont. Par blocâ l’acès par un timp, disative la jentrade di chel altri utent.",
-    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "La eliminazion dal to cont e torne HTTP 403 se e je disativade o se tu sês l’ultin aministradôr. Un identificadôr di utent no cognossût al torne HTTP 404."
+    "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.": "La eliminazion dal to cont e torne HTTP 403 se e je disativade o se tu sês l’ultin aministradôr. Un identificadôr di utent no cognossût al torne HTTP 404.",
+    "Attachments over the REST API": "Zontis vie API REST",
+    "Upload a file to a card": "Cjariâ un file suntune schede",
+    "Download a card's file": "Discjariâ un file di une schede",
+    "Upload a board background": "Cjariâ un fonts di taule",
+    "Download a board background": "Discjariâ un fonts di taule",
+    "From a script": "Di un script",
+    "Board administrators and global administrators can change the background.": "I aministradôrs de taule e i aministradôrs globâi a puedin cambiâ il fonts."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

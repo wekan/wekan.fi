@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate attachment API headings and background permissions in 88 European catalogs. Link each REST operation to its instructions and check both English and translated search results. Thanks to xet7.
+
 - Sync corrected Veps account, import, bookmark and storage labels from WeKan and test account deletion searches in Veps. Thanks to xet7.
 
 - Explain account deletion and temporary sign-in restrictions in 88 European catalogs. Link the REST summary to the translated card and list operations. Thanks to xet7.
