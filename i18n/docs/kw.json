@@ -515,7 +515,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan a dhannvon pub govyn dhe’y API REST y honan gans tokyn an govynner. Rolys an bord ha kummyasyow an rol a vydh yn nerth hwath. APIow diallosegys a dhaskorr HTTP 404.",
     "Close synced issues in their original tracker.": "Dege an materow kettermynys yn aga system holyas dallethow.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skennya merk RFID rag gwaya an kartennow owth omdhesedha. Ro akont WeKan dihaval dhe’n redyer gans kummyas skrifa war an bordys res hepken.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Gwith niver pub merk avel tekst y’n park RFID. Redyer USB a vyssemp an niver hag a bous Enter. Rag redyer a-droes roes devnydhya y lyverva yn le’n ynworrans skwir."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Gwith niver pub merk avel tekst y’n park RFID. Redyer USB a vyssemp an niver hag a bous Enter. Rag redyer a-droes roes devnydhya y lyverva yn le’n ynworrans skwir.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Galloes a wra menyster an bord po an wiasva kevrenna bord gans pubonan yn tiredh ebost. Gwithys yw an tiredhow yn lytherennow byghan ha res yw dhedha kavos poynt.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Menystres ollvysel hepken a yll redya po nowedhi an settyansow yn rol. GET a woer an kedhlow omgelmi SMTP yn-mes ha PUT a dhiwith mailServer ha parkow ankoth."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",

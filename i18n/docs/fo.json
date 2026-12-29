@@ -514,7 +514,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan sendir hvønn fyrispurning víðari til sítt egna REST API við tekninum hjá tí, sum spyr. Leiklutir á talvuni og rættindi á listanum galda framvegis. Óvirkin API svara við HTTP 404.",
     "Close synced issues in their original tracker.": "Lat samstillað mál aftur í upprunaligu skipanini.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Les eitt RFID-merki fyri at flyta samsvarandi kort. Gev lesaranum eina serstaka WeKan-kontu við skrivirætti bert á neyðugu talvunum.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Goym nummarið á hvørjum merki sum tekst í RFID-teiginum. Ein USB-lesari skrivar nummarið og trýstir á Enter. Brúka savnið hjá einum seriellum lesara í staðin fyri vanliga inntakið."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Goym nummarið á hvørjum merki sum tekst í RFID-teiginum. Ein USB-lesari skrivar nummarið og trýstir á Enter. Brúka savnið hjá einum seriellum lesara í staðin fyri vanliga inntakið.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Ein talvu- ella síðufyrisitari kann deila eina talvu við øll á einum teldupostøki. Økisnøvn verða goymd við smáum bókstavum og skulu hava eitt punktum.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Bert yvirfyrisitarar kunnu lesa ella broyta nevndu stillingarnar. GET letur SMTP-innritingarupplýsingar vera eftir, og PUT leypur um mailServer og ókendar teigar."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

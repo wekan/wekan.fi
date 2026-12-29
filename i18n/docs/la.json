@@ -515,7 +515,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan singulas petitiones ad propriam API REST cum signo petentis mittit. Munera tabulae et licentiae indicis adhuc valent. API inactivae HTTP 404 reddunt.",
     "Close synced issues in their original tracker.": "Quaestiones synchronizatas in systemate originario claude.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Lege notam RFID ut schedulas congruentes moveas. Da lectori rationem WeKan propriam cum iure scribendi in solis tabulis necessariis.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Serva numerum cuiusque notae ut textum in campo RFID. Lector USB numerum inscribit et clavem Enter premit. Lectori seriali utere eius bibliotheca pro ingressu ordinario."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Serva numerum cuiusque notae ut textum in campo RFID. Lector USB numerum inscribit et clavem Enter premit. Lectori seriali utere eius bibliotheca pro ingressu ordinario.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Administrator tabulae vel situs tabulam cum omnibus eiusdem dominii cursualis communicare potest. Dominia litteris minusculis servantur et punctum continere debent.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Soli administratores universales optiones enumeratas legere aut mutare possunt. GET indicia accessus SMTP omittit et PUT campum mailServer atque campos ignotos neglegit."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

@@ -1550,6 +1550,25 @@ try {
       }
       const restGuide = '/docs/API/REST-API/';
       const apiLabels = translator(dictionary, restGuide);
+      for (const label of [
+        'Board / Domains', 'Add Domain', 'Remove Domain', 'Admin Panel / Settings',
+        'Settings / Read', 'Settings / Update', 'Board Settings / Card field order',
+        'Card field order / Read', 'Card field order / Update', 'Board Settings / Board View',
+        'Board View / Read', 'Board View / Update', 'Admin Panel / Problems',
+        'Problems / Overview', 'Problems / Acknowledge',
+        'Admin Panel / OAuth login providers / Passwordless login',
+        'OAuth login providers / Read', 'OAuth login providers / Update', 'Passwordless login',
+        english['invalid-domain'], english['wekan-fi-text-78f2d7ccef51d5ff4a4f'],
+        english['wekan-fi-text-19f2f3118e884293ba3d'],
+      ]) {
+        const value = apiLabels(label);
+        assert.ok(value && value !== label, name + ' REST ' + label);
+        if (label.includes('mailServer')) {
+          for (const term of ['GET', 'SMTP', 'PUT', 'mailServer']) assert.ok(value.includes(term), name + ' ' + term);
+        }
+        check(label, localized, name, restGuide);
+        check(value, localized, name, restGuide);
+      }
       for (const [heading, link] of [
         ['Add Card to List-Board-Swimlane', 'Add a card to a list, board, and swimlane.'],
         ['Update a card', 'Update a card.'], ['Delete a card', 'Delete a card.'],

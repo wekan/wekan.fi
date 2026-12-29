@@ -514,7 +514,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan posreduje vsak zahtevek lastnemu REST API-ju z žetonom klicatelja. Vloge na tabli in dovoljenja seznama še naprej veljajo. Onemogočeni API-ji vrnejo HTTP 404.",
     "Close synced issues in their original tracker.": "Sinhronizirane prijave zaprite v prvotnem sistemu za sledenje.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skenirajte oznako RFID za premik ustreznih kartic. Bralniku dodelite ločen račun WeKan s pravico pisanja le na potrebnih tablah.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Številko vsake oznake shranite kot besedilo v polje RFID. Bralnik USB vpiše številko in pritisne Enter. Za serijski bralnik namesto standardnega vhoda uporabite njegovo knjižnico."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Številko vsake oznake shranite kot besedilo v polje RFID. Bralnik USB vpiše številko in pritisne Enter. Za serijski bralnik namesto standardnega vhoda uporabite njegovo knjižnico.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Skrbnik table ali spletnega mesta lahko deli tablo z vsemi uporabniki e-poštne domene. Domene se shranijo z malimi črkami in morajo vsebovati piko.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Samo globalni skrbniki lahko berejo ali spreminjajo navedene nastavitve. GET izpusti prijavne podatke SMTP, PUT pa prezre mailServer in neznana polja."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zbirka",

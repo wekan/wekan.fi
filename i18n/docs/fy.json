@@ -510,7 +510,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan stjoert elk fersyk mei it token fan de oanfreger troch nei syn eigen REST-API. De boerdrollen en listrjochten bliuwe jilden. Utskeakele API’s jouwe HTTP 404 werom.",
     "Close synced issues in their original tracker.": "Slút syngronisearre meldingen yn it oarspronklike folchsysteem.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scan in RFID-label om de byhearrende kaarten te ferpleatsen. Jou de lêzer in apart WeKan-akkount mei skriuwrjochten op allinnich de nedige buorden.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Bewarje elk labelnûmer as tekst yn it fjild RFID. In USB-lêzer typt it nûmer en drukt op Enter. Brûk foar in seriële lêzer syn biblioteek ynstee fan standertynfier."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Bewarje elk labelnûmer as tekst yn it fjild RFID. In USB-lêzer typt it nûmer en drukt op Enter. Brûk foar in seriële lêzer syn biblioteek ynstee fan standertynfier.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "In boerd- of sidebehearder kin in boerd diele mei elkenien binnen in e-maildomein. Domeinen wurde mei lytse letters bewarre en moatte in punt befetsje.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Allinnich algemiene behearders kinne de neamde ynstellingen lêze of bywurkje. GET lit de SMTP-oanmeldgegevens wei en PUT negearret mailServer en ûnbekende fjilden."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

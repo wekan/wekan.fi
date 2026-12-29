@@ -204,6 +204,18 @@ def build_translations(output)
         end
       end
     end
+    # REST index links and their destination headings share the app's labels.
+    # Scope ambiguous terms to the index and keep any guide-specific wording.
+    rest = "/docs/API/REST-API/"
+    if File.file?("#{output}#{rest}index.html")
+      entries = ((dictionary["__docs"] ||= {})[rest] ||= {})
+      %w[board domains invalid-domain visibility addBoardDomainPopup-title removeBoardDomainPopup-title
+         boardMenuPopup-title card-field-order board-view admin-panel settings
+         problems acknowledge oauth-providers-title passwordless-title].each do |key|
+        value = catalog[key]
+        entries[english.fetch(key)] ||= value if value.is_a?(String) && !value.strip.empty?
+      end
+    end
     # Match the actual Scrum fields. Other views use the same English
     # labels for different concepts, such as a size instead of an estimate.
     %w[Product-Backlog Sprint-Reports Sprints].each do |guide_name|

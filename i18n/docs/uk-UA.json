@@ -556,7 +556,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan пересилає кожен запит до власного REST API з токеном відправника. Ролі на дошці та дозволи списку залишаються чинними. Вимкнені API повертають HTTP 404.",
     "Close synced issues in their original tracker.": "Закривайте синхронізовані завдання в початковій системі відстеження.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Відскануйте мітку RFID, щоб перемістити відповідні картки. Створіть для зчитувача окремий обліковий запис WeKan із правом запису лише на потрібних дошках.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Збережіть номер кожної мітки як текст у полі RFID. USB-зчитувач вводить номер і натискає Enter. Для зчитувача з послідовним портом використовуйте його бібліотеку замість стандартного вводу."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Збережіть номер кожної мітки як текст у полі RFID. USB-зчитувач вводить номер і натискає Enter. Для зчитувача з послідовним портом використовуйте його бібліотеку замість стандартного вводу.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Адміністратор дошки або сайту може надати доступ до дошки всім користувачам поштового домену. Домени зберігаються малими літерами й мають містити крапку.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Лише глобальні адміністратори можуть читати й змінювати перелічені налаштування. GET пропускає облікові дані SMTP, а PUT ігнорує mailServer і невідомі поля."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекція",

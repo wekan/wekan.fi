@@ -841,7 +841,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan vidarebefordrar varje begäran till sitt eget REST-API med anroparens token. Tavlans roller och listans behörigheter gäller fortfarande. Inaktiverade API:er returnerar HTTP 404.",
     "Close synced issues in their original tracker.": "Stäng synkroniserade ärenden i det ursprungliga ärendehanteringssystemet.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skanna en RFID-tagg för att flytta motsvarande kort. Ge läsaren ett eget WeKan-konto med skrivbehörighet endast på de tavlor den behöver.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Spara varje taggnummer som text i RFID-fältet. En USB-läsare skriver numret och trycker på Enter. Använd en seriell läsares eget bibliotek i stället för standardindata."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Spara varje taggnummer som text i RFID-fältet. En USB-läsare skriver numret och trycker på Enter. Använd en seriell läsares eget bibliotek i stället för standardindata.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "En administratör för tavlan eller webbplatsen kan dela en tavla med alla på en e-postdomän. Domäner lagras med små bokstäver och måste innehålla en punkt.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Endast globala administratörer kan läsa eller ändra de angivna inställningarna. GET utelämnar inloggningsuppgifter för SMTP och PUT ignorerar mailServer och okända fält."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

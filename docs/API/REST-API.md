@@ -78,20 +78,20 @@ When calling a production Wekan server, ensure it is running via HTTPS and has a
 | `PUT` | `/api/boards/:boardId/rules/:ruleId` | [Edit rule](Rules.md#edit-a-rule) |
 | `DELETE` | `/api/boards/:boardId/rules/:ruleId` | [Delete rule](Rules.md#delete-a-rule) |
 
-### Board Domain Sharing
+### Board / Domains {#board-domain-sharing}
 
 | HTTP Method | URL | Description |
 | :--- | :--- | :--- |
-| `GET` | `/api/boards/:boardId/domains` | [List the email domains a board is shared with.](#list-board-domains) |
-| `POST` | `/api/boards/:boardId/domains` | [Share a board with an email domain.](#add-a-board-domain) |
-| `DELETE` | `/api/boards/:boardId/domains/:domain` | [Stop sharing a board with an email domain.](#remove-a-board-domain) |
+| `GET` | `/api/boards/:boardId/domains` | [Board / Domains](#list-board-domains) |
+| `POST` | `/api/boards/:boardId/domains` | [Add Domain](#add-a-board-domain) |
+| `DELETE` | `/api/boards/:boardId/domains/:domain` | [Remove Domain](#remove-a-board-domain) |
 
-### GlobalAdmin Settings
+### Admin Panel / Settings {#globaladmin-settings}
 
 | HTTP Method | URL | Description |
 | :--- | :--- | :--- |
-| `GET` | `/api/settings` | [Read the Admin Panel global settings.](#get-settings) |
-| `PUT` | `/api/settings` | [Update the Admin Panel global settings.](#update-settings) |
+| `GET` | `/api/settings` | [Settings / Read](#get-settings) |
+| `PUT` | `/api/settings` | [Settings / Update](#update-settings) |
 
 ### Attachments
 
@@ -106,35 +106,35 @@ When calling a production Wekan server, ensure it is running via HTTPS and has a
 | `POST` | `/api/attachment/upload-background` | [Upload a board background](./Attachments.md#board-background) `image/png` / `application/json` |
 | `GET` | `/api/attachment/download-background/:boardId` | [Download a board background](./Attachments.md#download-a-board-background) `?raw=1` |
 
-### Board Settings: card field order
+### Board Settings / Card field order {#board-settings-card-field-order}
 
 | HTTP Method | URL | Description |
 | :--- | :--- | :--- |
-| `GET` | `/api/boards/:boardId/cardFieldOrder` | [Get the order of the opened card's sections.](#get-the-card-field-order) |
-| `PUT` | `/api/boards/:boardId/cardFieldOrder` | [Set the order of the opened card's sections.](#set-the-card-field-order) |
+| `GET` | `/api/boards/:boardId/cardFieldOrder` | [Card field order / Read](#get-the-card-field-order) |
+| `PUT` | `/api/boards/:boardId/cardFieldOrder` | [Card field order / Update](#set-the-card-field-order) |
 
-### Board Settings: Board View
-
-| HTTP Method | URL | Description |
-| :--- | :--- | :--- |
-| `GET` | `/api/boards/:boardId/boardViewSettings` | [Get which Board View menu entries a board offers, its defaults and their order.](#get-the-board-view-settings) |
-| `PUT` | `/api/boards/:boardId/boardViewSettings` | [Set which views are offered, which is the default, and the menu order.](#set-the-board-view-settings) |
-
-### Admin Panel: Problems
+### Board Settings / Board View {#board-settings-board-view}
 
 | HTTP Method | URL | Description |
 | :--- | :--- | :--- |
-| `GET` | `/api/admin/problems` | [The Problems status overview and new-problem counts.](#problems-overview) |
+| `GET` | `/api/boards/:boardId/boardViewSettings` | [Board View / Read](#get-the-board-view-settings) · **Visibility** · **Default** · `boardViewOrder` |
+| `PUT` | `/api/boards/:boardId/boardViewSettings` | [Board View / Update](#set-the-board-view-settings) · **Visibility** · **Default** · `boardViewOrder` |
+
+### Admin Panel / Problems {#admin-panel-problems}
+
+| HTTP Method | URL | Description |
+| :--- | :--- | :--- |
+| `GET` | `/api/admin/problems` | [Problems / Overview](#problems-overview) · `newProblems` · `count` |
 | `GET` | `/api/admin/problems/:stream` | [One page of a problem stream.](#problem-stream) |
-| `POST` | `/api/admin/problems/:stream/acknowledge` | [Acknowledge a stream's new problems.](#acknowledge-a-stream) |
+| `POST` | `/api/admin/problems/:stream/acknowledge` | [Problems / Acknowledge](#acknowledge-a-stream) · `newProblems` → `0` |
 
-### Admin Panel: OAuth login providers and passwordless
+### Admin Panel / OAuth login providers / Passwordless login {#admin-panel-oauth-login-providers-and-passwordless}
 
 | HTTP Method | URL | Description |
 | :--- | :--- | :--- |
-| `GET` | `/api/admin/oauth-providers` | [Which source is in effect for every provider setting.](#get-oauth-provider-settings) |
-| `PUT` | `/api/admin/oauth-providers/:providerKey` | [Update one provider's Admin Panel settings.](#update-an-oauth-provider) |
-| `PUT` | `/api/admin/passwordless` | [Turn passwordless login on or off.](#passwordless) |
+| `GET` | `/api/admin/oauth-providers` | [OAuth login providers / Read](#get-oauth-provider-settings) · `source` |
+| `PUT` | `/api/admin/oauth-providers/:providerKey` | [OAuth login providers / Update](#update-an-oauth-provider) |
+| `PUT` | `/api/admin/passwordless` | [Passwordless login](#passwordless) · `true` / `false` |
 
 
 ---
@@ -217,20 +217,19 @@ curl -H "Content-type:application/json" \
 
 ---
 
-# Board Domain Sharing
+# Board / Domains {#board-domain-sharing-1}
 
-Boards can be shared with every user on an email **domain** (for example everyone
-with an `@example.com` address). These endpoints list, add and remove the domains a
-board is shared with.
+A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.
 
-A board admin (or a site admin) is required to add or remove domains. Domains are
-validated: they are stored lowercase, must contain a `.`, and must not contain `@`
-or whitespace.
+**Email** → `@example.com` · **Domain** → `example.com`
 
-The matching `api.py` commands are `boarddomains`, `addboarddomain` and
-`removeboarddomain`.
+**Invalid domain. Use a domain like example.com (no @ or spaces).**
 
-## List board domains
+**Not allowed** → `name@example.com` · `example .com` · `localhost`
+
+## Board / Domains {#list-board-domains}
+
+`python3 api.py boarddomains BOARDID`
 
 | URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
@@ -241,7 +240,9 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/boards/abcd1234/domains
 ```
 
-## Add a board domain
+## Add Domain {#add-a-board-domain}
+
+`python3 api.py addboarddomain BOARDID DOMAIN`
 
 | URL | Requires Auth (Board admin) | HTTP Method |
 | :--- | :--- | :--- |
@@ -255,7 +256,9 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      -d '{ "domain": "example.com" }'
 ```
 
-## Remove a board domain
+## Remove Domain {#remove-a-board-domain}
+
+`python3 api.py removeboarddomain BOARDID DOMAIN`
 
 | URL | Requires Auth (Board admin) | HTTP Method |
 | :--- | :--- | :--- |
@@ -269,19 +272,26 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 
 ---
 
-# GlobalAdmin Settings
+# Admin Panel / Settings {#globaladmin-settings-1}
 
-These endpoints read and update the **Admin Panel** global settings (registration,
-product name, logos, custom head / manifest, accessibility and support pages, and
-so on). They are **global-admin only**.
+Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.
 
-Updates are applied through a field **whitelist**, so only the supported settings
-fields can be changed. For security, `mailServer` / SMTP credentials are **never
-returned** by `GET` and are **never writable** by `PUT`.
+**Parameters** · `REST_SETTINGS_FIELDS`
 
-The matching `api.py` commands are `getsettings` and `editsettings <field> <value>`.
+- `disableRegistration` · `disableForgotPassword` · `productName` · `displayAuthenticationMethod`
+- `defaultAuthenticationMethod` · `spinnerName` · `hideLogo` · `hideCardCounterList`
+- `hideBoardMemberList` · `showCardAvatarFullNames` · `showMinicardAvatarFullNames` · `customLoginLogoImageUrl`
+- `customLoginLogoLinkUrl` · `customHelpLinkUrl` · `textBelowCustomLoginLogo` · `loginBackgroundColor`
+- `automaticLinkedUrlSchemes` · `customTopLeftCornerLogoImageUrl` · `customTopLeftCornerLogoLinkUrl` · `customTopLeftCornerLogoHeight`
+- `oidcBtnText` · `allowDomainInvitations` · `mailDomainName` · `legalNotice`
+- `customHeadEnabled` · `customHeadMetaTags` · `customHeadLinkTags` · `customManifestEnabled`
+- `customManifestContent` · `customAssetLinksEnabled` · `customAssetLinksContent` · `accessibilityPageEnabled`
+- `accessibilityTitle` · `accessibilityContent` · `supportPopupText` · `supportPageEnabled`
+- `supportPagePublic` · `supportTitle` · `supportPageText`
 
-## Get settings
+## Settings / Read {#get-settings}
+
+`python3 api.py getsettings`
 
 | URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
@@ -292,7 +302,9 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/settings
 ```
 
-## Update settings
+## Settings / Update {#update-settings}
+
+`python3 api.py editsettings FIELD VALUE`
 
 | URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
@@ -330,7 +342,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/boards/BOARDID/attachments/deleted
 ```
 
-Result:
+**Result**
 
 ```json
 [
@@ -363,7 +375,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/boards/BOARDID/attachments/ATTACHMENTID
 ```
 
-Result: `{ "deleted": true, "batchId": "attachment-1789107161203-USERID" }`.
+**Result** → `{ "deleted": true, "batchId": "attachment-1789107161203-USERID" }`.
 Idempotent: an attachment that is already deleted is left as it is. If the
 attachment was the card's cover, the cover is unset.
 
@@ -379,12 +391,12 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/boards/BOARDID/attachments/ATTACHMENTID/restore
 ```
 
-Result: `{ "restored": true }` (`false` when the attachment was not deleted).
+**Result** → `{ "restored": true }` (`false` when the attachment was not deleted).
 The cover is never re-set by a restore.
 
 ---
 
-# Board Settings: card field order
+# Board Settings / Card field order {#board-settings-card-field-order-1}
 
 The opened card draws its Labels, Dates, Members, Custom Fields and Description
 sections in the order Board Settings sets. Whatever is stored, the order in
@@ -392,7 +404,7 @@ effect always contains each of the five keys exactly once: unknown keys are
 dropped, duplicates keep their first position, and a missing key is appended in
 its default position.
 
-## Get the card field order
+## Card field order / Read {#get-the-card-field-order}
 
 | URL | Requires Auth (Board access) | HTTP Method |
 | :--- | :--- | :--- |
@@ -403,7 +415,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/boards/BOARDID/cardFieldOrder
 ```
 
-Result:
+**Result**
 
 ```json
 {
@@ -412,7 +424,7 @@ Result:
 }
 ```
 
-## Set the card field order
+## Card field order / Update {#set-the-card-field-order}
 
 | URL | Requires Auth (Board admin) | HTTP Method |
 | :--- | :--- | :--- |
@@ -430,7 +442,7 @@ Returns the order in effect, in the same shape as `GET`.
 
 ---
 
-# Board Settings: Board View
+# Board Settings / Board View {#board-settings-board-view-1}
 
 Which entries of the **Board View** menu a board offers and which one it
 opens in, separately for when the board is public and when it is private, and
@@ -537,7 +549,7 @@ python3 api.py editlistswimlane BOARDID LISTID SWIMLANEID
 The Python CLI fetches the list's current revision for each
 `editlistswimlane` command.
 
-## Get the Board View settings
+## Board View / Read {#get-the-board-view-settings}
 
 | URL | Requires Auth (Board access) | HTTP Method |
 | :--- | :--- | :--- |
@@ -548,7 +560,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/boards/BOARDID/boardViewSettings
 ```
 
-Result (shortened):
+**Example response**
 
 ```json
 {
@@ -565,7 +577,7 @@ Result (shortened):
 }
 ```
 
-## Set the Board View settings
+## Board View / Update {#set-the-board-view-settings}
 
 | URL | Requires Auth (Board admin) | HTTP Method |
 | :--- | :--- | :--- |
@@ -612,14 +624,14 @@ Returns the settings in effect, in the same shape as `GET`. A refusal:
 
 ---
 
-# Admin Panel: Problems
+# Admin Panel / Problems {#admin-panel-problems-1}
 
 The **Admin Panel → Problems** pages over the API, **global-admin only** and
 read-only apart from acknowledging a stream. Each row of a stream is a
 summary that accumulates (`count`, `firstAt`..`at`, `actors`), never a row per
 event - see [Problems](../Features/Admin-Panel/Problems/README.md).
 
-## Problems overview
+## Problems / Overview {#problems-overview}
 
 | URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
@@ -630,7 +642,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/admin/problems
 ```
 
-Result:
+**Result**
 
 ```json
 {
@@ -657,9 +669,9 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      "http://localhost:3000/api/admin/problems/database?limit=20&search=disk"
 ```
 
-Result: `{ "stream": "database", "total": 1, "limit": 20, "skip": 0, "rows": [ ... ] }`.
+**Result** → `{ "stream": "database", "total": 1, "limit": 20, "skip": 0, "rows": [ ... ] }`.
 
-## Acknowledge a stream
+## Problems / Acknowledge {#acknowledge-a-stream}
 
 | URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
@@ -671,12 +683,12 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/admin/problems/security/acknowledge
 ```
 
-Result: `{ "acknowledged": "security" }`. The overview then reports zero new
+**Result** → `{ "acknowledged": "security" }`. The overview then reports zero new
 problems for the stream until the next one is recorded.
 
 ---
 
-# Admin Panel: OAuth login providers and passwordless
+# Admin Panel / OAuth login providers / Passwordless login {#admin-panel-oauth-login-providers-and-passwordless-1}
 
 The **Admin Panel / People / Login** section for Meteor's own accounts-*
 login services (Google, GitHub, Facebook, X/Twitter, Meteor Developer, Weibo,
@@ -687,7 +699,7 @@ value saved here wins over the `OAUTH_*` / `PASSWORDLESS_ENABLED` environment
 variable and takes effect without a restart. **A provider's secret is never
 returned**: it is reported only as `{ "source", "hasValue" }`.
 
-## Get OAuth provider settings
+## OAuth login providers / Read {#get-oauth-provider-settings}
 
 | URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
@@ -698,7 +710,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/admin/oauth-providers
 ```
 
-Result (`source` is `env`, `admin` or `unset`):
+**Result** · `source` → `env` / `admin` / `unset`
 
 ```json
 {
@@ -716,7 +728,7 @@ Result (`source` is `env`, `admin` or `unset`):
 }
 ```
 
-## Update an OAuth provider
+## OAuth login providers / Update {#update-an-oauth-provider}
 
 | URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
@@ -738,7 +750,7 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 
 Returns the same source report as `GET` - without the secret.
 
-## Passwordless
+## Passwordless login {#passwordless}
 
 | URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
@@ -752,4 +764,4 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      -d '{ "enabled": true }'
 ```
 
-Result: `{ "passwordless": { "source": "admin", "value": true } }`.
+**Result** → `{ "passwordless": { "source": "admin", "value": true } }`.

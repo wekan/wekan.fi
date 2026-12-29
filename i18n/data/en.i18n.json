@@ -86645,5 +86645,20 @@
   "wekan-fi-text-282beece97fc321d8b2e": "RFID · REST API",
   "wekan-fi-text-5af090ac3e95b70a1ee4": "RFID · REST API · WeKan Docs",
   "wekan-fi-text-92fca25bdb17e9049ced": "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.",
-  "wekan-fi-text-cb71ee3c42285cabd5a9": "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs."
+  "wekan-fi-text-cb71ee3c42285cabd5a9": "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.",
+  "wekan-fi-text-0781faba618ff78bb139": "Board / Domains",
+  "wekan-fi-text-11a296a6ad6345b9e6e7": "Board Settings / Card field order",
+  "wekan-fi-text-19f2f3118e884293ba3d": "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.",
+  "wekan-fi-text-1a012879fc1400343528": "Settings / Update",
+  "wekan-fi-text-29dba824184aced5ca86": "Settings / Read",
+  "wekan-fi-text-53c2c8bfe202f4e9c7c4": "Problems / Acknowledge",
+  "wekan-fi-text-75a79a8d8fec580f4186": "OAuth login providers / Update",
+  "wekan-fi-text-78f2d7ccef51d5ff4a4f": "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.",
+  "wekan-fi-text-7e74bd38b365cf27c977": "Card field order / Read",
+  "wekan-fi-text-886301282eae96ae6e75": "Problems / Overview",
+  "wekan-fi-text-9d14c3b63addf2a91f90": "Admin Panel / OAuth login providers / Passwordless login",
+  "wekan-fi-text-b382993f1e889f479ab4": "Board View / Read",
+  "wekan-fi-text-d63047bd2791e4cef9af": "OAuth login providers / Read",
+  "wekan-fi-text-d66568b520987ed55bc0": "Card field order / Update",
+  "wekan-fi-text-e815296ef70da10f04b9": "Board View / Update"
 }

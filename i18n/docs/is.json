@@ -512,7 +512,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan framsendir hverja beiðni til eigin REST API með tóka þess sem sendir hana. Hlutverk á töflunni og heimildir listans gilda áfram. Óvirk API skila HTTP 404.",
     "Close synced issues in their original tracker.": "Lokaðu samstilltum málum í upprunalega málakerfinu.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skannaðu RFID-merki til að færa samsvarandi spjöld. Gefðu lesaranum sérstakan WeKan-reikning með skrifaðgangi aðeins að nauðsynlegum töflum.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Vistaðu númer hvers merkis sem texta í RFID-reitnum. USB-lesari slær inn númerið og ýtir á Enter. Notaðu forritasafn raðtengds lesara í stað staðalinntaks."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Vistaðu númer hvers merkis sem texta í RFID-reitnum. USB-lesari slær inn númerið og ýtir á Enter. Notaðu forritasafn raðtengds lesara í stað staðalinntaks.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Stjórnandi töflu eða vefsvæðis getur deilt töflu með öllum á tilteknu netfangaléni. Lén eru geymd með lágstöfum og verða að innihalda punkt.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Aðeins kerfisstjórar geta lesið eða uppfært tilgreindar stillingar. GET sleppir SMTP-auðkennum og PUT hunsar mailServer og óþekkta reiti."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Safn",

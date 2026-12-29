@@ -516,7 +516,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan persiunčia kiekvieną užklausą savo REST API su siuntėjo prieigos raktu. Lentos vaidmenys ir sąrašo leidimai tebegalioja. Išjungtos API grąžina HTTP 404.",
     "Close synced issues in their original tracker.": "Sinchronizuotas problemas užverkite pradinėje jų stebėjimo sistemoje.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Nuskaitykite RFID žymą, kad perkeltumėte atitinkamas korteles. Skaitytuvui sukurkite atskirą WeKan paskyrą su teise rašyti tik į reikiamas lentas.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Kiekvienos žymos numerį įrašykite kaip tekstą lauke RFID. USB skaitytuvas įveda numerį ir paspaudžia Enter. Nuosekliojo prievado skaitytuvui vietoj standartinės įvesties naudokite jo biblioteką."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Kiekvienos žymos numerį įrašykite kaip tekstą lauke RFID. USB skaitytuvas įveda numerį ir paspaudžia Enter. Nuosekliojo prievado skaitytuvui vietoj standartinės įvesties naudokite jo biblioteką.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Lentos ar svetainės administratorius gali bendrinti lentą su visais el. pašto domeno naudotojais. Domenai saugomi mažosiomis raidėmis ir juose turi būti taškas.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Tik visuotiniai administratoriai gali skaityti ar keisti nurodytas nuostatas. GET nepateikia SMTP prisijungimo duomenų, o PUT nepaiso mailServer ir nežinomų laukų."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

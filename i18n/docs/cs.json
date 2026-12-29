@@ -517,7 +517,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan předá každý požadavek svému REST API s tokenem volajícího. Role na nástěnce a oprávnění seznamu nadále platí. Vypnutá API vracejí HTTP 404.",
     "Close synced issues in their original tracker.": "Synchronizované úlohy zavírejte v původním systému pro sledování úloh.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Načtením štítku RFID přesunete odpovídající karty. Vytvořte pro čtečku samostatný účet WeKan s právem zápisu jen na potřebné nástěnky.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Číslo každého štítku uložte jako text do pole RFID. Čtečka USB zadá číslo a stiskne Enter. U čtečky se sériovým portem použijte místo standardního vstupu její knihovnu."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Číslo každého štítku uložte jako text do pole RFID. Čtečka USB zadá číslo a stiskne Enter. U čtečky se sériovým portem použijte místo standardního vstupu její knihovnu.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Správce nástěnky nebo webu může sdílet nástěnku se všemi uživateli e-mailové domény. Domény se ukládají malými písmeny a musí obsahovat tečku.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Uvedená nastavení mohou číst nebo měnit pouze globální správci. GET vynechá přihlašovací údaje SMTP a PUT ignoruje mailServer a neznámá pole."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

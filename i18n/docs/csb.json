@@ -512,7 +512,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan przesélô kòżdé żądanié do swòjégò REST API z tokenã żądającégò. Role na tôfli ë prawa lëstë dali òbòwiązëją. Wëłączoné API zwracają HTTP 404.",
     "Close synced issues in their original tracker.": "Zamkni zsynchronizowóné zgłoszenia w jich pierszim systemie slédzeniô.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Zeskanëjë znacznik RFID, żebë przeniesc pasowné kartë. Dôj czëtnikòwi òsóbné kònto WeKan z prawã pisaniô blós na pòtrzébnëch tôflach.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Zapisz numer kòżdégò znacznika jakno tekst w pòlu RFID. Czëtnik USB wpisëje numer i wcëskô Enter. Dlô szeregòwégò czëtnika brëkùjë jegò biblioteczi w plac sztandardowégò weńdzeniô."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Zapisz numer kòżdégò znacznika jakno tekst w pòlu RFID. Czëtnik USB wpisëje numer i wcëskô Enter. Dlô szeregòwégò czëtnika brëkùjë jegò biblioteczi w plac sztandardowégò weńdzeniô.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Sprôwnik tôflë abò stronë mòże ùdostãpnic tôflã wszëtczim brëkòwnikóm domenë e-mail. Domenë są zapisóné môłima lëterama i mùszą zamikac pùnkt.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Blós globalny sprôwnicë mògą czëtac abò ùterôźniac wëpisóné nastôwë. GET òmijô pòdôwczi logòwaniô SMTP, a PUT ignorëje mailServer i nieznóné pòla."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kòlekcjô",

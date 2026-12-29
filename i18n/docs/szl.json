@@ -515,7 +515,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan przepośle kożde żōndanie do swojigo REST API z tokenym pytajōncego. Role na tablicy i uprawniynia listy durch ôbowiōnzujōm. Wyłōnczōne API zwracajōm HTTP 404.",
     "Close synced issues in their original tracker.": "Zawrzij zsynchronizowane zgłoszynia we piyrwotnym systymie śledzynio.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Zeskanuj znacznik RFID, coby przenieś pasujōnce karty. Dej czytnikowi ôsobne kōnto WeKan z prawym zapisu ino na potrzebnych tablicach.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Zapisz numer kożdego znacznika jako tekst we polu RFID. Czytnik USB wpisuje numer i ciśnie Enter. Dlo szeregowego czytnika użyj jego bibliŏtyki zamiast standardowego wejściŏ."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Zapisz numer kożdego znacznika jako tekst we polu RFID. Czytnik USB wpisuje numer i ciśnie Enter. Dlo szeregowego czytnika użyj jego bibliŏtyki zamiast standardowego wejściŏ.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Administratōr tablice abo zajty może udostympnić tablica wszyskim używoczōm dōmyny pocztowyj. Dōmyny zapisuje sie małymi literami i muszōm mieć krōpka.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Ino globalni administratōrzy mogōm czytać abo zmiyniać wypisane sztelōnki. GET ômijo dane logowanio SMTP, a PUT ignoruje mailServer i niyznane pola."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcyjo",

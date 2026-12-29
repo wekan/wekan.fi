@@ -260,6 +260,18 @@ abort "Missing card move rules" unless example && example.text.include?('"listNa
     columns = table.css("thead th").size
     abort "Malformed table in #{guide}" unless columns >= 3 && table.css("tbody tr").all? { |row| row.css("td").size == columns }
   end
+  if guide == "REST-API"
+    %w[board-domain-sharing globaladmin-settings board-settings-card-field-order
+       board-settings-board-view admin-panel-problems admin-panel-oauth-login-providers-and-passwordless].each do |id|
+      abort "Lost REST index or section #{id}" unless page.at_css("h3##{id}") && page.at_css("h1##{id}-1")
+    end
+    %w[list-board-domains add-a-board-domain remove-a-board-domain get-settings update-settings
+       get-the-card-field-order set-the-card-field-order get-the-board-view-settings set-the-board-view-settings
+       problems-overview acknowledge-a-stream get-oauth-provider-settings update-an-oauth-provider passwordless].each do |id|
+      link = page.at_css("article table a[href='##{id}']")
+      abort "REST summary and heading differ for #{id}" unless link && link.text == page.at_css("h2##{id}")&.text
+    end
+  end
   if guide == "Attachments"
     upload, download = tables.map { |table| table.css("tbody tr").map { |row| row.css("td").map(&:text) } }
     abort "Missing attachment transfer formats" unless upload.size == 2 && download.size == 2

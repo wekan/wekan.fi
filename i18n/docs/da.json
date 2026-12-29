@@ -513,7 +513,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan videresender hver anmodning til sit eget REST API med afsenderens token. Tavleroller og listetilladelser gælder stadig. Deaktiverede API’er returnerer HTTP 404.",
     "Close synced issues in their original tracker.": "Luk synkroniserede sager i deres oprindelige system.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Scan et RFID-mærke for at flytte de tilhørende kort. Giv læseren en separat WeKan-konto med skriveadgang til kun de nødvendige tavler.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Gem hvert mærkes nummer som tekst i feltet RFID. En USB-læser indtaster nummeret og trykker på Enter. Brug en seriel læsers eget bibliotek i stedet for standardinput."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Gem hvert mærkes nummer som tekst i feltet RFID. En USB-læser indtaster nummeret og trykker på Enter. Brug en seriel læsers eget bibliotek i stedet for standardinput.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "En tavle- eller webstedsadministrator kan dele en tavle med alle på et maildomæne. Domæner gemmes med små bogstaver og skal indeholde et punktum.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Kun globale administratorer kan læse eller ændre de viste indstillinger. GET udelader SMTP-loginoplysninger, og PUT ignorerer mailServer og ukendte felter."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

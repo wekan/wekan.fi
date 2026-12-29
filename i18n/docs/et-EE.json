@@ -515,7 +515,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan edastab iga päringu oma REST API-le koos kutsuja pääsutõendiga. Tahvli rollid ja loendi õigused kehtivad endiselt. Keelatud API-d tagastavad HTTP 404.",
     "Close synced issues in their original tracker.": "Sulge sünkroonitud ülesanded nende algses jälgimissüsteemis.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Vastavate kaartide teisaldamiseks skanni RFID-märgist. Loo lugejale eraldi WeKani konto, millel on kirjutusõigus ainult vajalikel tahvlitel.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Salvesta iga märgise number tekstina väljale RFID. USB-lugeja sisestab numbri ja vajutab klahvi Enter. Jadapordiga lugeja puhul kasuta standardsisendi asemel lugeja teeki."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Salvesta iga märgise number tekstina väljale RFID. USB-lugeja sisestab numbri ja vajutab klahvi Enter. Jadapordiga lugeja puhul kasuta standardsisendi asemel lugeja teeki.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Tahvli või saidi haldur saab jagada tahvlit kõigi e-posti domeeni kasutajatega. Domeenid salvestatakse väiketähtedega ja peavad sisaldama punkti.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Loetletud seadeid saavad lugeda või muuta ainult üldhaldurid. GET jätab välja SMTP sisselogimisandmed ning PUT eirab välja mailServer ja tundmatuid välju."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

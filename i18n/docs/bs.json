@@ -514,7 +514,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan prosljeđuje svaki zahtjev svom REST API-ju s tokenom pozivaoca. Uloge na ploči i dozvole liste i dalje važe. Isključeni API-ji vraćaju HTTP 404.",
     "Close synced issues in their original tracker.": "Zatvorite sinhronizirane prijave u izvornom sistemu za praćenje.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skenirajte RFID oznaku da premjestite odgovarajuće kartice. Čitaču dodijelite zaseban WeKan račun s pravom pisanja samo na potrebnim pločama.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Broj svake oznake spremite kao tekst u polje RFID. USB čitač unosi broj i pritiska Enter. Za serijski čitač koristite njegovu biblioteku umjesto standardnog ulaza."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Broj svake oznake spremite kao tekst u polje RFID. USB čitač unosi broj i pritiska Enter. Za serijski čitač koristite njegovu biblioteku umjesto standardnog ulaza.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Administrator ploče ili stranice može podijeliti ploču sa svima na istoj domeni e-pošte. Domene se spremaju malim slovima i moraju sadržavati tačku.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Samo globalni administratori mogu čitati ili mijenjati navedene postavke. GET izostavlja podatke za prijavu na SMTP, a PUT zanemaruje mailServer i nepoznata polja."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

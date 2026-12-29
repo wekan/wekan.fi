@@ -515,7 +515,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan прослеђује сваки захтев сопственом REST API-ју са токеном позиваоца. Улоге на табли и дозволе листе и даље важе. Искључени API-ји враћају HTTP 404.",
     "Close synced issues in their original tracker.": "Затворите синхронизоване пријаве у изворном систему за праћење.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Скенирајте RFID ознаку да бисте преместили одговарајуће картице. Доделите читачу засебан WeKan налог с правом уписа само на потребне табле.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Сачувајте број сваке ознаке као текст у пољу RFID. USB читач уноси број и притиска Enter. За серијски читач користите његову библиотеку уместо стандардног улаза."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Сачувајте број сваке ознаке као текст у пољу RFID. USB читач уноси број и притиска Enter. За серијски читач користите његову библиотеку уместо стандардног улаза.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Администратор табле или сајта може да подели таблу са свим корисницима домена е-поште. Домени се чувају малим словима и морају да садрже тачку.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Само глобални администратори могу да читају или мењају наведена подешавања. GET изоставља податке за пријаву на SMTP, а PUT занемарује mailServer и непозната поља."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Збирка",

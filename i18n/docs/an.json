@@ -515,7 +515,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan reenvía cada demanda a la suya propia API REST con o token de qui la fa. Se siguen aplicando os rols d’o tablero y os permisos d’a lista. As API desactivadas tornan HTTP 404.",
     "Close synced issues in their original tracker.": "Zarra as incidencias sincronizadas en o suyo chestor orichinal.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Escaneya una etiqueta RFID pa mover as tarchetas que coincidan. Da a o lector una cuenta WeKan separada con permiso d’escritura nomás en os tableros que precise.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Alza cada numero como texto en o campo RFID. Un lector USB escribe o numero y preta Enter. Pa un lector serie usa a suya biblioteca en cuenta d’a dentrada estandar."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Alza cada numero como texto en o campo RFID. Un lector USB escribe o numero y preta Enter. Pa un lector serie usa a suya biblioteca en cuenta d’a dentrada estandar.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Un administrador d’o tablero u d’o sitio puede compartir o tablero con toda la chent d’un dominio de correu. Os dominios s’alzan en minusclas y han de contener un punto.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Nomás os administradors globals pueden leyer u actualizar os achustes d’a lista. GET omite as credencials SMTP y PUT ignora mailServer y os campos desconoixius."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

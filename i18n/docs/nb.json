@@ -513,7 +513,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan videresender hver forespørsel til sitt eget REST-API med tokenet til den som spør. Tavleroller og listetillatelser gjelder fortsatt. Deaktiverte API-er returnerer HTTP 404.",
     "Close synced issues in their original tracker.": "Lukk synkroniserte saker i det opprinnelige sakssystemet.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skann en RFID-brikke for å flytte de tilhørende kortene. Gi leseren en egen WeKan-konto med skrivetilgang bare til tavlene den trenger.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Lagre brikkenummeret som tekst i RFID-feltet. En USB-leser skriver inn nummeret og trykker på Enter. For en seriell leser bruker du leserens bibliotek i stedet for standard inndata."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Lagre brikkenummeret som tekst i RFID-feltet. En USB-leser skriver inn nummeret og trykker på Enter. For en seriell leser bruker du leserens bibliotek i stedet for standard inndata.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "En tavle- eller nettstedsadministrator kan dele en tavle med alle på et e-postdomene. Domener lagres med små bokstaver og må inneholde et punktum.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Bare globale administratorer kan lese eller endre innstillingene i listen. GET utelater påloggingsopplysninger for SMTP, og PUT ignorerer mailServer og ukjente felt."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

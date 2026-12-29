@@ -516,7 +516,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan кашни ыйтăва ыйтаканăн токенĕпе хăйĕн REST API патне ярать. Хăма çинчи рольсемпе список ирĕкĕсем вырăнта юлаççĕ. Сӳнтернĕ API HTTP 404 тавăрать.",
     "Close synced issues in their original tracker.": "Синхронланă ыйтусене малтанхи тĕркев системинче хупăр.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Килĕшекен карточкăсене куçарма RFID паллине вуласа илĕр. Вулакан хатĕре уйрăм WeKan аккаунчĕ парăр, кирлĕ хăмисене кăна çырма ирĕк парăр.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Кашни паллăн номерне RFID хирĕнче текст пек упрар. USB вулакан номерне кĕртет тата Enter пусать. Йĕркеллĕ портлă вулакан валли стандартлă кĕртӳ вырăнне унăн библиотекипе усă курăр."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Кашни паллăн номерне RFID хирĕнче текст пек упрар. USB вулакан номерне кĕртет тата Enter пусать. Йĕркеллĕ портлă вулакан валли стандартлă кĕртӳ вырăнне унăн библиотекипе усă курăр.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Хăма е сайт администраторĕ хăмана пĕр электронлă почта доменĕнчи пур усă куракансене уçма пултарать. Доменсем пĕчĕк саспаллисемпе упранаççĕ, вĕсенче пăнчă пулмалла.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Глобаллă администраторсем кăна çак ĕнерлевсене вулама е çĕнетме пултараççĕ. GET SMTP кĕрӳ кăтартăвĕсене тавăрмасть, PUT mailServer тата паллă мар хирсене шута илмест."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекци",

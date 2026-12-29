@@ -516,7 +516,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan pārsūta katru pieprasījumu savai REST API ar pieprasītāja pilnvaru. Tāfeles lomas un saraksta atļaujas joprojām ir spēkā. Atspējotās API atgriež HTTP 404.",
     "Close synced issues in their original tracker.": "Aizveriet sinhronizētos pieteikumus sākotnējā uzskaites sistēmā.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skenējiet RFID birku, lai pārvietotu atbilstošās kartītes. Piešķiriet lasītājam atsevišķu WeKan kontu ar rakstīšanas tiesībām tikai vajadzīgajās tāfelēs.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Saglabājiet katras birkas numuru kā tekstu laukā RFID. USB lasītājs ievada numuru un nospiež Enter. Seriālā porta lasītājam standarta ievades vietā izmantojiet tā bibliotēku."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Saglabājiet katras birkas numuru kā tekstu laukā RFID. USB lasītājs ievada numuru un nospiež Enter. Seriālā porta lasītājam standarta ievades vietā izmantojiet tā bibliotēku.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Tāfeles vai vietnes administrators var kopīgot tāfeli ar visiem e-pasta domēna lietotājiem. Domēnus saglabā ar mazajiem burtiem, un tajos jābūt punktam.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Tikai globālie administratori var lasīt vai mainīt uzskaitītos iestatījumus. GET izlaiž SMTP pieteikšanās datus, bet PUT ignorē mailServer un nezināmos laukus."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

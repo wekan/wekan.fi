@@ -515,7 +515,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan prepošle každú požiadavku vlastnému REST API s tokenom volajúceho. Roly na tabuli a oprávnenia zoznamu naďalej platia. Vypnuté rozhrania API vracajú HTTP 404.",
     "Close synced issues in their original tracker.": "Synchronizované hlásenia zatvorte v pôvodnom systéme sledovania.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Načítaním štítka RFID presuniete príslušné karty. Vytvorte pre čítačku samostatný účet WeKan s právom zápisu iba na potrebné tabule.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Číslo každého štítka uložte ako text do poľa RFID. Čítačka USB zadá číslo a stlačí Enter. Pri čítačke so sériovým portom použite namiesto štandardného vstupu jej knižnicu."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Číslo každého štítka uložte ako text do poľa RFID. Čítačka USB zadá číslo a stlačí Enter. Pri čítačke so sériovým portom použite namiesto štandardného vstupu jej knižnicu.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Správca tabule alebo webu môže zdieľať tabuľu so všetkými používateľmi e-mailovej domény. Domény sa ukladajú malými písmenami a musia obsahovať bodku.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "Uvedené nastavenia môžu čítať alebo meniť len globálni správcovia. GET vynechá prihlasovacie údaje SMTP a PUT ignoruje mailServer a neznáme polia."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcia",

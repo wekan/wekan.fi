@@ -514,7 +514,9 @@
     "WeKan forwards each request to its own REST API with the caller’s token. Board roles and list permissions still apply. Disabled APIs return HTTP 404.": "WeKan jgħaddi kull talba lill-API REST tiegħu stess bit-token ta’ min jagħmel it-talba. Ir-rwoli tal-bord u l-permessi tal-lista jibqgħu japplikaw. L-APIs diżattivati jirritornaw HTTP 404.",
     "Close synced issues in their original tracker.": "Agħlaq il-kwistjonijiet sinkronizzati fis-sistema ta’ traċċar oriġinali.",
     "Scan an RFID tag to move matching cards. Give the reader a separate WeKan account with write access only to the boards it needs.": "Skennja tikketta RFID biex iċċaqlaq il-karti li jaqblu magħha. Agħti lill-qarrej kont WeKan separat b’permess li jikteb biss fuq il-bordijiet meħtieġa.",
-    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Aħżen in-numru ta’ kull tikketta bħala test fil-qasam RFID. Qarrej USB jittajpja n-numru u jagħfas Enter. Għal qarrej serjali uża l-librerija tiegħu minflok l-input standard."
+    "Store each tag number as text in the RFID field. A USB reader types the number and presses Enter. For a serial reader, use its library instead of standard input.": "Aħżen in-numru ta’ kull tikketta bħala test fil-qasam RFID. Qarrej USB jittajpja n-numru u jagħfas Enter. Għal qarrej serjali uża l-librerija tiegħu minflok l-input standard.",
+    "A board or site administrator can share a board with everyone in an email domain. Domains are stored in lowercase and must contain a dot.": "Amministratur tal-bord jew tas-sit jista’ jaqsam bord ma’ kulħadd f’dominju tal-posta elettronika. Id-dominji jinħażnu b’ittri żgħar u jrid ikollhom punt.",
+    "Only global administrators can read or update the listed settings. GET omits SMTP credentials and PUT ignores mailServer and unknown fields.": "L-amministraturi globali biss jistgħu jaqraw jew jaġġornaw is-settings elenkati. GET iħalli barra l-kredenzjali SMTP u PUT jinjora mailServer u l-oqsma mhux magħrufa."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",
