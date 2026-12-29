@@ -230,6 +230,7 @@ def build_translations(output)
          boardMenuPopup-title card-field-order board-view admin-panel settings
          notification-delivery-part-dates voting poker-question board-view-group-scrum
          set-list-width-value auto-list-width list-width-error-message
+         personal-api-token-expiry personal-api-token-revoke log-out twoFactorAuthPopup-title
          problems acknowledge oauth-providers-title passwordless-title].each do |key|
         value = catalog[key]
         entries[english.fetch(key)] ||= value if value.is_a?(String) && !value.strip.empty?

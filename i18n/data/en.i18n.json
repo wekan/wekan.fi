@@ -86679,5 +86679,14 @@
   "wekan-fi-text-b424267ff8b7d23c1675": "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.",
   "wekan-fi-text-bce199d83c348c29a883": "Repeating DELETE leaves the original deletion time unchanged.",
   "wekan-fi-text-c458542f2a0798085353": "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.",
-  "wekan-fi-text-fdb8d58db8e456526950": "Attachments / Restore"
+  "wekan-fi-text-fdb8d58db8e456526950": "Attachments / Restore",
+  "wekan-fi-text-03140f586ac214a98042": "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.",
+  "wekan-fi-text-1fe2dee3c692bca351c4": "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.",
+  "wekan-fi-text-38d4a94fc3b9a20b79a8": "VulcanJS",
+  "wekan-fi-text-a1bc56ba09182a27ce31": "IFTTT #1160",
+  "wekan-fi-text-bbeb10d8740a597eb9c7": "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.",
+  "wekan-fi-text-c4edb6a0e03923e9f94f": "· Java · PHP · Go · Ruby · Swift · Objective-C · Rust · Scala · C#",
+  "wekan-fi-text-f6840f6424aaefbf91b6": "· Huginn · Flogo",
+  "wekan-fi-text-fb35893a86facdad4a27": "RESTHeart",
+  "wekan-fi-text-fff942515c208211e6b6": "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user."
 }

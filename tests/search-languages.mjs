@@ -1349,6 +1349,10 @@ try {
       check(pythonTitle, localized, name, pythonGuide);
       check(translatedPythonTitle, localized, name, pythonGuide);
       for (const [url, id, terms] of [
+        ['/docs/API/REST-API/', '03140f586ac214a98042', ['REST', 'API', 'GitHub']],
+        ['/docs/API/REST-API/', 'bbeb10d8740a597eb9c7', ['HTTPS']],
+        ['/docs/API/REST-API/', '1fe2dee3c692bca351c4', []],
+        ['/docs/API/REST-API/', 'fff942515c208211e6b6', []],
         ['/docs/API/REST-API/', 'ba4dedc7a2afa45e655c', ['WeKan']],
         ['/docs/API/REST-API/', '0ff47724961f1155b22c', ['HTTP 400']],
         ['/docs/API/REST-API/', '4667e0bdd43e36ca3c10', ['PUT']],
@@ -1588,6 +1592,8 @@ try {
         'Problems / Overview', 'Problems / Acknowledge',
         'Admin Panel / OAuth login providers / Passwordless login',
         'OAuth login providers / Read', 'OAuth login providers / Update', 'Passwordless login',
+        english['personal-api-token-expiry'], english['personal-api-token-revoke'],
+        english['log-out'], english['twoFactorAuthPopup-title'],
         english['list-width-error-message'], english['auto-list-width'], english['set-list-width-value'],
         english['voting'], 'Public / Default', 'Private / Default',
         english['invalid-domain'], english['wekan-fi-text-78f2d7ccef51d5ff4a4f'],

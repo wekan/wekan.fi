@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the REST introduction and sign-in instructions, document two-factor codes and both logout options, and test English and localized search across 88 European catalogs. Thanks to xet7.
+
 - Use the attachment retention form labels in the card and admin guides. Explain recoverable deletion, cover images and permanent removal, and test searches in 88 European catalogs. Thanks to xet7.
 
 - Document all 14 card sections and public and private board view defaults in the REST API guide. Use WeKan labels and test search in 88 European catalogs. Thanks to xet7.

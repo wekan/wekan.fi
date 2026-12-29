@@ -288,6 +288,16 @@ abort "Missing card move rules" unless example && example.text.include?('"listNa
     view = page.at_css("h2#set-the-board-view-settings").xpath("following-sibling::table")[1]
     params = view.css("tbody tr").map { |row| row.at_css("td code").text }
     abort "Missing board view parameter" unless params == %w[boardViewSettings defaultPublicBoardView defaultPrivateBoardView boardViewOrder autoWidth defaultListWidth]
+    %w[wekan-rest-api production-security-concerns login authentication-with-username
+       authentication-with-email example-call---as-json logout].each do |id|
+      abort "Missing REST login anchor #{id}" unless page.at_css("article ##{id}")
+    end
+    login = page.at_css("h2#example-call---as-json").at_xpath("following-sibling::div[contains(@class,'language-json')][1]")
+    factor = JSON.parse(login.at_css("code").text)
+    abort "Invalid second factor" unless factor.keys.sort == %w[code password username] && factor["code"].match?(/^[0-9]{6}$/)
+    logout = page.css("article pre code").map(&:text).select { |code| code.include?("/users/logout") }
+    abort "Missing logout examples" unless logout.size == 2 && logout.all? { |cmd| cmd.include?("-X POST") && cmd.include?("Authorization: Bearer $WEKAN_API_TOKEN") }
+    abort "Unexpected logout scope" if logout.first.include?('"all"') || !logout.last.include?('{"all":true}')
     abort "Missing api.py examples" unless page.at_css("h1#call-any-rest-route-from-apipy")
     revisions = page.at_css("h2#revisions-for-rest-writes")
     abort "Missing revision instructions" unless revisions
@@ -355,7 +365,12 @@ abort "Missing card move rules" unless example && example.text.include?('"listNa
     end
   end
   anchors = page.css('article.documentation td a[href^="#"]')
-  abort "API summary fragment links left the guide" unless anchors.size == 19
+  abort "API summary fragment links left the guide" unless anchors.size == 20
+  %w[login logout].each do |action|
+    link = anchors.find { |item| item["href"] == "##{action}" }
+    row = link&.ancestors("tr")&.first
+    abort "Wrong API route for #{action}" unless row && row.css("td").first(2).map(&:text) == ["POST", "/users/#{action}"]
+  end
   anchors.each do |link|
     abort "Missing API section #{link['href']}" unless page.at_css(link['href'])
   end

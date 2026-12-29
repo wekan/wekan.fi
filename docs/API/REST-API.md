@@ -1,27 +1,17 @@
-The REST API covers a large and growing set of board, card, list, member and
-administration operations. It may not expose every feature available in the
-browser UI; request missing operations in an issue or a pull request.
+# WeKan REST API {#wekan-rest-api}
 
-If you are in a hurry, you can use these to have more functionality:
-* https://restheart.org
-* http://vulcanjs.org
+Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.
 
-For workflows see [If-this-then-that issue](https://github.com/wekan/wekan/issues/1160) than mentions Huginn, Flogo etc.
+- [Issues](https://github.com/wekan/wekan/issues/new) · [Pull requests](https://github.com/wekan/wekan/pulls)
+- [Rules](Rules.md) · [IFTTT #1160](https://github.com/wekan/wekan/issues/1160) · Huginn · Flogo
+- **Example** → `curl` · [Python](New-card-with-Python3-and-REST-API.md) · Java · PHP · Go · Ruby · Swift · Objective-C · Rust · Scala · C#
+- **Other** → [RESTHeart](https://restheart.org) · [VulcanJS](http://vulcanjs.org)
 
-# Wekan REST API
+## Security {#production-security-concerns}
 
-The REST API allows you to control and extend Wekan with ease.
+In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.
 
-If you are an end-user and not a dev or a tester, [create an issue](https://github.com/wekan/wekan/issues/new) to request new APIs.
-
-> All API calls in the documentation are made using `curl`.  However, you are free to use Java / Python / PHP / Golang / Ruby / Swift / Objective-C / Rust / Scala / C# or any other programming languages.
-
-## Production Security Concerns
-When calling a production Wekan server, ensure it is running via HTTPS and has a valid SSL Certificate. The login method requires you to post your username and password in plaintext, which is why we highly suggest only calling the REST login api over HTTPS. Also, few things to note:
-
-* Only call via HTTPS
-* Implement a timed authorization token expiration strategy
-* Ensure the calling user only has permissions for what they are calling and no more
+**Expires at** → `tokenExpires` · [Revoke token](#logout) → `POST /users/logout`
 
 # Summary
 
@@ -32,6 +22,7 @@ When calling a production Wekan server, ensure it is running via HTTPS and has a
 | HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `POST` | `/users/login` | [API Login](#login) |
+| `POST` | `/users/logout` | [Log Out](#logout) |
 
 ### Users
 
@@ -182,7 +173,9 @@ curl http://localhost:3000/users/login \
 
 [api.py](https://github.com/wekan/wekan/blob/main/api.py)
 
-NOTE: Username and password is case sensitive. So type BIG and small letters correctly.
+Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.
+
+**Two-Factor Authentication** → `"code": "123456"`
 
 ```bash
 curl -H "Content-type:application/json" \
@@ -197,7 +190,18 @@ curl -H "Content-type:application/json" \
 ```
 
 
+**Example** · **Two-Factor Authentication**
+
+```json
+{
+  "username": "myusername",
+  "password": "mypassword",
+  "code": "123456"
+}
+```
+
 ## Result
+
 ```json
 {
   "id": "user id",
@@ -213,6 +217,23 @@ curl -H "Content-type:application/json" \
   "token": "ExMp2s9ML1JNp_l11sIfINPT3wykZ1SsVwg-cnxKdc8",
   "tokenExpires": "2017-12-15T00:47:26.303Z"
 }
+```
+
+## Log Out {#logout}
+
+By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.
+
+```bash
+curl -X POST -H "Authorization: Bearer $WEKAN_API_TOKEN" \
+     "$WEKAN_URL/users/logout"
+```
+
+**Warning** · **All** → `{"all":true}`
+
+```bash
+curl -X POST -H "Authorization: Bearer $WEKAN_API_TOKEN" \
+     -H "Content-Type: application/json" \
+     -d '{"all":true}' "$WEKAN_URL/users/logout"
 ```
 
 ---
