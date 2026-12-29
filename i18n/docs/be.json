@@ -153,7 +153,12 @@
     ". The board downloads as": ". Дошка спампоўваецца як",
     "You can export a board, a swimlane, a list or a single card.": "Можна экспартаваць дошку, дарожку, спіс або асобную картку.",
     "This format is available only for whole boards.": "Гэты фармат даступны толькі для цэлых дошак.",
-    "Unit test for exporting and reimporting a board": "Модульны тэст экспарту і паўторнага імпарту дошкі"
+    "Unit test for exporting and reimporting a board": "Модульны тэст экспарту і паўторнага імпарту дошкі",
+    "All cards go into the default swimlane, so this option does not split the board.": "Усе карткі трапляюць на стандартную дарожку, таму гэты параметр не падзяляе дошку.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Кожная новая дошка атрымлівае назву сваёй дарожкі. Стандартная дарожка захоўвае зыходную назву дошкі.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan шукае актыўны ўліковы запіс з дакладным супадзеннем імя карыстальніка. Калі супадзення няма, ствараецца нумараваны запіс без магчымасці ўваходу.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Незвязаныя асобы захоўваюць свае імёны ў часовых запісах і не могуць увайсці.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Захавайце задачы кожнага праекта або рэпазіторыя ў асобным файле, потым выберыце ўсе файлы."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "У раздзеле",

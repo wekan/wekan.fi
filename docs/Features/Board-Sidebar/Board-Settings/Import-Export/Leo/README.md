@@ -51,7 +51,7 @@ and no board is created.
 Leo outlines are imported through the generalized importer
 (`models/kanboardCreator.js`, created from the parsed outline the way the
 sources in `EXTERNAL_PARSERS` in `models/lib/externalParsers.js` are), so the
-page also has a checkbox **One board per project**: each swimlane the import
+page also has a checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import
 would create becomes its own board, named after that swimlane. A Leo import
 puts every card in the swimlane **Default**, so for Leo the option makes no
 difference.

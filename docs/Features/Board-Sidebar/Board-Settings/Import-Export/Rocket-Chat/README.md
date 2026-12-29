@@ -38,8 +38,7 @@ same from a script through the REST API.
    mapping; members can be mapped later.
 
 Rocket.Chat is imported through the generalized importer
-(`models/kanboardCreator.js`), so the page also has the checkbox **One board
-per project**: each swimlane the import would create becomes its own board.
+(`models/kanboardCreator.js`), so the page also has the checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create becomes its own board.
 
 From a script:
 

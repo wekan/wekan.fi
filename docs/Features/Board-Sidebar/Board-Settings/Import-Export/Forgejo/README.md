@@ -82,7 +82,7 @@ has but the file does not carry are reported as not imported.
   files, or one `.zip` that holds them. Each file becomes its own board,
   imported without member mapping (members can be mapped later).
 - Forgejo is imported through the generalized importer, so the page also offers
-  **One board per project**: each swimlane the import would create becomes its
+  [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create becomes its
   own board, named after that swimlane. A Forgejo import always puts every issue
   in one swimlane, **Default**, so for Forgejo this option makes no difference.
   To get one board per repository, save each repository's issues to its own

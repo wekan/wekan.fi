@@ -153,7 +153,12 @@
     ". The board downloads as": ". ’A lavagna se scarreca comme",
     "You can export a board, a swimlane, a list or a single card.": "Puó esportà na tavula, na corsia, na lista o na carta sola.",
     "This format is available only for whole boards.": "Stu furmato è dispunibbile sulo p’ ’e tavule sane.",
-    "Unit test for exporting and reimporting a board": "Prova unitaria pe esportà e mpurtà n’ata vota na tavula"
+    "Unit test for exporting and reimporting a board": "Prova unitaria pe esportà e mpurtà n’ata vota na tavula",
+    "All cards go into the default swimlane, so this option does not split the board.": "Tutt’ ’e carte vanno dint’ ’a corsia predefinita, pe chesto st’opzione nun sparte ’a tavula.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Ogne tavula nova piglia ’o nomme d’ ’a corsia soja. ’A corsia predefinita se tene ’o nomme originale d’ ’a tavula.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan cerca accunte attive cu ’o stesso nomme utente preciso. Si nun ne trova, crea n’accunto numerato ca nun permette ’e trasì.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "’E perzone ca nun assuocie se teneno ’o nomme comme utente pruvvisorie e nun ponno trasì.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sarva ’e prubbleme d’ogne pruggetto o deposito dint’a nu file a parte e po’ sceglie tutt’ ’e file."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Dint’a",

@@ -153,7 +153,12 @@
     ". The board downloads as": ". La lavagne si discjame come",
     "You can export a board, a swimlane, a list or a single card.": "Tu puedis espuartâ une taule, une corsie, une liste o une singule cjarte.",
     "This format is available only for whole boards.": "Chest formât al è disponibil dome pes taulis intieris.",
-    "Unit test for exporting and reimporting a board": "Prove unitarie pe esportazion e pe reimportazion di une taule"
+    "Unit test for exporting and reimporting a board": "Prove unitarie pe esportazion e pe reimportazion di une taule",
+    "All cards go into the default swimlane, so this option does not split the board.": "Dutis lis cjartis a van te corsie predefinide, duncje cheste opzion no divid la taule.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Ogni gnove taule e cjape il non de sô corsie. La corsie predefinide e manten il non origjinâl de taule.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan al cîr conts atîfs cul stes identic non utent. Se nol cjate nissun, al cree un cont numerât che nol permet di jentrâ.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Lis personis che no tu coleghis a mantegnin i lôr nons come utents provisoris e no puedin jentrâ.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Salve lis segnalazions di ogni progjet o dipuesit intun file separât e po selezione ducj i files."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "In",

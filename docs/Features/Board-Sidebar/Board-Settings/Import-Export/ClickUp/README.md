@@ -55,7 +55,7 @@ same way.
    its own board, imported without member mapping. Members can be mapped
    later.
 2. ClickUp is imported through the generalized importer, so there is also a
-   checkbox **One board per project**: each swimlane the import would create
+   checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create
    becomes its own board, named after that swimlane. For ClickUp the swimlanes
    are the **ClickUp lists** (List Name, or List), so a workspace export
    becomes one board per ClickUp list. Tasks without a list are in the

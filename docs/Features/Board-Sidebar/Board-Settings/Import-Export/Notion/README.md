@@ -171,7 +171,7 @@ boards: to import several databases as several boards, choose several of
 those `.zip` files.
 
 Notion is imported through the generalized importer, so there is also a
-checkbox **One board per project**: each swimlane the import would create
+checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create
 becomes its own board, named after that swimlane. For Notion, the swimlanes
 are:
 

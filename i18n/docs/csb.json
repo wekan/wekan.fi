@@ -150,7 +150,12 @@
     ". The board downloads as": ". Tablëca zbiérô sã jakno",
     "You can export a board, a swimlane, a list or a single card.": "Mòżesz ekspòrtowac tôflã, stegnã, lëstã abò jednã kôrtã.",
     "This format is available only for whole boards.": "Nen fòrmat je przistãpny blós dlô całownëch tôflów.",
-    "Unit test for exporting and reimporting a board": "Jednotkòwi test ekspòrtu i pòwtórnégò impòrtu tôflë"
+    "Unit test for exporting and reimporting a board": "Jednotkòwi test ekspòrtu i pòwtórnégò impòrtu tôflë",
+    "All cards go into the default swimlane, so this option does not split the board.": "Wszëtczé kôrtë jidą na domëslną stegnã, tej na òpcëjô nie dzeli tôflë.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Kòżdô nowô tôfla dostôwô miono swòji stegnë. Domëslnô stegna zatrzëmùje pierszé miono tôflë.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan szukô aktiwnëch kòntów z dokładno tim samim mionã brëkòwnika. Jak nie naléze, ùsôdzô numerowóné kònto bez mòżlëwòtë zalogòwaniô.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Nieprzëpisóny lëdze zatrzëmùją swòje miona jakno zastãpny brëkòwnicë i nie mògą sã zalogòwac.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Zapiszë zgłoszenia kòżdégò projektu abò repòzytorium w òsóbnym lopkù, a pòtem wëbierzë wszëtczé lopczi."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "W dzélu",

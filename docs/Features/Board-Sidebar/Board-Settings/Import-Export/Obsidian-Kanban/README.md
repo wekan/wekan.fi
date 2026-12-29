@@ -55,8 +55,7 @@ and no board is created.
 
 Obsidian Kanban is imported through the generalized importer
 (`models/kanboardCreator.js` via `EXTERNAL_PARSERS` in
-`models/lib/externalParsers.js`), so the page also has a checkbox **One board
-per project**: each swimlane the import would create becomes its own board,
+`models/lib/externalParsers.js`), so the page also has a checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create becomes its own board,
 named after that swimlane. An Obsidian Kanban import puts every card in the
 swimlane **Default**, so for Obsidian Kanban the option makes no difference.
 

@@ -153,7 +153,12 @@
     ". The board downloads as": ". Tabula pobiyrŏ sie jako",
     "You can export a board, a swimlane, a list or a single card.": "Możesz eksportować tabula, ślak, lista abo pojedynczŏ karta.",
     "This format is available only for whole boards.": "Tyn format je dostympny ino dlŏ cołkich tabulōw.",
-    "Unit test for exporting and reimporting a board": "Test jednostkowy eksportu i zaś importu tabule"
+    "Unit test for exporting and reimporting a board": "Test jednostkowy eksportu i zaś importu tabule",
+    "All cards go into the default swimlane, so this option does not split the board.": "Wszyjske karty idōm na wychodny ślak, tōż ta ôpcyjŏ niy dzieli tabule.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Kożdŏ nowŏ tabula dostŏwŏ miano swojigo ślaku. Wychodny ślak zatrzimuje piyrsze miano tabule.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan szukŏ aktywnych kōntōw z akurat takim samym mianym używŏcza. Jak niy znŏjdzie, tworzī numerowane kōnto, na kere niy idzie sie zalogować.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Ludzie, kerych niy przipiszesz, zatrzimujōm swoje miana jako zastympczy używŏcze i niy mogōm sie zalogować.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Zapisz zgłoszynia kożdego projektu abo repozytōrium w ôsobnym zbiorze, a potym ôbier wszyjske zbiory."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "We tajli",

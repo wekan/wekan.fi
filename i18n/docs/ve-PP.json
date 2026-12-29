@@ -150,7 +150,12 @@
     ". The board downloads as": ". Taul ladadas nen nimel:",
     "You can export a board, a swimlane, a list or a single card.": "Void veda laudan, ujundšoidun, lugetižen vai ühten kartan.",
     "This format is available only for whole boards.": "Nece format om vai kokonažid laudoiš vart.",
-    "Unit test for exporting and reimporting a board": "Laudan viemižen da udesi tomižen ühtnikproba"
+    "Unit test for exporting and reimporting a board": "Laudan viemižen da udesi tomižen ühtnikproba",
+    "All cards go into the default swimlane, so this option does not split the board.": "Kaik kartad mäneba tavaližele ujundšoidule, sikš nece valičend ei jaga laudad.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Jogahine uz’ laud sab oman ujundšoidun nimen. Tavaližine ujundšoid pidab laudan endižen nimen.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan ecib aktivizid tiloid tarkan samal kävutajan nimel. Ku ei lövda, tegeb nummeroidun tilin, kudambal ei voi männä sihe.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Ristitavad, kudambid et sido, pidaba omid nimid aigan kävutajina i ei voi männä sihe.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Panda jogahižen projektan vai varaston problemad eri failha, sid’ valiče kaik failad."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Täs",

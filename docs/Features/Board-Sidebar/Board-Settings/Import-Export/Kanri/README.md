@@ -44,7 +44,7 @@ same from a script through the REST API.
    Problems → Recovery**.
 
 An all-data export brings in every board. Each Kanri board becomes a swimlane
-named after it, on one WeKan board. Tick **One board per project** (below) to
+named after it, on one WeKan board. Tick [One board per project](../External-Tools.md#one-board-per-project) (below) to
 make each Kanri board its own WeKan board instead.
 
 ### How to import many boards at once

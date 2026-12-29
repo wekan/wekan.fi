@@ -48,8 +48,7 @@ same from a script through the REST API.
 
 todo.txt is imported through the generalized importer
 (`models/kanboardCreator.js` via `EXTERNAL_PARSERS` in
-`models/lib/externalParsers.js`), so the page also has a checkbox **One board
-per project**: each swimlane the import would create becomes its own board,
+`models/lib/externalParsers.js`), so the page also has a checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create becomes its own board,
 named after that swimlane. A todo.txt import puts every card in the swimlane
 **Default** (a `+project` is a label, not a swimlane), so for todo.txt the
 option makes no difference.

@@ -440,7 +440,12 @@
     "Choose what to include, then under": "Wählen Sie die gewünschten Inhalte aus. Unter",
     "You can export a board, a swimlane, a list or a single card.": "Sie können eine Arbeitstafel, eine Arbeitsbahn, eine Liste oder eine einzelne Karte exportieren.",
     "This format is available only for whole boards.": "Dieses Format ist nur für ganze Arbeitstafeln verfügbar.",
-    "Unit test for exporting and reimporting a board": "Modultest für den Export und erneuten Import einer Arbeitstafel"
+    "Unit test for exporting and reimporting a board": "Modultest für den Export und erneuten Import einer Arbeitstafel",
+    "All cards go into the default swimlane, so this option does not split the board.": "Alle Karten kommen in die Standardbahn. Daher teilt diese Option die Arbeitstafel nicht auf.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Jede neue Arbeitstafel erhält den Namen ihrer Arbeitsbahn. Die Standardbahn behält den ursprünglichen Namen der Arbeitstafel.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan sucht aktive Konten mit exakt demselben Benutzernamen. Gibt es keinen Treffer, erstellt WeKan ein nummeriertes Konto ohne Anmeldemöglichkeit.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Nicht zugeordnete Personen behalten ihren Namen als Platzhalter und können sich nicht anmelden.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Speichern Sie die Tickets jedes Projekts oder Repositorys in einer eigenen Datei und wählen Sie dann alle Dateien aus."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Unter",

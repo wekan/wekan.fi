@@ -81,7 +81,7 @@ JSON before importing it discards these suggestions.
    files, or one `.zip` that holds them. Each file becomes its own board,
    imported without member mapping (members can be mapped later).
 2. Teamwork.com files are imported through the generalized importer, so there
-   is also a checkbox **One board per project**. It makes each swimlane the
+   is also a checkbox [One board per project](../External-Tools.md#one-board-per-project). It makes each swimlane the
    import would create its own board, named after that swimlane. A
    Teamwork.com file always imports into one swimlane, **Default**, so the
    option makes no difference for this source.

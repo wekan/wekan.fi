@@ -83,7 +83,7 @@ imports the same way.
    becomes its own board, imported without member mapping. Members can be
    mapped later.
 2. MeisterTask is imported through the generalized importer, so there is also
-   a checkbox **One board per project**: each swimlane the import would create
+   a checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create
    becomes its own board, named after that swimlane. A MeisterTask import puts
    every card in the swimlane **Default** (its sections are lists), so for
    MeisterTask this option makes no difference.

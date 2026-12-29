@@ -150,7 +150,12 @@
     ". The board downloads as": ". Taula izen honekin deskargatuko da:",
     "You can export a board, a swimlane, a list or a single card.": "Arbel bat, errail bat, zerrenda bat edo txartel bakarra esporta dezakezu.",
     "This format is available only for whole boards.": "Formatu hau arbel osoetarako soilik dago erabilgarri.",
-    "Unit test for exporting and reimporting a board": "Arbela esportatu eta berriro inportatzeko unitate-proba"
+    "Unit test for exporting and reimporting a board": "Arbela esportatu eta berriro inportatzeko unitate-proba",
+    "All cards go into the default swimlane, so this option does not split the board.": "Txartel guztiak errail lehenetsira doaz, beraz aukera honek ez du arbela zatitzen.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Arbel berri bakoitzak bere errailaren izena hartzen du. Errail lehenetsiak arbelaren jatorrizko izena gordetzen du.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan aplikazioak erabiltzaile-izen berdina duten kontu aktiboak bilatzen ditu. Bat ere aurkitzen ez badu, saioa hasteko aukerarik gabeko kontu zenbakidun bat sortzen du.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Lotu gabeko pertsonek beren izenak gordetzen dituzte behin-behineko erabiltzaile gisa eta ezin dute saioa hasi.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Gorde proiektu edo biltegi bakoitzaren arazoak fitxategi bereizi batean eta hautatu gero fitxategi guztiak."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Atal honetan:",

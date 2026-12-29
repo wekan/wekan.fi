@@ -54,7 +54,7 @@ a current Super Productivity and export it again first.
   files, or one `.zip` that holds them. Each file becomes its own board,
   imported without member mapping (members can be mapped later).
 - Super Productivity backups are imported through the generalized importer, so
-  there is also a checkbox **One board per project**. Each swimlane the import
+  there is also a checkbox [One board per project](../External-Tools.md#one-board-per-project). Each swimlane the import
   would create becomes its own board, named after that swimlane. For this
   source the swimlanes are the backup's projects: every project that has tasks
   is a swimlane named after the project's title, and tasks without a project

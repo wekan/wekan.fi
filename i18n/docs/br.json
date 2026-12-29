@@ -153,7 +153,12 @@
     ". The board downloads as": ". Pellgarget e vez an daolenn evel",
     "You can export a board, a swimlane, a list or a single card.": "Gallout a rit ezporzhiañ un daolenn, ur vandenn, ur roll pe ur gartenn hepken.",
     "This format is available only for whole boards.": "Ar furmad-mañ a zo hegerz evit an taolennoù klok hepken.",
-    "Unit test for exporting and reimporting a board": "Prouad unvez evit ezporzhiañ hag enporzhiañ en-dro un daolenn"
+    "Unit test for exporting and reimporting a board": "Prouad unvez evit ezporzhiañ hag enporzhiañ en-dro un daolenn",
+    "All cards go into the default swimlane, so this option does not split the board.": "An holl gartennoù a ya d’ar vandenn dre ziouer, neuze ne rann ket an dibarzh-mañ an daolenn.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Pep taolenn nevez a gemer anv he bandenn. Ar vandenn dre ziouer a vir anv orin an daolenn.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan a glask kontoù oberiant gant an hevelep anv implijer rik. Ma ne gav hini ebet e krou ur gont niverennet na c’haller ket kevreañ ganti.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Ar re na liammit ket a vir o anvioù evel implijerien da c’hortoz ha ne c’hallont ket kevreañ.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Enrollit kudennoù pep raktres pe mirlec’h en ur restr disheñvel, ha dibabit an holl restroù goude-se."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Er rann",

@@ -153,7 +153,12 @@
     ". The board downloads as": ". Lenta atsisiunčiama kaip",
     "You can export a board, a swimlane, a list or a single card.": "Galite eksportuoti lentą, plaukimo juostą, sąrašą arba vieną kortelę.",
     "This format is available only for whole boards.": "Šis formatas galimas tik eksportuojant visą lentą.",
-    "Unit test for exporting and reimporting a board": "Lentos eksporto ir pakartotinio importo vienetų testas"
+    "Unit test for exporting and reimporting a board": "Lentos eksporto ir pakartotinio importo vienetų testas",
+    "All cards go into the default swimlane, so this option does not split the board.": "Visos kortelės patenka į numatytąją juostą, todėl ši parinktis lentos neskaido.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Kiekviena nauja lenta pavadinama pagal jos juostą. Numatytoji juosta išlaiko pradinį lentos pavadinimą.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan ieško aktyvios paskyros, kurios naudotojo vardas tiksliai sutampa. Jei neranda, sukuria numeruotą paskyrą, prie kurios negalima prisijungti.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Nesusietų asmenų vardai išlieka laikinosiose paskyrose, prie kurių negalima prisijungti.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Kiekvieno projekto ar saugyklos užduotis įrašykite į atskirą failą, tada pasirinkite visus failus."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Skiltyje",

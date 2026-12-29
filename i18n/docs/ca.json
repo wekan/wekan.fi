@@ -150,7 +150,12 @@
     ". The board downloads as": ". El tauler es baixa com a",
     "You can export a board, a swimlane, a list or a single card.": "Podeu exportar un tauler, un carril, una llista o una sola fitxa.",
     "This format is available only for whole boards.": "Aquest format només està disponible per a taulers sencers.",
-    "Unit test for exporting and reimporting a board": "Prova unitària d’exportació i reimportació d’un tauler"
+    "Unit test for exporting and reimporting a board": "Prova unitària d’exportació i reimportació d’un tauler",
+    "All cards go into the default swimlane, so this option does not split the board.": "Totes les fitxes van al carril predeterminat, de manera que aquesta opció no divideix el tauler.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Cada tauler nou pren el nom del seu carril. El carril predeterminat conserva el nom original del tauler.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan cerca comptes actius amb el mateix nom d’usuari exacte. Si no hi ha cap coincidència, crea un compte numerat que no permet iniciar sessió.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Les persones que no associeu conserven els noms com a usuaris provisionals i no poden iniciar sessió.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Deseu les incidències de cada projecte o repositori en un fitxer separat i després seleccioneu tots els fitxers."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "A l’apartat",

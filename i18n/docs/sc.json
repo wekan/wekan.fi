@@ -153,7 +153,12 @@
     ". The board downloads as": ". Sa lavagna si iscàrrigat comente",
     "You can export a board, a swimlane, a list or a single card.": "Podes esportare una tàula, unu caminu, una lista o una carta sola.",
     "This format is available only for whole boards.": "Custu formatu est a disponimentu petzi pro tàulas intreas.",
-    "Unit test for exporting and reimporting a board": "Prova unitària de esportatzione e importatzione de nou de una tàula"
+    "Unit test for exporting and reimporting a board": "Prova unitària de esportatzione e importatzione de nou de una tàula",
+    "All cards go into the default swimlane, so this option does not split the board.": "Totu sas cartas andant a su caminu predefinidu, duncas custa optzione non partzit sa tàula.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Cada tàula noa pigat su nùmene de su caminu suo. Su caminu predefinidu mantenet su nùmene originale de sa tàula.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan chircat contos ativos cun su matessi nùmene de usuàriu esatu. Si no nde agat maiunu, creat unu contu numeradu chi non permitit de intrare.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Sas persones chi non assòtzi istant cun sos nùmenes ipsoro comente usuàrios provisòrios e non podent intrare.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sarva sos problemas de cada progetu o depòsitu in un’archìviu separadu, a pustis seletziona totu sos archìvios."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "In",

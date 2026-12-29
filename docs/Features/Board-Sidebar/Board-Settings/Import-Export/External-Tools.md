@@ -212,21 +212,29 @@ and are not read.
 | [Dependencies](./Dependencies/README.md) | — | Dependency graph as JSON or SVG |
 | [Rules](./Rules/README.md) | WeKan rules JSON or CSV, Trello Butler text, n8n and Node-RED workflows, Wrike workflows | WeKan rules JSON or CSV, Wrike workflow |
 
-### People in the file
+### Import / People {#people-in-the-file}
 
-Every import asks once, under **People in the file**, what the people named in
-the file become (`models/lib/importMembersMode.js`):
+**People in the file:**
 
-- **Choose an existing user for each of them**: the next step lists them, and
-  you pick a WeKan user for each. Anyone you leave out becomes a placeholder.
-- **Keep them as placeholder users**: each becomes an account that cannot log
-  in, carrying the original username and name, so the board keeps who did
-  what. A board admin maps it to a real user later. **Import without mapping
-  members** does the same.
-- **Make them all me**: every person becomes you.
+- **Map members** → *Choose an existing user for each of them*
+- **Import without mapping members (map later)** → *Keep them as placeholder users with their own names, to map to real users later*
+- **Make them all me** → `me`
 
-**Import many boards** offers placeholders or you, since one person at a time
-cannot be chosen across many files.
+People you leave unmapped keep their names as placeholders and cannot sign in.
+
+**Import many boards** → **People**
+
+- **Inactive member** · **Default** → `numbered` · `alex → alex-1, alex-2, …`
+- **Map to existing user** · **Active** → `username` · `alex → alex`
+- **Make them all me** → `me`
+
+WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.
+
+**Board Admin** → **Map to existing user**
+
+Pick the real user this imported (virtual) member really is. Their cards, comments and activity move to that user. Search to find anyone; a user who is not on this board yet is added with the imported member's own role, so mapping can never grant more permissions than the import did.
+
+**Source code** · `models/lib/importMembersMode.js` · `server/lib/importPlaceholderUsers.js`
 
 ### Attachments
 
@@ -272,19 +280,34 @@ the upload, an interrupted upload and how each source reads its file.
   boards**. Each file becomes its own board, and the page lists what each file
   became. A `.zip` that is itself one export (Vikunja, Notion, Plane, WeKan
   with attachments) is one board.
-- **One board per project**: for the tools imported through the generalized
-  importer (every tool but WeKan, Trello, CSV/TSV, Excel and Jira), this
-  checkbox makes each swimlane the import would create its own board. Which
-  swimlanes a tool makes - its projects, folders or lists - is on its page.
-  An export that holds a whole app (Vikunja, Plane, Kanri's all data, ...)
-  then imports as many boards, as a Trello `.zip` does.
-- **Export all boards**: **All Boards → sidebar → Export all boards**, then a
-  format, downloads every board you can export. Excel is one workbook with a
-  sheet per board, named after it; every other format is a `.zip` with one
-  file per board. **Multi-Selection → Export selected boards** does the same
-  for the boards you selected.
-- From a script: `python3 api.py importboardsfrom SOURCE [--split] FILES...`
-  and `python3 api.py exportallboards FORMAT OUTPUT [--boards ID1,ID2]`.
+- [One board per project](#one-board-per-project) · `--split`
+- **All Boards → sidebar → Export all boards** · **Multi-Selection → Export selected boards**<br>
+  Every board you can export, in one download: Excel as one workbook with a sheet per board named after it, every other format as a .zip with a file per board.
+
+**From a script:**
+
+```bash
+python3 api.py importboardsfrom SOURCE [--split] FILES...
+python3 api.py exportallboards FORMAT OUTPUT [--boards ID1,ID2]
+```
+
+### One board per project {#one-board-per-project}
+
+Each swimlane the import would make (a project, folder or list of the tool) becomes its own board. Parent cards and dependencies between those boards are listed in the import report.
+
+Each new board takes its swimlane’s name. The default swimlane keeps the original board name.
+
+**GitHub** · **GitLab** · **Gitea** · **Forgejo**<br>
+Save each project’s or repository’s issues in a separate file, then select all the files.
+
+**Example** · Vikunja · Plane · Kanri
+
+**Markdown** · **OPML** · **Todoist**<br>
+All cards go into the default swimlane, so this option does not split the board.
+
+**One board per project** → **No** · WeKan · Trello · CSV/TSV · Excel · Jira · Jira PostgreSQL
+
+**Source code** · `models/lib/importSplit.js` · `models/lib/importSources.js`
 
 ### Not supported yet
 

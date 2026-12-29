@@ -44,8 +44,7 @@ Use **List Sync** to refresh a list by project and work item ID. See
    mapping; members can be mapped later.
 
 Azure DevOps Boards is imported through the generalized importer
-(`models/kanboardCreator.js`), so the page also has the checkbox **One board
-per project**.
+(`models/kanboardCreator.js`), so the page also has the checkbox [One board per project](../External-Tools.md#one-board-per-project).
 
 From a script:
 

@@ -51,8 +51,7 @@ Or choose a file:
    mapping; members can be mapped later.
 
 Microsoft Teams is imported through the generalized importer
-(`models/kanboardCreator.js`), so the page also has the checkbox **One board
-per project**.
+(`models/kanboardCreator.js`), so the page also has the checkbox [One board per project](../External-Tools.md#one-board-per-project).
 
 From a script:
 

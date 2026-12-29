@@ -49,8 +49,7 @@ To import each of them, use **Import many boards** with one file per board.
 
 Nullboard is imported through the generalized importer
 (`models/kanboardCreator.js` via `EXTERNAL_PARSERS` in
-`models/lib/externalParsers.js`), so the page also has a checkbox **One board
-per project**: each swimlane the import would create becomes its own board,
+`models/lib/externalParsers.js`), so the page also has a checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create becomes its own board,
 named after that swimlane. A Nullboard import puts every card in the swimlane
 **Default**, so for Nullboard the option makes no difference. An **Export all
 boards...** file still imports only its first board; the other boards are

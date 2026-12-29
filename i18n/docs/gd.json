@@ -153,7 +153,12 @@
     ". The board downloads as": ". Thèid am bòrd a luchdadh a-nuas mar",
     "You can export a board, a swimlane, a list or a single card.": "’S urrainn dhut bòrd, slighe, liosta no aon chairt às-phortadh.",
     "This format is available only for whole boards.": "Chan eil am fòrmat seo ri fhaighinn ach airson bùird shlàna.",
-    "Unit test for exporting and reimporting a board": "Deuchainn aonaid air às-phortadh is ath-ion-phortadh bùird"
+    "Unit test for exporting and reimporting a board": "Deuchainn aonaid air às-phortadh is ath-ion-phortadh bùird",
+    "All cards go into the default swimlane, so this option does not split the board.": "Thèid gach cairt dhan t-slighe bhunaiteach agus cha roinn an roghainn seo am bòrd.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Gheibh gach bòrd ùr ainm na slighe aige. Cumaidh an t-slighe bhunaiteach ainm tùsail a’ bhùird.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "Lorgaidh WeKan cunntasan gnìomhach leis an dearbh ainm-chleachdaiche. Mur lorg e gin, cruthaichidh e cunntas àireamhaichte nach gabh logadh a-steach leis.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Cumaidh daoine nach ceangail thu an ainmean mar luchd-cleachdaidh sealach agus chan urrainn dhaibh logadh a-steach.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sàbhail na cùisean aig gach pròiseact no ionad-tasgaidh ann am faidhle fa leth agus tagh a h-uile faidhle an uair sin."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Fo",

@@ -153,7 +153,12 @@
     ". The board downloads as": ". D’Tafel gëtt erofgelueden als",
     "You can export a board, a swimlane, a list or a single card.": "Dir kënnt eng Tafel, eng Bunn, eng Lëscht oder eng eenzel Kaart exportéieren.",
     "This format is available only for whole boards.": "Dëst Format gëtt et nëmme fir ganz Tafelen.",
-    "Unit test for exporting and reimporting a board": "Eenheetstest fir eng Tafel ze exportéieren an nees z’importéieren"
+    "Unit test for exporting and reimporting a board": "Eenheetstest fir eng Tafel ze exportéieren an nees z’importéieren",
+    "All cards go into the default swimlane, so this option does not split the board.": "All Kaarte kommen an d’Standardbunn, dofir deelt dës Optioun d’Tafel net op.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "All nei Tafel kritt den Numm vun hirer Bunn. D’Standardbunn behält den ursprénglechen Numm vun der Tafel.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan sicht aktiv Konte mat genee deem selwechte Benotzernumm. Wann näischt passt, gëtt en nummeréierte Kont ugeluecht, mat deem ee sech net umelle kann.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Persounen, déi Dir net zouuerdent, behalen hir Nimm als Plazhalter a kënne sech net umellen.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Späichert d’Ticketen aus all Projet oder Repository an enger eegener Datei a wielt dann all d’Dateien aus."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Ënner",

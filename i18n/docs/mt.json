@@ -153,7 +153,12 @@
     ". The board downloads as": ". Il-bord jitniżżel bħala",
     "You can export a board, a swimlane, a list or a single card.": "Tista’ tesporta bord, korsija, lista jew karta waħda.",
     "This format is available only for whole boards.": "Dan il-format huwa disponibbli biss għal bordijiet sħaħ.",
-    "Unit test for exporting and reimporting a board": "Test tal-unità għall-esportazzjoni u l-importazzjoni mill-ġdid ta’ bord"
+    "Unit test for exporting and reimporting a board": "Test tal-unità għall-esportazzjoni u l-importazzjoni mill-ġdid ta’ bord",
+    "All cards go into the default swimlane, so this option does not split the board.": "Il-karti kollha jmorru fil-korsija prestabbilita, għalhekk din l-għażla ma taqsamx il-bord.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Kull bord ġdid jieħu isem il-korsija tiegħu. Il-korsija prestabbilita żżomm l-isem oriġinali tal-bord.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan ifittex kontijiet attivi bl-istess isem tal-utent eżatt. Jekk ma jsibx qbil, joħloq kont innumerat li ma jistax jintuża biex tidħol.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Il-persuni li ma torbotx iżommu isimhom bħala utenti proviżorji u ma jistgħux jidħlu.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Issejvja l-kwistjonijiet ta’ kull proġett jew repożitorju f’fajl separat, imbagħad agħżel il-fajls kollha."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Taħt",

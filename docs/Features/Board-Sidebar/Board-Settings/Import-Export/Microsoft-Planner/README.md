@@ -124,7 +124,7 @@ cannot confirm a creation or a details update. See the [Graph task creation docu
    file becomes its own board, imported without member mapping. Members can be
    mapped later.
 2. Planner is imported through the generalized importer, so there is also a
-   checkbox **One board per project**: each swimlane the import would create
+   checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create
    becomes its own board, named after that swimlane. A Planner import puts
    every card in the swimlane **Default** (one workbook is one plan, and its
    buckets are lists), so for Planner this option makes no difference.

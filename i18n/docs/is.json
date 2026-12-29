@@ -150,7 +150,12 @@
     ". The board downloads as": ". Taflan er sótt sem",
     "You can export a board, a swimlane, a list or a single card.": "Þú getur flutt út töflu, sundbraut, lista eða eitt spjald.",
     "This format is available only for whole boards.": "Þetta snið er aðeins í boði fyrir heilar töflur.",
-    "Unit test for exporting and reimporting a board": "Einingarpróf fyrir útflutning og endurinnflutning töflu"
+    "Unit test for exporting and reimporting a board": "Einingarpróf fyrir útflutning og endurinnflutning töflu",
+    "All cards go into the default swimlane, so this option does not split the board.": "Öll spjöld fara á sjálfgefnu brautina, svo þessi valkostur skiptir töflunni ekki upp.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Hver ný tafla fær nafn brautarinnar. Sjálfgefna brautin heldur upphaflegu nafni töflunnar.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan leitar að virkum reikningum með nákvæmlega sama notandanafn. Ef enginn finnst er stofnaður númeraður reikningur sem ekki er hægt að skrá sig inn á.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Þeir sem þú tengir ekki við reikning halda nöfnum sínum sem tímabundnir notendur og geta ekki skráð sig inn.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Vistaðu mál hvers verkefnis eða kóðasafns í sérstakri skrá og veldu síðan allar skrárnar."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Undir",

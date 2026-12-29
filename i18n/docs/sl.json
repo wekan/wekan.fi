@@ -153,7 +153,12 @@
     ". The board downloads as": ". Tabla se prenese kot",
     "You can export a board, a swimlane, a list or a single card.": "Izvozite lahko tablo, plavalno stezo, seznam ali posamezno kartico.",
     "This format is available only for whole boards.": "Ta oblika je na voljo samo za cele table.",
-    "Unit test for exporting and reimporting a board": "Preizkus enote za izvoz in ponovni uvoz table"
+    "Unit test for exporting and reimporting a board": "Preizkus enote za izvoz in ponovni uvoz table",
+    "All cards go into the default swimlane, so this option does not split the board.": "Vse kartice gredo na privzeto stezo, zato ta možnost ne razdeli table.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Vsaka nova tabla dobi ime svoje steze. Privzeta steza ohrani prvotno ime table.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan poišče aktivne račune s povsem enakim uporabniškim imenom. Če ni zadetka, ustvari oštevilčen račun, s katerim se ni mogoče prijaviti.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Osebe, ki jih ne povežete, ohranijo svoja imena kot začasni uporabniki in se ne morejo prijaviti.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Shranite zahtevke vsakega projekta ali repozitorija v ločeno datoteko in nato izberite vse datoteke."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "V razdelku",

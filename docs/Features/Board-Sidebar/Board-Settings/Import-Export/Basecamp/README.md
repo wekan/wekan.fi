@@ -62,8 +62,7 @@ same from a script through the REST API.
 One fetch is one project. Repeat the import for each project to bring in.
 
 Basecamp is imported through the generalized importer
-(`models/kanboardCreator.js`), so the page also has a checkbox **One board per
-project**: each swimlane the import would create becomes its own board, named
+(`models/kanboardCreator.js`), so the page also has a checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create becomes its own board, named
 after that swimlane. For Basecamp that makes each card table, and the
 to-do lists, a board of its own, each with only its own columns.
 

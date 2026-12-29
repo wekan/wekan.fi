@@ -192,7 +192,12 @@
     "Choose what to include, then under": "Escolha o que incluir e, em seguida, em",
     "You can export a board, a swimlane, a list or a single card.": "Pode exportar um quadro, uma raia, uma lista ou um único cartão.",
     "This format is available only for whole boards.": "Este formato só está disponível para quadros inteiros.",
-    "Unit test for exporting and reimporting a board": "Teste unitário de exportação e reimportação de um quadro"
+    "Unit test for exporting and reimporting a board": "Teste unitário de exportação e reimportação de um quadro",
+    "All cards go into the default swimlane, so this option does not split the board.": "Todos os cartões ficam na raia predefinida, pelo que esta opção não divide o quadro.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Cada novo quadro recebe o nome da respetiva raia. A raia predefinida mantém o nome original do quadro.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "O WeKan procura contas ativas com um nome de utilizador exatamente igual. Se não encontrar nenhuma, cria uma conta numerada que não permite iniciar sessão.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "As pessoas que não associar mantêm os seus nomes como utilizadores provisórios e não podem iniciar sessão.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Guarde as ocorrências de cada projeto ou repositório num ficheiro separado e depois selecione todos os ficheiros."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Em",

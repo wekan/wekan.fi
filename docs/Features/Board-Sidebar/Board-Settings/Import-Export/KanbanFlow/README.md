@@ -55,8 +55,7 @@ The fetched board can also be posted through the REST API (below) from a
 script, one board per request.
 
 KanbanFlow is imported through the generalized importer
-(`models/kanboardCreator.js`), so the page also has a checkbox **One board per
-project**: each KanbanFlow swimlane then becomes its own WeKan board, named
+(`models/kanboardCreator.js`), so the page also has a checkbox [One board per project](../External-Tools.md#one-board-per-project): each KanbanFlow swimlane then becomes its own WeKan board, named
 after that swimlane.
 
 ### How to export

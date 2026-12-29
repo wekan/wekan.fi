@@ -153,7 +153,12 @@
     ". The board downloads as": ". A letöltött tábla fájlneve:",
     "You can export a board, a swimlane, a list or a single card.": "Táblát, úszósávot, listát vagy egyetlen kártyát is exportálhat.",
     "This format is available only for whole boards.": "Ez a formátum csak teljes táblákhoz érhető el.",
-    "Unit test for exporting and reimporting a board": "Tábla exportálásának és újbóli importálásának egységtesztje"
+    "Unit test for exporting and reimporting a board": "Tábla exportálásának és újbóli importálásának egységtesztje",
+    "All cards go into the default swimlane, so this option does not split the board.": "Minden kártya az alapértelmezett úszósávba kerül, így ez a beállítás nem osztja fel a táblát.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Minden új tábla a saját úszósávja nevét kapja. Az alapértelmezett úszósáv megtartja a tábla eredeti nevét.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "A WeKan pontosan egyező felhasználónevű aktív fiókot keres. Ha nincs találat, számozott fiókot hoz létre, amellyel nem lehet bejelentkezni.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "A hozzá nem rendelt személyek helyőrzőként megőrzik a nevüket, de nem tudnak bejelentkezni.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Mentse az egyes projektek vagy tárolók hibajegyeit külön fájlba, majd válassza ki az összes fájlt."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Itt:",

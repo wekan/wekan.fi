@@ -153,7 +153,12 @@
     ". The board downloads as": ". Dēlis tiek lejupielādēts kā",
     "You can export a board, a swimlane, a list or a single card.": "Varat eksportēt dēli, joslu, sarakstu vai atsevišķu kartīti.",
     "This format is available only for whole boards.": "Šis formāts ir pieejams tikai veseliem dēļiem.",
-    "Unit test for exporting and reimporting a board": "Dēļa eksportēšanas un atkārtotas importēšanas vienībtests"
+    "Unit test for exporting and reimporting a board": "Dēļa eksportēšanas un atkārtotas importēšanas vienībtests",
+    "All cards go into the default swimlane, so this option does not split the board.": "Visas kartītes nonāk noklusējuma joslā, tāpēc šī opcija nesadala dēli.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Katrs jaunais dēlis iegūst savas joslas nosaukumu. Noklusējuma josla patur sākotnējo dēļa nosaukumu.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan meklē aktīvus kontus ar precīzi atbilstošu lietotājvārdu. Ja atbilstības nav, izveido numurētu kontu, ar kuru nevar pieteikties.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Nepiesaistīto personu vārdi saglabājas pagaidu kontos, ar kuriem nevar pieteikties.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Saglabājiet katra projekta vai repozitorija problēmas atsevišķā failā un pēc tam atlasiet visus failus."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sadaļā",

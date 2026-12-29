@@ -153,7 +153,12 @@
     ". The board downloads as": ". Хăма çак ятпа тиенет",
     "You can export a board, a swimlane, a list or a single card.": "Хӑмана, ҫула, списка е пӗр карточкӑна экспортлама пулать.",
     "This format is available only for whole boards.": "Ҫак форматпа тулли хӑмасене ҫеҫ экспортлама пулать.",
-    "Unit test for exporting and reimporting a board": "Хӑмана экспортлани тата каллех импортлани тӗрӗслемелли модуль тӗрӗслевӗ"
+    "Unit test for exporting and reimporting a board": "Хӑмана экспортлани тата каллех импортлани тӗрӗслемелли модуль тӗрӗслевӗ",
+    "All cards go into the default swimlane, so this option does not split the board.": "Пур карточкӑсем те яланхи ҫул ҫине лекеҫҫӗ, ҫавӑнпа ҫак майлав хӑмана пайламасть.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Кашни ҫӗнӗ хӑма хӑйӗн ҫулӗн ятне илет. Яланхи ҫул хӑман малтанхи ятне упрать.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan усӑ кураканӑн ячӗ тӗп-тӗрӗс килӗшекен хастар учёт ҫырӑвӗсене шырать. Тупаймасан кӗме юраман номерлӑ ҫыру тӑвать.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Ҫыхӑнтарман ҫынсем хӑйсен ячӗсене пӗр вӑхӑтлӑха упраҫҫӗ, системӑна кӗме пултараймаҫҫӗ.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Кашни проектӑн е репозиторин ыйтӑвӗсене уйрӑм файла упраса хурӑр, унтан пур файлсене суйлӑр."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Пайра",

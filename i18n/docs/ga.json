@@ -153,7 +153,12 @@
     ". The board downloads as": ". Íoslódáiltear an clár mar",
     "You can export a board, a swimlane, a list or a single card.": "Is féidir leat clár, lána, liosta nó cárta amháin a easpórtáil.",
     "This format is available only for whole boards.": "Níl an fhormáid seo ar fáil ach do chláir iomlána.",
-    "Unit test for exporting and reimporting a board": "Tástáil aonaid ar chlár a easpórtáil agus a athiompórtáil"
+    "Unit test for exporting and reimporting a board": "Tástáil aonaid ar chlár a easpórtáil agus a athiompórtáil",
+    "All cards go into the default swimlane, so this option does not split the board.": "Téann gach cárta sa lána réamhshocraithe, mar sin ní roinneann an rogha seo an clár.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Faigheann gach clár nua ainm a lána. Coinníonn an lána réamhshocraithe bunainm an chláir.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "Lorgaíonn WeKan cuntais ghníomhacha a bhfuil an t-ainm úsáideora céanna go díreach orthu. Mura bhfuil a leithéid ann, cruthaíonn sé cuntas uimhrithe nach féidir logáil isteach leis.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Coinníonn daoine nach nascann tú a n-ainmneacha mar úsáideoirí sealadacha agus ní féidir leo logáil isteach.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sábháil saincheisteanna gach tionscadail nó stór i gcomhad ar leith agus ansin roghnaigh na comhaid go léir."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Faoi",

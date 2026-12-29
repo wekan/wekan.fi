@@ -103,6 +103,19 @@ const importLimits = [
 const exportAccess = english['wekan-fi-text-2954aa439fecaf9116bb'];
 const bulkFiles = ', choose several Asana JSON files, or one';
 const bulkMembers = english['wekan-fi-text-bf8d3f3b6374ee8e1b0b'];
+const splitGuides = ('Azure-DevOps Basecamp Businessmap ClickUp Discord Evernote Focalboard Forgejo GitHub GitLab ' +
+    'Gitea Google-Takeout KanbanFlow Kanboard Kanri Leo Linear Mail Markdown Mattermost ' +
+    'MeisterTask Microsoft-Lists Microsoft-OneNote Microsoft-Outlook Microsoft-Planner ' +
+    'Microsoft-Project Microsoft-Teams Notion Nullboard OPML Obsidian-Kanban Org-mode ' +
+    'Pivotal-Tracker Plane Quire Redmine Rocket-Chat Slack Super-Productivity Taiga Tasks-org ' +
+    'Taskwarrior Teamwork Telegram TickTick Todo-txt Todoist Vikunja WhatsApp Wrike monday-com').split(' ');
+const importExplanations = [
+  ['d56201bab825474bc2e2', 'External-Tools'],
+  ['e6e65512a19b38cc1874', 'External-Tools'],
+  ['745d0fd2e575ce7be2a8', 'External-Tools'],
+  ['2ee990b2852bbd725d8d', 'External-Tools'],
+  ['ff08faa06831c4ef1a92', 'External-Tools'],
+];
 const exportGuidance = [
   ['d2d801b10e70035208ff', // Exports that also accept a swimlane, list or card.
     'Asana Azure-DevOps Businessmap ClickUp CSV Evernote Forgejo GitHub GitLab Gitea Jira Kanboard ' +
@@ -259,6 +272,24 @@ try {
     assert.ok(translated, 'Missing heading in ' + name);
     const localized = localize(db, dictionary);
     check(translator(dictionary, security)(lockout), localized, name, security);
+    const importGuide = formats + 'External-Tools/';
+    const importLabel = translator(dictionary, importGuide);
+    for (const key of ['import-one-board-per-project', 'import-one-board-per-project-hint',
+      'import-members-mode-heading',
+      'import-members-mode-map', 'import-members-mode-placeholder', 'import-members-mode-me',
+      'map-to-existing-user-desc', 'map-to-existing-user', 'inactive-member', 'export-all-boards-hint']) {
+      const source = english[key];
+      const value = importLabel(source);
+      assert.ok(value, name + ' ' + key);
+      check(value, localized, name, importGuide);
+      check(source, localized, name, importGuide);
+      if (key === 'import-one-board-per-project') {
+        for (const tool of splitGuides) {
+          const target = formats + tool + '/';
+          assert.ok(localized.get(target).body.includes(value.replace(/\s+/gu, ' ')), name + ' ' + tool);
+        }
+      }
+    }
     const memberGuides = '/docs/Features/Member-Settings/';
     for (const guide of ['', 'Change-Avatar', 'Change-Font', 'Change-Language', 'Change-Password',
       'Change-Settings', 'Date', 'Edit-Profile', 'Hidden-Boards', 'Invite-People', 'Passkeys', 'SQRL']) {
@@ -1170,7 +1201,7 @@ try {
       assert.equal(menuText?.split(' → ').length, 3, name + ' export menu');
       assert.ok(body.includes(menuText), name + ' export menu in Asana');
       const archive = dictionary.__docs['@board-exports'];
-      for (const [id, tools] of exportGuidance) {
+      for (const [id, tools] of [...exportGuidance, ...importExplanations]) {
         const source = english['wekan-fi-text-' + id];
         const value = archive[source];
         assert.ok(value && value !== source, name + ' ' + source);

@@ -153,7 +153,12 @@
     ". The board downloads as": ". Ο πίνακας αποθηκεύεται ως",
     "You can export a board, a swimlane, a list or a single card.": "Μπορείτε να εξαγάγετε έναν πίνακα, έναν διάδρομο, μια λίστα ή μία μόνο κάρτα.",
     "This format is available only for whole boards.": "Αυτή η μορφή διατίθεται μόνο για ολόκληρους πίνακες.",
-    "Unit test for exporting and reimporting a board": "Δοκιμή μονάδας για την εξαγωγή και επανεισαγωγή ενός πίνακα"
+    "Unit test for exporting and reimporting a board": "Δοκιμή μονάδας για την εξαγωγή και επανεισαγωγή ενός πίνακα",
+    "All cards go into the default swimlane, so this option does not split the board.": "Όλες οι κάρτες μπαίνουν στον προεπιλεγμένο διάδρομο, οπότε αυτή η επιλογή δεν χωρίζει τον πίνακα.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Κάθε νέος πίνακας παίρνει το όνομα του διαδρόμου του. Ο προεπιλεγμένος διάδρομος διατηρεί το αρχικό όνομα του πίνακα.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "Το WeKan αναζητά ενεργούς λογαριασμούς με ακριβώς το ίδιο όνομα χρήστη. Αν δεν βρεθεί αντιστοιχία, δημιουργεί αριθμημένο λογαριασμό χωρίς δυνατότητα σύνδεσης.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Τα άτομα που δεν αντιστοιχίζετε διατηρούν τα ονόματά τους ως προσωρινοί χρήστες και δεν μπορούν να συνδεθούν.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Αποθηκεύστε τα ζητήματα κάθε έργου ή αποθετηρίου σε ξεχωριστό αρχείο και μετά επιλέξτε όλα τα αρχεία."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Στην ενότητα",

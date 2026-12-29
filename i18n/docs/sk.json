@@ -153,7 +153,12 @@
     ". The board downloads as": ". Nástenka sa stiahne ako",
     "You can export a board, a swimlane, a list or a single card.": "Môžete exportovať nástenku, dráhu, zoznam alebo jednotlivú kartu.",
     "This format is available only for whole boards.": "Tento formát je dostupný iba pre celé nástenky.",
-    "Unit test for exporting and reimporting a board": "Jednotkový test exportu a opätovného importu nástenky"
+    "Unit test for exporting and reimporting a board": "Jednotkový test exportu a opätovného importu nástenky",
+    "All cards go into the default swimlane, so this option does not split the board.": "Všetky karty sa presunú do predvolenej dráhy, takže táto voľba nástenku nerozdelí.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Každá nová nástenka dostane názov svojej dráhy. Predvolená dráha si ponechá pôvodný názov nástenky.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan hľadá aktívne účty podľa presnej zhody používateľského mena. Ak nenájde zhodu, vytvorí očíslovaný účet bez možnosti prihlásenia.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Nepriradeným osobám zostanú ich mená v zástupných účtoch a nemôžu sa prihlásiť.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Uložte úlohy každého projektu alebo repozitára do samostatného súboru a potom vyberte všetky súbory."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "V časti",

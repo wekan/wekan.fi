@@ -50,7 +50,7 @@ same from a script through the REST API.
    becomes its own board, imported without member mapping. Members can be
    mapped later.
 2. Pivotal Tracker is imported through the generalized importer, so there is
-   also a checkbox **One board per project**: each swimlane the import would
+   also a checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would
    create becomes its own board, named after that swimlane. A Pivotal Tracker
    import puts every card in the swimlane **Default** (one file is one
    project), so for Pivotal Tracker this option makes no difference.

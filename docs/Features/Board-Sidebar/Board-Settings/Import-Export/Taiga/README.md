@@ -87,7 +87,7 @@ missing, malformed or oversized files.
    files, or one `.zip` that holds them. Each file becomes its own board,
    imported without member mapping (members can be mapped later).
 2. Taiga is imported through the generalized importer, so there is also a
-   checkbox **One board per project**. With it, each swimlane the import would
+   checkbox [One board per project](../External-Tools.md#one-board-per-project). With it, each swimlane the import would
    create becomes its own board, named after that swimlane. For Taiga those
    swimlanes are:
    - the project's own Taiga swimlanes, or **Default** when it has none;

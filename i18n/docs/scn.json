@@ -153,7 +153,12 @@
     ". The board downloads as": ". La tavula si scàrrica comu",
     "You can export a board, a swimlane, a list or a single card.": "Poi spurtari na tavula, na curseva, na lista o na carta sula.",
     "This format is available only for whole boards.": "Stu furmatu è dispunìbbili sulu pî tavuli sani.",
-    "Unit test for exporting and reimporting a board": "Prova unitaria pi spurtari e mpurtari arrè na tavula"
+    "Unit test for exporting and reimporting a board": "Prova unitaria pi spurtari e mpurtari arrè na tavula",
+    "All cards go into the default swimlane, so this option does not split the board.": "Tutti li carti vannu ntâ curseva pridifinuta, accussì sta scigghiuta nun sparti la tavula.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Ogni tavula nova pigghia lu nomu dâ sò curseva. La curseva pridifinuta manteni lu nomu urigginali dâ tavula.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan cerca cunti attivi cu lu stissu nomu utenti pricisu. Si nun ni trova, cria un cuntu nummiratu chi nun pirmetti di tràsiri.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Li pirsuni chi nun assòcii mantenunu li sò noma comu utenti pruvvisori e nun ponnu tràsiri.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sarva li prubblemi d’ogni pruggettu o dipòsitu nta un schedariu a parti e poi scegghi tutti li schedari."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Nta",

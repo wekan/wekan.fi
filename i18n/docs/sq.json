@@ -153,7 +153,12 @@
     ". The board downloads as": ". Tabela shkarkohet si",
     "You can export a board, a swimlane, a list or a single card.": "Mund të eksportoni një tabelë, një korsi, një listë ose një kartë të vetme.",
     "This format is available only for whole boards.": "Ky format ofrohet vetëm për tabela të plota.",
-    "Unit test for exporting and reimporting a board": "Test njësie për eksportimin dhe riimportimin e një tabele"
+    "Unit test for exporting and reimporting a board": "Test njësie për eksportimin dhe riimportimin e një tabele",
+    "All cards go into the default swimlane, so this option does not split the board.": "Të gjitha kartat kalojnë në korsinë e parazgjedhur, ndaj kjo zgjedhje nuk e ndan tabelën.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Çdo tabelë e re merr emrin e korsisë së saj. Korsia e parazgjedhur ruan emrin fillestar të tabelës.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan kërkon llogari aktive me emër përdoruesi saktësisht të njëjtë. Nëse nuk gjen përputhje, krijon një llogari të numërtuar që s’mund të përdoret për hyrje.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Personat që nuk i lidhni ruajnë emrat si përdorues të përkohshëm dhe nuk mund të hyjnë.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Ruani çështjet e çdo projekti ose depoje në një skedar më vete, pastaj përzgjidhni të gjithë skedarët."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Te",

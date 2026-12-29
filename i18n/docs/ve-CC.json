@@ -153,7 +153,12 @@
     ". The board downloads as": ". Ła łavagna ła se descàrega cofà",
     "You can export a board, a swimlane, a list or a single card.": "Te pol esportar un quadro, na corsia, na lista o na scheda soła.",
     "This format is available only for whole boards.": "Sto formato el xe disponibiłe soło par quadri intieri.",
-    "Unit test for exporting and reimporting a board": "Prova unitaria par esportar e importar da novo un quadro"
+    "Unit test for exporting and reimporting a board": "Prova unitaria par esportar e importar da novo un quadro",
+    "All cards go into the default swimlane, so this option does not split the board.": "Tute łe schede łe va inte ła corsia predefinìa, par questo sta opsion no ła divide el quadro.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Ogni quadro novo el ciapa el nome de ła so corsia. Ła corsia predefinìa ła tien el nome orizinałe del quadro.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan el serca conti ativi co’l steso nome utente preciso. Se no ghe ne xe, el crea un conto numerà che no’l permete de entrar.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Łe persone che no te cołeghi łe tien i so nomi come utenti provizori e no łe pol entrar.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Salva i problemi de ogni projeto o depòzito inte un file separà e dopo sełesiona tuti i file."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "In",

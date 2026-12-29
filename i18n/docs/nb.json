@@ -153,7 +153,12 @@
     ". The board downloads as": ". Tavlen lastes ned som",
     "You can export a board, a swimlane, a list or a single card.": "Du kan eksportere en tavle, en svømmebane, en liste eller ett enkelt kort.",
     "This format is available only for whole boards.": "Dette formatet er bare tilgjengelig for hele tavler.",
-    "Unit test for exporting and reimporting a board": "Enhetstest for eksport og ny import av en tavle"
+    "Unit test for exporting and reimporting a board": "Enhetstest for eksport og ny import av en tavle",
+    "All cards go into the default swimlane, so this option does not split the board.": "Alle kortene havner i standardbanen, så dette valget deler ikke opp tavlen.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Hver ny tavle får navnet til sin bane. Standardbanen beholder det opprinnelige tavlenavnet.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan ser etter aktive kontoer med nøyaktig samme brukernavn. Hvis ingen passer, opprettes en nummerert konto som det ikke går an å logge inn med.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Personer du ikke kobler til en konto, beholder navnene sine som plassholdere og kan ikke logge inn.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Lagre sakene fra hvert prosjekt eller kodelager i en egen fil og velg deretter alle filene."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Velg",

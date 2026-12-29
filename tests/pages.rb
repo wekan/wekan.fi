@@ -59,6 +59,13 @@ end
 
 # Keep query parameters and example routes intact when translating their descriptions.
 formats = "_site/docs/Features/Board-Sidebar/Board-Settings/Import-Export"
+tools = Nokogiri::HTML5(File.read("#{formats}/External-Tools/index.html"))
+abort "Missing import options" unless tools.at_css("article #people-in-the-file") && tools.at_css("article #one-board-per-project")
+split_links = Dir["#{formats}/*/index.html"].count do |file|
+  File.read(file).include?('href="/docs/Features/Board-Sidebar/Board-Settings/Import-Export/External-Tools/#one-board-per-project"')
+end
+abort "Missing links to project split instructions" unless split_links == 51
+
 # Only the command's ZIP suffix should use the translated plural ending.
 %w[Kanri Leo Markdown Nullboard OPML Obsidian-Kanban Org-mode Tasks-org Taskwarrior Todo-txt].each do |tool|
   article = Nokogiri::HTML5(File.read("#{formats}/#{tool}/index.html")).at_css("article.documentation")

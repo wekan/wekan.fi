@@ -942,7 +942,12 @@
     "Choose what to include, then under": "Valitse mukaan tulevat tiedot. Kohdassa",
     "You can export a board, a swimlane, a list or a single card.": "Voit viedä koko taulun, uimaradan, listan tai yksittäisen kortin.",
     "This format is available only for whole boards.": "Tämä muoto on käytettävissä vain kokonaisia tauluja vietäessä.",
-    "Unit test for exporting and reimporting a board": "Taulun viennin ja uudelleentuonnin yksikkötesti"
+    "Unit test for exporting and reimporting a board": "Taulun viennin ja uudelleentuonnin yksikkötesti",
+    "All cards go into the default swimlane, so this option does not split the board.": "Kaikki kortit menevät oletusuimaradalle, joten tämä valinta ei jaa taulua osiin.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Uusi taulu saa uimaradan nimen. Oletusuimaradan taulu säilyttää alkuperäisen taulun nimen.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan etsii aktiivista tiliä, jonka käyttäjätunnus täsmää tarkalleen. Jos tiliä ei löydy, WeKan luo numeroidun tilin, jolla ei voi kirjautua sisään.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Jos jätät henkilön yhdistämättä, hänen nimensä säilyy paikkamerkkitilillä, jolla ei voi kirjautua sisään.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Tallenna kunkin projektin tai koodivaraston ongelmat omaan tiedostoonsa ja valitse sitten kaikki tiedostot."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Kohdassa",

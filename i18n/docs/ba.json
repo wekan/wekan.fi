@@ -153,7 +153,12 @@
     ". The board downloads as": ". Таҡта ошо исем менән йөкләнә",
     "You can export a board, a swimlane, a list or a single card.": "Таҡтаны, юлды, исемлекте йәки айырым карточканы экспортларға мөмкин.",
     "This format is available only for whole boards.": "Был формат тотош таҡталар өсөн генә ҡулланыла.",
-    "Unit test for exporting and reimporting a board": "Таҡтаны экспортлау һәм яңынан импортлау өсөн модуль һынауы"
+    "Unit test for exporting and reimporting a board": "Таҡтаны экспортлау һәм яңынан импортлау өсөн модуль һынауы",
+    "All cards go into the default swimlane, so this option does not split the board.": "Бөтә карточкалар ғәҙәти юлға эләгә, шуға был көйләү таҡтаны бүлмәй.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Һәр яңы таҡта үҙ юлының исемен ала. Ғәҙәти юл таҡтаның тәүге исемен һаҡлай.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan ҡулланыусы исеме теүәл тап килгән әүҙем иҫәп яҙмаһын эҙләй. Тапмаһа, системаға инә алмаған номерлы иҫәп яҙмаһын булдыра.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Бәйләнмәгән кешеләр үҙ исемдәрен ваҡытлы ҡулланыусы булараҡ һаҡлай һәм системаға инә алмай.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Һәр проекттың йәки репозиторийҙың мәсьәләләрен айырым файлда һаҡлағыҙ, шунан бөтә файлдарҙы һайлағыҙ."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Бүлектә",

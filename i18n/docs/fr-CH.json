@@ -287,7 +287,12 @@
     "Choose what to include, then under": "Choisissez les éléments à inclure, puis sous",
     "You can export a board, a swimlane, a list or a single card.": "Vous pouvez exporter un tableau, un couloir, une liste ou une seule carte.",
     "This format is available only for whole boards.": "Ce format est disponible uniquement pour les tableaux entiers.",
-    "Unit test for exporting and reimporting a board": "Test unitaire d’exportation et de réimportation d’un tableau"
+    "Unit test for exporting and reimporting a board": "Test unitaire d’exportation et de réimportation d’un tableau",
+    "All cards go into the default swimlane, so this option does not split the board.": "Toutes les cartes vont dans le couloir par défaut. Cette option ne divise donc pas le tableau.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Chaque nouveau tableau prend le nom de son couloir. Le couloir par défaut conserve le nom du tableau d’origine.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan recherche un compte actif dont le nom d’utilisateur correspond exactement. À défaut, il crée un compte numéroté qui ne permet pas de se connecter.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Les personnes que vous n’associez pas gardent leur nom sur un compte provisoire et ne peuvent pas se connecter.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Enregistrez les tickets de chaque projet ou dépôt dans un fichier distinct, puis sélectionnez tous les fichiers."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sous",

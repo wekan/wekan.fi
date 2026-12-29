@@ -150,7 +150,12 @@
     ". The board downloads as": ". Такта шушы исем белән йөкләнә:",
     "You can export a board, a swimlane, a list or a single card.": "Такта, юл, исемлек яки аерым карточка экспортларга мөмкин.",
     "This format is available only for whole boards.": "Бу формат тулы такталар өчен генә кулланыла.",
-    "Unit test for exporting and reimporting a board": "Тактаны экспортлау һәм яңадан импортлау өчен модуль тесты"
+    "Unit test for exporting and reimporting a board": "Тактаны экспортлау һәм яңадан импортлау өчен модуль тесты",
+    "All cards go into the default swimlane, so this option does not split the board.": "Барлык карточкалар да төп юлга эләгә, шуңа күрә бу көйләү тактаны бүлми.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Һәр яңа такта үз юлының исемен ала. Төп юл тактаның баштагы исемен саклый.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan кулланучы исеме төгәл туры килгән актив хисап язмасын эзли. Тапмаса, системага кереп булмый торган номерлы хисап язмасы булдыра.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Бәйләнмәгән кешеләр үз исемнәрен вакытлы кулланучылар буларак саклый һәм системага керә алмый.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Һәр проектның яки репозиторийның мәсьәләләрен аерым файлда саклагыз, аннары барлык файлларны сайлагыз."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Монда:",

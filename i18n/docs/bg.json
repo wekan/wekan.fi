@@ -153,7 +153,12 @@
     ". The board downloads as": ". Таблото се изтегля като",
     "You can export a board, a swimlane, a list or a single card.": "Можете да експортирате табло, коридор, списък или отделна карта.",
     "This format is available only for whole boards.": "Този формат е достъпен само за цели табла.",
-    "Unit test for exporting and reimporting a board": "Модулен тест за експортиране и повторно импортиране на табло"
+    "Unit test for exporting and reimporting a board": "Модулен тест за експортиране и повторно импортиране на табло",
+    "All cards go into the default swimlane, so this option does not split the board.": "Всички карти отиват в коридора по подразбиране, затова тази опция не разделя таблото.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Всяко ново табло получава името на своя коридор. Коридорът по подразбиране запазва първоначалното име на таблото.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan търси активни акаунти с точно съвпадение на потребителското име. Ако няма съвпадение, създава номериран акаунт без възможност за вход.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Хората, които не свържете, запазват имената си като временни потребители и не могат да влизат.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Запазете задачите на всеки проект или хранилище в отделен файл и след това изберете всички файлове."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "В раздел",

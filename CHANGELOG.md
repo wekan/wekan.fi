@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Reuse WeKan’s project split and member mapping translations in 52 import guides. Explain board names, inactive accounts and exact username matching. Thanks to xet7.
+
 - Clarify export options in 42 guides and translate them in 88 European catalogs. Reuse ZIP import instructions on ten pages and localize the export and reimport test references. Thanks to xet7.
 
 - Translate the REST problem reports and OAuth settings in 88 European catalogs. Include RAM, disk and mail reports and distinguish API usage from reports that can be acknowledged. Thanks to xet7.

@@ -96,7 +96,7 @@ Only board admins can import a workflow.
    Each file becomes its own board, imported without member mapping (members
    can be mapped later).
 2. Wrike files are imported through the generalized importer, so there is
-   also a checkbox **One board per project**. It makes each swimlane the
+   also a checkbox [One board per project](../External-Tools.md#one-board-per-project). It makes each swimlane the
    import would create its own board, named after that swimlane. For Wrike the
    swimlanes are the **folders and projects**: each folder or project row
    (Title `/A/B/`) becomes the board `A/B`, with the tasks under it. Tasks

@@ -95,7 +95,7 @@ backup files, or one `.zip` that holds them. Each file becomes its own board,
 imported without member mapping. Members can be mapped later.
 
 Tasks.org backups are imported through the generalized importer, so there is
-also a checkbox **One board per project**: each swimlane the import would
+also a checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would
 create becomes its own board, named after that swimlane. A Tasks.org import
 always puts every card in one swimlane, **Default**, so for this source the
 option makes no difference. (If it did split cards, links such as a subtask's

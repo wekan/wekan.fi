@@ -153,7 +153,12 @@
     ". The board downloads as": ". O taboleiro descárgase como",
     "You can export a board, a swimlane, a list or a single card.": "Podes exportar un taboleiro, un carril, unha lista ou unha soa tarxeta.",
     "This format is available only for whole boards.": "Este formato só está dispoñible para taboleiros completos.",
-    "Unit test for exporting and reimporting a board": "Proba unitaria de exportación e reimportación dun taboleiro"
+    "Unit test for exporting and reimporting a board": "Proba unitaria de exportación e reimportación dun taboleiro",
+    "All cards go into the default swimlane, so this option does not split the board.": "Todas as tarxetas van ao carril predeterminado, polo que esta opción non divide o taboleiro.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Cada novo taboleiro recibe o nome do seu carril. O carril predeterminado conserva o nome orixinal do taboleiro.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan busca contas activas cuxo nome de usuario coincida exactamente. Se non hai coincidencias, crea unha conta numerada que non permite iniciar sesión.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "As persoas que non asignes conservan os nomes como usuarios provisionais e non poden iniciar sesión.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Garda as incidencias de cada proxecto ou repositorio nun ficheiro separado e logo selecciona todos os ficheiros."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "En",

@@ -189,7 +189,12 @@
     "Choose what to include, then under": "Kies wat u wilt opnemen. Onder",
     "You can export a board, a swimlane, a list or a single card.": "Je kunt een bord, een werkbaan, een lijst of één kaart exporteren.",
     "This format is available only for whole boards.": "Dit formaat is alleen beschikbaar voor volledige borden.",
-    "Unit test for exporting and reimporting a board": "Unittest voor het exporteren en opnieuw importeren van een bord"
+    "Unit test for exporting and reimporting a board": "Unittest voor het exporteren en opnieuw importeren van een bord",
+    "All cards go into the default swimlane, so this option does not split the board.": "Alle kaarten komen in de standaardbaan terecht, dus deze optie splitst het bord niet op.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Elk nieuw bord krijgt de naam van de bijbehorende baan. De standaardbaan behoudt de oorspronkelijke bordnaam.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan zoekt actieve accounts met exact dezelfde gebruikersnaam. Als er geen overeenkomst is, maakt WeKan een genummerd account waarmee niemand kan inloggen.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Mensen die je niet koppelt, behouden hun naam als tijdelijke gebruikers en kunnen niet inloggen.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sla de meldingen van elk project of elke repository op in een apart bestand en selecteer daarna alle bestanden."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Onder",

@@ -153,7 +153,12 @@
     ". The board downloads as": ". Tabula hoc nomine deponitur:",
     "You can export a board, a swimlane, a list or a single card.": "Tabulam, semitam, indicem vel unam chartam exportare potes.",
     "This format is available only for whole boards.": "Haec forma solis tabulis integris praesto est.",
-    "Unit test for exporting and reimporting a board": "Probatio unitatis ad tabulam exportandam et rursus importandam"
+    "Unit test for exporting and reimporting a board": "Probatio unitatis ad tabulam exportandam et rursus importandam",
+    "All cards go into the default swimlane, so this option does not split the board.": "Omnes chartae in semitam praefinitam mittuntur, itaque haec optio tabulam non dividit.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Quaeque nova tabula nomen semitae suae accipit. Semita praefinita nomen pristinum tabulae servat.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan rationes activas quaerit quarum nomen usoris omnino congruit. Si nullam invenit, rationem numeratam creat qua intrari non potest.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Qui nondum coniuncti sunt nomina sua ut vicarii retinent neque intrare possunt.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Quaestiones cuiusque incepti vel repositorii in fasciculo separato serva, deinde omnes fasciculos elige."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sub titulo",

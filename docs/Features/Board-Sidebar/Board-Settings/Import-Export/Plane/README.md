@@ -77,7 +77,7 @@ relations and comments as Python text, which WeKan does not read.
    can be mapped later). A Plane export `.zip` is itself one export, so it is
    one board: to import several, choose several of those `.zip` files.
 2. Plane exports are imported through the generalized importer, so there is
-   also a checkbox **One board per project**. It makes each swimlane the
+   also a checkbox [One board per project](../External-Tools.md#one-board-per-project). It makes each swimlane the
    import would create its own board, named after that swimlane. For Plane
    the swimlanes are the **projects**, so an export of all projects becomes
    one board per project. An export of one project has a single swimlane, so

@@ -82,7 +82,7 @@ A Vikunja data export `.zip` is itself one export, so it is one board. To
 import several, choose several of those `.zip` files.
 
 Vikunja is imported through the generalized importer, so there is also a
-checkbox **One board per project**. Each swimlane the import would create
+checkbox [One board per project](../External-Tools.md#one-board-per-project). Each swimlane the import would create
 becomes its own board, named after that swimlane. For Vikunja the swimlanes
 are projects:
 

@@ -153,7 +153,12 @@
     ". The board downloads as": ". Ta’n boayrd er ny laadey neose myr",
     "You can export a board, a swimlane, a list or a single card.": "Foddee oo boayrd, cassan, rolley ny un kaart y chur magh.",
     "This format is available only for whole boards.": "Cha nel y cummey shoh ry-gheddyn agh son buird slane.",
-    "Unit test for exporting and reimporting a board": "Prow unnid son boayrd y chur magh as y chur stiagh reesht"
+    "Unit test for exporting and reimporting a board": "Prow unnid son boayrd y chur magh as y chur stiagh reesht",
+    "All cards go into the default swimlane, so this option does not split the board.": "Ta dy chooilley kaart goll er y chassan cadjin, myr shen cha vel y reih shoh rheynn y boayrd.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Ta dagh boayrd noa goaill ennym e chassan. Ta’n cassan cadjin freayll ennym toshee yn voayrd.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "Ta WeKan shirrey coontyssyn bio lesh yn ennym ymmydeyr cheddin dy kiart. Mannagh vel fer ry-gheddyn, t’eh croo coontey lesh earroo nagh vod loggal stiagh.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Ta sleih nagh vel oo kiangley freayll nyn enmyn myr ymmydeyryn shallidagh as cha nod ad loggal stiagh.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sauail cooishyn dagh shalee ny tasht ayns coadan er lheh as eisht reih ooilley ny coadanyn."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Fo",

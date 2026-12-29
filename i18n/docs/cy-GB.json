@@ -153,7 +153,12 @@
     ". The board downloads as": ". Caiff y bwrdd ei lawrlwytho fel",
     "You can export a board, a swimlane, a list or a single card.": "Gallwch allforio bwrdd, lôn nofio, rhestr neu gerdyn unigol.",
     "This format is available only for whole boards.": "Dim ond ar gyfer byrddau cyfan y mae’r fformat hwn ar gael.",
-    "Unit test for exporting and reimporting a board": "Prawf uned ar gyfer allforio ac ailfewnforio bwrdd"
+    "Unit test for exporting and reimporting a board": "Prawf uned ar gyfer allforio ac ailfewnforio bwrdd",
+    "All cards go into the default swimlane, so this option does not split the board.": "Mae pob cerdyn yn mynd i’r lôn ddiofyn, felly nid yw’r dewis hwn yn rhannu’r bwrdd.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Mae pob bwrdd newydd yn cymryd enw ei lôn. Mae’r lôn ddiofyn yn cadw enw gwreiddiol y bwrdd.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "Mae WeKan yn paru cyfrifon gweithredol yn ôl yr union enw defnyddiwr. Os nad oes cyfatebiaeth, mae’n creu cyfrif â rhif na ellir mewngofnodi iddo.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Mae pobl heb eu paru yn cadw eu henwau fel defnyddwyr dros dro ac ni allant fewngofnodi.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Cadwch faterion pob prosiect neu ystorfa mewn ffeil ar wahân, yna dewiswch bob ffeil."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "O dan",

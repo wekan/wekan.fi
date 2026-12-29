@@ -47,8 +47,7 @@ Text without any heading line is refused, and no board is created.
 
 Org mode is imported through the generalized importer
 (`models/kanboardCreator.js` via `EXTERNAL_PARSERS` in
-`models/lib/externalParsers.js`), so the page also has a checkbox **One board
-per project**: each swimlane the import would create becomes its own board,
+`models/lib/externalParsers.js`), so the page also has a checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create becomes its own board,
 named after that swimlane. An Org mode import puts every card in the swimlane
 **Default**, so for Org mode the option makes no difference.
 

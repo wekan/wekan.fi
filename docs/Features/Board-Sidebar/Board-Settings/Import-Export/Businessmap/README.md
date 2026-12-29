@@ -59,7 +59,7 @@ tool, imports the same way.
    files, or one `.zip` that holds them. Each file becomes its own board,
    imported without member mapping (members can be mapped later).
 2. Businessmap files are imported through the generalized importer, so there
-   is also a checkbox **One board per project**. It makes each swimlane the
+   is also a checkbox [One board per project](../External-Tools.md#one-board-per-project). It makes each swimlane the
    import would create its own board, named after that swimlane. For
    Businessmap the swimlanes are the **Lane** values, or the **Workflow name**
    of cards that have no Lane, so each lane (or workflow) becomes its own

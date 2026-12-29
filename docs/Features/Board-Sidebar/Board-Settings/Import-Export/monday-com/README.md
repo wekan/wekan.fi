@@ -67,7 +67,7 @@ the same way.
    can be mapped later.
 
 monday.com is imported through WeKan's generalized importer, so there is also
-a checkbox **One board per project**. With it, each swimlane the import would
+a checkbox [One board per project](../External-Tools.md#one-board-per-project). With it, each swimlane the import would
 create becomes its own board, named after that swimlane. For monday.com the
 swimlanes are:
 

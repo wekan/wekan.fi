@@ -52,7 +52,7 @@ same from a script through the REST API.
    its own board, imported without member mapping. Members can be mapped
    later.
 2. Linear is imported through the generalized importer, so there is also a
-   checkbox **One board per project**: each swimlane the import would create
+   checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create
    becomes its own board, named after that swimlane. For Linear the swimlanes
    are the **Teams**, so a workspace export becomes one board per Linear team.
    Issues without a team are in the swimlane **Default**.

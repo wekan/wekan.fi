@@ -192,7 +192,12 @@
     "Choose what to include, then under": "Wybierz, co uwzględnić, a następnie w sekcji",
     "You can export a board, a swimlane, a list or a single card.": "Możesz wyeksportować tablicę, ścieżkę, listę lub pojedynczą kartę.",
     "This format is available only for whole boards.": "Ten format jest dostępny tylko dla całych tablic.",
-    "Unit test for exporting and reimporting a board": "Test jednostkowy eksportu i ponownego importu tablicy"
+    "Unit test for exporting and reimporting a board": "Test jednostkowy eksportu i ponownego importu tablicy",
+    "All cards go into the default swimlane, so this option does not split the board.": "Wszystkie karty trafiają na domyślną ścieżkę, więc ta opcja nie dzieli tablicy.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Każda nowa tablica otrzymuje nazwę swojej ścieżki. Domyślna ścieżka zachowuje pierwotną nazwę tablicy.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan szuka aktywnego konta o dokładnie takiej samej nazwie użytkownika. Jeśli go nie znajdzie, tworzy numerowane konto bez możliwości logowania.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Nieprzypisane osoby zachowują swoje nazwy na kontach zastępczych i nie mogą się zalogować.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Zapisz zgłoszenia każdego projektu lub repozytorium w oddzielnym pliku, a następnie wybierz wszystkie pliki."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "W sekcji",

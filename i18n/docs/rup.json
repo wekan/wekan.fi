@@ -153,7 +153,12 @@
     ". The board downloads as": ". Tabla s’dizcarcă ca",
     "You can export a board, a swimlane, a list or a single card.": "Poț s’exporteḑ unã tabelã, unã cali, unã listã icã unã singurã cartã.",
     "This format is available only for whole boards.": "Aestu format s’aflã ma tra tabele întredzi.",
-    "Unit test for exporting and reimporting a board": "Probã unitarã tra exportarea și importarea di nãu a unãljei tabele"
+    "Unit test for exporting and reimporting a board": "Probã unitarã tra exportarea și importarea di nãu a unãljei tabele",
+    "All cards go into the default swimlane, so this option does not split the board.": "Tute cãrțâle intrã tu calea standard, di atsea aestã opțiuni nu împarte tabela.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Cafi tabelã noauã lja numa a caliljei a ei. Calea standard țâni numa di ninti a tabelãljei.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan caftã conturi activi cu idghia numã di ufilisitor. Di nu aflã vãrnu, adarã un cont cu numir cu cari nu s’poati intrã.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Oaminjlji cari nu-lji aleagâ ți-nj numile ca ufilisitori di un chiro ș-nu pot s’intrã.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Salveadzã problemile a cafi proiect icã depozit tu un fișier ahoryea, deapoa aleadzi tute fișierile."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "La",

@@ -47,7 +47,7 @@ imported from it.
    its own board, imported without member mapping. Members can be mapped
    later.
 2. Todoist is imported through the generalized importer, so there is also a
-   checkbox **One board per project**: each swimlane the import would create
+   checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create
    becomes its own board, named after that swimlane. A Todoist import puts
    every card in the swimlane **Default** (one file is one project), so for
    Todoist this option makes no difference.

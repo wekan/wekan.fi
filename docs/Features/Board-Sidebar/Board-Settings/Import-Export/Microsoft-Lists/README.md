@@ -104,8 +104,7 @@ for account and permission requirements.
    mapping; members can be mapped later.
 
 Microsoft Lists is imported through the generalized importer
-(`models/kanboardCreator.js`), so the page also has the checkbox **One board
-per project**.
+(`models/kanboardCreator.js`), so the page also has the checkbox [One board per project](../External-Tools.md#one-board-per-project).
 
 From a script:
 

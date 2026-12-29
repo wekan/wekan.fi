@@ -76,7 +76,7 @@ made in WeKan stay in WeKan.
    files, or one `.zip` that holds them. Each file becomes its own board,
    imported without member mapping (members can be mapped later).
 2. Quire is imported through the generalized importer, so there is also a
-   checkbox **One board per project**: each swimlane the import would create
+   checkbox [One board per project](../External-Tools.md#one-board-per-project): each swimlane the import would create
    becomes its own board, named after that swimlane. A Quire import always puts
    every card in one swimlane, **Default**, so for Quire this option makes no
    difference. Links between cards that end up on different boards (parent

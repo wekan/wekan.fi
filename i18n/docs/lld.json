@@ -150,7 +150,12 @@
     ". The board downloads as": ". La taora vën desćariada coche",
     "You can export a board, a swimlane, a list or a single card.": "Te pos esporté n tofl, na streda, na lista o na ciarta soga.",
     "This format is available only for whole boards.": "Chësc format é a desposiziun ma por tofls intrëgs.",
-    "Unit test for exporting and reimporting a board": "Proa unitaria por esporté y importé indô n tofl"
+    "Unit test for exporting and reimporting a board": "Proa unitaria por esporté y importé indô n tofl",
+    "All cards go into the default swimlane, so this option does not split the board.": "Dutes les ciartes röia te la streda predefinida, porchël ne spartësc nia chësta opziun le tofl.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Vigni tofl nüf ciafa l’inom de süa streda. La streda predefinida tign l’inom originar dl tofl.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan chir cunc cun le medemo inom d’ütënt ativ. Sce al ne ciafa degun, crieia n cunt numeré cun chël ch’al ne se po nia anunzié.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Les porsones che te ne liës nia tign sü inoms sciöche ütënc provisors y ne se po nia anunzié.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Salva i problems de vigni proiet o deposit te n file a pert y spo chir fora düc i files."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Te",

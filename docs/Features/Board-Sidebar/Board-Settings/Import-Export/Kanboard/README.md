@@ -209,7 +209,7 @@ A task may name its column, swimlane and category by `column_id`,
   files, or one `.zip` that holds them. Each file becomes its own board,
   imported without member mapping. Members can be mapped later. Click **Import**
   to import them.
-- Tick **One board per project** to make each swimlane the import would create
+- Tick [One board per project](../External-Tools.md#one-board-per-project) to make each swimlane the import would create
   its own board, named after that swimlane. For Kanboard these are the
   project's swimlanes: the `swimlanes` array, or the `swimlane_name` of the
   tasks. A parent card or a dependency between tasks that end up on different

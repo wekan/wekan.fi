@@ -153,7 +153,12 @@
     ". The board downloads as": ". Tafla so sćehnje jako",
     "You can export a board, a swimlane, a list or a single card.": "Móžeće taflu, dróhu, lisćinu abo jednotliwu kartu eksportować.",
     "This format is available only for whole boards.": "Tutón format je jenož za cyłe tafle k dispoziciji.",
-    "Unit test for exporting and reimporting a board": "Jednotkowy test za eksport a znowaimport tafle"
+    "Unit test for exporting and reimporting a board": "Jednotkowy test za eksport a znowaimport tafle",
+    "All cards go into the default swimlane, so this option does not split the board.": "Wšě karty dóńdu do standardoweje dróhi, tohodla tuta opcija taflu njedźěli.",
+    "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Kóžda nowa tafla dóstanje mjeno swojeje dróhi. Standardowa dróha wobchowa prěnjotne mjeno tafle.",
+    "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan pyta aktiwne konta z eksaktnje samsnym wužiwarskim mjenom. Jeli žane njenamaka, wutwori čisłowane konto, z kotrymž njemóžeće so přizjewić.",
+    "People you leave unmapped keep their names as placeholders and cannot sign in.": "Wosoby, kotrež njepřirjadujeće, wobchowaja swoje mjena jako zastupowacy wužiwarjo a njemóža so přizjewić.",
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Składujće nadawki kóždeho projekta abo repozitorija do swójskeje dataje a wubjerće potom wšě dataje."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Pod",

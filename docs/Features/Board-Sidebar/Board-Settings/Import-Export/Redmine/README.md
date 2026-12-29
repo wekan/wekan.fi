@@ -98,7 +98,7 @@ that asks you to export again in English or to rename the headers to English
   files, or one `.zip` that holds them. Each file becomes its own board,
   imported without member mapping (members can be mapped later).
 - Redmine is imported through the generalized importer, so there is also a
-  checkbox **One board per project**. Each swimlane the import would create
+  checkbox [One board per project](../External-Tools.md#one-board-per-project). Each swimlane the import would create
   becomes its own board, named after that swimlane. For Redmine the swimlanes
   are the values of the **Project** column, so an export of several projects
   (for example a cross-project issue list) becomes one board per Redmine
