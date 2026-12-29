@@ -1496,7 +1496,8 @@ try {
       const writeAccess = 'Requires Auth (Board write access)';
       for (const [guide, keys] of [
         ['Boards', ['f96b1f3e792982511ca7', '29fad27872605cdac7f3', '416c920167463496e81a']],
-        ['Cards', [byLane, 'Requires Auth (Board access)']],
+        ['Cards', [byLane, 'Retrieve cards by list id', 'Fields for syncing', 'Requires Auth (Board access)']],
+        ['REST-API', [byLane, 'Retrieve cards by list id', 'Fields for syncing']],
         ['Swimlanes', [byLane, 'Add Swimlane to Board', 'Delete a swimlane', writeAccess,
           'f723ce3e874098d642f6', 'b9a388813cbb558dfd66', '166f9c35ca6cbd6c85e5']],
       ]) {

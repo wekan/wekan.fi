@@ -355,7 +355,13 @@ abort "Missing card move rules" unless example && example.text.include?('"listNa
   ].each do |method, route, target|
     abort "Missing API route #{method} #{route}" unless api_routes.include?([method, "/api/boards/:boardId/#{route}", "/docs/API/#{target}"])
   end
-  %w[User Boards].each do |target|
+  %w[list swimlane].each do |kind|
+    link = page.at_css("td a[href='/docs/API/Cards/#retrieve-cards-by-#{kind}-id']")
+    row = link&.ancestors("tr")&.first
+    abort "Wrong card query for #{kind}" unless row && row.css("td").first(2).map(&:text) == ["GET", "/api/boards/:boardId/#{kind}s/:#{kind}Id/cards"]
+    abort "Missing sync reference for #{kind}" unless row.at_css("a[href='/docs/API/Cards/#fields-for-syncing']")
+  end
+  %w[User Boards Cards].each do |target|
     guide_page = Nokogiri::HTML5(File.read("_site/docs/API/#{target}/index.html"))
     links = page.css("article.documentation td a[href^='/docs/API/#{target}/#']")
     abort "Missing links to #{target}" if links.empty?
