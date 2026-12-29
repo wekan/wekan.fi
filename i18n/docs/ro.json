@@ -486,7 +486,9 @@
     "Upload a board background": "Încărcarea fundalului unui panou",
     "Download a board background": "Descărcarea fundalului unui panou",
     "From a script": "Dintr-un script",
-    "Board administrators and global administrators can change the background.": "Administratorii panoului și administratorii globali pot schimba fundalul."
+    "Board administrators and global administrators can change the background.": "Administratorii panoului și administratorii globali pot schimba fundalul.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Transferați atașamentele mari și fundalurile panourilor în flux direct către sau dinspre spațiul de stocare. Astfel evitați codificarea în base64 și economisiți memorie.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Folosiți JSON pentru fișiere mici sau scripturi existente. Ambele părți păstrează în memorie fișierul și copia sa în base64."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

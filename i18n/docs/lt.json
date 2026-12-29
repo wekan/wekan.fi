@@ -488,7 +488,9 @@
     "Upload a board background": "Įkelti lentos foną",
     "Download a board background": "Atsisiųsti lentos foną",
     "From a script": "Naudojant scenarijų",
-    "Board administrators and global administrators can change the background.": "Lentos administratoriai ir visuotiniai administratoriai gali keisti foną."
+    "Board administrators and global administrators can change the background.": "Lentos administratoriai ir visuotiniai administratoriai gali keisti foną.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Didelius priedus ir lentų fonus perduokite srautu tiesiai į saugyklą arba iš jos. Taip išvengsite base64 kodavimo ir sutaupysite atminties.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Mažiems failams arba esamiems scenarijams naudokite JSON. Abi pusės atmintyje laiko failą ir jo kopiją base64 formatu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

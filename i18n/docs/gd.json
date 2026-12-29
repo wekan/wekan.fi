@@ -487,7 +487,9 @@
     "Upload a board background": "Luchdaich cùlaibh bùird suas",
     "Download a board background": "Luchdaich cùlaibh bùird a-nuas",
     "From a script": "O sgriobt",
-    "Board administrators and global administrators can change the background.": "Faodaidh rianairean a’ bhùird agus rianairean uile-choitcheann an cùlaibh atharrachadh."
+    "Board administrators and global administrators can change the background.": "Faodaidh rianairean a’ bhùird agus rianairean uile-choitcheann an cùlaibh atharrachadh.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Sruthaich ceanglachain mhòra agus cùlaibhean bhòrd dìreach dhan stòras no às. Seachnaidh seo còdachadh base64 agus cha chleachd e ach beagan cuimhne.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Cleachd JSON airson faidhlichean beaga no sgriobtaichean a tha ann mu thràth. Cumaidh an dà cheann am faidhle agus a lethbhreac base64 sa chuimhne."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cruinneachadh",

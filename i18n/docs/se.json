@@ -488,7 +488,9 @@
     "Upload a board background": "Viežža távvala duogáža bajás",
     "Download a board background": "Viežža távvala duogáža vulos",
     "From a script": "Skriptas",
-    "Board administrators and global administrators can change the background.": "Távvala hálddašeaddjit ja oppalaš hálddašeaddjit sáhttet rievdadit duogáža."
+    "Board administrators and global administrators can change the background.": "Távvala hálddašeaddjit ja oppalaš hálddašeaddjit sáhttet rievdadit duogáža.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Sádde stuora mielddusaid ja távvaliid duogážiid njuolga dáhtarávnnin vurkenbáikái dahje doppe eret. Ná garvvát base64-kodema ja geavahat unnán muittu.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Geavat JSON unna fiillaide dahje skriptaide mat leat juo gávdnamis. Goappašat bealit dollet fiilla ja dan base64-kopiija muittus."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Čoakkáldat",

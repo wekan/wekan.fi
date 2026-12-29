@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain streaming and JSON memory use in 88 European catalogs and reuse the Admin Panel labels for API transfer limits in the attachment guide and search. Thanks to xet7.
+
 - Translate attachment API headings and background permissions in 88 European catalogs. Link each REST operation to its instructions and check both English and translated search results. Thanks to xet7.
 
 - Sync corrected Veps account, import, bookmark and storage labels from WeKan and test account deletion searches in Veps. Thanks to xet7.

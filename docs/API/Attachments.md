@@ -1,15 +1,12 @@
 # Attachments over the REST API
 
-Card attachments and board backgrounds can be uploaded and downloaded over the
-REST API in two forms:
+- Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.
+- Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.
 
-- **Raw** - the request or response body is the file itself, streamed into or
-  out of storage as it travels. Nothing is held whole in memory or turned into
-  base64, so this is the form for large files. The only size limits are the
-  API upload and download limits in **Admin Panel → Attachments → Limits**.
-- **JSON** - the file travels as base64 inside a JSON document. It is kept for
-  existing scripts and small files; the whole file and its base64 copy are held
-  in memory on both ends.
+**Admin Panel** → **Attachments** → **Limits**
+
+- API upload max file size
+- API download max file size
 
 **Requires Auth** → `Authorization: Bearer TOKEN`.
 

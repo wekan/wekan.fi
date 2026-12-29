@@ -486,7 +486,9 @@
     "Upload a board background": "Tella’ sfond ta’ bord",
     "Download a board background": "Niżżel sfond ta’ bord",
     "From a script": "Minn skript",
-    "Board administrators and global administrators can change the background.": "L-amministraturi tal-bord u l-amministraturi globali jistgħu jibdlu l-isfond."
+    "Board administrators and global administrators can change the background.": "L-amministraturi tal-bord u l-amministraturi globali jistgħu jibdlu l-isfond.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Ittrasferixxi l-hemżiet kbar u l-isfondi tal-bordijiet bħala fluss dirett lejn il-ħażna jew minnha. B’hekk tevita l-kodifikazzjoni base64 u tuża ftit memorja.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Uża JSON għal fajls żgħar jew skripts eżistenti. Iż-żewġ naħat iżommu l-fajl u l-kopja tiegħu f’base64 fil-memorja."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",

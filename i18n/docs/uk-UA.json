@@ -528,7 +528,9 @@
     "Upload a board background": "Передавання тла дошки",
     "Download a board background": "Завантаження тла дошки",
     "From a script": "Зі скрипту",
-    "Board administrators and global administrators can change the background.": "Адміністратори дошки та глобальні адміністратори можуть змінювати тло."
+    "Board administrators and global administrators can change the background.": "Адміністратори дошки та глобальні адміністратори можуть змінювати тло.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Передавайте великі вкладення й тло дощок потоком безпосередньо до сховища або з нього. Це дає змогу уникнути кодування в base64 й заощадити пам’ять.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Для малих файлів або наявних скриптів використовуйте JSON. Обидві сторони зберігають у пам’яті файл і його копію в base64."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекція",

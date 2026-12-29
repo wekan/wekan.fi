@@ -813,7 +813,9 @@
     "Upload a board background": "Ladda upp en bakgrund till en tavla",
     "Download a board background": "Ladda ned en tavlas bakgrund",
     "From a script": "Från ett skript",
-    "Board administrators and global administrators can change the background.": "Tavlans administratörer och globala administratörer kan ändra bakgrunden."
+    "Board administrators and global administrators can change the background.": "Tavlans administratörer och globala administratörer kan ändra bakgrunden.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Strömma stora bilagor och tavlornas bakgrunder direkt till eller från lagringsutrymmet. Då slipper du base64-kodning och använder lite minne.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Använd JSON för små filer eller befintliga skript. Både avsändaren och mottagaren håller filen och dess base64-kopia i minnet."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

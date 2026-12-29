@@ -486,7 +486,9 @@
     "Upload a board background": "Otpremanje pozadine ploče",
     "Download a board background": "Preuzimanje pozadine ploče",
     "From a script": "Iz skripte",
-    "Board administrators and global administrators can change the background.": "Administratori ploče i globalni administratori mogu promijeniti pozadinu."
+    "Board administrators and global administrators can change the background.": "Administratori ploče i globalni administratori mogu promijeniti pozadinu.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Prenosite velike priloge i pozadine ploča u toku podataka direktno u spremište ili iz njega. Tako izbjegavate kodiranje u base64 i štedite memoriju.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Koristite JSON za male datoteke ili postojeće skripte. Obje strane čuvaju datoteku i njenu kopiju u formatu base64 u memoriji."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

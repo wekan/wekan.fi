@@ -622,7 +622,9 @@
     "Upload a board background": "Envoyer un arrière-plan de tableau",
     "Download a board background": "Télécharger l’arrière-plan d’un tableau",
     "From a script": "Depuis un script",
-    "Board administrators and global administrators can change the background.": "Les administrateurs du tableau et les administrateurs globaux peuvent modifier l’arrière-plan."
+    "Board administrators and global administrators can change the background.": "Les administrateurs du tableau et les administrateurs globaux peuvent modifier l’arrière-plan.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Transférez les pièces jointes volumineuses et les arrière-plans de tableaux en flux direct vers ou depuis le stockage. Vous évitez ainsi l’encodage en base64 et économisez de la mémoire.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Utilisez JSON pour les petits fichiers ou les scripts existants. L’expéditeur et le destinataire gardent en mémoire le fichier et sa copie en base64."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collection de données",

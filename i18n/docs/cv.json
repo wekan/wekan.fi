@@ -488,7 +488,9 @@
     "Upload a board background": "Хăма фонне тиесси",
     "Download a board background": "Хăма фонне туртса илесси",
     "From a script": "Скрипт урлă",
-    "Board administrators and global administrators can change the background.": "Хăма администраторĕсем тата глобаллă администраторсем фона улăштарма пултараççĕ."
+    "Board administrators and global administrators can change the background.": "Хăма администраторĕсем тата глобаллă администраторсем фона улăштарма пултараççĕ.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Пысăк çыпăнтарнă файлсене тата хăма фонĕсене сыхлав вырăнне е унтан тӳрех юхăмпа куçарăр. Кун пек туни base64 кодлавĕнчен хăтарать тата аса сахал усă курать.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Пĕчĕк файлсем тата пур скриптсем валли JSON усă курăр. Икĕ ен те файла тата унăн base64 копине асра тытать."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекци",

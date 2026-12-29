@@ -488,7 +488,9 @@
     "Upload a board background": "Táblaháttér feltöltése",
     "Download a board background": "Táblaháttér letöltése",
     "From a script": "Parancsfájlból",
-    "Board administrators and global administrators can change the background.": "A tábla rendszergazdái és a globális rendszergazdák módosíthatják a hátteret."
+    "Board administrators and global administrators can change the background.": "A tábla rendszergazdái és a globális rendszergazdák módosíthatják a hátteret.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "A nagy mellékleteket és a táblaháttereket adatfolyamként továbbítsa közvetlenül a tárhelyre vagy onnan. Így elkerülheti a base64-kódolást, és kevés memóriát használ.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Kis fájlokhoz vagy meglévő parancsfájlokhoz használjon JSON-formátumot. Mindkét fél a memóriában tartja a fájlt és annak base64-kódolású másolatát."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

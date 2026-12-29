@@ -1364,6 +1364,17 @@ try {
           if (linked) check(query, localized, name, fileIndex);
         }
       }
+      for (const [source, tokens] of [
+        [english['wekan-fi-text-55711b9307a89c335605'], ['base64']],
+        [english['wekan-fi-text-fdc7f53899c0a301d9da'], ['JSON', 'base64']],
+        [english['api-upload-limit-label'], []],
+        [english['api-download-limit-label'], []],
+      ]) {
+        const value = fileLabel(source);
+        assert.ok(value && tokens.every(token => value.includes(token)), name + ' ' + source);
+        check(source, localized, name, attachmentGuide);
+        check(value, localized, name, attachmentGuide);
+      }
       const cardsApi = '/docs/API/Cards/';
       const cardLabel = translator(dictionary, cardsApi);
       for (const [id, literals] of [

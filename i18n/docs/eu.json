@@ -485,7 +485,9 @@
     "Upload a board background": "Igo taularen atzeko planoa",
     "Download a board background": "Deskargatu taularen atzeko planoa",
     "From a script": "Script batetik",
-    "Board administrators and global administrators can change the background.": "Taularen administratzaileek eta administratzaile orokorrek atzeko planoa alda dezakete."
+    "Board administrators and global administrators can change the background.": "Taularen administratzaileek eta administratzaile orokorrek atzeko planoa alda dezakete.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Transferitu eranskin handiak eta taulen atzeko planoak datu-fluxu gisa zuzenean biltegira edo handik. Horrela, base64 kodeketa saihestuko duzu eta memoria gutxi erabiliko duzu.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Erabili JSON fitxategi txikietarako edo lehendik dauden scriptetarako. Bi muturrek fitxategia eta haren base64 kopia memorian gordetzen dituzte."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

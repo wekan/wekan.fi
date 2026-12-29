@@ -489,7 +489,9 @@
     "Upload a board background": "Kas ur skeudenn drekleur evit un daolenn",
     "Download a board background": "Pellgargañ drekleur un daolenn",
     "From a script": "Dre ur skript",
-    "Board administrators and global administrators can change the background.": "Merourien an daolenn ha merourien hollek a c’hall cheñch an drekleur."
+    "Board administrators and global administrators can change the background.": "Merourien an daolenn ha merourien hollek a c’hall cheñch an drekleur.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Treuzkasit ar pezhioù stag bras ha drekleurioù an taolennoù dre froud war-eeun d’ar stokañ pe dioutañ. Evel-se e vez skaret ar c’hodañ base64 ha ne vez implijet nemet nebeut a vemor.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Implijit JSON evit ar restroù bihan pe ar skriptoù a zo anezho. An div gostez a vir ar restr hag he eilskrid base64 er vemor."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

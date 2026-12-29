@@ -486,7 +486,9 @@
     "Upload a board background": "Legg eina bakgrund á eina talvu",
     "Download a board background": "Tak bakgrundina á einari talvu niður",
     "From a script": "Úr einum skripti",
-    "Board administrators and global administrators can change the background.": "Umsitarar á talvuni og felags umsitarar kunnu broyta bakgrundina."
+    "Board administrators and global administrators can change the background.": "Umsitarar á talvuni og felags umsitarar kunnu broyta bakgrundina.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Stroyma stórar viðfestar fílur og talvubakgrundir beinleiðis til ella frá goymsluni. Soleiðis sleppur tú undan base64-koting og brúkar lítið minni.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Brúka JSON til smáar fílur ella verandi skript. Báðir endar hava fíluna og base64-avritið av henni í minninum."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

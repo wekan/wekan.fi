@@ -488,7 +488,9 @@
     "Upload a board background": "Ngarko një sfond për tabelën",
     "Download a board background": "Shkarko sfondin e tabelës",
     "From a script": "Nga një skript",
-    "Board administrators and global administrators can change the background.": "Administratorët e tabelës dhe administratorët globalë mund ta ndryshojnë sfondin."
+    "Board administrators and global administrators can change the background.": "Administratorët e tabelës dhe administratorët globalë mund ta ndryshojnë sfondin.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Transferoni bashkëngjitjet e mëdha dhe sfondet e tabelave me rrjedhë të drejtpërdrejtë drejt hapësirës së ruajtjes ose prej saj. Kështu shmangni kodimin base64 dhe kurseni kujtesë.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Përdorni JSON për skedarë të vegjël ose skripte ekzistuese. Të dyja palët mbajnë në kujtesë skedarin dhe kopjen e tij në base64."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Koleksioni",

@@ -1263,7 +1263,9 @@
     "Upload a board background": "Lähetä taulun taustakuva",
     "Download a board background": "Lataa taulun taustakuva",
     "From a script": "Komentosarjalla",
-    "Board administrators and global administrators can change the background.": "Taulun ylläpitäjät ja koko WeKanin ylläpitäjät voivat vaihtaa taustakuvan."
+    "Board administrators and global administrators can change the background.": "Taulun ylläpitäjät ja koko WeKanin ylläpitäjät voivat vaihtaa taustakuvan.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Siirrä suuret liitetiedostot ja taulujen taustakuvat suoratoistona suoraan tallennustilaan tai sieltä pois. Näin vältät base64-koodauksen ja säästät muistia.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Käytä JSON-muotoa pienille tiedostoille tai nykyisille komentosarjoille. Sekä lähettäjä että vastaanottaja pitävät muistissa tiedoston ja sen base64-koodatun kopion."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kokoelma",

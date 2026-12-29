@@ -488,7 +488,9 @@
     "Upload a board background": "Eberweter on fond d’ tåvlea",
     "Download a board background": "Aberweter on fond d’ tåvlea",
     "From a script": "A pårti d’on scripe",
-    "Board administrators and global administrators can change the background.": "Les manaedjeus do tåvlea eyet les manaedjeus globås polèt candjî l’ fond."
+    "Board administrators and global administrators can change the background.": "Les manaedjeus do tåvlea eyet les manaedjeus globås polèt candjî l’ fond.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Berwetez les grosses pîces adjontes et les fonds des tåvleas e courant tot droet å såvaedje ou bén dispoy la. Insi vos schapez l’ ecôdaedje base64 et vos eployîz pô d’ memwere.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Eployîz JSON po les ptits fitchîs ou les scripes k’ i gn a ddja. Les deus costés wårdèt e memwere li fitchî et si copeye e base64."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

@@ -483,7 +483,9 @@
     "Upload a board background": "Pujar un fons de tauler",
     "Download a board background": "Baixar un fons de tauler",
     "From a script": "Des d’un script",
-    "Board administrators and global administrators can change the background.": "Els administradors del tauler i els administradors globals poden canviar el fons."
+    "Board administrators and global administrators can change the background.": "Els administradors del tauler i els administradors globals poden canviar el fons.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Transferiu els fitxers adjunts grans i els fons de tauler en flux directament cap a l’emmagatzematge o des d’allà. Així eviteu la codificació en base64 i estalvieu memòria.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Feu servir JSON per a fitxers petits o scripts existents. Tots dos extrems mantenen a la memòria el fitxer i la còpia en base64."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Col·lecció",

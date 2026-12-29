@@ -86602,5 +86602,7 @@
   "wekan-fi-text-c83e034bd3dca23410cd": "Deleting your own account returns HTTP 403 if self-deletion is disabled or you are the last administrator. An unknown user ID returns HTTP 404.",
   "wekan-fi-text-3525bff21b5e6e5dc978": "Upload a board background",
   "wekan-fi-text-5db27afaa82b79257809": "Download a board background",
-  "wekan-fi-text-8e7e628dc35af9194632": "Board administrators and global administrators can change the background."
+  "wekan-fi-text-8e7e628dc35af9194632": "Board administrators and global administrators can change the background.",
+  "wekan-fi-text-55711b9307a89c335605": "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.",
+  "wekan-fi-text-fdc7f53899c0a301d9da": "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory."
 }

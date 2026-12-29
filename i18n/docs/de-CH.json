@@ -757,7 +757,9 @@
     "Upload a board background": "Einen Board-Hintergrund hochladen",
     "Download a board background": "Einen Board-Hintergrund herunterladen",
     "From a script": "Per Skript",
-    "Board administrators and global administrators can change the background.": "Board-Administratoren und globale Administratoren können den Hintergrund ändern."
+    "Board administrators and global administrators can change the background.": "Board-Administratoren und globale Administratoren können den Hintergrund ändern.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Übertragen Sie große Anhänge und Board-Hintergründe als Datenstrom direkt in den Speicher oder aus ihm heraus. So vermeiden Sie die base64-Kodierung und benötigen wenig Arbeitsspeicher.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Verwenden Sie JSON für kleine Dateien oder bestehende Skripte. Beide Seiten halten die Datei und ihre base64-Kopie im Arbeitsspeicher."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

@@ -485,7 +485,9 @@
     "Upload a board background": "Такта фонын йөкләү",
     "Download a board background": "Такта фонын йөкләп алу",
     "From a script": "Скрипт аша",
-    "Board administrators and global administrators can change the background.": "Такта администраторлары һәм глобаль администраторлар фонны үзгәртә ала."
+    "Board administrators and global administrators can change the background.": "Такта администраторлары һәм глобаль администраторлар фонны үзгәртә ала.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Зур кушымталарны һәм такта фоннарын турыдан-туры саклагычка яки аннан агым белән тапшырыгыз. Бу base64 кодлавын кулланмаска һәм хәтерне сакларга мөмкинлек бирә.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Кечкенә файллар яки булган скриптлар өчен JSON кулланыгыз. Ике як та хәтердә файлны һәм аның base64 күчермәсен тота."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

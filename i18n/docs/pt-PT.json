@@ -526,7 +526,9 @@
     "Upload a board background": "Enviar um fundo de quadro",
     "Download a board background": "Descarregar um fundo de quadro",
     "From a script": "A partir de um script",
-    "Board administrators and global administrators can change the background.": "Os administradores do quadro e os administradores globais podem alterar o fundo."
+    "Board administrators and global administrators can change the background.": "Os administradores do quadro e os administradores globais podem alterar o fundo.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Transfira anexos grandes e fundos de quadros em fluxo direto de ou para o armazenamento. Assim evita a codificação em base64 e poupa memória.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Use JSON para ficheiros pequenos ou scripts existentes. Ambas as partes mantêm na memória o ficheiro e a sua cópia em base64."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleção",

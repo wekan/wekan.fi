@@ -485,7 +485,9 @@
     "Upload a board background": "Chargiar in fund da tavla",
     "Download a board background": "Telechargiar in fund da tavla",
     "From a script": "Cun in script",
-    "Board administrators and global administrators can change the background.": "Ils administraturs da la tavla ed ils administraturs globals pon midar il fund."
+    "Board administrators and global administrators can change the background.": "Ils administraturs da la tavla ed ils administraturs globals pon midar il fund.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Transferi las agiuntas grondas ed ils funds da tavlas en in flux direct en l’arcun u or da quel. Uschia evitais Vus la codaziun en base64 e duvrais pauca memoria.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Duvrai JSON per datotecas pitschnas u scripts existents. Omaduas varts tegnan en memoria la datoteca e sia copia en base64."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collecziun",

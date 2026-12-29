@@ -528,7 +528,9 @@
     "Upload a board background": "Caricare lo sfondo di una bacheca",
     "Download a board background": "Scaricare lo sfondo di una bacheca",
     "From a script": "Da uno script",
-    "Board administrators and global administrators can change the background.": "Gli amministratori della bacheca e gli amministratori globali possono modificare lo sfondo."
+    "Board administrators and global administrators can change the background.": "Gli amministratori della bacheca e gli amministratori globali possono modificare lo sfondo.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Trasferisci gli allegati di grandi dimensioni e gli sfondi delle bacheche in streaming direttamente da o verso lo spazio di archiviazione. Così eviti la codifica base64 e usi poca memoria.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Usa JSON per i file piccoli o gli script esistenti. Sia il mittente sia il destinatario mantengono in memoria il file e la sua copia in base64."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Raccolta",

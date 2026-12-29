@@ -486,7 +486,9 @@
     "Upload a board background": "En Hannergrond fir en Tableau eroplueden",
     "Download a board background": "Den Hannergrond vun engem Tableau eroflueden",
     "From a script": "Aus engem Skript",
-    "Board administrators and global administrators can change the background.": "D’Administrateure vum Tableau an déi global Administrateure kënnen den Hannergrond änneren."
+    "Board administrators and global administrators can change the background.": "D’Administrateure vum Tableau an déi global Administrateure kënnen den Hannergrond änneren.",
+    "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Iwwerdrot grouss Unhäng an Hannergrënn vun Tableauen als Datestroum direkt an de Späicher oder doraus eraus. Esou vermeit Dir d’base64-Kodéierung a braucht wéineg Aarbechtsspäicher.",
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Benotzt JSON fir kleng Fichieren oder bestoend Skripten. Béid Säiten halen de Fichier a seng base64-Kopie am Aarbechtsspäicher."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",
