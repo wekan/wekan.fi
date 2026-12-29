@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Dre dhefowt ny wra omdhiskwedhes yn-mes dilea marnas an tokyn omgelmi res. An nessa ensampel a dhilea oll dokynnow omgelmi an usyer ma.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Dilea label a'n remov dhyworth pub karten. Diswul a'n dasgor dhe'n kartennow usi hwath war an bord ma hepken.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Pan wre'ta gul rol, gas swimlaneId yn-mes rag devnydhya an hyns defowt. Gor null po korden wag rag kevrenna an rol heb movya kartennow.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Mar kwre'ta movya an rol dhe hyns byw aral war an bord ma, y fydh y gartennow movys ena ynwedh."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Mar kwre'ta movya an rol dhe hyns byw aral war an bord ma, y fydh y gartennow movys ena ynwedh.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Pub linenn a dhastum kudennow a hwarv arta. Hwilas y’n kolonnow diskwedhys ny wra difrans ynter lytherennow bras ha byghan.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Kadarnhe aga derivas a dhaskorr niver an kudennow nowydh dhe mann bys dhe’n hwarvos a sew. Redya hepken a yllir gul orth derivas usadow an API.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "An settyansow gwithys a gemer ragorieth dihwans war gemynnow an kerghynnedh. Gas secret yn-mes po gwag rag gwitha y dalvosogeth. Ny vydh an kevrin y’n gorthebow nevra."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",

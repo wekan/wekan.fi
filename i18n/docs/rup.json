@@ -534,7 +534,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Di regulă, la ișiri s-anuleadză mași tokenlu di intrari dat. A doilea exemplu anuleadză tuț tokenil’i di intrari a aestui ufilizator.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Cându șterdz unã etichetã, s’ascapã di pi tute cãrțâle. Anularea a faptãljei u toarnã ma pi cãrțâle cari suntu încã pi aestu panou.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Cându faci unã listã, lasã swimlaneId nãfoarã tra s’ufilisești culoarlu standard. Adarã null icã un șir gol tra s’împarț lista fãrã s’muț cãrțâle.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Di muț lista tu altu culoar activ di pi aestu panou, s’mutã aclo și cãrțâle a ljei."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Di muț lista tu altu culoar activ di pi aestu panou, s’mutã aclo și cãrțâle a ljei.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Cafi aradã adunã problemile cari s’aflã di ma multe ori. Cãftarea tu coloanele arãtate nu alãgã literile mari di atseali njits.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Cându adeverești un raport, numirlu di problemi noauã s’toarnã la zero pânã la evenimentul di dupã. Raportul di ufilisirea API s’poati ma s’hibã dhivãsit.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Arãnduirile salvate au numaidecât protie fațã di variabilile di mediu. Lasã nãfoarã secret icã lasã-l gol tra s’adzuts valoarea. Apandasile nu au vãrnãoarã cljea ascumtã."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

@@ -534,7 +534,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Ғәҙәттә сығыу тапшырылған инеү токенын ғына ғәмәлдән сығара. Икенсе миҫал был ҡулланыусының бөтә инеү токендарын ғәмәлдән сығара.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Билдәне юйғанда ул бөтә карточкаларҙан алына. Ғәмәлде кире ҡайтарғанда билдә ошо таҡтала ҡалған карточкаларҙа ғына тергеҙелә.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Исемлек төҙөгәндә ғәҙәти юлды ҡулланыу өсөн swimlaneId яланын төшөрөп ҡалдырығыҙ. Карточкаларҙы күсермәйенсә исемлекте уртаҡ итеү өсөн null йәки буш юл бирегеҙ.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Исемлекте ошо таҡтаның икенсе әүҙем юлына күсерһәгеҙ, карточкалары ла шунда күсә."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Исемлекте ошо таҡтаның икенсе әүҙем юлына күсерһәгеҙ, карточкалары ла шунда күсә.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Һәр юл ҡабатланған проблемаларҙы берләштерә. Эҙләү күренгән бағаналарҙа ҙур һәм бәләкәй хәрефтәрҙе айырмай.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Отчётты ҡаралған тип билдәләгәс, киләһе ваҡиғаға тиклем яңы проблемалар һаны нулгә төшә. API ҡулланыу отчётын уҡырға ғына мөмкин.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Һаҡланған көйләүҙәр шунда уҡ мөхит үҙгәреүселәренән өҫтөнлөк ала. Ҡиммәтен һаҡлау өсөн secret яланын төшөрөп ҡалдырығыҙ йәки буш ҡалдырығыҙ. Яуаптарҙа серле асҡыс бер ҡасан да бирелмәй."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

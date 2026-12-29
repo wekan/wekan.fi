@@ -534,7 +534,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Dábálaččat olggosčáliheapmi fápmohuhttá dušše sáddejuvvon sisačálihandovddaldaga. Nubbi ovdamearka fápmohuhttá dán geavaheaddji buot sisačálihandovddaldagaid.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Go sihkut gilkkora, dat jávká buot koarttain. Gáhtat máhcaha dan dušše daidda korttaide mat ain leat dán távvalis.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Go ráhkadat listtu, guođe swimlaneId eret jus hálidat geavahit standárdgeainnu. Bija null dahje guorus mearkaráiddu vai sáhtát juogádit listtu sirrekeahttá korttaid.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Jus sirddát listtu dán távvala eará aktiivvalaš geidnui, sirdásit maid dan koarttat dohko."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Jus sirddát listtu dán távvala eará aktiivvalaš geidnui, sirdásit maid dan koarttat dohko.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Juohke ráidu čohkke geardduhuvvon váttisvuođaid. Ohcan oidnosis leahki čuolddain ii earut stuorra ja smávva bustávaid.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Go duođaštat raportta, de lea ođđa váttisvuođaid lohku nolla gitta boahtte dáhpáhussii. API geavahanraportta sáhttá dušše lohkat.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Vurkejuvvon heivehusat vuoitit birasvariábbalaid dalán. Guođe secret eret dahje guorusin seailluhan dihte dan árvvu. Vástádusat eai goassege sisttisdoala čiegus čoavdaga."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Čoakkáldat",

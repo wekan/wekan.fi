@@ -532,7 +532,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Odjava prema zadanim postavkama poništava samo poslani token za prijavu. Drugi primjer poništava sve tokene za prijavu ovog korisnika.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Brisanjem oznake uklanjate je sa svih kartica. Poništavanje je vraća samo na kartice koje su još na ovoj tabli.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Pri kreiranju liste izostavite swimlaneId za zadanu traku. Postavite null ili prazan niz znakova da biste dijelili listu bez premještanja kartica.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Ako premjestite listu u drugu aktivnu traku ove table, tamo se premještaju i njene kartice."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Ako premjestite listu u drugu aktivnu traku ove table, tamo se premještaju i njene kartice.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Svaki red grupiše probleme koji se ponavljaju. Pretraga prikazanih kolona ne razlikuje velika i mala slova.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Potvrdom izvještaja broj novih problema vraća se na nulu do sljedećeg događaja. Izvještaj o korištenju API-ja je samo za čitanje.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Sačuvane postavke odmah imaju prednost nad varijablama okruženja. Izostavite polje secret ili ga ostavite praznim da zadržite vrijednost. Odgovori nikad ne sadrže tajni ključ."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

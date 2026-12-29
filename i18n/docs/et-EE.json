@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Vaikimisi tühistab väljalogimine ainult saadetud sisselogimispääsmiku. Teine näide tühistab selle kasutaja kõik sisselogimispääsmikud.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Sildi kustutamisel eemaldatakse see kõigilt kaartidelt. Tagasivõtmine taastab sildi ainult kaartidel, mis on endiselt sellel tahvlil.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Vaikeraja kasutamiseks jäta loendi loomisel swimlaneId määramata. Loendi jagamiseks kaarte liigutamata määra väärtuseks null või tühi string.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Kui teisaldad loendi selle tahvli teisele aktiivsele rajale, liiguvad sinna ka selle kaardid."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Kui teisaldad loendi selle tahvli teisele aktiivsele rajale, liiguvad sinna ka selle kaardid.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Iga rida koondab korduvad probleemid. Otsing nähtavates veergudes ei erista suur- ja väiketähti.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Aruande kinnitamine nullib uute probleemide arvu järgmise sündmuseni. API kasutusaruannet saab ainult lugeda.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Salvestatud sätted on kohe keskkonnamuutujate suhtes ülimuslikud. Väärtuse säilitamiseks jäta väli secret välja või tühjaks. Vastused ei sisalda kunagi salajast võtit."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Wychodnie wylogowanie uniyważnio ino posłany token logowanio. Drugi przikłod uniyważnio wszyjske tokeny logowanio tego używocza.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Skasowanie etykety ściōngŏ jōm ze wszyjskich kart. Cofniyńcie akcyje wrŏcŏ jōm ino na karty, co durch sōm na tyj tabuli.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Przi tworzyniu listy pomiń swimlaneId, coby użyć wychodnego pasa. Wpisz null abo pusty cug znakōw, coby dzielić lista bez przenoszyniŏ kart.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Jak przeniesiesz lista na inkszy aktywny pas tyj tabule, to jeji karty tyż tam przejdōm."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Jak przeniesiesz lista na inkszy aktywny pas tyj tabule, to jeji karty tyż tam przejdōm.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Kożdy wiersz grupuje problemy, co sie powtŏrzajōm. Szukanie we pokazanych kolumnach niy rozrōżniŏ srogich a małych literōw.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Potwiyrdzynie raportu zeruje licznik nowych problemōw do nastympnego zdarzyniŏ. Raport używaniŏ API je ino do czytaniŏ.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Zapisane nasztalowania majōm zarŏz piyrszyństwo przed zmiynnymi ôtoczyniŏ. Pomiń pole secret abo ôstŏw je puste, coby zachować werta. Ôdpowiydzi nigdy niy zawiyrajōm tajnego klucza."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcyjo",

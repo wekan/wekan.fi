@@ -116,7 +116,7 @@ In production, use HTTPS with a valid certificate. The request contains your pas
 | HTTP Method | URL | Description |
 | :--- | :--- | :--- |
 | `GET` | `/api/admin/problems` | [Problems / Overview](#problems-overview) · `newProblems` · `count` |
-| `GET` | `/api/admin/problems/:stream` | [One page of a problem stream.](#problem-stream) |
+| `GET` | `/api/admin/problems/:stream` | [Problems / Reports](#problem-stream) |
 | `POST` | `/api/admin/problems/:stream/acknowledge` | [Problems / Acknowledge](#acknowledge-a-stream) · `newProblems` → `0` |
 
 ### Admin Panel / OAuth login providers / Passwordless login {#admin-panel-oauth-login-providers-and-passwordless}
@@ -692,10 +692,11 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 
 # Admin Panel / Problems {#admin-panel-problems-1}
 
-The **Admin Panel → Problems** pages over the API, **global-admin only** and
-read-only apart from acknowledging a stream. Each row of a stream is a
-summary that accumulates (`count`, `firstAt`..`at`, `actors`), never a row per
-event - see [Problems](../Features/Admin-Panel/Problems/README.md).
+[Problems](../Features/Admin-Panel/Problems/README.md) · **Requires Auth (GlobalAdmin)**
+
+Each row groups repeated problems. Search ignores case in the displayed columns.
+
+**Result** → `count` · `firstAt` → `at` · `actors`
 
 ## Problems / Overview {#problems-overview}
 
@@ -704,7 +705,7 @@ event - see [Problems](../Features/Admin-Panel/Problems/README.md).
 | `/api/admin/problems` | Yes | `GET` |
 
 ```bash
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      http://localhost:3000/api/admin/problems
 ```
 
@@ -715,23 +716,24 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
   "inProgress": [{ "kind": "board-repair", "active": true, "message": "Board data-repair — 12/146 boards" }],
   "problems": [{ "id": "broken-cards", "severity": "warning", "count": 3, "title": "Broken cards", "detail": "..." }],
   "newProblems": [{ "stream": "security", "count": 2 }, { "stream": "database", "count": 1 }],
-  "streams": ["security", "speed", "tests", "cpu", "database", "integrity"]
+  "streams": ["security", "speed", "tests", "cpu", "ram", "disk", "database", "integrity", "mail"]
 }
 ```
 
-## Problem stream
+## Problems / Reports {#problem-stream}
 
 | URL | Requires Auth (GlobalAdmin) | HTTP Method |
 | :--- | :--- | :--- |
 | `/api/admin/problems/:stream` | Yes | `GET` |
 
-`:stream` is one of `security`, `speed`, `tests`, `cpu`, `database`,
-`integrity` or `api` (the REST API usage report). Query parameters: `limit`
-(1..200, default 50), `skip` (default 0) and `search` (case-insensitive text
-over the columns the page shows).
+- `:stream` → `security` · `speed` · `tests` · `cpu` · `ram` · `disk` · `database` · `integrity` · `mail`
+- `api` → **REST API** · **Read Only**
+- `limit` → 1–200 · **Default** → `50`
+- `skip` → **Default** → `0`
+- `search` → **Search**
 
 ```bash
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      "http://localhost:3000/api/admin/problems/database?limit=20&search=disk"
 ```
 
@@ -744,26 +746,27 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 | `/api/admin/problems/:stream/acknowledge` | Yes | `POST` |
 
 ```bash
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      -X POST \
      http://localhost:3000/api/admin/problems/security/acknowledge
 ```
 
-**Result** → `{ "acknowledged": "security" }`. The overview then reports zero new
-problems for the stream until the next one is recorded.
+**Result** → `{ "acknowledged": "security" }` · `newProblems` → `count: 0`
+
+Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.
 
 ---
 
 # Admin Panel / OAuth login providers / Passwordless login {#admin-panel-oauth-login-providers-and-passwordless-1}
 
-The **Admin Panel / People / Login** section for Meteor's own accounts-*
-login services (Google, GitHub, Facebook, X/Twitter, Meteor Developer, Weibo,
-Meetup) and passwordless email codes - see
-[OAuth Providers](../Features/Login-Page/OAuth-Providers.md) and
-[Passwordless](../Features/Login-Page/Passwordless.md). **Global-admin only.** A
-value saved here wins over the `OAUTH_*` / `PASSWORDLESS_ENABLED` environment
-variable and takes effect without a restart. **A provider's secret is never
-returned**: it is reported only as `{ "source", "hasValue" }`.
+**Admin Panel / People / Login** · **Requires Auth (GlobalAdmin)**
+
+- [OAuth login providers](../Features/Login-Page/OAuth-Providers.md) · `Meteor accounts-*` · `OAUTH_*`
+- [Passwordless login](../Features/Login-Page/Passwordless.md) · **Email** · `MAIL_URL` · `PASSWORDLESS_ENABLED`
+
+Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.
+
+**Secret** → `source` · `hasValue`
 
 ## OAuth login providers / Read {#get-oauth-provider-settings}
 
@@ -772,7 +775,7 @@ returned**: it is reported only as `{ "source", "hasValue" }`.
 | `/api/admin/oauth-providers` | Yes | `GET` |
 
 ```bash
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      http://localhost:3000/api/admin/oauth-providers
 ```
 
@@ -800,21 +803,29 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 | :--- | :--- | :--- |
 | `/api/admin/oauth-providers/:providerKey` | Yes | `PUT` |
 
-`:providerKey` is one of `google`, `github`, `facebook`, `twitter`,
-`meteor-developer`, `weibo`, `meetup`. Body fields, all optional: `enabled`,
-`id`, `secret` (an empty or missing secret keeps the stored one), `loginStyle`
-(`popup` or `redirect`), and the two settings shared by every provider,
-`globalLoginStyle` and `mergeExistingUsers`.
+`:providerKey` → `google` · `github` · `facebook` · `twitter` (X) · `meteor-developer` · `weibo` · `meetup`
+
+**Settings** (**optional**)
+
+- `enabled` → `true` / `false`
+- **Client ID** → `id`
+- **Secret** → `secret`
+- **Login style** → `loginStyle` → `popup` / `redirect`
+
+**OAuth login providers** · **All** (**optional**)
+
+- **Default** → `globalLoginStyle` → `popup` / `redirect`
+- **Merge with an existing account that has the same email** → `mergeExistingUsers` → `true` / `false`
 
 ```bash
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      -H "Content-type:application/json" \
      -X PUT \
      http://localhost:3000/api/admin/oauth-providers/github \
      -d '{ "enabled": true, "id": "Iv1.abc123", "secret": "...", "loginStyle": "redirect" }'
 ```
 
-Returns the same source report as `GET` - without the secret.
+**Result** → [OAuth login providers / Read](#get-oauth-provider-settings) · `GET`
 
 ## Passwordless login {#passwordless}
 
@@ -823,7 +834,7 @@ Returns the same source report as `GET` - without the secret.
 | `/api/admin/passwordless` | Yes | `PUT` |
 
 ```bash
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+curl -H "Authorization: Bearer $WEKAN_API_TOKEN" \
      -H "Content-type:application/json" \
      -X PUT \
      http://localhost:3000/api/admin/passwordless \

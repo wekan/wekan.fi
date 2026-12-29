@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Exitu solum signum ingressus transmissum ex more revocatur. Alterum exemplum omnia signa ingressus huius usoris revocat.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Nota deleta ex omnibus schedulis tollitur. Si factum rescindis, nota iis tantum schedulis restituitur quae adhuc in hac tabula sunt.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Cum indicem creas, omitte swimlaneId ut ordine praefinito utaris. Scribe null aut seriem vacuam ut indicem communices sine schedulis movendis.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Si indicem ad alium ordinem activum huius tabulae transfers, eius quoque schedulae eo transferuntur."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Si indicem ad alium ordinem activum huius tabulae transfers, eius quoque schedulae eo transferuntur.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Quisque ordo problemata iterata colligit. In columnis ostensis quaestio litteras maiusculas a minusculis non distinguit.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Relatione confirmata, numerus novorum problematum ad nihilum redit usque ad proximum eventum. Relatio de usu API legi tantum potest.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Optiones servatae statim variabilibus ambitus praeferuntur. Omitte campum secret aut vacuum relinque ut valorem serves. Responsa arcanum numquam continent."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Per difettu, a disconnessione revoca solu u gettone di cunnessione furnitu. U secondu esempiu revoca tutti i gettoni di cunnessione di st’utilizatore.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Quandu sguassate un’etichetta, hè cacciata da tutte e carte. Annullà l’azzione a rimette solu nant’à e carte chì sò sempre nant’à stu tavulone.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Quandu create una lista, lasciate da cantu swimlaneId per aduprà a corsia predefinita. Mettite null o una catena viota per sparte a lista senza move e carte.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "S’è vo spiazzate a lista in un’altra corsia attiva di stu tavulone, e so carte ci vanu anch’elle."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "S’è vo spiazzate a lista in un’altra corsia attiva di stu tavulone, e so carte ci vanu anch’elle.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Ogni linea adunisce i prublemi ripetuti. A ricerca ùn distingue micca e maiuscule da e minuscule in e culonne affissate.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Cunfirmà un raportu rimette à zeru u numeru di prublemi novi fin’à u prossimu evenimentu. U raportu d’usu di l’API hè solu da leghje.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "I paràmetri arregistrati anu subitu a priurità nant’à e variabile d’ambiente. Lasciate da cantu secret o lasciatelu viotu per cunservà u so valore. E risposte ùn cuntenenu mai u secretu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

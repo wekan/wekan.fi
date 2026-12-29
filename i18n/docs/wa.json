@@ -534,7 +534,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Di prémetou, cwand on s’ dislodje, seulmint l’ djeton d’ intrêye diné est dismetou. Li deujhinme egzimp dismet tos les djetons d’ intrêye di cist uzeu ci.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Disfacer ene etikete, ça l’ bodje di totes les cwåtes. Disfé l’ fait li rmet solmint so les cwåtes ki sont co so ç’ tåvlea ci.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Cwand vs fijhoz ene djivêye, leyîz swimlaneId di costé po si siervi do prémetou couwer. Metoz null ou ene tchinne vude po pårtaedjî l’ djivêye sins bodjî les cwåtes.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Si vs bodjîz l’ djivêye viè èn ôte couwer en alaedje di ç’ tåvlea ci, ses cwåtes î vont eto."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Si vs bodjîz l’ djivêye viè èn ôte couwer en alaedje di ç’ tåvlea ci, ses cwåtes î vont eto.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Tchaeke roye rasseme li minme problinme ki rvént. Li cweraedje dins les colones mostrateyes ni fwait nén l’ diferince inte les grandès eyet les ptitès letes.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Cwand vos acertinez on rapoirt, li nombe di noveas problinmes rivént a zero disqu’a l’ evenmint shuvant. Li rapoirt d’ eployaedje di l’ API n’ est k’ a lére.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Les apontiaedjes schapés ont tot d’ shûte li prumiristé so les variåves d’ evironmint. Leyîz secret di costé ou vude po wårder si valixhance. Les responses ni djonut måy li clé sicrete."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

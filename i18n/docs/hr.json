@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Odjava prema zadanim postavkama opoziva samo poslani token za prijavu. Drugi primjer opoziva sve tokene za prijavu tog korisnika.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Brisanjem oznake uklanjate je sa svih kartica. Poništavanje radnje vraća je samo na kartice koje su još na ovoj ploči.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Pri stvaranju popisa izostavite swimlaneId za zadanu stazu. Zadajte null ili prazan niz znakova za dijeljenje popisa bez premještanja kartica.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Premjestite li popis na drugu aktivnu stazu ove ploče, onamo se premještaju i njegove kartice."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Premjestite li popis na drugu aktivnu stazu ove ploče, onamo se premještaju i njegove kartice.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Svaki redak grupira probleme koji se ponavljaju. Pretraživanje prikazanih stupaca ne razlikuje velika i mala slova.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Potvrđivanjem izvješća broj novih problema vraća se na nulu do sljedećeg događaja. Izvješće o upotrebi API-ja dostupno je samo za čitanje.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Spremljene postavke odmah imaju prednost pred varijablama okruženja. Izostavite polje secret ili ga ostavite praznim da biste zadržali vrijednost. Odgovori nikad ne sadrže tajni ključ."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zbirka",

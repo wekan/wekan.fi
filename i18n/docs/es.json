@@ -668,7 +668,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Por defecto, al cerrar sesión solo se revoca el token de inicio de sesión enviado. El segundo ejemplo revoca todos los tokens de inicio de sesión de este usuario.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Al eliminar una etiqueta, se quita de todas las tarjetas. Al deshacer la acción, solo se recupera en las tarjetas que siguen en este tablero.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Al crear una lista, omite swimlaneId para usar el carril predeterminado. Usa null o una cadena vacía para compartir la lista sin mover las tarjetas.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Si mueves la lista a otro carril activo de este tablero, sus tarjetas también se trasladan allí."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Si mueves la lista a otro carril activo de este tablero, sus tarjetas también se trasladan allí.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Cada fila agrupa los problemas repetidos. La búsqueda en las columnas visibles no distingue entre mayúsculas y minúsculas.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Al confirmar un informe, el contador de problemas nuevos se pone a cero hasta el siguiente evento. El informe de uso de la API es de solo lectura.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Los ajustes guardados tienen prioridad inmediata sobre las variables de entorno. Omite secret o deja el campo vacío para conservar su valor. Las respuestas nunca incluyen el secreto."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

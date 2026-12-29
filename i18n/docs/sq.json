@@ -534,7 +534,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Si parazgjedhje, dalja zhvlerëson vetëm tokenin e dhënë të hyrjes. Shembulli i dytë zhvlerëson të gjithë tokenët e hyrjes për këtë përdorues.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Fshirja e një etikete e heq atë nga të gjitha kartat. Zhbërja e rikthen vetëm te kartat që janë ende në këtë tabelë.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Kur krijoni një listë, lini jashtë swimlaneId për të përdorur korsinë e parazgjedhur. Vendosni null ose një varg bosh për ta ndarë listën mes korsive pa lëvizur kartat.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Nëse e kaloni listën në një korsi tjetër aktive të kësaj tabele, atje kalojnë edhe kartat e saj."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Nëse e kaloni listën në një korsi tjetër aktive të kësaj tabele, atje kalojnë edhe kartat e saj.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Çdo rresht grupon problemet e përsëritura. Kërkimi në kolonat e shfaqura nuk dallon shkronjat e mëdha nga të voglat.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Konfirmimi i një raporti e kthen numrin e problemeve të reja në zero deri në ngjarjen tjetër. Raporti i përdorimit të API-së është vetëm për lexim.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Cilësimet e ruajtura marrin menjëherë përparësi ndaj ndryshoreve të mjedisit. Mos e përfshini fushën secret ose lëreni bosh që të ruani vlerën e saj. Përgjigjet nuk përmbajnë kurrë çelësin sekret."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Koleksioni",

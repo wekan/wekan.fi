@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "De réir réamhshocraithe ní chúlghairtear ach an comhartha logála isteach a soláthraíodh nuair a logálann tú amach. Cúlghaireann an dara sampla gach comhartha logála isteach don úsáideoir seo.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Nuair a scriosann tú lipéad, baintear de gach cárta é. Má chealaíonn tú an gníomh, ní chuirtear ar ais é ach ar chártaí atá fós ar an gclár seo.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Agus liosta á chruthú agat, fág swimlaneId ar lár chun an lána réamhshocraithe a úsáid. Úsáid null nó teaghrán folamh chun an liosta a roinnt gan cártaí a bhogadh.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Má bhogann tú an liosta go lána gníomhach eile ar an gclár seo, bogtar na cártaí ann freisin."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Má bhogann tú an liosta go lána gníomhach eile ar an gclár seo, bogtar na cártaí ann freisin.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Déantar fadhbanna athfhillteacha a ghrúpáil i ngach ró. Ní dhéantar idirdhealú idir cás uachtair agus cás íochtair agus na colúin ar taispeáint á gcuardach.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Nuair a admhaíonn tú tuairisc, cuirtear líon na bhfadhbanna nua ar ais go nialas go dtí an chéad teagmhas eile. Tá an tuairisc ar úsáid API inléite amháin.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Tugtar tús áite láithreach do na socruithe sábháilte thar athróga timpeallachta. Fág secret ar lár nó bán chun a luach a choinneáil. Ní bhíonn an rún sna freagraí riamh."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bailiúchán",

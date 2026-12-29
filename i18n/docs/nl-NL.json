@@ -569,7 +569,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Standaard trekt afmelden alleen het meegestuurde aanmeldingstoken in. Het tweede voorbeeld trekt alle aanmeldingstokens van deze gebruiker in.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Als je een label verwijdert, verdwijnt het van alle kaarten. Ongedaan maken zet het alleen terug op kaarten die nog op dit bord staan.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Laat swimlaneId weg bij het maken van een lijst om de standaardbaan te gebruiken. Geef null of een lege tekenreeks op om de lijst te delen zonder kaarten te verplaatsen.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Als je de lijst naar een andere actieve baan op dit bord verplaatst, gaan de kaarten mee."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Als je de lijst naar een andere actieve baan op dit bord verplaatst, gaan de kaarten mee.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Elke rij groepeert terugkerende problemen. Zoeken in de zichtbare kolommen is niet hoofdlettergevoelig.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Als je een rapport bevestigt, wordt het aantal nieuwe problemen op nul gezet tot de volgende gebeurtenis. Het rapport over API-gebruik is alleen-lezen.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Opgeslagen instellingen hebben direct voorrang op omgevingsvariabelen. Laat secret weg of laat het veld leeg om de waarde te behouden. Antwoorden bevatten nooit de geheime sleutel."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Verzameling",

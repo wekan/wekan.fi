@@ -329,10 +329,22 @@ abort "Missing card move rules" unless example && example.text.include?('"listNa
        board-settings-board-view admin-panel-problems admin-panel-oauth-login-providers-and-passwordless].each do |id|
       abort "Lost REST index or section #{id}" unless page.at_css("h3##{id}") && page.at_css("h1##{id}-1")
     end
+    summary = page.at_css("h2#problems-overview")
+    reports = page.at_css("h2#problem-stream")
+    streams = %w[security speed tests cpu ram disk database integrity mail]
+    overview = JSON.parse(summary.at_xpath("following-sibling::div[.//pre/code][2]//code").text)
+    abort "Wrong problem reports in overview" unless overview["streams"] == streams
+    params = reports.xpath("following-sibling::ul[1]/li")
+    abort "Wrong report list" unless params.first.css("code").map(&:text) == [":stream", *streams]
+    abort "API report must be read only" unless params[1].at_css("code").text == "api" && params[1].text.include?("Read Only")
+    abort "Wrong report paging" unless params.drop(2).map { |li| li.css("code").map(&:text) } == [%w[limit 50], %w[skip 0], ["search"]]
+    oauth = page.at_css("h2#get-oauth-provider-settings")
+    sources = JSON.parse(oauth.at_xpath("following-sibling::div[.//pre/code][2]//code").text)
+    abort "OAuth responses may only describe secrets" unless sources.fetch("providers").values.all? { |provider| provider.fetch("secret").keys.sort == %w[hasValue source] }
     %w[list-deleted-attachments soft-delete-an-attachment restore-an-attachment
        list-board-domains add-a-board-domain remove-a-board-domain get-settings update-settings
        get-the-card-field-order set-the-card-field-order get-the-board-view-settings set-the-board-view-settings
-       problems-overview acknowledge-a-stream get-oauth-provider-settings update-an-oauth-provider passwordless].each do |id|
+       problems-overview problem-stream acknowledge-a-stream get-oauth-provider-settings update-an-oauth-provider passwordless].each do |id|
       link = page.at_css("article table a[href='##{id}']")
       abort "REST summary and heading differ for #{id}" unless link && link.text == page.at_css("h2##{id}")&.text
     end

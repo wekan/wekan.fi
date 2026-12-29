@@ -535,7 +535,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Dre ziouer ne vez nullet nemet ar jedouer kevreañ pourchaset pa zigevreit. An eil skouer a null holl jedoueroù kevreañ an implijer-mañ.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Dilemel un dikedenn a denn anezhi eus an holl gartennoù. Dizober a laka anezhi en-dro war ar c'hartennoù a zo c'hoazh war an daolenn-mañ hepken.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Pa grouit ur roll, lezit swimlaneId a-gostez evit implijout an hent dre ziouer. Lakait null pe ur chadenn c'houllo evit rannañ ar roll hep dilec'hiañ ar c'hartennoù.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Ma kasit ar roll d'un hent oberiant all war an daolenn-mañ e vo kaset e gartennoù di ivez."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Ma kasit ar roll d'un hent oberiant all war an daolenn-mañ e vo kaset e gartennoù di ivez.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Pep linenn a stroll ar c’hudennoù a zistro. Ne ra ket an enklask diforc’h etre pennlizherennoù ha lizherennoù munut er bannoù diskouezet.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Pa gadarnait un danevell e vez lakaet niver ar c’hudennoù nevez da zero betek an darvoud a zeu. Lenn hepken a c’haller ober gant danevell implij an API.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Arventennoù enrollet a gemer diouzhtu an eil penn war argemmennoù an endro. Laoskit secret a-gostez pe goullo evit mirout e dalvoud. Morse ne vez ar sekred er respontoù."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

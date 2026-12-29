@@ -86693,5 +86693,9 @@
   "wekan-fi-text-25737660624a2d8d079b": "List / Swimlane",
   "wekan-fi-text-34624b258899e1d573ab": "Board / Label / Delete",
   "wekan-fi-text-7556fb9448d860e8fefc": "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.",
-  "wekan-fi-text-f59becd0fd4dc432082a": "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards."
+  "wekan-fi-text-f59becd0fd4dc432082a": "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.",
+  "wekan-fi-text-05133997a7cc19da4f02": "Each row groups repeated problems. Search ignores case in the displayed columns.",
+  "wekan-fi-text-2b4d77fe68130360b669": "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.",
+  "wekan-fi-text-90a45597dca3443220db": "Problems / Reports",
+  "wekan-fi-text-9bfd926ac36744482820": "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret."
 }

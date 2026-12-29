@@ -532,7 +532,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "În mod implicit, deconectarea revocă doar jetonul de autentificare furnizat. Al doilea exemplu revocă toate jetoanele de autentificare ale acestui utilizator.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Ștergerea unei etichete o elimină de pe toate cardurile. Anularea acțiunii o restabilește doar pe cardurile aflate încă pe acest panou.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "La crearea unei liste, omiteți swimlaneId pentru a folosi culoarul implicit. Indicați null sau un șir gol pentru a partaja lista fără a muta cardurile.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Dacă mutați lista pe alt culoar activ al acestui panou, cardurile ei se mută și ele acolo."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Dacă mutați lista pe alt culoar activ al acestui panou, cardurile ei se mută și ele acolo.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Fiecare rând grupează problemele repetate. Căutarea în coloanele afișate nu ține cont de majuscule și minuscule.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Confirmarea unui raport resetează numărul de probleme noi la zero până la următorul eveniment. Raportul de utilizare a API este disponibil doar pentru citire.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Setările salvate au imediat prioritate față de variabilele de mediu. Omiteți câmpul secret sau lăsați-l gol pentru a-i păstra valoarea. Răspunsurile nu includ niciodată cheia secretă."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

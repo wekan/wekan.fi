@@ -531,7 +531,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Lehenespenez, saioa ixtean bidalitako saio-hasierako tokena soilik baliogabetzen da. Bigarren adibideak erabiltzaile honen saio-hasierako token guztiak baliogabetzen ditu.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Etiketa ezabatzean, txartel guztietatik kentzen da. Ekintza desegitean, taula honetan jarraitzen duten txarteletan soilik berrezartzen da.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Zerrenda sortzean, utzi swimlaneId zehaztu gabe errei lehenetsia erabiltzeko. Ezarri null edo kate huts bat zerrenda txartelak mugitu gabe partekatzeko.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Zerrenda taula honetako beste errei aktibo batera eramaten baduzu, haren txartelak ere hara mugituko dira."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Zerrenda taula honetako beste errei aktibo batera eramaten baduzu, haren txartelak ere hara mugituko dira.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Errenkada bakoitzak errepikatutako arazoak biltzen ditu. Bilaketak ez ditu letra larriak eta xeheak bereizten ikusgai dauden zutabeetan.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Txostena baieztatzean, arazo berrien kontagailua zerora itzultzen da hurrengo gertaerara arte. APIaren erabilera-txostena irakurtzeko soilik da.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Gordetako ezarpenek berehala hartzen dute lehentasuna ingurune-aldagaien aurrean. Utzi secret eremua kanpoan edo hutsik haren balioa gordetzeko. Erantzunek ez dute inoiz gako sekretua erakusten."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

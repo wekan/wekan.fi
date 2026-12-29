@@ -668,7 +668,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Par défaut, la déconnexion révoque uniquement le jeton de connexion fourni. Le second exemple révoque tous les jetons de connexion de cet utilisateur.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "La suppression d’une étiquette la retire de toutes les cartes. L’annulation ne la rétablit que sur les cartes encore présentes sur ce tableau.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "À la création d’une liste, omettez swimlaneId pour utiliser le couloir par défaut. Indiquez null ou une chaîne vide pour partager la liste sans déplacer les cartes.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Si vous déplacez la liste vers un autre couloir actif de ce tableau, ses cartes y sont également déplacées."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Si vous déplacez la liste vers un autre couloir actif de ce tableau, ses cartes y sont également déplacées.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Chaque ligne regroupe les problèmes récurrents. La recherche dans les colonnes affichées ne distingue pas les majuscules des minuscules.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "L’acquittement d’un rapport remet le compteur de nouveaux problèmes à zéro jusqu’au prochain événement. Le rapport d’utilisation de l’API est en lecture seule.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Les paramètres enregistrés priment immédiatement sur les variables d’environnement. Omettez secret ou laissez ce champ vide pour conserver sa valeur. Les réponses ne contiennent jamais la clé secrète."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collection de données",

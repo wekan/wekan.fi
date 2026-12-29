@@ -531,7 +531,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Når du logger ud, tilbagekaldes som standard kun det angivne logintoken. Det andet eksempel tilbagekalder alle brugerens logintokens.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Sletter du en etiket, fjernes den fra alle kort. Fortryd gendanner den kun på de kort, der stadig er på denne tavle.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Udelad swimlaneId, når du opretter en liste, for at bruge standardbanen. Angiv null eller en tom streng for at dele listen uden at flytte kortene.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Flytter du listen til en anden aktiv bane på denne tavle, flytter kortene med."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Flytter du listen til en anden aktiv bane på denne tavle, flytter kortene med.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Hver række samler gentagne problemer. Søgning i de viste kolonner skelner ikke mellem store og små bogstaver.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Når du kvitterer for en rapport, nulstilles antallet af nye problemer indtil næste hændelse. Rapporten om API-brug er skrivebeskyttet.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Gemte indstillinger har straks forrang for miljøvariabler. Udelad secret, eller lad feltet stå tomt for at bevare værdien. Svar indeholder aldrig den hemmelige nøgle."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

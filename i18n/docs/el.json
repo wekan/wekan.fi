@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Από προεπιλογή η αποσύνδεση ανακαλεί μόνο το διακριτικό σύνδεσης που υποβλήθηκε. Το δεύτερο παράδειγμα ανακαλεί όλα τα διακριτικά σύνδεσης αυτού του χρήστη.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Η διαγραφή μιας ετικέτας την αφαιρεί από όλες τις κάρτες. Η αναίρεση την επαναφέρει μόνο στις κάρτες που παραμένουν σε αυτόν τον πίνακα.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Κατά τη δημιουργία λίστας, παραλείψτε το swimlaneId για να χρησιμοποιήσετε την προεπιλεγμένη λωρίδα. Ορίστε null ή κενή συμβολοσειρά για κοινή χρήση της λίστας χωρίς μετακίνηση καρτών.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Αν μεταφέρετε τη λίστα σε άλλη ενεργή λωρίδα του πίνακα, μεταφέρονται εκεί και οι κάρτες της."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Αν μεταφέρετε τη λίστα σε άλλη ενεργή λωρίδα του πίνακα, μεταφέρονται εκεί και οι κάρτες της.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Κάθε γραμμή ομαδοποιεί επαναλαμβανόμενα προβλήματα. Η αναζήτηση στις εμφανιζόμενες στήλες δεν διακρίνει πεζά και κεφαλαία.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Η επιβεβαίωση μιας αναφοράς μηδενίζει τον αριθμό νέων προβλημάτων μέχρι το επόμενο συμβάν. Η αναφορά χρήσης του API είναι μόνο για ανάγνωση.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Οι αποθηκευμένες ρυθμίσεις υπερισχύουν αμέσως των μεταβλητών περιβάλλοντος. Παραλείψτε το πεδίο secret ή αφήστε το κενό για να διατηρήσετε την τιμή του. Οι απαντήσεις δεν περιέχουν ποτέ το μυστικό κλειδί."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

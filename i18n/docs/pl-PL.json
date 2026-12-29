@@ -574,7 +574,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Domyślnie wylogowanie unieważnia tylko przekazany token logowania. Drugi przykład unieważnia wszystkie tokeny logowania tego użytkownika.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Usunięcie etykiety usuwa ją ze wszystkich kart. Cofnięcie tej operacji przywraca ją tylko na kartach, które wciąż są na tej tablicy.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Tworząc listę, pomiń swimlaneId, aby użyć domyślnego toru. Podaj null lub pusty ciąg znaków, aby udostępnić listę bez przenoszenia kart.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Po przeniesieniu listy na inny aktywny tor tej tablicy trafią tam również jej karty."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Po przeniesieniu listy na inny aktywny tor tej tablicy trafią tam również jej karty.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Każdy wiersz grupuje powtarzające się problemy. Wyszukiwanie w widocznych kolumnach nie rozróżnia wielkości liter.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Potwierdzenie raportu zeruje licznik nowych problemów do następnego zdarzenia. Raport użycia API jest tylko do odczytu.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Zapisane ustawienia od razu mają pierwszeństwo przed zmiennymi środowiskowymi. Pomiń pole secret lub pozostaw je puste, aby zachować wartość. Odpowiedzi nigdy nie zawierają tajnego klucza."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcja",

@@ -535,7 +535,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Odhlášení ve výchozím nastavení zneplatní pouze předaný přihlašovací token. Druhý příklad zneplatní všechny přihlašovací tokeny tohoto uživatele.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Smazáním štítku jej odeberete ze všech karet. Vrácením akce se štítek obnoví jen na kartách, které jsou stále na této nástěnce.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Při vytváření seznamu vynechte swimlaneId, chcete-li použít výchozí dráhu. Chcete-li seznam sdílet bez přesunu karet, zadejte null nebo prázdný řetězec.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Přesunete-li seznam do jiné aktivní dráhy na této nástěnce, přesunou se tam i jeho karty."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Přesunete-li seznam do jiné aktivní dráhy na této nástěnce, přesunou se tam i jeho karty.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Každý řádek sdružuje opakované problémy. Hledání v zobrazených sloupcích nerozlišuje velikost písmen.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Potvrzením přehledu se počet nových problémů vynuluje až do další události. Přehled využití API je jen pro čtení.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Uložená nastavení mají okamžitě přednost před proměnnými prostředí. Chcete-li zachovat hodnotu pole secret, vynechte ho nebo ho nechte prázdné. Odpovědi nikdy neobsahují tajný klíč."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

@@ -574,7 +574,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Per impostazione predefinita, la disconnessione revoca solo il token di accesso fornito. Il secondo esempio revoca tutti i token di accesso di questo utente.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Eliminando un’etichetta la si rimuove da tutte le schede. Annullando l’azione la si ripristina solo sulle schede ancora presenti in questa bacheca.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Quando crei una lista, ometti swimlaneId per usare la corsia predefinita. Imposta null o una stringa vuota per condividere la lista senza spostare le schede.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Se sposti la lista in un’altra corsia attiva di questa bacheca, anche le sue schede vengono spostate lì."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Se sposti la lista in un’altra corsia attiva di questa bacheca, anche le sue schede vengono spostate lì.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Ogni riga raggruppa i problemi ricorrenti. La ricerca nelle colonne visibili non distingue tra maiuscole e minuscole.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "La conferma di un rapporto azzera il conteggio dei nuovi problemi fino all’evento successivo. Il rapporto sull’uso dell’API è di sola lettura.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Le impostazioni salvate hanno subito la precedenza sulle variabili d’ambiente. Ometti secret o lascia il campo vuoto per conservarne il valore. Le risposte non includono mai la chiave segreta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Raccolta",

@@ -529,7 +529,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Per defecte, tancar la sessió revoca només el testimoni d’inici de sessió proporcionat. El segon exemple revoca tots els testimonis d’inici de sessió d’aquest usuari.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "En suprimir una etiqueta, desapareix de totes les targetes. En desfer l’acció, només es recupera a les targetes que encara són en aquest tauler.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Quan creeu una llista, ometeu swimlaneId per fer servir el carril predeterminat. Indiqueu null o una cadena buida per compartir la llista sense moure les targetes.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Si moveu la llista a un altre carril actiu d’aquest tauler, les targetes també s’hi mouen."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Si moveu la llista a un altre carril actiu d’aquest tauler, les targetes també s’hi mouen.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Cada fila agrupa els problemes repetits. La cerca no distingeix majúscules i minúscules a les columnes visibles.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "En confirmar un informe, el comptador de problemes nous torna a zero fins a l’esdeveniment següent. L’informe d’ús de l’API és de només lectura.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Els paràmetres desats tenen prioritat immediata sobre les variables d’entorn. Ometeu secret o deixeu-lo buit per conservar-ne el valor. Les respostes mai no inclouen el secret."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Col·lecció",

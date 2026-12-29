@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Di norme la disconession e anule dome il token di acès furnît. Il secont esempli al anule ducj i token di acès di chest utent.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Eliminant une etichete si le gjave di dutis lis schedis. Anulant la azion si le torne a meti dome su lis schedis che a son ancjemò su cheste lavagne.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Cuant che si cree une liste, omet swimlaneId par doprâ la corsie predefinide. Met null o une stringhe vueide par condividi la liste cence spostâ lis schedis.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Se tu spostis la liste intune altre corsie ative di cheste lavagne, ancje lis sôs schedis si spostin lì."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Se tu spostis la liste intune altre corsie ative di cheste lavagne, ancje lis sôs schedis si spostin lì.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Ogni rie e met adun i problemis che si ripetin. La ricercje tes colonis mostradis no fâs diference tra maiusculis e minusculis.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Cunfermâ un rapuart al torne a zero il numar di problemis gnûfs fin al prossim event. Il rapuart di ûs de API al è dome di leture.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Lis impostazions salvadis a àn subit la prioritât su lis variabilis di ambient. Omet secret o lassilu vueit par tignî il so valôr. Lis rispuestis no includin mai la clâf segrete."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

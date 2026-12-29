@@ -1309,7 +1309,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Uloskirjautuminen mitätöi oletusarvoisesti vain pyynnössä annetun kirjautumistunnisteen. Toinen esimerkki mitätöi käyttäjän kaikki kirjautumistunnisteet.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Kun poistat nimilapun, se poistuu kaikista korteista. Kumoaminen palauttaa nimilapun vain tällä taululla yhä oleviin kortteihin.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Jos haluat luoda listan oletusuimaradalle, jätä swimlaneId pois. Arvolla null tai tyhjällä merkkijonolla voit jakaa listan uimaratojen kesken siirtämättä kortteja.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Kun siirrät listan taulun toiselle aktiiviselle uimaradalle, myös listan kortit siirtyvät sinne."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Kun siirrät listan taulun toiselle aktiiviselle uimaradalle, myös listan kortit siirtyvät sinne.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Saman ongelman toistuvat esiintymät kootaan yhdelle riville. Haku kohdistuu näkyviin sarakkeisiin eikä erottele isoja ja pieniä kirjaimia.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Kun kuittaat raportin, uusien ongelmien määrä pysyy nollassa seuraavaan tapahtumaan asti. API-käyttöraporttia voi vain lukea.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Tallennetut asetukset ohittavat ympäristömuuttujat heti. Säilytä salaisen avaimen arvo jättämällä secret-kenttä tyhjäksi tai pois pyynnöstä. Vastaukset eivät koskaan sisällä salaista avainta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kokoelma",

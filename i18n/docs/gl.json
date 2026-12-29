@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Por defecto, ao pechar a sesión só se revoga o token de inicio de sesión enviado. O segundo exemplo revoga todos os tokens de inicio de sesión deste usuario.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Ao eliminar unha etiqueta, retírase de todas as tarxetas. Ao desfacer a acción, só se recupera nas tarxetas que seguen neste taboleiro.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Ao crear unha lista, omite swimlaneId para usar o carril predeterminado. Usa null ou unha cadea baleira para compartir a lista sen mover as tarxetas.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Se moves a lista a outro carril activo deste taboleiro, as súas tarxetas tamén se moven alí."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Se moves a lista a outro carril activo deste taboleiro, as súas tarxetas tamén se moven alí.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Cada fila agrupa os problemas repetidos. A busca nas columnas visibles non distingue entre maiúsculas e minúsculas.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Ao confirmar un informe, o contador de problemas novos ponse a cero ata o seguinte evento. O informe de uso da API é de só lectura.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Os axustes gardados teñen prioridade inmediata sobre as variables de contorno. Omite secret ou déixao baleiro para conservar o valor. As respostas nunca inclúen o segredo."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

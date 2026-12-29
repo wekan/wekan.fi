@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Стандардно одјавувањето го поништува само доставениот токен за најава. Вториот пример ги поништува сите токени за најава на овој корисник.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Бришењето на ознаката ја отстранува од сите картички. Поништувањето ја враќа само на картичките што сè уште се на оваа табла.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Кога создавате список, изоставете го swimlaneId за да ја користите стандардната патека. Задајте null или празна низа за да го споделите списокот без да ги преместите картичките.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Ако го преместите списокот во друга активна патека на оваа табла, таму ќе се преместат и неговите картички."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Ако го преместите списокот во друга активна патека на оваа табла, таму ќе се преместат и неговите картички.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Секој ред ги групира проблемите што се повторуваат. Пребарувањето во прикажаните колони не разликува големи и мали букви.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Кога ќе потврдите извештај, бројот на нови проблеми се враќа на нула до следниот настан. Извештајот за користењето на API е само за читање.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Зачуваните поставки веднаш имаат предност пред променливите на околината. Изоставете го полето secret или оставете го празно за да ја задржите вредноста. Одговорите никогаш не го содржат тајниот клуч."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Збирка",

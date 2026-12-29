@@ -534,7 +534,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Atsijungus pagal numatytąją nuostatą atšaukiamas tik pateiktas prisijungimo raktas. Antrasis pavyzdys atšaukia visus šio naudotojo prisijungimo raktus.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Ištrynus žymą ji pašalinama iš visų kortelių. Atšaukus veiksmą žyma grąžinama tik į tas korteles, kurios tebėra šioje lentoje.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Kurdami sąrašą praleiskite swimlaneId, kad būtų naudojama numatytoji juosta. Nurodykite null arba tuščią eilutę, kad galėtumėte bendrinti sąrašą neperkeldami kortelių.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Perkėlus sąrašą į kitą aktyvią šios lentos juostą, ten perkeliamos ir jo kortelės."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Perkėlus sąrašą į kitą aktyvią šios lentos juostą, ten perkeliamos ir jo kortelės.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Kiekvienoje eilutėje grupuojamos pasikartojančios problemos. Ieškant rodomuose stulpeliuose neskiriamos didžiosios ir mažosios raidės.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Patvirtinus ataskaitą naujų problemų skaičius iki kito įvykio tampa lygus nuliui. API naudojimo ataskaitą galima tik skaityti.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Įrašytoms nuostatoms iš karto teikiama pirmenybė prieš aplinkos kintamuosius. Praleiskite lauką secret arba palikite jį tuščią, kad išlaikytumėte reikšmę. Atsakymuose niekada nebūna slaptojo rakto."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

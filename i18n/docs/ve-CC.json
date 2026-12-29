@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "De sòłito co te esi se revoca soło el token de acesso mandà. El secondo ezenpio el revoca tuti i token de acesso de sto utente.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Co te scancełi na eticheta, ła vien cavà da tute łe schede. Se te anułi l’asion, ła torna soło su łe schede che xe uncora su sta łavagna.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Co te crei na łista, łasa fora swimlaneId par doparar ła corsia predefinìa. Meti null o na stringa voda par spartir ła łista sensa spostar łe schede.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Se te sposti ła łista inte n’altra corsia ativa de sta łavagna, łe so schede łe va anca łore là."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Se te sposti ła łista inte n’altra corsia ativa de sta łavagna, łe so schede łe va anca łore là.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Ogni riga mete insieme i problemi che se ripete. Ła riserca inte łe cołone mostràe no distingue fra maiuscołe e minuscołe.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Co te confermi un raporto, el nùmaro de problemi novi torna a zero fin al pròsimo evento. El raporto de l’uso de ł’API se pol soło łèzar.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Łe inpostasion salvàe łe ga sùbito ła presedensa so łe variàbiłi de anbiente. Łasa fora secret o łàsało vodo par tegner el vałor. Łe risposte no łe contien mai ła ciave segreta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cołesion",

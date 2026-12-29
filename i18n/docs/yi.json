@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "בײַם אָפּמעלדן ווערט געוויינטלעך נאָר דער צוגעשטעלטער אָנמעלדטאָקען אומגילטיק. דאָס צווייטע בײַשפּיל מאַכט אומגילטיק אַלע אָנמעלדטאָקענס פֿון דעם באַניצער.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "ווען מע מעקט אויס אַן עטיקעט, נעמט מען זי אַראָפּ פֿון אַלע קאַרטלעך. בײַם מבֿטל זײַן די פעולה קומט זי צוריק נאָר אויף די קאַרטלעך וואָס זײַנען נאָך אויף דעם ברעט.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "בײַם שאַפֿן אַ רשימה לאָזט אויס swimlaneId כּדי צו ניצן די געוויינטלעכע שפּור. שטעלט אַרײַן null אָדער אַן אויסגעליידיקטע צייכנקייט כּדי צו טיילן די רשימה אָן רירן די קאַרטלעך.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "אויב איר רוקט די רשימה אין אַן אַנדער אַקטיווער שפּור אויף דעם ברעט, רוקן זיך אירע קאַרטלעך אויך אַהין."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "אויב איר רוקט די רשימה אין אַן אַנדער אַקטיווער שפּור אויף דעם ברעט, רוקן זיך אירע קאַרטלעך אויך אַהין.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "יעדע שורה נעמט צונויף פּראָבלעמען וואָס חזרן זיך איבער. די זוכונג אין די געוויזענע שפּאַלטן מאַכט נישט קיין חילוק צווישן גרויסע און קליינע אותיות.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "ווען מע באַשטעטיקט אַ באַריכט, ווערט די צאָל נײַע פּראָבלעמען נול ביז דער קומענדיקער געשעעניש. דעם באַריכט וועגן דעם באַניץ פֿון דער API קען מען נאָר לייענען.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "די געהיטע אײַנשטעלונגען האָבן גלײַך קדימה פֿאַר די סבֿיבֿה־וואַריאַבלען. לאָזט אויס דאָס פֿעלד secret אָדער לאָזט עס ליידיק כּדי צו האַלטן זײַן ווערט. די ענטפֿערס אַנטהאַלטן קיינמאָל נישט דעם געהיימען שליסל."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "זאַמלונג",

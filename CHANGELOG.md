@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the REST problem reports and OAuth settings in 88 European catalogs. Include RAM, disk and mail reports and distinguish API usage from reports that can be acknowledged. Thanks to xet7.
+
 - Translate label deletion and list sharing in the REST guide for 88 European catalogs. Show how swimlane assignments affect existing cards. Thanks to xet7.
 
 - Reuse the translated card query titles in the REST API summary and link both queries to the synchronization fields. Thanks to xet7.

@@ -803,7 +803,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Beim Abmelden wird standardmäßig nur das übermittelte Anmeldetoken ungültig. Das zweite Beispiel macht alle Anmeldetoken dieses Benutzers ungültig.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Beim Löschen eines Labels wird es von allen Karten entfernt. Wenn Sie die Aktion rückgängig machen, erhalten nur die Karten auf diesem Board das Label zurück.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Lassen Sie beim Erstellen einer Liste swimlaneId weg, um die Standardbahn zu verwenden. Geben Sie null oder eine leere Zeichenfolge an, um die Liste zu teilen, ohne Karten zu verschieben.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Wenn Sie die Liste in eine andere aktive Bahn dieses Boards verschieben, werden auch die zugehörigen Karten dorthin verschoben."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Wenn Sie die Liste in eine andere aktive Bahn dieses Boards verschieben, werden auch die zugehörigen Karten dorthin verschoben.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Jede Zeile fasst wiederkehrende Probleme zusammen. Die Suche in den angezeigten Spalten ignoriert Groß- und Kleinschreibung.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Wenn Sie einen Bericht bestätigen, bleibt die Zahl neuer Probleme bis zum nächsten Ereignis auf null. Der Bericht zur API-Nutzung ist schreibgeschützt.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Gespeicherte Einstellungen haben sofort Vorrang vor Umgebungsvariablen. Lassen Sie das Feld secret leer oder weg, um den Wert beizubehalten. Antworten enthalten nie den geheimen Schlüssel."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

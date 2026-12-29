@@ -532,7 +532,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Beim Ofmelle gëtt normalerweis nëmmen den uginnene Login-Token ongülteg. Dat zweet Beispill mécht all Login-Tokene vun dësem Benotzer ongülteg.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Wann Dir e Label läscht, gëtt e vun alle Kaarten ewechgeholl. Wann Dir dat réckgängeg maacht, kënnt en nëmmen op déi Kaarten zeréck, déi nach op dësem Tableau sinn.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Loosst beim Erstelle vun enger Lëscht swimlaneId ewech fir d'Standardspur ze benotzen. Gitt null oder eng eidel Zeecheketten an, fir d'Lëscht ze deelen ouni d'Kaarten ze réckelen.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Wann Dir d'Lëscht an eng aner aktiv Spur op dësem Tableau réckelt, ginn hir Kaarten och dohinner geréckelt."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Wann Dir d'Lëscht an eng aner aktiv Spur op dësem Tableau réckelt, ginn hir Kaarten och dohinner geréckelt.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "All Zeil faasst widderhuelend Problemer zesummen. D’Sich an den ugewisene Kolonnen ënnerscheet net tëscht Grouss- a Klengschreiwung.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Wann Dir e Rapport bestätegt, gëtt d’Zuel vun den neie Problemer bis zum nächsten Evenement op null gesat. De Rapport iwwer d’API-Notzung kann nëmme gelies ginn.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Gespäichert Astellungen hunn direkt Virrang virun den Ëmweltvariabelen. Loosst secret ewech oder d’Feld eidel, fir de Wäert ze behalen. Äntwerten enthalen ni de geheime Schlëssel."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

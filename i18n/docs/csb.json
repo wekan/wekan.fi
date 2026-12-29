@@ -530,7 +530,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Domëszlno wëlogòwanié ùniwôżniwô blós pòdóny token logòwaniô. Drëdżi przëmiôr ùniwôżniwô wszëtczé tokenë logòwaniô negò brëkòwnika.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Rëmniãcé etiketë zdejmuje jã ze wszëtczich kartów. Cofniãcé dzejaniô wrôcô jã blós na kartë, jaczé jesz są na ti tôflë.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Przë twòrzenim lëstë òpùscë swimlaneId, żebë ùżëc domëslnégò pasa. Wpiszë null abò pùsti cëg znaków, żebë dzëlëc lëstã bez przenoszeniô kartów.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Jak przeniesesz lëstã na jinszi aktiwny pas ti tôflë, ji kartë téż tam przeńdą."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Jak przeniesesz lëstã na jinszi aktiwny pas ti tôflë, ji kartë téż tam przeńdą.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Kòżdi réd grëpùje pòwtôrzającé sã problemë. Szëkba w wëskrzënionëch kòlumnach nie rozróżniwô wiôldżich i môłëch lëtrów.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Pò pòcwierdzenim rapòrtu lëcznik nowëch problemów wrôcô do zera do pòstãpnégò zdarzeniô. Rapòrt brëkòwaniô API je blós do czëtaniô.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Zapisóné nastôwë zarô mają pierszéństwò przed zmiennyma òkrãżégò. Òpùscë pòle secret abò òstawi je pùsté, żebë zatrzëmac wôrtnotã. Òdpòwiescë nigdë nie zamikają sekretnégò klucza."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kòlekcjô",

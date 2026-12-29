@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Dy cadjin cha vel loggal magh cur mow agh y cowrey loggal stiagh hug oo. Ta’n nah sampleyr cur mow dy chooilley chowrey loggal stiagh son yn ymmydeyr shoh.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Myr t’ou dollaghey lipaid, t’ee er ny goaill ersooyl veih dagh kaart. Cha der y chooidjey er-ash ee agh er ny kaartyn ta foast er y voayrd shoh.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Tra t’ou croo rolley, faag swimlaneId ass dy ymmydey yn raad cadjin. Cur null ny streng follym dy rheynn yn rolley gyn gleashaghey ny kaartyn.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "My scughtys oo yn rolley gys raad bio elley er y voayrd shoh, hed ny kaartyn echey gys shen neesht."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "My scughtys oo yn rolley gys raad bio elley er y voayrd shoh, hed ny kaartyn echey gys shen neesht.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Ta dagh rheynn cur cooidjagh ny doilleeidyn ta taghyrt reesht. Cha nel y shirrey ayns ny collooyn ry-akin cur tastey da lettryn mooarey ny beggey.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Tra t’ou goaill rish coontey, ta earroo ny doilleeidyn noa er ny chur er-ash gys neoin derrey yn nah taghyrt. Cha nod oo agh lhaih coontey ymmyd yn API.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Ta ny soieaghyn sauailt goaill toshiaght harrish caghlaaghyn y chymmyltaght chelleeragh. Faag secret ass ny follym dy reayll e leagh. Cha nel y folliaght ayns ny freggyrtyn rieau."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Chaglym",

@@ -532,7 +532,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Vanliga ger útritan bert viðlagda innritanarmerkið ógildugt. Seinna dømið ger øll innritanarmerki hjá hesum brúkara ógildug.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Tá tú strikar eitt frámerki, verður tað tikið av øllum kortum. Angra setur tað bert aftur á kort, sum enn eru á hesi talvuni.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Lat swimlaneId vera burtur, tá tú stovnar ein lista, fyri at brúka vanligu breytina. Set null ella ein tóman tekststrong fyri at deila listan uttan at flyta kortini.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Flytur tú listan á eina aðra virkna breyt á hesi talvuni, flyta kortini við."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Flytur tú listan á eina aðra virkna breyt á hesi talvuni, flyta kortini við.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Hvør røð savnar afturvendandi trupulleikar. Leiting í vístu teigunum ger ikki mun á stórum og smáum bókstavum.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Tá tú váttar eina frágreiðing, verður talið á nýggjum trupulleikum nullstillað til næstu hending. Frágreiðingin um API-nýtslu kann bert lesast.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Goymdar stillingar hava beinanvegin framíhjárætt fram um umhvørvisvariablar. Lat secret vera burtur ella tómt fyri at varðveita virðið. Svar innihalda ongantíð loyniliga lykilin."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

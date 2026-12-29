@@ -577,7 +577,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "По умолчанию при выходе отзывается только переданный токен входа. Второй пример отзывает все токены входа этого пользователя.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "При удалении метки она снимается со всех карточек. Отмена действия возвращает её только на те карточки, которые остались на этой доске.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "При создании списка опустите swimlaneId, чтобы использовать дорожку по умолчанию. Укажите null или пустую строку, чтобы сделать список общим для всех дорожек без перемещения карточек.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Если перенести список на другую активную дорожку этой доски, его карточки тоже переместятся туда."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Если перенести список на другую активную дорожку этой доски, его карточки тоже переместятся туда.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "В каждой строке собраны повторения одной проблемы. Поиск по видимым столбцам не учитывает регистр.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "При подтверждении отчёта счётчик новых проблем обнуляется до следующего события. Отчёт об использовании API доступен только для чтения.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Сохранённые настройки сразу получают приоритет над переменными окружения. Чтобы сохранить значение поля secret, пропустите его или оставьте пустым. Ответы никогда не содержат секретный ключ."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

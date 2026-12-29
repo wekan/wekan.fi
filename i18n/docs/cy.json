@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Yn ddiofyn, dim ond y tocyn mewngofnodi a ddarparwyd sy’n cael ei ddirymu wrth allgofnodi. Mae’r ail enghraifft yn dirymu pob tocyn mewngofnodi ar gyfer y defnyddiwr hwn.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Mae dileu label yn ei dynnu oddi ar bob cerdyn. Mae dadwneud yn ei adfer ar y cardiau sy’n dal ar y bwrdd hwn yn unig.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Wrth greu rhestr, hepgorwch swimlaneId i ddefnyddio’r lôn ddiofyn. Rhowch null neu linyn gwag i rannu’r rhestr heb symud y cardiau.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Bydd symud y rhestr i lôn weithredol arall ar y bwrdd hwn yn symud ei chardiau yno hefyd."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Bydd symud y rhestr i lôn weithredol arall ar y bwrdd hwn yn symud ei chardiau yno hefyd.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Mae pob rhes yn grwpio problemau sy’n ailadrodd. Nid yw chwilio’r colofnau a ddangosir yn gwahaniaethu rhwng priflythrennau a llythrennau bach.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Mae cydnabod adroddiad yn ailosod nifer y problemau newydd i sero tan y digwyddiad nesaf. Darllen yn unig yw’r adroddiad ar ddefnydd yr API.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Mae gosodiadau a gadwyd yn cael blaenoriaeth ar unwaith dros newidynnau amgylchedd. Hepgorwch secret neu gadewch y maes yn wag i gadw ei werth. Nid yw ymatebion byth yn cynnwys y gyfrinach."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

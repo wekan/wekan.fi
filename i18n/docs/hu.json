@@ -534,7 +534,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "A kijelentkezés alapértelmezés szerint csak a megadott bejelentkezési tokent vonja vissza. A második példa a felhasználó összes bejelentkezési tokenjét visszavonja.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "A címke törlésekor az összes kártyáról eltűnik. A visszavonás csak azokra a kártyákra teszi vissza, amelyek még ezen a táblán vannak.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Lista létrehozásakor hagyja ki a swimlaneId mezőt az alapértelmezett sáv használatához. A lista kártyák áthelyezése nélküli megosztásához adjon meg null értéket vagy üres karakterláncot.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Ha a listát a tábla másik aktív sávjába helyezi át, a kártyái is oda kerülnek."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Ha a listát a tábla másik aktív sávjába helyezi át, a kártyái is oda kerülnek.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Minden sor az ismétlődő problémákat csoportosítja. A keresés a megjelenített oszlopokban nem különbözteti meg a kis- és nagybetűket.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "A jelentés nyugtázása a következő eseményig nullára állítja az új problémák számát. Az API használati jelentése csak olvasható.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "A mentett beállítások azonnal felülírják a környezeti változókat. Az érték megtartásához hagyja ki vagy hagyja üresen a secret mezőt. A válaszok soha nem tartalmazzák a titkos kulcsot."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

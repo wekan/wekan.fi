@@ -534,7 +534,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Пры выхадзе звычайна анулюецца толькі перададзены токен уваходу. Другі прыклад анулюе ўсе токены ўваходу гэтага карыстальніка.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Калі выдаліць метку, яна знікне з усіх картак. Скасаванне дзеяння верне яе толькі на карткі, якія засталіся на гэтай дошцы.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Пры стварэнні спіса прапусціце swimlaneId, каб выкарыстаць стандартную дарожку. Задайце null ці пусты радок, каб зрабіць спіс агульным без перамяшчэння картак.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Калі перанесці спіс на іншую актыўную дарожку гэтай дошкі, туды ж перамесцяцца і яго карткі."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Калі перанесці спіс на іншую актыўную дарожку гэтай дошкі, туды ж перамесцяцца і яго карткі.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Кожны радок аб’ядноўвае паўторныя праблемы. Пошук у бачных слупках не ўлічвае рэгістр літар.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Пасля пацвярджэння справаздачы лічыльнік новых праблем абнуляецца да наступнай падзеі. Справаздача пра выкарыстанне API даступная толькі для чытання.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Захаваныя налады адразу маюць перавагу над зменнымі асяроддзя. Прапусціце поле secret або пакіньце яго пустым, каб захаваць значэнне. Адказы ніколі не ўтрымліваюць сакрэтнага ключа."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Калекцыя",

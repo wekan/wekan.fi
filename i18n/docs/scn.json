@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Di sòlitu quannu nesci si rèvuca sulu lu token d’accessu furnutu. Lu secunnu esempiu rèvuca tutti li token d’accessu di st’utenti.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Quannu scancelli n’etichetta, si leva di tutti li schedi. Si annulli l’azzioni, torna sulu supra li schedi chi sunnu ancora nta sta lavagna.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Quannu crìi na lista, lassa fora swimlaneId pi usari la cursìa pridifinuta. Metti null o na stringa vacanti pi spàrtiri la lista senza mòviri li schedi.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Si sposti la lista nta n’àutra cursìa attiva di sta lavagna, si spòstanu ddà puru li so schedi."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Si sposti la lista nta n’àutra cursìa attiva di sta lavagna, si spòstanu ddà puru li so schedi.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Ogni riga raggruppa li prubblemi ripituti. La circata ntê culonni mustrati nun distingui tra maiùsculi e minùsculi.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Cunfirmannu un rapportu, lu nùmmaru di prubblemi novi torna a zeru nzinu ô pròssimu eventu. Lu rapportu di l’usu di l’API si pò sulu lèggiri.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Li mpustazzioni sarvati hannu sùbbitu la pricidenza supra li variàbbili d’ambienti. Lassa fora secret o làssalu vacanti pi mantèniri lu valuri. Li risposti nun cuntèninu mai la chiavi sigreta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullizzioni",

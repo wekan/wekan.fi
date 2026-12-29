@@ -531,7 +531,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Гадәттә чыгыш ясаганда җибәрелгән керү токены гына гамәлдән чыгарыла. Икенче мисал бу кулланучының барлык керү токеннарын гамәлдән чыгара.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Билгене бетергәч, ул барлык карточкалардан алына. Гамәлне кире кайтару билгене бу тактада калган карточкаларда гына торгыза.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Исемлек төзегәндә, килешү буенча сайланган юлны куллану өчен swimlaneId кырын төшереп калдырыгыз. Карточкаларны күчермичә исемлекне уртак итү өчен null яки буш юл күрсәтегез.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Исемлекне бу тактадагы башка актив юлга күчерсәгез, аның карточкалары да шунда күчә."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Исемлекне бу тактадагы башка актив юлга күчерсәгез, аның карточкалары да шунда күчә.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Һәр юл кабатланган проблемаларны берләштерә. Күрсәтелгән баганаларда эзләү баш һәм юл хәрефләрен аермый.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Хисапны раслагач, яңа проблемалар саны киләсе вакыйгага кадәр нульгә төшә. API куллану хисабын укырга гына мөмкин.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Сакланган көйләүләр шунда ук мохит үзгәрешлеләреннән өстенлек ала. Кыйммәтне саклау өчен secret кырын төшереп калдырыгыз яки буш калдырыгыз. Җавапларда яшерен ачкыч беркайчан да бирелми."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

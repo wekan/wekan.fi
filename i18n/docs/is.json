@@ -530,7 +530,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Við útskráningu er sjálfgefið að aðeins innskráningartókinn sem sendur var sé afturkallaður. Seinna dæmið afturkallar alla innskráningartóka þessa notanda.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Þegar merki er eytt hverfur það af öllum spjöldum. Ef aðgerðin er afturkölluð er merkið aðeins sett aftur á spjöld sem eru enn á þessari töflu.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Slepptu swimlaneId þegar þú býrð til lista til að nota sjálfgefnu brautina. Notaðu null eða tóman streng til að deila listanum án þess að færa spjöldin.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Ef þú færir listann á aðra virka braut á þessari töflu færast spjöldin hans líka þangað."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Ef þú færir listann á aðra virka braut á þessari töflu færast spjöldin hans líka þangað.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Hver röð sameinar endurtekin vandamál. Leit í sýnilegum dálkum gerir ekki greinarmun á hástöfum og lágstöfum.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Þegar þú staðfestir skýrslu er fjöldi nýrra vandamála núllstilltur fram að næsta atburði. Aðeins er hægt að lesa skýrsluna um notkun API.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Vistaðar stillingar hafa strax forgang fram yfir umhverfisbreytur. Slepptu reitnum secret eða hafðu hann auðan til að halda gildinu. Svör innihalda aldrei leynilykilinn."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Safn",

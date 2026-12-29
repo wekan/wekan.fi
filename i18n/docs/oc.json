@@ -532,7 +532,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Per defaut, la desconnexion revòca sonque lo geton de connexion provesit. Lo segond exemple revòca totes los getons de connexion d’aqueste utilizaire.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Suprimir una etiqueta la lèva de totas las cartas. Anullar l’accion la restablís sonque sus las cartas qu’encara son sus aqueste tablèu.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "En crear una lista, ometètz swimlaneId per utilizar lo corredor per defaut. Indicatz null o una cadena voida per partejar la lista sens desplaçar las cartas.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Se desplaçatz la lista cap a un autre corredor actiu d’aqueste tablèu, sas cartas i son tanben desplaçadas."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Se desplaçatz la lista cap a un autre corredor actiu d’aqueste tablèu, sas cartas i son tanben desplaçadas.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Cada linha regropa los problèmas repetits. La recèrca dins las colomnas afichadas distinguís pas las majusculas de las minusculas.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "La confirmacion d’un rapòrt torna metre lo comptador dels problèmas novèls a zèro fins a l’eveniment seguent. Lo rapòrt d’utilizacion de l’API es en lectura sola.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Los paramètres enregistrats prenon sul pic la prioritat sus las variablas d’environament. Ometètz secret o daissatz lo camp void per conservar sa valor. Las responsas contenon pas jamai lo secret."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colleccion",

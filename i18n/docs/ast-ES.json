@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "De mou predetermináu, zarrar sesión invalida namái’l token d’aniciu de sesión apurríu. El segundu exemplu invalida tolos tokens d’aniciu de sesión d’esti usuariu.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Al desaniciar una etiqueta quítase de toles tarxetes. Desfacer namás la restaura nes tarxetes que siguen nesti tableru.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Al crear una llista, omite swimlaneId pa usar el carril predetermináu. Usa null o una cadena balera pa compartir la llista ensin mover les tarxetes.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Si cambies la llista a otru carril activu d'esti tableru, les sos tarxetes tamién se mueven pa ellí."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Si cambies la llista a otru carril activu d'esti tableru, les sos tarxetes tamién se mueven pa ellí.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Cada filera agrupa los problemes repetíos. La busca nun estrema mayúscules de minúscules nes columnes visibles.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Al confirmar un informe, el contador de problemes nuevos torna a cero hasta’l siguiente eventu. L’informe d’usu de l’API ye de namás llectura.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Los axustes guardaos tienen prioridá inmediata sobre les variables d’entornu. Omite secret o déxalu baleru pa caltener el valor. Les respuestes nunca inclúin el secretu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleición",

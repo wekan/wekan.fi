@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Odhlásenie predvolene zneplatní iba odovzdaný prihlasovací token. Druhý príklad zneplatní všetky prihlasovacie tokeny tohto používateľa.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Odstránením štítka ho odoberiete zo všetkých kariet. Vrátením akcie sa štítok obnoví len na kartách, ktoré sú stále na tejto tabuli.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Pri vytváraní zoznamu vynechajte swimlaneId, ak chcete použiť predvolenú dráhu. Zadajte null alebo prázdny reťazec na zdieľanie zoznamu bez presunu kariet.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Ak presuniete zoznam do inej aktívnej dráhy tejto tabule, presunú sa tam aj jeho karty."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Ak presuniete zoznam do inej aktívnej dráhy tejto tabule, presunú sa tam aj jeho karty.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Každý riadok zoskupuje opakované problémy. Vyhľadávanie v zobrazených stĺpcoch nerozlišuje veľké a malé písmená.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Potvrdením výkazu sa počet nových problémov vynuluje až do ďalšej udalosti. Výkaz používania API je iba na čítanie.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Uložené nastavenia majú okamžite prednosť pred premennými prostredia. Vynechajte pole secret alebo ho nechajte prázdne, aby sa zachovala jeho hodnota. Odpovede nikdy neobsahujú tajný kľúč."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcia",

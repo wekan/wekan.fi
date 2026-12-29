@@ -532,7 +532,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "B’mod prestabbilit il-ħruġ jirrevoka biss it-token tad-dħul mogħti. It-tieni eżempju jirrevoka t-tokens kollha tad-dħul ta’ dan l-utent.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Meta tħassar tikketta, din titneħħa mill-karti kollha. Jekk treġġa’ lura l-azzjoni, it-tikketta terġa’ tidher biss fuq il-karti li għadhom fuq dan il-bord.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Meta toħloq lista, ħalli barra swimlaneId biex tuża l-korsija prestabbilita. Uża null jew sekwenza vojta biex taqsam il-lista mingħajr ma ċċaqlaq il-karti.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Jekk tmexxi l-lista għal korsija attiva oħra fuq dan il-bord, il-karti tagħha jimxu hemm ukoll."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Jekk tmexxi l-lista għal korsija attiva oħra fuq dan il-bord, il-karti tagħha jimxu hemm ukoll.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Kull ringiela tiġbor il-problemi ripetuti. It-tiftix fil-kolonni murija ma jiddistingwix bejn ittri kbar u żgħar.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Meta tikkonferma rapport, l-għadd ta’ problemi ġodda jerġa’ lura għal żero sal-avveniment li jmiss. Ir-rapport tal-użu tal-API jista’ jinqara biss.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Is-settings salvati jieħdu prijorità minnufih fuq il-varjabbli tal-ambjent. Ħalli barra l-qasam secret jew ħallih vojt biex iżżomm il-valur tiegħu. It-tweġibiet qatt ma jinkludu ċ-ċavetta sigrieta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",

@@ -530,7 +530,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Tavaližesti uloslähend heitab vai oigendetud sihetulendan tokenan. Toine ezimerk heitab necen kävutajan kaik sihetulendan tokenad.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Ku heität znaman, se kaob kaikilpäi kartoižilpäi. Tedon tagaze pöroittamine andab znaman tagaze vai niš kartoižiš, kudambad oma edele tämäl laudal.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Lugetišt tehes jätä swimlaneId poiš, miše kävutada tavalist ujundšoidud. Pane null vai tühj märkrivi, miše jagada lugetiž kartoižid siirdämata.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Ku siirdad lugetižen tämän laudan toizele aktivizele ujundšoidule, sen kartoižed siirdase sinna mugažo."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Ku siirdad lugetižen tämän laudan toizele aktivizele ujundšoidule, sen kartoižed siirdase sinna mugažo.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Kaik rivid kogoba toštuvad problemad. Ecind nägubis stolbcis ei erota surid i penid kirjamištusid.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Ku vahvištad otčetad, uzide problemiden lugumär tuleb nollaks kuni toizehe tapahtumaha. API kävutamižen otčetad voib vai lugeda.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Pandašpäi sädused oma heti edel ympäriston muutujid. Jätä secret poiš vai tühjaks, miše panda sen arvo. Vastusis ei ole konz-se salaišt avaimt."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

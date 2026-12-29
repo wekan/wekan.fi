@@ -531,7 +531,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Som standard tilbakekaller utlogging bare det oppgitte innloggingstokenet. Det andre eksemplet tilbakekaller alle innloggingstokenene til denne brukeren.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Når du sletter en etikett, fjernes den fra alle kort. Angre gjenoppretter den bare på kort som fortsatt er på denne tavlen.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Utelat swimlaneId når du oppretter en liste for å bruke standardbanen. Angi null eller en tom streng for å dele listen uten å flytte kortene.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Flytter du listen til en annen aktiv bane på denne tavlen, følger kortene med."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Flytter du listen til en annen aktiv bane på denne tavlen, følger kortene med.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Hver rad samler gjentatte problemer. Søk i de viste kolonnene skiller ikke mellom store og små bokstaver.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Når du kvitterer for en rapport, nullstilles antallet nye problemer frem til neste hendelse. Rapporten om API-bruk er skrivebeskyttet.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Lagrede innstillinger har umiddelbart forrang fremfor miljøvariabler. Utelat secret eller la feltet stå tomt for å beholde verdien. Svar inneholder aldri den hemmelige nøkkelen."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

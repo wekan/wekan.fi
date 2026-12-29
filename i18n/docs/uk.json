@@ -574,7 +574,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "За замовчуванням під час виходу відкликається лише переданий токен входу. Другий приклад відкликає всі токени входу цього користувача.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Видалення мітки знімає її з усіх карток. Скасування дії повертає мітку лише на картки, які досі на цій дошці.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Створюючи список, пропустіть swimlaneId, щоб використати стандартну доріжку. Укажіть null або порожній рядок, щоб зробити список спільним без переміщення карток.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Якщо перенести список на іншу активну доріжку цієї дошки, його картки також перемістяться туди."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Якщо перенести список на іншу активну доріжку цієї дошки, його картки також перемістяться туди.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Кожен рядок об’єднує повторні випадки однієї проблеми. Пошук у видимих стовпцях не враховує регістр.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Підтвердження звіту обнуляє лічильник нових проблем до наступної події. Звіт про використання API доступний лише для читання.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Збережені налаштування відразу мають перевагу над змінними середовища. Пропустіть поле secret або залиште його порожнім, щоб зберегти значення. Відповіді ніколи не містять секретного ключа."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекція",

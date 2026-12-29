@@ -534,7 +534,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Pēc noklusējuma izrakstīšanās atsauc tikai iesniegto pieteikšanās pilnvaru. Otrajā piemērā tiek atsauktas visas šī lietotāja pieteikšanās pilnvaras.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Dzēšot etiķeti, tā tiek noņemta no visām kartītēm. Atsaucot darbību, etiķete tiek atjaunota tikai kartītēm, kas vēl ir uz šī dēļa.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Veidojot sarakstu, izlaidiet swimlaneId, lai izmantotu noklusējuma joslu. Norādiet null vai tukšu virkni, lai kopīgotu sarakstu, nepārvietojot kartītes.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Pārvietojot sarakstu uz citu aktīvu šī dēļa joslu, uz turieni tiek pārvietotas arī tā kartītes."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Pārvietojot sarakstu uz citu aktīvu šī dēļa joslu, uz turieni tiek pārvietotas arī tā kartītes.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Katrā rindā apkopotas atkārtotas problēmas. Meklēšana redzamajās kolonnās neatšķir lielos un mazos burtus.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Apstiprinot pārskatu, jauno problēmu skaits tiek atiestatīts uz nulli līdz nākamajam notikumam. API lietojuma pārskats ir tikai lasāms.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Saglabātajiem iestatījumiem uzreiz ir priekšroka pār vides mainīgajiem. Lai saglabātu vērtību, izlaidiet lauku secret vai atstājiet to tukšu. Atbildēs nekad nav slepenās atslēgas."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

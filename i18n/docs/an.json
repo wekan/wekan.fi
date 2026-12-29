@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Por defecto, salir invalida nomás o token de sesión presentau. O segundo exemplo invalida totz os tokens de sesión d’ixe usuario.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "En borrar una etiqueta se quita de todas as tarchetas. Desfer la restaura nomás en as tarchetas que siguen en iste tablero.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Quan creyes una lista, omite swimlaneId ta usar a carrera predeterminada. Mete null u una cadena vueda ta compartir a lista sin mover as tarchetas.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Si cambias a lista a unatra carrera activa d'iste tablero, as suyas tarchetas tamién se mueven allí."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Si cambias a lista a unatra carrera activa d'iste tablero, as suyas tarchetas tamién se mueven allí.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Cada ringlera agrupa os problemas repetitos. A busca no distingue mayusclas y minusclas en as columnas visibles.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "En confirmar un informe, o contador de problemas nuevos torna a zero dica o siguient evento. L’informe d’uso d’a API ye nomás de lectura.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Os achustes alzaus substituyen de camín as variables d’entorno. Omite secret u deixa-lo vuedo ta conservar a suya valor. As respuestas nunca no incluyen o secreto."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

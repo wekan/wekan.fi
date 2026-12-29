@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Pro impostatzione predefinida, sa disconnessione rèvocat isceti su token de atzessu frunidu. Su segundu esempru rèvocat totu sos token de atzessu de custu utente.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Si cantzellas un’eticheta, dda bogas dae totu sas ischedas. Si annullas s’atzione, torrat petzi in sas ischedas chi sunt ancora in custa lavagna.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Cando creas una lista, lassa a banda swimlaneId pro impreare sa corsia predefinida. Pone null o una cadena bòida pro cumpartzire sa lista chene mòvere sas ischedas.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Si mòves sa lista a un’àtera corsia ativa de custa lavagna, si mòvent inie fintzas sas ischedas suas."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Si mòves sa lista a un’àtera corsia ativa de custa lavagna, si mòvent inie fintzas sas ischedas suas.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Cada lìnia agrupat sos problemas ripetidos. Sa chirca in sas colunnas ammustradas no distinghet intre majùsculas e minùsculas.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Sa cunfirma de unu raportu torrat a zero su nùmeru de problemas noos finas a s’eventu imbeniente. Su raportu de impreu de s’API est petzi de letura.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Sas impostatziones sarvadas tenent deretu sa prioridade subra sas variàbiles de ambiente. Lassa a banda secret o lassalu bòidu pro mantènnere su valore. Sas respostas non cuntenent mai sa crae segreta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colletzione",

@@ -531,7 +531,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Sco standard vegn revocà mo il token d’annunzia furnì cura che ti ta deconnecteschas. Il segund exempel revochescha tut ils tokens d’annunzia da quest utilisader.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Cun stizzar in’etichetta vegn ella allontanada da tut las chartas. Revocar l’acziun restabilescha ella mo sin las chartas ch’èn anc sin questa tavla.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Cun crear ina glista, laschai davent swimlaneId per utilisar il vial predefinì. Inditgai null u ina chadaina vida per parter la glista senza spustar las chartas.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Sche Vus spustais la glista sin in auter vial activ da questa tavla, vegnan er sias chartas spustadas là."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Sche Vus spustais la glista sin in auter vial activ da questa tavla, vegnan er sias chartas spustadas là.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Mintga lingia gruppescha problems che sa repetan. La tschertga en las colonnas mussadas na distingua betg tranter maiusclas e minusclas.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "La conferma d’in rapport metta il dumber da novs problems sin nulla fin al proxim eveniment. Il rapport davart l’utilisaziun da l’API è mo per leger.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Las configuraziuns memorisadas han immediatamain prioritad envers las variablas d’ambient. Laschai davent il champ secret u laschai el vid per mantegnair sia valur. Las respostas na cuntegnan mai la clav secreta."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collecziun",

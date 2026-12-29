@@ -533,7 +533,10 @@
     "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "A ghnàth, cha tèid ach an tòcan clàraidh a-steach a thug thu seachad a chùl-ghairm nuair a chlàraicheas tu a-mach. Cùl-ghairmidh an dàrna eisimpleir gach tòcan clàraidh a-steach aig a’ chleachdaiche seo.",
     "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Ma sguabas tu às leubail, thèid a toirt far gach cairt. Ma neo-dhùineas tu an gnìomh, cha till i ach dha na cairtean a tha fhathast air a’ bhòrd seo.",
     "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Nuair a chruthaicheas tu liosta, fàg swimlaneId às gus an lòran bunaiteach a chleachdadh. Cleachd null no sreang fhalamh gus an liosta a cho-roinneadh gun na cairtean a ghluasad.",
-    "Changing the list to another active swimlane on this board also moves its cards there.": "Ma ghluaiseas tu an liosta gu lòran gnìomhach eile air a’ bhòrd seo, gluaisidh na cairtean ann cuideachd."
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Ma ghluaiseas tu an liosta gu lòran gnìomhach eile air a’ bhòrd seo, gluaisidh na cairtean ann cuideachd.",
+    "Each row groups repeated problems. Search ignores case in the displayed columns.": "Bidh gach ràgh a’ cruinneachadh dhuilgheadasan a thachras a-rithist. Chan eil diofar eadar litrichean mòra is beaga nuair a nì thu lorg sna colbhan a chithear.",
+    "Acknowledging a report resets its new problem count until the next event. The API usage report is read-only.": "Nuair a dhearbhas tu aithisg, thèid àireamh nan duilgheadasan ùra air ais gu neoni gus an ath thachartas. Chan fhaodar aithisg cleachdadh an API ach a leughadh.",
+    "Saved settings override environment variables immediately. Omit secret or leave it empty to keep its value. Responses never include the secret.": "Bidh prìomhachas aig na roghainnean a shàbhail thu air caochladairean na h-àrainneachd sa bhad. Fàg secret às no bàn gus a luach a ghlèidheadh. Cha bhi an rùn sna freagairtean idir."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cruinneachadh",
