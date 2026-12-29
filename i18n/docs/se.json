@@ -501,7 +501,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Go válddát njuolggadusa eret anus, dan álggahahtti ja doaibma báhciba. GET máhcaha enabled dálá árvvu.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Go sihkut njuolggadusa, de báhcet álggahahttit ja doaimmat maid eará njuolggadusat ain geavahit.",
     "Rules (Board Automation / IFTTT)": "Távvala njuolggadusat (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Távvala njuolggadusat (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Távvala njuolggadusat (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Buot giettit fertejit heivet oktii. Násti (*) dohkkeha vaikko makkár árvvu. POST- ja PUT-jearaldagain WeKan dievdá váilevaš álggahahttigiettáid addojuvvon activityType mielde.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Geavat listName ulbmillistui ja oldListName vuolggalistui. Go goarta vuolgá listtus, bija listName árvun *.",
+    "Activity ·": "Doaibma ·",
+    "Action ·": "Doaibma ·",
+    "Activity · activityType": "Doaibma · activityType",
+    "Action · actionType": "Doaibma · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Čoakkáldat",

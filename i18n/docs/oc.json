@@ -499,7 +499,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "La desactivacion d’una règla consèrva son desenclavador e son accion. GET torna la valor actuala de enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "La supression d’una règla consèrva los desenclavadors e las accions qu’utilizan encara d’autras règlas.",
     "Rules (Board Automation / IFTTT)": "Reglas del tablèu (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Reglas del tablèu (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Reglas del tablèu (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Totes los camps devon correspondre. L’asterisc (*) accèpta tota valor. Per POST e PUT, WeKan complèta los camps mancants del desenclavador per l’activityType indicat.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Utilizatz listName per la lista de destinacion e oldListName per la lista d’origina. Quand una carta quita una lista, donatz a listName la valor *.",
+    "Activity ·": "Activitat ·",
+    "Action ·": "Acció ·",
+    "Activity · activityType": "Activitat · activityType",
+    "Action · actionType": "Acció · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colleccion",

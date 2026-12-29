@@ -501,7 +501,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Cwand vos dismetoz ene rîle, si disclitcheu et si faitindje dimorèt. GET rind li valixhance d’ asteure di enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Cwand vos disfacioz ene rîle, les disclitcheus et les faitindjes ki d’ ôtès rîles eployèt co dimorèt.",
     "Rules (Board Automation / IFTTT)": "Rîles do tåvlea (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Rîles do tåvlea (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Rîles do tåvlea (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Tos les tchamps dvèt coresponde. Ene sitoele (*) accepte tot l’ minme li kéne valixhance. Avou POST et PUT, WeKan rimpli les tchamps ki mankèt å disclitcheu pol activityType diné.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Eployîz listName pol djivêye d’ arivêye et oldListName pol djivêye di dispart. Cwand ene cwåte cwite ene djivêye, metoz listName a *.",
+    "Activity ·": "Activité ·",
+    "Action ·": "Accion ·",
+    "Activity · activityType": "Activité · activityType",
+    "Action · actionType": "Accion · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

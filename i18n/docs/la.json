@@ -500,7 +500,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Regula inactiva facta, causa et actio eius servantur. GET valorem praesentem campi enabled reddit.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Regula deleta, causae et actiones quibus aliae regulae adhuc utuntur servantur.",
     "Rules (Board Automation / IFTTT)": "Regulae tabulae (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Regulae tabulae (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Regulae tabulae (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Omnes campi congruere debent. Asteriscus (*) quemlibet valorem admittit. In petitionibus POST et PUT WeKan campos causae omissos pro dato activityType complet.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Utere listName pro elencho ad quem scheda transfertur et oldListName pro eo a quo transfertur. Cum scheda elenchum relinquit, pone * in listName.",
+    "Activity ·": "Actio ·",
+    "Action ·": "Actio ·",
+    "Activity · activityType": "Actio · activityType",
+    "Action · actionType": "Actio · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

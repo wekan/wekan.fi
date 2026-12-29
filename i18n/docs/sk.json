@@ -500,7 +500,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Po vypnutí pravidla sa zachová jeho spúšťač aj akcia. GET vráti aktuálnu hodnotu enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Pri odstránení pravidla sa zachovajú spúšťače a akcie, ktoré ešte používajú iné pravidlá.",
     "Rules (Board Automation / IFTTT)": "Pravidlá nástenky (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Pravidlá nástenky (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Pravidlá nástenky (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Všetky polia sa musia zhodovať. Hviezdička (*) prijíma ľubovoľnú hodnotu. Pri požiadavkách POST a PUT WeKan doplní chýbajúce polia spúšťača pre zadaný activityType.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Pre cieľový zoznam použite listName a pre zdrojový oldListName. Keď karta opúšťa zoznam, nastavte listName na *.",
+    "Activity ·": "Aktivita ·",
+    "Action ·": "Akcia ·",
+    "Activity · activityType": "Aktivita · activityType",
+    "Action · actionType": "Akcia · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcia",

@@ -86615,5 +86615,11 @@
   "wekan-fi-text-4cbecda132ff35ccb223": "Python · api.py",
   "wekan-fi-text-e26c01dcbff15fbaeb88": "Deleting a rule keeps triggers and actions that other rules still use.",
   "wekan-fi-text-f488db4f84b8e1969608": "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.",
-  "wekan-fi-text-f9bcf32f00cfbd646081": "Disabling a rule keeps its trigger and action. GET returns the current enabled value."
+  "wekan-fi-text-f9bcf32f00cfbd646081": "Disabling a rule keeps its trigger and action. GET returns the current enabled value.",
+  "wekan-fi-text-0d05741a91820a64e1ec": "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.",
+  "wekan-fi-text-a1c9f544b5f3ee05240f": "Activity · activityType",
+  "wekan-fi-text-b4105347ef80aa89aa8a": "Action · actionType",
+  "wekan-fi-text-bbef252248a3cde079dd": "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.",
+  "wekan-fi-text-bd21a66f7027efeb6e03": "Activity ·",
+  "wekan-fi-text-e9c9f5d960049cc1bfe3": "Action ·"
 }

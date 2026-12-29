@@ -1357,6 +1357,12 @@ try {
         }
       }
       for (const [source, tokens] of [
+        [english['wekan-fi-text-0d05741a91820a64e1ec'], ['*', 'activityType', 'POST', 'PUT', 'WeKan']],
+        [english['wekan-fi-text-bbef252248a3cde079dd'], ['listName', 'oldListName', '*']],
+        [english['r-w-assignee-added'], []],
+        [english['r-w-assignee-removed'], []],
+        [english['r-when-a-due-date-changed'], []],
+        [english['r-set-scheduled-triggers'], []],
         [english['wekan-fi-text-f488db4f84b8e1969608'], ['PUT', 'activityType']],
         [english['wekan-fi-text-f9bcf32f00cfbd646081'], ['GET', 'enabled']],
         [english['wekan-fi-text-e26c01dcbff15fbaeb88'], []],

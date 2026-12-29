@@ -205,6 +205,24 @@ rows.each do |table|
   abort "Unexpected translation evidence columns" unless cells.map { |td| td["translate"] } == ["no", nil, "no", "no", "no", nil]
 end
 
+rules = Nokogiri::HTML5(File.read("_site/docs/API/Rules/index.html"))
+trigger_rows = rules.css("#trigger-activitytype-values + table tbody tr")
+abort "Expected 25 activity triggers" unless trigger_rows.size == 25
+trigger_fields = trigger_rows.to_h do |row|
+  kind, event, fields = row.css("td")
+  abort "Missing trigger label" if event.text.strip.empty?
+  [kind.text, fields.css("code").map(&:text)]
+end
+abort "Duplicate trigger" unless trigger_fields.size == trigger_rows.size
+abort "Incorrect move fields" unless trigger_fields["moveCard"] == %w[boardId listName oldListName userId swimlaneName cardTitle]
+abort "Incorrect comment fields" unless trigger_fields["addComment"] == %w[boardId userId cardTitle]
+%w[joinAssignee unjoinAssignee].each do |kind|
+  abort "Incorrect assignee fields" unless trigger_fields[kind] == %w[boardId username userId]
+end
+%w[a-startAt a-endAt a-dueAt a-receivedAt].each do |kind|
+  abort "Incorrect date fields" unless trigger_fields[kind] == %w[boardId userId]
+end
+
 # Without a blank line after a heading Kramdown turns the whole table into
 # a paragraph and the column names disappear from the translation index.
 {"REST-API" => 33, "User" => 11, "Attachments" => 2}.each do |guide, count|

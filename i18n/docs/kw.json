@@ -500,7 +500,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Pan wre’ta dialosegi rewlen, y fydh gwithys hy dallether ha’y gwrians. GET a dhaskor talvosogeth lemmyn enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Pan wre’ta dilea rewlen, y fydh gwithys dallethoryon ha gwriansow devnydhys hwath gans rewlennow erel.",
     "Rules (Board Automation / IFTTT)": "Reulayow estyllen (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Reulayow estyllen (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Reulayow estyllen (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Res yw dhe bub park kescordya. Steren vian (*) a gemmer neb talvosogeth. Gans POST ha PUT y leunha WeKan parkow an dallether a fyll rag an activityType res.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Devnydh listName rag rol an amkan ha oldListName rag rol an orijyn. Pan dhegh karten dhyworth rol, gorra listName dhe *.",
+    "Activity ·": "Gwrythres ·",
+    "Action ·": "Ober ·",
+    "Activity · activityType": "Gwrythres · activityType",
+    "Action · actionType": "Ober · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",

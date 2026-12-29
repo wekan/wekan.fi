@@ -499,7 +499,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Wann Dir eng Reegel deaktivéiert, bleiwen hiren Ausléiser an hir Aktioun erhalen. GET gëtt den aktuelle Wäert vun enabled zeréck.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Wann Dir eng Reegel läscht, bleiwen Ausléiser an Aktiounen, déi aner Reegelen nach benotzen, erhalen.",
     "Rules (Board Automation / IFTTT)": "Tafel-Regelen (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Tafel-Regelen (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Tafel-Regelen (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "All Feld muss iwwereneestëmmen. E Stärchen (*) erlaabt all Wäert. Bei POST a PUT fëllt WeKan déi feelend Felder vum Ausléiser fir den uginnene activityType aus.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Benotzt listName fir d’Zillëscht an oldListName fir d’Quelllëscht. Wann eng Kaart eng Lëscht verléisst, setzt listName op *.",
+    "Activity ·": "Aktivitéit ·",
+    "Action ·": "Aktioun ·",
+    "Activity · activityType": "Aktivitéit · activityType",
+    "Action · actionType": "Aktioun · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

@@ -500,7 +500,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "ווען מע שאַלט אויס אַ כּלל, בלײַבן זײַן אויסלייזער און זײַן אַקציע. GET גיט צוריק דעם איצטיקן ווערט פֿון enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "ווען מע מעקט אויס אַ כּלל, בלײַבן די אויסלייזערס און אַקציעס וואָס אַנדערע כּללים ניצן נאָך.",
     "Rules (Board Automation / IFTTT)": "באָרד כּללים (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "באָרד כּללים (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "באָרד כּללים (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "אַלע פֿעלדער מוזן שטימען. אַ שטערנדל (*) נעמט אָן יעדן ווערט. בײַ POST און PUT פֿילט WeKan אויס די פֿעלנדיקע פֿעלדער פֿונעם אויסלייזער פֿאַר דעם אָנגעגעבענעם activityType.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "ניצט listName פֿאַר דער ציל־רשימה און oldListName פֿאַר דער מקור־רשימה. ווען אַ קאַרטל פֿאַרלאָזט אַ רשימה, שטעלט listName אויף *.",
+    "Activity ·": "אַקטיוויטעט ·",
+    "Action ·": "קאַמף ·",
+    "Activity · activityType": "אַקטיוויטעט · activityType",
+    "Action · actionType": "קאַמף · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "זאַמלונג",

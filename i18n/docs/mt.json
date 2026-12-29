@@ -499,7 +499,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Meta tiddiżattiva regola, jinżammu l-grillu u l-azzjoni tagħha. GET jirritorna l-valur attwali ta’ enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Meta tħassar regola, jinżammu l-grilli u l-azzjonijiet li għadhom jużaw regoli oħra.",
     "Rules (Board Automation / IFTTT)": "Regoli tal-bord (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Regoli tal-bord (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Regoli tal-bord (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "L-oqsma kollha jridu jaqblu. Asterisk (*) jaċċetta kwalunkwe valur. Għal POST u PUT, WeKan jimla l-oqsma neqsin tal-grillu għall-activityType mogħti.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Uża listName għal-lista tad-destinazzjoni u oldListName għal-lista tas-sors. Meta karta titlaq minn lista, issettja listName għal *.",
+    "Activity ·": "Attività ·",
+    "Action ·": "Azzjoni ·",
+    "Activity · activityType": "Attività · activityType",
+    "Action · actionType": "Azzjoni · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",

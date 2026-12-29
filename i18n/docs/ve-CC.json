@@ -500,7 +500,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Se te dezativi na règoła, resta el so ativador e ła so asion. GET torna el vałor atuałe de enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Co te scansełi na règoła, resta i ativadori e łe asion che łe altre règołe dòpara ncora.",
     "Rules (Board Automation / IFTTT)": "Regołe del quadro (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Regołe del quadro (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Regołe del quadro (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Tuti i canpi ga da corisponder. L’asterisco (*) aceta ogni vałor. Co POST e PUT, WeKan conpłeta i canpi che manca inte l’ativador par l’activityType indicà.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Dòpara listName par ła lista de destinasion e oldListName par queła de orìjine. Co na scheda vien fora da na lista, meti listName a *.",
+    "Activity ·": "Ativitá ·",
+    "Action ·": "Asion ·",
+    "Activity · activityType": "Ativitá · activityType",
+    "Action · actionType": "Asion · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cołesion",

@@ -826,7 +826,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "När du inaktiverar en regel behålls dess utlösare och åtgärd. GET returnerar det aktuella värdet för enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "När du tar bort en regel behålls utlösare och åtgärder som andra regler fortfarande använder.",
     "Rules (Board Automation / IFTTT)": "Tavelregler (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Tavelregler (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Tavelregler (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Alla fält måste stämma. En asterisk (*) godtar vilket värde som helst. Vid POST och PUT fyller WeKan i de utlösarfält som saknas för angiven activityType.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Använd listName för mållistan och oldListName för källistan. Sätt listName till * när ett kort lämnar en lista.",
+    "Activity ·": "Aktivitet ·",
+    "Action ·": "Åtgärd ·",
+    "Activity · activityType": "Aktivitet · activityType",
+    "Action · actionType": "Åtgärd · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

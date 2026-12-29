@@ -500,7 +500,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Ao desactivar unha regra consérvanse o disparador e a acción. GET devolve o valor actual de enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Ao eliminar unha regra consérvanse os disparadores e as accións que aínda usan outras regras.",
     "Rules (Board Automation / IFTTT)": "Regras do taboleiro (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Regras do taboleiro (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Regras do taboleiro (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Todos os campos deben coincidir. O asterisco (*) acepta calquera valor. En POST e PUT, WeKan completa os campos que faltan no disparador para o activityType indicado.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Usa listName para a lista de destino e oldListName para a de orixe. Cando unha tarxeta saia dunha lista, asigna * a listName.",
+    "Activity ·": "Actividade ·",
+    "Action ·": "Acción ·",
+    "Activity · activityType": "Actividade · activityType",
+    "Action · actionType": "Acción · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

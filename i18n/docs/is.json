@@ -497,7 +497,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Þegar regla er gerð óvirk varðveitast kveikjan og aðgerðin. GET skilar núverandi gildi enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Þegar reglu er eytt varðveitast kveikjur og aðgerðir sem aðrar reglur nota enn.",
     "Rules (Board Automation / IFTTT)": "Töflureglur (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Töflureglur (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Töflureglur (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Allir reitir verða að passa. Stjarna (*) samþykkir hvaða gildi sem er. Í POST og PUT fyllir WeKan út reiti kveikjunnar sem vantar fyrir tilgreint activityType.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Notaðu listName fyrir viðtökulistann og oldListName fyrir upprunalistann. Þegar spjald fer af lista skaltu stilla listName á *.",
+    "Activity ·": "Virkni ·",
+    "Action ·": "Aðgerð ·",
+    "Activity · activityType": "Virkni · activityType",
+    "Action · actionType": "Aðgerð · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Safn",

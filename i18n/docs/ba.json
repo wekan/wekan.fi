@@ -501,7 +501,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Ҡағиҙәне һүндергәндә уның триггеры һәм ғәмәле һаҡлана. GET enabled яланының ағымдағы ҡиммәтен ҡайтара.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Ҡағиҙәне юйғанда башҡа ҡағиҙәләр ҡулланған триггерҙар һәм ғәмәлдәр һаҡлана.",
     "Rules (Board Automation / IFTTT)": "Таҡта ҡағиҙәләре (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Таҡта ҡағиҙәләре (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Таҡта ҡағиҙәләре (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Бөтә яландар тап килергә тейеш. Йондоҙсоҡ (*) теләһә ниндәй ҡиммәтте ҡабул итә. POST һәм PUT һорауҙарында WeKan бирелгән activityType буйынса триггерҙың етмәгән яландарын тултыра.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Маҡсат исемлеге өсөн listName, сығанаҡ исемлеге өсөн oldListName ҡулланығыҙ. Исемлектән сыҡҡанда listName ҡиммәтен * итеп ҡуйығыҙ.",
+    "Activity ·": "Эш ·",
+    "Action ·": "Ғәмәл ·",
+    "Activity · activityType": "Эш · activityType",
+    "Action · actionType": "Ғәмәл · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

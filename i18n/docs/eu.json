@@ -498,7 +498,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Arau bat desgaitzean, haren abiarazlea eta ekintza gordetzen dira. GET eskaerak enabled eremuaren uneko balioa itzultzen du.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Arau bat ezabatzean, beste arauek oraindik erabiltzen dituzten abiarazleak eta ekintzak gordetzen dira.",
     "Rules (Board Automation / IFTTT)": "Arbelaren arauak (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Arbelaren arauak (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Arbelaren arauak (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Eremu guztiek bat etorri behar dute. Izartxoak (*) edozein balio onartzen du. POST eta PUT eskaeretan WeKan-ek abiarazleari falta zaizkion eremuak betetzen ditu emandako activityType balioaren arabera.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Erabili listName helburuko zerrendarako eta oldListName jatorrizkorako. Zerrendatik irtetean, ezarri * listName eremuan.",
+    "Activity ·": "Jarduera ·",
+    "Action ·": "Ekintza ·",
+    "Activity · activityType": "Jarduera · activityType",
+    "Action · actionType": "Ekintza · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

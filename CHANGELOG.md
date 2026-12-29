@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Localize rule matching and list moves in 88 European catalogs. Document all 25 activity triggers and their fields using WeKan labels, and separate scheduled triggers from activity matching. Thanks to xet7.
+
 - Use WeKan’s rule controls in the REST index and rule guide, preserve existing section links and explain partial edits, disabling and shared triggers in 88 European catalogs. Thanks to xet7.
 
 - Translate board background uploads, DDP transfers and resumable downloads in the attachment API guide for 88 European catalogs. Add the Manx and Romansh titles for large boards and test search in both languages. Thanks to xet7.

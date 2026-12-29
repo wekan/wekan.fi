@@ -23,38 +23,55 @@ the card is moved **away from** that list.
 
 **Board Admin** → `POST`, `PUT`, `DELETE`
 
-## Trigger matching and the `*` wildcard
+## Trigger {#trigger-matching-and-the--wildcard}
 
-The rule engine matches an incoming board activity against **every** matching
-field of the trigger's `activityType` (for example `moveCard` matches on
-`boardId`, `listName`, `oldListName`, `userId`, `swimlaneName`, `cardTitle`).
-A field set to `'*'` matches anything.
+Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.
 
-You only need to supply the fields you want to constrain: any matching field
-missing from the trigger you POST/PUT is stored as the `'*'` wildcard
-automatically. (Before this normalization existed, an API-created trigger
-that omitted a field such as `userId` could never match any activity, so the
-rule silently never fired — the bug reported in issue #2674.)
+### Activity · `activityType` {#trigger-activitytype-values}
 
-### Trigger `activityType` values
-
-| `activityType` | fires when | matching fields |
+| `activityType` | Event | Parameters |
 | :--- | :--- | :--- |
-| `createCard` | a card is created | `boardId`, `listName`, `userId`, `swimlaneName`, `cardTitle` |
-| `moveCard` | a card is moved to/from a list or swimlane | `boardId`, `listName` (destination), `oldListName` (source), `userId`, `swimlaneName`, `cardTitle` |
-| `archivedCard` / `restoredCard` | a card is archived / unarchived | `boardId`, `userId`, `cardTitle` |
-| `joinMember` / `unjoinMember` | a member is added to / removed from a card | `boardId`, `username`, `userId` |
-| `addChecklist` / `removeChecklist` / `completeChecklist` / `uncompleteChecklist` | checklist events | `boardId`, `checklistName`, `userId` |
-| `addedChecklistItem` / `removedChecklistItem` / `checkedItem` / `uncheckedItem` | checklist item events | `boardId`, `checklistItemName`, `userId` |
-| `addAttachment` / `deleteAttachment` | attachment events | `boardId`, `userId` |
-| `addedLabel` / `removedLabel` | label events | `boardId`, `labelId`, `userId` |
-| `scheduledTrigger` | time-based (due/aging/recurring); see `scheduleKind`, `days`, `atTime` | evaluated by the scheduler, not by activities |
+| `createCard` | **Card is created** | `boardId`, `listName`, `userId`, `swimlaneName`, `cardTitle` |
+| `moveCard` | **Card moved** | `boardId`, `listName`, `oldListName`, `userId`, `swimlaneName`, `cardTitle` |
+| `archivedCard` | **Card is archived** | `boardId`, `userId`, `cardTitle` |
+| `addComment` | **Add comment** | `boardId`, `userId`, `cardTitle` |
+| `restoredCard` | **Card is unarchived** | `boardId`, `userId`, `cardTitle` |
+| `joinMember` | **A member is added** | `boardId`, `username`, `userId` |
+| `unjoinMember` | **A member is removed** | `boardId`, `username`, `userId` |
+| `joinAssignee` | **An assignee is added** | `boardId`, `username`, `userId` |
+| `unjoinAssignee` | **An assignee is removed** | `boardId`, `username`, `userId` |
+| `addChecklist` | **A checklist is added** | `boardId`, `checklistName`, `userId` |
+| `removeChecklist` | **Remove checklist** | `boardId`, `checklistName`, `userId` |
+| `completeChecklist` | **Checklist** · **Completed** | `boardId`, `checklistName`, `userId` |
+| `uncompleteChecklist` | **Checklist** · **Made incomplete** | `boardId`, `checklistName`, `userId` |
+| `addedChecklistItem` | **Checklist** · **item** · **Added** | `boardId`, `checklistItemName`, `userId` |
+| `removedChecklistItem` | **Checklist** · **item** · **Removed** | `boardId`, `checklistItemName`, `userId` |
+| `checkedItem` | **Checklist** · **item** · **Checked** | `boardId`, `checklistItemName`, `userId` |
+| `uncheckedItem` | **Checklist** · **item** · **Unchecked** | `boardId`, `checklistItemName`, `userId` |
+| `addAttachment` | **An attachment is added** | `boardId`, `userId` |
+| `deleteAttachment` | **Attachment** · **Removed** | `boardId`, `userId` |
+| `addedLabel` | **Any label is added** | `boardId`, `labelId`, `userId` |
+| `removedLabel` | **Any label is removed** | `boardId`, `labelId`, `userId` |
+| `a-receivedAt` | **When the received date is set or changed** | `boardId`, `userId` |
+| `a-startAt` | **When the start date is set or changed** | `boardId`, `userId` |
+| `a-dueAt` | **When the due date is set or changed** | `boardId`, `userId` |
+| `a-endAt` | **When the end date is set or changed** | `boardId`, `userId` |
 
-For a card moved **to** a list, constrain `listName` (the destination list's
-title). For a card moved **away from** a list, constrain `oldListName` (the
-source list's title) and leave `listName` as `'*'`.
+Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.
 
-### Action `actionType` values
+- **Destination** → `{"listName":"Doing","oldListName":"*"}`
+- **Source** → `{"oldListName":"Doing","listName":"*"}`
+
+### Scheduled triggers
+
+**Schedule** → `scheduledTrigger` → `scheduleKind`, `days`, `atTime`
+
+- **Due date** → `due`
+- **When a card has been in list** → `aging`
+- **On a schedule** → `calendar`
+- **On the cron schedule (UTC)** → `cron`
+
+### Action · `actionType` {#action-actiontype-values}
 
 `moveCardToTop`, `moveCardToBottom`, `sendEmail`, `setDate`, `updateDate`,
 `removeDate`, `setDateRelative`, `archive`, `unarchive`, `setColor`,

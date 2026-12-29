@@ -501,7 +501,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Правилăна сӳнтерсен унăн триггерĕ тата ĕçĕ упранса юлаççĕ. GET enabled хальхи пĕлтерĕшне тавăрать.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Правилăна катăртса пăрахсан ытти правилăсем усă куракан триггерсемпе ĕçсем упранса юлаççĕ.",
     "Rules (Board Automation / IFTTT)": "Хӑма правилӑсем (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Хӑма правилӑсем (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Хӑма правилӑсем (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Пĕтĕм уйсем тӳр килмелле. Çăлтăр (*) кирек мĕнле пĕлтерĕше йышăнать. POST тата PUT ыйтăвĕсенче WeKan кăтартнă activityType тăрăх триггерăн çитмен уйĕсене тултарать.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Куçас список валли listName, малтанхи список валли oldListName усă курăр. Спискăран тухнă чух listName валли * лартăр.",
+    "Activity ·": "Ӗҫ ·",
+    "Action ·": "Ӗҫ ·",
+    "Activity · activityType": "Ӗҫ · activityType",
+    "Action · actionType": "Ӗҫ · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекци",

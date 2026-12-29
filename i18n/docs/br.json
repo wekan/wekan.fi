@@ -502,7 +502,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Pa vez diweredekaet ur reolenn e chom he dibuner hag he gwered. GET a zistro talvoud bremanel enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Pa vez dilamet ur reolenn e chom an dibunerioù hag ar gweredoù implijet c’hoazh gant reolennoù all.",
     "Rules (Board Automation / IFTTT)": "Reolennoù an daolenn (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Reolennoù an daolenn (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Reolennoù an daolenn (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Ret eo d’an holl vaeziennoù klotañ. Ur steredennig (*) a zegemer forzh pe dalvoud. WeKan a gloka maeziennoù a vank d’an dibuner evit an activityType roet gant POST ha PUT.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Grit gant listName evit ar roll pal ha gant oldListName evit ar roll orin. Pa guitaer ur roll, lakait * e listName.",
+    "Activity ·": "Oberiantiz ·",
+    "Action ·": "Ober ·",
+    "Activity · activityType": "Oberiantiz · activityType",
+    "Action · actionType": "Ober · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

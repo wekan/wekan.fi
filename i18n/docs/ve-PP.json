@@ -497,7 +497,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Ku otad sändon poiš käytandaspäi, sen kävutai da tegond jädas. GET andab enabled-kendan nügüžen arvoličusen.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Ku hävitad sändon, toižiden sändoiden kävutadud kävutajad da tegondad jädas.",
     "Rules (Board Automation / IFTTT)": "Laudan pravilad (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Laudan pravilad (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Laudan pravilad (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Kaik kendad pidab sopida. Täht’ (*) kelputab kaik arvod. POST- da PUT-küzundois WeKan täutab kävutajan puduižed kendad andtud activityType mödhe.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Kävuta listName sihtnimistole da oldListName lähtönimistole. Ku kart läheb nimistospäi, pane listName arvoks *.",
+    "Activity ·": "Tegendad ·",
+    "Action ·": "Tegend ·",
+    "Activity · activityType": "Tegendad · activityType",
+    "Action · actionType": "Tegend · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

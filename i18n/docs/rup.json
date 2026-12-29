@@ -501,7 +501,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Cându oprești ună regulă, s’țânu pornitorlu și acțiunea a ljei. GET toarnă valoarea di tora a câmpului enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Cându șterdzi ună regulă, s’țânu pornitorlji și acțiunili cari alte reguli li ufilisescu ninca.",
     "Rules (Board Automation / IFTTT)": "Reguli a tabelãlji (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Reguli a tabelãlji (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Reguli a tabelãlji (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Tuti câmpurli lipseaște s’si potrivască. Steaua (*) prinde țe valoari si hibă. La POST și PUT WeKan umple câmpurli ți lipsescu di la pornitor ti activityType dat.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Ufiliseaște listName ti lista di agiundziri și oldListName ti lista di porniri. Cându carta iase dit listă, baga listName pi *.",
+    "Activity ·": "Activitati ·",
+    "Action ·": "Acțiuni ·",
+    "Activity · activityType": "Activitati · activityType",
+    "Action · actionType": "Acțiuni · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

@@ -500,7 +500,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Η απενεργοποίηση ενός κανόνα διατηρεί το έναυσμα και την ενέργειά του. Το GET επιστρέφει την τρέχουσα τιμή του enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Όταν διαγράφετε έναν κανόνα, διατηρούνται τα εναύσματα και οι ενέργειες που χρησιμοποιούν ακόμη άλλοι κανόνες.",
     "Rules (Board Automation / IFTTT)": "Κανόνες πίνακα (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Κανόνες πίνακα (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Κανόνες πίνακα (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Όλα τα πεδία πρέπει να ταιριάζουν. Ο αστερίσκος (*) δέχεται κάθε τιμή. Στα αιτήματα POST και PUT το WeKan συμπληρώνει τα πεδία του εναύσματος που λείπουν για το συγκεκριμένο activityType.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Χρησιμοποιήστε το listName για τη λίστα προορισμού και το oldListName για τη λίστα προέλευσης. Όταν η κάρτα φεύγει από μια λίστα, ορίστε το listName σε *.",
+    "Activity ·": "Δραστηριότητα ·",
+    "Action ·": "Ενέργεια ·",
+    "Activity · activityType": "Δραστηριότητα · activityType",
+    "Action · actionType": "Ενέργεια · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

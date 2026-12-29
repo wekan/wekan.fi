@@ -500,7 +500,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Reegli keelamisel säilivad selle päästik ja toiming. GET tagastab välja enabled praeguse väärtuse.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Reegli kustutamisel säilivad päästikud ja toimingud, mida teised reeglid veel kasutavad.",
     "Rules (Board Automation / IFTTT)": "Tahvli reeglid (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Tahvli reeglid (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Tahvli reeglid (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Kõik väljad peavad vastama. Tärn (*) sobib iga väärtusega. POST- ja PUT-päringutes täidab WeKan päästiku puuduvad väljad määratud activityType järgi.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Kasuta sihtloendi jaoks listName ja lähteloendi jaoks oldListName. Kui kaart lahkub loendist, määra listName väärtuseks *.",
+    "Activity ·": "Tegevus ·",
+    "Action ·": "Tegevus ·",
+    "Activity · activityType": "Tegevus · activityType",
+    "Action · actionType": "Tegevus · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

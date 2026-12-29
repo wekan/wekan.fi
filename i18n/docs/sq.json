@@ -501,7 +501,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Çaktivizimi i një rregulli ruan nxitësin dhe veprimin e tij. GET kthen vlerën aktuale të enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Kur fshini një rregull, ruhen nxitësit dhe veprimet që përdorin ende rregullat e tjera.",
     "Rules (Board Automation / IFTTT)": "Rregullat e tabelës (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Rregullat e tabelës (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Rregullat e tabelës (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Të gjitha fushat duhet të përputhen. Ylli (*) pranon çdo vlerë. Te kërkesat POST dhe PUT, WeKan plotëson fushat që mungojnë te nxitësi për activityType të dhënë.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Përdorni listName për listën e destinacionit dhe oldListName për listën burimore. Kur karta largohet nga një listë, vendosni listName në *.",
+    "Activity ·": "Aktiviteti ·",
+    "Action ·": "Veprimi ·",
+    "Activity · activityType": "Aktiviteti · activityType",
+    "Action · actionType": "Veprimi · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Koleksioni",

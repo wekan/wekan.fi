@@ -500,7 +500,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Nuair a chuireas tu riaghailt à comas, cumaidh i a trigear agus a gnìomh. Tillidh GET luach làithreach enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Nuair a sguabas tu riaghailt às, thèid na trigearean agus na gnìomhan a chleachdas riaghailtean eile fhathast a chumail.",
     "Rules (Board Automation / IFTTT)": "Riaghailtean bùird (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Riaghailtean bùird (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Riaghailtean bùird (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Feumaidh gach raon a bhith a’ freagairt. Gabhaidh rionnag (*) ri luach sam bith. Le POST is PUT lìonaidh WeKan raointean an trigeir a tha a dhìth airson an activityType a chaidh a thoirt seachad.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Cleachd listName airson liosta a’ chinn-uidhe agus oldListName airson liosta an tùis. Nuair a dh’fhàgas cairt liosta, suidhich listName air *.",
+    "Activity ·": "Gnìomhachd ·",
+    "Action ·": "Gnìomh ·",
+    "Activity · activityType": "Gnìomhachd · activityType",
+    "Action · actionType": "Gnìomh · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cruinneachadh",

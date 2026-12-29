@@ -501,7 +501,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "A szabály letiltásakor az indító esemény és a művelet megmarad. A GET az enabled mező aktuális értékét adja vissza.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "A szabály törlésekor a más szabályok által még használt indító események és műveletek megmaradnak.",
     "Rules (Board Automation / IFTTT)": "Tábla szabályok (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Tábla szabályok (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Tábla szabályok (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Minden mezőnek egyeznie kell. A csillag (*) bármilyen értéket elfogad. A POST és PUT kéréseknél a WeKan kitölti a megadott activityType értékhez tartozó hiányzó indítómezőket.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "A céllistához a listName, a forráslistához az oldListName mezőt használja. Amikor a kártya elhagy egy listát, a listName értéke legyen *.",
+    "Activity ·": "Tevékenység ·",
+    "Action ·": "Művelet ·",
+    "Activity · activityType": "Tevékenység · activityType",
+    "Action · actionType": "Művelet · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

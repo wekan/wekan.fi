@@ -500,7 +500,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "При изключване на правило се запазват неговият тригер и действието му. GET връща текущата стойност на enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "При изтриване на правило се запазват тригерите и действията, използвани от други правила.",
     "Rules (Board Automation / IFTTT)": "Правила за таблото (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Правила за таблото (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Правила за таблото (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Всички полета трябва да съвпадат. Звездичката (*) приема всяка стойност. При POST и PUT WeKan попълва липсващите полета на тригера за зададения activityType.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Използвайте listName за целевия списък и oldListName за изходния. При напускане на списък задайте * за listName.",
+    "Activity ·": "Дейности ·",
+    "Action ·": "Действие ·",
+    "Activity · activityType": "Дейности · activityType",
+    "Action · actionType": "Действие · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекция",

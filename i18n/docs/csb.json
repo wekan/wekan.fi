@@ -497,7 +497,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Wëłączenié reglë òstôwiô ji wëzwòlôcz ë akcëjã. GET zwracô terôczasną wôrtnotã enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Przë rëmniãcym reglë òstôwają wëzwòlôcze ë akcëje, jaczich jesz ùżiwają jinszé regle.",
     "Rules (Board Automation / IFTTT)": "Reguły tôblëcë (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Reguły tôblëcë (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Reguły tôblëcë (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Wszëtczé pòla mùszą pasowac. Gwiôzdka (*) przëjimô kòżdą wôrtnotã. W żądaniach POST ë PUT WeKan dofùlowùje felëjącé pòla wëzwòlôcza dlô pòdónégò activityType.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Ùżij listName dlô docélowi lëstë a oldListName dlô zdrzódłowi. Przë wëńdzenim z lëstë ùstôwi listName na *.",
+    "Activity ·": "Aktiwnosc ·",
+    "Action ·": "Dzejba ·",
+    "Activity · activityType": "Aktiwnosc · activityType",
+    "Action · actionType": "Dzejba · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kòlekcjô",

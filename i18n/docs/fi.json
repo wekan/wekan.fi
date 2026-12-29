@@ -1276,7 +1276,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Kun poistat säännön käytöstä, sen liipaisin ja toiminto säilyvät. GET palauttaa enabled-kentän nykyisen arvon.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Kun poistat säännön, muiden sääntöjen käyttämät liipaisimet ja toiminnot säilyvät.",
     "Rules (Board Automation / IFTTT)": "Taulusäännöt (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Taulusäännöt (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Taulusäännöt (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Kaikkien kenttien on täsmättävä. Tähti (*) hyväksyy minkä tahansa arvon. POST- ja PUT-pyynnöissä WeKan täydentää liipaisimen puuttuvat kentät annetun activityType-arvon perusteella.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Anna kohdelistan nimi listName-kentässä ja lähtölistan nimi oldListName-kentässä. Kun kortti poistuu listalta, aseta listName-kentän arvoksi *.",
+    "Activity ·": "Toiminta ·",
+    "Action ·": "Toiminto ·",
+    "Activity · activityType": "Toiminta · activityType",
+    "Action · actionType": "Toiminto · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kokoelma",

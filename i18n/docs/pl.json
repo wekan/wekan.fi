@@ -541,7 +541,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Wyłączenie reguły zachowuje jej wyzwalacz i działanie. GET zwraca bieżącą wartość pola enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Po usunięciu reguły pozostają wyzwalacze i działania, z których nadal korzystają inne reguły.",
     "Rules (Board Automation / IFTTT)": "Reguły tablicy (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Reguły tablicy (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Reguły tablicy (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Wszystkie pola muszą pasować. Gwiazdka (*) oznacza dowolną wartość. W żądaniach POST i PUT WeKan uzupełnia brakujące pola wyzwalacza dla podanego activityType.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Użyj listName dla listy docelowej i oldListName dla źródłowej. Gdy karta opuszcza listę, ustaw listName na *.",
+    "Activity ·": "Aktywność ·",
+    "Action ·": "Reakcja ·",
+    "Activity · activityType": "Aktywność · activityType",
+    "Action · actionType": "Reakcja · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcja",

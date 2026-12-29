@@ -500,7 +500,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Mae analluogi rheol yn cadw ei sbardun a’i gweithred. Mae GET yn dychwelyd gwerth cyfredol enabled.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Wrth ddileu rheol cedwir sbardunau a gweithredoedd sy’n dal i gael eu defnyddio gan reolau eraill.",
     "Rules (Board Automation / IFTTT)": "Rheolau'r Bwrdd (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Rheolau'r Bwrdd (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Rheolau'r Bwrdd (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Rhaid i bob maes gyfateb. Mae seren (*) yn derbyn unrhyw werth. Mewn ceisiadau POST a PUT mae WeKan yn llenwi meysydd coll y sbardun ar gyfer yr activityType penodedig.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Defnyddiwch listName ar gyfer y rhestr gyrchfan ac oldListName ar gyfer y rhestr wreiddiol. Wrth adael rhestr, gosodwch listName i *.",
+    "Activity ·": "Gweithgaredd ·",
+    "Action ·": "Gweithred ·",
+    "Activity · activityType": "Gweithgaredd · activityType",
+    "Action · actionType": "Gweithred · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

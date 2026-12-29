@@ -501,7 +501,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Atspējojot kārtulu, tās trigeris un darbība saglabājas. GET atgriež pašreizējo enabled vērtību.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Dzēšot kārtulu, saglabājas trigeri un darbības, ko vēl izmanto citas kārtulas.",
     "Rules (Board Automation / IFTTT)": "Dēļa nosacījumi (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Dēļa nosacījumi (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Dēļa nosacījumi (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Visiem laukiem ir jāsakrīt. Zvaigznīte (*) pieņem jebkuru vērtību. POST un PUT pieprasījumos WeKan aizpilda trūkstošos trigera laukus atbilstoši norādītajam activityType.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Mērķa sarakstam izmantojiet listName, bet sākotnējam sarakstam oldListName. Kad kartīte atstāj sarakstu, iestatiet listName vērtību *.",
+    "Activity ·": "Darbība ·",
+    "Action ·": "Darbība ·",
+    "Activity · activityType": "Darbība · activityType",
+    "Action · actionType": "Darbība · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

@@ -501,7 +501,13 @@
     "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Išjungus taisyklę jos paleidiklis ir veiksmas išlieka. GET grąžina dabartinę enabled reikšmę.",
     "Deleting a rule keeps triggers and actions that other rules still use.": "Ištrynus taisyklę išlieka paleidikliai ir veiksmai, kuriuos vis dar naudoja kitos taisyklės.",
     "Rules (Board Automation / IFTTT)": "Valdybos taisyklės (IFTTT)",
-    "Rules (Board Automation / IFTTT) REST API": "Valdybos taisyklės (IFTTT) · REST API"
+    "Rules (Board Automation / IFTTT) REST API": "Valdybos taisyklės (IFTTT) · REST API",
+    "Every field must match. An asterisk (*) accepts any value. WeKan fills in missing trigger fields for the given activityType on POST and PUT.": "Visi laukai turi sutapti. Žvaigždutė (*) tinka bet kuriai reikšmei. POST ir PUT užklausose WeKan užpildo trūkstamus paleidiklio laukus pagal nurodytą activityType.",
+    "Use listName to match the destination list and oldListName to match the source. When leaving a list, set listName to *.": "Paskirties sąrašui naudokite listName, o pradiniam – oldListName. Kai kortelė perkeliama iš sąrašo, nustatykite listName reikšmę *.",
+    "Activity ·": "Veikla ·",
+    "Action ·": "Veiksmas ·",
+    "Activity · activityType": "Veikla · activityType",
+    "Action · actionType": "Veiksmas · actionType"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",
