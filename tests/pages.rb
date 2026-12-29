@@ -252,7 +252,7 @@ abort "Missing card move rules" unless example && example.text.include?('"listNa
 
 # Without a blank line after a heading Kramdown turns the whole table into
 # a paragraph and the column names disappear from the translation index.
-{"REST-API" => 33, "User" => 11, "Attachments" => 2}.each do |guide, count|
+{"REST-API" => 36, "User" => 11, "Attachments" => 2}.each do |guide, count|
   page = Nokogiri::HTML5(File.read("_site/docs/API/#{guide}/index.html"))
   tables = page.css("article.documentation table")
   abort "Missing API tables in #{guide}" unless tables.size == count
@@ -261,6 +261,23 @@ abort "Missing card move rules" unless example && example.text.include?('"listNa
     abort "Malformed table in #{guide}" unless columns >= 3 && table.css("tbody tr").all? { |row| row.css("td").size == columns }
   end
   if guide == "REST-API"
+    abort "Missing api.py examples" unless page.at_css("h2#call-any-rest-route-from-apipy")
+    revisions = page.at_css("h2#revisions-for-rest-writes")
+    abort "Missing revision instructions" unless revisions
+    writes, errors = revisions.xpath("following-sibling::table").first(2)
+    routes = writes.css("tbody tr").map { |row| row.css("td").map(&:text) }
+    board = "/api/boards/:boardId"
+    card = "#{board}/lists/:listId/cards/:cardId"
+    expected = [
+      ["PUT", "#{board}/title", board],
+      ["DELETE", "#{board}/labels/:labelId", board],
+      *%w[boardViewSettings lists/:listId swimlanes/:swimlaneId].map { |path| ["PUT", "#{board}/#{path}", "#{board}/#{path}"] },
+      ["PUT", card, "/api/cards/:cardId"],
+      ["POST", "#{card}/customFields/:customFieldId", "/api/cards/:cardId"]
+    ]
+    abort "Wrong revision source" unless routes == expected
+    codes = errors.css("tbody tr").map { |row| row.css("td").first(2).map(&:text) }
+    abort "Incorrect revision errors" unless codes == [%w[428 revision-required], %w[400 invalid-revision], %w[412 revision-conflict]]
     %w[board-domain-sharing globaladmin-settings board-settings-card-field-order
        board-settings-board-view admin-panel-problems admin-panel-oauth-login-providers-and-passwordless].each do |id|
       abort "Lost REST index or section #{id}" unless page.at_css("h3##{id}") && page.at_css("h1##{id}-1")

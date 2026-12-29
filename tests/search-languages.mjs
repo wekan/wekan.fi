@@ -1349,6 +1349,10 @@ try {
       check(pythonTitle, localized, name, pythonGuide);
       check(translatedPythonTitle, localized, name, pythonGuide);
       for (const [url, id, terms] of [
+        ['/docs/API/REST-API/', '3d310d459e86661a861c', ['ETag', 'GET', 'If-Match']],
+        ['/docs/API/REST-API/', '04331dd4190923c4b5d8', ['WeKan', 'HTTP 412', 'Python']],
+        ['/docs/API/REST-API/', 'a44a52015d6f89ffbff4', ['ETag', 'If-Match']],
+        ['/docs/API/REST-API/', '6f9c35a22044eb76fdbd', ['WEKAN_URL', 'WEKAN_API_TOKEN', 'api.py']],
         ['/docs/API/RFID/', 'cb71ee3c42285cabd5a9', ['RFID', 'WeKan']],
         ['/docs/API/RFID/', '92fca25bdb17e9049ced', ['RFID', 'USB', 'Enter']],
         ['/docs/API/Optional-APIs/', '08c1949fd5d3057674c7', ['WeKan', 'REST', 'HTTP 404']],

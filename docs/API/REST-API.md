@@ -455,13 +455,14 @@ view), the two defaults resolved (missing or unknown reads as
 dropped, missing views appended in default order). `keys` lists the known
 view keys.
 
-## Call any REST route from api.py
+## api.py · REST API {#call-any-rest-route-from-apipy}
 
-Use `python3 api.py request METHOD /PATH` for routes with or without a
-dedicated CLI command. Set `WEKAN_URL` and `WEKAN_API_TOKEN` to use an
-existing token. The command can also sign in using the configured
-credentials or the `WEKAN_USERNAME` and `WEKAN_PASSWORD` environment
-variables. Use `--no-auth` for public routes.
+`python3 api.py request METHOD /PATH` · **Help** → `python3 api.py request --help`
+
+Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.
+
+- **API Login** · `POST /users/login` → `WEKAN_USERNAME` + `WEKAN_PASSWORD` · **Default** → `default_username` + `default_password`
+- **Public** → `--no-auth`
 
 ```bash
 python3 api.py request GET '/api/boards/BOARDID/lists' --show-headers
@@ -471,33 +472,48 @@ python3 api.py request PUT '/api/boards/BOARDID/lists/LISTID' \
 python3 api.py request GET '/api/boards/BOARDID/export' -o board.json
 ```
 
-Use `--json-file` for JSON input, `--data-file` for raw uploads,
-`--form` and `--file` for form or multipart requests, and `-H` for
-custom headers. Run `python3 api.py request --help` for all options.
-HTTP errors return a nonzero exit status and write the response to stderr.
+| Parameters | Description | Example |
+| :--- | :--- | :--- |
+| `--json-file` | `application/json` | `--json-file card.json` |
+| `--data-file` | `application/octet-stream` | `--data-file image.png -H "Content-Type: application/octet-stream"` |
+| `--form` | `application/x-www-form-urlencoded` | `--form title=WeKan` |
+| `--file` | `multipart/form-data` | `--file file=image.png` |
+| `-H` | HTTP | `-H 'Accept: application/json'` |
+| `--revision-from` | `GET` → `ETag` → `If-Match` | `--revision-from /api/cards/CARDID` |
+| `-o` | File | `-o board.json` |
 
-## Revisions for REST writes
+**HTTP** · `2xx` → `stdout` / `-o` · `exit 0`
 
-A board, list, swimlane, or Board View settings response includes a
-`revision` string and an `ETag` header. Copy the full header value,
-including its quotes, into `If-Match` on these writes:
+**Error** → `HTTP` + **Result** → `stderr` · `exit 1`
 
-- `PUT /api/boards/:boardId/title` and
-  `DELETE /api/boards/:boardId/labels/:labelId` use the board's revision.
-- `PUT /api/boards/:boardId/boardViewSettings` uses the settings response.
-- `PUT /api/boards/:boardId/lists/:listId` and
-  `PUT /api/boards/:boardId/swimlanes/:swimlaneId` use the item read.
-- Card `PUT` and `POST .../customFields/:customFieldId` use the revision
-  from `GET /api/cards/:cardId` or the list-scoped card read. Use the
-  global card read to obtain the revision of an archived card.
+## REST API · ETag / If-Match {#revisions-for-rest-writes}
 
-A missing header returns `428 revision-required`. An invalid header returns
-`400 invalid-revision`. A stale revision returns `412 revision-conflict`.
-Read the resource again and reconcile any intervening changes before resending.
+For each write, copy the ETag from the matching GET into If-Match, including the quotes. Never calculate the revision yourself.
 
-For a conditional card update, first read the card with
-`GET /api/cards/:cardId`. Store the response's quoted `ETag` as `CARD_ETAG`
-and send it with the list-scoped update:
+**Example response** · `{"revision":"123"}` → `ETag: "123"` → `If-Match: "123"`
+
+| HTTP Method | URL | `GET` → `ETag` |
+| :--- | :--- | :--- |
+| `PUT` | `/api/boards/:boardId/title` | `/api/boards/:boardId` |
+| `DELETE` | `/api/boards/:boardId/labels/:labelId` | `/api/boards/:boardId` |
+| `PUT` | `/api/boards/:boardId/boardViewSettings` | `/api/boards/:boardId/boardViewSettings` |
+| `PUT` | `/api/boards/:boardId/lists/:listId` | `/api/boards/:boardId/lists/:listId` |
+| `PUT` | `/api/boards/:boardId/swimlanes/:swimlaneId` | `/api/boards/:boardId/swimlanes/:swimlaneId` |
+| `PUT` | `/api/boards/:boardId/lists/:listId/cards/:cardId` | `/api/cards/:cardId` |
+| `POST` | `/api/boards/:boardId/lists/:listId/cards/:cardId/customFields/:customFieldId` | `/api/cards/:cardId` |
+
+- **Active** → `GET /api/boards/:boardId/lists/:listId/cards/:cardId` / `GET /api/cards/:cardId`
+- **Archived** → `GET /api/cards/:cardId`
+
+| HTTP | Error | Example |
+| :--- | :--- | :--- |
+| `428` | `revision-required` | `If-Match` → **Required** |
+| `400` | `invalid-revision` | `If-Match: 123` |
+| `412` | `revision-conflict` | `If-Match: "123"` ≠ `ETag: "124"` |
+
+Read the card first. Send the ETag value, including its quotes, in the If-Match header.
+
+`GET /api/cards/:cardId` → `ETag: "123"` → `CARD_ETAG='"123"'`
 
 ```bash
 curl --request PUT \
@@ -508,14 +524,9 @@ curl --request PUT \
   "$WEKAN_URL/api/boards/$BOARD_ID/lists/$LIST_ID/cards/$CARD_ID"
 ```
 
-The revision is opaque. The card update compares it against the stored
-card as part of the database write and applies the supplied fields together.
-If another edit wins, the response contains the conflict error. Use a fresh
-GET to retrieve the latest card and revision. The Python CLI fetches the
-revision before card edits and reports a conflict without retrying.
+WeKan checks the revision and saves all card changes together. After HTTP 412, fetch the card again and merge the changes before retrying. The Python client reports conflicts without retrying.
 
-[Card revision implementation](https://github.com/wekan/wekan/commit/6969bc2d8f1f3fe1515134d3e63d185ef7ded509)
-and [board, list and swimlane revision implementation](https://github.com/wekan/wekan/commit/d140a378136d0ac01e1ed88b197e9ca91b798466).
+**Source code** · [Card](https://github.com/wekan/wekan/commit/6969bc2d8f1f3fe1515134d3e63d185ef7ded509) · [Board / List / Swimlane](https://github.com/wekan/wekan/commit/d140a378136d0ac01e1ed88b197e9ca91b798466)
 
 ## Delete a board label
 

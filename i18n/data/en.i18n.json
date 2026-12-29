@@ -86660,5 +86660,10 @@
   "wekan-fi-text-b382993f1e889f479ab4": "Board View / Read",
   "wekan-fi-text-d63047bd2791e4cef9af": "OAuth login providers / Read",
   "wekan-fi-text-d66568b520987ed55bc0": "Card field order / Update",
-  "wekan-fi-text-e815296ef70da10f04b9": "Board View / Update"
+  "wekan-fi-text-e815296ef70da10f04b9": "Board View / Update",
+  "wekan-fi-text-04331dd4190923c4b5d8": "WeKan checks the revision and saves all card changes together. After HTTP 412, fetch the card again and merge the changes before retrying. The Python client reports conflicts without retrying.",
+  "wekan-fi-text-37f2ddfc4e1c2c2dd080": "Board / List / Swimlane",
+  "wekan-fi-text-3d310d459e86661a861c": "For each write, copy the ETag from the matching GET into If-Match, including the quotes. Never calculate the revision yourself.",
+  "wekan-fi-text-55275cc35c4951ac0207": "api.py · REST API",
+  "wekan-fi-text-6fae32c3f04a4e9f2169": "REST API · ETag / If-Match"
 }

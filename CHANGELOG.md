@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate REST revision checks and conflict handling in 88 European catalogs. Map seven writes to their ETag sources and verify the examples and bilingual search. Thanks to xet7.
+
 - Localize REST API navigation using WeKan labels, translate board domain and global settings instructions in 88 European catalogs, and verify section links and bilingual search. Thanks to xet7.
 
 - Translate the optional API and RFID guides in 88 European catalogs, check card revisions before RFID moves and test searches in both languages. Thanks to xet7.
