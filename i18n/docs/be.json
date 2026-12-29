@@ -490,7 +490,10 @@
     "From a script": "Са скрыпта",
     "Board administrators and global administrators can change the background.": "Адміністратары дошкі і глабальныя адміністратары могуць змяняць фон.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Перадавайце вялікія ўкладанні і фоны дошак патокам непасрэдна ў сховішча або з яго. Гэта дазваляе пазбегнуць кадавання ў base64 і эканоміць памяць.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Для малых файлаў або існых скрыптоў выкарыстоўвайце JSON. Абодва бакі трымаюць у памяці файл і яго копію ў base64."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Для малых файлаў або існых скрыптоў выкарыстоўвайце JSON. Абодва бакі трымаюць у памяці файл і яго копію ў base64.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Укажыце ідэнтыфікатары дошкі, дарожкі і спіса карткі. Дошка павінна дазваляць укладанні, а вы павінны мець права рэдагаваць картку ў гэтым спісе.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan правярае Content-Length і лічыць байты патоку. Пры перавышэнні ліміту загрузкі вяртаецца HTTP 413. Файлы запісваюцца ў стандартнае сховішча, выбранае ў панэлі адміністратара.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Для абодвух фарматаў трэба быць удзельнікам дошкі і мець доступ да ўкладання. Ліміт спампоўвання аднолькавы."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Калекцыя",

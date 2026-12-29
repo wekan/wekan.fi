@@ -489,7 +489,10 @@
     "From a script": "פֿון אַ סקריפּט",
     "Board administrators and global administrators can change the background.": "די פֿאַרוואַלטער פֿונעם ברעט און די אַלגעמיינע פֿאַרוואַלטער קענען ענדערן דעם הינטערגרונט.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "שטראָמט גרויסע בײַלאַגעס און הינטערגרונטן פֿון ברעטער גלײַך צום דאַטן־לאַגער אָדער פֿון דאָרטן. אַזוי פֿאַרמײַדט איר די base64־קאָדירונג און שפּאָרט זכּרון.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "ניצט JSON פֿאַר קליינע טעקעס אָדער שוין פֿאַראַנענע סקריפּטן. ביידע צדדים האַלטן אין זכּרון די טעקע און איר base64־קאָפּיע."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "ניצט JSON פֿאַר קליינע טעקעס אָדער שוין פֿאַראַנענע סקריפּטן. ביידע צדדים האַלטן אין זכּרון די טעקע און איר base64־קאָפּיע.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "ניצט די אידענטיפֿיקאַטאָרן פֿונעם ברעט, דער שפּור און דער רשימה פֿונעם קאַרטל. דאָס ברעט מוז דערלויבן בײַלאַגעס און איר מוזט האָבן אַ רעכט צו רעדאַקטירן דאָס קאַרטל אין יענער רשימה.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan קאָנטראָלירט Content-Length און ציילט די בײַטן אינעם שטראָם. אויב מע גייט איבער דער אַרויפֿלאָד־גרענעץ, גיט WeKan צוריק HTTP 413. די טעקעס גייען אין דעם נאָרמאַלן לאַגער וואָס מע האָט באַשטימט אינעם פֿאַרוואַלטונגס־פּאַנעל.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "פֿאַר ביידע פֿאָרמאַטן מוז מען זײַן אַ מיטגליד פֿונעם ברעט און האָבן צוטריט צו דער בײַלאַגע. עס גילט די זעלבע אַראָפּלאָד־גרענעץ."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "זאַמלונג",

@@ -489,7 +489,10 @@
     "From a script": "Da un script",
     "Board administrators and global administrators can change the background.": "I aministradori de ła lavagna e i aministradori globałi i pol canbiar el sfondo.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Trasferisi i alegài grandi e i sfondi de łe lavagne in fluso direto verso l’archivio o da là. Cusì te eviti ła codìfega base64 e te dopari poca memoria.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Dòpara JSON par i file picenini o i script che ghe xe za. Tute e do łe parti tien in memoria el file e ła so copia in base64."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Dòpara JSON par i file picenini o i script che ghe xe za. Tute e do łe parti tien in memoria el file e ła so copia in base64.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Dòpara i ID de ła lavagna, de ła corsia e de ła lista de ła scheda. Ła lavagna ga da permétar i alegài e te ghè da aver el permesso de canbiar ła scheda inte cheła lista.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan controła Content-Length e conta i byte del fluso. Se se passa el lìmite de cargamento, el torna HTTP 413. I file va inte l’archivio predefinìo inte el paneło de aministrasion.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Par tuti e do i formati te ghè da èsar menbro de ła lavagna e aver aceso a l’alegà. Vałe el steso lìmite de descargamento."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cołesion",

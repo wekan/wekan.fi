@@ -12,8 +12,14 @@
 
 ## Upload a file to a card
 
-Raw: the body is the file, any Content-Type but `application/json`, and the
-card is named in the query.
+Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.
+
+`POST /api/attachment/upload`
+
+| `Content-Type` | URL | Request body |
+| :--- | :--- | :--- |
+| ≠ `application/json` | `/api/attachment/upload?boardId=B&swimlaneId=S&listId=L&cardId=C&fileName=report.pdf&fileType=application/pdf` | File |
+| `application/json` | `/api/attachment/upload` | `{ boardId, swimlaneId, listId, cardId, fileName, fileType, fileData }` (`fileData` → `base64`) |
 
 ```bash
 curl -X POST -H "Authorization: Bearer $TOKEN" \
@@ -22,15 +28,10 @@ curl -X POST -H "Authorization: Bearer $TOKEN" \
   "https://WEKAN/api/attachment/upload?boardId=B&swimlaneId=S&listId=L&cardId=C&fileName=report.pdf&fileType=application/pdf"
 ```
 
-JSON: `POST /api/attachment/upload` with
-`{ boardId, swimlaneId, listId, cardId, fileName, fileType, fileData }`, where
-`fileData` is the file in base64.
+WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.
 
-Both check the same things before anything is stored: the card is on that
-board, swimlane and list, you may write to the board, and the board takes
-attachments. A file larger than the API upload limit is refused with 413 -
-from its `Content-Length` before it is read, and again while it streams. The
-file goes to the default storage set in the Admin Panel. The answer is
+**Result**
+
 `{ success, attachmentId, fileName, fileSize, storageBackend }`.
 
 ## Download a card's file
@@ -40,9 +41,12 @@ curl -H "Authorization: Bearer $TOKEN" -o report.pdf \
   "https://WEKAN/api/attachment/download/ATTACHMENT_ID?raw=1"
 ```
 
-With `raw=1` the answer is the file itself, served as a download (it cannot
-run in WeKan's origin). Without it the answer is JSON with `base64Data`. Board
-members may download; the API download limit applies to both.
+Both formats require board membership and access to the attachment. The same download limit applies.
+
+| URL | Format | Result |
+| :--- | :--- | :--- |
+| `/api/attachment/download/ATTACHMENT_ID?raw=1` | File | `Content-Disposition: attachment` · `X-Content-Type-Options: nosniff` |
+| `/api/attachment/download/ATTACHMENT_ID` | `JSON` | `base64Data` |
 
 ## Upload a board background {#board-background}
 

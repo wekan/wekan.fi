@@ -487,7 +487,10 @@
     "From a script": "Cun in script",
     "Board administrators and global administrators can change the background.": "Ils administraturs da la tavla ed ils administraturs globals pon midar il fund.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Transferi las agiuntas grondas ed ils funds da tavlas en in flux direct en l’arcun u or da quel. Uschia evitais Vus la codaziun en base64 e duvrais pauca memoria.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Duvrai JSON per datotecas pitschnas u scripts existents. Omaduas varts tegnan en memoria la datoteca e sia copia en base64."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Duvrai JSON per datotecas pitschnas u scripts existents. Omaduas varts tegnan en memoria la datoteca e sia copia en base64.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Duvrai ils identificaturs da la tavla, dal vial e da la glista da la carta. La tavla sto permetter agiuntas e Vus stuais avair il dretg da modifitgar la carta en quella glista.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan controlla Content-Length e dumbra ils bytes dal flux. Sche la limita da chargiar vegn surpassada, returna WeKan HTTP 413. Las datotecas vegnan arcunadas en l’arcun da standard definì en il panel d’administraziun.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Per omadus formats stuais Vus esser commember da la tavla ed avair access a l’agiunta. I vala la medema limita da telechargiar."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collecziun",

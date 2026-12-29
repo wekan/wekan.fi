@@ -490,7 +490,10 @@
     "From a script": "Naudojant scenarijų",
     "Board administrators and global administrators can change the background.": "Lentos administratoriai ir visuotiniai administratoriai gali keisti foną.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Didelius priedus ir lentų fonus perduokite srautu tiesiai į saugyklą arba iš jos. Taip išvengsite base64 kodavimo ir sutaupysite atminties.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Mažiems failams arba esamiems scenarijams naudokite JSON. Abi pusės atmintyje laiko failą ir jo kopiją base64 formatu."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Mažiems failams arba esamiems scenarijams naudokite JSON. Abi pusės atmintyje laiko failą ir jo kopiją base64 formatu.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Nurodykite kortelės lentos, takelio ir sąrašo identifikatorius. Lentoje turi būti leidžiami priedai, o jūs turite turėti teisę redaguoti kortelę tame sąraše.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan tikrina Content-Length ir skaičiuoja srauto baitus. Viršijus įkėlimo ribą grąžinamas HTTP 413. Failai įrašomi į administravimo skydelyje nustatytą numatytąją saugyklą.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Abiem formatams būtina narystė lentoje ir prieiga prie priedo. Taikoma ta pati atsisiuntimo riba."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

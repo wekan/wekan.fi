@@ -528,7 +528,10 @@
     "From a script": "A partir de um script",
     "Board administrators and global administrators can change the background.": "Os administradores do quadro e os administradores globais podem alterar o fundo.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Transfira anexos grandes e fundos de quadros em fluxo direto de ou para o armazenamento. Assim evita a codificação em base64 e poupa memória.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Use JSON para ficheiros pequenos ou scripts existentes. Ambas as partes mantêm na memória o ficheiro e a sua cópia em base64."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Use JSON para ficheiros pequenos ou scripts existentes. Ambas as partes mantêm na memória o ficheiro e a sua cópia em base64.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Use os identificadores do quadro, da faixa e da lista do cartão. O quadro tem de permitir anexos e precisa de autorização para editar o cartão nessa lista.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "O WeKan verifica Content-Length e conta os bytes do fluxo. Se o envio exceder o limite, devolve HTTP 413. Os ficheiros ficam no armazenamento predefinido no painel de administração.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Para ambos os formatos, tem de ser membro do quadro e ter acesso ao anexo. Aplica-se o mesmo limite de transferência."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleção",

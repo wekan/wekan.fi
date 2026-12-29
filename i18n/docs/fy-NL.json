@@ -484,7 +484,10 @@
     "From a script": "Ut in skript",
     "Board administrators and global administrators can change the background.": "De behearders fan it boerd en de algemiene behearders kinne de eftergrûn feroarje.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Stjoer grutte bylagen en boerdeftergrûnen as in gegevensstream streekrjocht nei of út de opslach. Sa foarkomst base64-kodearring en brûkst net folle ûnthâld.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Brûk JSON foar lytse bestannen of besteande skripts. Beide kanten hâlde it bestân en de base64-kopy dêrfan yn it ûnthâld."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Brûk JSON foar lytse bestannen of besteande skripts. Beide kanten hâlde it bestân en de base64-kopy dêrfan yn it ûnthâld.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Brûk de ID’s fan it boerd, de baan en de list fan de kaart. It boerd moat bylagen tastean en do moatst de kaart op dy list bewurkje meie.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan kontrolearret Content-Length en telt de bytes yn de stream. By it oerskriuwen fan de oplaadlimyt jout WeKan HTTP 413 werom. De bestannen komme yn de standertopslach út it behearpaniel.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Foar beide formaten moatst lid wêze fan it boerd en tagong ta de bylage hawwe. Deselde ynlaadlimyt jildt."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

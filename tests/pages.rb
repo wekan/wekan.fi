@@ -207,13 +207,22 @@ end
 
 # Without a blank line after a heading Kramdown turns the whole table into
 # a paragraph and the column names disappear from the translation index.
-{"REST-API" => 33, "User" => 11}.each do |guide, count|
+{"REST-API" => 33, "User" => 11, "Attachments" => 2}.each do |guide, count|
   page = Nokogiri::HTML5(File.read("_site/docs/API/#{guide}/index.html"))
   tables = page.css("article.documentation table")
   abort "Missing API tables in #{guide}" unless tables.size == count
   tables.each do |table|
     columns = table.css("thead th").size
     abort "Malformed table in #{guide}" unless columns >= 3 && table.css("tbody tr").all? { |row| row.css("td").size == columns }
+  end
+  if guide == "Attachments"
+    upload, download = tables.map { |table| table.css("tbody tr").map { |row| row.css("td").map(&:text) } }
+    abort "Missing attachment transfer formats" unless upload.size == 2 && download.size == 2
+    abort "Wrong attachment upload parameters" unless upload[0][1].include?("cardId=C") &&
+      upload[1][0] == "application/json" && upload[1][2].include?("fileData")
+    abort "Wrong attachment download format" unless download[0][0].end_with?("?raw=1") &&
+      download[0][2].include?("Content-Disposition: attachment") && download[1][2] == "base64Data"
+    next
   end
   if guide == "User"
     examples = page.css("article.documentation pre code").map(&:text).join

@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain card attachment permissions and upload limits in 88 European catalogs, compare raw and JSON transfers in tables and test translated search and HTTP field names. Thanks to xet7.
+
 - Explain streaming and JSON memory use in 88 European catalogs and reuse the Admin Panel labels for API transfer limits in the attachment guide and search. Thanks to xet7.
 
 - Translate attachment API headings and background permissions in 88 European catalogs. Link each REST operation to its instructions and check both English and translated search results. Thanks to xet7.

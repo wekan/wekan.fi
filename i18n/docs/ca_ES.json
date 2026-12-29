@@ -485,7 +485,10 @@
     "From a script": "Des d’un script",
     "Board administrators and global administrators can change the background.": "Els administradors del tauler i els administradors globals poden canviar el fons.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Transferiu els fitxers adjunts grans i els fons de tauler en flux directament cap a l’emmagatzematge o des d’allà. Així eviteu la codificació en base64 i estalvieu memòria.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Feu servir JSON per a fitxers petits o scripts existents. Tots dos extrems mantenen a la memòria el fitxer i la còpia en base64."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Feu servir JSON per a fitxers petits o scripts existents. Tots dos extrems mantenen a la memòria el fitxer i la còpia en base64.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Utilitzeu els identificadors del tauler, el carril i la llista de la targeta. El tauler ha de permetre fitxers adjunts i heu de tenir permís per editar la targeta en aquesta llista.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan comprova Content-Length i compta els bytes del flux. Si la pujada supera el límit, retorna HTTP 413. Els fitxers es desen a l’emmagatzematge predeterminat definit al tauler d’administració.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Per a tots dos formats heu de ser membres del tauler i tenir accés al fitxer adjunt. S’aplica el mateix límit de baixada."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Col·lecció",

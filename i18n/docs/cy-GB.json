@@ -489,7 +489,10 @@
     "From a script": "O sgript",
     "Board administrators and global administrators can change the background.": "Gall gweinyddwyr y bwrdd a gweinyddwyr byd-eang newid y cefndir.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Ffrydiwch atodiadau mawr a chefndiroedd byrddau yn syth i’r storfa neu ohoni. Mae hyn yn osgoi amgodio base64 ac yn defnyddio ychydig o gof.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Defnyddiwch JSON ar gyfer ffeiliau bach neu sgriptiau presennol. Mae’r ddau ben yn cadw’r ffeil a’i chopi base64 yn y cof."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Defnyddiwch JSON ar gyfer ffeiliau bach neu sgriptiau presennol. Mae’r ddau ben yn cadw’r ffeil a’i chopi base64 yn y cof.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Defnyddiwch ddynodwyr bwrdd, lôn a rhestr y cerdyn. Rhaid i’r bwrdd ganiatáu atodiadau a rhaid bod gennych hawl i olygu’r cerdyn yn y rhestr honno.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "Mae WeKan yn gwirio Content-Length ac yn cyfrif beitiau’r ffrwd. Os eir dros y terfyn llwytho i fyny, dychwelir HTTP 413. Cedwir y ffeiliau yn y storfa ddiofyn a bennir yn y panel gweinyddu.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Mae’r ddau fformat yn gofyn am aelodaeth o’r bwrdd a mynediad at yr atodiad. Mae’r un terfyn lawrlwytho yn berthnasol."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

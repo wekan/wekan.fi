@@ -489,7 +489,10 @@
     "From a script": "Skripti kaudu",
     "Board administrators and global administrators can change the background.": "Tahvli administraatorid ja üldadministraatorid saavad tausta muuta.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Edasta suuri manuseid ja tahvlite taustu voona otse salvestusruumi või sealt välja. Nii väldid base64-kodeerimist ja säästad mälu.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Kasuta väikeste failide või olemasolevate skriptide jaoks JSON-vormingut. Mõlemad pooled hoiavad mälus faili ja selle base64-koopiat."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Kasuta väikeste failide või olemasolevate skriptide jaoks JSON-vormingut. Mõlemad pooled hoiavad mälus faili ja selle base64-koopiat.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Kasuta kaardi tahvli, raja ja loendi ID-sid. Tahvel peab manuseid lubama ja sul peab olema õigus selles loendis kaarti muuta.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan kontrollib päist Content-Length ja loendab voo baite. Üleslaadimispiiri ületamisel tagastab WeKan HTTP 413. Failid lähevad halduspaneelil määratud vaikesalvestusruumi.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Mõlema vormingu puhul pead olema tahvli liige ja pääsema manusele ligi. Kehtib sama allalaadimispiir."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

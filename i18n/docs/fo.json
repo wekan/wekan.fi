@@ -488,7 +488,10 @@
     "From a script": "Úr einum skripti",
     "Board administrators and global administrators can change the background.": "Umsitarar á talvuni og felags umsitarar kunnu broyta bakgrundina.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Stroyma stórar viðfestar fílur og talvubakgrundir beinleiðis til ella frá goymsluni. Soleiðis sleppur tú undan base64-koting og brúkar lítið minni.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Brúka JSON til smáar fílur ella verandi skript. Báðir endar hava fíluna og base64-avritið av henni í minninum."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Brúka JSON til smáar fílur ella verandi skript. Báðir endar hava fíluna og base64-avritið av henni í minninum.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Brúka samleikarnar hjá talvuni, breytini og listanum hjá kortinum. Talvan skal loyva viðfestum fílum, og tú skalt hava loyvi at broyta kortið á tí listanum.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan kannar Content-Length og telur býtini í streyminum. Er fílan størri enn loyvt, svarar WeKan HTTP 413. Fílurnar fara í ta vanligu goymsluna, sum er vald í umsitingini.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Bæði sniðini krevja limaskap á talvuni og atgongd til viðfestu fíluna. Sama mark er fyri niðurtøku."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

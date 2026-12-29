@@ -489,7 +489,10 @@
     "From a script": "Dende un script",
     "Board administrators and global administrators can change the background.": "Os administradors d’o tablero y os administradors globals pueden cambiar o fondo.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Transfiere os adchuntos grans y os fondos de tablero en fluxo dreitament ta l’almagazenamiento u dende allí. Asinas evitas a codificación base64 y fas servir poca memoria.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Usa JSON ta fichers chicotz u scripts existents. En os dos extremos se conserva en memoria o fichero y a suya copia en base64."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Usa JSON ta fichers chicotz u scripts existents. En os dos extremos se conserva en memoria o fichero y a suya copia en base64.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Usa os identificadors d’o tablero, d’o carril y d’a lista d’a tarcheta. O tablero ha de permitir adchuntos y has de poder editar a tarcheta en ixa lista.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan compreba Content-Length y conta os bytes d’o fluxo. Si se supera o limite de puyada, torna HTTP 413. Os fichers se almagazenan en o puesto predeterminau d’o panel d’administración.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pa os dos formatos has d’estar miembro d’o tablero y tener acceso a l’adchunto. O limite de descarga ye o mesmo."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

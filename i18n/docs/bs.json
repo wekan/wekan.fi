@@ -488,7 +488,10 @@
     "From a script": "Iz skripte",
     "Board administrators and global administrators can change the background.": "Administratori ploče i globalni administratori mogu promijeniti pozadinu.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Prenosite velike priloge i pozadine ploča u toku podataka direktno u spremište ili iz njega. Tako izbjegavate kodiranje u base64 i štedite memoriju.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Koristite JSON za male datoteke ili postojeće skripte. Obje strane čuvaju datoteku i njenu kopiju u formatu base64 u memoriji."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Koristite JSON za male datoteke ili postojeće skripte. Obje strane čuvaju datoteku i njenu kopiju u formatu base64 u memoriji.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Koristite identifikatore ploče, trake i liste kartice. Ploča mora dozvoljavati priloge i morate imati pravo uređivanja kartice na toj listi.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan provjerava Content-Length i broji bajtove u toku. Ako otpremanje premaši ograničenje, vraća HTTP 413. Datoteke se čuvaju u zadanom spremištu iz administratorske ploče.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Za oba formata morate biti član ploče i imati pristup prilogu. Vrijedi isto ograničenje preuzimanja."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

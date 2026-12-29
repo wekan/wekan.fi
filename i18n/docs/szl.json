@@ -489,7 +489,10 @@
     "From a script": "Ze skryptu",
     "Board administrators and global administrators can change the background.": "Sprŏwcy tabule i globalni sprŏwcy mogōm zmiynić tło.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Przesyłej sroge załōnczniki i tła tabul strumiyniym prosto do składu danych abo z niego. Tak ôminiesz kodowanie base64 i zaoszczyndzisz pamiyńć.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Do małych zbiorōw abo skryptōw, co już sōm, używej JSON. Ôbie strōny trzimiōm we pamiyńci zbiōr i jego kopijŏ w base64."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Do małych zbiorōw abo skryptōw, co już sōm, używej JSON. Ôbie strōny trzimiōm we pamiyńci zbiōr i jego kopijŏ w base64.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Użyj idyntyfikatōrōw tabule, pasa i listy karty. Tabula musi przizwŏlać na załōnczniki i musisz mieć prawo do edycyje karty na tyj liście.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan sprŏwdzŏ Content-Length i rachuje bajty strumiynia. Jak przekroczysz limit przesyłaniŏ, zwrŏcŏ HTTP 413. Zbiory idōm do wychodnego składu nastawiōnego we panelu sprŏwcy.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Do ôbōch formatōw musisz być człōnkym tabule i mieć dostymp do załōncznika. Limit pobieraniŏ je tyn sōm."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcyjo",

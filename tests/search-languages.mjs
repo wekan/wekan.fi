@@ -1365,6 +1365,9 @@ try {
         }
       }
       for (const [source, tokens] of [
+        [english['wekan-fi-text-05fcaac9fb935acabe1a'], []],
+        [english['wekan-fi-text-1a3f9f081f1ca70833b9'], ['WeKan', 'Content-Length', 'HTTP 413']],
+        [english['wekan-fi-text-dbdc8a349d8c3ba869d8'], []],
         [english['wekan-fi-text-55711b9307a89c335605'], ['base64']],
         [english['wekan-fi-text-fdc7f53899c0a301d9da'], ['JSON', 'base64']],
         [english['api-upload-limit-label'], []],

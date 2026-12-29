@@ -624,7 +624,10 @@
     "From a script": "Depuis un script",
     "Board administrators and global administrators can change the background.": "Les administrateurs du tableau et les administrateurs globaux peuvent modifier l’arrière-plan.",
     "Stream large attachments and board backgrounds directly to or from storage. This avoids base64 encoding and keeps memory use low.": "Transférez les pièces jointes volumineuses et les arrière-plans de tableaux en flux direct vers ou depuis le stockage. Vous évitez ainsi l’encodage en base64 et économisez de la mémoire.",
-    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Utilisez JSON pour les petits fichiers ou les scripts existants. L’expéditeur et le destinataire gardent en mémoire le fichier et sa copie en base64."
+    "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Utilisez JSON pour les petits fichiers ou les scripts existants. L’expéditeur et le destinataire gardent en mémoire le fichier et sa copie en base64.",
+    "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Utilisez les identifiants du tableau, du couloir et de la liste de la carte. Le tableau doit autoriser les pièces jointes et vous devez pouvoir modifier la carte dans cette liste.",
+    "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan vérifie Content-Length et compte les octets du flux. Si la limite d’envoi est dépassée, WeKan renvoie HTTP 413. Les fichiers sont enregistrés dans le stockage par défaut défini dans le panneau d’administration.",
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Les deux formats exigent d’être membre du tableau et d’avoir accès à la pièce jointe. La même limite de téléchargement s’applique."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collection de données",
