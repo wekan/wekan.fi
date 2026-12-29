@@ -215,6 +215,20 @@ test('import paths preserve product names and format punctuation', async () => {
   assert.equal(nodes.at(-1).data, prefix);
 });
 
+test('translation reviews distinguish sentence case and keep Git labels scoped', async () => {
+  const page = '/docs/Features/Translations/Audit-Evidence/';
+  const labels = ['Commit ', ', local commit ', 'Low confidence:', 'Low confidence', 'low confidence'];
+  const {nodes} = await render(['fi'], null, page, [...labels, 'code']);
+  assert.deepEqual(nodes.slice(0, labels.length).map(node => node.data), [
+    'Muutos ', ', paikallinen muutos ', 'Epävarma käännös:', 'Epävarma käännös', 'epävarma käännös',
+  ]);
+  const {translator} = await import('../js/translate-text.mjs');
+  const dictionary = JSON.parse(read('i18n/fi.json'));
+  for (const label of labels) {
+    assert.equal(translator(dictionary, '/docs/API/')(label), undefined);
+  }
+});
+
 test('guide punctuation attaches to inline code and links in both page and search text', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const page = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';

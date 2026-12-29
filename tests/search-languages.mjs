@@ -1850,6 +1850,23 @@ try {
         check(label, localized, name, page);
       }
       const auditText = localized.get(audit).body;
+      const reviews = '/docs/Features/Translations/';
+      const labels = dictionary.__docs['@translation-reviews'];
+      assert.equal(Object.keys(labels).length, 11, name);
+      for (const [source, value] of Object.entries(labels)) {
+        const page = reviews + (source === 'Vocabulary references' ? 'Domain-Request-Translation-Review/' :
+          ['Earlier translation fix:', 'Vocabulary references:'].includes(source) ? 'Audit/' : 'Audit-Evidence/');
+        assert.equal(translator(dictionary, page)(source), value, name + ' ' + source);
+        assert.ok(localized.get(page).body.includes(value), name + ' ' + source);
+        check(source, localized, name, page);
+        check(value, localized, name, page);
+      }
+      for (const [source, hash] of [
+        ['Dated review, 2026-09-14, local commit', '69b8202ed'],
+        ['Dated unflagged repair, 2026-09-14, local commit', 'f52ab6adf'],
+      ]) {
+        assert.ok(auditText.includes(labels[source] + ' ' + hash), name + ' ' + hash);
+      }
       for (const [prefix, native] of auditNames) {
         const source = native ? prefix + ' (' + native + ')' : prefix;
         const value = translate(source) || source;

@@ -41,7 +41,10 @@ export function translator(dictionary, page) {
   const repositorySync = docs?.['@repository-sync'] && page.startsWith(imports) &&
     ['Forgejo/', 'Gitea/', 'GitLab/'].includes(page.slice(imports.length)) &&
     docs['@repository-sync'];
-  const sources = [docs?.[page], api, archivePage && archive, reportMenu, actionSteps, fetched, repositorySync, docs?.['*'], dictionary].filter(Boolean);
+  // A commit refers to a recorded change in the translation reviews.
+  // Keep this wording out of unrelated actions and menu labels.
+  const review = page?.startsWith('/docs/Features/Translations/') && docs?.['@translation-reviews'];
+  const sources = [docs?.[page], review, api, archivePage && archive, reportMenu, actionSteps, fetched, repositorySync, docs?.['*'], dictionary].filter(Boolean);
 
   function lookup(key) {
     const source = sources.find(entries => Object.hasOwn(entries, key));

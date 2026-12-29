@@ -108,9 +108,15 @@ test('documentation translations preserve formatting tokens in each scope', () =
   for (const file of fs.readdirSync(dir).filter(name => name.endsWith('.json'))) {
     const scopes = require(path.join(dir, file));
     for (const [scope, entries] of Object.entries(scopes)) {
-      assert.ok(['*', '@api', '@archive-inputs', '@zip-request', '@microsoft-request', '@fetched-json', '@repository-sync', '@source-file', '@board-exports', '@report-menu', '@action-steps'].includes(scope) || /^\/docs\/(?:[^/]+\/)*$/.test(scope), file + ':' + scope);
+      assert.ok(['*', '@translation-reviews', '@api', '@archive-inputs', '@zip-request', '@microsoft-request', '@fetched-json', '@repository-sync', '@source-file', '@board-exports', '@report-menu', '@action-steps'].includes(scope) || /^\/docs\/(?:[^/]+\/)*$/.test(scope), file + ':' + scope);
       if (['@api', '@zip-request', '@microsoft-request', '@fetched-json', '@repository-sync'].includes(scope)) {
         for (const key of Object.keys(entries)) assert.ok(sources.has(key), file + ':' + key);
+      }
+      if (scope === '@translation-reviews') {
+        for (const [source, value] of Object.entries(entries)) {
+          assert.ok(sources.has(source) || sources.has(source.toLowerCase()), file + ':' + source);
+          assert.deepEqual(value.match(/\d{4}-\d{2}-\d{2}/g), source.match(/\d{4}-\d{2}-\d{2}/g), file);
+        }
       }
       if (scope === '@action-steps') {
         assert.deepEqual(Object.keys(entries).sort(), [', click', 'Click', 'Under'], file);
