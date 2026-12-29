@@ -211,6 +211,8 @@ def build_translations(output)
       entries = ((dictionary["__docs"] ||= {})[rest] ||= {})
       %w[board domains invalid-domain visibility addBoardDomainPopup-title removeBoardDomainPopup-title
          boardMenuPopup-title card-field-order board-view admin-panel settings
+         notification-delivery-part-dates voting poker-question board-view-group-scrum
+         set-list-width-value auto-list-width list-width-error-message
          problems acknowledge oauth-providers-title passwordless-title].each do |key|
         value = catalog[key]
         entries[english.fetch(key)] ||= value if value.is_a?(String) && !value.strip.empty?

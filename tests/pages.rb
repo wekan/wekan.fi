@@ -1,5 +1,6 @@
 # Integration checks on the actual Pages artifact, including Linux path case.
 require "nokogiri"
+require "json"
 require "set"
 require "uri"
 
@@ -252,7 +253,7 @@ abort "Missing card move rules" unless example && example.text.include?('"listNa
 
 # Without a blank line after a heading Kramdown turns the whole table into
 # a paragraph and the column names disappear from the translation index.
-{"REST-API" => 36, "User" => 11, "Attachments" => 2}.each do |guide, count|
+{"REST-API" => 39, "User" => 11, "Attachments" => 2}.each do |guide, count|
   page = Nokogiri::HTML5(File.read("_site/docs/API/#{guide}/index.html"))
   tables = page.css("article.documentation table")
   abort "Missing API tables in #{guide}" unless tables.size == count
@@ -261,7 +262,20 @@ abort "Missing card move rules" unless example && example.text.include?('"listNa
     abort "Malformed table in #{guide}" unless columns >= 3 && table.css("tbody tr").all? { |row| row.css("td").size == columns }
   end
   if guide == "REST-API"
-    abort "Missing api.py examples" unless page.at_css("h2#call-any-rest-route-from-apipy")
+    fields = page.at_css("h1#board-settings-card-field-order-1").at_xpath("following-sibling::table[1]")
+    keys = fields.css("tbody tr").map { |row| row.at_css("td code").text }
+    expected_keys = %w[labels date members card time customFields vote poker description scrum checklists subtasks attachments comments]
+    abort "Wrong card section keys" unless keys == expected_keys
+    read, update = fields.xpath("following-sibling::div[contains(@class,'language-json')]").first(2).map do |example|
+      JSON.parse(example.at_css("code").text)
+    end
+    abort "Incorrect card field defaults" unless read == { "keys" => keys, "cardFieldOrder" => keys }
+    order = %w[description labels date]
+    abort "Incorrect card field update" unless update == { "keys" => keys, "cardFieldOrder" => order + (keys - order) }
+    view = page.at_css("h2#set-the-board-view-settings").xpath("following-sibling::table")[1]
+    params = view.css("tbody tr").map { |row| row.at_css("td code").text }
+    abort "Missing board view parameter" unless params == %w[boardViewSettings defaultPublicBoardView defaultPrivateBoardView boardViewOrder autoWidth defaultListWidth]
+    abort "Missing api.py examples" unless page.at_css("h1#call-any-rest-route-from-apipy")
     revisions = page.at_css("h2#revisions-for-rest-writes")
     abort "Missing revision instructions" unless revisions
     writes, errors = revisions.xpath("following-sibling::table").first(2)

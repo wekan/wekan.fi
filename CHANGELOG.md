@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Document all 14 card sections and public and private board view defaults in the REST API guide. Use WeKan labels and test search in 88 European catalogs. Thanks to xet7.
+
 - Translate REST revision checks and conflict handling in 88 European catalogs. Map seven writes to their ETag sources and verify the examples and bilingual search. Thanks to xet7.
 
 - Localize REST API navigation using WeKan labels, translate board domain and global settings instructions in 88 European catalogs, and verify section links and bilingual search. Thanks to xet7.

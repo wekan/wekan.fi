@@ -396,66 +396,7 @@ The cover is never re-set by a restore.
 
 ---
 
-# Board Settings / Card field order {#board-settings-card-field-order-1}
-
-The opened card draws its Labels, Dates, Members, Custom Fields and Description
-sections in the order Board Settings sets. Whatever is stored, the order in
-effect always contains each of the five keys exactly once: unknown keys are
-dropped, duplicates keep their first position, and a missing key is appended in
-its default position.
-
-## Card field order / Read {#get-the-card-field-order}
-
-| URL | Requires Auth (Board access) | HTTP Method |
-| :--- | :--- | :--- |
-| `/api/boards/:boardId/cardFieldOrder` | Yes | `GET` |
-
-```bash
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
-     http://localhost:3000/api/boards/BOARDID/cardFieldOrder
-```
-
-**Result**
-
-```json
-{
-  "cardFieldOrder": ["labels", "dates", "members", "customFields", "description"],
-  "keys": ["labels", "dates", "members", "customFields", "description"]
-}
-```
-
-## Card field order / Update {#set-the-card-field-order}
-
-| URL | Requires Auth (Board admin) | HTTP Method |
-| :--- | :--- | :--- |
-| `/api/boards/:boardId/cardFieldOrder` | Yes | `PUT` |
-
-```bash
-curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
-     -H "Content-type:application/json" \
-     -X PUT \
-     http://localhost:3000/api/boards/BOARDID/cardFieldOrder \
-     -d '{ "cardFieldOrder": ["description", "customFields", "labels", "dates", "members"] }'
-```
-
-Returns the order in effect, in the same shape as `GET`.
-
----
-
-# Board Settings / Board View {#board-settings-board-view-1}
-
-Which entries of the **Board View** menu a board offers and which one it
-opens in, separately for when the board is public and when it is private, and
-the order the menu lists them in - the [Board View settings](../Features/Board-Sidebar/Board-Settings/Board-View.md)
-popup over the API. Both endpoints answer the state in effect, the way the
-menu renders it: every view key exactly once with both `showOnPublic` and
-`showOnPrivate` explicit (a board that never opened the popup shows every
-view), the two defaults resolved (missing or unknown reads as
-`board-view-swimlanes`), and `boardViewOrder` made whole (unknown keys
-dropped, missing views appended in default order). `keys` lists the known
-view keys.
-
-## api.py · REST API {#call-any-rest-route-from-apipy}
+# api.py · REST API {#call-any-rest-route-from-apipy}
 
 `python3 api.py request METHOD /PATH` · **Help** → `python3 api.py request --help`
 
@@ -560,6 +501,91 @@ python3 api.py editlistswimlane BOARDID LISTID SWIMLANEID
 The Python CLI fetches the list's current revision for each
 `editlistswimlane` command.
 
+---
+
+# Board Settings / Card field order {#board-settings-card-field-order-1}
+
+To order card sections or views, list their keys once. WeKan keeps the first occurrence and appends missing items in default order. Unknown card sections are ignored.
+
+**Card** → **Card field order** · `cardFieldOrder`
+
+| Default | `keys` | Description |
+| :--- | :--- | :--- |
+| 1 | `labels` | Labels |
+| 2 | `date` | Dates |
+| 3 | `members` | Members |
+| 4 | `card` | Card |
+| 5 | `time` | Time |
+| 6 | `customFields` | Custom Fields |
+| 7 | `vote` | Voting |
+| 8 | `poker` | Planning Poker |
+| 9 | `description` | Description |
+| 10 | `scrum` | Scrum |
+| 11 | `checklists` | Checklists |
+| 12 | `subtasks` | Subtasks |
+| 13 | `attachments` | Attachments |
+| 14 | `comments` | Comments |
+
+## Card field order / Read {#get-the-card-field-order}
+
+| URL | Requires Auth (Board access) | HTTP Method |
+| :--- | :--- | :--- |
+| `/api/boards/:boardId/cardFieldOrder` | Yes | `GET` |
+
+```bash
+curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+     http://localhost:3000/api/boards/BOARDID/cardFieldOrder
+```
+
+**Result**
+
+```json
+{
+  "cardFieldOrder": ["labels", "date", "members", "card", "time", "customFields", "vote", "poker", "description", "scrum", "checklists", "subtasks", "attachments", "comments"],
+  "keys": ["labels", "date", "members", "card", "time", "customFields", "vote", "poker", "description", "scrum", "checklists", "subtasks", "attachments", "comments"]
+}
+```
+
+## Card field order / Update {#set-the-card-field-order}
+
+| URL | Requires Auth (Board admin) | HTTP Method |
+| :--- | :--- | :--- |
+| `/api/boards/:boardId/cardFieldOrder` | Yes | `PUT` |
+
+```bash
+curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
+     -H "Content-type:application/json" \
+     -X PUT \
+     http://localhost:3000/api/boards/BOARDID/cardFieldOrder \
+     -d '{ "cardFieldOrder": ["description", "labels", "description", "unknown", "date"] }'
+```
+
+**Result**
+
+```json
+{
+  "cardFieldOrder": ["description", "labels", "date", "members", "card", "time", "customFields", "vote", "poker", "scrum", "checklists", "subtasks", "attachments", "comments"],
+  "keys": ["labels", "date", "members", "card", "time", "customFields", "vote", "poker", "description", "scrum", "checklists", "subtasks", "attachments", "comments"]
+}
+```
+
+---
+
+# Board Settings / Board View {#board-settings-board-view-1}
+
+[Board Settings / Board View](../Features/Board-Sidebar/Board-Settings/Board-View.md)
+
+Public and private boards have separate defaults. Choose a new default before hiding the current one or do both in one request. Unknown views or a request without supported settings return HTTP 400 without saving changes.
+
+| Board View | Visibility | Default |
+| :--- | :--- | :--- |
+| Public | `showOnPublic` → `true` | `defaultPublicBoardView` → `board-view-swimlanes` |
+| Private | `showOnPrivate` → `true` | `defaultPrivateBoardView` → `board-view-swimlanes` |
+
+**Menu** → `boardViewOrder` · **Board View** → `keys`
+
+[Board Settings / Card field order](#board-settings-card-field-order-1) · [ETag / If-Match](#revisions-for-rest-writes)
+
 ## Board View / Read {#get-the-board-view-settings}
 
 | URL | Requires Auth (Board access) | HTTP Method |
@@ -581,6 +607,8 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
     "board-view-table": { "showOnPublic": false, "showOnPrivate": true },
     "...": {}
   },
+  "autoWidth": false,
+  "defaultListWidth": 220,
   "defaultPublicBoardView": "board-view-swimlanes",
   "defaultPrivateBoardView": "board-view-swimlanes",
   "boardViewOrder": ["board-view-swimlanes", "board-view-lists", "board-view-table", "..."],
@@ -594,22 +622,22 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 | :--- | :--- | :--- |
 | `/api/boards/:boardId/boardViewSettings` | Yes | `PUT` |
 
-The body is any subset of `boardViewSettings`, `defaultPublicBoardView`,
-`defaultPrivateBoardView`, `boardViewOrder`, `autoWidth` and
-`defaultListWidth`. Omitted fields keep their current values.
-`defaultListWidth` is a whole number of pixels with a minimum of 200.
+PUT preserves omitted settings, except that selecting a default makes it visible.
 
-- a default is always shown on its side: setting a default also ticks its
-  *Show* box, and hiding a side's current default is refused with `400` -
-  set another default first (or in the same request: defaults are applied
-  before the show flags, so one request can move the default and hide the
-  old one);
-- an unknown view key anywhere in the body is a `400`, and nothing of that
-  request is applied;
-- `boardViewOrder` is normalised so the menu lists every view exactly once:
-  the keys sent come first in the order given, the rest follow in default
-  order;
-- a body with none of the supported keys is a `400`.
+**Request body** · **Example**
+
+| Parameters | Description | Example |
+| :--- | :--- | :--- |
+| `boardViewSettings` | Visibility | `{"board-view-table":{"showOnPublic":false}}` |
+| `defaultPublicBoardView` | Public / Default | `"board-view-roadmap"` |
+| `defaultPrivateBoardView` | Private / Default | `"board-view-swimlanes"` |
+| `boardViewOrder` | Menu | `["board-view-roadmap", "board-view-gantt"]` |
+| `autoWidth` | Auto list width | `true` / `false` |
+| `defaultListWidth` | List width (pixels) | `220` |
+
+List width must be a whole number of at least 200 pixels
+
+[ETag / If-Match](#revisions-for-rest-writes) → `ETAG`
 
 ```bash
 curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
@@ -627,7 +655,9 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      }'
 ```
 
-Returns the settings in effect, in the same shape as `GET`. A refusal:
+**Result** · `HTTP 200` → [Board View / Read](#get-the-board-view-settings)
+
+**Error** · `HTTP 400`
 
 ```json
 { "error": "boardViewSettings.board-view-swimlanes.showOnPublic: cannot hide the public default view; set defaultPublicBoardView to another view first" }
