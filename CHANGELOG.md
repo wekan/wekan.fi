@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Use the attachment retention form labels in the card and admin guides. Explain recoverable deletion, cover images and permanent removal, and test searches in 88 European catalogs. Thanks to xet7.
+
 - Document all 14 card sections and public and private board view defaults in the REST API guide. Use WeKan labels and test search in 88 European catalogs. Thanks to xet7.
 
 - Translate REST revision checks and conflict handling in 88 European catalogs. Map seven writes to their ETag sources and verify the examples and bilingual search. Thanks to xet7.

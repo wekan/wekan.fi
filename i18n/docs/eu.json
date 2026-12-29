@@ -96,7 +96,11 @@
     "This system has been removed. These notes describe how it used to work.": "Sistema hau kendu egin da. Ohar hauek lehen nola funtzionatzen zuen azaltzen dute.",
     "Lists belong to the board and appear in every swimlane.": "Zerrendak taularenak dira eta errei guztietan agertzen dira.",
     "Change Role at Web UI and API": "Aldatu rola web-interfazean eta APIaren bidez",
-    "Known gaps": "Hutsune ezagunak"
+    "Known gaps": "Hutsune ezagunak",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "APIak txartelaren baimen eta historia berak erabiltzen ditu. Ezabatzean eranskina ezkutatu eta azaletik kentzen da. Fitxategia leheneratzeak ez du azala leheneratzen. APIak ezin du eranskin bakar bat behin betiko ezabatu.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Administrazio-panelaren ezarpenek lehentasuna dute ingurune-aldagaien aurrean. Utzi eremua hutsik haren aldagaia erabiltzeko. Gaueko atazak aldaketak berrabiarazi gabe irakurtzen ditu.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Behin betiko ezabatzeak soilik askatzen du lekua. Eskuz edo automatikoki ezabatutako fitxategiei aplikatzen zaie. Hasi proba batekin fitxategien kopurua eta tamaina egiaztatzeko.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "DELETE errepikatzeak ez du jatorrizko ezabatze-ordua aldatzen."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Fitxategiak, fitxategiak dituzten direktorioak edo hainbat",

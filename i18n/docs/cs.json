@@ -99,7 +99,11 @@
     "This system has been removed. These notes describe how it used to work.": "Tento systém byl odstraněn. Tyto poznámky popisují, jak dříve fungoval.",
     "Lists belong to the board and appear in every swimlane.": "Seznamy patří k nástěnce a zobrazují se v každé dráze.",
     "Change Role at Web UI and API": "Změna role ve webovém rozhraní a přes API",
-    "Known gaps": "Známé nedostatky"
+    "Known gaps": "Známé nedostatky",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "API používá stejná oprávnění a historii jako karta. Smazáním se příloha skryje a odebere z obálky. Obnovení souboru neobnoví obálku. Přes API nelze trvale smazat jednotlivou přílohu.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Nastavení v panelu správce mají přednost před proměnnými prostředí. Chcete-li použít proměnnou, nechte pole prázdné. Noční úloha načte změny bez restartu.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Místo uvolní pouze trvalé smazání. Týká se souborů smazaných ručně i automaticky. Nejprve spusťte zkušební běh a zkontrolujte počty a velikosti souborů.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Opakování DELETE nezmění čas původního smazání."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Přijímá soubory, adresáře se soubory nebo soubory",

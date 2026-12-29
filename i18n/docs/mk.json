@@ -99,7 +99,11 @@
     "This system has been removed. These notes describe how it used to work.": "Овој систем е отстранет. Белешките опишуваат како работел порано.",
     "Lists belong to the board and appear in every swimlane.": "Списоците ѝ припаѓаат на таблата и се прикажуваат во секоја патека.",
     "Change Role at Web UI and API": "Промена на улогата во веб-интерфејсот и преку API",
-    "Known gaps": "Познати недостатоци"
+    "Known gaps": "Познати недостатоци",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "API ги користи истите дозволи и историја како картичката. Бришењето го крие прилогот и го отстранува од корицата. Враќањето на датотеката не ја враќа корицата. API не може трајно да избрише поединечен прилог.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Поставките на административната табла имаат предност пред променливите на околината. Оставете го полето празно за да ја користите променливата. Ноќната задача ги чита промените без рестартирање.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Само трајното бришење ослободува простор. Важи за рачно и автоматски избришани датотеки. Почнете со пробно извршување за да ги проверите бројот и големината на датотеките.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Повторен DELETE не го менува времето на првото бришење."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Прифаќа датотеки, папки со датотеки или",

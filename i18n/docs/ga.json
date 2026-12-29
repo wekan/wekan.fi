@@ -99,7 +99,11 @@
     "This system has been removed. These notes describe how it used to work.": "Baineadh an córas seo. Míníonn na nótaí seo conas a d’oibrigh sé roimhe seo.",
     "Lists belong to the board and appear in every swimlane.": "Baineann na liostaí leis an gclár agus taispeántar iad i ngach lána.",
     "Change Role at Web UI and API": "Ról a athrú sa chomhéadan gréasáin agus leis an API",
-    "Known gaps": "Easnaimh aitheanta"
+    "Known gaps": "Easnaimh aitheanta",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "Úsáideann an API na ceadanna agus an stair chéanna leis an gcárta. Folaíonn scriosadh an ceangaltán agus baineann den chlúdach é. Ní chuireann athchóiriú an chomhaid an clúdach ar ais. Ní féidir leis an API ceangaltán aonair a scriosadh go buan.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Bíonn tús áite ag socruithe an phainéil riaracháin ar athróga timpeallachta. Fág réimse folamh chun a athróg a úsáid. Léann an tasc oíche athruithe gan atosú.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Ní shaortar spás ach le scriosadh buan. Baineann sé le comhaid a scriosadh de láimh nó go huathoibríoch. Tosaigh le triail chun líon agus méid na gcomhad a sheiceáil.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Ní athraíonn athdhéanamh DELETE am an chéad scriosta."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Glacann sé le comhaid, comhadlanna ina bhfuil comhaid nó comhaid",

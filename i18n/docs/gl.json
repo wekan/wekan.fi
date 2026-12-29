@@ -99,7 +99,11 @@
     "This system has been removed. These notes describe how it used to work.": "Este sistema eliminouse. Estas notas explican como funcionaba antes.",
     "Lists belong to the board and appear in every swimlane.": "As listas pertencen ao taboleiro e aparecen en cada carril.",
     "Change Role at Web UI and API": "Cambiar o rol na interface web e coa API",
-    "Known gaps": "Limitacións coñecidas"
+    "Known gaps": "Limitacións coñecidas",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "A API usa os mesmos permisos e historial que a tarxeta. Ao eliminar o anexo ocúltase e retírase da portada. Restaurar o ficheiro non restaura a portada. A API non permite eliminar definitivamente un anexo individual.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Os axustes do panel de administración teñen prioridade sobre as variables de contorno. Deixe un campo baleiro para usar a súa variable. A tarefa nocturna le os cambios sen reiniciar o servizo.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Só a eliminación definitiva libera espazo. Aplícase aos ficheiros eliminados manual ou automaticamente. Comece cunha simulación para comprobar o número e o tamaño dos ficheiros.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Repetir DELETE non cambia a hora da eliminación orixinal."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Acepta ficheiros, directorios con ficheiros ou ficheiros",

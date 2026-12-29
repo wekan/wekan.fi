@@ -99,7 +99,11 @@
     "This system has been removed. These notes describe how it used to work.": "Diles yw an system ma. An notennow ma a dhiskwedh fatel wre oberi kyns.",
     "Lists belong to the board and appear in every swimlane.": "An rollyow a berthyn dhe’n bord hag a omdhiskwedh yn pub hyns.",
     "Change Role at Web UI and API": "Chanjya rann y’n ynterfas gwias ha gans an API",
-    "Known gaps": "Fowtys aswonys"
+    "Known gaps": "Fowtys aswonys",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "An API a dhevnydh an kummyasyow ha’n istori keth ha’n gartenn. Dilea a gudh an stagell hag a’n kemmerr dhyworth an kudhlen. Daskor an restr ny dhaskorr an kudhlen. Ny yll an API dilea unn stagell bys vykken.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Settyansow an banell menystrans a gemmer ragwir a-rag varyablow kerghynnedh. Gas park gwag rag devnydhya y varyabl. Ober an nos a red an janjyow heb dastalleth.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Dilea bys vykken hepken a livrhe spas. Henn yw rag restrow dileys dre dhorn po yn awtomatek. Dalleth gans prov rag gwirya niver ha braster an restrow.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Daskemeres DELETE ny janj eur an kynsa dileans."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Degemeres a wra restrennow, plegellow gans restrennow po restrennow",

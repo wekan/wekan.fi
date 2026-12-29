@@ -99,7 +99,11 @@
     "This system has been removed. These notes describe how it used to work.": "Iste sistema s’ha eliminau. Istas notas explican cómo funcionaba.",
     "Lists belong to the board and appear in every swimlane.": "As listas son d’o tablero y amaneixen en cada carril.",
     "Change Role at Web UI and API": "Cambiar o rol en a interfaz web y con l’API",
-    "Known gaps": "Limitacions conoixidas"
+    "Known gaps": "Limitacions conoixidas",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "L’API usa os mesmos permisos y historial que a tarcheta. Borrar amaga l’adchunto y quita a suya cubierta. Restaurar o fichero no restaura a cubierta. L’API no puede borrar definitivament un solo adchunto.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Os achustes d’o panel d’administración tienen prioridat sobre as variables d’entorno. Deixa un campo vuedo pa usar a suya variable. A fayena nocturna leye os cambios sin reiniciar.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Nomás o borrado definitivo libera espacio. S’aplica a os fichers borraus a man u automaticament. Empecipia con una preba pa comprobar a cantidat y o tamanyo d’os fichers.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Repetir DELETE no cambia a hora d’o borrado orichinal."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accepta fichers, directorios con fichers u fichers",

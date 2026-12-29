@@ -114,12 +114,22 @@ and whether avatar uploads are blocked entirely.
 
 ### Retention
 
-Delete card attachments after a number of days, optionally only on cards nobody
-works on any more, and remove deleted attachments for good after another number
-of days. Each field overrides its environment variable (`ATTACHMENTS_RETENTION_*`,
-and `ATTACHMENTS_PURGE_DELETED_AFTER_DAYS` for the purge); an empty field falls
-back to it. Off unless set. See
-[Attachments.md](../../Cards/Attachments/README.md#retention-removing-old-attachments-automatically).
+Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.
+
+| Settings | Description | Default |
+| :--- | :--- | :--- |
+| `ATTACHMENTS_RETENTION_DAYS` | Delete attachments after (days) | `0` |
+| `ATTACHMENTS_RETENTION_MODE` | Count the days from | `uploaded` |
+| `ATTACHMENTS_PURGE_DELETED_AFTER_DAYS` | Remove deleted attachments for good after (days) | `0` |
+| `ATTACHMENTS_RETENTION_DRY_RUN` | Dry run: only count, in the server log, change nothing | `false` |
+| `ATTACHMENTS_RETENTION_MAX_PER_RUN` | At most this many attachments per night | `1000` |
+
+- **Delete attachments after (days)** → `uploaded` (**Uploaded At**) / `card-inactive` (**Uploaded At** + **Last activity**)
+- **Remove deleted attachments for good after (days)** → `deletedAt`
+
+Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.
+
+[Attachments / Retention](../../Cards/Attachments/README.md#retention-removing-old-attachments-automatically) · [REST API](../../../API/REST-API.md#list-deleted-attachments)
 
 ### MongoDB GridFS storage · Filesystem storage · S3 / MinIO storage · Azure Blob Storage · Google Cloud Storage · WebDAV
 
@@ -149,20 +159,9 @@ See [Problems / Migrations](../Problems/Migrations.md).
   [models/lib/attachmentRetention.js](https://github.com/wekan/wekan/blob/main/models/lib/attachmentRetention.js)
   and the form's fields in
   [models/lib/authConfigCatalog.js](https://github.com/wekan/wekan/blob/main/models/lib/authConfigCatalog.js):
-  - *Delete after* (`ATTACHMENTS_RETENTION_DAYS`) and *Purge deleted after*
-    (`ATTACHMENTS_PURGE_DELETED_AFTER_DAYS`) are whole days from 1 to 36500;
-    anything else is 0, which is off. An attachment is expired when it was
-    uploaded at least that many days ago (24 hours a day), and in the
-    `card-inactive` mode also its card has had no activity for that long.
-  - The mode is `uploaded` unless `card-inactive` is chosen.
-  - *Dry run* (`ATTACHMENTS_RETENTION_DRY_RUN`) is on for `true`, `1`, `yes`
-    or `on`.
-  - *At most per run* (`ATTACHMENTS_RETENTION_MAX_PER_RUN`) defaults to 1000,
-    at most 100000 - the form and the retention take the same limits from
-    `models/lib/attachmentRetention.js` (the form used to accept 1000000 and
-    the retention silently cut it to 100000).
-    The form accepts up to 1,000,000, but the job itself caps the value at
-    100,000.
+  - `ATTACHMENTS_RETENTION_DAYS` / `ATTACHMENTS_PURGE_DELETED_AFTER_DAYS` → `1…36500` × `24 h` · **Disabled** → `0`
+  - `ATTACHMENTS_RETENTION_DRY_RUN` → `true` / `1` / `yes` / `on`
+  - `ATTACHMENTS_RETENTION_MAX_PER_RUN` → `1…100000` · **Default** → `1000`
 - **Backup** - the schedule, overdue rule, history and `BACKUP_KEEP_DAYS` are
   on [Backup.md](Backup.md#how-the-numbers-are-calculated).
 - **Storage panes** - **Calculate file counts** counts the files of each kind

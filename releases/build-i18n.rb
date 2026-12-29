@@ -204,6 +204,23 @@ def build_translations(output)
         end
       end
     end
+    # Use the same retention controls as the attachment settings form.
+    %w[/docs/API/REST-API/ /docs/Features/Cards/Attachments/ /docs/Features/Admin-Panel/Attachments/].each do |page|
+      next unless File.file?("#{output}#{page}index.html")
+      entries = ((dictionary["__docs"] ||= {})[page] ||= {})
+      keys = %w[attachment-retention attachment-soft-delete-pop]
+      if page == "/docs/API/REST-API/"
+        keys << "enable-permanent-delete"
+      else
+        keys.concat(%w[attachment-retention-days attachment-retention-mode attachment-retention-purge
+                       attachment-retention-dry-run attachment-retention-max-per-run
+                       export-card-attachment-uploaded-at last-activity])
+      end
+      keys.each do |key|
+        value = catalog[key]
+        entries[english.fetch(key)] ||= value if value.is_a?(String) && !value.strip.empty?
+      end
+    end
     # REST index links and their destination headings share the app's labels.
     # Scope ambiguous terms to the index and keep any guide-specific wording.
     rest = "/docs/API/REST-API/"

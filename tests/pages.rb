@@ -262,6 +262,19 @@ abort "Missing card move rules" unless example && example.text.include?('"listNa
     abort "Malformed table in #{guide}" unless columns >= 3 && table.css("tbody tr").all? { |row| row.css("td").size == columns }
   end
   if guide == "REST-API"
+    %w[Cards Admin-Panel].each do |section|
+      attachment_page = Nokogiri::HTML5(File.read("_site/docs/Features/#{section}/Attachments/index.html"))
+      defaults = attachment_page.css("article tbody tr").filter_map do |row|
+        cells = row.css("td").map(&:text)
+        [cells.first, cells.last] if cells.first&.start_with?("ATTACHMENTS_RETENTION_", "ATTACHMENTS_PURGE_")
+      end.to_h
+      expected = {
+        "ATTACHMENTS_RETENTION_DAYS" => "0", "ATTACHMENTS_RETENTION_MODE" => "uploaded",
+        "ATTACHMENTS_PURGE_DELETED_AFTER_DAYS" => "0", "ATTACHMENTS_RETENTION_DRY_RUN" => "false",
+        "ATTACHMENTS_RETENTION_MAX_PER_RUN" => "1000"
+      }
+      abort "Wrong attachment retention defaults on #{section}" unless defaults == expected
+    end
     fields = page.at_css("h1#board-settings-card-field-order-1").at_xpath("following-sibling::table[1]")
     keys = fields.css("tbody tr").map { |row| row.at_css("td code").text }
     expected_keys = %w[labels date members card time customFields vote poker description scrum checklists subtasks attachments comments]
@@ -296,7 +309,8 @@ abort "Missing card move rules" unless example && example.text.include?('"listNa
        board-settings-board-view admin-panel-problems admin-panel-oauth-login-providers-and-passwordless].each do |id|
       abort "Lost REST index or section #{id}" unless page.at_css("h3##{id}") && page.at_css("h1##{id}-1")
     end
-    %w[list-board-domains add-a-board-domain remove-a-board-domain get-settings update-settings
+    %w[list-deleted-attachments soft-delete-an-attachment restore-an-attachment
+       list-board-domains add-a-board-domain remove-a-board-domain get-settings update-settings
        get-the-card-field-order set-the-card-field-order get-the-board-view-settings set-the-board-view-settings
        problems-overview acknowledge-a-stream get-oauth-provider-settings update-an-oauth-provider passwordless].each do |id|
       link = page.at_css("article table a[href='##{id}']")

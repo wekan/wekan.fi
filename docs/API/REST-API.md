@@ -97,10 +97,10 @@ When calling a production Wekan server, ensure it is running via HTTPS and has a
 
 | HTTP Method | URL | Description |
 | :--- | :--- | :--- |
-| `GET` | `/api/boards/:boardId/attachments` | List the live attachments of a board. |
-| `GET` | `/api/boards/:boardId/attachments/deleted` | [List the soft-deleted attachments of a board.](#list-deleted-attachments) |
-| `DELETE` | `/api/boards/:boardId/attachments/:attachmentId` | [Soft-delete an attachment.](#soft-delete-an-attachment) |
-| `POST` | `/api/boards/:boardId/attachments/:attachmentId/restore` | [Restore a soft-deleted attachment.](#restore-an-attachment) |
+| `GET` | `/api/boards/:boardId/attachments` | Attachments / Active |
+| `GET` | `/api/boards/:boardId/attachments/deleted` | [Attachments / Deleted](#list-deleted-attachments) |
+| `DELETE` | `/api/boards/:boardId/attachments/:attachmentId` | [Attachments / Delete](#soft-delete-an-attachment) |
+| `POST` | `/api/boards/:boardId/attachments/:attachmentId/restore` | [Attachments / Restore](#restore-an-attachment) |
 | `POST` | `/api/attachment/upload` | [Upload a file to a card](./Attachments.md#upload-a-file-to-a-card) `application/octet-stream` / `application/json` |
 | `GET` | `/api/attachment/download/:attachmentId` | [Download a card's file](./Attachments.md#download-a-cards-file) `?raw=1` |
 | `POST` | `/api/attachment/upload-background` | [Upload a board background](./Attachments.md#board-background) `image/png` / `application/json` |
@@ -322,16 +322,15 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 
 # Attachments
 
-Deleting an attachment from a card is a **soft delete** (see
-[History.md §12](../Features/History/README.md)): the file is kept,
-the card and the minicard badge hide it, and the card history - or this API -
-restores it. There is **no hard delete of a single attachment** over the API;
-the one hard delete is deleting an archived board with Admin Panel / Problems /
-Delete enabled. All three endpoints go through the same server methods the
-card and the card history use, so the permission check, the cover unset and
-the history row are the ones the UI gets.
+The attachment is removed from this card and its file is kept. Anyone who can edit the card can restore it from the card history.
 
-## List deleted attachments
+The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.
+
+- [History](../Features/History/README.md#12-attachments-soft-delete-history-restore-purge) → **Attachments** → **Restore**
+- [Admin Panel / Attachments / Retention](../Features/Admin-Panel/Attachments/README.md#retention) → `ATTACHMENTS_PURGE_DELETED_AFTER_DAYS`
+- **Archived** → **Board** · [Admin Panel / Settings / Delete](../Features/Admin-Panel/Settings/Delete.md) → **Enable permanent delete for Global Admin**
+
+## Attachments / Deleted {#list-deleted-attachments}
 
 | URL | Requires Auth (Board access) | HTTP Method |
 | :--- | :--- | :--- |
@@ -361,9 +360,9 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
 ]
 ```
 
-The live attachments are listed by `GET /api/boards/:boardId/attachments`.
+**Attachments / Active** → `GET /api/boards/:boardId/attachments`
 
-## Soft-delete an attachment
+## Attachments / Delete {#soft-delete-an-attachment}
 
 | URL | Requires Auth (May edit the card) | HTTP Method |
 | :--- | :--- | :--- |
@@ -375,11 +374,11 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/boards/BOARDID/attachments/ATTACHMENTID
 ```
 
-**Result** → `{ "deleted": true, "batchId": "attachment-1789107161203-USERID" }`.
-Idempotent: an attachment that is already deleted is left as it is. If the
-attachment was the card's cover, the cover is unset.
+**Result** → `{ "deleted": true, "batchId": "attachment-1789107161203-USERID" }`
 
-## Restore an attachment
+Repeating DELETE leaves the original deletion time unchanged.
+
+## Attachments / Restore {#restore-an-attachment}
 
 | URL | Requires Auth (May edit the card) | HTTP Method |
 | :--- | :--- | :--- |
@@ -391,8 +390,10 @@ curl -H "Authorization: Bearer t7iYB86mXoLfP_XsMegxF41oKT7iiA9lDYiKVtXcctl" \
      http://localhost:3000/api/boards/BOARDID/attachments/ATTACHMENTID/restore
 ```
 
-**Result** → `{ "restored": true }` (`false` when the attachment was not deleted).
-The cover is never re-set by a restore.
+**Result**
+
+- **Deleted** → `{ "restored": true }`
+- **Active** → `{ "restored": false }`
 
 ---
 

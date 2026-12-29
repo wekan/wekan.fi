@@ -99,7 +99,11 @@
     "This system has been removed. These notes describe how it used to work.": "די סיסטעם איז אַוועקגענומען געוואָרן. די הערות באַשרײַבן ווי זי האָט אַמאָל געאַרבעט.",
     "Lists belong to the board and appear in every swimlane.": "די רשימות געהערן צום ברעט און באַווײַזן זיך אין יעדער ליניע.",
     "Change Role at Web UI and API": "בײַטן די ראָלע אינעם וועב־צובינד און דורך דעם API",
-    "Known gaps": "באַקאַנטע חסרונות"
+    "Known gaps": "באַקאַנטע חסרונות",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "דער API ניצט די זעלבע דערלויבענישן און געשיכטע ווי דאָס קאַרטל. אויסמעקן באַהאַלט דעם בײַלייג און נעמט אים אַוועק פֿונעם דעקל. צוריקשטעלן די טעקע שטעלט נישט צוריק דאָס דעקלבילד. מיטן API קען מען נישט אויסמעקן אַן איינצלנעם בײַלייג אויף אייביק.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "די אײַנשטעלונגען אינעם פֿאַרוואַלטונגספּאַנעל האָבן פֿאָרראַנג פֿאַר די סבֿיבֿה־וואַריאַבלען. לאָזט אַ פֿעלד ליידיק צו ניצן זײַן וואַריאַבל. די נאַכטאַרבעט לייענט די ענדערונגען אָן אַ נײַעם אָנהייב.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "נאָר דאָס אויסמעקן אויף אייביק באַפֿרײַט פּלאַץ. דאָס איז גילטיק פֿאַר טעקעס אויסגעמעקט מיט דער האַנט אָדער אויטאָמאַטיש. הייבט אָן מיט אַ פּראָבע צו קאָנטראָלירן די צאָל און גרייס פֿון די טעקעס.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "איבערחזרן DELETE ענדערט נישט די אָריגינעלע צײַט פֿונעם אויסמעקן."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "מע קען געבן טעקעס, טעקעס־פּאַפּקעס אָדער",

@@ -86671,5 +86671,13 @@
   "wekan-fi-text-506962473dd89404c369": "ETag / If-Match",
   "wekan-fi-text-b66382e481b0057b55a4": "Public / Default",
   "wekan-fi-text-ba4dedc7a2afa45e655c": "To order card sections or views, list their keys once. WeKan keeps the first occurrence and appends missing items in default order. Unknown card sections are ignored.",
-  "wekan-fi-text-4667e0bdd43e36ca3c10": "PUT preserves omitted settings, except that selecting a default makes it visible."
+  "wekan-fi-text-4667e0bdd43e36ca3c10": "PUT preserves omitted settings, except that selecting a default makes it visible.",
+  "wekan-fi-text-1e0341e5fc1ae1860249": "Attachments / Delete",
+  "wekan-fi-text-40f8608763e93c1dae90": "Attachments / Active",
+  "wekan-fi-text-5e6c0c8145d8a4cfbb82": "Attachments / Deleted",
+  "wekan-fi-text-994612bb4d0f880e4ff4": "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.",
+  "wekan-fi-text-b424267ff8b7d23c1675": "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.",
+  "wekan-fi-text-bce199d83c348c29a883": "Repeating DELETE leaves the original deletion time unchanged.",
+  "wekan-fi-text-c458542f2a0798085353": "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.",
+  "wekan-fi-text-fdb8d58db8e456526950": "Attachments / Restore"
 }

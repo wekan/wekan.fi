@@ -99,7 +99,11 @@
     "This system has been removed. These notes describe how it used to work.": "Aqueste sistèma es estat suprimit. Aquestas nòtas explican cossí foncionava abans.",
     "Lists belong to the board and appear in every swimlane.": "Las listas apartenon al tablèu e apareisson dins cada corredor.",
     "Change Role at Web UI and API": "Cambiar lo ròtle dins l’interfàcia web e amb l’API",
-    "Known gaps": "Mancas conegudas"
+    "Known gaps": "Mancas conegudas",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "L’API utiliza los meteisses dreches e lo meteis istoric que la carta. La supression amaga la pèça junta e la lèva de la cobèrta. Restablir lo fichièr restablís pas la cobèrta. L’API pòt pas suprimir definitivament una pèça junta isolada.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Los paramètres del panèl d’administracion an prioritat sus las variablas d’environament. Daissatz un camp void per utilizar sa variabla. La tasca nocturna legís los cambiaments sens reaviamada.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Sola la supression definitiva libèra d’espaci. S’aplica als fichièrs suprimits manualament o automaticament. Començatz per una simulacion per verificar lo nombre e la talha dels fichièrs.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Repetir DELETE càmbia pas l’ora de la supression iniciala."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accepta de fichièrs, de repertòris amb de fichièrs o de fichièrs",

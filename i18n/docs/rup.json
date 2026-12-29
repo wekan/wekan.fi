@@ -99,7 +99,11 @@
     "This system has been removed. These notes describe how it used to work.": "Aestu sistem fu scos. Aesti noti spun cum lucra ninti.",
     "Lists belong to the board and appear in every swimlane.": "Listili suntu a tabliljei și s’veadu tu cathi culoar.",
     "Change Role at Web UI and API": "Șimbarea a rolului tu interfața web și cu API",
-    "Known gaps": "Lipsuri cunuscute"
+    "Known gaps": "Lipsuri cunuscute",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "API ufiliseashti idzli permisiuni și idhia istorie ca cartea. Șteargirea ascundi atașamentlu și lu scoati di pi cuveartă. Tãrnarea a failului nu toarnă cuvearta. API nu poati s-șteargă di tut un singur atașamentu.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Reglărlì a panelului di administrari au prioritate di variabilili di mediu. Lasă câmpul gol ti s-ufilisești variabila a lui. Lucrul di noapti dghivăseashti alăxirli fără porniri di nău.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Mași șteargirea di tut libereadză locu. Easti ti failuri ștearsi cu mâna ică automat. Ahurhea cu ună probă ti s-controleadză numirlu și mărimea a failurilor.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Repetarea DELETE nu alăxeashti oara a protl’ei șteargiri."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Aritseaşti fişieri, directoari cu fişieri icã fişieri",

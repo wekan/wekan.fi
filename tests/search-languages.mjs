@@ -1557,6 +1557,29 @@ try {
       }
       const restGuide = '/docs/API/REST-API/';
       const apiLabels = translator(dictionary, restGuide);
+      const cardFiles = '/docs/Features/Cards/Attachments/';
+      const adminFiles = '/docs/Features/Admin-Panel/Attachments/';
+      const removal = ['attachment-soft-delete-pop', 'wekan-fi-text-994612bb4d0f880e4ff4'];
+      const retention = [
+        'attachment-retention-days', 'attachment-retention-mode', 'attachment-retention-purge',
+        'attachment-retention-dry-run', 'attachment-retention-max-per-run',
+        'wekan-fi-text-b424267ff8b7d23c1675', 'wekan-fi-text-c458542f2a0798085353',
+      ];
+      for (const [url, keys] of [
+        [restGuide, [...removal, 'wekan-fi-text-bce199d83c348c29a883']],
+        [cardFiles, [...removal, ...retention]],
+        [adminFiles, retention],
+      ]) {
+        const label = translator(dictionary, url);
+        for (const key of keys) {
+          const source = english[key];
+          const value = label(source);
+          assert.ok(value && value !== source, name + ' ' + url + ' ' + key);
+          if (source.includes('DELETE')) assert.ok(value.includes('DELETE'), name + ' DELETE');
+          check(source, localized, name, url);
+          check(value, localized, name, url);
+        }
+      }
       for (const label of [
         'Board / Domains', 'Add Domain', 'Remove Domain', 'Admin Panel / Settings',
         'Settings / Read', 'Settings / Update', 'Board Settings / Card field order',

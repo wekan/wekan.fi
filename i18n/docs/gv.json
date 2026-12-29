@@ -99,7 +99,11 @@
     "This system has been removed. These notes describe how it used to work.": "Va’n corys shoh er ny scughey. Ta ny noteyn shoh ginsh kys v’eh gobbraghey roie.",
     "Lists belong to the board and appear in every swimlane.": "Ta ny rolleyghyn lesh y voayrd as t’ad ry akin ayns dy chooilley lane.",
     "Change Role at Web UI and API": "Caghlaa paart ayns yn eddyr-oaie eddyr-voggyl as lesh yn API",
-    "Known gaps": "Faghtyn er enney"
+    "Known gaps": "Faghtyn er enney",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "Ta’n API jannoo ymmyd jeh ny chiedyn as yn shennaghys cheddin as y kaart. Ta scryssey follaghey yn cochiangley as goaill eh jeh’n choodagh. Cha vel aashaghey yn coadan cur yn coodagh er ash. Cha nod yn API un chochiangley y scryssey son dy bragh.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Ta soiaghyn y phannal reirey roshey er ny caghlaaghyn çhymmyltaght. Faag magher follym dy ymmydey e chaghlaagh. Ta obbyr ny hoie lhaih ny caghlaaghyn gyn goaill toshiaght reesht.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Cha vel ynnyd er ny heyrey agh lesh scryssey beayn. T’eh bentyn rish coadanyn scryssit lesh laue ny dy hene. Gow toshiaght lesh prowal dy scrutaghey earroo as mooadys ny coadanyn.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Cha vel ath-yannoo DELETE caghlaa traa yn chied scryssey."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "T’eh goaill coadanyn, coodaghyn lesh coadanyn ny coadanyn",

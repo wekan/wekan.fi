@@ -289,25 +289,35 @@ the PDF.js arbitrary-JavaScript advisory and the fflate ZIP64
 denial-of-service advisory. LibreOffice, Ghostscript, a headless browser and
 OCR/Tesseract are not installed.
 
-### Retention: removing old attachments automatically
+### Retention {#retention-removing-old-attachments-automatically}
 
 For storage limits and data-minimisation (GDPR) policies, WeKan can remove card
 attachments after a set time. Everything is **off unless configured**, and runs
 once a night at 03:45 ([server/attachmentRetention.js](https://github.com/wekan/wekan/blob/main/server/attachmentRetention.js),
 rules in [models/lib/attachmentRetention.js](https://github.com/wekan/wekan/blob/main/models/lib/attachmentRetention.js)).
 
-Each setting is an environment variable, and **Admin Panel / Attachments /
-Retention** (`/admin/attachments/retention`) overrides each one: a value set
-there wins, an empty field falls back to the variable, and the page shows which
-is in effect. The job reads them on every run, so a change needs no restart.
+[Admin Panel / Attachments / Retention](../../Admin-Panel/Attachments/README.md#retention) · `/admin/attachments/retention`
 
-| Setting | Meaning |
-|---|---|
-| `ATTACHMENTS_RETENTION_DAYS` | Delete card attachments older than this many days. This is the same delete as the card's own **Delete**: the attachment disappears from the card, is no longer a cover, and the card history shows the removal with **Restore**. Empty or `0` = off. |
-| `ATTACHMENTS_RETENTION_MODE` | `uploaded` (default): by upload date only. `card-inactive`: also only when the card has had no activity (`dateLastActivity`) for as many days, so attachments on cards people still work on are kept. |
-| `ATTACHMENTS_PURGE_DELETED_AFTER_DAYS` | Remove for good, **file included**, attachments that were deleted - by retention or by a person - at least this many days ago. Only this step frees storage; afterwards Restore is no longer possible. Works for every storage backend. Empty or `0` = off. |
-| `ATTACHMENTS_RETENTION_DRY_RUN` | `true`: change nothing, only log what each step would delete or purge, with counts and bytes. Recommended for the first nights. |
-| `ATTACHMENTS_RETENTION_MAX_PER_RUN` | Attachments per step per night (default `1000`), so a first run on a large instance is spread over several nights. |
+Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.
+
+| Settings | Description | Default |
+| :--- | :--- | :--- |
+| `ATTACHMENTS_RETENTION_DAYS` | Delete attachments after (days) | `0` |
+| `ATTACHMENTS_RETENTION_MODE` | Count the days from | `uploaded` |
+| `ATTACHMENTS_PURGE_DELETED_AFTER_DAYS` | Remove deleted attachments for good after (days) | `0` |
+| `ATTACHMENTS_RETENTION_DRY_RUN` | Dry run: only count, in the server log, change nothing | `false` |
+| `ATTACHMENTS_RETENTION_MAX_PER_RUN` | At most this many attachments per night | `1000` |
+
+- **Delete attachments after (days)** → `uploaded` (**Uploaded At**) / `card-inactive` (**Uploaded At** + **Last activity**)
+- **Remove deleted attachments for good after (days)** → `deletedAt`
+
+Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.
+
+The attachment is removed from this card and its file is kept. Anyone who can edit the card can restore it from the card history.
+
+The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.
+
+[REST API](../../../API/REST-API.md#restore-an-attachment) · [History](../../History/README.md#12-attachments-soft-delete-history-restore-purge)
 
 Never touched: board backgrounds and other attachments without a card,
 attachments on template boards and template cards, and attachments whose upload

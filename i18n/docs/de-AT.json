@@ -184,7 +184,11 @@
     "This system has been removed. These notes describe how it used to work.": "Dieses System wurde entfernt. Diese Notizen beschreiben, wie es früher funktionierte.",
     "Lists belong to the board and appear in every swimlane.": "Listen gehören zum Board und erscheinen in jeder Swimlane.",
     "Change Role at Web UI and API": "Rolle in der Weboberfläche und per API ändern",
-    "Known gaps": "Bekannte Lücken"
+    "Known gaps": "Bekannte Lücken",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "Die API verwendet dieselben Berechtigungen und denselben Verlauf wie die Karte. Beim Löschen wird der Anhang ausgeblendet und als Titelbild entfernt. Die Wiederherstellung der Datei stellt das Titelbild nicht wieder her. Einzelne Anhänge lassen sich über die API nicht endgültig löschen.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Einstellungen im Administrationsbereich haben Vorrang vor Umgebungsvariablen. Lassen Sie ein Feld leer, um die zugehörige Variable zu verwenden. Der nächtliche Auftrag liest Änderungen ohne Neustart ein.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Erst das endgültige Löschen gibt Speicherplatz frei. Dies gilt für manuell und automatisch gelöschte Dateien. Prüfen Sie zunächst mit einem Probelauf die Anzahl und Größe der Dateien.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Ein erneutes DELETE lässt den ursprünglichen Löschzeitpunkt unverändert."
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Regeln im Menü öffnen",

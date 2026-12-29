@@ -99,7 +99,11 @@
     "This system has been removed. These notes describe how it used to work.": "Hoc systema sublatum est. Hae notae exponunt quomodo olim operaretur.",
     "Lists belong to the board and appear in every swimlane.": "Indices ad tabulam pertinent et in singulis viis apparent.",
     "Change Role at Web UI and API": "Munus in interfacie interretiali et per API mutare",
-    "Known gaps": "Defectus cogniti"
+    "Known gaps": "Defectus cogniti",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "API eisdem iuribus eademque historia ac schedula utitur. Deletio adnexum occultat et e tegumento removet. Fasciculo restituto tegumentum non restituitur. API singulum adnexum in perpetuum delere non potest.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Optiones tabulae administrationis variabilibus ambitus praevalent. Campum vacuum relinque ut variabili utaris. Opus nocturnum mutationes sine novo initio legit.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Sola deletio perpetua spatium liberat. Ad fasciculos manu vel automatice deletos pertinet. Primum experimentum fac ut numerum et magnitudinem fasciculorum examines.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Repetitio DELETE tempus primae deletionis non mutat."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accipit fasciculos, directoria fasciculorum aut fasciculos",

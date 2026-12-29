@@ -96,7 +96,11 @@
     "This system has been removed. These notes describe how it used to work.": "Chësc sistem é gnü tut demez. Chëstes notes spliega co ch’al funzionâ dant.",
     "Lists belong to the board and appear in every swimlane.": "Les listes é dla taora y se mostra te vigni corsia.",
     "Change Role at Web UI and API": "Mudé le rol tl’interfacia web y cun l’API",
-    "Known gaps": "Manćiances conesciüdes"
+    "Known gaps": "Manćiances conesciüdes",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "L’API adora i medemi permësc y la medema cronologia dla scheda. Scancelé sconn l alegat y l tira jö dala cuertina. Recuperé l file ne recupera nia la cuertina. L’API ne po nia scancelé por tres n alegat soul.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Les impostaziuns dl panel de aministraziun à la precedënza sön les variables d’ambiënt. Lascia n ciamp vöde per adoré sia variabla. Le laur da nöt lié les mudaziuns zënza inviè indô.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Ma scancelé por tres libera spazie. Chësc vel por i files scancelá a man o en automatic. Mët man cun na proa per controlé l numer y la grandëza di files.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Repete DELETE ne müda nia l’ora dla pröma scancelaziun."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Al tol sö files, carteles cun files o files",

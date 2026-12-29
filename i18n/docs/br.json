@@ -99,7 +99,11 @@
     "This system has been removed. These notes describe how it used to work.": "Lamet eo bet ar reizhiad-mañ. An notennoù-mañ a zispleg penaos e yae en-dro.",
     "Lists belong to the board and appear in every swimlane.": "D’an daolenn e perten ar rolloù hag e pep roudenn e vezont diskouezet.",
     "Change Role at Web UI and API": "Cheñch ar roll en etrefas web ha dre an API",
-    "Known gaps": "Mankoù anavezet"
+    "Known gaps": "Mankoù anavezet",
+    "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "Ar memes aotreoù hag istor hag ar gartenn a vez implijet gant an API. Dilemel a guz ar restr stag hag a denn he skeudenn eus ar golo. Assav ar restr ne adlak ket ar golo. N’hall ket an API dilemel da vat ur restr stag hec’h-unan.",
+    "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Arventennoù ar banell verañ a zo trec’h war argemmennoù an endro. Laoskit ur vaezienn goullo evit implijout hec’h argemmenn. Lenn a ra trevell an noz ar c’hemmoù hep adloc’hañ.",
+    "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Dilemel da vat hepken a zieub plas. Talvezout a ra evit ar restroù dilamet dre zorn pe ent emgefreek. Krogit gant un taol-arnod evit gwiriañ niver ha ment ar restroù.",
+    "Repeating DELETE leaves the original deletion time unchanged.": "Adober DELETE ne gemm ket eur an dilamadur kentañ."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Degemer a ra restroù, kavlec’hioù restroù pe restroù",
