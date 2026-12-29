@@ -73,7 +73,9 @@ because they are missing from the public catalogue.
 | Entry | Date | Previous | Current | GHSA evidence | Reason / remaining review |
 | --- | --- | ---: | ---: | --- | --- |
 | HistoryScopeBleed (follow-up) | 2026-12-26 | - | 5 | [GHSA-hch8-69p8-ph6v](https://github.com/wekan/wekan/security/advisories/GHSA-hch8-69p8-ph6v) | kats1123 supplied a reproduction and suggested a fix. |
-| LoginMetadataBleed | 2026-12-28 | - | 4 | Pending disclosure | ch-ammar-abid supplied a reproduction without a suggested fix. |
+| RuleLinkBleed | 2026-12-29 | - | 5 | Pending disclosure | sec-reex reported this privately through GitHub with a reproduction and a suggested fix. |
+| IssueListBleed | 2026-12-29 | - | 5 | Pending disclosure | sec-reex reported this privately through GitHub with a reproduction and a suggested fix. |
+| LoginMetadataBleed | 2026-12-28 | - | 4 | [GHSA-fcvq-hfx3-www6](https://github.com/wekan/wekan/security/advisories/GHSA-fcvq-hfx3-www6) | ch-ammar-abid supplied a reproduction without a suggested fix. |
 | ImportAvatarBleed | 2026-12-28 | - | 5 | [GHSA-wpxf-jq2h-9r55](https://github.com/wekan/wekan/security/advisories/GHSA-wpxf-jq2h-9r55) | carfeii supplied a reproduction and suggested a fix. |
 | MarkupBleed | 2026-12-27 | - | 5 | [GHSA-2xrc-qvc2-7989](https://github.com/wekan/html-to-markdown/security/advisories/GHSA-2xrc-qvc2-7989) | salemalem supplied a reproduction and suggested a fix. |
 | SharedFieldBleed | 2026-12-27 | - | 5 | [GHSA-hrwr-r398-346g](https://github.com/wekan/wekan/security/advisories/GHSA-hrwr-r398-346g) | carfeii supplied a reproduction and suggested a fix. |

@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / IssueListBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>IssueListBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">Pending disclosure</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="IssueListBleed"><i class="fa fa-list" aria-hidden="true"></i> <i class="fa fa-ticket" aria-hidden="true"></i> <i class="fa fa-lock" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b>IssueListBleed</b></td>
+<td valign="top">2026-12-29</td>
+<td class="by" valign="top"><b><a href="https://github.com/sec-reex">sec-reex</a></b></td>
+<td class="stars" valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><p>sec-reex reported this privately through GitHub with a reproduction and a suggested fix.</p></td>
+<td valign="top"><p>Closing or reopening an issue could move its card into a list that denied writes to the member’s role.</p></td>
+</tr>
+</table>
+<h2>How the fix works</h2>
+<p>Version Control checks the destination list before moving or restoring a card. Single and bulk REST moves already check the destination.</p>
+<h2>Detection</h2>
+<p>An ordinary issue state change can reach a locked list, so this refusal does not generate an alert.</p>
+<h2>Verification</h2>
+<p>Regression coverage is in <code>tests/issueListPermission.test.cjs</code>.</p>
+</div></body></html>

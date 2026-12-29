@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / RuleLinkBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>RuleLinkBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">Pending disclosure</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="RuleLinkBleed"><i class="fa fa-cogs" aria-hidden="true"></i> <i class="fa fa-link" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b>RuleLinkBleed</b></td>
+<td valign="top">2026-12-29</td>
+<td class="by" valign="top"><b><a href="https://github.com/sec-reex">sec-reex</a></b></td>
+<td class="stars" valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><p>sec-reex reported this privately through GitHub with a reproduction and a suggested fix.</p></td>
+<td valign="top"><p>A board administrator could link a rule to another board’s private automation settings.</p></td>
+</tr>
+</table>
+<h2>How the fix works</h2>
+<p>Rule links now go through the server methods that authorize each component. Scheduled triggers look up rules on their own board. The REST API checks access before returning an action from another board.</p>
+<h2>Detection</h2>
+<p>Admin Panel / Problems records direct attempts to link rule components.</p>
+<h2>Verification</h2>
+<p>Regression coverage is in <code>tests/repointBleed.test.cjs</code>.</p>
+</div></body></html>

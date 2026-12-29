@@ -74,6 +74,8 @@ Star methodology: [Audit-Stars.md](Audit-Stars.md).
 | CursorBleed | `fa-database`, `fa-search`, `fa-eye` | database + search + eye | 2 |
 | CustomFieldBleed | `fa-table`, `fa-pencil`, `fa-unlock` | table + pencil + unlock | 2 |
 | DUEBleed | `fa-calendar`, `fa-user`, `fa-eye` | calendar + user + eye | 2 |
+| RuleLinkBleed | `fa-cogs`, `fa-link` | A board administrator could link a rule to another board’s private automation settings. | 2 |
+| IssueListBleed | `fa-list`, `fa-ticket`, `fa-lock` | Closing or reopening an issue could move its card into a list that denied writes to the member’s role. | 3 |
 | LoginMetadataBleed | `fa-user-circle`, `fa-clock-o` | login activity | 2 |
 | ImportAvatarBleed | `fa-user-circle`, `fa-upload` | imported profile picture | 2 |
 | MarkupBleed | `fa-code`, `fa-clock-o` | HTML conversion time | 2 |
