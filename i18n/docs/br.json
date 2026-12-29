@@ -497,7 +497,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Evit an daou furmad e rankit bezañ ezel eus an daolenn ha kaout digor d’ar pezh stag. Ar memes bevenn pellgargañ a dalvez.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Kasit ar skeudenn war-eeun pe e JSON. WeKan a laka anezhi da zrekleur an daolenn.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Evit ar restroù bras, treuzkasit ar roadennoù dre froud gant REST evel ma ra api.py. DDP a gas ar restr a-bezh en ur gemennadenn base64 hepken.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Evit adkemer ur pellgargañ pe mont d’ul lec’h all en ur video, kasit ur reked Range da ere ar pezh stag war an daolenn."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Evit adkemer ur pellgargañ pe mont d’ul lec’h all en ur video, kasit ur reked Range da ere ar pezh stag war an daolenn.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT a hiziva ar maeziennoù pourchaset. Ma lakaot activityType e vo lakaet an arouezenn erlec’hiañ er maeziennoù keñveriañ ankounac’haet.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Pa vez diweredekaet ur reolenn e chom he dibuner hag he gwered. GET a zistro talvoud bremanel enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Pa vez dilamet ur reolenn e chom an dibunerioù hag ar gweredoù implijet c’hoazh gant reolennoù all.",
+    "Rules (Board Automation / IFTTT)": "Reolennoù an daolenn (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Reolennoù an daolenn (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

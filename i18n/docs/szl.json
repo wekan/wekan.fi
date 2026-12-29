@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Do ôbōch formatōw musisz być człōnkym tabule i mieć dostymp do załōncznika. Limit pobieraniŏ je tyn sōm.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Poślij ôbrŏzek wprōst abo we formacie JSON. WeKan nastawi go za tło tabule.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Sroge zbiory przesyłej strumiyniym bez REST tak jak api.py. DDP posyłŏ cołki zbiōr we jednyj wiadōmości w base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Żeby dalij pobiyrać abo przeskoczyć do inkszego placu we filmie, poślij żōndanie Range na adres załōncznika na tabuli."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Żeby dalij pobiyrać abo przeskoczyć do inkszego placu we filmie, poślij żōndanie Range na adres załōncznika na tabuli.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT ôdnŏwiŏ podane pola. Jak podŏsz activityType, ôminiynte pola dopasowaniŏ dostanōm wychodnie zastympczy znak.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Wyłōnczynie reguły ôstŏwiŏ jij wyzwolŏcz i akcyjŏ. GET zwrŏcŏ terŏźnŏ werta pola enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Przi wyciepaniu reguły ôstŏwajōm wyzwolŏcze i akcyje, co inksze reguły jeszcze używajōm.",
+    "Rules (Board Automation / IFTTT)": "Reguły tabule (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Reguły tabule (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcyjo",

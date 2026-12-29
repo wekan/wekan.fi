@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Pe tutt’e dduje ’e furmate hê ’a essere membro d’a lavagna e tené accesso a ll’allegato. Vale ’o stesso limite ’e scaricamento.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Manna ’a figura direttamente o ’n JSON. WeKan ’a mette comme funnale d’a lavagna.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "P’ ’e file grosse, trasferisce ’e date cu nu flusso pe REST comme fa api.py. DDP manna tutt’ ’o file dint’a nu messaggio sulo ’n base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pe cuntinuà a scarrecà o pe sautà a n’ato punto d’ ’o video, manna na richiesta Range ô cullegamento ’e ll’allegato ncopp’a lavagna."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pe cuntinuà a scarrecà o pe sautà a n’ato punto d’ ’o video, manna na richiesta Range ô cullegamento ’e ll’allegato ncopp’a lavagna.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT aggiorna ’e campe date. Si miette activityType, ’e campe ’e cunfronto ca lasse fore pigliano ’o carattere jolly ’n automatico.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Si stute na regola, restano ’o grilletto e ll’azzione soja. GET torna ’o valore attuale ’e enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Quanno lieve na regola, restano ’e grillette e ll’azzione ca ll’ate regole ausano ancora.",
+    "Rules (Board Automation / IFTTT)": "Reole d' 'a tavula (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Reole d' 'a tavula (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

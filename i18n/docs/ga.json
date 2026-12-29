@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Ní mór duit a bheith i do bhall den bhord agus rochtain a bheith agat ar an gceangaltán don dá fhormáid. Tá an teorainn íoslódála chéanna i bhfeidhm.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Seol an íomhá go díreach nó mar JSON. Socraíonn WeKan í mar chúlra an bhoird.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "I gcás comhaid mhóra, sruthaigh sonraí trí REST mar a dhéanann api.py. Seolann DDP an comhad iomlán in aon teachtaireacht base64 amháin.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Chun leanúint d’íoslódáil nó léim go pointe eile i bhfíseán, seol iarratas Range chuig nasc an cheangaltáin ar an mbord."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Chun leanúint d’íoslódáil nó léim go pointe eile i bhfíseán, seol iarratas Range chuig nasc an cheangaltáin ar an mbord.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "Nuashonraíonn PUT na réimsí a thugtar. Má chuireann tú activityType san áireamh, faigheann na réimsí meaitseála a fágadh ar lár an saoróg de réir réamhshocraithe.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Coinnítear truicear agus gníomh na rialach má dhíchumasaíonn tú í. Tugann GET luach reatha enabled ar ais.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Nuair a scriostar riail, coinnítear na truicir agus na gníomhartha a úsáideann rialacha eile fós.",
+    "Rules (Board Automation / IFTTT)": "Rialacha cláir (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Rialacha cláir (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bailiúchán",

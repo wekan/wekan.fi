@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Mõlema vormingu puhul pead olema tahvli liige ja pääsema manusele ligi. Kehtib sama allalaadimispiir.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Saada pilt otse või JSON-vormingus. WeKan määrab selle tahvli taustaks.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Suurte failide puhul edasta andmed voona REST-i kaudu nagu api.py. DDP saadab kogu faili ühe base64-sõnumina.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Allalaadimise jätkamiseks või videos teise kohta liikumiseks saada tahvlil oleva manuse lingile Range-päring."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Allalaadimise jätkamiseks või videos teise kohta liikumiseks saada tahvlil oleva manuse lingile Range-päring.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT uuendab antud välju. Kui lisad activityType, saavad väljajäetud võrdlusväljad vaikimisi metamärgi.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Reegli keelamisel säilivad selle päästik ja toiming. GET tagastab välja enabled praeguse väärtuse.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Reegli kustutamisel säilivad päästikud ja toimingud, mida teised reeglid veel kasutavad.",
+    "Rules (Board Automation / IFTTT)": "Tahvli reeglid (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Tahvli reeglid (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

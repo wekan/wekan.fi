@@ -493,7 +493,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Bi formatuetan taulako kidea izan behar duzu eta eranskinerako sarbidea eduki. Deskargatzeko muga bera da.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Bidali irudia zuzenean edo JSON formatuan. WeKan-ek taularen atzeko plano gisa ezarriko du.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Fitxategi handietarako, bidali datuak fluxu gisa REST bidez, api.py-k bezala. DDP-k fitxategi osoa base64 mezu bakarrean bidaltzen du.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Deskargari berriro ekiteko edo bideoan beste puntu batera joateko, bidali Range eskaera taulako eranskinaren estekara."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Deskargari berriro ekiteko edo bideoan beste puntu batera joateko, bidali Range eskaera taulako eranskinaren estekara.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT eskaerak emandako eremuak eguneratzen ditu. activityType sartuz gero, zehaztu gabeko bat-etortze eremuek komodina hartzen dute lehenespenez.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Arau bat desgaitzean, haren abiarazlea eta ekintza gordetzen dira. GET eskaerak enabled eremuaren uneko balioa itzultzen du.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Arau bat ezabatzean, beste arauek oraindik erabiltzen dituzten abiarazleak eta ekintzak gordetzen dira.",
+    "Rules (Board Automation / IFTTT)": "Arbelaren arauak (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Arbelaren arauak (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

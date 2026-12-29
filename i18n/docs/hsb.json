@@ -494,7 +494,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Za wobaj formataj dyrbiće čłon tafle być a přistup k přiwěškej měć. Samsna hranica sćehowanja płaći.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Pósćelće wobraz direktnje abo w formaće JSON. WeKan jón jako pozadk tafle nastaja.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Wulke dataje přenošujće jako datowy prud přez REST kaž api.py. DDP pósćele cyłu dataju w jednej powěsći w base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Zo byšće ze sćehowanjom pokročowali abo na druhe městno we wideju skočili, pósćelće naprašowanje Range na wotkaz přiwěška na tafli."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Zo byšće ze sćehowanjom pokročowali abo na druhe městno we wideju skočili, pósćelće naprašowanje Range na wotkaz přiwěška na tafli.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT aktualizuje podate pola. Jeli activityType podawaće, dóstanu wuwostajene přirunanske pola standardnje zastupowanske znamješko.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Při znjemóžnjenju prawidła so jeho zahibak a akcija wobchowatej. GET aktualnu hódnotu enabled wróći.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Při zhašenju prawidła so zahibaki a akcije wobchowaja, kotrež druhe prawidła hišće wužiwaja.",
+    "Rules (Board Automation / IFTTT)": "Prawidła tafle (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Prawidła tafle (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zběrka",

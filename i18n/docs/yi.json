@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "פֿאַר ביידע פֿאָרמאַטן מוז מען זײַן אַ מיטגליד פֿונעם ברעט און האָבן צוטריט צו דער בײַלאַגע. עס גילט די זעלבע אַראָפּלאָד־גרענעץ.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "שיקט דאָס בילד גלײַך אָדער ווי JSON. WeKan שטעלט עס אײַן ווי דעם הינטערגרונט פֿונעם ברעט.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "פֿאַר גרויסע טעקעס שטראָמט די דאַטן דורך REST ווי api.py טוט. DDP שיקט די גאַנצע טעקע אין איין base64־אָנזאָג.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "כּדי ממשיך צו זײַן אַ פֿאַרהאַלטענע אַראָפּלאָדונג אָדער איבערצושפּרינגען צו אַן אַנדער אָרט אין אַ ווידעאָ, שיקט אַ Range־בקשה צום לינק פֿון דער בײַלאַגע אויפֿן ברעט."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "כּדי ממשיך צו זײַן אַ פֿאַרהאַלטענע אַראָפּלאָדונג אָדער איבערצושפּרינגען צו אַן אַנדער אָרט אין אַ ווידעאָ, שיקט אַ Range־בקשה צום לינק פֿון דער בײַלאַגע אויפֿן ברעט.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT דערהײַנטיקט די אָנגעגעבענע פֿעלדער. אויב איר גיט אָן activityType, באַקומען די אויסגעלאָזטע פֿאַרגלײַך־פֿעלדער אויטאָמאַטיש דעם פֿאַרטרעטער־צייכן.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "ווען מע שאַלט אויס אַ כּלל, בלײַבן זײַן אויסלייזער און זײַן אַקציע. GET גיט צוריק דעם איצטיקן ווערט פֿון enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "ווען מע מעקט אויס אַ כּלל, בלײַבן די אויסלייזערס און אַקציעס וואָס אַנדערע כּללים ניצן נאָך.",
+    "Rules (Board Automation / IFTTT)": "באָרד כּללים (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "באָרד כּללים (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "זאַמלונג",

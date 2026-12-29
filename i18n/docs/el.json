@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Και οι δύο μορφές απαιτούν να είστε μέλος του πίνακα και να έχετε πρόσβαση στο συνημμένο. Ισχύει το ίδιο όριο λήψης.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Στείλτε την εικόνα απευθείας ή ως JSON. Το WeKan την ορίζει ως φόντο του πίνακα.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Για μεγάλα αρχεία, μεταφέρετε τα δεδομένα με συνεχή ροή μέσω REST όπως το api.py. Το DDP στέλνει ολόκληρο το αρχείο σε ένα μήνυμα base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Για να συνεχίσετε μια λήψη ή να μεταβείτε σε άλλο σημείο ενός βίντεο, στείλτε αίτημα Range στον σύνδεσμο του συνημμένου στον πίνακα."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Για να συνεχίσετε μια λήψη ή να μεταβείτε σε άλλο σημείο ενός βίντεο, στείλτε αίτημα Range στον σύνδεσμο του συνημμένου στον πίνακα.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "Το PUT ενημερώνει τα πεδία που δίνετε. Αν συμπεριλάβετε το activityType, τα πεδία αντιστοίχισης που παραλείψατε παίρνουν τον χαρακτήρα μπαλαντέρ.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Η απενεργοποίηση ενός κανόνα διατηρεί το έναυσμα και την ενέργειά του. Το GET επιστρέφει την τρέχουσα τιμή του enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Όταν διαγράφετε έναν κανόνα, διατηρούνται τα εναύσματα και οι ενέργειες που χρησιμοποιούν ακόμη άλλοι κανόνες.",
+    "Rules (Board Automation / IFTTT)": "Κανόνες πίνακα (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Κανόνες πίνακα (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

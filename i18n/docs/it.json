@@ -536,7 +536,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Per entrambi i formati occorre essere membri della bacheca e avere accesso all’allegato. Si applica lo stesso limite di download.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Invia l’immagine direttamente o in formato JSON. WeKan la imposta come sfondo della bacheca.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Per i file grandi, trasferisci i dati in streaming tramite REST come fa api.py. DDP invia l’intero file in un unico messaggio in base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per riprendere un download o passare a un altro punto di un video, invia una richiesta Range al collegamento dell’allegato sulla bacheca."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per riprendere un download o passare a un altro punto di un video, invia una richiesta Range al collegamento dell’allegato sulla bacheca.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT aggiorna i campi forniti. Se includi activityType, i campi di confronto omessi ricevono il carattere jolly per impostazione predefinita.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Disattivando una regola se ne conservano l’evento di attivazione e l’azione. GET restituisce il valore corrente di enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Quando elimini una regola, gli eventi di attivazione e le azioni ancora usati da altre regole vengono conservati.",
+    "Rules (Board Automation / IFTTT)": "Regole della bacheca (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Regole della bacheca (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Raccolta",

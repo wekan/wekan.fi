@@ -13,14 +13,15 @@ the card is moved **away from** that list.
 
 | HTTP Method | URL | Description |
 | :--- | :--- | :--- |
-| `GET` | `/api/boards/:boardId/rules` | List all automation rules of a board |
-| `GET` | `/api/boards/:boardId/rules/:ruleId` | Get one rule (with its trigger and action) |
-| `POST` | `/api/boards/:boardId/rules` | Add an automation rule |
-| `PUT` | `/api/boards/:boardId/rules/:ruleId` | Edit a rule's title, trigger and/or action |
-| `DELETE` | `/api/boards/:boardId/rules/:ruleId` | Remove a rule (and its trigger and action) |
+| `GET` | `/api/boards/:boardId/rules` | [Board rules](#list-rules) |
+| `GET` | `/api/boards/:boardId/rules/:ruleId` | [View rule](#get-one-rule) |
+| `POST` | `/api/boards/:boardId/rules` | [Add rule](#add-a-rule) |
+| `PUT` | `/api/boards/:boardId/rules/:ruleId` | [Edit rule](#edit-a-rule) |
+| `DELETE` | `/api/boards/:boardId/rules/:ruleId` | [Delete rule](#delete-a-rule) |
 
-All endpoints require a `Bearer` token; write endpoints require board write
-access (BoardAdmin).
+**Requires Auth** → `Authorization: Bearer TOKEN`
+
+**Board Admin** → `POST`, `PUT`, `DELETE`
 
 ## Trigger matching and the `*` wildcard
 
@@ -76,7 +77,7 @@ assignees instead of its members:
   creator its assignee; `{assignees}`, `{members}` and a username work too
 * `{"actionType": "removeAssignee", "username": "*"}` — remove **all** assignees
 
-## List rules
+## Board rules {#list-rules}
 
 ```shell
 curl -H "Authorization: Bearer TOKEN" \
@@ -84,7 +85,7 @@ curl -H "Authorization: Bearer TOKEN" \
      http://localhost:3000/api/boards/BOARDID/rules
 ```
 
-## Get one rule
+## View rule {#get-one-rule}
 
 ```shell
 curl -H "Authorization: Bearer TOKEN" \
@@ -98,6 +99,7 @@ curl -H "Authorization: Bearer TOKEN" \
 {
   "_id": "8gDW2AtwbpNbqSyEw",
   "title": "Remove member when moved away from Doing",
+  "enabled": true,
   "trigger": {
     "activityType": "moveCard",
     "listName": "*",
@@ -113,7 +115,7 @@ curl -H "Authorization: Bearer TOKEN" \
 }
 ```
 
-## Add a rule
+## Add rule {#add-a-rule}
 
 ```shell
 curl -H "Authorization: Bearer TOKEN" \
@@ -151,12 +153,13 @@ curl -H "Authorization: Bearer TOKEN" -H "Content-type: application/json" -X POS
 The omitted trigger fields (`listName` in rule 2, `oldListName` in rule 1,
 plus `userId`, `swimlaneName`, `cardTitle`) are stored as `'*'` wildcards.
 
-## Edit a rule
+## Edit rule {#edit-a-rule}
 
-Any of `title`, `enabled`, `trigger` and `action` may be supplied; a supplied
-trigger or action document replaces the stored fields. When the supplied
-trigger includes an `activityType`, its missing matching fields are defaulted
-to `'*'` too.
+PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.
+
+- **Request body** → `title`, `enabled`, `trigger`, `action`
+- **Example** → `{"trigger": {"activityType": "moveCard", "listName": "Doing"}}`
+- **Result** → `oldListName`, `userId`, `swimlaneName`, `cardTitle` → `"*"`
 
 ```shell
 curl -H "Authorization: Bearer TOKEN" \
@@ -166,11 +169,12 @@ curl -H "Authorization: Bearer TOKEN" \
      -d '{ "action": { "actionType": "removeMember", "username": "*" } }'
 ```
 
-### Pause and resume a rule
+### Enable or disable this rule {#pause-and-resume-a-rule}
 
-`enabled: false` pauses the rule without deleting it - its trigger and action
-stay as they are and the rule engine simply skips it - and `enabled: true`
-resumes it. `GET` reports the current `enabled` value of every rule.
+Disabling a rule keeps its trigger and action. GET returns the current enabled value.
+
+- **Disabled** → `{"enabled": false}`
+- **Enabled** → `{"enabled": true}`
 
 ```shell
 curl -H "Authorization: Bearer TOKEN" \
@@ -180,9 +184,9 @@ curl -H "Authorization: Bearer TOKEN" \
      -d '{ "enabled": false }'
 ```
 
-## Delete a rule
+## Delete rule {#delete-a-rule}
 
-Removes the rule together with its trigger and action documents.
+Deleting a rule keeps triggers and actions that other rules still use.
 
 ```shell
 curl -H "Authorization: Bearer TOKEN" \
@@ -190,9 +194,7 @@ curl -H "Authorization: Bearer TOKEN" \
      http://localhost:3000/api/boards/BOARDID/rules/RULEID
 ```
 
-## Python CLI (api.py)
-
-The bundled `api.py` exposes the same capability:
+## Python · `api.py` {#python-cli-apipy}
 
 ```shell
 python3 api.py listrules BOARDID

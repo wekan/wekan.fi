@@ -491,7 +491,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Per a tots dos formats heu de ser membres del tauler i tenir accés al fitxer adjunt. S’aplica el mateix límit de baixada.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Envieu la imatge directament o en JSON. WeKan la posa com a fons del tauler.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Per a fitxers grans, transferiu les dades en flux per REST com fa api.py. DDP envia tot el fitxer en un sol missatge en base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per reprendre una baixada o saltar a un punt del vídeo, envieu una petició Range a l’enllaç del fitxer adjunt del tauler."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per reprendre una baixada o saltar a un punt del vídeo, envieu una petició Range a l’enllaç del fitxer adjunt del tauler.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT actualitza els camps indicats. Si incloeu activityType, els camps de coincidència omesos reben el comodí per defecte.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "En desactivar una regla es conserven el disparador i l’acció. GET retorna el valor actual d’enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "En suprimir una regla es conserven els disparadors i les accions que encara utilitzen altres regles.",
+    "Rules (Board Automation / IFTTT)": "Regles del tauler (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Regles del tauler (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Col·lecció",

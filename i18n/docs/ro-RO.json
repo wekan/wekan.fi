@@ -494,7 +494,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Pentru ambele formate trebuie să fiți membru al panoului și să aveți acces la atașament. Se aplică aceeași limită de descărcare.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Trimiteți imaginea direct sau în format JSON. WeKan o setează ca fundal al panoului.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pentru fișiere mari, transferați datele în flux prin REST, ca în api.py. DDP trimite întregul fișier într-un singur mesaj în base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pentru a relua o descărcare sau a sări la alt moment dintr-un videoclip, trimiteți o cerere Range la adresa atașamentului de pe panou."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pentru a relua o descărcare sau a sări la alt moment dintr-un videoclip, trimiteți o cerere Range la adresa atașamentului de pe panou.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT actualizează câmpurile furnizate. Dacă includeți activityType, câmpurile de potrivire omise primesc implicit caracterul universal.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Dezactivarea unei reguli îi păstrează declanșatorul și acțiunea. GET returnează valoarea curentă a câmpului enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "La ștergerea unei reguli se păstrează declanșatoarele și acțiunile folosite încă de alte reguli.",
+    "Rules (Board Automation / IFTTT)": "Regulile panoului (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Regulile panoului (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

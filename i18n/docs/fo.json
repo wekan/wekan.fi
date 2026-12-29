@@ -494,7 +494,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Bæði sniðini krevja limaskap á talvuni og atgongd til viðfestu fíluna. Sama mark er fyri niðurtøku.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Send myndina beinleiðis ella sum JSON. WeKan setur hana sum bakgrund á talvuni.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Stroyma stórar fílur um REST eins og api.py. DDP sendir alla fíluna í einum base64-boðum.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Send eina Range-fyrispurning til leinkið til viðfestu fíluna á talvuni fyri at halda fram við niðurtøku ella leypa til annað stað í einum filmsbroti."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Send eina Range-fyrispurning til leinkið til viðfestu fíluna á talvuni fyri at halda fram við niðurtøku ella leypa til annað stað í einum filmsbroti.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT dagførir teir upplýstu teigarnar. Tekur tú activityType við, fáa samanberingarteigar, sum eru lopnir um, sjálvvirkandi jokarateknið.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Tá ið tú gert eina reglu óvirkna, verða útloysarin og gerðin varðveitt. GET gevur núverandi virðið á enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Tá ið tú strikar eina reglu, verða útloysarar og gerðir varðveitt, um aðrar reglur enn brúka tey.",
+    "Rules (Board Automation / IFTTT)": "Talvureglur (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Talvureglur (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

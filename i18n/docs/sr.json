@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "За оба формата морате бити члан табле и имати приступ прилогу. Важи исто ограничење преузимања.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Пошаљите слику директно или у формату JSON. WeKan је поставља као позадину табле.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Велике датотеке преносите као ток података преко REST-а као што то ради api.py. DDP шаље целу датотеку у једној поруци у формату base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Да бисте наставили преузимање или прешли на друго место у видеу, пошаљите захтев Range на адресу прилога на табли."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Да бисте наставили преузимање или прешли на друго место у видеу, пошаљите захтев Range на адресу прилога на табли.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT ажурира наведена поља. Ако наведете activityType, изостављена поља за подударање подразумевано добијају заменски знак.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Искључивањем правила задржавају се његов окидач и радња. GET враћа тренутну вредност поља enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "При брисању правила задржавају се окидачи и радње које још користе друга правила.",
+    "Rules (Board Automation / IFTTT)": "Списак правила (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Списак правила (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Збирка",

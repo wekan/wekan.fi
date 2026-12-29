@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Pri oboch formátoch musíte byť členom nástenky a mať prístup k prílohe. Platí rovnaký limit sťahovania.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Odošlite obrázok priamo alebo vo formáte JSON. WeKan ho nastaví ako pozadie nástenky.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Veľké súbory prenášajte prúdom údajov cez REST ako api.py. DDP odošle celý súbor v jedinej správe v base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Ak chcete pokračovať v sťahovaní alebo prejsť na iné miesto vo videu, odošlite požiadavku Range na odkaz prílohy na nástenke."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Ak chcete pokračovať v sťahovaní alebo prejsť na iné miesto vo videu, odošlite požiadavku Range na odkaz prílohy na nástenke.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT aktualizuje zadané polia. Ak uvediete activityType, vynechané porovnávacie polia dostanú predvolene zástupný znak.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Po vypnutí pravidla sa zachová jeho spúšťač aj akcia. GET vráti aktuálnu hodnotu enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Pri odstránení pravidla sa zachovajú spúšťače a akcie, ktoré ešte používajú iné pravidlá.",
+    "Rules (Board Automation / IFTTT)": "Pravidlá nástenky (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Pravidlá nástenky (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcia",

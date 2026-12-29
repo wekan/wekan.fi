@@ -496,7 +496,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Abiem formatams būtina narystė lentoje ir prieiga prie priedo. Taikoma ta pati atsisiuntimo riba.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Siųskite vaizdą tiesiogiai arba JSON formatu. WeKan nustatys jį kaip lentos foną.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Didelius failus perduokite srautu per REST kaip api.py. DDP siunčia visą failą vienu base64 pranešimu.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Norėdami tęsti atsisiuntimą arba pereiti į kitą vaizdo įrašo vietą, siųskite užklausą Range lentos priedo nuorodos adresu."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Norėdami tęsti atsisiuntimą arba pereiti į kitą vaizdo įrašo vietą, siųskite užklausą Range lentos priedo nuorodos adresu.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT atnaujina pateiktus laukus. Jei nurodote activityType, praleisti atitikties laukai pagal numatytąją nuostatą gauna pakaitos simbolį.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Išjungus taisyklę jos paleidiklis ir veiksmas išlieka. GET grąžina dabartinę enabled reikšmę.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Ištrynus taisyklę išlieka paleidikliai ir veiksmai, kuriuos vis dar naudoja kitos taisyklės.",
+    "Rules (Board Automation / IFTTT)": "Valdybos taisyklės (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Valdybos taisyklės (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

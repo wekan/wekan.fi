@@ -496,7 +496,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Po les deus cognes vos dvoz esse mimbe do tåvlea et aveur accès al pîce adjone. Li minme limite d’ aberwetaedje s’ aplike.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Evoyîz l’ imådje tot droet ou e JSON. WeKan l’ met come fond do tåvlea.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Po les gros fitchîs, berwetez les dnêyes e courant avou REST come fwait api.py. DDP evoye li fitchî etir dins on seul messaedje e base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Po rataker èn aberwetaedje ou potchî a èn ôte plaece dins ene videyo, evoyîz ene dimande Range al hårdêye del pîce adjonte sol tåvlea."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Po rataker èn aberwetaedje ou potchî a èn ôte plaece dins ene videyo, evoyîz ene dimande Range al hårdêye del pîce adjonte sol tåvlea.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT met a djoû les tchamps dinés. Si vs radjoutez activityType, les tchamps di comparijhaison leyîs d’ costé prindèt li caractere djoker tot seu.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Cwand vos dismetoz ene rîle, si disclitcheu et si faitindje dimorèt. GET rind li valixhance d’ asteure di enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Cwand vos disfacioz ene rîle, les disclitcheus et les faitindjes ki d’ ôtès rîles eployèt co dimorèt.",
+    "Rules (Board Automation / IFTTT)": "Rîles do tåvlea (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Rîles do tåvlea (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

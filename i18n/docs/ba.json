@@ -496,7 +496,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Ике формат өсөн дә таҡта ағзаһы булырға һәм ҡушымтаға инеү хоҡуғына эйә булырға кәрәк. Күсереп алыу сиге бер үк.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Һүрәтте туранан-тура йәки JSON форматында ебәрегеҙ. WeKan уны таҡта фоны итеп ҡуя.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Ҙур файлдарҙы api.py кеүек REST аша ағым менән тапшырығыҙ. DDP бөтә файлды бер base64 хәбәрендә ебәрә.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Күсереп алыуҙы дауам итеү йәки видеола башҡа урынға күсеү өсөн таҡталағы ҡушымта һылтанмаһына Range һорауы ебәрегеҙ."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Күсереп алыуҙы дауам итеү йәки видеола башҡа урынға күсеү өсөн таҡталағы ҡушымта һылтанмаһына Range һорауы ебәрегеҙ.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT күрһәтелгән яландарҙы яңырта. activityType бирелһә, төшөрөп ҡалдырылған сағыштырыу яландарына алмаштырыу билдәһе ҡуйыла.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Ҡағиҙәне һүндергәндә уның триггеры һәм ғәмәле һаҡлана. GET enabled яланының ағымдағы ҡиммәтен ҡайтара.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Ҡағиҙәне юйғанда башҡа ҡағиҙәләр ҡулланған триггерҙар һәм ғәмәлдәр һаҡлана.",
+    "Rules (Board Automation / IFTTT)": "Таҡта ҡағиҙәләре (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Таҡта ҡағиҙәләре (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

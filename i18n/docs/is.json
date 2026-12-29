@@ -492,7 +492,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Fyrir bæði sniðin þarftu að vera aðili að töflunni og hafa aðgang að viðhenginu. Sama hámark gildir fyrir niðurhal.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Sendu myndina beint eða sem JSON. WeKan notar hana sem bakgrunn töflunnar.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Streymdu stórum skrám um REST eins og api.py gerir. DDP sendir alla skrána í einum base64-skilaboðum.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Til að halda niðurhali áfram eða hoppa á annan stað í myndskeiði skaltu senda Range-beiðni á tengil viðhengisins á töflunni."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Til að halda niðurhali áfram eða hoppa á annan stað í myndskeiði skaltu senda Range-beiðni á tengil viðhengisins á töflunni.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT uppfærir tilgreinda reiti. Ef þú tekur activityType með fá samanburðarreitir sem er sleppt algildistáknið sjálfgefið.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Þegar regla er gerð óvirk varðveitast kveikjan og aðgerðin. GET skilar núverandi gildi enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Þegar reglu er eytt varðveitast kveikjur og aðgerðir sem aðrar reglur nota enn.",
+    "Rules (Board Automation / IFTTT)": "Töflureglur (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Töflureglur (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Safn",

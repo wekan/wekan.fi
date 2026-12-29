@@ -496,7 +496,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Goappašiid formáhtaid várás fertet leat távvala lahttu ja dus ferte leat beassan mieldussii. Seamma vulosviežžama rádji gusto.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Sádde gova njuolga dahje JSON-hámis. WeKan bidjá dan távvala duogážin.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Sádde stuora fiillaid dáhtarávnnin REST bokte nugo api.py. DDP sádde olles fiilla ovttain base64-dieđuin.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Jatkit vulosviežžama dahje njuiket eará sadjái videos sádde Range-bivdaga távvala mielddusa liŋkii."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Jatkit vulosviežžama dahje njuiket eará sadjái videos sádde Range-bivdaga távvala mielddusa liŋkii.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT ođasmahttá addojuvvon giettáid. Jos lasihat activityType, de guđđojuvvon buohtastahttingiettit ožžot molsašupmemearkka standárdan.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Go válddát njuolggadusa eret anus, dan álggahahtti ja doaibma báhciba. GET máhcaha enabled dálá árvvu.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Go sihkut njuolggadusa, de báhcet álggahahttit ja doaimmat maid eará njuolggadusat ain geavahit.",
+    "Rules (Board Automation / IFTTT)": "Távvala njuolggadusat (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Távvala njuolggadusat (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Čoakkáldat",

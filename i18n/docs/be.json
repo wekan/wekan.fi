@@ -496,7 +496,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Для абодвух фарматаў трэба быць удзельнікам дошкі і мець доступ да ўкладання. Ліміт спампоўвання аднолькавы.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Адпраўце выяву непасрэдна або ў фармаце JSON. WeKan зробіць яе фонам дошкі.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Вялікія файлы перадавайце патокам праз REST, як у api.py. DDP адпраўляе ўвесь файл адным паведамленнем у base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Каб працягнуць спампоўванне або перайсці да іншага месца ў відэа, адпраўце запыт Range па спасылцы на ўкладанне на дошцы."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Каб працягнуць спампоўванне або перайсці да іншага месца ў відэа, адпраўце запыт Range па спасылцы на ўкладанне на дошцы.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT абнаўляе перададзеныя палі. Калі пазначаны activityType, прапушчаныя палі супастаўлення атрымліваюць падстановачны знак.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Калі адключыць правіла, яго трыгер і дзеянне захаваюцца. GET вяртае бягучае значэнне enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Пры выдаленні правіла захоўваюцца трыгеры і дзеянні, якія яшчэ выкарыстоўваюць іншыя правілы.",
+    "Rules (Board Automation / IFTTT)": "Правілы дошкі (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Правілы дошкі (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Калекцыя",

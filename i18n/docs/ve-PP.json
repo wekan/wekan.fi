@@ -492,7 +492,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Kumbaski formatos pidab olda laudan jäzen da sada päzund tartutadud failale. Alaladindan raja om sama.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Oigenda kuva kohthas vai JSON-modos. WeKan paneb sen laudan tagapertiks.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Siirda sured failad virdan REST:n läbi kut api.py. DDP oigendab kaiken failan ühtes base64-viestis.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Ka alaladindad jatkta vai videos toižhe sijha mända, oigenda Range-küzund laudal olijan tartutadud failan sidosele."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Ka alaladindad jatkta vai videos toižhe sijha mända, oigenda Range-küzund laudal olijan tartutadud failan sidosele.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT udištab andtud kendad. Ku ližad activityType, andmata jänuded verdandkendad sadase oletusen sijaižmärgan.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Ku otad sändon poiš käytandaspäi, sen kävutai da tegond jädas. GET andab enabled-kendan nügüžen arvoličusen.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Ku hävitad sändon, toižiden sändoiden kävutadud kävutajad da tegondad jädas.",
+    "Rules (Board Automation / IFTTT)": "Laudan pravilad (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Laudan pravilad (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

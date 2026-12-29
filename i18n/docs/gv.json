@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Son y daa chummey shegin dhyt ve dty oltey jeh’n voayrd as entreilys y ve ayd dys y choadan cochianglt. Ta’n un chagliagh laadey neose ayn.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Cur yn jalloo dy jeeragh ny myr JSON. Ta WeKan dy hoiaghey eh myr cooylrey y voayrd.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Son coadanyn mooarey, stroo ny fysseree trooid REST myr ta api.py jannoo. Ta DDP cur yn coadan slane ayns un haghteraght base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Dy hannaghtyn lesh laadey neose ny lheim gys boayl elley ayns feeshan, cur yeearree Range gys kiangley y choadan cochianglt er y voayrd."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Dy hannaghtyn lesh laadey neose ny lheim gys boayl elley ayns feeshan, cur yeearree Range gys kiangley y choadan cochianglt er y voayrd.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "Ta PUT jannoo ny magheryn currit seose noa. My t’ou cur activityType stiagh, ta ny magheryn cosoylagh faagit magh geddyn yn cowrey feie er yn aght cadjin.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Tra t’ou cur reill ass obbyr, ta’n greesaghey as y jantys echey er nyn vreayll. Ta GET cur er ash y leagh t’ec enabled nish.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Tra t’ou doll magh reill, ta ny greesaghtyn as ny jantyssyn ta reillyn elley foast gymmydey er nyn vreayll.",
+    "Rules (Board Automation / IFTTT)": "Reillyn boayrd (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Reillyn boayrd (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Chaglym",

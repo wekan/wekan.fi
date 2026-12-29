@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Utraque forma postulat ut sis sodalis tabulae et aditum ad adiunctum habeas. Idem modus deponendi valet.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Imaginem recta vel forma JSON mitte. WeKan eam pro fundo tabulae ponit.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Fasciculos magnos per REST continuo fluxu transfer, sicut api.py facit. DDP totum fasciculum uno nuntio in base64 mittit.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Ut depositionem repetas vel ad alium locum pelliculae transeas, mitte petitionem Range ad nexum adiuncti in tabula."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Ut depositionem repetas vel ad alium locum pelliculae transeas, mitte petitionem Range ad nexum adiuncti in tabula.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT campos datos renovat. Si activityType includis, campi comparationis omissi signum universale accipiunt.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Regula inactiva facta, causa et actio eius servantur. GET valorem praesentem campi enabled reddit.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Regula deleta, causae et actiones quibus aliae regulae adhuc utuntur servantur.",
+    "Rules (Board Automation / IFTTT)": "Regulae tabulae (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Regulae tabulae (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

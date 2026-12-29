@@ -1271,7 +1271,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Kummassakin muodossa lataaminen edellyttää taulun jäsenyyttä ja pääsyä liitetiedostoon. Molempiin sovelletaan samaa latausrajaa.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Lähetä kuva suoraan tai JSON-muodossa. WeKan asettaa sen taulun taustakuvaksi.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Siirrä suuret tiedostot suoratoistona REST-rajapinnan kautta kuten api.py. DDP lähettää koko tiedoston yhtenä base64-koodattuna viestinä.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Jos haluat jatkaa keskeytynyttä latausta tai siirtyä videossa toiseen kohtaan, lähetä Range-pyyntö taulun liitetiedostolinkin osoitteeseen."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Jos haluat jatkaa keskeytynyttä latausta tai siirtyä videossa toiseen kohtaan, lähetä Range-pyyntö taulun liitetiedostolinkin osoitteeseen.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT päivittää annetut kentät. Jos annat activityType-kentän, puuttuvat vertailukentät saavat oletusarvoksi jokerimerkin.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Kun poistat säännön käytöstä, sen liipaisin ja toiminto säilyvät. GET palauttaa enabled-kentän nykyisen arvon.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Kun poistat säännön, muiden sääntöjen käyttämät liipaisimet ja toiminnot säilyvät.",
+    "Rules (Board Automation / IFTTT)": "Taulusäännöt (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Taulusäännöt (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kokoelma",

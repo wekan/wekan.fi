@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Para os dous formatos debes ser membro do taboleiro e ter acceso ao anexo. Aplícase o mesmo límite de descarga.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Envía a imaxe directamente ou en JSON. WeKan establécea como fondo do taboleiro.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Para ficheiros grandes, transfire os datos en fluxo por REST como fai api.py. DDP envía o ficheiro enteiro nunha soa mensaxe en base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Para retomar unha descarga ou saltar a outro punto dun vídeo, envía unha solicitude Range á ligazón do anexo no taboleiro."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Para retomar unha descarga ou saltar a outro punto dun vídeo, envía unha solicitude Range á ligazón do anexo no taboleiro.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT actualiza os campos indicados. Se inclúes activityType, os campos de coincidencia omitidos reciben o comodín por defecto.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Ao desactivar unha regra consérvanse o disparador e a acción. GET devolve o valor actual de enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Ao eliminar unha regra consérvanse os disparadores e as accións que aínda usan outras regras.",
+    "Rules (Board Automation / IFTTT)": "Regras do taboleiro (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Regras do taboleiro (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

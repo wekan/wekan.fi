@@ -494,7 +494,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Béid Formater verlaangen eng Memberschaft um Tableau an Zougrëff op den Unhang. Et gëllt déi selwecht Limit fir d’Eroflueden.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Schéckt d’Bild direkt oder als JSON. WeKan setzt et als Hannergrond vum Tableau.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Iwwerdrot grouss Fichieren als Datestroum iwwer REST wéi api.py. DDP schéckt de ganze Fichier an engem eenzege base64-Message.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Fir d’Eroflueden nees opzehuelen oder an engem Video ze sprangen, schéckt eng Range-Ufro un de Link vum Unhang um Tableau."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Fir d’Eroflueden nees opzehuelen oder an engem Video ze sprangen, schéckt eng Range-Ufro un de Link vum Unhang um Tableau.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT aktualiséiert déi uginn Felder. Wann Dir activityType ugitt, kréien déi ausgeloosse Vergläichsfelder automatesch de Platzhalter.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Wann Dir eng Reegel deaktivéiert, bleiwen hiren Ausléiser an hir Aktioun erhalen. GET gëtt den aktuelle Wäert vun enabled zeréck.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Wann Dir eng Reegel läscht, bleiwen Ausléiser an Aktiounen, déi aner Reegelen nach benotzen, erhalen.",
+    "Rules (Board Automation / IFTTT)": "Tafel-Regelen (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Tafel-Regelen (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Pi tutti dui li furmati hai a èssiri mèmmiru dâ lavagna e aviri accessu a l’alligatu. Vali lu stissu lìmiti di scarricamentu.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Manna la mmàggini dirittamenti o ’n JSON. WeKan la metti comu sfunnu dâ lavagna.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pi schedari granni, trasferisci li dati ’n flussu cu REST comu fa api.py. DDP manna tuttu lu schedariu nta un sulu missaggiu ’n base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pi ripigghiari nu scarricamentu o satari a n’autru puntu di nu vìdiu, manna na dumanna Range ô culligamentu di l’alligatu supra la lavagna."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pi ripigghiari nu scarricamentu o satari a n’autru puntu di nu vìdiu, manna na dumanna Range ô culligamentu di l’alligatu supra la lavagna.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT attualizza li campi indicati. Si metti activityType, li campi di cunfruntu lassati fora pìgghianu di sò lu caràttiri jolly.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Si disattivi na règula, rèstanu lu so attivaturi e la so azzioni. GET torna lu valuri attuali di enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Quannu cancèlli na règula, rèstanu l’attivatura e l’azzioni ca àutri règuli ùsanu ancora.",
+    "Rules (Board Automation / IFTTT)": "Regoli dâ tàvula (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Regoli dâ tàvula (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullizzioni",

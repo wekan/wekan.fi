@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Par tuti e do i formati te ghè da èsar menbro de ła lavagna e aver aceso a l’alegà. Vałe el steso lìmite de descargamento.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Manda ła imàjine direto o in JSON. WeKan ła mete cofà sfondo de ła lavagna.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Par i file grandi, trasferisi i dati in fluso via REST cofà che fa api.py. DDP manda tuto el file inte un mesajo soło in base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Par riprender un descargamento o saltar a n’altro ponto de un video, manda na richiesta Range al cołegamento de l’alegà so ła lavagna."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Par riprender un descargamento o saltar a n’altro ponto de un video, manda na richiesta Range al cołegamento de l’alegà so ła lavagna.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT ajorna i canpi indicài. Se te meti activityType, i canpi de confronto łasài fora ciapa in automàtego el caràtere joły.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Se te dezativi na règoła, resta el so ativador e ła so asion. GET torna el vałor atuałe de enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Co te scansełi na règoła, resta i ativadori e łe asion che łe altre règołe dòpara ncora.",
+    "Rules (Board Automation / IFTTT)": "Regołe del quadro (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Regołe del quadro (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cołesion",

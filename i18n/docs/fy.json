@@ -490,7 +490,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Foar beide formaten moatst lid wêze fan it boerd en tagong ta de bylage hawwe. Deselde ynlaadlimyt jildt.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Stjoer de ôfbylding streekrjocht of as JSON. WeKan stelt dy yn as eftergrûn fan it boerd.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Ferstjoer grutte bestannen as gegevensstream fia REST lykas api.py. DDP ferstjoert it hiele bestân yn ien base64-berjocht.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Stjoer in Range-fersyk nei de keppeling fan de bylage op it boerd om it ynladen te ferfetsjen of nei in oar plak yn in fideo te springen."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Stjoer in Range-fersyk nei de keppeling fan de bylage op it boerd om it ynladen te ferfetsjen of nei in oar plak yn in fideo te springen.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT wurket de opjûne fjilden by. As jo activityType opnimme, krije weilitten ferlikingsfjilden standert it jokerteken.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "By it útskeakeljen fan in regel bliuwe de oanlieding en de aksje bewarre. GET jout de aktuele wearde fan enabled werom.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "By it wiskjen fan in regel bliuwe oanliedingen en aksjes dy’t oare regels noch brûke bewarre.",
+    "Rules (Board Automation / IFTTT)": "Board regels (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Board regels (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

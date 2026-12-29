@@ -496,7 +496,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Ti amândoauă formatili lipseaște s’hii membru di tablă și s’ai acces la atașament. Limita di discărcari easti idyea.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Trimeati icona deadreptu ică tu JSON. WeKan u baga ca fundal di tablă.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Ti fișiere mari, mută datili tu flux prin REST cumu fațe api.py. DDP trimeati tut fișierlu tu un singur mesaj tu base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Ti s’ariapeț discărcarea ică s’sari la altu loc tu un video, trimeati ună țeariri Range la ligătura a atașamentului di pi tablă."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Ti s’ariapeț discărcarea ică s’sari la altu loc tu un video, trimeati ună țeariri Range la ligătura a atașamentului di pi tablă.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT aduțe la dzuă câmpurli dati. Di bagi activityType, câmpurli di potriviri lăsati nafoară l’iau automat semnulu universal.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Cându oprești ună regulă, s’țânu pornitorlu și acțiunea a ljei. GET toarnă valoarea di tora a câmpului enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Cându șterdzi ună regulă, s’țânu pornitorlji și acțiunili cari alte reguli li ufilisescu ninca.",
+    "Rules (Board Automation / IFTTT)": "Reguli a tabelãlji (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Reguli a tabelãlji (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

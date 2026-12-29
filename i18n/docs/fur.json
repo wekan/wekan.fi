@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Par ducj i doi formâts tu âs di jessi membri de taule e vê acès ae zonte. Al vâl il stes limit di discjariament.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Mande la imagjin in maniere direte o in JSON. WeKan le met tant che fonts de taule.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pai file granc trasferìs i dâts in flus vie REST come che al fâs api.py. DDP al mande dut il file intun unic messaç in base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Par tornâ a tacâ un discjariament o lâ a un altri pont di un video, mande une richieste Range al leam de zonte su la taule."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Par tornâ a tacâ un discjariament o lâ a un altri pont di un video, mande une richieste Range al leam de zonte su la taule.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT al inzorne i cjamps furnîts. Se tu includis activityType, i cjamps di confront ometûts a cjapin par difiet il caratar mat.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Se tu disativis une regule, si conservin il so ativadôr e la sô azion. GET al torne il valôr atuâl di enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Se tu eliminis une regule, si conservin i ativadôrs e lis azions che altris regulis a doprin ancjemò.",
+    "Rules (Board Automation / IFTTT)": "Regole de taule (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Regole de taule (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

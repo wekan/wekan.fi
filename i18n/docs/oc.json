@@ -494,7 +494,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Pels dos formats cal èsser membre del tablèu e aver accès a la pèça junta. Lo meteis limit de telecargament s’aplica.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Mandatz l’imatge dirèctament o en JSON. WeKan lo definís coma fons del tablèu.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pels fichièrs voluminoses, transferissètz las donadas en flux per REST coma o fa api.py. DDP manda tot lo fichièr dins un sol messatge en base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per tornar prene un telecargament o anar a un autre moment d’una vidèo, mandatz una requèsta Range al ligam de la pèça junta sul tablèu."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per tornar prene un telecargament o anar a un autre moment d’una vidèo, mandatz una requèsta Range al ligam de la pèça junta sul tablèu.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT met a jorn los camps provesits. Se precisatz activityType, los camps de correspondéncia omeses recebon lo caractèr generic per defaut.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "La desactivacion d’una règla consèrva son desenclavador e son accion. GET torna la valor actuala de enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "La supression d’una règla consèrva los desenclavadors e las accions qu’utilizan encara d’autras règlas.",
+    "Rules (Board Automation / IFTTT)": "Reglas del tablèu (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Reglas del tablèu (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colleccion",

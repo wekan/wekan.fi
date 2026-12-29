@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Pro totu e duos sos formatos depes èssere membru de su pannellu e tènnere atzessu a s’allegadu. Balet sa matessi lìmite de iscarrigamentu.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Imbia s’immàgine deretamente o in JSON. WeKan la ponet comente fundu de su pannellu.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pro documentos mannos, trasferi sos datos in flussu cun REST comente faghet api.py. DDP imbiat su documentu intreu in unu messàgiu ebbia in base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pro sighire un’iscàrriga o brincare a un’àteru puntu de unu vìdeu, imbia una rechesta Range a su ligòngiu de s’allegadu in su pannellu."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pro sighire un’iscàrriga o brincare a un’àteru puntu de unu vìdeu, imbia una rechesta Range a su ligòngiu de s’allegadu in su pannellu.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT agiornat sos campos indicados. Si incluis activityType, sos campos de cunfrontu omìtidos retzint su caràtere universale predefinidu.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Si disativas una règula, s’ativadore e s’atzione sua abarrant. GET torrat su valore atuale de enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Si cantzellas una règula, abarrant sos ativadores e sas atziones chi àteras règulas impreant ancora.",
+    "Rules (Board Automation / IFTTT)": "Règulas de sa tàula (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Règulas de sa tàula (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colletzione",

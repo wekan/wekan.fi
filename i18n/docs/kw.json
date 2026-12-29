@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Rag an dhew furvas res yw dhis bos esel a’n bord ha kavos hedhas dhe’n stag. An unn fin iskarga a dal.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Danvon an imaj yn ewn po avel JSON. WeKan a worr hi avel kilva an bord.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Rag restrennow bras, frosya data dre REST kepar del wra api.py. DDP a dhanvon an restren dien yn unn gemennadhel base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Rag pesya gans iskarga po lamma dhe le aral yn gwydhyow, danvon govyn Range dhe gevren an stag war an bord."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Rag pesya gans iskarga po lamma dhe le aral yn gwydhyow, danvon govyn Range dhe gevren an stag war an bord.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT a nowedh an parkow res. Mars eus activityType ynno, an parkow kehevelheans gesys yn-mes a gemmer an arwodh gwyls dre dhefow.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Pan wre’ta dialosegi rewlen, y fydh gwithys hy dallether ha’y gwrians. GET a dhaskor talvosogeth lemmyn enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Pan wre’ta dilea rewlen, y fydh gwithys dallethoryon ha gwriansow devnydhys hwath gans rewlennow erel.",
+    "Rules (Board Automation / IFTTT)": "Reulayow estyllen (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Reulayow estyllen (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",

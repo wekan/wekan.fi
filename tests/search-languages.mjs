@@ -1342,6 +1342,32 @@ try {
           check(value, localized, name, url);
         }
       }
+      const rulesGuide = '/docs/API/Rules/';
+      const ruleText = translator(dictionary, rulesGuide);
+      const rulesIndex = '/docs/API/REST-API/';
+      const ruleLink = translator(dictionary, rulesIndex);
+      for (const key of ['r-board-rules', 'r-view-rule', 'r-add-rule', 'r-edit-rule', 'r-delete-rule']) {
+        const source = english[key];
+        const value = ruleText(source);
+        assert.ok(value && value !== source, name + ' ' + source);
+        assert.equal(ruleLink(source), value, name + ' ' + source);
+        for (const url of [rulesGuide, rulesIndex]) {
+          check(source, localized, name, url);
+          check(value, localized, name, url);
+        }
+      }
+      for (const [source, tokens] of [
+        [english['wekan-fi-text-f488db4f84b8e1969608'], ['PUT', 'activityType']],
+        [english['wekan-fi-text-f9bcf32f00cfbd646081'], ['GET', 'enabled']],
+        [english['wekan-fi-text-e26c01dcbff15fbaeb88'], []],
+        [english['wekan-fi-text-6375f0aa0caa703f3cab'], ['IFTTT', 'REST API']],
+        [english['r-toggle-rule-enabled'], []],
+      ]) {
+        const value = ruleText(source);
+        assert.ok(value && tokens.every(token => value.includes(token)), name + ' ' + source);
+        check(source, localized, name, rulesGuide);
+        check(value, localized, name, rulesGuide);
+      }
       const attachmentGuide = '/docs/API/Attachments/';
       const fileLabel = translator(dictionary, attachmentGuide);
       const fileIndex = '/docs/API/REST-API/';

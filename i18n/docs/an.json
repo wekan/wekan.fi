@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Pa os dos formatos has d’estar miembro d’o tablero y tener acceso a l’adchunto. O limite de descarga ye o mesmo.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Ninvia a imachen dreitament u en JSON. WeKan la mete de fondo d’o tablero.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pa fichers grans, transfiere os datos en fluxo por REST como fa api.py. DDP ninvia tot o fichero en un mensache base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pa reprener una descarga u blincar a unatro punto d’un video, ninvia una demanda Range a o vinclo de l’adchunto en o tablero."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pa reprener una descarga u blincar a unatro punto d’un video, ninvia una demanda Range a o vinclo de l’adchunto en o tablero.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT actualiza os campos indicatos. Si incluyes activityType, os campos de coincidencia omesos prenen por defecto o comodín.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Al desactivar una regla se conservan o disparador y l’acción. GET torna a valor actual de enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Al borrar una regla se conservan os disparadors y as accions que atras reglas encara usan.",
+    "Rules (Board Automation / IFTTT)": "Reglas d'o tablero (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Reglas d'o tablero (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

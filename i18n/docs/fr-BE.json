@@ -630,7 +630,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Les deux formats exigent d’être membre du tableau et d’avoir accès à la pièce jointe. La même limite de téléchargement s’applique.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Envoyez l’image directement ou au format JSON. WeKan la définit comme arrière-plan du tableau.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pour les fichiers volumineux, transférez les données en flux via REST comme le fait api.py. DDP envoie le fichier entier dans un seul message en base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pour reprendre un téléchargement ou accéder à un passage d’une vidéo, envoyez une requête Range à l’adresse de la pièce jointe sur le tableau."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pour reprendre un téléchargement ou accéder à un passage d’une vidéo, envoyez une requête Range à l’adresse de la pièce jointe sur le tableau.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT met à jour les champs fournis. Si vous indiquez activityType, les champs de correspondance omis prennent par défaut le caractère générique.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "La désactivation d’une règle conserve son déclencheur et son action. GET renvoie la valeur actuelle de enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "La suppression d’une règle conserve les déclencheurs et les actions encore utilisés par d’autres règles.",
+    "Rules (Board Automation / IFTTT)": "Règles du tableau (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Règles du tableau (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collection de données",

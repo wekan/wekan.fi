@@ -496,7 +496,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Mindkét formátumhoz táblatagság és a melléklethez való hozzáférés szükséges. A letöltési korlát azonos.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Küldje el a képet közvetlenül vagy JSON-formátumban. A WeKan beállítja a tábla háttereként.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Nagy fájlokat az api.py mintájára REST-en keresztül, adatfolyamként továbbítson. A DDP a teljes fájlt egyetlen base64-kódolású üzenetben küldi el.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "A letöltés folytatásához vagy a videóban való ugráshoz küldjön Range kérést a melléklet táblán lévő hivatkozására."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "A letöltés folytatásához vagy a videóban való ugráshoz küldjön Range kérést a melléklet táblán lévő hivatkozására.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "A PUT frissíti a megadott mezőket. Az activityType megadásakor a kihagyott egyeztetési mezők alapértelmezés szerint helyettesítő karaktert kapnak.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "A szabály letiltásakor az indító esemény és a művelet megmarad. A GET az enabled mező aktuális értékét adja vissza.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "A szabály törlésekor a más szabályok által még használt indító események és műveletek megmaradnak.",
+    "Rules (Board Automation / IFTTT)": "Tábla szabályok (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Tábla szabályok (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

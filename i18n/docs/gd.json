@@ -495,7 +495,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Feumaidh tu a bhith nad bhall den bhòrd agus cothrom fhaighinn air a’ cheanglachan airson an dà fhòrmat. Tha an aon chrìoch air luchdadh a-nuas.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Cuir an dealbh gu dìreach no mar JSON. Suidhichidh WeKan e mar chùlaibh a’ bhùird.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Airson faidhlichean mòra, sruthaich an dàta le REST mar a nì api.py. Cuiridh DDP am faidhle slàn ann an aon teachdaireachd base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Gus leantainn air luchdadh a-nuas no leum gu àite eile ann am video, cuir iarrtas Range gu ceangal a’ cheanglachain air a’ bhòrd."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Gus leantainn air luchdadh a-nuas no leum gu àite eile ann am video, cuir iarrtas Range gu ceangal a’ cheanglachain air a’ bhòrd.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "Ùraichidh PUT na raointean a thug thu seachad. Ma bheir thu a-steach activityType, gheibh raointean maidsidh a chaidh fhàgail às an saorag a ghnàth.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Nuair a chuireas tu riaghailt à comas, cumaidh i a trigear agus a gnìomh. Tillidh GET luach làithreach enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Nuair a sguabas tu riaghailt às, thèid na trigearean agus na gnìomhan a chleachdas riaghailtean eile fhathast a chumail.",
+    "Rules (Board Automation / IFTTT)": "Riaghailtean bùird (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Riaghailtean bùird (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cruinneachadh",

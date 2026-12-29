@@ -492,7 +492,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Dlô òbù fòrmátów mùszisz bëc człãkã tôflë ë miec przistãp do przëdôwka. Grańca zladënkù je takô samô.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Wëslë òbrôzk prosto abò w JSON. WeKan ùstawi gò jakno spòdlé tôflë.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Dlô wiôldżich lopków przesélôj pòdôwczi strëgą przez REST jak api.py. DDP wësyłô całi lopk w jedny wiadłoscë base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Żebë wznowic zladënk abò przeńc do jinszégò placu w filmie, wëslë żądanié Range na lënk przëdôwka na tôfli."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Żebë wznowic zladënk abò przeńc do jinszégò placu w filmie, wëslë żądanié Range na lënk przëdôwka na tôfli.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT òdswiéżô pòdóné pòla. Czej pòdôsz activityType, òpùszczoné pòla dopasowaniô dostóną zastãpczi znak.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Wëłączenié reglë òstôwiô ji wëzwòlôcz ë akcëjã. GET zwracô terôczasną wôrtnotã enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Przë rëmniãcym reglë òstôwają wëzwòlôcze ë akcëje, jaczich jesz ùżiwają jinszé regle.",
+    "Rules (Board Automation / IFTTT)": "Reguły tôblëcë (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Reguły tôblëcë (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kòlekcjô",

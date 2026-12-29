@@ -496,7 +496,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Икĕ формат валли те хăма членĕ пулмалла тата файл патне кĕме ирĕк пулмалла. Туртса илес чикĕ пĕр пек.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Ӳкерчĕке тӳрех е JSON форматĕпе ярăр. WeKan ăна хăма фонĕ тăвать.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Пысăк файлсене api.py пек REST урлă юхăмпа куçарăр. DDP файла пĕтĕмĕшпе пĕр base64 пĕлтерӳре ярать.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Туртса илме малалла тăсма е видеори ытти вырăна куçма хăмари çыпăнтарнă файл каççине Range ыйту ярăр."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Туртса илме малалла тăсма е видеори ытти вырăна куçма хăмари çыпăнтарнă файл каççине Range ыйту ярăр.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT кăтартнă уйсене çĕнетет. activityType кĕртсен танлаштару уйĕсенче сиктерсе хăварнă вырăна улăштару палли лартать.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Правилăна сӳнтерсен унăн триггерĕ тата ĕçĕ упранса юлаççĕ. GET enabled хальхи пĕлтерĕшне тавăрать.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Правилăна катăртса пăрахсан ытти правилăсем усă куракан триггерсемпе ĕçсем упранса юлаççĕ.",
+    "Rules (Board Automation / IFTTT)": "Хӑма правилӑсем (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Хӑма правилӑсем (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекци",

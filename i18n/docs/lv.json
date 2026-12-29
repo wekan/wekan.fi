@@ -496,7 +496,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Abiem formātiem jābūt tāfeles dalībniekam ar piekļuvi pielikumam. Abiem ir vienāds lejupielādes ierobežojums.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Nosūtiet attēlu tieši vai JSON formātā. WeKan iestata to kā tāfeles fonu.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Lielus failus straumējiet ar REST, kā to dara api.py. DDP nosūta visu failu vienā base64 ziņojumā.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Lai atsāktu lejupielādi vai pārietu uz citu vietu videoklipā, nosūtiet Range pieprasījumu uz tāfeles pielikuma saites adresi."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Lai atsāktu lejupielādi vai pārietu uz citu vietu videoklipā, nosūtiet Range pieprasījumu uz tāfeles pielikuma saites adresi.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT atjaunina norādītos laukus. Ja iekļaujat activityType, izlaistie atbilstības lauki pēc noklusējuma saņem aizstājējzīmi.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Atspējojot kārtulu, tās trigeris un darbība saglabājas. GET atgriež pašreizējo enabled vērtību.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Dzēšot kārtulu, saglabājas trigeri un darbības, ko vēl izmanto citas kārtulas.",
+    "Rules (Board Automation / IFTTT)": "Dēļa nosacījumi (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Dēļa nosacījumi (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

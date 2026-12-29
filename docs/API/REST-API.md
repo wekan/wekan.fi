@@ -72,11 +72,11 @@ When calling a production Wekan server, ensure it is running via HTTPS and has a
 
 | HTTP Method | URL | Description |
 | :--- | :--- | :--- |
-| `GET` | `/api/boards/:boardId/rules` | [List all automation rules of a board.](Rules.md#list-rules) |
-| `GET` | `/api/boards/:boardId/rules/:ruleId` | [Get one rule with its trigger and action.](Rules.md#get-one-rule) |
-| `POST` | `/api/boards/:boardId/rules` | [Add an automation rule, e.g. add/remove a member when a card is moved to/from a list (#2674).](Rules.md#add-a-rule) |
-| `PUT` | `/api/boards/:boardId/rules/:ruleId` | [Edit a rule's title, trigger and/or action.](Rules.md#edit-a-rule) |
-| `DELETE` | `/api/boards/:boardId/rules/:ruleId` | [Remove a rule and its trigger and action.](Rules.md#delete-a-rule) |
+| `GET` | `/api/boards/:boardId/rules` | [Board rules](Rules.md#list-rules) |
+| `GET` | `/api/boards/:boardId/rules/:ruleId` | [View rule](Rules.md#get-one-rule) |
+| `POST` | `/api/boards/:boardId/rules` | [Add rule](Rules.md#add-a-rule) |
+| `PUT` | `/api/boards/:boardId/rules/:ruleId` | [Edit rule](Rules.md#edit-a-rule) |
+| `DELETE` | `/api/boards/:boardId/rules/:ruleId` | [Delete rule](Rules.md#delete-a-rule) |
 
 ### Board Domain Sharing
 

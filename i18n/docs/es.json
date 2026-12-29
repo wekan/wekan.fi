@@ -630,7 +630,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Ambos formatos requieren ser miembro del tablero y tener acceso al archivo adjunto. Se aplica el mismo límite de descarga.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Envía la imagen directamente o en formato JSON. WeKan la establece como fondo del tablero.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Para archivos grandes, transmite los datos en flujo por REST como hace api.py. DDP envía todo el archivo en un solo mensaje en base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Para reanudar una descarga o saltar a otro punto de un vídeo, envía una solicitud Range al enlace del archivo adjunto en el tablero."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Para reanudar una descarga o saltar a otro punto de un vídeo, envía una solicitud Range al enlace del archivo adjunto en el tablero.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT actualiza los campos indicados. Si incluyes activityType, los campos de coincidencia omitidos reciben el comodín de forma predeterminada.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Al desactivar una regla se conservan su disparador y su acción. GET devuelve el valor actual de enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Al eliminar una regla se conservan los disparadores y las acciones que aún usan otras reglas.",
+    "Rules (Board Automation / IFTTT)": "Reglas del tablero (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Reglas del tablero (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

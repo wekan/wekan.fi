@@ -492,7 +492,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Per tramedoi i formac mësses ester mëmber dla tabela y avëi azes al alegat. L vel l medemo limit de descariament.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Manda la ustla diretamënter o te JSON. WeKan la mëtt sciche sfond dla tabela.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Per i files granc trasferësc i dac te n flus tres REST coche fej api.py. DDP manda dut l file te n suel messaje base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per cuntinué a descarië o sauté a n auter pont de n video, manda na dumanda Range al liam dl alegat sun la tabela."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per cuntinué a descarië o sauté a n auter pont de n video, manda na dumanda Range al liam dl alegat sun la tabela.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT ajornëa i cians indicai. Sce te mëtes ite activityType, i cians de cunfront lascià ora ciafa per defaut l carater jolly.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Canche te destiveies na regola resta l ativadëur y l’azion. GET dà de reviers l valëur atual de enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Canche te scanceleies na regola resta i ativadëures y les azions che d’autra regoles dopra mo.",
+    "Rules (Board Automation / IFTTT)": "Regules dla tofl (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Regules dla tofl (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

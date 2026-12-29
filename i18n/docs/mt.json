@@ -494,7 +494,12 @@
     "Both formats require board membership and access to the attachment. The same download limit applies.": "Għaż-żewġ formati trid tkun membru tal-bord u jkollok aċċess għall-hemża. Japplika l-istess limitu għat-tniżżil.",
     "Send the image directly or as JSON. WeKan sets it as the board background.": "Ibgħat l-immaġni direttament jew bħala JSON. WeKan jużaha bħala l-isfond tal-bord.",
     "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Għal fajls kbar, ittrasferixxi d-data bħala fluss fuq REST bħal api.py. DDP jibgħat il-fajl kollu f’messaġġ wieħed base64.",
-    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Biex tkompli tniżżil jew taqbeż għal punt ieħor f’filmat, ibgħat talba Range lill-indirizz tal-ħolqa tal-hemża fuq il-bord."
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Biex tkompli tniżżil jew taqbeż għal punt ieħor f’filmat, ibgħat talba Range lill-indirizz tal-ħolqa tal-hemża fuq il-bord.",
+    "PUT updates the supplied fields. If you include activityType, omitted matching fields default to the wildcard.": "PUT jaġġorna l-oqsma mogħtija. Jekk tinkludi activityType, l-oqsma tat-tqabbil li tħalli barra jingħataw il-karattru ġeneriku awtomatikament.",
+    "Disabling a rule keeps its trigger and action. GET returns the current enabled value.": "Meta tiddiżattiva regola, jinżammu l-grillu u l-azzjoni tagħha. GET jirritorna l-valur attwali ta’ enabled.",
+    "Deleting a rule keeps triggers and actions that other rules still use.": "Meta tħassar regola, jinżammu l-grilli u l-azzjonijiet li għadhom jużaw regoli oħra.",
+    "Rules (Board Automation / IFTTT)": "Regoli tal-bord (IFTTT)",
+    "Rules (Board Automation / IFTTT) REST API": "Regoli tal-bord (IFTTT) · REST API"
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",
