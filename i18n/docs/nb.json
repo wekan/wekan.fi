@@ -150,7 +150,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Legg til denne parameteren i nettadressen for å eksportere bare de valgte tavlene.",
     "File contents": "Filinnhold",
     "Choose what to include, then under": "Velg hva som skal tas med, og deretter under",
-    ". The board downloads as": ". Tavlen lastes ned som"
+    ". The board downloads as": ". Tavlen lastes ned som",
+    "You can export a board, a swimlane, a list or a single card.": "Du kan eksportere en tavle, en svømmebane, en liste eller ett enkelt kort.",
+    "This format is available only for whole boards.": "Dette formatet er bare tilgjengelig for hele tavler.",
+    "Unit test for exporting and reimporting a board": "Enhetstest for eksport og ny import av en tavle"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Velg",

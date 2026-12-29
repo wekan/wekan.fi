@@ -71,9 +71,11 @@ From a script:
 python3 api.py importboardsfrom taskwarrior FILE_OR_DIR ...
 ```
 
-Each argument is a file, a directory of files, or a `.zip` file.
+The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
+
+You can export a board, a swimlane, a list or a single card.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Choose what to include, then under **JSON** choose **Taskwarrior**. The
@@ -86,9 +88,6 @@ Each argument is a file, a directory of files, or a `.zip` file.
 
    Taskwarrior identifies tasks by their UUID, so importing the same export
    again updates those tasks instead of adding new ones.
-
-The Taskwarrior entry is offered for a whole board only, not for a swimlane or
-a list.
 
 ### How to export all boards at once
 
@@ -294,8 +293,8 @@ completed is written as `pending`.
 - `models/lib/taskwarriorFormat.js` reads and writes the JSON.
   `models/import.js` sends the text to the parser, and
   `models/kanboardCreator.js` creates the board and its dependencies.
-- `tests/taskwarrior.test.cjs` is the unit test of the round trip.
-  `tests/importLossReport.test.cjs` covers the loss report.
+- **Unit test for exporting and reimporting a board** → `tests/taskwarrior.test.cjs`
+- **The loss report** → `tests/importLossReport.test.cjs`
 - The Playwright cases are in
   `tests/playwright/specs/import-export-format-audit.e2e.js`: "Taskwarrior:
   tasks import with their list, labels, dates, annotations and dependencies",

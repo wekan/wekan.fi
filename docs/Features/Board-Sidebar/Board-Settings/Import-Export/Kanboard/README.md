@@ -220,6 +220,8 @@ A task may name its column, swimlane and category by `column_id`,
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include:**, tick the parts to export.
 3. Under **JSON**, choose **Kanboard**. The board downloads as a `.json` file.

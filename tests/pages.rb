@@ -59,6 +59,12 @@ end
 
 # Keep query parameters and example routes intact when translating their descriptions.
 formats = "_site/docs/Features/Board-Sidebar/Board-Settings/Import-Export"
+# Only the command's ZIP suffix should use the translated plural ending.
+%w[Kanri Leo Markdown Nullboard OPML Obsidian-Kanban Org-mode Tasks-org Taskwarrior Todo-txt].each do |tool|
+  article = Nokogiri::HTML5(File.read("#{formats}/#{tool}/index.html")).at_css("article.documentation")
+  endings = article.xpath('.//text()[normalize-space(.)="files."]')
+  abort "Ambiguous archive wording in #{tool}" unless endings.size == 1 && endings.first.previous_sibling&.text == ".zip"
+end
 %w[ClickUp Focalboard Kanri Leo Linear Markdown MeisterTask Microsoft-Planner Notion
    Nullboard OPML Obsidian-Kanban Org-mode Pivotal-Tracker Quire Redmine Super-Productivity
    Tasks-org Taskwarrior TickTick Todo-txt Todoist monday-com].each do |tool|

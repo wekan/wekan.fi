@@ -108,7 +108,7 @@ From a script:
 python3 api.py importboardsfrom tasksorg FILE_OR_DIR ...
 ```
 
-Each argument can be a file, a directory of files, or a `.zip` file.
+The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
 

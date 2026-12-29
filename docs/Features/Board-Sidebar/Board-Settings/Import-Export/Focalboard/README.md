@@ -111,10 +111,11 @@ The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
 
+This format is available only for whole boards.
+
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **Focalboard**. The board downloads as `<board>.jsonl`. The Focalboard export is
-   for a whole board; it is not offered for one swimlane or one list.
+   **Focalboard**. The board downloads as `<board>.jsonl`.
 3. In Focalboard, click the **gear icon** next to your profile picture and
    choose **Import archive**, then choose the `.jsonl` file (use **Select all
    files** in the file dialog if it only offers `.boardarchive` files). The

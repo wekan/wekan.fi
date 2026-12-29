@@ -150,7 +150,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Za izvoz samo odabranih ploča dodajte ovaj parametar u URL.",
     "File contents": "Sadržaj datoteke",
     "Choose what to include, then under": "Odaberite što želite uključiti, a zatim u odjeljku",
-    ". The board downloads as": ". Ploča se preuzima kao"
+    ". The board downloads as": ". Ploča se preuzima kao",
+    "You can export a board, a swimlane, a list or a single card.": "Možete izvesti ploču, traku, popis ili pojedinačnu karticu.",
+    "This format is available only for whole boards.": "Ovaj je format dostupan samo za cijele ploče.",
+    "Unit test for exporting and reimporting a board": "Jedinični test izvoza i ponovnog uvoza ploče"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "U odjeljku",

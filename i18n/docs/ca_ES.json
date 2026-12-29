@@ -147,7 +147,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Per exportar només els taulers seleccionats, afegiu aquest paràmetre a l’URL.",
     "File contents": "Contingut del fitxer",
     "Choose what to include, then under": "Trieu què voleu incloure i, a continuació, a l’apartat",
-    ". The board downloads as": ". El tauler es baixa com a"
+    ". The board downloads as": ". El tauler es baixa com a",
+    "You can export a board, a swimlane, a list or a single card.": "Podeu exportar un tauler, un carril, una llista o una sola fitxa.",
+    "This format is available only for whole boards.": "Aquest format només està disponible per a taulers sencers.",
+    "Unit test for exporting and reimporting a board": "Prova unitària d’exportació i reimportació d’un tauler"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "A l’apartat",

@@ -46,6 +46,8 @@ python3 api.py importboardsfrom evernote FILE_OR_DIR ...
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. Open the board, then **Board Settings → Export**. Choose **Evernote
    (.enex)**. The board downloads as `<board>.enex`.
 2. Import it in Evernote (**File → Import → ENEX**) or Joplin (**File →

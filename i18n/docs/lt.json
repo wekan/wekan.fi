@@ -150,7 +150,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Jei norite eksportuoti tik pasirinktas lentas, pridėkite šį parametrą prie URL.",
     "File contents": "Failo turinys",
     "Choose what to include, then under": "Pasirinkite, ką įtraukti, tada skiltyje",
-    ". The board downloads as": ". Lenta atsisiunčiama kaip"
+    ". The board downloads as": ". Lenta atsisiunčiama kaip",
+    "You can export a board, a swimlane, a list or a single card.": "Galite eksportuoti lentą, plaukimo juostą, sąrašą arba vieną kortelę.",
+    "This format is available only for whole boards.": "Šis formatas galimas tik eksportuojant visą lentą.",
+    "Unit test for exporting and reimporting a board": "Lentos eksporto ir pakartotinio importo vienetų testas"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Skiltyje",

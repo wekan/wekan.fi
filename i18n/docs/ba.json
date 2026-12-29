@@ -150,7 +150,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Һайланған таҡталарҙы ғына сығарыу өсөн URL адресына ошо параметрҙы өҫтәгеҙ.",
     "File contents": "Файлдың йөкмәткеһе",
     "Choose what to include, then under": "Нимә индерергә икәнен һайлағыҙ, шунан ошо бүлектә",
-    ". The board downloads as": ". Таҡта ошо исем менән йөкләнә"
+    ". The board downloads as": ". Таҡта ошо исем менән йөкләнә",
+    "You can export a board, a swimlane, a list or a single card.": "Таҡтаны, юлды, исемлекте йәки айырым карточканы экспортларға мөмкин.",
+    "This format is available only for whole boards.": "Был формат тотош таҡталар өсөн генә ҡулланыла.",
+    "Unit test for exporting and reimporting a board": "Таҡтаны экспортлау һәм яңынан импортлау өсөн модуль һынауы"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Бүлектә",

@@ -61,18 +61,17 @@ From a script:
 python3 api.py importboardsfrom orgmode FILE_OR_DIR ...
 ```
 
-Each argument is a file, a directory of files, or a `.zip` file.
+The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
+
+You can export a board, a swimlane, a list or a single card.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Choose what to include, then under **JSON** choose **Org mode**. The board
    downloads as `<board>.org`.
 3. Open the file in Emacs (or another Org mode app) like any other `.org`
    file.
-
-The Org mode entry is offered for a whole board only, not for a swimlane or a
-list.
 
 ### How to export all boards at once
 
@@ -300,8 +299,8 @@ or attachments.
 - `models/lib/orgModeFormat.js` reads and writes the outline.
   `models/import.js` sends the text to the parser, and
   `models/kanboardCreator.js` creates the board.
-- `tests/orgMode.test.cjs` is the unit test of the round trip.
-  `tests/importLossReport.test.cjs` covers the loss report.
+- **Unit test for exporting and reimporting a board** → `tests/orgMode.test.cjs`
+- **The loss report** → `tests/importLossReport.test.cjs`
 - The Playwright cases are in
   `tests/playwright/specs/import-export-format-audit.e2e.js`: "Org mode:
   headings import with their keyword, priority, tags, deadline, body and

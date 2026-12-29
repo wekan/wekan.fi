@@ -101,6 +101,8 @@ lists.*
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, tick the parts you want. Tick **Scrum
    settings** to write sprints and releases as iterations and milestones.

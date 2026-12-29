@@ -147,7 +147,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Сайланган такталарны гына чыгару өчен, URL адресына бу параметрны өстәгез.",
     "File contents": "Файл эчтәлеге",
     "Choose what to include, then under": "Нәрсәне кертергә икәнен сайлагыз, аннары монда:",
-    ". The board downloads as": ". Такта шушы исем белән йөкләнә:"
+    ". The board downloads as": ". Такта шушы исем белән йөкләнә:",
+    "You can export a board, a swimlane, a list or a single card.": "Такта, юл, исемлек яки аерым карточка экспортларга мөмкин.",
+    "This format is available only for whole boards.": "Бу формат тулы такталар өчен генә кулланыла.",
+    "Unit test for exporting and reimporting a board": "Тактаны экспортлау һәм яңадан импортлау өчен модуль тесты"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Монда:",

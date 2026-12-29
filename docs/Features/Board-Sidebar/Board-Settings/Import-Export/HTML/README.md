@@ -37,11 +37,12 @@ There is nothing to import: HTML has no import.
 
 ### How to export
 
+This format is available only for whole boards.
+
 1. In WeKan, open the board, and show it the way you want it in the page:
    the view, filters and collapsed lists are taken as they are on the
    screen.
-2. Open **Board Settings → Export**. The HTML entry is offered only for a
-   whole board, not for a swimlane, list or card.
+2. Open **Board Settings → Export**.
 3. Choose **HTML**. WeKan first draws every card of every list (the board
    normally draws only the cards near the screen), then builds the archive in
    the browser. In a browser that supports it, you are asked where to save

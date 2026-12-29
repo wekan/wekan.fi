@@ -65,9 +65,11 @@ From a script:
 python3 api.py importboardsfrom nullboard FILE_OR_DIR ...
 ```
 
-Each argument is a file, a directory of files, or a `.zip` file.
+The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
+
+This format is available only for whole boards.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Choose what to include, then under **JSON** choose **Nullboard**. The board
@@ -78,9 +80,6 @@ Each argument is a file, a directory of files, or a `.zip` file.
 The id of the exported board is the WeKan board's creation time, the way
 Nullboard makes its own ids, so exporting the same board again is offered in
 Nullboard as an overwrite of the earlier import.
-
-The Nullboard entry is offered for a whole board only, not for a swimlane or a
-list.
 
 ### How to export all boards at once
 
@@ -270,9 +269,9 @@ text when imported again.
 - `models/lib/nullboardFormat.js` reads and writes the board file.
   `models/import.js` sends the text to the parser, and
   `models/kanboardCreator.js` creates the board.
-- `tests/nullboardFormat.test.cjs` is the unit test of the round trip.
-  `tests/importLossReport.test.cjs` covers the loss report and
-  `tests/boardExportScope.test.cjs` the export menu entry.
+- **Unit test for exporting and reimporting a board** → `tests/nullboardFormat.test.cjs`
+- **The loss report** → `tests/importLossReport.test.cjs`
+- **Board Settings → Export** → `tests/boardExportScope.test.cjs`
 - The Playwright cases are in
   `tests/playwright/specs/import-export-format-audit.e2e.js`: "Nullboard: a
   .nbx board imports with its lists, notes and raw note", and the export menu

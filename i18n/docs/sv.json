@@ -495,7 +495,10 @@
     ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "markera delarna som ska exporteras. Formatet stöder beskrivning, etiketter och datum.",
     "To export only the selected boards, add this parameter to the URL.": "Lägg till den här parametern i webbadressen för att bara exportera de valda tavlorna.",
     "File contents": "Filinnehåll",
-    "Choose what to include, then under": "Välj vad som ska ingå och sedan under"
+    "Choose what to include, then under": "Välj vad som ska ingå och sedan under",
+    "You can export a board, a swimlane, a list or a single card.": "Du kan exportera en tavla, en simbana, en lista eller ett enskilt kort.",
+    "This format is available only for whole boards.": "Det här formatet är bara tillgängligt för hela tavlor.",
+    "Unit test for exporting and reimporting a board": "Enhetstest för export och återimport av en tavla"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Välj",

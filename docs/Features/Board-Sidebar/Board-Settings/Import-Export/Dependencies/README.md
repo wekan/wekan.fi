@@ -66,8 +66,9 @@ board that already exists. Import one file per board.
 
 ### How to export
 
-1. In WeKan, open the board, then **Board Settings → Export**. The entries
-   are offered only for a whole board.
+This format is available only for whole boards.
+
+1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Dependencies**, choose **JSON** or **SVG**. The board's
    Board Dependencies download as `wekan-dependencies-BOARDID.json` or
    `wekan-dependencies-BOARDID.svg`.

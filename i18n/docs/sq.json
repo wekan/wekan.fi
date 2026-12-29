@@ -150,7 +150,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Për të eksportuar vetëm tabelat e përzgjedhura, shtoni këtë parametër te URL-ja.",
     "File contents": "Përmbajtja e skedarit",
     "Choose what to include, then under": "Zgjidhni çfarë të përfshini dhe pastaj te",
-    ". The board downloads as": ". Tabela shkarkohet si"
+    ". The board downloads as": ". Tabela shkarkohet si",
+    "You can export a board, a swimlane, a list or a single card.": "Mund të eksportoni një tabelë, një korsi, një listë ose një kartë të vetme.",
+    "This format is available only for whole boards.": "Ky format ofrohet vetëm për tabela të plota.",
+    "Unit test for exporting and reimporting a board": "Test njësie për eksportimin dhe riimportimin e një tabele"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Te",

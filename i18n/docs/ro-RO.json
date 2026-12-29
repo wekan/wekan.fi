@@ -150,7 +150,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Pentru a exporta doar panourile selectate, adăugați acest parametru la URL.",
     "File contents": "Conținutul fișierului",
     "Choose what to include, then under": "Alegeți ce să includeți, apoi la",
-    ". The board downloads as": ". Panoul se descarcă sub numele"
+    ". The board downloads as": ". Panoul se descarcă sub numele",
+    "You can export a board, a swimlane, a list or a single card.": "Puteți exporta un panou, un culoar, o listă sau un singur card.",
+    "This format is available only for whole boards.": "Acest format este disponibil doar pentru panouri întregi.",
+    "Unit test for exporting and reimporting a board": "Test unitar pentru exportul și reimportul unui panou"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "La",

@@ -72,9 +72,11 @@ From a script:
 python3 api.py importboardsfrom opml FILE_OR_DIR ...
 ```
 
-Each argument is a file, a directory of files, or a `.zip` file.
+The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
+
+You can export a board, a swimlane, a list or a single card.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Choose what to include, then under **JSON** choose **OPML**. The board
@@ -86,9 +88,6 @@ Each argument is a file, a directory of files, or a `.zip` file.
    - **Dynalist**: import the `.opml` file, or paste its content into a
      document. See [Dynalist: Import data](https://help.dynalist.io/article/78-import-data).
    - **Logseq**, **OmniOutliner** and others: see their own documentation.
-
-The OPML entry is offered for a whole board only, not for a swimlane or a
-list.
 
 ### How to export all boards at once
 
@@ -301,8 +300,8 @@ members, comments, custom fields or attachments.
 - `models/import.js` parses the outline before the import's sanitizing, then
   sanitizes the parsed cards, and `models/kanboardCreator.js` creates the
   board.
-- `tests/opmlOutline.test.cjs` is the unit test of the round trip.
-  `tests/importLossReport.test.cjs` covers the loss report.
+- **Unit test for exporting and reimporting a board** → `tests/opmlOutline.test.cjs`
+- **The loss report** → `tests/importLossReport.test.cjs`
 - The Playwright cases are in
   `tests/playwright/specs/import-export-format-audit.e2e.js`: "OPML: an
   outline imports with its lists, notes, checklist and done state", and the

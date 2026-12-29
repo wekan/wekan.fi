@@ -13,6 +13,8 @@ export function translator(dictionary, page) {
     'Pivotal-Tracker/', 'TickTick/', 'Todoist/', 'Asana/', 'Kanboard/', 'Nextcloud-Deck/',
     'OpenProject/', 'Trello/', 'ZenKit/', 'CSV/', 'Excel/', 'Forgejo/', 'GitHub/',
     'GitLab/', 'Gitea/', 'Redmine/', 'Super-Productivity/',
+    'Kanri/', 'Leo/', 'Markdown/', 'Nullboard/', 'OPML/', 'Obsidian-Kanban/',
+    'Org-mode/', 'Tasks-org/', 'Taskwarrior/', 'Todo-txt/',
   ].includes(page.slice(imports.length));
   // The report guides split the same two steps around bold menu labels.
   // Other Problems pages use ", click" for unrelated actions such as starting a scan.

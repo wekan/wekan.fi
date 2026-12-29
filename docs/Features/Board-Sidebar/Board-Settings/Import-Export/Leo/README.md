@@ -29,8 +29,8 @@ same from a script through the REST API.
 ### How to import
 
 1. In Leo, open or create the outline and save it as a `.leo` file
-   (**save-file**, Ctrl-S, or **save-file-as**). Leo's outlines are stored as
-   XML `.leo` files.
+   (**save-file**, Ctrl-S, or **save-file-as**).
+   **Leo** · `.leo` → `XML`
 2. In WeKan, go to **All Boards → Add Board → Import → Import board → Leo**.
 3. Open the `.leo` file in a text editor, copy all of it and paste it into the
    text box.
@@ -65,16 +65,16 @@ From a script:
 python3 api.py importboardsfrom leo FILE_OR_DIR ...
 ```
 
-Each argument is a file, a directory of files, or a `.zip` file.
+The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
+
+You can export a board, a swimlane, a list or a single card.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Choose what to include, then under **JSON** choose **Leo**. The board
    downloads as `<board>.leo`.
 3. In Leo, open the file with **open-outline** (Ctrl-O).
-
-The Leo entry is offered for a whole board only, not for a swimlane or a list.
 
 ### How to export all boards at once
 
@@ -280,8 +280,8 @@ custom fields or attachments.
 - `models/import.js` parses the outline before the import's sanitizing, then
   sanitizes the parsed cards, and `models/kanboardCreator.js` creates the
   board.
-- `tests/leoOutline.test.cjs` is the unit test of the round trip.
-  `tests/importLossReport.test.cjs` covers the loss report.
+- **Unit test for exporting and reimporting a board** → `tests/leoOutline.test.cjs`
+- **The loss report** → `tests/importLossReport.test.cjs`
 - The Playwright cases are in `tests/playwright/specs/leo-outline-import.e2e.js`
   (an outline imports with lists, cards, bodies and checklists; text that is
   not a Leo outline is refused) and the export menu link in

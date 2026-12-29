@@ -103,7 +103,17 @@ const importLimits = [
 const exportAccess = english['wekan-fi-text-2954aa439fecaf9116bb'];
 const bulkFiles = ', choose several Asana JSON files, or one';
 const bulkMembers = english['wekan-fi-text-bf8d3f3b6374ee8e1b0b'];
+const exportGuidance = [
+  ['d2d801b10e70035208ff', // Exports that also accept a swimlane, list or card.
+    'Asana Azure-DevOps Businessmap ClickUp CSV Evernote Forgejo GitHub GitLab Gitea Jira Kanboard ' +
+    'Leo Linear Mail Markdown MeisterTask Microsoft-Lists Microsoft-Planner Nextcloud-Deck Notion OPML Obsidian-Kanban OpenProject ' +
+    'Org-mode Pivotal-Tracker Quire Redmine Taiga Taskwarrior Teamwork TickTick Todo-txt Todoist ZenKit monday-com'],
+  ['c47aa3b1da558cf03c17', 'Dependencies Focalboard HTML Kanri Nullboard iCalendar'],
+  ['ac010936d6da378a678f', 'Kanri Leo Markdown Nullboard OPML Obsidian-Kanban Org-mode Taskwarrior Todo-txt'],
+];
 const archiveCommands = [
+  ['The arguments are files, directories of files, or',
+    'Kanri Leo Markdown Nullboard OPML Obsidian-Kanban Org-mode Tasks-org Taskwarrior Todo-txt'],
   ['It takes files, directories of files, or', 'Plane Vikunja Businessmap Rules Taiga Teamwork Wrike'],
   ['The arguments are files, directories of files, or',
     'ClickUp Focalboard Linear MeisterTask Microsoft-Planner Pivotal-Tracker TickTick Todoist'],
@@ -1160,6 +1170,17 @@ try {
       assert.equal(menuText?.split(' → ').length, 3, name + ' export menu');
       assert.ok(body.includes(menuText), name + ' export menu in Asana');
       const archive = dictionary.__docs['@board-exports'];
+      for (const [id, tools] of exportGuidance) {
+        const source = english['wekan-fi-text-' + id];
+        const value = archive[source];
+        assert.ok(value && value !== source, name + ' ' + source);
+        for (const tool of tools.split(' ')) {
+          const page = formats + tool + '/';
+          assert.equal(translator(dictionary, page)(source), value, name + ' ' + tool);
+          check(source, localized, name, page);
+          check(value, localized, name, page);
+        }
+      }
       const filterNote = english['wekan-fi-text-6ce18364b50c91e301c5'];
       const markdownText = localized.get(markdownPage).body;
       for (const key of ['Request body', 'File contents', 'Choose what to include, then under',
@@ -1250,7 +1271,7 @@ try {
           assert.ok(translate(command) && ending && ending.trim() !== suffix.trim(), name + ' ' + page);
           const query = translate(command) + ' .zip' + ending;
           assert.ok(localized.get(page).body.includes(query), name + ' ' + page + ' ' + query);
-          if (format === 'Plane') {
+          if (format === 'Plane' || format === 'Leo') {
             check(query, localized, name, page);
             check(command + ' .zip files.', localized, name, page);
           }

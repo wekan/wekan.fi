@@ -150,7 +150,10 @@
     "To export only the selected boards, add this parameter to the URL.": "За да изнесете само избраните табла, добавете този параметър към URL адреса.",
     "File contents": "Съдържание на файла",
     "Choose what to include, then under": "Изберете какво да включите, след което в раздел",
-    ". The board downloads as": ". Таблото се изтегля като"
+    ". The board downloads as": ". Таблото се изтегля като",
+    "You can export a board, a swimlane, a list or a single card.": "Можете да експортирате табло, коридор, списък или отделна карта.",
+    "This format is available only for whole boards.": "Този формат е достъпен само за цели табла.",
+    "Unit test for exporting and reimporting a board": "Модулен тест за експортиране и повторно импортиране на табло"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "В раздел",

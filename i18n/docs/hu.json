@@ -150,7 +150,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Ha csak a kijelölt táblákat szeretné exportálni, adja hozzá ezt a paramétert az URL-hez.",
     "File contents": "A fájl tartalma",
     "Choose what to include, then under": "Jelölje ki a kívánt elemeket, majd itt:",
-    ". The board downloads as": ". A letöltött tábla fájlneve:"
+    ". The board downloads as": ". A letöltött tábla fájlneve:",
+    "You can export a board, a swimlane, a list or a single card.": "Táblát, úszósávot, listát vagy egyetlen kártyát is exportálhat.",
+    "This format is available only for whole boards.": "Ez a formátum csak teljes táblákhoz érhető el.",
+    "Unit test for exporting and reimporting a board": "Tábla exportálásának és újbóli importálásának egységtesztje"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Itt:",

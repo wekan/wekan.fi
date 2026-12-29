@@ -61,6 +61,8 @@ same from a script through the REST API.
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include:**, tick the parts to export.
 3. Under **JSON**, choose **Asana**. The board downloads as a `.json` file.

@@ -72,10 +72,11 @@ The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **TickTick**. The board downloads as `<board>.csv`. The TickTick export is for a
-   whole board; it is not offered for one swimlane or one list.
+   **TickTick**. The board downloads as `<board>.csv`.
 3. In TickTick's web version, open **Settings → Account → Backup & Import**
    and choose **Import backup**, then choose the CSV file. The board becomes
    one TickTick list named after the board, and the board's lists become that

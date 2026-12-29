@@ -111,6 +111,8 @@ It takes files, directories of files, or `.zip` files.
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Choose what to include. Tick **Scrum settings** to write the board's Scrum
    sprints as Taiga milestones.

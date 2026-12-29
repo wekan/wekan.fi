@@ -147,7 +147,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Til að flytja aðeins út valdar töflur skaltu bæta þessari færibreytu við vefslóðina.",
     "File contents": "Innihald skrár",
     "Choose what to include, then under": "Veldu hvað á að vera með og síðan undir",
-    ". The board downloads as": ". Taflan er sótt sem"
+    ". The board downloads as": ". Taflan er sótt sem",
+    "You can export a board, a swimlane, a list or a single card.": "Þú getur flutt út töflu, sundbraut, lista eða eitt spjald.",
+    "This format is available only for whole boards.": "Þetta snið er aðeins í boði fyrir heilar töflur.",
+    "Unit test for exporting and reimporting a board": "Einingarpróf fyrir útflutning og endurinnflutning töflu"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Undir",

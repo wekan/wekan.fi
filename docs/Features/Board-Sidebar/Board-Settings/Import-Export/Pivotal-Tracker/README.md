@@ -68,11 +68,11 @@ The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **Pivotal Tracker**. The board downloads as `<board>.csv`. The Pivotal Tracker
-   export is for a whole board; it is not offered for one swimlane or one
-   list.
+   **Pivotal Tracker**. The board downloads as `<board>.csv`.
 3. Pivotal Tracker no longer runs, so there is nothing to import the file
    into. The file has the columns Tracker's CSV import read, and WeKan imports
    it back. See the archived

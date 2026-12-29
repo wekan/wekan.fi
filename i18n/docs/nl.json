@@ -186,7 +186,10 @@
     ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "vinkt u de onderdelen aan die u wilt exporteren. Deze indeling ondersteunt de beschrijving, labels en datums.",
     "To export only the selected boards, add this parameter to the URL.": "Voeg deze parameter toe aan de URL om alleen de geselecteerde borden te exporteren.",
     "File contents": "Bestandsinhoud",
-    "Choose what to include, then under": "Kies wat u wilt opnemen. Onder"
+    "Choose what to include, then under": "Kies wat u wilt opnemen. Onder",
+    "You can export a board, a swimlane, a list or a single card.": "Je kunt een bord, een werkbaan, een lijst of één kaart exporteren.",
+    "This format is available only for whole boards.": "Dit formaat is alleen beschikbaar voor volledige borden.",
+    "Unit test for exporting and reimporting a board": "Unittest voor het exporteren en opnieuw importeren van een bord"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Onder",

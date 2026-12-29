@@ -147,7 +147,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Hautatutako taulak bakarrik esportatzeko, gehitu parametro hau URLari.",
     "File contents": "Fitxategiaren edukia",
     "Choose what to include, then under": "Aukeratu zer sartu eta, gero, atal honetan:",
-    ". The board downloads as": ". Taula izen honekin deskargatuko da:"
+    ". The board downloads as": ". Taula izen honekin deskargatuko da:",
+    "You can export a board, a swimlane, a list or a single card.": "Arbel bat, errail bat, zerrenda bat edo txartel bakarra esporta dezakezu.",
+    "This format is available only for whole boards.": "Formatu hau arbel osoetarako soilik dago erabilgarri.",
+    "Unit test for exporting and reimporting a board": "Arbela esportatu eta berriro inportatzeko unitate-proba"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Atal honetan:",

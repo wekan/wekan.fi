@@ -56,6 +56,8 @@ python3 api.py importboardsfrom mail FILE_OR_DIR ...
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. Open the board, then **Board Settings → Export**.
 2. Under the tools, choose **Mail (mbox)**. The board downloads as
    `<board>.mbox`.

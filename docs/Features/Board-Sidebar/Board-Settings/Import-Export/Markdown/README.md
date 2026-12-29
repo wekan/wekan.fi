@@ -64,18 +64,17 @@ From a script:
 python3 api.py importboardsfrom markdown FILE_OR_DIR ...
 ```
 
-Each argument is a file, a directory of files, or a `.zip` file.
+The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
+
+You can export a board, a swimlane, a list or a single card.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Choose what to include, then under **JSON** choose **Markdown**. The board
    downloads as `<board>.md`.
 3. Open the file in any text editor or Markdown tool. To import it into
    another markdown-kanban tool, see that tool's documentation.
-
-The Markdown entry is offered for a whole board only, not for a swimlane or a
-list.
 
 ### How to export all boards at once
 
@@ -261,9 +260,9 @@ back as one checklist.
   `models/lib/markdownKanbanFormat.js` writes it.
 - `models/import.js` sends the text to the parser, and
   `models/kanboardCreator.js` creates the board.
-- `tests/markdownImportExport.test.cjs` is the unit test of the round trip.
-  `tests/importLossReport.test.cjs` covers the loss report and
-  `tests/boardExportScope.test.cjs` the export menu entry.
+- **Unit test for exporting and reimporting a board** → `tests/markdownImportExport.test.cjs`
+- **The loss report** → `tests/importLossReport.test.cjs`
+- **Board Settings → Export** → `tests/boardExportScope.test.cjs`
 - The Playwright cases are in
   `tests/playwright/specs/import-export-format-audit.e2e.js`: the export menu
   link for every format, and "markdown: multiline Unicode text survives real

@@ -150,7 +150,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Lai eksportētu tikai atlasītos dēļus, pievienojiet šo parametru vietrādim URL.",
     "File contents": "Faila saturs",
     "Choose what to include, then under": "Izvēlieties, ko iekļaut, un pēc tam sadaļā",
-    ". The board downloads as": ". Dēlis tiek lejupielādēts kā"
+    ". The board downloads as": ". Dēlis tiek lejupielādēts kā",
+    "You can export a board, a swimlane, a list or a single card.": "Varat eksportēt dēli, joslu, sarakstu vai atsevišķu kartīti.",
+    "This format is available only for whole boards.": "Šis formāts ir pieejams tikai veseliem dēļiem.",
+    "Unit test for exporting and reimporting a board": "Dēļa eksportēšanas un atkārtotas importēšanas vienībtests"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sadaļā",

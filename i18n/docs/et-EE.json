@@ -150,7 +150,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Ainult valitud tahvlite eksportimiseks lisage URL-ile see parameeter.",
     "File contents": "Faili sisu",
     "Choose what to include, then under": "Valige kaasatavad andmed ja seejärel jaotises",
-    ". The board downloads as": ". Tahvel laaditakse alla failina"
+    ". The board downloads as": ". Tahvel laaditakse alla failina",
+    "You can export a board, a swimlane, a list or a single card.": "Saad eksportida tahvli, ujumisraja, loetelu või üksiku kaardi.",
+    "This format is available only for whole boards.": "See vorming on saadaval ainult tervete tahvlite jaoks.",
+    "Unit test for exporting and reimporting a board": "Tahvli ekspordi ja taasimpordi üksustest"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Jaotises",

@@ -939,7 +939,10 @@
     ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "merkitse vietävät osat. Tämä muoto tukee kuvausta, tunnisteita ja päivämääriä.",
     "To export only the selected boards, add this parameter to the URL.": "Jos haluat viedä vain valitut taulut, lisää tämä parametri URL-osoitteeseen.",
     "File contents": "Tiedoston sisältö",
-    "Choose what to include, then under": "Valitse mukaan tulevat tiedot. Kohdassa"
+    "Choose what to include, then under": "Valitse mukaan tulevat tiedot. Kohdassa",
+    "You can export a board, a swimlane, a list or a single card.": "Voit viedä koko taulun, uimaradan, listan tai yksittäisen kortin.",
+    "This format is available only for whole boards.": "Tämä muoto on käytettävissä vain kokonaisia tauluja vietäessä.",
+    "Unit test for exporting and reimporting a board": "Taulun viennin ja uudelleentuonnin yksikkötesti"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Kohdassa",

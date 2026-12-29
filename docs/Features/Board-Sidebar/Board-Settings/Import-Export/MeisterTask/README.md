@@ -101,10 +101,11 @@ The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **MeisterTask**. The board downloads as `<board>.csv`. The MeisterTask export is for
-   a whole board; it is not offered for one swimlane or one list.
+   **MeisterTask**. The board downloads as `<board>.csv`.
 3. In MeisterTask, on the Home page, click the **(+)** next to **Projects** on
    the left and choose **Import**, then choose the CSV file. MeisterTask's CSV
    import creates a new project; it does not add tasks to an existing one. For

@@ -115,6 +115,8 @@ python3 api.py importboardsfrom mslists FILE_OR_DIR ...
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. Open the board, then **Board Settings → Export**. Choose **Microsoft
    Lists**. The board downloads as `<board>.csv`.
 2. In Microsoft Lists, choose **New list → From CSV** and choose the file.

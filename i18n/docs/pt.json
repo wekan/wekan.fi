@@ -189,7 +189,10 @@
     ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "marque as partes a exportar. Este formato suporta a descrição, as etiquetas e as datas.",
     "To export only the selected boards, add this parameter to the URL.": "Para exportar apenas os quadros selecionados, adicione este parâmetro ao URL.",
     "File contents": "Conteúdo do ficheiro",
-    "Choose what to include, then under": "Escolha o que incluir e, em seguida, em"
+    "Choose what to include, then under": "Escolha o que incluir e, em seguida, em",
+    "You can export a board, a swimlane, a list or a single card.": "Pode exportar um quadro, uma raia, uma lista ou um único cartão.",
+    "This format is available only for whole boards.": "Este formato só está disponível para quadros inteiros.",
+    "Unit test for exporting and reimporting a board": "Teste unitário de exportação e reimportação de um quadro"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Em",

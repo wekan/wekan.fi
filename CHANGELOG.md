@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Clarify export options in 42 guides and translate them in 88 European catalogs. Reuse ZIP import instructions on ten pages and localize the export and reimport test references. Thanks to xet7.
+
 - Translate the REST problem reports and OAuth settings in 88 European catalogs. Include RAM, disk and mail reports and distinguish API usage from reports that can be acknowledged. Thanks to xet7.
 
 - Translate label deletion and list sharing in the REST guide for 88 European catalogs. Show how swimlane assignments affect existing cards. Thanks to xet7.

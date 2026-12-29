@@ -150,7 +150,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Chcete-li exportovat pouze vybrané nástěnky, přidejte do URL tento parametr.",
     "File contents": "Obsah souboru",
     "Choose what to include, then under": "Vyberte, co zahrnout, a poté v části",
-    ". The board downloads as": ". Nástěnka se stáhne jako"
+    ". The board downloads as": ". Nástěnka se stáhne jako",
+    "You can export a board, a swimlane, a list or a single card.": "Můžete exportovat celé tablo, dráhu, seznam nebo jednotlivou kartu.",
+    "This format is available only for whole boards.": "Tento formát je dostupný pouze pro celá tabla.",
+    "Unit test for exporting and reimporting a board": "Jednotkový test exportu a opětovného importu tabla"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "V části",

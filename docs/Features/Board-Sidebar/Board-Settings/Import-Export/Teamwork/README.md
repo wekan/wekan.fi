@@ -96,9 +96,11 @@ It takes files, directories of files, or `.zip` files.
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**. Choose which
    fields to include, then click **Teamwork.com**. The board downloads as an
-   `.xlsx` file. This format is offered for a whole board only.
+   `.xlsx` file.
 2. In Teamwork.com, open the project to import into, choose **List** or
    **Table** view, click the **⋮** menu at the top right of the view and
    choose **Import Tasks**.

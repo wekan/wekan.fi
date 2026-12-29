@@ -65,10 +65,11 @@ The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **Todoist**. The board downloads as `<board>.csv`. The Todoist export is for a whole
-   board; it is not offered for one swimlane or one list.
+   **Todoist**. The board downloads as `<board>.csv`.
 3. In Todoist, create a new project or open one, click the **three dots icon**
    at the top right, choose **Manage data** and then **Import from CSV**. Drag
    the CSV file to the upload window, or click **Upload from your computer**.

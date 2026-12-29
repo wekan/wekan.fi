@@ -69,8 +69,9 @@ each.
 
 ### How to export
 
-1. In WeKan, open the board, then **Board Settings → Export**. The entry is
-   offered only for a whole board.
+This format is available only for whole boards.
+
+1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **iCal**, choose **Calendar feed (iCal)**. The board's dates
    download as an `.ics` file named after the board.
 3. To import the file once, use the calendar app's import. To subscribe so

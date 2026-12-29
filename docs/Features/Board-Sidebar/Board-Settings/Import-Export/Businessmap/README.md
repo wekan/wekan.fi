@@ -77,9 +77,11 @@ It takes files, directories of files, or `.zip` files.
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**. Choose which
    fields to include, then click **Businessmap (Kanbanize)**. The board
-   downloads as an `.xlsx` file. This format is offered for a whole board only.
+   downloads as an `.xlsx` file.
 2. In Businessmap, open the board to import into, open the **Board Sidebar**
    on the right of the board and select the **Import** icon.
 3. Click **Browse**, choose the file and follow the import tool's steps; see

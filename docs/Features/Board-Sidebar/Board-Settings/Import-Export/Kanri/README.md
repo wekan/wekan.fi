@@ -76,9 +76,11 @@ From a script:
 python3 api.py importboardsfrom kanri FILE_OR_DIR ...
 ```
 
-Each argument is a file, a directory of files, or a `.zip` file.
+The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
+
+This format is available only for whole boards.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Choose what to include, then under **JSON** choose **Kanri**. The board
@@ -89,9 +91,6 @@ Each argument is a file, a directory of files, or a `.zip` file.
 
 Do not use Kanri's **Full import** for this file: it replaces all of Kanri's
 data with what it imports, and expects an all-data file.
-
-The Kanri entry is offered for a whole board only, not for a swimlane or a
-list.
 
 ### How to export all boards at once
 
@@ -316,9 +315,9 @@ checklists become one task list. Kanri's own import does not read
   sends the document to the parser, and `models/kanboardCreator.js` creates
   the board, with label and card colors from
   `models/lib/importedTaskPlan.js`.
-- `tests/kanriFormat.test.cjs` is the unit test of the round trip.
-  `tests/importLossReport.test.cjs` covers the loss report and
-  `tests/boardExportScope.test.cjs` the export menu entry.
+- **Unit test for exporting and reimporting a board** → `tests/kanriFormat.test.cjs`
+- **The loss report** → `tests/importLossReport.test.cjs`
+- **Board Settings → Export** → `tests/boardExportScope.test.cjs`
 - The Playwright cases are in
   `tests/playwright/specs/import-export-format-audit.e2e.js`: "Kanri: a board
   export imports with its columns, description, due date, tasks, tags and

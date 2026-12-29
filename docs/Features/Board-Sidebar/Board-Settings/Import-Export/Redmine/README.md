@@ -110,6 +110,8 @@ that asks you to export again in English or to rename the headers to English
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board and go to **Board Settings → Export**.
 2. Choose what to include, then choose **Redmine** in the JSON group of the
    export menu. It downloads `<board>.csv`.

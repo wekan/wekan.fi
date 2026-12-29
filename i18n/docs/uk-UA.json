@@ -188,7 +188,10 @@
     "To export only the selected boards, add this parameter to the URL.": "Щоб експортувати лише вибрані дошки, додайте цей параметр до URL-адреси.",
     "File contents": "Вміст файлу",
     "Choose what to include, then under": "Виберіть, що включити, а потім у розділі",
-    ". The board downloads as": ". Дошка завантажується як файл"
+    ". The board downloads as": ". Дошка завантажується як файл",
+    "You can export a board, a swimlane, a list or a single card.": "Можна експортувати дошку, лінію, список або окрему картку.",
+    "This format is available only for whole boards.": "Цей формат доступний лише для експорту цілих дощок.",
+    "Unit test for exporting and reimporting a board": "Модульний тест експорту й повторного імпорту дошки"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "У розділі",

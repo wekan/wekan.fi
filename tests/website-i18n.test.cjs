@@ -249,13 +249,14 @@ test('archive extensions join translated endings only in the relevant guides', a
   const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
   for (const [locale, ending] of [['fi', '.zip-tiedostoja.'], ['fr', '.zip.'], ['ru', '.zip файлов.']]) {
     const dictionary = JSON.parse(read('i18n/' + locale + '.json'));
-    for (const tool of ['Plane', 'Vikunja']) {
+    for (const tool of ['Plane', 'Vikunja', 'Leo', 'Tasks-org']) {
       const page = base + tool + '/';
       const {nodes} = await render([locale], null, page, [' files.', 'code']);
       assert.equal('.zip' + nodes[0].data, ending);
       assert.equal(nodes[0].data, translator(dictionary, page)(' files.'));
     }
-    assert.equal(translator(dictionary, base + 'Leo/')(' files.'), undefined);
+    // Notion also mentions unrelated files in its archive format description.
+    assert.equal(translator(dictionary, base + 'Notion/')(' files.'), undefined);
   }
 });
 

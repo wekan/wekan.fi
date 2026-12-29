@@ -437,7 +437,10 @@
     ", tick the parts you want. Description, labels and dates are the parts this format has a place for.": "markieren Sie die zu exportierenden Teile. Dieses Format unterstützt Beschreibung, Labels und Datumsangaben.",
     "To export only the selected boards, add this parameter to the URL.": "Um nur die ausgewählten Boards zu exportieren, fügen Sie diesen Parameter zur URL hinzu.",
     "File contents": "Dateiinhalt",
-    "Choose what to include, then under": "Wählen Sie die gewünschten Inhalte aus. Unter"
+    "Choose what to include, then under": "Wählen Sie die gewünschten Inhalte aus. Unter",
+    "You can export a board, a swimlane, a list or a single card.": "Sie können eine Arbeitstafel, eine Arbeitsbahn, eine Liste oder eine einzelne Karte exportieren.",
+    "This format is available only for whole boards.": "Dieses Format ist nur für ganze Arbeitstafeln verfügbar.",
+    "Unit test for exporting and reimporting a board": "Modultest für den Export und erneuten Import einer Arbeitstafel"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Unter",

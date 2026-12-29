@@ -195,6 +195,8 @@ It takes files, directories of files, or `.zip` files.
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board and go to **Board Settings → Export**.
 2. Choose what to include, then **Notion** in the JSON group of the export
    menu. It downloads the board as a `.csv` file.

@@ -63,9 +63,11 @@ From a script:
 python3 api.py importboardsfrom todotxt FILE_OR_DIR ...
 ```
 
-Each argument is a file, a directory of files, or a `.zip` file.
+The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
+
+You can export a board, a swimlane, a list or a single card.
 
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Choose what to include, then under **JSON** choose **todo.txt**. The board
@@ -73,9 +75,6 @@ Each argument is a file, a directory of files, or a `.zip` file.
 3. Save the file as `todo.txt` where the todo.txt tool or app reads it (for
    the command line tool, the `TODO_FILE` of its `todo.cfg`), or add its lines
    to an existing `todo.txt`.
-
-The todo.txt entry is offered for a whole board only, not for a swimlane or a
-list.
 
 ### How to export all boards at once
 
@@ -262,8 +261,8 @@ place for them.
 - `models/lib/todoTxtFormat.js` reads and writes the file.
   `models/import.js` sends the text to the parser, and
   `models/kanboardCreator.js` creates the board.
-- `tests/todoTxt.test.cjs` is the unit test of the round trip.
-  `tests/importLossReport.test.cjs` covers the loss report.
+- **Unit test for exporting and reimporting a board** → `tests/todoTxt.test.cjs`
+- **The loss report** → `tests/importLossReport.test.cjs`
 - The Playwright cases are in
   `tests/playwright/specs/import-export-format-audit.e2e.js`: "todo.txt: tasks
   import with their list, labels, priority and dates", and the export menu

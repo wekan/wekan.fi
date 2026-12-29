@@ -142,10 +142,11 @@ The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **Microsoft Planner**. The board downloads as `<board>.xlsx`. The Planner export is
-   for a whole board; it is not offered for one swimlane or one list.
+   **Microsoft Planner**. The board downloads as `<board>.xlsx`.
 3. Planner has no import of this workbook: Microsoft documents only the
    export. The file opens in Excel and other spreadsheet programs, and WeKan
    imports it back. Creating Planner tasks from it needs a tool outside

@@ -90,6 +90,8 @@ python3 api.py importboardsfrom quire FILE_OR_DIR ...
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board and go to **Board Settings → Export**.
 2. Choose what to include (dates, people, subtasks, and so on), then choose
    **Quire**. WeKan downloads the board as a `.csv` file.

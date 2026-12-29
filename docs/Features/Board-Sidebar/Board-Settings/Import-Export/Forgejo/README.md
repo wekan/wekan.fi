@@ -94,6 +94,8 @@ has but the file does not carry are reported as not imported.
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, tick the parts you want. Description,
    labels and dates are the parts this format has a place for.

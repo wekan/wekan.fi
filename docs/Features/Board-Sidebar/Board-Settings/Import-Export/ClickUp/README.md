@@ -75,10 +75,11 @@ The arguments are files, directories of files, or `.zip` files.
 
 ### How to export
 
+You can export a board, a swimlane, a list or a single card.
+
 1. In WeKan, open the board, then **Board Settings → Export**.
 2. Under **Select what to include**, choose what to export, then click
-   **ClickUp**. The board downloads as `<board>.csv`. The ClickUp export is for a whole
-   board; it is not offered for one swimlane or one list.
+   **ClickUp**. The board downloads as `<board>.csv`.
 3. In ClickUp, open **Imports / Exports**, choose **Import items**, then
    **Spreadsheet** as the source. Choose the Space, Folder or List to import
    into, upload the CSV file, and map its columns to ClickUp's fields. See
