@@ -507,7 +507,10 @@
     "Activity · activityType": "Attività · activityType",
     "Action · actionType": "Azzjoni · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Kull regola REST tinkludi grillu u azzjoni. Il-grillu jispeċifika l-avveniment fuq il-bord u l-azzjoni tiddetermina x’jiġri wara.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "L-ewwel regola żżid membru meta karta tidħol fil-lista Doing. It-tieni tneħħi dak il-membru meta l-karta toħroġ minn Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "L-ewwel regola żżid membru meta karta tidħol fil-lista Doing. It-tieni tneħħi dak il-membru meta l-karta toħroġ minn Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Issettja WEKAN_URL u WEKAN_API_TOKEN fl-ambjent tiegħek. Taħżinx id-dettalji tad-dħul f’api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Ibdel l-identifikaturi tal-bord u tal-lista fil-URL. Issejvja l-JSON hawn taħt bħala card.json bl-identifikatur tal-korsija tad-destinazzjoni.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor jipproċessa t-talbiet REST permezz ta’ WebApp. Tella’ s-softwer intermedjarju tal-API qabel tirreġistra r-rotot."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",

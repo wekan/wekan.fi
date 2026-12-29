@@ -834,7 +834,10 @@
     "Activity · activityType": "Aktivitet · activityType",
     "Action · actionType": "Åtgärd · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Varje REST-regel innehåller en utlösare och en åtgärd. Utlösaren anger händelsen på tavlan och åtgärden bestämmer vad som händer sedan.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Den första regeln lägger till en medlem när ett kort flyttas till listan Doing. Den andra tar bort samma medlem när kortet flyttas från Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Den första regeln lägger till en medlem när ett kort flyttas till listan Doing. Den andra tar bort samma medlem när kortet flyttas från Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Ange miljövariablerna WEKAN_URL och WEKAN_API_TOKEN. Spara inga inloggningsuppgifter i api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Byt ut tavlans och listans ID:n i URL:en. Spara följande JSON som card.json med målbanans ID.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor hanterar REST-anrop via WebApp. Läs in API:ets mellanprogram innan du registrerar rutterna."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

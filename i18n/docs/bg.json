@@ -508,7 +508,10 @@
     "Activity · activityType": "Дейности · activityType",
     "Action · actionType": "Действие · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Всяко правило в REST съдържа тригер и действие. Тригерът задава събитието на таблото, а действието определя какво следва.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Първото правило добавя член, когато карта влезе в списъка Doing. Второто премахва този член, когато картата напусне Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Първото правило добавя член, когато карта влезе в списъка Doing. Второто премахва този член, когато картата напусне Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Задайте WEKAN_URL и WEKAN_API_TOKEN в средата си. Не записвайте данните за вход в api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Заменете идентификаторите на таблото и списъка в URL. Запазете следния JSON като card.json с идентификатора на целевата пътека.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor обработва заявките REST чрез WebApp. Заредете междинния софтуер на API, преди да регистрирате маршрутите."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекция",

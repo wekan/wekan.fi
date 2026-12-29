@@ -509,7 +509,10 @@
     "Activity · activityType": "Activitati · activityType",
     "Action · actionType": "Acțiuni · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Cathi regulă REST ari un pornitor și ună acțiuni. Pornitorlu mindueaște evenimentul di pi tablă și acțiunea hotăraște țe si fațe după.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prota regulă adavgă un membru cându ună cartă intră tu lista Doing. A doaua scoati ațel membru cându carta iase dit Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prota regulă adavgă un membru cându ună cartă intră tu lista Doing. A doaua scoati ațel membru cându carta iase dit Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Puni WEKAN_URL și WEKAN_API_TOKEN tu mediul a tău. Nu țânea datili di intrari tu api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Ascambă identificatorlji a tablăljei și a listăljei tu URL. Țâni JSON di ma gios ca card.json cu identificatorlu a culualui di agiundziri.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor lucreadză țearirli REST prin WebApp. Ancarcă programlu di mesu a API ninti di s’anghistrești drumurli."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

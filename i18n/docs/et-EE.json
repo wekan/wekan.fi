@@ -508,7 +508,10 @@
     "Activity · activityType": "Tegevus · activityType",
     "Action · actionType": "Tegevus · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Iga REST-reegel sisaldab päästikut ja toimingut. Päästik määrab tahvlil toimuva sündmuse ja toiming selle, mis juhtub järgmisena.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Esimene reegel lisab liikme, kui kaart liigub loendisse Doing. Teine eemaldab selle liikme, kui kaart lahkub loendist Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Esimene reegel lisab liikme, kui kaart liigub loendisse Doing. Teine eemaldab selle liikme, kui kaart lahkub loendist Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Määra oma keskkonnas WEKAN_URL ja WEKAN_API_TOKEN. Ära salvesta sisselogimisandmeid faili api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Asenda URL-is tahvli ja loendi ID-d. Salvesta allolev JSON koos sihtraja ID-ga faili card.json.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor töötleb REST-päringuid WebAppi kaudu. Laadi API vahevara enne marsruutide registreerimist."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

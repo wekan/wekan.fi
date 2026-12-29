@@ -506,7 +506,10 @@
     "Activity · activityType": "Aktivitet · activityType",
     "Action · actionType": "Handling · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Hver REST-regel indeholder en udløser og en handling. Udløseren angiver hændelsen på tavlen, og handlingen bestemmer, hvad der sker derefter.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Den første regel tilføjer et medlem, når et kort flyttes til Doing. Den anden fjerner medlemmet, når kortet flyttes fra Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Den første regel tilføjer et medlem, når et kort flyttes til Doing. Den anden fjerner medlemmet, når kortet flyttes fra Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Angiv WEKAN_URL og WEKAN_API_TOKEN i dit miljø. Gem ikke loginoplysninger i api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Udskift tavlens og listens id’er i URL’en. Gem nedenstående JSON som card.json med id’et på destinationsbanen.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor behandler REST-anmodninger via WebApp. Indlæs API’ets middleware, før du registrerer ruter."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

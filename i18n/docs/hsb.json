@@ -507,7 +507,10 @@
     "Activity · activityType": "Aktiwita · activityType",
     "Action · actionType": "Akcija · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Kóžde REST-prawidło wobsahuje zahibak a akciju. Zahibak podawa podawk na tafli a akcija postaja, štož so potom stanje.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prěnje prawidło čłona přidawa, hdyž so karta do lisćiny Doing přesuwa. Druhe tutoho čłona wotstronja, hdyž karta lisćinu Doing wopušća."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prěnje prawidło čłona přidawa, hdyž so karta do lisćiny Doing přesuwa. Druhe tutoho čłona wotstronja, hdyž karta lisćinu Doing wopušća.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Nastajće WEKAN_URL a WEKAN_API_TOKEN w swojim wokolinje. Njeskładujće přizjewjenske daty w api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Wuměńće identifikatoraj tafle a lisćiny w URL. Składujće slědowacy JSON jako card.json z identifikatorom ciloweje čary.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor wobdźěłuje REST-naprašowanja přez WebApp. Začitajće mjezprogram API prjedy hač šćežki registrujeće."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zběrka",

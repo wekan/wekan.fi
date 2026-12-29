@@ -509,7 +509,10 @@
     "Activity · activityType": "Darbība · activityType",
     "Action · actionType": "Darbība · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Katrā REST kārtulā ir trigeris un darbība. Trigeris norāda notikumu uz tāfeles, bet darbība nosaka, kas notiek tālāk.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Pirmā kārtula pievieno dalībnieku, kad kartīte nonāk sarakstā Doing. Otrā noņem šo dalībnieku, kad kartīte atstāj sarakstu Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Pirmā kārtula pievieno dalībnieku, kad kartīte nonāk sarakstā Doing. Otrā noņem šo dalībnieku, kad kartīte atstāj sarakstu Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Iestatiet vides mainīgos WEKAN_URL un WEKAN_API_TOKEN. Neglabājiet pieteikšanās datus failā api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "URL adresē aizstājiet tāfeles un saraksta identifikatorus. Saglabājiet tālāk redzamo JSON failā card.json ar mērķa joslas identifikatoru.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor apstrādā REST pieprasījumus ar WebApp. Pirms maršrutu reģistrēšanas ielādējiet API starpprogrammatūru."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

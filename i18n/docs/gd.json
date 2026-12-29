@@ -508,7 +508,10 @@
     "Activity · activityType": "Gnìomhachd · activityType",
     "Action · actionType": "Gnìomh · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Tha trigear is gnìomh anns gach riaghailt REST. Sònraichidh an trigear an tachartas air a’ bhòrd agus suidhichidh an gnìomh dè thachras às a dhèidh.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Cuiridh a’ chiad riaghailt ball ri cairt nuair a thèid i dhan liosta Doing. Bheir an dàrna tè am ball sin air falbh nuair a dh’fhàgas a’ chairt Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Cuiridh a’ chiad riaghailt ball ri cairt nuair a thèid i dhan liosta Doing. Bheir an dàrna tè am ball sin air falbh nuair a dh’fhàgas a’ chairt Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Suidhich WEKAN_URL agus WEKAN_API_TOKEN san àrainneachd agad. Na sàbhail fiosrachadh clàraidh a-steach ann an api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Cuir aithnichearan a’ bhùird agus an liosta an àite nan eisimpleirean san URL. Sàbhail an JSON gu h-ìosal mar card.json le aithnichear sreath a’ chinn-uidhe.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Làimhsichidh Meteor iarrtasan REST tro WebApp. Luchdaich bathar-bog meadhanach an API mus clàraich thu na slighean."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cruinneachadh",

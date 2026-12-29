@@ -506,7 +506,10 @@
     "Activity · activityType": "Jarduera · activityType",
     "Action · actionType": "Ekintza · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "REST arau bakoitzak abiarazle bat eta ekintza bat ditu. Abiarazleak taulako gertaera zehazten du eta ekintzak ondoren zer gertatuko den.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Lehen arauak kide bat gehitzen du txartel bat Doing zerrendan sartzean. Bigarrenak kide hori kentzen du txartela Doing zerrendatik irtetean."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Lehen arauak kide bat gehitzen du txartel bat Doing zerrendan sartzean. Bigarrenak kide hori kentzen du txartela Doing zerrendatik irtetean.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Ezarri WEKAN_URL eta WEKAN_API_TOKEN ingurunean. Ez gorde kredentzialak api.py fitxategian.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Ordeztu taularen eta zerrendaren identifikatzaileak URLan. Gorde beheko JSON edukia card.json fitxategian helburuko erreiaren identifikatzailearekin.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor-ek REST eskaerak WebApp bidez kudeatzen ditu. Kargatu APIaren bitarteko softwarea bideak erregistratu aurretik."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bilduma",

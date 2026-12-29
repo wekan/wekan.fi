@@ -505,7 +505,10 @@
     "Activity · activityType": "Ativité · activityType",
     "Action · actionType": "Azion · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Vigni regola REST à n ativadëur y n’azion. L ativadëur indichea l avenimënt sun la tabela y l’azion stabilësc cie che sozed do.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "La prima regola jonta n mëmber canche na scheda ruva te lista Doing. La segonda tira ora chël mëmber canche la scheda lascia Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "La prima regola jonta n mëmber canche na scheda ruva te lista Doing. La segonda tira ora chël mëmber canche la scheda lascia Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Mëtt WEKAN_URL y WEKAN_API_TOKEN te ti ambient. No salvé i dac de azes te api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Mudëa i identificadëures dla tabela y dla lista tl URL. Salva l JSON dessot sciche card.json cun l identificadëur dla corsia de destinazion.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor gestësc les dumandes REST tres WebApp. Ciariea l middleware dl API dant che registré i percorsc."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

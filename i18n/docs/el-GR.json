@@ -508,7 +508,10 @@
     "Activity · activityType": "Δραστηριότητα · activityType",
     "Action · actionType": "Ενέργεια · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Κάθε κανόνας REST περιλαμβάνει ένα έναυσμα και μια ενέργεια. Το έναυσμα καθορίζει το συμβάν στον πίνακα και η ενέργεια ορίζει τι θα συμβεί μετά.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ο πρώτος κανόνας προσθέτει ένα μέλος όταν μια κάρτα μπαίνει στη λίστα Doing. Ο δεύτερος αφαιρεί αυτό το μέλος όταν η κάρτα βγαίνει από τη λίστα Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ο πρώτος κανόνας προσθέτει ένα μέλος όταν μια κάρτα μπαίνει στη λίστα Doing. Ο δεύτερος αφαιρεί αυτό το μέλος όταν η κάρτα βγαίνει από τη λίστα Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Ορίστε τις μεταβλητές WEKAN_URL και WEKAN_API_TOKEN στο περιβάλλον σας. Μην αποθηκεύετε διαπιστευτήρια στο api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Αντικαταστήστε τα αναγνωριστικά του πίνακα και της λίστας στο URL. Αποθηκεύστε το παρακάτω JSON ως card.json με το αναγνωριστικό της λωρίδας προορισμού.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Το Meteor χειρίζεται αιτήματα REST μέσω του WebApp. Φορτώστε το ενδιάμεσο λογισμικό του API πριν καταχωρίσετε τις διαδρομές."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

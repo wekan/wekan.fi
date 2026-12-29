@@ -205,6 +205,16 @@ rows.each do |table|
   abort "Unexpected translation evidence columns" unless cells.map { |td| td["translate"] } == ["no", nil, "no", "no", "no", nil]
 end
 
+meteor = Nokogiri::HTML5(File.read("_site/docs/API/Code/index.html"))
+%w[1-adding-api 2-api-code 3-login-to-api-as-json 4-use-python3-cli-to-login-to-api-and-do-rest-api-action 4-api-docs].each do |id|
+  abort "Lost Meteor API link #{id}" unless meteor.at_xpath("//h3[@id='#{id}']")
+end
+python = Nokogiri::HTML5(File.read("_site/docs/API/New-card-with-Python3-and-REST-API/index.html"))
+commands = python.css("article pre code").map(&:text).join
+abort "Outdated Python setup" unless commands.include?("python -m pip install requests") && !commands.include?("wekan.py")
+abort "Missing card example" unless commands.include?("python api.py request POST /api/boards/BOARDID/lists/LISTID/cards --json-file card.json")
+abort "Missing swimlane ID" unless commands.include?('"swimlaneId": "SWIMLANEID"')
+
 rules = Nokogiri::HTML5(File.read("_site/docs/API/Rules/index.html"))
 trigger_rows = rules.css("#trigger-activitytype-values + table tbody tr")
 abort "Expected 25 activity triggers" unless trigger_rows.size == 25

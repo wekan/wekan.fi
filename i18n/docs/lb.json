@@ -507,7 +507,10 @@
     "Activity · activityType": "Aktivitéit · activityType",
     "Action · actionType": "Aktioun · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "All REST-Reegel huet en Ausléiser an eng Aktioun. Den Ausléiser gëtt d’Ereegnes um Tableau un an d’Aktioun bestëmmt, wat duerno geschitt.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Déi éischt Reegel setzt e Member dobäi, wann eng Kaart op d’Lëscht Doing kënnt. Déi zweet hëlt dee Member ewech, wann d’Kaart d’Lëscht Doing verléisst."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Déi éischt Reegel setzt e Member dobäi, wann eng Kaart op d’Lëscht Doing kënnt. Déi zweet hëlt dee Member ewech, wann d’Kaart d’Lëscht Doing verléisst.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Setzt WEKAN_URL an WEKAN_API_TOKEN an Ärem Ëmfeld. Späichert keng Umeldungsdaten an api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Ersetzt d’IDe vum Tableau a vun der Lëscht an der URL. Späichert de JSON hei drënner als card.json mat der ID vun der Zilspuer.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor verschafft REST-Ufroen iwwer WebApp. Luet d’Middleware vun der API, ier Dir d’Route registréiert."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

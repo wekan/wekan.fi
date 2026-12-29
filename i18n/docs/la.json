@@ -508,7 +508,10 @@
     "Activity · activityType": "Actio · activityType",
     "Action · actionType": "Actio · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Quaeque regula REST causam et actionem continet. Causa eventum in tabula indicat, actio quid deinde fiat definit.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prima regula sodalem addit cum scheda in elenchum Doing intrat. Altera eum sodalem removet cum scheda elenchum Doing relinquit."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Prima regula sodalem addit cum scheda in elenchum Doing intrat. Altera eum sodalem removet cum scheda elenchum Doing relinquit.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "In ambitu tuo variabiles WEKAN_URL et WEKAN_API_TOKEN constitue. Ne indicia accessus in api.py condas.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "In URL indices tabulae et elenchi substitue. Serva haec data JSON in fasciculo card.json cum indice semitae destinatae.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor petitiones REST per WebApp tractat. Programma intermedium API ante inscriptionem viarum onera."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

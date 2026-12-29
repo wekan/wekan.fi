@@ -509,7 +509,10 @@
     "Activity · activityType": "Doaibma · activityType",
     "Action · actionType": "Doaibma · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Juohke REST-njuolggadusas lea álggahahtti ja doaibma. Álggahahtti meroštallá dáhpáhusa távvalis ja doaibma mearrida mii dáhpáhuvvá maŋŋel.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Vuosttaš njuolggadus lasiha lahtu go goarta boahtá Doing-listui. Nubbi váldá dan lahtu eret go goarta vuolgá Doing-listtus."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Vuosttaš njuolggadus lasiha lahtu go goarta boahtá Doing-listui. Nubbi váldá dan lahtu eret go goarta vuolgá Doing-listtus.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Bija WEKAN_URL ja WEKAN_API_TOKEN birrasii. Ale vurke sisačálihandieđuid api.py-fiilii.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Lonuhat távvala ja listtu dovddaldagaid URL-čujuhusas. Vurke vuolábeale JSON dieđuid card.json-fiilii ulbmilráiddu dovddaldagain.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor gieđahallá REST-jearaldagaid WebApp bokte. Viečča API gaskaprográmma ovdal go registreret geainnuid."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Čoakkáldat",

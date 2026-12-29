@@ -547,7 +547,10 @@
     "Activity · activityType": "Atividade · activityType",
     "Action · actionType": "Ação · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Cada regra REST inclui um acionador e uma ação. O acionador indica o evento no quadro e a ação define o que acontece a seguir.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "A primeira regra adiciona um membro quando um cartão entra na lista Doing. A segunda remove esse membro quando o cartão sai de Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "A primeira regra adiciona um membro quando um cartão entra na lista Doing. A segunda remove esse membro quando o cartão sai de Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Defina WEKAN_URL e WEKAN_API_TOKEN no seu ambiente. Não guarde as credenciais em api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Substitua os identificadores do quadro e da lista no URL. Guarde o JSON abaixo como card.json com o identificador da faixa de destino.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "O Meteor processa os pedidos REST através do WebApp. Carregue o middleware da API antes de registar as rotas."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleção",

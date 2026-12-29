@@ -505,7 +505,10 @@
     "Activity · activityType": "Tegendad · activityType",
     "Action · actionType": "Tegend · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Kaik REST-sändod pidädas kävutajan da tegondan. Kävutai ozutab tapatuzed laudal, tegond märitab, mi linneb jäl’ghe.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ezmäine sändo ližadab jäzenen, konz kart tuleb Doing-nimistho. Toine otab necen jäzenen poiš, konz kart läheb Doing-nimistospäi."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ezmäine sändo ližadab jäzenen, konz kart tuleb Doing-nimistho. Toine otab necen jäzenen poiš, konz kart läheb Doing-nimistospäi.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Pane WEKAN_URL da WEKAN_API_TOKEN ümbrištoho. Ala säilita kirjautmižen andmusid api.py-failas.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Vaihta laudan da nimiston tunnused URL-adresas. Säilita alahane JSON card.json-failha sihtradan tunnusenke.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor käziteleb REST-küzundoid WebApp:n läbi. Jügutoitta API:n keskprogrammu edel teiden registriruindad."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

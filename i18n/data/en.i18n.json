@@ -86623,5 +86623,15 @@
   "wekan-fi-text-bd21a66f7027efeb6e03": "Activity ·",
   "wekan-fi-text-e9c9f5d960049cc1bfe3": "Action ·",
   "wekan-fi-text-7f5c9a6fc1a2409e46c2": "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.",
-  "wekan-fi-text-bdcbd594a14d815d8aa0": "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing."
+  "wekan-fi-text-bdcbd594a14d815d8aa0": "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.",
+  "wekan-fi-text-42586fe258f26bc637fb": "Meteor · REST API",
+  "wekan-fi-text-6f9c35a22044eb76fdbd": "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.",
+  "wekan-fi-text-77021001511b470a7a59": "WeKan-Gogs · Node.js",
+  "wekan-fi-text-a8d4f4cc4d16a35c1ab0": "· PowerShell",
+  "wekan-fi-text-af33970d8eed0dc96502": "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.",
+  "wekan-fi-text-d0ab2919745bd46897ba": "Python 3 · REST API",
+  "wekan-fi-text-f1bf6f5c64aeeec4fb64": "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.",
+  "wekan-fi-text-f9aa719f50880e1b4395": "Python 3 · REST API · WeKan Docs",
+  "wekan-fi-text-ff05ba21b2680e96a355": "Debian / Ubuntu",
+  "wekan-fi-text-d791739741f4294d3b4e": "Python 3"
 }

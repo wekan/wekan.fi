@@ -1342,6 +1342,23 @@ try {
           check(value, localized, name, url);
         }
       }
+      const pythonGuide = '/docs/API/New-card-with-Python3-and-REST-API/';
+      const pythonTitle = english['wekan-fi-new-card-with-python3-and-rest-api'];
+      const translatedPythonTitle = translator(dictionary, pythonGuide)(pythonTitle);
+      assert.ok(translatedPythonTitle && translatedPythonTitle !== pythonTitle, name + ' Python guide title');
+      check(pythonTitle, localized, name, pythonGuide);
+      check(translatedPythonTitle, localized, name, pythonGuide);
+      for (const [url, id, terms] of [
+        [pythonGuide, '6f9c35a22044eb76fdbd', ['WEKAN_URL', 'WEKAN_API_TOKEN', 'api.py']],
+        [pythonGuide, 'f1bf6f5c64aeeec4fb64', ['URL', 'JSON', 'card.json']],
+        ['/docs/API/Code/', 'af33970d8eed0dc96502', ['Meteor', 'REST', 'WebApp', 'API']],
+      ]) {
+        const source = english['wekan-fi-text-' + id];
+        const value = translator(dictionary, url)(source);
+        assert.ok(value && value !== source && terms.every(term => value.includes(term)), name + ' ' + source);
+        check(source, localized, name, url);
+        check(value, localized, name, url);
+      }
       const rulesGuide = '/docs/API/Rules/';
       const ruleText = translator(dictionary, rulesGuide);
       const rulesIndex = '/docs/API/REST-API/';

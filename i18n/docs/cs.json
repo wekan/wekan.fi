@@ -510,7 +510,10 @@
     "Activity · activityType": "Aktivita · activityType",
     "Action · actionType": "Akce · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Každé pravidlo REST obsahuje spouštěč a akci. Spouštěč určuje událost na nástěnce a akce stanoví, co se stane potom.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "První pravidlo přidá člena, když karta vstoupí do seznamu Doing. Druhé tohoto člena odebere, když karta seznam Doing opustí."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "První pravidlo přidá člena, když karta vstoupí do seznamu Doing. Druhé tohoto člena odebere, když karta seznam Doing opustí.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "V prostředí nastavte WEKAN_URL a WEKAN_API_TOKEN. Přihlašovací údaje neukládejte do api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "V URL nahraďte identifikátory nástěnky a seznamu. Následující JSON uložte jako card.json s identifikátorem cílové dráhy.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor zpracovává požadavky REST pomocí WebApp. Před registrací cest načtěte middleware API."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

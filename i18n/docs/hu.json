@@ -509,7 +509,10 @@
     "Activity · activityType": "Tevékenység · activityType",
     "Action · actionType": "Művelet · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Minden REST-szabály tartalmaz egy indító eseményt és egy műveletet. Az előbbi a táblán bekövetkező eseményt határozza meg, az utóbbi pedig azt, hogy mi történjen ezután.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Az első szabály hozzáad egy tagot, amikor a kártya a Doing listára kerül. A második eltávolítja ezt a tagot, amikor a kártya elhagyja a Doing listát."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Az első szabály hozzáad egy tagot, amikor a kártya a Doing listára kerül. A második eltávolítja ezt a tagot, amikor a kártya elhagyja a Doing listát.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Állítsa be a WEKAN_URL és a WEKAN_API_TOKEN környezeti változókat. Ne tároljon bejelentkezési adatokat az api.py fájlban.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Cserélje ki a tábla és a lista azonosítóját az URL-ben. Mentse az alábbi JSON-adatokat card.json néven a célsáv azonosítójával.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "A Meteor a WebApp segítségével kezeli a REST-kéréseket. Az útvonalak regisztrálása előtt töltse be az API köztes rétegét."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

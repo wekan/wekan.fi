@@ -509,7 +509,10 @@
     "Activity · activityType": "Ӗҫ · activityType",
     "Action · actionType": "Ӗҫ · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Кашни REST правилăн триггер тата ĕç пур. Триггер хăма çинчи пулăма, ĕç ун хыççăн мĕн пулассине палăртать.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Карточка Doing тĕркевне кĕрсен пĕрремĕш правило член хушать. Карточка Doing тĕркевĕнчен тухсан иккĕмĕш правило çав члена кăларать."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Карточка Doing тĕркевне кĕрсен пĕрремĕш правило член хушать. Карточка Doing тĕркевĕнчен тухсан иккĕмĕш правило çав члена кăларать.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Тавралăхра WEKAN_URL тата WEKAN_API_TOKEN лартăр. Кĕмелли кăтартусене api.py çине çырса ан хăварăр.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "URL çинче хăмапа список идентификаторĕсене улăштарăр. Аялти JSON куçас йĕрке идентификаторĕпе card.json файлне çырăр.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor REST ыйтăвĕсене WebApp урлă ĕçлет. Маршрутсене тĕркевличчен API хушăмри программине тиӗр."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекци",

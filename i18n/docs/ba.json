@@ -509,7 +509,10 @@
     "Activity · activityType": "Эш · activityType",
     "Action · actionType": "Ғәмәл · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Һәр REST ҡағиҙәһендә триггер һәм ғәмәл бар. Триггер таҡталағы ваҡиғаны, ә ғәмәл артабан нимә буласағын билдәләй.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Карточка Doing исемлегенә күскәндә беренсе ҡағиҙә ағза өҫтәй. Карточка Doing исемлегенән сыҡҡанда икенсе ҡағиҙә шул ағзаны алып ташлай."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Карточка Doing исемлегенә күскәндә беренсе ҡағиҙә ағза өҫтәй. Карточка Doing исемлегенән сыҡҡанда икенсе ҡағиҙә шул ағзаны алып ташлай.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Мөхиттә WEKAN_URL һәм WEKAN_API_TOKEN ҡиммәттәрен ҡуйығыҙ. Инеү мәғлүмәттәрен api.py эсендә һаҡламағыҙ.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "URL эсендә таҡта һәм исемлек идентификаторҙарын алмаштырығыҙ. Түбәндәге JSON мәғлүмәтен маҡсат юлының идентификаторы менән card.json файлына һаҡлағыҙ.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor REST һорауҙарын WebApp аша эшкәртә. Маршруттарҙы теркәгәнсе API аралыҡ программаһын тейәгеҙ."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

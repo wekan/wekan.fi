@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Update the Python card example to use api.py request and environment variables, document Meteor WebApp routing, and test English and translated search across 88 European catalogs. Thanks to xet7.
+
 - Translate the REST rule introduction and card movement example in 88 European catalogs. Separate members and assignees in the action tables and check both wildcard removals. Thanks to xet7.
 
 - Localize rule matching and list moves in 88 European catalogs. Document all 25 activity triggers and their fields using WeKan labels, and separate scheduled triggers from activity matching. Thanks to xet7.

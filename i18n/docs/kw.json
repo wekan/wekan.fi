@@ -508,7 +508,10 @@
     "Activity · activityType": "Gwrythres · activityType",
     "Action · actionType": "Ober · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Pub rewlen REST a syns dallether ha gwrians. An dallether a dhispleg an hwarvos war an bord hag an gwrians a dhefin an pyth a hwer wosa henna.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "An kynsa rewlen a wra keworra esel pan dheu karten yn rol Doing. An nessa a dhilea an esel na pan dhegh an garten dhyworth Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "An kynsa rewlen a wra keworra esel pan dheu karten yn rol Doing. An nessa a dhilea an esel na pan dhegh an garten dhyworth Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Gorra WEKAN_URL ha WEKAN_API_TOKEN yn dha gerghynnedh. Na with kedhlow omgelmi yn api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Chanj aswonydhyon an bord hag an rol y’n URL. Gwith an JSON a-woles avel card.json gans aswonydher hyns an amkan.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor a dhyght govynnow REST dre WebApp. Karga medhelweyth kres an API kyns kovskrifa an hensyow."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",

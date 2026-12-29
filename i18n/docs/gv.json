@@ -508,7 +508,10 @@
     "Activity · activityType": "Obbyr · activityType",
     "Action · actionType": "Jantys · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "Ta greesaghey as jantys ayns dy chooilley reill REST. Ta’n greesaghey soilshaghey yn taghyrt er y voayrd as ta’n jantys reaghey cre hig ny lurg.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ta’n chied reill cur oltey er kaart tra t’ee goll stiagh ayns rolley Doing. Ta’n nah reill goaill yn oltey shen ersooyl tra ta’n kaart faagail Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "Ta’n chied reill cur oltey er kaart tra t’ee goll stiagh ayns rolley Doing. Ta’n nah reill goaill yn oltey shen ersooyl tra ta’n kaart faagail Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "Cur WEKAN_URL as WEKAN_API_TOKEN ayns dty chymmyltaght. Ny freill fys oastys ayns api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "Cur enneyderyn y voayrd as y rolley ayns yn URL ayns ynnyd ny sampleyryn. Sauail yn JSON heese myr card.json lesh enneyder raad y chione jurnaa.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Ta Meteor stiurey yeearreeyn REST trooid WebApp. Laad claare meanagh yn API roish co-chlaarey ny raaidyn."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Chaglym",

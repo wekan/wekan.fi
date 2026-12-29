@@ -508,7 +508,10 @@
     "Activity · activityType": "אַקטיוויטעט · activityType",
     "Action · actionType": "קאַמף · actionType",
     "Each REST rule includes a trigger and an action. The trigger specifies the board event and the action defines what happens next.": "יעדער REST־כּלל נעמט אַרײַן אַן אויסלייזער און אַן אַקציע. דער אויסלייזער באַשטימט די געשעעניש אויפֿן ברעט און די אַקציע באַשטימט וואָס עס געשעט ווײַטער.",
-    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "דער ערשטער כּלל לייגט צו אַ מיטגליד ווען אַ קאַרטל קומט אין דער רשימה Doing. דער צווייטער נעמט אַראָפּ דעם מיטגליד ווען דאָס קאַרטל פֿאַרלאָזט Doing."
+    "The first rule adds a member when a card enters Doing. The second removes that member when the card leaves Doing.": "דער ערשטער כּלל לייגט צו אַ מיטגליד ווען אַ קאַרטל קומט אין דער רשימה Doing. דער צווייטער נעמט אַראָפּ דעם מיטגליד ווען דאָס קאַרטל פֿאַרלאָזט Doing.",
+    "Set WEKAN_URL and WEKAN_API_TOKEN in your environment. Keep credentials out of api.py.": "שטעלט אײַן WEKAN_URL און WEKAN_API_TOKEN אין אײַער סבֿיבֿה. היט נישט די אַרײַנלאָג־דאַטן אין api.py.",
+    "Replace the board and list IDs in the URL. Save the JSON below as card.json with the target swimlane ID.": "בײַט די אידענטיפֿיקאַטאָרן פֿונעם ברעט און דער רשימה אינעם URL. היט דעם ווײַטערדיקן JSON ווי card.json מיטן אידענטיפֿיקאַטאָר פֿון דער ציל־שפּור.",
+    "Meteor handles REST requests through WebApp. Load the API middleware before registering routes.": "Meteor באַהאַנדלט REST־בקשות דורך WebApp. לאָזט אַרײַן די API־צווישנפּראָגראַם איידער איר רעגיסטרירט די רוטעס."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "זאַמלונג",
