@@ -530,7 +530,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Koristite REST API iz bilo kojeg programskog jezika za upravljanje pločama, popisima, karticama, članovima i postavkama. Neke radnje u pregledniku još nemaju API. Zatražite postupke koji nedostaju na GitHubu.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "U produkciji koristite HTTPS s valjanim certifikatom. Zahtjev sadrži vašu lozinku. Dodijelite samo potrebne dozvole i provjerite kada token istječe.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Korisnička imena i lozinke razlikuju velika i mala slova. Ako je uključena dvofaktorska autentifikacija, dodajte kod iz aplikacije za autentifikaciju.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Odjava prema zadanim postavkama opoziva samo poslani token za prijavu. Drugi primjer opoziva sve tokene za prijavu tog korisnika."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Odjava prema zadanim postavkama opoziva samo poslani token za prijavu. Drugi primjer opoziva sve tokene za prijavu tog korisnika.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Brisanjem oznake uklanjate je sa svih kartica. Poništavanje radnje vraća je samo na kartice koje su još na ovoj ploči.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Pri stvaranju popisa izostavite swimlaneId za zadanu stazu. Zadajte null ili prazan niz znakova za dijeljenje popisa bez premještanja kartica.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Premjestite li popis na drugu aktivnu stazu ove ploče, onamo se premještaju i njegove kartice."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zbirka",

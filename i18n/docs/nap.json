@@ -530,7 +530,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Usa ll’API REST cu qualunque linguaggio pe gestì bacheche, liste, schede, membre e impostazzione. Certe azzione d’ ’o navigatore nun teneno ancora n’API. Chiedi ll’operazzione ca mancano ncopp’a GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "In produzzione usa HTTPS cu nu certificato valido. ’A richiesta tene ’a password toja. Dà sulo ’e permisse ca servono e cuntrolla quanno scade ’o token.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "’E nomme utente e ’e password distinguono ’e lettere grosse e piccerelle. Si sta attiva ll’autenticazzione a duje fatture, miette ’o codice d’ ’applicazzione d’autenticazzione.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Quanno jesce, se leva sulo ’o token d’accesso mannato. ’O sicondo esempio leva tutte ’e token d’accesso ’e st’utente."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Quanno jesce, se leva sulo ’o token d’accesso mannato. ’O sicondo esempio leva tutte ’e token d’accesso ’e st’utente.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Quanno scancielle n’etichetta, se leva ’a tutt’ ’e schede. Si annulle ll’azzione, torna sulo ncopp’ ’e schede ca stanno ancora ncopp’ a sta lavagna.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Quanno crie na lista, lassa fora swimlaneId pe ausà ’a corsia predefinita. Miette null o na stringa vacanta pe spartere ’a lista senza mòvere ’e schede.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Si spuste ’a lista dint’a n’ata corsia attiva ’e sta lavagna, pure ’e schede soje se spostano llà."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

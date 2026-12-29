@@ -530,7 +530,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Devnydh an API REST a bub taves programmyans rag menystrans bordys, rolow, kartennow, eseli ha settyansow. Nyns eus API hwath rag nebes gwriansow an beurel. Govyn rag an gwriansow a fyll war GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "War an system bew devnydh HTTPS gans testskrif ewn. An govyn a syns dha ger-tremena. Ro an kummyasyow res hepken ha gwirya pan vo diwedh dhe’n tokyn.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Yma dyffrans ynter lytherennow bras ha byghan yn henwyn usyer ha geryow-tremena. Mars yw gwirheans dew faktor byw, gor an kodh a’th app gwirheans ynni.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Dre dhefowt ny wra omdhiskwedhes yn-mes dilea marnas an tokyn omgelmi res. An nessa ensampel a dhilea oll dokynnow omgelmi an usyer ma."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Dre dhefowt ny wra omdhiskwedhes yn-mes dilea marnas an tokyn omgelmi res. An nessa ensampel a dhilea oll dokynnow omgelmi an usyer ma.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Dilea label a'n remov dhyworth pub karten. Diswul a'n dasgor dhe'n kartennow usi hwath war an bord ma hepken.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Pan wre'ta gul rol, gas swimlaneId yn-mes rag devnydhya an hyns defowt. Gor null po korden wag rag kevrenna an rol heb movya kartennow.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Mar kwre'ta movya an rol dhe hyns byw aral war an bord ma, y fydh y gartennow movys ena ynwedh."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kuntellans",

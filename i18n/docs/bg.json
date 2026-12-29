@@ -530,7 +530,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Използвайте REST API от всеки език за програмиране за управление на табла, списъци, карти, членове и настройки. Някои действия в браузъра още нямат API. Заявете липсващите операции в GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "В работна среда използвайте HTTPS с валиден сертификат. Заявката съдържа паролата ви. Дайте само необходимите разрешения и проверете кога изтича токенът.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Потребителските имена и паролите различават главни и малки букви. Ако е включено двуфакторно удостоверяване, добавете кода от приложението за удостоверяване.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "По подразбиране излизането анулира само подадения токен за вход. Вторият пример анулира всички токени за вход на този потребител."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "По подразбиране излизането анулира само подадения токен за вход. Вторият пример анулира всички токени за вход на този потребител.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Изтриването на етикет го премахва от всички карти. Отмяната го връща само на картите, които още са на това табло.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "При създаване на списък пропуснете swimlaneId за пътеката по подразбиране. Задайте null или празен низ, за да споделите списъка, без да местите картите.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Ако преместите списъка в друга активна пътека на това табло, картите му също се местят там."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Колекция",

@@ -527,7 +527,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Adora l’API REST da vigni lingaz de programaziun por gestì tabeles, listes, schedes, mëmbri y impostaziuns. N val’ aziuns dl navigadù n’à nia ciamò n’API. Prëia por les operaziuns che mancia sön GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Tl sistem en prodoziun adora HTTPS cun n zertificat valëi. La domanda contëgn tia password. Dà ma i permësc che fej de besëgn y controleia canche l token scad.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "I inoms di utënc y les passwords destinguësc danter letres grandes y pitles. Sce l’autentificaziun a dui faturs é ativa, injunta l codesc de tia aplicaziun d’autentificaziun.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "De regola anuleia la descomuniziun ma l token de azes dé. L secundo ejëmpl anuleia duc i tokens de azes de chësc utënt."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "De regola anuleia la descomuniziun ma l token de azes dé. L secundo ejëmpl anuleia duc i tokens de azes de chësc utënt.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Canche te scancëles na eticheta, vënela touta jù da dutes les schedes. Sce te anules l’aziun, vënela metuda indô ma sön les schedes che é ciamò sö chësta teila.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Canche te cries na lista, lascia demez swimlaneId por adorè la corsia predefinida. Met null o na stringa öda por partì la lista zënza möie les schedes.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Sce te möies la lista te n’atra corsia ativa de chësta teila, vai ince sües schedes dailò."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

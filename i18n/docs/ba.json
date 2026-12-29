@@ -531,7 +531,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Таҡталар, исемлектәр, карточкалар, ағзалар һәм көйләүҙәр менән идара итеү өсөн теләһә ниндәй программалау телендә REST API ҡулланығыҙ. Браузерҙағы ҡайһы бер ғәмәлдәр өсөн API әлегә юҡ. Етмәгән ғәмәлдәрҙе GitHub аша һорағыҙ.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Эш мөхитендә ғәмәлдәге сертификат менән HTTPS ҡулланығыҙ. Һорауҙа серһүҙегеҙ бар. Кәрәкле рөхсәттәрҙе генә бирегеҙ һәм токендың ҡасан көсөн юғалтҡанын тикшерегеҙ.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Ҡулланыусы исеме һәм серһүҙ баш һәм бәләкәй хәрефтәрҙе айыра. Ике факторлы аутентификация ҡабыҙылһа, раҫлау ҡушымтаһының кодын индерегеҙ.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Ғәҙәттә сығыу тапшырылған инеү токенын ғына ғәмәлдән сығара. Икенсе миҫал был ҡулланыусының бөтә инеү токендарын ғәмәлдән сығара."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Ғәҙәттә сығыу тапшырылған инеү токенын ғына ғәмәлдән сығара. Икенсе миҫал был ҡулланыусының бөтә инеү токендарын ғәмәлдән сығара.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Билдәне юйғанда ул бөтә карточкаларҙан алына. Ғәмәлде кире ҡайтарғанда билдә ошо таҡтала ҡалған карточкаларҙа ғына тергеҙелә.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Исемлек төҙөгәндә ғәҙәти юлды ҡулланыу өсөн swimlaneId яланын төшөрөп ҡалдырығыҙ. Карточкаларҙы күсермәйенсә исемлекте уртаҡ итеү өсөн null йәки буш юл бирегеҙ.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Исемлекте ошо таҡтаның икенсе әүҙем юлына күсерһәгеҙ, карточкалары ла шунда күсә."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

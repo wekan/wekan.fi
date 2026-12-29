@@ -527,7 +527,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Kävuta REST API-d kaikis programmičendkeliš, miše haldita laudoid, listoid, kartoid, jäsenoid da sädlusid. Erähil selaimen tegoil ei ole völ API-d. Küzu puuttujid tegoid GitHubas.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Radomil kävuta HTTPS voimaližen sertifikatan ke. Küzeluses om sinun peitsana. Anda vai tarbhized luvad da kacasta, konz tokenan aig lopub.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Kävutajan nimis da peitsanois oma eri sured da pined kirjaimed. Ku kahten tegijan vahvištus om päle, libuta kod vahvištusprogrammapäi.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Tavaližesti uloslähend heitab vai oigendetud sihetulendan tokenan. Toine ezimerk heitab necen kävutajan kaik sihetulendan tokenad."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Tavaližesti uloslähend heitab vai oigendetud sihetulendan tokenan. Toine ezimerk heitab necen kävutajan kaik sihetulendan tokenad.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Ku heität znaman, se kaob kaikilpäi kartoižilpäi. Tedon tagaze pöroittamine andab znaman tagaze vai niš kartoižiš, kudambad oma edele tämäl laudal.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Lugetišt tehes jätä swimlaneId poiš, miše kävutada tavalist ujundšoidud. Pane null vai tühj märkrivi, miše jagada lugetiž kartoižid siirdämata.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Ku siirdad lugetižen tämän laudan toizele aktivizele ujundšoidule, sen kartoižed siirdase sinna mugažo."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

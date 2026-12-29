@@ -528,7 +528,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Bruk REST-API-et fra et hvilket som helst programmeringsspråk for å administrere tavler, lister, kort, medlemmer og innstillinger. Noen handlinger i nettleseren mangler fortsatt et API. Be om funksjonene som mangler på GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Bruk HTTPS med et gyldig sertifikat i produksjon. Forespørselen inneholder passordet ditt. Gi bare nødvendige rettigheter og sjekk når tokenet utløper.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Det skilles mellom store og små bokstaver i brukernavn og passord. Hvis tofaktorautentisering er aktivert, må du ta med koden fra autentiseringsappen.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Som standard tilbakekaller utlogging bare det oppgitte innloggingstokenet. Det andre eksemplet tilbakekaller alle innloggingstokenene til denne brukeren."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Som standard tilbakekaller utlogging bare det oppgitte innloggingstokenet. Det andre eksemplet tilbakekaller alle innloggingstokenene til denne brukeren.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Når du sletter en etikett, fjernes den fra alle kort. Angre gjenoppretter den bare på kort som fortsatt er på denne tavlen.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Utelat swimlaneId når du oppretter en liste for å bruke standardbanen. Angi null eller en tom streng for å dele listen uten å flytte kortene.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Flytter du listen til en annen aktiv bane på denne tavlen, følger kortene med."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

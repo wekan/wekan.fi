@@ -527,7 +527,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Brëkùjë REST API z kòżdégò jãzëka programòwaniô do sprôwianiô tôflama, lëstama, kartama, człónkama i nastôwama. Niechtërné dzejania przezérnika jesz nie mają API. Pòproszë ò felëjącé òperacje na GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "W robòczim òkrãżim brëkùjë HTTPS z wôżnym certifikatë. Żądanié zamikô twòje parolã. Dôj blós pòtrzébné prawa i sprôwdzë, czedë token stracy wôżnotã.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Miona brëkòwników i parole rozróżniwają wiôldżé i môłé lëterë. Przë dwùfaktorowi aùtentifikacje dodôj kòd z programù aùtentifikacje.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Domëszlno wëlogòwanié ùniwôżniwô blós pòdóny token logòwaniô. Drëdżi przëmiôr ùniwôżniwô wszëtczé tokenë logòwaniô negò brëkòwnika."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Domëszlno wëlogòwanié ùniwôżniwô blós pòdóny token logòwaniô. Drëdżi przëmiôr ùniwôżniwô wszëtczé tokenë logòwaniô negò brëkòwnika.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Rëmniãcé etiketë zdejmuje jã ze wszëtczich kartów. Cofniãcé dzejaniô wrôcô jã blós na kartë, jaczé jesz są na ti tôflë.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Przë twòrzenim lëstë òpùscë swimlaneId, żebë ùżëc domëslnégò pasa. Wpiszë null abò pùsti cëg znaków, żebë dzëlëc lëstã bez przenoszeniô kartów.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Jak przeniesesz lëstã na jinszi aktiwny pas ti tôflë, ji kartë téż tam przeńdą."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kòlekcjô",

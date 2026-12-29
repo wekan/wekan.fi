@@ -1351,6 +1351,9 @@ try {
       for (const [url, id, terms] of [
         ['/docs/API/REST-API/', '03140f586ac214a98042', ['REST', 'API', 'GitHub']],
         ['/docs/API/REST-API/', 'bbeb10d8740a597eb9c7', ['HTTPS']],
+        ['/docs/API/REST-API/', '7556fb9448d860e8fefc', []],
+        ['/docs/API/REST-API/', 'f59becd0fd4dc432082a', ['swimlaneId', 'null']],
+        ['/docs/API/REST-API/', '069671806aa537df1284', []],
         ['/docs/API/REST-API/', '1fe2dee3c692bca351c4', []],
         ['/docs/API/REST-API/', 'fff942515c208211e6b6', []],
         ['/docs/API/REST-API/', 'ba4dedc7a2afa45e655c', ['WeKan']],
@@ -1593,6 +1596,7 @@ try {
         'Problems / Overview', 'Problems / Acknowledge',
         'Admin Panel / OAuth login providers / Passwordless login',
         'OAuth login providers / Read', 'OAuth login providers / Update', 'Passwordless login',
+        'Board / Label / Delete', 'List / Swimlane',
         english['personal-api-token-expiry'], english['personal-api-token-revoke'],
         english['log-out'], english['twoFactorAuthPopup-title'],
         english['list-width-error-message'], english['auto-list-width'], english['set-list-width-value'],

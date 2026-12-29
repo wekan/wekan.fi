@@ -528,7 +528,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Такталар, исемлекләр, карточкалар, әгъзалар һәм көйләүләр белән идарә итү өчен теләсә кайсы программалаштыру телендә REST API кулланыгыз. Браузердагы кайбер гамәлләр өчен API әлегә юк. Җитмәгән гамәлләрне GitHub аша сорагыз.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Эш мохитендә гамәлдәге сертификат белән HTTPS кулланыгыз. Сорауда серсүзегез бар. Кирәкле рөхсәтләрне генә бирегез һәм токенның кайчан гамәлдән чыгуын тикшерегез.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Кулланучы исемнәрендә һәм серсүзләрдә баш һәм кечкенә хәрефләр аерыла. Ике факторлы аутентификация кушылган булса, раслау кушымтасының кодын кертегез.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Гадәттә чыгыш ясаганда җибәрелгән керү токены гына гамәлдән чыгарыла. Икенче мисал бу кулланучының барлык керү токеннарын гамәлдән чыгара."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Гадәттә чыгыш ясаганда җибәрелгән керү токены гына гамәлдән чыгарыла. Икенче мисал бу кулланучының барлык керү токеннарын гамәлдән чыгара.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Билгене бетергәч, ул барлык карточкалардан алына. Гамәлне кире кайтару билгене бу тактада калган карточкаларда гына торгыза.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Исемлек төзегәндә, килешү буенча сайланган юлны куллану өчен swimlaneId кырын төшереп калдырыгыз. Карточкаларны күчермичә исемлекне уртак итү өчен null яки буш юл күрсәтегез.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Исемлекне бу тактадагы башка актив юлга күчерсәгез, аның карточкалары да шунда күчә."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

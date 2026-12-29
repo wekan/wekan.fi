@@ -530,7 +530,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Usa l’API REST dende qualsiquier luengache pa administrar tableros, listas, tarchetas, miembros y achustes. Belunas accions d’o navegador encara no tienen API. Demanda en GitHub as operacions que faltan.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "En producción usa HTTPS con un certificau valido. A petición contiene a tuya contrasenya. Da nomás os permisos necesarios y comprueba quán caduca o token.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Os nombres d’usuario y as contrasenyas diferencian entre mayusclas y minusclas. Si ye activa l’autenticación de dos factors, incluye o codigo d’a tuya aplicación d’autenticación.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Por defecto, salir invalida nomás o token de sesión presentau. O segundo exemplo invalida totz os tokens de sesión d’ixe usuario."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Por defecto, salir invalida nomás o token de sesión presentau. O segundo exemplo invalida totz os tokens de sesión d’ixe usuario.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "En borrar una etiqueta se quita de todas as tarchetas. Desfer la restaura nomás en as tarchetas que siguen en iste tablero.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Quan creyes una lista, omite swimlaneId ta usar a carrera predeterminada. Mete null u una cadena vueda ta compartir a lista sin mover as tarchetas.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Si cambias a lista a unatra carrera activa d'iste tablero, as suyas tarchetas tamién se mueven allí."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

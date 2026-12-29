@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate label deletion and list sharing in the REST guide for 88 European catalogs. Show how swimlane assignments affect existing cards. Thanks to xet7.
+
 - Reuse the translated card query titles in the REST API summary and link both queries to the synchronization fields. Thanks to xet7.
 
 - Translate the REST introduction and sign-in instructions, document two-factor codes and both logout options, and test English and localized search across 88 European catalogs. Thanks to xet7.

@@ -530,7 +530,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Dopre la API REST di cualsisei lengaç par gjestî lavagnis, listis, schedis, membris e impostazions. Cualchi azion dal navigadôr no à ancjemò une API. Domande su GitHub lis operazions che a mancjin.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "In produzion dopre HTTPS cuntun certificât valit. La domande e conten la tô password. Da dome i permès necessaris e controle cuant che al scjât il token.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "I nons utent e lis passwords a distinguin maiusculis e minusculis. Se la autenticazion a doi fatôrs e je ative, zonte il codiç de aplicazion di autenticazion.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Di norme la disconession e anule dome il token di acès furnît. Il secont esempli al anule ducj i token di acès di chest utent."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Di norme la disconession e anule dome il token di acès furnît. Il secont esempli al anule ducj i token di acès di chest utent.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Eliminant une etichete si le gjave di dutis lis schedis. Anulant la azion si le torne a meti dome su lis schedis che a son ancjemò su cheste lavagne.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Cuant che si cree une liste, omet swimlaneId par doprâ la corsie predefinide. Met null o une stringhe vueide par condividi la liste cence spostâ lis schedis.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Se tu spostis la liste intune altre corsie ative di cheste lavagne, ancje lis sôs schedis si spostin lì."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

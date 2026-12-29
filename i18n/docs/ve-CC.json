@@ -530,7 +530,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Dòpara ł’API REST da ogni łinguajo par gestir łavagne, łiste, schede, menbri e inpostasion. Sèrte asion del navegador no łe ga ncora na API. Domanda łe operasion che manca su GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "In produsion dòpara HTTPS co un sertifegà vałido. Ła richiesta ła contien ła to password. Da soło i permessi che serve e controła co scade el token.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "I nomi utente e łe password i distingue majùscołe e minùscołe. Se xe ativa ł’autentegasion a do fatori, zonta el còdeze de ł’apłicasion de autentegasion.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "De sòłito co te esi se revoca soło el token de acesso mandà. El secondo ezenpio el revoca tuti i token de acesso de sto utente."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "De sòłito co te esi se revoca soło el token de acesso mandà. El secondo ezenpio el revoca tuti i token de acesso de sto utente.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Co te scancełi na eticheta, ła vien cavà da tute łe schede. Se te anułi l’asion, ła torna soło su łe schede che xe uncora su sta łavagna.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Co te crei na łista, łasa fora swimlaneId par doparar ła corsia predefinìa. Meti null o na stringa voda par spartir ła łista sensa spostar łe schede.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Se te sposti ła łista inte n’altra corsia ativa de sta łavagna, łe so schede łe va anca łore là."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cołesion",

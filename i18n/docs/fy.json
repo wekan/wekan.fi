@@ -525,7 +525,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Brûk de REST-API út elke programmeartaal wei om buorden, listen, kaarten, leden en ynstellingen te behearen. Guon browseraksjes hawwe noch gjin API. Freegje ûntbrekkende funksjes oan op GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Brûk yn produksje HTTPS mei in jildich sertifikaat. It fersyk befettet dyn wachtwurd. Jou allinnich de nedige rjochten en kontrolearje wannear’t it token ferrint.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Brûkersnammen en wachtwurden binne haadlettergefoelich. As twafaktorferifikaasje ynskeakele is, foegje dan de koade út dyn ferifikaasje-app ta.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "By it ôfmelden wurdt standert allinnich it opjûne oanmeldtoken ynlutsen. It twadde foarbyld lûkt alle oanmeldtokens fan dizze brûker yn."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "By it ôfmelden wurdt standert allinnich it opjûne oanmeldtoken ynlutsen. It twadde foarbyld lûkt alle oanmeldtokens fan dizze brûker yn.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Ast in label wiskest, ferdwynt it fan alle kaarten. Ungedien meitsjen bringt it allinnich werom op kaarten dy’t noch op dit boerd steane.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Lit swimlaneId by it oanmeitsjen fan in list wei om de standertbaan te brûken. Brûk null of in lege tekenrige om de list te dielen sûnder kaarten te ferpleatsen.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Ast de list nei in oare aktive baan op dit boerd ferpleatst, geane de kaarten ek mei."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

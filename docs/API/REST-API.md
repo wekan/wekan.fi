@@ -491,28 +491,32 @@ WeKan checks the revision and saves all card changes together. After HTTP 412, f
 
 **Source code** · [Card](https://github.com/wekan/wekan/commit/6969bc2d8f1f3fe1515134d3e63d185ef7ded509) · [Board / List / Swimlane](https://github.com/wekan/wekan/commit/d140a378136d0ac01e1ed88b197e9ca91b798466)
 
-## Delete a board label
+## Board / Label / Delete {#delete-a-board-label}
 
-A board administrator can send
-`DELETE /api/boards/:boardId/labels/:labelId` with the board's current
-`If-Match` revision. The action removes the label and its card assignments.
-Board History records the authenticated user and allows Undo or Restore to
-bring the label back to cards that still belong to that board. Redo removes it
-again. Cards moved to other boards keep their current labels.
+**Board Admin** → `GET /api/boards/:boardId` → [ETag / If-Match](#revisions-for-rest-writes) → `DELETE /api/boards/:boardId/labels/:labelId`
+
+Deleting a label removes it from all cards. Undo restores it only on cards still on this board.
+
+- **Board** → [History](../Features/History/README.md) → **Signed-in user**
+- **Undo** / **Restore** → **Label** · **Redo** → **Delete**
 
 ```bash
 python3 api.py request DELETE '/api/boards/BOARDID/labels/LABELID' \
   --revision-from '/api/boards/BOARDID'
 ```
 
-## Share a list across swimlanes
+## List / Swimlane {#share-a-list-across-swimlanes}
 
-On `POST /api/boards/:boardId/lists`, omit `swimlaneId` to use the board's
-default swimlane. On both create and update, send `swimlaneId: ""` or
-`swimlaneId: null` to share the list across swimlanes. A non-empty ID
-must name an active swimlane on the same board. Binding an existing
-list to one swimlane also moves its cards there. Sharing a list keeps
-its cards in their current swimlanes.
+- **Create** → `POST /api/boards/:boardId/lists`
+- **Update** → `PUT /api/boards/:boardId/lists/:listId`
+
+When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.
+
+`{"swimlaneId": null}` · `{"swimlaneId": ""}`
+
+Changing the list to another active swimlane on this board also moves its cards there.
+
+`{"swimlaneId": "SWIMLANEID"}`
 
 ```bash
 python3 api.py createlist BOARDID 'Shared tasks' ''
@@ -520,8 +524,7 @@ python3 api.py editlistswimlane BOARDID LISTID ''
 python3 api.py editlistswimlane BOARDID LISTID SWIMLANEID
 ```
 
-The Python CLI fetches the list's current revision for each
-`editlistswimlane` command.
+`api.py editlistswimlane` · **Automatic** → `GET /api/boards/:boardId/lists/:listId` → [ETag / If-Match](#revisions-for-rest-writes) → `PUT`
 
 ---
 

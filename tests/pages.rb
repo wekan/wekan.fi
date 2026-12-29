@@ -312,6 +312,16 @@ abort "Missing card move rules" unless example && example.text.include?('"listNa
       ["PUT", card, "/api/cards/:cardId"],
       ["POST", "#{card}/customFields/:customFieldId", "/api/cards/:cardId"]
     ]
+    label = page.at_css("h2#delete-a-board-label")
+    abort "Missing label deletion section" unless label
+    label_routes = label.xpath("following-sibling::p[1]//code").map(&:text)
+    abort "Wrong label revision" unless label_routes == ["GET #{board}", "DELETE #{board}/labels/:labelId"]
+    lane = page.at_css("h2#share-a-list-across-swimlanes")
+    abort "Missing shared lists section" unless lane
+    lane_routes = lane.xpath("following-sibling::ul[1]//code").map(&:text)
+    abort "Wrong list routes" unless lane_routes == ["POST #{board}/lists", "PUT #{board}/lists/:listId"]
+    payloads = [2, 4].flat_map { |n| lane.xpath("following-sibling::p[#{n}]/code").map { |code| JSON.parse(code.text) } }
+    abort "Invalid list swimlane examples" unless payloads == [nil, "", "SWIMLANEID"].map { |value| { "swimlaneId" => value } }
     abort "Wrong revision source" unless routes == expected
     codes = errors.css("tbody tr").map { |row| row.css("td").first(2).map(&:text) }
     abort "Incorrect revision errors" unless codes == [%w[428 revision-required], %w[400 invalid-revision], %w[412 revision-conflict]]

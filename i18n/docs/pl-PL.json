@@ -571,7 +571,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Za pomocą REST API możesz zarządzać tablicami, listami, kartami, członkami i ustawieniami w dowolnym języku programowania. Niektóre działania w przeglądarce nie mają jeszcze API. Zgłoś brakujące operacje w serwisie GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "W środowisku produkcyjnym używaj HTTPS z ważnym certyfikatem. Żądanie zawiera hasło. Przyznaj tylko niezbędne uprawnienia i sprawdź, kiedy token wygasa.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "W nazwach użytkowników i hasłach wielkość liter ma znaczenie. Jeśli włączono uwierzytelnianie dwuskładnikowe, dołącz kod z aplikacji uwierzytelniającej.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Domyślnie wylogowanie unieważnia tylko przekazany token logowania. Drugi przykład unieważnia wszystkie tokeny logowania tego użytkownika."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Domyślnie wylogowanie unieważnia tylko przekazany token logowania. Drugi przykład unieważnia wszystkie tokeny logowania tego użytkownika.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Usunięcie etykiety usuwa ją ze wszystkich kart. Cofnięcie tej operacji przywraca ją tylko na kartach, które wciąż są na tej tablicy.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Tworząc listę, pomiń swimlaneId, aby użyć domyślnego toru. Podaj null lub pusty ciąg znaków, aby udostępnić listę bez przenoszenia kart.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Po przeniesieniu listy na inny aktywny tor tej tablicy trafią tam również jej karty."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcja",

@@ -529,7 +529,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Brúka REST API úr øllum forritanarmálum at umsita talvur, listar, kort, limir og stillingar. Summar gerðir í kaganum hava enn einki API. Bið um tær gerðir, ið vanta, á GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Í rakstri skalt tú brúka HTTPS við gildum váttanarbrævi. Umbønin inniheldur loyniorðið hjá tær. Gev bert neyðug rættindi og kanna nær teknmarkið gongur út.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Brúkaranøvn og loyniorð gera mun á stórum og smáum bókstavum. Er tvíliðaváttan virkin, tak so kotuna úr váttanarforritinum við.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Vanliga ger útritan bert viðlagda innritanarmerkið ógildugt. Seinna dømið ger øll innritanarmerki hjá hesum brúkara ógildug."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Vanliga ger útritan bert viðlagda innritanarmerkið ógildugt. Seinna dømið ger øll innritanarmerki hjá hesum brúkara ógildug.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Tá tú strikar eitt frámerki, verður tað tikið av øllum kortum. Angra setur tað bert aftur á kort, sum enn eru á hesi talvuni.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Lat swimlaneId vera burtur, tá tú stovnar ein lista, fyri at brúka vanligu breytina. Set null ella ein tóman tekststrong fyri at deila listan uttan at flyta kortini.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Flytur tú listan á eina aðra virkna breyt á hesi talvuni, flyta kortini við."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

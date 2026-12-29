@@ -566,7 +566,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Gebruik de REST-API vanuit elke programmeertaal om borden, lijsten, kaarten, leden en instellingen te beheren. Sommige browseracties hebben nog geen API. Vraag ontbrekende functies aan op GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Gebruik in productie HTTPS met een geldig certificaat. Het verzoek bevat je wachtwoord. Verleen alleen de benodigde rechten en controleer wanneer het token verloopt.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Gebruikersnamen en wachtwoorden zijn hoofdlettergevoelig. Als tweefactorauthenticatie is ingeschakeld, voeg dan de code uit je authenticatie-app toe.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Standaard trekt afmelden alleen het meegestuurde aanmeldingstoken in. Het tweede voorbeeld trekt alle aanmeldingstokens van deze gebruiker in."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Standaard trekt afmelden alleen het meegestuurde aanmeldingstoken in. Het tweede voorbeeld trekt alle aanmeldingstokens van deze gebruiker in.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Als je een label verwijdert, verdwijnt het van alle kaarten. Ongedaan maken zet het alleen terug op kaarten die nog op dit bord staan.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Laat swimlaneId weg bij het maken van een lijst om de standaardbaan te gebruiken. Geef null of een lege tekenreeks op om de lijst te delen zonder kaarten te verplaatsen.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Als je de lijst naar een andere actieve baan op dit bord verplaatst, gaan de kaarten mee."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Verzameling",

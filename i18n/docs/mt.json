@@ -529,7 +529,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Uża l-API REST minn kwalunkwe lingwa ta’ programmar biex tiġġestixxi bordijiet, listi, karti, membri u settings. Xi azzjonijiet tal-brawżer għad m’għandhomx API. Itlob l-operazzjonijiet li jonqsu fuq GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Fil-produzzjoni uża HTTPS b’ċertifikat validu. It-talba fiha l-password tiegħek. Agħti biss il-permessi meħtieġa u ċċekkja meta jiskadi t-token.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "L-ismijiet tal-utenti u l-passwords jiddistingwu bejn ittri kbar u żgħar. Jekk l-awtentikazzjoni b’żewġ fatturi hija attiva, inkludi l-kodiċi mill-app tal-awtentikazzjoni.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "B’mod prestabbilit il-ħruġ jirrevoka biss it-token tad-dħul mogħti. It-tieni eżempju jirrevoka t-tokens kollha tad-dħul ta’ dan l-utent."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "B’mod prestabbilit il-ħruġ jirrevoka biss it-token tad-dħul mogħti. It-tieni eżempju jirrevoka t-tokens kollha tad-dħul ta’ dan l-utent.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Meta tħassar tikketta, din titneħħa mill-karti kollha. Jekk treġġa’ lura l-azzjoni, it-tikketta terġa’ tidher biss fuq il-karti li għadhom fuq dan il-bord.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Meta toħloq lista, ħalli barra swimlaneId biex tuża l-korsija prestabbilita. Uża null jew sekwenza vojta biex taqsam il-lista mingħajr ma ċċaqlaq il-karti.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Jekk tmexxi l-lista għal korsija attiva oħra fuq dan il-bord, il-karti tagħha jimxu hemm ukoll."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",

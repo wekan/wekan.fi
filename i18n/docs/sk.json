@@ -530,7 +530,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Pomocou REST API môžete v ľubovoľnom programovacom jazyku spravovať tabule, zoznamy, karty, členov a nastavenia. Niektoré akcie v prehliadači ešte nemajú API. O chýbajúce operácie požiadajte na GitHube.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "V produkčnom prostredí používajte HTTPS s platným certifikátom. Požiadavka obsahuje vaše heslo. Udeľte iba potrebné oprávnenia a skontrolujte platnosť tokenu.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "V používateľských menách a heslách sa rozlišujú veľké a malé písmená. Ak je zapnuté dvojfaktorové overovanie, pridajte kód z overovacej aplikácie.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Odhlásenie predvolene zneplatní iba odovzdaný prihlasovací token. Druhý príklad zneplatní všetky prihlasovacie tokeny tohto používateľa."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Odhlásenie predvolene zneplatní iba odovzdaný prihlasovací token. Druhý príklad zneplatní všetky prihlasovacie tokeny tohto používateľa.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Odstránením štítka ho odoberiete zo všetkých kariet. Vrátením akcie sa štítok obnoví len na kartách, ktoré sú stále na tejto tabuli.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Pri vytváraní zoznamu vynechajte swimlaneId, ak chcete použiť predvolenú dráhu. Zadajte null alebo prázdny reťazec na zdieľanie zoznamu bez presunu kariet.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Ak presuniete zoznam do inej aktívnej dráhy tejto tabule, presunú sa tam aj jeho karty."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcia",

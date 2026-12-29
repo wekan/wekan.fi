@@ -530,7 +530,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Halda REST API abil tahvleid, loendeid, kaarte, liikmeid ja sätteid mis tahes programmeerimiskeeles. Kõigil brauseritoimingutel pole veel API-t. Küsi puuduvate toimingute lisamist GitHubis.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Kasuta tootmiskeskkonnas kehtiva sertifikaadiga HTTPS-ühendust. Päring sisaldab su parooli. Anna ainult vajalikud õigused ja kontrolli, millal pääsmik aegub.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Kasutajanimed ja paroolid on tõstutundlikud. Kui kaheastmeline autentimine on lubatud, lisa autentimisrakenduse kood.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Vaikimisi tühistab väljalogimine ainult saadetud sisselogimispääsmiku. Teine näide tühistab selle kasutaja kõik sisselogimispääsmikud."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Vaikimisi tühistab väljalogimine ainult saadetud sisselogimispääsmiku. Teine näide tühistab selle kasutaja kõik sisselogimispääsmikud.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Sildi kustutamisel eemaldatakse see kõigilt kaartidelt. Tagasivõtmine taastab sildi ainult kaartidel, mis on endiselt sellel tahvlil.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Vaikeraja kasutamiseks jäta loendi loomisel swimlaneId määramata. Loendi jagamiseks kaarte liigutamata määra väärtuseks null või tühi string.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Kui teisaldad loendi selle tahvli teisele aktiivsele rajale, liiguvad sinna ka selle kaardid."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

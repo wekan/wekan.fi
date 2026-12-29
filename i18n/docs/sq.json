@@ -531,7 +531,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Përdorni API-n REST nga çdo gjuhë programimi për të administruar tabela, lista, karta, anëtarë dhe cilësime. Disa veprime në shfletues ende nuk kanë API. Kërkoni veprimet që mungojnë në GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Në prodhim përdorni HTTPS me një certifikatë të vlefshme. Kërkesa përmban fjalëkalimin tuaj. Jepni vetëm lejet e nevojshme dhe kontrolloni kur skadon tokeni.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Emrat e përdoruesve dhe fjalëkalimet dallojnë shkronjat e mëdha nga të voglat. Nëse është aktivizuar mirëfilltësimi me dy faktorë, përfshini kodin nga aplikacioni i mirëfilltësimit.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Si parazgjedhje, dalja zhvlerëson vetëm tokenin e dhënë të hyrjes. Shembulli i dytë zhvlerëson të gjithë tokenët e hyrjes për këtë përdorues."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Si parazgjedhje, dalja zhvlerëson vetëm tokenin e dhënë të hyrjes. Shembulli i dytë zhvlerëson të gjithë tokenët e hyrjes për këtë përdorues.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Fshirja e një etikete e heq atë nga të gjitha kartat. Zhbërja e rikthen vetëm te kartat që janë ende në këtë tabelë.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Kur krijoni një listë, lini jashtë swimlaneId për të përdorur korsinë e parazgjedhur. Vendosni null ose një varg bosh për ta ndarë listën mes korsive pa lëvizur kartat.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Nëse e kaloni listën në një korsi tjetër aktive të kësaj tabele, atje kalojnë edhe kartat e saj."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Koleksioni",

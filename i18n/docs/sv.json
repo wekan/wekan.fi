@@ -856,7 +856,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Använd REST-API:et från valfritt programmeringsspråk för att hantera tavlor, listor, kort, medlemmar och inställningar. Vissa åtgärder i webbläsaren saknar ännu API. Efterfråga de funktioner som saknas på GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Använd HTTPS med ett giltigt certifikat i produktion. Begäran innehåller ditt lösenord. Ge bara nödvändiga behörigheter och kontrollera när token löper ut.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Användarnamn och lösenord är skiftlägeskänsliga. Om tvåfaktorsautentisering är aktiverad ska du skicka med koden från autentiseringsappen.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Som standard återkallar utloggning bara den angivna inloggningstoken. Det andra exemplet återkallar alla inloggningstoken för användaren."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Som standard återkallar utloggning bara den angivna inloggningstoken. Det andra exemplet återkallar alla inloggningstoken för användaren.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "När du tar bort en etikett försvinner den från alla kort. Ångra återställer den bara på kort som finns kvar på den här tavlan.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Utelämna swimlaneId när du skapar en lista för att använda standardbanan. Ange null eller en tom sträng för att dela listan utan att flytta korten.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Om du flyttar listan till en annan aktiv simbana på tavlan följer korten med."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

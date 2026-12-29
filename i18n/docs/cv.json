@@ -531,7 +531,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Хăмасемпе, списоксенпе, карточкăсемпе, членсемпе тата ĕнерлевсемпе управлени тума кирек мĕнле программăлав чĕлхинче REST API усă курăр. Браузерти хăш-пĕр ĕçсем валли API халлĕхе çук. Çитмен ĕçсене GitHub урлă ыйтăр.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Ĕç тавралăхĕнче вырăнлă сертификатпа HTTPS усă курăр. Ыйтура сирĕн пароль пур. Кирлĕ ирĕксене кăна парăр тата токен хăçан вăйран тухнине тĕрĕслĕр.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Усă куракан ячĕпе пароль пысăк тата пĕчĕк саспаллисене уйăраççĕ. Икĕ факторлă тĕрĕслев ĕçлесен, тĕрĕслев программăн кодне кĕртĕр.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Яланхи йĕркепе тухсан панă кĕрӳ токенĕ кăна вăйран тухать. Иккĕмĕш тĕслĕх çак усă кураканăн пур кĕрӳ токенĕсене пăрахăçлать."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Яланхи йĕркепе тухсан панă кĕрӳ токенĕ кăна вăйран тухать. Иккĕмĕш тĕслĕх çак усă кураканăн пур кĕрӳ токенĕсене пăрахăçлать.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Паллӑна катӑртсан вӑл пур карточкӑсен ҫинчен те сирӗлет. Ӗҫе каялла тавӑрсан паллӑ ҫак хӑма ҫинче юлнӑ карточкӑсен ҫине ҫеҫ таврӑнать.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Список тунӑ чух яланхи ҫула усӑ курма swimlaneId уйне хӑварӑр. Карточкӑсене куҫармасӑр списка пӗрле усӑ курма null е пушӑ йӗр кӗртӗр.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Списока ҫак хӑман урӑх хастар ҫулӗ ҫине куҫарсан ун карточкисем те унта куҫаҫҫӗ."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекци",

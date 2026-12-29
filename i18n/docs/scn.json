@@ -530,7 +530,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Usa l’API REST di qualunqui linguaggiu pi gistiri lavagni, listi, schedi, membri e mpustazzioni. Certi azzioni dû navigaturi nun hannu ancora n’API. Addumanna l’operazzioni chi màncanu supra GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Nta pruduzzioni usa HTTPS cu un certificatu vàlidu. La richiesta cunteni la to password. Duna sulu li pirmissi nicissari e cuntrolla quannu scadi lu token.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Li noma d’utenti e li password distinguinu maiùsculi e minùsculi. Si l’autenticazzioni a dui fattura è attiva, junci lu còdici di l’applicazzioni d’autenticazzioni.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Di sòlitu quannu nesci si rèvuca sulu lu token d’accessu furnutu. Lu secunnu esempiu rèvuca tutti li token d’accessu di st’utenti."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Di sòlitu quannu nesci si rèvuca sulu lu token d’accessu furnutu. Lu secunnu esempiu rèvuca tutti li token d’accessu di st’utenti.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Quannu scancelli n’etichetta, si leva di tutti li schedi. Si annulli l’azzioni, torna sulu supra li schedi chi sunnu ancora nta sta lavagna.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Quannu crìi na lista, lassa fora swimlaneId pi usari la cursìa pridifinuta. Metti null o na stringa vacanti pi spàrtiri la lista senza mòviri li schedi.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Si sposti la lista nta n’àutra cursìa attiva di sta lavagna, si spòstanu ddà puru li so schedi."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullizzioni",

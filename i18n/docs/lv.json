@@ -531,7 +531,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Izmantojiet REST API jebkurā programmēšanas valodā, lai pārvaldītu tāfeles, sarakstus, kartītes, dalībniekus un iestatījumus. Dažām pārlūka darbībām vēl nav API. Pieprasiet trūkstošās darbības vietnē GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Darba vidē izmantojiet HTTPS ar derīgu sertifikātu. Pieprasījumā ir jūsu parole. Piešķiriet tikai nepieciešamās atļaujas un pārbaudiet pilnvaras derīguma termiņu.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Lietotājvārdos un parolēs izšķir lielos un mazos burtus. Ja ir ieslēgta divfaktoru autentifikācija, pievienojiet kodu no autentifikācijas lietotnes.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Pēc noklusējuma izrakstīšanās atsauc tikai iesniegto pieteikšanās pilnvaru. Otrajā piemērā tiek atsauktas visas šī lietotāja pieteikšanās pilnvaras."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Pēc noklusējuma izrakstīšanās atsauc tikai iesniegto pieteikšanās pilnvaru. Otrajā piemērā tiek atsauktas visas šī lietotāja pieteikšanās pilnvaras.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Dzēšot etiķeti, tā tiek noņemta no visām kartītēm. Atsaucot darbību, etiķete tiek atjaunota tikai kartītēm, kas vēl ir uz šī dēļa.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Veidojot sarakstu, izlaidiet swimlaneId, lai izmantotu noklusējuma joslu. Norādiet null vai tukšu virkni, lai kopīgotu sarakstu, nepārvietojot kartītes.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Pārvietojot sarakstu uz citu aktīvu šī dēļa joslu, uz turieni tiek pārvietotas arī tā kartītes."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

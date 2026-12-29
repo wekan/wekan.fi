@@ -532,7 +532,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Pomocí REST API můžete z libovolného jazyka spravovat nástěnky, seznamy, karty, členy a nastavení. Některé akce v prohlížeči zatím nemají API. O chybějící operace požádejte na GitHubu.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "V produkčním prostředí používejte HTTPS s platným certifikátem. Požadavek obsahuje vaše heslo. Udělte pouze potřebná oprávnění a zkontrolujte platnost tokenu.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "U uživatelských jmen a hesel záleží na velikosti písmen. Pokud je zapnuté dvoufázové ověřování, přidejte kód z ověřovací aplikace.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Odhlášení ve výchozím nastavení zneplatní pouze předaný přihlašovací token. Druhý příklad zneplatní všechny přihlašovací tokeny tohoto uživatele."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Odhlášení ve výchozím nastavení zneplatní pouze předaný přihlašovací token. Druhý příklad zneplatní všechny přihlašovací tokeny tohoto uživatele.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Smazáním štítku jej odeberete ze všech karet. Vrácením akce se štítek obnoví jen na kartách, které jsou stále na této nástěnce.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Při vytváření seznamu vynechte swimlaneId, chcete-li použít výchozí dráhu. Chcete-li seznam sdílet bez přesunu karet, zadejte null nebo prázdný řetězec.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Přesunete-li seznam do jiné aktivní dráhy na této nástěnce, přesunou se tam i jeho karty."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekce",

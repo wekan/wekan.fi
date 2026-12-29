@@ -531,7 +531,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Кіруйце дошкамі, спісамі, карткамі, удзельнікамі і наладамі праз REST API з любой мовы праграмавання. Для некаторых дзеянняў у браўзеры яшчэ няма API. Запытайце адсутныя аперацыі на GitHub.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "У працоўным асяроддзі карыстайцеся HTTPS з сапраўдным сертыфікатам. Запыт змяшчае ваш пароль. Дайце толькі патрэбныя дазволы і праверце тэрмін дзеяння токена.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "У імёнах карыстальнікаў і паролях важны рэгістр літар. Калі ўключана двухфактарная аўтэнтыфікацыя, дадайце код з праграмы аўтэнтыфікацыі.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Пры выхадзе звычайна анулюецца толькі перададзены токен уваходу. Другі прыклад анулюе ўсе токены ўваходу гэтага карыстальніка."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Пры выхадзе звычайна анулюецца толькі перададзены токен уваходу. Другі прыклад анулюе ўсе токены ўваходу гэтага карыстальніка.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Калі выдаліць метку, яна знікне з усіх картак. Скасаванне дзеяння верне яе толькі на карткі, якія засталіся на гэтай дошцы.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Пры стварэнні спіса прапусціце swimlaneId, каб выкарыстаць стандартную дарожку. Задайце null ці пусты радок, каб зрабіць спіс агульным без перамяшчэння картак.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Калі перанесці спіс на іншую актыўную дарожку гэтай дошкі, туды ж перамесцяцца і яго карткі."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Калекцыя",

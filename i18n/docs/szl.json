@@ -530,7 +530,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Używej REST API z kożdego jynzyka programowanio do zarzōndzanio tablicami, listami, kartami, człōnkami i sztelōnkami. Niykere akcyje przeglōndarki niy majōm jeszcze API. Zgłoś brakujōnce ôperacyje na GitHubie.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "Na produkcyji używej HTTPS z ważnym certyfikatym. Żōndanie zawiyro twoje hasło. Dej ino potrzebne uprawniynia i sprawdź, kedy token traci ważność.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "We mianach używoczōw i hasłach wielgość liter mo znaczynie. Jak je włōnczōne dwuskłodnikowe uwierzytelnianie, dodej kod z aplikacyje do uwierzytelnianio.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Wychodnie wylogowanie uniyważnio ino posłany token logowanio. Drugi przikłod uniyważnio wszyjske tokeny logowanio tego używocza."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Wychodnie wylogowanie uniyważnio ino posłany token logowanio. Drugi przikłod uniyważnio wszyjske tokeny logowanio tego używocza.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Skasowanie etykety ściōngŏ jōm ze wszyjskich kart. Cofniyńcie akcyje wrŏcŏ jōm ino na karty, co durch sōm na tyj tabuli.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Przi tworzyniu listy pomiń swimlaneId, coby użyć wychodnego pasa. Wpisz null abo pusty cug znakōw, coby dzielić lista bez przenoszyniŏ kart.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Jak przeniesiesz lista na inkszy aktywny pas tyj tabule, to jeji karty tyż tam przejdōm."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcyjo",

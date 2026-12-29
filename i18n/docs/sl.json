@@ -529,7 +529,10 @@
     "Use the REST API from any language to manage boards, lists, cards, members and settings. Some browser actions have no API yet. Request missing operations on GitHub.": "Z REST API lahko iz katerega koli programskega jezika upravljate table, sezname, kartice, člane in nastavitve. Nekatera dejanja v brskalniku še nimajo API-ja. Za manjkajoče postopke zaprosite na GitHubu.",
     "In production, use HTTPS with a valid certificate. The request contains your password. Grant only the permissions needed and check when the token expires.": "V produkciji uporabljajte HTTPS z veljavnim potrdilom. Zahtevek vsebuje vaše geslo. Dodelite le potrebna dovoljenja in preverite, kdaj žeton poteče.",
     "Usernames and passwords are case-sensitive. If two-factor authentication is enabled, include the code from your authenticator app.": "Pri uporabniških imenih in geslih se razlikujejo velike in male črke. Če je omogočeno dvostopenjsko preverjanje pristnosti, dodajte kodo iz aplikacije za preverjanje pristnosti.",
-    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Odjava privzeto prekliče le poslani prijavni žeton. Drugi primer prekliče vse prijavne žetone tega uporabnika."
+    "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.": "Odjava privzeto prekliče le poslani prijavni žeton. Drugi primer prekliče vse prijavne žetone tega uporabnika.",
+    "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.": "Ko izbrišete oznako, se odstrani z vseh kartic. Razveljavitev jo povrne samo na kartice, ki so še na tej tabli.",
+    "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards.": "Pri ustvarjanju seznama izpustite swimlaneId, da uporabite privzeto stezo. Nastavite null ali prazen niz za skupno rabo seznama brez premikanja kartic.",
+    "Changing the list to another active swimlane on this board also moves its cards there.": "Če seznam premaknete na drugo aktivno stezo te table, se tja premaknejo tudi njegove kartice."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zbirka",

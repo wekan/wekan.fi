@@ -86688,5 +86688,10 @@
   "wekan-fi-text-c4edb6a0e03923e9f94f": "· Java · PHP · Go · Ruby · Swift · Objective-C · Rust · Scala · C#",
   "wekan-fi-text-f6840f6424aaefbf91b6": "· Huginn · Flogo",
   "wekan-fi-text-fb35893a86facdad4a27": "RESTHeart",
-  "wekan-fi-text-fff942515c208211e6b6": "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user."
+  "wekan-fi-text-fff942515c208211e6b6": "By default, logout revokes only the supplied login token. The second example revokes all login tokens for this user.",
+  "wekan-fi-text-069671806aa537df1284": "Changing the list to another active swimlane on this board also moves its cards there.",
+  "wekan-fi-text-25737660624a2d8d079b": "List / Swimlane",
+  "wekan-fi-text-34624b258899e1d573ab": "Board / Label / Delete",
+  "wekan-fi-text-7556fb9448d860e8fefc": "Deleting a label removes it from all cards. Undo restores it only on cards still on this board.",
+  "wekan-fi-text-f59becd0fd4dc432082a": "When creating a list, omit swimlaneId to use the default swimlane. Set it to null or an empty string to share the list without moving cards."
 }
