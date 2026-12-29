@@ -2,11 +2,13 @@
 
 ## What it is
 
-WeKan imports and exports a board as a [Nullboard](https://github.com/apankrat/nullboard)
-board file (`.nbx`). Despite the extension, the file is plain JSON. Nullboard
-has lists of notes and nothing more: a note is free text, so its first line
-becomes the card title and the rest the description. A raw note gets the
-label `raw`.
+[Nullboard](https://github.com/apankrat/nullboard) · JSON · `.nbx`
+
+**Import board**
+
+In Nullboard, open the board, choose Export this board&#46;&#46;&#46; from the menu, open the .nbx file in a text editor and paste its contents. Lists become lists and notes become cards: a note's first line is the card title and the rest its description. A raw note gets the label raw. A file with several boards imports its first board.
+
+**Export** → JSON · `.nbx`
 
 ## Read more
 

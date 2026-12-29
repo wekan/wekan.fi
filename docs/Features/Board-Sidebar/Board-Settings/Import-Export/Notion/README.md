@@ -2,11 +2,13 @@
 
 ## What it is
 
-WeKan imports a [Notion](https://www.notion.com) database as a board, from
-Notion's **Markdown & CSV** export: the `.zip` file, or one database CSV from
-it. Rows become cards, the Status column becomes the lists, and each row's
-page text becomes the card description. WeKan exports a board as the CSV file
-that Notion's own CSV import, and a database's **Merge with CSV**, read.
+[Notion](https://www.notion.com) · Markdown & CSV · `.zip` · `.csv`
+
+**Import board**
+
+In Notion, open the database as a full page, choose ••• and Export, pick Markdown & CSV, and choose the .zip file it downloads, or one database CSV from it, or paste that CSV. A column named Status becomes the lists (without one, the first column that looks like a select does, and the import report says which); rows become cards with their title, tags as labels, people as members, dates, and the page text as the description; other columns become custom fields. Relations, images and attachments are not imported.
+
+**Export** → CSV → Notion · **Merge with CSV**
 
 ## Read more
 

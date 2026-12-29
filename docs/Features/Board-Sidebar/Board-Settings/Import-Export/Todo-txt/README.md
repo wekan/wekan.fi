@@ -2,11 +2,15 @@
 
 ## What it is
 
-WeKan imports and exports a board as a [todo.txt](https://github.com/todotxt/todo.txt)
-file: one task per line, as the todo.txt command line tool and the many apps
-that share the format write it. Completion, priority, creation and completion
-dates, `+project` and `@context`, `due:` and `t:` are kept. WeKan adds a
-`list:` key so list names survive a round trip.
+[todo.txt](https://github.com/todotxt/todo.txt) · `todo.txt`
+
+**Import board**
+
+Paste a todo.txt file: one task per line, as the todo.txt app and compatible apps write it. Completed tasks ("x") go to Done, +project and @context become labels, (A) becomes a priority label, and due: and t: become due and start dates.
+
+**Export** → `todo.txt` · **List** → `list:`
+
+**Import** · **Export** → **Creation date** · **Completion date**
 
 ## Read more
 

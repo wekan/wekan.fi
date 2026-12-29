@@ -2,11 +2,13 @@
 
 ## What it is
 
-WeKan imports boards from [MeisterTask](https://www.meistertask.com) and
-exports boards to it as a MeisterTask project CSV file. WeKan reads both CSV
-shapes MeisterTask uses: the one its project export writes, and the one its
-CSV import reads. WeKan exports the import shape, so MeisterTask can read the
-file back. Sections become lists and tasks become cards.
+WeKan imports boards from [MeisterTask](https://www.meistertask.com) · CSV
+
+**Import board**
+
+In MeisterTask, click the project name, choose Export project and export the CSV, then paste it. Sections become lists and tasks become cards, with their notes, due date, assignee and tags; completed tasks keep their completion date. A CSV written for MeisterTask's own import works too.
+
+**Export** → CSV → MeisterTask → **Import CSV**
 
 ## Read more
 

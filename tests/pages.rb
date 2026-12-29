@@ -66,6 +66,12 @@ split_links = Dir["#{formats}/*/index.html"].count do |file|
 end
 abort "Missing links to project split instructions" unless split_links == 51
 
+%w[Todoist Microsoft-Planner].each do |tool|
+  article = Nokogiri::HTML5(File.read("#{formats}/#{tool}/index.html")).at_css("article.documentation")
+  abort "Missing field mapping in #{tool}" unless article.at_css('a[href="#what-is-kept"]') &&
+    article.at_css("h3#what-is-kept + table")
+end
+
 # Only the command's ZIP suffix should use the translated plural ending.
 %w[Kanri Leo Markdown Nullboard OPML Obsidian-Kanban Org-mode Tasks-org Taskwarrior Todo-txt].each do |tool|
   article = Nokogiri::HTML5(File.read("#{formats}/#{tool}/index.html")).at_css("article.documentation")

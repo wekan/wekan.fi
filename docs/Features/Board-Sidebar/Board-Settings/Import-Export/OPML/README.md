@@ -2,11 +2,13 @@
 
 ## What it is
 
-WeKan imports and exports a board as an [OPML 2.0](http://opml.org/spec2.opml)
-outline, the format that Workflowy, Dynalist, OmniOutliner, Logseq and most
-other outliners export and import. Top-level items are lists, their children
-are cards, and deeper items are checklists. An item's note is the card's
-description, and a completed item is a done card.
+[OPML 2.0](http://opml.org/spec2.opml) · XML · `.opml`
+
+**Import board**
+
+Paste an OPML outline, as Workflowy, Dynalist, OmniOutliner, Logseq and other outliners export it. Top-level items become lists, their children become cards with the note as the description, and deeper items become checklists. Completed items import as done.
+
+**Export** → XML · `.opml`
 
 ## Read more
 

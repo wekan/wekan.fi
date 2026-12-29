@@ -20,6 +20,28 @@ const formats = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
 const asana = formats + 'Asana/';
 const recovery = formats + 'Import-Run-Recovery/';
 const english = read('i18n/data/en.i18n.json');
+// These guides share their introductory paragraph with the import dialog.
+const fileImports = {
+  'Leo': 'leo',
+  'OPML': 'opml',
+  'Taskwarrior': 'taskwarrior',
+  'Microsoft-Lists': 'mslists',
+  'Microsoft-Project': 'msproject',
+  'Linear': 'linear',
+  'Notion': 'notion',
+  'Org-mode': 'orgmode',
+  'Todo-txt': 'todotxt',
+  'Obsidian-Kanban': 'obsidian',
+  'Nullboard': 'nullboard',
+  'TickTick': 'ticktick',
+  'Quire': 'quire',
+  'MeisterTask': 'meistertask',
+  'Tasks-org': 'tasksorg',
+  'Teamwork': 'teamwork',
+  'Businessmap': 'businessmap',
+  'Super-Productivity': 'superproductivity',
+  'Markdown': 'markdown'
+};
 const exportChanges = [
   ['Asana', 'JSON exports whose cards'],
   ['ClickUp', 'Ten more exports are written'],
@@ -272,6 +294,15 @@ try {
     assert.ok(translated, 'Missing heading in ' + name);
     const localized = localize(db, dictionary);
     check(translator(dictionary, security)(lockout), localized, name, security);
+    for (const [tool, key] of Object.entries(fileImports)) {
+      const target = formats + tool + '/';
+      const source = english['import-board-instruction-' + key];
+      const instruction = translator(dictionary, target)(source);
+      assert.ok(instruction && instruction !== source, name + ' ' + tool);
+      assert.ok(localized.get(target).body.includes(instruction.replace(/\s+/gu, ' ')), name + ' ' + tool);
+      check(instruction, localized, name, target);
+      check(source, localized, name, target);
+    }
     const importGuide = formats + 'External-Tools/';
     const importLabel = translator(dictionary, importGuide);
     for (const key of ['import-one-board-per-project', 'import-one-board-per-project-hint',

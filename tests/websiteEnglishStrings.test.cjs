@@ -37,6 +37,9 @@ test('all catalogs carry the website keys in English order with matching tokens'
     const locale = JSON.parse(fs.readFileSync(path.join(dir, file), 'utf8'));
     assert.deepEqual(keys(locale), expected, file);
     for (const [key, value] of Object.entries(locale)) {
+      if (key.startsWith('import-board-instruction-')) {
+        assert.deepEqual(translationTokens(value), translationTokens(english[key]), file + ':' + key);
+      }
       if (!key.startsWith('wekan-fi-text-')) continue;
       assert.ok(Object.hasOwn(english, key) && value.trim(), file + ':' + key);
       assert.deepEqual(translationTokens(value), translationTokens(english[key]), file + ':' + key);

@@ -2,16 +2,15 @@
 
 ## What it is
 
-WeKan imports boards from [Businessmap](https://businessmap.io), formerly
-Kanbanize, and exports boards to it as an Excel file.
+WeKan imports boards from [Businessmap](https://businessmap.io) · Excel · `.xlsx`
 
-- **Import** reads the Excel file of Businessmap's Advanced Search export, and
-  also a file in the layout of Businessmap's import tool.
-- **Export** writes the columns Businessmap's import tool reads, so the file
-  can be imported there as it is.
+**Import board**
 
-Columns become lists, lanes become swimlanes, and cards keep their owners,
-tags, color, dates, comments and parent links.
+In Businessmap (formerly Kanbanize), open Advanced Search, choose Configure results to pick the columns, download the Excel file, then choose that .xlsx file. Columns are read by their English names (Title, Column, Lane, Owner, Deadline &#46;&#46;&#46;): if your account uses another language, rename the header row to English first. Column becomes lists and Lane swimlanes; owners, tags, color, dates, comments and parent links keep their places, and Priority, Size, Type and other columns become custom fields.
+
+**Export** → Businessmap · Excel · `.xlsx`
+
+WeKan also reads the Excel template used by Businessmap's import tool.
 
 ## Read more
 

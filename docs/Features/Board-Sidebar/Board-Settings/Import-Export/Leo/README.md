@@ -2,11 +2,13 @@
 
 ## What it is
 
-WeKan imports and exports a board as an outline of the
-[Leo](https://leo-editor.github.io/leo-editor/) literate editor: a `.leo`
-file, which is XML. Top-level nodes are lists, their children are cards, and
-deeper nodes are checklists. A node's body is the card's description, and a
-marked node is a done card.
+[Leo](https://leo-editor.github.io/leo-editor/) · Literate programming · XML · `.leo`
+
+**Import board**
+
+Paste a Leo outline (.leo file). Top-level nodes become lists, their children become cards with the node body as the description, and deeper nodes become checklists. Marked nodes import as done.
+
+**Export** → XML · `.leo`
 
 ## Read more
 

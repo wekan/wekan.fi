@@ -2,11 +2,13 @@
 
 ## What it is
 
-WeKan imports and exports a board as [Taskwarrior](https://taskwarrior.org)'s
-JSON: what `task export` writes and `task import` reads. A task's status
-decides its list, `project` and `priority` become labels, annotations become
-comments, and `depends` becomes blocked-by dependencies. WeKan adds two
-attributes of its own so list names and descriptions survive a round trip.
+[Taskwarrior](https://taskwarrior.org) · JSON · `task export` → WeKan → `task import`
+
+**Import board**
+
+Paste the output of task export: a JSON array, or one task per line. Completed tasks go to Done, project and priority become labels, annotations become comments, and depends becomes blocked-by dependencies.
+
+**Export** → JSON · **List** → `wekanlist` · **Description** → `wekandescription`
 
 ## Read more
 

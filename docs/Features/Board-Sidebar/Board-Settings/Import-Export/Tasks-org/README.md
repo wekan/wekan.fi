@@ -44,11 +44,13 @@ See [Tasks.org CalDAV setup](https://tasks.org/docs/sync_caldav/) and
 
 ## What it is
 
-WeKan imports boards from a [Tasks.org](https://tasks.org) backup and exports
-boards as one. Tasks.org is a task app for Android, and its backup is one JSON
-file. On import, Tasks.org lists become WeKan lists and tasks become cards,
-with their notes, tags, dates, comments and subtasks. On export, WeKan writes a
-backup that Tasks.org's **Import backup** reads.
+[Tasks.org](https://tasks.org) · Android · JSON
+
+**Import board**
+
+In Tasks.org, open Settings, Backups and choose Export tasks, then paste the contents of that .json file. Lists become lists and tasks become cards, with their notes, tags, dates, comments and subtasks; completed tasks keep their completion date, and priority becomes a custom field.
+
+**Export** → JSON → Tasks.org → **Import backup**
 
 ## Read more
 

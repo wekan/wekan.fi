@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate the introductions of 19 file import guides using the matching WeKan import instructions. Link Todoist and Microsoft Planner to their field mappings and test English and translated search results. Thanks to xet7.
+
 - Reuse WeKan’s project split and member mapping translations in 52 import guides. Explain board names, inactive accounts and exact username matching. Thanks to xet7.
 
 - Clarify export options in 42 guides and translate them in 88 European catalogs. Reuse ZIP import instructions on ten pages and localize the export and reimport test references. Thanks to xet7.

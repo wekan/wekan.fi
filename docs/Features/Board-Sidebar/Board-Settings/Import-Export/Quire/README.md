@@ -2,12 +2,15 @@
 
 ## What it is
 
-WeKan imports boards from [Quire](https://quire.io) and exports boards to it as
-a Quire project CSV. WeKan can also import or sync a project directly through
-the Quire API. The CSV import reads both the columns Quire's Import CSV takes
-and the longer file Quire's own Export CSV writes. Statuses become lists, tasks
-become cards, and subtasks become child cards. The export writes the columns
-Quire's Import CSV reads, so the file can be imported back into Quire.
+WeKan imports boards from [Quire](https://quire.io) · CSV · API
+
+**Import board**
+
+In Quire, open the project menu and choose Export CSV, then paste the CSV. Statuses become lists and tasks become cards, with their subtasks as child cards, assignees, tags as labels, start, due and completed dates, description and priority as a custom field. Comments and attachments are not in Quire's CSV.
+
+**Export** → CSV → Quire → **Import CSV**
+
+WeKan can also import or sync a project directly through the Quire API. The CSV import reads both the columns Quire's Import CSV takes and the longer file Quire's own Export CSV writes.
 
 ## Read more
 

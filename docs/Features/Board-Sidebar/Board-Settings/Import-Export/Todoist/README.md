@@ -2,10 +2,20 @@
 
 ## What it is
 
-WeKan imports boards from [Todoist](https://todoist.com) and exports boards to
-it as a Todoist project CSV file: the file Todoist writes when it exports a
-project as CSV, and reads when it imports one. Sections become lists, tasks
-become cards, sub-tasks become a checklist and notes become comments.
+WeKan imports boards from [Todoist](https://todoist.com) · CSV
+
+**Import board**
+
+Todoist → ⋯ → **Manage data** → **Export as CSV**
+
+- `section` → **Lists**
+- `task` · `INDENT 1` → **Cards**
+- **Subtasks** → **Checklist**
+- `note` → **Comments**
+
+[What is kept](#what-is-kept)
+
+**Export** → CSV
 
 ## Read more
 

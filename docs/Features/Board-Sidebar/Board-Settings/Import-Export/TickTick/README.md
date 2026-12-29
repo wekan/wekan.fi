@@ -2,11 +2,15 @@
 
 ## What it is
 
-WeKan imports boards from [TickTick](https://ticktick.com) and exports boards
-to it as TickTick's backup CSV file. Each TickTick list becomes a swimlane and
-its kanban columns become lists. Tasks keep their tags, dates, checklist,
-priority and subtasks. TickTick publishes no specification of this file, so
-WeKan reads the layout real backups have.
+WeKan imports boards from [TickTick](https://ticktick.com) · CSV
+
+**Import board**
+
+In TickTick, open Settings, Account, Backup & Import and generate a backup, then paste the CSV file. Each TickTick list becomes a swimlane and its columns become lists; tasks keep their tags, dates, checklist, priority and subtasks.
+
+**Export** → CSV
+
+TickTick publishes no specification of this file, so WeKan reads the layout real backups have.
 
 ## Read more
 

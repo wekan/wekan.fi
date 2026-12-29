@@ -2,10 +2,15 @@
 
 ## What it is
 
-WeKan imports a plan saved by [Microsoft Project](https://www.microsoft.com/microsoft-365/project/project-management-software)
-as XML, and exports a board as a plan Project opens. ProjectLibre and
-GanttProject read and write the same XML. The `.mpp` file itself is a closed
-binary format and is not read.
+[Microsoft Project](https://www.microsoft.com/microsoft-365/project/project-management-software) · ProjectLibre · GanttProject · XML · `.xml`
+
+**Import board**
+
+In Microsoft Project, choose File, then Save As, with the type XML Format (*.xml), and choose that file. Summary tasks become swimlanes and tasks become cards in Not started, In progress or Completed, with their dates, notes, resources, subtasks and predecessors.
+
+**Export** → XML · `.xml`
+
+The `.mpp` file itself is a closed binary format and is not read.
 
 ## Read more
 

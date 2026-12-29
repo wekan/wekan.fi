@@ -2,11 +2,13 @@
 
 ## What it is
 
-WeKan imports boards from [Linear](https://linear.app) and exports boards to
-it as Linear's issues CSV file. Statuses become lists, teams become swimlanes,
-and issues become cards with their assignee, labels, dates, parent issue,
-priority, estimate, project and cycle. The export writes Linear's own columns
-in Linear's order.
+WeKan imports boards from [Linear](https://linear.app) · CSV
+
+**Import board**
+
+In Linear, export the issues as CSV (Settings, Import / Export, Export data, or a view's export), then paste the CSV. Statuses become lists, teams become swimlanes, and issues become cards with their assignee, labels, dates, parent issue, priority, estimate, project and cycle.
+
+**Export** → CSV
 
 ## Read more
 

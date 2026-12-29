@@ -2,14 +2,15 @@
 
 ## What it is
 
-WeKan imports boards from [Teamwork.com](https://www.teamwork.com) and exports
-boards to it as an Excel file in the layout of Teamwork.com's **Excel task
-import template**. Task lists become lists and tasks become cards; subtasks
-become subtask cards.
+WeKan imports boards from [Teamwork.com](https://www.teamwork.com) · Excel · `.xlsx`
 
-Teamwork.com documents no export in this layout, and its task list reports
-have no published columns. So WeKan reads and writes the documented import
-template: you fill it in, or copy your tasks into it, and WeKan reads it.
+**Import board**
+
+In Teamwork.com, fill in the Excel task import template (Tasklist, Task, Description, Assign to, Start date, Due date, Priority, Estimated time, Tags, Status) and save it as .xlsx, then choose that file. Task lists become lists and tasks become cards; a task starting with -, # or > becomes a subtask of the task above it (&#45;&#45;, ## or &gt;&gt; one level deeper). Assignees, dates and tags keep their places; Priority, Estimated time and Complete become custom fields.
+
+**Export** → Teamwork.com · **Excel task import template**
+
+Teamwork.com documents no export in this layout, and its task list reports have no published columns. Copy your tasks into the import template.
 
 ## Read more
 

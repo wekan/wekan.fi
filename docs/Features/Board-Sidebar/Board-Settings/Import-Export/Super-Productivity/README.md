@@ -2,12 +2,13 @@
 
 ## What it is
 
-WeKan imports boards from a
-[Super Productivity](https://github.com/super-productivity/super-productivity)
-backup file and exports boards as one. The backup is the JSON file that
-Super Productivity's **Export Data** writes (`sp-backup_*.json`). Each project
-becomes a swimlane and each task a card. The export writes a backup that
-Super Productivity's **Import from File** reads.
+[Super Productivity](https://github.com/super-productivity/super-productivity) · JSON · `sp-backup_*.json`
+
+**Import board**
+
+In Super Productivity, open Settings, then Sync & Backup, choose Export Data and paste the contents of the sp-backup .json file. Each project becomes a swimlane and tasks become cards in To Do, In Progress, Backlog or Done, with their notes, tags, due date, time spent and sub-tasks; archived tasks become archived cards.
+
+**Export** → JSON → Super Productivity → **Import from File**
 
 ## Read more
 

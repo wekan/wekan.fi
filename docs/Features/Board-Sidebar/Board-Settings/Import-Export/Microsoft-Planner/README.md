@@ -2,15 +2,21 @@
 
 ## What it is
 
-WeKan imports boards from
-[Microsoft Planner](https://www.microsoft.com/microsoft-365/planner) and
-exports boards in Planner's layout, as the Excel workbook (`.xlsx`) that
-Planner writes when it exports a plan. Buckets become lists and tasks become
-cards, with their assignees, dates, labels, checklist and description.
+[Microsoft Planner](https://www.microsoft.com/microsoft-365/planner) · Excel · `.xlsx`
 
-For a shared basic plan, WeKan also supports API import, List Sync, and
-export to a Planner bucket through Microsoft Graph. Use a delegated token
-from a Microsoft work or school account.
+**Import board**
+
+Microsoft Planner → ⋯ → **Export as Excel** · **Export plan to Excel** → `.xlsx`
+
+- `Bucket Name` → **Lists**
+- `Task Name` → **Cards**
+- `Checklist Items` → **Checklist**
+
+[What is kept](#what-is-kept)
+
+**Export** → Excel · `.xlsx`
+
+For a shared basic plan, WeKan also supports API import, List Sync, and export to a Planner bucket through Microsoft Graph. Use a delegated token from a Microsoft work or school account.
 
 ## Read more
 

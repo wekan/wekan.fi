@@ -2,12 +2,15 @@
 
 ## What it is
 
-WeKan imports and exports a board as an [Org mode](https://orgmode.org/manual/)
-outline: the `.org` text file that Emacs, Orgzly, Beorg and organice write.
-Top-level headings are lists and second-level headings are cards. TODO
-keywords, priorities, tags, SCHEDULED, DEADLINE and CLOSED dates and their
-daily, weekly or monthly repeaters, properties, clocked time, body text and
-checkboxes are kept.
+[Org mode](https://orgmode.org/manual/) · Emacs · Orgzly · Beorg · organice · `.org`
+
+**Import board**
+
+Paste an Org mode file, as Emacs, Orgzly or Beorg write it. Top-level headings become lists and second-level headings become cards. TODO and DONE, priorities, tags, SCHEDULED, DEADLINE and CLOSED are kept, and checkboxes and deeper headings become checklists.
+
+**Export** → `.org`
+
+WeKan also keeps daily, weekly and monthly repeaters, properties, clocked time and body text.
 
 ## Read more
 

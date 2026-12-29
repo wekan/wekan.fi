@@ -2,9 +2,13 @@
 
 ## What it is
 
-WeKan imports a list from [Microsoft Lists](https://www.microsoft.com/microsoft-365/microsoft-lists)
-(and SharePoint lists), and exports a board as a CSV file Lists makes a new list
-from.
+[Microsoft Lists](https://www.microsoft.com/microsoft-365/microsoft-lists) · SharePoint · CSV
+
+**Import board**
+
+In Microsoft Lists, open the list, choose Export, then Export to CSV, and choose that .csv file. The Status column (or Progress) becomes the lists and each item a card, with its title, description, people, dates and tags; the other columns become custom fields.
+
+**Export** → CSV → Microsoft Lists
 
 ## Read more
 

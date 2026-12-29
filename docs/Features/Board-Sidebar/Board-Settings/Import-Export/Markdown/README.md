@@ -2,15 +2,15 @@
 
 ## What it is
 
-WeKan imports and exports a board as a Markdown task list: the convention that
-markdown-kanban tools such as Obsidian Kanban use. A `## List` heading starts a
-list, and `- [ ]` / `- [x]` items under it are its cards. An ordinary bulleted
-to-do list with no checkboxes also imports, as open cards. The file is plain
-text, so any text editor can read and write it.
+Markdown · `.md`
 
-For the Obsidian Kanban plugin's own board file, with its lane limits, dates
-and settings, use [Obsidian Kanban](../Obsidian-Kanban/README.md)
-instead.
+**Import board**
+
+Paste a markdown task list (the convention markdown-kanban tools such as Obsidian Kanban use): "## List name" headings, with "- [ ]"/"- [x]" items underneath. Headings become lists and items become cards; a plain bulleted list with no checkboxes also imports, as open cards.
+
+**Export** → `.md`
+
+For the Obsidian Kanban plugin's own board file, with its lane limits, dates and settings, use [Obsidian Kanban](../Obsidian-Kanban/README.md) instead.
 
 ## Read more
 

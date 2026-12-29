@@ -2,14 +2,15 @@
 
 ## What it is
 
-WeKan imports and exports a board as the board file of the
-[Obsidian Kanban plugin](https://github.com/mgmeyers/obsidian-kanban): a
-Markdown note with `kanban-plugin: board` frontmatter. Lanes become lists with
-their card limits, and cards keep their tags, dates, priority, Dataview
-fields and checklist. The plugin's Archive becomes archived cards.
+[Obsidian Kanban plugin](https://github.com/mgmeyers/obsidian-kanban) · Markdown · `kanban-plugin: board` · Dataview
 
-For a plain Markdown task list without the plugin's frontmatter, use
-[Markdown](../Markdown/README.md) instead.
+**Import board**
+
+In Obsidian, open the Kanban board's file as Markdown (or open the .md file in a text editor), then paste all of it. Lanes become lists with their card limits, cards keep their tags, dates, priority, fields and checklist, and the Archive becomes archived cards.
+
+**Export** → Markdown · `kanban-plugin: board`
+
+For a plain Markdown task list without the plugin's frontmatter, use [Markdown](../Markdown/README.md) instead.
 
 ## Read more
 
