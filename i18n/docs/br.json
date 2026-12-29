@@ -494,7 +494,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Implijit JSON evit ar restroù bihan pe ar skriptoù a zo anezho. An div gostez a vir ar restr hag he eilskrid base64 er vemor.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Implijit anaouderioù taolenn, trepas ha roll ar gartenn. Ret eo d’an daolenn aotren ar pezhioù stag ha ret eo deoc’h kaout gwir da gemmañ ar gartenn er roll-se.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan a wir Content-Length hag a gont eizhbitoù ar froud. Pa vez tremenet bevenn ar c’has e vez distroet HTTP 413. Ar restroù a ya d’ar stokañ dre ziouer termenet er banell verañ.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Evit an daou furmad e rankit bezañ ezel eus an daolenn ha kaout digor d’ar pezh stag. Ar memes bevenn pellgargañ a dalvez."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Evit an daou furmad e rankit bezañ ezel eus an daolenn ha kaout digor d’ar pezh stag. Ar memes bevenn pellgargañ a dalvez.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Kasit ar skeudenn war-eeun pe e JSON. WeKan a laka anezhi da zrekleur an daolenn.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Evit ar restroù bras, treuzkasit ar roadennoù dre froud gant REST evel ma ra api.py. DDP a gas ar restr a-bezh en ur gemennadenn base64 hepken.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Evit adkemer ur pellgargañ pe mont d’ul lec’h all en ur video, kasit ur reked Range da ere ar pezh stag war an daolenn."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Dastumad",

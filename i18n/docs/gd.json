@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Cleachd JSON airson faidhlichean beaga no sgriobtaichean a tha ann mu thràth. Cumaidh an dà cheann am faidhle agus a lethbhreac base64 sa chuimhne.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Cleachd aithnichearan bòrd, sreath agus liosta na cairte. Feumaidh am bòrd ceanglachain a cheadachadh agus feumaidh cead a bhith agad a’ chairt a dheasachadh san liosta sin.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "Nì WeKan sgrùdadh air Content-Length agus cunntaidh e na baidhtichean san t-sruth. Ma thèid thu thairis air crìoch an luchdaidh suas, gheibh thu HTTP 413. Thèid na faidhlichean dhan stòras bhunaiteach a shuidhich thu sa phanail rianachd.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Feumaidh tu a bhith nad bhall den bhòrd agus cothrom fhaighinn air a’ cheanglachan airson an dà fhòrmat. Tha an aon chrìoch air luchdadh a-nuas."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Feumaidh tu a bhith nad bhall den bhòrd agus cothrom fhaighinn air a’ cheanglachan airson an dà fhòrmat. Tha an aon chrìoch air luchdadh a-nuas.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Cuir an dealbh gu dìreach no mar JSON. Suidhichidh WeKan e mar chùlaibh a’ bhùird.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Airson faidhlichean mòra, sruthaich an dàta le REST mar a nì api.py. Cuiridh DDP am faidhle slàn ann an aon teachdaireachd base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Gus leantainn air luchdadh a-nuas no leum gu àite eile ann am video, cuir iarrtas Range gu ceangal a’ cheanglachain air a’ bhòrd."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cruinneachadh",

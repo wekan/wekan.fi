@@ -489,7 +489,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Dopra JSON per i files pitli o i scripts che ie bele. Tramedoi i cëves tëgn laite te memoria l file y si copia en base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Dopra i identificadëures dla tabela, dla corsia y dla lista dla scheda. La tabela muess permete i alegac y tu mësses avëi l’autorisazion de mudé la scheda te chëla lista.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan cuntrola Content-Length y conta i byte dl flus. Sce l ciariament passa l limit, dàl de reviers HTTP 413. I files va tl archif predefinì tl panel de aministrazion.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Per tramedoi i formac mësses ester mëmber dla tabela y avëi azes al alegat. L vel l medemo limit de descariament."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Per tramedoi i formac mësses ester mëmber dla tabela y avëi azes al alegat. L vel l medemo limit de descariament.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Manda la ustla diretamënter o te JSON. WeKan la mëtt sciche sfond dla tabela.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Per i files granc trasferësc i dac te n flus tres REST coche fej api.py. DDP manda dut l file te n suel messaje base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per cuntinué a descarië o sauté a n auter pont de n video, manda na dumanda Range al liam dl alegat sun la tabela."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

@@ -762,7 +762,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Verwenden Sie JSON für kleine Dateien oder bestehende Skripte. Beide Seiten halten die Datei und ihre base64-Kopie im Arbeitsspeicher.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Verwenden Sie die IDs von Board, Swimlane und Liste der Karte. Das Board muss Anhänge zulassen und Sie müssen die Karte in dieser Liste bearbeiten dürfen.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan prüft Content-Length und zählt die Bytes im Datenstrom. Bei Überschreitung der Uploadgrenze gibt WeKan HTTP 413 zurück. Dateien landen im Standardspeicher, der in der Administration festgelegt wurde.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Beide Formate setzen eine Mitgliedschaft im Board und Zugriff auf den Anhang voraus. Es gilt dieselbe Downloadgrenze."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Beide Formate setzen eine Mitgliedschaft im Board und Zugriff auf den Anhang voraus. Es gilt dieselbe Downloadgrenze.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Senden Sie das Bild direkt oder als JSON. WeKan legt es als Board-Hintergrund fest.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Übertragen Sie große Dateien wie api.py als Datenstrom über REST. DDP sendet die gesamte Datei in einer einzigen base64-kodierten Nachricht.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Um einen Download fortzusetzen oder in einem Video zu springen, senden Sie eine Range-Anfrage an die Adresse des Anhangs auf dem Board."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

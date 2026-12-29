@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Úsáid JSON le haghaidh comhaid bheaga nó scripteanna atá ann cheana. Coinníonn an dá cheann an comhad agus a chóip base64 sa chuimhne.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Úsáid aitheantóirí an bhoird, an lána agus an liosta lena mbaineann an cárta. Caithfidh an bord ceangaltáin a cheadú agus caithfidh cead a bheith agat an cárta a chur in eagar sa liosta sin.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "Seiceálann WeKan Content-Length agus comhaireann sé bearta an tsrutha. Má sháraítear an teorainn uaslódála, seolann sé HTTP 413 ar ais. Téann na comhaid chuig an stóras réamhshocraithe sa phainéal riaracháin.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Ní mór duit a bheith i do bhall den bhord agus rochtain a bheith agat ar an gceangaltán don dá fhormáid. Tá an teorainn íoslódála chéanna i bhfeidhm."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Ní mór duit a bheith i do bhall den bhord agus rochtain a bheith agat ar an gceangaltán don dá fhormáid. Tá an teorainn íoslódála chéanna i bhfeidhm.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Seol an íomhá go díreach nó mar JSON. Socraíonn WeKan í mar chúlra an bhoird.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "I gcás comhaid mhóra, sruthaigh sonraí trí REST mar a dhéanann api.py. Seolann DDP an comhad iomlán in aon teachtaireacht base64 amháin.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Chun leanúint d’íoslódáil nó léim go pointe eile i bhfíseán, seol iarratas Range chuig nasc an cheangaltáin ar an mbord."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Bailiúchán",

@@ -493,7 +493,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Përdorni JSON për skedarë të vegjël ose skripte ekzistuese. Të dyja palët mbajnë në kujtesë skedarin dhe kopjen e tij në base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Përdorni identifikuesit e tabelës, korsisë dhe listës së kartës. Tabela duhet të lejojë bashkëngjitjet dhe duhet të keni leje të redaktoni kartën në atë listë.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan kontrollon Content-Length dhe numëron bajtët e rrjedhës. Nëse tejkalohet kufiri i ngarkimit, kthen HTTP 413. Skedarët ruhen në hapësirën e paracaktuar në panelin e administrimit.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Për të dy formatet duhet të jeni anëtar i tabelës dhe të keni qasje te bashkëngjitja. Vlen i njëjti kufi shkarkimi."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Për të dy formatet duhet të jeni anëtar i tabelës dhe të keni qasje te bashkëngjitja. Vlen i njëjti kufi shkarkimi.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Dërgoni figurën drejtpërdrejt ose si JSON. WeKan e vendos si sfond të tabelës.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Për skedarë të mëdhenj, transmetoni të dhënat në rrjedhë përmes REST si api.py. DDP e dërgon tërë skedarin në një mesazh të vetëm në base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Për të rifilluar një shkarkim ose për të kaluar te një pikë tjetër e videos, dërgoni një kërkesë Range te lidhja e bashkëngjitjes në tabelë."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Koleksioni",

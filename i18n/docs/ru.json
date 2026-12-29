@@ -536,7 +536,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Для небольших файлов или существующих скриптов используйте JSON. Обе стороны хранят в памяти файл и его копию в base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Укажите идентификаторы доски, дорожки и списка карточки. На доске должны быть разрешены вложения, а у вас должно быть право редактировать карточку в этом списке.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan проверяет Content-Length и подсчитывает байты потока. При превышении лимита загрузки возвращается HTTP 413. Файлы попадают в хранилище, выбранное по умолчанию в панели администратора.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Для обоих форматов нужно быть участником доски и иметь доступ к вложению. Лимит скачивания одинаков."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Для обоих форматов нужно быть участником доски и иметь доступ к вложению. Лимит скачивания одинаков.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Отправьте изображение напрямую или в формате JSON. WeKan установит его в качестве фона доски.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Большие файлы передавайте потоком через REST, как в api.py. DDP отправляет весь файл одним сообщением в base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Чтобы возобновить скачивание или перейти к другому месту в видео, отправьте запрос Range по ссылке на вложение на доске."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

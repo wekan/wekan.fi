@@ -489,7 +489,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Notaðu JSON fyrir litlar skrár eða fyrirliggjandi skriftur. Báðir aðilar geyma skrána og base64-afrit hennar í minni.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Notaðu auðkenni töflunnar, brautarinnar og listans sem spjaldið tilheyrir. Taflan verður að leyfa viðhengi og þú þarft heimild til að breyta spjaldinu á þeim lista.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan kannar Content-Length og telur bæti í streyminu. Ef farið er yfir hámark upphleðslu skilar WeKan HTTP 413. Skrár fara í sjálfgefnu geymsluna sem valin er á stjórnborðinu.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Fyrir bæði sniðin þarftu að vera aðili að töflunni og hafa aðgang að viðhenginu. Sama hámark gildir fyrir niðurhal."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Fyrir bæði sniðin þarftu að vera aðili að töflunni og hafa aðgang að viðhenginu. Sama hámark gildir fyrir niðurhal.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Sendu myndina beint eða sem JSON. WeKan notar hana sem bakgrunn töflunnar.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Streymdu stórum skrám um REST eins og api.py gerir. DDP sendir alla skrána í einum base64-skilaboðum.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Til að halda niðurhali áfram eða hoppa á annan stað í myndskeiði skaltu senda Range-beiðni á tengil viðhengisins á töflunni."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Safn",

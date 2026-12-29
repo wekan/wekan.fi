@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Aduprate JSON per i picculi schedarii o i script esistenti. E duie parte tenenu in memoria u schedariu è a so copia in base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Aduprate l’identificatori di u tavulone, di a corsia è di a lista di a carta. U tavulone deve permette l’allegati è vi ci vole u permessu di mudificà a carta in quella lista.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan verifica Content-Length è conta l’ottetti di u flussu. S’ellu si franca u limitu di caricamentu, rende HTTP 413. I schedarii sò arregistrati in u spaziu predefinitu in u pannellu d’amministrazione.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Per i dui furmati ci vole à esse membru di u tavulone è avè accessu à l’allegatu. U limitu di scaricamentu hè listessu."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Per i dui furmati ci vole à esse membru di u tavulone è avè accessu à l’allegatu. U limitu di scaricamentu hè listessu.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Mandate l’imagine direttamente o in JSON. WeKan a mette cum’è fondu di u tavulone.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Per i schedarii maiò, trasferite i dati in flussu via REST cum’è api.py. DDP manda u schedariu sanu in un solu missaghju base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per ripiglià una scaricata o andà à un altru puntu d’un video, mandate una dumanda Range à u ligame di l’allegatu nant’à u tavulone."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Cullezzione",

@@ -533,7 +533,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Do małych plików lub istniejących skryptów używaj formatu JSON. Obie strony przechowują w pamięci plik oraz jego kopię w formacie base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Użyj identyfikatorów tablicy, toru i listy karty. Tablica musi zezwalać na załączniki i musisz mieć uprawnienia do edycji karty na tej liście.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan sprawdza Content-Length i zlicza bajty strumienia. Po przekroczeniu limitu przesyłania zwraca HTTP 413. Pliki trafiają do domyślnego magazynu ustawionego w panelu administracyjnym.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Oba formaty wymagają członkostwa w tablicy i dostępu do załącznika. Obowiązuje ten sam limit pobierania."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Oba formaty wymagają członkostwa w tablicy i dostępu do załącznika. Obowiązuje ten sam limit pobierania.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Wyślij obraz bezpośrednio lub w formacie JSON. WeKan ustawi go jako tło tablicy.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Duże pliki przesyłaj strumieniowo przez REST, tak jak robi to api.py. DDP wysyła cały plik w jednej wiadomości zakodowanej w base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Aby wznowić pobieranie lub przejść do innego miejsca w filmie, wyślij żądanie Range na adres załącznika na tablicy."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcja",

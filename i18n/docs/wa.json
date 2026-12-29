@@ -493,7 +493,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Eployîz JSON po les ptits fitchîs ou les scripes k’ i gn a ddja. Les deus costés wårdèt e memwere li fitchî et si copeye e base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Eployîz les idintifiants do tåvlea, do couloir et del djivêye del cwåte. Li tåvlea doet permete les pîces adjontes et vos dvoz aveur li droet di candjî l’ cwåte dins cisse djivêye la.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan controle Content-Length et conte les octets do courant. Si l’ eberwetaedje passe li limite, i rind HTTP 413. Les fitchîs vont dins l’ såvaedje prémetou dins l’ panea d’ manaedjmint.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Po les deus cognes vos dvoz esse mimbe do tåvlea et aveur accès al pîce adjone. Li minme limite d’ aberwetaedje s’ aplike."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Po les deus cognes vos dvoz esse mimbe do tåvlea et aveur accès al pîce adjone. Li minme limite d’ aberwetaedje s’ aplike.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Evoyîz l’ imådje tot droet ou e JSON. WeKan l’ met come fond do tåvlea.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Po les gros fitchîs, berwetez les dnêyes e courant avou REST come fwait api.py. DDP evoye li fitchî etir dins on seul messaedje e base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Po rataker èn aberwetaedje ou potchî a èn ôte plaece dins ene videyo, evoyîz ene dimande Range al hårdêye del pîce adjonte sol tåvlea."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ramexhnêye",

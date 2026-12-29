@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Kasuta väikeste failide või olemasolevate skriptide jaoks JSON-vormingut. Mõlemad pooled hoiavad mälus faili ja selle base64-koopiat.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Kasuta kaardi tahvli, raja ja loendi ID-sid. Tahvel peab manuseid lubama ja sul peab olema õigus selles loendis kaarti muuta.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan kontrollib päist Content-Length ja loendab voo baite. Üleslaadimispiiri ületamisel tagastab WeKan HTTP 413. Failid lähevad halduspaneelil määratud vaikesalvestusruumi.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Mõlema vormingu puhul pead olema tahvli liige ja pääsema manusele ligi. Kehtib sama allalaadimispiir."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Mõlema vormingu puhul pead olema tahvli liige ja pääsema manusele ligi. Kehtib sama allalaadimispiir.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Saada pilt otse või JSON-vormingus. WeKan määrab selle tahvli taustaks.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Suurte failide puhul edasta andmed voona REST-i kaudu nagu api.py. DDP saadab kogu faili ühe base64-sõnumina.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Allalaadimise jätkamiseks või videos teise kohta liikumiseks saada tahvlil oleva manuse lingile Range-päring."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogum",

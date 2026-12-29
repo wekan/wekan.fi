@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "ניצט JSON פֿאַר קליינע טעקעס אָדער שוין פֿאַראַנענע סקריפּטן. ביידע צדדים האַלטן אין זכּרון די טעקע און איר base64־קאָפּיע.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "ניצט די אידענטיפֿיקאַטאָרן פֿונעם ברעט, דער שפּור און דער רשימה פֿונעם קאַרטל. דאָס ברעט מוז דערלויבן בײַלאַגעס און איר מוזט האָבן אַ רעכט צו רעדאַקטירן דאָס קאַרטל אין יענער רשימה.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan קאָנטראָלירט Content-Length און ציילט די בײַטן אינעם שטראָם. אויב מע גייט איבער דער אַרויפֿלאָד־גרענעץ, גיט WeKan צוריק HTTP 413. די טעקעס גייען אין דעם נאָרמאַלן לאַגער וואָס מע האָט באַשטימט אינעם פֿאַרוואַלטונגס־פּאַנעל.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "פֿאַר ביידע פֿאָרמאַטן מוז מען זײַן אַ מיטגליד פֿונעם ברעט און האָבן צוטריט צו דער בײַלאַגע. עס גילט די זעלבע אַראָפּלאָד־גרענעץ."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "פֿאַר ביידע פֿאָרמאַטן מוז מען זײַן אַ מיטגליד פֿונעם ברעט און האָבן צוטריט צו דער בײַלאַגע. עס גילט די זעלבע אַראָפּלאָד־גרענעץ.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "שיקט דאָס בילד גלײַך אָדער ווי JSON. WeKan שטעלט עס אײַן ווי דעם הינטערגרונט פֿונעם ברעט.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "פֿאַר גרויסע טעקעס שטראָמט די דאַטן דורך REST ווי api.py טוט. DDP שיקט די גאַנצע טעקע אין איין base64־אָנזאָג.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "כּדי ממשיך צו זײַן אַ פֿאַרהאַלטענע אַראָפּלאָדונג אָדער איבערצושפּרינגען צו אַן אַנדער אָרט אין אַ ווידעאָ, שיקט אַ Range־בקשה צום לינק פֿון דער בײַלאַגע אויפֿן ברעט."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "זאַמלונג",

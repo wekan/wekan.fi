@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Do małych zbiorōw abo skryptōw, co już sōm, używej JSON. Ôbie strōny trzimiōm we pamiyńci zbiōr i jego kopijŏ w base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Użyj idyntyfikatōrōw tabule, pasa i listy karty. Tabula musi przizwŏlać na załōnczniki i musisz mieć prawo do edycyje karty na tyj liście.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan sprŏwdzŏ Content-Length i rachuje bajty strumiynia. Jak przekroczysz limit przesyłaniŏ, zwrŏcŏ HTTP 413. Zbiory idōm do wychodnego składu nastawiōnego we panelu sprŏwcy.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Do ôbōch formatōw musisz być człōnkym tabule i mieć dostymp do załōncznika. Limit pobieraniŏ je tyn sōm."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Do ôbōch formatōw musisz być człōnkym tabule i mieć dostymp do załōncznika. Limit pobieraniŏ je tyn sōm.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Poślij ôbrŏzek wprōst abo we formacie JSON. WeKan nastawi go za tło tabule.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Sroge zbiory przesyłej strumiyniym bez REST tak jak api.py. DDP posyłŏ cołki zbiōr we jednyj wiadōmości w base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Żeby dalij pobiyrać abo przeskoczyć do inkszego placu we filmie, poślij żōndanie Range na adres załōncznika na tabuli."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcyjo",

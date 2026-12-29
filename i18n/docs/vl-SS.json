@@ -528,7 +528,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Gebruik JSON voor kleine bestanden of bestaande scripts. Beide partijen houden het bestand en de base64-kopie ervan in het geheugen.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Gebruik de ID’s van het bord, de zwembaan en de lijst van de kaart. Het bord moet bijlagen toestaan en je moet de kaart in die lijst mogen bewerken.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan controleert Content-Length en telt de bytes in de gegevensstroom. Bij overschrijding van de uploadlimiet geeft WeKan HTTP 413 terug. Bestanden komen in de standaardopslag die in het beheerpaneel is ingesteld.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Voor beide formaten moet je lid zijn van het bord en toegang hebben tot de bijlage. Dezelfde downloadlimiet geldt."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Voor beide formaten moet je lid zijn van het bord en toegang hebben tot de bijlage. Dezelfde downloadlimiet geldt.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Verstuur de afbeelding rechtstreeks of als JSON. WeKan stelt deze in als bordachtergrond.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Stream grote bestanden via REST zoals api.py dat doet. DDP verstuurt het hele bestand in één base64-bericht.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Stuur een Range-verzoek naar de bijlagelink op het bord om een download te hervatten of naar een ander punt in een video te springen."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Verzameling",

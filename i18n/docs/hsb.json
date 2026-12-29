@@ -491,7 +491,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Wužiwajće JSON za małe dataje abo eksistowace skripty. Wobě stronje dźeržitej dataju a jeje kopiju w base64 w pomjatku.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Wužiwajće identifikatory tafle, čary a lisćiny karty. Tafla dyrbi přiwěški dowolić a dyrbiće prawo měć kartu w tutej lisćinje wobdźěłać.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan kontroluje Content-Length a liči bajty w prudźe. Hdyž so hranica nahrawanja překroči, wróći HTTP 413. Dataje so do standardneho składowaka z administraciskeho pola składuja.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Za wobaj formataj dyrbiće čłon tafle być a přistup k přiwěškej měć. Samsna hranica sćehowanja płaći."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Za wobaj formataj dyrbiće čłon tafle być a přistup k přiwěškej měć. Samsna hranica sćehowanja płaći.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Pósćelće wobraz direktnje abo w formaće JSON. WeKan jón jako pozadk tafle nastaja.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Wulke dataje přenošujće jako datowy prud přez REST kaž api.py. DDP pósćele cyłu dataju w jednej powěsći w base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Zo byšće ze sćehowanjom pokročowali abo na druhe městno we wideju skočili, pósćelće naprašowanje Range na wotkaz přiwěška na tafli."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Zběrka",

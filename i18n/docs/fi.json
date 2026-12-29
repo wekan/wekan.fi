@@ -1268,7 +1268,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Käytä JSON-muotoa pienille tiedostoille tai nykyisille komentosarjoille. Sekä lähettäjä että vastaanottaja pitävät muistissa tiedoston ja sen base64-koodatun kopion.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Käytä kortin taulun, uimaradan ja listan tunnisteita. Taulun on sallittava liitetiedostot ja sinulla on oltava oikeus muokata korttia kyseisellä listalla.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan tarkistaa Content-Length-otsakkeen ja laskee siirretyt tavut. Jos lähetysraja ylittyy, WeKan palauttaa virheen HTTP 413. Tiedostot tallennetaan hallintapaneelissa määritettyyn oletustallennustilaan.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Kummassakin muodossa lataaminen edellyttää taulun jäsenyyttä ja pääsyä liitetiedostoon. Molempiin sovelletaan samaa latausrajaa."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Kummassakin muodossa lataaminen edellyttää taulun jäsenyyttä ja pääsyä liitetiedostoon. Molempiin sovelletaan samaa latausrajaa.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Lähetä kuva suoraan tai JSON-muodossa. WeKan asettaa sen taulun taustakuvaksi.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Siirrä suuret tiedostot suoratoistona REST-rajapinnan kautta kuten api.py. DDP lähettää koko tiedoston yhtenä base64-koodattuna viestinä.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Jos haluat jatkaa keskeytynyttä latausta tai siirtyä videossa toiseen kohtaan, lähetä Range-pyyntö taulun liitetiedostolinkin osoitteeseen."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kokoelma",

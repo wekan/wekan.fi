@@ -491,7 +491,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Koristite JSON za male datoteke ili postojeće skripte. Obje strane čuvaju datoteku i njenu kopiju u formatu base64 u memoriji.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Koristite identifikatore ploče, trake i liste kartice. Ploča mora dozvoljavati priloge i morate imati pravo uređivanja kartice na toj listi.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan provjerava Content-Length i broji bajtove u toku. Ako otpremanje premaši ograničenje, vraća HTTP 413. Datoteke se čuvaju u zadanom spremištu iz administratorske ploče.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Za oba formata morate biti član ploče i imati pristup prilogu. Vrijedi isto ograničenje preuzimanja."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Za oba formata morate biti član ploče i imati pristup prilogu. Vrijedi isto ograničenje preuzimanja.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Pošaljite sliku direktno ili kao JSON. WeKan je postavlja kao pozadinu ploče.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Za velike datoteke prenosite podatke u toku preko REST-a kao api.py. DDP šalje cijelu datoteku u jednoj poruci u formatu base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Za nastavak preuzimanja ili prelazak na drugo mjesto u videu pošaljite zahtjev Range na vezu priloga na ploči."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

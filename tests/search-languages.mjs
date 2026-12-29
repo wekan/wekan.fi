@@ -1365,6 +1365,10 @@ try {
         }
       }
       for (const [source, tokens] of [
+        [english['wekan-fi-text-18812ec1d78e0dc72540'], ['Range']],
+        [english['wekan-fi-text-4dee23ccd8fab9df1a1c'], ['REST', 'api.py', 'DDP', 'base64']],
+        [english['wekan-fi-text-59d04d102024aed6cf47'], ['WeKan', 'JSON']],
+        ['Large boards', []],
         [english['wekan-fi-text-05fcaac9fb935acabe1a'], []],
         [english['wekan-fi-text-1a3f9f081f1ca70833b9'], ['WeKan', 'Content-Length', 'HTTP 413']],
         [english['wekan-fi-text-dbdc8a349d8c3ba869d8'], []],

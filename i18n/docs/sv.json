@@ -818,7 +818,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Använd JSON för små filer eller befintliga skript. Både avsändaren och mottagaren håller filen och dess base64-kopia i minnet.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Använd ID:n för kortets tavla, bana och lista. Tavlan måste tillåta bilagor och du måste ha rätt att redigera kortet i den listan.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan kontrollerar Content-Length och räknar antalet byte i strömmen. Om uppladdningsgränsen överskrids returneras HTTP 413. Filerna sparas på den standardplats som valts i administratörspanelen.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Båda formaten kräver medlemskap i tavlan och åtkomst till bilagan. Samma nedladdningsgräns gäller."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Båda formaten kräver medlemskap i tavlan och åtkomst till bilagan. Samma nedladdningsgräns gäller.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Skicka bilden direkt eller som JSON. WeKan använder den som tavlans bakgrund.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Strömma stora filer via REST på samma sätt som api.py. DDP skickar hela filen i ett enda base64-kodat meddelande.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Skicka en Range-begäran till bilagans länk på tavlan för att återuppta en nedladdning eller hoppa till en annan plats i en video."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

@@ -487,7 +487,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Brûk JSON foar lytse bestannen of besteande skripts. Beide kanten hâlde it bestân en de base64-kopy dêrfan yn it ûnthâld.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Brûk de ID’s fan it boerd, de baan en de list fan de kaart. It boerd moat bylagen tastean en do moatst de kaart op dy list bewurkje meie.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan kontrolearret Content-Length en telt de bytes yn de stream. By it oerskriuwen fan de oplaadlimyt jout WeKan HTTP 413 werom. De bestannen komme yn de standertopslach út it behearpaniel.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Foar beide formaten moatst lid wêze fan it boerd en tagong ta de bylage hawwe. Deselde ynlaadlimyt jildt."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Foar beide formaten moatst lid wêze fan it boerd en tagong ta de bylage hawwe. Deselde ynlaadlimyt jildt.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Stjoer de ôfbylding streekrjocht of as JSON. WeKan stelt dy yn as eftergrûn fan it boerd.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Ferstjoer grutte bestannen as gegevensstream fia REST lykas api.py. DDP ferstjoert it hiele bestân yn ien base64-berjocht.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Stjoer in Range-fersyk nei de keppeling fan de bylage op it boerd om it ynladen te ferfetsjen of nei in oar plak yn in fideo te springen."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

@@ -493,7 +493,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Mažiems failams arba esamiems scenarijams naudokite JSON. Abi pusės atmintyje laiko failą ir jo kopiją base64 formatu.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Nurodykite kortelės lentos, takelio ir sąrašo identifikatorius. Lentoje turi būti leidžiami priedai, o jūs turite turėti teisę redaguoti kortelę tame sąraše.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan tikrina Content-Length ir skaičiuoja srauto baitus. Viršijus įkėlimo ribą grąžinamas HTTP 413. Failai įrašomi į administravimo skydelyje nustatytą numatytąją saugyklą.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Abiem formatams būtina narystė lentoje ir prieiga prie priedo. Taikoma ta pati atsisiuntimo riba."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Abiem formatams būtina narystė lentoje ir prieiga prie priedo. Taikoma ta pati atsisiuntimo riba.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Siųskite vaizdą tiesiogiai arba JSON formatu. WeKan nustatys jį kaip lentos foną.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Didelius failus perduokite srautu per REST kaip api.py. DDP siunčia visą failą vienu base64 pranešimu.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Norėdami tęsti atsisiuntimą arba pereiti į kitą vaizdo įrašo vietą, siųskite užklausą Range lentos priedo nuorodos adresu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Rinkinys",

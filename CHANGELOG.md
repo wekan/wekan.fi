@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Translate board background uploads, DDP transfers and resumable downloads in the attachment API guide for 88 European catalogs. Add the Manx and Romansh titles for large boards and test search in both languages. Thanks to xet7.
+
 - Explain card attachment permissions and upload limits in 88 European catalogs, compare raw and JSON transfers in tables and test translated search and HTTP field names. Thanks to xet7.
 
 - Explain streaming and JSON memory use in 88 European catalogs and reuse the Admin Panel labels for API transfer limits in the attachment guide and search. Thanks to xet7.

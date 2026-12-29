@@ -493,7 +493,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Для малых файлаў або існых скрыптоў выкарыстоўвайце JSON. Абодва бакі трымаюць у памяці файл і яго копію ў base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Укажыце ідэнтыфікатары дошкі, дарожкі і спіса карткі. Дошка павінна дазваляць укладанні, а вы павінны мець права рэдагаваць картку ў гэтым спісе.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan правярае Content-Length і лічыць байты патоку. Пры перавышэнні ліміту загрузкі вяртаецца HTTP 413. Файлы запісваюцца ў стандартнае сховішча, выбранае ў панэлі адміністратара.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Для абодвух фарматаў трэба быць удзельнікам дошкі і мець доступ да ўкладання. Ліміт спампоўвання аднолькавы."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Для абодвух фарматаў трэба быць удзельнікам дошкі і мець доступ да ўкладання. Ліміт спампоўвання аднолькавы.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Адпраўце выяву непасрэдна або ў фармаце JSON. WeKan зробіць яе фонам дошкі.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Вялікія файлы перадавайце патокам праз REST, як у api.py. DDP адпраўляе ўвесь файл адным паведамленнем у base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Каб працягнуць спампоўванне або перайсці да іншага месца ў відэа, адпраўце запыт Range па спасылцы на ўкладанне на дошцы."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Калекцыя",

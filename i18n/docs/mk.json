@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Користете JSON за мали датотеки или постојни скрипти. Двете страни ги чуваат во меморијата датотеката и нејзината копија во base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Користете ги идентификаторите на таблата, лентата и списокот на картичката. Таблата мора да дозволува прилози и мора да имате дозвола да ја уредувате картичката во тој список.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan проверува Content-Length и ги брои бајтите во текот. При надминување на ограничувањето за прикачување враќа HTTP 413. Датотеките се зачувуваат во стандардното складиште од административниот панел.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "За двата формата мора да сте член на таблата и да имате пристап до прилогот. Важи истото ограничување за преземање."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "За двата формата мора да сте член на таблата и да имате пристап до прилогот. Важи истото ограничување за преземање.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Испратете ја сликата директно или во формат JSON. WeKan ја поставува како заднина на таблата.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Големите датотеки пренесувајте ги како тек на податоци преку REST како api.py. DDP ја испраќа целата датотека во една порака во base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "За да продолжите со преземање или да преминете на друго место во видео, испратете барање Range до врската на прилогот на таблата."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Збирка",

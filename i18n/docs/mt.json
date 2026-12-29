@@ -491,7 +491,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Uża JSON għal fajls żgħar jew skripts eżistenti. Iż-żewġ naħat iżommu l-fajl u l-kopja tiegħu f’base64 fil-memorja.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Uża l-identifikaturi tal-bord, tal-korsija u tal-lista tal-karta. Il-bord irid jippermetti l-hemżiet u jrid ikollok permess biex teditja l-karta f’dik il-lista.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan jiċċekkja Content-Length u jgħodd il-bytes tal-fluss. Jekk it-tlugħ jaqbeż il-limitu, jirritorna HTTP 413. Il-fajls imorru fil-ħażna prestabbilita fil-pannell tal-amministrazzjoni.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Għaż-żewġ formati trid tkun membru tal-bord u jkollok aċċess għall-hemża. Japplika l-istess limitu għat-tniżżil."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Għaż-żewġ formati trid tkun membru tal-bord u jkollok aċċess għall-hemża. Japplika l-istess limitu għat-tniżżil.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Ibgħat l-immaġni direttament jew bħala JSON. WeKan jużaha bħala l-isfond tal-bord.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Għal fajls kbar, ittrasferixxi d-data bħala fluss fuq REST bħal api.py. DDP jibgħat il-fajl kollu f’messaġġ wieħed base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Biex tkompli tniżżil jew taqbeż għal punt ieħor f’filmat, ibgħat talba Range lill-indirizz tal-ħolqa tal-hemża fuq il-bord."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Ġabra",

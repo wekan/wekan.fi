@@ -490,7 +490,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Duvrai JSON per datotecas pitschnas u scripts existents. Omaduas varts tegnan en memoria la datoteca e sia copia en base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Duvrai ils identificaturs da la tavla, dal vial e da la glista da la carta. La tavla sto permetter agiuntas e Vus stuais avair il dretg da modifitgar la carta en quella glista.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan controlla Content-Length e dumbra ils bytes dal flux. Sche la limita da chargiar vegn surpassada, returna WeKan HTTP 413. Las datotecas vegnan arcunadas en l’arcun da standard definì en il panel d’administraziun.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Per omadus formats stuais Vus esser commember da la tavla ed avair access a l’agiunta. I vala la medema limita da telechargiar."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Per omadus formats stuais Vus esser commember da la tavla ed avair access a l’agiunta. I vala la medema limita da telechargiar.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Tramettai il maletg directamain u en JSON. WeKan al metta sco fund da la tabella.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Per datotecas grondas transferi las datas en in flux sur REST sco api.py. DDP trametta l’entira datoteca en in sulet messadi en base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per reprender ina telechargiada u siglir en in auter lieu d’in video, tramettai ina dumonda Range a la colliaziun da l’agiunta sin la tabella."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collecziun",

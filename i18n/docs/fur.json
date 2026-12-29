@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Dopre JSON pai file piçui o pai script esistents. Ducj i doi cjâfs a tegnin in memorie il file e la sô copie in base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Dopre i identificadôrs de taule, de corsie e de liste de schede. La taule e à di permeti lis zontis e tu âs di podê modificâ la schede in chê liste.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan al controle Content-Length e al conte i byte dal flus. Se il cjariament al supere il limit, al torne HTTP 413. I file a van tal archivi predefinît sielzût tal panel di aministrazion.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Par ducj i doi formâts tu âs di jessi membri de taule e vê acès ae zonte. Al vâl il stes limit di discjariament."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Par ducj i doi formâts tu âs di jessi membri de taule e vê acès ae zonte. Al vâl il stes limit di discjariament.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Mande la imagjin in maniere direte o in JSON. WeKan le met tant che fonts de taule.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pai file granc trasferìs i dâts in flus vie REST come che al fâs api.py. DDP al mande dut il file intun unic messaç in base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Par tornâ a tacâ un discjariament o lâ a un altri pont di un video, mande une richieste Range al leam de zonte su la taule."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colezion",

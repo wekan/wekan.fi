@@ -491,7 +491,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Benotzt JSON fir kleng Fichieren oder bestoend Skripten. Béid Säiten halen de Fichier a seng base64-Kopie am Aarbechtsspäicher.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Benotzt d’IDe vum Tableau, der Spuer an der Lëscht vun der Kaart. Den Tableau muss Unhäng erlaben an Dir musst d’Kaart an där Lëscht änneren dierfen.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan préift Content-Length an zielt d’Byten am Stroum. Wann d’Limit fir d’Eroplueden iwwerschratt gëtt, kënnt HTTP 413 zeréck. D’Fichiere ginn am Standardspeicher aus der Administratioun gespäichert.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Béid Formater verlaangen eng Memberschaft um Tableau an Zougrëff op den Unhang. Et gëllt déi selwecht Limit fir d’Eroflueden."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Béid Formater verlaangen eng Memberschaft um Tableau an Zougrëff op den Unhang. Et gëllt déi selwecht Limit fir d’Eroflueden.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Schéckt d’Bild direkt oder als JSON. WeKan setzt et als Hannergrond vum Tableau.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Iwwerdrot grouss Fichieren als Datestroum iwwer REST wéi api.py. DDP schéckt de ganze Fichier an engem eenzege base64-Message.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Fir d’Eroflueden nees opzehuelen oder an engem Video ze sprangen, schéckt eng Range-Ufro un de Link vum Unhang um Tableau."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Sammlung",

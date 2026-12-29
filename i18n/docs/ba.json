@@ -493,7 +493,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Бәләкәй файлдар йәки булған скрипттар өсөн JSON ҡулланығыҙ. Ике яҡ та файлды һәм уның base64 күсермәһен хәтерҙә тота.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Карточканың таҡта, юл һәм исемлек идентификаторҙарын ҡулланығыҙ. Таҡтала ҡушымталар рөхсәт ителергә һәм һеҙгә шул исемлектә карточканы үҙгәртеү хоҡуғы бирелергә тейеш.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan Content-Length ҡиммәтен тикшерә һәм ағымдағы байттарҙы һанай. Тейәү сиге үтелһә, HTTP 413 ҡайтара. Файлдар идара итеү панелендә һайланған төп һаҡлағысҡа яҙыла.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Ике формат өсөн дә таҡта ағзаһы булырға һәм ҡушымтаға инеү хоҡуғына эйә булырға кәрәк. Күсереп алыу сиге бер үк."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Ике формат өсөн дә таҡта ағзаһы булырға һәм ҡушымтаға инеү хоҡуғына эйә булырға кәрәк. Күсереп алыу сиге бер үк.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Һүрәтте туранан-тура йәки JSON форматында ебәрегеҙ. WeKan уны таҡта фоны итеп ҡуя.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Ҙур файлдарҙы api.py кеүек REST аша ағым менән тапшырығыҙ. DDP бөтә файлды бер base64 хәбәрендә ебәрә.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Күсереп алыуҙы дауам итеү йәки видеола башҡа урынға күсеү өсөн таҡталағы ҡушымта һылтанмаһына Range һорауы ебәрегеҙ."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекция",

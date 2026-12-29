@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Ad fasciculos parvos vel scripta iam exstantia utere JSON. Utraque pars fasciculum et eius exemplar in base64 in memoria retinet.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Utere indicibus tabulae, semitae et elenchi ad quos scheda pertinet. Tabula adiuncta permittere debet et tibi licere debet schedam in eo elencho mutare.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan inspicit Content-Length et octetos fluxus numerat. Si modus mittendi exceditur, respondet HTTP 413. Fasciculi in repositorio ordinario per tabulam administrationis constituto servantur.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Utraque forma postulat ut sis sodalis tabulae et aditum ad adiunctum habeas. Idem modus deponendi valet."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Utraque forma postulat ut sis sodalis tabulae et aditum ad adiunctum habeas. Idem modus deponendi valet.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Imaginem recta vel forma JSON mitte. WeKan eam pro fundo tabulae ponit.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Fasciculos magnos per REST continuo fluxu transfer, sicut api.py facit. DDP totum fasciculum uno nuntio in base64 mittit.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Ut depositionem repetas vel ad alium locum pelliculae transeas, mitte petitionem Range ad nexum adiuncti in tabula."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Collectio",

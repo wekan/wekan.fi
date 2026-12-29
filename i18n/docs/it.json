@@ -533,7 +533,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Usa JSON per i file piccoli o gli script esistenti. Sia il mittente sia il destinatario mantengono in memoria il file e la sua copia in base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Usa gli identificativi della bacheca, della corsia e dell’elenco della scheda. La bacheca deve consentire gli allegati e devi avere il permesso di modificare la scheda in quell’elenco.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan verifica Content-Length e conta i byte del flusso. Se si supera il limite di caricamento, restituisce HTTP 413. I file vengono salvati nello spazio predefinito impostato nel pannello di amministrazione.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Per entrambi i formati occorre essere membri della bacheca e avere accesso all’allegato. Si applica lo stesso limite di download."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Per entrambi i formati occorre essere membri della bacheca e avere accesso all’allegato. Si applica lo stesso limite di download.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Invia l’immagine direttamente o in formato JSON. WeKan la imposta come sfondo della bacheca.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Per i file grandi, trasferisci i dati in streaming tramite REST come fa api.py. DDP invia l’intero file in un unico messaggio in base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per riprendere un download o passare a un altro punto di un video, invia una richiesta Range al collegamento dell’allegato sulla bacheca."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Raccolta",

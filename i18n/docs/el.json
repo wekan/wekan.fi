@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Χρησιμοποιήστε JSON για μικρά αρχεία ή υπάρχοντα σενάρια. Και οι δύο πλευρές διατηρούν στη μνήμη το αρχείο και το αντίγραφό του σε base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Χρησιμοποιήστε τα αναγνωριστικά του πίνακα, της λωρίδας και της λίστας της κάρτας. Ο πίνακας πρέπει να επιτρέπει συνημμένα και πρέπει να έχετε δικαίωμα επεξεργασίας της κάρτας σε αυτή τη λίστα.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "Το WeKan ελέγχει το Content-Length και μετρά τα byte της ροής. Αν ξεπεραστεί το όριο μεταφόρτωσης, επιστρέφει HTTP 413. Τα αρχεία αποθηκεύονται στον προεπιλεγμένο χώρο που ορίζεται στον πίνακα διαχείρισης.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Και οι δύο μορφές απαιτούν να είστε μέλος του πίνακα και να έχετε πρόσβαση στο συνημμένο. Ισχύει το ίδιο όριο λήψης."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Και οι δύο μορφές απαιτούν να είστε μέλος του πίνακα και να έχετε πρόσβαση στο συνημμένο. Ισχύει το ίδιο όριο λήψης.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Στείλτε την εικόνα απευθείας ή ως JSON. Το WeKan την ορίζει ως φόντο του πίνακα.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Για μεγάλα αρχεία, μεταφέρετε τα δεδομένα με συνεχή ροή μέσω REST όπως το api.py. Το DDP στέλνει ολόκληρο το αρχείο σε ένα μήνυμα base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Για να συνεχίσετε μια λήψη ή να μεταβείτε σε άλλο σημείο ενός βίντεο, στείλτε αίτημα Range στον σύνδεσμο του συνημμένου στον πίνακα."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Συλλογή",

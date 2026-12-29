@@ -52,9 +52,10 @@ Both formats require board membership and access to the attachment. The same dow
 
 Board administrators and global administrators can change the background.
 
-- `POST /api/attachment/upload-background?boardId=B&fileName=bg.png` with the
-  image as the body (or the JSON `{ boardId, fileData, fileName, fileType }`)
-  stores it and makes it the board's background.
+Send the image directly or as JSON. WeKan sets it as the board background.
+
+- **File** → `POST /api/attachment/upload-background?boardId=B&fileName=bg.png`
+- **JSON** → `POST /api/attachment/upload-background` → `{ boardId, fileData, fileName, fileType }`
 
 ## Download a board background
 
@@ -62,7 +63,7 @@ Board administrators and global administrators can change the background.
 
 ## From a script
 
-`api.py` uses the raw form for all four:
+For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.
 
 ```bash
 python3 api.py uploadattachment BOARDID SWIMLANEID LISTID CARDID ./report.pdf
@@ -71,11 +72,13 @@ python3 api.py uploadbackground BOARDID ./background.png
 python3 api.py downloadbackground BOARDID ./background.png
 ```
 
-The DDP methods `api.attachment.upload`, `api.attachment.download`,
-`api.board.uploadBackground` and `api.board.downloadBackground` carry base64 by
-their nature (a Meteor method's arguments and answer are one message); use the
-raw REST routes above for large files.
+**DDP**
 
-Range requests (resuming, seeking in video) are served by the attachment links
-the board itself uses, `/cdn/storage/attachments/...`; see
-[Large boards](../Features/Admin-Panel/Problems/Large-Boards.md).
+- `api.attachment.upload`
+- `api.attachment.download`
+- `api.board.uploadBackground`
+- `api.board.downloadBackground`
+
+To resume a download or seek in a video, send a Range request to the attachment link on the board.
+
+`/cdn/storage/attachments/...` → [Large boards](../Features/Admin-Panel/Problems/Large-Boards.md)

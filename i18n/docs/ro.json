@@ -491,7 +491,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Folosiți JSON pentru fișiere mici sau scripturi existente. Ambele părți păstrează în memorie fișierul și copia sa în base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Folosiți identificatorii panoului, culoarului și listei din care face parte cardul. Panoul trebuie să permită atașamente și aveți nevoie de dreptul de a edita cardul în acea listă.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan verifică Content-Length și numără octeții din flux. Dacă se depășește limita de încărcare, returnează HTTP 413. Fișierele ajung în spațiul implicit stabilit în panoul de administrare.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pentru ambele formate trebuie să fiți membru al panoului și să aveți acces la atașament. Se aplică aceeași limită de descărcare."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pentru ambele formate trebuie să fiți membru al panoului și să aveți acces la atașament. Se aplică aceeași limită de descărcare.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Trimiteți imaginea direct sau în format JSON. WeKan o setează ca fundal al panoului.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pentru fișiere mari, transferați datele în flux prin REST, ca în api.py. DDP trimite întregul fișier într-un singur mesaj în base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pentru a relua o descărcare sau a sări la alt moment dintr-un videoclip, trimiteți o cerere Range la adresa atașamentului de pe panou."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colecție",

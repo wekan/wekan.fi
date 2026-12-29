@@ -627,7 +627,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Usa JSON para archivos pequeños o scripts existentes. Ambos extremos mantienen en memoria el archivo y su copia en base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Usa los identificadores del tablero, el carril y la lista de la tarjeta. El tablero debe admitir archivos adjuntos y necesitas permiso para editar la tarjeta en esa lista.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan comprueba Content-Length y cuenta los bytes del flujo. Si la subida supera el límite, devuelve HTTP 413. Los archivos se guardan en el almacenamiento predeterminado del panel de administración.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Ambos formatos requieren ser miembro del tablero y tener acceso al archivo adjunto. Se aplica el mismo límite de descarga."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Ambos formatos requieren ser miembro del tablero y tener acceso al archivo adjunto. Se aplica el mismo límite de descarga.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Envía la imagen directamente o en formato JSON. WeKan la establece como fondo del tablero.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Para archivos grandes, transmite los datos en flujo por REST como hace api.py. DDP envía todo el archivo en un solo mensaje en base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Para reanudar una descarga o saltar a otro punto de un vídeo, envía una solicitud Range al enlace del archivo adjunto en el tablero."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

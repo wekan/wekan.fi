@@ -490,7 +490,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Brug JSON til små filer eller eksisterende scripts. Begge ender gemmer filen og dens base64-kopi i hukommelsen.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Brug id’erne for kortets tavle, bane og liste. Tavlen skal tillade vedhæftede filer, og du skal have lov til at redigere kortet på den pågældende liste.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan kontrollerer Content-Length og tæller bytes i strømmen. Hvis uploadgrænsen overskrides, returneres HTTP 413. Filerne gemmes på den standardplacering, der er valgt i administrationspanelet.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Begge formater kræver medlemskab af tavlen og adgang til den vedhæftede fil. Den samme downloadgrænse gælder."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Begge formater kræver medlemskab af tavlen og adgang til den vedhæftede fil. Den samme downloadgrænse gælder.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Send billedet direkte eller som JSON. WeKan bruger det som tavlens baggrund.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Ved store filer skal du streame data via REST ligesom api.py. DDP sender hele filen i én base64-meddelelse.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Send en Range-anmodning til linket til den vedhæftede fil på tavlen for at genoptage en download eller springe til et andet sted i en video."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Samling",

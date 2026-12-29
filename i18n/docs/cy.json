@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Defnyddiwch JSON ar gyfer ffeiliau bach neu sgriptiau presennol. Mae’r ddau ben yn cadw’r ffeil a’i chopi base64 yn y cof.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Defnyddiwch ddynodwyr bwrdd, lôn a rhestr y cerdyn. Rhaid i’r bwrdd ganiatáu atodiadau a rhaid bod gennych hawl i olygu’r cerdyn yn y rhestr honno.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "Mae WeKan yn gwirio Content-Length ac yn cyfrif beitiau’r ffrwd. Os eir dros y terfyn llwytho i fyny, dychwelir HTTP 413. Cedwir y ffeiliau yn y storfa ddiofyn a bennir yn y panel gweinyddu.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Mae’r ddau fformat yn gofyn am aelodaeth o’r bwrdd a mynediad at yr atodiad. Mae’r un terfyn lawrlwytho yn berthnasol."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Mae’r ddau fformat yn gofyn am aelodaeth o’r bwrdd a mynediad at yr atodiad. Mae’r un terfyn lawrlwytho yn berthnasol.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Anfonwch y ddelwedd yn uniongyrchol neu fel JSON. Mae WeKan yn ei gosod fel cefndir y bwrdd.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Ar gyfer ffeiliau mawr, ffrydiwch y data drwy REST fel y gwna api.py. Mae DDP yn anfon y ffeil gyfan mewn un neges base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "I ailddechrau lawrlwytho neu neidio i fan arall mewn fideo, anfonwch gais Range at ddolen yr atodiad ar y bwrdd."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Casgliad",

@@ -493,7 +493,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Kis fájlokhoz vagy meglévő parancsfájlokhoz használjon JSON-formátumot. Mindkét fél a memóriában tartja a fájlt és annak base64-kódolású másolatát.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "A kártyához tartozó tábla, sáv és lista azonosítóját használja. A táblán engedélyezni kell a mellékleteket, és jogosultsággal kell rendelkeznie a kártya szerkesztéséhez az adott listán.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "A WeKan ellenőrzi a Content-Length fejlécet és számolja az adatfolyam bájtjait. A feltöltési korlát túllépésekor HTTP 413 választ ad. A fájlok a felügyeleti panelen beállított alapértelmezett tárhelyre kerülnek.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Mindkét formátumhoz táblatagság és a melléklethez való hozzáférés szükséges. A letöltési korlát azonos."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Mindkét formátumhoz táblatagság és a melléklethez való hozzáférés szükséges. A letöltési korlát azonos.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Küldje el a képet közvetlenül vagy JSON-formátumban. A WeKan beállítja a tábla háttereként.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Nagy fájlokat az api.py mintájára REST-en keresztül, adatfolyamként továbbítson. A DDP a teljes fájlt egyetlen base64-kódolású üzenetben küldi el.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "A letöltés folytatásához vagy a videóban való ugráshoz küldjön Range kérést a melléklet táblán lévő hivatkozására."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Gyűjtemény",

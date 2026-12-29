@@ -493,7 +493,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Пĕчĕк файлсем тата пур скриптсем валли JSON усă курăр. Икĕ ен те файла тата унăн base64 копине асра тытать.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Карточка хăмин, йĕркин тата спискин идентификаторĕсене усă курăр. Хăма файл çыпăнтарма ирĕк памалла, сирĕн çав спискра карточкăна улăштарма ирĕк пулмалла.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan Content-Length пăхса тухать тата юхăмри байтсене шутлать. Тиес чикĕрен иртсен HTTP 413 тавăрать. Файлсене администраци панелĕнче суйланă тĕп сыхлав вырăнне çыраççĕ.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Икĕ формат валли те хăма членĕ пулмалла тата файл патне кĕме ирĕк пулмалла. Туртса илес чикĕ пĕр пек."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Икĕ формат валли те хăма членĕ пулмалла тата файл патне кĕме ирĕк пулмалла. Туртса илес чикĕ пĕр пек.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Ӳкерчĕке тӳрех е JSON форматĕпе ярăр. WeKan ăна хăма фонĕ тăвать.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Пысăк файлсене api.py пек REST урлă юхăмпа куçарăр. DDP файла пĕтĕмĕшпе пĕр base64 пĕлтерӳре ярать.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Туртса илме малалла тăсма е видеори ытти вырăна куçма хăмари çыпăнтарнă файл каççине Range ыйту ярăр."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Коллекци",

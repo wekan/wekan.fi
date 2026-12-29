@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Imprea JSON pro documentos minores o scripts chi ddoe sunt giai. Totas e duas sas partes mantenent in memòria su documentu e sa còpia sua in base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Imprea sos identificadores de su pannellu, de sa cursia e de sa lista de s’ischeda. Su pannellu depet permìtere allegados e depes tènnere su permissu de modificare s’ischeda in cussa lista.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan controllat Content-Length e contat sos bytes de su flussu. Si su carrigamentu passat sa lìmite, torrat HTTP 413. Sos documentos andant a s’archìviu predefinidu in su pannellu de amministratzione.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pro totu e duos sos formatos depes èssere membru de su pannellu e tènnere atzessu a s’allegadu. Balet sa matessi lìmite de iscarrigamentu."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pro totu e duos sos formatos depes èssere membru de su pannellu e tènnere atzessu a s’allegadu. Balet sa matessi lìmite de iscarrigamentu.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Imbia s’immàgine deretamente o in JSON. WeKan la ponet comente fundu de su pannellu.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pro documentos mannos, trasferi sos datos in flussu cun REST comente faghet api.py. DDP imbiat su documentu intreu in unu messàgiu ebbia in base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pro sighire un’iscàrriga o brincare a un’àteru puntu de unu vìdeu, imbia una rechesta Range a su ligòngiu de s’allegadu in su pannellu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colletzione",

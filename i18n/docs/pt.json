@@ -531,7 +531,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Use JSON para ficheiros pequenos ou scripts existentes. Ambas as partes mantêm na memória o ficheiro e a sua cópia em base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Use os identificadores do quadro, da faixa e da lista do cartão. O quadro tem de permitir anexos e precisa de autorização para editar o cartão nessa lista.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "O WeKan verifica Content-Length e conta os bytes do fluxo. Se o envio exceder o limite, devolve HTTP 413. Os ficheiros ficam no armazenamento predefinido no painel de administração.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Para ambos os formatos, tem de ser membro do quadro e ter acesso ao anexo. Aplica-se o mesmo limite de transferência."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Para ambos os formatos, tem de ser membro do quadro e ter acesso ao anexo. Aplica-se o mesmo limite de transferência.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Envie a imagem diretamente ou em JSON. O WeKan define-a como fundo do quadro.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Para ficheiros grandes, transfira os dados em fluxo por REST como faz o api.py. O DDP envia o ficheiro inteiro numa única mensagem em base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Para retomar uma transferência ou saltar para outro ponto de um vídeo, envie um pedido Range para a ligação do anexo no quadro."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleção",

@@ -491,7 +491,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Brúka JSON til smáar fílur ella verandi skript. Báðir endar hava fíluna og base64-avritið av henni í minninum.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Brúka samleikarnar hjá talvuni, breytini og listanum hjá kortinum. Talvan skal loyva viðfestum fílum, og tú skalt hava loyvi at broyta kortið á tí listanum.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan kannar Content-Length og telur býtini í streyminum. Er fílan størri enn loyvt, svarar WeKan HTTP 413. Fílurnar fara í ta vanligu goymsluna, sum er vald í umsitingini.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Bæði sniðini krevja limaskap á talvuni og atgongd til viðfestu fíluna. Sama mark er fyri niðurtøku."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Bæði sniðini krevja limaskap á talvuni og atgongd til viðfestu fíluna. Sama mark er fyri niðurtøku.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Send myndina beinleiðis ella sum JSON. WeKan setur hana sum bakgrund á talvuni.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Stroyma stórar fílur um REST eins og api.py. DDP sendir alla fíluna í einum base64-boðum.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Send eina Range-fyrispurning til leinkið til viðfestu fíluna á talvuni fyri at halda fram við niðurtøku ella leypa til annað stað í einum filmsbroti."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Savning",

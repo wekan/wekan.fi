@@ -491,7 +491,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Utilizatz JSON pels fichièrs pichons o los escripts existents. Los dos costats gardan en memòria lo fichièr e sa còpia en base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Utilizatz los identificants del tablèu, del corredor e de la lista de la carta. Lo tablèu deu autorizar las pèças juntas e vos cal lo drech de modificar la carta dins aquela lista.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan verifica Content-Length e compta los octets del flux. Se lo mandadís despassa lo limit, torna HTTP 413. Los fichièrs van dins l’emmagazinatge per defaut definit al panèl d’administracion.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pels dos formats cal èsser membre del tablèu e aver accès a la pèça junta. Lo meteis limit de telecargament s’aplica."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pels dos formats cal èsser membre del tablèu e aver accès a la pèça junta. Lo meteis limit de telecargament s’aplica.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Mandatz l’imatge dirèctament o en JSON. WeKan lo definís coma fons del tablèu.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pels fichièrs voluminoses, transferissètz las donadas en flux per REST coma o fa api.py. DDP manda tot lo fichièr dins un sol messatge en base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Per tornar prene un telecargament o anar a un autre moment d’una vidèo, mandatz una requèsta Range al ligam de la pèça junta sul tablèu."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colleccion",

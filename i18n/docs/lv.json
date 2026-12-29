@@ -493,7 +493,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Maziem failiem vai esošajiem skriptiem izmantojiet JSON. Abas puses atmiņā glabā failu un tā kopiju base64 formātā.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Izmantojiet kartītes tāfeles, joslas un saraksta identifikatorus. Tāfelē jābūt atļautiem pielikumiem, un jums jābūt tiesībām rediģēt kartīti šajā sarakstā.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan pārbauda Content-Length un skaita straumes baitus. Pārsniedzot augšupielādes ierobežojumu, tiek atgriezts HTTP 413. Faili nonāk administrēšanas panelī norādītajā noklusējuma krātuvē.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Abiem formātiem jābūt tāfeles dalībniekam ar piekļuvi pielikumam. Abiem ir vienāds lejupielādes ierobežojums."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Abiem formātiem jābūt tāfeles dalībniekam ar piekļuvi pielikumam. Abiem ir vienāds lejupielādes ierobežojums.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Nosūtiet attēlu tieši vai JSON formātā. WeKan iestata to kā tāfeles fonu.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Lielus failus straumējiet ar REST, kā to dara api.py. DDP nosūta visu failu vienā base64 ziņojumā.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Lai atsāktu lejupielādi vai pārietu uz citu vietu videoklipā, nosūtiet Range pieprasījumu uz tāfeles pielikuma saites adresi."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcija",

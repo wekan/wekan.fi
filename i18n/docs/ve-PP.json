@@ -489,7 +489,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Kävuta JSON penil failoil vai jo olijoil skriptoil. Kumbki pol’ pidab muštos failan da sen base64-kopijan.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Kävuta kartan laudan, radan da nimiston tunnusid. Laudal pidab saata tarttuda failoid da sinun pidab sada toižetada kartad neciš nimistos.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan tarkastab Content-Length da lugob virdan baitad. Ku päleladindan raja ülitase, WeKan andab HTTP 413. Failad mendas administratoran panelis valitud säilöspaikha.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Kumbaski formatos pidab olda laudan jäzen da sada päzund tartutadud failale. Alaladindan raja om sama."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Kumbaski formatos pidab olda laudan jäzen da sada päzund tartutadud failale. Alaladindan raja om sama.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Oigenda kuva kohthas vai JSON-modos. WeKan paneb sen laudan tagapertiks.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Siirda sured failad virdan REST:n läbi kut api.py. DDP oigendab kaiken failan ühtes base64-viestis.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Ka alaladindad jatkta vai videos toižhe sijha mända, oigenda Range-küzund laudal olijan tartutadud failan sidosele."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kogomuz",

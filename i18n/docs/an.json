@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Usa JSON ta fichers chicotz u scripts existents. En os dos extremos se conserva en memoria o fichero y a suya copia en base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Usa os identificadors d’o tablero, d’o carril y d’a lista d’a tarcheta. O tablero ha de permitir adchuntos y has de poder editar a tarcheta en ixa lista.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan compreba Content-Length y conta os bytes d’o fluxo. Si se supera o limite de puyada, torna HTTP 413. Os fichers se almagazenan en o puesto predeterminau d’o panel d’administración.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pa os dos formatos has d’estar miembro d’o tablero y tener acceso a l’adchunto. O limite de descarga ye o mesmo."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pa os dos formatos has d’estar miembro d’o tablero y tener acceso a l’adchunto. O limite de descarga ye o mesmo.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Ninvia a imachen dreitament u en JSON. WeKan la mete de fondo d’o tablero.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pa fichers grans, transfiere os datos en fluxo por REST como fa api.py. DDP ninvia tot o fichero en un mensache base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pa reprener una descarga u blincar a unatro punto d’un video, ninvia una demanda Range a o vinclo de l’adchunto en o tablero."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Colección",

@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Usa JSON pa ficheros pequeños o scripts esistentes. Dambos estremos guarden na memoria’l ficheru y la so copia en base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Usa los identificadores del tableru, del carril y de la llista de la tarxeta. El tableru tien de permitir axuntos y precises permisu pa editar la tarxeta nesa llista.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan comprueba Content-Length y cuenta los bytes del fluxu. Les xubíes que superen la llende devuelven HTTP 413. Los ficheros guárdense nel almacenamientu predetermináu del panel d’alministración.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pa dambos formatos tienes de ser miembru del tableru y tener accesu al axuntu. Aplícase la mesma llende de descarga."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pa dambos formatos tienes de ser miembru del tableru y tener accesu al axuntu. Aplícase la mesma llende de descarga.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Unvia la imaxe direutamente o en JSON. WeKan úsala como fondu del tableru.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Pa ficheros grandes, tresfier los datos en fluxu per REST como fai api.py. DDP unvia tol ficheru nun mensaxe base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Pa siguir con una descarga o saltar a otru puntu d’un videu, unvia una petición Range al enllaz del axuntu nel tableru."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Coleición",

@@ -86607,5 +86607,8 @@
   "wekan-fi-text-fdc7f53899c0a301d9da": "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.",
   "wekan-fi-text-05fcaac9fb935acabe1a": "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.",
   "wekan-fi-text-1a3f9f081f1ca70833b9": "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.",
-  "wekan-fi-text-dbdc8a349d8c3ba869d8": "Both formats require board membership and access to the attachment. The same download limit applies."
+  "wekan-fi-text-dbdc8a349d8c3ba869d8": "Both formats require board membership and access to the attachment. The same download limit applies.",
+  "wekan-fi-text-18812ec1d78e0dc72540": "To resume a download or seek in a video, send a Range request to the attachment link on the board.",
+  "wekan-fi-text-4dee23ccd8fab9df1a1c": "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.",
+  "wekan-fi-text-59d04d102024aed6cf47": "Send the image directly or as JSON. WeKan sets it as the board background."
 }

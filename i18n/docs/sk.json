@@ -492,7 +492,10 @@
     "Use JSON for small files or existing scripts. Both ends keep the file and its base64 copy in memory.": "Pre malé súbory alebo existujúce skripty použite JSON. Obe strany uchovávajú v pamäti súbor aj jeho kópiu v base64.",
     "Use the card’s board, swimlane and list IDs. The board must allow attachments and you need permission to edit the card in that list.": "Použite identifikátory nástenky, dráhy a zoznamu karty. Nástenka musí povoľovať prílohy a musíte mať oprávnenie upravovať kartu v danom zozname.",
     "WeKan checks Content-Length and counts streamed bytes. Uploads over the limit return HTTP 413. Files go to the default storage set in the Admin Panel.": "WeKan kontroluje Content-Length a počíta bajty v prúde. Pri prekročení limitu nahrávania vráti HTTP 413. Súbory sa ukladajú do predvoleného úložiska nastaveného v paneli správcu.",
-    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pri oboch formátoch musíte byť členom nástenky a mať prístup k prílohe. Platí rovnaký limit sťahovania."
+    "Both formats require board membership and access to the attachment. The same download limit applies.": "Pri oboch formátoch musíte byť členom nástenky a mať prístup k prílohe. Platí rovnaký limit sťahovania.",
+    "Send the image directly or as JSON. WeKan sets it as the board background.": "Odošlite obrázok priamo alebo vo formáte JSON. WeKan ho nastaví ako pozadie nástenky.",
+    "For large files, stream data over REST as api.py does. DDP sends the whole file in one base64 message.": "Veľké súbory prenášajte prúdom údajov cez REST ako api.py. DDP odošle celý súbor v jedinej správe v base64.",
+    "To resume a download or seek in a video, send a Range request to the attachment link on the board.": "Ak chcete pokračovať v sťahovaní alebo prejsť na iné miesto vo videu, odošlite požiadavku Range na odkaz prílohy na nástenke."
   },
   "/docs/Compliance/Data-Inventory/": {
     "Collection": "Kolekcia",
