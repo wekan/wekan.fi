@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Document OdfTextBleed and link the published RuleLinkBleed and IssueListBleed advisories. Thanks to PH-Duong, sec-reex and xet7.
+
 - Translate commit, review, confidence and source labels in the translation audits for 88 European catalogs. Keep dates and Git identifiers searchable. Thanks to xet7.
 
 - Translate the introductions of 19 file import guides using the matching WeKan import instructions. Link Todoist and Microsoft Planner to their field mappings and test English and translated search results. Thanks to xet7.
