@@ -5,9 +5,9 @@ title: "Install WeKan ® — Open-Source kanban"
 {::nomarkdown}
 <a name="install"></a>
 
-<h2 class="fw-bold">On-Premise: Install WeKan ® Server <span class="version-number">v14.18</span></h2>
+<h2 class="fw-bold">On-Premise: Install WeKan ® Server <span class="version-number">v14.19</span></h2>
 
-<pre id="version-info">WeKan 14.18
+<pre id="version-info">WeKan 14.19
 FerretDB 1.145.0
 Meteor 3.6.4
 Node 26.15.1
