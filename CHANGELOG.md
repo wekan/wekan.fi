@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add import and export guide headings for 35 more African and Pacific
+  locales, including Māori, Amharic and both Zulu catalogs. Thanks to xet7.
+
 - Document AttachmentMoveBleed and its detection in Admin Panel → Problems.
   Thanks to florian-leotrace and xet7 !
 
