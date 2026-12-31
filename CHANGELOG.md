@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate Hall of Fame navigation, disclosure credits and release labels.
+  Correct misleading column names and restore missing CVE identifiers in
+  localized titles. Thanks to xet7.
+
 - Translate batch import limits, document size limits and loss report
   details in 133 more locales. Check numbers and units in every non-English
   catalog. Thanks to xet7.
