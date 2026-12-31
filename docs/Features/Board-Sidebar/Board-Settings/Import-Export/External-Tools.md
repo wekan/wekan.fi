@@ -60,7 +60,8 @@ sources of the format.
 | Tool | Import (the file you give WeKan) | Export (the file WeKan writes) |
 | --- | --- | --- |
 | [Trello](./Trello/README.md) | Board JSON (Menu → More → Print and Export → Export JSON) | Trello board JSON |
-| [Confluence Cloud](./Confluence/README.md) | Space pages via API or saved JSON | Create pages via API |
+| [Hacker News](./Hacker-News/README.md) | URL or saved HTML | — |
+| [Confluence Cloud](./Confluence/README.md) | Space pages via API or JSON, database entries via API, CSV or HTML | Create pages via API |
 | [Jira](./Jira/README.md) | Issue-search JSON (`GET /rest/api/3/search/jql?fields=*all`) | Jira issues JSON |
 | [Jira PostgreSQL (Data Center 12.0.0)](./Jira/README.md#import-a-jira-data-center-database-snapshot) | Admin-only import from a server-configured read-only PostgreSQL connection | — |
 | [Jira CSV](./Jira/README.md) | Jira CSV issue view | Jira CSV |

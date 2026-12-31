@@ -17,6 +17,22 @@ cards as new Confluence pages.
 
 ### How to import
 
+**Database cards** — Choose **API**, paste the database link ending in
+`/database/65914` (use your own ID) and list the available imports. Select
+the database. Each entry becomes one card. The experimental
+[database API](https://developer.atlassian.com/cloud/confluence/databases-api-getting-started/)
+returns entries across the database regardless of the visible view's filters.
+Sync can update card titles and descriptions.
+
+For a filtered view or if the API is unavailable, use **••• → Export**
+in Confluence. Choose **CSV** or **HTML**, optionally select **Export with
+current view**, then choose **File** in WeKan. Names become titles. When
+a name is empty or shown as “Unlicensed user”, the email or row ID is
+used. Other columns appear in the description. HTML image links may carry
+private access tokens and are skipped. PDF is for reading only.
+
+**Space pages**
+
 1. Open **All Boards → Add Board → Import → Import board**.
 2. Under **Atlassian**, choose **Confluence**, then **API**.
 3. Paste your HTTPS site, space or page link on an atlassian.net site.
@@ -106,5 +122,8 @@ Tests in `tests/confluenceApiImport.test.cjs` and the API import browser
 suite cover pagination, hierarchy, repeat imports, Sync and export.
 
 ## Commits
+
+ - [Read database fields and entries](https://github.com/wekan/wekan/commit/bca918af2807a54f057c5dd1495de849ac67155f)
+ - [Read database CSV and HTML](https://github.com/wekan/wekan/commit/4a5a7f28f7f9d9177e0b09e9b3505b5b48cd4594)
 
  - [Import, sync and export Confluence Cloud pages](https://github.com/wekan/wekan/commit/664c102a8a365de00b7743fa9b4a67eba2808f1f)

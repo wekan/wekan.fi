@@ -142,8 +142,7 @@ Photos and files the export did not download ("File not included"), and every on
 ### Replies
 
 A reply, found by its `reply_to_message_id`, is a reply to the comment of the message it answers,
-one level deep as WeKan's replies are: a reply to a reply goes under the same
-comment. A reply to a message that is not in the file is a comment of its own,
+including replies to replies. A reply to a message that is not in the file is a comment of its own,
 starting with "↳".
 
 ### Reactions

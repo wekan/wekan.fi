@@ -139,8 +139,7 @@ Attachments that are only links (not downloaded with `--media`) and stickers (co
 ### Replies
 
 A reply, found by its `reference`, is a reply to the comment of the message it answers,
-one level deep as WeKan's replies are: a reply to a reply goes under the same
-comment. A reply to a message that is not in the file is a comment of its own,
+including replies to replies. A reply to a message that is not in the file is a comment of its own,
 starting with "↳".
 
 ### Reactions

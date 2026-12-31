@@ -52,10 +52,8 @@ WeKan JSON export and import.
 
 ## How the numbers are calculated
 
-- **Threading depth is one level.** A reply to a reply is stored as a reply
-  to the top-level comment (`resolveParentId` in
-  [models/cardComments.js](https://github.com/wekan/wekan/blob/main/models/cardComments.js)), so nesting
-  never goes deeper than one level however many times **Reply** is clicked.
+- Each reply adds one level. Indentation increases by 24 pixels per level
+  up to 45% of the available width.
 - **The badge tooltip** ([models/lib/commentBadgeTitle.js](https://github.com/wekan/wekan/blob/main/models/lib/commentBadgeTitle.js))
   is the comment's text when the card has exactly one visible, nonempty
   comment. With two or more comments it is the localized comment-count
@@ -75,11 +73,8 @@ WeKan JSON export and import.
   comment.
 - Replies are rendered indented under their parent, and also show an
   "In reply to: <parent text>" quote for context.
-- `resolveParentId` flattens a reply to a reply onto that reply's parent, both
-  on the client when **Reply** is clicked
-  ([client/components/activities/comments.js](https://github.com/wekan/wekan/blob/main/client/components/activities/comments.js))
-  and on the server in a `before.insert` hook, so a caller that sends its own
-  `parentId` cannot nest deeper.
+- Replies keep their immediate parent. The server checks the chain for
+  cycles and references to other cards before accepting new replies.
 - `groupCommentsByThread` ([imports/lib/commentThreading.js](https://github.com/wekan/wekan/blob/main/imports/lib/commentThreading.js))
   orders the comments so each reply comes directly under its parent instead of
   interleaved by date with unrelated comments.
@@ -87,9 +82,6 @@ WeKan JSON export and import.
 
 #### Limitations
 
-- Threading is a single visual level of indentation; replies-to-replies are
-  attached to the same top-level comment and indented the same amount rather
-  than nested arbitrarily deep.
 - Deleting a parent comment does not delete or re-parent its replies; the
   "In reply to" quote simply disappears if the parent is gone, and the
   replies are shown as top-level comments.
@@ -153,7 +145,7 @@ rendered markup. This also works for read-only board members.
 
 - [tests/commentReplyFlattening.test.cjs](https://github.com/wekan/wekan/blob/main/tests/commentReplyFlattening.test.cjs)
   and [tests/commentThreadGrouping.test.cjs](https://github.com/wekan/wekan/blob/main/tests/commentThreadGrouping.test.cjs) -
-  one level of threading, replies under their parent.
+  nested replies and missing parents.
 - [server/lib/tests/comments.permissions.tests.js](https://github.com/wekan/wekan/blob/main/server/lib/tests/comments.permissions.tests.js)
   and [tests/restCommentDeleteAcl.test.cjs](https://github.com/wekan/wekan/blob/main/tests/restCommentDeleteAcl.test.cjs) -
   `canEditComment` and the REST API's checks.
@@ -162,6 +154,8 @@ rendered markup. This also works for read-only board members.
   the badge tooltip.
 
 ## Commits
+
+ - [Nested replies and imported threads](https://github.com/wekan/wekan/commit/5953fb7f64627dac33d07f3cb6f62de6ac79debf)
 
  - [WeKan JSON import keeps comment replies](https://github.com/wekan/wekan/commit/24b6b9b0247bf1cda039faec6dba9298f9115116)
  - [A single comment is shown in the minicard badge tooltip](https://github.com/wekan/wekan/commit/67c5df2535ad6fe03b4a9cc133558cdf47076b2f)

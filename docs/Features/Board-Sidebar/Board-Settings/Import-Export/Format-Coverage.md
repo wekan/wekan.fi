@@ -86,7 +86,8 @@ page or a format in the export menu has no page here.
 | [Dependencies JSON / SVG](./Dependencies/README.md) | yes | yes |
 | [Rules and workflows](./Rules/README.md) | yes | yes |
 | [Trello](./Trello/README.md) | yes | yes |
-| [Confluence Cloud](./Confluence/README.md) | API and JSON | API |
+| [Hacker News](./Hacker-News/README.md) | URL or saved HTML | — |
+| [Confluence Cloud](./Confluence/README.md) | API, JSON, CSV and HTML | API |
 | [Jira](./Jira/README.md) | yes | yes |
 | [Asana](./Asana/README.md) | yes | yes |
 | [Zenkit](./ZenKit/README.md) | yes | yes |
