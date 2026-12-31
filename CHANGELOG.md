@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Explain which parts of a board can be exported and how to export only
+  selected boards using the sidebar or URL in 133 more locales. Thanks to xet7.
+
 - Translate the Meteor import method and format-specific code heading in
   133 more locales, and two links to the import history in 202 more locales.
   Also translate the method reference in two Hall of Fame articles in

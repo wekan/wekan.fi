@@ -2143,6 +2143,36 @@ test('multi-file imports keep the Plane export, rule and import button instructi
   }
 });
 
+test('export guides translate the scope, selection steps and URL instructions', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const sidebar = ' in the All Boards\nsidebar, select the boards, then ';
+  const steps = [
+    ['Asana', 'To export only some boards, use ', sidebar],
+    ['Notion', 'To export only some boards: open ', sidebar + 'click '],
+    ['Excel', 'To export only some boards: ', sidebar],
+    ['Businessmap', 'To export only some boards, choose ', sidebar],
+  ];
+  for (const name of names) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    function translated(format, source) {
+      const value = translator(dictionary, base + format + '/')(source);
+      assert.ok(value && value.trim() && value.trim() !== source.trim(), name + ' ' + source);
+      return value.trim();
+    }
+    for (const [format, start, middle] of steps) {
+      translated(format, start);
+      translated(format, middle);
+      assert.notEqual(translated(format, 'Multi-Selection'), translated(format, 'Export'), name);
+    }
+    translated('Asana', 'You can export a board, a swimlane, a list or a single card.');
+    translated('Redmine', 'To export only the selected boards, add this parameter to the URL.');
+    translated('Taiga', ' to export only those boards.');
+  }
+});
+
 test('format guides translate the import method, code heading and history links', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const english = require('../i18n/data/en.i18n.json');
