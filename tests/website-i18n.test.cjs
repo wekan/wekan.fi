@@ -2147,3 +2147,30 @@ test('the Boards overview is translated in every non-English browser catalog', a
     assert.equal(nodes[1].data, source, name);
   }
 });
+
+test('all browser catalogs distinguish single and combined language matches in audit evidence', () => {
+  const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const sources = Object.values(require('../i18n/data/en.i18n.json'))
+    .filter(text => text.startsWith('The phrase exactly matches the same key in '));
+  const triple = sources.find(text => ['Indonesian', 'Malay', 'Vietnamese'].every(lang => text.includes(lang)));
+  assert.ok(triple);
+  for (const name of names) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const messages = new Set();
+    for (const source of sources) {
+      const value = dictionary[source];
+      assert.ok(value?.trim() && !value.includes('The phrase exactly matches'), name + ' ' + source);
+      assert.ok(!messages.has(value), name + ' repeated translation for ' + source);
+      messages.add(value);
+    }
+    const examples = {
+      tpi: ['Bahasa Indonesia', 'Bahasa Melayu', 'Tiếng Việt'],
+      'ja-HI': ['いんどねしあご', 'まれえご', 'べとなむご'],
+      cmn: ['印度尼西亚语', '马来语', '越南语'],
+    };
+    for (const language of examples[name] || []) {
+      assert.ok(dictionary[triple].includes(language), name + ' missing ' + language);
+    }
+  }
+});

@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate 26 recurring language comparison warnings in the translation
+  audit for the remaining 101 locales. Thanks to xet7.
+
 - Link the published advisories for AttachmentMoveBleed, AssignedRenameBleed,
   CommentAccessBleed, RuleVisibilityBleed and ListRestoreBleed on the Hall of
   Fame index and detail pages. Thanks to florian-leotrace, MerttTuran and xet7 !
