@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Document AttachmentMoveBleed and its detection in Admin Panel → Problems.
+  Thanks to florian-leotrace and xet7 !
+
 - Translate import and export guide headings in 40 more locales, including
   bulk transfers and which data is retained. Thanks to xet7.
 

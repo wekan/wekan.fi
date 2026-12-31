@@ -73,6 +73,7 @@ because they are missing from the public catalogue.
 | Entry | Date | Previous | Current | GHSA evidence | Reason / remaining review |
 | --- | --- | ---: | ---: | --- | --- |
 | HistoryScopeBleed (follow-up) | 2026-12-26 | - | 5 | [GHSA-hch8-69p8-ph6v](https://github.com/wekan/wekan/security/advisories/GHSA-hch8-69p8-ph6v) | kats1123 supplied a reproduction and suggested a fix. |
+| AttachmentMoveBleed | 2026-12-31 | - | 5 | Pending disclosure | florian-leotrace submitted a GitHub report with a reproduction and suggested fix. |
 | AssignedRenameBleed | 2026-12-31 | - | 5 | Pending disclosure | MerttTuran provided a reproduction and suggested a fix. |
 | CommentAccessBleed | 2026-12-31 | - | 5 | Pending disclosure | MerttTuran provided a reproduction and suggested a fix. |
 | RuleVisibilityBleed | 2026-12-31 | - | 5 | Pending disclosure | MerttTuran provided a reproduction and suggested a fix. |

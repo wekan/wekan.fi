@@ -74,6 +74,7 @@ Star methodology: [Audit-Stars.md](Audit-Stars.md).
 | CursorBleed | `fa-database`, `fa-search`, `fa-eye` | database + search + eye | 2 |
 | CustomFieldBleed | `fa-table`, `fa-pencil`, `fa-unlock` | table + pencil + unlock | 2 |
 | DUEBleed | `fa-calendar`, `fa-user`, `fa-eye` | calendar + user + eye | 2 |
+| AttachmentMoveBleed | `fa-paperclip`, `fa-exchange` | Moving an attachment between cards. |
 | AssignedRenameBleed | `fa-paperclip`, `fa-pencil-square-o` | Attachment renames now check the current card assignment and list permissions. | 2 |
 | CommentAccessBleed | `fa-comment`, `fa-user-times` | Comment changes now require current board and card access, including for the author. | 2 |
 | RuleVisibilityBleed | `fa-cogs`, `fa-eye-slash` | Only active board members receive board automation settings. Removing a member ends the subscription. | 2 |
