@@ -43,7 +43,8 @@ same from a script through the REST API.
 1. In Sandstorm, open the grain and choose **Download backup** in the grain's
    top bar. Sandstorm downloads the grain as a `.zip`.
 2. In WeKan, go to **All Boards → Add Board → Import → Import board**, and under **Sandstorm**
-   choose the grain's app.
+   choose the grain's app. For **Radicale**, select **Calendar** for events
+   and tasks or **Address Book** for contacts.
 3. Choose the `.zip`.
 4. Map the people to WeKan members, or leave them as they are.
 5. Click **Import**.

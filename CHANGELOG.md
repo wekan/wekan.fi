@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain how to choose Calendar or Address Book under Sandstorm Radicale. Thanks to xet7.
+
 - List Planka and KanbanFlow under Kanban and project tools. Thanks to xet7.
 
 - Explain how to choose file and API imports under one product name, including saved JSON responses. Thanks to xet7.
