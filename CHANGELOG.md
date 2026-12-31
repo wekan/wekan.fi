@@ -1,5 +1,10 @@
 # Upcoming wekan.fi release
 
+- Credit MerttTuran for five board access reports. Link the published
+  list permission and OpenDocument advisories and credit PH-Duong for
+  the suggested preview fix. Document the two GitHub import identifiers
+  excluded from card email. Thanks to MerttTuran, PH-Duong and xet7 !
+
 - Document RSS and Atom imports, list feeds, workspace placement and
   restart recovery for moves and scheduled rules. Update the privacy
   inventory for subscriptions and pending work. Thanks to xet7.

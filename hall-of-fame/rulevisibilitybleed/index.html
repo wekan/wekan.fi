@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8">
+<title>WeKan — Hall of Fame / RuleVisibilityBleed</title>
+<link rel="icon" href="../../wekan-favicon.png">
+<link rel="stylesheet" href="../../css/main.css">
+<link rel="stylesheet" href="../../font-awesome/css/font-awesome.min.css">
+</head><body class="hall-of-fame">
+<img src="../hof.svg" alt="Hall of Fame" width="300">
+<div class="action-buttons"><a class="button" href="../">Back to Hall of Fame Contents</a>
+<a class="button" href="../../">Back to WeKan Website</a></div>
+<div class="hof"><h1>RuleVisibilityBleed</h1>
+<table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
+<th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
+<tr>
+<td valign="top">Pending disclosure</td>
+<td class="icon" valign="top"><h2><span role="img" aria-label="RuleVisibilityBleed"><i class="fa fa-cogs" aria-hidden="true"></i> <i class="fa fa-eye-slash" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
+<td valign="top"><b>RuleVisibilityBleed</b></td>
+<td valign="top">2026-12-31</td>
+<td class="by" valign="top"><b><a href="https://github.com/MerttTuran">MerttTuran</a></b></td>
+<td class="stars" valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
+<td valign="top"><p>MerttTuran provided a reproduction and suggested a fix.</p></td>
+<td valign="top"><p>Only active board members receive board automation settings. Removing a member ends the subscription.</p></td>
+</tr>
+</table>
+<h2>Detection</h2>
+<p>Opening a public board normally subscribes to button settings. This does not indicate misuse.</p>
+<h2>Verification</h2>
+<p>Regression coverage is in <code>tests/rulesBleed.test.cjs</code>.</p>
+</div></body></html>

@@ -224,6 +224,8 @@
     "fields": [
       "asanaSyncedMemberIds",
       "clickupSyncedMemberIds",
+      "githubImportKey",
+      "githubWikiCommit",
       "googleTaskOrderBaseline",
       "googleTaskParentBaseline",
       "jiraIssueHistory",

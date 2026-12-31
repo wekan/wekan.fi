@@ -74,6 +74,11 @@ Star methodology: [Audit-Stars.md](Audit-Stars.md).
 | CursorBleed | `fa-database`, `fa-search`, `fa-eye` | database + search + eye | 2 |
 | CustomFieldBleed | `fa-table`, `fa-pencil`, `fa-unlock` | table + pencil + unlock | 2 |
 | DUEBleed | `fa-calendar`, `fa-user`, `fa-eye` | calendar + user + eye | 2 |
+| AssignedRenameBleed | `fa-paperclip`, `fa-pencil-square-o` | Attachment renames now check the current card assignment and list permissions. | 2 |
+| CommentAccessBleed | `fa-comment`, `fa-user-times` | Comment changes now require current board and card access, including for the author. | 2 |
+| RuleVisibilityBleed | `fa-cogs`, `fa-eye-slash` | Only active board members receive board automation settings. Removing a member ends the subscription. | 2 |
+| ListRestoreBleed | `fa-list`, `fa-history`, `fa-lock` | List history now checks current write access and requires board administration rights to restore work-in-progress limits. | 3 |
+| ListEditBleed | `fa-list`, `fa-pencil-square-o`, `fa-lock` | List edits and reordering now honor role exceptions and assignment limits. | 3 |
 | OdfTextBleed | `fa-file-text-o`, `fa-paragraph` | document + paragraph | 2 |
 | RuleLinkBleed | `fa-cogs`, `fa-link` | A board administrator could link a rule to another board’s private automation settings. | 2 |
 | IssueListBleed | `fa-list`, `fa-ticket`, `fa-lock` | Closing or reopening an issue could move its card into a list that denied writes to the member’s role. | 3 |
