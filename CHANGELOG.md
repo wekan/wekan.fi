@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the home page overview of creating, moving and commenting on
+  cards in 30 more locales. Thanks to xet7.
+
 - Translate the home page self-hosting description in 38 more locales
   and clarify 13 headings about running WeKan on your own server. Thanks to xet7.
 
