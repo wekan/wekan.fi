@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the home page self-hosting description in 38 more locales
+  and clarify 13 headings about running WeKan on your own server. Thanks to xet7.
+
 - Translate the home page descriptions of data protection and access
   controls in 48 more locales. Thanks to xet7.
 
