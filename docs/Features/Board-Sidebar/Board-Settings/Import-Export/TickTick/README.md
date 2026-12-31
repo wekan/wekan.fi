@@ -45,7 +45,7 @@ same from a script through the REST API.
 
 ### Open API import and Sync
 
-Choose **TickTick (API)** on the import page, enter an OAuth access token
+Choose **TickTick → API** on the import page, enter an OAuth access token
 with the `tasks:read` scope, and choose a project. Board Settings Sync
 can map a project or a specific column to a WeKan list. See the
 [TickTick Sync instructions](../Sync.md#ticktick).

@@ -311,7 +311,7 @@ Card ID and Parent only for cards that came from Businessmap.
 
 ## API import and List Sync
 
-Choose **Businessmap (API)** in the Import menu. In the List Sync settings,
+Choose **Businessmap (Kanbanize) → API** in the Import menu. In the List Sync settings,
 choose **Businessmap**. Enter the HTTPS address of your Businessmap account
 on kanbanize.com and an API key, then choose a board accessible to the key.
 

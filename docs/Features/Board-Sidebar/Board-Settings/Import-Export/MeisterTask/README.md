@@ -25,7 +25,7 @@ See also the [format coverage](../Format-Coverage.md) and
 
 ### Import or sync through the MeisterTask API
 
-In WeKan, choose **MeisterTask (API)** from the Import menu, enter a
+In WeKan, choose **MeisterTask → API** from the Import menu, enter a
 MeisterTask access token, and select the project. Sections become lists
 in a whole-board import. Open and completed tasks carry their title,
 notes, due date, completion, and logged hours. Select **Description** and

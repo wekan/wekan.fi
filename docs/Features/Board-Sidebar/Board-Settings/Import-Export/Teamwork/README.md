@@ -30,7 +30,7 @@ same from a script through the REST API.
 
 ### Import a project directly from Teamwork
 
-1. Go to **All Boards → Add Board → Import** and select **Teamwork (API)**.
+1. Go to **All Boards → Add Board → Import** and select **Teamwork.com → API**.
 2. Enter the HTTPS address of your Teamwork site, without a project path,
    and an API key that can read the projects you want to import.
 3. List the available projects, select the projects to import, and run the

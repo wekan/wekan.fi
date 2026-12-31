@@ -25,7 +25,7 @@ same from a script through the REST API.
 
 ### API import and List Sync
 
-Choose **Microsoft Lists (API)** in Import. Enter the SharePoint site
+Choose **Microsoft → Lists → API** in Import. Enter the SharePoint site
 address, such as `https://contoso.sharepoint.com/sites/Projects`, and a
 delegated Microsoft Graph token with `Sites.Read.All` from a work or school
 account. Select a list from that site. Import copies titles, plain-text

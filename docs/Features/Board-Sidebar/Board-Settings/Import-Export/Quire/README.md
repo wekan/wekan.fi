@@ -51,7 +51,7 @@ imports the same way.
 
 ### How to import or sync through the Quire API
 
-1. Open **Import** and choose **Quire (API)**. Use the board creation menu
+1. Open **Import** and choose **Quire → API**. Use the board creation menu
    for a new board, or the board, swimlane, list, or card menu for an import
    into an existing board.
 2. Enter a Quire access token and choose a project.

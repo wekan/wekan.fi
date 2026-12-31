@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain how to choose file and API imports under one product name, including saved JSON responses. Thanks to xet7.
+
 - Explain the four Jira import methods and how API imports reuse credentials for attachments. Thanks to xet7.
 
 - Document the Hierarchy board view for parent cards, Jira epics and nested subtasks. Thanks to xet7.

@@ -69,7 +69,7 @@ same from a script through the REST API.
 
 #### Import from the API
 
-Choose **Focalboard (API)** under **Add Board → Import**. Enter the
+Choose **Focalboard → API** under **Add Board → Import**. Enter the
 standalone Focalboard server URL or the Mattermost Boards plugin URL and a
 session token, list the boards, and select the board to import. WeKan can
 also use this connection for [List Sync](../Sync.md).

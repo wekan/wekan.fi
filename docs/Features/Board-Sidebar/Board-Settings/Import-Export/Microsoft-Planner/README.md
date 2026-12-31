@@ -39,7 +39,7 @@ same from a script through the REST API.
 
 ### API import and List Sync
 
-Choose **Microsoft Planner (API)** in Import or **Microsoft Planner** in
+Choose **Microsoft → Planner → API** in Import or **Microsoft Planner** in
 List Sync. Enter a delegated Microsoft Graph token for a work or school
 account with `Tasks.Read` and choose a shared basic plan. See the
 [Microsoft Graph plan discovery documentation](https://learn.microsoft.com/graph/api/planneruser-list-plans).

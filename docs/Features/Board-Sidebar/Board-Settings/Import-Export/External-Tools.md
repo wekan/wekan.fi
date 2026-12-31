@@ -21,9 +21,14 @@ a page of its own for each.
 
 You use them from the existing menus:
 
-- **Import**: **All Boards → Add Board → Import → Import board**, then pick
-  the tool. The import page says where in that tool to get the file. Choose the file, or paste its
-  text where the format is text.
+- Open **All Boards → Add Board → Import → Import board** and choose the
+  product once. If it supports several methods, choose one below the product
+  list. Only the fields for that method appear.
+  - Choose **File** to upload an export or paste text. For products such as
+    monday.com, choose **File → Type → API (.json)** to use a saved API response.
+  - Choose **API** to connect directly and select what to import.
+  - Tasks.org offers **CalDAV**. WordPress accepts **XML** or a saved
+    **REST API (.json)** file.
 - **Export**: **Board Settings → Export**. Choose the scope and the fields to
   include, then the format.
 - Both list the tools under the same headings - WeKan, Kanban and project

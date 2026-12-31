@@ -32,10 +32,13 @@ same from a script through the REST API.
 
 ### How to import
 
-To import through the API, choose **monday.com (API)** and enter a personal API
+To import through the API, choose **monday.com → API** and enter a personal API
 token. Search for a board and select it. Groups become lists, and direct
 subitems become subtasks. WeKan recognizes unambiguous Description, Start
 Date, Due Date and Status columns. The API returns active items.
+
+To import a saved API response, choose **monday.com → File** and set
+**Type** to **API (.json)**. Select the JSON file.
 
 To import from an Excel workbook:
 
@@ -44,7 +47,7 @@ To import from an Excel workbook:
    In the export window, choose whether to include the updates and the
    subitems. See monday.com's article
    [Export from monday to Excel](https://support.monday.com/hc/en-us/articles/26989749858578-Export-from-monday-to-Excel).
-2. In WeKan, go to **All Boards → Add Board → Import → Import board → monday.com**.
+2. In WeKan, go to **All Boards → Add Board → Import → Import board → monday.com → File**.
 3. Choose the `.xlsx` file.
 4. Click **Import**. The board is imported without member mapping.
 5. Read the loss report on the import page. It is also kept in **Admin Panel →
