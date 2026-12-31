@@ -15,6 +15,7 @@
     "Many boards at once": "Damu nga board ha usa ka higayon",
     "In WeKan:": "Ha WeKan:",
     "How long an import may take": "Kaihaon han pag-import",
-    "The loss report": "Report han nawara nga datos"
+    "The loss report": "Report han nawara nga datos",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(an kasagaran nga oras 120 000 ms o duha ka minuto, an 0 nagkukuha han limitasyon han oras) ngan dugang nga 500 ms ha tagsa nga rekord han payl. An tagsa nga elemento han array ha gihitaasi nga lebel o an tagsa nga linya han payl nga teksto gin-iihap nga usa nga rekord. Para ha usa nga butang, gintitipon an ihap han mga elemento han ngatanan nga array ha gihitaasi nga lebel ("
   }
 }

@@ -15,6 +15,7 @@
     "Many boards at once": "ဘုတ်များစွာ တစ်ပြိုင်နက်",
     "In WeKan:": "WeKan တွင်:",
     "How long an import may take": "တင်သွင်းရန် ကြာနိုင်သည့်အချိန်",
-    "The loss report": "ဆုံးရှုံးသွားသော ဒေတာအစီရင်ခံစာ"
+    "The loss report": "ဆုံးရှုံးသွားသော ဒေတာအစီရင်ခံစာ",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(မူလသတ်မှတ်ချက်မှာ 120 000 ms သို့မဟုတ် နှစ်မိနစ်ဖြစ်ပြီး 0 ထားလျှင် အချိန်ကန့်သတ်ချက် ပျက်သွားသည်) နှင့် ဖိုင်ရှိ မှတ်တမ်းတစ်ခုစီအတွက် 500 ms ထပ်ပေါင်းသည်။ အပေါ်ဆုံးအဆင့် အခင်းကျင်းရှိ အစိတ်အပိုင်းတစ်ခုစီ သို့မဟုတ် စာသားဖိုင်၏ စာကြောင်းတစ်ကြောင်းစီကို မှတ်တမ်းတစ်ခုအဖြစ် ရေတွက်သည်။ အရာဝတ္ထုဖြစ်လျှင် အပေါ်ဆုံးအဆင့် အခင်းကျင်းအားလုံးရှိ အစိတ်အပိုင်းအရေအတွက်ကို ပေါင်းသည် ("
   }
 }

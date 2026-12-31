@@ -15,6 +15,7 @@
     "Many boards at once": "Alluna da yawa lokaci guda",
     "In WeKan:": "A cikin WeKan:",
     "How long an import may take": "Lokacin da shigo da bayanai zai iya ɗauka",
-    "The loss report": "Rahoton bayanan da suka ɓace"
+    "The loss report": "Rahoton bayanan da suka ɓace",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(idan ba a canza ba 120 000 ms ne wato minti biyu, 0 yana cire iyakar lokaci) sannan a ƙara 500 ms ga kowane rikodi a fayil ɗin. Kowane abu a jeri na matakin sama ko kowane layi a fayil ɗin rubutu rikodi ɗaya ne. Idan abu ne, ana haɗa yawan abubuwan da ke cikin dukkan jerin matakin samansa ("
   }
 }

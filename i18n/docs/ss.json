@@ -15,6 +15,7 @@
     "Many boards at once": "Emabhodi lamanyenti ngesikhatsi sinye",
     "In WeKan:": "Ku-WeKan:",
     "How long an import may take": "Sikhatsi lokungasitsatsa kungenisa",
-    "The loss report": "Umbiko wedatha lelahlekile"
+    "The loss report": "Umbiko wedatha lelahlekile",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(sikhatsi lesimisiwe ngu-120 000 ms nobe emaminithi lamabili, 0 ususa umkhawulo wesikhatsi) kwengetwa 500 ms kurekhodi ngalinye lefayela. Intfo ngayinye eluhlwini lwelizinga lelisetulu nobe umugca ngamunye welifayela lembhalo ubalwa njengelirekhodi linye. Entfweni kubutselwa ndzawonye linani letintfo letikuto tonkhe tinhlu telizinga lelisetulu ("
   }
 }

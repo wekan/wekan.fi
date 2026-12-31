@@ -15,6 +15,7 @@
     "Many boards at once": "པང་ལེབ་མང་པོ་དུས་གཅིག་ཏུ།",
     "In WeKan:": "WeKan ནང་།",
     "How long an import may take": "ནང་འདྲེན་ལ་དུས་ཚོད་ཇི་ཙམ་དགོས་པ།",
-    "The loss report": "བརླགས་པའི་གཞི་གྲངས་སྙན་ཐོ།"
+    "The loss report": "བརླགས་པའི་གཞི་གྲངས་སྙན་ཐོ།",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(སྔོན་སྒྲིག་དུས་ཚོད་ 120 000 ms སྟེ་སྐར་མ་གཉིས་ཡིན། 0 བཞག་ན་དུས་ཚད་མེད་པར་འགྱུར།) ཡིག་ཆའི་ཟིན་ཐོ་རེར་ 500 ms རེ་སྣོན། རིམ་པ་མཐོ་ཤོས་ཀྱི་གྲལ་སྒྲིག་གི་ཚན་པ་རེའམ་ཡིག་རྐྱང་ཡིག་ཆའི་ཕྲེང་བ་རེ་ཟིན་ཐོ་གཅིག་ཏུ་རྩི། དངོས་པོ་ཞིག་ཡིན་ན་རིམ་པ་མཐོ་ཤོས་ཀྱི་གྲལ་སྒྲིག་ཚང་མའི་ཚན་པའི་གྲངས་བསྡོམས་རྩི ("
   }
 }

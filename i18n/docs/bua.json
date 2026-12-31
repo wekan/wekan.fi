@@ -15,6 +15,7 @@
     "Many boards at once": "Олон самбар нэгэ доро",
     "In WeKan:": "WeKan соо:",
     "How long an import may take": "Оруулалга хэды саг үргэлжэлжэ болохоб",
-    "The loss report": "Алдагдаһан үгэгдэлнүүдэй тайлан"
+    "The loss report": "Алдагдаһан үгэгдэлнүүдэй тайлан",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(анханай удха 120 000 ms гэхэ гү, али хоёр минута, 0 сагай хизаарлалта болюулна) ба файлай тэмдэглэл бүхэндэ 500 ms нэмэгдэнэ. Дээдэ шатын массив һоо элемент бүхэн гү, али текстын файлай мүр бүхэн нэгэ тэмдэглэл гэжэ тоологдоно. Объектын дээдэ шатын бүхы массивуудай элементнүүдэй тоо нэмэгдэнэ ("
   }
 }

@@ -15,6 +15,7 @@
     "Many boards at once": "waʼlogh ʼechletmey lawʼ",
     "In WeKan:": "WeKanDaq:",
     "How long an import may take": "Deʼ SuqmeH poH nIʼ",
-    "The loss report": "Deʼ chIlluʼbogh jaʼmeH ghItlh"
+    "The loss report": "Deʼ chIlluʼbogh jaʼmeH ghItlh",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(motlh 120 000 ms, cha’ tup joq. poH vuSbe’meH 0 yIlo’) ’ej teywI’ ta HochvaD 500 ms chel. wa’ ta ’oH patlh nIvqu’ tetlh Doch’e’, ghItlh teywI’ tlhegh’e’ joq. Doch luqelDI’ patlh nIvqu’ tetlh Hoch Dochmey mI’ lughommoH ("
   }
 }

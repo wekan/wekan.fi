@@ -15,6 +15,7 @@
     "Many boards at once": "एका वेळार जायते बोर्ड",
     "In WeKan:": "WeKan मदीं:",
     "How long an import may take": "आयात करपाक कितलो वेळ लागूंक शकता",
-    "The loss report": "शेणिल्ल्या म्हायतीचो अहवाल"
+    "The loss report": "शेणिल्ल्या म्हायतीचो अहवाल",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(मूळ वेळ 120 000 ms म्हळ्यार दोन मिन्टां, 0 दवरल्यार वेळेची मर्यादा वता) आनी फायलींतल्या दरेक नोंदी खातीर 500 ms जोडटात. वयल्या पांवड्यावयल्या ऍरेंतलो दरेक घटक वा मजकूर फायलींतली दरेक ओळ एक नोंद मानतात. ऑब्जेक्टाखातीर वयल्या पांवड्यावयल्या सगळ्या ऍरेंतल्या घटकांची बेरीज करतात ("
   }
 }

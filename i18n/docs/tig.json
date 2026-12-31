@@ -15,6 +15,7 @@
     "Many boards at once": "ብዙሕ ምዱዳት ዲብ ሓቴ እዋን",
     "In WeKan:": "ዲብ WeKan፦",
     "How long an import may take": "አምጽኦት ክምሰል እዋን ለነስእ",
-    "The loss report": "ሓበሬ ለጠፍአ"
+    "The loss report": "ሓበሬ ለጠፍአ",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(ወቅት ቀዳም 120 000 ms አው ክልኤ ደቂቀት ቱ፣ 0 ሓድ ወቅት ለአልግስ) ወለኩል ስጅል ዲብ ፋይል 500 ms ለትወሰክ። ኩል ሸይእ ዲብ ስርዕ ደረጀት ላዓል አው ኩል ሰጠር ዲብ ፋይል ክታበት ሓቴ ስጅል ለትሓሰብ። ለሸይእ ዓደድ አሽያእ ዲብ ኩሉ ስርዕ ደረጀት ላዓል ለትጀመዕ ("
   }
 }

@@ -15,6 +15,7 @@
     "Many boards at once": "Diboto tse dintsi ka nako e le nngwe",
     "In WeKan:": "Mo WeKan:",
     "How long an import may take": "Nako e go tsenya go ka e tsayang",
-    "The loss report": "Pego ya tshedimosetso e e latlhegileng"
+    "The loss report": "Pego ya tshedimosetso e e latlhegileng",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(nako e e tlhomilweng ke 120 000 ms kgotsa metsotso e mebedi, 0 e tlosa molelwane wa nako) mme go okediwa 500 ms mo rekotong nngwe le nngwe ya faele. Selo sengwe le sengwe mo lenaaneng la maemo a a kwa godimo kgotsa mola mongwe le mongwe mo faeleng ya mokwalo o balwa e le rekoto e le nngwe. Mo selong, go tlhakanngwa dipalo tsa dilo tsa manaane otlhe a maemo a a kwa godimo ("
   }
 }

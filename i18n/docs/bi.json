@@ -15,6 +15,7 @@
     "Many boards at once": "Plante bod long wan taem",
     "In WeKan:": "Long WeKan:",
     "How long an import may take": "Hamas taem i save tekem blong karem data i kam",
-    "The loss report": "Ripot blong data we i lus"
+    "The loss report": "Ripot blong data we i lus",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(taem we oli putum fastaem i 120 000 ms o tu minit, 0 i tekemaot limit blong taem) mo 500 ms moa blong wanwan rekod long fael. Wanwan samting long wan arei long level we i antap olgeta o wanwan laen blong wan fael blong teks i wan rekod. Blong wan objek, oli ademap namba blong ol samting long olgeta arei long level we i antap olgeta ("
   }
 }

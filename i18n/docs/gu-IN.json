@@ -15,6 +15,7 @@
     "Many boards at once": "એકસાથે ઘણાં બોર્ડ",
     "In WeKan:": "WeKan માં:",
     "How long an import may take": "આયાતમાં કેટલો સમય લાગી શકે",
-    "The loss report": "ખોવાયેલા ડેટાનો અહેવાલ"
+    "The loss report": "ખોવાયેલા ડેટાનો અહેવાલ",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(મૂળભૂત સમય 120 000 ms એટલે કે બે મિનિટ છે, 0 રાખવાથી સમયમર્યાદા દૂર થાય છે) ઉપરાંત ફાઇલના દરેક રેકોર્ડ માટે 500 ms ઉમેરાય છે. ટોચના સ્તરના એરેનો દરેક ઘટક અથવા ટેક્સ્ટ ફાઇલની દરેક પંક્તિ એક રેકોર્ડ ગણાય છે. ઑબ્જેક્ટ માટે ટોચના સ્તરના બધા એરેના ઘટકોની સંખ્યાનો સરવાળો થાય છે ("
   }
 }

@@ -15,6 +15,7 @@
     "Many boards at once": "بیر نېچه تخته بیر وقتده",
     "In WeKan:": "WeKan ایچیده:",
     "How long an import may take": "ایمپورت قنچه وقت آلیشی ممکن",
-    "The loss report": "یۉقالگن معلوماتلر حساباتی"
+    "The loss report": "یۉقالگن معلوماتلر حساباتی",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(آدتی قیمەت 120 000 ms، یعنی ایکّی دقیقه، 0 وقت چیکلوی‌نی آلیب تشلیدی) و فایلده‌گی هر بیر یازوو اوچون قوشیمچه 500 ms. یوقاری درجه‌ده‌گی مسّیو‌نینگ هر بیر ایلیمنتی یا متنی فایل‌نینگ هر بیر سطری بیتّه یازوو حسابلنادی. اوبیېکت اوچون یوقاری درجه‌ده‌گی برچه مسّیولر ایلیمنتلری سانی قوشیلادی ("
   }
 }

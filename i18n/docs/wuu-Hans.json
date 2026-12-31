@@ -15,6 +15,7 @@
     "Many boards at once": "一趟好几只看板",
     "In WeKan:": "勒 WeKan 里向：",
     "How long an import may take": "导入可能要几化辰光",
-    "The loss report": "数据遗失报告"
+    "The loss report": "数据遗失报告",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "（默认是 120 000 ms，也就是两分钟，设成功 0 就取消辰光限制），文件里向每条记录再加 500 ms。顶层数组里向每只元素或者文本文件里向每一行算一条记录。要是对象，就拿伊所有顶层数组个元素数目加起来 ("
   }
 }

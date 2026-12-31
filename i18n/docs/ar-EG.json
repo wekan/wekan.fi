@@ -36,7 +36,8 @@
     "Many boards at once": "عدة لوحات دفعة واحدة",
     "In WeKan:": "في WeKan:",
     "How long an import may take": "المدة التي قد يستغرقها الاستيراد",
-    "The loss report": "تقرير البيانات المفقودة"
+    "The loss report": "تقرير البيانات المفقودة",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(القيمة الافتراضية 120 000 ms أي دقيقتان، ويُلغي الصفر 0 المهلة) وتُضاف 500 ms لكل سجل في الملف. يُعدّ كل عنصر في مصفوفة المستوى الأعلى أو كل سطر في ملف نصي سجلًا واحدًا. وفي حالة الكائن، يُجمع عدد العناصر في جميع مصفوفاته في المستوى الأعلى ("
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) افتح القواعد من القائمة",

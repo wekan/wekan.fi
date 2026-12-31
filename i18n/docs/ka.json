@@ -15,6 +15,7 @@
     "Many boards at once": "რამდენიმე დაფა ერთდროულად",
     "In WeKan:": "WeKan-ში:",
     "How long an import may take": "რამდენ ხანს შეიძლება გაგრძელდეს იმპორტი",
-    "The loss report": "დაკარგული მონაცემების ანგარიში"
+    "The loss report": "დაკარგული მონაცემების ანგარიში",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(ნაგულისხმევი დროა 120 000 ms ანუ ორი წუთი, 0 აუქმებს დროის შეზღუდვას) და დამატებით 500 ms ფაილის თითოეული ჩანაწერისთვის. ზედა დონის მასივის თითოეული ელემენტი ან ტექსტური ფაილის თითოეული სტრიქონი ერთ ჩანაწერად ითვლება. ობიექტისთვის ჯამდება ზედა დონის ყველა მასივის ელემენტების რაოდენობა ("
   }
 }

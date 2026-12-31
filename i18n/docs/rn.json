@@ -15,6 +15,7 @@
     "Many boards at once": "Ibibaho vyinshi icarimwe",
     "In WeKan:": "Muri WeKan:",
     "How long an import may take": "Igihe kwinjiza bishobora kumara",
-    "The loss report": "Icegeranyo c’amakuru yatakaye"
+    "The loss report": "Icegeranyo c’amakuru yatakaye",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(igihe gisanzwe ni 120 000 ms canke iminota ibiri, 0 ikuraho urugero rw’igihe) hakongerwako 500 ms kuri buri canditswe muri dosiye. Ikintu cose kiri ku rutonde rwo ku rugero rwo hejuru canke umurongo wose wo muri dosiye y’igisomwa biharurwa nk’icanditswe kimwe. Ku kintu, igitigiri c’ibiri ku ntonde zose zo ku rugero rwo hejuru kirateranywa ("
   }
 }

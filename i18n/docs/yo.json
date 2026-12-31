@@ -15,6 +15,7 @@
     "Many boards at once": "Ọ̀pọ̀ pátákó lẹ́ẹ̀kan náà",
     "In WeKan:": "Nínú WeKan:",
     "How long an import may take": "Àkókò tí kíkó wọlé lè gbà",
-    "The loss report": "Ìròyìn dátà tó sọnù"
+    "The loss report": "Ìròyìn dátà tó sọnù",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(àkókò àìyípadà jẹ́ 120 000 ms tàbí ìṣẹ́jú méjì, 0 yọ ààlà àkókò kúrò) pẹ̀lú àfikún 500 ms fún àkọsílẹ̀ kọ̀ọ̀kan nínú fáìlì. Ohun kọ̀ọ̀kan nínú àkójọ ní ìpele tó ga jù tàbí ìlà kọ̀ọ̀kan nínú fáìlì ọ̀rọ̀ jẹ́ àkọsílẹ̀ kan. Fún ohun kan, a ṣàkójọ iye àwọn ohun inú gbogbo àkójọ ní ìpele tó ga jù ("
   }
 }

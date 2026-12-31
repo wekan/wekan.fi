@@ -15,6 +15,7 @@
     "Many boards at once": "一次過處理多個看板",
     "In WeKan:": "喺 WeKan 入面：",
     "How long an import may take": "匯入可能要幾耐",
-    "The loss report": "資料遺失報告"
+    "The loss report": "資料遺失報告",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "（預設係 120 000 ms，即係兩分鐘，設做 0 就會取消時限），檔案入面每筆記錄加多 500 ms。頂層陣列嘅每個元素或者文字檔嘅每一行都算一筆記錄。如果係物件，就將佢所有頂層陣列嘅元素數目加埋 ("
   }
 }

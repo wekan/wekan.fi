@@ -15,6 +15,7 @@
     "Many boards at once": "Birbada birnäçe tagta",
     "In WeKan:": "WeKan içinde:",
     "How long an import may take": "Import näçe wagt alyp biler",
-    "The loss report": "Ýitirilen maglumatlar barada hasabat"
+    "The loss report": "Ýitirilen maglumatlar barada hasabat",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(deslapky baha 120 000 ms, ýagny iki minut, 0 wagt çägini aýyrýar) we faýldaky her ýazgy üçin goşmaça 500 ms. Ýokarky derejeli massiwiň her elementi ýa-da tekst faýlynyň her setiri bir ýazgy hasaplanýar. Obýekt üçin ýokarky derejedäki ähli massiwleriň elementleriniň sany jemlenýär ("
   }
 }

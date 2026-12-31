@@ -15,6 +15,7 @@
     "Many boards at once": "ഒരേസമയം പല ബോർഡുകൾ",
     "In WeKan:": "WeKan-ൽ:",
     "How long an import may take": "ഇറക്കുമതിക്ക് എത്ര സമയം എടുത്തേക്കാം",
-    "The loss report": "നഷ്ടപ്പെട്ട ഡാറ്റയുടെ റിപ്പോർട്ട്"
+    "The loss report": "നഷ്ടപ്പെട്ട ഡാറ്റയുടെ റിപ്പോർട്ട്",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(സ്വതവേ 120 000 ms അഥവാ രണ്ട് മിനിറ്റ്, 0 നൽകിയാൽ സമയപരിധി ഒഴിവാകും) കൂടാതെ ഫയലിലെ ഓരോ റെക്കോർഡിനും 500 ms വീതം കൂട്ടും. ഏറ്റവും മുകളിലെ തലത്തിലുള്ള അറേയിലെ ഓരോ ഘടകവും അല്ലെങ്കിൽ ടെക്സ്റ്റ് ഫയലിലെ ഓരോ വരിയും ഓരോ റെക്കോർഡായി എണ്ണും. ഒബ്ജക്റ്റാണെങ്കിൽ ഏറ്റവും മുകളിലെ തലത്തിലുള്ള എല്ലാ അറേകളിലെയും ഘടകങ്ങളുടെ എണ്ണം കൂട്ടും ("
   }
 }

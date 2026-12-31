@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Explain the import time limit and how records are counted in 133 more
+  locales. Check the timing values in every non-English catalog. Thanks to xet7.
+
 - Translate the import and export guide introductions and five shared
   labels in 133 more locales. Thanks to xet7.
 

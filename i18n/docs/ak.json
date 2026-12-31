@@ -15,6 +15,7 @@
     "Many boards at once": "Pon pii prɛko pɛ",
     "In WeKan:": "Wɔ WeKan mu:",
     "How long an import may take": "Bere a ebegye ansa na wɔde aba",
-    "The loss report": "Nea wɔanhyɛ mu no ho amanneɛbɔ"
+    "The loss report": "Nea wɔanhyɛ mu no ho amanneɛbɔ",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(sɛ woansesa a ɛyɛ 120 000 ms anaa simma abien, 0 yi bere ano hye no fi hɔ) na wɔde 500 ms ka ho ma fael no mu kyerɛwtohɔ biara. Wɔkan nneɛma a ɛwɔ ɔfa a ɛwɔ soro koraa no mu biara anaa nsɛm fael mu nkyerɛwde kwan biara sɛ kyerɛwtohɔ baako. Sɛ ɛyɛ ade a, wɔka nneɛma a ɛwɔ soro koraa no so ntoatoaso nyinaa mu bom ("
   }
 }

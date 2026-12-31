@@ -15,6 +15,7 @@
     "Many boards at once": "چند تابلو به‌طور هم‌زمان",
     "In WeKan:": "در WeKan:",
     "How long an import may take": "مدت زمان احتمالی ورود داده‌ها",
-    "The loss report": "گزارش داده‌های از دست رفته"
+    "The loss report": "گزارش داده‌های از دست رفته",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(پیش‌فرض 120 000 ms یعنی دو دقیقه است و مقدار 0 محدودیت زمانی را برمی‌دارد) به‌علاوهٔ 500 ms برای هر رکورد فایل. هر عضو آرایهٔ سطح بالا یا هر سطر فایل متنی یک رکورد به حساب می‌آید. برای یک شیء، تعداد اعضای همهٔ آرایه‌های سطح بالای آن با هم جمع می‌شود ("
   }
 }

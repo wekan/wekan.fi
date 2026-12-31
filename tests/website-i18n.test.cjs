@@ -423,14 +423,15 @@ test('language guide explains profile preference in the translated instructions'
   }
 });
 
-test('import and export introductions and labels render in every non-English catalog', async () => {
+test('import and export introductions, time limits and labels render in every non-English catalog', async () => {
   const locales = require('../i18n/locales.json');
   const english = require('../i18n/data/en.i18n.json');
+  const deadline = english['wekan-fi-text-b950b838e4e2e93d853c'];
   const labels = [
     english['wekan-fi-text-d8389c7f2262ffe29e2c'],
     english['wekan-fi-text-76405cd9f0df34b22a82'],
     'From a script:', 'Many boards at once', 'In WeKan:',
-    'How long an import may take', 'The loss report',
+    'How long an import may take', 'The loss report', deadline,
   ];
   const guide = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
   const tested = new Set();
@@ -447,6 +448,10 @@ test('import and export introductions and labels render in every non-English cat
         continue;
       }
       assert.ok(nodes[i].data.trim() && nodes[i].data !== source, name + ' missing ' + source);
+      if (source === deadline) {
+        // Check the settings and link boundary without counting digits in local spellings.
+        assert.match(nodes[i].data, /(?<!\d)120[ ,.\u00a0]000 (ms|мс).*?(?<!\d)0(?!\d).*?(?<!\d)500 \1.*\($/u, name);
+      }
     }
     assert.match(nodes[0].data, /REST/, name);
     assert.match(nodes[4].data, /WeKan/, name);

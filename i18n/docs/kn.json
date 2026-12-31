@@ -15,6 +15,7 @@
     "Many boards at once": "ಹಲವು ಬೋರ್ಡ್‌ಗಳು ಒಮ್ಮೆಲೇ",
     "In WeKan:": "WeKan ನಲ್ಲಿ:",
     "How long an import may take": "ಆಮದಿಗೆ ಎಷ್ಟು ಸಮಯ ಬೇಕಾಗಬಹುದು",
-    "The loss report": "ಕಳೆದುಹೋದ ದತ್ತಾಂಶದ ವರದಿ"
+    "The loss report": "ಕಳೆದುಹೋದ ದತ್ತಾಂಶದ ವರದಿ",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(ಪೂರ್ವನಿಯೋಜಿತ ಸಮಯ 120 000 ms ಅಂದರೆ ಎರಡು ನಿಮಿಷ, 0 ಇಟ್ಟರೆ ಸಮಯದ ಮಿತಿ ರದ್ದಾಗುತ್ತದೆ) ಜೊತೆಗೆ ಕಡತದ ಪ್ರತಿ ದಾಖಲೆಗೆ 500 ms ಸೇರಿಸಲಾಗುತ್ತದೆ. ಮೇಲಿನ ಹಂತದ ಅರೇಯ ಪ್ರತಿಯೊಂದು ಅಂಶ ಅಥವಾ ಪಠ್ಯ ಕಡತದ ಪ್ರತಿಯೊಂದು ಸಾಲನ್ನು ಒಂದು ದಾಖಲೆಯಾಗಿ ಎಣಿಸಲಾಗುತ್ತದೆ. ಆಬ್ಜೆಕ್ಟ್‌ಗೆ ಮೇಲಿನ ಹಂತದ ಎಲ್ಲ ಅರೇಗಳ ಅಂಶಗಳ ಸಂಖ್ಯೆಯನ್ನು ಕೂಡಿಸಲಾಗುತ್ತದೆ ("
   }
 }

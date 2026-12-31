@@ -15,6 +15,7 @@
     "Many boards at once": "একেলগে কেইবাখনো ব’ৰ্ড",
     "In WeKan:": "WeKan ত:",
     "How long an import may take": "আমদানি কৰিবলৈ কিমান সময় লাগিব পাৰে",
-    "The loss report": "হেৰোৱা তথ্যৰ প্ৰতিবেদন"
+    "The loss report": "হেৰোৱা তথ্যৰ প্ৰতিবেদন",
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(অবিকল্পিত সময় 120 000 ms অৰ্থাৎ দুই মিনিট, 0 দিলে সময়সীমা আঁতৰে) আৰু ফাইলৰ প্ৰতিটো ৰেকৰ্ডৰ বাবে 500 ms যোগ হয়। শীৰ্ষ স্তৰৰ এৰেৰ প্ৰতিটো উপাদান বা পাঠ্য ফাইলৰ প্ৰতিটো শাৰী একোটা ৰেকৰ্ড। অবজেক্টৰ ক্ষেত্ৰত শীৰ্ষ স্তৰৰ সকলো এৰেৰ উপাদানৰ সংখ্যা যোগ কৰা হয় ("
   }
 }
