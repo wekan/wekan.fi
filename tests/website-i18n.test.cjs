@@ -2131,3 +2131,19 @@ test('the Trello download instructions retain the limit and separation from the 
     assert.equal(nodes[1].data, source);
   }
 });
+
+test('the Boards overview is translated in every non-English browser catalog', async () => {
+  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
+  const key = 'wekan-fi-you-can-make-many-boards-for-different';
+  const source = JSON.parse(fs.readFileSync('i18n/data/en.i18n.json', 'utf8'))[key];
+  const tested = new Set();
+  for (const [tag, [name]] of Object.entries(locales)) {
+    if (/^en(?:[-_]|$)/.test(name) || tested.has(name)) continue;
+    tested.add(name);
+    const expected = JSON.parse(fs.readFileSync('i18n/data/' + name + '.i18n.json', 'utf8'))[key];
+    assert.ok(expected?.includes('WeKan') && expected !== source, name);
+    const {nodes} = await render([tag], null, '/', [source, source]);
+    assert.equal(nodes[0].data, expected, name);
+    assert.equal(nodes[1].data, source, name);
+  }
+});
