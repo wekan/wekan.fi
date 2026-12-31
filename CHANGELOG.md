@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- List Planka and KanbanFlow under Kanban and project tools. Thanks to xet7.
+
 - Explain how to choose file and API imports under one product name, including saved JSON responses. Thanks to xet7.
 
 - Explain the four Jira import methods and how API imports reuse credentials for attachments. Thanks to xet7.

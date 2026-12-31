@@ -29,12 +29,13 @@ You use them from the existing menus:
   - Choose **API** to connect directly and select what to import.
   - Tasks.org offers **CalDAV**. WordPress accepts **XML** or a saved
     **REST API (.json)** file.
+  - Look for Planka and KanbanFlow under **Kanban and project tools**.
 - **Export**: **Board Settings → Export**. Choose the scope and the fields to
   include, then the format.
 - Both list the tools under the same headings - WeKan, Kanban and project
   tools, Issue trackers and version control, Task and to-do apps,
   Spreadsheets and tables, Text and outlines, Mail, calendars, chats and
-  notes, and Fetched from a service - from one table,
+  notes, and Website - from one table,
   `models/lib/toolGroups.js`, so a tool is in the same group on both.
 - A company with more than one product there has a heading of its own, right
   after WeKan, and its products are listed under it without the company's
@@ -316,10 +317,7 @@ All cards go into the default swimlane, so this option does not split the board.
 
 ### Not supported yet
 
-These tools have no export file to read: only an API, which needs live
-credentials to build and verify against. Planka, Microsoft To Do, KanbanFlow,
-Basecamp, Google Tasks and Google Keep are imported now by reading their API
-(**Fetched from a service** on the import page); Taskcafe is not. Restyaboard's CSV export is a closed paid
+Taskcafe has no supported import yet. Restyaboard's CSV export is a closed paid
 app with undocumented columns. Airtable and Leantime
 write CSV headers that are undocumented or in the user's language. Things 3 exports only
 its SQLite database. Wrike's automation rules have no export, import or API.
