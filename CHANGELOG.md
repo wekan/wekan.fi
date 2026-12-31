@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the home page list overview in 29 more locales using the
+  corresponding Add a list button labels. Thanks to xet7.
+
 - Translate the home page overview of creating, moving and commenting on
   cards in 30 more locales. Thanks to xet7.
 
