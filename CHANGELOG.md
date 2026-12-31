@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate 91 audit notes about words found in downloaded translations
+  for the remaining 133 locales. Keep the Spanish, Portuguese and Swedish
+  examples and distinguish the five target languages. Thanks to xet7.
+
 - Translate 49 audit explanations in the remaining 133 locales and check
   the quoted French, German, Russian and Zulu examples in every browser
   translation. Thanks to xet7.

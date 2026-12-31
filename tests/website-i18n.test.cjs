@@ -2153,7 +2153,11 @@ test('all browser catalogs distinguish language matches and replacement batches 
   const english = Object.values(require('../i18n/data/en.i18n.json'));
   const sources = english.filter(text => text.startsWith('The phrase exactly matches the same key in '));
   const batches = english.filter(text => text.startsWith('This changed value belongs to the batch'));
-  const quoted = english.filter(text => text.startsWith('The full wording matches the same key'));
+  const quoted = english.filter(text =>
+    text.startsWith('The full wording matches the same key') ||
+    text.startsWith('The pulled wording contains'));
+  const tarjeta = quoted.filter(text => text.includes('“tarjeta”'));
+  assert.equal(tarjeta.length, 3);
   assert.ok(quoted.some(text => text.includes('“pièce jointe”')));
   const galician = batches.find(text => text.includes('Portuguese replacements in Galician'));
   assert.ok(galician);
@@ -2178,9 +2182,19 @@ test('all browser catalogs distinguish language matches and replacement batches 
     for (const source of quoted) {
       const sample = source.match(/“([^”]+)”/u)[1];
       const value = dictionary[source];
-      assert.ok(value?.includes(sample) && !value.includes('The full wording matches'), name + ' ' + source);
+      assert.ok(value?.includes(sample) && !/^The (full wording matches|pulled wording contains)/.test(value),
+        name + ' ' + source);
       assert.ok(!messages.has(value), name + ' repeated explanation for ' + sample);
       messages.add(value);
+    }
+    // The same quoted Spanish word occurs in three different target languages.
+    if (name === 'tpi') {
+      const targets = { Esperanto: 'Esperanto', Basque: 'Euskara', 'Catalan (Valencian)': 'Català (Valencià)' };
+      for (const source of tarjeta) {
+        const target = source.match(/in the (.+?) locale/)[1];
+        assert.ok(dictionary[source].includes(targets[target]), source);
+        assert.ok(dictionary[source].includes('Español'), source);
+      }
     }
     // Both word orders occur. Check which language replaced which.
     if (name === 'tpi') assert.match(dictionary[galician], /Português long ples bilong ol tok long Galego/);
