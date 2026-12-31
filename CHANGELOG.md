@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Complete the translated footer notice in 124 more locales and correct
+  the Finnish trademark link, including labels that named other countries
+  or unrelated websites. Thanks to xet7.
+
 - Translate the developer link in 31 more locales and the trademark
   notice in 106 locales. Thanks to xet7.
 

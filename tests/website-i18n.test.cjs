@@ -2034,3 +2034,30 @@ test('shared import guides distinguish bulk transfers and retained data', async 
   }
   for (const name of ['ht', 'az-LA', 'fa', 'kn', 'sw', 'yue_CN']) assert.ok(tested.has(name), name);
 });
+
+test('the footer translates the Finnish trademark link and the following sentence', async () => {
+  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
+  const keys = ['Registered trademark in Finland', '. Other countries usually honor trademarks of one country.'];
+  const expected = {
+    eo: 'Registrita varmarko en Finnlando',
+    fa: 'علامت تجاری ثبت‌شده در فنلاند',
+    he: 'סימן מסחר רשום בפינלנד',
+    hi: 'फ़िनलैंड में पंजीकृत ट्रेडमार्क',
+    id: 'Merek dagang terdaftar di Finlandia',
+    sr: 'Жиг регистрован у Финској',
+  };
+  const tested = new Set();
+  for (const [tag, [name]] of Object.entries(locales)) {
+    if (/^en(?:[-_]|$)/.test(name) || tested.has(name)) continue;
+    tested.add(name);
+    const {nodes} = await render([tag], null, '/', [keys[0], keys[1].replace('. ', '.\n    '), keys[0]]);
+    const catalog = JSON.parse(fs.readFileSync('i18n/data/' + name + '.i18n.json', 'utf8'));
+    const label = catalog['wekan-fi-registered-trademark-in-finland'];
+    const notice = catalog['wekan-fi-text-b25636ceda5917ce5457'];
+    assert.equal(nodes[0].data, expected[name] || label, name);
+    assert.equal(nodes[1].data, notice, name);
+    assert.notEqual(label.toLowerCase(), keys[0].toLowerCase(), name);
+    assert.notEqual(notice, keys[1], name);
+    assert.equal(nodes[2].data, keys[0]);
+  }
+});
