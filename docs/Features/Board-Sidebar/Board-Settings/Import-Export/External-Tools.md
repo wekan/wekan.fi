@@ -39,8 +39,8 @@ You use them from the existing menus:
   `models/lib/toolGroups.js`, so a tool is in the same group on both.
 - A company with more than one product there has a heading of its own, right
   after WeKan, and its products are listed under it without the company's
-  name in front: **37signals** (Basecamp, Fizzy), **Atlassian** (Trello,
-  Jira), **Google** (Takeout, Tasks, Keep) and **Microsoft** (Planner, To Do,
+  name in front: **37signals** (Basecamp, Fizzy), **Atlassian** (Confluence,
+  Jira, Trello), **Google** (Takeout, Tasks, Keep) and **Microsoft** (Planner, To Do,
   Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote, Excel,
   GitHub). A company with one product stays under the heading of its kind.
 - **Sandstorm** is a heading of the same kind, after Microsoft: the apps whose
@@ -60,6 +60,7 @@ sources of the format.
 | Tool | Import (the file you give WeKan) | Export (the file WeKan writes) |
 | --- | --- | --- |
 | [Trello](./Trello/README.md) | Board JSON (Menu → More → Print and Export → Export JSON) | Trello board JSON |
+| [Confluence Cloud](./Confluence/README.md) | Space pages via API or saved JSON | Create pages via API |
 | [Jira](./Jira/README.md) | Issue-search JSON (`GET /rest/api/3/search/jql?fields=*all`) | Jira issues JSON |
 | [Jira PostgreSQL (Data Center 12.0.0)](./Jira/README.md#import-a-jira-data-center-database-snapshot) | Admin-only import from a server-configured read-only PostgreSQL connection | — |
 | [Jira CSV](./Jira/README.md) | Jira CSV issue view | Jira CSV |

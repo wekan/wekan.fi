@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Document Confluence Cloud space import, List Sync and direct page export. Thanks to xet7.
+
 - Document the ListLockBleed follow-up for list updates and reordering. Thanks to MerttTuran and xet7 !
 
 - Explain how to choose Calendar or Address Book under Sandstorm Radicale. Thanks to xet7.
