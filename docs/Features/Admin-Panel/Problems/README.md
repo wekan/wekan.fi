@@ -163,10 +163,11 @@ the top:
   **[Login-Problems.md](Login-Problems.md)**).
 
 Below that are the data health scan and the acknowledge / clear list of the
-problem streams. What each stream records is on its own page: the Security
-Report also records denied passwordless code requests, the Meteor 3.5.3
-refusals and import / export validation, see
-[Security-Report.md](Security-Report.md).
+problem streams. The [Security Report](Security-Report.md) records denied
+passwordless code requests, Meteor 3.5.3 refusals and import / export
+validation. Search the report for **ARTEX** to review
+[blocked requests](Security-Report.md#artex-request-blocking), the latest
+IP address and the country flag when available.
 
 ### Why this exists
 

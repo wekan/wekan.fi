@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Explain ARTEX request blocking, source addresses and country flags in
+  the Admin Panel Problems and Security Report guides. Thanks to xet7.
+
 - Credit MerttTuran for five board access reports. Link the published
   list permission and OpenDocument advisories and credit PH-Duong for
   the suggested preview fix. Document the two GitHub import identifiers

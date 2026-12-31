@@ -54,6 +54,40 @@ Rows are listed newest first, and a repeated attempt is one row whose Attempts c
 3. Click **Acknowledge** to reset the new-problem count, or **Clear** to delete
    the rows ([Summary.md](Summary.md)).
 
+## ARTEX request blocking
+
+Search for **ARTEX** in **Admin Panel → Problems → Security Report**.
+WeKan automatically returns HTTP 403 (Forbidden) for matching requests.
+The row shows category `scan`, severity `medium` and action `blocked`.
+Only that request is refused. The account stays enabled and other requests
+from the same IP address can still reach WeKan.
+
+The **Source** column tells you which part of the request matched.
+
+| Source | Example |
+| --- | --- |
+| `User-Agent` | An agent name such as `ARTEX-worker/1.0` or `artx/1.0` in the HTTP header |
+| `ARTEX step` | A numbered step in the URL path, such as `/artex-i8831-verify.txt` |
+| `ARTEX probe` | A made-up path such as `/zz_artx_44/` used to check how a site responds to a missing page |
+
+Check **Date and time** and **IPv4** or **IPv6** against your web server
+logs. **Attempts** counts repeated matches for that source across addresses.
+The displayed address belongs to the most recent match. A single match
+leaves **Attempts** blank.
+
+If the address belongs to your reverse proxy, check `HTTP_FORWARDED_COUNT`
+against the number of trusted proxies in front of WeKan. The **Location**
+column shows a country flag when a proxy or CDN supplies a country code,
+and a city when available. Configure the proxy to overwrite client-supplied
+location headers. WeKan uses these labels only for display.
+
+A match alone cannot identify the sender or establish a break-in.
+The [request guard](https://github.com/wekan/wekan/blob/main/server/artexGuard.js)
+checks the User-Agent and the decoded path. It ignores query strings and
+request timing. Traffic without these markers can pass this check.
+See [StopARTEX techniques](https://stopartex.com/ttps) and
+[reported indicators](https://stopartex.com/iocs) for background.
+
 ## How the numbers are calculated
 
 | Number | How it is computed |
