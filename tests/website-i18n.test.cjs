@@ -524,8 +524,7 @@ test('shared guide headings and import and export instructions render in every n
   }
 });
 
-test('European guides translate the archive menu and common instructions', async () => {
-  const {region} = await import('../releases/translation-regions.mjs');
+test('All non-English guides translate the archive menu and common instructions', async () => {
   const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
   const headings = [
     'In WeKan, go to', 'In WeKan, open the board, then',
@@ -534,16 +533,23 @@ test('European guides translate the archive menu and common instructions', async
     'The details of the format, what is kept and how it is tested are below.',
     'Read the loss report on the import page. It is also kept in',
     'Many boards at once', 'From a script:', 'In WeKan:', 'The tests that pin it:',
-    'on Wikipedia.',
+    'The limits and conversions of this format, from its own code:', 'on Wikipedia.',
   ];
   const guide = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
   const tested = new Set();
   for (const [tag, [name]] of Object.entries(locales)) {
-    if (region(name) !== 'Europe' || tested.has(name)) continue;
+    if (/^en(?:[-_]|$)/.test(name) || tested.has(name)) continue;
     tested.add(name);
     const {nodes} = await render([tag], null, guide, [...headings, 'How to import']);
     for (const [i, source] of headings.entries()) {
-      assert.notEqual(nodes[i].data, source, name + ' missing ' + source);
+      // In Afrikaans and Volapük this phrase has the same spelling as in English.
+      if (source === 'In WeKan:' && ['af', 'af_ZA', 'vo'].includes(name)) {
+        const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+        assert.equal(dictionary.__docs['*'][source], source, name);
+        assert.equal(nodes[i].data, source, name);
+      } else {
+        assert.notEqual(nodes[i].data, source, name + ' missing ' + source);
+      }
     }
     assert.equal(nodes.at(-1).data, 'How to import');
   }

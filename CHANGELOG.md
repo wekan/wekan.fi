@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate import and export menu instructions, loss report locations,
+  format limits, test references and Wikipedia links in 133 more locales.
+  Thanks to xet7.
+
 - Translate the audit warnings for unexpected kana, CJK, Armenian and
   Telugu characters in all 230 non-English catalogs. Thanks to xet7.
 
