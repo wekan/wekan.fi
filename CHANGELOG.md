@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the home page descriptions of data protection and access
+  controls in 48 more locales. Thanks to xet7.
+
 - Translate the home page introduction and the explanation of open source
   security review in 37 more locales. Thanks to xet7.
 
