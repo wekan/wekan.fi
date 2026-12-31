@@ -2112,3 +2112,22 @@ test('the public code assessment keeps the year and both criterion counts after 
     assert.equal(nodes[1].data, source);
   }
 });
+
+test('the Trello download instructions retain the limit and separation from the link', async () => {
+  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
+  const key = 'wekan-fi-at-2024-04-08-trello-will-limit';
+  const source = JSON.parse(fs.readFileSync('i18n/data/en.i18n.json', 'utf8'))[key];
+  const tested = new Set();
+  for (const [tag, [name]] of Object.entries(locales)) {
+    if (/^en(?:[-_]|$)/.test(name) || tested.has(name)) continue;
+    tested.add(name);
+    const {nodes} = await render([tag], null, '/', [source.replace('download all', 'download\nall') + ' ', source]);
+    const sentence = nodes[0].data;
+    assert.notEqual(sentence.trim().replace(/\s+/g, ' '), source, name);
+    assert.ok(sentence.endsWith(' '), name);
+    for (const token of ['2024', 'Trello', 'xet7', 'JSON', name === 'la' ? 'decem' : '10']) {
+      assert.ok(sentence.includes(token), name + ' missing ' + token);
+    }
+    assert.equal(nodes[1].data, source);
+  }
+});

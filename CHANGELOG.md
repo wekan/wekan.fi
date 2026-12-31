@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the home page Trello download instructions in 51 more locales
+  and check the text before the download link. Thanks to xet7.
+
 - Translate the home page summary of the November 2023 Standard for Public
   Code assessment in 60 more locales. Thanks to xet7.
 
