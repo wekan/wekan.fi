@@ -2209,3 +2209,20 @@ test('all browser catalogs distinguish language matches and replacement batches 
     }
   }
 });
+
+test('browser dictionaries distinguish calendar names from related-language vocabulary', () => {
+  const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const english = require('../i18n/data/en.i18n.json');
+  const calendar = english['wekan-fi-text-bff8af6a23b6629c2784'];
+  const vocabulary = english['wekan-fi-text-d424225f4697cbbf973d'];
+  for (const name of names) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const source of [calendar, vocabulary]) {
+      const value = dictionary[source];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      if (name === 'ja-HI') assert.doesNotMatch(value, /\p{Script=Han}/u);
+    }
+    assert.notEqual(dictionary[calendar], dictionary[vocabulary], name);
+  }
+});

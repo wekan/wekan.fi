@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the audit notes about old calendar names and vocabulary
+  shared by related languages in the remaining 133 locales. Thanks to xet7.
+
 - Translate 91 audit notes about words found in downloaded translations
   for the remaining 133 locales. Keep the Spanish, Portuguese and Swedish
   examples and distinguish the five target languages. Thanks to xet7.
