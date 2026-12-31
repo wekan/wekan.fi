@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the audit warnings for unexpected kana, CJK, Armenian and
+  Telugu characters in all 230 non-English catalogs. Thanks to xet7.
+
 - Translate audit warnings about exact English matches and unexpected
   Latin script in 133 more locales. Include the exceptions for loanwords,
   transliterations, identifiers and brand names. Thanks to xet7.

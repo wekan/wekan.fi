@@ -2243,18 +2243,26 @@ test('the Boards overview is translated in every non-English browser catalog', a
   }
 });
 
-test('audit warnings distinguish exact English matches from unexpected Latin script', () => {
+test('audit warnings distinguish exact English matches and unexpected scripts', () => {
   const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
   const english = require('../i18n/data/en.i18n.json');
   const match = english['wekan-fi-text-67459c0b4eaeb2b39f70'];
-  const script = english['wekan-fi-text-ce05ab8f293013019e17'];
+  const latin = english['wekan-fi-text-ce05ab8f293013019e17'];
+  const scripts = Object.values(english).filter(text => text.startsWith('The existing wrong-script scan found '));
+  assert.deepEqual(scripts.map(text => text.split(' found ')[1].split(' ')[0]).sort(),
+    ['armenian', 'cjk', 'kana', 'telugu']);
+  const warnings = [match, latin, ...scripts];
   for (const name of names) {
     if (/^en(?:[-_]|$)/.test(name)) continue;
     const dictionary = JSON.parse(read('i18n/' + name + '.json'));
-    for (const source of [match, script]) {
+    assert.equal(new Set(warnings.map(source => dictionary[source])).size, warnings.length, name);
+    for (const source of warnings) {
       const message = dictionary[source];
       assert.ok(message && message !== source, name + ' ' + source);
       assert.equal(message.includes('fill-translations'), source === match, name + ' ' + source);
+      if (scripts.includes(source)) {
+        assert.equal(message.includes('CJK'), source.includes(' cjk '), name + ' ' + source);
+      }
     }
   }
 });
