@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Document the Hierarchy board view for parent cards, Jira epics and nested subtasks. Thanks to xet7.
+
 - Document the MongoDB 4.4 minimum for WeKan, migration from older servers and the FerretDB alternative. Thanks to xet7.
 
 - Document OdfTextBleed and link the published RuleLinkBleed and IssueListBleed advisories. Thanks to PH-Duong, sec-reex and xet7.

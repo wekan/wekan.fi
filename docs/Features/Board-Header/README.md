@@ -114,6 +114,7 @@ draws it. Role permissions apply in every view; see
 | --- | --- | --- | --- |
 | Swimlanes | `board-view-swimlanes` | `swimlane` in `client/components/swimlanes/swimlanes.jade` | [Swimlanes](../Swimlanes/README.md) |
 | Lists | `board-view-lists` | `listsGroup` in `client/components/swimlanes/swimlanes.jade` | [Lists](../Lists/README.md) |
+| Hierarchy | `board-view-hierarchy` | `hierarchyView` in `client/components/boards/hierarchyView.jade` | [Hierarchy](Board-Views/Hierarchy.md) |
 | Table | `board-view-table` | `tableView` in `client/components/boards/tableView.jade` | [Table-View](Board-Views/Table-View.md) |
 | Calendar | `board-view-cal` | `calendarView` in `client/components/boards/boardBody.jade` | [Calendar](Board-Views/Calendar.md) |
 | Calendar Mode | `board-view-calendar-mode` | `calendarModeView` in `client/components/boards/calendarModeView.jade` | [Calendar-Mode](Board-Views/Calendar-Mode.md) |

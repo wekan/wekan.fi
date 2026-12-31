@@ -16,6 +16,10 @@ Swimlanes divide the board into horizontal bands, so each card belongs to both a
 
 Lists are the columns that hold the cards. On a kanban board each list is a stage of the work, and a card moves from list to list as the work goes on. In Swimlanes view a list can belong to one swimlane.
 
+#### [Hierarchy](Hierarchy.md)
+
+Expand parent cards to see their subtasks across lists, including Jira epics, tasks and subtasks.
+
 #### [Table view](Table-View.md)
 
 The Table view shows the board's cards as a spreadsheet-like table, one row per card, with its list, swimlane, people, labels and dates. It is handy for scanning many cards at once and for adding or moving cards without dragging them across lists.
