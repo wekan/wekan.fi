@@ -268,12 +268,18 @@ try {
   const inventoryHtml = readFileSync('_site' + inventory + 'index.html', 'utf8');
   const inventoryHeaders = [...inventoryHtml.matchAll(/<th>([^<]+)<\/th>/gu)].map(match => match[1]);
   assert.equal(inventoryHeaders.length, 9);
-  const categories = new Set([...inventoryHtml.matchAll(/<tr>\s*<td>.*?<\/td>\s*<td>(.*?)<\/td>/gu)]
-    .map(match => match[1].replace(/<\/?strong>/gu, '')));
+  const inventoryRows = [...inventoryHtml.matchAll(/<tr>([\s\S]*?)<\/tr>/gu)]
+    .map(row => [...row[1].matchAll(/<td>(.*?)<\/td>/gu)].map(cell => cell[1]))
+    .filter(row => row.length);
+  for (const row of inventoryRows) assert.equal(row.length, inventoryHeaders.length);
+  const collectionCount = inventoryRows.length;
+  const personalCount = inventoryRows.filter(row => row[1] !== 'none').length;
+  const total = `${collectionCount} collections`;
+  const personal = `, ${personalCount} of them with personal data.`;
+  assert.ok(inventoryHtml.includes(`<strong>${total}</strong>${personal}`));
+  const categories = new Set(inventoryRows.map(row => row[1].replace(/<\/?strong>/gu, '')));
   assert.ok(categories.has('financial, identity, contact') && categories.has('usage, financial'));
-  const numericRetention = new Set([...inventoryHtml.matchAll(/<tr>([\s\S]*?)<\/tr>/gu)]
-    .map(row => [...row[1].matchAll(/<td>(.*?)<\/td>/gu)][5]?.[1])
-    .filter(text => text && /\d/u.test(text)));
+  const numericRetention = new Set(inventoryRows.map(row => row[5]).filter(text => /\d/u.test(text)));
   assert.ok(numericRetention.has('2 days (collectionTTL 172800 s)'));
   assert.ok(numericRetention.has('365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)'));
   const journals = Object.values(english).filter(text => text.startsWith('Durable, replay-safe journal of a Sync rule '));
@@ -890,9 +896,8 @@ try {
       for (const key of ['Health data', 'Financial data']) {
         assert.ok(field(key) && inventoryText.includes(field(key)), name + ' ' + key);
       }
-      const total = '199 collections';
-      const personal = ', 136 of them with personal data.';
-      assert.ok(field(total).includes('199') && field(personal).includes('136'), name);
+      assert.deepEqual(field(total)?.match(/\d+/gu), [String(collectionCount)], name);
+      assert.deepEqual(field(personal)?.match(/\d+/gu), [String(personalCount)], name);
       check(field(total) + field(personal), localized, name, inventory);
       check(total + personal, localized, name, inventory);
       check(legend(field), localized, name, inventory);

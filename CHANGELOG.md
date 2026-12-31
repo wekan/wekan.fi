@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Restore translated search for the GitHub import recovery period and
+  the personal data inventory totals. Check the totals against the
+  published collection rows during the Pages build. Thanks to xet7.
+
 - Explain ARTEX request blocking, source addresses and country flags in
   the Admin Panel Problems and Security Report guides. Thanks to xet7.
 
