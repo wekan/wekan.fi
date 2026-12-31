@@ -32,6 +32,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Iqala ngokuhlola uhlobo lwedatha ngayinye ethunyelweyo. Iyala isicelo somuntu ongangenanga njalo ibhale umzamo lowo ku-Iphaneli yomlawuli → Izinkinga. Iyama nxa ukungenisa kuvaliwe ku-Iphaneli yomlawuli (",
     "), and asks": "). Ibisibuza",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ukuthi umsebenzisi lo ulemvumo yokwenza ibhodi yini. Ngumlawuli webhodi kuphela ongafaka elinye ibhodi esikhundleni selikhona ngokungenisa. Imithombo yokungenisa lezinhlobo zamafayela ayo kuchazwe ndawonye ku-",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Nxa ukukhupha kuvaliwe ku-Iphaneli yomlawuli, umsebenzi uhle ume. Umsebenzisi kumele abe esengenile njalo angakhupha ibhodi avunyelwe ukulibona kuphela. Ilunga elibona amakhadi eliwaphiweyo kuphela ngeke likhuphe ibhodi lonke ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Nxa ukukhupha kuvaliwe ku-Iphaneli yomlawuli, umsebenzi uhle ume. Umsebenzisi kumele abe esengenile njalo angakhupha ibhodi avunyelwe ukulibona kuphela. Ilunga elibona amakhadi eliwaphiweyo kuphela ngeke likhuphe ibhodi lonke (",
+    "The numbers every import has, this one included:": "Imikhawulo yakho konke ukungenisa, lalokhu",
+    ": at most 500 files and 200 MB together (": ": amafayela angedluli 500, esehlangene angu-200 MB (",
+    ": at most 200 boards from one file (": ": amabhodi angedluli 200 efayeleni elilodwa (",
+    "Every document": "Umbhalo ngamunye",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "uhlolwa ngemikhawulo efanayo ekungeniseni lekukhupheni. Kujula okungedluli amazinga angu-40, amanani angu-4 000 000, izinto ezingu-100 000 kuhlu olulodwa le-4 MB emzileni owodwa wezinhlamvu (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ubala okungangeniswanga lezixwayiso. Utshengisa okokuqala okungu-20, ngakunye kufinyezwe kube zinhlamvu ezingu-200, kulandele “lokunye okungu-N” ("
   }
 }

@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". תחילה נבדק הסוג של כל ארגומנט. בקשה ממי שלא נכנס למערכת נדחית והניסיון נרשם תחת חלונית ניהול המערכת → בעיות. אם הייבוא הושבת דרך חלונית ניהול המערכת, הפעולה נעצרת (",
     "), and asks": "). לאחר מכן נבדק בעזרת",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "אם למשתמש הזה יש הרשאה ליצור לוח. רק מנהל הלוח יכול להחליף את הלוח הנוכחי באמצעות ייבוא. מקורות הייבוא וסוגי הקבצים שלהם מתוארים במרוכז בקובץ",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). אם הייצוא הושבת דרך חלונית ניהול המערכת, הפעולה נעצרת מיד. יש להיכנס למערכת ואפשר לייצא רק לוח שיש הרשאה לצפות בו. חבר שרואה רק את הכרטיסים שהוקצו לו אינו יכול לייצא את הלוח כולו ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). אם הייצוא הושבת דרך חלונית ניהול המערכת, הפעולה נעצרת מיד. יש להיכנס למערכת ואפשר לייצא רק לוח שיש הרשאה לצפות בו. חבר שרואה רק את הכרטיסים שהוקצו לו אינו יכול לייצא את הלוח כולו (",
+    "The numbers every import has, this one included:": "מגבלות החלות על כל ייבוא, כולל ייבוא זה",
+    ": at most 500 files and 200 MB together (": ": עד 500 קבצים ובסך הכול עד 200 MB (",
+    ": at most 200 boards from one file (": ": עד 200 לוחות מקובץ אחד (",
+    "Every document": "כל מסמך",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "נבדק לפי אותן מגבלות בייבוא ובייצוא. המגבלות הן עומק של עד 40 רמות, עד 4 000 000 ערכים, עד 100 000 איברים במערך אחד ועד 4 MB במחרוזת אחת (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "סופר את הפריטים שלא יובאו ואת האזהרות ומציג את 20 הראשונים, כל אחד מקוצר לעד 200 תווים, ואחריהם „ועוד N” ("
   }
 }

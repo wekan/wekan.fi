@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Əvvəlcə hər arqumentin tipini yoxlayır. Sistemə daxil olmayan şəxsin sorğusunu rədd edir və cəhdi İdarəetmə Paneli → Problemlər bölməsində qeydə alır. İdarəetmə Paneli bölməsində idxal söndürülübsə, dayanır (",
     "), and asks": "). Sonra",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "vasitəsilə bu istifadəçinin lövhə yaratmaq icazəsini yoxlayır. Yalnız lövhə inzibatçısı idxal yolu ilə cari lövhəni əvəz edə bilər. İdxal mənbələri və onların fayl növləri bir yerdə təsvir olunur —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). İdarəetmə Paneli bölməsində ixrac söndürülübsə, əməliyyat dərhal dayanır. İstifadəçi sistemə daxil olmalıdır və yalnız görməyə icazəsi olan lövhəni ixrac edə bilər. Yalnız özünə təyin edilmiş kartları görən üzv bütün lövhəni ixrac edə bilməz ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). İdarəetmə Paneli bölməsində ixrac söndürülübsə, əməliyyat dərhal dayanır. İstifadəçi sistemə daxil olmalıdır və yalnız görməyə icazəsi olan lövhəni ixrac edə bilər. Yalnız özünə təyin edilmiş kartları görən üzv bütün lövhəni ixrac edə bilməz (",
+    "The numbers every import has, this one included:": "Bu idxal da daxil olmaqla bütün idxallar üçün hədlər",
+    ": at most 500 files and 200 MB together (": ": ən çox 500 fayl və cəmi 200 MB (",
+    ": at most 200 boards from one file (": ": bir fayldan ən çox 200 lövhə (",
+    "Every document": "Hər sənəd",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "idxal və ixrac zamanı eyni hədlərə görə yoxlanılır. Maksimum dərinlik 40 səviyyə, dəyərlərin sayı 4 000 000, bir massivdə 100 000 element, bir sətirdə 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "idxal edilməyən elementləri və xəbərdarlıqları sayır. İlk 20 qeydin hər birini 200 simvola qədər qısaldıb göstərir, ardınca «və daha N» yazır ("
   }
 }

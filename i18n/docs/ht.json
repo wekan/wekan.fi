@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Li tcheke kalite chak agiman an premye. Li refize demann moun ki pa konekte epi li anrejistre tantativ la nan Panèl administratè → Pwoblèm. Li kanpe si yo dezaktive enpòtasyon nan Panèl administratè (",
     "), and asks": "). Apre sa li mande",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "si itilizatè sa a gen dwa kreye yon tablo. Se sèlman administratè tablo a ki ka ranplase tablo aktyèl la ak yon enpòtasyon. Sous enpòtasyon yo ak kalite fichye yo dekri yon sèl kote nan",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Si yo dezaktive ekspòtasyon nan Panèl administratè, pwosesis la kanpe tousuit. Itilizatè a dwe konekte e li ka ekspòte sèlman yon tablo li gen dwa wè. Yon manm ki wè sèlman kat yo ba li responsablite pou yo pa ka ekspòte tout tablo a ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Si yo dezaktive ekspòtasyon nan Panèl administratè, pwosesis la kanpe tousuit. Itilizatè a dwe konekte e li ka ekspòte sèlman yon tablo li gen dwa wè. Yon manm ki wè sèlman kat yo ba li responsablite pou yo pa ka ekspòte tout tablo a (",
+    "The numbers every import has, this one included:": "Limit pou tout enpòtasyon, sa a ladan tou",
+    ": at most 500 files and 200 MB together (": ": omaksimòm 500 fichye ak 200 MB antou (",
+    ": at most 200 boards from one file (": ": omaksimòm 200 tablo nan yon sèl fichye (",
+    "Every document": "Chak dokiman",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "pase anba menm limit yo lè yo enpòte oswa ekspòte l. Pwofondè a pa ka depase 40 nivo, ak 4 000 000 valè, 100 000 eleman nan yon tablo done ak 4 MB nan yon chèn karaktè (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "konte sa ki pa t enpòte ak avètisman yo. Li bay premye 20 yo ak 200 karaktè pou pi plis pou chak, epi «ak N lòt ankò» ("
   }
 }

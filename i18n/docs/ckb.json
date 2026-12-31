@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". سەرەتا جۆری هەر ئارگومێنتێک دەپشکنێت. داواکاریی ئەو کەسەی نەچووەتە ژوورەوە ڕەت دەکاتەوە و هەوڵەکە لە پانێڵی بەڕێوەبەر → کێشەکان تۆمار دەکات. ئەگەر هاوردەکردن لە پانێڵی بەڕێوەبەر ناچالاک کرابێت دەوەستێت (",
     "), and asks": "). پاشان لە",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "دەپرسێت ئایا ئەم بەکارهێنەرە مۆڵەتی دروستکردنی تەختەی هەیە. تەنها بەڕێوەبەری تەختە دەتوانێت بە هاوردەکردن جێی تەختەی ئێستا بگرێتەوە. سەرچاوەکانی هاوردەکردن و جۆری پەڕگەکانیان لە یەک شوێندا باس کراون، لە",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). ئەگەر هەناردەکردن لە پانێڵی بەڕێوەبەر ناچالاک کرابێت، دەستبەجێ دەوەستێت. بەکارهێنەر دەبێت چووبێتە ژوورەوە و تەنها ئەو تەختەیە هەناردە دەکرێت کە مۆڵەتی بینینی هەیە. ئەو ئەندامەی تەنها کارتە سپێردراوەکانی خۆی دەبینێت ناتوانێت تەختەکە بە تەواوی هەناردە بکات ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). ئەگەر هەناردەکردن لە پانێڵی بەڕێوەبەر ناچالاک کرابێت، دەستبەجێ دەوەستێت. بەکارهێنەر دەبێت چووبێتە ژوورەوە و تەنها ئەو تەختەیە هەناردە دەکرێت کە مۆڵەتی بینینی هەیە. ئەو ئەندامەی تەنها کارتە سپێردراوەکانی خۆی دەبینێت ناتوانێت تەختەکە بە تەواوی هەناردە بکات (",
+    "The numbers every import has, this one included:": "سنوورەکانی هەموو هاوردەکردنێک، ئەمەشیان لەگەڵ",
+    ": at most 500 files and 200 MB together (": ": زۆرترین 500 پەڕگە و بە کۆی گشتی 200 MB (",
+    ": at most 200 boards from one file (": ": زۆرترین 200 تەختە لە یەک پەڕگەوە (",
+    "Every document": "هەر بەڵگەنامەیەک",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "لە هاوردە و هەناردەکردندا بە هەمان سنوور پشکنین بۆ دەکرێت. زۆرترین قووڵایی 40 ئاست، 4 000 000 بەها، 100 000 دانە لە یەک ڕیزبەندی و 4 MB لە یەک زنجیرەی نووسەدا (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ژمارەی ئەوانەی هاوردە نەکراون و ئاگادارکردنەوەکان دەژمێرێت. یەکەم 20 دانە پیشان دەدات، هەر یەکەیان تا 200 نووسە کورت دەکاتەوە، پاشان «و N ی تر» ("
   }
 }

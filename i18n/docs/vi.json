@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Trước tiên, phương thức kiểm tra kiểu của từng đối số. Phương thức từ chối yêu cầu của người chưa đăng nhập và ghi lại lần thử đó trong Bảng quản trị → Sự cố. Nếu tính năng nhập bị tắt trong Bảng quản trị, phương thức sẽ dừng (",
     "), and asks": "). Sau đó, phương thức hỏi",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "liệu người dùng này có quyền tạo bảng hay không. Chỉ quản trị viên bảng mới có thể thay thế bảng hiện tại bằng cách nhập dữ liệu. Các nguồn nhập và loại tệp tương ứng được mô tả chung trong",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Nếu tính năng xuất bị tắt trong Bảng quản trị, quá trình sẽ dừng ngay. Người dùng phải đăng nhập và chỉ có thể xuất bảng mà họ có quyền xem. Thành viên chỉ nhìn thấy các thẻ được giao cho mình không thể xuất toàn bộ bảng ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Nếu tính năng xuất bị tắt trong Bảng quản trị, quá trình sẽ dừng ngay. Người dùng phải đăng nhập và chỉ có thể xuất bảng mà họ có quyền xem. Thành viên chỉ nhìn thấy các thẻ được giao cho mình không thể xuất toàn bộ bảng (",
+    "The numbers every import has, this one included:": "Giới hạn cho mọi lần nhập, kể cả lần này",
+    ": at most 500 files and 200 MB together (": ": tối đa 500 tệp với tổng dung lượng 200 MB (",
+    ": at most 200 boards from one file (": ": tối đa 200 bảng từ một tệp (",
+    "Every document": "Mỗi tài liệu",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "đều được kiểm tra theo cùng giới hạn khi nhập và xuất. Độ sâu tối đa là 40 cấp, 4 000 000 giá trị, 100 000 phần tử trong một mảng và 4 MB trong một chuỗi (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "đếm các mục không nhập được và các cảnh báo, rồi liệt kê 20 mục đầu tiên, mỗi mục rút gọn còn tối đa 200 ký tự, tiếp theo là “và N mục khác” ("
   }
 }

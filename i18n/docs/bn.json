@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। প্রথমে প্রতিটি আর্গুমেন্টের ধরন যাচাই করে। যিনি লগ ইন করেননি তাঁর অনুরোধ প্রত্যাখ্যান করে এবং সেই চেষ্টা অ্যাডমিন প্যানেল → সমস্যা বিভাগে নথিভুক্ত করে। অ্যাডমিন প্যানেল থেকে আমদানি বন্ধ করা থাকলে এটি থেমে যায় (",
     "), and asks": ")। এরপর",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "থেকে জেনে নেয় এই ব্যবহারকারীর বোর্ড তৈরির অনুমতি আছে কি না। শুধু বোর্ডের প্রশাসকই আমদানি করে বর্তমান বোর্ডটি প্রতিস্থাপন করতে পারেন। আমদানির উৎস ও সংশ্লিষ্ট ফাইলের ধরন এক জায়গায় বর্ণিত আছে —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")। অ্যাডমিন প্যানেল থেকে রপ্তানি বন্ধ করা থাকলে প্রক্রিয়া সঙ্গে সঙ্গে থেমে যায়। ব্যবহারকারীকে লগ ইন করতে হবে এবং কেবল যেসব বোর্ড দেখার অনুমতি আছে সেগুলোই রপ্তানি করা যায়। যে সদস্য শুধু নিজের দায়িত্বে থাকা কার্ডগুলো দেখতে পান, তিনি পুরো বোর্ড রপ্তানি করতে পারেন না ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")। অ্যাডমিন প্যানেল থেকে রপ্তানি বন্ধ করা থাকলে প্রক্রিয়া সঙ্গে সঙ্গে থেমে যায়। ব্যবহারকারীকে লগ ইন করতে হবে এবং কেবল যেসব বোর্ড দেখার অনুমতি আছে সেগুলোই রপ্তানি করা যায়। যে সদস্য শুধু নিজের দায়িত্বে থাকা কার্ডগুলো দেখতে পান, তিনি পুরো বোর্ড রপ্তানি করতে পারেন না (",
+    "The numbers every import has, this one included:": "এটি সহ সব আমদানির সীমা",
+    ": at most 500 files and 200 MB together (": ": সর্বোচ্চ 500টি ফাইল এবং মোট 200 MB (",
+    ": at most 200 boards from one file (": ": একটি ফাইল থেকে সর্বোচ্চ 200টি বোর্ড (",
+    "Every document": "প্রতিটি নথি",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "আমদানি ও রপ্তানির সময় একই সীমা অনুযায়ী যাচাই করা হয়। সর্বোচ্চ গভীরতা 40 স্তর, মোট 4 000 000টি মান, একটি অ্যারেতে 100 000টি উপাদান এবং একটি স্ট্রিংয়ে 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "আমদানি হয়নি এমন আইটেম ও সতর্কবার্তার সংখ্যা গোনে। প্রথম 20টির প্রতিটি 200 অক্ষরে সংক্ষিপ্ত করে দেখায়, তারপর দেখায় “এবং আরও Nটি” ("
   }
 }

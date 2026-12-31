@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". پهرين هر آرگيومينٽ جو قسم جاچي ٿو. لاگ ان نه ٿيل ماڻهوءَ جي درخواست رد ڪري اها ڪوشش ايڊمن پينل → مسئلا ۾ درج ڪري ٿو. جيڪڏهن ايڊمن پينل ۾ درآمد بند آهي ته بيهي ٿو (",
     "), and asks": "). پوءِ",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "کان پڇي ٿو ته هن استعمال ڪندڙ کي بورڊ ٺاهڻ جي اجازت آهي يا نه. رڳو بورڊ جو منتظم درآمد ڪري هاڻوڪو بورڊ بدلائي سگهي ٿو. درآمد جا ذريعا ۽ سندن فائيلن جا قسم هڪ هنڌ بيان ٿيل آهن، هتي",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). جيڪڏهن ايڊمن پينل ۾ برآمد بند آهي ته عمل هڪدم رڪجي ٿو. استعمال ڪندڙ جو لاگ ان هجڻ ضروري آهي ۽ هو رڳو اهو بورڊ برآمد ڪري سگهي ٿو جيڪو ڏسڻ جي کيس اجازت آهي. جيڪو رڪن رڳو پاڻ کي سونپيل ڪارڊ ڏسي سگهي ٿو، سو سڄو بورڊ برآمد نٿو ڪري سگهي ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). جيڪڏهن ايڊمن پينل ۾ برآمد بند آهي ته عمل هڪدم رڪجي ٿو. استعمال ڪندڙ جو لاگ ان هجڻ ضروري آهي ۽ هو رڳو اهو بورڊ برآمد ڪري سگهي ٿو جيڪو ڏسڻ جي کيس اجازت آهي. جيڪو رڪن رڳو پاڻ کي سونپيل ڪارڊ ڏسي سگهي ٿو، سو سڄو بورڊ برآمد نٿو ڪري سگهي (",
+    "The numbers every import has, this one included:": "هن سميت هر درآمد جون حدون",
+    ": at most 500 files and 200 MB together (": ": وڌ ۾ وڌ 500 فائيل ۽ ڪل 200 MB (",
+    ": at most 200 boards from one file (": ": هڪ فائيل مان وڌ ۾ وڌ 200 بورڊ (",
+    "Every document": "هر دستاويز",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "درآمد ۽ برآمد وقت ساڳين حدن موجب جاچيو وڃي ٿو. وڌ ۾ وڌ گهرائي 40 سطحون، 4 000 000 قدر، هڪ ايري ۾ 100 000 جزا ۽ هڪ اسٽرنگ ۾ 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "درآمد نه ٿيل شيون ۽ چتاءَ ڳڻي ٿي. پهريون 20 داخلائون، هر هڪ 200 اکرن تائين مختصر ڪري ڏيکاري ٿي، پوءِ «۽ N وڌيڪ» ("
   }
 }

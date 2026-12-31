@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "། དང་པ་རང་སྒྲུབ་རྟགས་རེ་རེའི་དབྱེ་བ་ཞིབ་དཔྱད་འབདཝ་ཨིན། ནང་བསྐྱོད་མ་འབད་མིའི་ཞུ་བ་ངོས་ལེན་མི་འབད་ནི་དང་འབད་རྩོལ་དེ་ འཛིན་སྐྱོང་པང་ལེབ། → གནད་དོན། ནང་ཐོ་བཀོད་འབདཝ་ཨིན། འཛིན་སྐྱོང་པང་ལེབ། ནང་ནང་འདྲེན་བཀག་བཞག་ཡོད་པ་ཅིན་བཀགཔ་ཨིན (",
     "), and asks": ")། དེ་ལས་",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ལུ་ལག་ལེན་པ་འདི་གིས་བྱང་ཤིང་བཟོ་ཆོག་ག་དྲིཝ་ཨིན། བྱང་ཤིང་གི་བདག་སྐྱོང་པ་གིས་རྐྱངམ་ཅིག་ནང་འདྲེན་འབད་དེ་ད་ལྟོའི་བྱང་ཤིང་ཚབ་བཙུགས་ཆོག། ནང་འདྲེན་འབྱུང་ཁུངས་དང་ཡིག་སྣོད་དབྱེ་བ་ཚུ་ས་གནས་གཅིག་ནང་བཤད་དེ་ཡོད་མི་འདི་",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")། འཛིན་སྐྱོང་པང་ལེབ། ནང་ཕྱིར་གཏོང་བཀག་བཞག་ཡོད་པ་ཅིན་དེ་འཕྲོ་ལས་བཀགཔ་ཨིན། ལག་ལེན་པ་ནང་བསྐྱོད་འབད་དགོཔ་དང་བལྟ་ཆོག་པའི་བྱང་ཤིང་རྐྱངམ་ཅིག་ཕྱིར་གཏོང་འབད་ཚུགས། རང་ལུ་སྤྲོད་མི་ཤོག་བྱང་རྐྱངམ་ཅིག་མཐོང་མི་འཐུས་མི་གིས་བྱང་ཤིང་ཧྲིལ་བུ་ཕྱིར་གཏོང་འབད་མི་ཚུགས ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")། འཛིན་སྐྱོང་པང་ལེབ། ནང་ཕྱིར་གཏོང་བཀག་བཞག་ཡོད་པ་ཅིན་དེ་འཕྲོ་ལས་བཀགཔ་ཨིན། ལག་ལེན་པ་ནང་བསྐྱོད་འབད་དགོཔ་དང་བལྟ་ཆོག་པའི་བྱང་ཤིང་རྐྱངམ་ཅིག་ཕྱིར་གཏོང་འབད་ཚུགས། རང་ལུ་སྤྲོད་མི་ཤོག་བྱང་རྐྱངམ་ཅིག་མཐོང་མི་འཐུས་མི་གིས་བྱང་ཤིང་ཧྲིལ་བུ་ཕྱིར་གཏོང་འབད་མི་ཚུགས (",
+    "The numbers every import has, this one included:": "འདི་རྩིས་ཏེ་ནང་འདྲེན་ཆ་མཉམ་གྱི་ཚད།",
+    ": at most 500 files and 200 MB together (": ": མང་མཐའ་ཡིག་སྣོད་ 500 དང་བསྡོམས་ 200 MB (",
+    ": at most 200 boards from one file (": ": ཡིག་སྣོད་གཅིག་ལས་བྱང་ཤིང་མང་མཐའ་ 200 (",
+    "Every document": "ཡིག་ཆ་རེ་རེ",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ནང་འདྲེན་དང་ཕྱིར་གཏོང་འབདཝ་ད་ཚད་ཅོག་འཐདཔ་སྦེ་ཞིབ་དཔྱད་འབདཝ་ཨིན། གཏིང་ཚད་གནས་རིམ་ 40 དང་གནས་གོང་ 4 000 000 ཨེ་རེ་རེ་ལུ་རྣམ་གྲངས་ 100 000 དང་ཡིག་རྒྱུན་རེ་ལུ་ 4 MB ལས་ལྷག་མི་ཆོག (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ནང་འདྲེན་མ་འབད་མི་དང་ཉེན་བརྡ་ཚུ་གྱངས་ཁ་རྐྱབ་ཨིན། དང་པ་ 20 རེ་ལུ་ཡིག་འབྲུ་ 200 ཚུན་སྟོན་ཏེ་དེ་ལས་«ད་རུང་ N»ཟེར་སྟོནམ་ཨིན ("
   }
 }

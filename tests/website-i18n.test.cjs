@@ -431,12 +431,17 @@ test('shared guide headings and import and export instructions render in every n
   const guard = english['wekan-fi-text-3904e6eb2d2f0dd9adcb'];
   const permissions = english['wekan-fi-text-daa3ffb54670c1a69cee'];
   const exportAccess = english['wekan-fi-text-2954aa439fecaf9116bb'];
+  const documentLimit = english['wekan-fi-text-1d1180473bbccf1d04aa'];
+  const lossLimit = english['wekan-fi-text-46fc0de6822b622d4822'];
   const labels = [
     english['wekan-fi-text-d8389c7f2262ffe29e2c'],
     english['wekan-fi-text-76405cd9f0df34b22a82'],
     'From a script:', 'Many boards at once', 'In WeKan:',
     'How long an import may take', 'The loss report', deadline,
     importChecks, guard, permissions, exportAccess,
+    'The numbers every import has, this one included:', 'Every document',
+    ': at most 500 files and 200 MB together (', ': at most 200 boards from one file (',
+    documentLimit, lossLimit,
     'Old status reports', 'Technical details and links', 'Related', 'See also',
     'Related files', 'Who sees it', 'Prerequisites', 'Usage', 'Where to find it',
     'Files and tests', 'Verification', 'Result example', 'How to import',
@@ -459,6 +464,19 @@ test('shared guide headings and import and export instructions render in every n
         continue;
       }
       assert.ok(nodes[i].data.trim() && nodes[i].data !== source, name + ' missing ' + source);
+      if (source.startsWith(': at most') || source === documentLimit || source === lossLimit) {
+        const value = nodes[i].data;
+        const numbers = text => text.match(/\d+/g);
+        // Some languages describe the character limit before the entry count.
+        if (source === lossLimit) {
+          assert.deepEqual(numbers(value).sort(), numbers(source).sort(), name);
+          assert.match(value, /[0-9][^0-9]*N[^0-9]*$/u, name);
+        } else {
+          assert.deepEqual(numbers(value), numbers(source), name);
+        }
+        if (source.includes(' MB')) assert.match(value, /(?:MB|МБ|Mt|Mo)/u, name);
+        assert.ok(value.trimEnd().endsWith('('), name);
+      }
       if (source === deadline) {
         // Check the settings and link boundary without counting digits in local spellings.
         assert.match(nodes[i].data, /(?<!\d)120[ ,.\u00a0]000 (ms|мс).*?(?<!\d)0(?!\d).*?(?<!\d)500 \1.*\($/u, name);
@@ -488,8 +506,7 @@ test('European guides translate the archive menu and common instructions', async
     'The details of the format, what is kept and how it is tested are below.',
     'Read the loss report on the import page. It is also kept in',
     'Many boards at once', 'From a script:', 'In WeKan:', 'The tests that pin it:',
-    'The numbers every import has, this one included:', 'on Wikipedia.',
-    ': at most 500 files and 200 MB together (', ': at most 200 boards from one file (',
+    'on Wikipedia.',
   ];
   const guide = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
   const tested = new Set();
@@ -499,10 +516,6 @@ test('European guides translate the archive menu and common instructions', async
     const {nodes} = await render([tag], null, guide, [...headings, 'How to import']);
     for (const [i, source] of headings.entries()) {
       assert.notEqual(nodes[i].data, source, name + ' missing ' + source);
-      if (source.startsWith(': at most')) {
-        assert.deepEqual(nodes[i].data.match(/\d+/g), source.match(/\d+/g), name);
-        assert.ok(nodes[i].data.trimEnd().endsWith('('), name);
-      }
     }
     assert.equal(nodes.at(-1).data, 'How to import');
   }

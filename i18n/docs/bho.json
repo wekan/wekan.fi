@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। पहिले हर आर्गुमेंट के प्रकार जाँचेला। जे लॉग इन नइखे कइले ओकर अनुरोध नकार देला आ कोशिश के ब्योरा प्रशासक पैनल → समस्या में लिख लेला। प्रशासक पैनल में आयात बंद बा त रुक जाला (",
     "), and asks": ")। एकरा बाद",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "से पूछेला कि एह इस्तेमाल करे वाला के बोर्ड बनावे के इजाजत बा कि ना। खाली बोर्ड के प्रशासक आयात से मौजूदा बोर्ड के बदल सकेला। आयात के स्रोत आ ओहनी के फाइल के प्रकार के ब्योरा एके जगह दिहल बा —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")। प्रशासक पैनल में निर्यात बंद बा त काम तुरते रुक जाला। इस्तेमाल करे वाला के लॉग इन कइल जरूरी बा आ ऊ उहे बोर्ड निर्यात कर सकेला जेकरा के देखे के इजाजत बा। जे सदस्य खाली अपना के सौंपल कार्ड देख सकेला ऊ पूरा बोर्ड निर्यात ना कर सकेला ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")। प्रशासक पैनल में निर्यात बंद बा त काम तुरते रुक जाला। इस्तेमाल करे वाला के लॉग इन कइल जरूरी बा आ ऊ उहे बोर्ड निर्यात कर सकेला जेकरा के देखे के इजाजत बा। जे सदस्य खाली अपना के सौंपल कार्ड देख सकेला ऊ पूरा बोर्ड निर्यात ना कर सकेला (",
+    "The numbers every import has, this one included:": "एह समेत हर आयात के सीमा",
+    ": at most 500 files and 200 MB together (": ": अधिकतम 500 फाइल आ कुल 200 MB (",
+    ": at most 200 boards from one file (": ": एक फाइल से अधिकतम 200 बोर्ड (",
+    "Every document": "हर दस्तावेज",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "के आयात आ निर्यात में एके सीमा से जाँचल जाला। अधिकतम 40 तह गहराई, 4 000 000 मान, एक ऐरे में 100 000 आइटम आ एक स्ट्रिंग में 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "आयात ना भइल चीज आ चेतावनी गिनेला। पहिला 20 के हर एक के 200 अक्षर ले छोट क के देखावेला, ओकरा बाद “आ N गो अउरी” ("
   }
 }

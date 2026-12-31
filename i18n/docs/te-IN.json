@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ముందుగా ప్రతి ఆర్గ్యుమెంట్ రకాన్ని తనిఖీ చేస్తుంది. లాగిన్ కానివారి అభ్యర్థనను తిరస్కరించి ఆ ప్రయత్నాన్ని అడ్మిన్ ప్యానెల్ → సమస్యలు లో నమోదు చేస్తుంది. అడ్మిన్ ప్యానెల్ లో దిగుమతి నిలిపివేస్తే ఆగిపోతుంది (",
     "), and asks": "). ఆ తర్వాత",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ద్వారా ఈ వాడుకరికి బోర్డు సృష్టించే అనుమతి ఉందో లేదో అడుగుతుంది. బోర్డు నిర్వాహకులు మాత్రమే దిగుమతి ద్వారా ప్రస్తుత బోర్డును భర్తీ చేయగలరు. దిగుమతి మూలాలు, వాటి ఫైల్ రకాలు ఒకే చోట వివరించబడ్డాయి —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). అడ్మిన్ ప్యానెల్ లో ఎగుమతిని నిలిపివేస్తే ప్రక్రియ వెంటనే ఆగుతుంది. వాడుకరి లాగిన్ అయి ఉండాలి. చూడటానికి అనుమతి ఉన్న బోర్డును మాత్రమే ఎగుమతి చేయవచ్చు. తనకు కేటాయించిన కార్డులను మాత్రమే చూడగలిగే సభ్యుడు మొత్తం బోర్డును ఎగుమతి చేయలేరు ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). అడ్మిన్ ప్యానెల్ లో ఎగుమతిని నిలిపివేస్తే ప్రక్రియ వెంటనే ఆగుతుంది. వాడుకరి లాగిన్ అయి ఉండాలి. చూడటానికి అనుమతి ఉన్న బోర్డును మాత్రమే ఎగుమతి చేయవచ్చు. తనకు కేటాయించిన కార్డులను మాత్రమే చూడగలిగే సభ్యుడు మొత్తం బోర్డును ఎగుమతి చేయలేరు (",
+    "The numbers every import has, this one included:": "ఈ దిగుమతితో సహా అన్ని దిగుమతుల పరిమితులు",
+    ": at most 500 files and 200 MB together (": ": గరిష్ఠంగా 500 ఫైళ్లు, మొత్తం 200 MB (",
+    ": at most 200 boards from one file (": ": ఒక ఫైల్ నుండి గరిష్ఠంగా 200 బోర్డులు (",
+    "Every document": "ప్రతి పత్రాన్ని",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "దిగుమతి, ఎగుమతి సమయంలో ఒకే పరిమితులతో తనిఖీ చేస్తారు. గరిష్ఠ లోతు 40 స్థాయిలు, 4 000 000 విలువలు, ఒక శ్రేణిలో 100 000 అంశాలు, ఒక స్ట్రింగ్‌లో 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "దిగుమతి కాని అంశాలను, హెచ్చరికలను లెక్కిస్తుంది. మొదటి 20 నమోదు వివరాలను ఒక్కొక్కటి 200 అక్షరాలకు కుదించి చూపి, తర్వాత “ఇంకా N” అని చూపిస్తుంది ("
   }
 }

@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "。先检查每只参数个类型。调用个人要是呒没登录，就拒绝请求，拿搿趟尝试记勒“管理面板 → 问题”里向。“管理面板”里向要是关脱仔导入，就停下来 (",
     "), and asks": ")。接下来用",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "查搿个用户好勿好建看板。单单看板管理员好用导入来换脱眼前个看板。导入来源搭文件类型一道写勒",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")。要是勒“管理面板”里向关脱仔导出，马上就停下来。用户要先登录，只好导出自家有权看个看板。单单看得着分拨自家个卡片个成员，勿好导出整块看板 ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")。要是勒“管理面板”里向关脱仔导出，马上就停下来。用户要先登录，只好导出自家有权看个看板。单单看得着分拨自家个卡片个成员，勿好导出整块看板 (",
+    "The numbers every import has, this one included:": "每趟导入连搿趟在内侪有个限制",
+    ": at most 500 files and 200 MB together (": "：顶多 500 只文件，加起来勿超过 200 MB (",
+    ": at most 200 boards from one file (": "：一只文件顶多 200 块看板 (",
+    "Every document": "每份文档",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "导入搭导出个限制一样。顶多套 40 层，4 000 000 只值，一只数组顶多 100 000 只元素，一串字符顶多 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "统计呒没导入个项目搭警告，列出前头 20 条，每条顶多 200 只字符，后头显示“还有 N 条” ("
   }
 }

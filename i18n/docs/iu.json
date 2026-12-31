@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ᓯᕗᓪᓕᕐᒥ ᓇᓗᓇᐃᖅᑕᐅᔪᑦ ᐊᑐᓂ ᖃᓄᐃᑦᑑᓂᖏᑦ ᖃᐅᔨᓴᖅᑕᐅᕗᑦ. ᐃᓯᖅᓯᒪᙱᑦᑑᑉ ᑐᒃᓯᕋᐅᑎᖓ ᐊᖏᖅᑕᐅᙱᓚᖅ ᐊᒻᒪ ᐆᒃᑐᕐᓂᖓ ᐊᐅᓚᑦᑎᔨᐅᑉ ᐃᖅᑲᓇᐃᔭᕐᕕᖓ → ᐱᓐᓇᐃᓗᑕᑦ ᐃᓗᐊᓂ ᑎᑎᕋᖅᑕᐅᕗᖅ. ᐊᐅᓚᑦᑎᔨᐅᑉ ᐃᖅᑲᓇᐃᔭᕐᕕᖓ ᐃᓗᐊᓂ ᐃᓗᐊᓅᖅᓯᓂᖅ ᒪᑐᓯᒪᑉᐸᑦ ᓄᖅᑲᖅᐳᖅ (",
     "), and asks": "). ᑕᐃᒪᓕ ᐊᐱᕆᕗᖅ",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ᐅᓇ ᐊᑐᖅᑎ ᓴᓇᔪᓐᓇᕐᒪᖔᑦ ᐊᓪᓚᕝᕕᒻᒥᒃ. ᐊᓪᓚᕝᕕᐅᑉ ᐊᐅᓚᑦᑎᔨᖓ ᑭᓯᒥ ᒫᓐᓇ ᐊᓪᓚᕝᕕᒻᒥᒃ ᑭᖑᕐᕕᖅᓯᔪᓐᓇᖅᐳᖅ ᐃᓗᐊᓅᖅᓯᓗᓂ. ᓇᑭᙶᕐᓂᖏᑦ ᑎᑎᖅᑲᐃᓪᓗ ᖃᓄᐃᑦᑑᓂᖏᑦ ᐊᑕᐅᓯᕐᒥ ᓇᓗᓇᐃᖅᑕᐅᕗᑦ ᐅᕙᓂ",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). ᐊᐅᓚᑦᑎᔨᐅᑉ ᐃᖅᑲᓇᐃᔭᕐᕕᖓ ᐃᓗᐊᓂ ᓯᓚᑖᓄᑦ ᓄᒃᑎᕆᓂᖅ ᒪᑐᓯᒪᑉᐸᑦ ᕿᓚᒥᒃ ᓄᖅᑲᖅᐳᖅ. ᐊᑐᖅᑎ ᐃᓯᖅᓯᒪᔭᕆᐊᖃᖅᐳᖅ ᐊᓪᓚᕝᕕᓪᓗ ᑕᑯᔪᓐᓇᖅᑕᓂ ᑭᓯᒥ ᓯᓚᑖᓄᑦ ᓄᒃᑎᕈᓐᓇᖅᐹ. ᐃᓚᒋᔭᐅᔪᖅ ᐊᓪᓚᒍᑎᓂᒃ ᑐᓂᔭᐅᔪᒥᓂᒃ ᑭᓯᒥ ᑕᑯᔪᓐᓇᖅᑐᖅ ᐊᓪᓚᕝᕕᓕᒫᒥᒃ ᓯᓚᑖᓄᑦ ᓄᒃᑎᕆᔪᓐᓇᙱᓚᖅ ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). ᐊᐅᓚᑦᑎᔨᐅᑉ ᐃᖅᑲᓇᐃᔭᕐᕕᖓ ᐃᓗᐊᓂ ᓯᓚᑖᓄᑦ ᓄᒃᑎᕆᓂᖅ ᒪᑐᓯᒪᑉᐸᑦ ᕿᓚᒥᒃ ᓄᖅᑲᖅᐳᖅ. ᐊᑐᖅᑎ ᐃᓯᖅᓯᒪᔭᕆᐊᖃᖅᐳᖅ ᐊᓪᓚᕝᕕᓪᓗ ᑕᑯᔪᓐᓇᖅᑕᓂ ᑭᓯᒥ ᓯᓚᑖᓄᑦ ᓄᒃᑎᕈᓐᓇᖅᐹ. ᐃᓚᒋᔭᐅᔪᖅ ᐊᓪᓚᒍᑎᓂᒃ ᑐᓂᔭᐅᔪᒥᓂᒃ ᑭᓯᒥ ᑕᑯᔪᓐᓇᖅᑐᖅ ᐊᓪᓚᕝᕕᓕᒫᒥᒃ ᓯᓚᑖᓄᑦ ᓄᒃᑎᕆᔪᓐᓇᙱᓚᖅ (",
+    "The numbers every import has, this one included:": "ᐃᓗᐊᓅᖅᑕᐅᔪᓕᒫᑦ ᑭᓪᓕᖏᑦ ᐅᓇᓗ ᐃᓚᐅᓪᓗᓂ",
+    ": at most 500 files and 200 MB together (": ": ᑎᑎᖅᑲᐃᑦ 500 ᑎᑭᓪᓗᒋᑦ ᑲᑎᓪᓗᒋᓪᓗ 200 MB (",
+    ": at most 200 boards from one file (": ": ᑎᑎᖅᑲᒥᑦ ᐊᑕᐅᓯᕐᒥᑦ ᐊᓪᓚᕝᕖᑦ 200 ᑎᑭᓪᓗᒋᑦ (",
+    "Every document": "ᑎᑎᖅᑲ ᐊᑐᓂ",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ᐃᓗᐊᓅᖅᑕᐅᔭᕌᖓᑦ ᓯᓚᑖᓅᖅᑕᐅᔭᕌᖓᓪᓗ ᑭᓪᓕᖓ ᐊᔾᔨᒌᑉᐳᖅ. ᐃᑎᓂᖓ 40 ᖁᓕᕇᑦ, 4 000 000 ᐊᑭᖏᑦ, 100 000 ᐃᓗᓕᖏᑦ ᑐᑭᓕᕇᓂ ᐊᑕᐅᓯᓂ ᐊᒻᒪ 4 MB ᑎᑎᕋᐅᓯᕐᒥ ᐊᑕᐅᓯᕐᒥ (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ᓈᓴᖅᐸᐃᑦ ᐃᓗᐊᓅᖅᑕᐅᙱᑦᑐᑦ ᐊᒻᒪ ᐅᔾᔨᖅᓴᐅᑎᑦ. ᓯᕗᓪᓖᑦ 20 ᑕᑯᒃᓴᐅᕗᑦ, ᐊᑐᓂ 200 ᑎᑎᖅᑲᓄᑦ ᓇᐃᓪᓕᑎᑕᐅᓪᓗᑎᒃ, ᑕᐃᒪᓕ «ᐊᒻᒪ N ᐊᓯᖏᑦ» ("
   }
 }

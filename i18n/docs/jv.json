@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Wiwitané jinis saben argumèn dipriksa. Panjaluk saka wong sing durung mlebu ditolak lan upayané dicathet ing Panel Admin → Masalah. Prosès mandheg yèn impor dipatèni ing Panel Admin (",
     "), and asks": "). Banjur takon marang",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "apa panganggo iki kena nggawé papan. Mung admin papan sing bisa ngganti papan saiki nganggo impor. Sumber impor lan jinis berkasé diterangaké ing sakpanggonan, ing",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Yèn èkspor dipatèni ing Panel Admin, prosès langsung mandheg. Panganggo kudu wis mlebu lan mung bisa ngèkspor papan sing diidinaké kanggo dideleng. Anggota sing mung bisa ndeleng kertu sing dipasrahaké marang dhèwèké ora bisa ngèkspor sapapan kabèh ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Yèn èkspor dipatèni ing Panel Admin, prosès langsung mandheg. Panganggo kudu wis mlebu lan mung bisa ngèkspor papan sing diidinaké kanggo dideleng. Anggota sing mung bisa ndeleng kertu sing dipasrahaké marang dhèwèké ora bisa ngèkspor sapapan kabèh (",
+    "The numbers every import has, this one included:": "Wates saben impor, klebu sing iki",
+    ": at most 500 files and 200 MB together (": ": paling akèh 500 berkas lan gunggungé 200 MB (",
+    ": at most 200 boards from one file (": ": paling akèh 200 papan saka sakberkas (",
+    "Every document": "Saben dokumèn",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "dipriksa nganggo wates sing padha nalika diimpor lan dièkspor. Paling jero 40 tingkat, 4 000 000 nilai, 100 000 unsur saben larik lan 4 MB saben reroncèn aksara (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ngétung barang sing ora diimpor lan pepéling, banjur nuduhaké 20 sing kapisan, saben entri dicekak nganti 200 aksara, banjur “lan N manèh” ("
   }
 }

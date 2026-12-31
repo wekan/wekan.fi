@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ระบบจะตรวจสอบชนิดของอาร์กิวเมนต์แต่ละตัวก่อน ปฏิเสธคำขอจากผู้ที่ยังไม่ได้เข้าสู่ระบบและบันทึกความพยายามนั้นไว้ใน แผงผู้ดูแลระบบ → ปัญหา หากปิดการนำเข้าไว้ใน แผงผู้ดูแลระบบ ระบบจะหยุดทำงาน (",
     "), and asks": ") จากนั้นจะสอบถาม",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ว่าผู้ใช้รายนี้มีสิทธิ์สร้างบอร์ดหรือไม่ เฉพาะผู้ดูแลบอร์ดเท่านั้นที่นำเข้าข้อมูลเพื่อแทนที่บอร์ดปัจจุบันได้ แหล่งนำเข้าและชนิดไฟล์ของแต่ละแหล่งมีอธิบายรวมไว้ใน",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). หากปิดการส่งออกไว้ใน แผงผู้ดูแลระบบ ระบบจะหยุดดำเนินการทันที ผู้ใช้ต้องเข้าสู่ระบบและส่งออกได้เฉพาะบอร์ดที่ตนมีสิทธิ์ดู สมาชิกที่เห็นเฉพาะการ์ดที่มอบหมายให้ตนจะส่งออกทั้งบอร์ดไม่ได้ ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). หากปิดการส่งออกไว้ใน แผงผู้ดูแลระบบ ระบบจะหยุดดำเนินการทันที ผู้ใช้ต้องเข้าสู่ระบบและส่งออกได้เฉพาะบอร์ดที่ตนมีสิทธิ์ดู สมาชิกที่เห็นเฉพาะการ์ดที่มอบหมายให้ตนจะส่งออกทั้งบอร์ดไม่ได้ (",
+    "The numbers every import has, this one included:": "ขีดจำกัดสำหรับการนำเข้าทุกครั้งรวมถึงครั้งนี้",
+    ": at most 500 files and 200 MB together (": ": ไม่เกิน 500 ไฟล์ รวมไม่เกิน 200 MB (",
+    ": at most 200 boards from one file (": ": ไม่เกิน 200 บอร์ดจากไฟล์เดียว (",
+    "Every document": "เอกสารทุกฉบับ",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ใช้ขีดจำกัดเดียวกันทั้งการนำเข้าและส่งออก ซ้อนกันได้ลึกไม่เกิน 40 ระดับ มีค่าได้ไม่เกิน 4 000 000 ค่า แต่ละอาร์เรย์มีได้ไม่เกิน 100 000 รายการ และแต่ละสตริงมีขนาดไม่เกิน 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "นับรายการที่ไม่ได้นำเข้าและคำเตือน แสดง 20 รายการแรกโดยตัดให้เหลือไม่เกินรายการละ 200 อักขระ แล้วตามด้วย “และอีก N รายการ” ("
   }
 }

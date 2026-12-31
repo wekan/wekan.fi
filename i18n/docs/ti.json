@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "። መጀመርታ ዓይነት ነፍሲ ወከፍ ኣርጉመንት ይምርምር። ናይ ዘይኣተወ ሰብ ሕቶ ይነጽግ፣ ነቲ ፈተነ ድማ ኣብ ናይ ኣመሓዳሪ ሰሌዳ → ጸገማት ይምዝግቦ። ኣብ ናይ ኣመሓዳሪ ሰሌዳ ምእታው ዳታ ተዓጽዩ እንተሎ ደው ይብል (",
     "), and asks": ")። ድሕሪኡ ብመንገዲ",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "እዚ ተጠቃሚ ሰሌዳ ክፈጥር ፍቓድ እንተለዎ ይሓትት። ነቲ ህሉው ሰሌዳ ብምእታው ዳታ ክትክኦ ዝኽእል ኣመሓዳሪ ሰሌዳ ጥራይ እዩ። ምንጭታት ዳታን ዓይነት ፋይላቶምን ኣብ ሓደ ቦታ ተገሊጾም ኣለዉ፣ ኣብ",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")። ኣብ ናይ ኣመሓዳሪ ሰሌዳ ምውጻእ ዳታ ተዓጽዩ እንተሎ ብኡንብኡ ደው ይብል። ተጠቃሚ ናብ ስርዓት ኣትዩ ክኸውን ኣለዎ፣ ክርእዮ ዝተፈቕደሉ ሰሌዳ ጥራይ ድማ ከውጽእ ይኽእል። ዝተመደቡሉ ካርድታት ጥራይ ዝርኢ ኣባል ነቲ ምሉእ ሰሌዳ ከውጽእ ኣይክእልን ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")። ኣብ ናይ ኣመሓዳሪ ሰሌዳ ምውጻእ ዳታ ተዓጽዩ እንተሎ ብኡንብኡ ደው ይብል። ተጠቃሚ ናብ ስርዓት ኣትዩ ክኸውን ኣለዎ፣ ክርእዮ ዝተፈቕደሉ ሰሌዳ ጥራይ ድማ ከውጽእ ይኽእል። ዝተመደቡሉ ካርድታት ጥራይ ዝርኢ ኣባል ነቲ ምሉእ ሰሌዳ ከውጽእ ኣይክእልን (",
+    "The numbers every import has, this one included:": "ነዚ ሓዊስካ ንኹሉ ምእታው ዳታ ዝምልከቱ ደረታት",
+    ": at most 500 files and 200 MB together (": ": እንተበዝሐ 500 ፋይላትን ብድምር 200 MB (",
+    ": at most 200 boards from one file (": ": ካብ ሓደ ፋይል እንተበዝሐ 200 ሰሌዳታት (",
+    "Every document": "ነፍሲ ወከፍ ሰነድ",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ኣብ ምእታውን ምውጻእን ብሓደ ዓይነት ደረት ይምርመር። እንተበዝሐ 40 ደረጃ ዕምቆት፣ 4 000 000 ክብርታት፣ 100 000 ባእታታት ኣብ ሓደ ስርዓተ ሪጋን 4 MB ኣብ ሓደ ሰንሰለት ፊደላትን (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ዘይኣተዉ ባእታታትን መጠንቀቕታታትን ይቖጽር። ነቶም ቀዳሞት 20 ነፍሲ ወከፎም ናብ 200 ፊደላት ኣሕጺሩ የርኢ፣ ድሕሪኡ «ካልኦት N ድማ» ("
   }
 }

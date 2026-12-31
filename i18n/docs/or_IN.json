@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। ପ୍ରଥମେ ପ୍ରତ୍ୟେକ ଆର୍ଗୁମେଣ୍ଟର ପ୍ରକାର ଯାଞ୍ଚ କରେ। ଲଗ୍ ଇନ୍ କରିନଥିବା ବ୍ୟକ୍ତିଙ୍କ ଅନୁରୋଧ ପ୍ରତ୍ୟାଖ୍ୟାନ କରି ସେହି ପ୍ରୟାସକୁ ଆଡମିନ୍ ପ୍ୟାନେଲ୍ → ସମସ୍ୟାଗୁଡ଼ିକ ରେ ଲିପିବଦ୍ଧ କରେ। ଆଡମିନ୍ ପ୍ୟାନେଲ୍ ରେ ଆମଦାନି ବନ୍ଦ ଥିଲେ ଅଟକିଯାଏ (",
     "), and asks": ")। ତା’ପରେ",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ମାଧ୍ୟମରେ ଏହି ବ୍ୟବହାରକାରୀଙ୍କୁ ବୋର୍ଡ ତିଆରି କରିବାର ଅନୁମତି ଅଛି କି ନାହିଁ ଯାଞ୍ଚ କରେ। କେବଳ ବୋର୍ଡ ପ୍ରଶାସକ ଆମଦାନି କରି ବର୍ତ୍ତମାନର ବୋର୍ଡ ବଦଳାଇପାରିବେ। ଆମଦାନି ଉତ୍ସ ଓ ଫାଇଲ ପ୍ରକାରର ବିବରଣୀ ଗୋଟିଏ ସ୍ଥାନରେ ଅଛି —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")। ଆଡମିନ୍ ପ୍ୟାନେଲ୍ ରେ ରପ୍ତାନି ବନ୍ଦ ଥିଲେ ପ୍ରକ୍ରିୟା ତୁରନ୍ତ ଅଟକିଯାଏ। ବ୍ୟବହାରକାରୀ ଲଗ୍ ଇନ୍ କରିଥିବା ଆବଶ୍ୟକ ଏବଂ ତାଙ୍କୁ ଦେଖିବାର ଅନୁମତି ଥିବା ବୋର୍ଡ ହିଁ ସେ ରପ୍ତାନି କରିପାରିବେ। କେବଳ ନିଜକୁ ଦିଆଯାଇଥିବା କାର୍ଡ ଦେଖିପାରୁଥିବା ସଦସ୍ୟ ସମ୍ପୂର୍ଣ୍ଣ ବୋର୍ଡ ରପ୍ତାନି କରିପାରିବେ ନାହିଁ ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")। ଆଡମିନ୍ ପ୍ୟାନେଲ୍ ରେ ରପ୍ତାନି ବନ୍ଦ ଥିଲେ ପ୍ରକ୍ରିୟା ତୁରନ୍ତ ଅଟକିଯାଏ। ବ୍ୟବହାରକାରୀ ଲଗ୍ ଇନ୍ କରିଥିବା ଆବଶ୍ୟକ ଏବଂ ତାଙ୍କୁ ଦେଖିବାର ଅନୁମତି ଥିବା ବୋର୍ଡ ହିଁ ସେ ରପ୍ତାନି କରିପାରିବେ। କେବଳ ନିଜକୁ ଦିଆଯାଇଥିବା କାର୍ଡ ଦେଖିପାରୁଥିବା ସଦସ୍ୟ ସମ୍ପୂର୍ଣ୍ଣ ବୋର୍ଡ ରପ୍ତାନି କରିପାରିବେ ନାହିଁ (",
+    "The numbers every import has, this one included:": "ଏହା ସମେତ ସବୁ ଆମଦାନିର ସୀମା",
+    ": at most 500 files and 200 MB together (": ": ସର୍ବାଧିକ 500 ଫାଇଲ ଓ ମୋଟ 200 MB (",
+    ": at most 200 boards from one file (": ": ଗୋଟିଏ ଫାଇଲରୁ ସର୍ବାଧିକ 200 ବୋର୍ଡ (",
+    "Every document": "ପ୍ରତ୍ୟେକ ଦଲିଲ",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ଆମଦାନି ଓ ରପ୍ତାନି ବେଳେ ଏକା ସୀମା ଅନୁସାରେ ଯାଞ୍ଚ ହୁଏ। ସର୍ବାଧିକ ଗଭୀରତା 40 ସ୍ତର, 4 000 000 ମୂଲ୍ୟ, ଗୋଟିଏ ଆରେରେ 100 000 ଉପାଦାନ ଓ ଗୋଟିଏ ଷ୍ଟ୍ରିଙ୍ଗରେ 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ଆମଦାନି ହୋଇନଥିବା ଜିନିଷ ଓ ଚେତାବନୀ ଗଣେ। ପ୍ରଥମ 20ଟିର ପ୍ରତିଟିକୁ 200 ଅକ୍ଷର ପର୍ଯ୍ୟନ୍ତ ଛୋଟ କରି ଦେଖାଏ, ତା’ପରେ “ଆଉ Nଟି” ("
   }
 }

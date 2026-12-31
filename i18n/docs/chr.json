@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ᎢᎬᏱ ᎠᎪᎵᏰᎠ ᏂᎦᏛ ᎦᎪᏪᎵ ᎢᏳᏍᏗ. ᎾᏍᎩ Ꮭ ᎠᎵᏍᏕᎸᏗ ᏱᎩ ᎩᎶ ᏄᏴᏫᏛᎾ ᎠᏔᏲᎲᎢ ᎠᎴ ᎠᏓᏘᏂᏙᎯ ᎤᏤᎵ → ᏗᎦᏓᎭ ᎭᏫᏂ ᎠᏅᏍᎪᎸ ᎠᎪᎵᏰᏗ. ᎠᏓᏘᏂᏙᎯ ᎤᏤᎵ ᎭᏫᏂ ᎠᏴᏍᏗ ᎢᏳᏃ ᎠᏍᏚᎲᎢ ᎠᎴᏫᏍᏙᏗ (",
     "), and asks": "). ᎿᏉ ᎠᏛᏛᎲᏍᎦ",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ᎢᏳᏃ ᎯᎠ ᎬᏙᏗᎯ ᎤᏝᏅᏒ ᎠᏢᏗ ᏱᎩ. ᎤᏝᏅᏒ ᎠᏓᏘᏂᏙᎯ ᎤᏩᏒ ᎤᏜᏅᏒ ᎠᏴᏍᏗ ᎬᏙᏗ ᎤᏁᏟᏴᏗ. ᎠᏴᏍᏗ ᎠᎴ ᏗᎪᏪᎵ ᎢᏳᏍᏗ ᏌᏊ ᎢᎦᎢ ᎠᏃᎮᏍᎩ ᎠᏂ",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). ᎠᏓᏘᏂᏙᎯ ᎤᏤᎵ ᎭᏫᏂ ᎢᏳᏃ ᎠᏄᎪᏫᏍᎬ ᎠᏍᏚᎲᎢ ᎩᎳ ᎠᎴᏫᏍᏙᏗ. ᎬᏙᏗᎯ ᎠᏴᏍᏗ ᎠᎴ ᎤᏩᏒ ᎤᏝᏅᏒ ᎤᎪᏩᏛᏗ ᎤᎵᏍᎨᏗ ᎠᏄᎪᏫᏍᏗ. ᎩᎶ ᎤᏩᏒ ᎤᏲᏨ ᏗᎧᏃᎩᏛ ᎠᎪᏩᏘᏍᎩ Ꮭ ᏂᎦᏛ ᎤᏝᏅᏒ ᏱᎬᏩᏄᎪᏫᏍᏗ ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). ᎠᏓᏘᏂᏙᎯ ᎤᏤᎵ ᎭᏫᏂ ᎢᏳᏃ ᎠᏄᎪᏫᏍᎬ ᎠᏍᏚᎲᎢ ᎩᎳ ᎠᎴᏫᏍᏙᏗ. ᎬᏙᏗᎯ ᎠᏴᏍᏗ ᎠᎴ ᎤᏩᏒ ᎤᏝᏅᏒ ᎤᎪᏩᏛᏗ ᎤᎵᏍᎨᏗ ᎠᏄᎪᏫᏍᏗ. ᎩᎶ ᎤᏩᏒ ᎤᏲᏨ ᏗᎧᏃᎩᏛ ᎠᎪᏩᏘᏍᎩ Ꮭ ᏂᎦᏛ ᎤᏝᏅᏒ ᏱᎬᏩᏄᎪᏫᏍᏗ (",
+    "The numbers every import has, this one included:": "ᏂᎦᏛ ᎠᏴᏍᏗ ᎢᎦᎢ ᎯᎠ ᎠᎴ",
+    ": at most 500 files and 200 MB together (": ": 500 ᏗᎪᏪᎵ ᎠᎴ ᏂᎦᏛ 200 MB ᎢᎦᎢ (",
+    ": at most 200 boards from one file (": ": ᏌᏊ ᎪᏪᎵ ᎾᏍᎩᎾ 200 ᏗᏝᏅᏒ ᎢᎦᎢ (",
+    "Every document": "ᏂᎦᏛ ᎪᏪᎵ",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ᎠᏴᏍᏗ ᎠᎴ ᎠᏄᎪᏫᏍᏗ ᏧᏠᏱ ᎢᎦᎢ ᎠᎪᎵᏰᏗ. 40 ᎦᏙᎯ ᎠᏍᎦᏯ, 4 000 000 ᎤᎵᏍᎨᏗ, 100 000 ᏗᎪᏪᎵ ᏌᏊ ᏗᏓᏑᏯᎩ ᎠᎴ 4 MB ᏌᏊ ᎪᏪᎵ ᏚᏓᏛᏗ (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ᎠᎪᏩᏘᏍᎦ ᏄᏴᏍᏛᎾ ᎠᎴ ᏗᏕᏲᎲᏍᎩ. ᎢᎬᏱ 20 ᏚᏙᏪᎳ ᏌᏊ ᎢᎦᎢ 200 ᏗᎪᏪᎵ ᏚᏂᎪᏗ, ᎿᏉ “ᎠᎴ N ᎤᏟ” ("
   }
 }

@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Nayraqatxa sapa argumenton kastap uñakipi. Jan mantki uka jaqin mayitap janiw katuqkiti, uka yantʼäwipxa Apnaqirin pankapa → Jan waltʼäwinaka ukan qillqanti. Apnaqirin pankapa ukan apantañax jistʼantatächi ukhaxa saytʼiwa (",
     "), and asks": "). Ukatxa",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ukaruw jisktʼi aka apnaqirix mä tablero lurañatak iyawsatäti janicha. Tablero apnaqir jilïrix sapakiw apantasina jichha tablero lantintaspaxa. Kawkitsa apantasi ukat kuna kasta archivonakäsa ukax mä chiqankiw qhanañchata, akana",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Apnaqirin pankapa ukan apsuñax jistʼantatächi ukhaxa jankʼakiw saytʼi. Apnaqirix mantatäñapawa, uñjañatak iyawsatäki uka tablero sapakiw apsuspa. Khititix jupar churata tarjetanakaki uñjki ukax janiw taqpach tablero apskaspati ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Apnaqirin pankapa ukan apsuñax jistʼantatächi ukhaxa jankʼakiw saytʼi. Apnaqirix mantatäñapawa, uñjañatak iyawsatäki uka tablero sapakiw apsuspa. Khititix jupar churata tarjetanakaki uñjki ukax janiw taqpach tablero apskaspati (",
+    "The numbers every import has, this one included:": "Taqi apantañanakan tukuwinakapaxa, aka apantañansa",
+    ": at most 500 files and 200 MB together (": ": janiw 500 archivotsa ni taqpacha 200 MB ukatsa jiläñapäkiti (",
+    ": at most 200 boards from one file (": ": mä archivota 200 tablerokama (",
+    "Every document": "Sapa qillqataxa",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "apantasa apsusasa pachpa tukuwimpi uñakipatawa. Ukatsti 40 patakama manqharu, 4 000 000 chaninaka, sapa listan 100 000 yänaka ukat sapa qillqa siqin 4 MB ukakama (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "jan apantatäki ukanaksa iwxanaksa jakhu. Nayrïr 20 uñachtʼayi, sapa mayni 200 chimpukama khuchhuqata, ukatsti «ukat N jukʼampi» ("
   }
 }

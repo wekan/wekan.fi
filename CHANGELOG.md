@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate batch import limits, document size limits and loss report
+  details in 133 more locales. Check numbers and units in every non-English
+  catalog. Thanks to xet7.
+
 - Explain export permissions and the restriction on exporting entire boards
   for members who can only see assigned cards in 133 more locales. Thanks to xet7.
 

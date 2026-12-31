@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Түрүүн аргумент бүхэнэй түхэл шалгана. Системэдэ ороогүй хүнэй гуйлтые буруушаажа, тэрэ һэдэлгые Хүтэлбэрилэгшын самбар → Асуудалнууд соо бэшэжэ абана. Хүтэлбэрилэгшын самбар соо импорт хаагдаһан байбал, зогсоно (",
     "), and asks": "). Удаань",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "гэһэн программһаа энэ хэрэглэгшэ самбар байгуулха эрхэтэй гү гэжэ һурана. Гансал самбарай захирагша импорт хэжэ мүнөөнэй самбар һэлгэжэ шадана. Импортын эхинүүд болон тэдэнэй файлай түхэлнүүд нэгэ доро тайлбарилагданхай —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Хүтэлбэрилэгшын самбар соо экспорт хаагдаһан байбал, ажал дары зогсоно. Хэрэглэгшэ системэдэ ороһон байха ёһотой, гансал хараха эрхэтэй самбараа гаргажа шадана. Өөртэнь даалгагдаһан карточкануудые лэ харадаг гэшүүн самбараа бүхыдэнь гаргажа шадахагүй ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Хүтэлбэрилэгшын самбар соо экспорт хаагдаһан байбал, ажал дары зогсоно. Хэрэглэгшэ системэдэ ороһон байха ёһотой, гансал хараха эрхэтэй самбараа гаргажа шадана. Өөртэнь даалгагдаһан карточкануудые лэ харадаг гэшүүн самбараа бүхыдэнь гаргажа шадахагүй (",
+    "The numbers every import has, this one included:": "Энэшье оруулалтада хабаатай ниитэ хизаарлалтанууд",
+    ": at most 500 files and 200 MB together (": ": эгээн олондоо 500 файл, хамта 200 МБ (",
+    ": at most 200 boards from one file (": ": нэгэ файлһаа 200 хүрэтэр самбар (",
+    "Every document": "Документ бүхэн",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "оруулха, гаргаха үедэ адли хизаараар шалгагдана. Гүнзэгынь 40 шата, 4 000 000 удха, нэгэ массивта 100 000 элемент, нэгэ мүртэ 4 МБ хүрэтэр (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "оруулагдаагүй зүйлнүүдые болон һануулгануудые тоолоно. Түрүүшын 20 зүйл тус бүриие 200 тэмдэг хүрэтэр богони болгоод харуулна, удаань «үшөө N» гэжэ бэшэнэ ("
   }
 }

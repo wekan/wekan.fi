@@ -50,7 +50,13 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "。まず、ひきすうごとにかたをしらべます。ろぐいんしていないひとのようきゅうはことわり、そのこころみを「かんりぱねる → もんだい」にきろくします。「かんりぱねる」でいんぽーとをとめているばあいは、しょりをやめます (",
     "), and asks": ")。つぎに、",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "に、このひとがぼーどをつくれるかどうかをといあわせます。いんぽーとでいまのぼーどをおきかえられるのは、ぼーどのかんりしゃだけです。いんぽーともととふぁいるのしゅるいは、つぎのふぁいるにまとめてあります。",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")。「かんりぱねる」でえくすぽーとをとめているばあいは、すぐにしょりをやめます。ろぐいんして、みることをゆるされたぼーどだけをえくすぽーとできます。じぶんにわりあてられたかーどしかみられないめんばーは、ぼーどぜんたいをえくすぽーとできません ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")。「かんりぱねる」でえくすぽーとをとめているばあいは、すぐにしょりをやめます。ろぐいんして、みることをゆるされたぼーどだけをえくすぽーとできます。じぶんにわりあてられたかーどしかみられないめんばーは、ぼーどぜんたいをえくすぽーとできません (",
+    "The numbers every import has, this one included:": "こんかいをふくむすべてのいんぽーとのじょうげん",
+    ": at most 500 files and 200 MB together (": "：ふぁいるは 500 こまで、ごうけい 200 MB まで (",
+    ": at most 200 boards from one file (": "：ひとつのふぁいるからぼーどを 200 こまで (",
+    "Every document": "それぞれのぶんしょ",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "にはいんぽーととえくすぽーとでおなじせいげんがあります。ふかさは 40 かいそう、あたいは 4 000 000 こ、はいれつごとに 100 000 こ、もじれつごとに 4 MB までです (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "はいんぽーとできなかったこうもくとけいこくをかぞえ、さいしょの 20 けんをそれぞれ 200 もじまでみせ、そのあとに「ほか N けん」とひょうじします ("
   },
   "/docs/Features/Features/": {
     "and": "および"

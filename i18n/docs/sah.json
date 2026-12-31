@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Бастаан хас биирдии аргумент көрүҥүн бэрэбиэркэлиир. Системаҕа киирбэтэх киһи көрдөбүлүн ылбат уонна ол холонууну Салайааччы панела → Кыһалҕалар салааҕа суруйар. Салайааччы панела салааҕа импорты араарбыт буоллахтарына тохтуур (",
     "), and asks": "). Онтон",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "нөҥүө бу туһанааччы дуоска оҥорор бырааптааҕын бэрэбиэркэлиир. Дуоска салайааччыта эрэ импорынан билиҥҥи дуосканы уларытар кыахтаах. Импорт источниктарын уонна билэлэрин көрүҥнэрин биир сиргэ быһаарбыттар —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Салайааччы панела салааҕа экспорты араарбыт буоллахтарына үлэ тута тохтуур. Туһанааччы системаҕа киирбит буолуохтаах, көрөр бырааптаах дуоскатын эрэ таһаарар кыахтаах. Бэйэтигэр сүктэриллибит карточкалары эрэ көрөр чилиэн бүтүн дуосканы таһаарар кыаҕа суох ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Салайааччы панела салааҕа экспорты араарбыт буоллахтарына үлэ тута тохтуур. Туһанааччы системаҕа киирбит буолуохтаах, көрөр бырааптаах дуоскатын эрэ таһаарар кыахтаах. Бэйэтигэр сүктэриллибит карточкалары эрэ көрөр чилиэн бүтүн дуосканы таһаарар кыаҕа суох (",
+    "The numbers every import has, this one included:": "Бу киллэриини кытта бары киллэриилэр хааччахтара",
+    ": at most 500 files and 200 MB together (": ": саамай элбэх 500 билэ, барыта 200 МБ (",
+    ": at most 200 boards from one file (": ": биир билэттэн 200 дуоскаҕа диэри (",
+    "Every document": "Хас биирдии докумуон",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "киллэриигэ уонна таһаарыыга биир хааччаҕынан бэрэбиэркэлэнэр. Дириҥэ 40 таһым, 4 000 000 суолта, биир массивка 100 000 элемент уонна биир устуруокаҕа 4 МБ кытта (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "киллэриллибэтэх бааллары уонна сэрэтүүлэри ааҕар. Бастакы 20 суругу хас биирдиилэрин 200 бэлиэҕэ диэри кылгатан көрдөрөр, онтон «уонна өссө N» ("
   }
 }

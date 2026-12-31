@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "。先檢查每個參數嘅類型。呼叫者未登入就拒絕請求，並喺「管理面板 → 問題」記低呢次嘗試。如果「管理面板」停用咗匯入，就會停低 (",
     "), and asks": ")。跟住透過",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "睇吓呢個用戶有冇權建立看板。只有看板管理員先可以靠匯入取代目前嘅看板。匯入來源同檔案類型統一寫喺",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")。如果喺「管理面板」停用咗匯出，操作就會即刻停低。用戶要先登入，而且只可以匯出自己有權睇嘅看板。淨係睇到派畀自己嘅卡片嘅成員唔可以匯出成個看板 ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")。如果喺「管理面板」停用咗匯出，操作就會即刻停低。用戶要先登入，而且只可以匯出自己有權睇嘅看板。淨係睇到派畀自己嘅卡片嘅成員唔可以匯出成個看板 (",
+    "The numbers every import has, this one included:": "每次匯入都適用嘅限制，今次都一樣",
+    ": at most 500 files and 200 MB together (": "：最多 500 個檔案，夾埋唔超過 200 MB (",
+    ": at most 200 boards from one file (": "：每個檔案最多 200 個看板 (",
+    "Every document": "每份文件",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "匯入同匯出嗰陣都受同樣限制。最多套 40 層、4 000 000 個值，每個陣列最多 100 000 個元素，每個字串最大 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "會數有幾多項目冇匯入同有幾多個警告，列出頭 20 項，每項最多顯示 200 個字元，之後顯示「仲有 N 項」 ("
   }
 }

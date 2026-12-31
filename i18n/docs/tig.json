@@ -32,6 +32,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "። አወል ናይ ኩል ሕጃ ጀንስ ለፈሕስ። ጠለብ ለእንሳን ለኢአተ ለአቢ ወእተ ተጅርበት ዲብ ምዱድ ለሓክም → መሻክል ለሰጀል። ዲብ ምዱድ ለሓክም አታይ ማዕሉማት ምስሉብ እንዴ ገብአ ለቀውም (",
     "), and asks": ")። ምን ድሕሪሁ ለሰአል",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "እሊ ምስተዕምል ሰሌዳ ለዐመል እዝን ቦ ዲብ ለህለ። ሓክም ሰሌዳ ወሓዱ ሰሌዳ ለህለት ብአታይ ማዕሉማት ለቀይር ለቀድር። መሳድር አታይ ወጀንስ ፋይላታ ዲብ ሓቴ መካን ምፍሱር ቱ፣ ዲብ",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")። ዲብ ምዱድ ለሓክም ፍግረት ማዕሉማት ምስሉብ እንዴ ገብአ እት ሰዓታ ለቀውም። ምስተዕምል ለአተ ለገብእ ብእቱ ወሰሌዳ ለርኤ እዝን ለቦ ወሓታ ለአፍግር ለቀድር። ዐዶ ካርድ ለተወሀባዩ ወሓታ ለርኤ ሰሌዳ ኩላ ለአፍግር ኢቀድር ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")። ዲብ ምዱድ ለሓክም ፍግረት ማዕሉማት ምስሉብ እንዴ ገብአ እት ሰዓታ ለቀውም። ምስተዕምል ለአተ ለገብእ ብእቱ ወሰሌዳ ለርኤ እዝን ለቦ ወሓታ ለአፍግር ለቀድር። ዐዶ ካርድ ለተወሀባዩ ወሓታ ለርኤ ሰሌዳ ኩላ ለአፍግር ኢቀድር (",
+    "The numbers every import has, this one included:": "ሓድ ኩሉ አታይ ማዕሉማት እሊ ምስሉ",
+    ": at most 500 files and 200 MB together (": ": ዝያደት 500 ፋይል ወኩሉ 200 MB (",
+    ": at most 200 boards from one file (": ": ምን ሓቴ ፋይል እስክ 200 ሰሌዳ (",
+    "Every document": "ኩል ወረቀት",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ዲብ አታይ ወፍግረት ብሓቴ ሓድ ለትፈሓስ። እስክ 40 ደረጀት ዕምቅ፣ 4 000 000 ቂመት፣ 100 000 ሸይእ ዲብ ሓቴ ስርዕ ወ 4 MB ዲብ ሓቴ ሰንሰለት ሓርፍ (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ለኢአተ ወተንቢሃት ለሓስብ። ቀዳም 20 ኩሉ እስክ 200 ሓርፍ ለቀጽር ወለአርኤ፣ ምን ድሕሪሁ «ወ N ካልእ» ("
   }
 }

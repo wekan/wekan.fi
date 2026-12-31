@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ئاۋۋال ھەر بىر پارامېتىرنىڭ تۈرىنى تەكشۈرىدۇ. تىزىمغا كىرمىگەن كىشىنىڭ تەلىپىنى رەت قىلىپ، ئۇرۇنۇشنى باشقۇرۇش تاختىسى → مەسىلىلەر غا خاتىرىلەيدۇ. باشقۇرۇش تاختىسى دا ئەكىرىش چەكلەنگەن بولسا توختايدۇ (",
     "), and asks": "). ئاندىن",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ئارقىلىق بۇ ئىشلەتكۈچىنىڭ تاختا قۇرۇش ھوقۇقى بار يوقلۇقىنى تەكشۈرىدۇ. پەقەت تاختا باشقۇرغۇچىسىلا ئەكىرىش ئارقىلىق ھازىرقى تاختىنى ئالماشتۇرالايدۇ. ئەكىرىش مەنبەلىرى ۋە ھۆججەت تۈرلىرى بىر جايدا چۈشەندۈرۈلگەن، يەنى",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). باشقۇرۇش تاختىسى دا چىقىرىش چەكلەنگەن بولسا مەشغۇلات دەرھال توختايدۇ. ئىشلەتكۈچى تىزىمغا كىرگەن بولۇشى كېرەك، پەقەت كۆرۈش ھوقۇقى بار تاختىنىلا چىقىرالايدۇ. ئۆزىگە تەقسىملەنگەن كارتىلارنىلا كۆرەلەيدىغان ئەزا پۈتۈن تاختىنى چىقىرالمايدۇ ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). باشقۇرۇش تاختىسى دا چىقىرىش چەكلەنگەن بولسا مەشغۇلات دەرھال توختايدۇ. ئىشلەتكۈچى تىزىمغا كىرگەن بولۇشى كېرەك، پەقەت كۆرۈش ھوقۇقى بار تاختىنىلا چىقىرالايدۇ. ئۆزىگە تەقسىملەنگەن كارتىلارنىلا كۆرەلەيدىغان ئەزا پۈتۈن تاختىنى چىقىرالمايدۇ (",
+    "The numbers every import has, this one included:": "بۇنى ئۆز ئىچىگە ئالغان بارلىق ئەكىرىش چەكلىمىسى",
+    ": at most 500 files and 200 MB together (": ": ئەڭ كۆپ 500 ھۆججەت، جەمئىي 200 MB (",
+    ": at most 200 boards from one file (": ": بىر ھۆججەتتىن ئەڭ كۆپ 200 تاختا (",
+    "Every document": "ھەر بىر پۈتۈك",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ئەكىرىش ۋە چىقىرىشتا ئوخشاش چەك بويىچە تەكشۈرۈلىدۇ. ئەڭ كۆپ چوڭقۇرلۇق 40 قاتلام، 4 000 000 قىممەت، بىر سانلار گۇرۇپپىسىدا 100 000 ئېلېمېنت ۋە بىر ھەرپ تىزمىسىدا 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ئەكىرىلمىگەن تۈرلەر بىلەن ئاگاھلاندۇرۇشلارنى سانايدۇ. دەسلەپكى 20 تۈرنى ھەر بىرىنى 200 ھەرپكە قىسقارتىپ كۆرسىتىدۇ، ئاندىن «يەنە N تۈر» دەپ كۆرسىتىدۇ ("
   }
 }

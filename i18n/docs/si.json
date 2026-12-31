@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". මුලින්ම එක් එක් විස්තාරකයේ වර්ගය පරීක්ෂා කරයි. පිවිසී නැති අයගේ ඉල්ලීම් ප්‍රතික්ෂේප කර එම උත්සාහය පරිපාලක පුවරුව → ගැටලු යටතේ සටහන් කරයි. පරිපාලක පුවරුව තුළ ආයාතය අක්‍රිය කර ඇත්නම් නවතී (",
     "), and asks": "). ඉන්පසු",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "මගින් මෙම පරිශීලකයාට පුවරුවක් සෑදීමට අවසර තිබේදැයි විමසයි. ආයාතයෙන් වත්මන් පුවරුව ප්‍රතිස්ථාපනය කළ හැක්කේ පුවරු පරිපාලකට පමණි. ආයාත මූලාශ්‍ර හා ගොනු වර්ග එකම තැනක විස්තර කර ඇත —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). පරිපාලක පුවරුව තුළ අපනයනය අක්‍රිය කර ඇත්නම් ක්‍රියාවලිය වහාම නවතී. පරිශීලකයා පිවිස සිටිය යුතු අතර අපනයනය කළ හැක්කේ බැලීමට අවසර ඇති පුවරුවක් පමණි. තමන්ට පැවරූ කාඩ්පත් පමණක් දැකිය හැකි සාමාජිකයකුට මුළු පුවරුවම අපනයනය කළ නොහැක ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). පරිපාලක පුවරුව තුළ අපනයනය අක්‍රිය කර ඇත්නම් ක්‍රියාවලිය වහාම නවතී. පරිශීලකයා පිවිස සිටිය යුතු අතර අපනයනය කළ හැක්කේ බැලීමට අවසර ඇති පුවරුවක් පමණි. තමන්ට පැවරූ කාඩ්පත් පමණක් දැකිය හැකි සාමාජිකයකුට මුළු පුවරුවම අපනයනය කළ නොහැක (",
+    "The numbers every import has, this one included:": "මෙය ඇතුළු සියලු ආයාතවල සීමා",
+    ": at most 500 files and 200 MB together (": ": උපරිම ගොනු 500ක් හා එකතුව 200 MB (",
+    ": at most 200 boards from one file (": ": එක් ගොනුවකින් උපරිම පුවරු 200ක් (",
+    "Every document": "සෑම ලේඛනයක්ම",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ආයාතයේදී හා අපනයනයේදී එකම සීමා අනුව පරීක්ෂා කෙරේ. උපරිම ගැඹුර මට්ටම් 40ක්, අගයන් 4 000 000ක්, එක් අරාවක අංග 100 000ක් සහ එක් තන්තුවක 4 MB කි (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ආයාත නොවූ අයිතම හා අනතුරු ඇඟවීම් ගණන් කරයි. මුල් 20 එකකට අක්ෂර 200 බැගින් සීමා කර පෙන්වා ඉන්පසු “සහ තවත් N” පෙන්වයි ("
   }
 }

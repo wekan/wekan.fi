@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". પહેલાં દરેક આર્ગ્યુમેન્ટનો પ્રકાર તપાસે છે. લૉગ ઇન ન કરનારની વિનંતી નકારે છે અને તે પ્રયાસ એડમિન પેનલ → સમસ્યાઓ માં નોંધે છે. એડમિન પેનલ માં આયાત બંધ હોય તો અટકે છે (",
     "), and asks": "). પછી",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "પાસેથી જાણે છે કે આ વપરાશકર્તાને બોર્ડ બનાવવાની પરવાનગી છે કે નહીં. ફક્ત બોર્ડના સંચાલક જ આયાત કરીને હાલનું બોર્ડ બદલી શકે છે. આયાતના સ્રોતો અને તેમની ફાઇલોના પ્રકારો એક જ જગ્યાએ વર્ણવ્યા છે —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). એડમિન પેનલ માં નિકાસ બંધ હોય તો પ્રક્રિયા તરત અટકે છે. વપરાશકર્તાએ લૉગ ઇન કરેલું હોવું જરૂરી છે અને તે માત્ર જે બોર્ડ જોવાની પરવાનગી હોય તેની જ નિકાસ કરી શકે છે. જે સભ્યને ફક્ત પોતાને સોંપેલાં કાર્ડ દેખાય છે તે આખા બોર્ડની નિકાસ કરી શકતો નથી ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). એડમિન પેનલ માં નિકાસ બંધ હોય તો પ્રક્રિયા તરત અટકે છે. વપરાશકર્તાએ લૉગ ઇન કરેલું હોવું જરૂરી છે અને તે માત્ર જે બોર્ડ જોવાની પરવાનગી હોય તેની જ નિકાસ કરી શકે છે. જે સભ્યને ફક્ત પોતાને સોંપેલાં કાર્ડ દેખાય છે તે આખા બોર્ડની નિકાસ કરી શકતો નથી (",
+    "The numbers every import has, this one included:": "આ સહિત બધી આયાત માટેની મર્યાદાઓ",
+    ": at most 500 files and 200 MB together (": ": વધુમાં વધુ 500 ફાઇલો અને કુલ 200 MB (",
+    ": at most 200 boards from one file (": ": એક ફાઇલમાંથી વધુમાં વધુ 200 બોર્ડ (",
+    "Every document": "દરેક દસ્તાવેજ",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "આયાત અને નિકાસ વખતે સમાન મર્યાદાઓ મુજબ ચકાસાય છે. વધુમાં વધુ 40 સ્તર ઊંડાઈ, 4 000 000 મૂલ્યો, એક એરેમાં 100 000 ઘટકો અને એક સ્ટ્રિંગમાં 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "આયાત ન થયેલી વસ્તુઓ અને ચેતવણીઓ ગણે છે. પહેલી 20 નોંધો દરેકને 200 અક્ષરો સુધી ટૂંકાવીને બતાવે છે, પછી “અને વધુ N” ("
   }
 }

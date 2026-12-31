@@ -32,6 +32,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Da farko yana duba nau’in kowace hujjar da aka bayar. Yana ƙin buƙatar wanda bai shiga ba kuma yana rubuta yunƙurin a Panel na Admin → Matsaloli. Yana tsayawa idan an kashe shigo da bayanai a Panel na Admin (",
     "), and asks": "). Sannan yana tambayar",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ko wannan mai amfani yana da izinin ƙirƙirar allo. Mai kula da allon ne kaɗai zai iya maye gurbin allon yanzu ta hanyar shigo da bayanai. An bayyana tushen bayanai da nau’in fayilolinsu a wuri guda a",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Idan an kashe fitar da bayanai a Panel na Admin, aikin yana tsayawa nan take. Dole mai amfani ya shiga kuma zai iya fitar da allon da aka ba shi izinin gani kawai. Mamban da yake ganin katunan da aka ba shi kawai ba zai iya fitar da dukan allon ba ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Idan an kashe fitar da bayanai a Panel na Admin, aikin yana tsayawa nan take. Dole mai amfani ya shiga kuma zai iya fitar da allon da aka ba shi izinin gani kawai. Mamban da yake ganin katunan da aka ba shi kawai ba zai iya fitar da dukan allon ba (",
+    "The numbers every import has, this one included:": "Iyakokin kowace shigo da bayanai, har da wannan",
+    ": at most 500 files and 200 MB together (": ": fayiloli 500 a iyaka, jimilla 200 MB (",
+    ": at most 200 boards from one file (": ": alluna 200 a iyaka daga fayil ɗaya (",
+    "Every document": "Kowace takarda",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ana duba ta da iyaka ɗaya wajen shigo da fitar da bayanai. Ba a wuce zurfin matakai 40, ƙimomi 4 000 000, abubuwa 100 000 a jeri ɗaya da 4 MB a zaren haruffa ɗaya (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "yana ƙirga abin da ba a shigo da shi ba da gargaɗi. Yana nuna 20 na farko, kowanne da haruffa 200 a iyaka, sannan “da ƙarin N” ("
   }
 }

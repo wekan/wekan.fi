@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ọ na-ebu ụzọ lelee ụdị data ọ bụla e nyere. Ọ na-ajụ arịrịọ onye na-abanyebeghị ma dekọọ mbọ ahụ na Ogwe nchịkwa → Nsogbu. Ọ na-akwụsị ma ọ bụrụ na agbanyụrụ mbubata na Ogwe nchịkwa (",
     "), and asks": "). Ọ na-ajụzi",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ma onye ọrụ a nwere ikike ịmepụta bọọdụ. Naanị onye nchịkwa bọọdụ nwere ike iji mbubata dochie bọọdụ dị ugbu a. A kọwara ebe e si ebubata na ụdị faịlụ ha n’otu ebe na",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ọ bụrụ na agbanyụrụ mbupụ na Ogwe nchịkwa, ọrụ ahụ na-akwụsị ozugbo. Onye ọrụ ga-abanyerịrị, ọ ga-ebupụkwa naanị bọọdụ o nwere ikike ịhụ. Onye otu na-ahụ naanị kaadị e kenyere ya enweghị ike ibupụ bọọdụ niile ahụ ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ọ bụrụ na agbanyụrụ mbupụ na Ogwe nchịkwa, ọrụ ahụ na-akwụsị ozugbo. Onye ọrụ ga-abanyerịrị, ọ ga-ebupụkwa naanị bọọdụ o nwere ikike ịhụ. Onye otu na-ahụ naanị kaadị e kenyere ya enweghị ike ibupụ bọọdụ niile ahụ (",
+    "The numbers every import has, this one included:": "Oke maka mbubata niile, gụnyere nke a",
+    ": at most 500 files and 200 MB together (": ": ọ gaghị agafe faịlụ 500 na ngụkọta 200 MB (",
+    ": at most 200 boards from one file (": ": ọ gaghị agafe bọọdụ 200 site n’otu faịlụ (",
+    "Every document": "Akwụkwọ ọ bụla",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "a na-enyocha ya site n’otu oke mgbe a na-ebubata ma ọ bụ ebupụ ya. Ọ gaghị agafe ọkwa 40 n’omimi, uru 4 000 000, ihe 100 000 n’otu usoro na 4 MB n’otu eriri mkpụrụedemede (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "na-agụ ihe ndị a na-ebubataghị na ịdọ aka ná ntị. Ọ na-egosi 20 mbụ, nke ọ bụla ruru naanị mkpụrụedemede 200, emesịa “na N ọzọ” ("
   }
 }

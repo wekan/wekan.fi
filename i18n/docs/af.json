@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Dit kontroleer eers die tipe van elke argument. Dit weier versoeke van gebruikers wat nie aangemeld is nie en teken die poging onder Admin Paneel → Probleme aan. Dit stop as invoer in Admin Paneel afgeskakel is (",
     "), and asks": "). Dan vra dit vir",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "of hierdie gebruiker ’n bord mag skep. Slegs ’n bordadministrateur kan die huidige bord met ’n invoer vervang. Die invoerbronne en hul lêertipes word op een plek beskryf, in",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). As uitvoer in Admin Paneel afgeskakel is, stop die verwerking dadelik. Die gebruiker moet aangemeld wees en kan slegs ’n bord uitvoer wat hulle mag sien. ’n Lid wat net die kaarte kan sien wat aan hulle toegewys is, kan nie die hele bord uitvoer nie ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). As uitvoer in Admin Paneel afgeskakel is, stop die verwerking dadelik. Die gebruiker moet aangemeld wees en kan slegs ’n bord uitvoer wat hulle mag sien. ’n Lid wat net die kaarte kan sien wat aan hulle toegewys is, kan nie die hele bord uitvoer nie (",
+    "The numbers every import has, this one included:": "Perke vir alle invoere, ook hierdie een",
+    ": at most 500 files and 200 MB together (": ": hoogstens 500 lêers en 200 MB altesaam (",
+    ": at most 200 boards from one file (": ": hoogstens 200 borde uit een lêer (",
+    "Every document": "Elke dokument",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "word by invoer en uitvoer aan dieselfde perke getoets. Hoogstens 40 vlakke diep, 4 000 000 waardes, 100 000 elemente per skikking en 4 MB per tekenreeks (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "tel die items wat nie ingevoer is nie en die waarskuwings. Dit wys die eerste 20, elk tot 200 karakters verkort, gevolg deur “en nog N” ("
   }
 }

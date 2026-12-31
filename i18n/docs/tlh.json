@@ -33,6 +33,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". waʼDIch Deʼ nobluʼbogh Hoch Segh nuD. QIn ngeHtaʼbogh ghot muvpuʼbeʼchugh, QIn lajbeʼ ’ej che'wI' leQmey → QaghmeyDaq nIDtaʼghach qon. che'wI' leQmeyDaq Deʼ SuqmeH mIw chuʼHaʼluʼpuʼchugh mev (",
     "), and asks": "). ghIq ghelmeH loʼ",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ʼechlet chenmoHlaHʼaʼ loʼwIʼvam. ʼechlet taʼ neH ʼechlet DaH tuʼluʼbogh tamlaH Deʼ SuqDIʼ. Deʼ HaltaHghachmey teywIʼ Seghmey je Del waʼ teywIʼ —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). che'wI' leQmeyDaq Deʼ ngeHmeH mIw chuʼHaʼluʼpuʼchugh SIbIʼ mev. muvpuʼnIS loʼwIʼ. ʼechlet legh net chawʼchugh neH ʼechletvetlh ngeHlaH. ghaHvaD ngeHluʼpuʼbogh navmey neH leghlaHchugh jeSwIʼ, ʼechlet naQ ngeHlaHbeʼ ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). che'wI' leQmeyDaq Deʼ ngeHmeH mIw chuʼHaʼluʼpuʼchugh SIbIʼ mev. muvpuʼnIS loʼwIʼ. ʼechlet legh net chawʼchugh neH ʼechletvetlh ngeHlaH. ghaHvaD ngeHluʼpuʼbogh navmey neH leghlaHchugh jeSwIʼ, ʼechlet naQ ngeHlaHbeʼ (",
+    "The numbers every import has, this one included:": "Hoch Deʼ SuqmeH mIw vuSluʼ, mIwvam je",
+    ": at most 500 files and 200 MB together (": ": 500 teywIʼmey, Hoch tayʼDIʼ 200 MB, lawʼquʼlaHbeʼ (",
+    ": at most 200 boards from one file (": ": waʼ teywIʼvoʼ 200 ʼechletmey, lawʼquʼlaHbeʼ (",
+    "Every document": "Hoch ghItlh",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "SuqluʼDIʼ ngeHluʼDIʼ je rap vuSmeH mIw. 40 patlh ʼaDlaH, 4 000 000 mIʼmey ngaSlaH, waʼ tetlhDaq 100 000 Dochmey tuʼluʼlaH, waʼ Degh tlheghDaq 4 MB tuʼluʼlaH (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "Deʼ Suqluʼbeʼbogh ghuHmey je togh. 20 waʼDIch chaʼ, HochvaD 200 Degh neH chaʼ, ghIq «latlh N je» chaʼ ("
   }
 }

@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ĝi unue kontrolas la tipon de ĉiu argumento. Ĝi rifuzas petojn de neensalutintoj kaj registras la provon ĉe Administra panelo → Problemoj. Ĝi haltas se importado estas malŝaltita en Administra panelo (",
     "), and asks": "). Poste ĝi demandas al",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ĉu tiu uzanto rajtas krei tabulon. Nur administranto de la tabulo povas anstataŭigi la nunan tabulon per importo. La importfontoj kaj iliaj dosiertipoj estas priskribitaj en unu loko, en",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Se eksportado estas malŝaltita en Administra panelo, la procedo tuj haltas. La uzanto devas esti ensalutinta kaj rajtas eksporti nur tabulon, kiun li aŭ ŝi rajtas vidi. Membro kiu vidas nur la kartojn asignitajn al si ne povas eksporti la tutan tabulon ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Se eksportado estas malŝaltita en Administra panelo, la procedo tuj haltas. La uzanto devas esti ensalutinta kaj rajtas eksporti nur tabulon, kiun li aŭ ŝi rajtas vidi. Membro kiu vidas nur la kartojn asignitajn al si ne povas eksporti la tutan tabulon (",
+    "The numbers every import has, this one included:": "Limoj por ĉiuj importoj, inkluzive de ĉi tiu",
+    ": at most 500 files and 200 MB together (": ": maksimume 500 dosieroj kaj entute 200 MB (",
+    ": at most 200 boards from one file (": ": maksimume 200 tabuloj el unu dosiero (",
+    "Every document": "Ĉiu dokumento",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "estas kontrolata laŭ la samaj limoj dum importo kaj eksporto. Maksimume 40 niveloj de profundo, 4 000 000 valoroj, 100 000 elementoj en unu tabelo kaj 4 MB en unu ĉeno (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "nombras la neimportitajn erojn kaj la avertojn. Ĝi listigas la unuajn 20, ĉiun mallongigitan al 200 signoj, kaj poste montras «kaj N pliaj» ("
   }
 }

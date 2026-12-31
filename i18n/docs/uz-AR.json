@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". اوّل هر بیر آرگومېنت تورینی تېکشیره‌دی. تیزیمگه کیرمه‌گن فایدله‌نووچینینگ سوراوینی رد اېتیب، اورینیشنی اداره‌چی پنلی → معمالر بولیمیده قید اېته‌دی. اداره‌چی پنلی ارقلی ایمپورت اوچیریلگن بولسه، توخته‌یدی (",
     "), and asks": "). کېیین",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ارقلی اوشبو فایدله‌نووچیگه تخته یره‌تیشگه رخصت بېریلگنینی تېکشیره‌دی. فقط تخته ادمینیستراتوری ایمپورت ارقلی جاری تخته‌نی المشتیریشی ممکن. ایمپورت منبعلری و اولرنینگ فایل تورلری بیر جایده توصيفلنگن —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). اداره‌چی پنلی ارقلی اېکسپورت اوچیریلگن بولسه، جریون درحال توخته‌یدی. فایدله‌نووچی تیزیمگه کیرگن بولیشی کېرک و فقط کوریشگه رخصتی بار تخته‌نی اېکسپورت قیله آلادی. فقط اوزیگه بیریکتیریلگن کارت‌لرنی کوره آله‌دیگن عضو بوتون تخته‌نی اېکسپورت قیله آلمه‌یدی ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). اداره‌چی پنلی ارقلی اېکسپورت اوچیریلگن بولسه، جریون درحال توخته‌یدی. فایدله‌نووچی تیزیمگه کیرگن بولیشی کېرک و فقط کوریشگه رخصتی بار تخته‌نی اېکسپورت قیله آلادی. فقط اوزیگه بیریکتیریلگن کارت‌لرنی کوره آله‌دیگن عضو بوتون تخته‌نی اېکسپورت قیله آلمه‌یدی (",
+    "The numbers every import has, this one included:": "شو ایمپورتنی هم اوز ایچیگه آلگن عمومی ایمپورت چېکلوولری",
+    ": at most 500 files and 200 MB together (": ": کوپی بیلن 500 فایل و جمعی 200 MB (",
+    ": at most 200 boards from one file (": ": بیتّه فایل‌دن کوپی بیلن 200 تخته (",
+    "Every document": "هر بیر حجّت",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ایمپورت و اېکسپورت پېیتیده بیر خیل چېکلوولر بویيچه تېکشیریله‌دی. کوپی بیلن 40 پاغانه چوقورلیک، 4 000 000 قیمت، بیتّه مسّیو‌ده 100 000 ایلیمنت و بیتّه سطرده 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ایمپورت قیلینمه‌گن ایلیمنتلر و آگه‌لنتیریشلرنی سناه‌یدی. دستلبکی 20 یازوو‌نینگ هر بیرینی 200 بېلگیگه‌چه قیسقرتیریب کورسته‌دی، سونگ «و ینه N ته» ("
   }
 }

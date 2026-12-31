@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ಮೊದಲು ಪ್ರತಿ ಆರ್ಗ್ಯುಮೆಂಟ್‌ನ ಪ್ರಕಾರವನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ. ಲಾಗಿನ್ ಆಗದವರ ವಿನಂತಿಯನ್ನು ತಿರಸ್ಕರಿಸಿ ಆ ಪ್ರಯತ್ನವನ್ನು ನಿರ್ವಾಹಕ ಫಲಕ → ಸಮಸ್ಯೆಗಳು ಅಡಿಯಲ್ಲಿ ದಾಖಲಿಸುತ್ತದೆ. ನಿರ್ವಾಹಕ ಫಲಕ ಅಡಿಯಲ್ಲಿ ಆಮದು ನಿಷ್ಕ್ರಿಯವಾಗಿದ್ದರೆ ನಿಲ್ಲುತ್ತದೆ (",
     "), and asks": "). ನಂತರ",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ಮೂಲಕ ಈ ಬಳಕೆದಾರರಿಗೆ ಫಲಕ ರಚಿಸಲು ಅನುಮತಿ ಇದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸುತ್ತದೆ. ಫಲಕದ ನಿರ್ವಾಹಕರು ಮಾತ್ರ ಆಮದು ಮಾಡಿ ಈಗಿನ ಫಲಕವನ್ನು ಬದಲಿಸಬಹುದು. ಆಮದು ಮೂಲಗಳು ಮತ್ತು ಅವುಗಳ ಕಡತ ಪ್ರಕಾರಗಳ ವಿವರಣೆ ಒಂದೇ ಕಡೆ ಇದೆ —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). ನಿರ್ವಾಹಕ ಫಲಕ ಅಡಿಯಲ್ಲಿ ರಫ್ತು ನಿಷ್ಕ್ರಿಯವಾಗಿದ್ದರೆ ಪ್ರಕ್ರಿಯೆ ತಕ್ಷಣ ನಿಲ್ಲುತ್ತದೆ. ಬಳಕೆದಾರರು ಲಾಗಿನ್ ಆಗಿರಬೇಕು ಮತ್ತು ನೋಡಲು ಅನುಮತಿ ಇರುವ ಫಲಕವನ್ನು ಮಾತ್ರ ರಫ್ತು ಮಾಡಬಹುದು. ತಮಗೆ ವಹಿಸಿದ ಕಾರ್ಡ್‌ಗಳನ್ನು ಮಾತ್ರ ನೋಡಬಲ್ಲ ಸದಸ್ಯರು ಇಡೀ ಫಲಕವನ್ನು ರಫ್ತು ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). ನಿರ್ವಾಹಕ ಫಲಕ ಅಡಿಯಲ್ಲಿ ರಫ್ತು ನಿಷ್ಕ್ರಿಯವಾಗಿದ್ದರೆ ಪ್ರಕ್ರಿಯೆ ತಕ್ಷಣ ನಿಲ್ಲುತ್ತದೆ. ಬಳಕೆದಾರರು ಲಾಗಿನ್ ಆಗಿರಬೇಕು ಮತ್ತು ನೋಡಲು ಅನುಮತಿ ಇರುವ ಫಲಕವನ್ನು ಮಾತ್ರ ರಫ್ತು ಮಾಡಬಹುದು. ತಮಗೆ ವಹಿಸಿದ ಕಾರ್ಡ್‌ಗಳನ್ನು ಮಾತ್ರ ನೋಡಬಲ್ಲ ಸದಸ್ಯರು ಇಡೀ ಫಲಕವನ್ನು ರಫ್ತು ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ (",
+    "The numbers every import has, this one included:": "ಇದೂ ಸೇರಿದಂತೆ ಎಲ್ಲ ಆಮದುಗಳ ಮಿತಿಗಳು",
+    ": at most 500 files and 200 MB together (": ": ಗರಿಷ್ಠ 500 ಕಡತಗಳು ಮತ್ತು ಒಟ್ಟು 200 MB (",
+    ": at most 200 boards from one file (": ": ಒಂದು ಕಡತದಿಂದ ಗರಿಷ್ಠ 200 ಫಲಕಗಳು (",
+    "Every document": "ಪ್ರತಿ ದಸ್ತಾವೇಜನ್ನು",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ಆಮದು ಮತ್ತು ರಫ್ತು ಮಾಡುವಾಗ ಒಂದೇ ಮಿತಿಗಳ ಪ್ರಕಾರ ಪರಿಶೀಲಿಸಲಾಗುತ್ತದೆ. ಗರಿಷ್ಠ ಆಳ 40 ಹಂತಗಳು, 4 000 000 ಮೌಲ್ಯಗಳು, ಒಂದು ಅರೇಯಲ್ಲಿ 100 000 ಅಂಶಗಳು ಮತ್ತು ಒಂದು ಸ್ಟ್ರಿಂಗ್‌ನಲ್ಲಿ 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ಆಮದಾಗದ ಅಂಶಗಳು ಮತ್ತು ಎಚ್ಚರಿಕೆಗಳನ್ನು ಎಣಿಸುತ್ತದೆ. ಮೊದಲ 20 ನಮೂದುಗಳನ್ನು ತಲಾ 200 ಅಕ್ಷರಗಳಿಗೆ ಸೀಮಿತಗೊಳಿಸಿ ತೋರಿಸಿ, ನಂತರ “ಮತ್ತು ಇನ್ನೂ N” ಎಂದು ತೋರಿಸುತ್ತದೆ ("
   }
 }

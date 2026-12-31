@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ابتدا نوع تک‌تک آرگومان‌ها را بررسی می‌کند. درخواست کاربری را که وارد نشده رد می‌کند و آن تلاش را در پیشخوان مدیریتی → مشکلات ثبت می‌کند. اگر در پیشخوان مدیریتی ورود داده‌ها غیرفعال شده باشد، متوقف می‌شود (",
     "), and asks": "). سپس از",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "می‌پرسد آیا این کاربر اجازهٔ ایجاد تابلو دارد. تنها مدیر تابلو می‌تواند با ورود داده‌ها تابلوی فعلی را جایگزین کند. منابع ورود داده‌ها و نوع پرونده‌هایشان یکجا در این پرونده شرح داده شده‌اند،",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). اگر در پیشخوان مدیریتی خروجی گرفتن غیرفعال شده باشد، فرایند بی‌درنگ متوقف می‌شود. کاربر باید وارد حسابش شده باشد و فقط می‌تواند از تابلویی خروجی بگیرد که اجازهٔ دیدنش را دارد. عضوی که فقط کارت‌های واگذارشده به خودش را می‌بیند نمی‌تواند از کل تابلو خروجی بگیرد ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). اگر در پیشخوان مدیریتی خروجی گرفتن غیرفعال شده باشد، فرایند بی‌درنگ متوقف می‌شود. کاربر باید وارد حسابش شده باشد و فقط می‌تواند از تابلویی خروجی بگیرد که اجازهٔ دیدنش را دارد. عضوی که فقط کارت‌های واگذارشده به خودش را می‌بیند نمی‌تواند از کل تابلو خروجی بگیرد (",
+    "The numbers every import has, this one included:": "محدودیت‌های همهٔ عملیات ورود داده، از جمله این مورد",
+    ": at most 500 files and 200 MB together (": ": حداکثر 500 پرونده با حجم کل 200 MB (",
+    ": at most 200 boards from one file (": ": حداکثر 200 تابلو از یک پرونده (",
+    "Every document": "هر سند",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "هنگام ورود و خروج داده‌ها با محدودیت‌های یکسان بررسی می‌شود. حداکثر عمق 40 سطح، تعداد مقادیر 4 000 000، تعداد اعضای هر آرایه 100 000 و حجم هر رشته 4 MB است (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "موارد واردنشده و هشدارها را می‌شمارد و 20 مورد نخست را هر یک حداکثر در 200 نویسه نشان می‌دهد و سپس می‌نویسد «و N مورد دیگر» ("
   }
 }

@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ó kọ́kọ́ ṣàyẹ̀wò irú dátà kọ̀ọ̀kan tí a fi ránṣẹ́. Ó kọ ìbéèrè ẹni tí kò wọlé, ó sì kọ ìgbìyànjú náà sí Igbimọ Alakoso → Àwọn ìṣòro. Ó dúró bí a bá ti pa gbígbé wọlé ní Igbimọ Alakoso (",
     "), and asks": "). Lẹ́yìn náà, ó béèrè lọ́wọ́",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "bóyá aṣàmúlò yìí ní àṣẹ láti dá pátákó sílẹ̀. Alábòójútó pátákó nìkan ló lè fi pátákó tó gbé wọlé rọ́pò èyí tó wà lọ́wọ́lọ́wọ́. A ṣàlàyé àwọn orísun àti irú fáìlì tí a ń gbé wọlé ní ibi kan nínú",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Bí a bá ti pa gbígbé jáde ní Igbimọ Alakoso, iṣẹ́ náà yóò dúró lẹ́sẹ̀kẹsẹ̀. Aṣàmúlò gbọ́dọ̀ ti wọlé, pátákó tó ní àṣẹ láti rí nìkan ló sì lè gbé jáde. Ọmọ ẹgbẹ́ tí ó lè rí àwọn káàdì tí a yàn fún un nìkan kò lè gbé gbogbo pátákó náà jáde ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Bí a bá ti pa gbígbé jáde ní Igbimọ Alakoso, iṣẹ́ náà yóò dúró lẹ́sẹ̀kẹsẹ̀. Aṣàmúlò gbọ́dọ̀ ti wọlé, pátákó tó ní àṣẹ láti rí nìkan ló sì lè gbé jáde. Ọmọ ẹgbẹ́ tí ó lè rí àwọn káàdì tí a yàn fún un nìkan kò lè gbé gbogbo pátákó náà jáde (",
+    "The numbers every import has, this one included:": "Ààlà gbogbo ìgbéwọlé, títí kan èyí",
+    ": at most 500 files and 200 MB together (": ": ó pọ̀ jù fáìlì 500 àti 200 MB ní àpapọ̀ (",
+    ": at most 200 boards from one file (": ": ó pọ̀ jù pátákó 200 láti inú fáìlì kan (",
+    "Every document": "Àkọsílẹ̀ kọ̀ọ̀kan",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ni a ń ṣàyẹ̀wò pẹ̀lú ààlà kan náà nígbà gbígbé wọlé àti gbígbé jáde. Kò gbọdọ̀ jin ju ìpele 40 lọ, iye 4 000 000, ohun 100 000 nínú àkójọ kan àti 4 MB nínú ọ̀wọ́ lẹ́tà kan (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ń ka àwọn ohun tí a kò gbé wọlé àti àwọn ìkìlọ̀. Ó ṣàfihàn 20 àkọ́kọ́, ó gé ọ̀kọ̀ọ̀kan kù sí àmì 200, lẹ́yìn náà “àti N sí i” ("
   }
 }

@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Kwanza hukagua aina ya kila thamani iliyopitishwa. Hukataa ombi la mtu ambaye hajaingia na kurekodi jaribio hilo kwenye Paneli ya Msimamizi → Matatizo. Husimama ikiwa uagizaji umezimwa kwenye Paneli ya Msimamizi (",
     "), and asks": "). Kisha huuliza",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ikiwa mtumiaji huyu ana ruhusa ya kuunda ubao. Msimamizi wa ubao pekee ndiye anayeweza kubadilisha ubao wa sasa kwa kuagiza mwingine. Vyanzo vya uagizaji na aina za faili zake zimeelezwa pamoja katika",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ikiwa uhamishaji umezimwa kwenye Paneli ya Msimamizi, mchakato husimama mara moja. Mtumiaji lazima awe ameingia na anaweza kuhamisha tu ubao anaoruhusiwa kuuona. Mwanachama anayeona kadi alizokabidhiwa pekee hawezi kuhamisha ubao mzima ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ikiwa uhamishaji umezimwa kwenye Paneli ya Msimamizi, mchakato husimama mara moja. Mtumiaji lazima awe ameingia na anaweza kuhamisha tu ubao anaoruhusiwa kuuona. Mwanachama anayeona kadi alizokabidhiwa pekee hawezi kuhamisha ubao mzima (",
+    "The numbers every import has, this one included:": "Vikomo vya kila uagizaji, ukiwemo huu",
+    ": at most 500 files and 200 MB together (": ": hadi faili 500 na jumla ya 200 MB (",
+    ": at most 200 boards from one file (": ": hadi mbao 200 kutoka faili moja (",
+    "Every document": "Kila hati",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "hukaguliwa kwa vikomo vilevile wakati wa kuagiza na kuhamisha. Upeo ni kina cha viwango 40, thamani 4 000 000, vipengele 100 000 katika safu moja na 4 MB katika mfuatano mmoja wa herufi (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "huhesabu vitu ambavyo havikuagizwa na maonyo. Huonyesha maingizo 20 ya kwanza, kila moja likifupishwa hadi herufi 200, kisha “na mengine N” ("
   }
 }

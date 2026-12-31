@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ibanza kugenzura ubwoko bwa buri cyinjijwe. Yanga ubusabe bw’utarinjiye ikandika uko kugerageza muri Ubuyobozi → Ibibazo. Irahagarara iyo kwinjiza byahagaritswe muri Ubuyobozi (",
     "), and asks": "). Hanyuma ibaza",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "niba uyu mukoresha yemerewe gukora ikibaho. Umuyobozi w’ikibaho ni we wenyine ushobora gusimbuza ikibaho kiriho ikindi yinjije. Aho amakuru yinjizwa ava n’ubwoko bw’amadosiye yayo bisobanuwe hamwe muri",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Iyo gusohora byahagaritswe muri Ubuyobozi, igikorwa gihita gihagarara. Umukoresha agomba kuba yinjiye kandi ashobora gusohora gusa ikibaho yemerewe kubona. Umunyamuryango ubona gusa amakarita yashinzwe ntashobora gusohora ikibaho cyose ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Iyo gusohora byahagaritswe muri Ubuyobozi, igikorwa gihita gihagarara. Umukoresha agomba kuba yinjiye kandi ashobora gusohora gusa ikibaho yemerewe kubona. Umunyamuryango ubona gusa amakarita yashinzwe ntashobora gusohora ikibaho cyose (",
+    "The numbers every import has, this one included:": "Imipaka yo kwinjiza byose, harimo n’ibi",
+    ": at most 500 files and 200 MB together (": ": amadosiye atarenze 500, yose hamwe 200 MB (",
+    ": at most 200 boards from one file (": ": ibibaho bitarenze 200 bivuye muri dosiye imwe (",
+    "Every document": "Buri nyandiko",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "igenzurwa hakurikijwe imipaka imwe mu kwinjiza no gusohora. Ubujyakuzimu ntiburenga inzego 40, indangagaciro 4 000 000, ibintu 100 000 ku rutonde rumwe na 4 MB ku ruhererekane rumwe rw’inyuguti (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ibara ibitinjiye n’imbuzi. Yerekana 20 bya mbere, buri kimwe kigabanywa kugeza ku nyuguti 200, hanyuma «n’ibindi N» ("
   }
 }

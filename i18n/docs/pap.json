@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". E ta kontrolá e tipo di kada argumento promé. E ta rechasá petishon di esun ku no a drenta i registrá e intento na Panel di administradó → Problemas. E ta stòp si importashon ta desaktivá den Panel di administradó (",
     "), and asks": "). Despues e ta puntra",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "si e usuario aki por krea un borchi. Solamente e atministradó di e borchi por remplasá e borchi aktual pa medio di importashon. E fuentenan di importashon i nan tiponan di fail ta deskribí na un solo lugá den",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Si a desaktivá eksportashon den Panel di administradó, e proseso ta stòp mesora. E usuario mester a drenta i e por eksportá solamente un borchi ku e tin derecho di mira. Un miembro ku por mira solamente e kartanan asigná na dje no por eksportá henter e borchi ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Si a desaktivá eksportashon den Panel di administradó, e proseso ta stòp mesora. E usuario mester a drenta i e por eksportá solamente un borchi ku e tin derecho di mira. Un miembro ku por mira solamente e kartanan asigná na dje no por eksportá henter e borchi (",
+    "The numbers every import has, this one included:": "Límitenan pa tur importashon, inkluyendo esaki",
+    ": at most 500 files and 200 MB together (": ": máksimo 500 fail ku un total di 200 MB (",
+    ": at most 200 boards from one file (": ": máksimo 200 borchi for di un fail (",
+    "Every document": "Kada dokumento",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ta pasa kontrol ku e mesun límitenan pa importá i eksportá. Máksimo 40 nivel di profundidat, 4 000 000 balor, 100 000 elemento den un areglo i 4 MB den un kadena di karakter (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ta konta loke no a importá i e atvertensianan. E ta mustra e promé 20, kada un kortá na 200 karakter, despues “i N mas” ("
   }
 }

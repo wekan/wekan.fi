@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Алдымен әр аргументтің түрін тексереді. Жүйеге кірмеген адамның сұрауын қабылдамай, әрекетін Әкімші панелі → Мәселелер бөлімінде тіркейді. Әкімші панелі бөлімінде импорт өшірілсе, тоқтайды (",
     "), and asks": "). Содан кейін",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "арқылы осы пайдаланушыға тақта жасауға рұқсат бар-жоғын тексереді. Импорт арқылы ағымдағы тақтаны тек тақта әкімшісі ауыстыра алады. Импорт көздері мен файл түрлері бір жерде сипатталған —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Әкімші панелі бөлімінде экспорт өшірілсе, процесс бірден тоқтайды. Пайдаланушы жүйеге кіруі керек және тек көруге рұқсаты бар тақтаны экспорттай алады. Өзіне тағайындалған карточкаларды ғана көретін мүше тақтаны толық экспорттай алмайды ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Әкімші панелі бөлімінде экспорт өшірілсе, процесс бірден тоқтайды. Пайдаланушы жүйеге кіруі керек және тек көруге рұқсаты бар тақтаны экспорттай алады. Өзіне тағайындалған карточкаларды ғана көретін мүше тақтаны толық экспорттай алмайды (",
+    "The numbers every import has, this one included:": "Барлық импортқа, соның ішінде осы импортқа да ортақ шектер",
+    ": at most 500 files and 200 MB together (": ": ең көбі 500 файл, жалпы көлемі 200 МБ (",
+    ": at most 200 boards from one file (": ": бір файлдан ең көбі 200 тақта (",
+    "Every document": "Әр құжат",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "импорт пен экспорт кезінде бірдей шектер бойынша тексеріледі. Ең көбі 40 деңгей тереңдік, 4 000 000 мән, бір массивте 100 000 элемент және бір жолда 4 МБ (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "импортталмаған элементтер мен ескертулерді санайды. Алғашқы 20 жазбаның әрқайсысын 200 таңбаға дейін қысқартып көрсетеді де, соңына «және тағы N» деп жазады ("
   }
 }

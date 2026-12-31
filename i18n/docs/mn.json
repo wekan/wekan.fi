@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Эхлээд аргумент бүрийн төрлийг шалгана. Нэвтрээгүй хүний хүсэлтийг татгалзаж, оролдлогыг Админ самбар → Асуудлууд хэсэгт бүртгэнэ. Админ самбар хэсэгт импортлохыг идэвхгүй болгосон бол зогсоно (",
     "), and asks": "). Дараа нь",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "файлыг ашиглан энэ хэрэглэгч самбар үүсгэх эрхтэй эсэхийг шалгана. Зөвхөн самбарын админ импорт хийж одоогийн самбарыг солих боломжтой. Импортын эх үүсвэр болон файлын төрлүүдийг нэг дор тайлбарласан файл нь",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Админ самбар хэсэгт экспортлохыг идэвхгүй болгосон бол үйл явц шууд зогсоно. Хэрэглэгч системд нэвтэрсэн байх ёстой бөгөөд зөвхөн харах эрхтэй самбараа экспортолж болно. Зөвхөн өөрт нь хуваарилсан картуудыг хардаг гишүүн самбарыг бүхэлд нь экспортлох боломжгүй ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Админ самбар хэсэгт экспортлохыг идэвхгүй болгосон бол үйл явц шууд зогсоно. Хэрэглэгч системд нэвтэрсэн байх ёстой бөгөөд зөвхөн харах эрхтэй самбараа экспортолж болно. Зөвхөн өөрт нь хуваарилсан картуудыг хардаг гишүүн самбарыг бүхэлд нь экспортлох боломжгүй (",
+    "The numbers every import has, this one included:": "Энэ удаагийнхыг оролцуулан бүх импортод үйлчлэх хязгаар",
+    ": at most 500 files and 200 MB together (": ": ихдээ 500 файл, нийт 200 МБ (",
+    ": at most 200 boards from one file (": ": нэг файлаас ихдээ 200 самбар (",
+    "Every document": "Баримт бүрийг",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "импортлох болон экспортлоход ижил хязгаараар шалгана. Хамгийн ихдээ 40 түвшний гүн, 4 000 000 утга, нэг массивт 100 000 элемент, нэг тэмдэгт мөрд 4 МБ байна (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "импортлоогүй зүйлс болон анхааруулгыг тоолно. Эхний 20 бичлэг тус бүрийг 200 тэмдэгтээр хязгаарлан харуулаад дараа нь «мөн өөр N» гэж бичнэ ("
   }
 }

@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". لومړی د هر آرګومېنټ ډول ګوري. د هغه چا غوښتنه ردوي چې ننوتلی نه وي او هڅه یې په د اداري پينل → ستونزې کې ثبتوي. که په د اداري پينل کې واردول بند وي، درېږي (",
     "), and asks": "). بیا له",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "څخه پوښتي چې ایا دا کارن د بورډ جوړولو اجازه لري. یوازې د بورډ پازوال د واردولو له لارې اوسنی بورډ بدلولی شي. د واردولو سرچینې او د دوتنو ډولونه په یو ځای کې تشریح شوي دي، په",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). که په د اداري پينل کې صادرول بند وي، بهیر سمدستي درېږي. کارن باید ننوتلی وي او یوازې هغه بورډ صادرولی شي چې د لیدلو اجازه یې لري. هغه غړی چې یوازې ورسپارل شوي کارتونه لیدلی شي ټول بورډ نشي صادرولی ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). که په د اداري پينل کې صادرول بند وي، بهیر سمدستي درېږي. کارن باید ننوتلی وي او یوازې هغه بورډ صادرولی شي چې د لیدلو اجازه یې لري. هغه غړی چې یوازې ورسپارل شوي کارتونه لیدلی شي ټول بورډ نشي صادرولی (",
+    "The numbers every import has, this one included:": "د دې په ګډون د ټولو واردولو حدونه",
+    ": at most 500 files and 200 MB together (": ": تر 500 دوتنو او په ټوله کې تر 200 MB پورې (",
+    ": at most 200 boards from one file (": ": له یوې دوتنې تر 200 بورډونو پورې (",
+    "Every document": "هر سند",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "د واردولو او صادرولو پر مهال په یو شان حدونو کتل کېږي. تر ډېره 40 کچې ژوروالی، 4 000 000 ارزښتونه، په یوه لړۍ کې 100 000 توکي او په یوه توريزه لړۍ کې 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "نه وارد شوي توکي او خبرتیاوې شمېري. لومړي 20 توکي ښيي چې هر یو تر 200 تورو لنډ شوی وي، بیا «او N نور» ("
   }
 }

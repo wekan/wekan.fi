@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". E qala ka ho hlahloba mofuta wa ntho ka nngwe e fetisitsweng. E hana kopo ya motho ya sa kenang mme e ngola teko eo ho Phanele ea motsamaisi → Mathata. E ema ha ho kenya ho kwetswe ho Phanele ea motsamaisi (",
     "), and asks": "). Ebe e botsa",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "hore na mosebedisi enwa o dumelletswe ho etsa boto. Ke motsamaisi wa boto feela ya ka nkelang boto ya jwale sebaka ka ho kenya e nngwe. Mehlodi ya ho kenya le mefuta ya difaele tsa yona e hlalositswe sebakeng se le seng ho",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ha ho ntsha ho kwetswe ho Phanele ea motsamaisi, mosebetsi o ema hanghang. Mosebedisi o lokela ho ba a kene mme a ka ntsha boto eo a dumelletsweng ho e bona feela. Setho se bonang dikarete tseo se di abetsweng feela se ke ke sa ntsha boto yohle ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ha ho ntsha ho kwetswe ho Phanele ea motsamaisi, mosebetsi o ema hanghang. Mosebedisi o lokela ho ba a kene mme a ka ntsha boto eo a dumelletsweng ho e bona feela. Setho se bonang dikarete tseo se di abetsweng feela se ke ke sa ntsha boto yohle (",
+    "The numbers every import has, this one included:": "Meedi ya ho kenya hohle, ho kenyeletsa hona",
+    ": at most 500 files and 200 MB together (": ": difaele tse sa feteng 500, kaofela 200 MB (",
+    ": at most 200 boards from one file (": ": diboto tse sa feteng 200 faeleng e le nngwe (",
+    "Every document": "Tokomane ka nngwe",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "e hlahlojwa ka meedi e tshwanang ha e kenngwa le ha e ntshuwa. Botebo bo sa feteng maemo a 40, boleng ba 4 000 000, dintho tse 100 000 lenaneng le le leng le 4 MB moleng o le mong wa ditlhaku (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "e bala tse sa kenngwang le ditemoso. E bontsha tse 20 tsa pele, ka nngwe e kgutsufaditswe ho ditlhaku tse 200, e ntano re “le tse ding tse N” ("
   }
 }

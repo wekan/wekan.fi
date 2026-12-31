@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "။ ဦးစွာ အာဂျူမင့်တစ်ခုစီ၏ အမျိုးအစားကို စစ်ဆေးသည်။ အကောင့်မဝင်ထားသူ၏ တောင်းဆိုမှုကို ငြင်းပယ်ပြီး ထိုကြိုးပမ်းမှုကို စီမံခန့်ခွဲမှုအကန့် → ပြဿနာများ တွင် မှတ်တမ်းတင်သည်။ စီမံခန့်ခွဲမှုအကန့် တွင် တင်သွင်းမှုကို ပိတ်ထားလျှင် ရပ်သည် (",
     "), and asks": ")။ ထို့နောက်",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "မှတစ်ဆင့် ဤအသုံးပြုသူသည် ဘုတ်ဖန်တီးခွင့်ရှိမရှိ စစ်ဆေးသည်။ ဘုတ်စီမံသူသာ တင်သွင်းခြင်းဖြင့် လက်ရှိဘုတ်ကို အစားထိုးနိုင်သည်။ တင်သွင်းသည့်ရင်းမြစ်များနှင့် ဖိုင်အမျိုးအစားများကို တစ်နေရာတည်းတွင် ဖော်ပြထားသည့်ဖိုင်မှာ",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")။ စီမံခန့်ခွဲမှုအကန့် တွင် ထုတ်ယူမှုကို ပိတ်ထားလျှင် လုပ်ငန်းစဉ် ချက်ချင်းရပ်သည်။ အသုံးပြုသူသည် အကောင့်ဝင်ထားရပြီး ကြည့်ရှုခွင့်ရှိသည့် ဘုတ်ကိုသာ ထုတ်ယူနိုင်သည်။ မိမိအား တာဝန်ပေးထားသော ကတ်များကိုသာ မြင်ရသည့် အဖွဲ့ဝင်သည် ဘုတ်တစ်ခုလုံးကို ထုတ်ယူ၍မရပါ ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")။ စီမံခန့်ခွဲမှုအကန့် တွင် ထုတ်ယူမှုကို ပိတ်ထားလျှင် လုပ်ငန်းစဉ် ချက်ချင်းရပ်သည်။ အသုံးပြုသူသည် အကောင့်ဝင်ထားရပြီး ကြည့်ရှုခွင့်ရှိသည့် ဘုတ်ကိုသာ ထုတ်ယူနိုင်သည်။ မိမိအား တာဝန်ပေးထားသော ကတ်များကိုသာ မြင်ရသည့် အဖွဲ့ဝင်သည် ဘုတ်တစ်ခုလုံးကို ထုတ်ယူ၍မရပါ (",
+    "The numbers every import has, this one included:": "ယခုတင်သွင်းမှုအပါအဝင် တင်သွင်းမှုအားလုံး၏ ကန့်သတ်ချက်များ",
+    ": at most 500 files and 200 MB together (": ": ဖိုင် 500 အထိ၊ စုစုပေါင်း 200 MB (",
+    ": at most 200 boards from one file (": ": ဖိုင်တစ်ခုမှ ဘုတ် 200 အထိ (",
+    "Every document": "စာရွက်စာတမ်းတိုင်းကို",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "တင်သွင်းရာနှင့် ထုတ်ယူရာတွင် တူညီသော ကန့်သတ်ချက်များဖြင့် စစ်ဆေးသည်။ အများဆုံး အနက် 40 ဆင့်၊ တန်ဖိုး 4 000 000 ခု၊ အခင်းကျင်းတစ်ခုတွင် အစိတ်အပိုင်း 100 000 ခုနှင့် စာသားတစ်ကြောင်းတွင် 4 MB ရှိနိုင်သည် (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "တင်သွင်းမရသော အရာများနှင့် သတိပေးချက်များကို ရေတွက်သည်။ ပထမ 20 ခုကို တစ်ခုလျှင် စာလုံးရေ 200 အထိ ဖြတ်ပြပြီးနောက် “နှင့် နောက်ထပ် N ခု” ဟု ပြသည် ("
   }
 }

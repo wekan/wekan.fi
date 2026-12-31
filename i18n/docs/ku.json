@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Pêşî cureyê her argumanê kontrol dike. Daxwaza kesê ku têneketiye red dike û wê hewlê di Panela rêveber → Pirsgirêk de tomar dike. Heke anîn di Panela rêveber de hatibe girtin, disekine (",
     "), and asks": "). Paşê ji",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "dipirse ka ev bikarhêner dikare tabloyekê çêbike an na. Tenê rêveberê tabloyê dikare bi anînê li şûna tabloya heyî tabloyekê din dayne. Çavkaniyên anînê û cureyên pelên wan li yek cihî hatine vegotin, di pelê jêrîn de",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Heke derxistin di Panela rêveber de hatibe girtin, pêvajo tavilê disekine. Divê bikarhêner têketibe û tenê dikare tabloya ku destûra dîtina wê heye derxe. Endamê ku tenê kartên jê re hatine veqetandin dibîne nikare tevahiya tabloyê derxe ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Heke derxistin di Panela rêveber de hatibe girtin, pêvajo tavilê disekine. Divê bikarhêner têketibe û tenê dikare tabloya ku destûra dîtina wê heye derxe. Endamê ku tenê kartên jê re hatine veqetandin dibîne nikare tevahiya tabloyê derxe (",
+    "The numbers every import has, this one included:": "Sînorên her anînê, ev jî di nav de",
+    ": at most 500 files and 200 MB together (": ": herî zêde 500 pel û bi giştî 200 MB (",
+    ": at most 200 boards from one file (": ": herî zêde 200 tablo ji pelekî (",
+    "Every document": "Her belge",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "di anîn û derxistinê de bi heman sînoran tê kontrolkirin. Herî zêde 40 ast kûrahî, 4 000 000 nirx, 100 000 hêman di rêzikekê de û 4 MB di rêza tîpan de (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "tiştên ku nehatine anîn û hişyariyan dijmêre. 20 tomarên pêşîn, her yek heta 200 tîpan kurtkirî, nîşan dide û paşê «û N din» ("
   }
 }

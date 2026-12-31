@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Inotanga kuongorora rudzi rwechinhu chimwe nechimwe chapihwa. Inoramba chikumbiro chemunhu asina kupinda uye inonyora kuedza ikoko paPeneri yevatariri → Matambudziko. Inomira kana kupinza kwakadzimwa paPeneri yevatariri (",
     "), and asks": "). Inobva yabvunza",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "kana mushandisi uyu achibvumirwa kugadzira bhodhi. Mutariri webhodhi chete ndiye anogona kutsiva bhodhi riripo nokupinza rimwe. Kunobva zvinopinzwa nemhando dzemafaira acho zvinotsanangurwa panzvimbo imwe chete mu",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Kana kuburitsa kwakadzimwa paPeneri yevatariri, basa rinobva ramira. Mushandisi anofanira kunge apinda uye anogona kuburitsa bhodhi raanobvumirwa kuona chete. Nhengo inoona makadhi ayakapiwa chete haigoni kuburitsa bhodhi rose ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Kana kuburitsa kwakadzimwa paPeneri yevatariri, basa rinobva ramira. Mushandisi anofanira kunge apinda uye anogona kuburitsa bhodhi raanobvumirwa kuona chete. Nhengo inoona makadhi ayakapiwa chete haigoni kuburitsa bhodhi rose (",
+    "The numbers every import has, this one included:": "Miganhu yekupinza kwese, kusanganisira uku",
+    ": at most 500 files and 200 MB together (": ": mafaira asingapfuuri 500 uye 200 MB pamwe chete (",
+    ": at most 200 boards from one file (": ": mabhodhi asingapfuuri 200 kubva mufaira rimwe (",
+    "Every document": "Gwaro rimwe nerimwe",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "rinoongororwa nemiganhu yakafanana pakupinza nekuburitsa. Kudzika hakupfuuri nhanho 40, ukoshi 4 000 000, zvinhu 100 000 murudungwe rumwe uye 4 MB mumutsara mumwe wemavara (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "unoverenga zvisina kupinzwa neyambiro. Unoratidza 20 zvokutanga, chimwe nechimwe chadimburirwa pamavara 200, wozoti “nezvimwe N” ("
   }
 }

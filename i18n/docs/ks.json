@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "۔ گۄڈٕ چھُ پَرٛتھ آرگیومینٹُک قِسم جانچان۔ یُس لاگ اِن چھُ نہٕ، تَمہِ سٕنٛز درخواست چھُ رَد کران تہٕ سُہ کوٗشِش منتظم پینل → مسئلہٕ مَنٛز درج کران۔ اگر منتظم پینل مَنٛز درآمد بَنٛد آسہِ تہٕ چھُ رُکان (",
     "), and asks": ")۔ پتہٕ چھُ",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "نِش پَرٛژھان زِ اَتھ صارفَس چھا بورڈ بناونُک اجازت۔ صِرف بورڈُک منتظم ہیکِہ درآمد کٔرِتھ وُنکُن بورڈ بدلاوِتھ۔ درآمد کۍ ذٔریٖعہٕ تہٕ تِہنٛدۍ فایلو کۍ قِسم چھِ اَکہِ جایہِ دِنہٕ آمٕتۍ —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")۔ اگر منتظم پینل مَنٛز برآمد بَنٛد آسہِ تہٕ چھُ عمل فوراً رُکان۔ صارفَس چھُ لاگ اِن آسُن ضروٗری تہٕ سُہ ہیکِہ صرف سُہ بورڈ برآمد کٔرِتھ یُس وُچھنُک اجازت چھُس۔ یُس رُکُن صرف پَننہِ حِصہٕ آمٕتۍ کارڈ وُچھِتھ ہیکِہ سُہ ہیکِہ نہٕ پوٗرٕ بورڈ برآمد کٔرِتھ ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")۔ اگر منتظم پینل مَنٛز برآمد بَنٛد آسہِ تہٕ چھُ عمل فوراً رُکان۔ صارفَس چھُ لاگ اِن آسُن ضروٗری تہٕ سُہ ہیکِہ صرف سُہ بورڈ برآمد کٔرِتھ یُس وُچھنُک اجازت چھُس۔ یُس رُکُن صرف پَننہِ حِصہٕ آمٕتۍ کارڈ وُچھِتھ ہیکِہ سُہ ہیکِہ نہٕ پوٗرٕ بورڈ برآمد کٔرِتھ (",
+    "The numbers every import has, this one included:": "یَتھ سٟتۍ سٲریَن درآمدَن ہٕنز حَد",
+    ": at most 500 files and 200 MB together (": ": زیادٕ کھۄتہٕ زیادٕ 500 فایلہٕ تہٕ کُل 200 MB (",
+    ": at most 200 boards from one file (": ": اَکہِ فایلہِ پٮ۪ٹھٕ زیادٕ کھۄتہٕ زیادٕ 200 بورڈ (",
+    "Every document": "پَرٛتھ دستاویز",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "چھُ درآمد تہٕ برآمد وِزِ اَکِس حَدس مُطٲبِق جانچنہٕ یِوان۔ زیادٕ کھۄتہٕ زیادٕ 40 سطح گہرٲیی، 4 000 000 قۭمتہٕ، اَکِس ایرے مَنٛز 100 000 جُز تہٕ اَکِس سٹرنگس مَنٛز 4 MB (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "چھُ درآمد نہٕ گژھن وٲلۍ چیٖز تہٕ خبردارۍ گنان۔ گوڈنِکۍ 20 اندراج چھِ پَرٛتھ اکھ 200 حرفن تام مختصر کٔرِتھ ہاوان، پتہٕ “تہٕ بیٚیہِ N” ("
   }
 }

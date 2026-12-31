@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Fastaem hem i jekem kaen blong wanwan agiumen. Hem i blokem rikwes blong man we i no log in mo raetemdaon traem ya long Panel blong admin → Ol problem. Sipos oli ofem impôt long Panel blong admin, hem i stop (",
     "), and asks": "). Biaen hem i askem",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "sipos yusa ya i gat raet blong mekem wan bod. Admin blong bod nomo i save jenisim bod we i stap naoia taem i impôtem data. I gat wan ples nomo we i talemaot ol sos blong impôt mo ol kaen fael blong olgeta, long",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Sipos oli ofem ekspòt long Panel blong admin, wok i stop wantaem. Yusa i mas log in mo i save ekspòtem nomo bod we hem i gat raet blong luk. Memba we i save luk ol kad nomo we oli givim long hem i no save ekspòtem ful bod ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Sipos oli ofem ekspòt long Panel blong admin, wok i stop wantaem. Yusa i mas log in mo i save ekspòtem nomo bod we hem i gat raet blong luk. Memba we i save luk ol kad nomo we oli givim long hem i no save ekspòtem ful bod (",
+    "The numbers every import has, this one included:": "Ol limit blong evri impôt wetem hemia tu",
+    ": at most 500 files and 200 MB together (": ": 500 fael nomo mo 200 MB evriwan (",
+    ": at most 200 boards from one file (": ": 200 bod nomo long wan fael (",
+    "Every document": "Wanwan dokumen",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "i gat sem limit taem oli impôtem o ekspôtem. I no save bitim 40 level insaed, 4 000 000 valiu, 100 000 samting long wan arei mo 4 MB long wan string (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "i kaontem ol samting we oli no impôtem mo ol woning. Hem i soem fas 20, i katem wanwan i go kasem 200 mak, biaen “mo N moa” ("
   }
 }

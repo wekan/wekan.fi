@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ekpɔa nya ɖesiaɖe si wotsɔ nɛ ƒe ƒomevi gbã. Metsɔa ame si mege ɖe eme o ƒe biabia o eye eŋlɔa eƒe agbagbadzedze la ɖe Dɔdzikpɔla ƒe teƒe → Kuxiwo me. Ne wotu nuhehevame ɖa le Dɔdzikpɔla ƒe teƒe me la, etɔa te (",
     "), and asks": "). Emegbe ebia",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "be mɔɖeɖe le zãla sia si be wòawɔ nuŋlɔkpe aɖea. Nuŋlɔkpe la ƒe dzikpɔla ɖeɖe koe ate ŋu atsɔ nuhehevame atrɔ nuŋlɔkpe si li fifia. Woɖe afi si wohea nuwo tso kple woƒe faɛl ƒomeviwo me le teƒe ɖeka, le",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ne wotu nudɔdɔɖeɖa ɖa le Dɔdzikpɔla ƒe teƒe me la, dɔa tɔa te enumake. Ele be zãla la nage ɖe eme eye nuŋlɔkpe si kpɔkpɔ ŋuti mɔɖeɖe le esi la ɖeɖe ko wòate ŋu adɔ ɖa. Hamevi si kpɔa agbalẽvi siwo wotsɔ de asi nɛ la ɖeɖe ko mate ŋu adɔ nuŋlɔkpe blibo la ɖa o ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ne wotu nudɔdɔɖeɖa ɖa le Dɔdzikpɔla ƒe teƒe me la, dɔa tɔa te enumake. Ele be zãla la nage ɖe eme eye nuŋlɔkpe si kpɔkpɔ ŋuti mɔɖeɖe le esi la ɖeɖe ko wòate ŋu adɔ ɖa. Hamevi si kpɔa agbalẽvi siwo wotsɔ de asi nɛ la ɖeɖe ko mate ŋu adɔ nuŋlɔkpe blibo la ɖa o (",
+    "The numbers every import has, this one included:": "Seɖoƒewo na nuhehevame ɖesiaɖe, esia hã",
+    ": at most 500 files and 200 MB together (": ": faɛl 500 sin ɖe edzi, wo katã 200 MB (",
+    ": at most 200 boards from one file (": ": nuŋlɔkpe 200 sin ɖe edzi tso faɛl ɖeka me (",
+    "Every document": "Nuŋɔŋlɔ ɖesiaɖe",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "tso seɖoƒe ɖeka dzi ne wole eham va eme alo ɖom ɖa. Mègade ŋgɔ wu ɖoƒe 40 le goglo me o, asixɔxɔ 4 000 000, nu 100 000 le xexlẽdzesi ɖeka me eye 4 MB le ŋɔŋlɔdzesi ƒe fli ɖeka me (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "xlẽa nusiwo womehe va eme o kple nuxlɔ̃amewo. Eɖea gbãtɔ 20 fia, eɖea ɖesiaɖe dzi kpɔtɔ ɖe ŋɔŋlɔdzesi 200 eye emegbe “kple bubu N” ("
   }
 }

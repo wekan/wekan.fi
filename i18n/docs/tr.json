@@ -31,6 +31,12 @@
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Önce her bağımsız değişkenin türünü denetler. Oturum açmamış kişilerin isteklerini reddeder ve girişimi Yönetici Paneli → Sorunlar bölümüne kaydeder. Yönetici Paneli üzerinden içe aktarma kapatılmışsa durur (",
     "), and asks": "). Ardından",
     "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "aracılığıyla kullanıcının pano oluşturma iznini denetler. Yalnızca pano yöneticisi içe aktarma yoluyla mevcut panoyu değiştirebilir. İçe aktarma kaynakları ve dosya türleri tek bir yerde açıklanır —",
-    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Yönetici Paneli üzerinden dışa aktarma kapatılmışsa işlem hemen durur. Kullanıcı oturum açmış olmalıdır ve yalnızca görüntüleme iznine sahip olduğu panoları dışa aktarabilir. Sadece kendisine atanan kartları görebilen bir üye panonun tamamını dışa aktaramaz ("
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Yönetici Paneli üzerinden dışa aktarma kapatılmışsa işlem hemen durur. Kullanıcı oturum açmış olmalıdır ve yalnızca görüntüleme iznine sahip olduğu panoları dışa aktarabilir. Sadece kendisine atanan kartları görebilen bir üye panonun tamamını dışa aktaramaz (",
+    "The numbers every import has, this one included:": "Bu içe aktarma da dâhil olmak üzere tüm içe aktarma işlemlerinin sınırları",
+    ": at most 500 files and 200 MB together (": ": en fazla 500 dosya ve toplam 200 MB (",
+    ": at most 200 boards from one file (": ": tek dosyadan en fazla 200 pano (",
+    "Every document": "Her belge",
+    "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "içe ve dışa aktarma sırasında aynı sınırlara göre denetlenir. En fazla 40 iç içe düzey, 4 000 000 değer, dizi başına 100 000 öğe ve karakter dizisi başına 4 MB kabul edilir (",
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "içe aktarılmayan öğeleri ve uyarıları sayar. İlk 20 kaydın her birini 200 karakterle sınırlandırarak listeler, ardından “ve N tane daha” ifadesini gösterir ("
   }
 }
