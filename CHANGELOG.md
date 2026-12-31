@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate import and export guide headings in 40 more locales, including
+  bulk transfers and which data is retained. Thanks to xet7.
+
 - Translate the explanations of matching phrases in the translation audit
   for 32 more locales. Thanks to xet7.
 
