@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the explanations of matching phrases in the translation audit
+  for 32 more locales. Thanks to xet7.
+
 - Translate language names in the translation audit tables for 110 more
   locales and respect regional writing systems. Thanks to xet7.
 
