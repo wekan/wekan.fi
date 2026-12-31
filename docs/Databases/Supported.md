@@ -1,7 +1,15 @@
 # Supported databases
 
 WeKan stores its data through FerretDB v1 or connects directly to MongoDB.
-The default on every platform is FerretDB v1 with embedded SQLite.
+The default on every platform is FerretDB v1 with embedded SQLite. You can
+also use another [database supported by FerretDB v1](#ferretdb-v1-versions-tested-with-wekan).
+
+**WeKan 14.20 and later require MongoDB 4.4 or newer for direct connections.**
+Check the server for `MONGO_URL` and, if enabled, `MONGO_OPLOG_URL`.
+Older MongoDB versions can only serve as migration sources. Before upgrading
+WeKan, migrate the data to a newer MongoDB server or to a supported database
+through FerretDB. Installations already using FerretDB need no migration
+for this change.
 
 ## Amazon DocumentDB 8.0
 
@@ -83,7 +91,8 @@ and the [Compose database profiles](https://github.com/wekan/wekan/blob/main/doc
 | **MongoDB 8** | Works | Conformance catalogue (8.0.32); WeKan's Mocha tests and dev server run on Meteor's bundled MongoDB 8.0.29 |
 | **MongoDB 7** | Works | Conformance catalogue (7.0.43); [docker-compose.yml mongodb profile](https://github.com/wekan/wekan/blob/main/docker-compose.yml) runs WeKan on it |
 | **MongoDB 6** | Works for the queries WeKan makes | Conformance catalogue (6.0.28) |
-| MongoDB 3.x – 5.x | Not tested with current WeKan | Use only to dump an old database, then restore it into a supported one |
+| MongoDB 4.4 and 5.x | Meet the driver minimum | Outside the conformance tests listed above |
+| MongoDB before 4.4 | Migration sources only | Use migration tools that can read the original version |
 
 FerretDB v1 is [wekan/FerretDB](https://github.com/wekan/FerretDB), the fork
 WeKan ships. A Snap that still has MongoDB data reads it with MongoDB and
@@ -119,7 +128,7 @@ FerretDB, not on every MongoDB version.
   conformance run records such a machine as a skip with the reason.
 - **AVX.** MongoDB 5 and newer need a CPU with AVX; see [avx-qemu.md](MongoDB/avx-qemu.md)
   and [raspi4-qemu.md](MongoDB/raspi4-qemu.md).
-- **Driver.** Meteor 3.6 connects with its bundled Node.js MongoDB driver 6.16
-  (`npm-mongo`); see [Driver-System.md](MongoDB/Driver-System.md).
+- **Driver.** WeKan 14.20 uses the MongoDB Node.js driver 7.10.0 bundled with
+  [Meteor 3.6.5-beta.0](https://github.com/meteor/meteor/releases/tag/release/METEOR%403.6.5-beta.0).
 - **Upgrading MongoDB.** MongoDB 9.0 upgrades only from 8.0 or 8.3, one major
   version at a time; take a `mongodump` first.

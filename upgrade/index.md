@@ -5,6 +5,13 @@ title: "Upgrade WeKan ® — Open-Source kanban"
 # Upgrade
 {: class="fw-bold"}
 
+Before upgrading to **WeKan 14.20 or later**, check your external MongoDB
+server. Both the application and the optional oplog require
+**MongoDB 4.4 or newer**. Older versions are migration sources only.
+Migrate your data to a newer MongoDB server or to a
+[supported database through FerretDB](/docs/Databases/Supported/).
+If you already use FerretDB, this change requires no migration.
+
 {::nomarkdown}
 <br />
 
@@ -67,10 +74,8 @@ Watch migration and database logs:<br>
 Retry or force a fresh MongoDB → FerretDB migration:<br>
 `sudo snap run wekan.migrate`
 
-Choose which database WeKan runs on (mongodb also pauses auto-migration,
-ferretdb switches to the migrated FerretDB):<br>
-`sudo snap run wekan.database mongodb`<br>
-`sudo snap run wekan.database ferretdb`
+The Snap migrates local MongoDB data to FerretDB. If you configured an
+external MongoDB server, you must migrate or upgrade it separately.
 
 Maintenance page on/off: while on, users see an "under maintenance" page (HTTP 503),
 and you can start `sudo snap start wekan.mongodb` or
@@ -124,11 +129,8 @@ With these steps, attachments and avatars are visible.
                 <a href="https://wekan.fi/docs/Platforms/FOSS/Container/Docker/Meteor3/restore/">these Docker settings</a>
                 (NOT experimental changeStreams and NOT oplog) and others similar like above Docker.
             </li>
-            <li>(or MongoDB alternative, experimental <a href="https://wekan.fi/docs/Databases/FerretDB/2/PostgreSQL/">FerretDB 2/PostgreSQL</a>,
-                see <a href="https://github.com/wekan/wekan/issues/6425">issue 6425</a>)
-            </li>
-            <li>mongodump <a href="https://wekan.fi/docs/Backup/Backup/#backup-wekan-snap-to-directory-dump">MongoDB 3.x</a>) or any other MongoDB version</li>
-            <li>mongorestore to MongoDB 6, 7, 8 or 9 (<a href="https://wekan.fi/docs/Databases/Supported/">supported databases</a>)</li>
+            <li>For a manual MongoDB migration, <a href="https://wekan.fi/docs/Backup/Backup/#backup-wekan-snap-to-directory-dump">back up the old database</a> using a version of <code>mongodump</code> compatible with the source server.</li>
+            <li>Use <code>mongorestore</code> to restore the dump to a compatible MongoDB server before starting WeKan. See <a href="/docs/Databases/Supported/">tested MongoDB versions and FerretDB backends</a>.</li>
             <li>If there is WRITABLE_PATH/ files attachments avatars, copy from /var/snap/wekan/common/files or /data/files to newest WeKan directory</li>
             <li>Admin Panel/Attachments/Default Storage: Filesystem</li>
             <li>Admin Panel/Attachments/Move Attachments from MongoDB CollectionFS to Filesystem</li>

@@ -1,6 +1,8 @@
 # MongoDB Version Management System
 
-This document describes the MongoDB version management system that automatically detects MongoDB server versions and switches to the appropriate binary and Node.js driver.
+> **Historical guide.** For current WeKan, use [FerretDB or MongoDB 4.4 or newer](../Supported.md).
+> Older MongoDB versions are migration sources only. The driver and version
+> information below describes earlier WeKan releases.
 
 ## Overview
 

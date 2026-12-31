@@ -1,5 +1,9 @@
 # MongoDB Driver System
 
+> **Historical guide.** For current WeKan, use [FerretDB or MongoDB 4.4 or newer](../Supported.md).
+> Older MongoDB versions are migration sources only. The driver and version
+> information below describes earlier WeKan releases.
+
 ## Overview
 
 The MongoDB Driver System provides automatic MongoDB version detection and driver selection to support MongoDB versions 3.0 through 8.0 with compatible Node.js drivers. This system eliminates the need for manual driver configuration and provides seamless compatibility across all supported MongoDB versions.

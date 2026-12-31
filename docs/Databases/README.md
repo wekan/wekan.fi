@@ -26,9 +26,13 @@ MongoDB coverage.
 
 ## MongoDB
 
-- [Driver-System.md](MongoDB/Driver-System.md) — which Node driver is used for which server version
-- [Version-Management.md](MongoDB/Version-Management.md) — detecting the server version and switching binaries
-- [Supported.md](Supported.md) — the MongoDB versions tested with current WeKan: 6, 7, 8 and 9
+Direct connections require **MongoDB 4.4 or newer** for the application and
+the optional oplog. Use older servers only as migration sources. You can
+migrate to a newer MongoDB server or a supported database through FerretDB.
+
+- [Supported databases](Supported.md) — database checks for MongoDB 6, 7, 8 and 9
+- [Driver-System.md](MongoDB/Driver-System.md) — historical driver selection
+- [Version-Management.md](MongoDB/Version-Management.md) — historical binary selection
 - [Compatibility-Guide.md](MongoDB/Compatibility-Guide.md) — fixes from the Meteor 2.14 era, MongoDB 3.0 … 8.0
 - [Oplog-Configuration.md](MongoDB/Oplog-Configuration.md) — why the OpLog matters, and how to enable it
 - [OpLog-Enablement.md](MongoDB/OpLog-Enablement.md) — its status per deployment platform

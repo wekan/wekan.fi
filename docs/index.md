@@ -634,8 +634,12 @@ which follow WeKan's menus.
             <li>DuckDB: Go driver <code>v2.20001.0</code>, local database file.</li>
             <li>libSQL Server: <code>sqld 0.24.33</code>, official Docker image.</li>
             </ul>
-            The SAP HANA Express Docker test is opt-in. Direct MongoDB 6, 7, 8 and 9 and
-            FerretDB v2 with PostgreSQL 17/DocumentDB passed separate checks.
+            The SAP HANA Express Docker test is opt-in.
+            Direct connections require <strong>MongoDB 4.4 or newer</strong>.
+            Use older servers only as migration sources. Alternatively, use
+            a supported database through FerretDB. Database checks passed for
+            MongoDB 6, 7, 8 and 9. FerretDB v2 with PostgreSQL 17/DocumentDB
+            passed a separate check.
             <a href="https://wekan.fi/docs/Databases/Supported/">Amazon DocumentDB 8.0</a>
             is an external FerretDB v1 proxy option.
             <a href="https://wekan.fi/docs/Databases/Supported/">Azure Cosmos DB for MongoDB (RU)</a>

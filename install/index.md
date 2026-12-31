@@ -21,6 +21,9 @@ NPM 12.2.3</pre>
         <li><a href="https://wekan.fi/docs/Databases/Supported/">Databases</a>:
            <ul>
              <li><a href="https://github.com/wekan/FerretDB/releases">FerretDB v1</a> with SQLite, the default on <b>every platform</b> &mdash; bundle, Docker, Snap and Kubernetes. No database server needed.</li>
+             <li>Direct connections require <strong>MongoDB 4.4 or newer</strong> for both the application and the optional oplog.
+                 Use older servers only as <a href="/upgrade/">migration sources</a>.
+                 Alternatively, use one of the databases supported by FerretDB v1.</li>
              <li>FerretDB v1 versions that passed the <a href="https://wekan.fi/docs/Databases/Supported/">WeKan database checks</a>:
                  <ul>
                     <li>SQLite: 3.54.1 (embedded).</li>
@@ -44,7 +47,7 @@ NPM 12.2.3</pre>
              </li>
              <li><a href="https://wekan.fi/docs/Databases/Supported/">Amazon DocumentDB 8.0</a> is available through FerretDB v1 proxy mode with a Compose example. Live WeKan validation remains open.</li>
              <li><a href="https://wekan.fi/docs/Databases/Supported/">Azure Cosmos DB for MongoDB (RU)</a> has a direct connection example with polling. Live WeKan validation is pending.</li>
-             <li><a href="https://www.mongodb.com/try/download/community">MongoDB 6, 7, 8 and 9</a>. A Snap with old MongoDB data <a href="https://wekan.fi/docs/Platforms/FOSS/Container/Snap/Migration-to-FerretDB/">migrates itself to FerretDB</a> &mdash; automatically, with nothing to set. MongoDB refuses to start on Linux kernels 6.19 to 7.0.13 (Ubuntu 26.04 included) until MongoDB 8.0.35 / 9.0.4 or kernel 7.0.14; FerretDB is not affected.</li>
+             <li><a href="https://www.mongodb.com/try/download/community">MongoDB 6, 7, 8 and 9</a> passed the database checks. A Snap with old local MongoDB data <a href="https://wekan.fi/docs/Platforms/FOSS/Container/Snap/Migration-to-FerretDB/">migrates itself to FerretDB</a> &mdash; automatically, with nothing to set. MongoDB refuses to start on Linux kernels 6.19 to 7.0.13 (Ubuntu 26.04 included) until MongoDB 8.0.35 / 9.0.4 or kernel 7.0.14; FerretDB is not affected.</li>
              <li><a href="https://wekan.fi/docs/Databases/FerretDB/2/PostgreSQL/">FerretDB v2 with PostgreSQL 17/DocumentDB</a> passed a separate database quick check.</li>
           </ul>
         </li>

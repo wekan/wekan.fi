@@ -24,7 +24,8 @@ WeKan uses Meteor's pub/sub system for real-time updates. Meteor uses MongoDB's 
 
 **Step 1: Enable MongoDB Replica Set**
 
-For MongoDB 4.0+, run:
+Both the application and oplog connections require MongoDB 4.4 or newer.
+To initialize the replica set, run:
 ```bash
 # On Linux/Mac
 mongosh

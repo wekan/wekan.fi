@@ -1,9 +1,8 @@
 # MongoDB Compatibility Guide
 
-> **Historical.** This page records fixes made when WeKan ran on Meteor 2.14.
-> WeKan now runs on Meteor 3.6 with the Node.js MongoDB driver 6.16. For which
-> databases are supported today and how they are tested, see
-> [../Supported.md](../Supported.md): MongoDB 6, 7, 8 and 9, and FerretDB v1.
+> **Historical guide.** For current WeKan, use [FerretDB or MongoDB 4.4 or newer](../Supported.md).
+> Older MongoDB versions are migration sources only. The driver and version
+> information below describes earlier WeKan releases.
 
 ## Overview
 
