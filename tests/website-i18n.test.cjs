@@ -608,17 +608,14 @@ test('European disclosure reports distinguish release fixes from an earlier OIDC
 });
 
 test('Hall of Fame pages in every non-English catalog keep advisory names and CVE identifiers', async () => {
-  const {region} = await import('../releases/translation-regions.mjs');
   const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
   const page = '/hall-of-fame/adminbleed/';
   const title = 'WeKan — Hall of Fame / AdminBleed';
-  const common = [
+  const labels = [
     'Back to Hall of Fame Contents', 'Back to WeKan Website', 'CVE requested',
     'upcoming WeKan release', 'Fixed at', 'Responsible Security Disclosure by',
     'More details', 'Vulnerability name', 'Responsible Security Disclosure',
     'CVE Hall of Fame', 'WeKan — CVE Hall of Fame', 'Stars', 'Process', 'Vulnerabilities',
-  ];
-  const european = [
     'Source fix and regression coverage', '(CVE requested) was reported by', 'How the fix works',
     'Moderate severity. Fix prepared for the upcoming release.',
     'Did send detailed report!', 'Did send detailed report with PoC!',
@@ -627,7 +624,6 @@ test('Hall of Fame pages in every non-English catalog keep advisory names and CV
   const tested = new Set();
   for (const [tag, [name]] of Object.entries(locales)) {
     if (/^en(?:[-_]|$)/.test(name) || tested.has(name)) continue;
-    const labels = region(name) === 'Europe' ? [...common, ...european] : common;
     tested.add(name);
     const {nodes} = await render([tag], null, page, [...labels, title, 'CVE-2025-1234', title]);
     for (const [i, source] of labels.entries()) {
@@ -637,10 +633,8 @@ test('Hall of Fame pages in every non-English catalog keep advisory names and CV
         if (source.includes(term)) assert.ok(nodes[i].data.includes(term), name + ' ' + source);
       }
     }
-    if (region(name) === 'Europe') {
-      const reports = nodes.slice(labels.length - 3, labels.length).map(node => node.data);
-      assert.equal(new Set(reports).size, 3, name + ' must distinguish the three report types');
-    }
+    const reports = nodes.slice(labels.length - 3, labels.length).map(node => node.data);
+    assert.equal(new Set(reports).size, 3, name + ' must distinguish the three report types');
     assert.equal(nodes.at(-3).data, 'WeKan — ' + JSON.parse(read('i18n/' + name + '.json'))['Hall of Fame'] + ' / AdminBleed');
     assert.equal(nodes.at(-2).data, 'CVE-2025-1234');
     assert.equal(nodes.at(-1).data, title);

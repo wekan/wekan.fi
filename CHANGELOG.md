@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate Hall of Fame fix explanations, severity notices and report
+  credits in 133 more catalogs. Check that every language distinguishes
+  reports with and without a PoC and those with a full PoC. Thanks to xet7.
+
 - Translate Hall of Fame navigation, disclosure credits and release labels.
   Correct misleading column names and restore missing CVE identifiers in
   localized titles. Thanks to xet7.
