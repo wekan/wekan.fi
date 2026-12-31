@@ -28,6 +28,9 @@
     "Result example": "Piksa bilong samting i kamap",
     "Who sees it": "Husat inap lukim",
     "How it is built and tested": "Rot bilong wokim na traim",
-    "Troubleshooting": "Rot bilong stretim ol hevi"
+    "Troubleshooting": "Rot bilong stretim ol hevi",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Pastaim em i sekim kain bilong wan wan samting yu salim. Em i no orait long askim bilong man i no bin log in na em i raitim dispela traim long Panel bilong admin → Ol hevi. Em i stop sapos ol i bin pasim rot bilong bringim data i kam long Panel bilong admin (",
+    "), and asks": "). Bihain em i askim",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "sapos dispela yusa i gat tok orait long wokim wanpela bot. Admin bilong bot tasol inap bringim narapela bot i kam long senisim bot i stap nau. Ol ples data i kam long en na ol kain fail bilong ol i gat tok klia long wanpela hap, long"
   }
 }

@@ -27,6 +27,9 @@
     "Related": "Mawduucyada la xiriira",
     "Result example": "Tusaalaha natiijada",
     "Who sees it": "Yaa arki kara",
-    "How it is built and tested": "Sida loo dhiso loona tijaabiyo"
+    "How it is built and tested": "Sida loo dhiso loona tijaabiyo",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Marka hore waxa uu hubiyaa nooca xog kasta oo loo gudbiyey. Wuu diidaa codsiga qof aan soo gelin, isku daygana waxa uu ku qoraa Guddiga Maamulka → Dhibaatooyin. Wuu joogsadaa haddii soo dejinta laga damiyey Guddiga Maamulka (",
+    "), and asks": "). Dabadeed waxa uu weydiiyaa",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "in isticmaalahan loo oggol yahay inuu sameeyo loox. Maamulaha looxa oo keliya ayaa ku beddeli kara looxa hadda jira mid uu soo dejiyo. Ilaha xogta iyo noocyada faylashooda waxaa meel keliya lagu sharraxay, waana"
   }
 }

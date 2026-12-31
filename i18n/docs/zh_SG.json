@@ -46,7 +46,10 @@
     "Usage": "使用方法",
     "Verification": "验证",
     "Related": "相关主题",
-    "Result example": "结果示例"
+    "Result example": "结果示例",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "。首先检查每个参数的类型。若调用者未登录，则拒绝请求并在“管理面板 → 问题”中记录这次尝试。若已在“管理面板”中禁用导入，则立即停止 (",
+    "), and asks": ")。然后通过",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "检查此用户是否有权创建看板。只有看板管理员才能通过导入替换当前看板。导入来源及其文件类型统一说明于"
   },
   "/docs/Features/Features/": {
     "and": "和"

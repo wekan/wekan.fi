@@ -27,6 +27,9 @@
     "Related": "Nyang meukawét",
     "Result example": "Contoh hasé",
     "Who sees it": "Soe nyang kalön",
-    "How it is built and tested": "Cara peugöt ngon uji"
+    "How it is built and tested": "Cara peugöt ngon uji",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Mula-mula jipeuriksa jènèh saban argumèn. Meunyoë ureuëng nyang meuhoi gohlom tamöng, jitulak pamintaan nyan ngon jicatet usaha nyan bak Panel Admin → Masalah. Jipiyôh meunyoë impor ka geupeumate bak Panel Admin (",
+    "), and asks": "). Laju jitanyöng bak",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "peu jeuët ureuëng nyoë peugöt papan. Cuma admin papan nyang jeuët gantoë papan jinoë ngön cara impor. Asai impor ngon jènèh beureukaih jih geupeugah di saboh teumpat, bak"
   }
 }

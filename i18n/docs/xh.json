@@ -27,6 +27,9 @@
     "Related": "Imixholo enxulumeneyo",
     "Result example": "Umzekelo wesiphumo",
     "Who sees it": "Ngubani onokuyibona",
-    "How it is built and tested": "Indlela eyakhiwa nevavanywa ngayo"
+    "How it is built and tested": "Indlela eyakhiwa nevavanywa ngayo",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Iqala ngokujonga uhlobo lwedatha nganye ethunyelweyo. Iyasala isicelo somntu ongangenanga ize ibhale loo nzame phantsi kwe-Iphaneli yoLawulo → Iingxaki. Iyema xa ukungenisa kuvaliwe kwi-Iphaneli yoLawulo (",
+    "), and asks": "). Emva koko ibuza",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ukuba lo msebenzisi uvumelekile na ukwenza ibhodi. Ngumlawuli webhodi kuphela onokufaka enye endaweni yebhodi yangoku ngokungenisa. Imithombo yokungenisa neentlobo zeefayile zayo zichazwe ndawonye kwi-"
   }
 }

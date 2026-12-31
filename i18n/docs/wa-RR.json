@@ -27,6 +27,9 @@
     "Related": "Mga may kalabotan nga topiko",
     "Result example": "Pananglitan han resulta",
     "Who sees it": "Hin-o an nakakakita",
-    "How it is built and tested": "Paonan-o ginhihimo ngan ginsasari"
+    "How it is built and tested": "Paonan-o ginhihimo ngan ginsasari",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Gin-uuna pag-usisa an klase han tagsa nga argumento. Ginsasalikway an hangyo han waray pa mag-sign in ngan iginrerekord an pagsari ha Panel han pagdumara → Mga problema. Naundang kon ginparong an pag-import ha Panel han pagdumara (",
+    "), and asks": "). Katapos nagpapakiana ini ha",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "kon gintutugotan ba ini nga gumaramit nga maghimo hin board. An administrador la han board an makakasaliwan han yana nga board pinaagi hin pag-import. An mga gintitikangan han import ngan an mga klase han file iginsasaysay ha usa la nga dapit ha"
   }
 }

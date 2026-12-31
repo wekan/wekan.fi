@@ -27,6 +27,9 @@
     "Related": "Nkhani zogwirizana",
     "Result example": "Chitsanzo cha zotsatira",
     "Who sees it": "Amene angazione",
-    "How it is built and tested": "Mmene zimapangidwira ndi kuyesedwa"
+    "How it is built and tested": "Mmene zimapangidwira ndi kuyesedwa",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Imayamba ndi kufufuza mtundu wa chinthu chilichonse chaperekedwa. Imakana pempho la munthu amene sanalowe ndipo imalemba kuyesako pa Gulu la oyang'anira → Mavuto. Imaima ngati kulowetsa kwazimitsidwa pa Gulu la oyang'anira (",
+    "), and asks": "). Kenako imafunsa",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ngati wogwiritsa ntchitoyu ali ndi chilolezo chopanga bolodi. Woyang’anira bolodi yekha angasinthe bolodi lomwe lilipo polowetsa lina. Magwero olowetsera ndi mitundu ya mafayilo awo afotokozedwa pamalo amodzi mu"
   }
 }

@@ -27,6 +27,9 @@
     "Related": "مۇناسىۋەتلىك تېمىلار",
     "Result example": "نەتىجە مىسالى",
     "Who sees it": "كىم كۆرەلەيدۇ",
-    "How it is built and tested": "قانداق قۇرۇلىدۇ ۋە سىنىلىدۇ"
+    "How it is built and tested": "قانداق قۇرۇلىدۇ ۋە سىنىلىدۇ",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ئاۋۋال ھەر بىر پارامېتىرنىڭ تۈرىنى تەكشۈرىدۇ. تىزىمغا كىرمىگەن كىشىنىڭ تەلىپىنى رەت قىلىپ، ئۇرۇنۇشنى باشقۇرۇش تاختىسى → مەسىلىلەر غا خاتىرىلەيدۇ. باشقۇرۇش تاختىسى دا ئەكىرىش چەكلەنگەن بولسا توختايدۇ (",
+    "), and asks": "). ئاندىن",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ئارقىلىق بۇ ئىشلەتكۈچىنىڭ تاختا قۇرۇش ھوقۇقى بار يوقلۇقىنى تەكشۈرىدۇ. پەقەت تاختا باشقۇرغۇچىسىلا ئەكىرىش ئارقىلىق ھازىرقى تاختىنى ئالماشتۇرالايدۇ. ئەكىرىش مەنبەلىرى ۋە ھۆججەت تۈرلىرى بىر جايدا چۈشەندۈرۈلگەن، يەنى"
   }
 }

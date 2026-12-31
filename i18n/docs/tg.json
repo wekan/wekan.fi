@@ -27,6 +27,9 @@
     "Related": "Мавзуъҳои марбут",
     "Result example": "Намунаи натиҷа",
     "Who sees it": "Кӣ мебинад",
-    "How it is built and tested": "Чӣ гуна сохта ва санҷида мешавад"
+    "How it is built and tested": "Чӣ гуна сохта ва санҷида мешавад",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Аввал навъи ҳар як аргументро месанҷад. Дархости шахсеро, ки ворид нашудааст, рад мекунад ва кӯшишро дар Панели маъмур → Мушкилот сабт мекунад. Агар воридот дар Панели маъмур ғайрифаъол бошад, бозмеистад (",
+    "), and asks": "). Сипас аз",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "мепурсад, ки оё ин корбар ҳаққи сохтани тахтаро дорад. Танҳо маъмури тахта метавонад бо воридот тахтаи ҷориро иваз кунад. Манбаъҳои воридот ва навъҳои файлҳои онҳо дар як ҷо шарҳ дода шудаанд, дар"
   }
 }

@@ -27,6 +27,9 @@
     "Related": "有关个主题",
     "Result example": "结果例子",
     "Who sees it": "啥人看得着",
-    "How it is built and tested": "哪能做出来搭测试"
+    "How it is built and tested": "哪能做出来搭测试",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "。先检查每只参数个类型。调用个人要是呒没登录，就拒绝请求，拿搿趟尝试记勒“管理面板 → 问题”里向。“管理面板”里向要是关脱仔导入，就停下来 (",
+    "), and asks": ")。接下来用",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "查搿个用户好勿好建看板。单单看板管理员好用导入来换脱眼前个看板。导入来源搭文件类型一道写勒"
   }
 }

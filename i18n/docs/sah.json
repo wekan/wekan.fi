@@ -27,6 +27,9 @@
     "Related": "Сибээстээх тиэмэлэр",
     "Result example": "Түмүк холобура",
     "Who sees it": "Ким көрөр",
-    "How it is built and tested": "Хайдах оҥоһуллар уонна тургутуллар"
+    "How it is built and tested": "Хайдах оҥоһуллар уонна тургутуллар",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Бастаан хас биирдии аргумент көрүҥүн бэрэбиэркэлиир. Системаҕа киирбэтэх киһи көрдөбүлүн ылбат уонна ол холонууну Салайааччы панела → Кыһалҕалар салааҕа суруйар. Салайааччы панела салааҕа импорты араарбыт буоллахтарына тохтуур (",
+    "), and asks": "). Онтон",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "нөҥүө бу туһанааччы дуоска оҥорор бырааптааҕын бэрэбиэркэлиир. Дуоска салайааччыта эрэ импорынан билиҥҥи дуосканы уларытар кыахтаах. Импорт источниктарын уонна билэлэрин көрүҥнэрин биир сиргэ быһаарбыттар —"
   }
 }

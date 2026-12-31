@@ -27,6 +27,9 @@
     "Related": "ସମ୍ପର୍କିତ ବିଷୟ",
     "Result example": "ଫଳାଫଳର ଉଦାହରଣ",
     "Who sees it": "କିଏ ଦେଖିପାରିବେ",
-    "How it is built and tested": "କିପରି ତିଆରି ଓ ପରୀକ୍ଷା କରାଯାଏ"
+    "How it is built and tested": "କିପରି ତିଆରି ଓ ପରୀକ୍ଷା କରାଯାଏ",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। ପ୍ରଥମେ ପ୍ରତ୍ୟେକ ଆର୍ଗୁମେଣ୍ଟର ପ୍ରକାର ଯାଞ୍ଚ କରେ। ଲଗ୍ ଇନ୍ କରିନଥିବା ବ୍ୟକ୍ତିଙ୍କ ଅନୁରୋଧ ପ୍ରତ୍ୟାଖ୍ୟାନ କରି ସେହି ପ୍ରୟାସକୁ ଆଡମିନ୍ ପ୍ୟାନେଲ୍ → ସମସ୍ୟାଗୁଡ଼ିକ ରେ ଲିପିବଦ୍ଧ କରେ। ଆଡମିନ୍ ପ୍ୟାନେଲ୍ ରେ ଆମଦାନି ବନ୍ଦ ଥିଲେ ଅଟକିଯାଏ (",
+    "), and asks": ")। ତା’ପରେ",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ମାଧ୍ୟମରେ ଏହି ବ୍ୟବହାରକାରୀଙ୍କୁ ବୋର୍ଡ ତିଆରି କରିବାର ଅନୁମତି ଅଛି କି ନାହିଁ ଯାଞ୍ଚ କରେ। କେବଳ ବୋର୍ଡ ପ୍ରଶାସକ ଆମଦାନି କରି ବର୍ତ୍ତମାନର ବୋର୍ଡ ବଦଳାଇପାରିବେ। ଆମଦାନି ଉତ୍ସ ଓ ଫାଇଲ ପ୍ରକାରର ବିବରଣୀ ଗୋଟିଏ ସ୍ଥାନରେ ଅଛି —"
   }
 }

@@ -28,6 +28,9 @@
     "Result example": "Nea efi mu ba ho nhwɛso",
     "Who sees it": "Henanom na wohu",
     "How it is built and tested": "Sɛnea wɔyɛ ho adwuma na wɔsɔ hwɛ",
-    "Troubleshooting": "Ɔhaw ahorow ano aduru"
+    "Troubleshooting": "Ɔhaw ahorow ano aduru",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Edi kan hwɛ asɛm biara a wɔde ama no su. Sɛ nea ɔfrɛ no nkɔɔ mu a, ɛpo nʼadesrɛ no na ɛkyerɛw mmɔden a ɔbɔe no wɔ Sohwɛfoɔ paanel → Ɔhaw. Sɛ wɔadum nneɛma a wɔde ba mu wɔ Sohwɛfoɔ paanel a, egyina (",
+    "), and asks": "). Afei ebisa",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "sɛ saa ɔdefo yi wɔ kwan sɛ ɔyɛ pon anaa. Pon no sohwɛfo nko ara na ɔde nea ɔde ba mu no betumi asi pon a ɔwɔ so seesei no ananmu. Wɔakyerɛ baabi a nneɛma no fi ne wɔn fael ahorow wɔ baabi baako wɔ"
   }
 }

@@ -27,6 +27,9 @@
     "Related": "موضوعات مرتبط",
     "Result example": "نمونهٔ نتیجه",
     "Who sees it": "چه کسانی آن را می‌بینند",
-    "How it is built and tested": "چگونه ساخته و آزمایش می‌شود"
+    "How it is built and tested": "چگونه ساخته و آزمایش می‌شود",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ابتدا نوع تک‌تک آرگومان‌ها را بررسی می‌کند. درخواست کاربری را که وارد نشده رد می‌کند و آن تلاش را در پیشخوان مدیریتی → مشکلات ثبت می‌کند. اگر در پیشخوان مدیریتی ورود داده‌ها غیرفعال شده باشد، متوقف می‌شود (",
+    "), and asks": "). سپس از",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "می‌پرسد آیا این کاربر اجازهٔ ایجاد تابلو دارد. تنها مدیر تابلو می‌تواند با ورود داده‌ها تابلوی فعلی را جایگزین کند. منابع ورود داده‌ها و نوع پرونده‌هایشان یکجا در این پرونده شرح داده شده‌اند،"
   }
 }

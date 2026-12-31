@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the import permission checks in 68 guides for 133 more
+  locales, including where to find rejected requests. Thanks to xet7.
+
 - Localize frequent language names in the translation audit for 133 more
   locales while preserving the original native labels. Thanks to xet7.
 

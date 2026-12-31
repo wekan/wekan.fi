@@ -46,7 +46,10 @@
     "Usage": "使用方式",
     "Verification": "驗證",
     "Related": "相關主題",
-    "Result example": "結果範例"
+    "Result example": "結果範例",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "。先檢查每個引數的類型。若呼叫者未登入，就拒絕要求並在「系統設定 → 問題」記錄這次嘗試。若已在「系統設定」停用匯入，就會停止 (",
+    "), and asks": ")。接著透過",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "確認這位使用者是否有權建立看板。只有看板管理員可以透過匯入取代目前的看板。匯入來源及其檔案類型統一說明於"
   },
   "/docs/Features/Features/": {
     "and": "和"

@@ -27,6 +27,9 @@
     "Related": "Nā kumuhana pili",
     "Result example": "Laʻana o ka hopena",
     "Who sees it": "ʻO wai ka mea e ʻike ai",
-    "How it is built and tested": "Ke kūkulu a me ka hoʻāʻo ʻana"
+    "How it is built and tested": "Ke kūkulu a me ka hoʻāʻo ʻana",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Nānā mua ʻia ke ʻano o kēlā me kēia ʻikepili i hoʻouna ʻia. Hōʻole ʻia ke noi a ka mea i komo ʻole a hoʻopaʻa ʻia ia hoʻāʻo ma Papa hoʻomalu → Nā pilikia. Kū ka hana inā ua pio ka lawe ʻana mai ma Papa hoʻomalu (",
+    "), and asks": "). A laila nīnau ʻia ʻo",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "inā ʻae ʻia kēia mea hoʻohana e hana i papa. ʻO ka luna o ka papa wale nō ke pani i ka papa o kēia manawa ma ka lawe ʻana mai. Ua wehewehe pū ʻia nā kumu o ka ʻikepili a me nā ʻano waihona ma"
   }
 }

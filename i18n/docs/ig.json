@@ -27,6 +27,9 @@
     "Related": "Isiokwu ndị metụtara ya",
     "Result example": "Ihe atụ nke nsonaazụ",
     "Who sees it": "Onye nwere ike ịhụ ya",
-    "How it is built and tested": "Otu e si arụ ya ma nwalee ya"
+    "How it is built and tested": "Otu e si arụ ya ma nwalee ya",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ọ na-ebu ụzọ lelee ụdị data ọ bụla e nyere. Ọ na-ajụ arịrịọ onye na-abanyebeghị ma dekọọ mbọ ahụ na Ogwe nchịkwa → Nsogbu. Ọ na-akwụsị ma ọ bụrụ na agbanyụrụ mbubata na Ogwe nchịkwa (",
+    "), and asks": "). Ọ na-ajụzi",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ma onye ọrụ a nwere ikike ịmepụta bọọdụ. Naanị onye nchịkwa bọọdụ nwere ike iji mbubata dochie bọọdụ dị ugbu a. A kọwara ebe e si ebubata na ụdị faịlụ ha n’otu ebe na"
   }
 }

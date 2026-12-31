@@ -27,6 +27,9 @@
     "Related": "தொடர்புடைய தலைப்புகள்",
     "Result example": "முடிவுக்கான எடுத்துக்காட்டு",
     "Who sees it": "யாரால் பார்க்க முடியும்",
-    "How it is built and tested": "எவ்வாறு உருவாக்கிச் சோதிக்கப்படுகிறது"
+    "How it is built and tested": "எவ்வாறு உருவாக்கிச் சோதிக்கப்படுகிறது",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". முதலில் ஒவ்வொரு மதிப்புருவின் வகையையும் சரிபார்க்கிறது. உள்நுழையாதவரின் கோரிக்கையை நிராகரித்து அந்த முயற்சியை நிர்வாகப் பலகம் → சிக்கல்கள் பகுதியில் பதிவு செய்கிறது. நிர்வாகப் பலகம் பகுதியில் இறக்குமதி முடக்கப்பட்டிருந்தால் நிறுத்துகிறது (",
+    "), and asks": "). பிறகு",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "மூலம் இந்தப் பயனருக்குப் பலகை உருவாக்க அனுமதி உள்ளதா என்று கேட்கிறது. பலகை நிர்வாகி மட்டுமே இறக்குமதி மூலம் தற்போதைய பலகையை மாற்ற முடியும். இறக்குமதி மூலங்களும் அவற்றின் கோப்பு வகைகளும் ஒரே இடத்தில் விவரிக்கப்பட்டுள்ளன —"
   }
 }

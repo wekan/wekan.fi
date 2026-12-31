@@ -27,6 +27,9 @@
     "Related": "Холбоотой сэдэбүүд",
     "Result example": "Үрэ дүнгэй жэшээ",
     "Who sees it": "Хэн хараха аргатайб",
-    "How it is built and tested": "Яажа бүтээжэ шалганаб"
+    "How it is built and tested": "Яажа бүтээжэ шалганаб",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Түрүүн аргумент бүхэнэй түхэл шалгана. Системэдэ ороогүй хүнэй гуйлтые буруушаажа, тэрэ һэдэлгые Хүтэлбэрилэгшын самбар → Асуудалнууд соо бэшэжэ абана. Хүтэлбэрилэгшын самбар соо импорт хаагдаһан байбал, зогсоно (",
+    "), and asks": "). Удаань",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "гэһэн программһаа энэ хэрэглэгшэ самбар байгуулха эрхэтэй гү гэжэ һурана. Гансал самбарай захирагша импорт хэжэ мүнөөнэй самбар һэлгэжэ шадана. Импортын эхинүүд болон тэдэнэй файлай түхэлнүүд нэгэ доро тайлбарилагданхай —"
   }
 }

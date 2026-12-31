@@ -28,6 +28,9 @@
     "Result example": "Sīpinga ʻo e olá",
     "Who sees it": "Ko hai ʻoku sio ki aí",
     "How it is built and tested": "Founga hono faʻu mo siví",
-    "Troubleshooting": "Fakaleleiʻi e ngaahi palopalemá"
+    "Troubleshooting": "Fakaleleiʻi e ngaahi palopalemá",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ʻOku tomuʻa vakaiʻi ʻa e faʻahinga ʻo e fakamatala takitaha kuo ʻomí. ʻOku fakafisi ki he kole ʻa ia kuo teʻeki hū ki loto pea lekooti ʻa e feinga ko iá ʻi he Palanisi ʻo e pule → Ngaahi palopalema. ʻOku tuʻu kapau kuo tāmateʻi ʻa e hū mai ʻo e fakamatalá ʻi he Palanisi ʻo e pule (",
+    "), and asks": "). Pea toki ʻeke ki he",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "pe ʻoku ngofua ki he tokotahá ni ke faʻu ha papa. Ko e pule pē ʻo e papá te ne lava ʻo fetongi ʻa e papa lolotongá ʻaki hono hū mai ʻo ha papa kehe. ʻOku fakamatalaʻi fakataha ʻa e ngaahi maʻuʻanga fakamatalá mo e faʻahinga failé ʻi he"
   }
 }

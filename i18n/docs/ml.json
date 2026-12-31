@@ -27,6 +27,9 @@
     "Related": "അനുബന്ധ വിഷയങ്ങൾ",
     "Result example": "ഫലത്തിന്റെ ഉദാഹരണം",
     "Who sees it": "ആർക്കൊക്കെ കാണാം",
-    "How it is built and tested": "എങ്ങനെ നിർമ്മിക്കുകയും പരിശോധിക്കുകയും ചെയ്യുന്നു"
+    "How it is built and tested": "എങ്ങനെ നിർമ്മിക്കുകയും പരിശോധിക്കുകയും ചെയ്യുന്നു",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ആദ്യം ഓരോ ആർഗ്യുമെന്റിന്റെയും തരം പരിശോധിക്കുന്നു. ലോഗിൻ ചെയ്യാത്ത ആളിന്റെ അഭ്യർഥന നിരസിച്ച് ആ ശ്രമം അഡ്മിൻ പാനൽ → പ്രശ്നങ്ങൾ എന്നിടത്ത് രേഖപ്പെടുത്തുന്നു. അഡ്മിൻ പാനൽ എന്നിടത്ത് ഇറക്കുമതി പ്രവർത്തനരഹിതമാക്കിയിട്ടുണ്ടെങ്കിൽ നിർത്തുന്നു (",
+    "), and asks": "). തുടർന്ന്",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "വഴി ഈ ഉപയോക്താവിന് ബോർഡ് സൃഷ്ടിക്കാൻ അനുമതിയുണ്ടോ എന്ന് പരിശോധിക്കുന്നു. ബോർഡ് അഡ്മിന് മാത്രമേ ഇറക്കുമതിയിലൂടെ നിലവിലെ ബോർഡ് മാറ്റാനാകൂ. ഇറക്കുമതി ഉറവിടങ്ങളും അവയുടെ ഫയൽ തരങ്ങളും ഒരിടത്ത് വിശദീകരിച്ചിട്ടുണ്ട് —"
   }
 }

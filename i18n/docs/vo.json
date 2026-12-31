@@ -28,6 +28,9 @@
     "Result example": "Sam sekik",
     "Who sees it": "Kin logon oni",
     "How it is built and tested": "Lio on pabumon e pablufon",
-    "Troubleshooting": "Solvam säkädas"
+    "Troubleshooting": "Solvam säkädas",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Primo vestigon soti parameta alik. Refudon begi gebana no nunädiköl ed penon steifi at in Guvanamafenät → Säkäds. Stopon, if lovevegükam ninik pedunükon nenmogik in Guvanamafenät (",
+    "), and asks": "). Posä atos säkon de",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "va geban at labon giti ad jafön boedi. Guvan boeda te kanon plaädön boedi anuik medü lovevegükam ninik. Fonäts lovevegükama ninik e sots ragivas onas padelons tö plad bal in"
   }
 }

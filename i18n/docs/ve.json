@@ -27,6 +27,9 @@
     "Related": "Mafhungo a elanaho",
     "Result example": "Tsumbo ya mvelelo",
     "Who sees it": "Ndi nnyi ane a zwi vhona",
-    "How it is built and tested": "Kufhaṱele na kulingele kwazwo"
+    "How it is built and tested": "Kufhaṱele na kulingele kwazwo",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". I thoma nga u ṱola lushaka lwa tshithu tshiṅwe na tshiṅwe tsho ṋetshedzwaho. I hana khumbelo ya a songo dzhena nahone ya ṅwala honoho u lingedza kha Phanele ya mulanguli → Vhuleme. I a ima arali u ṱunḓa zwo tsimiwa kha Phanele ya mulanguli (",
+    "), and asks": "). Ya kona u vhudzisa",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "arali mushumisi uyu o tendelwa u sika bodo. Ndi mulanguli wa bodo fhedzi ane a nga vhea iṅwe bodo vhudzuloni ha ya zwino nga u ṱunḓa. Zwiko zwa u ṱunḓa na tshaka dza faela dzazwo zwi ṱalutshedzwa fhethu huthihi kha"
   }
 }

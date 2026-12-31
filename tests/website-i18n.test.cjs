@@ -427,11 +427,15 @@ test('shared guide headings and import and export instructions render in every n
   const locales = require('../i18n/locales.json');
   const english = require('../i18n/data/en.i18n.json');
   const deadline = english['wekan-fi-text-b950b838e4e2e93d853c'];
+  const importChecks = english['wekan-fi-text-7ffa1216803499737350'];
+  const guard = english['wekan-fi-text-3904e6eb2d2f0dd9adcb'];
+  const permissions = english['wekan-fi-text-daa3ffb54670c1a69cee'];
   const labels = [
     english['wekan-fi-text-d8389c7f2262ffe29e2c'],
     english['wekan-fi-text-76405cd9f0df34b22a82'],
     'From a script:', 'Many boards at once', 'In WeKan:',
     'How long an import may take', 'The loss report', deadline,
+    importChecks, guard, permissions,
     'Old status reports', 'Technical details and links', 'Related', 'See also',
     'Related files', 'Who sees it', 'Prerequisites', 'Usage', 'Where to find it',
     'Files and tests', 'Verification', 'Result example', 'How to import',
@@ -459,6 +463,9 @@ test('shared guide headings and import and export instructions render in every n
         assert.match(nodes[i].data, /(?<!\d)120[ ,.\u00a0]000 (ms|мс).*?(?<!\d)0(?!\d).*?(?<!\d)500 \1.*\($/u, name);
       }
     }
+    // The security module link sits between these two text nodes.
+    assert.match(nodes[labels.indexOf(importChecks)].data, /→.*\($/u, name);
+    assert.match(nodes[labels.indexOf(guard)].data, /^\)/u, name);
     assert.match(nodes[0].data, /REST/, name);
     assert.match(nodes[4].data, /WeKan/, name);
     assert.equal(nodes.at(-1).data, labels[0]);

@@ -27,6 +27,9 @@
     "Related": "Առնչվող թեմաներ",
     "Result example": "Արդյունքի օրինակ",
     "Who sees it": "Ով կարող է տեսնել",
-    "How it is built and tested": "Ինչպես է ստեղծվում և փորձարկվում"
+    "How it is built and tested": "Ինչպես է ստեղծվում և փորձարկվում",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "։ Նախ ստուգում է յուրաքանչյուր արգումենտի տեսակը։ Մերժում է համակարգ չմտած անձի հարցումը և փորձը գրանցում Ադմինիստրատորի վահանակ → Խնդիրներ բաժնում։ Եթե ներմուծումն անջատված է Ադմինիստրատորի վահանակ բաժնում, կանգ է առնում (",
+    "), and asks": ")։ Այնուհետև",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "միջոցով ստուգում է՝ արդյոք այս օգտատերն իրավունք ունի տախտակ ստեղծելու։ Միայն տախտակի ադմինիստրատորը կարող է ներմուծմամբ փոխարինել ընթացիկ տախտակը։ Ներմուծման աղբյուրներն ու դրանց ֆայլերի տեսակները նկարագրված են մեկ տեղում՝"
   }
 }

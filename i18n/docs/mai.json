@@ -27,6 +27,9 @@
     "Related": "सम्बन्धित विषय",
     "Result example": "परिणामक उदाहरण",
     "Who sees it": "के देखि सकैत अछि",
-    "How it is built and tested": "कोना बनाओल आ जाँचल जाइत अछि"
+    "How it is built and tested": "कोना बनाओल आ जाँचल जाइत अछि",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। पहिने प्रत्येक आर्गुमेन्टक प्रकार जाँचैत अछि। लॉग इन नहि केनिहारक अनुरोध अस्वीकार करैत अछि आ ओहि प्रयासकेँ प्रशासक पैनल → समस्या मे दर्ज करैत अछि। प्रशासक पैनल मे आयात बन्द रहने रुकि जाइत अछि (",
+    "), and asks": ")। तकर बाद",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "सँ पुछैत अछि जे एहि प्रयोक्ताकेँ बोर्ड बनेबाक अनुमति छैक कि नहि। केवल बोर्डक प्रशासक आयात कऽ वर्तमान बोर्ड बदलि सकैत छथि। आयातक स्रोत आ हुनक फाइलक प्रकारक विवरण एके ठाम देल अछि —"
   }
 }

@@ -27,6 +27,9 @@
     "Related": "Ol narafala samting we oli joen",
     "Result example": "Eksampol blong risal",
     "Who sees it": "Hu i save luk",
-    "How it is built and tested": "Olsem wanem oli bildim mo testem"
+    "How it is built and tested": "Olsem wanem oli bildim mo testem",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Fastaem hem i jekem kaen blong wanwan agiumen. Hem i blokem rikwes blong man we i no log in mo raetemdaon traem ya long Panel blong admin → Ol problem. Sipos oli ofem impôt long Panel blong admin, hem i stop (",
+    "), and asks": "). Biaen hem i askem",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "sipos yusa ya i gat raet blong mekem wan bod. Admin blong bod nomo i save jenisim bod we i stap naoia taem i impôtem data. I gat wan ples nomo we i talemaot ol sos blong impôt mo ol kaen fael blong olgeta, long"
   }
 }

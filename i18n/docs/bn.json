@@ -27,6 +27,9 @@
     "Related": "সম্পর্কিত বিষয়",
     "Result example": "ফলাফলের উদাহরণ",
     "Who sees it": "কারা দেখতে পারেন",
-    "How it is built and tested": "যেভাবে তৈরি ও পরীক্ষা করা হয়"
+    "How it is built and tested": "যেভাবে তৈরি ও পরীক্ষা করা হয়",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। প্রথমে প্রতিটি আর্গুমেন্টের ধরন যাচাই করে। যিনি লগ ইন করেননি তাঁর অনুরোধ প্রত্যাখ্যান করে এবং সেই চেষ্টা অ্যাডমিন প্যানেল → সমস্যা বিভাগে নথিভুক্ত করে। অ্যাডমিন প্যানেল থেকে আমদানি বন্ধ করা থাকলে এটি থেমে যায় (",
+    "), and asks": ")। এরপর",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "থেকে জেনে নেয় এই ব্যবহারকারীর বোর্ড তৈরির অনুমতি আছে কি না। শুধু বোর্ডের প্রশাসকই আমদানি করে বর্তমান বোর্ডটি প্রতিস্থাপন করতে পারেন। আমদানির উৎস ও সংশ্লিষ্ট ফাইলের ধরন এক জায়গায় বর্ণিত আছে —"
   }
 }

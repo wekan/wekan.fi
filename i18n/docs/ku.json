@@ -27,6 +27,9 @@
     "Related": "Mijarên têkildar",
     "Result example": "Mînaka encamê",
     "Who sees it": "Kî dikare bibîne",
-    "How it is built and tested": "Çawa tê çêkirin û ceribandin"
+    "How it is built and tested": "Çawa tê çêkirin û ceribandin",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Pêşî cureyê her argumanê kontrol dike. Daxwaza kesê ku têneketiye red dike û wê hewlê di Panela rêveber → Pirsgirêk de tomar dike. Heke anîn di Panela rêveber de hatibe girtin, disekine (",
+    "), and asks": "). Paşê ji",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "dipirse ka ev bikarhêner dikare tabloyekê çêbike an na. Tenê rêveberê tabloyê dikare bi anînê li şûna tabloya heyî tabloyekê din dayne. Çavkaniyên anînê û cureyên pelên wan li yek cihî hatine vegotin, di pelê jêrîn de"
   }
 }

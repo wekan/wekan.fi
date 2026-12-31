@@ -27,6 +27,9 @@
     "Related": "जुड़ल विषय",
     "Result example": "नतीजा के उदाहरण",
     "Who sees it": "के देख सकेला",
-    "How it is built and tested": "कइसे बनावल आ जाँचल जाला"
+    "How it is built and tested": "कइसे बनावल आ जाँचल जाला",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। पहिले हर आर्गुमेंट के प्रकार जाँचेला। जे लॉग इन नइखे कइले ओकर अनुरोध नकार देला आ कोशिश के ब्योरा प्रशासक पैनल → समस्या में लिख लेला। प्रशासक पैनल में आयात बंद बा त रुक जाला (",
+    "), and asks": ")। एकरा बाद",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "से पूछेला कि एह इस्तेमाल करे वाला के बोर्ड बनावे के इजाजत बा कि ना। खाली बोर्ड के प्रशासक आयात से मौजूदा बोर्ड के बदल सकेला। आयात के स्रोत आ ओहनी के फाइल के प्रकार के ब्योरा एके जगह दिहल बा —"
   }
 }

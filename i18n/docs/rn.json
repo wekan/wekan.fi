@@ -27,6 +27,9 @@
     "Related": "Ibifitaniye isano",
     "Result example": "Akarorero k’ivyavuyemwo",
     "Who sees it": "Ni nde abibona",
-    "How it is built and tested": "Uko vyubakwa kandi bikageragezwa"
+    "How it is built and tested": "Uko vyubakwa kandi bikageragezwa",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ibanza gusuzuma ubwoko bw’icinjijwe cose. Yanka ubusabe bw’uwutarinjira ikandika ukwo kugerageza muri Ikibaho c'umuyobozi → Ingorane. Irahagarara iyo kwinjiza vyahagaritswe muri Ikibaho c'umuyobozi (",
+    "), and asks": "). Hanyuma ibaza",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "nimba uwo mukoresha afise uburenganzira bwo gukora ikibaho. Umuyobozi w’ikibaho wenyene ni we ashobora gusubiriza ikibaho kiriho mu kwinjiza ikindi. Aho amakuru yinjizwa ava n’ubwoko bw’amadosiye yavyo bisiguwe hamwe muri"
   }
 }

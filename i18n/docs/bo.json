@@ -27,6 +27,9 @@
     "Related": "འབྲེལ་ཡོད་གནད་དོན།",
     "Result example": "གྲུབ་འབྲས་ཀྱི་དཔེ།",
     "Who sees it": "སུས་མཐོང་ཐུབ།",
-    "How it is built and tested": "ཇི་ལྟར་བཟོ་བ་དང་ཚོད་ལྟ་བྱེད་ཚུལ།"
+    "How it is built and tested": "ཇི་ལྟར་བཟོ་བ་དང་ཚོད་ལྟ་བྱེད་ཚུལ།",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "། ཐོག་མར་ཞུགས་གྲངས་རེ་རེའི་རིགས་ལ་ཞིབ་བཤེར་བྱེད། ནང་དུ་འཛུལ་མེད་པའི་མིའི་རེ་ཞུ་ཁས་མི་ལེན་ཞིང་ཚོད་ལྟ་དེ་ དོ་དམ་པའི་པང་ལེབ། → གནད་དོན། ནང་ཐོ་འགོད་བྱེད། དོ་དམ་པའི་པང་ལེབ། ནང་ནང་འདྲེན་བཀག་ཡོད་ན་མཚམས་འཇོག (",
+    "), and asks": ")། དེ་ནས་",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ལ་སྤྱོད་མཁན་འདིས་པང་ལེབ་བཟོ་ཆོག་མིན་འདྲི། པང་ལེབ་ཀྱི་དོ་དམ་པ་ཁོ་ནས་ནང་འདྲེན་བྱས་ཏེ་ད་ལྟའི་པང་ལེབ་བརྗེ་ཆོག ནང་འདྲེན་གྱི་ཁུངས་དང་ཡིག་ཆའི་རིགས་ཚང་མ་ས་གཅིག་ཏུ་བཤད་ཡོད་པ་ནི་"
   }
 }

@@ -27,6 +27,9 @@
     "Related": "संबंधित विषय",
     "Result example": "परिणाम का उदाहरण",
     "Who sees it": "कौन देख सकता है",
-    "How it is built and tested": "इसे कैसे बनाया और जाँचा जाता है"
+    "How it is built and tested": "इसे कैसे बनाया और जाँचा जाता है",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। पहले हर आर्ग्युमेंट का प्रकार जाँचा जाता है। लॉग इन न करने वाले का अनुरोध अस्वीकार होता है और कोशिश व्यवस्थापक पैनल → समस्याएँ में दर्ज होती है। व्यवस्थापक पैनल में आयात बंद होने पर प्रक्रिया रुक जाती है (",
+    "), and asks": ")। फिर",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "से पूछा जाता है कि इस उपयोगकर्ता को बोर्ड बनाने की अनुमति है या नहीं। केवल बोर्ड का व्यवस्थापक आयात करके मौजूदा बोर्ड को बदल सकता है। आयात के स्रोत और उनकी फ़ाइलों के प्रकार का विवरण एक ही जगह दिया गया है —"
   }
 }

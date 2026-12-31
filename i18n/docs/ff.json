@@ -27,6 +27,9 @@
     "Related": "Ko jokkondiri e mum",
     "Result example": "Yeru njaltudi",
     "Who sees it": "Hol mo yiʼata ɗum",
-    "How it is built and tested": "No ɗum mahirtee e no ɗum ƴeewndortee"
+    "How it is built and tested": "No ɗum mahirtee e no ɗum ƴeewndortee",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Arannde o ƴeewtata fannu kala huunde nde o heɓi. O saloto ɗaɓɓitannde mo naataaki, o winnda etagol ngol e Palanteere jiiloowo → Caɗeele. O dara so naatnugol ko daaƴaa e Palanteere jiiloowo (",
+    "), and asks": "). Rewti o naamna",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "so kuutoro oo ina jogii yamiroore sosde alluwal. Ko jiiloowo alluwal ngal tan waawi lomtinde ngal jooni e naatnugol. Iwdiiji naatnugol e fannuji piille majji cifaa ko e nokku gooto, e"
   }
 }

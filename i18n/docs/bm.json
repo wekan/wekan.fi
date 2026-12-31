@@ -27,6 +27,9 @@
     "Related": "Walew minnu bɛ tali kɛ a la",
     "Result example": "Jaabi misali",
     "Who sees it": "Jɔn bɛ a ye",
-    "How it is built and tested": "A dilancogo ni a kɔrɔbɔcogo"
+    "How it is built and tested": "A dilancogo ni a kɔrɔbɔcogo",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". A bɛ fɛn diɲɛlen kelen kelen bɛɛ sugu lajɛ fɔlɔ. Ni welelikɛla ma don, a bɛ a ka ɲinini ban ka o lajɛli sɛbɛn Ɲɛmɔgɔ ka walan → Gɛlɛyaw kɔnɔ. Ni donni datugura Ɲɛmɔgɔ ka walan kɔnɔ, a bɛ dɔgɔ (",
+    "), and asks": "). O kɔ a bɛ",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ɲininka ni baara kɛla nin bɛ se ka walan dilan. Walan ɲɛmɔgɔ dɔrɔn bɛ se ka walan min bɛ yen sisan yɛlɛma ka fɛn don. Fɛn bɛ bɔ min ni a ka file suguyaw bɛ ɲɛfɔ yɔrɔ kelen na, nin kɔnɔ"
   }
 }

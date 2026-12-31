@@ -27,6 +27,9 @@
     "Related": "علاقه‌دار موضوع‌لر",
     "Result example": "نتیجه نمونه‌سی",
     "Who sees it": "کیم کوره آلادی",
-    "How it is built and tested": "قندېی یره‌تیله‌دی و سینه‌له‌دی"
+    "How it is built and tested": "قندېی یره‌تیله‌دی و سینه‌له‌دی",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". اوّل هر بیر آرگومېنت تورینی تېکشیره‌دی. تیزیمگه کیرمه‌گن فایدله‌نووچینینگ سوراوینی رد اېتیب، اورینیشنی اداره‌چی پنلی → معمالر بولیمیده قید اېته‌دی. اداره‌چی پنلی ارقلی ایمپورت اوچیریلگن بولسه، توخته‌یدی (",
+    "), and asks": "). کېیین",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ارقلی اوشبو فایدله‌نووچیگه تخته یره‌تیشگه رخصت بېریلگنینی تېکشیره‌دی. فقط تخته ادمینیستراتوری ایمپورت ارقلی جاری تخته‌نی المشتیریشی ممکن. ایمپورت منبعلری و اولرنینگ فایل تورلری بیر جایده توصيفلنگن —"
   }
 }

@@ -27,6 +27,9 @@
     "Related": "ተዛመድቲ ኣርእስትታት",
     "Result example": "ኣብነት ውጽኢት",
     "Who sees it": "መን ይርእዮ",
-    "How it is built and tested": "ከመይ ይህነጽን ይፍተንን"
+    "How it is built and tested": "ከመይ ይህነጽን ይፍተንን",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "። መጀመርታ ዓይነት ነፍሲ ወከፍ ኣርጉመንት ይምርምር። ናይ ዘይኣተወ ሰብ ሕቶ ይነጽግ፣ ነቲ ፈተነ ድማ ኣብ ናይ ኣመሓዳሪ ሰሌዳ → ጸገማት ይምዝግቦ። ኣብ ናይ ኣመሓዳሪ ሰሌዳ ምእታው ዳታ ተዓጽዩ እንተሎ ደው ይብል (",
+    "), and asks": ")። ድሕሪኡ ብመንገዲ",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "እዚ ተጠቃሚ ሰሌዳ ክፈጥር ፍቓድ እንተለዎ ይሓትት። ነቲ ህሉው ሰሌዳ ብምእታው ዳታ ክትክኦ ዝኽእል ኣመሓዳሪ ሰሌዳ ጥራይ እዩ። ምንጭታት ዳታን ዓይነት ፋይላቶምን ኣብ ሓደ ቦታ ተገሊጾም ኣለዉ፣ ኣብ"
   }
 }

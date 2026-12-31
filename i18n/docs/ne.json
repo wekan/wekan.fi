@@ -27,6 +27,9 @@
     "Related": "सम्बन्धित विषयहरू",
     "Result example": "नतिजाको उदाहरण",
     "Who sees it": "कसले देख्न सक्छ",
-    "How it is built and tested": "कसरी बनाइन्छ र परीक्षण गरिन्छ"
+    "How it is built and tested": "कसरी बनाइन्छ र परीक्षण गरिन्छ",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। पहिले हरेक आर्गुमेन्टको प्रकार जाँचिन्छ। लग इन नगरेको व्यक्तिको अनुरोध अस्वीकार गरी उक्त प्रयास प्रशासक प्यानल → समस्याहरू मा लेखिन्छ। प्रशासक प्यानल मा आयात बन्द गरिएको छ भने प्रक्रिया रोकिन्छ (",
+    "), and asks": ")। त्यसपछि",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "मार्फत यस प्रयोगकर्तालाई बोर्ड बनाउन अनुमति छ कि छैन भनेर जाँचिन्छ। बोर्डका प्रशासकले मात्र आयात गरेर हालको बोर्ड प्रतिस्थापन गर्न सक्छन्। आयातका स्रोत र तिनका फाइलका प्रकार एउटै ठाउँमा वर्णन गरिएका छन् —"
   }
 }

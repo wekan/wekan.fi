@@ -27,6 +27,9 @@
     "Related": "נושאים קשורים",
     "Result example": "תוצאה לדוגמה",
     "Who sees it": "מי יכול לראות את זה",
-    "How it is built and tested": "איך בונים ובודקים את זה"
+    "How it is built and tested": "איך בונים ובודקים את זה",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". תחילה נבדק הסוג של כל ארגומנט. בקשה ממי שלא נכנס למערכת נדחית והניסיון נרשם תחת חלונית ניהול המערכת → בעיות. אם הייבוא הושבת דרך חלונית ניהול המערכת, הפעולה נעצרת (",
+    "), and asks": "). לאחר מכן נבדק בעזרת",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "אם למשתמש הזה יש הרשאה ליצור לוח. רק מנהל הלוח יכול להחליף את הלוח הנוכחי באמצעות ייבוא. מקורות הייבוא וסוגי הקבצים שלהם מתוארים במרוכז בקובץ"
   }
 }

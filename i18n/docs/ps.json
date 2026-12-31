@@ -27,6 +27,9 @@
     "Related": "اړوند موضوعات",
     "Result example": "د پایلې بېلګه",
     "Who sees it": "څوک یې لیدلی شي",
-    "How it is built and tested": "څنګه جوړېږي او ازمویل کېږي"
+    "How it is built and tested": "څنګه جوړېږي او ازمویل کېږي",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". لومړی د هر آرګومېنټ ډول ګوري. د هغه چا غوښتنه ردوي چې ننوتلی نه وي او هڅه یې په د اداري پينل → ستونزې کې ثبتوي. که په د اداري پينل کې واردول بند وي، درېږي (",
+    "), and asks": "). بیا له",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "څخه پوښتي چې ایا دا کارن د بورډ جوړولو اجازه لري. یوازې د بورډ پازوال د واردولو له لارې اوسنی بورډ بدلولی شي. د واردولو سرچینې او د دوتنو ډولونه په یو ځای کې تشریح شوي دي، په"
   }
 }

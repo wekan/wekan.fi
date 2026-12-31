@@ -27,6 +27,9 @@
     "Related": "مواضيع عندها علاقة",
     "Result example": "مثال ديال النتيجة",
     "Who sees it": "شكون كيقدر يشوفو",
-    "How it is built and tested": "كيفاش كيتصاوب وكيتجرّب"
+    "How it is built and tested": "كيفاش كيتصاوب وكيتجرّب",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". كيتأكّد فاللول من النوع ديال كل مُعطى. كيرفض الطلب ديال اللي ما مسجّلش الدخول وكيسجّل المحاولة فـ لوحة التحكم → المشاكل. كيوقف إلا كان الاستيراد مطفّي فـ لوحة التحكم (",
+    "), and asks": "). من بعد كيسول",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "واش هاد المستخدم عندو الحق يصاوب لوحة. غير المسؤول ديال اللوحة اللي يقدر يبدّل اللوحة الحالية بالاستيراد فيها. مصادر الاستيراد وأنواع الملفات ديالها مشروحة فبلاصة وحدة فـ"
   }
 }

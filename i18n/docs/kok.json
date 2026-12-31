@@ -28,6 +28,9 @@
     "Result example": "निकालाचें देखीक",
     "Who sees it": "कोण पळोवंक शकता",
     "How it is built and tested": "कशें तयार करतात आनी तपासतात",
-    "Troubleshooting": "अडचणी सोडोवप"
+    "Troubleshooting": "अडचणी सोडोवप",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। पयलीं दरेक आर्ग्युमेंटाचो प्रकार तपासता. लॉग इन करूंक नाशिल्ल्याची विनंती न्हयकारता आनी तो यत्न प्रशासक पॅनेल → समस्या हांगा नोंद करता. प्रशासक पॅनेल हातूंत आयात बंद आसल्यार थांबता (",
+    "), and asks": "). मागीर",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "हाका विचारता की ह्या वापरप्याक बोर्ड तयार करपाची परवानगी आसा काय ना. फकत बोर्डाचो प्रशासक आयात करून सद्याचो बोर्ड बदलूंक शकता. आयातीचे स्रोत आनी तांच्या फायलींचे प्रकार एकाच सुवातेर दिल्यात —"
   }
 }

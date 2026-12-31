@@ -27,6 +27,9 @@
     "Related": "Ditlhogo tse di amanang",
     "Result example": "Sekai sa dipholo",
     "Who sees it": "Ke mang yo o e bonang",
-    "How it is built and tested": "Kafa e agiwang le go lekiwa ka teng"
+    "How it is built and tested": "Kafa e agiwang le go lekiwa ka teng",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". E simolola ka go tlhatlhoba mofuta wa sengwe le sengwe se se fetisitsweng. E gana kopo ya yo o sa tsenang e bo e kwala maiteko ao mo Phanele ya motsamaisi → Mathata. E ema fa go tsenya go timilwe mo Phanele ya motsamaisi (",
+    "), and asks": "). Go tswa foo e botsa",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "gore a modirisi yono o letleletswe go dira boto. Ke motsamaisi wa boto fela yo o ka emelang boto ya jaanong ka go tsenya e nngwe. Metswedi ya go tsenya le mefuta ya difaele tsa yone e tlhalositswe mmogo mo"
   }
 }

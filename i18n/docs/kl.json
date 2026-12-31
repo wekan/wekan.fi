@@ -28,6 +28,9 @@
     "Result example": "Inernerata assersuutaa",
     "Who sees it": "Kiap takusinnaavaa",
     "How it is built and tested": "Qanoq sananeqarlunilu misilinneqartarpa",
-    "Files": "Filit"
+    "Files": "Filit",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Siullermik paasissutissat tunniunneqartut ataasiakkaat suussusaat misissorpai. Isernikuunngitsup qinnutigisaa itigartippaa misiliineralu Aqutsisup iserfia → Ajornartorsiutit ataani nalunaarsorlugu. Aqutsisup iserfia aqqutigalugu eqqussineq matuneqarpat unitsippoq (",
+    "), and asks": "). Taava",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "aqqutigalugu atuisup taassuma allagartamik pilersitsisinnaatitaanera misissorpaa. Allagartap aqutsisuata kisimi maanna allagartaq eqqussinikkut taarserisinnaavaa. Eqqussinermut aallaaviit filiillu suussusaat ataatsimut nassuiarneqarput uani"
   }
 }

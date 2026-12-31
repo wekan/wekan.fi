@@ -27,6 +27,9 @@
     "Related": "Uka tuqit yaqha yatiyawinaka",
     "Result example": "Qhipar saräwipat uñachtʼäwi",
     "Who sees it": "Khitinakas uñjapxi",
-    "How it is built and tested": "Kunjams lurasi ukat yantʼasi"
+    "How it is built and tested": "Kunjams lurasi ukat yantʼasi",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Nayraqatxa sapa argumenton kastap uñakipi. Jan mantki uka jaqin mayitap janiw katuqkiti, uka yantʼäwipxa Apnaqirin pankapa → Jan waltʼäwinaka ukan qillqanti. Apnaqirin pankapa ukan apantañax jistʼantatächi ukhaxa saytʼiwa (",
+    "), and asks": "). Ukatxa",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ukaruw jisktʼi aka apnaqirix mä tablero lurañatak iyawsatäti janicha. Tablero apnaqir jilïrix sapakiw apantasina jichha tablero lantintaspaxa. Kawkitsa apantasi ukat kuna kasta archivonakäsa ukax mä chiqankiw qhanañchata, akana"
   }
 }

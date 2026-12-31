@@ -27,6 +27,9 @@
     "Related": "დაკავშირებული თემები",
     "Result example": "შედეგის მაგალითი",
     "Who sees it": "ვინ ხედავს",
-    "How it is built and tested": "როგორ იქმნება და იტესტება"
+    "How it is built and tested": "როგორ იქმნება და იტესტება",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ჯერ ამოწმებს თითოეული არგუმენტის ტიპს. სისტემაში შესვლის გარეშე გაგზავნილ მოთხოვნას უარყოფს და მცდელობას აღრიცხავს განყოფილებაში ადმინის პანელი → პრობლემები. თუ იმპორტი გამორთულია განყოფილებაში ადმინის პანელი, პროცესი ჩერდება (",
+    "), and asks": "). შემდეგ",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ფაილის მეშვეობით ამოწმებს, აქვს თუ არა ამ მომხმარებელს დაფის შექმნის უფლება. იმპორტით მიმდინარე დაფის ჩანაცვლება მხოლოდ დაფის ადმინისტრატორს შეუძლია. იმპორტის წყაროები და მათი ფაილების ტიპები აღწერილია ერთ ადგილას, ფაილში"
   }
 }

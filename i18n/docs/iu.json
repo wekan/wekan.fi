@@ -27,6 +27,9 @@
     "Related": "ᐊᔾᔨᒌᖏᑦᑐᑦ ᐊᑕᔪᑦ",
     "Result example": "ᖃᓄᐃᓕᓂᖓᑕ ᐆᒃᑑᑎᖓ",
     "Who sees it": "ᑭᓇ ᑕᑯᔪᓐᓇᖅᐸ",
-    "How it is built and tested": "ᖃᓄᖅ ᓴᓇᔭᐅᕙ ᖃᐅᔨᓴᖅᑕᐅᕙᓗ"
+    "How it is built and tested": "ᖃᓄᖅ ᓴᓇᔭᐅᕙ ᖃᐅᔨᓴᖅᑕᐅᕙᓗ",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ᓯᕗᓪᓕᕐᒥ ᓇᓗᓇᐃᖅᑕᐅᔪᑦ ᐊᑐᓂ ᖃᓄᐃᑦᑑᓂᖏᑦ ᖃᐅᔨᓴᖅᑕᐅᕗᑦ. ᐃᓯᖅᓯᒪᙱᑦᑑᑉ ᑐᒃᓯᕋᐅᑎᖓ ᐊᖏᖅᑕᐅᙱᓚᖅ ᐊᒻᒪ ᐆᒃᑐᕐᓂᖓ ᐊᐅᓚᑦᑎᔨᐅᑉ ᐃᖅᑲᓇᐃᔭᕐᕕᖓ → ᐱᓐᓇᐃᓗᑕᑦ ᐃᓗᐊᓂ ᑎᑎᕋᖅᑕᐅᕗᖅ. ᐊᐅᓚᑦᑎᔨᐅᑉ ᐃᖅᑲᓇᐃᔭᕐᕕᖓ ᐃᓗᐊᓂ ᐃᓗᐊᓅᖅᓯᓂᖅ ᒪᑐᓯᒪᑉᐸᑦ ᓄᖅᑲᖅᐳᖅ (",
+    "), and asks": "). ᑕᐃᒪᓕ ᐊᐱᕆᕗᖅ",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ᐅᓇ ᐊᑐᖅᑎ ᓴᓇᔪᓐᓇᕐᒪᖔᑦ ᐊᓪᓚᕝᕕᒻᒥᒃ. ᐊᓪᓚᕝᕕᐅᑉ ᐊᐅᓚᑦᑎᔨᖓ ᑭᓯᒥ ᒫᓐᓇ ᐊᓪᓚᕝᕕᒻᒥᒃ ᑭᖑᕐᕕᖅᓯᔪᓐᓇᖅᐳᖅ ᐃᓗᐊᓅᖅᓯᓗᓂ. ᓇᑭᙶᕐᓂᖏᑦ ᑎᑎᖅᑲᐃᓪᓗ ᖃᓄᐃᑦᑑᓂᖏᑦ ᐊᑕᐅᓯᕐᒥ ᓇᓗᓇᐃᖅᑕᐅᕗᑦ ᐅᕙᓂ"
   }
 }

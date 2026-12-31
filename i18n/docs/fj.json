@@ -27,6 +27,9 @@
     "Related": "Ulutaga veiwekani",
     "Result example": "iVakaraitaki ni macala",
     "Who sees it": "O cei e raica",
-    "How it is built and tested": "Na kena tarai kei na kena vakatovolei"
+    "How it is built and tested": "Na kena tarai kei na kena vakatovolei",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". E dau dikeva e liu na mataqali itukutuku yadua e soli vua. E sega ni ciqoma na kerekere nei koya e sega ni curu ka vola na sasaga oya ena Tabana ni dauniveiliutaki → Leqa. E cegu ke sa bokoci na vakacuru itukutuku ena Tabana ni dauniveiliutaki (",
+    "), and asks": "). Sa qai taroga na",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "se vakatarai na dauvakayagataka oqo me bulia e dua na papa. Na dauniveiliutaki ga ni papa e rawa ni sosomitaka na papa oqo ena vakacuru itukutuku. Na ivurevure ni itukutuku kei na mataqali faile e vakamacalataki vata ena"
   }
 }

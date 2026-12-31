@@ -27,6 +27,9 @@
     "Related": "Chủ đề liên quan",
     "Result example": "Ví dụ về kết quả",
     "Who sees it": "Ai có thể xem",
-    "How it is built and tested": "Cách xây dựng và kiểm thử"
+    "How it is built and tested": "Cách xây dựng và kiểm thử",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Trước tiên, phương thức kiểm tra kiểu của từng đối số. Phương thức từ chối yêu cầu của người chưa đăng nhập và ghi lại lần thử đó trong Bảng quản trị → Sự cố. Nếu tính năng nhập bị tắt trong Bảng quản trị, phương thức sẽ dừng (",
+    "), and asks": "). Sau đó, phương thức hỏi",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "liệu người dùng này có quyền tạo bảng hay không. Chỉ quản trị viên bảng mới có thể thay thế bảng hiện tại bằng cách nhập dữ liệu. Các nguồn nhập và loại tệp tương ứng được mô tả chung trong"
   }
 }

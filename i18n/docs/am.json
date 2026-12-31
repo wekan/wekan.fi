@@ -27,6 +27,9 @@
     "Related": "ተዛማጅ ጉዳዮች",
     "Result example": "የውጤት ምሳሌ",
     "Who sees it": "ማን ሊያየው ይችላል",
-    "How it is built and tested": "እንዴት እንደሚገነባና እንደሚፈተን"
+    "How it is built and tested": "እንዴት እንደሚገነባና እንደሚፈተን",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "። መጀመሪያ የእያንዳንዱን ነጋሪ እሴት ዓይነት ይፈትሻል። ያልገባ ተጠቃሚ ያቀረበውን ጥያቄ ውድቅ አድርጎ ሙከራውን በየአስተዳዳሪ ፓነል → ችግሮች ይመዘግባል። በየአስተዳዳሪ ፓነል ማስገባት ከተሰናከለ ይቆማል (",
+    "), and asks": ")። ከዚያ በ",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "በኩል ተጠቃሚው ሰሌዳ ለመፍጠር ፈቃድ እንዳለው ያረጋግጣል። መረጃ በማስገባት የአሁኑን ሰሌዳ መተካት የሚችለው የሰሌዳው አስተዳዳሪ ብቻ ነው። የማስገቢያ ምንጮችና የፋይል ዓይነቶቻቸው በአንድ ቦታ ተገልጸዋል፣ በ"
   }
 }

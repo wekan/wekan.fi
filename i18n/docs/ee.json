@@ -27,6 +27,9 @@
     "Related": "Nyati siwo do ƒome kplii",
     "Result example": "Emetsonu ƒe kpɔɖeŋu",
     "Who sees it": "Ame kae kpɔnɛ",
-    "How it is built and tested": "Ale si wotunɛ henɔa dodom kpɔe"
+    "How it is built and tested": "Ale si wotunɛ henɔa dodom kpɔe",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ekpɔa nya ɖesiaɖe si wotsɔ nɛ ƒe ƒomevi gbã. Metsɔa ame si mege ɖe eme o ƒe biabia o eye eŋlɔa eƒe agbagbadzedze la ɖe Dɔdzikpɔla ƒe teƒe → Kuxiwo me. Ne wotu nuhehevame ɖa le Dɔdzikpɔla ƒe teƒe me la, etɔa te (",
+    "), and asks": "). Emegbe ebia",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "be mɔɖeɖe le zãla sia si be wòawɔ nuŋlɔkpe aɖea. Nuŋlɔkpe la ƒe dzikpɔla ɖeɖe koe ate ŋu atsɔ nuhehevame atrɔ nuŋlɔkpe si li fifia. Woɖe afi si wohea nuwo tso kple woƒe faɛl ƒomeviwo me le teƒe ɖeka, le"
   }
 }

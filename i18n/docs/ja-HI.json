@@ -46,7 +46,10 @@
     "Usage": "つかいかた",
     "Verification": "かくにん",
     "Related": "かんれんするこうもく",
-    "Result example": "けっかのれい"
+    "Result example": "けっかのれい",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "。まず、ひきすうごとにかたをしらべます。ろぐいんしていないひとのようきゅうはことわり、そのこころみを「かんりぱねる → もんだい」にきろくします。「かんりぱねる」でいんぽーとをとめているばあいは、しょりをやめます (",
+    "), and asks": ")。つぎに、",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "に、このひとがぼーどをつくれるかどうかをといあわせます。いんぽーとでいまのぼーどをおきかえられるのは、ぼーどのかんりしゃだけです。いんぽーともととふぁいるのしゅるいは、つぎのふぁいるにまとめてあります。"
   },
   "/docs/Features/Features/": {
     "and": "および"

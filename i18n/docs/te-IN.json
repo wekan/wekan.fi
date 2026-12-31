@@ -27,6 +27,9 @@
     "Related": "సంబంధిత అంశాలు",
     "Result example": "ఫలితానికి ఉదాహరణ",
     "Who sees it": "ఎవరు చూడగలరు",
-    "How it is built and tested": "ఎలా రూపొందించి పరీక్షిస్తారు"
+    "How it is built and tested": "ఎలా రూపొందించి పరీక్షిస్తారు",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ముందుగా ప్రతి ఆర్గ్యుమెంట్ రకాన్ని తనిఖీ చేస్తుంది. లాగిన్ కానివారి అభ్యర్థనను తిరస్కరించి ఆ ప్రయత్నాన్ని అడ్మిన్ ప్యానెల్ → సమస్యలు లో నమోదు చేస్తుంది. అడ్మిన్ ప్యానెల్ లో దిగుమతి నిలిపివేస్తే ఆగిపోతుంది (",
+    "), and asks": "). ఆ తర్వాత",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ద్వారా ఈ వాడుకరికి బోర్డు సృష్టించే అనుమతి ఉందో లేదో అడుగుతుంది. బోర్డు నిర్వాహకులు మాత్రమే దిగుమతి ద్వారా ప్రస్తుత బోర్డును భర్తీ చేయగలరు. దిగుమతి మూలాలు, వాటి ఫైల్ రకాలు ఒకే చోట వివరించబడ్డాయి —"
   }
 }

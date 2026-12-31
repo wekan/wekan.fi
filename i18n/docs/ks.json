@@ -27,6 +27,9 @@
     "Related": "وابستہٕ موضوعات",
     "Result example": "نتیجُک مِثال",
     "Who sees it": "کُس ہیکہِ وُچھِتھ",
-    "How it is built and tested": "یہِ کِتھ پٲٹھۍ چھُ بناونہٕ تہٕ جانچنہٕ یِوان"
+    "How it is built and tested": "یہِ کِتھ پٲٹھۍ چھُ بناونہٕ تہٕ جانچنہٕ یِوان",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "۔ گۄڈٕ چھُ پَرٛتھ آرگیومینٹُک قِسم جانچان۔ یُس لاگ اِن چھُ نہٕ، تَمہِ سٕنٛز درخواست چھُ رَد کران تہٕ سُہ کوٗشِش منتظم پینل → مسئلہٕ مَنٛز درج کران۔ اگر منتظم پینل مَنٛز درآمد بَنٛد آسہِ تہٕ چھُ رُکان (",
+    "), and asks": ")۔ پتہٕ چھُ",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "نِش پَرٛژھان زِ اَتھ صارفَس چھا بورڈ بناونُک اجازت۔ صِرف بورڈُک منتظم ہیکِہ درآمد کٔرِتھ وُنکُن بورڈ بدلاوِتھ۔ درآمد کۍ ذٔریٖعہٕ تہٕ تِہنٛدۍ فایلو کۍ قِسم چھِ اَکہِ جایہِ دِنہٕ آمٕتۍ —"
   }
 }

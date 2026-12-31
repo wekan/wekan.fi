@@ -27,6 +27,9 @@
     "Related": "Rilataj temoj",
     "Result example": "Ekzemplo de rezulto",
     "Who sees it": "Kiu vidas ĝin",
-    "How it is built and tested": "Kiel oni konstruas kaj testas ĝin"
+    "How it is built and tested": "Kiel oni konstruas kaj testas ĝin",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ĝi unue kontrolas la tipon de ĉiu argumento. Ĝi rifuzas petojn de neensalutintoj kaj registras la provon ĉe Administra panelo → Problemoj. Ĝi haltas se importado estas malŝaltita en Administra panelo (",
+    "), and asks": "). Poste ĝi demandas al",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ĉu tiu uzanto rajtas krei tabulon. Nur administranto de la tabulo povas anstataŭigi la nunan tabulon per importo. La importfontoj kaj iliaj dosiertipoj estas priskribitaj en unu loko, en"
   }
 }

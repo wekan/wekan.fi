@@ -27,6 +27,9 @@
     "Related": "Sijè ki gen rapò",
     "Result example": "Egzanp rezilta",
     "Who sees it": "Kiyès ki ka wè l",
-    "How it is built and tested": "Ki jan yo konstwi l epi teste l"
+    "How it is built and tested": "Ki jan yo konstwi l epi teste l",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Li tcheke kalite chak agiman an premye. Li refize demann moun ki pa konekte epi li anrejistre tantativ la nan Panèl administratè → Pwoblèm. Li kanpe si yo dezaktive enpòtasyon nan Panèl administratè (",
+    "), and asks": "). Apre sa li mande",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "si itilizatè sa a gen dwa kreye yon tablo. Se sèlman administratè tablo a ki ka ranplase tablo aktyèl la ak yon enpòtasyon. Sous enpòtasyon yo ak kalite fichye yo dekri yon sèl kote nan"
   }
 }

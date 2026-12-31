@@ -27,6 +27,9 @@
     "Related": "අදාළ මාතෘකා",
     "Result example": "ප්‍රතිඵලයට උදාහරණයක්",
     "Who sees it": "දැකිය හැක්කේ කාටද",
-    "How it is built and tested": "සාදන හා පරීක්ෂා කරන ආකාරය"
+    "How it is built and tested": "සාදන හා පරීක්ෂා කරන ආකාරය",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". මුලින්ම එක් එක් විස්තාරකයේ වර්ගය පරීක්ෂා කරයි. පිවිසී නැති අයගේ ඉල්ලීම් ප්‍රතික්ෂේප කර එම උත්සාහය පරිපාලක පුවරුව → ගැටලු යටතේ සටහන් කරයි. පරිපාලක පුවරුව තුළ ආයාතය අක්‍රිය කර ඇත්නම් නවතී (",
+    "), and asks": "). ඉන්පසු",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "මගින් මෙම පරිශීලකයාට පුවරුවක් සෑදීමට අවසර තිබේදැයි විමසයි. ආයාතයෙන් වත්මන් පුවරුව ප්‍රතිස්ථාපනය කළ හැක්කේ පුවරු පරිපාලකට පමණි. ආයාත මූලාශ්‍ර හා ගොනු වර්ග එකම තැනක විස්තර කර ඇත —"
   }
 }

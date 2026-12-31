@@ -27,6 +27,9 @@
     "Related": "Холбогдох сэдвүүд",
     "Result example": "Үр дүнгийн жишээ",
     "Who sees it": "Хэн харах боломжтой вэ",
-    "How it is built and tested": "Хэрхэн бүтээж, туршдаг вэ"
+    "How it is built and tested": "Хэрхэн бүтээж, туршдаг вэ",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Эхлээд аргумент бүрийн төрлийг шалгана. Нэвтрээгүй хүний хүсэлтийг татгалзаж, оролдлогыг Админ самбар → Асуудлууд хэсэгт бүртгэнэ. Админ самбар хэсэгт импортлохыг идэвхгүй болгосон бол зогсоно (",
+    "), and asks": "). Дараа нь",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "файлыг ашиглан энэ хэрэглэгч самбар үүсгэх эрхтэй эсэхийг шалгана. Зөвхөн самбарын админ импорт хийж одоогийн самбарыг солих боломжтой. Импортын эх үүсвэр болон файлын төрлүүдийг нэг дор тайлбарласан файл нь"
   }
 }

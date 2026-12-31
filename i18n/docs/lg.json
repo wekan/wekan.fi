@@ -27,6 +27,9 @@
     "Related": "Emitwe egyekuusa ku kino",
     "Result example": "Ekyokulabirako ky’ebivaamu",
     "Who sees it": "Ani asobola okukiraba",
-    "How it is built and tested": "Engeri gye kikolebwamu n’okugezesebwamu"
+    "How it is built and tested": "Engeri gye kikolebwamu n’okugezesebwamu",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Kisooka kukebera ekika kya buli kintu ekiweereddwa. Kigaana okusaba kw’atannayingira ne kiwandiika okugezaako okwo mu Ekifo ky'abaddukanya → Bizibu. Kiyimirira singa okuyingiza kwaggyibwako mu Ekifo ky'abaddukanya (",
+    "), and asks": "). Oluvannyuma kibuuza",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "oba omukozesa ono akkirizibwa okukola olubaawo. Omuddukanya w’olubaawo yekka y’asobola okuyingiza ebipya mu kifo ky’olubaawo oluliwo. Ensibuko z’ebiyingizibwa n’ebika bya fayiro zaabyo binnyonnyolwa mu kifo kimu mu"
   }
 }

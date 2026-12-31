@@ -27,6 +27,9 @@
     "Related": "Dihlooho tse amanang",
     "Result example": "Mohlala wa sephetho",
     "Who sees it": "Ke mang ya e bonang",
-    "How it is built and tested": "Kamoo e ahwang le ho lekwa kateng"
+    "How it is built and tested": "Kamoo e ahwang le ho lekwa kateng",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". E qala ka ho hlahloba mofuta wa ntho ka nngwe e fetisitsweng. E hana kopo ya motho ya sa kenang mme e ngola teko eo ho Phanele ea motsamaisi → Mathata. E ema ha ho kenya ho kwetswe ho Phanele ea motsamaisi (",
+    "), and asks": "). Ebe e botsa",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "hore na mosebedisi enwa o dumelletswe ho etsa boto. Ke motsamaisi wa boto feela ya ka nkelang boto ya jwale sebaka ka ho kenya e nngwe. Mehlodi ya ho kenya le mefuta ya difaele tsa yona e hlalositswe sebakeng se le seng ho"
   }
 }

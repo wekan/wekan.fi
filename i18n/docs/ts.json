@@ -27,6 +27,9 @@
     "Related": "Tinhlokomhaka leti fambelanaka",
     "Result example": "Xikombiso xa mbuyelo",
     "Who sees it": "I mani la swi vonaka",
-    "How it is built and tested": "Ndlela leyi swi akiwaka ni ku kamberiwa ha yona"
+    "How it is built and tested": "Ndlela leyi swi akiwaka ni ku kamberiwa ha yona",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Yi rhanga yi kambela muxaka wa leswi hundzisiweke ha xin’we. Yi ala xikombelo xa munhu la nga nghenangiki kutani yi tsala ku ringeta koloko eka Phanele ya valawuri → Swiphiqo. Yi yima loko ku nghenisa ku timiwile eka Phanele ya valawuri (",
+    "), and asks": "). Kutani yi vutisa",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "loko mutirhisi loyi a pfumeleriwa ku endla bodo. I mufambisi wa bodo ntsena la nga sivaka bodo ya sweswi hi ku nghenisa yin’wana. Swihlovo swa ku nghenisa ni tinxaka ta tifayili ta swona swi hlamuseriwe swin’we eka"
   }
 }

@@ -27,6 +27,9 @@
     "Related": "ಸಂಬಂಧಿತ ವಿಷಯಗಳು",
     "Result example": "ಫಲಿತಾಂಶದ ಉದಾಹರಣೆ",
     "Who sees it": "ಯಾರು ನೋಡಬಹುದು",
-    "How it is built and tested": "ಹೇಗೆ ನಿರ್ಮಿಸಿ ಪರೀಕ್ಷಿಸಲಾಗುತ್ತದೆ"
+    "How it is built and tested": "ಹೇಗೆ ನಿರ್ಮಿಸಿ ಪರೀಕ್ಷಿಸಲಾಗುತ್ತದೆ",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ಮೊದಲು ಪ್ರತಿ ಆರ್ಗ್ಯುಮೆಂಟ್‌ನ ಪ್ರಕಾರವನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ. ಲಾಗಿನ್ ಆಗದವರ ವಿನಂತಿಯನ್ನು ತಿರಸ್ಕರಿಸಿ ಆ ಪ್ರಯತ್ನವನ್ನು ನಿರ್ವಾಹಕ ಫಲಕ → ಸಮಸ್ಯೆಗಳು ಅಡಿಯಲ್ಲಿ ದಾಖಲಿಸುತ್ತದೆ. ನಿರ್ವಾಹಕ ಫಲಕ ಅಡಿಯಲ್ಲಿ ಆಮದು ನಿಷ್ಕ್ರಿಯವಾಗಿದ್ದರೆ ನಿಲ್ಲುತ್ತದೆ (",
+    "), and asks": "). ನಂತರ",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ಮೂಲಕ ಈ ಬಳಕೆದಾರರಿಗೆ ಫಲಕ ರಚಿಸಲು ಅನುಮತಿ ಇದೆಯೇ ಎಂದು ಪರಿಶೀಲಿಸುತ್ತದೆ. ಫಲಕದ ನಿರ್ವಾಹಕರು ಮಾತ್ರ ಆಮದು ಮಾಡಿ ಈಗಿನ ಫಲಕವನ್ನು ಬದಲಿಸಬಹುದು. ಆಮದು ಮೂಲಗಳು ಮತ್ತು ಅವುಗಳ ಕಡತ ಪ್ರಕಾರಗಳ ವಿವರಣೆ ಒಂದೇ ಕಡೆ ಇದೆ —"
   }
 }

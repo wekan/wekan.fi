@@ -27,6 +27,9 @@
     "Related": "Mataupu e fesootaʻi i ai",
     "Result example": "Faataʻitaʻiga o le iʻuga",
     "Who sees it": "O ai e mafai ona vaʻai i ai",
-    "How it is built and tested": "Le auala e fausia ma suʻesuʻe ai"
+    "How it is built and tested": "Le auala e fausia ma suʻesuʻe ai",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". E siaki muamua le ituaiga o finauga taʻitasi. E teena le talosaga a se tasi e leʻi ulufale ma faamau le taumafaiga i le Laulau a le pule → Faafitauli. E taofi pe afai ua tape le faaulufaleina i le Laulau a le pule (",
+    "), and asks": "). Ona fesili lea i le",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "pe ua faatagaina lenei tagata e faia se laupapa. E na o le pule o le laupapa e mafai ona suia le laupapa o iai i le faaulufaleina o se isi. Ua faamatala faatasi puna o faamatalaga ma ituaiga o faila i le"
   }
 }

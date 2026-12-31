@@ -27,6 +27,9 @@
     "Related": "Tlein īhuān mopīloa",
     "Result example": "Tēixmatkāyōtl tlein quīza",
     "Who sees it": "Āquin quitta",
-    "How it is built and tested": "Quēnin mochīhua huān motlatlata"
+    "How it is built and tested": "Quēnin mochīhua huān motlatlata",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Achto quittā tlein īxquich tlamantli quimaca. Intlā amo ōcalac in tētlātlauhtiani, amo quicelia ītlātlauhtiliz huān quihcuiloa in tlatlatāliztli īpan Tepachoani ihuapal → Tlahtlacoltin. Moquetza intlā ōmotzac in tlaquicalaquiztli īpan Tepachoani ihuapal (",
+    "), and asks": "). Niman quitlahtlania",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "cuix hueli quichīhuaz cē huapalli in tlācatl in. Zan huapalli ītepachoāni hueli quipatla in āxcān huapalli īca tlaquicalaquiztli. Cān huāllāuh in tlahcuilōlli huān tlein īxquich āmatl motēnēhua cēcan, īpan"
   }
 }

@@ -27,6 +27,9 @@
     "Related": "Mada zinazohusiana",
     "Result example": "Mfano wa matokeo",
     "Who sees it": "Anayeweza kuiona",
-    "How it is built and tested": "Jinsi inavyojengwa na kujaribiwa"
+    "How it is built and tested": "Jinsi inavyojengwa na kujaribiwa",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Kwanza hukagua aina ya kila thamani iliyopitishwa. Hukataa ombi la mtu ambaye hajaingia na kurekodi jaribio hilo kwenye Paneli ya Msimamizi → Matatizo. Husimama ikiwa uagizaji umezimwa kwenye Paneli ya Msimamizi (",
+    "), and asks": "). Kisha huuliza",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ikiwa mtumiaji huyu ana ruhusa ya kuunda ubao. Msimamizi wa ubao pekee ndiye anayeweza kubadilisha ubao wa sasa kwa kuagiza mwingine. Vyanzo vya uagizaji na aina za faili zake zimeelezwa pamoja katika"
   }
 }

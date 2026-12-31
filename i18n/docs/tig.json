@@ -28,6 +28,9 @@
     "Result example": "ምሳል ነቲጀት",
     "Who sees it": "ሚ ለርኤ",
     "How it is built and tested": "ከም ለትበነ ወለትጀረብ",
-    "Troubleshooting": "ሓል መሻክል"
+    "Troubleshooting": "ሓል መሻክል",
+    ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "። አወል ናይ ኩል ሕጃ ጀንስ ለፈሕስ። ጠለብ ለእንሳን ለኢአተ ለአቢ ወእተ ተጅርበት ዲብ ምዱድ ለሓክም → መሻክል ለሰጀል። ዲብ ምዱድ ለሓክም አታይ ማዕሉማት ምስሉብ እንዴ ገብአ ለቀውም (",
+    "), and asks": ")። ምን ድሕሪሁ ለሰአል",
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "እሊ ምስተዕምል ሰሌዳ ለዐመል እዝን ቦ ዲብ ለህለ። ሓክም ሰሌዳ ወሓዱ ሰሌዳ ለህለት ብአታይ ማዕሉማት ለቀይር ለቀድር። መሳድር አታይ ወጀንስ ፋይላታ ዲብ ሓቴ መካን ምፍሱር ቱ፣ ዲብ"
   }
 }
