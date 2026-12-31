@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate 49 audit explanations in the remaining 133 locales and check
+  the quoted French, German, Russian and Zulu examples in every browser
+  translation. Thanks to xet7.
+
 - Translate the five audit warnings about batches of language replacements
   in the remaining 133 locales. Thanks to xet7.
 

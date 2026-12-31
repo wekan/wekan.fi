@@ -2150,10 +2150,11 @@ test('the Boards overview is translated in every non-English browser catalog', a
 
 test('all browser catalogs distinguish language matches and replacement batches in audit evidence', () => {
   const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
-  const sources = Object.values(require('../i18n/data/en.i18n.json'))
-    .filter(text => text.startsWith('The phrase exactly matches the same key in '));
-  const batches = Object.values(require('../i18n/data/en.i18n.json'))
-    .filter(text => text.startsWith('This changed value belongs to the batch'));
+  const english = Object.values(require('../i18n/data/en.i18n.json'));
+  const sources = english.filter(text => text.startsWith('The phrase exactly matches the same key in '));
+  const batches = english.filter(text => text.startsWith('This changed value belongs to the batch'));
+  const quoted = english.filter(text => text.startsWith('The full wording matches the same key'));
+  assert.ok(quoted.some(text => text.includes('“pièce jointe”')));
   const galician = batches.find(text => text.includes('Portuguese replacements in Galician'));
   assert.ok(galician);
   const triple = sources.find(text => ['Indonesian', 'Malay', 'Vietnamese'].every(lang => text.includes(lang)));
@@ -2172,6 +2173,13 @@ test('all browser catalogs distinguish language matches and replacement batches 
       const value = dictionary[source];
       assert.ok(value?.trim() && !value.includes('This changed value belongs'), name + ' ' + source);
       assert.ok(!messages.has(value), name + ' indistinguishable replacement batch ' + source);
+      messages.add(value);
+    }
+    for (const source of quoted) {
+      const sample = source.match(/“([^”]+)”/u)[1];
+      const value = dictionary[source];
+      assert.ok(value?.includes(sample) && !value.includes('The full wording matches'), name + ' ' + source);
+      assert.ok(!messages.has(value), name + ' repeated explanation for ' + sample);
       messages.add(value);
     }
     // Both word orders occur. Check which language replaced which.
