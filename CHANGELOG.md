@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain how to edit Apple Freeform and Confluence PDF boards in WeKan. Thanks to xet7.
+
 - Explain Confluence database imports, Hacker News and nested replies. Thanks to xet7.
 
 - Document Confluence Cloud space import, List Sync and direct page export. Thanks to xet7.

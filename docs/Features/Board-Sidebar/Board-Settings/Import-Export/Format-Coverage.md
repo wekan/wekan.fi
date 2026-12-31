@@ -87,8 +87,9 @@ page or a format in the export menu has no page here.
 | [Rules and workflows](./Rules/README.md) | yes | yes |
 | [Trello](./Trello/README.md) | yes | yes |
 | [Hacker News](./Hacker-News/README.md) | URL or saved HTML | — |
-| [Confluence Cloud](./Confluence/README.md) | API, JSON, CSV and HTML | API |
+| [Confluence Cloud](./Confluence/README.md) | API, JSON, CSV, HTML and Whiteboard PDF | API |
 | [Jira](./Jira/README.md) | yes | yes |
+| [Apple Freeform](./Apple-Freeform/README.md) | Single-page PDF | PNG via Whiteboard |
 | [Asana](./Asana/README.md) | yes | yes |
 | [Zenkit](./ZenKit/README.md) | yes | yes |
 | [Kanboard](./Kanboard/README.md) | yes | yes |

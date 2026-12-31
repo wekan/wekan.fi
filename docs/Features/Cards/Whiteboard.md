@@ -21,6 +21,16 @@ on it.
 
 ## How to use it
 
+**Imported PDF boards**
+
+Choose [Apple Freeform](../Board-Sidebar/Board-Settings/Import-Export/Apple-Freeform/README.md)
+or [Confluence](../Board-Sidebar/Board-Settings/Import-Export/Confluence/README.md)
+on the Import page. Open the resulting card and click **Open as whiteboard**.
+In **Edit**, drag an outlined region to move it, or drag over the page to
+select a new region. Select a region to replace its text, delete it or
+restore it. Switch to **Drawing** to add lines. The original image stays
+on the card, including any parts hidden by edits.
+
 **Opening it:**
 
 1. Open a card and click the hamburger menu (☰) in its header (**Card
@@ -112,6 +122,9 @@ The whiteboard has no counts of its own; its limits and defaults are
   which draws with two browsers at once.
 
 ## Commits
+
+ - [Apple Freeform PDF import](https://github.com/wekan/wekan/commit/f10825aa3ef4aa0d3e64d8325a34967ec358732f)
+ - [Confluence PDF import](https://github.com/wekan/wekan/commit/65e0adb515d89367397a75e967b15888a0d7ad69)
 
  - [A line is drawn at its own width, not the whiteboard's 800](https://github.com/wekan/wekan/commit/40f60582b79bd1177672f08060bfba709f07845f)
  - [The drawing grows from its corner, with zoom and any colour](https://github.com/wekan/wekan/commit/d5d027a6f27436eae170164972746c342a8517e9)

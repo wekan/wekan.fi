@@ -61,7 +61,7 @@ sources of the format.
 | --- | --- | --- |
 | [Trello](./Trello/README.md) | Board JSON (Menu → More → Print and Export → Export JSON) | Trello board JSON |
 | [Hacker News](./Hacker-News/README.md) | URL or saved HTML | — |
-| [Confluence Cloud](./Confluence/README.md) | Space pages via API or JSON, database entries via API, CSV or HTML | Create pages via API |
+| [Confluence Cloud](./Confluence/README.md) | Space pages via API or JSON, database entries via API, CSV or HTML, Whiteboard PDF | Create pages via API |
 | [Jira](./Jira/README.md) | Issue-search JSON (`GET /rest/api/3/search/jql?fields=*all`) | Jira issues JSON |
 | [Jira PostgreSQL (Data Center 12.0.0)](./Jira/README.md#import-a-jira-data-center-database-snapshot) | Admin-only import from a server-configured read-only PostgreSQL connection | — |
 | [Jira CSV](./Jira/README.md) | Jira CSV issue view | Jira CSV |
@@ -71,6 +71,7 @@ sources of the format.
 | [Jira (.doc)](./Jira/README.md) | Jira full-content / Word HTML view | Jira full-content Word HTML |
 | [Jira issues (.rss)](./Jira/README.md) | Jira issue RSS feed | Jira issue RSS feed |
 | [Jira comments (.rss)](./Jira/README.md) | Jira comment RSS feed | Jira comment RSS feed |
+| [Apple Freeform](./Apple-Freeform/README.md) | Single-page PDF | PNG via Whiteboard |
 | [Asana](./Asana/README.md) | Tasks export JSON | Asana tasks JSON |
 | [Zenkit](./ZenKit/README.md) | List export JSON | Zenkit list JSON |
 | [Microsoft Planner](./Microsoft-Planner/README.md) | The Excel workbook from *Export as Excel* (classic: *Export plan to Excel*) | Planner Excel workbook (`.xlsx`) |

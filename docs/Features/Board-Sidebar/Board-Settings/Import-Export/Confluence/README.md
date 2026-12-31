@@ -17,6 +17,14 @@ cards as new Confluence pages.
 
 ### How to import
 
+**Whiteboard** — In **File**, choose a Confluence Whiteboard PDF with
+one embedded JPEG. Open the imported card and choose **Open as whiteboard**.
+Move a detected note or drag across another area to select it. You can
+replace its text or draw over the page. The source picture contains no
+editable text. The original image remains available for restoration.
+The file limit is 32 MiB, the image limit is 40 megapixels and the longest
+side is reduced to at most 4,000 pixels.
+
 **Database cards** — Choose **API**, paste the database link ending in
 `/database/65914` (use your own ID) and list the available imports. Select
 the database. Each entry becomes one card. The experimental
@@ -29,7 +37,7 @@ in Confluence. Choose **CSV** or **HTML**, optionally select **Export with
 current view**, then choose **File** in WeKan. Names become titles. When
 a name is empty or shown as “Unlicensed user”, the email or row ID is
 used. Other columns appear in the description. HTML image links may carry
-private access tokens and are skipped. PDF is for reading only.
+private access tokens and are skipped. Database PDFs are for reading only.
 
 **Space pages**
 
@@ -122,6 +130,8 @@ Tests in `tests/confluenceApiImport.test.cjs` and the API import browser
 suite cover pagination, hierarchy, repeat imports, Sync and export.
 
 ## Commits
+
+ - [Import Confluence Whiteboard PDFs](https://github.com/wekan/wekan/commit/65e0adb515d89367397a75e967b15888a0d7ad69)
 
  - [Read database fields and entries](https://github.com/wekan/wekan/commit/bca918af2807a54f057c5dd1495de849ac67155f)
  - [Read database CSV and HTML](https://github.com/wekan/wekan/commit/4a5a7f28f7f9d9177e0b09e9b3505b5b48cd4594)
