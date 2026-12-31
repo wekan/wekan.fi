@@ -2104,6 +2104,40 @@ test('card API examples use matching IDs and the update sends the revision', () 
   }
 });
 
+test('multi-file imports keep the Plane export, rule and import button instructions distinct', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const examples = [
+    ['Plane', '0a31ed2c5fd25306efdb'],
+    ['Asana', 'bf8d3f3b6374ee8e1b0b'],
+    ['Rules', 'cb0e7b70c7d1b25d15a5'],
+    ['Vikunja', 'da1fa0d265b959dea25c'],
+    ['Azure-DevOps', 'bee4c256c89459837d7f'],
+    ['Azure-DevOps', 'd1e016b14ae2dcfa4707'],
+    ['Discord', 'd7b42fb8ddccfca83b6a'],
+    ['Asana', 'f6119b38490e62b10b84'],
+    ['Businessmap', '214f0c4892bf353d8cf3'],
+    ['ClickUp', '9536d69e5a75087618be'],
+  ];
+  for (const name of names) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const messages = examples.map(([format, key]) => {
+      const source = english['wekan-fi-text-' + key];
+      const value = translator(dictionary, base + format + '/')(source);
+      assert.ok(value && value.trim() !== source, name + ' ' + source);
+      return value.trim();
+    });
+    const [plane, button, rules] = messages;
+    assert.ok(plane.includes('Plane'), name);
+    for (const archive of messages.slice(-2)) {
+      assert.equal(new Set([button, rules, archive]).size, 3, name);
+    }
+  }
+});
+
 test('shared import guides distinguish bulk transfers and retained data', async () => {
   const guide = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
   const headings = ['How to import', 'How to import many boards at once',

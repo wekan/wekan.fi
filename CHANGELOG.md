@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Explain how to select multiple files, import each as a separate board
+  and link members later in 133 more locales. Include the instructions
+  for importing board rules and Plane exports. Thanks to xet7.
+
 - Translate import and export menu instructions, loss report locations,
   format limits, test references and Wikipedia links in 133 more locales.
   Thanks to xet7.
