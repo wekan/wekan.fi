@@ -171,8 +171,8 @@ test('European homepage paragraphs include localized task examples and import in
   }
 });
 
-test('European audit reports distinguish matches in one or several languages', async () => {
-  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+test('All translated audit reports distinguish matches in one or several languages', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const locales = require('../i18n/locales.json');
   const notes = Object.keys(english).filter(key =>
     english[key].startsWith('Only letter case, spacing or punctuation') ||
@@ -187,7 +187,7 @@ test('European audit reports distinguish matches in one or several languages', a
     english[key].startsWith('A legacy English calendar name remains') ||
     english[key].startsWith('This value matches another related-language locale'));
   assert.ok(notes.some(key => english[key].includes('Bosnian') && english[key].includes('Croatian')));
-  for (const name of orderedCatalogs(locales).filter(name => region(name) === 'Europe')) {
+  for (const name of orderedCatalogs(locales)) {
     const catalog = require('../i18n/data/' + name + '.i18n.json');
     const translations = new Set();
     for (const key of notes) {

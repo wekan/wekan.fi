@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate ten audit warnings about untranslated text, calendar labels,
+  Persian vocabulary and kanban boards in 133 more locales. Check the
+  examples in all non-English catalogs. Thanks to xet7.
+
 - Translate the audit notes about old calendar names and vocabulary
   shared by related languages in the remaining 133 locales. Thanks to xet7.
 
