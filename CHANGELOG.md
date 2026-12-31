@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the five audit warnings about batches of language replacements
+  in the remaining 133 locales. Thanks to xet7.
+
 - Translate 26 recurring language comparison warnings in the translation
   audit for the remaining 101 locales. Thanks to xet7.
 

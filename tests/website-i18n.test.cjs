@@ -2148,10 +2148,14 @@ test('the Boards overview is translated in every non-English browser catalog', a
   }
 });
 
-test('all browser catalogs distinguish single and combined language matches in audit evidence', () => {
+test('all browser catalogs distinguish language matches and replacement batches in audit evidence', () => {
   const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
   const sources = Object.values(require('../i18n/data/en.i18n.json'))
     .filter(text => text.startsWith('The phrase exactly matches the same key in '));
+  const batches = Object.values(require('../i18n/data/en.i18n.json'))
+    .filter(text => text.startsWith('This changed value belongs to the batch'));
+  const galician = batches.find(text => text.includes('Portuguese replacements in Galician'));
+  assert.ok(galician);
   const triple = sources.find(text => ['Indonesian', 'Malay', 'Vietnamese'].every(lang => text.includes(lang)));
   assert.ok(triple);
   for (const name of names) {
@@ -2164,6 +2168,15 @@ test('all browser catalogs distinguish single and combined language matches in a
       assert.ok(!messages.has(value), name + ' repeated translation for ' + source);
       messages.add(value);
     }
+    for (const source of batches) {
+      const value = dictionary[source];
+      assert.ok(value?.trim() && !value.includes('This changed value belongs'), name + ' ' + source);
+      assert.ok(!messages.has(value), name + ' indistinguishable replacement batch ' + source);
+      messages.add(value);
+    }
+    // Both word orders occur. Check which language replaced which.
+    if (name === 'tpi') assert.match(dictionary[galician], /Português long ples bilong ol tok long Galego/);
+    if (name === 'ja-HI') assert.match(dictionary[galician], /がりしあごのぶんをぽるとがるごのぶんに/);
     const examples = {
       tpi: ['Bahasa Indonesia', 'Bahasa Melayu', 'Tiếng Việt'],
       'ja-HI': ['いんどねしあご', 'まれえご', 'べとなむご'],
