@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Explain GitHub import recovery after a restart and document temporary
+  recovery data in the privacy inventory. Thanks to xet7.
+
 - Restore localized Board View and Jira file import search results and check
   exact bookmark and code examples in the Pages tests. Thanks to GitHub CodeQL and xet7 !
 

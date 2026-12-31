@@ -11,7 +11,7 @@ the operator of an instance completes: the legal basis column is a hint, the
 operator decides it, and the recipients depend on what the instance has
 enabled (mail server, file storage, webhooks, integrations).
 
-- **199 collections**, 136 of them with personal data.
+- **200 collections**, 137 of them with personal data.
 - **Health data** ([GDPR] Art. 9 special category): `workloadAbsences`.
 - **Financial data**: `billingBudgets`, `billingExpenses`, `billingFees`, `billingInvoices`, `billingProfiles`, `billingQuotes`, `billingRates`, `cloudDomains`, `cloudInvoices`, `shopOrders`, `timeEntries`.
 - **Erasure gaps** (delete or anonymise required, no implementation found):
@@ -99,6 +99,7 @@ keep-pseudonymous (kept, linked only by an id) or n/a.
 | `fileIntegrity` | none | - | Filesystem storage baseline: name, size, digests and signature of each stored file. | n/a | while the file exists | n/a | defined: `models/fileIntegrity.js`; erasure: n/a | File names may echo what a user uploaded, but no row is linked to a person. |
 | `fileIntegrityKeys` | none | - | Signing key and scan bookkeeping for the file integrity baseline. | n/a | until deleted | n/a | defined: `models/fileIntegrity.js`; erasure: n/a | Instance secret, not personal data. |
 | `github_import_jobs` | usage | `userId` | Progress, results and error log of a background GitHub organization import. | contract | until the owner deletes the job | delete | defined: `models/githubImportJobs.js`; retention: `server/githubOrgImport.js`; erasure: `models/lib/userErasure.js` | The GitHub token is never stored here. |
+| `github_import_recovery` | usage | `userId` | Temporary pages and optional encrypted token for GitHub import restart. | contract | until the worker stops or 24 hours of inactivity | delete | defined: `server/githubOrgImport.js`; retention: `server/githubOrgImport.js`; erasure: `models/lib/userErasure.js` | Server-only. The encryption key is outside MongoDB. |
 | `historyChainHeads` | none | - | Head hash of each board's hash-chained change history. | n/a | board lifetime | n/a | defined: `server/lib/storedHistoryChain.js`; erasure: n/a | - |
 | `historyIntegrityReported` | none | - | Which broken change-history rows the integrity audit already reported. | n/a | until deleted | n/a | defined: `server/lib/historyIntegrityScan.js`; erasure: n/a | Row id, reason and time only. |
 | `historyIntegrityStatus` | none | - | Aggregate counts and timestamp of the most recent history integrity scan. | n/a | overwritten at the next scan | n/a | defined: `server/lib/historyIntegrityScan.js`; retention: `server/lib/historyIntegrityScan.js`; erasure: n/a | One status row with no user or board identifiers. |

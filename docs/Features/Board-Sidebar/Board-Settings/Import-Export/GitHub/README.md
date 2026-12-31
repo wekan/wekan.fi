@@ -10,6 +10,13 @@ closed issues cards in a **Closed** list. GitHub has no file export of issues,
 so the file is made with the API, and the exported file goes back into GitHub
 only through the API.
 
+## Import directly from GitHub
+
+For one account or a comma-separated list such as `wekan/wekan,wekan/wami`,
+use [GitHub organization import](../../../../Board-Header/Board-Views/Version-Control-View.md#github-organization).
+The job can continue after a server update. If you use a token, select
+**Save GitHub Access token (Resume import)** to enable automatic recovery.
+
 ## Read more
 
 - [Wikipedia: GitHub](https://en.wikipedia.org/wiki/GitHub)

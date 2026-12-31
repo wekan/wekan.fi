@@ -188,15 +188,30 @@ card**. Each commit that changed the page is an edit of the description in the
 card's **history**, dated as committed. So **Restore** and undo bring back an
 older version, and the Wiki tab shows the history as GitHub does.
 
-The import runs on the server as a job: the page shows its progress, and it
-can be cancelled. It runs **as the person who started it**, through the
-same import every other source uses, with that person's rights. A token is
-optional: it is needed for private repositories and for GitHub's higher API
-limit. It is kept only in the server's memory while the job runs, never saved.
-After a server restart the job is paused and continues with the token given
-again. When GitHub's rate limit is reached the job stops at that repository and
-can be continued later. Admin Panel → Features → Security can turn every
-import off, this one included.
+You can leave the import page and return to check progress or cancel the job.
+The server runs it with the permissions of **the person who started it**.
+Admin Panel → Features → Security can disable imports.
+
+After a restart, including a Snap refresh, WeKan automatically continues
+a public import started without a token. Allow up to two minutes for the
+previous worker's claim to expire. WeKan skips finished repositories,
+checks the current board for missing data and continues unfinished stages.
+It can reuse cached issue and comment pages. An interrupted download may
+need to start again.
+
+For private repositories or a higher API limit, enter a token. Select
+**Save GitHub Access token (Resume import)** to let WeKan continue after
+a restart. Otherwise the token stays in memory. For a memory-only token,
+an older job or a missing key, return to Import → GitHub, enter the token
+again if needed, and choose **Resume import**. After a rate limit, wait
+for GitHub to allow more requests before resuming.
+
+WeKan removes temporary pages and the encrypted token when the job ends
+or pauses. Recovery data expires after 24 hours, with the token expiry
+renewed while the worker is active. The encryption key lives in
+`$SNAP_COMMON/.wekan` on Snap or `~/.wekan` for the server account.
+For containers and replicas, set `WEKAN_IMPORT_KEY_DIR` to a persistent
+private directory shared by all workers and outside any web root.
 
 ### Public boards
 
