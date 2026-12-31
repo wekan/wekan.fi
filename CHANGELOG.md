@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the home page introduction and the explanation of open source
+  security review in 37 more locales. Thanks to xet7.
+
 - Translate the home page Trello download instructions in 51 more locales
   and check the text before the download link. Thanks to xet7.
 
