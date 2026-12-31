@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the home page summary of the November 2023 Standard for Public
+  Code assessment in 60 more locales. Thanks to xet7.
+
 - Translate the footer link about companies posing as WeKan in the
   remaining 66 locales. Thanks to xet7.
 

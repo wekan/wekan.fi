@@ -2093,3 +2093,22 @@ test('home page feature headings, security link and license are localized', () =
     assert.doesNotMatch(dictionary['Trello Attachments Downloader'], /Laitteistovaatimukset|Najnowsza wersja|Versão mais recente/);
   }
 });
+
+test('the public code assessment keeps the year and both criterion counts after the link', async () => {
+  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
+  const key = 'wekan-fi-assessment-was-made-at-2023-11-currently';
+  const source = JSON.parse(fs.readFileSync('i18n/data/en.i18n.json', 'utf8'))[key];
+  const tested = new Set();
+  for (const [tag, [name]] of Object.entries(locales)) {
+    if (/^en(?:[-_]|$)/.test(name) || tested.has(name)) continue;
+    tested.add(name);
+    const {nodes} = await render([tag], null, '/', [' ' + source.replace('. Currently', '.\nCurrently'), source]);
+    const sentence = nodes[0].data;
+    assert.notEqual(sentence.trim().replace(/\s+/g, ' '), source, name);
+    assert.ok(sentence.startsWith(' '), name);
+    assert.match(sentence, /WeKan/, name);
+    // Some translations spell out the month.
+    for (const number of ['2023', '8', '16']) assert.ok(sentence.match(/\d+/g)?.includes(number), name);
+    assert.equal(nodes[1].data, source);
+  }
+});
