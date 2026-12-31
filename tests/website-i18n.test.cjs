@@ -2081,13 +2081,15 @@ test('the sentence after the Trello download link keeps its punctuation and name
 test('home page feature headings, security link and license are localized', () => {
   const names = new Set(Object.values(JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'))).map(([name]) => name));
   const labels = ['Access controls', 'Self-hosted option', 'Standard for Public Code',
-    'More about security', 'Trello Attachments Downloader', 'WeKan is MIT License (MIT)'];
+    'More about security', 'Trello Attachments Downloader', 'WeKan is MIT License (MIT)',
+    'Hall of Shame of fake non-WeKan companies'];
   for (const name of names) {
     if (/^en(?:[-_]|$)/.test(name)) continue;
     const dictionary = JSON.parse(read('i18n/' + name + '.json'));
     for (const label of labels) {
       assert.ok(dictionary[label]?.trim() && dictionary[label] !== label, name + ' ' + label);
     }
+    assert.match(dictionary['Hall of Shame of fake non-WeKan companies'], /WeKan/, name);
     assert.doesNotMatch(dictionary['Trello Attachments Downloader'], /Laitteistovaatimukset|Najnowsza wersja|Versão mais recente/);
   }
 });

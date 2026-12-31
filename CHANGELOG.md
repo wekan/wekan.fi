@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the footer link about companies posing as WeKan in the
+  remaining 66 locales. Thanks to xet7.
+
 - Complete six home page labels in 78 locales and remove unrelated text
   from Trello download headings and links. Thanks to xet7.
 
