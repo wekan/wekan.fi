@@ -12446,16 +12446,20 @@
       "https://github\\.com/salemalem"
     ],
     "hall-of-fame/assignedrenamebleed/index.html": [
-      "https://github\\.com/MerttTuran"
+      "https://github\\.com/MerttTuran",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-r34g\\-2p2v\\-jqm7"
     ],
     "hall-of-fame/commentaccessbleed/index.html": [
-      "https://github\\.com/MerttTuran"
+      "https://github\\.com/MerttTuran",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-86j8\\-rgwr\\-29mw"
     ],
     "hall-of-fame/rulevisibilitybleed/index.html": [
-      "https://github\\.com/MerttTuran"
+      "https://github\\.com/MerttTuran",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-g93m\\-cp7w\\-8v6x"
     ],
     "hall-of-fame/listrestorebleed/index.html": [
-      "https://github\\.com/MerttTuran"
+      "https://github\\.com/MerttTuran",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-cjjw\\-vq7r\\-phx9"
     ],
     "hall-of-fame/listeditbleed/index.html": [
       "https://github\\.com/MerttTuran",
@@ -12466,6 +12470,11 @@
       "https://github\\.com/PH\\-Duong"
     ],
     "hall-of-fame/index.html": [
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-3w6m\\-7pc2\\-v9xm",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-r34g\\-2p2v\\-jqm7",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-86j8\\-rgwr\\-29mw",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-g93m\\-cp7w\\-8v6x",
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-cjjw\\-vq7r\\-phx9",
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-57fm\\-p7vh\\-727q",
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-8mp4\\-qq9g\\-6vh7",
       "https://github\\.com/MerttTuran",
@@ -13002,6 +13011,9 @@
     "hall-of-fame/votescopebleed/index.html": [
       "https://github\\.com/Subhan1794",
       "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-4c76\\-w5pg\\-2qjj"
+    ],
+    "hall-of-fame/attachmentmovebleed/index.html": [
+      "https://github\\.com/wekan/wekan/security/advisories/GHSA\\-3w6m\\-7pc2\\-v9xm"
     ]
   }
 }

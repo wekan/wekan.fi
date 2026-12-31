@@ -12,14 +12,14 @@
 <table border="1"><tr><th>CVE</th><th>Icon</th><th>Vulnerability name</th><th>Date</th>
 <th>Responsible Security Disclosure by</th><th>Stars</th><th>Process</th><th>Vulnerabilities</th></tr>
 <tr>
-<td valign="top">-<br>CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-hch8-69p8-ph6v">GHSA-hch8-69p8-ph6v</a></td>
+<td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-hch8-69p8-ph6v">GHSA-hch8-69p8-ph6v</a></td>
 <td valign="top"><h2><span role="img" aria-label="HistoryScopeBleed"><i class="fa fa-history" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b>HistoryScopeBleed</b></td>
 <td valign="top">2026-09-27<br>2026-12-26</td>
 <td valign="top"><b><a href="https://github.com/xet7">xet7</a></b><br><b><a href="https://github.com/kats1123">kats1123</a></b></td>
 <td valign="top"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><br><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"><img src="../GoldStar.png" width="30" height="30" alt="Gold star"></td>
 <td valign="top">Found and fixed while integrating Scrum with universal History; current access and historical authorship were not consistently separated. On 2026-12-26 kats1123 reported a related issue with a reproduction and suggested a fix.</td>
-<td valign="top"><p>Universal History returned hidden cards to assigned-only members and could retain private-board history access after membership was removed. Its reversal path could also use an old board’s access to edit a card now on another board. Reads now enforce current scope before searching or counting; restore, undo and redo share current scope and card edit checks.</p><p>CWE-863. High severity for the original report. No CVE assigned.</p></td>
+<td valign="top"><p>Universal History returned hidden cards to assigned-only members and could retain private-board history access after membership was removed. Its reversal path could also use an old board’s access to edit a card now on another board. Reads now enforce current scope before searching or counting; restore, undo and redo share current scope and card edit checks.</p><p>CWE-863. High severity for the original report.</p></td>
 </tr>
 </table>
 <h2 class="hof">Details</h2>

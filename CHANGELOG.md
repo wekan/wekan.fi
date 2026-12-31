@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Link the published advisories for AttachmentMoveBleed, AssignedRenameBleed,
+  CommentAccessBleed, RuleVisibilityBleed and ListRestoreBleed on the Hall of
+  Fame index and detail pages. Thanks to florian-leotrace, MerttTuran and xet7 !
+
 - Translate the home page Boards overview in 31 more locales and fill
   107 missing website translations in 48 locales. Thanks to xet7.
 

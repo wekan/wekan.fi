@@ -103,7 +103,7 @@
         <th width="19%">Vulnerabilities</th>
       </tr>
 <tr>
-<td valign="top">Pending disclosure</td>
+<td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-3w6m-7pc2-v9xm">GHSA-3w6m-7pc2-v9xm</a></td>
 <td class="icon" valign="top"><h2><span role="img" aria-label="AttachmentMoveBleed"><i class="fa fa-paperclip" aria-hidden="true"></i> <i class="fa fa-exchange" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b><a href="attachmentmovebleed/">AttachmentMoveBleed</a></b></td>
 <td valign="top">2026-12-31</td>
@@ -119,7 +119,7 @@
 </details></td>
 </tr>
 <tr>
-<td valign="top">Pending disclosure</td>
+<td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-r34g-2p2v-jqm7">GHSA-r34g-2p2v-jqm7</a></td>
 <td class="icon" valign="top"><h2><span role="img" aria-label="AssignedRenameBleed"><i class="fa fa-paperclip" aria-hidden="true"></i> <i class="fa fa-pencil-square-o" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b><a href="assignedrenamebleed/">AssignedRenameBleed</a></b></td>
 <td valign="top">2026-12-31</td>
@@ -135,7 +135,7 @@
 </details></td>
 </tr>
 <tr>
-<td valign="top">Pending disclosure</td>
+<td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-86j8-rgwr-29mw">GHSA-86j8-rgwr-29mw</a></td>
 <td class="icon" valign="top"><h2><span role="img" aria-label="CommentAccessBleed"><i class="fa fa-comment" aria-hidden="true"></i> <i class="fa fa-user-times" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b><a href="commentaccessbleed/">CommentAccessBleed</a></b></td>
 <td valign="top">2026-12-31</td>
@@ -151,7 +151,7 @@
 </details></td>
 </tr>
 <tr>
-<td valign="top">Pending disclosure</td>
+<td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-g93m-cp7w-8v6x">GHSA-g93m-cp7w-8v6x</a></td>
 <td class="icon" valign="top"><h2><span role="img" aria-label="RuleVisibilityBleed"><i class="fa fa-cogs" aria-hidden="true"></i> <i class="fa fa-eye-slash" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b><a href="rulevisibilitybleed/">RuleVisibilityBleed</a></b></td>
 <td valign="top">2026-12-31</td>
@@ -167,7 +167,7 @@
 </details></td>
 </tr>
 <tr>
-<td valign="top">Pending disclosure</td>
+<td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-cjjw-vq7r-phx9">GHSA-cjjw-vq7r-phx9</a></td>
 <td class="icon" valign="top"><h2><span role="img" aria-label="ListRestoreBleed"><i class="fa fa-list" aria-hidden="true"></i> <i class="fa fa-history" aria-hidden="true"></i> <i class="fa fa-lock" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b><a href="listrestorebleed/">ListRestoreBleed</a></b></td>
 <td valign="top">2026-12-31</td>
@@ -1134,7 +1134,7 @@ Reported privately by Hama1cco through GitHub Security Advisory GHSA-m8gh-2h78-f
 <td valign="top"><details><summary>Details</summary><p>Board-wide exporters accepted private-board visibility for assigned-only members while reading unassigned cards and related data. All nine exporter authorization methods now share an assignment-aware decision. Unfiltered exports are refused for assigned-only members; explicitly scoped Scrum reports retain access.</p><p>CWE-863. High severity. No CVE assigned. Fix prepared for the Upcoming release.</p><p><a href="exportscopebleed/">Fix and verification</a></p></details></td>
 </tr>
 <tr>
-<td valign="top">-<br>CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-hch8-69p8-ph6v">GHSA-hch8-69p8-ph6v</a></td>
+<td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-hch8-69p8-ph6v">GHSA-hch8-69p8-ph6v</a></td>
 <td valign="top"><h2><span role="img" aria-label="HistoryScopeBleed"><i class="fa fa-history" aria-hidden="true"></i> <i class="fa fa-tint" style="color: red;" aria-hidden="true"></i></span></h2></td>
 <td valign="top"><b><a href="historyscopebleed/">HistoryScopeBleed</a></b></td>
 <td valign="top">2026-09-27<br>2026-12-26</td>
@@ -1145,7 +1145,7 @@ Reported privately by Hama1cco through GitHub Security Advisory GHSA-m8gh-2h78-f
 Found and fixed while integrating Scrum with universal History; current access and historical authorship were not consistently separated. On 2026-12-26 kats1123 reported a related issue with a reproduction and suggested a fix.</details></td>
 <td valign="top"><details><summary>Details</summary>
 
-<p>Universal History returned hidden cards to assigned-only members and could retain private-board history access after membership was removed. Its reversal path could also use an old board’s access to edit a card now on another board. Reads now enforce current scope before searching or counting; restore, undo and redo share current scope and card edit checks.</p><p>CWE-863. High severity for the original report. No CVE assigned.</p><p><a href="historyscopebleed/">Fix and verification</a></p><p>Follow-up fix (2026-10-02): history follows what it changes to its current board.</p><p>The 2026-12-26 follow-up checks the actual destination of a card move.</p></details></td>
+<p>Universal History returned hidden cards to assigned-only members and could retain private-board history access after membership was removed. Its reversal path could also use an old board’s access to edit a card now on another board. Reads now enforce current scope before searching or counting; restore, undo and redo share current scope and card edit checks.</p><p>CWE-863. High severity for the original report.</p><p><a href="historyscopebleed/">Fix and verification</a></p><p>Follow-up fix (2026-10-02): history follows what it changes to its current board.</p><p>The 2026-12-26 follow-up checks the actual destination of a card move.</p></details></td>
 </tr>
 <tr>
 <td valign="top">CVE requested<br><a href="https://github.com/wekan/wekan/security/advisories/GHSA-m87f-f43w-hwmc">GHSA-m87f-f43w-hwmc</a></td>
