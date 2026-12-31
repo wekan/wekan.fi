@@ -300,3 +300,11 @@ test('European audit language names keep the native label and distinguish langua
     }
   }
 });
+
+test('audit labels respect regional scripts and preserve the native name', () => {
+  const key = 'wekan-fi-text-aaaed2ca31cc09825e70';
+  for (const locale of ['zh-TW', 'zh-HK', 'zh-Hant']) {
+    const labels = require('../i18n/data/' + locale + '.i18n.json');
+    assert.match(labels[key], /^簡體.* \(简化字\)$/);
+  }
+});

@@ -40,7 +40,10 @@ const selected = process.argv[2];
 const names = orderedCatalogs(read('i18n/locales.json')).filter(name => region(name) === selected);
 if (!names.length) throw Error('Choose Europe, Americas, Asia or Other');
 for (const name of names) {
-  const locale = exceptions.get(name)?.[0] || name.split(/[-_@]/)[0];
+  // CLDR Japanese uses kanji, which the hiragana edition avoids.
+  if (name === 'ja-HI') continue;
+  const locale = name === 'uz-AR' ? 'uz-Arab'
+    : exceptions.get(name)?.[0] || name.replaceAll('_', '-');
   // Never substitute the system language for a missing dictionary.
   if (!Intl.DisplayNames.supportedLocalesOf([locale]).length) continue;
   const display = new Intl.DisplayNames(locale, { type: 'language', fallback: 'none' });

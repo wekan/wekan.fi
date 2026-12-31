@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate language names in the translation audit tables for 110 more
+  locales and respect regional writing systems. Thanks to xet7.
+
 - Restore translated search for the GitHub import recovery period and
   the personal data inventory totals. Check the totals against the
   published collection rows during the Pages build. Thanks to xet7.
