@@ -2019,15 +2019,17 @@ test('shared import guides distinguish bulk transfers and retained data', async 
   const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
   const tested = new Set();
   for (const [tag, [name]] of Object.entries(locales)) {
-    if (tested.has(name)) continue;
+    if (/^en(?:[-_]|$)/.test(name) || tested.has(name)) continue;
     const file = 'i18n/docs/' + name + '.json';
-    if (!fs.existsSync(file)) continue;
     const shared = JSON.parse(fs.readFileSync(file, 'utf8'))['*'];
-    if (!shared?.['How to import']) continue;
     tested.add(name);
-    const {nodes} = await render([tag], null, guide, [...headings, "How to import"]);
+    const {nodes} = await render([tag], null, guide, [...headings, 'How to import']);
     const translated = nodes.slice(0, -1).map(node => node.data);
-    assert.deepEqual(translated, headings.map(key => shared[key]), name);
+    for (const [i, key] of headings.entries()) {
+      assert.notEqual(translated[i], key, name + ' ' + key);
+      if (shared[key]) assert.equal(translated[i], shared[key], name + ' ' + key);
+    }
+    assert.equal(nodes.at(-1).data, 'How to import');
     assert.equal(new Set(translated).size, headings.length, name);
   }
   for (const name of ['ht', 'az-LA', 'fa', 'kn', 'sw', 'yue_CN']) assert.ok(tested.has(name), name);

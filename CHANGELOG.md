@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add import and export headings in 41 more locales and verify the nine
+  shared headings across all non-English catalogs. Thanks to xet7.
+
 - Add import and export guide headings for 35 more African and Pacific
   locales, including Māori, Amharic and both Zulu catalogs. Thanks to xet7.
 
