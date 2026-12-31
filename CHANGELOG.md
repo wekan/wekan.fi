@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Document the ListLockBleed follow-up for list updates and reordering. Thanks to MerttTuran and xet7 !
+
 - Explain how to choose Calendar or Address Book under Sandstorm Radicale. Thanks to xet7.
 
 - List Planka and KanbanFlow under Kanban and project tools. Thanks to xet7.
