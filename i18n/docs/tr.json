@@ -38,5 +38,10 @@
     "Every document": "Her belge",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "içe ve dışa aktarma sırasında aynı sınırlara göre denetlenir. En fazla 40 iç içe düzey, 4 000 000 değer, dizi başına 100 000 öğe ve karakter dizisi başına 4 MB kabul edilir (",
     "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "içe aktarılmayan öğeleri ve uyarıları sayar. İlk 20 kaydın her birini 200 karakterle sınırlandırarak listeler, ardından “ve N tane daha” ifadesini gösterir ("
+  },
+  "@source-file": {
+    "in": "bulunduğu dosya",
+    "), which": "). Ardından",
+    ", through": ", şu tanımlayıcı üzerinden"
   }
 }

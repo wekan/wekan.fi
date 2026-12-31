@@ -38,5 +38,10 @@
     "Every document": "እያንዳንዱ ሰነድ",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ሲገባና ሲወጣ በተመሳሳይ ገደብ ይፈተሻል። ከፍተኛው ጥልቀት 40 ደረጃዎች፣ 4 000 000 እሴቶች፣ በአንድ ድርድር 100 000 አባላት እና በአንድ ሕብረቁምፊ 4 MB ነው (",
     "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ያልገቡትን ንጥሎችና ማስጠንቀቂያዎችን ይቆጥራል። የመጀመሪያዎቹን 20 እያንዳንዳቸውን ወደ 200 ቁምፊዎች አሳጥሮ ያሳያል፣ ከዚያም «እና ተጨማሪ N» ("
+  },
+  "@source-file": {
+    "in": "በዚህ ፋይል ውስጥ",
+    "), which": ")። ከዚያ",
+    ", through": "፣ በዚህ በኩል"
   }
 }

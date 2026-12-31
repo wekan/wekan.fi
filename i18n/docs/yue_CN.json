@@ -38,5 +38,10 @@
     "Every document": "每份文件",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "匯入同匯出嗰陣都受同樣限制。最多套 40 層、4 000 000 個值，每個陣列最多 100 000 個元素，每個字串最大 4 MB (",
     "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "會數有幾多項目冇匯入同有幾多個警告，列出頭 20 項，每項最多顯示 200 個字元，之後顯示「仲有 N 項」 ("
+  },
+  "@source-file": {
+    "in": "喺呢個檔案入面",
+    "), which": ")。跟住，",
+    ", through": "，透過"
   }
 }

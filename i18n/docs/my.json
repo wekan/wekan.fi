@@ -38,5 +38,10 @@
     "Every document": "စာရွက်စာတမ်းတိုင်းကို",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "တင်သွင်းရာနှင့် ထုတ်ယူရာတွင် တူညီသော ကန့်သတ်ချက်များဖြင့် စစ်ဆေးသည်။ အများဆုံး အနက် 40 ဆင့်၊ တန်ဖိုး 4 000 000 ခု၊ အခင်းကျင်းတစ်ခုတွင် အစိတ်အပိုင်း 100 000 ခုနှင့် စာသားတစ်ကြောင်းတွင် 4 MB ရှိနိုင်သည် (",
     "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "တင်သွင်းမရသော အရာများနှင့် သတိပေးချက်များကို ရေတွက်သည်။ ပထမ 20 ခုကို တစ်ခုလျှင် စာလုံးရေ 200 အထိ ဖြတ်ပြပြီးနောက် “နှင့် နောက်ထပ် N ခု” ဟု ပြသည် ("
+  },
+  "@source-file": {
+    "in": "ဤဖိုင်ထဲတွင်",
+    "), which": ")။ ထို့နောက်",
+    ", through": "၊ အသုံးပြုသည့်အရာမှာ"
   }
 }

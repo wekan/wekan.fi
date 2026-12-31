@@ -38,5 +38,10 @@
     "Every document": "Баримт бүрийг",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "импортлох болон экспортлоход ижил хязгаараар шалгана. Хамгийн ихдээ 40 түвшний гүн, 4 000 000 утга, нэг массивт 100 000 элемент, нэг тэмдэгт мөрд 4 МБ байна (",
     "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "импортлоогүй зүйлс болон анхааруулгыг тоолно. Эхний 20 бичлэг тус бүрийг 200 тэмдэгтээр хязгаарлан харуулаад дараа нь «мөн өөр N» гэж бичнэ ("
+  },
+  "@source-file": {
+    "in": "энэ файлд",
+    "), which": "). Дараа нь",
+    ", through": ", үүгээр дамжуулан"
   }
 }

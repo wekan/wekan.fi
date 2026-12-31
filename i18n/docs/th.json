@@ -38,5 +38,10 @@
     "Every document": "เอกสารทุกฉบับ",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ใช้ขีดจำกัดเดียวกันทั้งการนำเข้าและส่งออก ซ้อนกันได้ลึกไม่เกิน 40 ระดับ มีค่าได้ไม่เกิน 4 000 000 ค่า แต่ละอาร์เรย์มีได้ไม่เกิน 100 000 รายการ และแต่ละสตริงมีขนาดไม่เกิน 4 MB (",
     "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "นับรายการที่ไม่ได้นำเข้าและคำเตือน แสดง 20 รายการแรกโดยตัดให้เหลือไม่เกินรายการละ 200 อักขระ แล้วตามด้วย “และอีก N รายการ” ("
+  },
+  "@source-file": {
+    "in": "ในไฟล์",
+    "), which": ") จากนั้น",
+    ", through": " โดยผ่าน"
   }
 }

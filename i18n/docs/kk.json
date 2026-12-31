@@ -38,5 +38,10 @@
     "Every document": "Әр құжат",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "импорт пен экспорт кезінде бірдей шектер бойынша тексеріледі. Ең көбі 40 деңгей тереңдік, 4 000 000 мән, бір массивте 100 000 элемент және бір жолда 4 МБ (",
     "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "импортталмаған элементтер мен ескертулерді санайды. Алғашқы 20 жазбаның әрқайсысын 200 таңбаға дейін қысқартып көрсетеді де, соңына «және тағы N» деп жазады ("
+  },
+  "@source-file": {
+    "in": "мына файлда",
+    "), which": "). Содан кейін",
+    ", through": ", мына арқылы"
   }
 }

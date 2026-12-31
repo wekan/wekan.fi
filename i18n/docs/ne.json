@@ -38,5 +38,10 @@
     "Every document": "प्रत्येक कागजात",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "आयात र निर्यात गर्दा उही सीमाअनुसार जाँचिन्छ। अधिकतम गहिराइ 40 तह, 4 000 000 मान, एउटा एरेमा 100 000 तत्त्व र एउटा स्ट्रिङमा 4 MB (",
     "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "आयात नभएका वस्तु र चेतावनी गन्छ। सुरुका 20 प्रविष्टिलाई प्रत्येकमा 200 अक्षरसम्म छोट्याएर देखाउँछ र त्यसपछि “र थप N” देखाउँछ ("
+  },
+  "@source-file": {
+    "in": "यस फाइलमा",
+    "), which": ")। त्यसपछि",
+    ", through": ", यसमार्फत"
   }
 }

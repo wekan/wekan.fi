@@ -325,6 +325,34 @@ test('file reference translations use the following path in both HTML and search
   assert.equal(translator(dictionary, '/')(' in ', file), undefined);
 });
 
+test('import guides preserve parser links and collection names in every language', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const english = JSON.parse(fs.readFileSync('i18n/data/en.i18n.json', 'utf8'));
+  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const parser = english['wekan-fi-text-a2968a80afe4a5c143cf'];
+  const writer = english['wekan-fi-text-088c50495181473063d2'];
+  for (const name of new Set(Object.values(locales).map(([name]) => name))) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const guide = translator(dictionary, base + 'Asana/');
+    assert.ok(guide(parser)?.endsWith('(') && guide(parser).includes('Kanboard'), name);
+    const saved = guide(writer);
+    for (const term of ['WeKan', 'Boards', 'Swimlanes', 'Lists', 'Cards', 'Checklists',
+      'ChecklistItems', 'CardComments', 'Attachments']) {
+      assert.ok(saved?.includes(term), name + ' missing ' + term);
+    }
+    for (const [key, next] of [['in', 'models/lib/externalParsers.js'],
+      ['), which', 'models/kanboardCreator.js'], [', through', 'EXTERNAL_PARSERS']]) {
+      const translate = key === ', through' ? translator(dictionary, base + 'Markdown/') : guide;
+      const value = translate(key, {textContent: next});
+      assert.ok(value && value !== key, name + ' ' + key);
+      assert.equal(translate(key, key + next, key.length), value, name);
+      assert.equal(translate(key, {textContent: 'unrelated'}), undefined, name);
+    }
+  }
+});
+
 test('board exports translate ZIP references and preserve file extension boundaries', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const dictionary = JSON.parse(read('i18n/fi.json'));

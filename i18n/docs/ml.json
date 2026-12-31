@@ -38,5 +38,10 @@
     "Every document": "ഓരോ രേഖയും",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ഇറക്കുമതി ചെയ്യുമ്പോഴും കയറ്റുമതി ചെയ്യുമ്പോഴും ഒരേ പരിധികൾ പ്രകാരം പരിശോധിക്കും. പരമാവധി ആഴം 40 തലങ്ങൾ, 4 000 000 മൂല്യങ്ങൾ, ഒരു അറേയിൽ 100 000 ഘടകങ്ങൾ, ഒരു സ്ട്രിങ്ങിൽ 4 MB (",
     "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ഇറക്കുമതി ചെയ്യാത്ത ഇനങ്ങളും മുന്നറിയിപ്പുകളും എണ്ണുന്നു. ആദ്യത്തെ 20 എണ്ണം ഓരോന്നും 200 അക്ഷരങ്ങളായി ചുരുക്കി കാണിച്ച ശേഷം “കൂടാതെ N എണ്ണം കൂടി” എന്നു കാണിക്കുന്നു ("
+  },
+  "@source-file": {
+    "in": "ഈ ഫയലിൽ",
+    "), which": "). തുടർന്ന്",
+    ", through": ", ഇതുവഴി"
   }
 }

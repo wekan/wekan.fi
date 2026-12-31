@@ -38,5 +38,10 @@
     "Every document": "Ĉiu dokumento",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "estas kontrolata laŭ la samaj limoj dum importo kaj eksporto. Maksimume 40 niveloj de profundo, 4 000 000 valoroj, 100 000 elementoj en unu tabelo kaj 4 MB en unu ĉeno (",
     "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "nombras la neimportitajn erojn kaj la avertojn. Ĝi listigas la unuajn 20, ĉiun mallongigitan al 200 signoj, kaj poste montras «kaj N pliaj» ("
+  },
+  "@source-file": {
+    "in": "en la dosiero",
+    "), which": "). Poste",
+    ", through": ", pere de"
   }
 }

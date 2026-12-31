@@ -38,5 +38,10 @@
     "Every document": "Hər sənəd",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "idxal və ixrac zamanı eyni hədlərə görə yoxlanılır. Maksimum dərinlik 40 səviyyə, dəyərlərin sayı 4 000 000, bir massivdə 100 000 element, bir sətirdə 4 MB (",
     "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "idxal edilməyən elementləri və xəbərdarlıqları sayır. İlk 20 qeydin hər birini 200 simvola qədər qısaldıb göstərir, ardınca «və daha N» yazır ("
+  },
+  "@source-file": {
+    "in": "bu faylda",
+    "), which": "). Sonra",
+    ", through": ", bunun vasitəsilə"
   }
 }

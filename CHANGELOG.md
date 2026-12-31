@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Explain how import parsers build and save a board in 133 more locales.
+  Translate file references and keep the eight database collection names
+  intact in all 62 guides. Thanks to xet7.
+
 - Translate the REST API routes for exporting one board or all boards
   in 56 format guides across 133 more locales. Thanks to xet7.
 
