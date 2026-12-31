@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Complete six home page labels in 78 locales and remove unrelated text
+  from Trello download headings and links. Thanks to xet7.
+
 - Translate the home page note after the Trello attachment download link
   in the remaining 133 locales. Thanks to xet7.
 
