@@ -947,7 +947,8 @@ test('European bookmark headings preserve product names and search instructions 
   const page = '/docs/Features/Pages/Starred/';
   const section = read(page.slice(1) + 'index.html').split('id="find-a-bookmark">')[1].split('<h2 id="personal-website-bookmarks">')[0];
   const text = section.split(/<[^>]+>/u).map(part => part.trim().replace(/\s+/gu, ' '));
-  assert.ok(text.includes('kanban.example.org') && text.includes('/starred-items'));
+  const examples = Array.from(section.matchAll(/<code\b[^>]*>([^<]*)<\/code>/gu), match => match[1]);
+  assert.deepEqual(examples, ['/starred-items', 'kanban.example.org']);
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     if (region(name) !== 'Europe') continue;
     const dictionary = JSON.parse(read('i18n/' + name + '.json'));
@@ -1022,7 +1023,8 @@ test('European site bookmark steps preserve the URL, protocols, controls and pre
   const steps = section.split('<li>').slice(1).map(step => step.split('</li>')[0].split(/<[^>]+>/u));
   assert.equal(steps.length, 3);
   const url = 'https://kanban.example.org/';
-  assert.ok(steps[1].includes(url) && steps[2].includes('×'));
+  assert.equal(steps[1][5], url);
+  assert.ok(steps[2].includes('×'));
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     if (region(name) !== 'Europe') continue;
     const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
@@ -1128,6 +1130,20 @@ test('European sharing instructions preserve playback time and iframe address sy
   }
 });
 
+// Read Rouge's highlighted code as text tokens. Reject unexpected markup
+// instead of attempting to sanitize arbitrary HTML with a tag replacement.
+function highlightedCode(section) {
+  const block = section.match(/<pre\b[^>]*><code>([\s\S]*?)<\/code><\/pre>/u);
+  assert.ok(block, 'expected a highlighted code block');
+  const tokens = block[1].split(/<\/?span(?: class="[a-zA-Z0-9_-]+")?>/u);
+  for (const token of tokens) assert.doesNotMatch(token, /[<>]/u);
+  return tokens.join('');
+}
+
+test('highlighted examples reject unexpected markup', () => {
+  assert.throws(() => highlightedCode('<pre><code><em>unexpected</em></code></pre>'), assert.AssertionError);
+});
+
 test('European WeKan preview instructions keep distinct hosts and the trusted origin example', async () => {
   const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
   const {translator} = await import('../js/translate-text.mjs');
@@ -1136,7 +1152,7 @@ test('European WeKan preview instructions keep distinct hosts and the trusted or
   const [hosts, origin, restart] = section.split('<p>').slice(1).map(p => p.split('</p>')[0].split(/<[^>]+>/u));
   assert.deepEqual([hosts[1], hosts[3], hosts[5]], ['home.example.org', 'team.example.org', 'projects.example.org']);
   assert.equal(origin[3], 'https://home.example.org');
-  assert.match(section.replace(/<[^>]+>/gu, ''), /BROWSER_POLICY_ENABLED=true\nTRUSTED_URL=https:\/\/home\.example\.org\n/u);
+  assert.equal(highlightedCode(section), 'BROWSER_POLICY_ENABLED=true\nTRUSTED_URL=https://home.example.org\n');
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     if (region(name) !== 'Europe') continue;
     const t = translator(JSON.parse(read('i18n/' + name + '.json')), page);
@@ -1348,12 +1364,12 @@ test('European attachment import guides use the configured storage label and dis
       .map(p => p.split('</p>')[0].split(/<[^>]+>/u));
     const deck = format === 'Nextcloud-Deck';
     assert.match(redirects[0], deck ? /rejects private addresses and all redirects/ : /checks each redirect/u);
-    const api = html.slice(start).match(/<p>(In the REST API request,[^<]+)<\/p>([\s\S]*?)<\/pre>/u);
+    const api = html.slice(start).match(/<p>(In the REST API request,[^<]+)<\/p>([\s\S]*?<\/pre>)/u);
     assert.ok(api, page);
     const source = deck ? 'deck' : format.toLowerCase();
-    const example = api[2].replace(/<[^>]+>/gu, '').trim();
-    assert.equal(example.split('\n')[0], 'POST /api/boards/import/' + source);
-    const body = JSON.parse(example.slice(example.indexOf('{')));
+    const endpoint = api[2].match(/<p><code\b[^>]*>([^<]*)<\/code><\/p>/u);
+    assert.equal(endpoint?.[1], 'POST /api/boards/import/' + source);
+    const body = JSON.parse(highlightedCode(api[2]));
     assert.deepEqual(Object.keys(body), ['board', 'attachmentAuth']);
     const fields = ['token'];
     if (source !== 'asana') fields.push('url');

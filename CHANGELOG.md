@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Restore localized Board View and Jira file import search results and check
+  exact bookmark and code examples in the Pages tests. Thanks to GitHub CodeQL and xet7 !
+
 - Explain how to edit Apple Freeform and Confluence PDF boards in WeKan. Thanks to xet7.
 
 - Explain Confluence database imports, Hacker News and nested replies. Thanks to xet7.

@@ -2,7 +2,7 @@
 
 ## What it is
 
-Board View chooses which views, such as Swimlanes, Lists, Hierarchy, Table, Calendar, Gantt or the charts, are offered in this board's Board View menu, and which one the board opens in. It is set separately for when the board is public and when it is private.
+Board View chooses which views, such as Swimlanes, Lists, Table, Calendar, Gantt or the charts, are offered in this board's Board View menu, and which one the board opens in. It is set separately for when the board is public and when it is private.
 
 For example, visitors can open a public roadmap while members start in Swimlanes.
 
@@ -20,6 +20,7 @@ for how these choices work with the meeting lights.
 - [Wikipedia: Cumulative flow diagram](https://en.wikipedia.org/wiki/Cumulative_flow_diagram)
 - [Card field display order](Card.md) - the Card Settings
   popup this one is modelled on.
+- [Hierarchy](../../Board-Header/Board-Views/Hierarchy.md)
 - [Swimlanes](../../Swimlanes/README.md), [Roadmap](../../Board-Header/Board-Views/Roadmap.md), [Bigboard](../../Board-Header/Board-Views/Bigboard.md),
   [Group by Assignee](../../Board-Header/Board-Views/Group-By-Assignee.md) - some of the views the menu offers.
 - [REST-API.md, Board Settings: Board View](../../../API/REST-API.md#board-settings-board-view)

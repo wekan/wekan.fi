@@ -1251,22 +1251,32 @@ are flattened into one sub-task list.
 
 The search carries each attachment's `content` address,
 `/rest/api/3/attachment/content/<id>`, which Jira's REST API documents as the
-attachment's contents. API imports reuse your Jira credentials. Leave
-**Attachments** selected to download the files. If you choose **File**,
-enter the Jira address, email and [API token](https://id.atlassian.com/manage-profile/security/api-tokens)
-under **Attachment files** for a Cloud export. WeKan follows Jira's media
-redirect without forwarding credentials.
+attachment's contents. WeKan follows Jira's media redirect without
+forwarding credentials.
 
-Starting the import clears the token field. Credentials go only to the
-configured service, even if the export links to files elsewhere. API imports
-can optionally remember credentials for List Sync for 24 hours.
+#### API imports
+
+WeKan reuses your Jira credentials. Leave **Attachments** selected to
+download files or deselect it to skip them. You can optionally remember
+credentials for List Sync for 24 hours.
+
+#### File imports
+
+For a Cloud export, enter the Jira address, email and
+[API token](https://id.atlassian.com/manage-profile/security/api-tokens)
+under **Attachment files**.
+
+The service address and credentials are used only for this import. WeKan
+neither saves nor logs them. Credentials go only to the configured service,
+even if the export links to files elsewhere. Starting the import clears
+the token field.
 
 The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.
 
 Files go to **Admin Panel → Attachments → Default Save Storage**.
 If a download fails, the loss report explains why and the import continues.
 
-To import without files, deselect **Attachments**.
+To import the board without files, leave the sign-in fields empty or deselect **Attachments**.
 
 In the REST API request, put the export in board and the credentials in attachmentAuth.
 
