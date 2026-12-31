@@ -29,7 +29,14 @@
     "add a rule": "إضافة قاعدة",
     "edit a rule (title / trigger / action)": "تعديل القاعدة (العنوان أو المشغّل أو الإجراء)",
     "remove a rule (and its trigger + action)": "حذف القاعدة مع المشغّل والإجراء",
-    "IFTTT / Rules (Automation)": "IFTTT / القواعد (الأتمتة)"
+    "IFTTT / Rules (Automation)": "IFTTT / القواعد (الأتمتة)",
+    "Each task has its own steps below: importing one board, importing many boards at once, exporting one board, exporting all boards at once, and the same from a script through the REST API.": "فيما يلي خطوات مستقلة لاستيراد لوحة واحدة أو عدة لوحات دفعة واحدة، وتصدير لوحة واحدة أو جميع اللوحات دفعة واحدة، وتنفيذ المهام نفسها ببرنامج نصي عبر REST API.",
+    "The details of the format, what is kept and how it is tested are below.": "تجد أدناه تفاصيل التنسيق والبيانات التي يُحتفظ بها وطريقة الاختبار.",
+    "From a script:": "باستخدام برنامج نصي:",
+    "Many boards at once": "عدة لوحات دفعة واحدة",
+    "In WeKan:": "في WeKan:",
+    "How long an import may take": "المدة التي قد يستغرقها الاستيراد",
+    "The loss report": "تقرير البيانات المفقودة"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) افتح القواعد من القائمة",

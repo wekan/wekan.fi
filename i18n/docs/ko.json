@@ -29,7 +29,14 @@
     "add a rule": "규칙 추가",
     "edit a rule (title / trigger / action)": "규칙 편집(제목, 트리거, 작업)",
     "remove a rule (and its trigger + action)": "트리거와 작업을 포함한 규칙 삭제",
-    "IFTTT / Rules (Automation)": "IFTTT / 규칙(자동화)"
+    "IFTTT / Rules (Automation)": "IFTTT / 규칙(자동화)",
+    "Each task has its own steps below: importing one board, importing many boards at once, exporting one board, exporting all boards at once, and the same from a script through the REST API.": "아래에서 보드 하나 또는 여러 개를 한 번에 가져오는 방법, 보드 하나 또는 전체를 한 번에 내보내는 방법, 스크립트에서 REST API로 같은 작업을 수행하는 방법을 각각 단계별로 설명합니다.",
+    "The details of the format, what is kept and how it is tested are below.": "형식의 세부 사항, 유지되는 데이터, 테스트 방법은 아래에 나와 있습니다.",
+    "From a script:": "스크립트에서:",
+    "Many boards at once": "여러 보드를 한 번에 처리",
+    "In WeKan:": "WeKan에서:",
+    "How long an import may take": "가져오기에 걸리는 시간",
+    "The loss report": "데이터 손실 보고서"
   },
   "/docs/Features/Features/": {
     "and": "및"

@@ -29,7 +29,14 @@
     "add a rule": "ルールを追加",
     "edit a rule (title / trigger / action)": "ルールを編集（タイトル、トリガー、アクション）",
     "remove a rule (and its trigger + action)": "トリガーとアクションを含めてルールを削除",
-    "IFTTT / Rules (Automation)": "IFTTT / ルール（自動化）"
+    "IFTTT / Rules (Automation)": "IFTTT / ルール（自動化）",
+    "Each task has its own steps below: importing one board, importing many boards at once, exporting one board, exporting all boards at once, and the same from a script through the REST API.": "以下では、ボードを1つまたは複数まとめてインポートする手順、1つまたはすべてのボードをまとめてエクスポートする手順、スクリプトから REST API で同じ操作を行う手順をそれぞれ説明します。",
+    "The details of the format, what is kept and how it is tested are below.": "形式の詳細、保持されるデータ、テスト方法を以下に示します。",
+    "From a script:": "スクリプトから：",
+    "Many boards at once": "複数のボードを一括処理",
+    "In WeKan:": "WeKan での操作：",
+    "How long an import may take": "インポートにかかる時間",
+    "The loss report": "データ損失レポート"
   },
   "/docs/Features/Features/": {
     "and": "および"

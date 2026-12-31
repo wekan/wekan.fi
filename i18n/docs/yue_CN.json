@@ -8,6 +8,13 @@
     "What is kept": "会保留啲咩",
     "What is not kept": "唔会保留啲咩",
     "See also": "另见",
-    "Related files": "相关档案"
+    "Related files": "相关档案",
+    "Each task has its own steps below: importing one board, importing many boards at once, exporting one board, exporting all boards at once, and the same from a script through the REST API.": "下面會分開講點樣匯入一個或者一次過匯入多個看板、匯出一個或者一次過匯出全部看板，同埋點樣喺指令碼入面用 REST API 做同樣嘅操作。",
+    "The details of the format, what is kept and how it is tested are below.": "下面會講格式詳情、保留邊啲資料同埋點樣測試。",
+    "From a script:": "用指令碼：",
+    "Many boards at once": "一次過處理多個看板",
+    "In WeKan:": "喺 WeKan 入面：",
+    "How long an import may take": "匯入可能要幾耐",
+    "The loss report": "資料遺失報告"
   }
 }

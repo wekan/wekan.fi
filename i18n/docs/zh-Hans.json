@@ -29,7 +29,14 @@
     "add a rule": "添加规则",
     "edit a rule (title / trigger / action)": "编辑规则（标题、触发器、操作）",
     "remove a rule (and its trigger + action)": "删除规则及其触发器和操作",
-    "IFTTT / Rules (Automation)": "IFTTT / 规则（自动化）"
+    "IFTTT / Rules (Automation)": "IFTTT / 规则（自动化）",
+    "Each task has its own steps below: importing one board, importing many boards at once, exporting one board, exporting all boards at once, and the same from a script through the REST API.": "下文分别说明如何导入单个看板或一次导入多个看板，如何导出单个看板或一次导出所有看板，以及如何在脚本中通过 REST API 执行相同操作。",
+    "The details of the format, what is kept and how it is tested are below.": "下文介绍格式详情、保留的数据和测试方法。",
+    "From a script:": "通过脚本：",
+    "Many boards at once": "一次处理多个看板",
+    "In WeKan:": "在 WeKan 中：",
+    "How long an import may take": "导入可能需要多长时间",
+    "The loss report": "数据丢失报告"
   },
   "/docs/Features/Features/": {
     "and": "和"

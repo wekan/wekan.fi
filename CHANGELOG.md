@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the import and export guide introductions and five shared
+  labels in 133 more locales. Thanks to xet7.
+
 - Translate ten audit warnings about untranslated text, calendar labels,
   Persian vocabulary and kanban boards in 133 more locales. Check the
   examples in all non-English catalogs. Thanks to xet7.

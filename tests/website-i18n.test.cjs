@@ -423,6 +423,37 @@ test('language guide explains profile preference in the translated instructions'
   }
 });
 
+test('import and export introductions and labels render in every non-English catalog', async () => {
+  const locales = require('../i18n/locales.json');
+  const english = require('../i18n/data/en.i18n.json');
+  const labels = [
+    english['wekan-fi-text-d8389c7f2262ffe29e2c'],
+    english['wekan-fi-text-76405cd9f0df34b22a82'],
+    'From a script:', 'Many boards at once', 'In WeKan:',
+    'How long an import may take', 'The loss report',
+  ];
+  const guide = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
+  const tested = new Set();
+  for (const [tag, [name]] of Object.entries(locales)) {
+    if (/^en(?:[-_]|$)/.test(name) || tested.has(name)) continue;
+    tested.add(name);
+    const {nodes} = await render([tag], null, guide, [...labels, labels[0]]);
+    for (const [i, source] of labels.entries()) {
+      // Afrikaans and Volapük use the same preposition as English here.
+      if (source === 'In WeKan:' && ['af', 'af_ZA', 'vo'].includes(name)) {
+        const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+        assert.equal(dictionary.__docs['*'][source], source);
+        assert.equal(nodes[i].data, source);
+        continue;
+      }
+      assert.ok(nodes[i].data.trim() && nodes[i].data !== source, name + ' missing ' + source);
+    }
+    assert.match(nodes[0].data, /REST/, name);
+    assert.match(nodes[4].data, /WeKan/, name);
+    assert.equal(nodes.at(-1).data, labels[0]);
+  }
+});
+
 test('European guides translate the archive menu and common instructions', async () => {
   const {region} = await import('../releases/translation-regions.mjs');
   const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
