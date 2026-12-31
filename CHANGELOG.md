@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Localize frequent language names in the translation audit for 133 more
+  locales while preserving the original native labels. Thanks to xet7.
+
 - Translate shared documentation headings in 133 more locales, including
   technical details, prerequisites and test results. Thanks to xet7.
 
