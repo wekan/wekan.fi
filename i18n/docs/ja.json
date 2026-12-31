@@ -56,7 +56,8 @@
     ": at most 200 boards from one file (": "：ファイルごとに最大 200 ボード (",
     "Every document": "各ドキュメント",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "にはインポート時とエクスポート時に同じ制限が適用されます。上限は入れ子の深さ 40 階層、値 4 000 000 個、配列ごとに 100 000 要素、文字列ごとに 4 MB です (",
-    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "はインポートされなかった項目と警告を数え、先頭の 20 件をそれぞれ最大 200 文字に切り詰めて表示し、その後に「ほか N 件」と表示します ("
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "はインポートされなかった項目と警告を数え、先頭の 20 件をそれぞれ最大 200 文字に切り詰めて表示し、その後に「ほか N 件」と表示します (",
+    "Meteor method in": "という Meteor メソッドに送られます。定義先は"
   },
   "/docs/Features/Features/": {
     "and": "および"

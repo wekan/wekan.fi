@@ -1,5 +1,10 @@
 # Upcoming wekan.fi release
 
+- Translate the Meteor import method and format-specific code heading in
+  133 more locales, and two links to the import history in 202 more locales.
+  Also translate the method reference in two Hall of Fame articles in
+  208 more locales. Thanks to xet7.
+
 - Explain how to select multiple files, import each as a separate board
   and link members later in 133 more locales. Include the instructions
   for importing board rules and Plane exports. Thanks to xet7.

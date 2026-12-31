@@ -37,7 +37,8 @@
     ": at most 200 boards from one file (": ": ერთი ფაილიდან არაუმეტეს 200 დაფისა (",
     "Every document": "თითოეული დოკუმენტი",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "იმპორტისა და ექსპორტისას ერთი და იმავე ზღვრებით მოწმდება. მაქსიმალური სიღრმეა 40 დონე, მნიშვნელობების რაოდენობა 4 000 000, ერთ მასივში 100 000 ელემენტი და ერთ სტრიქონში 4 MB (",
-    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ითვლის იმპორტის მიღმა დარჩენილ ელემენტებსა და გაფრთხილებებს. აჩვენებს პირველ 20 ჩანაწერს, თითოეულს მაქსიმუმ 200 სიმბოლომდე ამოკლებს, შემდეგ წერს „და კიდევ N“ ("
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "ითვლის იმპორტის მიღმა დარჩენილ ელემენტებსა და გაფრთხილებებს. აჩვენებს პირველ 20 ჩანაწერს, თითოეულს მაქსიმუმ 200 სიმბოლომდე ამოკლებს, შემდეგ წერს „და კიდევ N“ (",
+    "Meteor method in": "სახელის მქონე Meteor მეთოდს ფაილში"
   },
   "@source-file": {
     "in": "ფაილში",

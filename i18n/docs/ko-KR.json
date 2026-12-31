@@ -56,7 +56,8 @@
     ": at most 200 boards from one file (": ": 파일 하나당 보드 최대 200개 (",
     "Every document": "각 문서",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "에는 가져오기와 내보내기 시 같은 한도가 적용됩니다. 중첩 깊이는 최대 40단계, 값은 4 000 000개, 배열당 요소는 100 000개, 문자열당 크기는 4 MB입니다 (",
-    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "는 가져오지 못한 항목과 경고 수를 집계합니다. 처음 20개를 각각 200자까지 표시하고 그 뒤에 “외 N개”를 표시합니다 ("
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "는 가져오지 못한 항목과 경고 수를 집계합니다. 처음 20개를 각각 200자까지 표시하고 그 뒤에 “외 N개”를 표시합니다 (",
+    "Meteor method in": "이라는 Meteor 메서드로 전달됩니다. 이 메서드가 정의된 파일은"
   },
   "/docs/Features/Features/": {
     "and": "및"

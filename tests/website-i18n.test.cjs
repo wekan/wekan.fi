@@ -242,7 +242,12 @@ test('guide punctuation attaches to inline code and links in both page and searc
   assert.match(translate('), and asks'), /^\)\. Jos tuonti on sallittu,/u);
   const ca = JSON.parse(read('i18n/ca.json'));
   assert.ok(translator(ca, page)(fragments[0]).startsWith(', un mètode'));
-  assert.equal(translator(ca, '/hall-of-fame/clonebleed/')(fragments[0]), undefined);
+  const article = '/hall-of-fame/clonebleed/';
+  assert.equal(translator(ca, article)(fragments[0]), ', un mètode de Meteor definit a\n');
+  const rendered = await render(['ca'], null, article, [fragments[0], 'models/import.js']);
+  assert.equal(rendered.nodes[0].data, translator(ca, article)(fragments[0]));
+  const fi = JSON.parse(read('i18n/fi.json'));
+  assert.equal(translator(fi, article)(fragments[0]), ', Meteor-menetelmä tiedostossa\n');
   assert.equal(translator({word: 'sana'}, page)(' word '), ' sana ');
 });
 
@@ -2135,6 +2140,32 @@ test('multi-file imports keep the Plane export, rule and import button instructi
     for (const archive of messages.slice(-2)) {
       assert.equal(new Set([button, rules, archive]).size, 3, name);
     }
+  }
+});
+
+test('format guides translate the import method, code heading and history links', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const guide = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Businessmap/';
+  const history = ['633eb106d7e222616863', '9b547f99f167f463c541'].map(id => english['wekan-fi-text-' + id]);
+  for (const name of names) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const page of ['/hall-of-fame/clonebleed/', '/hall-of-fame/webhookbleed/']) {
+      const method = translator(dictionary, page)(' Meteor method in ').trim();
+      assert.notEqual(method, 'Meteor method in', name + page);
+      assert.ok(method.includes('Meteor'), name + page);
+    }
+    const translate = translator(dictionary, guide);
+    const messages = ['An import is sent to the ', ' Meteor method in\n',
+      "This format's own code:", ...history].map(source => {
+      const value = translate(source);
+      assert.ok(value && value.trim() && value.trim() !== source.trim(), name + ' ' + source);
+      return value.trim();
+    });
+    assert.equal(new Set(messages).size, messages.length, name);
+    assert.ok(messages[1].includes('Meteor'), name);
   }
 });
 
