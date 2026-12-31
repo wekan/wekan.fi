@@ -37,7 +37,16 @@
     "In WeKan:": "WeKan에서:",
     "How long an import may take": "가져오기에 걸리는 시간",
     "The loss report": "데이터 손실 보고서",
-    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(기본값은 120 000 ms로 2분이며 0으로 설정하면 시간 제한이 해제됨)에 파일의 레코드마다 500 ms를 더합니다. 최상위 배열의 각 요소 또는 텍스트 파일의 각 줄을 레코드 하나로 셉니다. 객체의 경우 모든 최상위 배열의 요소 수를 합산합니다 ("
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(기본값은 120 000 ms로 2분이며 0으로 설정하면 시간 제한이 해제됨)에 파일의 레코드마다 500 ms를 더합니다. 최상위 배열의 각 요소 또는 텍스트 파일의 각 줄을 레코드 하나로 셉니다. 객체의 경우 모든 최상위 배열의 요소 수를 합산합니다 (",
+    "Technical details and links": "기술 세부 정보 및 링크",
+    "Old status reports": "이전 상태 보고서",
+    "Prerequisites": "사전 요구 사항",
+    "Where to find it": "찾을 수 있는 위치",
+    "Files and tests": "파일 및 테스트",
+    "Usage": "사용 방법",
+    "Verification": "검증",
+    "Related": "관련 주제",
+    "Result example": "결과 예시"
   },
   "/docs/Features/Features/": {
     "and": "및"

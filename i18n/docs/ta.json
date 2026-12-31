@@ -16,6 +16,17 @@
     "In WeKan:": "WeKan இல்:",
     "How long an import may take": "இறக்குமதிக்கு ஆகக்கூடிய நேரம்",
     "The loss report": "தரவு இழப்பு அறிக்கை",
-    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(இயல்புநிலை 120 000 ms அதாவது இரண்டு நிமிடங்கள், 0 என அமைத்தால் நேர வரம்பு நீங்கும்) அத்துடன் கோப்பின் ஒவ்வொரு பதிவுக்கும் 500 ms சேர்க்கப்படும். மேல் நிலை அணியின் ஒவ்வொரு உறுப்பும் அல்லது உரைக் கோப்பின் ஒவ்வொரு வரியும் ஒரு பதிவாகக் கணக்கிடப்படும். பொருளாக இருந்தால் மேல் நிலையிலுள்ள அனைத்து அணிகளின் உறுப்புகளின் எண்ணிக்கையும் கூட்டப்படும் ("
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(இயல்புநிலை 120 000 ms அதாவது இரண்டு நிமிடங்கள், 0 என அமைத்தால் நேர வரம்பு நீங்கும்) அத்துடன் கோப்பின் ஒவ்வொரு பதிவுக்கும் 500 ms சேர்க்கப்படும். மேல் நிலை அணியின் ஒவ்வொரு உறுப்பும் அல்லது உரைக் கோப்பின் ஒவ்வொரு வரியும் ஒரு பதிவாகக் கணக்கிடப்படும். பொருளாக இருந்தால் மேல் நிலையிலுள்ள அனைத்து அணிகளின் உறுப்புகளின் எண்ணிக்கையும் கூட்டப்படும் (",
+    "Technical details and links": "தொழில்நுட்ப விவரங்களும் இணைப்புகளும்",
+    "Old status reports": "முந்தைய நிலை அறிக்கைகள்",
+    "Prerequisites": "முன்நிபந்தனைகள்",
+    "Where to find it": "எங்கே காணலாம்",
+    "Files and tests": "கோப்புகளும் சோதனைகளும்",
+    "Usage": "பயன்பாடு",
+    "Verification": "சரிபார்ப்பு",
+    "Related": "தொடர்புடைய தலைப்புகள்",
+    "Result example": "முடிவுக்கான எடுத்துக்காட்டு",
+    "Who sees it": "யாரால் பார்க்க முடியும்",
+    "How it is built and tested": "எவ்வாறு உருவாக்கிச் சோதிக்கப்படுகிறது"
   }
 }

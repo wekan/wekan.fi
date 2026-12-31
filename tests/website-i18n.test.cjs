@@ -423,7 +423,7 @@ test('language guide explains profile preference in the translated instructions'
   }
 });
 
-test('import and export introductions, time limits and labels render in every non-English catalog', async () => {
+test('shared guide headings and import and export instructions render in every non-English catalog', async () => {
   const locales = require('../i18n/locales.json');
   const english = require('../i18n/data/en.i18n.json');
   const deadline = english['wekan-fi-text-b950b838e4e2e93d853c'];
@@ -432,6 +432,12 @@ test('import and export introductions, time limits and labels render in every no
     english['wekan-fi-text-76405cd9f0df34b22a82'],
     'From a script:', 'Many boards at once', 'In WeKan:',
     'How long an import may take', 'The loss report', deadline,
+    'Old status reports', 'Technical details and links', 'Related', 'See also',
+    'Related files', 'Who sees it', 'Prerequisites', 'Usage', 'Where to find it',
+    'Files and tests', 'Verification', 'Result example', 'How to import',
+    'How to import many boards at once', 'How to export', 'How to export all boards at once',
+    'Format details', 'What is kept', 'What is not kept', 'How it is built and tested',
+    'Files', 'Troubleshooting',
   ];
   const guide = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';
   const tested = new Set();
@@ -456,6 +462,9 @@ test('import and export introductions, time limits and labels render in every no
     assert.match(nodes[0].data, /REST/, name);
     assert.match(nodes[4].data, /WeKan/, name);
     assert.equal(nodes.at(-1).data, labels[0]);
+    const kept = nodes[labels.indexOf('What is kept')];
+    const omitted = nodes[labels.indexOf('What is not kept')];
+    assert.notEqual(kept.data, omitted.data, name + ' must distinguish retained and omitted data');
   }
 });
 
@@ -463,12 +472,7 @@ test('European guides translate the archive menu and common instructions', async
   const {region} = await import('../releases/translation-regions.mjs');
   const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
   const headings = [
-    'Old status reports', 'Technical details and links', 'Related', 'See also',
-    'Related files', 'Who sees it', 'Prerequisites', 'Usage', 'Where to find it',
-    'Files and tests', 'Verification', 'Result example', 'How to import',
-    'How to import many boards at once', 'How to export', 'How to export all boards at once',
-    'Format details', 'What is kept', 'What is not kept', 'How it is built and tested',
-    'Files', 'Troubleshooting', 'In WeKan, go to', 'In WeKan, open the board, then',
+    'In WeKan, go to', 'In WeKan, open the board, then',
     'On the import page, under', 'How long an import may take', 'The loss report',
     'Admin Panel → Problems → Recovery', 'Board Settings → Export',
     'The details of the format, what is kept and how it is tested are below.',
@@ -491,9 +495,6 @@ test('European guides translate the archive menu and common instructions', async
       }
     }
     assert.equal(nodes.at(-1).data, 'How to import');
-    const kept = nodes[headings.indexOf('What is kept')];
-    const omitted = nodes[headings.indexOf('What is not kept')];
-    assert.notEqual(kept.data, omitted.data, name + ' must distinguish retained and omitted data');
   }
 });
 

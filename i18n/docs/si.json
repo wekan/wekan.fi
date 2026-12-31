@@ -16,6 +16,17 @@
     "In WeKan:": "WeKan තුළ:",
     "How long an import may take": "ආයාතයට ගත විය හැකි කාලය",
     "The loss report": "අහිමි වූ දත්ත වාර්තාව",
-    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(පෙරනිමිය 120 000 ms හෙවත් මිනිත්තු දෙකකි, 0 යෙදූ විට කාල සීමාව ඉවත් වේ) සහ ගොනුවේ එක් එක් වාර්තාව සඳහා 500 ms එකතු වේ. ඉහළම මට්ටමේ අරාවක එක් එක් අංගය හෝ පෙළ ගොනුවක එක් එක් පේළිය එක් වාර්තාවක් ලෙස ගණන් ගැනේ. වස්තුවක් සඳහා ඉහළම මට්ටමේ සියලු අරාවල අංග ගණන් එකතු කෙරේ ("
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(පෙරනිමිය 120 000 ms හෙවත් මිනිත්තු දෙකකි, 0 යෙදූ විට කාල සීමාව ඉවත් වේ) සහ ගොනුවේ එක් එක් වාර්තාව සඳහා 500 ms එකතු වේ. ඉහළම මට්ටමේ අරාවක එක් එක් අංගය හෝ පෙළ ගොනුවක එක් එක් පේළිය එක් වාර්තාවක් ලෙස ගණන් ගැනේ. වස්තුවක් සඳහා ඉහළම මට්ටමේ සියලු අරාවල අංග ගණන් එකතු කෙරේ (",
+    "Technical details and links": "තාක්ෂණික විස්තර සහ සබැඳි",
+    "Old status reports": "පැරණි තත්ත්ව වාර්තා",
+    "Prerequisites": "පූර්ව අවශ්‍යතා",
+    "Where to find it": "සොයා ගත හැකි තැන",
+    "Files and tests": "ගොනු සහ පරීක්ෂණ",
+    "Usage": "භාවිතය",
+    "Verification": "සත්‍යාපනය",
+    "Related": "අදාළ මාතෘකා",
+    "Result example": "ප්‍රතිඵලයට උදාහරණයක්",
+    "Who sees it": "දැකිය හැක්කේ කාටද",
+    "How it is built and tested": "සාදන හා පරීක්ෂා කරන ආකාරය"
   }
 }

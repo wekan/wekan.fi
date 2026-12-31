@@ -37,7 +37,16 @@
     "In WeKan:": "WeKan でのそうさ：",
     "How long an import may take": "とりこみにかかるじかん",
     "The loss report": "うしなわれたでえたのほうこく",
-    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "（既定値は 120 000 ms、つまり 2 分。0 に設定すると時間制限なし）に、ファイルのレコードごとに 500 ms を加えます。最上位の配列の各要素、またはテキストファイルの各行を 1 レコードとして数えます。オブジェクトの場合は、最上位にあるすべての配列の要素数を合計します ("
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "（既定値は 120 000 ms、つまり 2 分。0 に設定すると時間制限なし）に、ファイルのレコードごとに 500 ms を加えます。最上位の配列の各要素、またはテキストファイルの各行を 1 レコードとして数えます。オブジェクトの場合は、最上位にあるすべての配列の要素数を合計します (",
+    "Technical details and links": "ぎじゅつのくわしいせつめいとりんく",
+    "Old status reports": "これまでのじょうきょうほうこく",
+    "Prerequisites": "ひつようなじゅんび",
+    "Where to find it": "どこにあるか",
+    "Files and tests": "ふぁいるとてすと",
+    "Usage": "つかいかた",
+    "Verification": "かくにん",
+    "Related": "かんれんするこうもく",
+    "Result example": "けっかのれい"
   },
   "/docs/Features/Features/": {
     "and": "および"

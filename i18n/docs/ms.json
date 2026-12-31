@@ -16,6 +16,17 @@
     "In WeKan:": "Dalam WeKan:",
     "How long an import may take": "Tempoh yang mungkin diperlukan untuk import",
     "The loss report": "Laporan kehilangan data",
-    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(lalai 120 000 ms atau dua minit, 0 mematikan had masa) ditambah 500 ms bagi setiap rekod dalam fail. Setiap unsur tatasusunan aras teratas atau setiap baris fail teks dikira sebagai satu rekod. Bagi objek, bilangan unsur dalam semua tatasusunan aras teratas dijumlahkan ("
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(lalai 120 000 ms atau dua minit, 0 mematikan had masa) ditambah 500 ms bagi setiap rekod dalam fail. Setiap unsur tatasusunan aras teratas atau setiap baris fail teks dikira sebagai satu rekod. Bagi objek, bilangan unsur dalam semua tatasusunan aras teratas dijumlahkan (",
+    "Technical details and links": "Butiran teknikal dan pautan",
+    "Old status reports": "Laporan status terdahulu",
+    "Prerequisites": "Prasyarat",
+    "Where to find it": "Lokasinya",
+    "Files and tests": "Fail dan ujian",
+    "Usage": "Penggunaan",
+    "Verification": "Pengesahan",
+    "Related": "Topik berkaitan",
+    "Result example": "Contoh hasil",
+    "Who sees it": "Siapa yang boleh melihatnya",
+    "How it is built and tested": "Cara membina dan mengujinya"
   }
 }

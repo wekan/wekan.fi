@@ -16,6 +16,17 @@
     "In WeKan:": "په WeKan کې:",
     "How long an import may take": "راوړل څومره وخت نیولی شي",
     "The loss report": "د ورکو شویو معلوماتو راپور",
-    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(اصلي وخت 120 000 ms یعنې دوه دقیقې دی، 0 د وخت محدودیت لرې کوي) او د دوتنې د هر ریکارډ لپاره 500 ms ورزیاتېږي. د لوړې کچې د لړۍ هر توکی یا د متني دوتنې هره کرښه یو ریکارډ ګڼل کېږي. د یوه څیز لپاره د لوړې کچې د ټولو لړیو د توکو شمېر سره جمع کېږي ("
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(اصلي وخت 120 000 ms یعنې دوه دقیقې دی، 0 د وخت محدودیت لرې کوي) او د دوتنې د هر ریکارډ لپاره 500 ms ورزیاتېږي. د لوړې کچې د لړۍ هر توکی یا د متني دوتنې هره کرښه یو ریکارډ ګڼل کېږي. د یوه څیز لپاره د لوړې کچې د ټولو لړیو د توکو شمېر سره جمع کېږي (",
+    "Technical details and links": "تخنیکي جزییات او تړنې",
+    "Old status reports": "د حالت پخواني راپورونه",
+    "Prerequisites": "لومړنۍ اړتیاوې",
+    "Where to find it": "چېرته یې موندلی شئ",
+    "Files and tests": "دوتنې او ازموینې",
+    "Usage": "کارونه",
+    "Verification": "تایید",
+    "Related": "اړوند موضوعات",
+    "Result example": "د پایلې بېلګه",
+    "Who sees it": "څوک یې لیدلی شي",
+    "How it is built and tested": "څنګه جوړېږي او ازمویل کېږي"
   }
 }

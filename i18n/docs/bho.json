@@ -16,6 +16,17 @@
     "In WeKan:": "WeKan में:",
     "How long an import may take": "आयात में केतना समय लाग सकेला",
     "The loss report": "छूटल डेटा के रिपोर्ट",
-    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(पहिले से 120 000 ms माने दू मिनट तय बा, 0 रखला पर समय सीमा हट जाला) आ फाइल के हर रिकॉर्ड खातिर 500 ms जुड़ेला। सबसे ऊपर के ऐरे के हर आइटम भा टेक्स्ट फाइल के हर लाइन एगो रिकॉर्ड गिनाला। ऑब्जेक्ट में सबसे ऊपर के सभ ऐरे के आइटम के गिनती जोड़ल जाला ("
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(पहिले से 120 000 ms माने दू मिनट तय बा, 0 रखला पर समय सीमा हट जाला) आ फाइल के हर रिकॉर्ड खातिर 500 ms जुड़ेला। सबसे ऊपर के ऐरे के हर आइटम भा टेक्स्ट फाइल के हर लाइन एगो रिकॉर्ड गिनाला। ऑब्जेक्ट में सबसे ऊपर के सभ ऐरे के आइटम के गिनती जोड़ल जाला (",
+    "Technical details and links": "तकनीकी जानकारी आ लिंक",
+    "Old status reports": "हालत के पुरान रिपोर्ट",
+    "Prerequisites": "पहिले से जरूरी चीज",
+    "Where to find it": "कहाँ मिली",
+    "Files and tests": "फाइल आ जाँच",
+    "Usage": "इस्तेमाल",
+    "Verification": "सत्यापन",
+    "Related": "जुड़ल विषय",
+    "Result example": "नतीजा के उदाहरण",
+    "Who sees it": "के देख सकेला",
+    "How it is built and tested": "कइसे बनावल आ जाँचल जाला"
   }
 }

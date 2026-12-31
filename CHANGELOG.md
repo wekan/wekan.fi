@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate shared documentation headings in 133 more locales, including
+  technical details, prerequisites and test results. Thanks to xet7.
+
 - Explain the import time limit and how records are counted in 133 more
   locales. Check the timing values in every non-English catalog. Thanks to xet7.
 

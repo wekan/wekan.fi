@@ -16,6 +16,17 @@
     "In WeKan:": "Trong WeKan:",
     "How long an import may take": "Thời gian nhập có thể kéo dài bao lâu",
     "The loss report": "Báo cáo dữ liệu bị mất",
-    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(mặc định là 120 000 ms, tức hai phút, đặt thành 0 để bỏ giới hạn thời gian) cộng thêm 500 ms cho mỗi bản ghi trong tệp. Mỗi phần tử của mảng cấp cao nhất hoặc mỗi dòng của tệp văn bản được tính là một bản ghi. Với đối tượng, số bản ghi là tổng số phần tử của tất cả các mảng cấp cao nhất ("
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(mặc định là 120 000 ms, tức hai phút, đặt thành 0 để bỏ giới hạn thời gian) cộng thêm 500 ms cho mỗi bản ghi trong tệp. Mỗi phần tử của mảng cấp cao nhất hoặc mỗi dòng của tệp văn bản được tính là một bản ghi. Với đối tượng, số bản ghi là tổng số phần tử của tất cả các mảng cấp cao nhất (",
+    "Technical details and links": "Chi tiết kỹ thuật và liên kết",
+    "Old status reports": "Báo cáo trạng thái trước đây",
+    "Prerequisites": "Điều kiện tiên quyết",
+    "Where to find it": "Vị trí",
+    "Files and tests": "Tệp và kiểm thử",
+    "Usage": "Cách sử dụng",
+    "Verification": "Xác minh",
+    "Related": "Chủ đề liên quan",
+    "Result example": "Ví dụ về kết quả",
+    "Who sees it": "Ai có thể xem",
+    "How it is built and tested": "Cách xây dựng và kiểm thử"
   }
 }

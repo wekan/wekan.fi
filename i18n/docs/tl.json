@@ -16,6 +16,17 @@
     "In WeKan:": "Sa WeKan:",
     "How long an import may take": "Gaano katagal ang maaaring abutin ng pag-import",
     "The loss report": "Ulat sa nawalang datos",
-    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(ang karaniwang halaga ay 120 000 ms o dalawang minuto, inaalis ng 0 ang takdang oras) at dagdag na 500 ms para sa bawat rekord ng file. Binibilang na isang rekord ang bawat elemento ng array sa pinakamataas na antas o bawat linya ng text file. Para sa isang object, pinagsasama ang bilang ng mga elemento ng lahat ng array sa pinakamataas na antas nito ("
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(ang karaniwang halaga ay 120 000 ms o dalawang minuto, inaalis ng 0 ang takdang oras) at dagdag na 500 ms para sa bawat rekord ng file. Binibilang na isang rekord ang bawat elemento ng array sa pinakamataas na antas o bawat linya ng text file. Para sa isang object, pinagsasama ang bilang ng mga elemento ng lahat ng array sa pinakamataas na antas nito (",
+    "Technical details and links": "Mga teknikal na detalye at link",
+    "Old status reports": "Mga lumang ulat sa katayuan",
+    "Prerequisites": "Mga paunang kailangan",
+    "Where to find it": "Saan makikita",
+    "Files and tests": "Mga file at pagsusuri",
+    "Usage": "Paggamit",
+    "Verification": "Pagpapatunay",
+    "Related": "Mga kaugnay na paksa",
+    "Result example": "Halimbawa ng resulta",
+    "Who sees it": "Sino ang makakakita",
+    "How it is built and tested": "Paano ito binubuo at sinusubok"
   }
 }

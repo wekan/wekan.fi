@@ -16,6 +16,17 @@
     "In WeKan:": "Muri WeKan:",
     "How long an import may take": "Igihe kwinjiza bishobora kumara",
     "The loss report": "Raporo y’amakuru yatakaye",
-    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(igihe gisanzwe ni 120 000 ms cyangwa iminota ibiri, 0 ikuraho igihe ntarengwa) hiyongeraho 500 ms kuri buri cyanditswe muri dosiye. Buri kintu kiri ku rutonde rwo ku rwego rwo hejuru cyangwa buri murongo wa dosiye y’inyandiko bibarwa nk’icyanditswe kimwe. Ku kintu, umubare w’ibiri ku rutonde rwose rwo ku rwego rwo hejuru urateranywa ("
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(igihe gisanzwe ni 120 000 ms cyangwa iminota ibiri, 0 ikuraho igihe ntarengwa) hiyongeraho 500 ms kuri buri cyanditswe muri dosiye. Buri kintu kiri ku rutonde rwo ku rwego rwo hejuru cyangwa buri murongo wa dosiye y’inyandiko bibarwa nk’icyanditswe kimwe. Ku kintu, umubare w’ibiri ku rutonde rwose rwo ku rwego rwo hejuru urateranywa (",
+    "Technical details and links": "Ibisobanuro bya tekiniki n’amahuza",
+    "Old status reports": "Raporo za kera z’uko ibintu byari bimeze",
+    "Prerequisites": "Ibisabwa mbere yo gutangira",
+    "Where to find it": "Aho wabisanga",
+    "Files and tests": "Amadosiye n’ibizamini",
+    "Usage": "Uko bikoreshwa",
+    "Verification": "Kugenzura",
+    "Related": "Ingingo bifitanye isano",
+    "Result example": "Urugero rw’ibisubizo",
+    "Who sees it": "Ni nde ubibona",
+    "How it is built and tested": "Uko byubakwa n’uko bigeragezwa"
   }
 }

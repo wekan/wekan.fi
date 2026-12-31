@@ -16,6 +16,17 @@
     "In WeKan:": "WeKan లో:",
     "How long an import may take": "దిగుమతికి పట్టే సమయం",
     "The loss report": "కోల్పోయిన డేటా నివేదిక",
-    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(అప్రమేయ సమయం 120 000 ms అంటే రెండు నిమిషాలు, 0 పెడితే సమయ పరిమితి తొలగుతుంది) దీనికి ఫైల్‌లోని ప్రతి రికార్డుకు 500 ms చొప్పున కలుపుతారు. పై స్థాయి శ్రేణిలోని ప్రతి అంశాన్ని లేదా పాఠ్య ఫైల్‌లోని ప్రతి పంక్తిని ఒక రికార్డుగా లెక్కిస్తారు. ఆబ్జెక్ట్ అయితే పై స్థాయిలోని అన్ని శ్రేణుల అంశాల సంఖ్యలను కలుపుతారు ("
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(అప్రమేయ సమయం 120 000 ms అంటే రెండు నిమిషాలు, 0 పెడితే సమయ పరిమితి తొలగుతుంది) దీనికి ఫైల్‌లోని ప్రతి రికార్డుకు 500 ms చొప్పున కలుపుతారు. పై స్థాయి శ్రేణిలోని ప్రతి అంశాన్ని లేదా పాఠ్య ఫైల్‌లోని ప్రతి పంక్తిని ఒక రికార్డుగా లెక్కిస్తారు. ఆబ్జెక్ట్ అయితే పై స్థాయిలోని అన్ని శ్రేణుల అంశాల సంఖ్యలను కలుపుతారు (",
+    "Technical details and links": "సాంకేతిక వివరాలు మరియు లింకులు",
+    "Old status reports": "పాత స్థితి నివేదికలు",
+    "Prerequisites": "ముందస్తు అవసరాలు",
+    "Where to find it": "ఎక్కడ దొరుకుతుంది",
+    "Files and tests": "ఫైళ్లు మరియు పరీక్షలు",
+    "Usage": "వాడుక",
+    "Verification": "ధృవీకరణ",
+    "Related": "సంబంధిత అంశాలు",
+    "Result example": "ఫలితానికి ఉదాహరణ",
+    "Who sees it": "ఎవరు చూడగలరు",
+    "How it is built and tested": "ఎలా రూపొందించి పరీక్షిస్తారు"
   }
 }

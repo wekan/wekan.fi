@@ -16,6 +16,17 @@
     "In WeKan:": "ក្នុង WeKan៖",
     "How long an import may take": "រយៈពេលដែលការនាំចូលអាចចំណាយ",
     "The loss report": "របាយការណ៍ទិន្នន័យដែលបាត់បង់",
-    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(លំនាំដើម 120 000 ms ឬពីរនាទី ដាក់ 0 ដើម្បីបិទការកំណត់ពេល) បូក 500 ms សម្រាប់កំណត់ត្រានីមួយៗក្នុងឯកសារ។ ធាតុនីមួយៗនៃអារេនៅកម្រិតខ្ពស់បំផុត ឬបន្ទាត់នីមួយៗនៃឯកសារអត្ថបទត្រូវបានរាប់ជាកំណត់ត្រាមួយ។ សម្រាប់វត្ថុ គេបូកចំនួនធាតុនៃអារេទាំងអស់នៅកម្រិតខ្ពស់បំផុត ("
+    "(default 120,000 ms, two minutes; 0 turns the deadline off) plus 500 ms for each record of the file. A record is an item of a top-level array, a line of a text file, or the items of all top-level arrays of an object added together (": "(លំនាំដើម 120 000 ms ឬពីរនាទី ដាក់ 0 ដើម្បីបិទការកំណត់ពេល) បូក 500 ms សម្រាប់កំណត់ត្រានីមួយៗក្នុងឯកសារ។ ធាតុនីមួយៗនៃអារេនៅកម្រិតខ្ពស់បំផុត ឬបន្ទាត់នីមួយៗនៃឯកសារអត្ថបទត្រូវបានរាប់ជាកំណត់ត្រាមួយ។ សម្រាប់វត្ថុ គេបូកចំនួនធាតុនៃអារេទាំងអស់នៅកម្រិតខ្ពស់បំផុត (",
+    "Technical details and links": "ព័ត៌មានលម្អិតបច្ចេកទេស និងតំណភ្ជាប់",
+    "Old status reports": "របាយការណ៍ស្ថានភាពចាស់ៗ",
+    "Prerequisites": "លក្ខខណ្ឌជាមុន",
+    "Where to find it": "កន្លែងដែលអាចរកឃើញ",
+    "Files and tests": "ឯកសារ និងការធ្វើតេស្ត",
+    "Usage": "ការប្រើប្រាស់",
+    "Verification": "ការផ្ទៀងផ្ទាត់",
+    "Related": "ប្រធានបទពាក់ព័ន្ធ",
+    "Result example": "ឧទាហរណ៍នៃលទ្ធផល",
+    "Who sees it": "អ្នកណាអាចមើលឃើញ",
+    "How it is built and tested": "របៀបបង្កើត និងធ្វើតេស្ត"
   }
 }
