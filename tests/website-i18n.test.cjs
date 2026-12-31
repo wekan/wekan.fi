@@ -2243,6 +2243,32 @@ test('the Boards overview is translated in every non-English browser catalog', a
   }
 });
 
+test('audit messages retain literal JSON names and distinguish Zulu and Bulgarian matches', () => {
+  const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const english = require('../i18n/data/en.i18n.json');
+  const example = english['wekan-fi-text-1073c6df410e05391d7b'];
+  const warnings = [example, example + ' ' + english['wekan-fi-text-fdca4f22e9abde3b8cbf'],
+    example + ' ' + english['wekan-fi-text-bed162c9fcdee42a2585']];
+  for (const name of names) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const source of [...warnings, 'Local commit', english['wekan-fi-text-975352cc23a899fc05e9']]) {
+      assert.ok(dictionary[source] && dictionary[source] !== source, name + ' ' + source);
+    }
+    const translated = warnings.map(source => dictionary[source]);
+    assert.equal(new Set(translated).size, 3, name);
+    for (const message of translated) {
+      for (const literal of ['JSON', 'title', 'description']) {
+        assert.ok(message.includes(literal), name + ' missing ' + literal);
+      }
+    }
+    if (name === 'ks') {
+      assert.equal(dictionary['Bulgarian (Български)'], 'بلغٲری (Български)');
+      assert.ok(translated[2].includes('بلغٲری'));
+    }
+  }
+});
+
 test('all browser catalogs distinguish language matches and replacement batches in audit evidence', () => {
   const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
   const english = Object.values(require('../i18n/data/en.i18n.json'));
