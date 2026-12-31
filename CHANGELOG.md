@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate audit warnings about exact English matches and unexpected
+  Latin script in 133 more locales. Include the exceptions for loanwords,
+  transliterations, identifiers and brand names. Thanks to xet7.
+
 - Translate JSON structure warnings, the Thai translation review and
   local commit labels in 133 more locales. Correct the Kashmiri name
   for Bulgarian in the audit. Thanks to xet7.

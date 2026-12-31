@@ -2243,6 +2243,22 @@ test('the Boards overview is translated in every non-English browser catalog', a
   }
 });
 
+test('audit warnings distinguish exact English matches from unexpected Latin script', () => {
+  const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const english = require('../i18n/data/en.i18n.json');
+  const match = english['wekan-fi-text-67459c0b4eaeb2b39f70'];
+  const script = english['wekan-fi-text-ce05ab8f293013019e17'];
+  for (const name of names) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const source of [match, script]) {
+      const message = dictionary[source];
+      assert.ok(message && message !== source, name + ' ' + source);
+      assert.equal(message.includes('fill-translations'), source === match, name + ' ' + source);
+    }
+  }
+});
+
 test('audit messages retain literal JSON names and distinguish Zulu and Bulgarian matches', () => {
   const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
   const english = require('../i18n/data/en.i18n.json');
