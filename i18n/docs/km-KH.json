@@ -30,6 +30,7 @@
     "How it is built and tested": "របៀបបង្កើត និងធ្វើតេស្ត",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "។ ដំបូងវាពិនិត្យប្រភេទនៃអាគុយម៉ង់នីមួយៗ។ វាបដិសេធសំណើរបស់អ្នកដែលមិនទាន់ចូល និងកត់ត្រាការព្យាយាមនោះនៅ ផ្ទាំងគ្រប់គ្រង → បញ្ហា។ វាឈប់បើបានបិទការនាំចូលនៅ ផ្ទាំងគ្រប់គ្រង (",
     "), and asks": ")។ បន្ទាប់មកវាសួរ",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ថាតើអ្នកប្រើនេះមានសិទ្ធិបង្កើតក្ដារឬទេ។ មានតែអ្នកគ្រប់គ្រងក្ដារប៉ុណ្ណោះដែលអាចជំនួសក្ដារបច្ចុប្បន្នដោយការនាំចូល។ ប្រភពនាំចូល និងប្រភេទឯកសាររបស់វាត្រូវបានពណ៌នារួមគ្នានៅក្នុង"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ថាតើអ្នកប្រើនេះមានសិទ្ធិបង្កើតក្ដារឬទេ។ មានតែអ្នកគ្រប់គ្រងក្ដារប៉ុណ្ណោះដែលអាចជំនួសក្ដារបច្ចុប្បន្នដោយការនាំចូល។ ប្រភពនាំចូល និងប្រភេទឯកសាររបស់វាត្រូវបានពណ៌នារួមគ្នានៅក្នុង",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")។ ប្រសិនបើបានបិទការនាំចេញនៅ ផ្ទាំងគ្រប់គ្រង ដំណើរការនឹងឈប់ភ្លាម។ អ្នកប្រើត្រូវតែចូល ហើយអាចនាំចេញតែក្ដារដែលខ្លួនមានសិទ្ធិមើលប៉ុណ្ណោះ។ សមាជិកដែលមើលឃើញតែកាតដែលប្រគល់ឱ្យខ្លួនមិនអាចនាំចេញក្ដារទាំងមូលបានទេ ("
   }
 }

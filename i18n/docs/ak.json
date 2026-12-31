@@ -31,6 +31,7 @@
     "Troubleshooting": "Ɔhaw ahorow ano aduru",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Edi kan hwɛ asɛm biara a wɔde ama no su. Sɛ nea ɔfrɛ no nkɔɔ mu a, ɛpo nʼadesrɛ no na ɛkyerɛw mmɔden a ɔbɔe no wɔ Sohwɛfoɔ paanel → Ɔhaw. Sɛ wɔadum nneɛma a wɔde ba mu wɔ Sohwɛfoɔ paanel a, egyina (",
     "), and asks": "). Afei ebisa",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "sɛ saa ɔdefo yi wɔ kwan sɛ ɔyɛ pon anaa. Pon no sohwɛfo nko ara na ɔde nea ɔde ba mu no betumi asi pon a ɔwɔ so seesei no ananmu. Wɔakyerɛ baabi a nneɛma no fi ne wɔn fael ahorow wɔ baabi baako wɔ"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "sɛ saa ɔdefo yi wɔ kwan sɛ ɔyɛ pon anaa. Pon no sohwɛfo nko ara na ɔde nea ɔde ba mu no betumi asi pon a ɔwɔ so seesei no ananmu. Wɔakyerɛ baabi a nneɛma no fi ne wɔn fael ahorow wɔ baabi baako wɔ",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Sɛ wɔadum nneɛma a wɔde kɔ abɔnten wɔ Sohwɛfoɔ paanel a, adwuma no gyina ntɛm ara. Ɛsɛ sɛ nea ɔde di dwuma no kɔ mu ansa na watumi de pon a ɔwɔ ho kwan sɛ ɔhwɛ no nkutoo akɔ abɔnten. Kuw no muni a ɔhu nkrataa a wɔde ama no nkutoo ntumi mfa pon no nyinaa nkɔ abɔnten ("
   }
 }

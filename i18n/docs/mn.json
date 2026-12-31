@@ -30,6 +30,7 @@
     "How it is built and tested": "Хэрхэн бүтээж, туршдаг вэ",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Эхлээд аргумент бүрийн төрлийг шалгана. Нэвтрээгүй хүний хүсэлтийг татгалзаж, оролдлогыг Админ самбар → Асуудлууд хэсэгт бүртгэнэ. Админ самбар хэсэгт импортлохыг идэвхгүй болгосон бол зогсоно (",
     "), and asks": "). Дараа нь",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "файлыг ашиглан энэ хэрэглэгч самбар үүсгэх эрхтэй эсэхийг шалгана. Зөвхөн самбарын админ импорт хийж одоогийн самбарыг солих боломжтой. Импортын эх үүсвэр болон файлын төрлүүдийг нэг дор тайлбарласан файл нь"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "файлыг ашиглан энэ хэрэглэгч самбар үүсгэх эрхтэй эсэхийг шалгана. Зөвхөн самбарын админ импорт хийж одоогийн самбарыг солих боломжтой. Импортын эх үүсвэр болон файлын төрлүүдийг нэг дор тайлбарласан файл нь",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Админ самбар хэсэгт экспортлохыг идэвхгүй болгосон бол үйл явц шууд зогсоно. Хэрэглэгч системд нэвтэрсэн байх ёстой бөгөөд зөвхөн харах эрхтэй самбараа экспортолж болно. Зөвхөн өөрт нь хуваарилсан картуудыг хардаг гишүүн самбарыг бүхэлд нь экспортлох боломжгүй ("
   }
 }

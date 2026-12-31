@@ -30,6 +30,7 @@
     "How it is built and tested": "Uko byubakwa n’uko bigeragezwa",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ibanza kugenzura ubwoko bwa buri cyinjijwe. Yanga ubusabe bw’utarinjiye ikandika uko kugerageza muri Ubuyobozi → Ibibazo. Irahagarara iyo kwinjiza byahagaritswe muri Ubuyobozi (",
     "), and asks": "). Hanyuma ibaza",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "niba uyu mukoresha yemerewe gukora ikibaho. Umuyobozi w’ikibaho ni we wenyine ushobora gusimbuza ikibaho kiriho ikindi yinjije. Aho amakuru yinjizwa ava n’ubwoko bw’amadosiye yayo bisobanuwe hamwe muri"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "niba uyu mukoresha yemerewe gukora ikibaho. Umuyobozi w’ikibaho ni we wenyine ushobora gusimbuza ikibaho kiriho ikindi yinjije. Aho amakuru yinjizwa ava n’ubwoko bw’amadosiye yayo bisobanuwe hamwe muri",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Iyo gusohora byahagaritswe muri Ubuyobozi, igikorwa gihita gihagarara. Umukoresha agomba kuba yinjiye kandi ashobora gusohora gusa ikibaho yemerewe kubona. Umunyamuryango ubona gusa amakarita yashinzwe ntashobora gusohora ikibaho cyose ("
   }
 }

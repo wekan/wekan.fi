@@ -30,6 +30,7 @@
     "How it is built and tested": "چۆن دروست دەکرێت و تاقی دەکرێتەوە",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". سەرەتا جۆری هەر ئارگومێنتێک دەپشکنێت. داواکاریی ئەو کەسەی نەچووەتە ژوورەوە ڕەت دەکاتەوە و هەوڵەکە لە پانێڵی بەڕێوەبەر → کێشەکان تۆمار دەکات. ئەگەر هاوردەکردن لە پانێڵی بەڕێوەبەر ناچالاک کرابێت دەوەستێت (",
     "), and asks": "). پاشان لە",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "دەپرسێت ئایا ئەم بەکارهێنەرە مۆڵەتی دروستکردنی تەختەی هەیە. تەنها بەڕێوەبەری تەختە دەتوانێت بە هاوردەکردن جێی تەختەی ئێستا بگرێتەوە. سەرچاوەکانی هاوردەکردن و جۆری پەڕگەکانیان لە یەک شوێندا باس کراون، لە"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "دەپرسێت ئایا ئەم بەکارهێنەرە مۆڵەتی دروستکردنی تەختەی هەیە. تەنها بەڕێوەبەری تەختە دەتوانێت بە هاوردەکردن جێی تەختەی ئێستا بگرێتەوە. سەرچاوەکانی هاوردەکردن و جۆری پەڕگەکانیان لە یەک شوێندا باس کراون، لە",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). ئەگەر هەناردەکردن لە پانێڵی بەڕێوەبەر ناچالاک کرابێت، دەستبەجێ دەوەستێت. بەکارهێنەر دەبێت چووبێتە ژوورەوە و تەنها ئەو تەختەیە هەناردە دەکرێت کە مۆڵەتی بینینی هەیە. ئەو ئەندامەی تەنها کارتە سپێردراوەکانی خۆی دەبینێت ناتوانێت تەختەکە بە تەواوی هەناردە بکات ("
   }
 }

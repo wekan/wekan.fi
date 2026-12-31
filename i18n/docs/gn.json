@@ -30,6 +30,7 @@
     "How it is built and tested": "Mbaʼéichapa ojejapo ha oñehaʼã",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ñepyrũrã ohecha mbaʼeichaguápa peteĩteĩva argumento. Ombotove mbaʼejerure ndoikéiva guive ha ohai pe ñehaʼã Sãmbyhyhára renda → Apañuãi kuéra ryepýpe. Opyta ojejokóramo mbaʼe jegueru Sãmbyhyhára renda ryepýpe (",
     "), and asks": "). Upéi oporandu",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "pe puruhára ikatúpa ojapo peteĩ tablero. Tablero sãmbyhyhára añoite ikatu omoambue pe tablero koʼag̃agua oguerúvo marandu. Umi marandu ypykue ha imarandurenda reko oñemyesakã peteĩ hendápe, koʼápe"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "pe puruhára ikatúpa ojapo peteĩ tablero. Tablero sãmbyhyhára añoite ikatu omoambue pe tablero koʼag̃agua oguerúvo marandu. Umi marandu ypykue ha imarandurenda reko oñemyesakã peteĩ hendápe, koʼápe",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ojejokóramo mbaʼe jegueraha Sãmbyhyhára renda ryepýpe, opyta pyaʼe. Pe puruhára oikevaʼerã ha ikatu ogueraha pe tablero ojeheja chupe ohecha añoite. Pe atyguáva ohecháva umi kuatiaʼi oñemeʼẽva chupe añoite ndaikatúi ogueraha pe tablero tuichakue ("
   }
 }

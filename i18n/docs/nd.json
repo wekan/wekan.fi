@@ -31,6 +31,7 @@
     "Troubleshooting": "Ukulungisa inhlupho",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Iqala ngokuhlola uhlobo lwedatha ngayinye ethunyelweyo. Iyala isicelo somuntu ongangenanga njalo ibhale umzamo lowo ku-Iphaneli yomlawuli → Izinkinga. Iyama nxa ukungenisa kuvaliwe ku-Iphaneli yomlawuli (",
     "), and asks": "). Ibisibuza",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ukuthi umsebenzisi lo ulemvumo yokwenza ibhodi yini. Ngumlawuli webhodi kuphela ongafaka elinye ibhodi esikhundleni selikhona ngokungenisa. Imithombo yokungenisa lezinhlobo zamafayela ayo kuchazwe ndawonye ku-"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ukuthi umsebenzisi lo ulemvumo yokwenza ibhodi yini. Ngumlawuli webhodi kuphela ongafaka elinye ibhodi esikhundleni selikhona ngokungenisa. Imithombo yokungenisa lezinhlobo zamafayela ayo kuchazwe ndawonye ku-",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Nxa ukukhupha kuvaliwe ku-Iphaneli yomlawuli, umsebenzi uhle ume. Umsebenzisi kumele abe esengenile njalo angakhupha ibhodi avunyelwe ukulibona kuphela. Ilunga elibona amakhadi eliwaphiweyo kuphela ngeke likhuphe ibhodi lonke ("
   }
 }

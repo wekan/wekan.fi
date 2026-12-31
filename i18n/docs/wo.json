@@ -31,6 +31,7 @@
     "Troubleshooting": "Saafara jafe-jafe yi",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Mu ngi njëkk a seet xeetu bépp mbir bu ñu ko jox. Day bañ laaju ki duggul te bind jéem boobu ci Paneelu admin → Jafe-jafe yi. Day taxaw su ñu teree duggal gi ci Paneelu admin (",
     "), and asks": "). Gannaaw loolu mu laaj",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ndax jëfandikukat bii am na sañ-sañu sos àlluwa. Saytukatu àlluwa bi rekk moo man a wuutal àlluwa bi fi nekk ci duggal beneen. Fépp fu ñuy jële njoxe yi ak xeeti dencukaay yi ñu jëfandikoo, ñu ngi leen di leeral ci benn bérab ci"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ndax jëfandikukat bii am na sañ-sañu sos àlluwa. Saytukatu àlluwa bi rekk moo man a wuutal àlluwa bi fi nekk ci duggal beneen. Fépp fu ñuy jële njoxe yi ak xeeti dencukaay yi ñu jëfandikoo, ñu ngi leen di leeral ci benn bérab ci",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Su ñu teree génne gi ci Paneelu admin, liggéey bi day taxaw saa si. Jëfandikukat bi war na dugg te àlluwa bi mu am sañ-sañu gis rekk la man a génne. Ki ci bokk te man a gis rekk kàrt yi ñu ko dénk mënu génne àlluwa bi yépp ("
   }
 }

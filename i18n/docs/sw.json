@@ -30,6 +30,7 @@
     "How it is built and tested": "Jinsi inavyojengwa na kujaribiwa",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Kwanza hukagua aina ya kila thamani iliyopitishwa. Hukataa ombi la mtu ambaye hajaingia na kurekodi jaribio hilo kwenye Paneli ya Msimamizi → Matatizo. Husimama ikiwa uagizaji umezimwa kwenye Paneli ya Msimamizi (",
     "), and asks": "). Kisha huuliza",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ikiwa mtumiaji huyu ana ruhusa ya kuunda ubao. Msimamizi wa ubao pekee ndiye anayeweza kubadilisha ubao wa sasa kwa kuagiza mwingine. Vyanzo vya uagizaji na aina za faili zake zimeelezwa pamoja katika"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ikiwa mtumiaji huyu ana ruhusa ya kuunda ubao. Msimamizi wa ubao pekee ndiye anayeweza kubadilisha ubao wa sasa kwa kuagiza mwingine. Vyanzo vya uagizaji na aina za faili zake zimeelezwa pamoja katika",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ikiwa uhamishaji umezimwa kwenye Paneli ya Msimamizi, mchakato husimama mara moja. Mtumiaji lazima awe ameingia na anaweza kuhamisha tu ubao anaoruhusiwa kuuona. Mwanachama anayeona kadi alizokabidhiwa pekee hawezi kuhamisha ubao mzima ("
   }
 }

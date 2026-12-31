@@ -30,6 +30,7 @@
     "How it is built and tested": "ག་དེ་སྦེ་བཟོ་སྟེ་བརྟག་ཞིབ་འབདཝ་ཨིན་ན",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "། དང་པ་རང་སྒྲུབ་རྟགས་རེ་རེའི་དབྱེ་བ་ཞིབ་དཔྱད་འབདཝ་ཨིན། ནང་བསྐྱོད་མ་འབད་མིའི་ཞུ་བ་ངོས་ལེན་མི་འབད་ནི་དང་འབད་རྩོལ་དེ་ འཛིན་སྐྱོང་པང་ལེབ། → གནད་དོན། ནང་ཐོ་བཀོད་འབདཝ་ཨིན། འཛིན་སྐྱོང་པང་ལེབ། ནང་ནང་འདྲེན་བཀག་བཞག་ཡོད་པ་ཅིན་བཀགཔ་ཨིན (",
     "), and asks": ")། དེ་ལས་",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ལུ་ལག་ལེན་པ་འདི་གིས་བྱང་ཤིང་བཟོ་ཆོག་ག་དྲིཝ་ཨིན། བྱང་ཤིང་གི་བདག་སྐྱོང་པ་གིས་རྐྱངམ་ཅིག་ནང་འདྲེན་འབད་དེ་ད་ལྟོའི་བྱང་ཤིང་ཚབ་བཙུགས་ཆོག། ནང་འདྲེན་འབྱུང་ཁུངས་དང་ཡིག་སྣོད་དབྱེ་བ་ཚུ་ས་གནས་གཅིག་ནང་བཤད་དེ་ཡོད་མི་འདི་"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ལུ་ལག་ལེན་པ་འདི་གིས་བྱང་ཤིང་བཟོ་ཆོག་ག་དྲིཝ་ཨིན། བྱང་ཤིང་གི་བདག་སྐྱོང་པ་གིས་རྐྱངམ་ཅིག་ནང་འདྲེན་འབད་དེ་ད་ལྟོའི་བྱང་ཤིང་ཚབ་བཙུགས་ཆོག། ནང་འདྲེན་འབྱུང་ཁུངས་དང་ཡིག་སྣོད་དབྱེ་བ་ཚུ་ས་གནས་གཅིག་ནང་བཤད་དེ་ཡོད་མི་འདི་",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")། འཛིན་སྐྱོང་པང་ལེབ། ནང་ཕྱིར་གཏོང་བཀག་བཞག་ཡོད་པ་ཅིན་དེ་འཕྲོ་ལས་བཀགཔ་ཨིན། ལག་ལེན་པ་ནང་བསྐྱོད་འབད་དགོཔ་དང་བལྟ་ཆོག་པའི་བྱང་ཤིང་རྐྱངམ་ཅིག་ཕྱིར་གཏོང་འབད་ཚུགས། རང་ལུ་སྤྲོད་མི་ཤོག་བྱང་རྐྱངམ་ཅིག་མཐོང་མི་འཐུས་མི་གིས་བྱང་ཤིང་ཧྲིལ་བུ་ཕྱིར་གཏོང་འབད་མི་ཚུགས ("
   }
 }

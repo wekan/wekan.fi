@@ -30,6 +30,7 @@
     "How it is built and tested": "Ka fao e agwago le go lekwa ka gona",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". E thoma ka go lekola mohuta wa argamente ye nngwe le ye nngwe. E gana kgopelo ya yo a sa tsenago gomme ya ngwala maiteko ao go Phanele ya molaodi → Mathata. E a ema ge go tsenya go timilwe go Phanele ya molaodi (",
     "), and asks": "). Ke moka e botšiša",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ge e ba modiriši yo a dumeletšwe go hlama boto. Ke molaodi wa boto feela yo a ka tšeelago boto ya bjale legato ka go tsenya. Methopo ya go tsenya le mehuta ya difaele tša yona e hlalošitšwe felo gotee go"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ge e ba modiriši yo a dumeletšwe go hlama boto. Ke molaodi wa boto feela yo a ka tšeelago boto ya bjale legato ka go tsenya. Methopo ya go tsenya le mehuta ya difaele tša yona e hlalošitšwe felo gotee go",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ge go ntšha go timilwe go Phanele ya molaodi, mošomo o ema gateetee. Modiriši o swanetše go ba a tsene gomme a ka ntšha boto yeo a dumeletšwego go e bona feela. Leloko leo le bonago dikarata tše le di abetšwego feela le ka se ntšhe boto ka moka ("
   }
 }

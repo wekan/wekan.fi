@@ -30,6 +30,7 @@
     "How it is built and tested": "Mavakirwo nemayedzerwo azvo",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Inotanga kuongorora rudzi rwechinhu chimwe nechimwe chapihwa. Inoramba chikumbiro chemunhu asina kupinda uye inonyora kuedza ikoko paPeneri yevatariri → Matambudziko. Inomira kana kupinza kwakadzimwa paPeneri yevatariri (",
     "), and asks": "). Inobva yabvunza",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "kana mushandisi uyu achibvumirwa kugadzira bhodhi. Mutariri webhodhi chete ndiye anogona kutsiva bhodhi riripo nokupinza rimwe. Kunobva zvinopinzwa nemhando dzemafaira acho zvinotsanangurwa panzvimbo imwe chete mu"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "kana mushandisi uyu achibvumirwa kugadzira bhodhi. Mutariri webhodhi chete ndiye anogona kutsiva bhodhi riripo nokupinza rimwe. Kunobva zvinopinzwa nemhando dzemafaira acho zvinotsanangurwa panzvimbo imwe chete mu",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Kana kuburitsa kwakadzimwa paPeneri yevatariri, basa rinobva ramira. Mushandisi anofanira kunge apinda uye anogona kuburitsa bhodhi raanobvumirwa kuona chete. Nhengo inoona makadhi ayakapiwa chete haigoni kuburitsa bhodhi rose ("
   }
 }

@@ -30,6 +30,7 @@
     "How it is built and tested": "哪能做出来搭测试",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "。先检查每只参数个类型。调用个人要是呒没登录，就拒绝请求，拿搿趟尝试记勒“管理面板 → 问题”里向。“管理面板”里向要是关脱仔导入，就停下来 (",
     "), and asks": ")。接下来用",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "查搿个用户好勿好建看板。单单看板管理员好用导入来换脱眼前个看板。导入来源搭文件类型一道写勒"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "查搿个用户好勿好建看板。单单看板管理员好用导入来换脱眼前个看板。导入来源搭文件类型一道写勒",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")。要是勒“管理面板”里向关脱仔导出，马上就停下来。用户要先登录，只好导出自家有权看个看板。单单看得着分拨自家个卡片个成员，勿好导出整块看板 ("
   }
 }

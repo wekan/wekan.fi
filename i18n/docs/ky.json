@@ -30,6 +30,7 @@
     "How it is built and tested": "Кантип түзүлөт жана сыналат",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Адегенде ар бир аргументтин түрүн текшерет. Системага кирбеген кишинин талабын четке кагып, аракетин Администратор панели → Көйгөйлөр бөлүмүнө жазат. Администратор панели бөлүмүндө импорт өчүрүлсө, токтойт (",
     "), and asks": "). Андан соң",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "аркылуу бул колдонуучуга такта түзүүгө уруксат берилгенин текшерет. Импорт аркылуу учурдагы тактаны тактанын администратору гана алмаштыра алат. Импорт булактары жана файл түрлөрү бир жерде сүрөттөлгөн —"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "аркылуу бул колдонуучуга такта түзүүгө уруксат берилгенин текшерет. Импорт аркылуу учурдагы тактаны тактанын администратору гана алмаштыра алат. Импорт булактары жана файл түрлөрү бир жерде сүрөттөлгөн —",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Администратор панели бөлүмүндө экспорт өчүрүлсө, иш дароо токтойт. Колдонуучу системага кириши керек жана көрүүгө уруксаты бар тактаны гана экспорттой алат. Өзүнө дайындалган карталарды гана көргөн мүчө тактаны толугу менен экспорттой албайт ("
   }
 }

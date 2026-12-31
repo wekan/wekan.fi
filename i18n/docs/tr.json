@@ -30,6 +30,7 @@
     "How it is built and tested": "Nasıl derlenir ve test edilir",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Önce her bağımsız değişkenin türünü denetler. Oturum açmamış kişilerin isteklerini reddeder ve girişimi Yönetici Paneli → Sorunlar bölümüne kaydeder. Yönetici Paneli üzerinden içe aktarma kapatılmışsa durur (",
     "), and asks": "). Ardından",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "aracılığıyla kullanıcının pano oluşturma iznini denetler. Yalnızca pano yöneticisi içe aktarma yoluyla mevcut panoyu değiştirebilir. İçe aktarma kaynakları ve dosya türleri tek bir yerde açıklanır —"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "aracılığıyla kullanıcının pano oluşturma iznini denetler. Yalnızca pano yöneticisi içe aktarma yoluyla mevcut panoyu değiştirebilir. İçe aktarma kaynakları ve dosya türleri tek bir yerde açıklanır —",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Yönetici Paneli üzerinden dışa aktarma kapatılmışsa işlem hemen durur. Kullanıcı oturum açmış olmalıdır ve yalnızca görüntüleme iznine sahip olduğu panoları dışa aktarabilir. Sadece kendisine atanan kartları görebilen bir üye panonun tamamını dışa aktaramaz ("
   }
 }

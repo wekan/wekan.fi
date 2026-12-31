@@ -30,6 +30,7 @@
     "How it is built and tested": "Carané gawé lan nguji",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Wiwitané jinis saben argumèn dipriksa. Panjaluk saka wong sing durung mlebu ditolak lan upayané dicathet ing Panel Admin → Masalah. Prosès mandheg yèn impor dipatèni ing Panel Admin (",
     "), and asks": "). Banjur takon marang",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "apa panganggo iki kena nggawé papan. Mung admin papan sing bisa ngganti papan saiki nganggo impor. Sumber impor lan jinis berkasé diterangaké ing sakpanggonan, ing"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "apa panganggo iki kena nggawé papan. Mung admin papan sing bisa ngganti papan saiki nganggo impor. Sumber impor lan jinis berkasé diterangaké ing sakpanggonan, ing",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Yèn èkspor dipatèni ing Panel Admin, prosès langsung mandheg. Panganggo kudu wis mlebu lan mung bisa ngèkspor papan sing diidinaké kanggo dideleng. Anggota sing mung bisa ndeleng kertu sing dipasrahaké marang dhèwèké ora bisa ngèkspor sapapan kabèh ("
   }
 }

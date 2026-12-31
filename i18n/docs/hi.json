@@ -30,6 +30,7 @@
     "How it is built and tested": "इसे कैसे बनाया और जाँचा जाता है",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। पहले हर आर्ग्युमेंट का प्रकार जाँचा जाता है। लॉग इन न करने वाले का अनुरोध अस्वीकार होता है और कोशिश व्यवस्थापक पैनल → समस्याएँ में दर्ज होती है। व्यवस्थापक पैनल में आयात बंद होने पर प्रक्रिया रुक जाती है (",
     "), and asks": ")। फिर",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "से पूछा जाता है कि इस उपयोगकर्ता को बोर्ड बनाने की अनुमति है या नहीं। केवल बोर्ड का व्यवस्थापक आयात करके मौजूदा बोर्ड को बदल सकता है। आयात के स्रोत और उनकी फ़ाइलों के प्रकार का विवरण एक ही जगह दिया गया है —"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "से पूछा जाता है कि इस उपयोगकर्ता को बोर्ड बनाने की अनुमति है या नहीं। केवल बोर्ड का व्यवस्थापक आयात करके मौजूदा बोर्ड को बदल सकता है। आयात के स्रोत और उनकी फ़ाइलों के प्रकार का विवरण एक ही जगह दिया गया है —",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")। व्यवस्थापक पैनल में निर्यात बंद होने पर प्रक्रिया तुरंत रुक जाती है। उपयोगकर्ता का लॉग इन होना ज़रूरी है और वह केवल वही बोर्ड निर्यात कर सकता है जिसे देखने की उसे अनुमति है। जिस सदस्य को सिर्फ़ उसे सौंपे गए कार्ड दिखाई देते हैं, वह पूरा बोर्ड निर्यात नहीं कर सकता ("
   }
 }

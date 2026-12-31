@@ -30,6 +30,7 @@
     "How it is built and tested": "Чӣ гуна сохта ва санҷида мешавад",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Аввал навъи ҳар як аргументро месанҷад. Дархости шахсеро, ки ворид нашудааст, рад мекунад ва кӯшишро дар Панели маъмур → Мушкилот сабт мекунад. Агар воридот дар Панели маъмур ғайрифаъол бошад, бозмеистад (",
     "), and asks": "). Сипас аз",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "мепурсад, ки оё ин корбар ҳаққи сохтани тахтаро дорад. Танҳо маъмури тахта метавонад бо воридот тахтаи ҷориро иваз кунад. Манбаъҳои воридот ва навъҳои файлҳои онҳо дар як ҷо шарҳ дода шудаанд, дар"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "мепурсад, ки оё ин корбар ҳаққи сохтани тахтаро дорад. Танҳо маъмури тахта метавонад бо воридот тахтаи ҷориро иваз кунад. Манбаъҳои воридот ва навъҳои файлҳои онҳо дар як ҷо шарҳ дода шудаанд, дар",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Агар содирот дар Панели маъмур ғайрифаъол бошад, раванд фавран қатъ мешавад. Корбар бояд вориди система шуда бошад ва танҳо тахтаеро содир карда метавонад, ки ҳаққи диданашро дорад. Узве, ки фақат кортҳои ба ӯ супоридашударо мебинад, наметавонад тамоми тахтаро содир кунад ("
   }
 }

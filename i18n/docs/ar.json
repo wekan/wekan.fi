@@ -49,7 +49,8 @@
     "Result example": "مثال على النتيجة",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". تتحقق أولاً من نوع كل وسيطة. ترفض طلب من لم يسجّل الدخول وتوثّق المحاولة في لوحة التحكم → المشاكل. وتتوقف إذا عُطّل الاستيراد في لوحة التحكم (",
     "), and asks": "). ثم تستعلم من",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "عمّا إذا كان يحق لهذا المستخدم إنشاء لوحة. وحده مشرف اللوحة يستطيع استبدال اللوحة الحالية بالاستيراد إليها. ترد مصادر الاستيراد وأنواع ملفاتها في موضع واحد في"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "عمّا إذا كان يحق لهذا المستخدم إنشاء لوحة. وحده مشرف اللوحة يستطيع استبدال اللوحة الحالية بالاستيراد إليها. ترد مصادر الاستيراد وأنواع ملفاتها في موضع واحد في",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). تتوقف العملية فورًا إذا عُطّل التصدير في لوحة التحكم. يجب أن يكون المستخدم قد سجّل الدخول، ولا يمكنه تصدير إلا لوحة يحق له عرضها. ولا يمكن للعضو الذي لا يرى سوى البطاقات المسندة إليه تصدير اللوحة بأكملها ("
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) افتح القواعد من القائمة",

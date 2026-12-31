@@ -49,7 +49,8 @@
     "Result example": "結果の例",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "。まず各引数の型を調べます。ログインしていない利用者の要求は拒否し、その試行を「管理パネル → 問題」に記録します。「管理パネル」でインポートが無効になっている場合は処理を停止します (",
     "), and asks": ")。次に、",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "にこの利用者がボードを作成できるかを問い合わせます。インポートで現在のボードを置き換えられるのはボード管理者だけです。インポート元とファイル形式の説明は次のファイルにまとめてあります。"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "にこの利用者がボードを作成できるかを問い合わせます。インポートで現在のボードを置き換えられるのはボード管理者だけです。インポート元とファイル形式の説明は次のファイルにまとめてあります。",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")。「管理パネル」でエクスポートが無効になっている場合、処理はすぐに停止します。利用者はログインする必要があり、閲覧権限のあるボードだけをエクスポートできます。自分に割り当てられたカードしか見られないメンバーはボード全体をエクスポートできません ("
   },
   "/docs/Features/Features/": {
     "and": "および"

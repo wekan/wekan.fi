@@ -30,6 +30,7 @@
     "How it is built and tested": "Kwakhiwa futsi kuhlolwa njani",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Kucala kuhlole luhlobo lwaloko naloko lokuniketiwe. Kwala sicelo salongakangeni bese kubhala lowo metamo ku-Iphaneli yemlawuli → Tinkinga. Kuyema nangabe kungenisa kuvaliwe ku-Iphaneli yemlawuli (",
     "), and asks": "). Bese kubuta",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "kutsi lomsebentisi uvumelekile yini kwakha libhodi. Ngumlawuli welibhodi kuphela longangena nalelinye esikhundleni selibhodi lelikhona. Imithombo yekungenisa netinhlobo temafayela ayo kuchazwe ndzawonye ku-"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "kutsi lomsebentisi uvumelekile yini kwakha libhodi. Ngumlawuli welibhodi kuphela longangena nalelinye esikhundleni selibhodi lelikhona. Imithombo yekungenisa netinhlobo temafayela ayo kuchazwe ndzawonye ku-",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Nangabe kukhipha kuvaliwe ku-Iphaneli yemlawuli, umsebenti uyema ngaleso sikhatsi. Umsebentisi kufanele abe angenile futsi angakhipha kuphela libhodi lavunyelwe kulibona. Lilunga lelibona kuphela emakhadi lelabelwe wona alikwati kukhipha libhodi lonkhe ("
   }
 }

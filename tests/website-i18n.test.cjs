@@ -430,12 +430,13 @@ test('shared guide headings and import and export instructions render in every n
   const importChecks = english['wekan-fi-text-7ffa1216803499737350'];
   const guard = english['wekan-fi-text-3904e6eb2d2f0dd9adcb'];
   const permissions = english['wekan-fi-text-daa3ffb54670c1a69cee'];
+  const exportAccess = english['wekan-fi-text-2954aa439fecaf9116bb'];
   const labels = [
     english['wekan-fi-text-d8389c7f2262ffe29e2c'],
     english['wekan-fi-text-76405cd9f0df34b22a82'],
     'From a script:', 'Many boards at once', 'In WeKan:',
     'How long an import may take', 'The loss report', deadline,
-    importChecks, guard, permissions,
+    importChecks, guard, permissions, exportAccess,
     'Old status reports', 'Technical details and links', 'Related', 'See also',
     'Related files', 'Who sees it', 'Prerequisites', 'Usage', 'Where to find it',
     'Files and tests', 'Verification', 'Result example', 'How to import',
@@ -466,6 +467,8 @@ test('shared guide headings and import and export instructions render in every n
     // The security module link sits between these two text nodes.
     assert.match(nodes[labels.indexOf(importChecks)].data, /→.*\($/u, name);
     assert.match(nodes[labels.indexOf(guard)].data, /^\)/u, name);
+    // The export rules close the route link and introduce the access check link.
+    assert.match(nodes[labels.indexOf(exportAccess)].data, /^\).+\($/u, name);
     assert.match(nodes[0].data, /REST/, name);
     assert.match(nodes[4].data, /WeKan/, name);
     assert.equal(nodes.at(-1).data, labels[0]);

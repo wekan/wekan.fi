@@ -30,6 +30,7 @@
     "How it is built and tested": "Necə hazırlanır və sınaqdan keçirilir",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Əvvəlcə hər arqumentin tipini yoxlayır. Sistemə daxil olmayan şəxsin sorğusunu rədd edir və cəhdi İdarəetmə Paneli → Problemlər bölməsində qeydə alır. İdarəetmə Paneli bölməsində idxal söndürülübsə, dayanır (",
     "), and asks": "). Sonra",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "vasitəsilə bu istifadəçinin lövhə yaratmaq icazəsini yoxlayır. Yalnız lövhə inzibatçısı idxal yolu ilə cari lövhəni əvəz edə bilər. İdxal mənbələri və onların fayl növləri bir yerdə təsvir olunur —"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "vasitəsilə bu istifadəçinin lövhə yaratmaq icazəsini yoxlayır. Yalnız lövhə inzibatçısı idxal yolu ilə cari lövhəni əvəz edə bilər. İdxal mənbələri və onların fayl növləri bir yerdə təsvir olunur —",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). İdarəetmə Paneli bölməsində ixrac söndürülübsə, əməliyyat dərhal dayanır. İstifadəçi sistemə daxil olmalıdır və yalnız görməyə icazəsi olan lövhəni ixrac edə bilər. Yalnız özünə təyin edilmiş kartları görən üzv bütün lövhəni ixrac edə bilməz ("
   }
 }

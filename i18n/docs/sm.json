@@ -30,6 +30,7 @@
     "How it is built and tested": "Le auala e fausia ma suʻesuʻe ai",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". E siaki muamua le ituaiga o finauga taʻitasi. E teena le talosaga a se tasi e leʻi ulufale ma faamau le taumafaiga i le Laulau a le pule → Faafitauli. E taofi pe afai ua tape le faaulufaleina i le Laulau a le pule (",
     "), and asks": "). Ona fesili lea i le",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "pe ua faatagaina lenei tagata e faia se laupapa. E na o le pule o le laupapa e mafai ona suia le laupapa o iai i le faaulufaleina o se isi. Ua faamatala faatasi puna o faamatalaga ma ituaiga o faila i le"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "pe ua faatagaina lenei tagata e faia se laupapa. E na o le pule o le laupapa e mafai ona suia le laupapa o iai i le faaulufaleina o se isi. Ua faamatala faatasi puna o faamatalaga ma ituaiga o faila i le",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). E taofi loa pe afai ua tape le auina atu i le Laulau a le pule. E tatau ona ulufale le tagata ma e na o laupapa e faatagaina ona vaʻai i ai e mafai ona auina atu. E lē mafai e se sui e na o kata ua tofia i ai e vaʻai i ai ona auina atu le laupapa atoa ("
   }
 }

@@ -30,6 +30,7 @@
     "How it is built and tested": "Hoe dit gebou en getoets word",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Dit kontroleer eers die tipe van elke argument. Dit weier versoeke van gebruikers wat nie aangemeld is nie en teken die poging onder Admin Paneel → Probleme aan. Dit stop as invoer in Admin Paneel afgeskakel is (",
     "), and asks": "). Dan vra dit vir",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "of hierdie gebruiker ’n bord mag skep. Slegs ’n bordadministrateur kan die huidige bord met ’n invoer vervang. Die invoerbronne en hul lêertipes word op een plek beskryf, in"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "of hierdie gebruiker ’n bord mag skep. Slegs ’n bordadministrateur kan die huidige bord met ’n invoer vervang. Die invoerbronne en hul lêertipes word op een plek beskryf, in",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). As uitvoer in Admin Paneel afgeskakel is, stop die verwerking dadelik. Die gebruiker moet aangemeld wees en kan slegs ’n bord uitvoer wat hulle mag sien. ’n Lid wat net die kaarte kan sien wat aan hulle toegewys is, kan nie die hele bord uitvoer nie ("
   }
 }

@@ -31,6 +31,7 @@
     "Troubleshooting": "Näsazlyklary düzetmek",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ilki her argumentiň görnüşini barlaýar. Ulgama girmedik adamyň haýyşyny ret edip, synanyşygy Dolandyryş paneli → Meseleler bölüminde ýazga alýar. Dolandyryş paneli bölüminde import öçürilen bolsa, durýar (",
     "), and asks": "). Soňra",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "arkaly bu ulanyjynyň tagta döretmäge hukugynyň bardygyny barlaýar. Diňe tagtanyň dolandyryjysy import arkaly häzirki tagtany çalşyp biler. Import çeşmeleri we faýl görnüşleri bir ýerde düşündirilýär —"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "arkaly bu ulanyjynyň tagta döretmäge hukugynyň bardygyny barlaýar. Diňe tagtanyň dolandyryjysy import arkaly häzirki tagtany çalşyp biler. Import çeşmeleri we faýl görnüşleri bir ýerde düşündirilýär —",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Dolandyryş paneli bölüminde eksport öçürilen bolsa, iş derrew durýar. Ulanyjy ulgama giren bolmaly we diňe görmäge rugsady bolan tagtasyny eksport edip biler. Diňe özüne tabşyrylan kartlary görýän agza tutuş tagtany eksport edip bilmeýär ("
   }
 }

@@ -30,6 +30,7 @@
     "How it is built and tested": "Otu e si arụ ya ma nwalee ya",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ọ na-ebu ụzọ lelee ụdị data ọ bụla e nyere. Ọ na-ajụ arịrịọ onye na-abanyebeghị ma dekọọ mbọ ahụ na Ogwe nchịkwa → Nsogbu. Ọ na-akwụsị ma ọ bụrụ na agbanyụrụ mbubata na Ogwe nchịkwa (",
     "), and asks": "). Ọ na-ajụzi",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ma onye ọrụ a nwere ikike ịmepụta bọọdụ. Naanị onye nchịkwa bọọdụ nwere ike iji mbubata dochie bọọdụ dị ugbu a. A kọwara ebe e si ebubata na ụdị faịlụ ha n’otu ebe na"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ma onye ọrụ a nwere ikike ịmepụta bọọdụ. Naanị onye nchịkwa bọọdụ nwere ike iji mbubata dochie bọọdụ dị ugbu a. A kọwara ebe e si ebubata na ụdị faịlụ ha n’otu ebe na",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ọ bụrụ na agbanyụrụ mbupụ na Ogwe nchịkwa, ọrụ ahụ na-akwụsị ozugbo. Onye ọrụ ga-abanyerịrị, ọ ga-ebupụkwa naanị bọọdụ o nwere ikike ịhụ. Onye otu na-ahụ naanị kaadị e kenyere ya enweghị ike ibupụ bọọdụ niile ahụ ("
   }
 }

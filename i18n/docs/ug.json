@@ -30,6 +30,7 @@
     "How it is built and tested": "قانداق قۇرۇلىدۇ ۋە سىنىلىدۇ",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ئاۋۋال ھەر بىر پارامېتىرنىڭ تۈرىنى تەكشۈرىدۇ. تىزىمغا كىرمىگەن كىشىنىڭ تەلىپىنى رەت قىلىپ، ئۇرۇنۇشنى باشقۇرۇش تاختىسى → مەسىلىلەر غا خاتىرىلەيدۇ. باشقۇرۇش تاختىسى دا ئەكىرىش چەكلەنگەن بولسا توختايدۇ (",
     "), and asks": "). ئاندىن",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ئارقىلىق بۇ ئىشلەتكۈچىنىڭ تاختا قۇرۇش ھوقۇقى بار يوقلۇقىنى تەكشۈرىدۇ. پەقەت تاختا باشقۇرغۇچىسىلا ئەكىرىش ئارقىلىق ھازىرقى تاختىنى ئالماشتۇرالايدۇ. ئەكىرىش مەنبەلىرى ۋە ھۆججەت تۈرلىرى بىر جايدا چۈشەندۈرۈلگەن، يەنى"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ئارقىلىق بۇ ئىشلەتكۈچىنىڭ تاختا قۇرۇش ھوقۇقى بار يوقلۇقىنى تەكشۈرىدۇ. پەقەت تاختا باشقۇرغۇچىسىلا ئەكىرىش ئارقىلىق ھازىرقى تاختىنى ئالماشتۇرالايدۇ. ئەكىرىش مەنبەلىرى ۋە ھۆججەت تۈرلىرى بىر جايدا چۈشەندۈرۈلگەن، يەنى",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). باشقۇرۇش تاختىسى دا چىقىرىش چەكلەنگەن بولسا مەشغۇلات دەرھال توختايدۇ. ئىشلەتكۈچى تىزىمغا كىرگەن بولۇشى كېرەك، پەقەت كۆرۈش ھوقۇقى بار تاختىنىلا چىقىرالايدۇ. ئۆزىگە تەقسىملەنگەن كارتىلارنىلا كۆرەلەيدىغان ئەزا پۈتۈن تاختىنى چىقىرالمايدۇ ("
   }
 }

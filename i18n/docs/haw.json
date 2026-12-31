@@ -30,6 +30,7 @@
     "How it is built and tested": "Ke kūkulu a me ka hoʻāʻo ʻana",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Nānā mua ʻia ke ʻano o kēlā me kēia ʻikepili i hoʻouna ʻia. Hōʻole ʻia ke noi a ka mea i komo ʻole a hoʻopaʻa ʻia ia hoʻāʻo ma Papa hoʻomalu → Nā pilikia. Kū ka hana inā ua pio ka lawe ʻana mai ma Papa hoʻomalu (",
     "), and asks": "). A laila nīnau ʻia ʻo",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "inā ʻae ʻia kēia mea hoʻohana e hana i papa. ʻO ka luna o ka papa wale nō ke pani i ka papa o kēia manawa ma ka lawe ʻana mai. Ua wehewehe pū ʻia nā kumu o ka ʻikepili a me nā ʻano waihona ma"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "inā ʻae ʻia kēia mea hoʻohana e hana i papa. ʻO ka luna o ka papa wale nō ke pani i ka papa o kēia manawa ma ka lawe ʻana mai. Ua wehewehe pū ʻia nā kumu o ka ʻikepili a me nā ʻano waihona ma",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Kū koke ka hana inā ua pio ka hoʻouna ʻana aku ma Papa hoʻomalu. Pono ka mea hoʻohana e komo a hiki iā ia ke hoʻouna aku i ka papa wale nō i ʻae ʻia e ʻike. ʻAʻole hiki i ka lālā e ʻike wale ana i nā kāleka i hāʻawi ʻia iā ia ke hoʻouna aku i ka papa holoʻokoʻa ("
   }
 }

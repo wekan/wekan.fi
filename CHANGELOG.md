@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Explain export permissions and the restriction on exporting entire boards
+  for members who can only see assigned cards in 133 more locales. Thanks to xet7.
+
 - Translate the import permission checks in 68 guides for 133 more
   locales, including where to find rejected requests. Thanks to xet7.
 

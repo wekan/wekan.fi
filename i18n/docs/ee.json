@@ -30,6 +30,7 @@
     "How it is built and tested": "Ale si wotunɛ henɔa dodom kpɔe",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Ekpɔa nya ɖesiaɖe si wotsɔ nɛ ƒe ƒomevi gbã. Metsɔa ame si mege ɖe eme o ƒe biabia o eye eŋlɔa eƒe agbagbadzedze la ɖe Dɔdzikpɔla ƒe teƒe → Kuxiwo me. Ne wotu nuhehevame ɖa le Dɔdzikpɔla ƒe teƒe me la, etɔa te (",
     "), and asks": "). Emegbe ebia",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "be mɔɖeɖe le zãla sia si be wòawɔ nuŋlɔkpe aɖea. Nuŋlɔkpe la ƒe dzikpɔla ɖeɖe koe ate ŋu atsɔ nuhehevame atrɔ nuŋlɔkpe si li fifia. Woɖe afi si wohea nuwo tso kple woƒe faɛl ƒomeviwo me le teƒe ɖeka, le"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "be mɔɖeɖe le zãla sia si be wòawɔ nuŋlɔkpe aɖea. Nuŋlɔkpe la ƒe dzikpɔla ɖeɖe koe ate ŋu atsɔ nuhehevame atrɔ nuŋlɔkpe si li fifia. Woɖe afi si wohea nuwo tso kple woƒe faɛl ƒomeviwo me le teƒe ɖeka, le",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Ne wotu nudɔdɔɖeɖa ɖa le Dɔdzikpɔla ƒe teƒe me la, dɔa tɔa te enumake. Ele be zãla la nage ɖe eme eye nuŋlɔkpe si kpɔkpɔ ŋuti mɔɖeɖe le esi la ɖeɖe ko wòate ŋu adɔ ɖa. Hamevi si kpɔa agbalẽvi siwo wotsɔ de asi nɛ la ɖeɖe ko mate ŋu adɔ nuŋlɔkpe blibo la ɖa o ("
   }
 }

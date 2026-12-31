@@ -30,6 +30,7 @@
     "How it is built and tested": "কেনেকৈ নিৰ্মাণ আৰু পৰীক্ষা কৰা হয়",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। প্ৰথমে প্ৰতিটো আৰগুমেণ্টৰ প্ৰকাৰ পৰীক্ষা কৰে। লগ ইন নকৰা ব্যক্তিৰ অনুৰোধ নাকচ কৰি সেই প্ৰচেষ্টা প্ৰশাসক পেনেল → সমস্যাসমূহ ত লিপিবদ্ধ কৰে। প্ৰশাসক পেনেল ত আমদানি বন্ধ থাকিলে ৰৈ যায় (",
     "), and asks": ")। তাৰ পিছত",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ৰ পৰা জানি লয় যে এই ব্যৱহাৰকাৰীয়ে ব’ৰ্ড সৃষ্টি কৰিব পাৰেনে। কেৱল ব’ৰ্ডৰ প্ৰশাসকেহে আমদানি কৰি বৰ্তমানৰ ব’ৰ্ডখন সলনি কৰিব পাৰে। আমদানিৰ উৎস আৰু সংশ্লিষ্ট ফাইলৰ প্ৰকাৰৰ বিৱৰণ একে ঠাইতে আছে —"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ৰ পৰা জানি লয় যে এই ব্যৱহাৰকাৰীয়ে ব’ৰ্ড সৃষ্টি কৰিব পাৰেনে। কেৱল ব’ৰ্ডৰ প্ৰশাসকেহে আমদানি কৰি বৰ্তমানৰ ব’ৰ্ডখন সলনি কৰিব পাৰে। আমদানিৰ উৎস আৰু সংশ্লিষ্ট ফাইলৰ প্ৰকাৰৰ বিৱৰণ একে ঠাইতে আছে —",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")। প্ৰশাসক পেনেল ত ৰপ্তানি বন্ধ থাকিলে প্ৰক্ৰিয়াটো লগে লগে ৰৈ যায়। ব্যৱহাৰকাৰীয়ে লগ ইন কৰিব লাগিব আৰু চোৱাৰ অনুমতি থকা ব’ৰ্ডহে ৰপ্তানি কৰিব পাৰিব। কেৱল নিজৰ দায়িত্বত থকা কাৰ্ডবোৰ দেখা সদস্যই গোটেই ব’ৰ্ডখন ৰপ্তানি কৰিব নোৱাৰে ("
   }
 }

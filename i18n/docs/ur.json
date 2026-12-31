@@ -30,6 +30,7 @@
     "How it is built and tested": "اسے کیسے بنایا اور جانچا جاتا ہے",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "۔ پہلے ہر آرگومنٹ کی قسم جانچی جاتی ہے۔ لاگ ان نہ کرنے والے کی درخواست مسترد کر کے اس کوشش کو ایڈمن پینل → مسائل میں درج کیا جاتا ہے۔ اگر ایڈمن پینل میں درآمد بند ہو تو کارروائی رک جاتی ہے (",
     "), and asks": ")۔ پھر",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "سے پوچھا جاتا ہے کہ آیا اس صارف کو بورڈ بنانے کی اجازت ہے۔ صرف بورڈ کا منتظم درآمد کے ذریعے موجودہ بورڈ بدل سکتا ہے۔ درآمد کے ذرائع اور فائلوں کی اقسام کی تفصیل ایک ہی جگہ درج ہے، یعنی"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "سے پوچھا جاتا ہے کہ آیا اس صارف کو بورڈ بنانے کی اجازت ہے۔ صرف بورڈ کا منتظم درآمد کے ذریعے موجودہ بورڈ بدل سکتا ہے۔ درآمد کے ذرائع اور فائلوں کی اقسام کی تفصیل ایک ہی جگہ درج ہے، یعنی",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")۔ اگر ایڈمن پینل میں برآمد بند ہو تو کارروائی فوراً رک جاتی ہے۔ صارف کا لاگ ان ہونا ضروری ہے اور وہ صرف وہی بورڈ برآمد کر سکتا ہے جسے دیکھنے کی اسے اجازت ہے۔ جو رکن صرف اپنے سپرد کیے گئے کارڈ دیکھ سکتا ہے وہ پورا بورڈ برآمد نہیں کر سکتا ("
   }
 }

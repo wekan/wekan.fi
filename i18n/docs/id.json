@@ -30,6 +30,7 @@
     "How it is built and tested": "Cara membangun dan mengujinya",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Mula-mula metode ini memeriksa tipe setiap argumen. Permintaan dari pengguna yang belum masuk ditolak dan upaya itu dicatat di Panel Admin → Masalah. Proses berhenti jika impor dinonaktifkan di Panel Admin (",
     "), and asks": "). Kemudian metode ini memeriksa melalui",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "apakah pengguna ini boleh membuat papan. Hanya admin papan yang dapat mengganti papan saat ini melalui impor. Sumber impor dan jenis berkasnya dijelaskan di satu tempat, yaitu"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "apakah pengguna ini boleh membuat papan. Hanya admin papan yang dapat mengganti papan saat ini melalui impor. Sumber impor dan jenis berkasnya dijelaskan di satu tempat, yaitu",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Jika ekspor dinonaktifkan di Panel Admin, proses langsung berhenti. Pengguna harus sudah masuk dan hanya dapat mengekspor papan yang boleh dilihatnya. Anggota yang hanya dapat melihat kartu yang ditugaskan kepadanya tidak dapat mengekspor seluruh papan ("
   }
 }

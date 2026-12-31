@@ -30,6 +30,7 @@
     "How it is built and tested": "วิธีสร้างและทดสอบ",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". ระบบจะตรวจสอบชนิดของอาร์กิวเมนต์แต่ละตัวก่อน ปฏิเสธคำขอจากผู้ที่ยังไม่ได้เข้าสู่ระบบและบันทึกความพยายามนั้นไว้ใน แผงผู้ดูแลระบบ → ปัญหา หากปิดการนำเข้าไว้ใน แผงผู้ดูแลระบบ ระบบจะหยุดทำงาน (",
     "), and asks": ") จากนั้นจะสอบถาม",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ว่าผู้ใช้รายนี้มีสิทธิ์สร้างบอร์ดหรือไม่ เฉพาะผู้ดูแลบอร์ดเท่านั้นที่นำเข้าข้อมูลเพื่อแทนที่บอร์ดปัจจุบันได้ แหล่งนำเข้าและชนิดไฟล์ของแต่ละแหล่งมีอธิบายรวมไว้ใน"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ว่าผู้ใช้รายนี้มีสิทธิ์สร้างบอร์ดหรือไม่ เฉพาะผู้ดูแลบอร์ดเท่านั้นที่นำเข้าข้อมูลเพื่อแทนที่บอร์ดปัจจุบันได้ แหล่งนำเข้าและชนิดไฟล์ของแต่ละแหล่งมีอธิบายรวมไว้ใน",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). หากปิดการส่งออกไว้ใน แผงผู้ดูแลระบบ ระบบจะหยุดดำเนินการทันที ผู้ใช้ต้องเข้าสู่ระบบและส่งออกได้เฉพาะบอร์ดที่ตนมีสิทธิ์ดู สมาชิกที่เห็นเฉพาะการ์ดที่มอบหมายให้ตนจะส่งออกทั้งบอร์ดไม่ได้ ("
   }
 }

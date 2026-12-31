@@ -30,6 +30,7 @@
     "How it is built and tested": "कोना बनाओल आ जाँचल जाइत अछि",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": "। पहिने प्रत्येक आर्गुमेन्टक प्रकार जाँचैत अछि। लॉग इन नहि केनिहारक अनुरोध अस्वीकार करैत अछि आ ओहि प्रयासकेँ प्रशासक पैनल → समस्या मे दर्ज करैत अछि। प्रशासक पैनल मे आयात बन्द रहने रुकि जाइत अछि (",
     "), and asks": ")। तकर बाद",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "सँ पुछैत अछि जे एहि प्रयोक्ताकेँ बोर्ड बनेबाक अनुमति छैक कि नहि। केवल बोर्डक प्रशासक आयात कऽ वर्तमान बोर्ड बदलि सकैत छथि। आयातक स्रोत आ हुनक फाइलक प्रकारक विवरण एके ठाम देल अछि —"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "सँ पुछैत अछि जे एहि प्रयोक्ताकेँ बोर्ड बनेबाक अनुमति छैक कि नहि। केवल बोर्डक प्रशासक आयात कऽ वर्तमान बोर्ड बदलि सकैत छथि। आयातक स्रोत आ हुनक फाइलक प्रकारक विवरण एके ठाम देल अछि —",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": ")। प्रशासक पैनल मे निर्यात बन्द रहला पर प्रक्रिया तुरन्त रुकि जाइत अछि। प्रयोक्ताकेँ लॉग इन कएने रहब आवश्यक अछि आ ओ मात्र ओही बोर्डक निर्यात कऽ सकैत छथि जकरा देखबाक अनुमति छनि। जे सदस्य मात्र अपना सँ सम्बन्धित सौंपल कार्ड देखि सकैत छथि से पूरा बोर्ड निर्यात नहि कऽ सकैत छथि ("
   }
 }

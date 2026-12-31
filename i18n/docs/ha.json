@@ -31,6 +31,7 @@
     "Troubleshooting": "Magance matsaloli",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". Da farko yana duba nau’in kowace hujjar da aka bayar. Yana ƙin buƙatar wanda bai shiga ba kuma yana rubuta yunƙurin a Panel na Admin → Matsaloli. Yana tsayawa idan an kashe shigo da bayanai a Panel na Admin (",
     "), and asks": "). Sannan yana tambayar",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ko wannan mai amfani yana da izinin ƙirƙirar allo. Mai kula da allon ne kaɗai zai iya maye gurbin allon yanzu ta hanyar shigo da bayanai. An bayyana tushen bayanai da nau’in fayilolinsu a wuri guda a"
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "ko wannan mai amfani yana da izinin ƙirƙirar allo. Mai kula da allon ne kaɗai zai iya maye gurbin allon yanzu ta hanyar shigo da bayanai. An bayyana tushen bayanai da nau’in fayilolinsu a wuri guda a",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). Idan an kashe fitar da bayanai a Panel na Admin, aikin yana tsayawa nan take. Dole mai amfani ya shiga kuma zai iya fitar da allon da aka ba shi izinin gani kawai. Mamban da yake ganin katunan da aka ba shi kawai ba zai iya fitar da dukan allon ba ("
   }
 }

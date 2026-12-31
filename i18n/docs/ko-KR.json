@@ -49,7 +49,8 @@
     "Result example": "결과 예시",
     ". It checks the types of every argument first, refuses a caller who is not logged in (and records that attempt in Admin Panel → Problems), stops when Admin Panel has turned import off (": ". 먼저 각 인수의 자료형을 확인합니다. 로그인하지 않은 사용자의 요청은 거부하고 해당 시도를 관리자 패널 → 문제에 기록합니다. 관리자 패널에서 가져오기를 끈 경우 작업을 중지합니다 (",
     "), and asks": "). 그런 다음",
-    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "에 이 사용자가 보드를 만들 수 있는지 묻습니다. 보드 관리자만 가져오기로 현재 보드를 교체할 수 있습니다. 가져오기 원본과 파일 형식은 다음 파일에 정리되어 있습니다."
+    "whether this user may create a board; an import into the current board replaces it only for a board admin. The import sources and their file types are described once, in": "에 이 사용자가 보드를 만들 수 있는지 묻습니다. 보드 관리자만 가져오기로 현재 보드를 교체할 수 있습니다. 가져오기 원본과 파일 형식은 다음 파일에 정리되어 있습니다.",
+    "). They stop first when Admin Panel has turned export off, need a logged-in user, and export only a board that user may see; a member who sees only the cards assigned to them gets no board-wide export (": "). 관리자 패널에서 내보내기를 끄면 작업이 즉시 중단됩니다. 사용자는 로그인해야 하며 열람 권한이 있는 보드만 내보낼 수 있습니다. 자신에게 할당된 카드만 볼 수 있는 멤버는 보드 전체를 내보낼 수 없습니다 ("
   },
   "/docs/Features/Features/": {
     "and": "및"
