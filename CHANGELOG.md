@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Document RSS and Atom imports, list feeds, workspace placement and
+  restart recovery for moves and scheduled rules. Update the privacy
+  inventory for subscriptions and pending work. Thanks to xet7.
+
 - Explain how Fix all and Check overall status continue after a restart. Thanks to xet7.
 
 - Explain GitHub import recovery after a restart and document temporary

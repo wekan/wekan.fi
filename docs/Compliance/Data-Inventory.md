@@ -11,7 +11,7 @@ the operator of an instance completes: the legal basis column is a hint, the
 operator decides it, and the recipients depend on what the instance has
 enabled (mail server, file storage, webhooks, integrations).
 
-- **200 collections**, 137 of them with personal data.
+- **202 collections**, 139 of them with personal data.
 - **Health data** ([GDPR] Art. 9 special category): `workloadAbsences`.
 - **Financial data**: `billingBudgets`, `billingExpenses`, `billingFees`, `billingInvoices`, `billingProfiles`, `billingQuotes`, `billingRates`, `cloudDomains`, `cloudInvoices`, `shopOrders`, `timeEntries`.
 - **Erasure gaps** (delete or anonymise required, no implementation found):
@@ -181,6 +181,8 @@ keep-pseudonymous (kept, linked only by an id) or n/a.
 | `presences` | usage | `userId` | Online status shown on avatars. | legitimate interest | until deleted | delete | defined: `models/presences.js`; erasure: `models/lib/userErasure.js` | Read by client/components/users/userAvatar.js; no writer found in the current code (legacy presence package). |
 | `recoveryEvents` | identity, network, usage | `userId, username` | Record of data recovery, permanent deletion and remediation events. | legitimate interest | until deleted | anonymize | defined: `models/recoveryEvents.js`; erasure: `models/lib/userErasure.js` | Holds username and location of who acted; may hold deletedData (content). |
 | `recoveryStatus` | none | - | Maintenance spinner flag while a recovery runs. | n/a | single document | n/a | defined: `models/recoveryStatus.js`; erasure: n/a | - |
+| `restartOperations` | usage | `userId` | Resume interrupted board moves and scheduled operations. | contract | until the operation completes or is refused | delete | defined: `server/lib/restartOperations.js`; retention: `server/lib/restartQueue.js`; erasure: `models/lib/userErasure.js` | Server-only work in progress. |
+| `rssFeeds` | usage | `userId` | Remember private feed URLs, import destinations and polling preferences. | contract | until account deletion | delete | defined: `server/rssFeeds.js`; retention: `server/rssFeeds.js`; erasure: `models/lib/userErasure.js` | Server-only subscription settings. URLs can contain access tokens. |
 | `rules` | content | - | Board automation rules linking a trigger to an action. | contract | board lifetime | n/a | defined: `models/rules.js`; erasure: n/a | Configuration; no user field. |
 | `sandstorm_api_grants` | auth | `userId` | Sandstorm Powerbox capabilities granted for webhooks, list sync and a user's external services. | contract | until revoked | delete | defined: `server/sandstormEgress.js`; retention: `server/sandstormEgress.js`; erasure: `models/lib/userErasure.js` | Per-user grants (userId, service) are kept after user deletion; webhook/sync grants have no user. |
 | `savedCardFilters` | usage | `ownerId` | Card filter presets a member saved on a board. | contract | until deleted by the member, or with the board | delete | defined: `server/filterPresets.js`; retention: `server/filterPresets.js`; erasure: `server/filterPresets.js` | Meteor.users.after.remove deletes by ownerId; Boards.after.remove deletes by boardId. |

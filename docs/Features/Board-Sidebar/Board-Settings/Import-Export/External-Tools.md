@@ -60,6 +60,7 @@ sources of the format.
 | Tool | Import (the file you give WeKan) | Export (the file WeKan writes) |
 | --- | --- | --- |
 | [Trello](./Trello/README.md) | Board JSON (Menu → More → Print and Export → Export JSON) | Trello board JSON |
+| [RSS and Atom](./Website/README.md) | Feed URL, optional media and scheduled sync | List as RSS |
 | [Hacker News](./Hacker-News/README.md) | URL or saved HTML | — |
 | [Confluence Cloud](./Confluence/README.md) | Space pages via API or JSON, database entries via API, CSV or HTML, Whiteboard PDF | Create pages via API |
 | [Jira](./Jira/README.md) | Issue-search JSON (`GET /rest/api/3/search/jql?fields=*all`) | Jira issues JSON |

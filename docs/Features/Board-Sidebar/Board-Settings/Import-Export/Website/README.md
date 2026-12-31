@@ -37,6 +37,31 @@ Each task has its own steps below: importing one board, importing many
 boards at once, exporting one board, exporting all boards at once, and the
 same from a script through the REST API.
 
+### RSS and Atom feeds
+
+1. Open **Import → Websites → RSS** and paste the feed URL. Enter a
+   workspace name or leave it blank for the RSS workspace.
+2. Select **Include attachments** to copy podcast audio, video, images or
+   PDFs into WeKan. The original links also appear in the Markdown text.
+3. Choose **Never**, every 5, 10 or 30 minutes, or daily. Enable
+   **Notifications** to receive new episodes through your configured
+   channels. The first import skips personal episode alerts.
+4. Choose **Import**. The first import creates a private board with one
+   list. Return to this form and select a saved feed to change its settings
+   or sync again. **Pause** stops future checks. The same account and feed
+   URL reuse the board. A second URL can create a second board.
+
+Each item becomes a card. WeKan first checks the feed's item identifier,
+then its link, media URL or title and publication date. Existing cards keep
+your edits. WeKan retries missing attachments on the next sync. The form
+shows the failed attachment count. Feed URLs are stored on the server and
+may contain secrets. Anyone who can read a card can see its media links.
+
+Choose **Export RSS** from a list menu to download XML. Public boards also
+offer **RSS URL** for subscriptions to the first 500 cards. The feed follows list order and links
+each card's first audio or video attachment. Changing the board to private
+closes public access. Previously downloaded copies remain with their readers.
+
 ### How to import
 
 1. Export the site from its software, as in the table above.
@@ -197,6 +222,7 @@ a card reaches an exported site.
 
 ## Commits
 
+ - [Import podcasts and other RSS or Atom feeds and export a list as RSS](https://github.com/wekan/wekan/commit/add09a3c0e5a0c8b2154c2fffc060c0fd007e926)
  - [Website: the comment-stripping loop in the shape the fixed-point guard reads, and the script checks without case](https://github.com/wekan/wekan/commit/fcc8f19fe41a3b73e6d6ce8290e3450338bf7d14)
  - [Website: import and export WordPress, Ghost, Blogger, static and HTML sites, and the board as a website at a public ](https://github.com/wekan/wekan/commit/2e8549032ea4b44e90a96eb53a4e1941f53a5261)
  - [Get rid of old implementation for substacks](https://github.com/wekan/wekan/commit/4ac6a507cdd3e7a4610c8961e0a9f76f945a5e6d)

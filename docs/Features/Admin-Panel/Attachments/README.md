@@ -98,6 +98,11 @@ the status, the restore points and the restore are described in
 
 ### Move attachment
 
+A server restart preserves the selected file IDs, destination and progress.
+WeKan checks the administrator account and destination again before
+continuing. A paused migration waits for you to resume it. Files added
+after the move started stay outside that operation.
+
 Move attachments and/or avatars between storages: choose the scope (attachments,
 avatars, both), the source (all, or one specific storage) and the destination. The
 last move is reported, and **Repair file locations** re-scans files whose recorded
@@ -249,6 +254,7 @@ this README until somebody writes it up.
 
 ## Commits
 
+ - [Continue moving attachments and avatars after a restart](https://github.com/wekan/wekan/commit/8fab6b06a8f17d7a07e09d98eb6a8670dd28ce72)
  - [Attachments, avatars and backups in S3 can be encrypted at rest](https://github.com/wekan/wekan/commit/482c2c29f47a5279c43e0033547e35da5013e8d5)
  - [Backup status and history, and old local backups pruned](https://github.com/wekan/wekan/commit/06b7ce994ad193357a20fc6a036060ea04c83947)
  - [Retention: delete card attachments after N days, purge deleted ones after M days](https://github.com/wekan/wekan/commit/dcf91e4471814d765c148d1402865089f6e3ad21)

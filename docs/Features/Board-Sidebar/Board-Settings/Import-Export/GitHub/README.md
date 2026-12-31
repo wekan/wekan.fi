@@ -40,6 +40,10 @@ same from a script through the REST API.
 
 ### How to import
 
+Enter a workspace name to use an existing personal workspace or create one.
+The default is the organization name. Open **All Boards** to see boards
+as the import progresses, even while attachments are downloading.
+
 1. In GitHub, get the issues as JSON with the
    [List repository issues](https://docs.github.com/en/rest/issues/issues#list-repository-issues)
    endpoint. A public repository needs no token; a private one needs a
@@ -325,6 +329,7 @@ subtasks, custom fields, attachments or archived cards.
 
 ## Commits
 
+ - [Show imported boards in the requested workspace as soon as they are created](https://github.com/wekan/wekan/commit/a370fcaa5d597792ca2ee6f13e4af489f13b06c8)
  - [Docs: GitHub's issue type as a type: label](https://github.com/wekan/wekan/commit/246b23eaf72fd1df9eea95f9ce287d7643cbff1b)
  - [GitHub's issue type is kept as a "type:" label](https://github.com/wekan/wekan/commit/9ceb4dbf55ecb2518c64d449b9d6d06703b961a9)
  - [GitHub, Gitea and Forgejo keep an issue's creation and close dates, people and Gitea's time estimate, both ways](https://github.com/wekan/wekan/commit/efeb55f57a903a80ab7b6ee124a87f9ce39bdf00)

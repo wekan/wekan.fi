@@ -11,6 +11,11 @@ horizontal bands of a board; the Swimlanes view is the default
 
 ## How to use it
 
+When moving a swimlane or list to another board, WeKan records the
+destination before moving cards. After a server restart it checks your
+permissions again and continues moving the remaining cards. Each move
+has its own progress record.
+
 Click + in a swimlane header, or choose Add Swimlane in its menu, type a name and choose whether it goes above or below the selected lane. Pasting several lines can create one swimlane per line. Click a name to rename it, use the caret to collapse or expand a lane, drag its handle to reorder lanes, and drag its bottom edge to change its height unless a board admin has locked resizing.
 
 Open a board in the **Swimlanes** view and click ☰ in a swimlane header. That
@@ -151,6 +156,7 @@ between the selected lane and its neighbor. Board write permissions still apply.
 
 ## Commits
 
+ - [Resume cross-board moves, scheduled rules and recurring cards after a restart](https://github.com/wekan/wekan/commit/3a1b84f1034c3a3d1ee91f3cc55151181be04d06)
  - [Group the swimlane menu under headings, as the list and card menus are](https://github.com/wekan/wekan/commit/0d8f8b8d96b868a6d75b803ef105e50aad450977)
  - [File the swimlane pages the way the WeKan menus are](https://github.com/wekan/wekan/commit/b7589737f5730ce1ba83244946e158519528a783)
  - [Add Star and Unstar to the swimlane menu](https://github.com/wekan/wekan/commit/c5740e8046e23bf26a31c2b97c563498007dec0e)
