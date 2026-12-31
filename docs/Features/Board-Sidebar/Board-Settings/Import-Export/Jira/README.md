@@ -370,11 +370,27 @@ same from a script through the REST API.
 
 ### How to import
 
+Under **Import from → Atlassian**, select **Jira**, then choose a method.
+
+- **File** accepts an exported file or pasted text. Use **Attachment files**
+  if you want WeKan to download files referenced in the export.
+- **Jira Cloud API** asks for the Jira site or board URL, your email and an
+  API token. The same sign-in downloads attachments.
+- **Jira Data Center 12.0.0 API** accepts the Jira base URL, including any
+  installation path. Enter a personal access token with the username blank,
+  or supply your username and password.
+- **Jira Data Center 12.0.0 PostgreSQL** is available to WeKan site
+  administrators. It reads a database snapshot directly. The coverage table
+  above compares the records available through each connection.
+
+For either API, list the projects and select one to fetch and review, or
+select several for batch import. Switching methods clears the current
+credentials and selection.
+
 #### Import a Jira Data Center database snapshot
 
-The PostgreSQL option appears in **Import from API** for site administrators.
-Configure it on the WeKan server (never in a browser or client-visible
-setting):
+Configure the database connection on the WeKan server. Keep database
+credentials out of client-visible settings.
 
 ```sh
 JIRA_POSTGRESQL_URL='postgresql://wekan_reader:<password>@<jira-db-host>:5432/<jira-database>'
@@ -391,7 +407,7 @@ supports Jira Data Center **12.0.0** only. The WeKan server must be able to
 reach the Jira PostgreSQL host; use the database container's private network
 address when both services share a Docker network.
 
-Select **Jira PostgreSQL (Data Center 12.0.0)**, choose one or more projects,
+Select **Jira → Jira Data Center 12.0.0 PostgreSQL**, choose one or more projects,
 and import. The reader omits issue-secured issues, comments and worklogs with
 role or group visibility, and links involving an issue-secured issue. This is deliberate:
 WeKan does not implement Jira's per-issue visibility permissions. Most project
@@ -504,7 +520,7 @@ reimported into WeKan. They are not a Jira backup or a Jira database import.
 2. The search is paged with `nextPageToken`. Put every page's `issues` into
    one `issues` array: WeKan imports what is in the file, and reports when the
    file says more pages exist.
-3. In WeKan, go to **All Boards → Add Board → Import → Import board → Jira**.
+3. In WeKan, go to **All Boards → Add Board → Import → Import board → Jira → File**.
 4. Paste the JSON into the text box. Tick the parts to import. Optionally
    enter the Scrum estimate field and its unit (see
    [Explicit Scrum estimate mapping](#explicit-scrum-estimate-mapping)).
@@ -1235,23 +1251,22 @@ are flattened into one sub-task list.
 
 The search carries each attachment's `content` address,
 `/rest/api/3/attachment/content/<id>`, which Jira's REST API documents as the
-attachment's contents. Under **Attachment files** on the import page, give the
-Jira address (`https://your-site.atlassian.net`), the account's email and an
-[API token](https://id.atlassian.com/manage-profile/security/api-tokens); the
-import downloads each file with them. Jira answers with a redirect to its media
-store, which is followed without the sign-in.
+attachment's contents. API imports reuse your Jira credentials. Leave
+**Attachments** selected to download the files. If you choose **File**,
+enter the Jira address, email and [API token](https://id.atlassian.com/manage-profile/security/api-tokens)
+under **Attachment files** for a Cloud export. WeKan follows Jira's media
+redirect without forwarding credentials.
 
-The service address and credentials are used only for this import. WeKan
-neither saves nor logs them. Credentials go only to the configured service,
-even if the export links to files elsewhere. Starting the import clears
-the token field.
+Starting the import clears the token field. Credentials go only to the
+configured service, even if the export links to files elsewhere. API imports
+can optionally remember credentials for List Sync for 24 hours.
 
 The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.
 
 Files go to **Admin Panel → Attachments → Default Save Storage**.
 If a download fails, the loss report explains why and the import continues.
 
-To import the board without files, leave the sign-in fields empty or deselect **Attachments**.
+To import without files, deselect **Attachments**.
 
 In the REST API request, put the export in board and the credentials in attachmentAuth.
 

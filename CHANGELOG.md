@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain the four Jira import methods and how API imports reuse credentials for attachments. Thanks to xet7.
+
 - Document the Hierarchy board view for parent cards, Jira epics and nested subtasks. Thanks to xet7.
 
 - Document the MongoDB 4.4 minimum for WeKan, migration from older servers and the FerretDB alternative. Thanks to xet7.
