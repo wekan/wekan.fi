@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the REST API routes for exporting one board or all boards
+  in 56 format guides across 133 more locales. Thanks to xet7.
+
 - Translate Hall of Fame fix explanations, severity notices and report
   credits in 133 more catalogs. Check that every language distinguishes
   reports with and without a PoC and those with a full PoC. Thanks to xet7.

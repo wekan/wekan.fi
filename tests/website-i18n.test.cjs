@@ -2075,6 +2075,8 @@ test('shared import guides distinguish bulk transfers and retained data', async 
   const headings = ['How to import', 'How to import many boards at once',
     'How to export', 'How to export all boards at once', 'Format details',
     'What is kept', 'What is not kept', 'See also', 'Related files'];
+  const english = JSON.parse(fs.readFileSync('i18n/data/en.i18n.json', 'utf8'));
+  const routes = [english['wekan-fi-text-889c8c2a2c60ea8c0578'], english['wekan-fi-text-8d66ce5befc77b9bf2ad']];
   const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
   const tested = new Set();
   for (const [tag, [name]] of Object.entries(locales)) {
@@ -2082,12 +2084,18 @@ test('shared import guides distinguish bulk transfers and retained data', async 
     const file = 'i18n/docs/' + name + '.json';
     const shared = JSON.parse(fs.readFileSync(file, 'utf8'))['*'];
     tested.add(name);
-    const {nodes} = await render([tag], null, guide, [...headings, 'How to import']);
-    const translated = nodes.slice(0, -1).map(node => node.data);
+    const {nodes} = await render([tag], null, guide, [...headings, ...routes, 'How to import']);
+    const translated = nodes.slice(0, headings.length).map(node => node.data);
     for (const [i, key] of headings.entries()) {
       assert.notEqual(translated[i], key, name + ' ' + key);
       if (shared[key]) assert.equal(translated[i], shared[key], name + ' ' + key);
     }
+    const [single, bulk] = nodes.slice(headings.length).map(node => node.data);
+    assert.notEqual(single, routes[0], name + ' single board export');
+    assert.notEqual(bulk, routes[1], name + ' bulk export');
+    assert.ok(single.includes('GET'), name);
+    // The opening parenthesis precedes the inline route for a single board.
+    assert.ok(bulk.includes(')'), name);
     assert.equal(nodes.at(-1).data, 'How to import');
     assert.equal(new Set(translated).size, headings.length, name);
   }
