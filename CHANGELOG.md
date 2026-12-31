@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the developer link in 31 more locales and the trademark
+  notice in 106 locales. Thanks to xet7.
+
 - Add import and export headings in 41 more locales and verify the nine
   shared headings across all non-English catalogs. Thanks to xet7.
 
