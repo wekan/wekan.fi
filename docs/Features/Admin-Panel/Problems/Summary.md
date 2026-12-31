@@ -18,6 +18,17 @@ confirmation. Selecting it and confirming includes permanent removal of
 orphaned checklist items, invalid custom field values and field definitions
 left only on deleted boards, plus repairs to parent and checklist references.
 
+You can leave Summary while either job runs. After a server restart or a
+Snap update, allow up to two minutes for WeKan to take over the job.
+Return to Summary to check progress and download the finished ZIP.
+WeKan keeps finished steps and their report entries. It can repeat the
+step that was interrupted, or rebuild the ZIP if packaging was interrupted.
+
+**Fix all** uses the original confirmation and checks that the person who
+started it still has site administrator access. Repairs added by an update
+wait for a new run. Jobs started on versions without checkpoints cannot
+resume automatically.
+
 The confirmation also covers the following changes. Review the report first.
 
 - For each repeated number on an open board's open cards, keep the first

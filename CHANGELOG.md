@@ -1,5 +1,7 @@
 # Upcoming wekan.fi release
 
+- Explain how Fix all and Check overall status continue after a restart. Thanks to xet7.
+
 - Explain GitHub import recovery after a restart and document temporary
   recovery data in the privacy inventory. Thanks to xet7.
 
