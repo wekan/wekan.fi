@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the home page note after the Trello attachment download link
+  in the remaining 133 locales. Thanks to xet7.
+
 - Complete the translated footer notice in 124 more locales and correct
   the Finnish trademark link, including labels that named other countries
   or unrelated websites. Thanks to xet7.

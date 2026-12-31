@@ -2061,3 +2061,19 @@ test('the footer translates the Finnish trademark link and the following sentenc
     assert.equal(nodes[2].data, keys[0]);
   }
 });
+
+test('the sentence after the Trello download link keeps its punctuation and names', async () => {
+  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
+  const source = '.\nxet7 is adding a way to import from those files to WeKan.';
+  const tested = new Set();
+  for (const [tag, [name]] of Object.entries(locales)) {
+    if (/^en(?:[-_]|$)/.test(name) || tested.has(name)) continue;
+    tested.add(name);
+    const {nodes} = await render([tag], null, '/', [source, source]);
+    const sentence = nodes[0].data;
+    assert.notEqual(sentence, source.replace('\n', ' '), name);
+    assert.match(sentence, /^(?:\. |。)/u, name);
+    for (const token of ['xet7', 'WeKan']) assert.equal(sentence.split(token).length, 2, name);
+    assert.equal(nodes[1].data, source, name);
+  }
+});
