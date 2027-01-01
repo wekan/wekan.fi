@@ -1294,3 +1294,29 @@ test('Documentation support options keep issue reports and commercial services a
     assert.notEqual(page.Support ?? data.support, 'Support', name);
   }
 });
+
+test('Documentation feature and roadmap links keep the right names and versions in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const references = [
+    ['wekan-fi-text-d0c271246d0a2d3831d1'],
+    ['wekan-fi-text-62e5c079f08273e04398', 'README'],
+    ['wekan-fi-deep-dive-into-wekan'],
+    ['wekan-fi-text-cffe0ab84ba3da93b4e9', 'Meteor 3.x', 'Node.js 26.x'],
+    ['wekan-fi-text-39704f4ec4789a541a52'],
+    ['wekan-fi-text-1416c1a7d3209adf7bae'],
+    ['wekan-fi-text-610a2a314c7e64ff3752'],
+    ['wekan-fi-text-6a24fef61846772d6a85', 'Multiverse'],
+    ['wekan-fi-text-b9bff7b86126eeb2c4b3'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const page = require('../i18n/docs/' + name + '.json')['/docs/'];
+    for (const [key, ...terms] of references) {
+      const value = page[english[key]] ?? data[key];
+      assert.ok(value && value !== english[key], name + ' ' + key);
+      const names = value.match(/WeKan|README|Meteor 3\.x|Node\.js 26\.x|Multiverse/gu) || [];
+      assert.deepEqual(names.sort(), ['WeKan', ...terms].sort(), name + ' ' + key);
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+    }
+  }
+});

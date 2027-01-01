@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate feature, runtime, roadmap, prototype and design references on
+  the documentation index in 229 locales. Fill 51 missing links to the
+  technical overview. Thanks to xet7.
+
 - Translate the public and private support options on the documentation
   index in 229 locales. Fill 35 debugging labels and clarify the Danish
   support heading. Thanks to xet7.
