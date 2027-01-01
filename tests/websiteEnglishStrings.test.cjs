@@ -259,6 +259,29 @@ test('sponsorship prices retain the currency, billing interval and distinct plat
   }
 });
 
+test('Import option notes retain source names and one-file instructions in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const notes = Object.entries(english).filter(([, text]) =>
+    /^(?:\(one file is one project\))?, so for [\w ]+ (?:the|this) option makes no difference\.$/u.test(text) ||
+    ['. The option makes no difference for it.', ', so it makes no difference here.',
+      ', so the option makes no difference for this source.'].includes(text) ||
+    (text.startsWith(': each swimlane') &&
+      /always puts every card|the swimlanes are/u.test(text)));
+  assert.ok(notes.length >= 17);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const [key, source] of notes) {
+      const label = catalog[key];
+      const id = name + ':' + key;
+      assert.ok(label && label !== source, id);
+      const product = source.match(/so for (.*?) (?:the|this) option|\. A (.*?) import always|\. For (\w+)/u)
+        ?.slice(1).find(Boolean);
+      if (product) assert.ok(label.includes(product), id + ' missing ' + product);
+      if (source.startsWith('(one file')) assert.match(label, /^\([^)]+\).+/u, id);
+    }
+  }
+});
+
 test('One-board-per-project instructions preserve each import source in every locale', async () => {
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const passages = Object.entries(english).filter(([, text]) =>
