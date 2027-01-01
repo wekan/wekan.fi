@@ -1,6 +1,9 @@
 # Upcoming wekan.fi release
 
 - Add the 20 history recovery audit paragraphs to 30 more website catalogs,
+  including Arabic, Hindi, Persian, Uzbek and Vietnamese. Thanks to xet7.
+
+- Add the 20 history recovery audit paragraphs to 30 more website catalogs,
   including Catalan, Czech, Polish, Romanian and Welsh. Thanks to xet7.
 
 - Translate 20 history recovery audit paragraphs in 47 website catalogs,
