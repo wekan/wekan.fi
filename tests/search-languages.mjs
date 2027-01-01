@@ -781,6 +781,20 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, loginFields] of [
+      ['/docs/Browsers/PWA/', ['Navigate to login page of Wekan.']],
+      ['/docs/Features/Login-Page/Nextcloud/', ['Sign in with Oidc', 'Login with Nextcloud']],
+      ['/docs/Features/Login-Page/OAuth2/', ['OIDC button text', 'Login with OIDC button']],
+      ['/docs/Features/Login-Page/Keycloak/', ['Click the OIDC button on the sign-in page.', 'Keycloak login using OAuth2/OIDC']],
+      ['/docs/Features/Member-Settings/Passkeys/', ['Member Settings / Passkeys']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of loginFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

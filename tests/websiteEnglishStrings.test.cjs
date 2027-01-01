@@ -2855,3 +2855,106 @@ test('backup guidance distinguishes making, downloading and restoring copies', a
     assert.doesNotMatch(data['wekan-fi-backup-and-restore'], /\brestore\b/i, name);
   }
 });
+
+test('sign-in guides retain providers, URLs, steps and distinct account actions', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "Navigate to login page of Wekan",
+    "Navigate to login page of Wekan.",
+    "Sign in with Oidc",
+    "OAuth2 login",
+    "Login with Nextcloud",
+    "On the sign-in page, click",
+    "Login with OIDC button",
+    "Click Oidc button. Then:",
+    "5) Login to Wekan",
+    "Apple (Sign in with Apple)",
+    "Login to Rocket.Chat at https://chat.yourdomain.com .",
+    "OIDC button text",
+    "Zitadel login using OAuth2.",
+    "login.",
+    "The OIDC button",
+    "— the \"forgot password\" link on the sign-in page.",
+    "Keycloak login using OAuth2/OIDC",
+    "Debugging, if Docker OIDC login does not work",
+    "Debugging, if Snap OIDC login does not work",
+    "Click the OIDC button on the sign-in page.",
+    "On the sign-in page click",
+    "on the sign-in page,",
+    "- its login page",
+    "Login style.",
+    "password login",
+    "TOTP second factor for password login",
+    "Login (",
+    "Header login (",
+    "Passwordless (",
+    "LDAP login",
+    "Login with username or email",
+    "GitHub login",
+    "SAML login",
+    "Passwordless email login",
+    "Register / Invite",
+    "CAS login",
+    "12.4 Login",
+    "OAuth2 Login Docs",
+    "Sign in (",
+    "6. Sign in and register",
+    "OAuth2, LDAP and SAML logins:",
+    "Google/GitHub/LDAP/SAML/Passwordless email login.",
+    "Login to snapcraft",
+    "Google login (OAuth2/OIDC):",
+    "SQRL sign-in",
+    "Sign in with SQRL (#2460)",
+    "Sign in with Apple using OAuth2/OIDC",
+    "Azure Active Directory (Microsoft Entra ID) login",
+    "5) Logout, and login",
+    "Add passwordless login",
+    "Passkey login, and Log out everywhere",
+    "Passkey (WebAuthn) login, and Log out everywhere",
+    "Passkeys / Log out everywhere",
+    "- the sign-in button.",
+    "Member Settings / Passkeys",
+    "FIDO Alliance: Passkeys",
+    "OAuth2 page",
+    "People / Login:",
+    "Add Header Login",
+    "register and login",
+    "Login at http://localhost/sign-in",
+    "Admin Panel → Problems: login-page problems",
+    "Login code",
+    "Passwordless login and two-factor authentication",
+    "Login page and Member Settings",
+    "The login and registration webhook (",
+    "#5061: OIDC logout",
+    "Authelia login using OAuth2/OIDC",
+    "Log out.",
+    "Bitbucket login",
+    "Member Settings / SQRL",
+    "Two-Factor Authentication (TOTP)",
+    "Meteor accounts-2fa documentation",
+    "Passwordless codes"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /https?:\/\/\S+|OIDC|Oidc|OAuth2|LDAP|CAS|SAML|TOTP|SQRL|Apple|Google|GitHub|Bitbucket|Zitadel|Keycloak|Authelia|Nextcloud|WebAuthn|Docker|Snap|Azure Active Directory|Microsoft Entra ID|Meteor accounts-2fa|FIDO Alliance|Rocket\.Chat|#\d+|^\d+[.)]/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.doesNotMatch(value, / {2}|AND \(तथा\)|ha\(g\)/u, name + ' ' + source);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('login.'), labels.get('Log out.'), name);
+    assert.notEqual(labels.get('The OIDC button'), labels.get('OIDC button text'), name);
+    assert.ok(labels.get('Navigate to login page of Wekan.').includes('WeKan'), name);
+    assert.ok(labels.get('Sign in with Oidc').includes('Oidc'), name);
+    assert.doesNotMatch(data['wekan-fi-sign-in'], /^sign in$/i, name);
+    assert.doesNotMatch(data['wekan-fi-sign-in-5bbbe53187'], /^sign-in$/i, name);
+    assert.doesNotMatch(data['wekan-fi-login-problems'], /^(?:login problems)$|Google/i, name);
+  }
+});

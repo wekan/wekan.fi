@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate sign-in, registration and passkey instructions on 54 pages
+  in all 230 locales. Correct login menu and troubleshooting labels.
+  Thanks to xet7.
+
 - Translate backup warnings, download and restore actions, and recovery
   labels on 40 pages in all 230 locales. Thanks to xet7.
 
