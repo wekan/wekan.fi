@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the data inventory column headings, collection counts, personal
+  data categories and legal basis labels in 133 more locales. Thanks to xet7.
+
 - Translate data inventory retention and erasure labels, legal basis hints,
   and notes on activity records and sync metadata in 133 more locales.
   Clarify the contractual basis in Romanian and Romansh. Thanks to xet7.

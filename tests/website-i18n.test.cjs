@@ -854,6 +854,37 @@ test('Chuvash Excel worksheet instructions use Cyrillic letters', () => {
   }
 });
 
+test('data inventory translates column labels, totals and split category lists', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const page = '/docs/Compliance/Data-Inventory/';
+  const columns = ['Collection', 'Categories', 'Subject field', 'Purpose', 'Legal basis hint',
+    'Retention', 'Erasure', 'Where', 'Notes'];
+  const categories = ['identity', 'contact', 'network', 'usage', 'content', 'health', 'financial', 'auth', 'none'];
+  const totals = ['202 collections', ', 139 of them with personal data.'];
+  const lists = ['usage, content', 'identity, contact, network, auth, usage', ', identity, contact', 'usage,'];
+  for (const name of names) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    for (const label of [...columns, ...categories, ...totals, 'Health data', 'Financial data',
+      'anonymize', 'consent', 'legal obligation']) {
+      const value = translate(label);
+      assert.ok(value && value.trim() && value.trim() !== label, name + ' ' + label);
+    }
+    assert.ok(translate(totals[0]).includes('202'), name);
+    assert.ok(translate(totals[1]).includes('139'), name);
+    for (const list of lists) {
+      assert.equal(translate(list), list.replace(/[a-z]+/g, part => translate(part)), name + ' ' + list);
+    }
+  }
+  for (const locale of ['ar', 'ja', 'sw']) {
+    const labels = [...totals, ...columns, ...lists];
+    const {nodes} = await render([locale], null, page, [...labels, 'accessibilitySettings']);
+    const translate = translator(JSON.parse(read('i18n/' + locale + '.json')), page);
+    assert.deepEqual(nodes.map(node => node.data), [...labels.map(label => translate(label)), 'accessibilitySettings']);
+  }
+});
+
 test('data inventory preserves the erasure mode, collection and retention setting', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const english = require('../i18n/data/en.i18n.json');

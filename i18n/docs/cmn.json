@@ -93,6 +93,27 @@
   "/docs/Compliance/Data-Inventory/": {
     "Retention": "保留",
     "Erasure": "擦除",
-    "n/a": "不适用"
+    "n/a": "不适用",
+    "Collection": "集合",
+    "Categories": "数据类别",
+    "Subject field": "数据主体标识字段",
+    "Legal basis hint": "可能的法律依据",
+    "identity": "身份信息",
+    "contact": "联系方式",
+    "network": "网络数据",
+    "usage": "使用数据",
+    "content": "内容",
+    "health": "健康数据",
+    "financial": "财务数据",
+    "auth": "身份验证信息",
+    "none": "无个人数据",
+    "anonymize": "匿名化",
+    "consent": "同意",
+    "legal obligation": "法定义务",
+    "202 collections": "202 个集合",
+    ", 139 of them with personal data.": "，其中 139 个包含个人数据。",
+    "Health data": "健康数据",
+    "Financial data": "财务数据",
+    "Where": "位置"
   }
 }
