@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Allow the repository links and sign-in examples in the translated guides
+  during the Pages build. Thanks to xet7.
+
 - Translate affected versions and synchronization journal descriptions
   for all locales and distinguish card actions. Correct Tagalog checklist
   messages. Thanks to xet7.
