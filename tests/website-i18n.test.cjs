@@ -1261,7 +1261,10 @@ test('All non-English guides translate all card, list and swimlane menu headings
       const t = translator(dictionary, path);
       const label = t(title);
       assert.ok(label && t(title + ' · WeKan Docs')?.startsWith(label + ' · '), name + ' ' + title);
-      if (title.includes(', ')) assert.ok(label.includes(', '), name + ' ' + title);
+      if (title.includes(', ')) {
+        const actions = t(title.split(' / ')[1]);
+        assert.ok(actions && label.endsWith(' / ' + actions), name + ' ' + title);
+      }
     }
     const board = translator(dictionary, '/docs/Features/Board-Sidebar/Board-Settings/Card/');
     const sidebar = board('Board sidebar (hamburger menu) →');
@@ -2936,4 +2939,46 @@ test('Tagalog checklist messages preserve placeholders and avoid duplicated endi
     assert.deepEqual(translationTokens(value), translationTokens(en[key]), key);
   }
   assert.doesNotMatch(JSON.stringify(tl), /tsek-listahanahan/iu);
+});
+
+test('Guide lists use the correct UI labels in order and prefer complete translations', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const lists = require('../i18n/label-lists.json');
+  const sourceKeys = new Map(Object.entries(english).map(([key, text]) => [text, key]));
+  const separator = /, |: | \/ | → | — /u;
+  for (const [source, keys] of Object.entries(lists)) {
+    assert.deepEqual(keys.map(key => english[key].toLowerCase()), source.toLowerCase().split(separator));
+  }
+  assert.ok(lists[Object.keys(lists).find(s => s.startsWith('Dashboard, Burndown,'))]
+    .includes('board-view-control-chart'));
+  assert.ok(lists[Object.keys(lists).find(s => s.startsWith('Dependencies: is blocked by'))]
+    .includes('dependency-type-blocks'));
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const catalog = JSON.parse(fs.readFileSync('i18n/data/' + name + '.i18n.json', 'utf8'));
+    for (const [source, keys] of Object.entries(lists)) {
+      const value = dictionary[source];
+      const message = name + ' ' + source;
+      assert.ok(value && value !== source, message);
+      assert.doesNotMatch(value, /__\w+__|%(?:\d+\$)?[a-zA-Z]|<\/?\w/u, message);
+      const full = catalog[sourceKeys.get(source)];
+      if (full && full !== source) {
+        assert.equal(value, full, message);
+        continue;
+      }
+      const labels = keys.map(key => catalog[key].trim());
+      assert.ok(labels.every(Boolean), message);
+      const comma = value.includes('、') ? '、' : value.includes('، ') ? '، ' : ', ';
+      const separators = source.match(/, |: | \/ | → | — /gu);
+      const expected = labels.map((label, i) => {
+        const after = separators[i] || '';
+        return label + (after === ', ' ? comma : after);
+      }).join('');
+      assert.equal(value, expected, message);
+    }
+    assert.doesNotMatch(dictionary['Drag and drop, collapse'], /崩溃|坍塌|انهيار/u);
+  }
+  assert.match(JSON.parse(read('i18n/zh.json'))['Watch, Star'], /、/u);
+  assert.match(JSON.parse(read('i18n/ar.json'))['Watch, Star'], /، /u);
 });

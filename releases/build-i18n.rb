@@ -116,6 +116,14 @@ def build_translations(output)
   label_variants = JSON.parse(File.read("i18n/label-variants.json"))
   label_variants.select! { |text, _| variants.fetch(text.downcase, []).include?(text) }
 
+  # Only compose reviewed lists of UI labels. The keys distinguish chart
+  # names and dependency verbs from keyboard keys and Blockly blocks.
+  label_lists = {}
+  JSON.parse(File.read("i18n/label-lists.json")).each do |source, keys|
+    separators = source.scan(%r{, |: | / | → | — })
+    variants.fetch(source.downcase, []).each { |text| label_lists[text] = [keys, separators] }
+  end
+
   locales.values.map(&:first).uniq.each do |name|
     next if name.match?(/\Aen(?:[-_]|$)/)
     catalog = JSON.parse(File.read("i18n/data/#{name}.i18n.json"))
@@ -137,6 +145,19 @@ def build_translations(output)
       source = english.fetch(key)
       next if translation.strip.empty? || translation == source
       variants.fetch(source.downcase, []).each { |text| dictionary[text] ||= translation }
+    end
+    comma = case name
+            when /\A(?:zh|cmn|yue|wuu|ja)/ then "、"
+            when /\A(?:ar|fa|ur|ps|ckb|sd|ks|ug|uz-AR)/ then "، "
+            else ", "
+            end
+    label_lists.each do |text, (keys, separators)|
+      next if dictionary.key?(text)
+      labels = catalog.values_at(*keys).map { |value| value.to_s.strip }
+      next if labels.any?(&:empty?)
+      dictionary[text] = labels.zip(separators).map do |label, separator|
+        label + (separator == ", " ? comma : separator.to_s)
+      end.join
     end
     # Reuse the board's action labels when a whole sync journal description
     # has no translation. Only emit complete descriptions found on the site.
