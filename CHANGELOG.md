@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Friulian, Romansh,
+  Venetian, Ladin, Walloon and Waray. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Aragonese, Asturian,
   Corsican, Sardinian, Sicilian and Neapolitan. Thanks to xet7.
 
