@@ -864,6 +864,19 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, webhookFields] of [
+      ['/docs/Features/Board-Sidebar/Board-Settings/Outgoing-Webhooks/Chat/Mattermost/',
+        ['· Select this option to stop sending without deleting the webhook.', 'At once or queued']],
+      ['/docs/Features/Board-Sidebar/Board-Settings/Outgoing-Webhooks/Receiving-Webhooks/',
+        ['Enter a token only if the receiver requires one. (', '· Save your changes to the webhook.']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of webhookFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

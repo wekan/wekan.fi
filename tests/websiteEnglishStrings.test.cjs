@@ -3263,3 +3263,35 @@ test('API examples and permissions retain protocol names and distinguish access 
     assert.equal(new Set(permissions.map(source => labels.get(source))).size, permissions.length, name);
   }
 });
+
+test('outgoing webhook instructions retain their list separators and inline control boundaries', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "· To send only specific groups, clear this option and select the groups. An empty selection sends all activities.",
+    "For one board, open the right sidebar as a board administrator and choose",
+    "Give the webhook a name and enter the address supplied by the receiver. (",
+    "Reopen the saved webhook to choose which activities to send. (",
+    "· Select this option to stop sending without deleting the webhook.",
+    "Choose the outgoing webhook type, then create the webhook. (",
+    "The numbers every outgoing webhook has:",
+    "Enter a token only if the receiver requires one. (",
+    "· Save your changes to the webhook.",
+    "At once or queued"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Set();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.equal(value.startsWith('·'), source.startsWith('·'), name + ' ' + source);
+      assert.equal(value.endsWith('('), source.endsWith('('), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.add(value);
+    }
+    assert.equal(labels.size, phrases.length, name);
+  }
+});
