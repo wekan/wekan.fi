@@ -890,6 +890,17 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, advisoryFields] of [
+      ['/hall-of-fame/', ['Source fix', 'Fix and verification',
+        'Reported privately by Javier García Herrera through GitHub Security Advisory']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of advisoryFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

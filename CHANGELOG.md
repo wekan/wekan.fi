@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate Hall of Fame disclosure reports, fix summaries and test
+  labels across the website locales. Thanks to xet7.
+
 - Translate audit table headings, review statuses and pagination
   across all 230 website locales. Thanks to xet7.
 

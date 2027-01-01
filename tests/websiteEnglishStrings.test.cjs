@@ -3336,3 +3336,95 @@ test('translation audit columns and review statuses remain distinct in every loc
     assert.equal(labels.size, phrases.length, name);
   }
 });
+
+test('Hall of Fame disclosures preserve reporters, versions and advisory identifiers', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "Reported through",
+    "with a reproduction and a suggested fix.",
+    "Regression tests are in",
+    "Reported privately by tsurutanmen through GitHub Security Advisory",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-j9p2-jm73-p549.",
+    "Reported privately by Hama1cco through GitHub Security Advisory GHSA-m8gh-2h78-f57x; validated and fixed by xet7.",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-8cqr-x6m5-v4w6.",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-phm4-4v26-j2vq.",
+    "Source fix",
+    ", with details, a proof of concept and a suggested fix; validated and fixed by xet7.",
+    "Reported privately by Javier García Herrera through GitHub Security Advisory",
+    "Privately reported 8 issues reviewed against WeKan v9.95.0. Later submitted as GitHub Security Advisory",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-c5xr-mg26-vq5w.",
+    "Fix and verification",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-pqr4-rxgp-hv2m.",
+    "Coordinated disclosure via GitHub Security Advisory",
+    "Reported privately by ccsimplyspolit through GitHub Security Advisory",
+    "Reported privately by bhaswanthc through GitHub Security Advisory",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-whxm-pxgj-7wqv.",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-3gcg-g6rf-w2rx.",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-4mxf-m8pq-xc9p.",
+    "Reported privately by zachariah-mithani through GitHub Security Advisory",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-r8r3-23vr-8jh6.",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-2g94-9x3m-hv37.",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-6qpx-x7vr-p9w6.",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-6jr3-42jf-vhm5.",
+    "Privately reported via GitHub Security Advisory GHSA-8r5p-4q9j-f5jx.",
+    "Reported privately by alham-rizvi through GitHub Security Advisory GHSA-5q84-p3vr-f3xv, with details, a proof of concept and a suggested fix; validated and fixed by xet7.",
+    "Reported privately by alham-rizvi through GitHub Security Advisory GHSA-w3qg-pf27-g68r, with details, a proof of concept and a suggested fix; validated and fixed by xet7.",
+    "Coordinated disclosure through",
+    "with a reproduction on v13.57.0 and a suggested fix.",
+    "Reported privately by koyokr (",
+    "Morro888 submitted a private security advisory with a reproduction and a suggested fix.",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-6p5m-f9p2-wqm5.",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-gwc4-fw7p-gw58.",
+    "Did send detailed report and suggested fix!",
+    "Coordinated disclosure via GitHub Security Advisory GHSA-jvv9-498p-hxrg.",
+    "Reported privately by meifukun (",
+    "Did send detailed report and fix!",
+    ", with the details, a proof of concept and a suggested fix.",
+    "kinetics-security submitted a private security advisory with a reproduction and a suggested fix.",
+    "Reported with a reproduction and a suggested fix through",
+    "cybervuln2077 submitted a private security advisory with a reproduction and a suggested fix.",
+    "Reported privately by",
+    "via GitHub Security Advisory",
+    "Source fix and regression tests",
+    "Unit tests in",
+    "Follow-up fixes (2026-10-02)",
+    "Report received at",
+    "Coordinated disclosure with a working reproduction and suggested remediation.",
+    "Report received from Char0n1507 through GitHub Security Advisory",
+    "Report received from Jan Kahmen (CVE-2026-52890 GHSA-g6vm-7757-pr88).",
+    "Report received.",
+    "), who reviewed 8 issues against WeKan",
+    ", with a suggested fix",
+    "Report received from 5ud0 / Tarmo Technologies (coordinated disclosure, GHSA-xm8x-c8wg-jhmf).",
+    "Report received from alexwaira (coordinated disclosure).",
+    "Coordinated disclosure through a GitHub security advisory.",
+    "Report received from Wernerina (coordinated disclosure).",
+    "Security regression tests",
+    "Report received from dizconnectz (CVE-2026-53447 GHSA-qfqv-42qw-vvwh).",
+    "Regression tests",
+    "Report received from HNUfwj (coordinated disclosure, GHSA-jhph-whx8-wq6p).",
+    "Report received from rz1027 (coordinated disclosure, GHSA-jggc-qvfc-jr6x, CVE-2026-55652).",
+    "Report received from laijunyue via GitHub Security Advisory.",
+    "Coordinated disclosure via GitHub Security Advisory.",
+    "Report received from senti-man through GitHub Security Advisory",
+    "Report received from DavidCarliez (coordinated disclosure, CVE-2026-59154 GHSA-gv8h-5p3p-6hx7).",
+    "Report received from 0xzap (coordinated disclosure, CVE-2026-55234 GHSA-gm7v-pc38-53jr).",
+    "Report received from DavidCarliez."
+  ];
+  const identifiers = text => (text.match(/GHSA-[a-z0-9-]+|CVE-[0-9-]+|GitHub|xet7|WeKan|2026-10-02|v\d+\.\d+\.\d+|Char0n1507|Morro888|Javier García Herrera|alham-rizvi|meifukun|koyokr|tsurutanmen|ccsimplyspolit|bhaswanthc|zachariah-mithani|cybervuln2077|kinetics-security|5ud0 \/ Tarmo Technologies|0xzap|rz1027|DavidCarliez|HNUfwj|dizconnectz|Jan Kahmen|senti-man|laijunyue|alexwaira|Wernerina|Hama1cco/gu) || []).sort();
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      // These locales use the same preposition before the GitHub product name.
+      const shared = source === 'via GitHub Security Advisory' &&
+        ['da', 'fr', 'fr-FR', 'fr-BE', 'fr-CH', 'nb', 'nl', 'nl-NL', 'vl-SS', 'oc', 'rm', 'sv'].includes(name);
+      assert.ok(value?.trim() && (shared || value !== source), name + ' ' + source);
+      assert.deepEqual(identifiers(value), identifiers(source), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});
