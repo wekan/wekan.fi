@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Bashkir, Buryat,
+  Chuvash and Sakha. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Bhojpuri, Maithili,
   Konkani and Burmese. Thanks to xet7.
 
