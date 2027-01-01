@@ -1018,6 +1018,7 @@ test('OpenProject custom field sync instructions preserve types and limits', asy
     ...'az az-AZ az-LA uz uz-LA uz-UZ'.split(' '),
     ...'ms ms-MY id af af_ZA gl gl-ES sl sl_SI el el-GR fa fa-IR he he-IL hi hi-IN'.split(' '),
     ...'sv da nb is fo fy fy-NL cy cy-GB hr bs sr sk bg mk'.split(' '),
+    ...'et-EE lv lt hu tr eu eo be sq mt ga gd'.split(' '),
   ]);
   const keys = ['wekan-fi-text-0a3b242ac8913c7dcc9a', 'wekan-fi-text-3d97198a2e58bc26e3b5'];
   const terms = text => text.replace(/65[ ,]536/gu, '65536')
