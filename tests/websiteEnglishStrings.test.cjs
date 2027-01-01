@@ -3295,3 +3295,44 @@ test('outgoing webhook instructions retain their list separators and inline cont
     assert.equal(labels.size, phrases.length, name);
   }
 });
+
+test('translation audit columns and review statuses remain distinct in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "Rows per page",
+    "Language file name",
+    "Language full name",
+    "Translation local value",
+    "Translation Transifex value",
+    "Translation key",
+    "Problem description",
+    "Detailed translation audit evidence",
+    "Reviewed",
+    "Reviewed; retained unchanged",
+    "Pending review or repair",
+    "Wrong language used",
+    "Wrong word or meaning used",
+    "Wrong writing script used",
+    "Wrong writing script — review required",
+    "Possible wrong language — review required",
+    "Empty translation"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Set();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.equal(value.includes('Transifex'), source.includes('Transifex'), name + ' ' + source);
+      if (source === 'Possible wrong language — review required') {
+        assert.match(value, /[?؟？]/u, name);
+      }
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.add(value);
+    }
+    assert.equal(labels.size, phrases.length, name);
+  }
+});

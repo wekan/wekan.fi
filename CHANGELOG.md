@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate audit table headings, review statuses and pagination
+  across all 230 website locales. Thanks to xet7.
+
 - Translate outgoing webhook setup, activity filters and delivery
   options across ten guides in all 230 locales. Thanks to xet7.
 

@@ -877,6 +877,19 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, auditFields] of [
+      ['/docs/Features/Translations/Audit-Evidence/',
+        ['Translation local value', 'Translation Transifex value', 'Wrong writing script used']],
+      ['/docs/Features/Translations/Audit/', ['Pending review or repair']],
+      ['/docs/Features/Admin-Panel/People/Audit-Log/', ['Rows per page']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of auditFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';
