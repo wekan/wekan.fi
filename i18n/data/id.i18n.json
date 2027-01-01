@@ -7975,5 +7975,7 @@
   "wekan-fi-text-01af9fa7431e621bd83e": "). Antrean diperiksa setiap 5 detik dan paling banyak 100 tugas diproses setiap kali. Ukuran isi permintaan dibatasi hingga 1 MB. Jika tugas gagal, percobaan diulang setelah",
   "wekan-fi-text-79faad9425b2902f74ed": ": dengan pengaturan bawaan, webhook langsung dikirim melalui POST. Notifikasi yang dikelompokkan atau dijadwalkan melewati antrean persisten (",
   "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan menyimpan setiap webhook sebagai dokumen dalam koleksi berikut ·",
-  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Dokumen mencatat papan, jenis webhook, nama, URL, token opsional, dan peristiwa yang akan dikirim. Webhook global menggunakan pengenal papan berikut ·"
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Dokumen mencatat papan, jenis webhook, nama, URL, token opsional, dan peristiwa yang akan dikirim. Webhook global menggunakan pengenal papan berikut ·",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Saat terjadi peristiwa di papan, WeKan menyusun isi permintaan dalam format JSON dan mengirimkannya dengan POST melalui penyaring permintaan keluar. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Penyaring memblokir alamat privat, loopback, dan link-local kecuali administrator mengizinkannya secara eksplisit di panel admin."
 }

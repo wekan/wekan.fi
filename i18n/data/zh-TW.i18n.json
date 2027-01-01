@@ -8046,5 +8046,7 @@
   "wekan-fi-text-01af9fa7431e621bd83e": "). 每 5 秒掃描一次佇列，每次最多處理 100 項工作。請求本文大小上限為 1 MB。工作失敗後，依下列公式計算重試前的等候時間",
   "wekan-fi-text-79faad9425b2902f74ed": ": 使用預設設定時，Webhook 會立即透過 POST 傳送。分組或排程傳送的通知會經過持久化佇列 (",
   "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan 將每個 Webhook 以文件形式儲存在以下集合中 ·",
-  "wekan-fi-text-7d4ddd9daafbf6298f87": "). 文件記錄了看板、Webhook 類型、名稱、URL、選用的權杖及要傳送的事件。全域 Webhook 使用以下看板識別碼 ·"
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). 文件記錄了看板、Webhook 類型、名稱、URL、選用的權杖及要傳送的事件。全域 Webhook 使用以下看板識別碼 ·",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "看板發生事件時，WeKan 會建立 JSON 格式的請求本文，透過傳出請求篩選器以 POST 方式傳送。 (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") 除非管理員在管理面板中明確允許，否則篩選器會封鎖私人位址、迴路位址和連結本機位址。"
 }

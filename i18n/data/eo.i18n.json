@@ -8042,5 +8042,7 @@
   "wekan-fi-text-01af9fa7431e621bd83e": "). Oni kontrolas la atendovicon ĉiun 5-an sekundon kaj traktas maksimume 100 taskojn ĉiufoje. La petokorpo rajtas ampleksi ĝis 1 MB. Se tasko malsukcesas, oni reprovas post",
   "wekan-fi-text-79faad9425b2902f74ed": ": kun la defaŭltaj agordoj rethoko estas tuj sendata per POST. Grupigitaj aŭ planitaj sciigoj pasas tra persista atendovico (",
   "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan konservas ĉiun rethokon kiel dokumenton en la jena kolekto ·",
-  "wekan-fi-text-7d4ddd9daafbf6298f87": "). La dokumento registras la tabulon, la tipon de rethoko, la nomon, la URL, la nedevigan ĵetonon kaj la sendotajn eventojn. Tutmondaj rethokoj uzas ĉi tiun tabulidentigilon ·"
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). La dokumento registras la tabulon, la tipon de rethoko, la nomon, la URL, la nedevigan ĵetonon kaj la sendotajn eventojn. Tutmondaj rethokoj uzas ĉi tiun tabulidentigilon ·",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Kiam evento okazas sur la tabulo, WeKan kreas la petokorpon en JSON kaj sendas ĝin per POST tra la filtrilo por elirantaj petoj. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") La filtrilo blokas privatajn, retrobuklajn kaj ligilokajn adresojn, krom se la administranto eksplicite permesas ilin en la administra panelo."
 }

@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate outgoing webhook requests and address filtering in 133 more
+  locales. Check all eight shared passages in every locale. Thanks to xet7.
+
 - Translate the webhook collection, document fields and global board
   identifier in 133 more locales. Thanks to xet7.
 

@@ -8045,5 +8045,7 @@
   "wekan-fi-text-01af9fa7431e621bd83e": "). Hàng đợi được quét mỗi 5 giây, mỗi lượt xử lý tối đa 100 tác vụ. Phần thân yêu cầu không vượt quá 1 MB. Nếu tác vụ thất bại, thời gian chờ trước khi thử lại được tính theo công thức",
   "wekan-fi-text-79faad9425b2902f74ed": ": với thiết lập mặc định, webhook được gửi ngay bằng POST. Các thông báo được nhóm hoặc lên lịch sẽ đi qua hàng đợi được lưu bền vững (",
   "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan lưu mỗi webhook dưới dạng một tài liệu trong bộ sưu tập sau ·",
-  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Tài liệu ghi lại bảng, loại webhook, tên, URL, mã thông báo tùy chọn và các sự kiện cần gửi. Webhook toàn cục dùng mã định danh bảng sau ·"
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Tài liệu ghi lại bảng, loại webhook, tên, URL, mã thông báo tùy chọn và các sự kiện cần gửi. Webhook toàn cục dùng mã định danh bảng sau ·",
+  "wekan-fi-text-46a9c0e6a53923eb19fa": "Khi có sự kiện trên bảng, WeKan tạo phần thân yêu cầu ở định dạng JSON và gửi bằng phương thức POST qua bộ lọc yêu cầu gửi đi. (",
+  "wekan-fi-text-c79ecf52b131994a5434": ") Bộ lọc chặn các địa chỉ riêng, địa chỉ vòng lặp và địa chỉ cục bộ trên liên kết trừ khi quản trị viên cho phép rõ ràng trong bảng quản trị."
 }

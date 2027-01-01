@@ -264,15 +264,16 @@ test('Webhook delivery limits keep the protocol, response class and numeric valu
 });
 
 test('Webhook guides retain protocol names and punctuation around source links', async () => {
-  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const shared = ['05345fd7e756d40d72c6', '9fa73ac61f285ec873dd', '0732287d5e5034c39a88', '48343f2e53d1fd8b9635'];
   const storage = ['2a85b77cae64f0a66e62', '7d4ddd9daafbf6298f87'];
   const delivery = ['46a9c0e6a53923eb19fa', 'c79ecf52b131994a5434'];
+  const ids = [...shared, ...storage, ...delivery];
   const tokens = value => (value.match(/WeKan|URL|JSON|POST|TLS|CA|[()]/gu) || []).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
-    const ids = [...shared, ...storage];
-    if (region(name) === 'Europe') ids.push(...delivery);
     const catalog = require('../i18n/data/' + name + '.i18n.json');
+    assert.match(catalog['wekan-fi-text-' + delivery[0]], / \($/u, name);
+    assert.match(catalog['wekan-fi-text-' + delivery[1]], /^\)/u, name);
     for (const id of ids) {
       const key = 'wekan-fi-text-' + id;
       assert.ok(catalog[key] && catalog[key] !== english[key], name + ':' + key);
