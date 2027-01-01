@@ -912,6 +912,17 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, fillReports] of [
+      ['/docs/Features/Translations/Audit/',
+        ['Filled three English placeholders in each of', 'Filled 23 English placeholders in Cherokee (']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of fillReports) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

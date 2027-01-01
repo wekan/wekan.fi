@@ -3501,3 +3501,117 @@ test('browser and integration test labels preserve timings, counts and identifie
     }
   }
 });
+
+test('translation audit reports preserve counts and distinguish totals from per-language figures', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const numbers = { two: 2, three: 3, five: 5, six: 6, seven: 7, nine: 9, twelve: 12, fifteen: 15 };
+  const reports = [
+    "Filled 10 English placeholders in",
+    "Filled 104 English placeholders across Kurmanji (",
+    "Filled 12 English placeholders for",
+    "Filled 13 English Blockly accessibility labels in",
+    "Filled 13 English placeholders each in Akan (",
+    "Filled 13 English placeholders each in Bhojpuri (",
+    "Filled 13 English placeholders each in Buryat (",
+    "Filled 13 English placeholders each in Kinyarwanda (",
+    "Filled 13 English placeholders each in Konkani (",
+    "Filled 13 English placeholders each in Kurmanji (",
+    "Filled 13 English placeholders each in Manx (",
+    "Filled 13 English placeholders each in Māori (",
+    "Filled 13 English placeholders each in Northern Sotho (",
+    "Filled 13 English placeholders each in Oromo (",
+    "Filled 13 English placeholders each in Quechua (",
+    "Filled 13 English placeholders each in Turkmen (",
+    "Filled 13 English placeholders each in Venda (",
+    "Filled 13 English placeholders each in Wolof (",
+    "Filled 13 English placeholders each in Yiddish (",
+    "Filled 13 English placeholders in Acehnese (",
+    "Filled 13 English placeholders in Aromanian (",
+    "Filled 13 English placeholders in Dzongkha (",
+    "Filled 13 English placeholders in Fulfulde (",
+    "Filled 13 English placeholders in Guaraní (",
+    "Filled 13 English placeholders in Kashmiri (",
+    "Filled 13 English placeholders in Northern Sámi (",
+    "Filled 13 English placeholders in Tibetan (",
+    "Filled 13 English placeholders in Tigrinya (",
+    "Filled 13 English placeholders in Volapük (",
+    "Filled 15 English placeholders in",
+    "Filled 18 English placeholders in Acehnese (",
+    "Filled 20 English placeholders in",
+    "Filled 23 English placeholders each in Acehnese (",
+    "Filled 23 English placeholders each in Akan (",
+    "Filled 23 English placeholders each in Aymara (",
+    "Filled 23 English placeholders each in Guaraní (",
+    "Filled 23 English placeholders each in Tibetan (",
+    "Filled 23 English placeholders in Cherokee (",
+    "Filled 23 English placeholders in Dzongkha (",
+    "Filled 23 English placeholders in Greenlandic (",
+    "Filled 23 English placeholders in Inuktitut (",
+    "Filled 23 English placeholders in Nahuatl (",
+    "Filled 23 English placeholders in Sakha (",
+    "Filled 23 English placeholders in Standard Moroccan Tamazight (",
+    "Filled 23 English placeholders in Tigre (",
+    "Filled 23 English placeholders in Volapük (",
+    "Filled 23 English placeholders in Wolaytta (",
+    "Filled 24 English placeholders in Akan (",
+    "Filled 24 English placeholders in Bislama (",
+    "Filled 25 English placeholders in",
+    "Filled 30 English placeholders in",
+    "Filled 32 English placeholders in",
+    "Filled 33 English field-type placeholders in",
+    "Filled 44 English field-type placeholders across",
+    "Filled 46 English placeholders in",
+    "Filled 55 English field-type placeholders across",
+    "Filled 55 English field-type placeholders in",
+    "Filled 61 English placeholders in",
+    "Filled 63 English placeholders in",
+    "Filled 66 English placeholders across",
+    "Filled 71 English placeholders in",
+    "Filled 84 English placeholders in",
+    "Filled 88 English field-type placeholders across",
+    "Filled 88 English placeholders across Buryat (",
+    "Filled 88 English placeholders in Akan (",
+    "Filled all six English reminder placeholders in",
+    "Filled fifteen English placeholders each in Bislama (",
+    "Filled fifteen English placeholders each in Walloon (",
+    "Filled fifteen English placeholders each in Wu Chinese (",
+    "Filled fifteen English placeholders in",
+    "Filled fifteen English placeholders in each of Sesotho (",
+    "Filled five English placeholders for",
+    "Filled five English placeholders in",
+    "Filled nine English placeholders in",
+    "Filled seven English map-view placeholders in each of",
+    "Filled seven English placeholders for",
+    "Filled seven English placeholders in",
+    "Filled seven English placeholders in each of",
+    "Filled six English placeholders for",
+    "Filled six English placeholders in",
+    "Filled six reminder placeholders each in",
+    "Filled six reminder strings in",
+    "Filled six reminder strings in each of",
+    "Filled the six due-reminder strings in",
+    "Filled three English placeholders in",
+    "Filled three English placeholders in each of",
+    "Filled twelve English placeholders in",
+    "Filled two English placeholders for"
+  ];
+  const keys = Object.keys(english).filter(key => reports.includes(english[key]));
+  assert.equal(keys.length, reports.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      const count = source.match(/\d+|two|three|five|six|seven|nine|twelve|fifteen/)[0];
+      assert.deepEqual(value.match(/\d+/g), [String(numbers[count] || count)], name + ' ' + source);
+      assert.equal(value.endsWith('('), source.endsWith('('), name + ' ' + source);
+      assert.equal(value.includes('Blockly'), source.includes('Blockly'), name + ' ' + source);
+      if (source.endsWith('in each of')) {
+        const total = keys.find(k => english[k] === source.replace(' in each of', ' in'));
+        if (total) assert.notEqual(value, data[total], name + ' ' + source);
+      }
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

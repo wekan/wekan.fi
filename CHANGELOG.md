@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate counts of newly translated strings in the language audit,
+  including per-language totals and field types. Thanks to xet7.
+
 - Translate browser checks, integration headings and test results
   across the website locales. Thanks to xet7.
 
