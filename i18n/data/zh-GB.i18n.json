@@ -8033,5 +8033,9 @@
   "wekan-fi-text-ee4a88030b2c22d46c23": ". 其中包含一个文件 (Kanboard) 对应每个可导出的看板。 仅包含你加入的看板，不包括已归档的看板和模板。 你无权导出的看板会被跳过，名称列在以下文件中",
   "wekan-fi-text-331bddd3f61fc055a00d": "文件本身就是一次完整导出，因此会生成一个看板。要导入多个看板，请选择多个扩展名为以下内容的文件",
   "wekan-fi-text-845b2c569cda9ff1cc85": "Vikunja 导出的",
-  "wekan-fi-text-8ffafb7cc0896c368ff2": "文件本身就是一次完整导出，因此会生成一个看板。要导入多个看板，请选择多个扩展名为以下内容的文件"
+  "wekan-fi-text-8ffafb7cc0896c368ff2": "文件本身就是一次完整导出，因此会生成一个看板。要导入多个看板，请选择多个扩展名为以下内容的文件",
+  "wekan-fi-text-05345fd7e756d40d72c6": "只有看板管理员或站点管理员才能添加、编辑或删除 Webhook。Webhook 无法移至其他看板。 (",
+  "wekan-fi-text-0732287d5e5034c39a88": "用于 TLS 的受信任 CA 证书",
+  "wekan-fi-text-48343f2e53d1fd8b9635": "Webhook 设置对话框",
+  "wekan-fi-text-9fa73ac61f285ec873dd": "· 两种 Webhook 处理回复的方式不同。只有双向 Webhook 能根据回复修改看板。"
 }

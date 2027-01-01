@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate webhook permissions, reply handling, certificate and settings
+  labels across nine guides in 133 more locales. Thanks to xet7.
+
 - Translate command-line import arguments across 41 guides in all 230
   non-English locales. Keep the ZIP instructions for importing several
   boards separate from command syntax in Notion, WeKan, Plane and Vikunja.
