@@ -259,6 +259,32 @@ test('sponsorship prices retain the currency, billing interval and distinct plat
   }
 });
 
+test('Repository imports include the cross-board loss warning in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const warning = 'Links (parent cards, dependencies) between cards that end up on different boards are reported in the loss report rather than kept.';
+  const passages = Object.entries(english).filter(([, text]) =>
+    text === warning || text === '. ' + warning ||
+    (text.includes('To get one board per') && text.endsWith(warning)) ||
+    text.startsWith('Parent cards and dependencies between cards that end up on different boards') ||
+    (text.startsWith('Links between cards that end up on different boards') &&
+      /Kanri|OPML|Markdown|Leo/u.test(text)));
+  const [warningKey] = passages.find(([, text]) => text === warning);
+  assert.ok(passages.length >= 11);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const [key, source] of passages) {
+      const label = catalog[key];
+      const id = name + ':' + key;
+      assert.ok(label && label !== source, id);
+      const product = source.match(/GitHub|GitLab|Forgejo|Gitea|Kanri|OPML|Markdown|Leo/u)?.[0];
+      if (product) assert.ok(label.includes(product), id + ' missing ' + product);
+      if (source.includes('To get one board per')) {
+        assert.ok(label.endsWith(catalog[warningKey]), id + ' missing loss warning');
+      }
+    }
+  }
+});
+
 test('Import option notes retain source names and one-file instructions in every locale', async () => {
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const notes = Object.entries(english).filter(([, text]) =>

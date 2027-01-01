@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate instructions for importing issues from separate files and
+  warnings about links lost across boards in 133 more locales. Thanks to xet7.
+
 - Explain when the one-board-per-project option leaves imports unchanged
   and how different sources map to swimlanes in all 230 non-English locales.
   Thanks to xet7.
