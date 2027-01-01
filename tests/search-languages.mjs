@@ -683,6 +683,19 @@ try {
         check(label, localized, name, target);
       }
     }
+    for (const [target, statusFields] of [
+      ['/docs/Databases/MongoDB/Compatibility-Guide/', ['MongoDB Compatibility Guide', '✅ Full compatibility', 'Compatibility Status']],
+      ['/docs/Security/PerUserDataAudit2025-12-23/QUICK_START/', ['Is it backward compatible?', '✅ Backward compatible']],
+      ['/docs/Design/Wekan-vs-Trello-vs-Restyaboard/', ['Yes, card activities', 'Yes, at All Boards page']],
+      [formats + 'Microsoft-Planner/', ['Completed Checklist Items']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of statusFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check(label, localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

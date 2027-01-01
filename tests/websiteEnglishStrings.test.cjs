@@ -2318,3 +2318,79 @@ test('checklist labels retain import names, numbering and technical terms', asyn
     assert.notEqual(labels.get('Checklists and completion'), labels.get('Checklist titles and completion'), name);
   }
 });
+
+test('compatibility and status labels preserve product names, symbols and counts', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "Backward Compatibility",
+    "backward compatible",
+    "✅ COMPLETED",
+    "✅ Backward compatible",
+    "✅ Backward compatibility verified",
+    "✅ Yes",
+    "✅ Complete",
+    "✅ Documentation complete",
+    "✅ Verified",
+    "\"Is this backward compatible?\"",
+    "✅ Implementation Status",
+    "Completed ✅",
+    "❌ Removed",
+    "✅ Completed Features",
+    "✅ Created",
+    "✅ VERIFICATION",
+    "✅ Compatible",
+    "✅ Full compatibility",
+    "Compatibility Status",
+    "Test Compatibility",
+    "MongoDB Compatibility Guide",
+    "Check Compatibility",
+    "Version-Specific Compatibility",
+    "Is it backward compatible?",
+    "✅ None",
+    "Compatibility and migration notes",
+    "Compatibility and limits",
+    "Export compatibility",
+    "Attachment backward compatibility",
+    "Wikipedia: Backward compatibility",
+    "$ Yes",
+    "Yes 70",
+    "Yes 29",
+    "Yes 38",
+    "Yes?",
+    "Yes, card activities",
+    "Yes, for Start/End Date",
+    "Yes, at All Boards page",
+    "Yes, card and board activities",
+    "Yes, move to Archive",
+    "Yes, using REST API",
+    ". Sandstorm: Yes.",
+    ". Sandstorm: Yes",
+    "Yes, at Archive",
+    "Yes, Hello Epics Power-Up",
+    "Yes or No",
+    "Yes/No",
+    "Yes.",
+    "✅ Added",
+    "✅ Done",
+    "✅ Documentation",
+    "Completed Checklist Items"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /MongoDB|Wikipedia|Sandstorm|REST API|Hello Epics Power-Up|✅|❌|\d+|\$/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens), source.match(tokens), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('✅ Compatible'), labels.get('✅ Backward compatible'), name);
+    assert.notEqual(labels.get('✅ Full compatibility'), labels.get('✅ Backward compatible'), name);
+    assert.doesNotMatch(labels.get('MongoDB Compatibility Guide'), /Windows|Compatibility Guide/i, name);
+  }
+});

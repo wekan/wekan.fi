@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate compatibility headings and status labels on 30 pages in all
+  230 locales. Correct mixed-language guide titles. Thanks to xet7.
+
 - Translate checklist fields and headings on 42 pages in all 230 locales.
   Keep imported checklist names intact. Thanks to xet7.
 
