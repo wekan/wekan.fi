@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add the 20 history recovery audit paragraphs to 9 more website catalogs,
+  including Armenian, Georgian, Pashto, Tajik and Uyghur. Thanks to xet7.
+
 - Add the 20 history recovery audit paragraphs to 10 more website catalogs,
   including Javanese, Malagasy, Hausa, Somali and Yoruba. Thanks to xet7.
 
