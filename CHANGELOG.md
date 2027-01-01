@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add the 20 history recovery audit paragraphs to 5 more website catalogs,
+  covering Khmer, Burmese, Tibetan and Dzongkha. Thanks to xet7.
+
 - Add the 20 history recovery audit paragraphs to 9 more website catalogs,
   including Armenian, Georgian, Pashto, Tajik and Uyghur. Thanks to xet7.
 
