@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in 20 more locales,
+  including the Latin-script Uzbek variants. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in 25 more locales and
   use hiragana for the Japanese phonetic version of the inventory results.
   Thanks to xet7.
