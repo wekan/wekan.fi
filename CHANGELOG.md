@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate webhook delivery instructions, destinations and developer guide
+  links across all 230 locales. Keep Snap and HTTP 200 OK intact. Thanks to xet7.
+
 - Translate required settings, email troubleshooting, web server configuration
   and REST API guide links across all 230 locales. Thanks to xet7.
 

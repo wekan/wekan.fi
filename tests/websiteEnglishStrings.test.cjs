@@ -1818,3 +1818,38 @@ test('email, web server and API guides retain technical names and URLs', async (
     }
   }
 });
+
+test('webhook delivery and developer guides preserve status codes and service names', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const labels = [
+    ['wekan-fi-text-700ce4ae61a3fa777fc8', 'HTTP 200 OK', 'WeKan'],
+    ['wekan-fi-text-8ab50d1ee6927fc987a2'],
+    ['wekan-fi-text-66f13b8758a85f9edba2'],
+    ['wekan-fi-receiving-webhooks'],
+    ['wekan-fi-text-1ace092a1fca7d0e9625', 'Java'],
+    ['wekan-fi-text-0a3e27c1b577da1a79a3', 'Discord', 'Slack', 'Rocket', 'Riot'],
+    ['wekan-fi-text-92670dab013524035de7', 'Node-RED'],
+    ['wekan-fi-text-410fc8b71886054686ea', 'PowerShell'],
+    ['wekan-fi-text-df15cfbd0cf0a28908ea', "Let's Encrypt"],
+    ['wekan-fi-text-dcd94c9d3886cce005b9'],
+    ['wekan-fi-text-a1f83440ca0c2b62d53e', 'Kadira'],
+    ['wekan-fi-text-eaeca85628ee89fcfcbb', 'Sandstorm'],
+    ['wekan-fi-text-6939085d0e4bf1ea3d8b'],
+    ['wekan-fi-text-9172be8121a1d75c5bfe', 'Snap'],
+    ['wekan-fi-adding-new-snap-settings-to-code', 'Snap'],
+    ['wekan-fi-text-599666c9fd6fe8fd3803', 'Snap'],
+    ['wekan-fi-text-abb7367c8bf7219a1c73', 'Java', 'WeKan'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    assert.doesNotMatch(data['wekan-fi-per-board-outgoing-webhooks'], /per-board/i, name);
+    for (const [key, ...terms] of labels) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value, name + ' ' + source);
+      assert.notEqual(value, source, name + ' ' + source);
+      for (const term of terms) assert.ok(value.includes(term), name + ' ' + term);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});
