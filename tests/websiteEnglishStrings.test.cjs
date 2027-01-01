@@ -2762,3 +2762,96 @@ test('Docker image names stay separate from accessibility images and container a
     for (const value of labels.values()) assert.doesNotMatch(value, /Azure/, name);
   }
 });
+
+test('backup guidance distinguishes making, downloading and restoring copies', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "(Download backup)",
+    "Import backup",
+    "Tasks.org's backup documentation",
+    "Tasks.org: Backups",
+    "Generate backup",
+    "Backup & Import",
+    "Archive and restore a board",
+    "Restore a board",
+    "Restore an archived board",
+    "Admin Panel backup and schedules",
+    "Backup and Restore, issue #6683",
+    "Admin Panel continuous backup",
+    "Snap backup and restore",
+    "Backup Snap",
+    "Snap backup-restore v2",
+    "Snap backup-restore v1",
+    "Cloudron's backup documentation",
+    "Backup Sandstorm",
+    "Restore Snap",
+    "And restore:",
+    "Snap Backup",
+    "Sandstorm Backup",
+    "Restore Card/List/Swimlane from Archive",
+    "Take backup before runnning this.",
+    "Please backup first.",
+    "Restart, upgrade, backup and restore",
+    "Restore your backup",
+    "Backup page",
+    "Sync & Backup",
+    "Restore Data From Backup",
+    "The backup file",
+    "backup.",
+    "Take a backup now:",
+    "Problems / Backup status",
+    "Continuous backup encrypted",
+    "Problems -> Recovery",
+    "to Admin Panel -> Problems -> Recovery.",
+    "1) Create Backups first",
+    "Backup and Upgrade",
+    "Backup before upgrade",
+    "20. Backup and cleanup",
+    "15. Restore",
+    ": Restore from backup",
+    ": Backup MongoDB",
+    "Backup Data",
+    "1) Backup first",
+    "make backup",
+    "; continuous backup:",
+    "Backup/restore",
+    "Data recovery",
+    "Restore a card.",
+    "Backup Integration",
+    "Download backup",
+    "archive/restore",
+    "8. Restore",
+    "3) Restore database",
+    "Restore backup",
+    "2) Create Backup",
+    "2.1 Backup settings:",
+    "backups,",
+    "Backups",
+    "Recovery (",
+    "Backup (",
+    "Continuous backup (",
+    "; Restore",
+    "- Restore and Data health.",
+    "Restore your MongoDB data"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /Tasks\.org|Cloudron|Sandstorm|Snap|MongoDB|#6683|v[12]|^\d+(?:\.1)?[.)]/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('Restore backup'), labels.get('Download backup'), name);
+    assert.notEqual(labels.get('Generate backup'), labels.get('Restore backup'), name);
+    assert.notEqual(labels.get('Backup Snap'), labels.get('Restore Snap'), name);
+    assert.equal(labels.get('(Download backup)'), '(' + labels.get('Download backup') + ')', name);
+    assert.doesNotMatch(data['wekan-fi-backup-and-restore'], /\brestore\b/i, name);
+  }
+});

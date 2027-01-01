@@ -766,6 +766,21 @@ try {
         check(label, localized, name, target);
       }
     }
+    for (const [target, backupFields] of [
+      [formats + 'Tasks-org/', ['Import backup', 'Tasks.org: Backups']],
+      [formats + 'TickTick/', ['Generate backup', 'Backup & Import']],
+      [formats + 'Super-Productivity/', ['Sync & Backup', 'Restore Data From Backup']],
+      ['/docs/Platforms/FOSS/Container/Docker/', ['Backup before upgrade']],
+      ['/docs/Platforms/FOSS/Container/Sandstorm/', ['Please backup first.']],
+      ['/docs/Backup/Backup/', ['Snap backup-restore v1', 'Snap backup-restore v2']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of backupFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';
