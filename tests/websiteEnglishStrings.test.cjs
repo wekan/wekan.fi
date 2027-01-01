@@ -3962,3 +3962,46 @@ test('severity and release notes preserve CVE and CWE identifiers, scores and ve
     }
   }
 });
+
+test('recurrence guides preserve tool names, import columns and schedule options in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "Recurrence",
+    "Recurrence rules (",
+    "repeats (",
+    "Repeating tasks of other tools repeat in WeKan: daily, weekly and monthly as the card's recurrence",
+    "Recurring Tasks",
+    "Repeating tasks of other tools become the card's recurrence",
+    "Repeating tasks of other tools become the card's recurrence when the rule is exactly daily, weekly or monthly (",
+    "Tasks.org, Vikunja and Super Productivity repeats become the card's recurrence",
+    "Repeating tasks",
+    "Tasks.org, Vikunja and Super Productivity repeats become the card's recurrence too",
+    "Recurring work",
+    "Daily / weekly / monthly recurrence",
+    "repeat rules: a repeating task is imported once;",
+    "repeats: a repeating task is imported once;",
+    "a recurring task's repeat (Is Recurring): the task is imported once;",
+    "Also:"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      const tokens = /Tasks[.]org|Vikunja|Super Productivity|WeKan|Is Recurring/gu;
+      if (source.endsWith('(')) assert.ok(value.endsWith('('), name + ' ' + source);
+      if (source.includes('(Is Recurring)')) assert.ok(value.includes('(Is Recurring)'), name);
+      if (source === 'Daily / weekly / monthly recurrence') {
+        const intervals = name === 'ja-HI'
+          ? ['まいにち', 'まいしゅう', 'まいつき']
+          : ['daily', 'weekly', 'monthly'].map(period => data['card-recurrence-interval-' + period]);
+        for (const interval of intervals) assert.ok(value.includes(interval.trim()), name + ' ' + interval);
+      }
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

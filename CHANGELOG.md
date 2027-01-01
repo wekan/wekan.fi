@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate recurring task imports and card schedules in all 230 locales.
+  Thanks to xet7.
+
 - Translate severity ratings, CVE status and release information in
   the Hall of Fame and related guides. Thanks to xet7.
 

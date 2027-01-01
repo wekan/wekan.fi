@@ -1003,6 +1003,19 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, recurrenceNotes] of [
+      ['/docs/Features/Cards/Card-Recurrence/', ['Recurring Tasks']],
+      ['/docs/Features/Board-Sidebar/Board-Settings/Import-Export/TickTick/', [
+        'repeat rules: a repeating task is imported once;',
+      ]],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of recurrenceNotes) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';
