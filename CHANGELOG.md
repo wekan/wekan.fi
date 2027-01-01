@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Māori, Hawaiian,
+  Samoan, Tongan, Fijian, Tok Pisin and Bislama. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Armenian, Georgian,
   Yiddish, Uyghur, Arabic-script Uzbek and Kashmiri. Thanks to xet7.
 
