@@ -163,6 +163,9 @@
     "issue": "ajornartorsiut pillugu nalunaarfigitigut"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Kiffartuussiviup najugaa isernermullu paasissutissat taamaallaat matumani eqqussinermi atorneqassapput. WeKan-ip toqqortarinninneq ajorpoq nalunaarsuiffimmullu allattarnagit. Annisat allamiittunut fiilinut innersuussuteqaraluarpataluunniit isernermut paasissutissat taamaallaat kiffartuussivimmut inissitikkamut nassiunneqassapput. Eqqussineq aallartippat tokenimut allaffik imaarneqassaaq."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Kiffartuussiviup najugaa isernermullu paasissutissat taamaallaat matumani eqqussinermi atorneqassapput. WeKan-ip toqqortarinninneq ajorpoq nalunaarsuiffimmullu allattarnagit. Annisat allamiittunut fiilinut innersuussuteqaraluarpataluunniit isernermut paasissutissat taamaallaat kiffartuussivimmut inissitikkamut nassiunneqassapput. Eqqussineq aallartippat tokenimut allaffik imaarneqassaaq.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF-imut illersuutip najukkat namminerisat mattuttarpai, ingerlatitseqqinnerit tamaasa misissortarpai isernermullu paasissutissat hosti allanngoraangat piiartarlugit.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck-imit eqqussissut hostimik misissuisarpoq, najukkat namminerisat ingerlatitseqqinnerillu tamaasa itigartittarlugit.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API-mut qinnuiviginninnermi annisat board-imut isernermullu paasissutissat attachmentAuth-imut ikkukkit."
   }
 }

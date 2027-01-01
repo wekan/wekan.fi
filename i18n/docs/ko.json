@@ -195,6 +195,9 @@
     "issue": "문제를 알려 주세요"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "서비스 주소와 인증 정보는 이번 가져오기에만 사용됩니다. WeKan은 이 정보를 저장하거나 로그에 기록하지 않습니다. 내보낸 데이터에 다른 위치의 파일로 연결되는 링크가 있어도 인증 정보는 설정한 서비스로만 전송됩니다. 가져오기를 시작하면 토큰 입력란이 비워집니다."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "서비스 주소와 인증 정보는 이번 가져오기에만 사용됩니다. WeKan은 이 정보를 저장하거나 로그에 기록하지 않습니다. 내보낸 데이터에 다른 위치의 파일로 연결되는 링크가 있어도 인증 정보는 설정한 서비스로만 전송됩니다. 가져오기를 시작하면 토큰 입력란이 비워집니다.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF 보호 기능은 사설 주소를 차단하고 리디렉션을 매번 검사하며 호스트가 바뀌면 요청에서 인증 정보를 제거합니다.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck 가져오기 도구는 호스트를 확인하고 사설 주소와 모든 리디렉션을 거부합니다.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API 요청에서 내보낸 데이터는 board에, 인증 정보는 attachmentAuth에 넣으세요."
   }
 }

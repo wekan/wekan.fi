@@ -162,6 +162,9 @@
     "issue": "re tsebise ka bothata"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Aterese ya tshebeletso le dintlha tsa ho kena di sebedisetswa ho kenya hona feela. WeKan ha e di boloke kapa ho di ngola bukeng ya diketsahalo. Dintlha tsa ho kena di romelwa feela tshebeletsong e hlophisitsweng, le haeba se rometsweng ntle se na le mahokela a difaele tse dibakeng tse ding. Ha ho kenya ho qala, lebokose la token le a hlakolwa."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Aterese ya tshebeletso le dintlha tsa ho kena di sebedisetswa ho kenya hona feela. WeKan ha e di boloke kapa ho di ngola bukeng ya diketsahalo. Dintlha tsa ho kena di romelwa feela tshebeletsong e hlophisitsweng, le haeba se rometsweng ntle se na le mahokela a difaele tse dibakeng tse ding. Ha ho kenya ho qala, lebokose la token le a hlakolwa.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Tshireletso ya SSRF e thibela diaterese tsa poraefete, e hlahloba ho fetisetswa ho hong le ho hong mme e tlosa dintlha tsa ho kena ha seva e fetoha.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Sesebediswa sa ho kenya sa Nextcloud Deck se hlahloba seva mme se hana diaterese tsa poraefete le ho fetisetswa hohle.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Kopong ya REST API, kenya dintlha tse rometsweng ntle ho board le dintlha tsa ho kena ho attachmentAuth."
   }
 }

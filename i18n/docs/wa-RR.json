@@ -162,6 +162,9 @@
     "issue": "isumat ha amon an problema"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "An adres han serbisyo ngan an mga detalye ha pagsulod ginagamit la para hini nga pag-import. Diri ini gintitipigan o iginsusurat ha talaan han WeKan. An mga detalye ha pagsulod ginpapadara la ha gin-andam nga serbisyo bisan kon an gin-eksport may mga sumpay ngadto ha mga file ha iba nga lugar. Pagtikang han pag-import, nawawara an sulod han kahon han token."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "An adres han serbisyo ngan an mga detalye ha pagsulod ginagamit la para hini nga pag-import. Diri ini gintitipigan o iginsusurat ha talaan han WeKan. An mga detalye ha pagsulod ginpapadara la ha gin-andam nga serbisyo bisan kon an gin-eksport may mga sumpay ngadto ha mga file ha iba nga lugar. Pagtikang han pag-import, nawawara an sulod han kahon han token.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "An panalipod nga SSRF nagbabag han pribado nga mga adres, nagsususi han tagsa nga pagbalhin hin direksyon ngan nagkukuha han mga detalye ha pagsulod kon magbag-o an host.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "An garamiton ha pag-import tikang ha Nextcloud Deck nagsususi han host ngan nagdudumiri han pribado nga mga adres ngan han ngatanan nga pagbalhin hin direksyon.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Ha hangyo han REST API, ibutang an gin-eksport ha board ngan an mga detalye ha pagsulod ha attachmentAuth."
   }
 }

@@ -163,6 +163,9 @@
     "issue": "সমস্যাটোৰ বিষয়ে আমাক জনাওক"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "সেৱাৰ ঠিকনা আৰু প্ৰৱেশৰ তথ্য কেৱল এই আমদানিৰ বাবেহে ব্যৱহাৰ কৰা হয়। WeKan-এ সেইবোৰ সংৰক্ষণ নকৰে বা লগত নিলিখে। ৰপ্তানি কৰা তথ্যত আন ঠাইৰ ফাইলৰ লিংক থাকিলেও প্ৰৱেশৰ তথ্য কেৱল নিৰ্ধাৰিত সেৱালৈহে পঠোৱা হয়। আমদানি আৰম্ভ হ’লে টোকেনৰ ক্ষেত্ৰখন খালী হয়।"
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "সেৱাৰ ঠিকনা আৰু প্ৰৱেশৰ তথ্য কেৱল এই আমদানিৰ বাবেহে ব্যৱহাৰ কৰা হয়। WeKan-এ সেইবোৰ সংৰক্ষণ নকৰে বা লগত নিলিখে। ৰপ্তানি কৰা তথ্যত আন ঠাইৰ ফাইলৰ লিংক থাকিলেও প্ৰৱেশৰ তথ্য কেৱল নিৰ্ধাৰিত সেৱালৈহে পঠোৱা হয়। আমদানি আৰম্ভ হ’লে টোকেনৰ ক্ষেত্ৰখন খালী হয়।",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF সুৰক্ষাই ব্যক্তিগত ঠিকনা অৱৰোধ কৰে, প্ৰতিটো পুনৰ্নিৰ্দেশনা পৰীক্ষা কৰে আৰু হ’ষ্ট সলনি হ’লে প্ৰৱেশৰ তথ্য আঁতৰায়।",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck আমদানিকাৰীয়ে হ’ষ্ট পৰীক্ষা কৰে আৰু ব্যক্তিগত ঠিকনা আৰু সকলো পুনৰ্নিৰ্দেশনা নাকচ কৰে।",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API অনুৰোধত ৰপ্তানি কৰা তথ্য board-ত আৰু প্ৰৱেশৰ তথ্য attachmentAuth-ত ৰাখক।"
   }
 }

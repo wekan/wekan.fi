@@ -163,6 +163,9 @@
     "issue": "ಸಮಸ್ಯೆಯನ್ನು ನಮಗೆ ತಿಳಿಸಿ"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ಸೇವೆಯ ವಿಳಾಸ ಮತ್ತು ಲಾಗಿನ್ ವಿವರಗಳನ್ನು ಈ ಆಮದಿಗೆ ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ. WeKan ಅವುಗಳನ್ನು ಉಳಿಸುವುದಿಲ್ಲ ಅಥವಾ ಲಾಗ್‌ನಲ್ಲಿ ದಾಖಲಿಸುವುದಿಲ್ಲ. ರಫ್ತು ಮಾಡಿದ ದತ್ತಾಂಶದಲ್ಲಿ ಬೇರೆಡೆ ಇರುವ ಕಡತಗಳ ಕೊಂಡಿಗಳಿದ್ದರೂ ಲಾಗಿನ್ ವಿವರಗಳನ್ನು ನಿಗದಿಪಡಿಸಿದ ಸೇವೆಗೆ ಮಾತ್ರ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಆಮದು ಪ್ರಾರಂಭವಾದಾಗ ಟೋಕನ್ ಕ್ಷೇತ್ರ ಖಾಲಿಯಾಗುತ್ತದೆ."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ಸೇವೆಯ ವಿಳಾಸ ಮತ್ತು ಲಾಗಿನ್ ವಿವರಗಳನ್ನು ಈ ಆಮದಿಗೆ ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ. WeKan ಅವುಗಳನ್ನು ಉಳಿಸುವುದಿಲ್ಲ ಅಥವಾ ಲಾಗ್‌ನಲ್ಲಿ ದಾಖಲಿಸುವುದಿಲ್ಲ. ರಫ್ತು ಮಾಡಿದ ದತ್ತಾಂಶದಲ್ಲಿ ಬೇರೆಡೆ ಇರುವ ಕಡತಗಳ ಕೊಂಡಿಗಳಿದ್ದರೂ ಲಾಗಿನ್ ವಿವರಗಳನ್ನು ನಿಗದಿಪಡಿಸಿದ ಸೇವೆಗೆ ಮಾತ್ರ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಆಮದು ಪ್ರಾರಂಭವಾದಾಗ ಟೋಕನ್ ಕ್ಷೇತ್ರ ಖಾಲಿಯಾಗುತ್ತದೆ.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF ರಕ್ಷಣೆಯು ಖಾಸಗಿ ವಿಳಾಸಗಳನ್ನು ನಿರ್ಬಂಧಿಸುತ್ತದೆ, ಪ್ರತಿ ಮರುನಿರ್ದೇಶನವನ್ನು ಪರಿಶೀಲಿಸುತ್ತದೆ ಮತ್ತು ಹೋಸ್ಟ್ ಬದಲಾದಾಗ ಲಾಗಿನ್ ವಿವರಗಳನ್ನು ತೆಗೆದುಹಾಕುತ್ತದೆ.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck ಆಮದು ಸಾಧನವು ಹೋಸ್ಟ್ ಪರಿಶೀಲಿಸಿ ಖಾಸಗಿ ವಿಳಾಸಗಳು ಮತ್ತು ಎಲ್ಲ ಮರುನಿರ್ದೇಶನಗಳನ್ನು ತಿರಸ್ಕರಿಸುತ್ತದೆ.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API ವಿನಂತಿಯಲ್ಲಿ ರಫ್ತು ಮಾಡಿದ ದತ್ತಾಂಶವನ್ನು board ನಲ್ಲಿ ಮತ್ತು ಲಾಗಿನ್ ವಿವರಗಳನ್ನು attachmentAuth ನಲ್ಲಿ ಇರಿಸಿ."
   }
 }

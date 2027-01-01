@@ -163,6 +163,9 @@
     "issue": "معما حقیده بیزگه خبر بېرینگ"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "خدمت منزلی و کیریش معلوماتلری فقط شو ایمپورت اوچون ایشلتیله‌دی. WeKan اولرنی سقلمه‌یدی و ژورنالگه یازمه‌یدی. اېکسپورت قیلینگن معلوماتلرده باشقه جایدگی فایللرگه حواله‌لر بولسه هم، کیریش معلوماتلری فقط سازلنگن خدمتگه یوباریله‌دی. ایمپورت باشلنیشی بیلن توکېن میدانی تازه‌لنه‌دی."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "خدمت منزلی و کیریش معلوماتلری فقط شو ایمپورت اوچون ایشلتیله‌دی. WeKan اولرنی سقلمه‌یدی و ژورنالگه یازمه‌یدی. اېکسپورت قیلینگن معلوماتلرده باشقه جایدگی فایللرگه حواله‌لر بولسه هم، کیریش معلوماتلری فقط سازلنگن خدمتگه یوباریله‌دی. ایمپورت باشلنیشی بیلن توکېن میدانی تازه‌لنه‌دی.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF حمایه‌سی خصوصی منزللرنی بلاکله‌یدی، هر بیر قیته یونلتیرشنی تېکشیره‌دی و هاست اوزگرگنده کیریش معلوماتلرینی آلیب تشله‌یدی.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck ایمپورت واسطه‌سی هاستنی تېکشیره‌دی و خصوصی منزللر همده برچه قیته یونلتیرشلرنی رد اېته‌دی.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API سوراویده اېکسپورت قیلینگن معلوماتلرنی board گه و کیریش معلوماتلرینی attachmentAuth گه کیریتینگ."
   }
 }

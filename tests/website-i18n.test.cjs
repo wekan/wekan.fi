@@ -1699,16 +1699,16 @@ test('Attachment import guides translate credential handling and distinguish Dec
       const notice = t(credentials[0]);
       assert.match(notice, /WeKan/u, name + page);
       assert.notEqual(notice, credentials[0], name + page);
-      if (region(name) !== 'Europe') continue;
       assert.match(t(redirects[0]), deck ? /Nextcloud Deck/u : /SSRF/u, name);
+      const translated = t(instruction);
+      assert.ok(translated && translated !== instruction, name);
+      assert.deepEqual(translated.match(/attachmentAuth|board/gu), ['board', 'attachmentAuth'], name);
+      if (region(name) !== 'Europe') continue;
       assert.match(t(storage[0]), /\S $/u, name);
       assert.equal(t(storage[1]).split(' → ').at(-1), catalog['default-save-storage'], name);
       assert.match(t(storage[2]), /^\. \S/u, name);
       assert.match(t(skip[0]), /\S $/u, name);
       assert.ok(t(skip[1]), name);
-      const translated = t(instruction);
-      assert.ok(translated && translated !== instruction, name);
-      assert.deepEqual(translated.match(/attachmentAuth|board/gu), ['board', 'attachmentAuth'], name);
     }
   }
 });

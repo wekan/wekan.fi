@@ -162,6 +162,9 @@
     "issue": "រាយការណ៍បញ្ហាមកយើង"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "អាសយដ្ឋានសេវាកម្ម និងព័ត៌មានចូលប្រើត្រូវបានប្រើសម្រាប់តែការនាំចូលនេះប៉ុណ្ណោះ។ WeKan មិនរក្សាទុក ឬកត់ត្រាព័ត៌មានទាំងនេះក្នុងកំណត់ហេតុទេ។ ព័ត៌មានចូលប្រើត្រូវបានផ្ញើទៅតែសេវាកម្មដែលបានកំណត់ ទោះបីជាទិន្នន័យនាំចេញមានតំណទៅឯកសារនៅកន្លែងផ្សេងក៏ដោយ។ នៅពេលចាប់ផ្ដើមនាំចូល ប្រអប់ថូខឹននឹងត្រូវសម្អាត។"
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "អាសយដ្ឋានសេវាកម្ម និងព័ត៌មានចូលប្រើត្រូវបានប្រើសម្រាប់តែការនាំចូលនេះប៉ុណ្ណោះ។ WeKan មិនរក្សាទុក ឬកត់ត្រាព័ត៌មានទាំងនេះក្នុងកំណត់ហេតុទេ។ ព័ត៌មានចូលប្រើត្រូវបានផ្ញើទៅតែសេវាកម្មដែលបានកំណត់ ទោះបីជាទិន្នន័យនាំចេញមានតំណទៅឯកសារនៅកន្លែងផ្សេងក៏ដោយ។ នៅពេលចាប់ផ្ដើមនាំចូល ប្រអប់ថូខឹននឹងត្រូវសម្អាត។",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "មុខងារការពារ SSRF ទប់ស្កាត់អាសយដ្ឋានឯកជន ពិនិត្យរាល់ការបញ្ជូនបន្ត និងដកព័ត៌មានចូលប្រើចេញនៅពេលប្ដូរម៉ាស៊ីនមេ។",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "ឧបករណ៍នាំចូលពី Nextcloud Deck ពិនិត្យម៉ាស៊ីនមេ ហើយបដិសេធអាសយដ្ឋានឯកជន និងការបញ្ជូនបន្តទាំងអស់។",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "ក្នុងសំណើ REST API ដាក់ទិន្នន័យនាំចេញក្នុង board និងព័ត៌មានចូលប្រើក្នុង attachmentAuth។"
   }
 }

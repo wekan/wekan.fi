@@ -162,6 +162,9 @@
     "issue": "hōʻike mai i ka pilikia"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "No kēia hoʻokomo wale nō ka helu wahi o ka lawelawe a me nā ʻike komo. ʻAʻole mālama ʻo WeKan iā lāua a ʻaʻole kākau iā lāua i loko o ka moʻolelo hana. Hoʻouna ʻia nā ʻike komo i ka lawelawe i hoʻonohonoho ʻia wale nō, ʻoiai he mau loulou ko ka ʻike i hoʻokuʻu ʻia i nā waihona ma kahi ʻē. I ka hoʻomaka ʻana o ka hoʻokomo, holoi ʻia ka ʻike ma ke kahua hōʻailona."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "No kēia hoʻokomo wale nō ka helu wahi o ka lawelawe a me nā ʻike komo. ʻAʻole mālama ʻo WeKan iā lāua a ʻaʻole kākau iā lāua i loko o ka moʻolelo hana. Hoʻouna ʻia nā ʻike komo i ka lawelawe i hoʻonohonoho ʻia wale nō, ʻoiai he mau loulou ko ka ʻike i hoʻokuʻu ʻia i nā waihona ma kahi ʻē. I ka hoʻomaka ʻana o ka hoʻokomo, holoi ʻia ka ʻike ma ke kahua hōʻailona.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Pale ka ʻōnaehana SSRF i nā helu wahi pilikino, nānā i kēlā me kēia hoʻohuli ʻana, a kāpae i nā ʻike komo ke loli ke kikowaena.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nānā ka mea hoʻokomo o Nextcloud Deck i ke kikowaena a hōʻole i nā helu wahi pilikino a me nā hoʻohuli ʻana a pau.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Ma ke noi REST API, e hoʻokomo i ka ʻike i hoʻokuʻu ʻia ma board a me nā ʻike komo ma attachmentAuth."
   }
 }

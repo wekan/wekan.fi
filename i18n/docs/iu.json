@@ -162,6 +162,9 @@
     "issue": "ᐊᔪᕐᓇᖅᑐᒥᒃ ᐅᓂᒃᑳᕆᑦ ᐅᕙᑦᑎᓐᓄᑦ"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ᐱᔨᑦᑎᕐᕕᐅᑉ ᑐᕌᕈᑎᖓ ᐊᒻᒪ ᐃᓯᕈᑏᑦ ᐅᓇ ᐃᓗᐊᓄᑦ ᓅᑦᑎᓂᖅ ᐱᓪᓗᒍ ᑭᓯᐊᓂ ᐊᑐᖅᑕᐅᔪᑦ. WeKan ᑐᖅᑯᐃᙱᓚᖅ ᐊᒻᒪ ᑎᑎᕋᙱᓚᖅ ᑎᑎᕋᕐᕕᖕᒧᑦ. ᐃᓯᕈᑏᑦ ᐋᖅᑭᒃᓯᒪᔪᒧᑦ ᐱᔨᑦᑎᕐᕕᖕᒧᑦ ᑭᓯᐊᓂ ᓇᒃᓯᐅᑎᔭᐅᕗᑦ, ᐊᓂᑎᑕᐅᔪᑦ ᐊᓯᐊᓂ ᑐᖅᑯᖅᓯᒪᔪᓄᑦ ᐊᑕᒍᑎᖃᕋᓗᐊᖅᐸᑕᓘᓐᓃᑦ. ᓅᑦᑎᓂᖅ ᐱᒋᐊᖅᐸᑦ token ᐃᓂᖓ ᐃᒪᖃᕈᓐᓃᖅᐳᖅ."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ᐱᔨᑦᑎᕐᕕᐅᑉ ᑐᕌᕈᑎᖓ ᐊᒻᒪ ᐃᓯᕈᑏᑦ ᐅᓇ ᐃᓗᐊᓄᑦ ᓅᑦᑎᓂᖅ ᐱᓪᓗᒍ ᑭᓯᐊᓂ ᐊᑐᖅᑕᐅᔪᑦ. WeKan ᑐᖅᑯᐃᙱᓚᖅ ᐊᒻᒪ ᑎᑎᕋᙱᓚᖅ ᑎᑎᕋᕐᕕᖕᒧᑦ. ᐃᓯᕈᑏᑦ ᐋᖅᑭᒃᓯᒪᔪᒧᑦ ᐱᔨᑦᑎᕐᕕᖕᒧᑦ ᑭᓯᐊᓂ ᓇᒃᓯᐅᑎᔭᐅᕗᑦ, ᐊᓂᑎᑕᐅᔪᑦ ᐊᓯᐊᓂ ᑐᖅᑯᖅᓯᒪᔪᓄᑦ ᐊᑕᒍᑎᖃᕋᓗᐊᖅᐸᑕᓘᓐᓃᑦ. ᓅᑦᑎᓂᖅ ᐱᒋᐊᖅᐸᑦ token ᐃᓂᖓ ᐃᒪᖃᕈᓐᓃᖅᐳᖅ.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF ᓴᐳᒻᒥᔨ ᓇᖕᒥᓂᕆᔭᐅᔪᓂᒃ ᑐᕌᕈᑎᓂᒃ ᐊᔪᕐᑎᑦᑎᕗᖅ, ᑐᕌᖅᑎᑦᑎᒃᑲᓐᓂᕐᓂᑕᒫᑦ ᖃᐅᔨᓴᖅᐳᖅ ᐊᒻᒪ ᐃᓯᕈᑎᓂᒃ ᐲᖅᓯᕗᖅ ᐱᔨᑦᑎᕐᕕᒃ ᐊᓯᔾᔨᖅᐸᑦ.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck ᓅᑦᑎᔨᖓ ᐱᔨᑦᑎᕐᕕᒃ ᖃᐅᔨᓴᖅᐳᖅ ᐊᒻᒪ ᓇᖕᒥᓂᕆᔭᐅᔪᓂᒃ ᑐᕌᕈᑎᓂᒃ ᑐᕌᖅᑎᑦᑎᒃᑲᓐᓂᕐᓂᓕᒫᓂᒡᓗ ᐃᑎᒐᖅᑎᑦᑎᕗᖅ.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API ᑐᒃᓯᕋᐅᑎᒥ ᐊᓂᑎᑕᐅᔪᑦ board ᐃᓗᐊᓄᑦ ᐃᓕᒃᑭᑦ ᐃᓯᕈᑏᓪᓗ attachmentAuth ᐃᓗᐊᓄᑦ."
   }
 }

@@ -162,6 +162,9 @@
     "issue": "kutumenyesha ikibazo"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Aderesi ya serivisi n’amakuru yo kwinjira bikoreshwa gusa muri uku kuzana amakuru. WeKan ntibibika kandi ntibyandika mu nyandiko y’ibikorwa. Amakuru yo kwinjira yoherezwa kuri serivisi yagenwe gusa, nubwo amakuru yoherejwe hanze yaba arimo amahuza ajya ku madosiye ari ahandi. Kuzana amakuru bitangiye, umwanya wa token usigara ubusa."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Aderesi ya serivisi n’amakuru yo kwinjira bikoreshwa gusa muri uku kuzana amakuru. WeKan ntibibika kandi ntibyandika mu nyandiko y’ibikorwa. Amakuru yo kwinjira yoherezwa kuri serivisi yagenwe gusa, nubwo amakuru yoherejwe hanze yaba arimo amahuza ajya ku madosiye ari ahandi. Kuzana amakuru bitangiye, umwanya wa token usigara ubusa.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Uburinzi bwa SSRF buhagarika aderesi zihariye, bukagenzura buri gihe icyifuzo cyoherejwe ahandi kandi bugakuramo amakuru yo kwinjira iyo seriveri ihindutse.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Igikoresho cyo kuzana amakuru ya Nextcloud Deck kigenzura seriveri kikanga aderesi zihariye no kohereza icyifuzo ahandi kose.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Mu cyifuzo cya REST API, shyira amakuru yoherejwe hanze muri board n’amakuru yo kwinjira muri attachmentAuth."
   }
 }

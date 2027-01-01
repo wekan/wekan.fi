@@ -162,6 +162,9 @@
     "issue": "usixelele ngengxaki"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Idilesi yenkonzo neenkcukacha zokungena zisetyenziselwa oku kungenisa kuphela. I-WeKan ayizigcini okanye izibhale kwilog. Iinkcukacha zokungena zithunyelwa kuphela kwinkonzo eqwalaselweyo, nokuba idatha ethunyelwe ngaphandle inamakhonkco aya kwiifayile ezikwezinye iindawo. Xa kuqala ukungenisa, ibhokisi lethokheni liyakhutshwa okungaphakathi."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Idilesi yenkonzo neenkcukacha zokungena zisetyenziselwa oku kungenisa kuphela. I-WeKan ayizigcini okanye izibhale kwilog. Iinkcukacha zokungena zithunyelwa kuphela kwinkonzo eqwalaselweyo, nokuba idatha ethunyelwe ngaphandle inamakhonkco aya kwiifayile ezikwezinye iindawo. Xa kuqala ukungenisa, ibhokisi lethokheni liyakhutshwa okungaphakathi.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Ukhuseleko lwe-SSRF luvala iidilesi zabucala, lujonga ulwalathiso ngokutsha ngalunye luze lususe iinkcukacha zokungena xa kutshintsha umamkeli.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Isixhobo sokungenisa se-Nextcloud Deck sijonga umamkeli size sale iidilesi zabucala nalo lonke ulwalathiso ngokutsha.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Kwisicelo se-REST API, faka idatha ethunyelwe ngaphandle ku-board neenkcukacha zokungena ku-attachmentAuth."
   }
 }

@@ -163,6 +163,9 @@
     "issue": "مەسىلىنى بىزگە دوكلات قىلىڭ"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "مۇلازىمەت ئادرېسى ۋە كىرىش ئۇچۇرلىرى پەقەت بۇ قېتىملىق ئەكىرىشكىلا ئىشلىتىلىدۇ. WeKan ئۇلارنى ساقلىمايدۇ ھەم خاتىرىگە يازمايدۇ. چىقىرىلغان سانلىق مەلۇماتتا باشقا جايدىكى ھۆججەتلەرگە ئۇلانما بولغان تەقدىردىمۇ، كىرىش ئۇچۇرلىرى پەقەت سەپلەنگەن مۇلازىمەتكە ئەۋەتىلىدۇ. ئەكىرىش باشلانغاندا توكېن خانىسى تازىلىنىدۇ."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "مۇلازىمەت ئادرېسى ۋە كىرىش ئۇچۇرلىرى پەقەت بۇ قېتىملىق ئەكىرىشكىلا ئىشلىتىلىدۇ. WeKan ئۇلارنى ساقلىمايدۇ ھەم خاتىرىگە يازمايدۇ. چىقىرىلغان سانلىق مەلۇماتتا باشقا جايدىكى ھۆججەتلەرگە ئۇلانما بولغان تەقدىردىمۇ، كىرىش ئۇچۇرلىرى پەقەت سەپلەنگەن مۇلازىمەتكە ئەۋەتىلىدۇ. ئەكىرىش باشلانغاندا توكېن خانىسى تازىلىنىدۇ.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF مۇداپىئەسى شەخسىي ئادرېسلارنى توسىدۇ، ھەر قېتىملىق قايتا نىشانلاشنى تەكشۈرىدۇ ۋە باش ئاپپارات ئۆزگەرگەندە كىرىش ئۇچۇرلىرىنى چىقىرىۋېتىدۇ.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck ئەكىرىش قورالى باش ئاپپاراتنى تەكشۈرۈپ، شەخسىي ئادرېسلار ۋە بارلىق قايتا نىشانلاشلارنى رەت قىلىدۇ.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API ئىلتىماسىدا چىقىرىلغان سانلىق مەلۇماتنى board غا، كىرىش ئۇچۇرلىرىنى attachmentAuth غا قويۇڭ."
   }
 }

@@ -162,6 +162,9 @@
     "issue": "otutegeeze ekizibu"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Endagiriro y’obuweereza n’ebikwata ku kuyingira bikozesebwa ku mulundi guno gwokka ogw’okuyingiza ebintu. WeKan tebitereka era tebiwandiika mu kitabo ky’ebikoleddwa. Ebikwata ku kuyingira bisindikibwa eri obuweereza obwategekebwa bwokka, ne bwe wabaawo enkolagana ezigenda ku fayiro eziri awalala mu byafulumizibwa. Okuyingiza bwe kutandika, akasenge ka token kajjibwamu ebirimu."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Endagiriro y’obuweereza n’ebikwata ku kuyingira bikozesebwa ku mulundi guno gwokka ogw’okuyingiza ebintu. WeKan tebitereka era tebiwandiika mu kitabo ky’ebikoleddwa. Ebikwata ku kuyingira bisindikibwa eri obuweereza obwategekebwa bwokka, ne bwe wabaawo enkolagana ezigenda ku fayiro eziri awalala mu byafulumizibwa. Okuyingiza bwe kutandika, akasenge ka token kajjibwamu ebirimu.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Obukuumi bwa SSRF buziyiza endagiriro ez’obwannannyini, bukebera buli kukyusa ndagiriro era buggyamu ebikwata ku kuyingira nga kompyuta egabula ekyuse.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Ekikozesebwa okuyingiza okuva mu Nextcloud Deck kikebera kompyuta egabula ne kigaana endagiriro ez’obwannannyini n’okukyusa endagiriro kwonna.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Mu kusaba kwa REST API, teeka ebyafulumizibwa mu board n’ebikwata ku kuyingira mu attachmentAuth."
   }
 }

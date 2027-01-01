@@ -162,6 +162,9 @@
     "issue": "ni ri ḓivhadze nga ha thaidzo"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Ḓiresi ya tshumelo na zwidodombedzwa zwa u dzhena zwi shumiselwa u dzhenisa uhu fhedzi. WeKan a i zwi vhulungi kana u zwi ṅwala kha rekhodo ya mishumo. Zwidodombedzwa zwa u dzhena zwi rumelwa kha tshumelo yo dzudzanywaho fhedzi naho zwi re kha zwe zwa bviswa zwi na vhuṱumanyi ha faela dzi re huṅwe. Musi u dzhenisa hu tshi thoma, zwi re kha tshikhala tsha thokheni zwi a thuthiwa."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Ḓiresi ya tshumelo na zwidodombedzwa zwa u dzhena zwi shumiselwa u dzhenisa uhu fhedzi. WeKan a i zwi vhulungi kana u zwi ṅwala kha rekhodo ya mishumo. Zwidodombedzwa zwa u dzhena zwi rumelwa kha tshumelo yo dzudzanywaho fhedzi naho zwi re kha zwe zwa bviswa zwi na vhuṱumanyi ha faela dzi re huṅwe. Musi u dzhenisa hu tshi thoma, zwi re kha tshikhala tsha thokheni zwi a thuthiwa.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Tsireledzo ya SSRF i thivhela ḓiresi dza phuraivethe, ya ṱola u livhiswa huṅwe huṅwe na huṅwe na u bvisa zwidodombedzwa zwa u dzhena musi muṱanganedzi a tshi shanduka.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Tshishumiswa tsha u dzhenisa tsha Nextcloud Deck tshi ṱola muṱanganedzi tsha hana ḓiresi dza phuraivethe na u livhiswa huṅwe hoṱhe.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Kha khumbelo ya REST API, dzhenisani zwe zwa bviswa kha board na zwidodombedzwa zwa u dzhena kha attachmentAuth."
   }
 }

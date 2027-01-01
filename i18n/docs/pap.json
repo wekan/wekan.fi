@@ -162,6 +162,9 @@
     "issue": "informá nos di e problema"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "E adrès di e servisio i e datonan pa drenta ta sirbi solamente pa e importashon aki. WeKan no ta warda nan ni skirbi nan den e registro di aktividat. Ta manda e datonan pa drenta solamente na e servisio konfigurá, asta si e eksportashon tin lenk pa failnan na otro lugá. Ora e importashon kuminsá, e kampo di token ta keda bashí."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "E adrès di e servisio i e datonan pa drenta ta sirbi solamente pa e importashon aki. WeKan no ta warda nan ni skirbi nan den e registro di aktividat. Ta manda e datonan pa drenta solamente na e servisio konfigurá, asta si e eksportashon tin lenk pa failnan na otro lugá. Ora e importashon kuminsá, e kampo di token ta keda bashí.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "E protekshon SSRF ta blokia adrès privá, kontrolá kada redirekshon i kita e datonan pa drenta ora e host kambia.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "E herramienta di importashon di Nextcloud Deck ta kontrolá e host i rechasá adrès privá i tur redirekshon.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Den e petishon REST API, pone e datonan eksportá den board i e datonan pa drenta den attachmentAuth."
   }
 }

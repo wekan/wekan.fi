@@ -163,6 +163,9 @@
     "issue": "आम्हाला समस्या कळवा"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "सेवेचा पत्ता आणि लॉगिनची माहिती फक्त या आयातीसाठी वापरली जाते. WeKan ही माहिती जतन करत नाही किंवा लॉगमध्ये नोंदवत नाही. निर्यात केलेल्या डेटामध्ये इतर ठिकाणच्या फाइलचे दुवे असले तरी लॉगिनची माहिती फक्त ठरवलेल्या सेवेकडे पाठवली जाते. आयात सुरू होताच टोकनचे क्षेत्र रिकामे होते."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "सेवेचा पत्ता आणि लॉगिनची माहिती फक्त या आयातीसाठी वापरली जाते. WeKan ही माहिती जतन करत नाही किंवा लॉगमध्ये नोंदवत नाही. निर्यात केलेल्या डेटामध्ये इतर ठिकाणच्या फाइलचे दुवे असले तरी लॉगिनची माहिती फक्त ठरवलेल्या सेवेकडे पाठवली जाते. आयात सुरू होताच टोकनचे क्षेत्र रिकामे होते.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF संरक्षण खाजगी पत्ते अवरोधित करते, प्रत्येक पुनर्निर्देशन तपासते आणि होस्ट बदलल्यावर विनंतीतून लॉगिनची माहिती काढून टाकते.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck आयात साधन होस्ट तपासते आणि खाजगी पत्ते व सर्व पुनर्निर्देशने नाकारते.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API विनंतीत निर्यात केलेला डेटा board मध्ये आणि लॉगिनची माहिती attachmentAuth मध्ये घाला."
   }
 }

@@ -163,6 +163,9 @@
     "issue": "مشکل را به ما گزارش دهید"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "نشانی سرویس و اطلاعات ورود فقط برای همین واردسازی استفاده می‌شوند. WeKan آن‌ها را ذخیره نمی‌کند و در گزارش رویدادها هم نمی‌نویسد. حتی اگر داده‌های خروجی به فایل‌هایی در جای دیگری پیوند داشته باشند، اطلاعات ورود فقط به سرویس پیکربندی‌شده فرستاده می‌شوند. با شروع واردسازی، فیلد توکن خالی می‌شود."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "نشانی سرویس و اطلاعات ورود فقط برای همین واردسازی استفاده می‌شوند. WeKan آن‌ها را ذخیره نمی‌کند و در گزارش رویدادها هم نمی‌نویسد. حتی اگر داده‌های خروجی به فایل‌هایی در جای دیگری پیوند داشته باشند، اطلاعات ورود فقط به سرویس پیکربندی‌شده فرستاده می‌شوند. با شروع واردسازی، فیلد توکن خالی می‌شود.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "محافظ SSRF نشانی‌های خصوصی را مسدود می‌کند، هر تغییر مسیر را بررسی می‌کند و با تغییر میزبان، اطلاعات ورود را از درخواست حذف می‌کند.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "ابزار واردسازی Nextcloud Deck میزبان را بررسی می‌کند و نشانی‌های خصوصی و همهٔ تغییر مسیرها را رد می‌کند.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "در درخواست REST API داده‌های خروجی را در board و اطلاعات ورود را در attachmentAuth قرار دهید."
   }
 }

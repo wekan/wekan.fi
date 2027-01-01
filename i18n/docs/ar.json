@@ -191,6 +191,9 @@
     "issue": "الإبلاغ عن المشكلة"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "يُستخدم عنوان الخدمة وبيانات الدخول لعملية الاستيراد هذه فقط. لا يحفظهما WeKan ولا يدوّنهما في السجلات. تُرسل بيانات الدخول إلى الخدمة المحددة فقط، حتى لو تضمّن ملف التصدير روابط لملفات في مواقع أخرى. يُفرَّغ حقل رمز الوصول عند بدء الاستيراد."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "يُستخدم عنوان الخدمة وبيانات الدخول لعملية الاستيراد هذه فقط. لا يحفظهما WeKan ولا يدوّنهما في السجلات. تُرسل بيانات الدخول إلى الخدمة المحددة فقط، حتى لو تضمّن ملف التصدير روابط لملفات في مواقع أخرى. يُفرَّغ حقل رمز الوصول عند بدء الاستيراد.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "تحظر آلية الحماية من SSRF العناوين الخاصة وتفحص كل إعادة توجيه وتحذف بيانات الدخول من الطلب عند تغيّر المضيف.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "تفحص أداة الاستيراد من Nextcloud Deck المضيف وترفض العناوين الخاصة وجميع عمليات إعادة التوجيه.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "في طلب REST API، ضع البيانات المُصدّرة في board وبيانات الدخول في attachmentAuth."
   }
 }

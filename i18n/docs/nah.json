@@ -162,6 +162,9 @@
     "issue": "techilhui tlen amo cualli"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Ichantzinco tequitl ihuan tlamachilistli ic ticalaqui zan inin ticalaquiz ic motequihuia. WeKan amo quipiya nion quihcuiloa ipan tequitlamatiloyan. Tlamachilistli ic ticalaqui zan ompa motitlani in tequitl otictlali, macihui in tlen oquiz quipiya ilpitl itech amatl occeccan. Icuac pehua ticalaqui, in token icoyan mocahua cactoc."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Ichantzinco tequitl ihuan tlamachilistli ic ticalaqui zan inin ticalaquiz ic motequihuia. WeKan amo quipiya nion quihcuiloa ipan tequitlamatiloyan. Tlamachilistli ic ticalaqui zan ompa motitlani in tequitl otictlali, macihui in tlen oquiz quipiya ilpitl itech amatl occeccan. Icuac pehua ticalaqui, in token icoyan mocahua cactoc.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF tlapalehuilli quitzacua ichtaca ichan, quitta ceceyaca otlamantli tlen mopatla ihuan quiquixtia tlamachilistli ic ticalaqui ihcuac mopatla host.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck ticalaqui quitta host ihuan amo quiselia ichtaca ichan nion nochi otlamantli tlen mopatla.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Ipan REST API tlatlanilistli, xictlali tlen oquiz itech board ihuan tlamachilistli ic ticalaqui itech attachmentAuth."
   }
 }

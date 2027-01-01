@@ -162,6 +162,9 @@
     "issue": "pirsgirêkê ji me re ragihînin"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Navnîşana xizmetê û agahiyên têketinê tenê ji bo vê îthalê tên bikaranîn. WeKan wan tomar nake û di rojnivîskê de jî nanivîse. Heta ku di daneyên derxistî de girêdanên pelên li cihên din hebin jî, agahiyên têketinê tenê ji xizmeta sazkirî re tên şandin. Dema ku îthal dest pê dike qada tokenê vala dibe."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Navnîşana xizmetê û agahiyên têketinê tenê ji bo vê îthalê tên bikaranîn. WeKan wan tomar nake û di rojnivîskê de jî nanivîse. Heta ku di daneyên derxistî de girêdanên pelên li cihên din hebin jî, agahiyên têketinê tenê ji xizmeta sazkirî re tên şandin. Dema ku îthal dest pê dike qada tokenê vala dibe.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Parastina SSRF navnîşanên taybet asteng dike, her arastekirinê kontrol dike û dema ku mêvandar diguhere agahiyên têketinê jê dibe.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Amûra îthala Nextcloud Deck mêvandar kontrol dike û navnîşanên taybet û hemû arastekirinan red dike.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Di daxwaza REST API de daneyên derxistî di board de û agahiyên têketinê di attachmentAuth de bi cih bikin."
   }
 }

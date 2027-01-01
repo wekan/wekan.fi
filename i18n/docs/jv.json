@@ -162,6 +162,9 @@
     "issue": "laporaké masalahé marang kita"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Alamat layanan lan katrangan mlebu mung dienggo kanggo impor iki. WeKan ora nyimpen utawa nulis katrangan kuwi ing log. Katrangan mlebu mung dikirim menyang layanan sing wis disetel, senajan asil ekspor ngemot pranala menyang berkas ing papan liya. Nalika impor diwiwiti, kolom token dikosongaké."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Alamat layanan lan katrangan mlebu mung dienggo kanggo impor iki. WeKan ora nyimpen utawa nulis katrangan kuwi ing log. Katrangan mlebu mung dikirim menyang layanan sing wis disetel, senajan asil ekspor ngemot pranala menyang berkas ing papan liya. Nalika impor diwiwiti, kolom token dikosongaké.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Pangayoman SSRF mblokir alamat pribadi, mriksa saben pangalihan lan mbusak katrangan mlebu yèn host ganti.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Piranti impor Nextcloud Deck mriksa host lan nolak alamat pribadi sarta kabèh pangalihan.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Ing panjaluk REST API, lebokna asil ekspor ing board lan katrangan mlebu ing attachmentAuth."
   }
 }

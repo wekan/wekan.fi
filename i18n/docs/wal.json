@@ -163,6 +163,9 @@
     "issue": "metuwaa nuusu yoota"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Oosuwaa teessoynne geliyo qoncce qaalati ha gelissawu xalla goʼettetes. WeKan eta wothenna, oosuwaa mazgabiyanikka xaafenna. Kessida yohoy hara bessan deʼiya fayileta xaathiya qaala oykkikkonne, geliyo qoncce qaalati giigida oosuwaakko xalla kiitettetes. Gelissay doommiyo wode tokeniyaa sohu mela gidanau deʼees."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Oosuwaa teessoynne geliyo qoncce qaalati ha gelissawu xalla goʼettetes. WeKan eta wothenna, oosuwaa mazgabiyanikka xaafenna. Kessida yohoy hara bessan deʼiya fayileta xaathiya qaala oykkikkonne, geliyo qoncce qaalati giigida oosuwaakko xalla kiitettetes. Gelissay doommiyo wode tokeniyaa sohu mela gidanau deʼees.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF naagoy dumma teessata diggees, ogiyaa laammiyo ubbata pilggees, hostiy laamettiyo wode geliyo qoncce qaalata diggees.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck gelissiyo miishshay hostiyaa pilggidi dumma teessatanne ogiyaa laammiyo ubbaa ixxees.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API oychuwan kessida yohuwaa board giddon, geliyo qoncce qaalata attachmentAuth giddon wotta."
   }
 }

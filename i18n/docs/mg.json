@@ -162,6 +162,9 @@
     "issue": "ampahafantaro anay ny olana"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Amin’ity fanafarana ity ihany no ampiasana ny adiresin’ny tolotra sy ny mombamomba ny fidirana. Tsy mitahiry na manoratra izany ao amin’ny diarin’ny asa ny WeKan. Any amin’ny tolotra voarindra ihany no andefasana ny mombamomba ny fidirana, na misy rohy mankany amin’ny rakitra any an-kafa aza ny angona naondrana. Foana ny sahan’ny token rehefa manomboka ny fanafarana."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Amin’ity fanafarana ity ihany no ampiasana ny adiresin’ny tolotra sy ny mombamomba ny fidirana. Tsy mitahiry na manoratra izany ao amin’ny diarin’ny asa ny WeKan. Any amin’ny tolotra voarindra ihany no andefasana ny mombamomba ny fidirana, na misy rohy mankany amin’ny rakitra any an-kafa aza ny angona naondrana. Foana ny sahan’ny token rehefa manomboka ny fanafarana.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Manakana adiresy manokana ny fiarovana SSRF, manamarina ny famindrana adiresy tsirairay ary manala ny mombamomba ny fidirana rehefa miova ny mpampiantrano.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Manamarina ny mpampiantrano ny fitaovana fanafarana Nextcloud Deck ary mandà ny adiresy manokana sy ny famindrana adiresy rehetra.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Ao amin'ny fangatahana REST API, ataovy ao amin'ny board ny angona naondrana ary ao amin'ny attachmentAuth ny mombamomba ny fidirana."
   }
 }

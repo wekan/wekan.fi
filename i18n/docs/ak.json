@@ -163,6 +163,9 @@
     "issue": "ɔhaw ho amanneɛbɔ"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Wɔde dwumadie no adrɛs ne nsɛm a wode hyɛn mu no di dwuma wɔ saa nsɛm yi a wode ba mu yi nkutoo mu. WeKan nsie na ɛnkyerɛw saa nsɛm no wɔ dwumadie ho kyerɛwtohɔ mu. Sɛ fael a wɔayi no adi no kura nkɔnsɔnkɔnsɔn a ɛkɔ fael ahorow a ɛwɔ baabi foforo mpo a, wɔde wo nsɛm a wode hyɛn mu no kɔ dwumadie a woahyehyɛ no nkutoo nkyɛn. Sɛ wufi ase de nsɛm no ba mu a, token beae no ho popa."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Wɔde dwumadie no adrɛs ne nsɛm a wode hyɛn mu no di dwuma wɔ saa nsɛm yi a wode ba mu yi nkutoo mu. WeKan nsie na ɛnkyerɛw saa nsɛm no wɔ dwumadie ho kyerɛwtohɔ mu. Sɛ fael a wɔayi no adi no kura nkɔnsɔnkɔnsɔn a ɛkɔ fael ahorow a ɛwɔ baabi foforo mpo a, wɔde wo nsɛm a wode hyɛn mu no kɔ dwumadie a woahyehyɛ no nkutoo nkyɛn. Sɛ wufi ase de nsɛm no ba mu a, token beae no ho popa.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF ahobammɔ no si ankorankoro adrɛs ahorow kwan, ɛhwɛ baabiara a wɔdan adesrɛ no kɔ na sɛ host no sesa a, eyi nsɛm a wode hyɛn mu no fi mu.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck adwinnade a ɛde nsɛm ba mu no hwɛ host no na ɛpo ankorankoro adrɛs ne baabi foforo biara a wɔdan adesrɛ no kɔ.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Wɔ REST API adesrɛ no mu no, fa nsɛm a woayi afi mu no hyɛ board mu na fa nsɛm a wode hyɛn mu no hyɛ attachmentAuth mu."
   }
 }

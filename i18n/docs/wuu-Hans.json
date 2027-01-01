@@ -162,6 +162,9 @@
     "issue": "报拨阿拉"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "服务地址搭登录凭据就搿趟导入用。WeKan 勿会保存搿眼信息，也勿会写进日志里向。就算导出个数据里向有链接连到别处个文件，登录凭据也只发拨设定好个服务。一开始导入，令牌栏就清空哉。"
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "服务地址搭登录凭据就搿趟导入用。WeKan 勿会保存搿眼信息，也勿会写进日志里向。就算导出个数据里向有链接连到别处个文件，登录凭据也只发拨设定好个服务。一开始导入，令牌栏就清空哉。",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF 防护会拦牢私有地址，趟趟重定向侪要检查，主机一换就拿登录凭据去脱。",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck 导入工具会检查主机，私有地址搭所有个重定向侪勿接受。",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "勒 REST API 请求里向，拿导出个数据放勒 board 里向，登录凭据放勒 attachmentAuth 里向。"
   }
 }

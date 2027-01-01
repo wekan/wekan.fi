@@ -162,6 +162,9 @@
     "issue": "کێشەکەمان پێ ڕابگەیەنە"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ناونیشانی خزمەتگوزاری و زانیارییەکانی چوونەژوورەوە تەنها بۆ ئەم هاوردەکردنە بەکاردێن. WeKan نە هەڵیاندەگرێت و نە لە تۆماری چالاکییەکاندا دەیاننووسێت. زانیارییەکانی چوونەژوورەوە تەنها بۆ خزمەتگوزاریی ڕێکخراو دەنێردرێن، تەنانەت ئەگەر هەناردەکە بەستەری پەڕگەی شوێنی تری تێدا بێت. بە دەستپێکردنی هاوردەکردن خانەی تۆکن بەتاڵ دەبێتەوە."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ناونیشانی خزمەتگوزاری و زانیارییەکانی چوونەژوورەوە تەنها بۆ ئەم هاوردەکردنە بەکاردێن. WeKan نە هەڵیاندەگرێت و نە لە تۆماری چالاکییەکاندا دەیاننووسێت. زانیارییەکانی چوونەژوورەوە تەنها بۆ خزمەتگوزاریی ڕێکخراو دەنێردرێن، تەنانەت ئەگەر هەناردەکە بەستەری پەڕگەی شوێنی تری تێدا بێت. بە دەستپێکردنی هاوردەکردن خانەی تۆکن بەتاڵ دەبێتەوە.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "پارێزەری SSRF ناونیشانە تایبەتەکان دەگرێت، هەر ئاراستەگۆڕینێک دەپشکنێت و کاتێک خانەخوێ دەگۆڕێت زانیارییەکانی چوونەژوورەوە لادەبات.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "هاوردەکەری Nextcloud Deck خانەخوێ دەپشکنێت و ناونیشانە تایبەتەکان و هەموو ئاراستەگۆڕینەکان ڕەت دەکاتەوە.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "لە داواکاری REST API دا داتای هەناردەکراو بخە ناو board و زانیارییەکانی چوونەژوورەوە بخە ناو attachmentAuth."
   }
 }

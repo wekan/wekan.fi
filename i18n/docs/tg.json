@@ -163,6 +163,9 @@
     "issue": "дар бораи мушкил ба мо хабар диҳед"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Суроғаи хидмат ва маълумоти воридшавӣ танҳо барои ҳамин воридот истифода мешаванд. WeKan онҳоро на нигоҳ медорад ва на дар журнали рӯйдодҳо менависад. Ҳатто агар дар маълумоти содиршуда пайвандҳо ба файлҳои ҷойҳои дигар бошанд, маълумоти воридшавӣ танҳо ба хидмати танзимшуда фиристода мешавад. Бо оғози воридот майдони токен холӣ мешавад."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Суроғаи хидмат ва маълумоти воридшавӣ танҳо барои ҳамин воридот истифода мешаванд. WeKan онҳоро на нигоҳ медорад ва на дар журнали рӯйдодҳо менависад. Ҳатто агар дар маълумоти содиршуда пайвандҳо ба файлҳои ҷойҳои дигар бошанд, маълумоти воридшавӣ танҳо ба хидмати танзимшуда фиристода мешавад. Бо оғози воридот майдони токен холӣ мешавад.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Муҳофизат аз SSRF суроғаҳои хусусиро мебандад, ҳар як масиргардониро месанҷад ва ҳангоми иваз шудани мизбон маълумоти воридшавиро аз дархост тоза мекунад.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Воситаи воридоти Nextcloud Deck мизбонро месанҷад ва суроғаҳои хусусӣ ва ҳамаи масиргардониҳоро рад мекунад.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Дар дархости REST API маълумоти содиршударо дар board ва маълумоти воридшавиро дар attachmentAuth гузоред."
   }
 }

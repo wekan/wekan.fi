@@ -162,6 +162,9 @@
     "issue": "nala socodsii dhibaatada"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Cinwaanka adeegga iyo xogta gelitaanka waxaa loo isticmaalaa soo dejintan oo keliya. WeKan ma kaydiyo mana ku qoro diiwaanka hawlaha. Xogta gelitaanka waxaa loo diraa adeegga la dejiyey oo keliya, xataa haddii xogta la dhoofiyey ay ku jiraan xiriiriyeyaal faylal meelo kale yaal. Marka soo dejintu bilaabato, goobta token-ka waa la faaruqiyaa."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Cinwaanka adeegga iyo xogta gelitaanka waxaa loo isticmaalaa soo dejintan oo keliya. WeKan ma kaydiyo mana ku qoro diiwaanka hawlaha. Xogta gelitaanka waxaa loo diraa adeegga la dejiyey oo keliya, xataa haddii xogta la dhoofiyey ay ku jiraan xiriiriyeyaal faylal meelo kale yaal. Marka soo dejintu bilaabato, goobta token-ka waa la faaruqiyaa.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Ilaalinta SSRF waxay xannibtaa cinwaannada gaarka ah, hubisaa dib-u-jeedin kasta, waxayna ka saartaa xogta gelitaanka marka martigeliyuhu is beddelo.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Qalabka soo dejinta Nextcloud Deck wuxuu hubiyaa martigeliyaha wuxuuna diidaa cinwaannada gaarka ah iyo dhammaan dib-u-jeedinnada.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Codsiga REST API, geli xogta la dhoofiyey board, xogta gelitaankana geli attachmentAuth."
   }
 }

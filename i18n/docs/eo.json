@@ -162,6 +162,9 @@
     "issue": "problemraporton"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "La adreso de la servo kaj la ensalutiloj estas uzataj nur por ĉi tiu importo. WeKan nek konservas ilin nek skribas ilin en protokolon. La ensalutiloj iras nur al la agordita servo, eĉ se la eksportaĵo ligas al dosieroj aliloke. La kampo por la ĵetono malpleniĝas je la komenco de la importo."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "La adreso de la servo kaj la ensalutiloj estas uzataj nur por ĉi tiu importo. WeKan nek konservas ilin nek skribas ilin en protokolon. La ensalutiloj iras nur al la agordita servo, eĉ se la eksportaĵo ligas al dosieroj aliloke. La kampo por la ĵetono malpleniĝas je la komenco de la importo.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "La protektilo kontraŭ SSRF blokas privatajn adresojn, kontrolas ĉiun alidirekton kaj forigas la ensalutilojn kiam la gastiganto ŝanĝiĝas.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "La importilo de Nextcloud Deck kontrolas la gastiganton kaj rifuzas privatajn adresojn kaj ĉiujn alidirektojn.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "En la peto al la REST API metu la eksportaĵon en board kaj la ensalutilojn en attachmentAuth."
   }
 }

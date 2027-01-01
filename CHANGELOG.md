@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the redirect rules and REST API instructions for attachment
+  imports in 133 more locales, including the separate rules for Nextcloud
+  Deck. Thanks to xet7.
+
 - Translate how WeKan handles service addresses and credentials during
   attachment imports from Asana, GitLab, Jira, Nextcloud Deck and OpenProject
   in 133 more locales. Thanks to xet7.

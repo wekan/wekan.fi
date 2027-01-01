@@ -163,6 +163,9 @@
     "issue": "సమస్యను మాకు తెలియజేయండి"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "సేవ చిరునామా, లాగిన్ వివరాలు ఈ దిగుమతికి మాత్రమే ఉపయోగపడతాయి. WeKan వాటిని నిల్వ చేయదు, లాగ్‌లోనూ రాయదు. ఎగుమతి చేసిన డేటాలో వేరే చోట్ల ఉన్న ఫైళ్లకు లింకులు ఉన్నా, లాగిన్ వివరాలు నిర్దేశించిన సేవకు మాత్రమే పంపబడతాయి. దిగుమతి మొదలైనప్పుడు టోకెన్ ఫీల్డ్ ఖాళీ అవుతుంది."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "సేవ చిరునామా, లాగిన్ వివరాలు ఈ దిగుమతికి మాత్రమే ఉపయోగపడతాయి. WeKan వాటిని నిల్వ చేయదు, లాగ్‌లోనూ రాయదు. ఎగుమతి చేసిన డేటాలో వేరే చోట్ల ఉన్న ఫైళ్లకు లింకులు ఉన్నా, లాగిన్ వివరాలు నిర్దేశించిన సేవకు మాత్రమే పంపబడతాయి. దిగుమతి మొదలైనప్పుడు టోకెన్ ఫీల్డ్ ఖాళీ అవుతుంది.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF రక్షణ ప్రైవేట్ చిరునామాలను అడ్డుకుంటుంది, ప్రతి దారిమార్పును తనిఖీ చేస్తుంది, హోస్ట్ మారినప్పుడు లాగిన్ వివరాలను తొలగిస్తుంది.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck దిగుమతి సాధనం హోస్ట్‌ను తనిఖీ చేసి ప్రైవేట్ చిరునామాలను, అన్ని దారిమార్పులను తిరస్కరిస్తుంది.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API అభ్యర్థనలో ఎగుమతి చేసిన డేటాను board లో, లాగిన్ వివరాలను attachmentAuth లో పెట్టండి."
   }
 }

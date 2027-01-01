@@ -163,6 +163,9 @@
     "issue": "ነቲ ጸገም ኣፍልጡና"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ኣድራሻ ኣገልግሎትን ሓበሬታ መእተዊን ነዚ ምእታው ጥራይ የገልግሉ። WeKan ኣይዕቅቦምን ኣብ መዝገብ ፍጻመታት እውን ኣይጽሕፎምን። እቲ ዝወጸ ሓበሬታ ናብ ኣብ ካልእ ቦታ ዘለዉ ፋይላት ዝወስድ መላግቦታት እኳ እንተለዎ፣ ሓበሬታ መእተዊ ናብቲ ዝተዋቐረ ኣገልግሎት ጥራይ ይለኣኽ። ምእታው ምስ ጀመረ ቦታ ቶከን ጥራዩ ይተርፍ።"
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ኣድራሻ ኣገልግሎትን ሓበሬታ መእተዊን ነዚ ምእታው ጥራይ የገልግሉ። WeKan ኣይዕቅቦምን ኣብ መዝገብ ፍጻመታት እውን ኣይጽሕፎምን። እቲ ዝወጸ ሓበሬታ ናብ ኣብ ካልእ ቦታ ዘለዉ ፋይላት ዝወስድ መላግቦታት እኳ እንተለዎ፣ ሓበሬታ መእተዊ ናብቲ ዝተዋቐረ ኣገልግሎት ጥራይ ይለኣኽ። ምእታው ምስ ጀመረ ቦታ ቶከን ጥራዩ ይተርፍ።",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "መከላኸሊ SSRF ብሕታዊ ኣድራሻታት ይዓግት፣ ነፍሲ ወከፍ ምቕያር ኣንፈት ይምርምር፣ ኣአንጋዲ ምስ ተቐየረ ድማ ሓበሬታ መእተዊ የልግስ።",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "መእተዊ Nextcloud Deck ነቲ ኣአንጋዲ ይምርምር፣ ብሕታዊ ኣድራሻታትን ኩሉ ምቕያር ኣንፈትን ይነጽግ።",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "ኣብ ሕቶ REST API እቲ ዝወጸ ሓበሬታ ኣብ board ሓበሬታ መእተዊ ድማ ኣብ attachmentAuth ኣእትዉ።"
   }
 }

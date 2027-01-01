@@ -163,6 +163,9 @@
     "issue": "бэрхэшээл тухай манда мэдээсэгты"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Үйлэшэлгын хаяг ба оролгын мэдээн гансал энэ импортдо хэрэглэгдэнэ. WeKan тэдэниие хадагалнагүй, журналдашье бэшэнэгүй. Экспортдо ондоо газарай файлнууд руу холбооһонууд байгаашье һаа, оролгын мэдээн гансал тааруулагдаһан үйлэшэлгэдэ эльгээгдэнэ. Импортын эхилхэдэ токеной талмай сэбэрлэгдэнэ."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Үйлэшэлгын хаяг ба оролгын мэдээн гансал энэ импортдо хэрэглэгдэнэ. WeKan тэдэниие хадагалнагүй, журналдашье бэшэнэгүй. Экспортдо ондоо газарай файлнууд руу холбооһонууд байгаашье һаа, оролгын мэдээн гансал тааруулагдаһан үйлэшэлгэдэ эльгээгдэнэ. Импортын эхилхэдэ токеной талмай сэбэрлэгдэнэ.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF хамгаалалта хубиин хаягуудые хаана, шэглэлэй хубилалта бүри шалгана, хостын һэлгэгдэхэдэ оролгын мэдээе усадхана.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck импортын хэрэгсэл хост шалгаад, хубиин хаягууд болон шэглэлэй бүхы хубилалтануудые буруушаана.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API эрилтэдэ экспортын мэдээе board соо, оролгын мэдээе attachmentAuth соо оруулагты."
   }
 }

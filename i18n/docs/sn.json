@@ -162,6 +162,9 @@
     "issue": "tiudze nezvedambudziko racho"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Kero yesevhisi nemashoko ekupinda zvinoshandiswa pakuunza uku chete. WeKan haizvichengeti kana kuzvinyora murugwaro rwezviitiko. Mashoko ekupinda anotumirwa kusevhisi yakarongwa chete, kunyange kana zvakabudiswa zviine zvinongedzo kumafaira ari kumwe. Pakutanga kuunza, nzvimbo yetokeni inobviswa zviri mairi."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Kero yesevhisi nemashoko ekupinda zvinoshandiswa pakuunza uku chete. WeKan haizvichengeti kana kuzvinyora murugwaro rwezviitiko. Mashoko ekupinda anotumirwa kusevhisi yakarongwa chete, kunyange kana zvakabudiswa zviine zvinongedzo kumafaira ari kumwe. Pakutanga kuunza, nzvimbo yetokeni inobviswa zviri mairi.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Dziviriro yeSSRF inovhara kero dzakavanzika, inoongorora kutungamirirwa kutsva kwese uye inobvisa mashoko ekupinda kana sevha yachinja.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Chishandiso chekuunza cheNextcloud Deck chinoongorora sevha uye chinoramba kero dzakavanzika nekutungamirirwa kutsva kwese.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Muchikumbiro cheREST API, isa zvakabudiswa mu board nemashoko ekupinda mu attachmentAuth."
   }
 }

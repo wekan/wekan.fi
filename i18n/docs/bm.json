@@ -163,6 +163,9 @@
     "issue": "gɛlɛya fɔ an ye"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Baarakɛyɔrɔ ladɛrɛsi ni donni kunnafoniw bɛ kɛ nin donni in dɔrɔn kama. WeKan tɛ u mara, a tɛ u sɛbɛn fana kɛwalew sɛbɛn kɔnɔ. Hali ni fɛɛrɛ bɔlen bɛ taa filenw ma yɔrɔ wɛrɛw la, donni kunnafoniw bɛ ci baarakɛyɔrɔ labɛnnen dɔrɔn ma. Donni daminɛlen, token yɔrɔ bɛ lankoloya."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Baarakɛyɔrɔ ladɛrɛsi ni donni kunnafoniw bɛ kɛ nin donni in dɔrɔn kama. WeKan tɛ u mara, a tɛ u sɛbɛn fana kɛwalew sɛbɛn kɔnɔ. Hali ni fɛɛrɛ bɔlen bɛ taa filenw ma yɔrɔ wɛrɛw la, donni kunnafoniw bɛ ci baarakɛyɔrɔ labɛnnen dɔrɔn ma. Donni daminɛlen, token yɔrɔ bɛ lankoloya.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF lakana bɛ sutura adɛrɛsiw bali, a bɛ bila yɔrɔ wɛrɛ la ko kelen kelen bɛɛ sɛgɛsɛgɛ, ni jatigi yɛlɛmana a bɛ donni kunnafoniw bɔ.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck donni minɛn bɛ jatigi sɛgɛsɛgɛ ka ban sutura adɛrɛsiw ni bila yɔrɔ wɛrɛ la kɛwalew bɛɛ ma.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API ɲinini kɔnɔ, kunnafoni bɔlenw bila board kɔnɔ ani donni kunnafoniw bila attachmentAuth kɔnɔ."
   }
 }

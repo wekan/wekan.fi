@@ -162,6 +162,9 @@
     "issue": "ⵙⵙⵉⵡⴹ ⴰⵏⵖ ⵓⴳⵓⵔ"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ⵜⴰⵏⵙⴰ ⵏ ⵜⵏⵓⴼⴰ ⴷ ⵉⵙⴼⴽⴰ ⵏ ⵓⴽⵛⵛⵓⵎ ⵜⵜⵓⵙⵙⵎⵔⴰⵙⵏ ⵉ ⵓⵙⴽⵛⵎ ⴰⴷ ⵖⴰⵙ. WeKan ⵓⵔ ⵜⵏ ⵉⵃⵟⵟⵓ ⵓⵔ ⵜⵏ ⵉⵜⵜⴰⵔⴰ ⴳ ⵓⵖⵎⵉⵙ ⵏ ⵜⵉⴳⴰⵡⵉⵏ. ⵉⵙⴼⴽⴰ ⵏ ⵓⴽⵛⵛⵓⵎ ⵜⵜⵓⵣⵏⵏ ⵖⵔ ⵜⵏⵓⴼⴰ ⵉⵜⵜⵓⵙⵖⵉⵡⵙⵏ ⵖⴰⵙ، ⵎⵇⵇⴰⵔ ⵉⵍⵍⴰⵏ ⵉⵣⴷⴰⵢⵏ ⵖⵔ ⵉⴼⵓⵢⵍⴰ ⴳ ⵡⴰⵏⵙⵉⵡⵏ ⵢⴰⴹⵏⵉⵏ ⴳ ⵓⵙⵙⵓⴼⵖ. ⵎⴽ ⵉⴱⴷⴰ ⵓⵙⴽⵛⵎ ⴰⵔ ⵉⵜⵜⵅⵡⴰ ⵓⵔⵜⵉ ⵏ ⵜⵎⴰⵜⴰⵔⵜ."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ⵜⴰⵏⵙⴰ ⵏ ⵜⵏⵓⴼⴰ ⴷ ⵉⵙⴼⴽⴰ ⵏ ⵓⴽⵛⵛⵓⵎ ⵜⵜⵓⵙⵙⵎⵔⴰⵙⵏ ⵉ ⵓⵙⴽⵛⵎ ⴰⴷ ⵖⴰⵙ. WeKan ⵓⵔ ⵜⵏ ⵉⵃⵟⵟⵓ ⵓⵔ ⵜⵏ ⵉⵜⵜⴰⵔⴰ ⴳ ⵓⵖⵎⵉⵙ ⵏ ⵜⵉⴳⴰⵡⵉⵏ. ⵉⵙⴼⴽⴰ ⵏ ⵓⴽⵛⵛⵓⵎ ⵜⵜⵓⵣⵏⵏ ⵖⵔ ⵜⵏⵓⴼⴰ ⵉⵜⵜⵓⵙⵖⵉⵡⵙⵏ ⵖⴰⵙ، ⵎⵇⵇⴰⵔ ⵉⵍⵍⴰⵏ ⵉⵣⴷⴰⵢⵏ ⵖⵔ ⵉⴼⵓⵢⵍⴰ ⴳ ⵡⴰⵏⵙⵉⵡⵏ ⵢⴰⴹⵏⵉⵏ ⴳ ⵓⵙⵙⵓⴼⵖ. ⵎⴽ ⵉⴱⴷⴰ ⵓⵙⴽⵛⵎ ⴰⵔ ⵉⵜⵜⵅⵡⴰ ⵓⵔⵜⵉ ⵏ ⵜⵎⴰⵜⴰⵔⵜ.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "ⴰⵎⵃⴹⵉ SSRF ⵉⴳⴷⵍ ⵜⵉⵏⵙⵉⵡⵉⵏ ⵜⵓⵙⵍⵉⴳⵉⵏ، ⵉⵙⵙⴼⴽⴷ ⴽⵓ ⴰⵍⵍⵙ ⵏ ⵓⵙⵡⴰⵍⴰ ⵢⴰⴽⴽⵙ ⵉⵙⴼⴽⴰ ⵏ ⵓⴽⵛⵛⵓⵎ ⵎⴽ ⵉⵙⵏⴼⵍ ⵓⵙⵏⵓⴱⴳ.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "ⴰⵎⵙⴽⵛⵎ ⵏ Nextcloud Deck ⵉⵙⵙⴼⴽⴷ ⴰⵙⵏⵓⴱⴳ ⵉⴳⴷⵍ ⵜⵉⵏⵙⵉⵡⵉⵏ ⵜⵓⵙⵍⵉⴳⵉⵏ ⴷ ⴰⴽⴽⵯ ⵉⵍⵍⴰⵙⵏ ⵏ ⵓⵙⵡⴰⵍⴰ.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "ⴳ ⵓⵙⵓⵜⵔ ⵏ REST API، ⵙⵔⵙ ⵉⵙⴼⴽⴰ ⵉⵜⵜⵓⵙⵙⵓⴼⵖⵏ ⴳ board ⴷ ⵉⵙⴼⴽⴰ ⵏ ⵓⴽⵛⵛⵓⵎ ⴳ attachmentAuth."
   }
 }

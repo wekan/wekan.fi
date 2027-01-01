@@ -162,6 +162,9 @@
     "issue": "gwa anyị nsogbu ahụ"
   },
   "@board-exports": {
-    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "A na-eji adreesị ọrụ na ozi nbanye naanị maka mbubata a. WeKan anaghị echekwa ha ma ọ bụ dee ha n’akwụkwọ ndekọ ọrụ. A na-eziga ozi nbanye naanị n’ọrụ a haziri, ọ bụrụgodị na ihe e bupụrụ nwere njikọ na faịlụ dị n’ebe ọzọ. Ozugbo mbubata malitere, oghere token na-aghọ ihe efu."
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "A na-eji adreesị ọrụ na ozi nbanye naanị maka mbubata a. WeKan anaghị echekwa ha ma ọ bụ dee ha n’akwụkwọ ndekọ ọrụ. A na-eziga ozi nbanye naanị n’ọrụ a haziri, ọ bụrụgodị na ihe e bupụrụ nwere njikọ na faịlụ dị n’ebe ọzọ. Ozugbo mbubata malitere, oghere token na-aghọ ihe efu.",
+    "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Nchedo SSRF na-egbochi adreesị nkeonwe, na-enyocha ntụgharị ọ bụla ma wepụ ozi nbanye mgbe ihe nkesa gbanwere.",
+    "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Ngwa mbubata Nextcloud Deck na-enyocha ihe nkesa ma jụ adreesị nkeonwe na ntụgharị niile.",
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "N’arịrịọ REST API, tinye ihe e bupụrụ na board na ozi nbanye na attachmentAuth."
   }
 }
