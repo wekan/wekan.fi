@@ -1273,3 +1273,24 @@ test('Documentation index explains the MIT license, self-hosting and backups in 
     assert.equal(translator(dictionary, '/docs/API/Cards/')(tail), undefined, name);
   }
 });
+
+test('Documentation support options keep issue reports and commercial services at the right URLs', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const options = [
+    ['wekan-fi-text-e2c937b84cf4b7929869', 'https://github.com/wekan/wekan/issues'],
+    ['wekan-fi-text-e697894c7d5e94fb3679', 'https://wekan.fi/commercial-support/'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const page = require('../i18n/docs/' + name + '.json')['/docs/'];
+    for (const [key, url] of options) {
+      const value = page[english[key]] ?? data[key];
+      assert.ok(value && value !== english[key], name + ' ' + key);
+      assert.deepEqual(value.match(/https?:\/\/\S+/gu), [url], name);
+      assert.ok(value.slice(0, value.indexOf(url)).trim(), name);
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+    }
+    assert.notEqual(data['wekan-fi-debugging'], 'Debugging', name);
+    assert.notEqual(page.Support ?? data.support, 'Support', name);
+  }
+});
