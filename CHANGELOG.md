@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the 58 audit validation notes in 80 more locales, including
+  all locales in the Asia group and Moroccan Arabic. Thanks to xet7.
+
 - Translate 58 validation notes in the translation audit for 97 locales.
   Keep each test total and the separate count of 21 checks. Thanks to xet7.
 

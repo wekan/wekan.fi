@@ -141,7 +141,7 @@ test('Audit validation notes preserve totals and distinguish the fixed 21 checks
   assert.ok(notes.length >= 58);
   const combined = notes.find(text => text.startsWith('The combined'));
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
-    if (region(name) !== 'Europe' && !/^(?:es-|fr-CA|pt-BR)/u.test(name)) continue;
+    if (!['Europe', 'Asia'].includes(region(name)) && !/^(?:ary$|es-|fr-CA|pt-BR)/u.test(name)) continue;
     const docs = require('../i18n/docs/' + name + '.json');
     const translate = translator({__docs: docs}, page);
     for (const note of notes) {

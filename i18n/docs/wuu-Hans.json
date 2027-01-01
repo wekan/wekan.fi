@@ -196,6 +196,8 @@
   "/docs/Features/Translations/Audit/": {
     "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "还有 __count__ 条拉丁语个文字里向有“Latine:”。呒没前缀个文字也要校对用语。所有语言个翻译搭意思核对还呒没做完。",
     "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "还有 __count__ 条拉丁语个文字里向有“Latine:”。呒没前缀个文字搭别个语言个文字还要核对意思。所有语言个核对还呒没做完。",
-    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "还有 __count__ 条拉丁语个文字里向有“Latine:”。呒没前缀个文字搭别个语言个文字还要核对意思。所有语言个核对还呒没做完。"
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "还有 __count__ 条拉丁语个文字里向有“Latine:”。呒没前缀个文字搭别个语言个文字还要核对意思。所有语言个核对还呒没做完。",
+    "Validation: __count__ tests passed; two existing catalog-wide tests still fail because catalogs lack": "验证结果：__count__ 项测试通过哉。原有个两项全目录测试还呒没通过，因为翻译目录里向少仔迭个键",
+    "The combined translation run passes __count__ checks. Two existing catalog checks fail on the missing due-date shortcut key. All 21 human-preference checks pass. Browser and screen-reader checks were not run. The wider audit remains open.": "翻译联合测试有 __count__ 项检查通过哉。因为少仔到期日快捷键对应个键，原有个两项目录检查呒没通过。优先用人工翻译个 21 项检查侪通过哉。浏览器搭屏幕阅读器检查呒没做。整个审核还呒没结束。"
   }
 }

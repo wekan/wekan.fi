@@ -228,6 +228,8 @@
   "/docs/Features/Translations/Audit/": {
     "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "仍有 __count__ 条拉丁语文本包含“Latine:”。没有前缀的文本也需要语言审校。所有语言的翻译和语义核查工作尚未完成。",
     "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "仍有 __count__ 条拉丁语文本包含“Latine:”。仍需核查无前缀文本及其他语言文本的含义。所有语言的核查工作尚未完成。",
-    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "仍有 __count__ 条拉丁语文本包含“Latine:”。仍需核查无前缀文本及其他语言文本的含义。所有语言的核查工作尚未完成。"
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "仍有 __count__ 条拉丁语文本包含“Latine:”。仍需核查无前缀文本及其他语言文本的含义。所有语言的核查工作尚未完成。",
+    "Validation: __count__ tests passed; two existing catalog-wide tests still fail because catalogs lack": "验证结果：__count__ 项测试通过。两项现有的全目录测试仍未通过，因为翻译目录中缺少以下键",
+    "The combined translation run passes __count__ checks. Two existing catalog checks fail on the missing due-date shortcut key. All 21 human-preference checks pass. Browser and screen-reader checks were not run. The wider audit remains open.": "翻译联合测试通过了 __count__ 项检查。由于缺少截止日期快捷键对应的键，两项现有的目录检查未通过。优先采用人工翻译的 21 项检查全部通过。未进行浏览器和屏幕阅读器检查。整体审核仍在进行中。"
   }
 }
