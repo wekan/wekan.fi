@@ -1344,3 +1344,27 @@ test('Documentation links identify IRC, the survey and all three compared produc
     }
   }
 });
+
+test('Documentation distinguishes fake companies from unrelated names in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const keys = [
+    'wekan-fi-fake-not-wekan-kanban',
+    'wekan-fi-text-4754cc3312b231b2a634',
+    'wekan-fi-text-7cc8db90bb9438ece4f3',
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const page = require('../i18n/docs/' + name + '.json')['/docs/'];
+    const values = keys.map(key => page[english[key]] ?? data[key]);
+    assert.equal(new Set(values).size, keys.length, name);
+    for (const [i, value] of values.entries()) {
+      const source = english[keys[i]];
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.match(value, /WeKan/u, name);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+    if (['nah', 'qu', 'sq'].includes(name)) {
+      assert.doesNotMatch(values[0], /^(Falso: No|False: Not) /u, name);
+    }
+  }
+});

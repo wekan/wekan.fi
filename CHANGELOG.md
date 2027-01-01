@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the documentation links for fake companies and unrelated names
+  across all 230 locales and fill missing warning headings. Thanks to xet7.
+
 - Translate the remaining General links on the documentation index,
   including the IRC answers, survey results and news. Restore the names
   of all three boards in comparison links. Thanks to xet7.
