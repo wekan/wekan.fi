@@ -1011,32 +1011,11 @@ test('Human translation priority notes preserve historical counts after inline c
 
 test('OpenProject custom field sync instructions preserve types and limits', async () => {
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
-  const required = new Set([
-    ...'fi de de-AT de-CH de_DE fr fr-BE fr-CA fr-CH fr-FR es es-AR es-CL es-CO es-LA es-MX es-PE es-PY'.split(' '),
-    ...'it pt pt-PT nl nl-NL vl-SS pt-BR zh zh-CN zh-GB zh-Hans zh_SG cmn zh-HK zh-Hant zh-TW ja ja-JP'.split(' '),
-    ...'ru ru-RU ru-UA uk uk-UA pl pl-PL cs cs-CZ ro ro-RO ca ca_ES ca@valencia ar ar-DZ ar-EG ko ko-KR vi vi-VN'.split(' '),
-    ...'az az-AZ az-LA uz uz-LA uz-UZ'.split(' '),
-    ...'ms ms-MY id af af_ZA gl gl-ES sl sl_SI el el-GR fa fa-IR he he-IL hi hi-IN'.split(' '),
-    ...'sv da nb is fo fy fy-NL cy cy-GB hr bs sr sk bg mk'.split(' '),
-    ...'et-EE lv lt hu tr eu eo be sq mt ga gd'.split(' '),
-    ...'an ast-ES oc co sc scn la lb rm fur nap ve-CC'.split(' '),
-    ...'sw zu zu-ZA xh ha so mg yo ig sn rw rn'.split(' '),
-    ...'bn as mr ne pa gu-IN ta te-IN kn ml or_IN si'.split(' '),
-    ...'kk ky tg tk_TM mn tt ba hy ka ur ps ug'.split(' '),
-    ...'ja-HI wuu-Hans yue_CN tl wa-RR jv ace th km km-KH my'.split(' '),
-    ...'bi tpi mi sm to fj haw ht pap qu gn ay'.split(' '),
-    ...'st tn nso ny ss nd ts ve om lg wo ak'.split(' '),
-    ...'br gv kw csb hsb szl lld rup wa se ve-PP yi'.split(' '),
-    ...'bho kok mai sd ks ku ckb ary uz-AR bua sah cv'.split(' '),
-    ...'bm ee ff kl tlh vo'.split(' '),
-    ...'am ti tig wal'.split(' '),
-  ]);
   const keys = ['wekan-fi-text-0a3b242ac8913c7dcc9a', 'wekan-fi-text-3d97198a2e58bc26e3b5'];
   const terms = text => text.replace(/65[ ,]536/gu, '65536')
     .match(/OpenProject|WeKan|String|Formattable|HTTPS?|UTF-16|null|65536/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const catalog = require('../i18n/data/' + name + '.i18n.json');
-    if (!required.delete(name) && !keys.some(key => catalog[key])) continue;
     for (const key of keys) {
       const value = catalog[key];
       assert.ok(value && value !== english[key], name + ' ' + key);
@@ -1044,5 +1023,4 @@ test('OpenProject custom field sync instructions preserve types and limits', asy
       assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
     }
   }
-  assert.equal(required.size, 0);
 });

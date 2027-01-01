@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Complete the OpenProject custom field sync instructions in Cherokee,
+  Dzongkha, Inuktitut, Nahuatl, Standard Moroccan Tamazight and Tibetan.
+  Check both strings in every supported non-English catalog. Thanks to xet7.
+
 - Add the OpenProject custom field sync rules to four more website catalogs,
   covering Amharic, Tigrinya, Tigre and Wolaytta. Thanks to xet7.
 
