@@ -137,6 +137,18 @@
     "until account erasure": "حتى محو الحساب",
     "until the board is deleted": "حتى حذف اللوحة",
     "until deleted (not removed with the board)": "حتى الحذف (لا يُحذف مع اللوحة)",
-    "until deleted (no cleanup found)": "حتى الحذف (لم يُعثر على آلية تنظيف)"
+    "until deleted (no cleanup found)": "حتى الحذف (لم يُعثر على آلية تنظيف)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "طوال عمر اللوحة — تُزال المرفقات المعلّمة كمحذوفة نهائيًا بعد انقضاء مدة الاحتفاظ (0 يُبقي البيانات) (ATTACHMENTS_RETENTION_DAYS (لوحة التحكم / المرفقات / مدة الاحتفاظ))",
+    "until the worker stops or 24 hours of inactivity": "حتى تتوقف عملية الخلفية أو تخمل لمدة 24 ساعة",
+    "valid for 24 hours and cleaned up hourly": "صالح لمدة 24 ساعة، ويجري التنظيف كل ساعة",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "يُحذف نص الرسالة عند الإرسال أو الإلغاء. البيانات الوصفية — تُختزل البيانات بعد 30 يومًا (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "أحدث 1000 سجل لكل مستخدم ولوحة",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "حتى محو الحساب — سجلات عناوين تسجيل الدخول (365 يوم (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "كما في صف المرفقات (ATTACHMENTS_RETENTION_DAYS (لوحة التحكم / المرفقات / مدة الاحتفاظ))",
+    "card lifetime; invoiced entries kept": "طوال عمر البطاقة — تُحفظ القيود التي صدرت بها فواتير",
+    "until deleted (kept after the board is deleted: invoices are records)": "حتى الحذف (لا يُحذف مع اللوحة) — الفواتير مستندات محاسبية",
+    "until a board admin changes it": "حتى يغيّره مسؤول اللوحة",
+    "until deleted by the member, or with the board": "حتى يحذفه العضو أو تُحذف اللوحة",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "طوال عمر اللوحة — تُحفظ النفقات المفوترة كسجلات بعد حذف اللوحة"
   }
 }

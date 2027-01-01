@@ -141,6 +141,18 @@
     "until account erasure": "アカウントが削除されるまで",
     "until the board is deleted": "ボードが削除されるまで",
     "until deleted (not removed with the board)": "削除されるまで (ボードと一緒には削除されない)",
-    "until deleted (no cleanup found)": "削除されるまで (クリーンアップ処理は見つからず)"
+    "until deleted (no cleanup found)": "削除されるまで (クリーンアップ処理は見つからず)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ボードが存在する間 — 論理削除された添付ファイルは保持期間の終了後に完全に削除 (0 なら保持) (ATTACHMENTS_RETENTION_DAYS (管理パネル / 添付ファイル / 保持期間))",
+    "until the worker stops or 24 hours of inactivity": "ワーカーが停止するか、非アクティブな状態が24時間続くまで",
+    "valid for 24 hours and cleaned up hourly": "24時間有効、毎時クリーンアップ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "送信またはキャンセル時に本文を削除。メタデータ — 30日後にデータを縮約 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ユーザーとボードの組み合わせごとに最新の1000件",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "アカウントが削除されるまで — ログインアドレスの記録 (365日 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "添付ファイルの行と同じ (ATTACHMENTS_RETENTION_DAYS (管理パネル / 添付ファイル / 保持期間))",
+    "card lifetime; invoiced entries kept": "カードが存在する間 — 請求済みの項目は保持",
+    "until deleted (kept after the board is deleted: invoices are records)": "削除されるまで (ボードと一緒には削除されない) — 請求書は会計記録のため",
+    "until a board admin changes it": "ボード管理者が変更するまで",
+    "until deleted by the member, or with the board": "メンバーが削除するか、ボードとともに削除されるまで",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ボードが存在する間 — ボード削除後も請求済みの経費は記録として保持"
   }
 }

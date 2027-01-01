@@ -140,6 +140,18 @@
     "until account erasure": "直至帳戶刪除",
     "until the board is deleted": "直至看板刪除",
     "until deleted (not removed with the board)": "直至刪除 (不隨看板刪除)",
-    "until deleted (no cleanup found)": "直至刪除 (未找到清理機制)"
+    "until deleted (no cleanup found)": "直至刪除 (未找到清理機制)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "看板存在期間 — 標示為已刪除的附件會在保留期滿後永久刪除 (0 表示保留) (ATTACHMENTS_RETENTION_DAYS (系統設定 / 附件 / 保留期限))",
+    "until the worker stops or 24 hours of inactivity": "直至背景程序停止或連續 24 小時沒有活動",
+    "valid for 24 hours and cleaned up hourly": "有效期為 24 小時，每小時清理一次",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "傳送或取消時移除郵件正文。中繼資料 — 30 天後精簡 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "每位使用者在每個看板的最新 1000 筆記錄",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "直至帳戶刪除 — 登入位址記錄 (365 天 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "與附件列相同 (ATTACHMENTS_RETENTION_DAYS (系統設定 / 附件 / 保留期限))",
+    "card lifetime; invoiced entries kept": "卡片存在期間 — 已開立發票的項目會保留",
+    "until deleted (kept after the board is deleted: invoices are records)": "直至刪除 (不隨看板刪除) — 發票為會計憑證",
+    "until a board admin changes it": "直至看板管理員變更",
+    "until deleted by the member, or with the board": "直至成員刪除或隨看板一起刪除",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "看板存在期間 — 看板刪除後，已開立發票的費用仍保留作為憑證"
   }
 }

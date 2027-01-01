@@ -108,6 +108,18 @@
     "until account erasure": "nganti akun dibusak",
     "until the board is deleted": "nganti papan dibusak",
     "until deleted (not removed with the board)": "nganti dibusak (ora dibusak bareng papan)",
-    "until deleted (no cleanup found)": "nganti dibusak (ora tinemu cara reresik)"
+    "until deleted (no cleanup found)": "nganti dibusak (ora tinemu cara reresik)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "salawasé papan isih ana — lampiran sing ditandhani wis dibusak bakal dibusak saklawasé sawisé wektu panyimpenan entèk (0 tetep nyimpen) (ATTACHMENTS_RETENTION_DAYS (Panel Admin / Lampiran / Retensi))",
+    "until the worker stops or 24 hours of inactivity": "nganti prosès mandheg utawa ora aktif 24 jam",
+    "valid for 24 hours and cleaned up hourly": "sah 24 jam, diresiki saben jam",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "isi pesen dibusak nalika dikirim utawa diwurungaké. Métadata — diringkes sawisé 30 dina (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 cathetan paling anyar saben panganggo lan papan",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "nganti akun dibusak — cathetan alamat mlebu (365 dina (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kaya larik lampiran (ATTACHMENTS_RETENTION_DAYS (Panel Admin / Lampiran / Retensi))",
+    "card lifetime; invoiced entries kept": "salawasé kertu isih ana — cathetan sing wis ditagih disimpen",
+    "until deleted (kept after the board is deleted: invoices are records)": "nganti dibusak (ora dibusak bareng papan) — faktur iku bukti",
+    "until a board admin changes it": "nganti diowahi pangurus papan",
+    "until deleted by the member, or with the board": "nganti dibusak anggota utawa bareng papan",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "salawasé papan isih ana — biaya sing wis ditagih disimpen minangka bukti sawisé papan dibusak"
   }
 }

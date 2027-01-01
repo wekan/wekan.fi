@@ -108,6 +108,18 @@
     "until account erasure": "hingga akun dihapus",
     "until the board is deleted": "hingga papan dihapus",
     "until deleted (not removed with the board)": "hingga dihapus (tidak dihapus bersama papan)",
-    "until deleted (no cleanup found)": "hingga dihapus (mekanisme pembersihan tidak ditemukan)"
+    "until deleted (no cleanup found)": "hingga dihapus (mekanisme pembersihan tidak ditemukan)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "selama papan masih ada — lampiran yang ditandai dihapus akan dihapus permanen setelah masa retensi (0 mempertahankan data) (ATTACHMENTS_RETENTION_DAYS (Panel Admin / Daftar Lampiran / Retensi))",
+    "until the worker stops or 24 hours of inactivity": "hingga proses latar berhenti atau tidak aktif selama 24 jam",
+    "valid for 24 hours and cleaned up hourly": "berlaku 24 jam, dibersihkan setiap jam",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "isi pesan dihapus saat dikirim atau dibatalkan. Metadata — dipadatkan setelah 30 hari (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 entri terbaru per pengguna dan papan",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "hingga akun dihapus — entri alamat masuk (365 hari (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "seperti baris lampiran (ATTACHMENTS_RETENTION_DAYS (Panel Admin / Daftar Lampiran / Retensi))",
+    "card lifetime; invoiced entries kept": "selama kartu masih ada — entri yang sudah ditagih tetap disimpan",
+    "until deleted (kept after the board is deleted: invoices are records)": "hingga dihapus (tidak dihapus bersama papan) — faktur adalah dokumen pembukuan",
+    "until a board admin changes it": "hingga diubah oleh admin papan",
+    "until deleted by the member, or with the board": "hingga dihapus oleh anggota atau bersama papan",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "selama papan masih ada — biaya yang sudah ditagih disimpan sebagai catatan setelah papan dihapus"
   }
 }

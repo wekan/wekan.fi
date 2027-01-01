@@ -109,6 +109,18 @@
     "until account erasure": "መለያው እስኪሰረዝ ድረስ",
     "until the board is deleted": "ሰሌዳው እስኪሰረዝ ድረስ",
     "until deleted (not removed with the board)": "እስኪሰረዝ ድረስ (ከሰሌዳው ጋር አይሰረዝም)",
-    "until deleted (no cleanup found)": "እስኪሰረዝ ድረስ (ራስ ሰር ማጽዳት አልተገኘም)"
+    "until deleted (no cleanup found)": "እስኪሰረዝ ድረስ (ራስ ሰር ማጽዳት አልተገኘም)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ሰሌዳው እስካለ ድረስ — እንደተሰረዙ ምልክት የተደረገባቸው አባሪዎች የማቆያ ጊዜው ሲያበቃ ሙሉ በሙሉ ይሰረዛሉ (0 ውሂቡን ያቆያል) (ATTACHMENTS_RETENTION_DAYS (የአስተዳዳሪ ፓነል / አባሪዎች / የማቆያ ጊዜ))",
+    "until the worker stops or 24 hours of inactivity": "የጀርባ ሂደቱ እስኪቆም ወይም ለ24 ሰዓታት ሳይሠራ እስኪቆይ",
+    "valid for 24 hours and cleaned up hourly": "ለ24 ሰዓታት ያገለግላል፣ በየሰዓቱ ይጸዳል",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ሲላክ ወይም ሲሰረዝ ይዘቱ ይወገዳል። ሜታውሂብ — ከ30 ቀናት በኋላ ይጠቀጠቃል (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ለእያንዳንዱ ተጠቃሚና ሰሌዳ 1000 የቅርብ ጊዜ ግቤቶች",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "መለያው እስኪሰረዝ ድረስ — የመግቢያ አድራሻ መዝገቦች (365 ቀናት (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "እንደ አባሪዎች ረድፍ (ATTACHMENTS_RETENTION_DAYS (የአስተዳዳሪ ፓነል / አባሪዎች / የማቆያ ጊዜ))",
+    "card lifetime; invoiced entries kept": "ካርድ እስካለ ድረስ — ደረሰኝ የተዘጋጀላቸው ግቤቶች ይቀመጣሉ",
+    "until deleted (kept after the board is deleted: invoices are records)": "እስኪሰረዝ ድረስ (ከሰሌዳው ጋር አይሰረዝም) — ደረሰኞች የሂሳብ መዛግብት ናቸው",
+    "until a board admin changes it": "የሰሌዳ አስተዳዳሪ እስኪቀይረው",
+    "until deleted by the member, or with the board": "አባሉ እስኪሰርዘው ወይም ሰሌዳው እስኪሰረዝ",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ሰሌዳው እስካለ ድረስ — ሰሌዳው ከተሰረዘ በኋላ ደረሰኝ የወጣላቸው ወጪዎች እንደ ማስረጃ ይቀመጣሉ"
   }
 }

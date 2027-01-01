@@ -109,6 +109,18 @@
     "until account erasure": "hanga herregni haqamutti",
     "until the board is deleted": "hanga gabateen haqamutti",
     "until deleted (not removed with the board)": "hanga haqamutti (gabatee wajjin hin haqamu)",
-    "until deleted (no cleanup found)": "hanga haqamutti (qulqulleessuun hin argamne)"
+    "until deleted (no cleanup found)": "hanga haqamutti (qulqulleessuun hin argamne)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "hanga gabateen jirutti — maxxansi haqame jedhamee mallatteeffame yeroon kuusaa erga darbee guutummaatti haqama (0 ni kuusa) (ATTACHMENTS_RETENTION_DAYS (Paanaalii bulchaa / Maxxansaalee / Kuusuu))",
+    "until the worker stops or 24 hours of inactivity": "hanga adeemsi duubaa dhaabbatu ykn saʼaatii 24 hojii malee turutti",
+    "valid for 24 hours and cleaned up hourly": "saʼaatii 24 tajaajila, saʼaatii hunda qulqulleeffama",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "yeroo ergamu ykn haqamu qaamni ergaa ni haqama. Meetaadeetaa — guyyaa 30 booda gabaabbata (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "galmeewwan haaraa 1000 fayyadamaa fi gabatee tokkoon tokkoof",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "hanga herregni haqamutti — galmeewwan teessoo seensaa (guyyaa 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "akkuma sarara maxxansaalee (ATTACHMENTS_RETENTION_DAYS (Paanaalii bulchaa / Maxxansaalee / Kuusuu))",
+    "card lifetime; invoiced entries kept": "hanga kaardii jirutti — galmeewwan kaffaltiin itti gaafatame ni kuufamu",
+    "until deleted (kept after the board is deleted: invoices are records)": "hanga haqamutti (gabatee wajjin hin haqamu) — nagaheen galmee dha",
+    "until a board admin changes it": "hanga bulchaan gabatee jijjiirutti",
+    "until deleted by the member, or with the board": "hanga miseensi haqu ykn gabatee wajjin haqamutti",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "hanga gabateen jirutti — gabateen erga haqamee baasiiwwan kaffaltiin itti gaafatame akka galmeetti kuufamu"
   }
 }

@@ -110,6 +110,18 @@
     "until account erasure": "mab teqlu'pa'",
     "until the board is deleted": "'echlet teqlu'pa'",
     "until deleted (not removed with the board)": "teqlu'pa' ('echlet teqlu'DI' teqlu'be')",
-    "until deleted (no cleanup found)": "teqlu'pa' (Say'moHmeH mIw tu'lu'be')"
+    "until deleted (no cleanup found)": "teqlu'pa' (Say'moHmeH mIw tu'lu'be')",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "'echlet poH — rarDochmey teqmeH perlu'pu'bogh teqchu'lu' poH rInDI' (0 wIvlu'chugh pollu') (ATTACHMENTS_RETENTION_DAYS (che'wI' leQmey / rarDochmey / pol))",
+    "until the worker stops or 24 hours of inactivity": "mevDI' toy'wI' pagh 24 rep vangbe'DI'",
+    "valid for 24 hours and cleaned up hourly": "24 rep lo'laH, Hoch rep Say'moHlu'",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ngeHlu'DI' pagh mevmoHlu'DI' QIn mu'mey teqlu'. De' Delbogh De' — 30 jaj pIq ngajmoHlu' (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "Hoch lo'wI'vaD Hoch 'echletvaD je 1000 ta chu'qu'",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "mab teqlu'pa' — muvmeH Quv tamey (365 jaj (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "rarDochmey tlhegh rur (ATTACHMENTS_RETENTION_DAYS (che'wI' leQmey / rarDochmey / pol))",
+    "card lifetime; invoiced entries kept": "'echletHom poH — Huch poQlu'pu'bogh tamey pollu'",
+    "until deleted (kept after the board is deleted: invoices are records)": "teqlu'pa' ('echlet teqlu'DI' teqlu'be') — tamey bIH Huch poQmeH navmey'e'",
+    "until a board admin changes it": "'echlet loHwI' choHpa'",
+    "until deleted by the member, or with the board": "teqpa' jeSwI' pagh 'echlet tlhejtaHvIS teqlu'pa'",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "'echlet poH — 'echlet teqlu'pu'DI' Huch poQlu'pu'bogh tamey pollu'"
   }
 }

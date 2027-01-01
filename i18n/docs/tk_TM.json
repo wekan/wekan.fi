@@ -110,6 +110,18 @@
     "until account erasure": "hasap pozulýança",
     "until the board is deleted": "tagta pozulýança",
     "until deleted (not removed with the board)": "pozulýança (tagta bilen bile pozulmaýar)",
-    "until deleted (no cleanup found)": "pozulýança (arassalaýyş usuly tapylmady)"
+    "until deleted (no cleanup found)": "pozulýança (arassalaýyş usuly tapylmady)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "tagta bar wagty — pozulan diýlip bellenen goşundylar möhlet gutarandan soň hemişelik aýrylýar (0 saklaýar) (ATTACHMENTS_RETENTION_DAYS (Dolandyryş paneli / Goşundylar / Saklamak))",
+    "until the worker stops or 24 hours of inactivity": "işçi amal durýança ýa-da 24 sagat hereketsiz galýança",
+    "valid for 24 hours and cleaned up hourly": "24 sagat güýjünde, her sagat arassalanýar",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "iberilende ýa-da ýatyrylanda hatyň teksti aýrylýar. Metamaglumatlar — 30 günden soň gysgaldylýar (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "her ulanyjy we tagta üçin iň täze 1000 ýazgy",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "hasap pozulýança — giriş salgylarynyň ýazgylary (365 gün (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "goşundylar setirindäki ýaly (ATTACHMENTS_RETENTION_DAYS (Dolandyryş paneli / Goşundylar / Saklamak))",
+    "card lifetime; invoiced entries kept": "kart bar wagty — hasap-faktura giren ýazgylar saklanýar",
+    "until deleted (kept after the board is deleted: invoices are records)": "pozulýança (tagta bilen bile pozulmaýar) — hasap-fakturalar hasaba alyş resminamalarydyr",
+    "until a board admin changes it": "tagta dolandyryjysy üýtgedýänçä",
+    "until deleted by the member, or with the board": "agza pozýança ýa-da tagta bilen bile pozulýança",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "tagta bar wagty — tagta pozulandan soň hasap-faktura giren çykdajylar resminama hökmünde saklanýar"
   }
 }

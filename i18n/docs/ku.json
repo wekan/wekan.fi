@@ -108,6 +108,18 @@
     "until account erasure": "heta ku hesab bê jêbirin",
     "until the board is deleted": "heta ku depo bê jêbirin",
     "until deleted (not removed with the board)": "heta ku bê jêbirin (bi depoyê re nayê jêbirin)",
-    "until deleted (no cleanup found)": "heta ku bê jêbirin (rêbaza paqijkirinê nehat dîtin)"
+    "until deleted (no cleanup found)": "heta ku bê jêbirin (rêbaza paqijkirinê nehat dîtin)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "heta ku depo hebe — pêvekên wek jêbirî hatine nîşankirin piştî dema parastinê bi temamî tên jêbirin (0 diparêze) (ATTACHMENTS_RETENTION_DAYS (Panela rêveber / Pêvek / Parastin))",
+    "until the worker stops or 24 hours of inactivity": "heta ku pêvajoya paşperde raweste an 24 saetan neçalak be",
+    "valid for 24 hours and cleaned up hourly": "24 saetan derbasdar e, her saet tê paqijkirin",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "di dema şandin an betalkirinê de nivîs tê rakirin. Metadane — piştî 30 rojan tê kurtkirin (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 tomarên herî nû ji bo her bikarhêner û depoyê",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "heta ku hesab bê jêbirin — tomarên navnîşanên têketinê (365 roj (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "wek rêza pêvekan (ATTACHMENTS_RETENTION_DAYS (Panela rêveber / Pêvek / Parastin))",
+    "card lifetime; invoiced entries kept": "heta ku kart hebe — tomarên fatûrekirî tên parastin",
+    "until deleted (kept after the board is deleted: invoices are records)": "heta ku bê jêbirin (bi depoyê re nayê jêbirin) — fatûre belge ne",
+    "until a board admin changes it": "heta ku rêveberê depoyê biguherîne",
+    "until deleted by the member, or with the board": "heta ku endam jê bibe an bi depoyê re bê jêbirin",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "heta ku depo hebe — piştî jêbirina depoyê lêçûnên fatûrekirî wek belge tên parastin"
   }
 }

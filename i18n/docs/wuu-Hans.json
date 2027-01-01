@@ -108,6 +108,18 @@
     "until account erasure": "到账户删脱为止",
     "until the board is deleted": "到看板删脱为止",
     "until deleted (not removed with the board)": "一直到删脱 (勿跟牢看板一道删脱)",
-    "until deleted (no cleanup found)": "一直到删脱 (呒没寻着清理机制)"
+    "until deleted (no cleanup found)": "一直到删脱 (呒没寻着清理机制)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "看板还勒个辰光 — 标记为删脱个附件等保留期满再彻底删脱 (0 表示保留) (ATTACHMENTS_RETENTION_DAYS (管理面板 / 附件 / 保留期限))",
+    "until the worker stops or 24 hours of inactivity": "到后台进程停下来或者连续 24 钟头呒没活动为止",
+    "valid for 24 hours and cleaned up hourly": "24 钟头有效，每钟头清理一趟",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "发出去或者取消个辰光删脱正文。元数据 — 30 天后精简 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "每个用户每块看板顶新个 1000 条记录",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "到账户删脱为止 — 登录地址记录 (365 天 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "搭附件一行一样 (ATTACHMENTS_RETENTION_DAYS (管理面板 / 附件 / 保留期限))",
+    "card lifetime; invoiced entries kept": "卡片还勒个辰光 — 开过票个记录保留",
+    "until deleted (kept after the board is deleted: invoices are records)": "一直到删脱 (勿跟牢看板一道删脱) — 发票是记账凭证",
+    "until a board admin changes it": "到看板管理员改动为止",
+    "until deleted by the member, or with the board": "到成员删脱或者搭看板一道删脱为止",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "看板还勒个辰光 — 看板删脱以后，开过票个费用还要当凭证保留"
   }
 }

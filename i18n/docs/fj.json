@@ -108,6 +108,18 @@
     "until account erasure": "me yacova ni bokoci na akaude",
     "until the board is deleted": "me yacova ni bokoci na vola",
     "until deleted (not removed with the board)": "me yacova ni bokoci (sega ni bokoci vata kei na vola)",
-    "until deleted (no cleanup found)": "me yacova ni bokoci (sega ni kune na iwalewale ni sasamaki)"
+    "until deleted (no cleanup found)": "me yacova ni bokoci (sega ni kune na iwalewale ni sasamaki)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ena gauna e tu kina na vola — na veika e semati sa makatakilakilataki me bokoci e bokoci vakadua ni oti na gauna ni maroroi (0 e maroroya) (ATTACHMENTS_RETENTION_DAYS (Tabana ni dauniveiliutaki / Veika e semati / Maroroi))",
+    "until the worker stops or 24 hours of inactivity": "me yacova ni cegu na cakacaka se sega ni yavala me 24 na aua",
+    "valid for 24 hours and cleaned up hourly": "yaga me 24 na aua, sasamaki ena veiauá",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "e bokoci na lewe ni itukutuku ni vakau se vakadaroi. Itukutuku me baleta na itukutuku — vakalailaitaki ni oti e 30 na siga (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 na itukutuku vou duadua ni dauvakayagataka yadua kei na vola yadua",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "me yacova ni bokoci na akaude — itukutuku ni itikotiko ni curu (365 na siga (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "me vaka na iyatu ni veika e semati (ATTACHMENTS_RETENTION_DAYS (Tabana ni dauniveiliutaki / Veika e semati / Maroroi))",
+    "card lifetime; invoiced entries kept": "ena gauna e tu kina na kadi — e maroroi na itukutuku sa biu ena ivola ni kerekere ilavo",
+    "until deleted (kept after the board is deleted: invoices are records)": "me yacova ni bokoci (sega ni bokoci vata kei na vola) — na ivola ni kerekere ilavo e ivakadinadina",
+    "until a board admin changes it": "me yacova ni veisautaka na dauniveiliutaki ni vola",
+    "until deleted by the member, or with the board": "me yacova ni bokoca na lewe ni ilawalawa se bokoci vata kei na vola",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ena gauna e tu kina na vola — na isau sa kere e maroroi me ivakadinadina ni sa bokoci na vola"
   }
 }

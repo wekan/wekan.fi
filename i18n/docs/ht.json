@@ -108,6 +108,18 @@
     "until account erasure": "jiskaske yo efase kont lan",
     "until the board is deleted": "jiskaske yo efase tablo a",
     "until deleted (not removed with the board)": "jiskaske yo efase l (li pa efase ak tablo a)",
-    "until deleted (no cleanup found)": "jiskaske yo efase l (yo pa jwenn mwayen pou netwaye)"
+    "until deleted (no cleanup found)": "jiskaske yo efase l (yo pa jwenn mwayen pou netwaye)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "toutotan tablo a egziste — pyès ki make kòm efase yo disparèt nèt apre peryòd konsèvasyon an (0 kenbe l) (ATTACHMENTS_RETENTION_DAYS (Panèl administratè / Pyès atache / Konsèvasyon))",
+    "until the worker stops or 24 hours of inactivity": "jiskaske pwosesis la kanpe oswa rete 24 èdtan san aktivite",
+    "valid for 24 hours and cleaned up hourly": "valab pou 24 èdtan, netwayaj chak èdtan",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "yo retire tèks la lè yo voye oswa anile mesaj la. Metadone — yo redui done yo apre 30 jou (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 dènye antre pou chak itilizatè ak chak tablo",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "jiskaske yo efase kont lan — antre adrès koneksyon yo (365 jou (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "tankou liy pyès atache yo (ATTACHMENTS_RETENTION_DAYS (Panèl administratè / Pyès atache / Konsèvasyon))",
+    "card lifetime; invoiced entries kept": "toutotan kat la egziste — yo kenbe antre ki sou fakti yo",
+    "until deleted (kept after the board is deleted: invoices are records)": "jiskaske yo efase l (li pa efase ak tablo a) — fakti yo sèvi kòm prèv",
+    "until a board admin changes it": "jiskaske yon administratè tablo chanje l",
+    "until deleted by the member, or with the board": "jiskaske manm lan efase l oswa li efase ak tablo a",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "toutotan tablo a egziste — apre yo efase tablo a yo kenbe depans ki sou fakti yo kòm prèv"
   }
 }

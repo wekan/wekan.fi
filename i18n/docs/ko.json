@@ -141,6 +141,18 @@
     "until account erasure": "계정 삭제 시까지",
     "until the board is deleted": "보드 삭제 시까지",
     "until deleted (not removed with the board)": "삭제할 때까지 (보드와 함께 삭제되지 않음)",
-    "until deleted (no cleanup found)": "삭제할 때까지 (정리 절차를 찾지 못함)"
+    "until deleted (no cleanup found)": "삭제할 때까지 (정리 절차를 찾지 못함)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "보드가 존재하는 동안 — 삭제 표시된 첨부 파일은 보존 기간이 끝나면 영구 삭제 (0이면 보관) (ATTACHMENTS_RETENTION_DAYS (관리자 패널 / 첨부 파일 / 보존 기간))",
+    "until the worker stops or 24 hours of inactivity": "작업 프로세스가 중지되거나 24시간 동안 활동이 없을 때까지",
+    "valid for 24 hours and cleaned up hourly": "24시간 유효, 매시간 정리",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "전송하거나 취소할 때 본문 삭제. 메타데이터 — 30일 후 데이터 축소 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "사용자 및 보드별 최신 기록 1000개",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "계정 삭제 시까지 — 로그인 주소 기록 (365일 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "첨부 파일 행과 동일 (ATTACHMENTS_RETENTION_DAYS (관리자 패널 / 첨부 파일 / 보존 기간))",
+    "card lifetime; invoiced entries kept": "카드 수명 동안 — 청구된 항목은 보관",
+    "until deleted (kept after the board is deleted: invoices are records)": "삭제할 때까지 (보드와 함께 삭제되지 않음) — 청구서는 회계 증빙이기 때문",
+    "until a board admin changes it": "보드 관리자가 변경할 때까지",
+    "until deleted by the member, or with the board": "멤버가 삭제하거나 보드와 함께 삭제될 때까지",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "보드가 존재하는 동안 — 보드 삭제 후에도 청구된 비용은 증빙 기록으로 보관"
   }
 }

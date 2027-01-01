@@ -109,6 +109,18 @@
     "until account erasure": "একাউণ্ট মচালৈকে",
     "until the board is deleted": "ফলক মচালৈকে",
     "until deleted (not removed with the board)": "মচালৈকে (ফলকৰ লগত মচা নহয়)",
-    "until deleted (no cleanup found)": "মচালৈকে (কোনো স্বয়ংক্ৰিয় পৰিষ্কাৰ পোৱা নগ’ল)"
+    "until deleted (no cleanup found)": "মচালৈকে (কোনো স্বয়ংক্ৰিয় পৰিষ্কাৰ পোৱা নগ’ল)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ফলকখন থকালৈকে — মচা বুলি চিহ্নিত সংলগ্নসমূহ সংৰক্ষণৰ ম্যাদৰ পিছত স্থায়ীভাৱে মচা হয় (0 হ’লে ৰাখে) (ATTACHMENTS_RETENTION_DAYS (প্ৰশাসক পেনেল / সংলগ্নসমূহ / সংৰক্ষণৰ ম্যাদ))",
+    "until the worker stops or 24 hours of inactivity": "কৰ্মী প্ৰক্ৰিয়া বন্ধ হোৱা বা 24 ঘণ্টা নিষ্ক্ৰিয় থকালৈকে",
+    "valid for 24 hours and cleaned up hourly": "24 ঘণ্টা বৈধ, প্ৰতি ঘণ্টাত পৰিষ্কাৰ কৰা হয়",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "পঠিয়ালে বা বাতিল কৰিলে বাৰ্তাৰ মূল অংশ মচা হয়। মেটাডেটা — 30 দিনৰ পিছত সংক্ষিপ্ত কৰা হয় (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "প্ৰতি ব্যৱহাৰকাৰী আৰু ফলকৰ শেহতীয়া 1000 টা প্ৰৱিষ্টি",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "একাউণ্ট মচালৈকে — ছাইন-ইন ঠিকনাৰ প্ৰৱিষ্টি (365 দিন (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "সংলগ্নসমূহৰ শাৰীৰ দৰে (ATTACHMENTS_RETENTION_DAYS (প্ৰশাসক পেনেল / সংলগ্নসমূহ / সংৰক্ষণৰ ম্যাদ))",
+    "card lifetime; invoiced entries kept": "কাৰ্ড থকালৈকে — বিল কৰা প্ৰৱিষ্টি ৰখা হয়",
+    "until deleted (kept after the board is deleted: invoices are records)": "মচালৈকে (ফলকৰ লগত মচা নহয়) — চালান নথি হিচাপে থাকে",
+    "until a board admin changes it": "ফলকৰ প্ৰশাসকে সলনি কৰালৈকে",
+    "until deleted by the member, or with the board": "সদস্যই মচালৈকে বা ফলক মচালৈকে",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ফলকখন থকালৈকে — ফলক মচাৰ পিছতো বিল কৰা খৰচ নথি হিচাপে ৰখা হয়"
   }
 }

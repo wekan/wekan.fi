@@ -109,6 +109,18 @@
     "until account erasure": "ھېسابات ئۆچۈرۈلگۈچە",
     "until the board is deleted": "تاختا ئۆچۈرۈلگۈچە",
     "until deleted (not removed with the board)": "ئۆچۈرۈلگۈچە (تاختا بىلەن بىللە ئۆچۈرۈلمەيدۇ)",
-    "until deleted (no cleanup found)": "ئۆچۈرۈلگۈچە (تازىلاش ئۇسۇلى تېپىلمىدى)"
+    "until deleted (no cleanup found)": "ئۆچۈرۈلگۈچە (تازىلاش ئۇسۇلى تېپىلمىدى)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "تاختا مەۋجۇت ۋاقىتتا — ئۆچۈرۈلگەن دەپ بەلگە قويۇلغان قوشۇمچە ھۆججەتلەر ساقلاش ۋاقتىدىن كېيىن پۈتۈنلەي ئۆچۈرۈلىدۇ (0 ساقلاپ قالىدۇ) (ATTACHMENTS_RETENTION_DAYS (باشقۇرۇش تاختىسى / قوشۇمچە ھۆججەتلەر / ساقلاش ۋاقتى))",
+    "until the worker stops or 24 hours of inactivity": "ئىشچى جەريان توختىغۇچە ياكى 24 سائەت ھەرىكەتسىز قالغۇچە",
+    "valid for 24 hours and cleaned up hourly": "24 سائەت كۈچكە ئىگە، ھەر سائەتتە تازىلىنىدۇ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "يوللانغاندا ياكى بىكار قىلىنغاندا تېكىست ئۆچۈرۈلىدۇ. مېتا سانلىق مەلۇمات — 30 كۈندىن كېيىن ئىخچاملىنىدۇ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ھەر بىر ئىشلەتكۈچى ۋە تاختىنىڭ ئەڭ يېڭى 1000 خاتىرىسى",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ھېسابات ئۆچۈرۈلگۈچە — كىرىش ئادرېسى خاتىرىلىرى (365 كۈن (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "قوشۇمچە ھۆججەت قۇرىغا ئوخشاش (ATTACHMENTS_RETENTION_DAYS (باشقۇرۇش تاختىسى / قوشۇمچە ھۆججەتلەر / ساقلاش ۋاقتى))",
+    "card lifetime; invoiced entries kept": "كارتا مەۋجۇت ۋاقىتتا — تالونغا كىرگەن خاتىرىلەر ساقلىنىدۇ",
+    "until deleted (kept after the board is deleted: invoices are records)": "ئۆچۈرۈلگۈچە (تاختا بىلەن بىللە ئۆچۈرۈلمەيدۇ) — تالونلار بوغالتىرلىق ھۆججىتى",
+    "until a board admin changes it": "تاختا باشقۇرغۇچى ئۆزگەرتكۈچە",
+    "until deleted by the member, or with the board": "ئەزا ئۆچۈرگۈچە ياكى تاختا بىلەن بىللە ئۆچۈرۈلگۈچە",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "تاختا مەۋجۇت ۋاقىتتا — تاختا ئۆچۈرۈلگەندىن كېيىن تالونغا كىرگەن چىقىملار ھۆججەت سۈپىتىدە ساقلىنىدۇ"
   }
 }

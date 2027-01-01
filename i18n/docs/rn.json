@@ -108,6 +108,18 @@
     "until account erasure": "gushika konti ihanaguwe",
     "until the board is deleted": "gushika icapa gihanaguwe",
     "until deleted (not removed with the board)": "gushika bihanaguwe (ntibihanagurwa hamwe n’icapa)",
-    "until deleted (no cleanup found)": "gushika bihanaguwe (nta buryo bwo gusukura bwabonetse)"
+    "until deleted (no cleanup found)": "gushika bihanaguwe (nta buryo bwo gusukura bwabonetse)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "igihe icapa kikiriho — ivyometse vyashizweko ikimenyetso co guhanagurwa bikurwaho burundu igihe co kubika giheze (0 irabigumya) (ATTACHMENTS_RETENTION_DAYS (Ikibaho c'umuyobozi / Ivyometse / Kubika))",
+    "until the worker stops or 24 hours of inactivity": "gushika igikorwa gihagaze canke kimaze amasaha 24 kidakora",
+    "valid for 24 hours and cleaned up hourly": "bimara amasaha 24, bisukurwa buri saha",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ubutumwa bukurwaho iyo burungitswe canke buhagaritswe. Amakuru y’ubutumwa — bigabanywa inyuma y’imisi 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ivyanditswe bishasha 1000 kuri buri muntu na buri capa",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "gushika konti ihanaguwe — ivyanditswe vy’aderese zo kwinjira (imisi 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "nk’umurongo w’ivyometse (ATTACHMENTS_RETENTION_DAYS (Ikibaho c'umuyobozi / Ivyometse / Kubika))",
+    "card lifetime; invoiced entries kept": "igihe ikarata ikiriho — ivyanditswe kuri fagitire birabikwa",
+    "until deleted (kept after the board is deleted: invoices are records)": "gushika bihanaguwe (ntibihanagurwa hamwe n’icapa) — fagitire ni ibimenyamenya",
+    "until a board admin changes it": "gushika umuyobozi w’icapa abihinduye",
+    "until deleted by the member, or with the board": "gushika umunywanyi abihanaguye canke bihanaguwe n’icapa",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "igihe icapa kikiriho — icapa rimaze guhanagurwa amafaranga ari kuri fagitire abikwa nk’ibimenyamenya"
   }
 }

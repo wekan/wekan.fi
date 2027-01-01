@@ -109,6 +109,18 @@
     "until account erasure": "kae ʻoua ke tamateʻi ʻa e ʻakauní",
     "until the board is deleted": "kae ʻoua ke tamateʻi ʻa e papá",
     "until deleted (not removed with the board)": "kae ʻoua ke tamateʻi (ʻikai tamateʻi fakataha mo e papá)",
-    "until deleted (no cleanup found)": "kae ʻoua ke tamateʻi (ʻikai ʻilo ha founga fakamaʻa)"
+    "until deleted (no cleanup found)": "kae ʻoua ke tamateʻi (ʻikai ʻilo ha founga fakamaʻa)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "lolotonga e ʻi ai ʻa e papá — tamateʻi ʻaupito e ngaahi meʻa fakapipiki kuo fakaʻilongaʻi ke tamateʻí hili e taimi tauhí (0 ke tauhi) (ATTACHMENTS_RETENTION_DAYS (Palanisi ʻo e pule / Ngaahi meʻa fakapipiki / Tauhi))",
+    "until the worker stops or 24 hours of inactivity": "kae ʻoua ke tuʻu e ngāué pe ʻikai ngāue he houa ʻe 24",
+    "valid for 24 hours and cleaned up hourly": "ʻaonga he houa ʻe 24, fakamaʻa he houa kotoa",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "toʻo e kakano ʻo e pōpoakí ʻi he taimi ʻoku ʻave pe kaniseli aí. Fakamatala fekauʻaki mo iá — fakanounou hili ha ʻaho ʻe 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "lekooti foʻou taha ʻe 1000 ki he tokotaha mo e papa taki taha",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "kae ʻoua ke tamateʻi ʻa e ʻakauní — lekooti tuʻasila hū (ʻaho ʻe 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "hangē ko e laine ʻo e meʻa fakapipikí (ATTACHMENTS_RETENTION_DAYS (Palanisi ʻo e pule / Ngaahi meʻa fakapipiki / Tauhi))",
+    "card lifetime; invoiced entries kept": "lolotonga e ʻi ai ʻa e kaati — tauhi e lekooti kuo fakamoʻua",
+    "until deleted (kept after the board is deleted: invoices are records)": "kae ʻoua ke tamateʻi (ʻikai tamateʻi fakataha mo e papá) — ko e ngaahi tohi moʻua ko e lekooti",
+    "until a board admin changes it": "kae ʻoua ke liliu ʻe he pule ʻo e papá",
+    "until deleted by the member, or with the board": "kae ʻoua ke tamateʻi ʻe he mēmipá pe fakataha mo e papá",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "lolotonga e ʻi ai ʻa e papá — tauhi e fakamole kuo fakamoʻua ko e lekooti hili hono tamateʻi ʻo e papá"
   }
 }

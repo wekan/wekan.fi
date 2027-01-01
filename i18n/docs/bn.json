@@ -109,6 +109,18 @@
     "until account erasure": "অ্যাকাউন্ট মুছে ফেলা পর্যন্ত",
     "until the board is deleted": "বোর্ড মুছে ফেলা পর্যন্ত",
     "until deleted (not removed with the board)": "মুছে ফেলা পর্যন্ত (বোর্ডের সঙ্গে মোছা হয় না)",
-    "until deleted (no cleanup found)": "মুছে ফেলা পর্যন্ত (স্বয়ংক্রিয় পরিষ্কারের ব্যবস্থা পাওয়া যায়নি)"
+    "until deleted (no cleanup found)": "মুছে ফেলা পর্যন্ত (স্বয়ংক্রিয় পরিষ্কারের ব্যবস্থা পাওয়া যায়নি)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "বোর্ডটি যত দিন থাকে — মুছে ফেলা বলে চিহ্নিত সংযুক্তিগুলো সংরক্ষণের মেয়াদ শেষে স্থায়ীভাবে মোছা হয় (0 হলে রাখা হয়) (ATTACHMENTS_RETENTION_DAYS (অ্যাডমিন প্যানেল / সংযুক্তিসমূহ / সংরক্ষণের মেয়াদ))",
+    "until the worker stops or 24 hours of inactivity": "কর্মী প্রক্রিয়া বন্ধ হওয়া বা 24 ঘণ্টা নিষ্ক্রিয় থাকা পর্যন্ত",
+    "valid for 24 hours and cleaned up hourly": "24 ঘণ্টা বৈধ, প্রতি ঘণ্টায় পরিষ্কার করা হয়",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "পাঠালে বা বাতিল করলে বার্তার মূল অংশ মুছে যায়। মেটাডেটা — 30 দিন পর সংক্ষিপ্ত করা হয় (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "প্রতি ব্যবহারকারী ও বোর্ডের সর্বশেষ 1000টি এন্ট্রি",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "অ্যাকাউন্ট মুছে ফেলা পর্যন্ত — সাইন-ইন ঠিকানার এন্ট্রি (365 দিন (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "সংযুক্তির সারির মতো (ATTACHMENTS_RETENTION_DAYS (অ্যাডমিন প্যানেল / সংযুক্তিসমূহ / সংরক্ষণের মেয়াদ))",
+    "card lifetime; invoiced entries kept": "কার্ড যত দিন থাকে — যেসব এন্ট্রির বিল হয়েছে সেগুলো রাখা হয়",
+    "until deleted (kept after the board is deleted: invoices are records)": "মুছে ফেলা পর্যন্ত (বোর্ডের সঙ্গে মোছা হয় না) — চালান হিসাবের নথি",
+    "until a board admin changes it": "বোর্ড প্রশাসক পরিবর্তন করা পর্যন্ত",
+    "until deleted by the member, or with the board": "সদস্য মুছে ফেলা পর্যন্ত অথবা বোর্ডের সঙ্গে মুছে যাওয়া পর্যন্ত",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "বোর্ডটি যত দিন থাকে — বোর্ড মোছার পরও বিল করা খরচ হিসাবের নথি হিসেবে রাখা হয়"
   }
 }

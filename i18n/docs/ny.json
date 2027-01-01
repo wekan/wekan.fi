@@ -108,6 +108,18 @@
     "until account erasure": "mpaka akaunti itafufutidwa",
     "until the board is deleted": "mpaka bolodi litafufutidwa",
     "until deleted (not removed with the board)": "mpaka zitafufutidwa (sizifufutidwa ndi bolodi)",
-    "until deleted (no cleanup found)": "mpaka zitafufutidwa (njira yoyeretsera sinapezeke)"
+    "until deleted (no cleanup found)": "mpaka zitafufutidwa (njira yoyeretsera sinapezeke)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "bolodi likadalipo — zolumikizidwa zolembedwa kuti zafufutidwa zimachotsedwa kotheratu nthawi yosunga ikatha (0 zimasungidwa) (ATTACHMENTS_RETENTION_DAYS (Gulu la oyang'anira / Zolumikizidwa / Kusunga))",
+    "until the worker stops or 24 hours of inactivity": "mpaka ntchito yakumbuyo itayima kapena isagwire ntchito maola 24",
+    "valid for 24 hours and cleaned up hourly": "imagwira ntchito maola 24, kuyeretsa ola lililonse",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "uthenga umachotsedwa ukatumizidwa kapena kuletsedwa. Deta yofotokoza — zimafupikitsidwa patatha masiku 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "zolemba zaposachedwa 1000 pa wogwiritsa ntchito aliyense ndi bolodi lililonse",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "mpaka akaunti itafufutidwa — zolemba za maadiresi olowera (masiku 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "monga mzere wa zolumikizidwa (ATTACHMENTS_RETENTION_DAYS (Gulu la oyang'anira / Zolumikizidwa / Kusunga))",
+    "card lifetime; invoiced entries kept": "pamene khadi likadalipo — zolemba zomwe zili pa invoice zimasungidwa",
+    "until deleted (kept after the board is deleted: invoices are records)": "mpaka zitafufutidwa (sizifufutidwa ndi bolodi) — ma invoice ndi umboni",
+    "until a board admin changes it": "mpaka woyang’anira bolodi atasinthira",
+    "until deleted by the member, or with the board": "mpaka membala atafufuta kapena kufufutidwa ndi bolodi",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "bolodi likadalipo — ndalama zolembedwa pa invoice zimasungidwa ngati umboni bolodi likafufutidwa"
   }
 }

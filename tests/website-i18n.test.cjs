@@ -885,6 +885,38 @@ test('data inventory translates column labels, totals and split category lists',
   }
 });
 
+test('data inventory keeps attachment settings and billing exceptions distinct', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const page = '/docs/Compliance/Data-Inventory/';
+  const labels = [
+    'board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))',
+    'until the worker stops or 24 hours of inactivity',
+    'valid for 24 hours and cleaned up hourly',
+    'body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)',
+    '1000 newest entries per user and board',
+    'until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)',
+    'as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))',
+    'card lifetime; invoiced entries kept',
+    'until deleted (kept after the board is deleted: invoices are records)',
+    'until a board admin changes it',
+    'until deleted by the member, or with the board',
+    'board lifetime; invoiced ones kept as records after the board is deleted',
+  ];
+  const tokens = value => (value.match(/[A-Z_]{4,}|\d+/g) || []).sort();
+  for (const name of names) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    const messages = labels.map(label => {
+      const value = translate(label);
+      assert.ok(value && value.trim() && value !== label, name + ' ' + label);
+      assert.deepEqual(tokens(value), tokens(label), name + ' ' + label);
+      return value;
+    });
+    assert.equal(new Set(messages).size, labels.length, name);
+  }
+});
+
 test('data inventory keeps retention intervals, settings and expiry fields intact', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));

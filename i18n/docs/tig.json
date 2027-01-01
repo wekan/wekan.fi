@@ -109,6 +109,18 @@
     "until account erasure": "ሻዕ ሕሳብ ለትመሓክ",
     "until the board is deleted": "ሻዕ ምዱድ ለትመሓክ",
     "until deleted (not removed with the board)": "ሻዕ ለትመሓክ (ምስል ምዱድ ኢትመሓክ)",
-    "until deleted (no cleanup found)": "ሻዕ ለትመሓክ (ተንዚፍ ኢትረከበ)"
+    "until deleted (no cleanup found)": "ሻዕ ለትመሓክ (ተንዚፍ ኢትረከበ)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ምዱድ ህላ ዲብ — ተለጠፍቲ ለተመሓከ ድሕረ ወክት ዕቅበት ኩሉ ለትመሓክ (0 ለሓፍዝ) (ATTACHMENTS_RETENTION_DAYS (ምዱድ ለሓክም / ተለጠፍቲ / ዕቅበት))",
+    "until the worker stops or 24 hours of inactivity": "ሻዕ ሽቅል ለትወቀፍ ኣው 24 ሳዓት ብላ ሽቅል",
+    "valid for 24 hours and cleaned up hourly": "24 ሳዓት ለሸቀ፣ ክል ሳዓት ለትነዘፍ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ወክት ልእከት ኣው ልግየት ምንብር ለትመሓክ። ሓበሬ ናይ ሓበሬ — ድሕረ 30 ዮም ለትሓጽር (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 ክታብ ሓዲስ ናይ ክል ሰብ ወምዱድ",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ሻዕ ሕሳብ ለትመሓክ — ክታብ ዓናዊን ዱኹል (365 ዮም (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ከም ሰጠር ተለጠፍቲ (ATTACHMENTS_RETENTION_DAYS (ምዱድ ለሓክም / ተለጠፍቲ / ዕቅበት))",
+    "card lifetime; invoiced entries kept": "ወረቀት ካርድ ህላ ዲብ — ክታብ ናይ ፋቱራ ለትሓፈዝ",
+    "until deleted (kept after the board is deleted: invoices are records)": "ሻዕ ለትመሓክ (ምስል ምዱድ ኢትመሓክ) — ፋቱራ ወረቀት ሕሳብ ቱ",
+    "until a board admin changes it": "ሻዕ ሓክም ምዱድ ለበድሎ",
+    "until deleted by the member, or with the board": "ሻዕ ዓዶ ለመሓኮ ኣው ምስል ምዱድ ለትመሓክ",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ምዱድ ህላ ዲብ — ድሕረ ምሕካክ ምዱድ መስረፍ ናይ ፋቱራ ለትሓፈዝ ከም ወረቀት"
   }
 }

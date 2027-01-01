@@ -108,6 +108,18 @@
     "until account erasure": "تا هەژمارەکە دەسڕدرێتەوە",
     "until the board is deleted": "تا تەختەکە دەسڕدرێتەوە",
     "until deleted (not removed with the board)": "تا دەسڕدرێتەوە (لەگەڵ تەختەکە ناسڕدرێتەوە)",
-    "until deleted (no cleanup found)": "تا دەسڕدرێتەوە (پاککردنەوە نەدۆزرایەوە)"
+    "until deleted (no cleanup found)": "تا دەسڕدرێتەوە (پاککردنەوە نەدۆزرایەوە)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "تا تەختەکە هەیە — هاوپێچە نیشانکراوەکان دوای ماوەی هەڵگرتن بە تەواوی دەسڕدرێنەوە (0 دەیپارێزێت) (ATTACHMENTS_RETENTION_DAYS (پانێڵی بەڕێوەبەر / هاوپێچەکان / ماوەی پاراستن))",
+    "until the worker stops or 24 hours of inactivity": "تا وەستانی پرۆسەکە یان 24 کاتژمێر ناچالاکی",
+    "valid for 24 hours and cleaned up hourly": "24 کاتژمێر کارایە، هەر کاتژمێرێک پاک دەکرێتەوە",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "لە کاتی ناردن یان هەڵوەشاندنەوە دەقەکە دەسڕدرێتەوە. مێتاداتا — دوای 30 ڕۆژ پوخت دەکرێتەوە (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "نوێترین 1000 تۆمار بۆ هەر بەکارهێنەر و تەختەیەک",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "تا هەژمارەکە دەسڕدرێتەوە — تۆماری ناونیشانی چوونەژوورەوە (365 ڕۆژ (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "وەک ڕیزی هاوپێچەکان (ATTACHMENTS_RETENTION_DAYS (پانێڵی بەڕێوەبەر / هاوپێچەکان / ماوەی پاراستن))",
+    "card lifetime; invoiced entries kept": "تا کارت هەیە — تۆمارە پسووڵەکراوەکان دەمێننەوە",
+    "until deleted (kept after the board is deleted: invoices are records)": "تا دەسڕدرێتەوە (لەگەڵ تەختەکە ناسڕدرێتەوە) — پسووڵەکان بەڵگەی ژمێریارین",
+    "until a board admin changes it": "تا بەڕێوەبەری تەختە دەیگۆڕێت",
+    "until deleted by the member, or with the board": "تا ئەندام دەیسڕێتەوە یان لەگەڵ تەختە دەسڕدرێتەوە",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "تا تەختەکە هەیە — دوای سڕینەوەی تەختە خەرجییە پسووڵەکراوەکان وەک بەڵگە دەپارێزرێن"
   }
 }

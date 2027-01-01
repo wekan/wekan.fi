@@ -109,6 +109,18 @@
     "until account erasure": "бэлиэтэнии сотуллуор дылы",
     "until the board is deleted": "дуоска сотуллуор дылы",
     "until deleted (not removed with the board)": "сотуллуор дылы (дуоскалыын сотуллубат)",
-    "until deleted (no cleanup found)": "сотуллуор дылы (ыраастааһын көстүбэтэ)"
+    "until deleted (no cleanup found)": "сотуллуор дылы (ыраастааһын көстүбэтэ)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "дуоска баар кэмигэр — сотуллубут диэн бэлиэтэммит холбоскуну ууруу болдьоҕо бүппүтүн кэннэ бүтүннүү сотоллор (0 хаалларар) (ATTACHMENTS_RETENTION_DAYS (Салайааччы панела / Холбоһуктар / Харайыы болдьоҕо))",
+    "until the worker stops or 24 hours of inactivity": "үлэ тохтооруор диэри эбэтэр 24 чаас хамсааһын суох буолуор диэри",
+    "valid for 24 hours and cleaned up hourly": "24 чаас үлэлиир, чаас ахсын ыраастанар",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ыыттахха эбэтэр тохтоттоххо ис хоһооно сотуллар. Метадааннайдар — 30 хонук кэнниттэн кылгатыллар (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "хас биирдии туһанааччыга уонна дуоскаҕа саҥа 1000 сурук",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "бэлиэтэнии сотуллуор дылы — киирии аадырыстарын суруктара (365 хонук (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "холбоһуктар устуруокаларын курдук (ATTACHMENTS_RETENTION_DAYS (Салайааччы панела / Холбоһуктар / Харайыы болдьоҕо))",
+    "card lifetime; invoiced entries kept": "карточка баар кэмигэр — счётка киирбит суруктар хаалаллар",
+    "until deleted (kept after the board is deleted: invoices are records)": "сотуллуор дылы (дуоскалыын сотуллубат) — счёттар учуот докумуоннара",
+    "until a board admin changes it": "дуоска дьаһабыла уларытыар диэри",
+    "until deleted by the member, or with the board": "чилиэн сотоор диэри эбэтэр дуоскалыын сотуллуор дылы",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "дуоска баар кэмигэр — дуоска сотуллубутун кэннэ счётка киирбит ороскуоттар докумуон курдук ууруллаллар"
   }
 }

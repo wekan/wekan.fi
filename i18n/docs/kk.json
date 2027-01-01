@@ -109,6 +109,18 @@
     "until account erasure": "тіркелгі өшірілгенге дейін",
     "until the board is deleted": "тақта жойылғанға дейін",
     "until deleted (not removed with the board)": "жойылғанға дейін (тақтамен бірге жойылмайды)",
-    "until deleted (no cleanup found)": "жойылғанға дейін (тазалау тәсілі табылмады)"
+    "until deleted (no cleanup found)": "жойылғанға дейін (тазалау тәсілі табылмады)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "тақта бар болғанша — жойылды деп белгіленген тіркемелер сақтау мерзімі біткен соң біржола жойылады (0 деректерді сақтайды) (ATTACHMENTS_RETENTION_DAYS (Әкімші панелі / Тіркемелер / Сақтау мерзімі))",
+    "until the worker stops or 24 hours of inactivity": "жұмыс процесі тоқтағанша немесе 24 сағат әрекетсіз болғанша",
+    "valid for 24 hours and cleaned up hourly": "24 сағат жарамды, сағат сайын тазаланады",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "жіберілгенде немесе бас тартылғанда хабар мәтіні жойылады. Метадеректер — 30 күннен кейін ықшамдалады (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "әр пайдаланушы мен тақтаның соңғы 1000 жазбасы",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "тіркелгі өшірілгенге дейін — кіру мекенжайларының жазбалары (365 күн (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "тіркемелер жолындағыдай (ATTACHMENTS_RETENTION_DAYS (Әкімші панелі / Тіркемелер / Сақтау мерзімі))",
+    "card lifetime; invoiced entries kept": "карточка бар болғанша — шотқа енгізілген жазбалар сақталады",
+    "until deleted (kept after the board is deleted: invoices are records)": "жойылғанға дейін (тақтамен бірге жойылмайды) — шоттар есеп құжаттары болып саналады",
+    "until a board admin changes it": "тақта әкімшісі өзгерткенше",
+    "until deleted by the member, or with the board": "мүше жойғанша немесе тақтамен бірге жойылғанша",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "тақта бар болғанша — тақта жойылғаннан кейін шотқа енгізілген шығындар есеп жазбалары ретінде сақталады"
   }
 }

@@ -108,6 +108,18 @@
     "until account erasure": "totdat die rekening uitgevee word",
     "until the board is deleted": "totdat die bord uitgevee word",
     "until deleted (not removed with the board)": "totdat dit uitgevee word (word nie saam met die bord verwyder nie)",
-    "until deleted (no cleanup found)": "totdat dit uitgevee word (geen outomatiese opruiming gevind nie)"
+    "until deleted (no cleanup found)": "totdat dit uitgevee word (geen outomatiese opruiming gevind nie)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "solank die bord bestaan — gemerkte aanhegsels word ná die bewaringstyd permanent uitgevee (0 behou die data) (ATTACHMENTS_RETENTION_DAYS (Admin Paneel / Aanhangsels / Bewaring))",
+    "until the worker stops or 24 hours of inactivity": "totdat die werkproses stop of 24 uur lank onaktief is",
+    "valid for 24 hours and cleaned up hourly": "24 uur geldig, word elke uur opgeruim",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "die inhoud word by versending of kansellasie verwyder. Metadata — word ná 30 dae saamgepers (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "die 1000 jongste inskrywings per gebruiker en bord",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "totdat die rekening uitgevee word — inskrywings vir aanmeldadresse (365 dae (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "soos die ry vir aanhegsels (ATTACHMENTS_RETENTION_DAYS (Admin Paneel / Aanhangsels / Bewaring))",
+    "card lifetime; invoiced entries kept": "solank die kaart bestaan — gefaktureerde inskrywings word behou",
+    "until deleted (kept after the board is deleted: invoices are records)": "totdat dit uitgevee word (word nie saam met die bord verwyder nie) — fakture dien as bewysstukke",
+    "until a board admin changes it": "totdat ’n bordadministrateur dit verander",
+    "until deleted by the member, or with the board": "totdat die lid dit uitvee of die bord uitgevee word",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "solank die bord bestaan — gefaktureerde uitgawes word ná die uitvee van die bord as bewysstukke behou"
   }
 }

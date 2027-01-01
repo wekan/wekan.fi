@@ -109,6 +109,18 @@
     "until account erasure": "kosi sɛ wɔbɛpepa akontaabu no",
     "until the board is deleted": "kosi sɛ wɔbɛpepa bɔɔd no",
     "until deleted (not removed with the board)": "kosi sɛ wɔbɛpepa (wɔmpepa nka bɔɔd no ho)",
-    "until deleted (no cleanup found)": "kosi sɛ wɔbɛpepa (wanhu sɛ ɛno ankasa popa nsɛm)"
+    "until deleted (no cleanup found)": "kosi sɛ wɔbɛpepa (wanhu sɛ ɛno ankasa popa nsɛm)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "bere tenten a bɔɔd no wɔ hɔ — wɔpepa nea wɔahyɛ no agyirae sɛ wɔapepa no koraa bere a wɔde sie no twam a (0 ma wɔkora so) (ATTACHMENTS_RETENTION_DAYS (Sohwɛfoɔ paanel / Nneɛma a wɔde aka ho / Sie bere))",
+    "until the worker stops or 24 hours of inactivity": "kosi sɛ dwumadi no gyina anaa enni dwuma nnɔnhwerew 24",
+    "valid for 24 hours and cleaned up hourly": "ɛyɛ adwuma nnɔnhwerew 24, wɔtew ho dɔnhwerew biara",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "wɔpepa emu nsɛm bere a wɔde amena anaa wɔatwa mu. Nsɛm a ɛfa ho — wɔtew ne kɛse so nna 30 akyi (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "nsɛm foforo 1000 a etwa to ma obiara ne bɔɔd biara",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "kosi sɛ wɔbɛpepa akontaabu no — nsɛm a ɛfa baabi a wɔde hyɛn mu ho (nna 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "te sɛ nneɛma a wɔde ka ho no fã (ATTACHMENTS_RETENTION_DAYS (Sohwɛfoɔ paanel / Nneɛma a wɔde aka ho / Sie bere))",
+    "card lifetime; invoiced entries kept": "bere a kaad no wɔ hɔ — wɔkora nsɛm a wɔagye ho ka no so",
+    "until deleted (kept after the board is deleted: invoices are records)": "kosi sɛ wɔbɛpepa (wɔmpepa nka bɔɔd no ho) — sikatua nkrataa yɛ adanse",
+    "until a board admin changes it": "kosi sɛ bɔɔd sohwɛfo bɛsesa",
+    "until deleted by the member, or with the board": "kosi sɛ ɔbaafo no bɛpepa anaa wɔbɛpepa bɔɔd no",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "bere tenten a bɔɔd no wɔ hɔ — wɔkora sika a wɔagye ho ka no ho nsɛm sɛ adanse wɔ bɔɔd no a wɔapepa akyi"
   }
 }

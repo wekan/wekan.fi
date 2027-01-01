@@ -109,6 +109,18 @@
     "until account erasure": "खाता मिटाए जाने तक",
     "until the board is deleted": "बोर्ड हटाए जाने तक",
     "until deleted (not removed with the board)": "हटाए जाने तक (बोर्ड के साथ नहीं हटता)",
-    "until deleted (no cleanup found)": "हटाए जाने तक (सफ़ाई की व्यवस्था नहीं मिली)"
+    "until deleted (no cleanup found)": "हटाए जाने तक (सफ़ाई की व्यवस्था नहीं मिली)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "बोर्ड के अस्तित्व तक — हटाए गए चिह्नित संलग्नक प्रतिधारण अवधि के बाद स्थायी रूप से मिटाए जाते हैं (0 रखने पर डेटा बना रहता है) (ATTACHMENTS_RETENTION_DAYS (व्यवस्थापक Panel / संलग्नक / प्रतिधारण))",
+    "until the worker stops or 24 hours of inactivity": "वर्कर प्रक्रिया रुकने या 24 घंटे निष्क्रिय रहने तक",
+    "valid for 24 hours and cleaned up hourly": "24 घंटे मान्य, हर घंटे सफ़ाई",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "भेजने या रद्द करने पर संदेश का मुख्य भाग हटता है। मेटाडेटा — 30 दिन बाद संक्षिप्त किया जाता है (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "हर उपयोगकर्ता और बोर्ड की सबसे नई 1000 प्रविष्टियाँ",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "खाता मिटाए जाने तक — साइन-इन पतों की प्रविष्टियाँ (365 दिन (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "संलग्नकों की पंक्ति के अनुसार (ATTACHMENTS_RETENTION_DAYS (व्यवस्थापक Panel / संलग्नक / प्रतिधारण))",
+    "card lifetime; invoiced entries kept": "जब तक कार्ड मौजूद है — जिन प्रविष्टियों का बिल बन चुका है वे रखी जाती हैं",
+    "until deleted (kept after the board is deleted: invoices are records)": "हटाए जाने तक (बोर्ड के साथ नहीं हटता) — बिल लेखा दस्तावेज़ हैं",
+    "until a board admin changes it": "बोर्ड प्रशासक के बदलने तक",
+    "until deleted by the member, or with the board": "सदस्य द्वारा हटाए जाने या बोर्ड के साथ हटने तक",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "बोर्ड के अस्तित्व तक — बोर्ड हटने के बाद भी जिन खर्चों का बिल बना है वे रिकॉर्ड के तौर पर रखे जाते हैं"
   }
 }

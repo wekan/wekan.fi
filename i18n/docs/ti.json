@@ -109,6 +109,18 @@
     "until account erasure": "እቲ ሕሳብ ክሳብ ዝድምሰስ",
     "until the board is deleted": "እቲ ሰሌዳ ክሳብ ዝድምሰስ",
     "until deleted (not removed with the board)": "ክሳብ ዝድምሰስ (ምስ ሰሌዳ ኣይድምሰስን)",
-    "until deleted (no cleanup found)": "ክሳብ ዝድምሰስ (ናይ ምጽራይ ኣገባብ ኣይተረኽበን)"
+    "until deleted (no cleanup found)": "ክሳብ ዝድምሰስ (ናይ ምጽራይ ኣገባብ ኣይተረኽበን)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "እቲ ሰሌዳ ክሳብ ዘሎ — ከም ዝተደምሰሱ ዝተመልከቱ መተሓሓዝቲ ድሕሪ ግዜ ዕቅበት ጠቕሊሎም ይድምሰሱ (0 ይዕቅብ) (ATTACHMENTS_RETENTION_DAYS (ናይ ኣመሓዳሪ ሰሌዳ / መተሓሓዝቲ / ዕቅበት))",
+    "until the worker stops or 24 hours of inactivity": "እቲ መስርሕ ክሳብ ዝቋረጽ ወይ 24 ሰዓት ከይሰርሐ ክሳብ ዝጸንሕ",
+    "valid for 24 hours and cleaned up hourly": "ን24 ሰዓት የገልግል፣ ሰዓት ሰዓት ይጸሪ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ክስደድ ወይ ክስረዝ ከሎ ትሕዝቶ ይድምሰስ። ሜታዳታ — ድሕሪ 30 መዓልቲ ይጽመቕ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ንነፍሲ ወከፍ ተጠቃሚን ሰሌዳን 1000 ናይ ቀረባ መዝገባት",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "እቲ ሕሳብ ክሳብ ዝድምሰስ — መዝገባት ኣድራሻ መእተዊ (365 መዓልቲ (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ከም መስርዕ መተሓሓዝቲ (ATTACHMENTS_RETENTION_DAYS (ናይ ኣመሓዳሪ ሰሌዳ / መተሓሓዝቲ / ዕቅበት))",
+    "card lifetime; invoiced entries kept": "ካርድ ክሳብ ዘሎ — ደረሰኝ ዝወጾም መዝገባት ይዕቀቡ",
+    "until deleted (kept after the board is deleted: invoices are records)": "ክሳብ ዝድምሰስ (ምስ ሰሌዳ ኣይድምሰስን) — ደረሰኛት ሰነዳት ሕሳብ እዮም",
+    "until a board admin changes it": "ኣመሓዳሪ ሰሌዳ ክሳብ ዝቕይሮ",
+    "until deleted by the member, or with the board": "ኣባል ክሳብ ዝድምስሶ ወይ ምስ ሰሌዳ ክሳብ ዝድምሰስ",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "እቲ ሰሌዳ ክሳብ ዘሎ — ደረሰኝ ዝወጾም ወጻኢታት ድሕሪ ምድምሳስ ሰሌዳ ከም መርትዖ ይዕቀቡ"
   }
 }

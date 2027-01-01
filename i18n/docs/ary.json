@@ -108,6 +108,18 @@
     "until account erasure": "حتى يتمسح الحساب",
     "until the board is deleted": "حتى تتمسح اللوحة",
     "until deleted (not removed with the board)": "حتى يتمسح (ما كيتمسحش مع اللوحة)",
-    "until deleted (no cleanup found)": "حتى يتمسح (ما لقينا حتى تنظيف تلقائي)"
+    "until deleted (no cleanup found)": "حتى يتمسح (ما لقينا حتى تنظيف تلقائي)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ما حدّ اللوحة كاينة — المرفقات المعلّمة كممسوحة كاتتمسح نهائيا من بعد مدة الاحتفاظ (0 كيخلّي المعطيات) (ATTACHMENTS_RETENTION_DAYS (لوحة التحكم / المرفقات / مدة الاحتفاظ))",
+    "until the worker stops or 24 hours of inactivity": "حتى توقف الخدمة فالخلفية ولا تبقى 24 ساعة بلا نشاط",
+    "valid for 24 hours and cleaned up hourly": "صالح 24 ساعة، والتنظيف كل ساعة",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "كيتحيد نص الرسالة ملي كاتتصيفط ولا كاتتلغى. المعطيات الوصفية — كيتصغّر من بعد 30 يوم (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "آخر 1000 تسجيل لكل مستخدم وكل لوحة",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "حتى يتمسح الحساب — تسجيلات عناوين الدخول (365 يوم (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "بحال السطر ديال المرفقات (ATTACHMENTS_RETENTION_DAYS (لوحة التحكم / المرفقات / مدة الاحتفاظ))",
+    "card lifetime; invoiced entries kept": "ما حدّ البطاقة كاينة — كيبقاو التسجيلات اللي خرجات عليهم فاتورة",
+    "until deleted (kept after the board is deleted: invoices are records)": "حتى يتمسح (ما كيتمسحش مع اللوحة) — الفواتير وثائق ديال الحساب",
+    "until a board admin changes it": "حتى يبدلو مسؤول اللوحة",
+    "until deleted by the member, or with the board": "حتى يمسحو العضو ولا تتمسح اللوحة",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ما حدّ اللوحة كاينة — المصاريف اللي خرجات عليها فاتورة كاتبقى كوثائق من بعد مسح اللوحة"
   }
 }

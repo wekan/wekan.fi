@@ -109,6 +109,18 @@
     "until account erasure": "ખાતું કાઢી નાખવા સુધી",
     "until the board is deleted": "બોર્ડ કાઢી નાખવા સુધી",
     "until deleted (not removed with the board)": "કાઢી નાખવા સુધી (બોર્ડ સાથે કાઢી નખાતું નથી)",
-    "until deleted (no cleanup found)": "કાઢી નાખવા સુધી (સફાઈની વ્યવસ્થા મળી નથી)"
+    "until deleted (no cleanup found)": "કાઢી નાખવા સુધી (સફાઈની વ્યવસ્થા મળી નથી)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "બોર્ડ અસ્તિત્વમાં હોય ત્યાં સુધી — કાઢી નાખેલાં તરીકે ચિહ્નિત જોડાણો જાળવણીની મુદત પછી કાયમ માટે કાઢી નખાય છે (0 માહિતી જાળવે છે) (ATTACHMENTS_RETENTION_DAYS (એડમિન પેનલ / જોડાણો / જાળવણી))",
+    "until the worker stops or 24 hours of inactivity": "કાર્યકર પ્રક્રિયા અટકે અથવા 24 કલાક નિષ્ક્રિય રહે ત્યાં સુધી",
+    "valid for 24 hours and cleaned up hourly": "24 કલાક માન્ય, દર કલાકે સફાઈ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "મોકલવા કે રદ કરવા પર સંદેશનો મુખ્ય ભાગ કાઢી નખાય છે. મેટાડેટા — 30 દિવસ પછી સંક્ષિપ્ત થાય છે (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "દરેક વપરાશકર્તા અને બોર્ડ માટેની તાજેતરની 1000 નોંધો",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ખાતું કાઢી નાખવા સુધી — સાઇન-ઇન સરનામાંની નોંધો (365 દિવસ (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "જોડાણોની પંક્તિ મુજબ (ATTACHMENTS_RETENTION_DAYS (એડમિન પેનલ / જોડાણો / જાળવણી))",
+    "card lifetime; invoiced entries kept": "કાર્ડ હોય ત્યાં સુધી — બિલ બનાવેલી નોંધો જળવાય છે",
+    "until deleted (kept after the board is deleted: invoices are records)": "કાઢી નાખવા સુધી (બોર્ડ સાથે કાઢી નખાતું નથી) — બિલ હિસાબી દસ્તાવેજો છે",
+    "until a board admin changes it": "બોર્ડ સંચાલક બદલે ત્યાં સુધી",
+    "until deleted by the member, or with the board": "સભ્ય કાઢી નાખે અથવા બોર્ડ સાથે દૂર થાય ત્યાં સુધી",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "બોર્ડ અસ્તિત્વમાં હોય ત્યાં સુધી — બોર્ડ કાઢી નાખ્યા પછી બિલ કરેલા ખર્ચ દસ્તાવેજ તરીકે જાળવવામાં આવે છે"
   }
 }

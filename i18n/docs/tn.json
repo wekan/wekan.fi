@@ -108,6 +108,18 @@
     "until account erasure": "go fitlha akhaonto e phimolwa",
     "until the board is deleted": "go fitlha boto e phimolwa",
     "until deleted (not removed with the board)": "go fitlha e phimolwa (ga e phimolwe le boto)",
-    "until deleted (no cleanup found)": "go fitlha e phimolwa (ga go a bonwa tsela ya go phepafatsa)"
+    "until deleted (no cleanup found)": "go fitlha e phimolwa (ga go a bonwa tsela ya go phepafatsa)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "fa boto e sa ntse e le teng — tse di tshwailweng go phimolwa di tlosiwa ruri fa nako ya poloko e fela (0 e a boloka) (ATTACHMENTS_RETENTION_DAYS (Phanele ya motsamaisi / Tse di tshwaraganeng / Polokelo))",
+    "until the worker stops or 24 hours of inactivity": "go fitlha tiro e ema kgotsa e sa dire diura di le 24",
+    "valid for 24 hours and cleaned up hourly": "e dira diura di le 24, e phepafadiwa ura nngwe le nngwe",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "molaetsa o tlosiwa fa o rometswe kgotsa o khansetswe. Data e e tlhalosang — e khutshwafadiwa morago ga malatsi a 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "direkoto tse disha tse 1000 mo modirising le mo botong nngwe le nngwe",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "go fitlha akhaonto e phimolwa — direkoto tsa diaterese tsa go tsena (malatsi a 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "jaaka mola wa tse di tshwaraganeng (ATTACHMENTS_RETENTION_DAYS (Phanele ya motsamaisi / Tse di tshwaraganeng / Polokelo))",
+    "card lifetime; invoiced entries kept": "fa karata e sa ntse e le teng — direkoto tsa invoese di a bolokwa",
+    "until deleted (kept after the board is deleted: invoices are records)": "go fitlha e phimolwa (ga e phimolwe le boto) — diinvoese ke direkoto",
+    "until a board admin changes it": "go fitlha motsamaisi wa boto a e fetola",
+    "until deleted by the member, or with the board": "go fitlha leloko le phimola kgotsa e phimolwa le boto",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "fa boto e sa ntse e le teng — ditshenyegelo tsa invoese di bolokwa e le direkoto fa boto e phimotswe"
   }
 }

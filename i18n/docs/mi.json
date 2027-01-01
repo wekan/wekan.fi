@@ -108,6 +108,18 @@
     "until account erasure": "kia mukua rā anō te pūkete",
     "until the board is deleted": "kia mukua rā anō te papa",
     "until deleted (not removed with the board)": "kia mukua rā anō (kāore e mukua me te papa)",
-    "until deleted (no cleanup found)": "kia mukua rā anō (kāore i kitea he tukanga horoi)"
+    "until deleted (no cleanup found)": "kia mukua rā anō (kāore i kitea he tukanga horoi)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "i te roanga o te ora o te papa — ka mukua pūmautia ngā āpitihanga kua tohua kia mukua ina pau te wā pupuri (mā te 0 e pupuri) (ATTACHMENTS_RETENTION_DAYS (Papatohu Kaiwhakahaere / Ngā āpitihanga / Puritanga))",
+    "until the worker stops or 24 hours of inactivity": "kia mutu te tukanga mahi, kia 24 hāora rānei e kore e hohe",
+    "valid for 24 hours and cleaned up hourly": "ka whai mana mō te 24 hāora, ka whakawāteatia ia hāora",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ka mukua te tinana ina tukuna, ina whakakorea rānei. Raraungameta — ka whakapotohia i muri i te 30 rā (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ngā tāurunga 1000 hōu rawa mō ia kaiwhakamahi me ia papa",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "kia mukua rā anō te pūkete — ngā tāurunga wāhitau takiuru (365 rā (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "pērā i te rārangi āpitihanga (ATTACHMENTS_RETENTION_DAYS (Papatohu Kaiwhakahaere / Ngā āpitihanga / Puritanga))",
+    "card lifetime; invoiced entries kept": "i te roanga o te ora o te kāri — ka puritia ngā tāurunga kua nama",
+    "until deleted (kept after the board is deleted: invoices are records)": "kia mukua rā anō (kāore e mukua me te papa) — he pūkete ngā nama",
+    "until a board admin changes it": "kia hurihia e te kaiwhakahaere papa",
+    "until deleted by the member, or with the board": "kia mukua e te mema, kia mukua rānei me te papa",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "i te roanga o te ora o te papa — ka puritia hei pūkete ngā whakapaunga kua nama i muri i te mukunga o te papa"
   }
 }

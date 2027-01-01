@@ -108,6 +108,18 @@
     "until account erasure": "mandra-pamafana ny kaonty",
     "until the board is deleted": "mandra-pamafana ny solaitra",
     "until deleted (not removed with the board)": "mandra-pamafana (tsy voafafa miaraka amin’ny solaitra)",
-    "until deleted (no cleanup found)": "mandra-pamafana (tsy nahitana fomba fanadiovana)"
+    "until deleted (no cleanup found)": "mandra-pamafana (tsy nahitana fomba fanadiovana)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "raha mbola misy ny solaitra — fafana tanteraka ireo rakitra voamarika fa voafafa rehefa tapitra ny fe-potoana fitahirizana (0 mitazona azy) (ATTACHMENTS_RETENTION_DAYS (Efitry ny mpitantana / Rakitra miaraka / Fitehirizana))",
+    "until the worker stops or 24 hours of inactivity": "mandra-pijan’ny asa any ambadika na aorian’ny 24 ora tsy niasana",
+    "valid for 24 hours and cleaned up hourly": "manan-kery 24 ora, diovina isan’ora",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "esorina ny vatana rehefa alefa na foanana ny hafatra. Metadata — fohezina rehefa afaka 30 andro (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ireo singa 1000 farany isaky ny mpampiasa sy solaitra",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "mandra-pamafana ny kaonty — firaketana ny adiresy fidirana (365 andro (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "toy ny andalan’ny rakitra miaraka (ATTACHMENTS_RETENTION_DAYS (Efitry ny mpitantana / Rakitra miaraka / Fitehirizana))",
+    "card lifetime; invoiced entries kept": "raha mbola misy ny karatra — tehirizina ireo singa nanaovana faktiora",
+    "until deleted (kept after the board is deleted: invoices are records)": "mandra-pamafana (tsy voafafa miaraka amin’ny solaitra) — porofo ny faktiora",
+    "until a board admin changes it": "mandra-panovan’ny mpitantana solaitra azy",
+    "until deleted by the member, or with the board": "mandra-pamafan’ny mpikambana azy na miaraka amin’ny solaitra",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "raha mbola misy ny solaitra — tehirizina ho porofo ny fandaniana nanaovana faktiora aorian’ny famafana ny solaitra"
   }
 }

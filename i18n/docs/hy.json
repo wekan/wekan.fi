@@ -109,6 +109,18 @@
     "until account erasure": "մինչև հաշվի ջնջումը",
     "until the board is deleted": "մինչև տախտակի ջնջումը",
     "until deleted (not removed with the board)": "մինչև ջնջվելը (չի ջնջվում տախտակի հետ)",
-    "until deleted (no cleanup found)": "մինչև ջնջվելը (մաքրման մեխանիզմ չի գտնվել)"
+    "until deleted (no cleanup found)": "մինչև ջնջվելը (մաքրման մեխանիզմ չի գտնվել)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "տախտակի գոյության ընթացքում — ջնջված նշված կցորդները պահպանման ժամկետից հետո անվերադարձ ջնջվում են (0-ի դեպքում պահվում է) (ATTACHMENTS_RETENTION_DAYS (Ադմինիստրատորի վահանակ / Կցորդներ / Պահպանում))",
+    "until the worker stops or 24 hours of inactivity": "մինչև ֆոնային գործընթացի կանգը կամ 24 ժամ անգործությունը",
+    "valid for 24 hours and cleaned up hourly": "վավեր է 24 ժամ, մաքրվում է ամեն ժամ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ուղարկելիս կամ չեղարկելիս բովանդակությունը ջնջվում է։ Մետատվյալներ — սեղմվում է 30 օր անց (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "յուրաքանչյուր օգտատիրոջ և տախտակի վերջին 1000 գրառումները",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "մինչև հաշվի ջնջումը — մուտքի հասցեների գրառումներ (365 օր (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ինչպես կցորդների տողում (ATTACHMENTS_RETENTION_DAYS (Ադմինիստրատորի վահանակ / Կցորդներ / Պահպանում))",
+    "card lifetime; invoiced entries kept": "քանի դեռ քարտ կա — հաշիվ ներկայացված գրառումները պահվում են",
+    "until deleted (kept after the board is deleted: invoices are records)": "մինչև ջնջվելը (չի ջնջվում տախտակի հետ) — հաշիվները հաշվապահական փաստաթղթեր են",
+    "until a board admin changes it": "մինչև տախտակի կառավարիչը փոխի",
+    "until deleted by the member, or with the board": "մինչև անդամը ջնջի կամ տախտակի հետ ջնջվի",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "տախտակի գոյության ընթացքում — տախտակը ջնջելուց հետո հաշիվ ներկայացված ծախսերը պահվում են որպես փաստաթղթեր"
   }
 }

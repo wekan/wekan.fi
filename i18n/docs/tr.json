@@ -109,6 +109,18 @@
     "until account erasure": "hesap silinene kadar",
     "until the board is deleted": "pano silinene kadar",
     "until deleted (not removed with the board)": "silinene kadar (panoyla birlikte silinmez)",
-    "until deleted (no cleanup found)": "silinene kadar (temizleme işlemi bulunamadı)"
+    "until deleted (no cleanup found)": "silinene kadar (temizleme işlemi bulunamadı)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "pano var olduğu sürece — silindi olarak işaretlenen ekler saklama süresi sonunda kalıcı olarak silinir (0 verileri korur) (ATTACHMENTS_RETENTION_DAYS (Yönetici Paneli / Ekler / Saklama süresi))",
+    "until the worker stops or 24 hours of inactivity": "çalışan süreç durana veya 24 saat boyunca etkinlik olmayana kadar",
+    "valid for 24 hours and cleaned up hourly": "24 saat geçerli, saatte bir temizlenir",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "gönderildiğinde veya iptal edildiğinde ileti gövdesi silinir. Üst veriler — 30 gün sonra sıkıştırılır (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "kullanıcı ve pano başına en yeni 1000 kayıt",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "hesap silinene kadar — oturum açma adresi kayıtları (365 gün (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ekler satırındaki gibi (ATTACHMENTS_RETENTION_DAYS (Yönetici Paneli / Ekler / Saklama süresi))",
+    "card lifetime; invoiced entries kept": "kart var olduğu sürece — faturalandırılmış kayıtlar saklanır",
+    "until deleted (kept after the board is deleted: invoices are records)": "silinene kadar (panoyla birlikte silinmez) — faturalar muhasebe belgeleridir",
+    "until a board admin changes it": "pano yöneticisi değiştirene kadar",
+    "until deleted by the member, or with the board": "üye silene veya panoyla birlikte silinene kadar",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "pano var olduğu sürece — pano silindikten sonra faturalandırılmış giderler belge olarak saklanır"
   }
 }

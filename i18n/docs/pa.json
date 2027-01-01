@@ -109,6 +109,18 @@
     "until account erasure": "ਖਾਤਾ ਮਿਟਾਏ ਜਾਣ ਤੱਕ",
     "until the board is deleted": "ਬੋਰਡ ਮਿਟਾਏ ਜਾਣ ਤੱਕ",
     "until deleted (not removed with the board)": "ਮਿਟਾਏ ਜਾਣ ਤੱਕ (ਬੋਰਡ ਦੇ ਨਾਲ ਨਹੀਂ ਮਿਟਦਾ)",
-    "until deleted (no cleanup found)": "ਮਿਟਾਏ ਜਾਣ ਤੱਕ (ਸਫ਼ਾਈ ਦਾ ਕੋਈ ਪ੍ਰਬੰਧ ਨਹੀਂ ਮਿਲਿਆ)"
+    "until deleted (no cleanup found)": "ਮਿਟਾਏ ਜਾਣ ਤੱਕ (ਸਫ਼ਾਈ ਦਾ ਕੋਈ ਪ੍ਰਬੰਧ ਨਹੀਂ ਮਿਲਿਆ)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ਜਦੋਂ ਤੱਕ ਬੋਰਡ ਮੌਜੂਦ ਹੈ — ਮਿਟਾਈਆਂ ਵਜੋਂ ਨਿਸ਼ਾਨਬੱਧ ਅਟੈਚਮੈਂਟਾਂ ਮਿਆਦ ਮਗਰੋਂ ਪੱਕੇ ਤੌਰ ’ਤੇ ਹਟਦੀਆਂ ਹਨ (0 ਰੱਖਣ ਨਾਲ ਡਾਟਾ ਰਹਿੰਦਾ ਹੈ) (ATTACHMENTS_RETENTION_DAYS (ਐਡਮਿਨ ਪੈਨਲ / ਅਟੈਚਮੈਂਟਸ / ਸੰਭਾਲ ਮਿਆਦ))",
+    "until the worker stops or 24 hours of inactivity": "ਵਰਕਰ ਰੁਕਣ ਤੱਕ ਜਾਂ 24 ਘੰਟੇ ਵਿਹਲਾ ਰਹਿਣ ਤੱਕ",
+    "valid for 24 hours and cleaned up hourly": "24 ਘੰਟੇ ਵੈਧ, ਹਰ ਘੰਟੇ ਸਫ਼ਾਈ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ਭੇਜਣ ਜਾਂ ਰੱਦ ਕਰਨ ’ਤੇ ਸੁਨੇਹੇ ਦਾ ਮੁੱਖ ਭਾਗ ਹਟਦਾ ਹੈ। ਮੈਟਾਡਾਟਾ — 30 ਦਿਨਾਂ ਬਾਅਦ ਸੰਖੇਪ ਕੀਤਾ ਜਾਂਦਾ ਹੈ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ਹਰੇਕ ਵਰਤੋਂਕਾਰ ਅਤੇ ਬੋਰਡ ਦੀਆਂ ਸਭ ਤੋਂ ਨਵੀਆਂ 1000 ਐਂਟਰੀਆਂ",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ਖਾਤਾ ਮਿਟਾਏ ਜਾਣ ਤੱਕ — ਸਾਈਨ-ਇਨ ਪਤਿਆਂ ਦੀਆਂ ਐਂਟਰੀਆਂ (365 ਦਿਨ (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ਅਟੈਚਮੈਂਟਾਂ ਦੀ ਕਤਾਰ ਵਾਂਗ (ATTACHMENTS_RETENTION_DAYS (ਐਡਮਿਨ ਪੈਨਲ / ਅਟੈਚਮੈਂਟਸ / ਸੰਭਾਲ ਮਿਆਦ))",
+    "card lifetime; invoiced entries kept": "ਜਦੋਂ ਤੱਕ ਕਾਰਡ ਮੌਜੂਦ ਹੈ — ਬਿੱਲ ਵਾਲੀਆਂ ਐਂਟਰੀਆਂ ਰੱਖੀਆਂ ਜਾਂਦੀਆਂ ਹਨ",
+    "until deleted (kept after the board is deleted: invoices are records)": "ਮਿਟਾਏ ਜਾਣ ਤੱਕ (ਬੋਰਡ ਦੇ ਨਾਲ ਨਹੀਂ ਮਿਟਦਾ) — ਬਿੱਲ ਲੇਖਾ ਰਿਕਾਰਡ ਹਨ",
+    "until a board admin changes it": "ਬੋਰਡ ਪ੍ਰਬੰਧਕ ਵੱਲੋਂ ਬਦਲਣ ਤੱਕ",
+    "until deleted by the member, or with the board": "ਮੈਂਬਰ ਦੇ ਮਿਟਾਉਣ ਤੱਕ ਜਾਂ ਬੋਰਡ ਨਾਲ ਮਿਟਣ ਤੱਕ",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ਜਦੋਂ ਤੱਕ ਬੋਰਡ ਮੌਜੂਦ ਹੈ — ਬੋਰਡ ਮਿਟਣ ਮਗਰੋਂ ਵੀ ਬਿੱਲ ਕੀਤੇ ਖਰਚੇ ਰਿਕਾਰਡ ਵਜੋਂ ਰੱਖੇ ਜਾਂਦੇ ਹਨ"
   }
 }

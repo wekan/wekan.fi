@@ -108,6 +108,18 @@
     "until account erasure": "kuze kusulwe i-akhawunti",
     "until the board is deleted": "kuze kusulwe ibhodi",
     "until deleted (not removed with the board)": "kuze kusulwe (akusulwa nebhodi)",
-    "until deleted (no cleanup found)": "kuze kusulwe (akutholakalanga indlela yokuhlanza)"
+    "until deleted (no cleanup found)": "kuze kusulwe (akutholakalanga indlela yokuhlanza)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "inqobo nje uma ibhodi likhona — okunamathiselwe okumakwe njengokusuliwe kususwa unomphela ngemva kwesikhathi sokugcina (0 kugcina idatha) (ATTACHMENTS_RETENTION_DAYS (Iphaneli yokuphatha / Okunamathiselwe / Ukugcina))",
+    "until the worker stops or 24 hours of inactivity": "kuze kume inqubo yangemuva noma ingasebenzi amahora angu-24",
+    "valid for 24 hours and cleaned up hourly": "isebenza amahora angu-24, ihlanzwa njalo ngehora",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "umbhalo ususwa lapho kuthunyelwa noma kukhanselwa. Imethadatha — kufinyezwa ngemva kwezinsuku ezingu-30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "okufakiwe kwakamuva okungu-1000 ngomsebenzisi nebhodi ngalinye",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "kuze kusulwe i-akhawunti — amarekhodi amakheli okungena (izinsuku ezingu-365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "njengomugqa wokunamathiselwe (ATTACHMENTS_RETENTION_DAYS (Iphaneli yokuphatha / Okunamathiselwe / Ukugcina))",
+    "card lifetime; invoiced entries kept": "inqobo nje uma ikhadi likhona — okufakiwe okuku-invoyisi kuyagcinwa",
+    "until deleted (kept after the board is deleted: invoices are records)": "kuze kusulwe (akusulwa nebhodi) — ama-invoyisi angamarekhodi",
+    "until a board admin changes it": "kuze kushintshe umphathi webhodi",
+    "until deleted by the member, or with the board": "kuze kusulwe yilungu noma kanye nebhodi",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "inqobo nje uma ibhodi likhona — izindleko ezifakwe ku-invoyisi zigcinwa njengamarekhodi ngemva kokususwa kwebhodi"
   }
 }

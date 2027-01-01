@@ -109,6 +109,18 @@
     "until account erasure": "അക്കൗണ്ട് മായ്ക്കുന്നതുവരെ",
     "until the board is deleted": "ബോർഡ് നീക്കുന്നതുവരെ",
     "until deleted (not removed with the board)": "നീക്കുന്നതുവരെ (ബോർഡിനൊപ്പം നീക്കില്ല)",
-    "until deleted (no cleanup found)": "നീക്കുന്നതുവരെ (വൃത്തിയാക്കാനുള്ള സംവിധാനം കണ്ടില്ല)"
+    "until deleted (no cleanup found)": "നീക്കുന്നതുവരെ (വൃത്തിയാക്കാനുള്ള സംവിധാനം കണ്ടില്ല)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ബോർഡ് നിലനിൽക്കുന്നിടത്തോളം — നീക്കിയതായി അടയാളപ്പെടുത്തിയ അനുബന്ധങ്ങൾ സൂക്ഷിക്കൽ കാലാവധി കഴിഞ്ഞാൽ പൂർണമായി നീക്കും (0 ആണെങ്കിൽ സൂക്ഷിക്കും) (ATTACHMENTS_RETENTION_DAYS (അഡ്മിൻ പാനൽ / അറ്റാച്ച്‌മെന്റുകൾ / സൂക്ഷിക്കൽ കാലാവധി))",
+    "until the worker stops or 24 hours of inactivity": "പശ്ചാത്തല പ്രക്രിയ നിർത്തുന്നതുവരെ അല്ലെങ്കിൽ 24 മണിക്കൂർ നിഷ്‌ക്രിയമാകുന്നതുവരെ",
+    "valid for 24 hours and cleaned up hourly": "24 മണിക്കൂർ സാധുവാണ്, ഓരോ മണിക്കൂറിലും വൃത്തിയാക്കും",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "അയയ്ക്കുമ്പോഴോ റദ്ദാക്കുമ്പോഴോ സന്ദേശത്തിന്റെ ഉള്ളടക്കം നീക്കും. മെറ്റാഡാറ്റ — 30 ദിവസത്തിനു ശേഷം ചുരുക്കുന്നു (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ഓരോ ഉപയോക്താവിനും ബോർഡിനും ഏറ്റവും പുതിയ 1000 എൻട്രികൾ",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "അക്കൗണ്ട് മായ്ക്കുന്നതുവരെ — സൈൻ ഇൻ വിലാസങ്ങളുടെ എൻട്രികൾ (365 ദിവസം (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "അനുബന്ധങ്ങളുടെ വരിയിലേതുപോലെ (ATTACHMENTS_RETENTION_DAYS (അഡ്മിൻ പാനൽ / അറ്റാച്ച്‌മെന്റുകൾ / സൂക്ഷിക്കൽ കാലാവധി))",
+    "card lifetime; invoiced entries kept": "കാർഡ് നിലനിൽക്കുന്നിടത്തോളം — ബിൽ നൽകിയ എൻട്രികൾ സൂക്ഷിക്കും",
+    "until deleted (kept after the board is deleted: invoices are records)": "നീക്കുന്നതുവരെ (ബോർഡിനൊപ്പം നീക്കില്ല) — ബില്ലുകൾ കണക്കുരേഖകളാണ്",
+    "until a board admin changes it": "ബോർഡ് അഡ്മിൻ മാറ്റുന്നതുവരെ",
+    "until deleted by the member, or with the board": "അംഗം നീക്കുന്നതുവരെ അല്ലെങ്കിൽ ബോർഡിനൊപ്പം നീക്കുന്നതുവരെ",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ബോർഡ് നിലനിൽക്കുന്നിടത്തോളം — ബോർഡ് നീക്കിയ ശേഷവും ബിൽ നൽകിയ ചെലവുകൾ രേഖകളായി സൂക്ഷിക്കും"
   }
 }

@@ -109,6 +109,18 @@
     "until account erasure": "حساب اۉچیریلگونچه",
     "until the board is deleted": "تخته اۉچیریلگونچه",
     "until deleted (not removed with the board)": "اۉچیریلگونچه (تخته بیلن برگه اۉچیریلمه‌یدی)",
-    "until deleted (no cleanup found)": "اۉچیریلگونچه (توزلش اصولی تاپیلمه‌دی)"
+    "until deleted (no cleanup found)": "اۉچیریلگونچه (توزلش اصولی تاپیلمه‌دی)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "تخته موجود بۉلگن وقت دوامیده — اۉچیریلگن دیب بلگیلنگن بیریکتیرمه‌لر سقلش مدتی توگگچ بوتونلی اۉچیریله‌دی (0 سقلب قاله‌دی) (ATTACHMENTS_RETENTION_DAYS (اداره‌چی پنلی / بیریکتیرمه‌لر / سقلش مدتی))",
+    "until the worker stops or 24 hours of inactivity": "ایشچی جریان تۉختگونچه یا 24 ساعت فعال بۉلمه‌گونچه",
+    "valid for 24 hours and cleaned up hourly": "24 ساعت عمل قیله‌دی، هر ساعتده توزله‌نه‌دی",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "یوباریلگنده یا بیکار قیلینگنده خط متنی اۉچیریله‌دی. میته‌معلوماتلر — 30 کوندن کین اخچملنه‌دی (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "هر بر فایده‌لنووچی و تخته اوچون ینگ ینگی 1000 یازوو",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "حساب اۉچیریلگونچه — کیریش منزلی یازوولری (365 کون (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "بیریکتیرمه‌لر قطاریده‌گی کبی (ATTACHMENTS_RETENTION_DAYS (اداره‌چی پنلی / بیریکتیرمه‌لر / سقلش مدتی))",
+    "card lifetime; invoiced entries kept": "کارت موجود بۉلگن وقت دوامیده — حساب فاکتوره‌گه کیریتیلگن یازوولر سقلنه‌دی",
+    "until deleted (kept after the board is deleted: invoices are records)": "اۉچیریلگونچه (تخته بیلن برگه اۉچیریلمه‌یدی) — حساب فاکتوره‌لر حساب حجتلری‌دیر",
+    "until a board admin changes it": "تخته اداره‌چیسی اوزگرتیرگونچه",
+    "until deleted by the member, or with the board": "عضو اۉچیرگونچه یا تخته بیلن برگه اۉچیریلگونچه",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "تخته موجود بۉلگن وقت دوامیده — تخته اۉچیریلگچ حساب فاکتوره‌گه کیریتیلگن خرجتلر حجت صفتیده سقلنه‌دی"
   }
 }

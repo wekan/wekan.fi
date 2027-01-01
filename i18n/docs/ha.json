@@ -109,6 +109,18 @@
     "until account erasure": "har sai an goge asusu",
     "until the board is deleted": "har sai an goge allo",
     "until deleted (not removed with the board)": "har sai an goge (ba a gogewa tare da allo)",
-    "until deleted (no cleanup found)": "har sai an goge (ba a sami hanyar tsaftacewa ba)"
+    "until deleted (no cleanup found)": "har sai an goge (ba a sami hanyar tsaftacewa ba)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "muddin allon yana nan — ana share abubuwan da aka yi wa alamar gogewa gaba ɗaya bayan lokacin ajiya (0 yana riƙe da shi) (ATTACHMENTS_RETENTION_DAYS (Panel na Admin / Abubuwan haɗawa / Ajiya))",
+    "until the worker stops or 24 hours of inactivity": "har ma’aikacin baya ya tsaya ko ya yi awa 24 ba tare da aiki ba",
+    "valid for 24 hours and cleaned up hourly": "yana aiki awa 24, ana tsaftacewa kowace awa",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ana cire saƙo idan an aika ko soke shi. Bayanan saƙo — ana taƙaitawa bayan kwana 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "sabbin bayanai 1000 ga kowane mai amfani da allo",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "har sai an goge asusu — bayanan adiresoshin shiga (kwana 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kamar layin abubuwan haɗawa (ATTACHMENTS_RETENTION_DAYS (Panel na Admin / Abubuwan haɗawa / Ajiya))",
+    "card lifetime; invoiced entries kept": "muddin kati yana nan — ana riƙe da bayanan da aka fitar da takardar kuɗinsu",
+    "until deleted (kept after the board is deleted: invoices are records)": "har sai an goge (ba a gogewa tare da allo) — takardun kuɗi shaida ne",
+    "until a board admin changes it": "har sai mai kula da allo ya canza shi",
+    "until deleted by the member, or with the board": "har sai mamba ya goge ko an goge tare da allo",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "muddin allon yana nan — ana ajiye kuɗaɗen da aka rubuta a takardar kuɗi a matsayin shaida bayan goge allo"
   }
 }

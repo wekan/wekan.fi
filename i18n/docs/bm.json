@@ -109,6 +109,18 @@
     "until account erasure": "fo jate jɔsira",
     "until the board is deleted": "fo walan jɔsira",
     "until deleted (not removed with the board)": "fo a jɔsira (a tɛ jɔsi ni walan ye)",
-    "until deleted (no cleanup found)": "fo a jɔsira (saniyali ma sɔrɔ)"
+    "until deleted (no cleanup found)": "fo a jɔsira (saniyali ma sɔrɔ)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "walan bɛ yen kabini — nɔrɔlen jɔsilenw taamasyɛn bɛɛ bɛ bɔ pew marali waati banna kɔ (0 bɛ a mara) (ATTACHMENTS_RETENTION_DAYS (Ɲɛmɔgɔ ka walan / Nɔrɔlenw / Marali waati))",
+    "until the worker stops or 24 hours of inactivity": "fo baarakɛla jɔra walima a ma baara kɛ lɛrɛ 24",
+    "valid for 24 hours and cleaned up hourly": "a bɛ se ka baara kɛ lɛrɛ 24, saniyali lɛrɛ o lɛrɛ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ci kɔnɔna bɛ jɔsi a cilen walima a dabɔlen kɔ. Kunnafoni kan kunnafoni — a bɛ surunya tile 30 kɔ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "baarakɛla ni walan kelen kelen bɛɛ ka sɛbɛn kura 1000",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "fo jate jɔsira — donna adɛrɛsi sɛbɛnw (tile 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "i n’a fɔ nɔrɔlenw sira (ATTACHMENTS_RETENTION_DAYS (Ɲɛmɔgɔ ka walan / Nɔrɔlenw / Marali waati))",
+    "card lifetime; invoiced entries kept": "karti bɛ yen tuma min na — sɛbɛn minnu kɛra wari ɲinini ye olu bɛ mara",
+    "until deleted (kept after the board is deleted: invoices are records)": "fo a jɔsira (a tɛ jɔsi ni walan ye) — wari ɲinini sɛbɛnw ye dalilu ye",
+    "until a board admin changes it": "fo walan ɲɛmɔgɔ y’a yɛlɛma",
+    "until deleted by the member, or with the board": "fo tɔnden y’a jɔsi walima a jɔsira ni walan ye",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "walan bɛ yen kabini — walan jɔsilen kɔ, musaka minnu sɛbɛnna wari ɲinini kɔnɔ olu bɛ mara dalilu ye"
   }
 }

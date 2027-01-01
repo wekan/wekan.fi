@@ -108,6 +108,18 @@
     "until account erasure": "hadi akaunti itakapofutwa",
     "until the board is deleted": "hadi bodi itakapofutwa",
     "until deleted (not removed with the board)": "hadi itakapofutwa (haifutwi pamoja na bodi)",
-    "until deleted (no cleanup found)": "hadi itakapofutwa (hakuna utaratibu wa kusafisha uliopatikana)"
+    "until deleted (no cleanup found)": "hadi itakapofutwa (hakuna utaratibu wa kusafisha uliopatikana)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "muda wote bodi inapokuwepo — viambatisho vilivyotiwa alama ya kufutwa huondolewa kabisa baada ya muda wa uhifadhi (0 huhifadhi data) (ATTACHMENTS_RETENTION_DAYS (Paneli ya Msimamizi / Viambatisho / Uhifadhi))",
+    "until the worker stops or 24 hours of inactivity": "hadi mchakato wa usuli usimame au ukae bila shughuli kwa saa 24",
+    "valid for 24 hours and cleaned up hourly": "halali kwa saa 24, husafishwa kila saa",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "maandishi huondolewa ujumbe unapotumwa au kughairiwa. Metadata — hufupishwa baada ya siku 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "rekodi 1000 za karibuni zaidi kwa kila mtumiaji na bodi",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "hadi akaunti itakapofutwa — rekodi za anwani za kuingia (siku 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kama kwenye safu mlalo ya viambatisho (ATTACHMENTS_RETENTION_DAYS (Paneli ya Msimamizi / Viambatisho / Uhifadhi))",
+    "card lifetime; invoiced entries kept": "muda wote kadi inapokuwepo — rekodi zilizowekewa ankara huhifadhiwa",
+    "until deleted (kept after the board is deleted: invoices are records)": "hadi itakapofutwa (haifutwi pamoja na bodi) — ankara ni nyaraka za hesabu",
+    "until a board admin changes it": "hadi msimamizi wa bodi aibadilishe",
+    "until deleted by the member, or with the board": "hadi mwanachama aifute au ifutwe pamoja na bodi",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "muda wote bodi inapokuwepo — gharama zilizowekewa ankara huhifadhiwa kama rekodi baada ya bodi kufutwa"
   }
 }

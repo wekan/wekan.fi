@@ -108,6 +108,18 @@
     "until account erasure": "ho fihlela akhaonto e hlakolwa",
     "until the board is deleted": "ho fihlela boto e hlakolwa",
     "until deleted (not removed with the board)": "ho fihlela e hlakolwa (ha e hlakolwe le boto)",
-    "until deleted (no cleanup found)": "ho fihlela e hlakolwa (ha ho mokgwa wa ho hlwekisa o fumanweng)"
+    "until deleted (no cleanup found)": "ho fihlela e hlakolwa (ha ho mokgwa wa ho hlwekisa o fumanweng)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ha boto e ntse e le teng — tse tshwailweng e le tse hlakotsweng di tloswa ruri kamora nako ya poloko (0 e a boloka) (ATTACHMENTS_RETENTION_DAYS (Phanele ea motsamaisi / Tse kopantsoeng / Ho boloka))",
+    "until the worker stops or 24 hours of inactivity": "ho fihlela mosebetsi o emisa kapa o sa sebetse dihora tse 24",
+    "valid for 24 hours and cleaned up hourly": "e sebetsa dihora tse 24, e hlwekiswa hora le hora",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "mongolo o tloswa ha molaetsa o romelwa kapa o hlakolwa. Data e hlalosang — e kgutsufatswa kamora matsatsi a 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "direkoto tse ntjha tse 1000 bakeng sa mosebedisi le boto ka nngwe",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ho fihlela akhaonto e hlakolwa — direkoto tsa diaterese tsa ho kena (matsatsi a 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "jwaloka mola wa diphuthelwana (ATTACHMENTS_RETENTION_DAYS (Phanele ea motsamaisi / Tse kopantsoeng / Ho boloka))",
+    "card lifetime; invoiced entries kept": "ha karete e ntse e le teng — direkoto tse lefilweng ka invoese di bolokwa",
+    "until deleted (kept after the board is deleted: invoices are records)": "ho fihlela e hlakolwa (ha e hlakolwe le boto) — diinvoese ke direkoto",
+    "until a board admin changes it": "ho fihlela motsamaisi wa boto a fetola",
+    "until deleted by the member, or with the board": "ho fihlela setho se hlakola kapa e hlakolwa le boto",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ha boto e ntse e le teng — ditshenyehelo tsa invoese di bolokwa e le direkoto kamora ho hlakolwa ha boto"
   }
 }

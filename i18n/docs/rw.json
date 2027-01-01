@@ -108,6 +108,18 @@
     "until account erasure": "kugeza konti isibwe",
     "until the board is deleted": "kugeza ikibaho gisibwe",
     "until deleted (not removed with the board)": "kugeza bisibwe (ntibisibwa hamwe n’ikibaho)",
-    "until deleted (no cleanup found)": "kugeza bisibwe (nta buryo bwo gusukura bwabonetse)"
+    "until deleted (no cleanup found)": "kugeza bisibwe (nta buryo bwo gusukura bwabonetse)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "igihe ikibaho kikiriho — imigereka yashyizweho ikimenyetso cyo gusibwa isibwa burundu igihe cyo kubika kirangiye (0 irabigumana) (ATTACHMENTS_RETENTION_DAYS (Ubuyobozi / Imigereka / Kubika))",
+    "until the worker stops or 24 hours of inactivity": "kugeza igikorwa gihagaze cyangwa kimaze amasaha 24 kidakora",
+    "valid for 24 hours and cleaned up hourly": "bimara amasaha 24, bisukurwa buri saha",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ubutumwa busibwa iyo bwoherejwe cyangwa buhagaritswe. Amakuru y’ubutumwa — bigabanywa nyuma y’iminsi 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "inyandiko nshya 1000 kuri buri mukoresha na buri kibaho",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "kugeza konti isibwe — inyandiko za aderesi zo kwinjira (iminsi 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "nk’umurongo w’imigereka (ATTACHMENTS_RETENTION_DAYS (Ubuyobozi / Imigereka / Kubika))",
+    "card lifetime; invoiced entries kept": "igihe ikarita ikiriho — ibyanditswe kuri fagitire birabikwa",
+    "until deleted (kept after the board is deleted: invoices are records)": "kugeza bisibwe (ntibisibwa hamwe n’ikibaho) — fagitire ni inyandiko z’ibaruramari",
+    "until a board admin changes it": "kugeza umuyobozi w’ikibaho abihinduye",
+    "until deleted by the member, or with the board": "kugeza umunyamuryango abisibye cyangwa bisibwe n’ikibaho",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "igihe ikibaho kikiriho — ikibaho kimaze gusibwa amafaranga ari kuri fagitire abikwa nk’inyandiko"
   }
 }

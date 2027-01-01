@@ -110,6 +110,18 @@
     "until account erasure": "खातें पुसमेरेन",
     "until the board is deleted": "फळो पुसमेरेन",
     "until deleted (not removed with the board)": "पुसमेरेन (फळ्या वांगडा काडनात)",
-    "until deleted (no cleanup found)": "पुसमेरेन (सफाय करपाची वेवस्था मेळूंक ना)"
+    "until deleted (no cleanup found)": "पुसमेरेन (सफाय करपाची वेवस्था मेळूंक ना)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "फळो आसमेरेन — काडल्लीं म्हणून खूण केल्लीं जोडपत्रां काळ सोंपल्या उपरांत कायमचीं काडटात (0 दवरता) (ATTACHMENTS_RETENTION_DAYS (प्रशासक पॅनेल / जोडणी / सांबाळप))",
+    "until the worker stops or 24 hours of inactivity": "कामगार प्रक्रिया थांबमेरेन वा 24 वरां काम नासतना",
+    "valid for 24 hours and cleaned up hourly": "24 वरां लागू, दर वराक सफाय",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "धाडटना वा रद्द करतना मजकूर काडटात. मेटाडेटा — 30 दिसांनी संक्षिप्त करतात (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "दर वापरपी आनी फळ्या खातीर नव्यो 1000 नोंदी",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "खातें पुसमेरेन — प्रवेश नाम्याच्यो नोंदी (365 दीस (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "जोडपत्रांच्या ओळी प्रमाणें (ATTACHMENTS_RETENTION_DAYS (प्रशासक पॅनेल / जोडणी / सांबाळप))",
+    "card lifetime; invoiced entries kept": "कार्ड आसमेरेन — बील केल्ल्यो नोंदी दवरतात",
+    "until deleted (kept after the board is deleted: invoices are records)": "पुसमेरेन (फळ्या वांगडा काडनात) — बिलां हिशोबाच्यो नोंदी आसात",
+    "until a board admin changes it": "फळ्याचो प्रशासक बदलमेरेन",
+    "until deleted by the member, or with the board": "वांगडी पुसमेरेन वा फळ्या वांगडा पुसमेरेन",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "फळो आसमेरेन — फळो काडल्या उपरांत बील केल्लो खर्च नोंद म्हूण दवरतात"
   }
 }

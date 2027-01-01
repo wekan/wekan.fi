@@ -108,6 +108,18 @@
     "until account erasure": "đến khi tài khoản bị xóa",
     "until the board is deleted": "đến khi bảng bị xóa",
     "until deleted (not removed with the board)": "đến khi bị xóa (không bị xóa cùng bảng)",
-    "until deleted (no cleanup found)": "đến khi bị xóa (không tìm thấy cơ chế dọn dẹp)"
+    "until deleted (no cleanup found)": "đến khi bị xóa (không tìm thấy cơ chế dọn dẹp)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "trong suốt thời gian bảng tồn tại — tệp đính kèm được đánh dấu đã xóa sẽ bị xóa vĩnh viễn khi hết thời hạn lưu giữ (0 là giữ lại) (ATTACHMENTS_RETENTION_DAYS (Bảng quản trị / Tệp Đính Kèm / Lưu giữ))",
+    "until the worker stops or 24 hours of inactivity": "đến khi tiến trình xử lý dừng hoặc không hoạt động trong 24 giờ",
+    "valid for 24 hours and cleaned up hourly": "có hiệu lực 24 giờ, dọn dẹp mỗi giờ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "xóa nội dung thư khi gửi hoặc hủy. Siêu dữ liệu — thu gọn sau 30 ngày (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 mục mới nhất cho mỗi người dùng trên mỗi bảng",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "đến khi tài khoản bị xóa — các mục địa chỉ đăng nhập (365 ngày (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "như hàng tệp đính kèm (ATTACHMENTS_RETENTION_DAYS (Bảng quản trị / Tệp Đính Kèm / Lưu giữ))",
+    "card lifetime; invoiced entries kept": "trong suốt thời gian thẻ tồn tại — giữ lại các mục đã lập hóa đơn",
+    "until deleted (kept after the board is deleted: invoices are records)": "đến khi bị xóa (không bị xóa cùng bảng) — hóa đơn là chứng từ",
+    "until a board admin changes it": "đến khi quản trị viên bảng thay đổi",
+    "until deleted by the member, or with the board": "đến khi thành viên xóa hoặc bị xóa cùng bảng",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "trong suốt thời gian bảng tồn tại — các chi phí đã lập hóa đơn được giữ làm chứng từ sau khi xóa bảng"
   }
 }

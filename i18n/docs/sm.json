@@ -108,6 +108,18 @@
     "until account erasure": "seʻia tape le teugatupe",
     "until the board is deleted": "seʻia tape le laupapa",
     "until deleted (not removed with the board)": "seʻia tape (e lē tape faatasi ma le laupapa)",
-    "until deleted (no cleanup found)": "seʻia tape (leai se faamamāina na maua)"
+    "until deleted (no cleanup found)": "seʻia tape (leai se faamamāina na maua)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "a o iai le laupapa — e tape tumau pepa faapipii ua faailoga e tape pe a uma le taimi e teu ai (0 e teu ai) (ATTACHMENTS_RETENTION_DAYS (Laulau a le pule / Faapipiiga / Teuina))",
+    "until the worker stops or 24 hours of inactivity": "seʻia tū le galuega i tua po o le 24 itula e lē galue ai",
+    "valid for 24 hours and cleaned up hourly": "aogā mo le 24 itula, faamama i itula taʻitasi",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "e aveese le tino o le feʻau pe a auina atu pe faalēaogāina. Faamatalaga e uiga i le feʻau — faapuupuuina pe a mavae le 30 aso (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "faamaumauga fou e 1000 mo tagata taʻitasi ma laupapa taʻitasi",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "seʻia tape le teugatupe — faamaumauga o tuatusi e ulufale ai (365 aso (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "pei o le laina o faapipiiga (ATTACHMENTS_RETENTION_DAYS (Laulau a le pule / Faapipiiga / Teuina))",
+    "card lifetime; invoiced entries kept": "a o iai le pepa — teu mea ua tusia i pili",
+    "until deleted (kept after the board is deleted: invoices are records)": "seʻia tape (e lē tape faatasi ma le laupapa) — o pili o ni faamaumauga",
+    "until a board admin changes it": "seʻia suia e le pule o le laupapa",
+    "until deleted by the member, or with the board": "seʻia tape e le sui pe tape faatasi ma le laupapa",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "a o iai le laupapa — teu tupe faaalu ua tusia i pili e fai ma faamaumauga pe a uma ona tape le laupapa"
   }
 }

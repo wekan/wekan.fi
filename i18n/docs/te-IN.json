@@ -109,6 +109,18 @@
     "until account erasure": "ఖాతా తొలగించే వరకు",
     "until the board is deleted": "బోర్డు తొలగించే వరకు",
     "until deleted (not removed with the board)": "తొలగించే వరకు (బోర్డుతో పాటు తొలగించదు)",
-    "until deleted (no cleanup found)": "తొలగించే వరకు (శుభ్రపరిచే విధానం కనబడలేదు)"
+    "until deleted (no cleanup found)": "తొలగించే వరకు (శుభ్రపరిచే విధానం కనబడలేదు)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "బోర్డు ఉన్నంతకాలం — తొలగించినట్లు గుర్తించిన జోడింపులు నిల్వ కాలం తర్వాత శాశ్వతంగా తొలగుతాయి (0 అయితే ఉంచుతుంది) (ATTACHMENTS_RETENTION_DAYS (అడ్మిన్ ప్యానెల్ / జోడింపులు / నిలుపుదల))",
+    "until the worker stops or 24 hours of inactivity": "నేపథ్య ప్రక్రియ ఆగే వరకు లేదా 24 గంటలు నిష్క్రియంగా ఉండే వరకు",
+    "valid for 24 hours and cleaned up hourly": "24 గంటలు చెల్లుతుంది, ప్రతి గంటకు శుభ్రం చేస్తారు",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "పంపినప్పుడు లేదా రద్దు చేసినప్పుడు సందేశం లోని పాఠ్యం తొలగుతుంది. మెటాడేటా — 30 రోజుల తర్వాత కుదించబడుతుంది (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ప్రతి వినియోగదారు మరియు బోర్డుకు తాజా 1000 నమోదులు",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ఖాతా తొలగించే వరకు — సైన్ ఇన్ చిరునామా నమోదులు (365 రోజులు (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "జోడింపుల వరుస మాదిరిగా (ATTACHMENTS_RETENTION_DAYS (అడ్మిన్ ప్యానెల్ / జోడింపులు / నిలుపుదల))",
+    "card lifetime; invoiced entries kept": "కార్డ్ ఉన్నంతకాలం — బిల్లు చేసిన నమోదులు ఉంచుతారు",
+    "until deleted (kept after the board is deleted: invoices are records)": "తొలగించే వరకు (బోర్డుతో పాటు తొలగించదు) — బిల్లులు లెక్కల రికార్డులు",
+    "until a board admin changes it": "బోర్డు నిర్వాహకుడు మార్చే వరకు",
+    "until deleted by the member, or with the board": "సభ్యుడు తొలగించే వరకు లేదా బోర్డుతో పాటు తొలగించే వరకు",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "బోర్డు ఉన్నంతకాలం — బోర్డు తొలగించిన తర్వాత బిల్లు చేసిన ఖర్చులను రికార్డులుగా ఉంచుతారు"
   }
 }

@@ -109,6 +109,18 @@
     "until account erasure": "تا زمان حذف حساب",
     "until the board is deleted": "تا زمان حذف برد",
     "until deleted (not removed with the board)": "تا زمان حذف (با برد حذف نمی‌شود)",
-    "until deleted (no cleanup found)": "تا زمان حذف (سازوکار پاک‌سازی یافت نشد)"
+    "until deleted (no cleanup found)": "تا زمان حذف (سازوکار پاک‌سازی یافت نشد)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "تا زمانی که برد وجود دارد — پیوست‌های علامت‌خورده برای حذف پس از دورهٔ نگهداری برای همیشه پاک می‌شوند (0 داده‌ها را نگه می‌دارد) (ATTACHMENTS_RETENTION_DAYS (پیشخوان مدیریتی / ضمائم / نگهداری))",
+    "until the worker stops or 24 hours of inactivity": "تا توقف فرایند پس‌زمینه یا 24 ساعت بی‌فعالیتی",
+    "valid for 24 hours and cleaned up hourly": "24 ساعت اعتبار دارد و هر ساعت پاک‌سازی می‌شود",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "متن هنگام ارسال یا لغو حذف می‌شود. فراداده — پس از 30 روز فشرده می‌شود (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 ورودی تازه‌تر برای هر کاربر و برد",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "تا زمان حذف حساب — سوابق نشانی ورود (365 روز (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "مانند ردیف پیوست‌ها (ATTACHMENTS_RETENTION_DAYS (پیشخوان مدیریتی / ضمائم / نگهداری))",
+    "card lifetime; invoiced entries kept": "تا زمانی که کارت وجود دارد — موارد صورتحساب‌شده نگه داشته می‌شوند",
+    "until deleted (kept after the board is deleted: invoices are records)": "تا زمان حذف (با برد حذف نمی‌شود) — صورتحساب‌ها اسناد حسابداری‌اند",
+    "until a board admin changes it": "تا تغییر توسط مدیر برد",
+    "until deleted by the member, or with the board": "تا حذف توسط عضو یا همراه برد",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "تا زمانی که برد وجود دارد — هزینه‌های صورتحساب‌شده پس از حذف برد به‌عنوان سند نگه داشته می‌شوند"
   }
 }

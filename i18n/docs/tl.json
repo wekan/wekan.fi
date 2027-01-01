@@ -108,6 +108,18 @@
     "until account erasure": "hanggang sa mabura ang account",
     "until the board is deleted": "hanggang sa mabura ang pisara",
     "until deleted (not removed with the board)": "hanggang sa mabura (hindi kasamang binubura ng pisara)",
-    "until deleted (no cleanup found)": "hanggang sa mabura (walang nakitang paraan ng paglilinis)"
+    "until deleted (no cleanup found)": "hanggang sa mabura (walang nakitang paraan ng paglilinis)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "habang umiiral ang pisara — permanenteng binubura ang mga kalakip na minarkahang binura kapag natapos ang panahon ng pagpapanatili (0 para panatilihin) (ATTACHMENTS_RETENTION_DAYS (Panel ng Tagapangasiwa / Mga kalakip / Pagpapanatili))",
+    "until the worker stops or 24 hours of inactivity": "hanggang huminto ang prosesong tumatakbo sa likod o hindi ito gumana nang 24 na oras",
+    "valid for 24 hours and cleaned up hourly": "may bisa nang 24 na oras, nililinis bawat oras",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "inaalis ang katawan ng mensahe kapag ipinadala o kinansela. Metadata — pinaiikli pagkaraan ng 30 araw (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "pinakabagong 1000 tala para sa bawat user at pisara",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "hanggang sa mabura ang account — mga tala ng address sa pag-sign in (365 araw (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "gaya ng hanay ng mga kalakip (ATTACHMENTS_RETENTION_DAYS (Panel ng Tagapangasiwa / Mga kalakip / Pagpapanatili))",
+    "card lifetime; invoiced entries kept": "habang umiiral ang kard — pinananatili ang mga talang nasingil na",
+    "until deleted (kept after the board is deleted: invoices are records)": "hanggang sa mabura (hindi kasamang binubura ng pisara) — mga rekord ang mga invoice",
+    "until a board admin changes it": "hanggang baguhin ng admin ng pisara",
+    "until deleted by the member, or with the board": "hanggang burahin ng miyembro o mabura kasama ng pisara",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "habang umiiral ang pisara — pinananatiling rekord ang mga gastos na nasingil na matapos burahin ang pisara"
   }
 }

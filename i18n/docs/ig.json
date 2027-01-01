@@ -108,6 +108,18 @@
     "until account erasure": "ruo mgbe ehichapụrụ akaụntụ",
     "until the board is deleted": "ruo mgbe ehichapụrụ bọọdụ",
     "until deleted (not removed with the board)": "ruo mgbe ehichapụrụ ya (anaghị ehichapụ ya na bọọdụ)",
-    "until deleted (no cleanup found)": "ruo mgbe ehichapụrụ ya (ahụghị usoro nhicha)"
+    "until deleted (no cleanup found)": "ruo mgbe ehichapụrụ ya (ahụghị usoro nhicha)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "oge bọọdụ ahụ dị — a na-ehichapụ mgbakwunye akara ka ehichapụrụ kpamkpam mgbe oge nchekwa gwụrụ (0 na-echekwa ya) (ATTACHMENTS_RETENTION_DAYS (Ogwe nchịkwa / Mgbakwụnye / Nchekwa))",
+    "until the worker stops or 24 hours of inactivity": "ruo mgbe usoro ọrụ kwụsịrị ma ọ bụ awa 24 gafere na-enweghị ọrụ",
+    "valid for 24 hours and cleaned up hourly": "ọ dị irè awa 24, a na-ehicha ya kwa awa",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "a na-ewepụ ederede mgbe ezigara ma ọ bụ kagbuo ya. Data nkọwa — a na-achịkọta ya mgbe ụbọchị 30 gasịrị (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ndekọ 1000 kachasị ọhụrụ maka onye ọrụ na bọọdụ ọ bụla",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ruo mgbe ehichapụrụ akaụntụ — ndekọ adreesị nbanye (ụbọchị 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "dị ka ahịrị mgbakwunye (ATTACHMENTS_RETENTION_DAYS (Ogwe nchịkwa / Mgbakwụnye / Nchekwa))",
+    "card lifetime; invoiced entries kept": "oge kaadị ahụ dị — a na-edebe ndekọ ndị e dere n’akwụkwọ ụgwọ",
+    "until deleted (kept after the board is deleted: invoices are records)": "ruo mgbe ehichapụrụ ya (anaghị ehichapụ ya na bọọdụ) — akwụkwọ ụgwọ bụ ihe akaebe",
+    "until a board admin changes it": "ruo mgbe onye nchịkwa bọọdụ gbanwere ya",
+    "until deleted by the member, or with the board": "ruo mgbe onye otu hichapụrụ ya ma ọ bụ a hichapụ ya na bọọdụ",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "oge bọọdụ ahụ dị — a na-edebe mmefu e dere n’akwụkwọ ụgwọ dịka ihe akaebe mgbe ehichapụrụ bọọdụ"
   }
 }

@@ -109,6 +109,18 @@
     "until account erasure": "ba ñu far koont bi",
     "until the board is deleted": "ba ñu far tablo bi",
     "until deleted (not removed with the board)": "ba ñu koy far (duñu ko far ak tablo bi)",
-    "until deleted (no cleanup found)": "ba ñu koy far (gisunu pexe mu setal)"
+    "until deleted (no cleanup found)": "ba ñu koy far (gisunu pexe mu setal)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "figgante bi tablo bi amee — takkaay yi ñu ràññee ne far nañu leen dañu leen di far ba fàww bu àppu denc bi jeexee (0 dafay denc) (ATTACHMENTS_RETENTION_DAYS (Paneelu admin / Takkaay yi / Denc))",
+    "until the worker stops or 24 hours of inactivity": "ba liggéeykat bi taxaw walla mu toog 24 waxtu te doxul",
+    "valid for 24 hours and cleaned up hourly": "baax na 24 waxtu, setal saa su waxtu jot",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "far mbind mi bu ñu yónnee walla neenal. Njoxe yu bataaxal bi — dañu koy gàttal gannaaw 30 fan (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 bind yu mujj yi ci jëfandikukat ak tablo bu nekk",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ba ñu far koont bi — bind yu màkkaani dugg (365 fan (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ni ci rëddu takkaay yi (ATTACHMENTS_RETENTION_DAYS (Paneelu admin / Takkaay yi / Denc))",
+    "card lifetime; invoiced entries kept": "fi ak karta amee — denc bind yi nekk ci faktuur",
+    "until deleted (kept after the board is deleted: invoices are records)": "ba ñu koy far (duñu ko far ak tablo bi) — faktuur yi firnde lañu",
+    "until a board admin changes it": "ba yilifukatu tablo bi soppi ko",
+    "until deleted by the member, or with the board": "ba ki bokk far ko walla ñu far ko ak tablo bi",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "figgante bi tablo bi amee — gannaaw bu ñu faree tablo bi dañuy denc njëg yi ci faktuur ni firnde"
   }
 }

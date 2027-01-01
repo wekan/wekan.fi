@@ -108,6 +108,18 @@
     "until account erasure": "go fihla akhaonto e phumolwa",
     "until the board is deleted": "go fihla poto e phumolwa",
     "until deleted (not removed with the board)": "go fihla e phumolwa (ga e phumolwe le poto)",
-    "until deleted (no cleanup found)": "go fihla e phumolwa (ga go mokgwa wa go hlwekiša wo o hweditšwego)"
+    "until deleted (no cleanup found)": "go fihla e phumolwa (ga go mokgwa wa go hlwekiša wo o hweditšwego)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ge poto e sa le gona — ditlaleletšo tše di swailwego bjalo ka tše di phumotšwego di tlošwa sa ruri morago ga nako ya poloko (0 e a boloka) (ATTACHMENTS_RETENTION_DAYS (Phanele ya molaodi / Ditlaleletšo / Poloko))",
+    "until the worker stops or 24 hours of inactivity": "go fihla mošomo o ema goba o sa šome diiri tše 24",
+    "valid for 24 hours and cleaned up hourly": "e šoma diiri tše 24, go hlwekišwa iri ye nngwe le ye nngwe",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "diteng di tlošwa ge go romelwa goba go phumolwa. Datha ya tlhaloso — e khutsofatšwa ka morago ga matšatši a 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ditseno tše 1000 tše diswa kudu go modiriši yo mongwe le yo mongwe le poto ye nngwe le ye nngwe",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "go fihla akhaonto e phumolwa — ditseno tša diaterese tša go tsena (matšatši a 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "bjalo ka mothaladi wa ditlaleletšo (ATTACHMENTS_RETENTION_DAYS (Phanele ya molaodi / Ditlaleletšo / Poloko))",
+    "card lifetime; invoiced entries kept": "ge karata e sa le gona — ditseno tša invoisi di a bolokwa",
+    "until deleted (kept after the board is deleted: invoices are records)": "go fihla e phumolwa (ga e phumolwe le poto) — diinvoisi ke direkhoto",
+    "until a board admin changes it": "go fihla molaodi wa poto a e fetoša",
+    "until deleted by the member, or with the board": "go fihla leloko le e phumola goba e phumolwa le poto",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ge poto e sa le gona — ditshenyegelo tše di lego go invoisi di bolokwa bjalo ka direkhoto morago ga go phumolwa ga poto"
   }
 }

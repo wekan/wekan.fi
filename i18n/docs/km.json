@@ -108,6 +108,18 @@
     "until account erasure": "រហូតដល់លុបគណនី",
     "until the board is deleted": "រហូតដល់លុបក្តារ",
     "until deleted (not removed with the board)": "រហូតដល់លុប (មិនលុបជាមួយក្តារ)",
-    "until deleted (no cleanup found)": "រហូតដល់លុប (រកមិនឃើញវិធីសម្អាត)"
+    "until deleted (no cleanup found)": "រហូតដល់លុប (រកមិនឃើញវិធីសម្អាត)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ដរាបណាក្តារនៅមាន — ឯកសារភ្ជាប់ដែលសម្គាល់ថាបានលុបត្រូវលុបជាស្ថាពរក្រោយផុតរយៈពេលរក្សាទុក (0 រក្សាទុក) (ATTACHMENTS_RETENTION_DAYS (ផ្ទាំងគ្រប់គ្រង / ឯកសារភ្ជាប់ / រយៈពេលរក្សាទុក))",
+    "until the worker stops or 24 hours of inactivity": "រហូតដល់ដំណើរការផ្ទៃក្រោយឈប់ ឬអសកម្ម 24 ម៉ោង",
+    "valid for 24 hours and cleaned up hourly": "មានសុពលភាព 24 ម៉ោង សម្អាតរាល់ម៉ោង",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "លុបខ្លឹមសារពេលផ្ញើ ឬបោះបង់។ ទិន្នន័យមេតា — បង្រួមក្រោយ 30 ថ្ងៃ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "កំណត់ត្រាថ្មីបំផុត 1000 សម្រាប់អ្នកប្រើនិងក្តារនីមួយៗ",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "រហូតដល់លុបគណនី — កំណត់ត្រាអាសយដ្ឋានចូល (365 ថ្ងៃ (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ដូចជួរដេកឯកសារភ្ជាប់ (ATTACHMENTS_RETENTION_DAYS (ផ្ទាំងគ្រប់គ្រង / ឯកសារភ្ជាប់ / រយៈពេលរក្សាទុក))",
+    "card lifetime; invoiced entries kept": "ដរាបណាកាតនៅមាន — រក្សាទុកកំណត់ត្រាដែលចេញវិក្កយបត្រហើយ",
+    "until deleted (kept after the board is deleted: invoices are records)": "រហូតដល់លុប (មិនលុបជាមួយក្តារ) — វិក្កយបត្រជាឯកសារគណនេយ្យ",
+    "until a board admin changes it": "រហូតដល់អ្នកគ្រប់គ្រងក្តារផ្លាស់ប្ដូរ",
+    "until deleted by the member, or with the board": "រហូតដល់សមាជិកលុប ឬលុបជាមួយក្តារ",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ដរាបណាក្តារនៅមាន — រក្សាទុកចំណាយដែលចេញវិក្កយបត្រហើយជាភស្តុតាងក្រោយលុបក្តារ"
   }
 }

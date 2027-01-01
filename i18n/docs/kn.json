@@ -109,6 +109,18 @@
     "until account erasure": "ಖಾತೆ ಅಳಿಸುವವರೆಗೆ",
     "until the board is deleted": "ಫಲಕ ಅಳಿಸುವವರೆಗೆ",
     "until deleted (not removed with the board)": "ಅಳಿಸುವವರೆಗೆ (ಫಲಕದೊಂದಿಗೆ ಅಳಿಸುವುದಿಲ್ಲ)",
-    "until deleted (no cleanup found)": "ಅಳಿಸುವವರೆಗೆ (ಸ್ವಚ್ಛಗೊಳಿಸುವ ವ್ಯವಸ್ಥೆ ಕಂಡುಬಂದಿಲ್ಲ)"
+    "until deleted (no cleanup found)": "ಅಳಿಸುವವರೆಗೆ (ಸ್ವಚ್ಛಗೊಳಿಸುವ ವ್ಯವಸ್ಥೆ ಕಂಡುಬಂದಿಲ್ಲ)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ಫಲಕ ಇರುವವರೆಗೆ — ಅಳಿಸಲಾಗಿದೆ ಎಂದು ಗುರುತಿಸಿದ ಲಗತ್ತುಗಳನ್ನು ಅವಧಿ ಮುಗಿದ ಬಳಿಕ ಶಾಶ್ವತವಾಗಿ ಅಳಿಸಲಾಗುತ್ತದೆ (0 ಉಳಿಸುತ್ತದೆ) (ATTACHMENTS_RETENTION_DAYS (ನಿರ್ವಾಹಕ ಫಲಕ / ಲಗತ್ತುಗಳು / ಧಾರಣೆ))",
+    "until the worker stops or 24 hours of inactivity": "ಹಿನ್ನೆಲೆ ಪ್ರಕ್ರಿಯೆ ನಿಲ್ಲುವವರೆಗೆ ಅಥವಾ 24 ಗಂಟೆ ನಿಷ್ಕ್ರಿಯವಾಗುವವರೆಗೆ",
+    "valid for 24 hours and cleaned up hourly": "24 ಗಂಟೆ ಮಾನ್ಯ, ಪ್ರತಿ ಗಂಟೆ ಸ್ವಚ್ಛಗೊಳಿಸಲಾಗುತ್ತದೆ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ಕಳುಹಿಸಿದಾಗ ಅಥವಾ ರದ್ದುಪಡಿಸಿದಾಗ ಸಂದೇಶದ ಪಠ್ಯ ಅಳಿಸಲಾಗುತ್ತದೆ. ಮೆಟಾಡೇಟಾ — 30 ದಿನಗಳ ನಂತರ ಸಂಕ್ಷಿಪ್ತಗೊಳಿಸಲಾಗುತ್ತದೆ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ಪ್ರತಿ ಬಳಕೆದಾರ ಮತ್ತು ಫಲಕಕ್ಕೆ ಇತ್ತೀಚಿನ 1000 ನಮೂದುಗಳು",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ಖಾತೆ ಅಳಿಸುವವರೆಗೆ — ಸೈನ್ ಇನ್ ವಿಳಾಸಗಳ ನಮೂದುಗಳು (365 ದಿನಗಳು (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ಲಗತ್ತುಗಳ ಸಾಲಿನಂತೆ (ATTACHMENTS_RETENTION_DAYS (ನಿರ್ವಾಹಕ ಫಲಕ / ಲಗತ್ತುಗಳು / ಧಾರಣೆ))",
+    "card lifetime; invoiced entries kept": "ಕಾರ್ಡ್ ಇರುವವರೆಗೆ — ಬಿಲ್ ಮಾಡಿದ ನಮೂದುಗಳನ್ನು ಉಳಿಸಲಾಗುತ್ತದೆ",
+    "until deleted (kept after the board is deleted: invoices are records)": "ಅಳಿಸುವವರೆಗೆ (ಫಲಕದೊಂದಿಗೆ ಅಳಿಸುವುದಿಲ್ಲ) — ಬಿಲ್‌ಗಳು ಲೆಕ್ಕಪತ್ರ ದಾಖಲೆಗಳು",
+    "until a board admin changes it": "ಫಲಕ ನಿರ್ವಾಹಕರು ಬದಲಾಯಿಸುವವರೆಗೆ",
+    "until deleted by the member, or with the board": "ಸದಸ್ಯರು ಅಳಿಸುವವರೆಗೆ ಅಥವಾ ಫಲಕದೊಂದಿಗೆ ಅಳಿಸುವವರೆಗೆ",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ಫಲಕ ಇರುವವರೆಗೆ — ಫಲಕ ಅಳಿಸಿದ ನಂತರವೂ ಬಿಲ್ ಮಾಡಿದ ವೆಚ್ಚಗಳನ್ನು ದಾಖಲೆಗಳಾಗಿ ಉಳಿಸಲಾಗುತ್ತದೆ"
   }
 }

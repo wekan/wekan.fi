@@ -109,6 +109,18 @@
     "until account erasure": "inap ol i rausim akaun",
     "until the board is deleted": "inap ol i rausim bot",
     "until deleted (not removed with the board)": "inap ol i rausim (i no lus wantaim bot)",
-    "until deleted (no cleanup found)": "inap ol i rausim (i no gat rot bilong klinim ol i bin painim)"
+    "until deleted (no cleanup found)": "inap ol i rausim (i no gat rot bilong klinim ol i bin painim)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "taim bot i stap yet — ol samting i gat mak bilong rausim bai lus olgeta taim haptaim bilong holim i pinis (0 i holim) (ATTACHMENTS_RETENTION_DAYS (Panel bilong admin / Ol samting i pas / Holim))",
+    "until the worker stops or 24 hours of inactivity": "inap wok i stop o i stap nating 24 aua",
+    "valid for 24 hours and cleaned up hourly": "i wok inap 24 aua, klinim long olgeta aua",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "rausim tok taim ol i salim o kenselim. Data bilong toksave — mekim i sot bihain long 30 de (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 nupela rekod bilong wan wan yusa na bot",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "inap ol i rausim akaun — rekod bilong adres bilong sain in (365 de (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "olsem lain bilong ol samting i pas (ATTACHMENTS_RETENTION_DAYS (Panel bilong admin / Ol samting i pas / Holim))",
+    "card lifetime; invoiced entries kept": "taim kat i stap yet — holim ol rekod i stap long bil",
+    "until deleted (kept after the board is deleted: invoices are records)": "inap ol i rausim (i no lus wantaim bot) — ol bil em ol rekod",
+    "until a board admin changes it": "inap admin bilong bot i senisim",
+    "until deleted by the member, or with the board": "inap memba i rausim o em i lus wantaim bot",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "taim bot i stap yet — holim ol kost i stap long bil olsem rekod bihain long ol i rausim bot"
   }
 }

@@ -109,6 +109,18 @@
     "until account erasure": "கணக்கை அழிக்கும் வரை",
     "until the board is deleted": "பலகையை நீக்கும் வரை",
     "until deleted (not removed with the board)": "நீக்கும் வரை (பலகையுடன் நீக்கப்படாது)",
-    "until deleted (no cleanup found)": "நீக்கும் வரை (தூய்மைப்படுத்தும் முறை காணப்படவில்லை)"
+    "until deleted (no cleanup found)": "நீக்கும் வரை (தூய்மைப்படுத்தும் முறை காணப்படவில்லை)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "பலகை இருக்கும் வரை — நீக்கியதாகக் குறிக்கப்பட்ட இணைப்புகள் தக்கவைப்புக் காலம் முடிந்ததும் நிரந்தரமாக நீக்கப்படும் (0 எனில் வைத்திருக்கும்) (ATTACHMENTS_RETENTION_DAYS (நிர்வாகப் பலகம் / இணைப்புகள் / தக்கவைப்பு))",
+    "until the worker stops or 24 hours of inactivity": "பின்னணிச் செயல் நிற்கும் வரை அல்லது 24 மணிநேரம் செயலற்றிருக்கும் வரை",
+    "valid for 24 hours and cleaned up hourly": "24 மணிநேரம் செல்லும், ஒவ்வொரு மணிநேரமும் சுத்தம் செய்யப்படும்",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "அனுப்பும்போது அல்லது ரத்து செய்யும்போது செய்தியின் உள்ளடக்கம் நீக்கப்படும். மீத்தரவு — 30 நாட்களுக்குப் பின் சுருக்கப்படும் (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ஒவ்வொரு பயனருக்கும் பலகைக்கும் அண்மைய 1000 பதிவுகள்",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "கணக்கை அழிக்கும் வரை — உள்நுழைவு முகவரிப் பதிவுகள் (365 நாட்கள் (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "இணைப்புகளின் வரியைப் போல (ATTACHMENTS_RETENTION_DAYS (நிர்வாகப் பலகம் / இணைப்புகள் / தக்கவைப்பு))",
+    "card lifetime; invoiced entries kept": "அட்டை இருக்கும் வரை — விலைப்பட்டியலில் சேர்த்த பதிவுகள் வைக்கப்படும்",
+    "until deleted (kept after the board is deleted: invoices are records)": "நீக்கும் வரை (பலகையுடன் நீக்கப்படாது) — விலைப்பட்டியல்கள் கணக்குப் பதிவுகள்",
+    "until a board admin changes it": "பலகை நிர்வாகி மாற்றும் வரை",
+    "until deleted by the member, or with the board": "உறுப்பினர் நீக்கும் வரை அல்லது பலகையோடு நீக்கப்படும் வரை",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "பலகை இருக்கும் வரை — பலகை நீக்கப்பட்ட பின்னரும் விலைப்பட்டியலில் சேர்த்த செலவுகள் பதிவுகளாக வைக்கப்படும்"
   }
 }

@@ -108,6 +108,18 @@
     "until account erasure": "ᐊᑐᖅᑐᖅ ᐲᖅᑕᐅᓇᓱᓐᓂᖓᓂ",
     "until the board is deleted": "ᐊᓪᓚᕕᒃ ᐲᖅᑕᐅᓇᓱᓐᓂᖓᓂ",
     "until deleted (not removed with the board)": "ᐲᖅᑕᐅᓇᓱᓐᓂᖓᓂ (ᐊᓪᓚᕕᒃ ᐲᖅᑕᐅᓐᓂᖓᓂ ᐲᖅᑕᐅᓐᖏᑦᑐᖅ)",
-    "until deleted (no cleanup found)": "ᐲᖅᑕᐅᓇᓱᓐᓂᖓᓂ (ᓴᓗᒻᒪᖅᓴᐃᔾᔪᑎ ᓇᓂᔭᐅᓐᖏᑦᑐᖅ)"
+    "until deleted (no cleanup found)": "ᐲᖅᑕᐅᓇᓱᓐᓂᖓᓂ (ᓴᓗᒻᒪᖅᓴᐃᔾᔪᑎ ᓇᓂᔭᐅᓐᖏᑦᑐᖅ)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ᐊᓪᓚᕕᒃ ᐊᑐᖅᑎᓪᓗᒍ — ᐃᓚᒋᔭᐃᑦ ᐲᖅᑕᐅᔪᒃᓴᑦ ᑐᖅᑯᖅᓯᒪᕕᖓ ᐃᓱᓕᒃᐸᑦ ᐲᖅᑕᐅᓪᓚᑦᑖᖅᐳᑦ (0 ᑐᖅᑯᖅᓯᔪᖅ) (ATTACHMENTS_RETENTION_DAYS (ᐊᐅᓚᑦᑎᔨᐅᑉ ᐃᖅᑲᓇᐃᔭᕐᕕᖓ / ᐃᓚᓕᐅᑏᑦ / ᐊᐅᓚᑦᑎᓂᖅ))",
+    "until the worker stops or 24 hours of inactivity": "ᐃᖅᑲᓇᐃᔭᖅᑐᖅ ᓄᖅᑲᕋᓱᓐᓂᖓᓂ ᐅᕝᕙᓘᓐᓃᑦ 24 ᐃᑲᕐᕋᑦ ᐊᑐᖅᑕᐅᓐᖏᒃᐸᑦ",
+    "valid for 24 hours and cleaned up hourly": "24 ᐃᑲᕐᕋᑦ ᐊᑐᖅᑐᖅ, ᐃᑲᕐᕋᑕᒫᑦ ᓴᓗᒻᒪᖅᑕᐅᔪᖅ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ᓇᒃᓯᐅᔾᔭᐅᒃᐸᑦ ᓄᖅᑲᖅᑎᑕᐅᒃᐸᓪᓘᓐᓃᑦ ᐃᓗᓕᖏᑦ ᐲᖅᑕᐅᕗᑦ. ᑐᑭᓯᒋᐊᕈᑎᑦ — 30 ᐅᓪᓗᐃᑦ ᐊᓂᒍᖅᐸᑕ ᓇᐃᓪᓕᑎᑕᐅᔪᖅ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 ᓄᑖᖑᓛᑦ ᐊᑐᖅᑐᒧᑦ ᐊᓪᓚᕕᒻᒧᓪᓗ",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ᐊᑐᖅᑐᖅ ᐲᖅᑕᐅᓇᓱᓐᓂᖓᓂ — ᐃᓯᕐᕕᐅᑉ ᑐᕌᕈᑎᖏᑦ (365 ᐅᓪᓗᐃᑦ (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ᐃᓚᒋᔭᐃᑦ ᐊᓪᓚᕐᓂᖓᑎᑐᑦ (ATTACHMENTS_RETENTION_DAYS (ᐊᐅᓚᑦᑎᔨᐅᑉ ᐃᖅᑲᓇᐃᔭᕐᕕᖓ / ᐃᓚᓕᐅᑏᑦ / ᐊᐅᓚᑦᑎᓂᖅ))",
+    "card lifetime; invoiced entries kept": "ᐊᓪᓚᖅᓯᒪᔪᖅ ᐊᑐᖅᑎᓪᓗᒍ — ᐊᑭᓕᒐᒃᓴᓕᐊᑦ ᑐᖅᑯᖅᑕᐅᕗᑦ",
+    "until deleted (kept after the board is deleted: invoices are records)": "ᐲᖅᑕᐅᓇᓱᓐᓂᖓᓂ (ᐊᓪᓚᕕᒃ ᐲᖅᑕᐅᓐᓂᖓᓂ ᐲᖅᑕᐅᓐᖏᑦᑐᖅ) — ᐊᑭᓕᒐᒃᓴᐃᑦ ᑎᑎᖅᑲᐅᕗᑦ",
+    "until a board admin changes it": "ᐊᓪᓚᕕᒻᒥ ᐊᐅᓚᑦᑎᔨ ᐊᓯᔾᔩᓇᓱᓐᓂᖓᓂ",
+    "until deleted by the member, or with the board": "ᐃᓚᐅᔪᖅ ᐲᖅᓯᓇᓱᓐᓂᖓᓂ ᐊᓪᓚᕕᒻᒥᓘᓐᓃᑦ ᐲᖅᑕᐅᓗᓂ",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ᐊᓪᓚᕕᒃ ᐊᑐᖅᑎᓪᓗᒍ — ᐊᓪᓚᕕᒃ ᐲᖅᑕᐅᒃᐸᑦ ᐊᑭᓕᒐᒃᓴᐃᑦ ᑐᖅᑯᖅᑕᐅᕗᑦ"
   }
 }

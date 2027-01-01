@@ -108,6 +108,18 @@
     "until account erasure": "va se ɖe akɔnta tututu ŋu",
     "until the board is deleted": "va se ɖe ŋɔŋlɔkpe tututu ŋu",
     "until deleted (not removed with the board)": "va se ɖe tututu ŋu (wometua kple ŋɔŋlɔkpe o)",
-    "until deleted (no cleanup found)": "va se ɖe tututu ŋu (womekpɔ kɔkɔeɖeɖe aɖeke o)"
+    "until deleted (no cleanup found)": "va se ɖe tututu ŋu (womekpɔ kɔkɔeɖeɖe aɖeke o)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "esi ŋɔŋlɔkpe la li — wotua nu siwo dzi wode tututu ƒe dzesi la keŋ esi dzadzraɖo ƒe ɣeyiɣi wu enu (0 dzrae ɖo) (ATTACHMENTS_RETENTION_DAYS (Dɔdzikpɔla ƒe teƒe / Nu siwo wotsɔ kpe ɖe eŋu / Dzadzraɖo ƒe ɣeyiɣi))",
+    "until the worker stops or 24 hours of inactivity": "va se ɖe dɔwɔla la ƒe tɔtɔ alo gaƒoƒo 24 si dɔ mele wɔwɔm o ŋu",
+    "valid for 24 hours and cleaned up hourly": "ewɔa dɔ gaƒoƒo 24, woklɔa eme gaƒoƒo ɖe sia ɖe",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "wotua nya la ɖa ne woɖoe ɖa alo wotɔe. Nyatakaka ŋuti nyatakaka — woƒo ƒui le ŋkeke 30 megbe (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ŋɔŋlɔ yeyetɔ 1000 na ezãla kple ŋɔŋlɔkpe ɖe sia ɖe",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "va se ɖe akɔnta tututu ŋu — geɖeƒe ƒe adrɛsinyawo (ŋkeke 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "abe nu siwo wotsɔ kpe ɖe eŋu ƒe fli ene (ATTACHMENTS_RETENTION_DAYS (Dɔdzikpɔla ƒe teƒe / Nu siwo wotsɔ kpe ɖe eŋu / Dzadzraɖo ƒe ɣeyiɣi))",
+    "card lifetime; invoiced entries kept": "esi agbalẽvi la li — wodzraa nu siwo ŋu wobia fe le la ɖo",
+    "until deleted (kept after the board is deleted: invoices are records)": "va se ɖe tututu ŋu (wometua kple ŋɔŋlɔkpe o) — fexegbalẽwo nye kpeɖodzi",
+    "until a board admin changes it": "va se ɖe esime ŋɔŋlɔkpedzikpɔla trɔe",
+    "until deleted by the member, or with the board": "va se ɖe esime hamevi tutui alo wotui kple ŋɔŋlɔkpe",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "esi ŋɔŋlɔkpe la li — wodzraa gazazã siwo ŋu wobia fe le la ɖo abe kpeɖodzi ene ne wotu ŋɔŋlɔkpe"
   }
 }

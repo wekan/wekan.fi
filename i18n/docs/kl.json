@@ -109,6 +109,18 @@
     "until account erasure": "konto peerneqarnissaata tungaanut",
     "until the board is deleted": "ilisarnaat peerneqarnissaata tungaanut",
     "until deleted (not removed with the board)": "peerneqarnissaata tungaanut (ilisarnaat peqatigalugu peerneqanngilaq)",
-    "until deleted (no cleanup found)": "peerneqarnissaata tungaanut (saligummik nassaartoqanngilaq)"
+    "until deleted (no cleanup found)": "peerneqarnissaata tungaanut (saligummik nassaartoqanngilaq)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ilisarnaat atuutsillugu — ilanngussat peerneqartussatut nalunaaqutserneqartut piffissaq toqqortarinniffissaq qaangiuppat peerneqarumaarput (0 toqqortarinnippoq) (ATTACHMENTS_RETENTION_DAYS (Aqutsisup iserfia / Ilanngussat / Toqqortuineq))",
+    "until the worker stops or 24 hours of inactivity": "suliaq unitsinneqarnissaata imaluunniit akunnerni 24-ni atorneqannginnissaata tungaanut",
+    "valid for 24 hours and cleaned up hourly": "akunnerni 24-ni atuuppoq, nalunaaquttap akunneri tamaasa salinneqartarpoq",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "nassiussinermi taamaatitsinermiluunniit imaa peerneqartarpoq. Paasissutissat pillugit paasissutissat — ullut 30 kingorna naalisarneqassaaq (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "atuisumut ilisarnaammullu ataatsimut allatat nutaanerpaat 1000",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "konto peerneqarnissaata tungaanut — iserfimmi najukkat nalunaarsorneri (ullut 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ilanngussat titarnerattut (ATTACHMENTS_RETENTION_DAYS (Aqutsisup iserfia / Ilanngussat / Toqqortuineq))",
+    "card lifetime; invoiced entries kept": "kortsi atuutsillugu — allatat akiligassiissutigineqartut toqqorneqarput",
+    "until deleted (kept after the board is deleted: invoices are records)": "peerneqarnissaata tungaanut (ilisarnaat peqatigalugu peerneqanngilaq) — akiligassiissutit uppernarsaatitut atuupput",
+    "until a board admin changes it": "ilisarnaatip aqutsisuata allanngortinnissaata tungaanut",
+    "until deleted by the member, or with the board": "ilaasortap piiarnissaata imaluunniit ilisarnaat peqatigalugu peerneqarnissaata tungaanut",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ilisarnaat atuutsillugu — ilisarnaat peerneqarpat aningaasartuutit akiligassiissutigineqartut uppernarsaatitut toqqorneqarput"
   }
 }

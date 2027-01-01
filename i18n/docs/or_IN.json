@@ -109,6 +109,18 @@
     "until account erasure": "ଖାତା ଲିଭାଯିବା ପର୍ଯ୍ୟନ୍ତ",
     "until the board is deleted": "ବୋର୍ଡ ଲିଭାଯିବା ପର୍ଯ୍ୟନ୍ତ",
     "until deleted (not removed with the board)": "ଲିଭାଯିବା ପର୍ଯ୍ୟନ୍ତ (ବୋର୍ଡ ସହିତ ଲିଭେ ନାହିଁ)",
-    "until deleted (no cleanup found)": "ଲିଭାଯିବା ପର୍ଯ୍ୟନ୍ତ (ସଫା କରିବା ବ୍ୟବସ୍ଥା ମିଳିଲା ନାହିଁ)"
+    "until deleted (no cleanup found)": "ଲିଭାଯିବା ପର୍ଯ୍ୟନ୍ତ (ସଫା କରିବା ବ୍ୟବସ୍ଥା ମିଳିଲା ନାହିଁ)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ବୋର୍ଡ ଥିବା ପର୍ଯ୍ୟନ୍ତ — ଲିଭାଯାଇଛି ବୋଲି ଚିହ୍ନିତ ସଂଲଗ୍ନକଗୁଡ଼ିକ ଅବଧି ଶେଷ ପରେ ସ୍ଥାୟୀ ଭାବେ ହଟେ (0 ରଖେ) (ATTACHMENTS_RETENTION_DAYS (ଆଡମିନ୍ ପ୍ୟାନେଲ୍ / ସଂଲଗ୍ନକ / ସଂରକ୍ଷଣ ଅବଧି))",
+    "until the worker stops or 24 hours of inactivity": "ପୃଷ୍ଠଭୂମି ପ୍ରକ୍ରିୟା ବନ୍ଦ ହେବା କିମ୍ବା 24 ଘଣ୍ଟା ନିଷ୍କ୍ରିୟ ରହିବା ପର୍ଯ୍ୟନ୍ତ",
+    "valid for 24 hours and cleaned up hourly": "24 ଘଣ୍ଟା ବୈଧ, ପ୍ରତି ଘଣ୍ଟାରେ ସଫା",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ପଠାଇଲେ କିମ୍ବା ବାତିଲ କଲେ ବାର୍ତ୍ତାର ମୂଳ ଅଂଶ ହଟେ। ମେଟାଡେଟା — 30 ଦିନ ପରେ ସଂକ୍ଷିପ୍ତ କରାଯାଏ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ପ୍ରତି ବ୍ୟବହାରକାରୀ ଓ ବୋର୍ଡ ପାଇଁ ନୂଆ 1000 ପ୍ରବେଶ",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ଖାତା ଲିଭାଯିବା ପର୍ଯ୍ୟନ୍ତ — ସାଇନ୍ ଇନ୍ ଠିକଣା ପ୍ରବେଶ (365 ଦିନ (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ସଂଲଗ୍ନକ ଧାଡ଼ି ପରି (ATTACHMENTS_RETENTION_DAYS (ଆଡମିନ୍ ପ୍ୟାନେଲ୍ / ସଂଲଗ୍ନକ / ସଂରକ୍ଷଣ ଅବଧି))",
+    "card lifetime; invoiced entries kept": "କାର୍ଡ ଥିବା ପର୍ଯ୍ୟନ୍ତ — ବିଲ୍ ହୋଇଥିବା ପ୍ରବେଶ ରଖାଯାଏ",
+    "until deleted (kept after the board is deleted: invoices are records)": "ଲିଭାଯିବା ପର୍ଯ୍ୟନ୍ତ (ବୋର୍ଡ ସହିତ ଲିଭେ ନାହିଁ) — ବିଲ୍ ହିସାବ ଦଲିଲ",
+    "until a board admin changes it": "ବୋର୍ଡ ପ୍ରଶାସକ ବଦଳାଇବା ପର୍ଯ୍ୟନ୍ତ",
+    "until deleted by the member, or with the board": "ସଦସ୍ୟ ଲିଭାଇବା ବା ବୋର୍ଡ ସହ ଲିଭିବା ପର୍ଯ୍ୟନ୍ତ",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ବୋର୍ଡ ଥିବା ପର୍ଯ୍ୟନ୍ତ — ବୋର୍ଡ ଲିଭିବା ପରେ ମଧ୍ୟ ବିଲ୍ କରାଯାଇଥିବା ଖର୍ଚ୍ଚ ଦଲିଲ ଭାବେ ରଖାଯାଏ"
   }
 }

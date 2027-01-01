@@ -109,6 +109,18 @@
     "until account erasure": "бүртгэлийг устгах хүртэл",
     "until the board is deleted": "самбарыг устгах хүртэл",
     "until deleted (not removed with the board)": "устгах хүртэл (самбартай хамт устгахгүй)",
-    "until deleted (no cleanup found)": "устгах хүртэл (цэвэрлэх механизм олдоогүй)"
+    "until deleted (no cleanup found)": "устгах хүртэл (цэвэрлэх механизм олдоогүй)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "самбар оршин байх хугацаанд — устгахаар тэмдэглэсэн хавсралтыг хадгалах хугацаа дуусахад бүрмөсөн устгана (0 бол хадгална) (ATTACHMENTS_RETENTION_DAYS (Админ самбар / Хавсралтууд / Хадгалах хугацаа))",
+    "until the worker stops or 24 hours of inactivity": "ажиллагч процесс зогсох эсвэл 24 цаг идэвхгүй байх хүртэл",
+    "valid for 24 hours and cleaned up hourly": "24 цаг хүчинтэй, цаг тутам цэвэрлэнэ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "илгээх эсвэл цуцлахад зурвасын агуулгыг устгана. Мета өгөгдөл — 30 хоногийн дараа хураангуйлна (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "хэрэглэгч болон самбар бүрийн хамгийн сүүлийн 1000 бичлэг",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "бүртгэлийг устгах хүртэл — нэвтрэх хаягийн бүртгэл (365 хоног (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "хавсралтын мөртэй адил (ATTACHMENTS_RETENTION_DAYS (Админ самбар / Хавсралтууд / Хадгалах хугацаа))",
+    "card lifetime; invoiced entries kept": "карт оршин байх хугацаанд — нэхэмжилсэн бичлэгийг хадгална",
+    "until deleted (kept after the board is deleted: invoices are records)": "устгах хүртэл (самбартай хамт устгахгүй) — нэхэмжлэх нь бүртгэлийн баримт",
+    "until a board admin changes it": "самбарын админ өөрчлөх хүртэл",
+    "until deleted by the member, or with the board": "гишүүн устгах эсвэл самбартай хамт устах хүртэл",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "самбар оршин байх хугацаанд — самбар устсаны дараа нэхэмжилсэн зардлыг баримт болгон хадгална"
   }
 }

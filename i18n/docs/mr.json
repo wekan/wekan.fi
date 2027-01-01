@@ -109,6 +109,18 @@
     "until account erasure": "खाते मिटवेपर्यंत",
     "until the board is deleted": "फलक हटवेपर्यंत",
     "until deleted (not removed with the board)": "हटवेपर्यंत (फलकासोबत हटवले जात नाही)",
-    "until deleted (no cleanup found)": "हटवेपर्यंत (साफसफाईची यंत्रणा आढळली नाही)"
+    "until deleted (no cleanup found)": "हटवेपर्यंत (साफसफाईची यंत्रणा आढळली नाही)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "फलक अस्तित्वात असेपर्यंत — हटवलेली म्हणून चिन्हांकित संलग्नके जतन कालावधीनंतर कायमची हटतात (0 असल्यास ठेवले जाते) (ATTACHMENTS_RETENTION_DAYS (प्रशासक पॅनेल / संलग्नके / जतन कालावधी))",
+    "until the worker stops or 24 hours of inactivity": "पार्श्वभूमीतील प्रक्रिया थांबेपर्यंत किंवा 24 तास निष्क्रिय राहेपर्यंत",
+    "valid for 24 hours and cleaned up hourly": "24 तास वैध, दर तासाला सफाई",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "पाठवल्यावर किंवा रद्द केल्यावर संदेशाचा मजकूर हटतो. मेटाडेटा — 30 दिवसांनी संक्षिप्त केले जाते (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "प्रत्येक वापरकर्ता आणि फलकासाठी नवीनतम 1000 नोंदी",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "खाते मिटवेपर्यंत — साइन-इन पत्त्यांच्या नोंदी (365 दिवस (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "संलग्नकांच्या ओळीप्रमाणे (ATTACHMENTS_RETENTION_DAYS (प्रशासक पॅनेल / संलग्नके / जतन कालावधी))",
+    "card lifetime; invoiced entries kept": "कार्ड अस्तित्वात असेपर्यंत — बिल केलेल्या नोंदी ठेवल्या जातात",
+    "until deleted (kept after the board is deleted: invoices are records)": "हटवेपर्यंत (फलकासोबत हटवले जात नाही) — बिले लेखा नोंदी आहेत",
+    "until a board admin changes it": "फलक प्रशासक बदलेपर्यंत",
+    "until deleted by the member, or with the board": "सदस्य हटवेपर्यंत किंवा फलकासोबत हटेपर्यंत",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "फलक अस्तित्वात असेपर्यंत — फलक हटवल्यानंतरही बिल केलेले खर्च नोंदी म्हणून ठेवले जातात"
   }
 }

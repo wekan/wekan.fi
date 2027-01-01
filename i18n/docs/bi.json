@@ -108,6 +108,18 @@
     "until account erasure": "kasem we oli ravemaot akaon",
     "until the board is deleted": "kasem we oli ravemaot bod",
     "until deleted (not removed with the board)": "kasem we oli ravemaot (i no lus wetem bod)",
-    "until deleted (no cleanup found)": "kasem we oli ravemaot (oli no faenem rod blong klinim)"
+    "until deleted (no cleanup found)": "kasem we oli ravemaot (oli no faenem rod blong klinim)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "taem bod i stap yet — oli ravemaot fulwan ol atajmen we oli makem se oli dilitim taem blong kipim i finis (0 i kipim data) (ATTACHMENTS_RETENTION_DAYS (Panel blong admin / Ol atajmen / Taem blong kipim))",
+    "until the worker stops or 24 hours of inactivity": "kasem we wok i stop o i no mekem wan samting blong 24 aoa",
+    "valid for 24 hours and cleaned up hourly": "i wok blong 24 aoa, oli klinim evri aoa",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "oli ravemaot tok taem oli sanem o kanselem. Data blong mesej — oli mekem i smol afta long 30 dei (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 niufala rekod blong wanwan yusa mo bod",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "kasem we oli ravemaot akaon — rekod blong adres blong saenin (365 dei (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "olsem laen blong ol atajmen (ATTACHMENTS_RETENTION_DAYS (Panel blong admin / Ol atajmen / Taem blong kipim))",
+    "card lifetime; invoiced entries kept": "taem kad i stap yet — oli kipim ol rekod we i stap long bil",
+    "until deleted (kept after the board is deleted: invoices are records)": "kasem we oli ravemaot (i no lus wetem bod) — ol bil oli rekod",
+    "until a board admin changes it": "kasem we admin blong bod i jenisim",
+    "until deleted by the member, or with the board": "kasem we memba i ravemaot o bod i lus",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "taem bod i stap yet — oli kipim ol kos we i stap long bil olsem rekod afta we bod i lus"
   }
 }

@@ -109,6 +109,18 @@
     "until account erasure": "د حساب تر پاکېدو پورې",
     "until the board is deleted": "د تختې تر ړنګېدو پورې",
     "until deleted (not removed with the board)": "تر ړنګېدو پورې (له تختې سره نه ړنګېږي)",
-    "until deleted (no cleanup found)": "تر ړنګېدو پورې (د پاکولو لاره ونه موندل شوه)"
+    "until deleted (no cleanup found)": "تر ړنګېدو پورې (د پاکولو لاره ونه موندل شوه)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "تر هغه چې تخته وي — د ړنګېدو نښه لرونکي ضمیمې د ساتنې له مودې وروسته د تل لپاره پاکېږي (0 یې ساتي) (ATTACHMENTS_RETENTION_DAYS (د اداري پينل / ضميمې / ساتنه))",
+    "until the worker stops or 24 hours of inactivity": "تر هغه چې شالید بهیر ودرېږي یا 24 ساعته غیرفعال وي",
+    "valid for 24 hours and cleaned up hourly": "24 ساعته اعتبار لري، هر ساعت پاکېږي",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "د لېږلو یا لغوه کولو پر مهال د پیغام متن پاکېږي. د معلوماتو پېژندنې — تر 30 ورځو وروسته لنډېږي (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "د هر کارن او تختې لپاره وروستي 1000 ثبتونه",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "د حساب تر پاکېدو پورې — د ننوتلو پتو ثبتونه (365 ورځې (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "د ضمیمو د کتار په څېر (ATTACHMENTS_RETENTION_DAYS (د اداري پينل / ضميمې / ساتنه))",
+    "card lifetime; invoiced entries kept": "تر هغه چې کارت وي — بیل شوي ثبتونه ساتل کېږي",
+    "until deleted (kept after the board is deleted: invoices are records)": "تر ړنګېدو پورې (له تختې سره نه ړنګېږي) — بیلونه د حساب اسناد دي",
+    "until a board admin changes it": "تر هغه چې د تختې مدیر یې بدل کړي",
+    "until deleted by the member, or with the board": "تر هغه چې غړی یې ړنګ کړي یا له تختې سره ړنګ شي",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "تر هغه چې تخته وي — د تختې له ړنګېدو وروسته بیل شوي لګښتونه د اسنادو په توګه ساتل کېږي"
   }
 }

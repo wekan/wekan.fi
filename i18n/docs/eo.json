@@ -108,6 +108,18 @@
     "until account erasure": "ĝis forviŝo de la konto",
     "until the board is deleted": "ĝis forigo de la tabulo",
     "until deleted (not removed with the board)": "ĝis forigo (ne forigita kun la tabulo)",
-    "until deleted (no cleanup found)": "ĝis forigo (neniu purigado trovita)"
+    "until deleted (no cleanup found)": "ĝis forigo (neniu purigado trovita)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "dum la ekzisto de la tabulo — aldonaĵoj markitaj kiel forigitaj estas definitive forviŝitaj post la konservoperiodo (0 konservas ĝin) (ATTACHMENTS_RETENTION_DAYS (Administra panelo / Aldonaĵoj / Konservado))",
+    "until the worker stops or 24 hours of inactivity": "ĝis la laborprocezo haltas aŭ restas neaktiva dum 24 horoj",
+    "valid for 24 hours and cleaned up hourly": "valida dum 24 horoj, purigata ĉiuhore",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "la teksto estas forigita ĉe sendo aŭ nuligo. Metadatumoj — kompaktigita post 30 tagoj (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "la 1000 plej novaj eroj por ĉiu uzanto kaj tabulo",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ĝis forviŝo de la konto — ensalutadresaj eroj (365 tagoj (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "kiel en la vico de aldonaĵoj (ATTACHMENTS_RETENTION_DAYS (Administra panelo / Aldonaĵoj / Konservado))",
+    "card lifetime; invoiced entries kept": "dum la ekzisto de la karto — fakturitaj eroj restas",
+    "until deleted (kept after the board is deleted: invoices are records)": "ĝis forigo (ne forigita kun la tabulo) — fakturoj estas librotenaj dokumentoj",
+    "until a board admin changes it": "ĝis tabula administranto ŝanĝas ĝin",
+    "until deleted by the member, or with the board": "ĝis la membro forigas ĝin aŭ ĝi foriĝas kun la tabulo",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "dum la ekzisto de la tabulo — fakturitaj elspezoj restas kiel dokumentoj post forigo de la tabulo"
   }
 }

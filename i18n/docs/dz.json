@@ -108,6 +108,18 @@
     "until account erasure": "རྩིས་ཁྲ་ཀྲེག་མ་གཏང་ཚུན",
     "until the board is deleted": "པད་ཤིང་ཀྲེག་མ་གཏང་ཚུན",
     "until deleted (not removed with the board)": "ཀྲེག་མ་གཏང་ཚུན (པད་ཤིང་དང་མཉམ་ཀྲེག་མི་གཏང)",
-    "until deleted (no cleanup found)": "ཀྲེག་མ་གཏང་ཚུན (གཙང་དག་མ་མཐོང)"
+    "until deleted (no cleanup found)": "ཀྲེག་མ་གཏང་ཚུན (གཙང་དག་མ་མཐོང)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "པད་ཤིང་ཡོད་རིང — ཀྲེག་བཏང་མི་མཉམ་སྦྲགས་ཚུ་ཉར་ཡུན་རྫོགསཔ་ད་རྩ་བ་ལས་ཀྲེག་གཏང (0 གིས་བཞག) (ATTACHMENTS_RETENTION_DAYS (འཛིན་སྐྱོང་པང་ལེབ། / མཉམ་སྦྲགས། / ཉར་ཚགས་ཀྱི་དུས་ཡུན།))",
+    "until the worker stops or 24 hours of inactivity": "ལཱ་འབད་མི་བཀག་པའམ་ཆུ་ཚོད་ 24 ལཱ་མ་འབད་ཚུན",
+    "valid for 24 hours and cleaned up hourly": "ཆུ་ཚོད་ 24 ཆ་གནས། ཆུ་ཚོད་རེ་རེ་ལུ་གཙང་དག",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "གཏང་པའམ་ཆ་མེད་གཏངམ་ད་ནང་དོན་ཀྲེག་གཏང་། གནས་སྡུད་སྐོར — ཉིནམ་ 30 གི་རྒྱབ་ལས་བསྡུ་ནི (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ལག་ལེན་པ་དང་པད་ཤིང་རེ་ལུ་ཐོ་གསརཔ་ 1000",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "རྩིས་ཁྲ་ཀྲེག་མ་གཏང་ཚུན — ནང་འཛུལ་ཁ་བྱང་གི་ཐོ (ཉིནམ་ 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "མཉམ་སྦྲགས་གྱལ་བཟུམ (ATTACHMENTS_RETENTION_DAYS (འཛིན་སྐྱོང་པང་ལེབ། / མཉམ་སྦྲགས། / ཉར་ཚགས་ཀྱི་དུས་ཡུན།))",
+    "card lifetime; invoiced entries kept": "ཤོག་བྱང་ཡོད་རིང — རྩིས་ཤོག་བཏོན་མི་ཐོ་བཞག",
+    "until deleted (kept after the board is deleted: invoices are records)": "ཀྲེག་མ་གཏང་ཚུན (པད་ཤིང་དང་མཉམ་ཀྲེག་མི་གཏང) — རྩིས་ཤོག་ཚུ་རྩིས་ཐོ་ཨིན",
+    "until a board admin changes it": "པད་ཤིང་བདག་སྐྱོང་པས་མ་སོར་ཚུན",
+    "until deleted by the member, or with the board": "འཐུས་མིས་ཀྲེག་གཏང་པའམ་པད་ཤིང་དང་མཉམ་ཀྲེག་གཏང་ཚུན",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "པད་ཤིང་ཡོད་རིང — པད་ཤིང་ཀྲེག་བཏང་རྗེས་རྩིས་ཤོག་བཏོན་མི་ཟད་འགྲོ་ཚུ་རྩིས་ཐོ་སྦེ་བཞག"
   }
 }

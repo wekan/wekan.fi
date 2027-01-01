@@ -108,6 +108,18 @@
     "until account erasure": "okutuusa akawunti lw’esangulwa",
     "until the board is deleted": "okutuusa olubaawo lwe lusangulwa",
     "until deleted (not removed with the board)": "okutuusa lwe bisangulwa (tebisangulwa na lubaawo)",
-    "until deleted (no cleanup found)": "okutuusa lwe bisangulwa (tewali nteekateeka ya kuyonja ezuuliddwa)"
+    "until deleted (no cleanup found)": "okutuusa lwe bisangulwa (tewali nteekateeka ya kuyonja ezuuliddwa)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "olubaawo we lubeerera — ebiteekeddwako akabonero k’okusangula bisangulibwa ddala ekiseera ky’okubikuuma bwe kiggwa (0 ebikuuma) (ATTACHMENTS_RETENTION_DAYS (Ekifo ky'abaddukanya / Ebiyungiddwako / Okukuuma))",
+    "until the worker stops or 24 hours of inactivity": "okutuusa omulimu lwe guyimirira oba essaawa 24 nga tegukola",
+    "valid for 24 hours and cleaned up hourly": "kikola essaawa 24, kyonjebwa buli ssaawa",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "obubaka busangulibwa nga busindikiddwa oba busaziddwamu. Ebikwata ku bubaka — bikendeezebwa oluvannyuma lw’ennaku 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ebiwandiiko 1000 ebisembyeyo buli mukozesa na buli lubaawo",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "okutuusa akawunti lw’esangulwa — ebiwandiiko by’endagiriro z’okuyingira (ennaku 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "nga ku lunyiriri lw’ebiyungiddwako (ATTACHMENTS_RETENTION_DAYS (Ekifo ky'abaddukanya / Ebiyungiddwako / Okukuuma))",
+    "card lifetime; invoiced entries kept": "ekaadi nga kikyaliwo — ebiwandiiko ebiri ku bbaluwa y’ebbanja biterekebwa",
+    "until deleted (kept after the board is deleted: invoices are records)": "okutuusa lwe bisangulwa (tebisangulwa na lubaawo) — ebbaluwa z’ebbanja bujulizi",
+    "until a board admin changes it": "okutuusa omuddukanya olubaawo lw’akyusa",
+    "until deleted by the member, or with the board": "okutuusa omuntu lw’akisangula oba kisangulibwa n’olubaawo",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "olubaawo we lubeerera — olubaawo bwe lusangulwa ensaasaanya ebaliddwa eterekebwa ng’obujulizi"
   }
 }

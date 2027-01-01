@@ -109,6 +109,18 @@
     "until account erasure": "hisaabey quccettana gakkanaas",
     "until the board is deleted": "bookkiyaa quccettana gakkanaas",
     "until deleted (not removed with the board)": "quccettana gakkanaas (bookkiyaara quccettenna)",
-    "until deleted (no cleanup found)": "quccettana gakkanaas (geeshshiyo ogey bentibeenna)"
+    "until deleted (no cleanup found)": "quccettana gakkanaas (geeshshiyo ogey bentibeenna)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "bookkiyaa deʼiya laythaa — quccettida malaatan deʼiya gattidobati woththiyo wodey wuri simmin ubbaa digettoosona (0 woththi aggees) (ATTACHMENTS_RETENTION_DAYS (Alaafiyaa sohuwaa / Gattidobata / Naagiyo))",
+    "until the worker stops or 24 hours of inactivity": "oosanchchay eqqana gakkanaas woy 24 saate oosuwaa sisso gakkanaas",
+    "valid for 24 hours and cleaned up hourly": "24 saate oothees, saate ubban geeyees",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "kiittin woy diggin giddo qofay digettees. Daattaa yohuwaa — 30 gallassaappe guyyiyan qaammattees (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "goʼettiya asaassinne bookkiyaassi issuwaa issuwaassi 1000 ooratha mazgabaa",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "hisaabey quccettana gakkanaas — geliya adiraashshaa mazgabaa (365 gallassaa (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "gattidobata gitaa mala (ATTACHMENTS_RETENTION_DAYS (Alaafiyaa sohuwaa / Gattidobata / Naagiyo))",
+    "card lifetime; invoiced entries kept": "kaardiya deʼiya laythaa — billiyan xaafettida mazgabay naagettees",
+    "until deleted (kept after the board is deleted: invoices are records)": "quccettana gakkanaas (bookkiyaara quccettenna) — billiti mazgabata",
+    "until a board admin changes it": "bookkiyaa alaafey laammana gakkanaas",
+    "until deleted by the member, or with the board": "miiley quccana gakkanaas woy bookkiyaara quccettana gakkanaas",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "bookkiyaa deʼiya laythaa — bookkiyaa quccettin billiyan deʼiya miishshay mazgabaa mala naagettees"
   }
 }

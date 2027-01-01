@@ -109,6 +109,18 @@
     "until account erasure": "खाता मेटाओल धरि",
     "until the board is deleted": "पट्ट मेटाओल धरि",
     "until deleted (not removed with the board)": "मेटाओल धरि (पट्टक संग नहि हटैत अछि)",
-    "until deleted (no cleanup found)": "मेटाओल धरि (सफाइक उपाय नहि भेटल)"
+    "until deleted (no cleanup found)": "मेटाओल धरि (सफाइक उपाय नहि भेटल)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "पट्ट रहबा धरि — मेटाओल चिह्नित संलग्नक अवधि समाप्त भेलापर स्थायी रूपसँ हटैत अछि (0 रखैत अछि) (ATTACHMENTS_RETENTION_DAYS (प्रशासक पैनल / संलग्नक / संरक्षण अवधि))",
+    "until the worker stops or 24 hours of inactivity": "कार्य प्रक्रिया रुकबा वा 24 घंटा निष्क्रिय रहबा धरि",
+    "valid for 24 hours and cleaned up hourly": "24 घंटा मान्य, प्रत्येक घंटा सफाइ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "पठेबा वा रद्द करबापर सन्देशक मूल भाग हटैत अछि। मेटाडेटा — 30 दिन बाद संक्षिप्त कएल जाइत अछि (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "प्रत्येक उपयोगकर्ता आ पट्टक नवीनतम 1000 प्रविष्टि",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "खाता मेटाओल धरि — साइन-इन पताक प्रविष्टि (365 दिन (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "संलग्नक पाँति जकाँ (ATTACHMENTS_RETENTION_DAYS (प्रशासक पैनल / संलग्नक / संरक्षण अवधि))",
+    "card lifetime; invoiced entries kept": "कार्ड रहबा धरि — बिल बनल प्रविष्टि राखल जाइत अछि",
+    "until deleted (kept after the board is deleted: invoices are records)": "मेटाओल धरि (पट्टक संग नहि हटैत अछि) — बिल लेखाक अभिलेख अछि",
+    "until a board admin changes it": "पट्टक प्रशासक द्वारा बदलल धरि",
+    "until deleted by the member, or with the board": "सदस्य द्वारा मेटाओल वा पट्टक संग मेटाओल धरि",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "पट्ट रहबा धरि — पट्ट मेटाओलाक बाद बिल बनल खर्च अभिलेख रूपमे राखल जाइत अछि"
   }
 }

@@ -108,6 +108,18 @@
     "until account erasure": "te ora eliminá e kuenta",
     "until the board is deleted": "te ora eliminá e tabla",
     "until deleted (not removed with the board)": "te ora eliminá (no ta eliminá huntu ku e tabla)",
-    "until deleted (no cleanup found)": "te ora eliminá (no a haña método di limpiesa)"
+    "until deleted (no cleanup found)": "te ora eliminá (no a haña método di limpiesa)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "miéntras e tabla ta eksistí — ta eliminá pa semper e adhuntonan marká komo eliminá despues di e periodo di wardamentu (0 ta warda) (ATTACHMENTS_RETENTION_DAYS (Panel di administradó / Adhuntonan / Wardamentu))",
+    "until the worker stops or 24 hours of inactivity": "te ora e proseso stòp òf keda inaktivo 24 ora",
+    "valid for 24 hours and cleaned up hourly": "válido pa 24 ora, limpiesa kada ora",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ta kita e teksto ora manda òf kanselá. Metadato — ta reducí despues di 30 dia (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "e 1000 registronan mas nobo pa kada usuario i tabla",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "te ora eliminá e kuenta — registronan di adrès di entrada (365 dia (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "meskos ku e liña di adhuntonan (ATTACHMENTS_RETENTION_DAYS (Panel di administradó / Adhuntonan / Wardamentu))",
+    "card lifetime; invoiced entries kept": "miéntras e karchi ta eksistí — ta warda e registronan fakturá",
+    "until deleted (kept after the board is deleted: invoices are records)": "te ora eliminá (no ta eliminá huntu ku e tabla) — fakturanan ta dokumento di kontabilidat",
+    "until a board admin changes it": "te ora un administrador di tabla kambia esaki",
+    "until deleted by the member, or with the board": "te ora e miembro elimin’é òf ta elimin’é huntu ku e tabla",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "miéntras e tabla ta eksistí — ta warda e gastunan fakturá komo registro despues di eliminá e tabla"
   }
 }

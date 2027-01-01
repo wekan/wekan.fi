@@ -109,6 +109,18 @@
     "until account erasure": "jüs kal pamoükon",
     "until the board is deleted": "jüs tab pamoükon",
     "until deleted (not removed with the board)": "jüs pamoükon (no pamoükon kobü tab)",
-    "until deleted (no cleanup found)": "jüs pamoükon (klinükam no petuvon)"
+    "until deleted (no cleanup found)": "jüs pamoükon (klinükam no petuvon)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "dü dabin taba — fimükots pemäköl ad moükam pamoükons lölöfiko pos tim kipedama (0 dakipon oni) (ATTACHMENTS_RETENTION_DAYS (Guvanamafenät / Fimükots / Kipedam))",
+    "until the worker stops or 24 hours of inactivity": "jüs voban stopon u no dunon dü düps 24",
+    "valid for 24 hours and cleaned up hourly": "lonöfik dü düps 24, paklinükon aladüpo",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ninäd pamoükon ven peninfon u pestöpon. Nüns dö nüns — pabrefükon pos dels 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "penäds nulikün 1000 pro geban e tab alik",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "jüs kal pamoükon — penäds ladetas nügolama (dels 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "äs ked fimükotas (ATTACHMENTS_RETENTION_DAYS (Guvanamafenät / Fimükots / Kipedam))",
+    "card lifetime; invoiced entries kept": "dü dabin kada — penäds pelonöl su kalot pakipons",
+    "until deleted (kept after the board is deleted: invoices are records)": "jüs pamoükon (no pamoükon kobü tab) — kalots binons dokums",
+    "until a board admin changes it": "jüs guvan taba votükon oni",
+    "until deleted by the member, or with the board": "jüs liman moükon oni u pamoükon kobü tab",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "dü dabin taba — fräds su kalot pakipons as dokums pos moükam taba"
   }
 }

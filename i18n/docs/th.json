@@ -108,6 +108,18 @@
     "until account erasure": "จนกว่าจะลบบัญชี",
     "until the board is deleted": "จนกว่าจะลบบอร์ด",
     "until deleted (not removed with the board)": "จนกว่าจะลบ (ไม่ลบพร้อมบอร์ด)",
-    "until deleted (no cleanup found)": "จนกว่าจะลบ (ไม่พบกระบวนการล้างข้อมูล)"
+    "until deleted (no cleanup found)": "จนกว่าจะลบ (ไม่พบกระบวนการล้างข้อมูล)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ตลอดอายุของบอร์ด — ลบไฟล์แนบที่ทำเครื่องหมายว่าลบแล้วอย่างถาวรเมื่อพ้นระยะเวลาเก็บ (0 คือเก็บไว้) (ATTACHMENTS_RETENTION_DAYS (แผงผู้ดูแลระบบ / สิ่งที่แนบมา / ระยะเวลาเก็บรักษา))",
+    "until the worker stops or 24 hours of inactivity": "จนกว่ากระบวนการเบื้องหลังจะหยุดหรือไม่มีการทำงานนาน 24 ชั่วโมง",
+    "valid for 24 hours and cleaned up hourly": "ใช้ได้ 24 ชั่วโมง ล้างข้อมูลทุกชั่วโมง",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ลบเนื้อหาเมื่อส่งหรือยกเลิกข้อความ ข้อมูลเมตา — ย่อข้อมูลหลังจาก 30 วัน (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "รายการล่าสุด 1000 รายการต่อผู้ใช้และบอร์ด",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "จนกว่าจะลบบัญชี — รายการที่อยู่ที่ใช้เข้าสู่ระบบ (365 วัน (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "เหมือนแถวไฟล์แนบ (ATTACHMENTS_RETENTION_DAYS (แผงผู้ดูแลระบบ / สิ่งที่แนบมา / ระยะเวลาเก็บรักษา))",
+    "card lifetime; invoiced entries kept": "ตลอดอายุของการ์ด — เก็บรายการที่ออกใบแจ้งหนี้แล้ว",
+    "until deleted (kept after the board is deleted: invoices are records)": "จนกว่าจะลบ (ไม่ลบพร้อมบอร์ด) — ใบแจ้งหนี้เป็นหลักฐานทางบัญชี",
+    "until a board admin changes it": "จนกว่าผู้ดูแลบอร์ดจะเปลี่ยน",
+    "until deleted by the member, or with the board": "จนกว่าสมาชิกจะลบหรือลบพร้อมบอร์ด",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ตลอดอายุของบอร์ด — หลังลบบอร์ดยังคงเก็บค่าใช้จ่ายที่ออกใบแจ้งหนี้แล้วเป็นหลักฐาน"
   }
 }

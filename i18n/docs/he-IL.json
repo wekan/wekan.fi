@@ -108,6 +108,18 @@
     "until account erasure": "עד למחיקת החשבון",
     "until the board is deleted": "עד למחיקת הלוח",
     "until deleted (not removed with the board)": "עד למחיקה (לא נמחק עם הלוח)",
-    "until deleted (no cleanup found)": "עד למחיקה (לא נמצא מנגנון ניקוי)"
+    "until deleted (no cleanup found)": "עד למחיקה (לא נמצא מנגנון ניקוי)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "כל עוד הלוח קיים — קבצים מצורפים שסומנו למחיקה נמחקים לצמיתות בתום תקופת השמירה (0 שומר את הנתונים) (ATTACHMENTS_RETENTION_DAYS (חלונית ניהול המערכת / קבצים מצורפים / שמירה))",
+    "until the worker stops or 24 hours of inactivity": "עד לעצירת תהליך הרקע או לאחר 24 שעות ללא פעילות",
+    "valid for 24 hours and cleaned up hourly": "תקף ל־24 שעות, ניקוי בכל שעה",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "גוף ההודעה נמחק בעת שליחה או ביטול. מטא־נתונים — צמצום הנתונים לאחר 30 יום (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 הרשומות האחרונות לכל משתמש ולוח",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "עד למחיקת החשבון — רשומות כתובות כניסה (365 יום (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "כמו בשורת הקבצים המצורפים (ATTACHMENTS_RETENTION_DAYS (חלונית ניהול המערכת / קבצים מצורפים / שמירה))",
+    "card lifetime; invoiced entries kept": "כל עוד הכרטיס קיים — רשומות שחויבו בחשבונית נשמרות",
+    "until deleted (kept after the board is deleted: invoices are records)": "עד למחיקה (לא נמחק עם הלוח) — חשבוניות הן מסמכים חשבונאיים",
+    "until a board admin changes it": "עד שמנהל הלוח משנה זאת",
+    "until deleted by the member, or with the board": "עד למחיקה בידי החבר או יחד עם הלוח",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "כל עוד הלוח קיים — הוצאות שחויבו בחשבונית נשמרות כרשומות גם לאחר מחיקת הלוח"
   }
 }

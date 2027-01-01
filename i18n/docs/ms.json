@@ -108,6 +108,18 @@
     "until account erasure": "sehingga akaun dipadamkan",
     "until the board is deleted": "sehingga papan dipadamkan",
     "until deleted (not removed with the board)": "sehingga dipadamkan (tidak dipadamkan bersama papan)",
-    "until deleted (no cleanup found)": "sehingga dipadamkan (tiada kaedah pembersihan ditemui)"
+    "until deleted (no cleanup found)": "sehingga dipadamkan (tiada kaedah pembersihan ditemui)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "sepanjang hayat papan — lampiran yang ditandai sebagai dipadamkan dibuang secara kekal selepas tempoh penyimpanan (0 mengekalkannya) (ATTACHMENTS_RETENTION_DAYS (Panel Admin / Semua Lampiran / Penyimpanan))",
+    "until the worker stops or 24 hours of inactivity": "sehingga proses pekerja berhenti atau tidak aktif selama 24 jam",
+    "valid for 24 hours and cleaned up hourly": "sah selama 24 jam, dibersihkan setiap jam",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "isi mesej dibuang apabila dihantar atau dibatalkan. Metadata — dipadatkan selepas 30 hari (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 entri terbaru bagi setiap pengguna dan papan",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "sehingga akaun dipadamkan — entri alamat log masuk (365 hari (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "seperti baris lampiran (ATTACHMENTS_RETENTION_DAYS (Panel Admin / Semua Lampiran / Penyimpanan))",
+    "card lifetime; invoiced entries kept": "sepanjang hayat kad — entri yang diinvoiskan disimpan",
+    "until deleted (kept after the board is deleted: invoices are records)": "sehingga dipadamkan (tidak dipadamkan bersama papan) — invois ialah rekod perakaunan",
+    "until a board admin changes it": "sehingga diubah oleh pentadbir papan",
+    "until deleted by the member, or with the board": "sehingga dipadamkan oleh ahli atau bersama papan",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "sepanjang hayat papan — perbelanjaan yang diinvoiskan disimpan sebagai rekod selepas papan dipadamkan"
   }
 }

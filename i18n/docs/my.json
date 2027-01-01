@@ -109,6 +109,18 @@
     "until account erasure": "အကောင့်ဖျက်သည့်အထိ",
     "until the board is deleted": "ဘုတ်ဖျက်သည့်အထိ",
     "until deleted (not removed with the board)": "ဖျက်သည့်အထိ (ဘုတ်နှင့်အတူ မဖျက်ပါ)",
-    "until deleted (no cleanup found)": "ဖျက်သည့်အထိ (ရှင်းလင်းမှု မတွေ့ပါ)"
+    "until deleted (no cleanup found)": "ဖျက်သည့်အထိ (ရှင်းလင်းမှု မတွေ့ပါ)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ဘုတ်ရှိနေသရွေ့ — ဖျက်ထားကြောင်း မှတ်သားထားသည့် ဖိုင်များကို သိမ်းဆည်းချိန်ကုန်လျှင် အပြီးဖျက်သည် (0 ဆိုလျှင် သိမ်းထားသည်) (ATTACHMENTS_RETENTION_DAYS (စီမံခန့်ခွဲမှုအကန့် / ပူးတွဲဖိုင်များ / သိမ်းဆည်းချိန်))",
+    "until the worker stops or 24 hours of inactivity": "နောက်ခံလုပ်ငန်း ရပ်သည့်အထိ သို့မဟုတ် 24 နာရီ မလှုပ်ရှားသည့်အထိ",
+    "valid for 24 hours and cleaned up hourly": "24 နာရီ အကျုံးဝင်ပြီး နာရီတိုင်း ရှင်းသည်",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ပို့လျှင် သို့မဟုတ် ပယ်ဖျက်လျှင် စာကိုယ်ကို ဖယ်ရှားသည်။ မက်တာဒေတာ — 30 ရက်ကြာလျှင် ချုံ့သည် (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "အသုံးပြုသူနှင့် ဘုတ်တစ်ခုစီအတွက် နောက်ဆုံးမှတ်တမ်း 1000",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "အကောင့်ဖျက်သည့်အထိ — ဝင်ရောက်သည့်လိပ်စာမှတ်တမ်းများ (365 ရက် (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ပူးတွဲဖိုင်အတန်းအတိုင်း (ATTACHMENTS_RETENTION_DAYS (စီမံခန့်ခွဲမှုအကန့် / ပူးတွဲဖိုင်များ / သိမ်းဆည်းချိန်))",
+    "card lifetime; invoiced entries kept": "ကတ်ရှိနေသရွေ့ — ငွေတောင်းခံပြီးသော မှတ်တမ်းများကို သိမ်းထားသည်",
+    "until deleted (kept after the board is deleted: invoices are records)": "ဖျက်သည့်အထိ (ဘုတ်နှင့်အတူ မဖျက်ပါ) — ငွေတောင်းခံလွှာများသည် စာရင်းအထောက်အထားဖြစ်သည်",
+    "until a board admin changes it": "ဘုတ်စီမံသူ ပြောင်းလဲသည့်အထိ",
+    "until deleted by the member, or with the board": "အဖွဲ့ဝင်ဖျက်သည်အထိ သို့မဟုတ် ဘုတ်နှင့်အတူ ဖျက်သည်အထိ",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ဘုတ်ရှိနေသရွေ့ — ဘုတ်ဖျက်ပြီးနောက် ငွေတောင်းပြီးသော စရိတ်များကို အထောက်အထားအဖြစ် သိမ်းထားသည်"
   }
 }

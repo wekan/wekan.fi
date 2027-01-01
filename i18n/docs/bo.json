@@ -108,6 +108,18 @@
     "until account erasure": "རྩིས་ཁྲ་མ་སུབ་བར",
     "until the board is deleted": "བྱང་བུ་མ་སུབ་བར",
     "until deleted (not removed with the board)": "མ་སུབ་བར (བྱང་བུ་དང་མཉམ་དུ་མི་སུབ)",
-    "until deleted (no cleanup found)": "མ་སུབ་བར (གཙང་བཟོ་མ་རྙེད)"
+    "until deleted (no cleanup found)": "མ་སུབ་བར (གཙང་བཟོ་མ་རྙེད)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "བྱང་བུ་ཡོད་རིང — སུབ་རྟགས་བཀོད་པའི་ཟུར་སྦྱར་ཉར་ཡུན་རྫོགས་རྗེས་རྩ་སུབ་བྱེད (0 ཡིས་ཉར) (ATTACHMENTS_RETENTION_DAYS (དོ་དམ་པའི་པང་ལེབ། / ཟུར་སྦྱར། / ཉར་ཚགས་དུས་ཚོད།))",
+    "until the worker stops or 24 hours of inactivity": "རྒྱབ་ཀྱི་ལས་ཀ་འགག་པའམ་ཆུ་ཚོད་ 24 ལས་མེད་བར",
+    "valid for 24 hours and cleaned up hourly": "ཆུ་ཚོད་ 24 ནུས་ལྡན། ཆུ་ཚོད་རེར་གཙང་བཟོ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "བསྐུར་བའམ་ཕྱིར་འཐེན་སྐབས་ནང་དོན་སུབ། གནས་གཞིའི་གཞི་གྲངས — ཉིན་ 30 རྗེས་བསྡུ་བ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "བེད་སྤྱོད་པ་དང་བྱང་བུ་རེར་ཐོ་གསར་ཤོས་ 1000",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "རྩིས་ཁྲ་མ་སུབ་བར — ནང་འཛུལ་ཁ་བྱང་ཐོ (ཉིན་ 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ཟུར་སྦྱར་གྱི་གྲལ་ལྟར (ATTACHMENTS_RETENTION_DAYS (དོ་དམ་པའི་པང་ལེབ། / ཟུར་སྦྱར། / ཉར་ཚགས་དུས་ཚོད།))",
+    "card lifetime; invoiced entries kept": "ཤོག་བྱང་ཡོད་རིང — འཛིན་ཤོག་བཏོན་པའི་ཐོ་ཉར",
+    "until deleted (kept after the board is deleted: invoices are records)": "མ་སུབ་བར (བྱང་བུ་དང་མཉམ་དུ་མི་སུབ) — འཛིན་ཤོག་ནི་རྩིས་ཐོ་ཡིན",
+    "until a board admin changes it": "བྱང་བུའི་དོ་དམ་པས་མ་བསྒྱུར་བར",
+    "until deleted by the member, or with the board": "ཁོངས་མིས་སུབ་པའམ་བྱང་བུ་དང་མཉམ་དུ་སུབ་བར",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "བྱང་བུ་ཡོད་རིང — བྱང་བུ་སུབ་རྗེས་འཛིན་ཤོག་བཏོན་པའི་འགྲོ་གྲོན་རྩིས་ཐོར་ཉར"
   }
 }

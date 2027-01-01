@@ -109,6 +109,18 @@
     "until account erasure": "खाता मिटला तक",
     "until the board is deleted": "बोर्ड मिटला तक",
     "until deleted (not removed with the board)": "मिटावे तक (बोर्ड का साथे ना मिटेला)",
-    "until deleted (no cleanup found)": "मिटावे तक (सफाई के कवनो तरीका ना मिलल)"
+    "until deleted (no cleanup found)": "मिटावे तक (सफाई के कवनो तरीका ना मिलल)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "जबले बोर्ड बा — मिटावल चिन्हित संलग्नक अवधि बीतला पर हमेशा खातिर मेटाला (0 से डेटा बचल रहेला) (ATTACHMENTS_RETENTION_DAYS (प्रशासक पैनल / संलग्नक / रखे के अवधि))",
+    "until the worker stops or 24 hours of inactivity": "काम करे वाला प्रक्रिया रुकला भा 24 घंटा खाली रहला तक",
+    "valid for 24 hours and cleaned up hourly": "24 घंटा मान्य, हर घंटा सफाई",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "भेजला भा रद्द कइला पर संदेश के मजमून हट जाला। मेटाडेटा — 30 दिन बाद छोट कइल जाला (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "हर उपयोगकर्ता आ बोर्ड के सबसे नया 1000 प्रविष्टि",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "खाता मिटला तक — साइन इन पता के प्रविष्टि (365 दिन (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "संलग्नक के कतार जइसन (ATTACHMENTS_RETENTION_DAYS (प्रशासक पैनल / संलग्नक / रखे के अवधि))",
+    "card lifetime; invoiced entries kept": "जबले कार्ड बा — बिल बनल प्रविष्टि राखल जाला",
+    "until deleted (kept after the board is deleted: invoices are records)": "मिटावे तक (बोर्ड का साथे ना मिटेला) — बिल लेखा के रिकॉर्ड हवे",
+    "until a board admin changes it": "बोर्ड प्रशासक के बदलला तक",
+    "until deleted by the member, or with the board": "सदस्य के मिटवला भा बोर्ड के साथे मिटला तक",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "जबले बोर्ड बा — बोर्ड मिटला के बादो बिल वाला खरचा रिकॉर्ड में राखल जाला"
   }
 }

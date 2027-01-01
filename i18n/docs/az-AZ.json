@@ -109,6 +109,18 @@
     "until account erasure": "hesab silinənədək",
     "until the board is deleted": "lövhə silinənədək",
     "until deleted (not removed with the board)": "silinənədək (lövhə ilə birlikdə silinmir)",
-    "until deleted (no cleanup found)": "silinənədək (təmizləmə tapılmadı)"
+    "until deleted (no cleanup found)": "silinənədək (təmizləmə tapılmadı)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "lövhə mövcud olduqca — silinmiş kimi işarələnən qoşmalar saxlama müddətindən sonra həmişəlik silinir (0 məlumatı saxlayır) (ATTACHMENTS_RETENTION_DAYS (İdarəetmə Paneli / Qoşmalar / Saxlanma müddəti))",
+    "until the worker stops or 24 hours of inactivity": "işçi proses dayananadək və ya 24 saat fəaliyyətsiz qalanadək",
+    "valid for 24 hours and cleaned up hourly": "24 saat etibarlıdır, hər saat təmizlənir",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "göndəriləndə və ya ləğv ediləndə mətn silinir. Metaverilənlər — 30 gündən sonra yığcamlaşdırılır (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "hər istifadəçi və lövhə üçün ən yeni 1000 qeyd",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "hesab silinənədək — giriş ünvanı qeydləri (365 gün (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "qoşmalar sətrində olduğu kimi (ATTACHMENTS_RETENTION_DAYS (İdarəetmə Paneli / Qoşmalar / Saxlanma müddəti))",
+    "card lifetime; invoiced entries kept": "kart mövcud olduqca — hesab-faktura verilmiş qeydlər saxlanır",
+    "until deleted (kept after the board is deleted: invoices are records)": "silinənədək (lövhə ilə birlikdə silinmir) — hesab-fakturalar uçot sənədləridir",
+    "until a board admin changes it": "lövhə inzibatçısı dəyişənədək",
+    "until deleted by the member, or with the board": "üzv silənədək və ya lövhə ilə birlikdə silinənədək",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "lövhə mövcud olduqca — lövhə silindikdən sonra fakturaya daxil edilmiş xərclər uçot sənədi kimi saxlanır"
   }
 }

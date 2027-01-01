@@ -108,6 +108,18 @@
     "until account erasure": "u swika akhaunthu i tshi thuthiwa",
     "until the board is deleted": "u swika bodo i tshi thuthiwa",
     "until deleted (not removed with the board)": "u swika zwi tshi thuthiwa (a zwi thuthiwi na bodo)",
-    "until deleted (no cleanup found)": "u swika zwi tshi thuthiwa (a ho ngo wanala maitele a u kunakisa)"
+    "until deleted (no cleanup found)": "u swika zwi tshi thuthiwa (a ho ngo wanala maitele a u kunakisa)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "musi bodo i tshi kha ḓi vha hone — zwiṱumetshedzwa zwo swaiwaho u thuthiwa zwi bviswa tshoṱhe musi tshifhinga tsha u vhulunga tsho fhela (0 i a vhulunga) (ATTACHMENTS_RETENTION_DAYS (Phanele ya mulanguli / Zwiṱumetshedzwa / U vhulunga))",
+    "until the worker stops or 24 hours of inactivity": "u swika mushumi a tshi ima kana a sa shumi awara dza 24",
+    "valid for 24 hours and cleaned up hourly": "zwi shuma awara dza 24, zwi kunakiswa awara iṅwe na iṅwe",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "mulaedza u bviswa musi u tshi rumelwa kana u fheliswa. Data ya ṱhaluso — zwi pfufhifhadzwa nga murahu ha maḓuvha a 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "rekhodo ntswa dza 1000 kha mushumisi muṅwe na muṅwe na bodo iṅwe na iṅwe",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "u swika akhaunthu i tshi thuthiwa — rekhodo dza ḓiresi dza u dzhena (maḓuvha a 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "sa mutaladzi wa zwiṱumetshedzwa (ATTACHMENTS_RETENTION_DAYS (Phanele ya mulanguli / Zwiṱumetshedzwa / U vhulunga))",
+    "card lifetime; invoiced entries kept": "musi khadi i tshi kha ḓi vha hone — rekhodo dzo dzhenaho kha invhoisi dzi a vhulungwa",
+    "until deleted (kept after the board is deleted: invoices are records)": "u swika zwi tshi thuthiwa (a zwi thuthiwi na bodo) — invhoisi ndi rekhodo",
+    "until a board admin changes it": "u swika mulanguli wa bodo a tshi shandula",
+    "until deleted by the member, or with the board": "u swika muraḓo a tshi thutha kana zwi tshi thuthiwa na bodo",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "musi bodo i tshi kha ḓi vha hone — mbadelo dza invhoisi dzi vhulungwa sa rekhodo musi bodo yo thuthiwa"
   }
 }

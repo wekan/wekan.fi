@@ -108,6 +108,18 @@
     "until account erasure": "títí tí a ó fi pa àkọọ́lẹ̀ rẹ́",
     "until the board is deleted": "títí tí a ó fi pa pátákó rẹ́",
     "until deleted (not removed with the board)": "títí tí a ó fi parẹ́ (kì í parẹ́ pẹ̀lú pátákó)",
-    "until deleted (no cleanup found)": "títí tí a ó fi parẹ́ (a kò rí ọ̀nà ìmọ́tótó)"
+    "until deleted (no cleanup found)": "títí tí a ó fi parẹ́ (a kò rí ọ̀nà ìmọ́tótó)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ní gbogbo ìgbà tí pátákó bá wà — àwọn àsomọ́ tí a samisi fún píparẹ́ ni a óò pa rẹ́ pátápátá lẹ́yìn àkókò ìpamọ́ (0 ń fi pamọ́) (ATTACHMENTS_RETENTION_DAYS (Igbimọ Alakoso / Awọn asomọ / Ìpamọ́))",
+    "until the worker stops or 24 hours of inactivity": "títí tí iṣẹ́ abẹ́lẹ̀ yóò fi dúró tàbí kí ó má ṣiṣẹ́ fún wákàtí 24",
+    "valid for 24 hours and cleaned up hourly": "ó wúlò fún wákàtí 24, a ń ṣe ìmọ́tótó ní gbogbo wákàtí",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "a yọ ara ìfiránṣẹ́ nígbà tí a bá fi ránṣẹ́ tàbí fagilé. Dátà àpèjúwe — a dín un kù lẹ́yìn ọjọ́ 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "àkọsílẹ̀ tuntun 1000 fún olùṣàmúlò àti pátákó kọ̀ọ̀kan",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "títí tí a ó fi pa àkọọ́lẹ̀ rẹ́ — àkọsílẹ̀ àdírẹ́sì ìwọlé (ọjọ́ 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "bí ìlà àwọn àsomọ́ (ATTACHMENTS_RETENTION_DAYS (Igbimọ Alakoso / Awọn asomọ / Ìpamọ́))",
+    "card lifetime; invoiced entries kept": "ní gbogbo ìgbà tí kaadi bá wà — a pa àkọsílẹ̀ tó wà lórí ìwé owó mọ́",
+    "until deleted (kept after the board is deleted: invoices are records)": "títí tí a ó fi parẹ́ (kì í parẹ́ pẹ̀lú pátákó) — ìwé owó jẹ́ àkọsílẹ̀",
+    "until a board admin changes it": "títí tí alábòójútó pátákó bá yí i padà",
+    "until deleted by the member, or with the board": "títí tí ọmọ ẹgbẹ́ yóò fi parẹ́ tàbí tí a bá pa á pẹ̀lú pátákó",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ní gbogbo ìgbà tí pátákó bá wà — a pa àwọn ìnáwó tó wà lórí ìwé owó mọ́ gẹ́gẹ́ bí àkọsílẹ̀ lẹ́yìn pípa pátákó rẹ́"
   }
 }

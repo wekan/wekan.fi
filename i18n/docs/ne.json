@@ -109,6 +109,18 @@
     "until account erasure": "खाता नमेटिएसम्म",
     "until the board is deleted": "बोर्ड नमेटिएसम्म",
     "until deleted (not removed with the board)": "नमेटिएसम्म (बोर्डसँगै मेटिँदैन)",
-    "until deleted (no cleanup found)": "नमेटिएसम्म (सफा गर्ने व्यवस्था फेला परेन)"
+    "until deleted (no cleanup found)": "नमेटिएसम्म (सफा गर्ने व्यवस्था फेला परेन)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "बोर्ड रहुञ्जेल — मेटिएको चिन्ह लगाइएका संलग्नकहरू अवधि सकिएपछि स्थायी रूपमा हटाइन्छन् (0 ले राख्छ) (ATTACHMENTS_RETENTION_DAYS (प्रशासक प्यानल / संलग्नकहरू / संरक्षण अवधि))",
+    "until the worker stops or 24 hours of inactivity": "पृष्ठभूमि प्रक्रिया नरोकिएसम्म वा 24 घण्टा निष्क्रिय नभएसम्म",
+    "valid for 24 hours and cleaned up hourly": "24 घण्टा मान्य, हरेक घण्टा सफाइ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "पठाउँदा वा रद्द गर्दा सन्देशको मुख्य भाग हट्छ। मेटाडेटा — 30 दिनपछि संक्षिप्त गरिन्छ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "प्रत्येक प्रयोगकर्ता र बोर्डका नवीनतम 1000 प्रविष्टिहरू",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "खाता नमेटिएसम्म — साइन इन ठेगानाका प्रविष्टिहरू (365 दिन (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "संलग्नकहरूको पङ्क्ति जस्तै (ATTACHMENTS_RETENTION_DAYS (प्रशासक प्यानल / संलग्नकहरू / संरक्षण अवधि))",
+    "card lifetime; invoiced entries kept": "कार्ड रहुञ्जेल — बिल बनाएका प्रविष्टिहरू राखिन्छन्",
+    "until deleted (kept after the board is deleted: invoices are records)": "नमेटिएसम्म (बोर्डसँगै मेटिँदैन) — बिलहरू लेखा अभिलेख हुन्",
+    "until a board admin changes it": "बोर्ड प्रशासकले नबदलेसम्म",
+    "until deleted by the member, or with the board": "सदस्यले नमेटेसम्म वा बोर्डसँगै नमेटिएसम्म",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "बोर्ड रहुञ्जेल — बोर्ड मेटिएपछि पनि बिल बनाएका खर्च अभिलेखका रूपमा राखिन्छन्"
   }
 }

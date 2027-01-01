@@ -109,6 +109,18 @@
     "until account erasure": "ගිණුම මකා දමන තෙක්",
     "until the board is deleted": "පුවරුව මකා දමන තෙක්",
     "until deleted (not removed with the board)": "මකා දමන තෙක් (පුවරුව සමඟ මකා නොදමයි)",
-    "until deleted (no cleanup found)": "මකා දමන තෙක් (පිරිසිදු කිරීමේ ක්‍රමයක් හමු නොවීය)"
+    "until deleted (no cleanup found)": "මකා දමන තෙක් (පිරිසිදු කිරීමේ ක්‍රමයක් හමු නොවීය)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "පුවරුව පවතින තෙක් — මකා දැමූ ලෙස සලකුණු කළ ඇමුණුම් කාලය අවසන් වූ පසු සදහටම ඉවත් කෙරේ (0 දත්ත තබා ගනී) (ATTACHMENTS_RETENTION_DAYS (පරිපාලක පුවරුව / ඇමුණුම් / රඳවා තබා ගැනීම))",
+    "until the worker stops or 24 hours of inactivity": "පසුබිම් ක්‍රියාවලිය නතර වන තෙක් හෝ පැය 24ක් අක්‍රිය වන තෙක්",
+    "valid for 24 hours and cleaned up hourly": "පැය 24ක් වලංගුය, සෑම පැයකම පිරිසිදු කෙරේ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "යවන විට හෝ අවලංගු කරන විට පණිවිඩයේ අන්තර්ගතය ඉවත් කෙරේ. පාරදත්ත — දින 30කට පසු සංක්ෂිප්ත කෙරේ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "එක් එක් පරිශීලකයා සහ පුවරුව සඳහා අලුත්ම සටහන් 1000",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ගිණුම මකා දමන තෙක් — පිවිසුම් ලිපින සටහන් (දින 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ඇමුණුම් පේළියේ ලෙස (ATTACHMENTS_RETENTION_DAYS (පරිපාලක පුවරුව / ඇමුණුම් / රඳවා තබා ගැනීම))",
+    "card lifetime; invoiced entries kept": "කාඩ්පත පවතින තෙක් — බිල් කළ සටහන් තබා ගනී",
+    "until deleted (kept after the board is deleted: invoices are records)": "මකා දමන තෙක් (පුවරුව සමඟ මකා නොදමයි) — බිල්පත් ගිණුම් වාර්තා වේ",
+    "until a board admin changes it": "පුවරු පරිපාලකයකු වෙනස් කරන තෙක්",
+    "until deleted by the member, or with the board": "සාමාජිකයා මකා දමන තෙක් හෝ පුවරුව සමඟ මැකෙන තෙක්",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "පුවරුව පවතින තෙක් — පුවරුව මැකූ පසුවත් බිල් කළ වියදම් වාර්තා ලෙස තබා ගනී"
   }
 }

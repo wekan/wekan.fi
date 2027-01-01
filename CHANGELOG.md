@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the data inventory’s attachment cleanup rules, sign-in history
+  limits and billing record exceptions in 133 more locales. Thanks to xet7.
+
 - Translate the data inventory’s storage periods and deletion conditions in
   133 more locales, including the fields used for automatic expiry and the
   settings that control log retention. Thanks to xet7.

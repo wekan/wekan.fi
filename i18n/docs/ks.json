@@ -109,6 +109,18 @@
     "until account erasure": "کھاتہٕ مِٹاونہٕ تام",
     "until the board is deleted": "بورڈ مِٹاونہٕ تام",
     "until deleted (not removed with the board)": "مِٹاونہٕ تام (بورڈ سۭتۍ چھُ نہٕ مِٹان)",
-    "until deleted (no cleanup found)": "مِٹاونہٕ تام (صفٲیی ہُنٛد طریقہٕ مِلیو نہٕ)"
+    "until deleted (no cleanup found)": "مِٹاونہٕ تام (صفٲیی ہُنٛد طریقہٕ مِلیو نہٕ)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "یوتام بورڈ چھُ — مِٹاونہٕ باپت نشان زدٕ منسلکات چھِ مُدت پتہٕ ہمیشہ خٲطرٕ مِٹاونہٕ یوان (0 چھُ تھاوان) (ATTACHMENTS_RETENTION_DAYS (منتظم پینل / منسلکات / محفوظ رکھنہٕ))",
+    "until the worker stops or 24 hours of inactivity": "ورکر رُکنہٕ تام یا 24 گھنٹہٕ بے کار روزنہٕ تام",
+    "valid for 24 hours and cleaned up hourly": "24 گھنٹہٕ تام کارآمد، پرٛتھ گھنٹہٕ صفٲیی",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "سوزنہٕ یا منسوٗخ کرنہٕ پٮ۪ٹھ متن چھُ ہٹاونہٕ یوان۔ میٹاڈیٹا — 30 دۄہ پتہٕ مختصر کرنہٕ یِیہِ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "پرٛتھ صارف تہٕ بورڈ خٲطرٕ تازٕ 1000 اندراج",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "کھاتہٕ مِٹاونہٕ تام — لاگ اِن پتہٕ ہِنٛدۍ اندراج (365 دۄہ (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "منسلکات ہِنٛدِ سطرٕ پٲٹھۍ (ATTACHMENTS_RETENTION_DAYS (منتظم پینل / منسلکات / محفوظ رکھنہٕ))",
+    "card lifetime; invoiced entries kept": "یوتام کارڈ چھُ — بِل والے اندراج چھِ تھاونہٕ یوان",
+    "until deleted (kept after the board is deleted: invoices are records)": "مِٹاونہٕ تام (بورڈ سۭتۍ چھُ نہٕ مِٹان) — بِل چھِ حسابی ریکارڈ",
+    "until a board admin changes it": "بورڈ منتظم سُنٛد بدلاونہٕ تام",
+    "until deleted by the member, or with the board": "رُکن سُنٛد مِٹاونہٕ تام یا بورڈ سۭتۍ مِٹاونہٕ تام",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "یوتام بورڈ چھُ — بورڈ مِٹاونہٕ پتہٕ چھِ بِل والے خرچہٕ ریکارڈ پٲٹھۍ تھاونہٕ یوان"
   }
 }

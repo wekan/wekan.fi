@@ -108,6 +108,18 @@
     "until account erasure": "tubtob nga mapara an account",
     "until the board is deleted": "tubtob nga mapara an pisara",
     "until deleted (not removed with the board)": "tubtob nga mapara (diri mapapara upod han pisara)",
-    "until deleted (no cleanup found)": "tubtob nga mapara (waray naagian nga proseso hin paglimpyo)"
+    "until deleted (no cleanup found)": "tubtob nga mapara (waray naagian nga proseso hin paglimpyo)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "samtang aada an pisara — an ginmarkahan nga ginpara nga mga kalakip ginpapara hin bug-os katapos han panahon han pagtipig (0 para tipigan) (ATTACHMENTS_RETENTION_DAYS (Panel han pagdumara / Mga Attachment / Pagtipig))",
+    "until the worker stops or 24 hours of inactivity": "tubtob nga umundang an proseso o waray buhat ha sulod hin 24 ka oras",
+    "valid for 24 hours and cleaned up hourly": "balido hin 24 ka oras, ginlilimpyohan kada oras",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ginpapara an sulod kon ipadara o kanselahon. Metadatos — ginpapaiksi paglabay hin 30 ka adlaw (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 nga pinakabag-o nga rekord kada nagamit ngan pisara",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "tubtob nga mapara an account — mga rekord han adres ha pagsulod (365 ka adlaw (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "pariho han linya han mga kalakip (ATTACHMENTS_RETENTION_DAYS (Panel han pagdumara / Mga Attachment / Pagtipig))",
+    "card lifetime; invoiced entries kept": "samtang aada an kard — gintitipigan an mga rekord nga ginbilngan",
+    "until deleted (kept after the board is deleted: invoices are records)": "tubtob nga mapara (diri mapapara upod han pisara) — an mga invoice mga rekord",
+    "until a board admin changes it": "tubtob nga bag-uhon han administrador han pisara",
+    "until deleted by the member, or with the board": "tubtob nga paraon han miyembro o upod han pisara",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "samtang aada an pisara — gintitipigan nga rekord an mga gasto ha invoice katapos mapara an pisara"
   }
 }

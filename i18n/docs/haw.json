@@ -108,6 +108,18 @@
     "until account erasure": "a holoi ʻia ka moʻokāki",
     "until the board is deleted": "a holoi ʻia ka papa",
     "until deleted (not removed with the board)": "a holoi ʻia (ʻaʻole holoi pū ʻia me ka papa)",
-    "until deleted (no cleanup found)": "a holoi ʻia (ʻaʻohe ʻano hoʻomaʻemaʻe i loaʻa)"
+    "until deleted (no cleanup found)": "a holoi ʻia (ʻaʻohe ʻano hoʻomaʻemaʻe i loaʻa)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "i ka wā e ola ana ka papa — holoi loa ʻia nā mea pili i kaha ʻia no ka holoi ʻana ma hope o ka wā mālama (mālama ʻia inā he 0) (ATTACHMENTS_RETENTION_DAYS (Papa hoʻomalu / Nā mea pili / Mālama ʻana))",
+    "until the worker stops or 24 hours of inactivity": "a kū ka hana ma hope a i ʻole hala he 24 hola hana ʻole",
+    "valid for 24 hours and cleaned up hourly": "kūpono no 24 hola, hoʻomaʻemaʻe ʻia i kēlā me kēia hola",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "holoi ʻia ke kino o ka leka ke hoʻouna a hoʻopau ʻia. ʻIke no ka leka — hōʻemi ʻia ma hope o 30 lā (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "nā moʻokomo hou loa he 1000 no kēlā me kēia mea hoʻohana a me kēlā me kēia papa",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "a holoi ʻia ka moʻokāki — nā moʻokomo helu wahi komo (365 lā (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "e like me ka lālani mea pili (ATTACHMENTS_RETENTION_DAYS (Papa hoʻomalu / Nā mea pili / Mālama ʻana))",
+    "card lifetime; invoiced entries kept": "i ka wā e ola ana ka kāleka — mālama ʻia nā moʻokomo i hoʻoili ʻia ma ka pila",
+    "until deleted (kept after the board is deleted: invoices are records)": "a holoi ʻia (ʻaʻole holoi pū ʻia me ka papa) — he mau moʻohelu nā pila",
+    "until a board admin changes it": "a hoʻololi ka luna papa",
+    "until deleted by the member, or with the board": "a holoi ka lālā a i ʻole holoi pū ʻia me ka papa",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "i ka wā e ola ana ka papa — mālama ʻia nā lilo i kākau ʻia ma ka pila ma ke ʻano he moʻohelu ma hope o ka holoi ʻia ʻana o ka papa"
   }
 }

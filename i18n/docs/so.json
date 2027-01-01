@@ -108,6 +108,18 @@
     "until account erasure": "ilaa koontada la tirtiro",
     "until the board is deleted": "ilaa sabuuradda la tirtiro",
     "until deleted (not removed with the board)": "ilaa laga tirtiro (lama tirtiro marka sabuuradda la tirtiro)",
-    "until deleted (no cleanup found)": "ilaa laga tirtiro (hab nadiifin lama helin)"
+    "until deleted (no cleanup found)": "ilaa laga tirtiro (hab nadiifin lama helin)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "inta sabuuraddu jirto — lifaaqyada loo calaamadeeyay tirtirid si joogto ah ayaa loo saaraa marka muddada kaydintu dhammaato (0 wuu hayaa) (ATTACHMENTS_RETENTION_DAYS (Guddiga Maamulka / Lifaaqyo / Kaydin))",
+    "until the worker stops or 24 hours of inactivity": "ilaa hawlwadeenku joogsado ama 24 saacadood waxba qaban",
+    "valid for 24 hours and cleaned up hourly": "wuxuu shaqeeyaa 24 saacadood, saacad walba waa la nadiifiyaa",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "qoraalka waa la saaraa marka la diro ama la joojiyo. Xogta farriinta — waa la soo koobaa 30 maalmood ka dib (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 diiwaan ee ugu dambeeyay isticmaale iyo sabuurad kasta",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ilaa koontada la tirtiro — diiwaannada cinwaannada gelitaanka (365 maalmood (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "sida safka lifaaqyada (ATTACHMENTS_RETENTION_DAYS (Guddiga Maamulka / Lifaaqyo / Kaydin))",
+    "card lifetime; invoiced entries kept": "inta kaarku jiro — diiwaannada biilka galay waa la hayaa",
+    "until deleted (kept after the board is deleted: invoices are records)": "ilaa laga tirtiro (lama tirtiro marka sabuuradda la tirtiro) — biilashu waa diiwaanno",
+    "until a board admin changes it": "ilaa maamulka sabuuraddu beddelo",
+    "until deleted by the member, or with the board": "ilaa xubintu tirtirto ama sabuuradda lala tirtiro",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "inta sabuuraddu jirto — kharashyada biilka galay diiwaan ahaan ayaa loo hayaa ka dib tirtiridda sabuuradda"
   }
 }

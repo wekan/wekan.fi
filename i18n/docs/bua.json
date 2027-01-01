@@ -109,6 +109,18 @@
     "until account erasure": "бүридхэл усадхатар",
     "until the board is deleted": "самбар усадхатар",
     "until deleted (not removed with the board)": "усадхатар (самбартай хамта усадхагданагүй)",
-    "until deleted (no cleanup found)": "усадхатар (сэбэрлэлгэ олдоогүй)"
+    "until deleted (no cleanup found)": "усадхатар (сэбэрлэлгэ олдоогүй)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "самбарай байха сагта — усадхахаар тэмдэглэһэн хабсаргалтанууд болзорой һүүлээр бүрин усадхагдана (0 хадагална) (ATTACHMENTS_RETENTION_DAYS (Хүтэлбэрилэгшын самбар / Хабсаргалтанууд / Хадагалха болзор))",
+    "until the worker stops or 24 hours of inactivity": "ажалай процесс зогсотор гү, али 24 саг ажалгүй байтар",
+    "valid for 24 hours and cleaned up hourly": "24 саг хүсэнтэй, саг бүри сэбэрлэгдэнэ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "эльгээхэдэ гү, али болюулхада бэшэгэй удха усадхагдана. Метамэдээсэл — 30 хоногой дараа нягтаруулагдана (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "хэрэглэгшэ ба самбар бүхэндэ шэнэ 1000 бэшэлгэ",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "бүридхэл усадхатар — оролгын хаягай бэшэлгэнүүд (365 хоног (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "хабсаргалтын мүртэ адли (ATTACHMENTS_RETENTION_DAYS (Хүтэлбэрилэгшын самбар / Хабсаргалтанууд / Хадагалха болзор))",
+    "card lifetime; invoiced entries kept": "карточко байха сагта — нэхэмжэлгэ бэшэгдэһэн бэшэлгэнүүд хадагалагдана",
+    "until deleted (kept after the board is deleted: invoices are records)": "усадхатар (самбартай хамта усадхагданагүй) — нэхэмжэлгэнүүд тоосооной баримта болоно",
+    "until a board admin changes it": "самбарай захирагшын хубилгатар",
+    "until deleted by the member, or with the board": "гэшүүнэй усадхатар гү, али самбартай хамта усадхагдатар",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "самбарай байха сагта — самбар усадхаһанай һүүлээр нэхэмжэлэгдэһэн гаргашанууд баримта болгон хадагалагдана"
   }
 }

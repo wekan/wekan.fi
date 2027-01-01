@@ -108,6 +108,18 @@
     "until account erasure": "ᎬᏂ ᎠᏚᏓᎸᏗ ᎠᏲᏍᏗ",
     "until the board is deleted": "ᎬᏂ ᏗᏟᎶᏍᏙᏗ ᎠᏲᏍᏗ",
     "until deleted (not removed with the board)": "ᎬᏂ ᎠᏲᏍᏗ (ᎥᏝ ᏗᏟᎶᏍᏙᏗ ᎠᏠᏯᏍᏗ ᎠᏲᏍᏗ)",
-    "until deleted (no cleanup found)": "ᎬᏂ ᎠᏲᏍᏗ (ᎥᏝ ᎠᏓᏅᎦᎸᏗ ᏱᎬᏩᏛᎲ)"
+    "until deleted (no cleanup found)": "ᎬᏂ ᎠᏲᏍᏗ (ᎥᏝ ᎠᏓᏅᎦᎸᏗ ᏱᎬᏩᏛᎲ)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ᏗᏟᎶᏍᏙᏗ ᎡᎲᎢ — ᏗᏓᏁᏥ ᏗᏲᏍᏗ ᏧᏃᏢᏅ ᎤᎵᏍᏆᏛ ᏗᏲᏍᏗ (0 ᎠᏍᏆᏂᎪᏗ) (ATTACHMENTS_RETENTION_DAYS (ᎠᏓᏘᏂᏙᎯ ᎤᏤᎵ / ᏗᏓᏁᏥ / ᎠᏍᏆᏂᎪᏙᏗ))",
+    "until the worker stops or 24 hours of inactivity": "ᎬᏂ ᎠᎵᏍᏕᎸᏗ ᎤᎴᏫᏍᏓᏅ ᎠᎴ 24 ᎢᏳᏟᎶᏓ ᎠᏛᏁᏗ ᏂᎨᏒᎾ",
+    "valid for 24 hours and cleaned up hourly": "24 ᎢᏳᏟᎶᏓ ᎢᎬᏩᏛᏗ, ᎢᏳᏟᎶᏓ ᎢᏳᏍᏗ ᎠᏓᏅᎦᎸᏗ",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "ᎦᏅᎯᏓ ᎠᎴ ᎤᏲᏒ ᎦᎸᏛ ᎠᏲᏍᏗ. ᎪᏪᎵ ᎤᎾᏙᎯᏳ — 30 ᏧᏒᎯᏓ ᎤᎶᏐᏅ ᎤᏍᏗ ᎠᏛᏁᏗ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ᏴᏫ ᎠᎴ ᏗᏟᎶᏍᏙᏗ ᏌᏊ ᏌᏊ 1000 ᎢᏤ ᏗᎪᏪᎵ",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ᎬᏂ ᎠᏚᏓᎸᏗ ᎠᏲᏍᏗ — ᎠᏴᏍᏗ ᏚᏙᎥ ᏗᎪᏪᎵ (365 ᏧᏒᎯᏓ (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ᏥᎨᏒ ᏗᏓᏁᏥ ᏓᏍᏛᎢ (ATTACHMENTS_RETENTION_DAYS (ᎠᏓᏘᏂᏙᎯ ᎤᏤᎵ / ᏗᏓᏁᏥ / ᎠᏍᏆᏂᎪᏙᏗ))",
+    "card lifetime; invoiced entries kept": "ᎪᏪᎵ ᎡᎲᎢ — ᎠᏕᎳ ᏗᎪᏪᎵ ᎠᏍᏆᏂᎪᏗ",
+    "until deleted (kept after the board is deleted: invoices are records)": "ᎬᏂ ᎠᏲᏍᏗ (ᎥᏝ ᏗᏟᎶᏍᏙᏗ ᎠᏠᏯᏍᏗ ᎠᏲᏍᏗ) — ᎠᏕᎳ ᏗᎪᏪᎵ ᎤᏙᎯᏳ",
+    "until a board admin changes it": "ᎬᏂ ᏗᏟᎶᏍᏙᏗ ᎠᏓᏘᏂᏙᎯ ᎤᏓᏁᏟᏴᏒ",
+    "until deleted by the member, or with the board": "ᎬᏂ ᎠᏓᏚᏓᎸᎯ ᎠᏲᏍᏗ ᎠᎴ ᏗᏟᎶᏍᏙᏗ ᎠᏠᏯᏍᏗ",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "ᏗᏟᎶᏍᏙᏗ ᎡᎲᎢ — ᏗᏟᎶᏍᏙᏗ ᎤᏲᏒ ᎤᎶᏐᏅ ᎠᏕᎳ ᏗᎪᏪᎵ ᎠᏍᏆᏂᎪᏗ"
   }
 }

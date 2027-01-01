@@ -109,6 +109,18 @@
     "until account erasure": "کاتو ڊاهڻ تائين",
     "until the board is deleted": "بورڊ ڊاهڻ تائين",
     "until deleted (not removed with the board)": "ڊاهڻ تائين (بورڊ سان گڏ نه ٿو ڊهي)",
-    "until deleted (no cleanup found)": "ڊاهڻ تائين (صفائي جو طريقو نه مليو)"
+    "until deleted (no cleanup found)": "ڊاهڻ تائين (صفائي جو طريقو نه مليو)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "جيستائين بورڊ موجود آهي — ڊاهيل طور نشان لڳل منسلڪات مقرر مدت کان پوءِ هميشه لاءِ هٽايا وڃن ٿا (0 محفوظ رکي ٿو) (ATTACHMENTS_RETENTION_DAYS (ايڊمن پينل / منسلڪات / سنڀال))",
+    "until the worker stops or 24 hours of inactivity": "ورڪر بند ٿيڻ يا 24 ڪلاڪ غيرفعال رهڻ تائين",
+    "valid for 24 hours and cleaned up hourly": "24 ڪلاڪ صحيح، هر ڪلاڪ صفائي",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "موڪلڻ يا رد ڪرڻ وقت پيغام جو متن هٽايو وڃي ٿو. ميٽاڊيٽا — 30 ڏينهن پوءِ مختصر ڪيو ويندو آهي (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "هر استعمال ڪندڙ ۽ بورڊ لاءِ نيون 1000 داخلائون",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "کاتو ڊاهڻ تائين — سائن ان پتن جون داخلائون (365 ڏينهن (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "منسلڪات واري قطار وانگر (ATTACHMENTS_RETENTION_DAYS (ايڊمن پينل / منسلڪات / سنڀال))",
+    "card lifetime; invoiced entries kept": "جيستائين ڪارڊ موجود آهي — بل ۾ شامل داخلائون رکجن ٿيون",
+    "until deleted (kept after the board is deleted: invoices are records)": "ڊاهڻ تائين (بورڊ سان گڏ نه ٿو ڊهي) — بل حسابي رڪارڊ آهن",
+    "until a board admin changes it": "بورڊ منتظم جي تبديلي تائين",
+    "until deleted by the member, or with the board": "ميمبر جي ڊاهڻ يا بورڊ سان گڏ ڊاهڻ تائين",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "جيستائين بورڊ موجود آهي — بورڊ ڊاهڻ کان پوءِ به بل ۾ شامل خرچ رڪارڊ طور رکجن ٿا"
   }
 }

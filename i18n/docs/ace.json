@@ -108,6 +108,18 @@
     "until account erasure": "sampoe akun geusampôh",
     "until the board is deleted": "sampoe papan geusampôh",
     "until deleted (not removed with the board)": "sampoe geu sampôh (hana geusampôh meusajan papan)",
-    "until deleted (no cleanup found)": "sampoe geu sampôh (hana meurumpok peugleuh otomatis)"
+    "until deleted (no cleanup found)": "sampoe geu sampôh (hana meurumpok peugleuh otomatis)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "sapanjang papan mantong na — nyang geutanda hapôh geuhapôh teutap lheueh watee peusimpan (0 keu peukeubah) (ATTACHMENTS_RETENTION_DAYS (Panel Admin / Mandum Lampiran / Retensi))",
+    "until the worker stops or 24 hours of inactivity": "sampoe prosés buet piyôh atawa hana buet 24 jeuem",
+    "valid for 24 hours and cleaned up hourly": "sah 24 jeuem, geupeugleuh saban jeuem",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "asoe geuhapôh bak geukirém atawa geubatai. Métadata — geupeupadat lheueh 30 uroe (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 catatan paléng barô keu saban ureuëng ngon papan",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "sampoe akun geusampôh — catatan alamat tamöng (365 uroe (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "lagèe baréh lampiran (ATTACHMENTS_RETENTION_DAYS (Panel Admin / Mandum Lampiran / Retensi))",
+    "card lifetime; invoiced entries kept": "sapanjang kad mantong na — catatan nyang ka geutagéh geukeubah",
+    "until deleted (kept after the board is deleted: invoices are records)": "sampoe geu sampôh (hana geusampôh meusajan papan) — faktur nyan bukti",
+    "until a board admin changes it": "sampoe admin papan geuubah",
+    "until deleted by the member, or with the board": "sampoe anggota geuhapôh atawa papan geuhapôh",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "sapanjang papan mantong na — biaya nyang ka geutagéh geukeubah keu bukti lheueh papan geuhapôh"
   }
 }

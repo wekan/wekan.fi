@@ -108,6 +108,18 @@
     "until account erasure": "haa konte momtaa",
     "until the board is deleted": "haa alluwal momtaa",
     "until deleted (not removed with the board)": "haa nde momtaa (momtaake e alluwal)",
-    "until deleted (no cleanup found)": "haa nde momtaa (laɓɓingol yiytaaka)"
+    "until deleted (no cleanup found)": "haa nde momtaa (laɓɓingol yiytaaka)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "wakkati nde alluwal woodi — ceŋaaɗi maantanaaɗi momtagol momtete haa timma caggal dumunna mooftugol (0 danndata ɗum) (ATTACHMENTS_RETENTION_DAYS (Palanteere jiiloowo / Ceŋaaɗi / Mooftugol))",
+    "until the worker stops or 24 hours of inactivity": "haa gollotooɗo dartii walla waɗi waktuuji 24 e ko alaa golle",
+    "valid for 24 hours and cleaned up hourly": "sellii waktuuji 24, laɓɓinaama kala waktu",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "loowdi momtete so neldaama walla haaytaama. Keɓe baɗte keɓe — ustaama caggal balɗe 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "binndanɗe kese 1000 kala kuutoro e alluwal",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "haa konte momtaa — binndanɗe ñiiɓirde naatirgol (balɗe 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "no gorol ceŋaaɗi (ATTACHMENTS_RETENTION_DAYS (Palanteere jiiloowo / Ceŋaaɗi / Mooftugol))",
+    "card lifetime; invoiced entries kept": "wakkati nde kartal woodi — binndanɗe njoblaari danndete",
+    "until deleted (kept after the board is deleted: invoices are records)": "haa nde momtaa (momtaake e alluwal) — kayɗi njoblaari ko seedeeji",
+    "until a board admin changes it": "haa jiiloowo alluwal wayli ɗum",
+    "until deleted by the member, or with the board": "haa tergal momti ɗum walla momtaama e alluwal",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "wakkati nde alluwal woodi — cogguuji njoblaari danndete no seedeeji caggal momtagol alluwal"
   }
 }

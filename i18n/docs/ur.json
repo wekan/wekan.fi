@@ -109,6 +109,18 @@
     "until account erasure": "اکاؤنٹ مٹنے تک",
     "until the board is deleted": "بورڈ حذف ہونے تک",
     "until deleted (not removed with the board)": "حذف کیے جانے تک (بورڈ کے ساتھ حذف نہیں ہوتا)",
-    "until deleted (no cleanup found)": "حذف کیے جانے تک (صفائی کا طریقہ نہیں ملا)"
+    "until deleted (no cleanup found)": "حذف کیے جانے تک (صفائی کا طریقہ نہیں ملا)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "جب تک بورڈ موجود ہے — حذف شدہ نشان زد منسلکات مدت پوری ہونے پر مستقل طور پر مٹا دیے جاتے ہیں (0 رکھنے پر ڈیٹا محفوظ رہتا ہے) (ATTACHMENTS_RETENTION_DAYS (ایڈمن پینل / منسلکات / محفوظ رکھنا))",
+    "until the worker stops or 24 hours of inactivity": "ورکر رکنے یا 24 گھنٹے غیر فعال رہنے تک",
+    "valid for 24 hours and cleaned up hourly": "24 گھنٹے کے لیے مؤثر، ہر گھنٹے صفائی",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "بھیجنے یا منسوخ کرنے پر پیغام کا متن حذف ہوتا ہے۔ میٹاڈیٹا — 30 دن بعد مختصر کیا جاتا ہے (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ہر صارف اور بورڈ کی تازہ ترین 1000 اندراجات",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "اکاؤنٹ مٹنے تک — سائن ان پتوں کے اندراجات (365 دن (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "منسلکات کی قطار کی طرح (ATTACHMENTS_RETENTION_DAYS (ایڈمن پینل / منسلکات / محفوظ رکھنا))",
+    "card lifetime; invoiced entries kept": "جب تک کارڈ موجود ہے — بل میں شامل اندراجات رکھے جاتے ہیں",
+    "until deleted (kept after the board is deleted: invoices are records)": "حذف کیے جانے تک (بورڈ کے ساتھ حذف نہیں ہوتا) — بل حسابی ریکارڈ ہیں",
+    "until a board admin changes it": "بورڈ منتظم کے بدلنے تک",
+    "until deleted by the member, or with the board": "رکن کے حذف کرنے یا بورڈ کے ساتھ حذف ہونے تک",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "جب تک بورڈ موجود ہے — بورڈ حذف ہونے کے بعد بھی بل میں شامل اخراجات بطور ریکارڈ رکھے جاتے ہیں"
   }
 }

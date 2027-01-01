@@ -109,6 +109,18 @@
     "until account erasure": "ანგარიშის წაშლამდე",
     "until the board is deleted": "დაფის წაშლამდე",
     "until deleted (not removed with the board)": "წაშლამდე (დაფასთან ერთად არ იშლება)",
-    "until deleted (no cleanup found)": "წაშლამდე (გასუფთავების მექანიზმი ვერ მოიძებნა)"
+    "until deleted (no cleanup found)": "წაშლამდე (გასუფთავების მექანიზმი ვერ მოიძებნა)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "დაფის არსებობის განმავლობაში — წაშლილად მონიშნული დანართები შენახვის ვადის შემდეგ სამუდამოდ იშლება (0 ინახავს მონაცემებს) (ATTACHMENTS_RETENTION_DAYS (ადმინის პანელი / მიბმული ფაილები / შენახვის ვადა))",
+    "until the worker stops or 24 hours of inactivity": "ფონური პროცესის შეჩერებამდე ან 24 საათის უმოქმედობამდე",
+    "valid for 24 hours and cleaned up hourly": "მოქმედებს 24 საათი, გასუფთავება ყოველ საათში",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "გაგზავნის ან გაუქმებისას ტექსტი იშლება. მეტამონაცემები — იკუმშება 30 დღის შემდეგ (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "ბოლო 1000 ჩანაწერი თითოეული მომხმარებლისა და დაფისთვის",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ანგარიშის წაშლამდე — შესვლის მისამართების ჩანაწერები (365 დღე (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "როგორც დანართების სტრიქონში (ATTACHMENTS_RETENTION_DAYS (ადმინის პანელი / მიბმული ფაილები / შენახვის ვადა))",
+    "card lifetime; invoiced entries kept": "სანამ ბარათი არსებობს — ინვოისში შეტანილი ჩანაწერები ინახება",
+    "until deleted (kept after the board is deleted: invoices are records)": "წაშლამდე (დაფასთან ერთად არ იშლება) — ინვოისები სააღრიცხვო დოკუმენტებია",
+    "until a board admin changes it": "სანამ დაფის ადმინისტრატორი შეცვლის",
+    "until deleted by the member, or with the board": "წევრის მიერ ან დაფასთან ერთად წაშლამდე",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "დაფის არსებობის განმავლობაში — დაფის წაშლის შემდეგ ინვოისში შეტანილი ხარჯები სააღრიცხვო ჩანაწერებად ინახება"
   }
 }

@@ -109,6 +109,18 @@
     "until account erasure": "hisob oʻchirilguncha",
     "until the board is deleted": "taxta oʻchirilguncha",
     "until deleted (not removed with the board)": "oʻchirilguncha (taxta bilan birga oʻchirilmaydi)",
-    "until deleted (no cleanup found)": "oʻchirilguncha (tozalash usuli topilmadi)"
+    "until deleted (no cleanup found)": "oʻchirilguncha (tozalash usuli topilmadi)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "taxta mavjud boʻlgan vaqt davomida — oʻchirilgan deb belgilangan fayllar saqlash muddati tugagach butunlay oʻchiriladi (0 saqlab qoladi) (ATTACHMENTS_RETENTION_DAYS (Administrator paneli / Qo'shimchalar / Saqlash muddati))",
+    "until the worker stops or 24 hours of inactivity": "ishchi jarayon toʻxtaguncha yoki 24 soat faol boʻlmaguncha",
+    "valid for 24 hours and cleaned up hourly": "24 soat amal qiladi, har soatda tozalanadi",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "yuborilganda yoki bekor qilinganda xat matni oʻchiriladi. Metamaʼlumotlar — 30 kundan keyin ixchamlanadi (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "har bir foydalanuvchi va taxta uchun eng yangi 1000 yozuv",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "hisob oʻchirilguncha — kirish manzili yozuvlari (365 kun (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "biriktirmalar qatoridagi kabi (ATTACHMENTS_RETENTION_DAYS (Administrator paneli / Qo'shimchalar / Saqlash muddati))",
+    "card lifetime; invoiced entries kept": "karta mavjud boʻlgan vaqt davomida — hisob-fakturaga kiritilgan yozuvlar saqlanadi",
+    "until deleted (kept after the board is deleted: invoices are records)": "oʻchirilguncha (taxta bilan birga oʻchirilmaydi) — hisob-fakturalar hisob hujjatlaridir",
+    "until a board admin changes it": "taxta administratori oʻzgartirguncha",
+    "until deleted by the member, or with the board": "aʼzo oʻchirguncha yoki taxta bilan birga oʻchirilguncha",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "taxta mavjud boʻlgan vaqt davomida — taxta oʻchirilgach hisob-fakturaga kiritilgan xarajatlar hujjat sifatida saqlanadi"
   }
 }

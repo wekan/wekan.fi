@@ -108,6 +108,18 @@
     "until account erasure": "kusvikira akaundi yadzimwa",
     "until the board is deleted": "kusvikira bhodhi radzimwa",
     "until deleted (not removed with the board)": "kusvikira zvadzimwa (hazvidzimwi nebhodhi)",
-    "until deleted (no cleanup found)": "kusvikira zvadzimwa (hapana nzira yokuchenesa yawanikwa)"
+    "until deleted (no cleanup found)": "kusvikira zvadzimwa (hapana nzira yokuchenesa yawanikwa)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "bhodhi richiripo — zvakanamirwa zvakanzi zvadzimwa zvinobviswa zvachose kana nguva yokuchengeta yapera (0 inochengeta) (ATTACHMENTS_RETENTION_DAYS (Peneri yevatariri / Zvakabatanidzwa / Kuchengetedza))",
+    "until the worker stops or 24 hours of inactivity": "kusvikira mushandi amira kana kupedza maawa 24 asiri kushanda",
+    "valid for 24 hours and cleaned up hourly": "inoshanda maawa 24, inocheneswa awa yoga yoga",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "mashoko anobviswa pakutumira kana pakukanzura. Data rinotsanangura — zvinopfupikiswa mushure memazuva 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "zvinyorwa zvitsva 1000 zvemushandisi mumwe nomumwe nebhodhi rimwe nerimwe",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "kusvikira akaundi yadzimwa — zvinyorwa zvekero dzekupinda (mazuva 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "semutsara wezvakanamirwa (ATTACHMENTS_RETENTION_DAYS (Peneri yevatariri / Zvakabatanidzwa / Kuchengetedza))",
+    "card lifetime; invoiced entries kept": "kadhi riripo — zvinyorwa zviri painivhoisi zvinochengetwa",
+    "until deleted (kept after the board is deleted: invoices are records)": "kusvikira zvadzimwa (hazvidzimwi nebhodhi) — mainivhoisi marekodhi",
+    "until a board admin changes it": "kusvikira mutariri webhodhi achinja",
+    "until deleted by the member, or with the board": "kusvikira nhengo yadzima kana zvadzimwa pamwe nebhodhi",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "bhodhi richiripo — mari iri painivhoisi inochengetwa serekodhi kana bhodhi radzimwa"
   }
 }

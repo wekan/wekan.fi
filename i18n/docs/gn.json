@@ -108,6 +108,18 @@
     "until account erasure": "oñembogue peve mba’ete",
     "until the board is deleted": "oñembogue peve tembiapo renda",
     "until deleted (not removed with the board)": "oñembogue peve (noñemboguéi tembiapo renda ndive)",
-    "until deleted (no cleanup found)": "oñembogue peve (ndojejuhúi ñemopotĩ)"
+    "until deleted (no cleanup found)": "oñembogue peve (ndojejuhúi ñemopotĩ)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "tembiapo renda oĩ aja — mba’e oñembojuajúva oñemongurusúva oñemboguete oñembotývo ára ñongaturã (0 oñongatu) (ATTACHMENTS_RETENTION_DAYS (Sãmbyhyhára renda / Mba'e ojejokuáva / Ñongatu))",
+    "until the worker stops or 24 hours of inactivity": "omba’apoha opyta peve térã 24 aravo omba’apo’ỹre",
+    "valid for 24 hours and cleaned up hourly": "oiko 24 aravo ha oñemopotĩ káda aravo",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "oñembogue ñe’ẽryru oñemondo térã ojejokóvo. Marandu rehegua — oñemombyky 30 ára rire (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "1000 jehaipy ipyahuvéva puruhára ha tembiapo renda peteĩteĩme",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "oñembogue peve mba’ete — jeike kundaharape jehaipy (365 ára (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "mba’e oñembojuajúva tysýicha (ATTACHMENTS_RETENTION_DAYS (Sãmbyhyhára renda / Mba'e ojejokuáva / Ñongatu))",
+    "card lifetime; invoiced entries kept": "kuatia'i oĩ aja — oñeñongatu umi jehaipy oĩva kuatia hepyme’ẽrãme",
+    "until deleted (kept after the board is deleted: invoices are records)": "oñembogue peve (noñemboguéi tembiapo renda ndive) — kuatia hepyme’ẽrã ha’e techaukaha",
+    "until a board admin changes it": "tembiapo renda sãmbyhyhára omoambue peve",
+    "until deleted by the member, or with the board": "oikéva ombogue peve térã oñembogue tembiapo renda ndive",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "tembiapo renda oĩ aja — oñemboguéramo jepe tembiapo renda, oñeñongatu techaukaháramo umi tembiporu repy ojehai va’ekue kuatiápe"
   }
 }

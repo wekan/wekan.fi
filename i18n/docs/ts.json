@@ -108,6 +108,18 @@
     "until account erasure": "ku fikela loko akhawunti yi susiwa",
     "until the board is deleted": "ku fikela loko bodo yi susiwa",
     "until deleted (not removed with the board)": "ku fikela loko swi susiwa (a swi susiwi na bodo)",
-    "until deleted (no cleanup found)": "ku fikela loko swi susiwa (a ku kumiwanga ndlela yo basisa)"
+    "until deleted (no cleanup found)": "ku fikela loko swi susiwa (a ku kumiwanga ndlela yo basisa)",
+    "board lifetime; soft-deleted ones purged after the retention period (0 = keep) (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "loko bodo ya ha ri kona — swihlanganisi leswi funghiweke ku susiwa swi susiwa makumu loko nkarhi wo hlayisa wu hela (0 yi hlayisa) (ATTACHMENTS_RETENTION_DAYS (Phanele ya valawuri / Swihlanganisi / Ku hlayisa))",
+    "until the worker stops or 24 hours of inactivity": "ku fikela loko mutirhi a yima kumbe a nga tirhi tiawara ta 24",
+    "valid for 24 hours and cleaned up hourly": "swi tirha tiawara ta 24, swi basisiwa awara yin’wana ni yin’wana",
+    "body removed when sent/cancelled; metadata compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)": "vundzeni byi susiwa loko byi rhumeriwa kumbe byi khanseriwa. Data ya nhlamuselo — swi komisiwa endzhaku ka masiku ya 30 (EMAIL_RECEIPT_METADATA_DAYS)",
+    "1000 newest entries per user and board": "tirekhodo ta 1000 letintshwa eka mutirhisi ni bodo yin’wana ni yin’wana",
+    "until the account is deleted; sign-in address entries 365 days (LOGIN_ADDRESS_RETENTION_DAYS)": "ku fikela loko akhawunti yi susiwa — tirekhodo ta tiadirese to nghena (masiku ya 365 (LOGIN_ADDRESS_RETENTION_DAYS))",
+    "as the attachments row (ATTACHMENTS_RETENTION_DAYS (Admin Panel / Attachments / Retention))": "ku fana ni layini ya swihlanganisi (ATTACHMENTS_RETENTION_DAYS (Phanele ya valawuri / Swihlanganisi / Ku hlayisa))",
+    "card lifetime; invoiced entries kept": "loko khadi ya ha ri kona — tirekhodo leti nga eka invhoyisi ti hlayisiwa",
+    "until deleted (kept after the board is deleted: invoices are records)": "ku fikela loko swi susiwa (a swi susiwi na bodo) — tiinvhoyisi i tirekhodo",
+    "until a board admin changes it": "ku fikela loko mulawuri wa bodo a swi cinca",
+    "until deleted by the member, or with the board": "ku fikela loko xirho xi susa kumbe swi susiwa ni bodo",
+    "board lifetime; invoiced ones kept as records after the board is deleted": "loko bodo ya ha ri kona — mali leyi nga eka invhoyisi yi hlayisiwa tani hi rhekhodo loko bodo yi susiwile"
   }
 }
