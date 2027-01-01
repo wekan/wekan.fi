@@ -206,5 +206,12 @@
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader semantic audit remain open.": "70 тылга уопсай миэстэни тутар бэлиэлэр ахсааннара __before__ этэ, билигин __after__ буолла. Төрүт сурук 148 күлүүһүн уонна суолтаны киэҥник бэрэбиэркэлээһин бүтэ илик.",
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader translation/semantic audit remain open.": "70 тылга уопсай миэстэни тутар бэлиэлэр ахсааннара __before__ этэ, билигин __after__ буолла. Төрүт сурук 148 күлүүһүн уонна тылбааһы уонна суолтаны киэҥник бэрэбиэркэлээһин бүтэ илик.",
     "The existing trigger-variable suite now checks __filled__ recently filled locales for source order and exact brace/underscore/percent tokens. Runtime matching, all-locale structural and human-preference checks pass. Browser scenarios were not run; the app stack was unavailable. __remaining__ locale paths still need this group. The snapshot remains 51,575 ordinary missing values plus 181 pending keys; broader language-quality review remains open.": "Триггер уларыйааччыларын баар тургутуулара билигин саҥа толоруллубут __filled__ тыл барыйааныгар төрүт бэрээдэги уонна кудума хаһаа, аллараа сурааһын, бырыһыан бэлиэлээх токеннар чуолкай сөп түбэһиилэрин бэрэбиэркэлииллэр. Үлэлиир кэмҥэ сөп түбэһии, бары тыллар тутуллара, киһи тылбааһын инники тутуу тургутуулара аастылар. Программа эйгэтэ суох буолан браузер сценарийдара ыытыллыбатылар. Бу бөлөх __remaining__ тыл суолугар өссө наада. Сурукка 51,575 уопсай суолта тиийбэт уонна 181 күлүүс күүтэр. Тыл хаачыстыбатын киэҥник бэрэбиэркэлээһин бүтэ илик."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Tasks-org/": {
+    "\"every external export menu link returns text and refuses an unrelated user\" downloads the": "“тас экспорт менюутун хас биирдии сигэтэ тиэкиһи төннөрөр уонна туспа киһини киллэрбэт” экспорт менюутуттан",
+    "export from the export menu and checks that another user is refused.": "экспорт билэтин хачайдыыр уонна атын киһини киллэрбэтин бэрэбиэркэлиир."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Quire/": {
+    "downloads the Quire export from the export menu and checks that another user is refused.": "экспорт менюутуттан Quire экспорт билэтин хачайдыыр уонна атын киһини киллэрбэтин бэрэбиэркэлиир."
   }
 }

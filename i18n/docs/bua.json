@@ -206,5 +206,12 @@
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader semantic audit remain open.": "70 хэлэндэ юрын һуури эзэлэгшэдэй тоо __before__ гэһэнһээ __after__ хүрэтэр үсөөрөө. Эхэ бэшэгэй 148 түлхюур болон удхын үргэн шалгалта үшөө дүүрээгүй.",
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader translation/semantic audit remain open.": "70 хэлэндэ юрын һуури эзэлэгшэдэй тоо __before__ гэһэнһээ __after__ хүрэтэр үсөөрөө. Эхэ бэшэгэй 148 түлхюур болон оршуулгын ба удхын үргэн шалгалта үшөө дүүрээгүй.",
     "The existing trigger-variable suite now checks __filled__ recently filled locales for source order and exact brace/underscore/percent tokens. Runtime matching, all-locale structural and human-preference checks pass. Browser scenarios were not run; the app stack was unavailable. __remaining__ locale paths still need this group. The snapshot remains 51,575 ordinary missing values plus 181 pending keys; broader language-quality review remains open.": "Триггерэй хубисагшадай сорилгонуудай суглуулбари һая дүүргэгдэһэн __filled__ нютагшуулгада эхэ бэшэгэй дараалал ба уран хаалта, доогуур зураа, процентын тэмдэгтэй тэмдэгүүдэй тааралдал шалгана. Хүдэлхэ үеын тааралдал, бүхы нютагшуулгануудай байгуулга, хүнэй оршуулгада үлүү эрхэ үгэлгын шалгалта амжалтатай үнгэрөө. Программын оршон үгы байһанһаа браузерта туршалганууд хэгдээгүй. Энэ бүлэг __remaining__ нютагшуулгын замда үшөө хэрэгтэй. Буулгабарида 51,575 юрын удха дутана, 181 түлхюур хүлеэнэ. Хэлэнэй шанарай үргэн шалгалта дүүрээгүй."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Tasks-org/": {
+    "\"every external export menu link returns text and refuses an unrelated user\" downloads the": "“гадаада экспортын менюгэй холбоо бүхэн текст бусаажа, хабаагүй хэрэглэгчые оруулнагүй” экспортын менюһээ",
+    "export from the export menu and checks that another user is refused.": "экспортын файл буулгаад, ондоо хэрэглэгчые оруулнагүй гэжэ шалгана."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Quire/": {
+    "downloads the Quire export from the export menu and checks that another user is refused.": "экспортын менюһээ Quire экспортын файл буулгаад, ондоо хэрэглэгчые оруулнагүй гэжэ шалгана."
   }
 }

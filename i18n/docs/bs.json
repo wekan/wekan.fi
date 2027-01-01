@@ -683,5 +683,12 @@
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader semantic audit remain open.": "U 70 jezika broj uobičajenih rezervisanih mjesta pao je sa __before__ na __after__. Još treba pregledati 148 izvornih ključeva i dovršiti širu provjeru značenja.",
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader translation/semantic audit remain open.": "U 70 jezika broj uobičajenih rezervisanih mjesta pao je sa __before__ na __after__. Još treba pregledati 148 izvornih ključeva i dovršiti širu provjeru prijevoda i značenja.",
     "The existing trigger-variable suite now checks __filled__ recently filled locales for source order and exact brace/underscore/percent tokens. Runtime matching, all-locale structural and human-preference checks pass. Browser scenarios were not run; the app stack was unavailable. __remaining__ locale paths still need this group. The snapshot remains 51,575 ordinary missing values plus 181 pending keys; broader language-quality review remains open.": "Postojeći skup testova varijabli okidača sada provjerava izvorni redoslijed i tačnost oznaka s vitičastim zagradama, donjim crtama i znakom postotka u __filled__ nedavno popunjenih lokalizacija. Prošle su provjere podudaranja tokom izvršavanja, strukture svih lokalizacija i davanja prednosti ljudskom prijevodu. Scenariji u pregledniku nisu pokrenuti jer okruženje aplikacije nije bilo dostupno. Ova grupa još nedostaje na __remaining__ putanja lokalizacija. Snimak i dalje pokazuje 51,575 običnih vrijednosti koje nedostaju i 181 ključ na čekanju. Šira provjera jezičkog kvaliteta još traje."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Tasks-org/": {
+    "\"every external export menu link returns text and refuses an unrelated user\" downloads the": "“svaka veza u meniju vanjskog izvoza vraća tekst i odbija pristup nepovezanom korisniku” preuzima izvoz za",
+    "export from the export menu and checks that another user is refused.": "iz menija za izvoz i provjerava da je drugom korisniku odbijen pristup."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Quire/": {
+    "downloads the Quire export from the export menu and checks that another user is refused.": "preuzima izvoz za Quire iz menija za izvoz i provjerava da je drugom korisniku odbijen pristup."
   }
 }

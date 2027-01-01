@@ -205,5 +205,12 @@
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader semantic audit remain open.": "70 种语言嘅普通占位符由 __before__ 个减到 __after__ 个。仲有 148 个源键要处理，整体嘅语义审核都未做完。",
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader translation/semantic audit remain open.": "70 种语言嘅普通占位符由 __before__ 个减到 __after__ 个。仲有 148 个源键要处理，整体嘅翻译同语义审核都未做完。",
     "The existing trigger-variable suite now checks __filled__ recently filled locales for source order and exact brace/underscore/percent tokens. Runtime matching, all-locale structural and human-preference checks pass. Browser scenarios were not run; the app stack was unavailable. __remaining__ locale paths still need this group. The snapshot remains 51,575 ordinary missing values plus 181 pending keys; broader language-quality review remains open.": "现有嘅触发器变量测试套件而家会检查最近补齐嘅 __filled__ 个语言地区版本，核对原文次序同埋有花括号、下划线、百分号嘅标记系咪完全一致。运行时匹配、所有语言版本嘅结构同优先用人手翻译嘅检查都过晒。因为用唔到应用运行环境，冇执行浏览器测试场景。仲有 __remaining__ 个语言路径缺少呢组。快照显示仲欠 51,575 个普通值，另有 181 个键等紧处理。整体语言质量审核仲未完。"
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Tasks-org/": {
+    "\"every external export menu link returns text and refuses an unrelated user\" downloads the": "“外部导出选单入面每条连结都会传回文字，唔畀无关嘅用户存取” 喺导出选单下载",
+    "export from the export menu and checks that another user is refused.": "导出档案，再检查系咪唔畀另一位用户存取。"
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Quire/": {
+    "downloads the Quire export from the export menu and checks that another user is refused.": "喺导出选单下载 Quire 导出档案，再检查系咪唔畀另一位用户存取。"
   }
 }

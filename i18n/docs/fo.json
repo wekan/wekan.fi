@@ -683,5 +683,12 @@
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader semantic audit remain open.": "Í 70 málum minkar talið á vanligum plásshaldarum úr __before__ í __after__. Enn eru 148 keldulyklar og ein víðari kanning av merking eftir.",
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader translation/semantic audit remain open.": "Í 70 málum minkar talið á vanligum plásshaldarum úr __before__ í __after__. Enn eru 148 keldulyklar og ein víðari kanning av týðingum og merking eftir.",
     "The existing trigger-variable suite now checks __filled__ recently filled locales for source order and exact brace/underscore/percent tokens. Runtime matching, all-locale structural and human-preference checks pass. Browser scenarios were not run; the app stack was unavailable. __remaining__ locale paths still need this group. The snapshot remains 51,575 ordinary missing values plus 181 pending keys; broader language-quality review remains open.": "Verandi royndir av útloysarabroytiligum kanna nú upprunaligu raðfylgjuna og neyva samsvarið hjá merkjum við klombrum, undirstrikum og prosentteknum í __filled__ nýliga útfyltum málútgávum. Kanningar av samsvari undir koyring, bygnaði í øllum málútgávum og framíhjárætti hjá mannaumsetingum eydnaðust. Kagararoyndirnar vórðu ikki koyrdar, tí forritsumhvørvið var ikki tøkt. Bólkurin manglar enn á __remaining__ málleiðum. Støðumyndin vísir framvegis 51,575 vanlig virði, ið vanta, og 181 lyklar á bíðilista. Víðari kanningin av málgóðskuni er ikki liðug."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Tasks-org/": {
+    "\"every external export menu link returns text and refuses an unrelated user\" downloads the": "“hvørt leinki í valmyndini fyri uttanhýsis útflutning gevur tekst aftur og noktar einum óviðkomandi brúkara atgongd” tekur útflutningin til",
+    "export from the export menu and checks that another user is refused.": "niður úr útflutningsvalmyndini og kannar, at annar brúkari verður noktaður atgongd."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Quire/": {
+    "downloads the Quire export from the export menu and checks that another user is refused.": "tekur útflutningin til Quire niður úr útflutningsvalmyndini og kannar, at annar brúkari verður noktaður atgongd."
   }
 }

@@ -237,5 +237,12 @@
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader semantic audit remain open.": "70 種語言中的一般預留位置從 __before__ 個減少到 __after__ 個。仍有 148 個來源鍵待處理，更廣泛的語意審核也尚未完成。",
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader translation/semantic audit remain open.": "70 種語言中的一般預留位置從 __before__ 個減少到 __after__ 個。仍有 148 個來源鍵待處理，更廣泛的翻譯和語意審核也尚未完成。",
     "The existing trigger-variable suite now checks __filled__ recently filled locales for source order and exact brace/underscore/percent tokens. Runtime matching, all-locale structural and human-preference checks pass. Browser scenarios were not run; the app stack was unavailable. __remaining__ locale paths still need this group. The snapshot remains 51,575 ordinary missing values plus 181 pending keys; broader language-quality review remains open.": "現有的觸發器變數測試套件現在會檢查最近補齊的 __filled__ 個語系，確認順序與來源一致，並逐一核對含大括號、底線和百分號的標記。執行階段比對、所有語系的結構及優先採用人工翻譯的檢查均已通過。由於應用程式執行環境無法使用，未執行瀏覽器測試情境。仍有 __remaining__ 個語系路徑缺少這一組。快照仍顯示缺少 51,575 個一般值，另有 181 個鍵待處理。整體語言品質審查尚未完成。"
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Tasks-org/": {
+    "\"every external export menu link returns text and refuses an unrelated user\" downloads the": "「外部匯出選單中的每個連結都會傳回文字，並拒絕無關使用者存取」 從匯出選單下載",
+    "export from the export menu and checks that another user is refused.": "匯出檔案，並檢查另一位使用者是否遭拒絕存取。"
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Quire/": {
+    "downloads the Quire export from the export menu and checks that another user is refused.": "從匯出選單下載 Quire 匯出檔案，並檢查另一位使用者是否遭拒絕存取。"
   }
 }

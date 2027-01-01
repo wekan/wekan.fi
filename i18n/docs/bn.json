@@ -206,5 +206,12 @@
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader semantic audit remain open.": "70টি ভাষায় সাধারণ স্থানধারকের সংখ্যা __before__ থেকে কমে __after__ হয়েছে। উৎসের 148টি কী এখনও বাকি আছে এবং অর্থের বিস্তৃত পর্যালোচনা শেষ হয়নি।",
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader translation/semantic audit remain open.": "70টি ভাষায় সাধারণ স্থানধারকের সংখ্যা __before__ থেকে কমে __after__ হয়েছে। উৎসের 148টি কী এখনও বাকি আছে এবং অনুবাদ ও অর্থের বিস্তৃত পর্যালোচনা শেষ হয়নি।",
     "The existing trigger-variable suite now checks __filled__ recently filled locales for source order and exact brace/underscore/percent tokens. Runtime matching, all-locale structural and human-preference checks pass. Browser scenarios were not run; the app stack was unavailable. __remaining__ locale paths still need this group. The snapshot remains 51,575 ordinary missing values plus 181 pending keys; broader language-quality review remains open.": "ট্রিগার চলকের বিদ্যমান পরীক্ষাগুলো এখন সদ্য পূরণ করা __filled__টি লোকেলে উৎসের ক্রম ও দ্বিতীয় বন্ধনী, আন্ডারস্কোর এবং শতাংশ চিহ্নযুক্ত টোকেনের হুবহু মিল যাচাই করে। চলার সময় মিল, সব লোকেলের কাঠামো এবং মানুষের অনুবাদকে অগ্রাধিকার দেওয়ার পরীক্ষাগুলো সফল হয়েছে। অ্যাপের পরিবেশ পাওয়া যায়নি বলে ব্রাউজারের পরিস্থিতিগুলো পরীক্ষা করা হয়নি। এখনও __remaining__টি লোকেলের পাথে এই গোষ্ঠীটি প্রয়োজন। নথিতে এখনও 51,575টি সাধারণ মান অনুপস্থিত এবং 181টি কী অপেক্ষমাণ। ভাষার মানের বিস্তৃত পর্যালোচনা শেষ হয়নি।"
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Tasks-org/": {
+    "\"every external export menu link returns text and refuses an unrelated user\" downloads the": "“বাহ্যিক রপ্তানি মেনুর প্রতিটি লিংক পাঠ্য ফেরত দেয় এবং সংশ্লিষ্ট নয় এমন ব্যবহারকারীকে প্রবেশ করতে দেয় না” রপ্তানি মেনু থেকে",
+    "export from the export menu and checks that another user is refused.": "রপ্তানি ফাইল ডাউনলোড করে এবং অন্য ব্যবহারকারীকে প্রবেশ করতে দেওয়া হয় না বলে নিশ্চিত করে।"
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Quire/": {
+    "downloads the Quire export from the export menu and checks that another user is refused.": "রপ্তানি মেনু থেকে Quire রপ্তানি ফাইল ডাউনলোড করে এবং অন্য ব্যবহারকারীকে প্রবেশ করতে দেওয়া হয় না বলে নিশ্চিত করে।"
   }
 }

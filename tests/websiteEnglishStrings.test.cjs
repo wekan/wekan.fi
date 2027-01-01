@@ -131,6 +131,31 @@ test('documentation translations preserve formatting tokens in each scope', () =
   }
 });
 
+test('Tasks.org and Quire keep the export test title and format name', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const title = 'every external export menu link returns text and refuses an unrelated user';
+  const start = '"' + title + '" downloads the';
+  const end = 'export from the export menu and checks that another user is refused.';
+  const sentence = 'downloads the Quire export from the export menu and checks that another user is refused.';
+  const sources = new Set(Object.values(english));
+  for (const key of [start, end, sentence]) assert.ok(sources.has(key), key);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const docs = require('../i18n/docs/' + name + '.json');
+    const tasks = translator({__docs: docs}, base + 'Tasks-org/');
+    const quire = translator({__docs: docs}, base + 'Quire/');
+    const first = tasks(start + ' ');
+    const last = tasks(' ' + end);
+    const full = quire(sentence);
+    assert.ok(first.includes(quire(title)), name);
+    assert.ok(full.includes('Quire'), name);
+    assert.ok((first + 'tasksorg' + last).endsWith(full.replace('Quire', 'tasksorg')), name);
+    assert.equal(quire(start), undefined, name);
+    assert.equal(tasks(sentence), undefined, name);
+  }
+});
+
 test('Export implementation and access checks stay in import and export guides', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');

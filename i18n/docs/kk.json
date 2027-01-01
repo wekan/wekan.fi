@@ -206,5 +206,12 @@
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader semantic audit remain open.": "70 тілдегі әдеттегі орын толтырғыштардың саны __before__ болса, қазір __after__ болып азайды. Бастапқы 148 кілтті қарау және мағынаны кеңінен тексеру әлі аяқталмаған.",
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader translation/semantic audit remain open.": "70 тілдегі әдеттегі орын толтырғыштардың саны __before__ болса, қазір __after__ болып азайды. Бастапқы 148 кілтті қарау және аудармалар мен мағынаны кеңінен тексеру әлі аяқталмаған.",
     "The existing trigger-variable suite now checks __filled__ recently filled locales for source order and exact brace/underscore/percent tokens. Runtime matching, all-locale structural and human-preference checks pass. Browser scenarios were not run; the app stack was unavailable. __remaining__ locale paths still need this group. The snapshot remains 51,575 ordinary missing values plus 181 pending keys; broader language-quality review remains open.": "Триггер айнымалыларының сынақтары енді жақында толтырылған __filled__ тілдік нұсқада бастапқы ретті және ирек жақша, астыңғы сызық пен пайыз таңбасы бар белгілердің дәл сәйкестігін тексереді. Орындау кезіндегі сәйкестік, барлық нұсқалардың құрылымы және адам аудармасына басымдық беру сынақтары сәтті өтті. Қолданба ортасы қолжетімсіз болғандықтан браузер сценарийлері орындалмады. Бұл топ әлі __remaining__ тілдік нұсқа жолында қажет. Жазбада әлі де 51,575 әдеттегі мән жетіспейді және 181 кілт күтіп тұр. Тіл сапасын кеңінен тексеру аяқталған жоқ."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Tasks-org/": {
+    "\"every external export menu link returns text and refuses an unrelated user\" downloads the": "“сыртқы экспорт мәзіріндегі әр сілтеме мәтін қайтарады және бөгде пайдаланушыға кіруге рұқсат бермейді” экспорт мәзірінен",
+    "export from the export menu and checks that another user is refused.": "экспорт файлын жүктеп алып, басқа пайдаланушының кіруіне тыйым салынғанын тексереді."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Quire/": {
+    "downloads the Quire export from the export menu and checks that another user is refused.": "экспорт мәзірінен Quire экспорт файлын жүктеп алып, басқа пайдаланушының кіруіне тыйым салынғанын тексереді."
   }
 }

@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the Tasks.org and Quire export access test descriptions in
+  all 230 non-English locales. Thanks to xet7.
+
 - Translate how the export files are written and imported again, and how
   the export links restrict access, in all 230 non-English locales. Thanks to xet7.
 

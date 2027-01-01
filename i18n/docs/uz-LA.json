@@ -206,5 +206,12 @@
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader semantic audit remain open.": "70 tildagi oddiy o‘rin tutuvchilar soni __before__ dan __after__ gacha kamaydi. Manbadagi 148 ta kalitni ko‘rib chiqish va ma’noni kengroq tekshirish hali tugamadi.",
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader translation/semantic audit remain open.": "70 tildagi oddiy o‘rin tutuvchilar soni __before__ dan __after__ gacha kamaydi. Manbadagi 148 ta kalitni ko‘rib chiqish va tarjimalar hamda ma’noni kengroq tekshirish hali tugamadi.",
     "The existing trigger-variable suite now checks __filled__ recently filled locales for source order and exact brace/underscore/percent tokens. Runtime matching, all-locale structural and human-preference checks pass. Browser scenarios were not run; the app stack was unavailable. __remaining__ locale paths still need this group. The snapshot remains 51,575 ordinary missing values plus 181 pending keys; broader language-quality review remains open.": "Trigger o‘zgaruvchilarining mavjud sinovlari endi yaqinda to‘ldirilgan __filled__ ta til variantida manba tartibini va jingalak qavs, pastki chiziq hamda foiz belgili tokenlarning aniq mosligini tekshiradi. Ishlash paytidagi moslik, barcha til variantlarining tuzilishi va inson tarjimasiga ustunlik berish tekshiruvlari muvaffaqiyatli o‘tdi. Ilova muhiti mavjud bo‘lmagani uchun brauzer ssenariylari ishga tushirilmadi. Bu guruh yana __remaining__ ta til yo‘lida kerak. Qaydda hali ham 51,575 ta oddiy qiymat yetishmaydi va 181 ta kalit kutmoqda. Til sifatining kengroq tekshiruvi tugamagan."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Tasks-org/": {
+    "\"every external export menu link returns text and refuses an unrelated user\" downloads the": "“tashqi eksport menyusidagi har bir havola matn qaytaradi va aloqasi bo‘lmagan foydalanuvchiga kirishni rad etadi” eksport menyusidan",
+    "export from the export menu and checks that another user is refused.": "eksport faylini yuklab oladi va boshqa foydalanuvchiga kirish rad etilganini tekshiradi."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Quire/": {
+    "downloads the Quire export from the export menu and checks that another user is refused.": "eksport menyusidan Quire eksport faylini yuklab oladi va boshqa foydalanuvchiga kirish rad etilganini tekshiradi."
   }
 }

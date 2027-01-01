@@ -684,5 +684,12 @@
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader semantic audit remain open.": "Mewn 70 o ieithoedd mae nifer y dalfannau arferol yn gostwng o __before__ i __after__. Mae 148 o allweddi ffynhonnell a’r adolygiad ehangach o ystyr yn dal heb eu cwblhau.",
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader translation/semantic audit remain open.": "Mewn 70 o ieithoedd mae nifer y dalfannau arferol yn gostwng o __before__ i __after__. Mae 148 o allweddi ffynhonnell a’r adolygiad ehangach o gyfieithiadau ac ystyr yn dal heb eu cwblhau.",
     "The existing trigger-variable suite now checks __filled__ recently filled locales for source order and exact brace/underscore/percent tokens. Runtime matching, all-locale structural and human-preference checks pass. Browser scenarios were not run; the app stack was unavailable. __remaining__ locale paths still need this group. The snapshot remains 51,575 ordinary missing values plus 181 pending keys; broader language-quality review remains open.": "Mae’r gyfres brofion bresennol ar gyfer newidynnau sbardunau bellach yn gwirio trefn y ffynhonnell ac union ffurf y tocynnau â braces, tanlinellau ac arwyddion canran mewn __filled__ o leoliadau iaith a lenwyd yn ddiweddar. Llwyddodd y gwiriadau cyfateb wrth redeg, strwythur pob lleoliad a rhoi blaenoriaeth i gyfieithiadau dynol. Ni redwyd y senarios porwr am nad oedd amgylchedd y rhaglen ar gael. Mae angen y grŵp hwn o hyd ar __remaining__ o lwybrau lleoliad. Mae’r ciplun yn dal i ddangos 51,575 o werthoedd arferol ar goll a 181 o allweddi yn aros. Mae’r adolygiad ehangach o ansawdd iaith yn parhau."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Tasks-org/": {
+    "\"every external export menu link returns text and refuses an unrelated user\" downloads the": "“mae pob dolen yn y ddewislen allforio allanol yn dychwelyd testun ac yn gwrthod mynediad i ddefnyddiwr digyswllt” yn lawrlwytho’r allforyn",
+    "export from the export menu and checks that another user is refused.": "o’r ddewislen allforio ac yn gwirio bod mynediad yn cael ei wrthod i ddefnyddiwr arall."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Quire/": {
+    "downloads the Quire export from the export menu and checks that another user is refused.": "yn lawrlwytho’r allforyn Quire o’r ddewislen allforio ac yn gwirio bod mynediad yn cael ei wrthod i ddefnyddiwr arall."
   }
 }

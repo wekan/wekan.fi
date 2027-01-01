@@ -684,5 +684,12 @@
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader semantic audit remain open.": "Σε 70 γλώσσες οι συνήθεις δείκτες θέσης μειώνονται από __before__ σε __after__. Εκκρεμούν 148 κλειδιά πηγής και ο ευρύτερος έλεγχος του νοήματος.",
     "Ordinary placeholders decrease from __before__ to __after__ across 70 languages. The 148 pending source keys and broader translation/semantic audit remain open.": "Σε 70 γλώσσες οι συνήθεις δείκτες θέσης μειώνονται από __before__ σε __after__. Εκκρεμούν 148 κλειδιά πηγής και ο ευρύτερος έλεγχος των μεταφράσεων και του νοήματος.",
     "The existing trigger-variable suite now checks __filled__ recently filled locales for source order and exact brace/underscore/percent tokens. Runtime matching, all-locale structural and human-preference checks pass. Browser scenarios were not run; the app stack was unavailable. __remaining__ locale paths still need this group. The snapshot remains 51,575 ordinary missing values plus 181 pending keys; broader language-quality review remains open.": "Η υπάρχουσα σειρά δοκιμών για τις μεταβλητές εναυσμάτων ελέγχει πλέον σε __filled__ πρόσφατα συμπληρωμένες τοπικές εκδόσεις την αρχική σειρά και την ακριβή διατήρηση των συμβόλων με άγκιστρα, κάτω παύλες και ποσοστά. Οι έλεγχοι αντιστοίχισης κατά την εκτέλεση, δομής όλων των εκδόσεων και προτίμησης της ανθρώπινης μετάφρασης πέρασαν. Τα σενάρια στο πρόγραμμα περιήγησης δεν εκτελέστηκαν επειδή το περιβάλλον της εφαρμογής δεν ήταν διαθέσιμο. Η ομάδα λείπει ακόμη από __remaining__ διαδρομές τοπικών εκδόσεων. Το στιγμιότυπο εξακολουθεί να δείχνει 51,575 συνήθεις τιμές που λείπουν και 181 κλειδιά σε εκκρεμότητα. Η ευρύτερη αξιολόγηση της γλωσσικής ποιότητας συνεχίζεται."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Tasks-org/": {
+    "\"every external export menu link returns text and refuses an unrelated user\" downloads the": "“κάθε σύνδεσμος στο μενού εξωτερικής εξαγωγής επιστρέφει κείμενο και αρνείται την πρόσβαση σε άσχετο χρήστη” κατεβάζει την εξαγωγή για",
+    "export from the export menu and checks that another user is refused.": "από το μενού εξαγωγής και ελέγχει ότι απορρίπτεται η πρόσβαση άλλου χρήστη."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Quire/": {
+    "downloads the Quire export from the export menu and checks that another user is refused.": "κατεβάζει την εξαγωγή για Quire από το μενού εξαγωγής και ελέγχει ότι απορρίπτεται η πρόσβαση άλλου χρήστη."
   }
 }
