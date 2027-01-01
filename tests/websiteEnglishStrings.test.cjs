@@ -1133,3 +1133,15 @@ test('Documentation index distinguishes public issues from private vulnerability
   }
   assert.equal(translator({'instead.': 'instead here'}, '/docs/API/Cards/')(' instead.'), ' instead here');
 });
+
+test('Documentation index preserves the changelog security heading in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const key = 'wekan-fi-for-named-vulnerabilities-and-the-critical-security';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const value = require('../i18n/data/' + name + '.i18n.json')[key];
+    assert.ok(value && value !== english[key], name);
+    assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+    assert.equal(value.split('CRITICAL SECURITY').length, 2, name);
+    assert.doesNotMatch(value, /for named vulnerabilities|at the top of a release|[@#%]/iu, name);
+  }
+});

@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Correct the directions to named vulnerabilities and security fixes on
+  the documentation index in 211 catalogs. Keep the CRITICAL SECURITY
+  heading searchable in all 230 locales. Thanks to xet7.
+
 - Translate the bug reporting instructions on the documentation index in
   the remaining 229 locales. Keep the link for private vulnerability reports
   distinct from the public GitHub issue tracker. Thanks to xet7.
