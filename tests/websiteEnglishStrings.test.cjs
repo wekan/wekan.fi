@@ -1040,68 +1040,11 @@ test('Arabic audit evidence keeps both Persian examples in every translation', a
 
 test('History recovery audit paragraphs retain test and backlog counts', async () => {
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
-  const required = new Set([
-    ...'fi'.split(' '),
-    ...'de de-AT de_DE de-CH'.split(' '),
-    ...'fr fr-FR fr-CA fr-BE fr-CH'.split(' '),
-    ...'es es-AR es-CL es-CO es-LA es-MX es-PE es-PY'.split(' '),
-    ...'it'.split(' '),
-    ...'pt pt-PT'.split(' '),
-    ...'pt-BR'.split(' '),
-    ...'nl nl-NL vl-SS'.split(' '),
-    ...'sv'.split(' '),
-    ...'nb'.split(' '),
-    ...'da'.split(' '),
-    ...'ru ru-RU ru-UA'.split(' '),
-    ...'uk uk-UA'.split(' '),
-    ...'zh zh_SG zh-CN zh-GB zh-Hans cmn'.split(' '),
-    ...'zh-Hant zh-TW zh-HK'.split(' '),
-    ...'ja ja-JP ja-HI'.split(' '),
-    ...'ko ko-KR'.split(' '),
-    ...'ca ca_ES ca@valencia gl gl-ES cs cs-CZ sk pl pl-PL ro ro-RO'.split(' '),
-    ...'sl sl_SI hr bs sr bg mk'.split(' '),
-    ...'el el-GR hu et-EE lt lv'.split(' '),
-    ...'cy cy-GB fy fy-NL be'.split(' '),
-    ...'ar ar-DZ ar-EG fa fa-IR he he-IL ur'.split(' '),
-    ...'tr az az-AZ az-LA uz uz-LA uz-UZ kk ky'.split(' '),
-    ...'id ms ms-MY vi vi-VN tl th'.split(' '),
-    ...'hi hi-IN bn mr yue_CN wuu-Hans'.split(' '),
-    ...'an ast-ES oc co'.split(' '),
-    ...'fur ve-CC nap sc scn'.split(' '),
-    ...'rm lld la rup'.split(' '),
-    ...'wa ht pap'.split(' '),
-    ...'ga gd gv br kw'.split(' '),
-    ...'is fo se lb'.split(' '),
-    ...'eu mt sq eo af af_ZA'.split(' '),
-    ...'csb hsb szl'.split(' '),
-    ...'ba tt cv'.split(' '),
-    ...'yi ve-PP mn'.split(' '),
-    ...'bua sah tk_TM'.split(' '),
-    ...'as bho mai ne'.split(' '),
-    ...'gu-IN pa kok or_IN'.split(' '),
-    ...'kn ml ta te-IN'.split(' '),
-    ...'si sd ks'.split(' '),
-    ...'zu zu-ZA xh nd ss'.split(' '),
-    ...'st tn nso ts'.split(' '),
-    ...'ve sn ny sw'.split(' '),
-    ...'rw rn lg'.split(' '),
-    ...'haw mi sm to'.split(' '),
-    ...'bi tpi fj'.split(' '),
-    ...'jv mg ace wa-RR'.split(' '),
-    ...'ha ig so yo'.split(' '),
-    ...'om wo'.split(' '),
-    ...'hy ka tg'.split(' '),
-    ...'ku ckb ary'.split(' '),
-    ...'ps ug uz-AR'.split(' '),
-    ...'km km-KH my bo dz'.split(' '),
-    ...'ay qu gn nah kl iu chr'.split(' '),
-  ]);
   const keys = Object.keys(english).filter(k => english[k].startsWith('Extended the translation/token regression'));
   assert.equal(keys.length, 20);
   const counts = text => text.replace(/51 575/gu, '51,575').match(/\d+(?:,\d{3})*/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const catalog = require('../i18n/data/' + name + '.i18n.json');
-    if (!required.delete(name) && !keys.some(key => catalog[key])) continue;
     for (const key of keys) {
       const value = catalog[key];
       assert.ok(value && value !== english[key], name + ' ' + key);
@@ -1112,14 +1055,14 @@ test('History recovery audit paragraphs retain test and backlog counts', async (
     }
     assert.equal(new Set(keys.map(k => catalog[k])).size, keys.length, name);
   }
-  assert.equal(required.size, 0);
 });
 
-test('Documentation index preserves Node and Playwright counts in the Americas', () => {
+test('Documentation index preserves Node and Playwright counts in translated descriptions', () => {
   const key = 'wekan-fi-fixes-are-landed-with-regression-tests-207';
-  for (const name of ['ay', 'qu', 'gn', 'nah', 'chr']) {
+  for (const name of ['ay', 'qu', 'gn', 'nah', 'chr', 'ak', 'am', 'bm', 'ee', 'ti', 'tig', 'tlh', 'vo', 'wal']) {
     const value = require('../i18n/data/' + name + '.i18n.json')[key];
-    assert.deepEqual(value.match(/[0-9]+|Node|Playwright/gu), ['207', 'Node', '45', 'Playwright'], name);
+    assert.deepEqual(value.match(/[0-9]+/gu), ['207', '45'], name);
+    assert.deepEqual(value.match(/Node|Playwright/gu), ['Node', 'Playwright'], name);
     assert.doesNotMatch(value, /Fixes are landed|test suites|browser specs|pruebas?|especificación/iu, name);
   }
 });

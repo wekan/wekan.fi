@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Complete the 20 history recovery audit paragraphs in all 230 website catalogs
+  with translations for the remaining 11 locales. Correct the documentation
+  index description of Node and Playwright tests in nine catalogs. Thanks to xet7.
+
 - Add the 20 history recovery audit paragraphs to 7 more website catalogs,
   covering Aymara, Quechua, Guarani, Nahuatl, Greenlandic, Inuktitut and Cherokee.
   Translate the Node and Playwright test counts on the documentation index
