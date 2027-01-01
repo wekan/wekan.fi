@@ -1714,3 +1714,65 @@ test('time guides name both timers and list localized board reports in order', a
     }
   }
 });
+
+test('feature index and linked guides preserve names and notification levels', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const keys = [
+    'wekan-fi-text-aa1c838b37cc6ef98998',
+    'wekan-fi-text-f28e6e74456bf8fb1a1c',
+    'wekan-fi-text-5f278db3429d0014fd25',
+    'wekan-fi-text-859f1d9867faea8a02c0',
+    'wekan-fi-text-d98dda9319095834371c',
+    'wekan-fi-text-38a14d3160c084c073b1',
+    'wekan-fi-text-44181c8f1b2b50d9cbe0',
+    'wekan-fi-multiline',
+    'wekan-fi-linked-cards',
+    'wekan-fi-drag-drop',
+    'wekan-fi-text-796df83b20c8fa3c403c',
+    'wekan-fi-text-65767f63d6b3deadb7dc',
+    'wekan-fi-burndown-and-velocity-chart',
+    'wekan-fi-wait-spinners',
+    'wekan-fi-translations',
+    'wekan-fi-customize-translations',
+    'wekan-fi-text-e967bb5c51a295a4aecc',
+    'wekan-fi-text-c852fc62f2acccf38128',
+    'wekan-fi-text-6815296710d12359b5a5',
+    'wekan-fi-text-a17884e418ab3cd9bfb8',
+    'wekan-fi-text-099fdcad35477f91aba5',
+    'wekan-fi-text-6b219b382397a8a668a9',
+    'wekan-fi-text-7ad746cf2f0dc01e9dcd',
+    'wekan-fi-text-b8b970391a42bcadea44',
+    'wekan-fi-ram-usage',
+    'wekan-fi-text-2e095ef3989d5282c2bf',
+    'wekan-fi-text-54559c7bf89827a6134c',
+    'wekan-fi-text-34d9fb8f0bb23d4a1c03',
+    'wekan-fi-text-e8a90baf44b3f254a2a9',
+    'wekan-fi-text-4b5167261e1a1c52cf07',
+    'wekan-fi-text-e58b6203c115df7b7baa',
+    'wekan-fi-text-80fefe913ae81aa5c8cf',
+    'wekan-fi-text-49691352acee2de36404',
+    'wekan-fi-text-843862b55d66d5970b70',
+    'wekan-fi-text-daebe69649f41b9b0e2f',
+    'wekan-fi-text-704873136fbb0f9d315a',
+    'wekan-fi-text-7c9c9e2c2e5517abd3e2',
+    'wekan-fi-text-b03b94ccfd30c139841b',
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      if (source.includes('Scrum')) {
+        assert.ok(value.includes('Scrum') || value.includes(data['board-view-group-scrum']), name);
+      }
+      for (const term of ['WeKan', 'IFTTT', 'Python', 'RTL']) {
+        if (source.includes(term)) assert.ok(value.includes(term), name + ' ' + source);
+      }
+      if (source.startsWith('Notification Settings (')) {
+        assert.equal(value.split('→').length, 3, name + ' ' + source);
+      }
+    }
+  }
+});

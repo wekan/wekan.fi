@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate feature links and guide titles for board settings, cards,
+  dependencies and notifications. Correct misleading references to
+  multiline titles and loading indicators. Thanks to xet7.
+
 - Translate time tracking, date and calendar links and guide titles.
   Use the localized chart names in the board report index and preserve
   the Flowtime and Pomodoro names. Thanks to xet7.
