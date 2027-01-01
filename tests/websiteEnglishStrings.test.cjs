@@ -1024,3 +1024,16 @@ test('OpenProject custom field sync instructions preserve types and limits', asy
     }
   }
 });
+
+test('Arabic audit evidence keeps both Persian examples in every translation', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const key = 'wekan-fi-text-7b4a4afdd4b40ebb899a';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const value = require('../i18n/data/' + name + '.i18n.json')[key];
+    assert.ok(value && value !== english[key], name);
+    for (const word of ['امروز', 'نشده']) {
+      assert.equal(value.split(word).length, 2, name + ' ' + word);
+    }
+    assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+  }
+});

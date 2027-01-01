@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the note explaining Persian wording in the Arabic audit rows
+  in all 230 non-English website catalogs. Thanks to xet7.
+
 - Complete the OpenProject custom field sync instructions in Cherokee,
   Dzongkha, Inuktitut, Nahuatl, Standard Moroccan Tamazight and Tibetan.
   Check both strings in every supported non-English catalog. Thanks to xet7.
