@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the MIT license and self-hosting paragraph on the docs index
+  in 229 locales. Fill 36 missing section headings and keep suffixes
+  attached to the license link in the page and search. Thanks to xet7.
+
 - Translate the README paragraph on creating boards, moving cards,
   working together and using labels in the remaining 229 locales. Keep
   inflected words separate from menu labels in search and on the page.

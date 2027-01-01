@@ -352,7 +352,10 @@ export function translator(dictionary, page) {
     // When the translation drops a comma after an inline label, retain
     // the space that separated the next word from the English comma.
     // A Neapolitan sentence can begin with an elided article such as ’O.
-    const needsSpace = isGuide && /^,\s/u.test(original) && /^[’']?\p{L}/u.test(value);
+    // Some translations attach the rest of the sentence to the MIT link.
+    const licenseSuffix = page === '/docs/' && key.startsWith(', allowing anyone to easily work with it') &&
+      /^(?:[\p{Script=Han}\p{Script=Hiragana}\p{Script=Thai}\p{Script=Khmer}\p{Script=Tibetan}\p{Script=Myanmar}]|로 )/u.test(value);
+    const needsSpace = isGuide && !licenseSuffix && /^,\s/u.test(original) && /^[’']?\p{L}/u.test(value);
     const leading = original.slice(0, original.length - original.trimStart().length);
     const prefix = joinsPrevious ? '' : needsSpace ? ' ' : leading;
     if (format && value === exports[key]) {

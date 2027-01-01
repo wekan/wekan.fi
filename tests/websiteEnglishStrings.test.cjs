@@ -1245,3 +1245,31 @@ test('Board introduction uses local noun forms only inside the paragraph', async
     }
   }
 });
+
+test('Documentation index explains the MIT license, self-hosting and backups in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const lead = english['wekan-fi-text-f78836f2212024f91d53'];
+  const tail = english['wekan-fi-text-391454d70396e8ca0c05'];
+  const heading = 'wekan-fi-what-is-special-about-wekan';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    assert.notEqual(data[heading], english[heading], name);
+    const dictionary = {__docs: require('../i18n/docs/' + name + '.json')};
+    const tr = translator(dictionary, '/docs/');
+    for (const key of [lead, 'MIT License', tail]) {
+      const value = tr(key);
+      assert.ok(value && value !== key, name + ' ' + key);
+      assert.deepEqual(translationTokens(value), translationTokens(key), name);
+    }
+    assert.match(tr('MIT License'), /MIT/u, name);
+    const paragraph = tr(lead + ' ') + tr('MIT License') + tr(tail);
+    // In Malagasy the product name comes after the license.
+    assert.match(paragraph, /WeKan/u, name);
+    assert.doesNotMatch(paragraph, / {2}| [,.،，]|third party services/iu, name);
+    if (name === 'ja') assert.match(paragraph, /MITライセンスの下/u);
+    if (name === 'ko') assert.match(paragraph, /MIT 라이선스로/u);
+    if (name === 'az') assert.match(paragraph, /MIT lisenziyası ilə/u);
+    assert.equal(translator(dictionary, '/docs/API/Cards/')(tail), undefined, name);
+  }
+});
