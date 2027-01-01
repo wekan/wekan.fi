@@ -131,22 +131,27 @@ test('documentation translations preserve formatting tokens in each scope', () =
   }
 });
 
+// In Wolaytta, 7 is also a letter in words such as de7iya and ha77ikka.
+function auditNumericText(name, result) {
+  return name === 'wal' ? result.replace(/([a-z])7{1,2}(?=[a-z])/gu, '$1') : result;
+}
+
 test('Audit placeholder totals retain both counts and the review scope', async () => {
   const {translator} = await import('../js/translate-text.mjs');
-  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const page = '/docs/Features/Translations/Audit/';
   const notes = Object.values(english).filter(text =>
     /^Ordinary placeholders decrease from \d{1,3},\d{3} to \d{1,3},\d{3} across 70 languages\. The 148 pending source keys and broader (?:translation\/)?semantic audit remain open\.$/u.test(text));
   assert.ok(notes.length >= 32);
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
-    if (region(name) !== 'Europe' && !/^(?:es-|fr-CA|pt-BR)/u.test(name)) continue;
     const docs = require('../i18n/docs/' + name + '.json');
     const translate = translator({__docs: docs}, page);
     for (const note of notes) {
       const result = translate(note);
       assert.ok(result && result !== note, name + ' ' + note);
       assert.deepEqual(result.match(/\d{1,3},\d{3}/gu), note.match(/\d{1,3},\d{3}/gu), name);
-      assert.deepEqual(result.replace(/\d{1,3},\d{3}/gu, '').match(/\d+/gu)?.sort(), ['148', '70'], name);
+      const numericText = auditNumericText(name, result);
+      assert.deepEqual(numericText.replace(/\d{1,3},\d{3}/gu, '').match(/\d+/gu)?.sort(), ['148', '70'], name);
       assert.deepEqual(translationTokens(result), [], name);
     }
     const note = notes.find(text => text.includes('translation/'));
@@ -173,8 +178,7 @@ test('Audit validation notes preserve totals and distinguish the fixed 21 checks
     for (const note of notes) {
       const result = translate(note);
       assert.ok(result && result !== note, name + ' ' + note);
-      // Wolaytta uses 7 inside words such as nam77u and ha77ikka.
-      const numericText = name === 'wal' ? result.replace(/([a-z])7{1,2}(?=[a-z])/gu, '$1') : result;
+      const numericText = auditNumericText(name, result);
       assert.deepEqual(numericText.match(/\d+/gu), note.match(/\d+/gu), name);
       assert.deepEqual(translationTokens(result), [], name);
     }
@@ -199,8 +203,7 @@ test('Latin audit notes preserve counts, scope and exact translations', async ()
     for (const note of notes) {
       const result = translate(note);
       assert.ok(result && result.includes('Latine:'), name + ' ' + note);
-      // Wolaytta uses 7 inside words such as de7iya and be7anau.
-      const numericText = name === 'wal' ? result.replace(/([a-z])7(?=[a-z])/gu, '$1') : result;
+      const numericText = auditNumericText(name, result);
       assert.deepEqual(numericText.match(/[\d,]*\d/gu), note.match(/[\d,]*\d/gu), name);
       assert.deepEqual(translationTokens(result), [], name);
     }

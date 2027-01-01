@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the 32 placeholder reports in the remaining 133 locales and
+  check both totals across all 230 non-English locales. Thanks to xet7.
+
 - Translate 32 reports on declining placeholder counts in 97 locales.
   Preserve both totals and the scope of each review. Thanks to xet7.
 
