@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add the OpenProject custom field sync rules to four more website catalogs,
+  covering Amharic, Tigrinya, Tigre and Wolaytta. Thanks to xet7.
+
 - Add the OpenProject custom field sync rules to six more website catalogs,
   covering Bambara, Ewe, Fulah, Greenlandic, Klingon and Volapük. Thanks to xet7.
 
