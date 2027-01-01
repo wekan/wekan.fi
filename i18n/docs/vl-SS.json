@@ -707,5 +707,10 @@
     "Evidence": "Onderbouwing",
     "Dated unflagged repair, 2026-09-14, local commit": "Correctie van een ongemarkeerde fout, 2026-09-14, lokale wijziging",
     "Dated review, 2026-09-14, local commit": "Controle, 2026-09-14, lokale wijziging"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "Er zijn nog __count__ Latijnse waarden met “Latine:”. Ook teksten zonder voorvoegsel vereisen een taalkundige controle. De vertaling en de controle van de betekenis in alle talen zijn nog niet afgerond.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "Er zijn nog __count__ Latijnse waarden met “Latine:”. De betekenis van teksten zonder voorvoegsel en van teksten in andere talen moet nog worden gecontroleerd. De controle van alle talen is nog niet afgerond.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "Er zijn nog __count__ Latijnse waarden met “Latine:”. De betekenis van teksten zonder voorvoegsel en van teksten in andere talen moet nog worden gecontroleerd. De controle van alle talen is nog niet afgerond."
   }
 }

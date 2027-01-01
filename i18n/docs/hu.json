@@ -672,5 +672,10 @@
     "Evidence": "Bizonyítékok",
     "Dated unflagged repair, 2026-09-14, local commit": "Jelöletlen hiba javítása, 2026-09-14, helyi módosítás",
     "Dated review, 2026-09-14, local commit": "Ellenőrzés, 2026-09-14, helyi módosítás"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "Még __count__ latin nyelvű bejegyzés tartalmazza a “Latine:” szöveget. Az előtag nélküli szövegek is nyelvi ellenőrzésre szorulnak. A fordítás és a jelentés ellenőrzése még nem készült el minden nyelven.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "Még __count__ latin nyelvű bejegyzés tartalmazza a “Latine:” szöveget. Az előtag nélküli szövegek és a többi nyelv szövegeinek jelentését még ellenőrizni kell. Az összes nyelv ellenőrzése még nem fejeződött be.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "Még __count__ latin nyelvű bejegyzés tartalmazza a “Latine:” szöveget. Az előtag nélküli szövegek és a többi nyelv szövegeinek jelentését még ellenőrizni kell. Az összes nyelv ellenőrzése még nem fejeződött be."
   }
 }

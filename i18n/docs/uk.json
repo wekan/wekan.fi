@@ -712,5 +712,10 @@
     "Evidence": "Підтвердження",
     "Dated unflagged repair, 2026-09-14, local commit": "Виправлення непозначеної помилки, 2026-09-14, локальна зміна",
     "Dated review, 2026-09-14, local commit": "Перевірка, 2026-09-14, локальна зміна"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "У латинському перекладі кількість записів із “Latine:” становить __count__. Тексти без префікса також потребують мовної перевірки. Переклад і перевірку змісту всіма мовами ще не завершено.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "У латинському перекладі кількість записів із “Latine:” становить __count__. Ще потрібно перевірити зміст текстів без префікса й текстів іншими мовами. Перевірку всіх мов не завершено.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "У латинському перекладі кількість записів із “Latine:” становить __count__. Ще потрібно перевірити зміст текстів без префікса й текстів іншими мовами. Перевірку всіх мов не завершено."
   }
 }

@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate 56 Latin review notes in the translation audit for 97 locales.
+  Preserve each recorded count in the page and search results. Thanks to xet7.
+
 - Translate the ClickUp, TickTick and Linear examples of links lost when
   cards move to different boards in all 230 non-English locales. Thanks to xet7.
 

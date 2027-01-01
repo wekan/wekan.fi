@@ -997,5 +997,10 @@
     "Evidence": "Belägg",
     "Dated unflagged repair, 2026-09-14, local commit": "Rättelse av ett omarkerat fel, 2026-09-14, lokal ändring",
     "Dated review, 2026-09-14, local commit": "Granskning, 2026-09-14, lokal ändring"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "Det finns fortfarande __count__ latinska värden som innehåller “Latine:”. Även texter utan prefix behöver språkgranskas. Översättningen och kontrollen av betydelsen på alla språk är ännu inte klara.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "Det finns fortfarande __count__ latinska värden som innehåller “Latine:”. Betydelsen av texter utan prefix och texter på andra språk behöver fortfarande kontrolleras. Granskningen av alla språk är inte klar.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "Det finns fortfarande __count__ latinska värden som innehåller “Latine:”. Betydelsen av texter utan prefix och texter på andra språk behöver fortfarande kontrolleras. Granskningen av alla språk är inte klar."
   }
 }

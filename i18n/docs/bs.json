@@ -670,5 +670,10 @@
     "Evidence": "Dokazi",
     "Dated unflagged repair, 2026-09-14, local commit": "Ispravka neoznačene greške, 2026-09-14, lokalna izmjena",
     "Dated review, 2026-09-14, local commit": "Pregled, 2026-09-14, lokalna izmjena"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "Na latinskom je ostalo __count__ vrijednosti koje sadrže “Latine:”. I tekstove bez prefiksa treba jezički pregledati. Prevođenje i provjera značenja na svim jezicima nisu završeni.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "Na latinskom je ostalo __count__ vrijednosti koje sadrže “Latine:”. Još treba provjeriti značenje tekstova bez prefiksa i tekstova na drugim jezicima. Provjera svih jezika nije završena.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "Na latinskom je ostalo __count__ vrijednosti koje sadrže “Latine:”. Još treba provjeriti značenje tekstova bez prefiksa i tekstova na drugim jezicima. Provjera svih jezika nije završena."
   }
 }

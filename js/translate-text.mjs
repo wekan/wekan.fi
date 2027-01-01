@@ -75,6 +75,16 @@ export function translator(dictionary, page) {
     return typeof value === 'string' && value.trim() ? value : undefined;
   }
 
+  // The audit repeats the same review notes with different historical counts.
+  // Match the entire note and preserve the original thousands separator.
+  function auditCount(key) {
+    if (page !== '/docs/Features/Translations/Audit/' || !key.startsWith('There remain ')) return;
+    const count = key.match(/^There remain (\d{1,3}(?:,\d{3})*) Latin values /u)?.[1];
+    if (!count) return;
+    const template = docs?.[page]?.[key.replace(count, '__count__')];
+    return template?.replace('__count__', count);
+  }
+
   // Reuse complete labels in documentation menu paths and headings such
   // as "Features / Rules" and "Rules (Automation)". Avoid partial prose.
   function heading(key, menu) {
@@ -222,7 +232,7 @@ export function translator(dictionary, page) {
   return function translate(original, next, offset = 0, previous) {
     const key = original.trim().replace(/\s+/gu, ' ');
     if (!key) return;
-    const value = commandInput(key, previous, next, offset - original.length) ?? lookup(key) ??
+    const value = commandInput(key, previous, next, offset - original.length) ?? lookup(key) ?? auditCount(key) ??
       sourceFileLabel(key, next, offset) ??
       zipRequestLabel(key, next, offset) ?? microsoftLabel(key, next, offset) ??
       exportLabel(key, next, offset) ??

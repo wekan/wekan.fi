@@ -671,5 +671,10 @@
     "Evidence": "Dovezi",
     "Dated unflagged repair, 2026-09-14, local commit": "Corectarea unei erori nemarcate, 2026-09-14, modificare locală",
     "Dated review, 2026-09-14, local commit": "Revizuire, 2026-09-14, modificare locală"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "Au rămas __count__ de valori în latină care conțin “Latine:”. Și textele fără prefix necesită revizie lingvistică. Traducerea și verificarea sensului în toate limbile nu s-au încheiat.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "Au rămas __count__ de valori în latină care conțin “Latine:”. Mai trebuie verificat sensul textelor fără prefix și al textelor din celelalte limbi. Verificarea tuturor limbilor nu s-a încheiat.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "Au rămas __count__ de valori în latină care conțin “Latine:”. Mai trebuie verificat sensul textelor fără prefix și al textelor din celelalte limbi. Verificarea tuturor limbilor nu s-a încheiat."
   }
 }

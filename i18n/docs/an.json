@@ -671,5 +671,10 @@
     "Evidence": "Prebas",
     "Dated unflagged repair, 2026-09-14, local commit": "Corrección d'una error no marcada, 2026-09-14, cambio local",
     "Dated review, 2026-09-14, local commit": "Revisión, 2026-09-14, cambio local"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "Encara quedan __count__ textos en latín con “Latine:”. Cal revisar tamién a luenga d’os textos sin prefixo. A traducción y a verificación d’o significau en todas as luengas siguen sin rematar.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "Encara quedan __count__ textos en latín con “Latine:”. Cal revisar o significau d’os textos sin prefixo y d’as atras luengas. A verificación de todas as luengas sigue sin rematar.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "Encara quedan __count__ textos en latín con “Latine:”. Cal revisar o significau d’os textos sin prefixo y d’as atras luengas. A verificación de todas as luengas sigue sin rematar."
   }
 }

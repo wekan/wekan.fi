@@ -712,5 +712,10 @@
     "Evidence": "Riscontri",
     "Dated unflagged repair, 2026-09-14, local commit": "Correzione di un errore non segnalato, 2026-09-14, modifica locale",
     "Dated review, 2026-09-14, local commit": "Revisione, 2026-09-14, modifica locale"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "Restano __count__ valori in latino che contengono “Latine:”. Anche i testi senza prefisso richiedono una revisione linguistica. La traduzione e la verifica del significato in tutte le lingue sono ancora in corso.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "Restano __count__ valori in latino che contengono “Latine:”. Resta da verificare il significato dei testi senza prefisso e dei testi nelle altre lingue. La verifica di tutte le lingue non è ancora completa.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "Restano __count__ valori in latino che contengono “Latine:”. Resta da verificare il significato dei testi senza prefisso e dei testi nelle altre lingue. La verifica di tutte le lingue non è ancora completa."
   }
 }

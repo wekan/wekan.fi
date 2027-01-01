@@ -1447,5 +1447,10 @@
     "Evidence": "Perustelut",
     "Dated unflagged repair, 2026-09-14, local commit": "Merkitsemättä jääneen virheen korjaus, 2026-09-14, paikallinen muutos",
     "Dated review, 2026-09-14, local commit": "Tarkistus, 2026-09-14, paikallinen muutos"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "Vielä __count__ latinankielistä tekstiä sisältää merkinnän “Latine:”. Myös etuliitteettömät tekstit on tarkistettava kielen osalta. Kaikkien kielten käännöstyö ja merkitysten tarkistus ovat kesken.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "Vielä __count__ latinankielistä tekstiä sisältää merkinnän “Latine:”. Etuliitteettömien tekstien ja muiden kielten tekstien merkitykset on vielä tarkistettava. Kaikkien kielten tarkistus on kesken.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "Vielä __count__ latinankielistä tekstiä sisältää merkinnän “Latine:”. Etuliitteettömien tekstien ja muiden kielten tekstien merkitykset on vielä tarkistettava. Kaikkien kielten tarkistus on kesken."
   }
 }

@@ -671,5 +671,10 @@
     "Evidence": "Testimonia",
     "Dated unflagged repair, 2026-09-14, local commit": "Emendatio erroris non notati, 2026-09-14, mutatio localis",
     "Dated review, 2026-09-14, local commit": "Recognitio, 2026-09-14, mutatio localis"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "Adhuc __count__ voces Latinae continent “Latine:”. Etiam voces sine praefixo ratione linguae examinandae sunt. Nondum omnia in omnes linguas versa sunt nec sensus ubique comprobatus est.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "Adhuc __count__ voces Latinae continent “Latine:”. Sensus vocum sine praefixo necnon textuum aliarum linguarum adhuc examinandus est. Examen omnium linguarum nondum perfectum est.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "Adhuc __count__ voces Latinae continent “Latine:”. Sensus vocum sine praefixo necnon textuum aliarum linguarum adhuc examinandus est. Examen omnium linguarum nondum perfectum est."
   }
 }

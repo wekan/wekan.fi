@@ -669,5 +669,10 @@
     "Evidence": "Frogak",
     "Dated unflagged repair, 2026-09-14, local commit": "Markatu gabeko errore baten zuzenketa, 2026-09-14, tokiko aldaketa",
     "Dated review, 2026-09-14, local commit": "Berrikuspena, 2026-09-14, tokiko aldaketa"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "Oraindik __count__ balio daude latinez “Latine:” testuarekin. Aurrizkirik gabeko testuek ere hizkuntza-berrikuspena behar dute. Hizkuntza guztietako itzulpena eta esanahiaren egiaztapena amaitu gabe daude.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "Oraindik __count__ balio daude latinez “Latine:” testuarekin. Aurrizkirik gabeko testuen eta beste hizkuntzetako testuen esanahia berrikusi behar da oraindik. Hizkuntza guztien egiaztapena amaitu gabe dago.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "Oraindik __count__ balio daude latinez “Latine:” testuarekin. Aurrizkirik gabeko testuen eta beste hizkuntzetako testuen esanahia berrikusi behar da oraindik. Hizkuntza guztien egiaztapena amaitu gabe dago."
   }
 }

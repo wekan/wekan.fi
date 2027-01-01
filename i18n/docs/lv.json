@@ -672,5 +672,10 @@
     "Evidence": "Pierādījumi",
     "Dated unflagged repair, 2026-09-14, local commit": "Neatzīmētas kļūdas labojums, 2026-09-14, lokāla izmaiņa",
     "Dated review, 2026-09-14, local commit": "Pārbaude, 2026-09-14, lokāla izmaiņa"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "Latīņu valodas ierakstu ar “Latine:” vēl ir __count__. Arī tekstiem bez prefiksa vajadzīga valodas pārbaude. Tulkošana visās valodās un nozīmes pārbaude vēl nav pabeigta.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "Latīņu valodas ierakstu ar “Latine:” vēl ir __count__. Vēl jāpārbauda tekstu bez prefiksa un tekstu citās valodās nozīme. Visu valodu pārbaude nav pabeigta.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "Latīņu valodas ierakstu ar “Latine:” vēl ir __count__. Vēl jāpārbauda tekstu bez prefiksa un tekstu citās valodās nozīme. Visu valodu pārbaude nav pabeigta."
   }
 }

@@ -667,5 +667,10 @@
     "Evidence": "Evidències",
     "Dated unflagged repair, 2026-09-14, local commit": "Correcció d’un error no marcat, 2026-09-14, canvi local",
     "Dated review, 2026-09-14, local commit": "Revisió, 2026-09-14, canvi local"
+  },
+  "/docs/Features/Translations/Audit/": {
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values also require linguistic review. All-language translation and semantic verification remain unfinished.": "Queden __count__ valors en llatí que contenen “Latine:”. Els textos sense prefix també necessiten una revisió lingüística. La traducció i la verificació del significat en totes les llengües encara no han acabat.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review; all-language verification is unfinished.": "Queden __count__ valors en llatí que contenen “Latine:”. Encara cal revisar el significat dels textos sense prefix i dels textos en altres llengües. La verificació de totes les llengües no ha acabat.",
+    "There remain __count__ Latin values containing “Latine:”. Unprefixed values and other languages still require semantic review. All-language verification is unfinished.": "Queden __count__ valors en llatí que contenen “Latine:”. Encara cal revisar el significat dels textos sense prefix i dels textos en altres llengües. La verificació de totes les llengües no ha acabat."
   }
 }

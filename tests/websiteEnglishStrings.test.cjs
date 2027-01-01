@@ -131,6 +131,31 @@ test('documentation translations preserve formatting tokens in each scope', () =
   }
 });
 
+test('Latin audit notes preserve counts, scope and exact translations', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const page = '/docs/Features/Translations/Audit/';
+  const notes = Object.values(english).filter(text =>
+    /^There remain [\d,]+ Latin values containing “Latine:”\. Unprefixed values /u.test(text) &&
+    text.length < 190);
+  assert.ok(notes.length >= 56);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const docs = require('../i18n/docs/' + name + '.json');
+    if (!docs[page] && region(name) !== 'Europe' && !/^(?:es-|fr-CA|pt-BR)/u.test(name)) continue;
+    const translate = translator({__docs: docs}, page);
+    for (const note of notes) {
+      const result = translate(note);
+      assert.ok(result && result.includes('Latine:'), name + ' ' + note);
+      assert.deepEqual(result.match(/[\d,]*\d/gu), note.match(/[\d,]*\d/gu), name);
+      assert.deepEqual(translationTokens(result), [], name);
+    }
+    const note = notes[0];
+    assert.equal(translate(note + ' More text.'), undefined);
+    assert.equal(translator({__docs: docs}, '/docs/Features/Translations/')(note), undefined);
+    assert.equal(translator({__docs: docs, [note]: 'Exact'}, page)(note), 'Exact');
+  }
+});
+
 test('audit labels preserve native names and identify historical WeKan language codes', () => {
   const fi = require('../i18n/data/fi.i18n.json');
   const keys = new Map(Object.entries(english).map(([key, text]) => [text, key]));
