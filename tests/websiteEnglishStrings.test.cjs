@@ -1537,3 +1537,42 @@ test('Theme and Markdown guides retain software names and the Mermaid removal ve
     }
   }
 });
+
+test('Authentication links and headings retain provider and protocol names', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const labels = [
+    ['wekan-fi-login-auth'],
+    ['wekan-fi-text-a356ff7addecd2907315'],
+    ['wekan-fi-ldap-ad-simple-auth', 'LDAP', 'AD'],
+    ['wekan-fi-google-login', 'Google'],
+    ['wekan-fi-oauth-providers', 'OAuth'],
+    ['wekan-fi-passwordless'],
+    ['wekan-fi-text-d0f99000f1483cd9cbf5'],
+    ['wekan-fi-text-9cfef4881ff0990c200a', 'Oracle OIM', 'OAuth2'],
+    ['wekan-fi-text-d61e01352b6b327f7fbe', 'ADFS 4.0', 'OAuth2', 'OpenID'],
+    ['wekan-fi-text-670ddaa29632bb2ea061', 'Azure AD B2C', 'OAuth2'],
+    ['wekan-fi-text-bc4eee7d28b4ed5116a6'],
+    ['wekan-fi-text-10caa8473988d17359a4', 'ADFS 4.0', 'OAuth 2', 'OpenID'],
+    ['wekan-fi-text-387388710cf13196fa80', 'Google', 'GitHub', 'Facebook', 'Twitter', 'Meteor', 'Weibo', 'Meetup'],
+    ['wekan-fi-text-9bd0061470bdcebc4c91', 'Google', 'OAuth2/OIDC'],
+    ['wekan-fi-text-51e83a6efaf57f2dae8e', 'OIDC/OAUTH2'],
+    ['wekan-fi-text-9bb00a3744e53dee3d39'],
+    ['wekan-fi-text-1dbcee6824432178cc78', 'Google'],
+    ['wekan-fi-text-4a06b34afc9a0d0f2b88'],
+    ['wekan-fi-text-7b7686b3a60b1104b5e8', 'OAuth2'],
+    ['wekan-fi-text-e07eadf1718f9ccfec40', 'Azure AD B2C', 'OAuth2'],
+    ['wekan-fi-text-e84bf967e2e825a8d4b9'],
+    ['wekan-fi-text-fec0212c68826b1f3a50'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const page = require('../i18n/docs/' + name + '.json')['/docs/'];
+    for (const [key, ...terms] of labels) {
+      const source = english[key];
+      const value = page[source] ?? data[key];
+      assert.ok(value && value !== source, name + ' ' + source);
+      for (const term of terms) assert.ok(value.includes(term), name + ' ' + term);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

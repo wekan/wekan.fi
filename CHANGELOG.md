@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate login provider links, passwordless email codes and authentication
+  guide headings across the website catalogs. Thanks to xet7.
+
 - Translate themes, Markdown and numbered text links, preserve the names
   of Stylus and Mermaid, and localize the Mermaid removal notice and
   heading. Thanks to xet7.
