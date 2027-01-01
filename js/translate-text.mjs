@@ -85,6 +85,16 @@ export function translator(dictionary, page) {
       const pattern = key.replace(pair[1], '__filled__').replace(pair[2], '__remaining__');
       return docs?.[page]?.[pattern]?.replace('__filled__', pair[1]).replace('__remaining__', pair[2]);
     }
+    if (key.startsWith('These ten ')) {
+      const match = key.match(/^These ten (?:report )?strings remain English in ((\d+|six|seven) locales|Cherokee, Inuktitut and Tigre)\. Ordinary placeholders decrease from (\d{1,3},\d{3}) to (\d{1,3},\d{3}) across /u);
+      if (!match) return;
+      const [, scope, count, before, after] = match;
+      // The final two notes name the locales. Use their native labels.
+      const locales = count ? ({six: '6', seven: '7'}[count] ?? count) : 'ᏣᎳᎩ, ᐃᓄᒃᑎᑐᑦ, ትግረ';
+      const pattern = key.replace(scope, '__locales__').replace(before, '__before__').replace(after, '__after__');
+      return docs?.[page]?.[pattern]?.replace('__locales__', locales)
+        .replace('__before__', before).replace('__after__', after);
+    }
     if (key.startsWith('Ordinary placeholders decrease from ')) {
       const pair = key.match(/^Ordinary placeholders decrease from (\d{1,3},\d{3}) to (\d{1,3},\d{3}) across /u);
       if (!pair) return;

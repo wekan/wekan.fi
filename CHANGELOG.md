@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate 17 audit notes about strings still in English across all 230
+  non-English locales. Keep the historical counts and identify the final
+  three languages by their native names. Thanks to xet7.
+
 - Translate board view labels, feature switches, assigned-card read access
   and location headings across 24 guides in all 230 non-English locales.
   Thanks to xet7.

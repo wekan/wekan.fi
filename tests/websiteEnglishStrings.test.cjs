@@ -747,3 +747,35 @@ test('audit labels respect regional scripts and preserve the native name', () =>
     assert.match(labels[key], /^簡體.* \(简化字\)$/);
   }
 });
+
+test('Ten-string audit notes retain locale names, counts and review scope', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const page = '/docs/Features/Translations/Audit/';
+  const notes = Object.values(english).filter(text => /^These ten (?:report )?strings remain English in /u.test(text));
+  assert.ok(notes.length >= 17);
+  const names = ['chr', 'iu', 'tig'].map(code => require('../i18n/locales.json')[code][2]);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const docs = require('../i18n/docs/' + name + '.json');
+    const translate = translator({__docs: docs}, page);
+    for (const note of notes) {
+      const result = translate(note);
+      assert.ok(result && result !== note, name + ' ' + note);
+      const expected = note.replace('ten ', '10 ').replace('six locales', '6 locales').replace('seven locales', '7 locales');
+      // Some languages put the language count before the change in totals.
+      const totals = value => value.match(/\d{1,3},\d{3}/gu);
+      const counts = value => value.replace(/\d{1,3},\d{3}/gu, '').match(/\d+/gu);
+      assert.deepEqual(totals(result), totals(expected), name);
+      assert.deepEqual(counts(auditNumericText(name, result)), counts(expected), name);
+      for (const label of names) assert.equal(result.includes(label), note.includes('Cherokee'), name);
+      assert.deepEqual(translationTokens(result), [], name);
+      if (note.includes('report strings')) assert.notEqual(result, translate(note.replace('report ', '')), name);
+    }
+    const note = notes[0];
+    assert.equal(translate(note.replace('148 pending', '149 pending')), undefined);
+    assert.equal(translate(note.replace('70 languages', '71 languages')), undefined);
+    assert.equal(translate(note + ' More text.'), undefined);
+    assert.equal(translator({__docs: docs}, '/')(note), undefined);
+    assert.equal(translator({__docs: docs, [note]: 'Exact'}, page)(note), 'Exact');
+  }
+});
