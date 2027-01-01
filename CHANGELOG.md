@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate import choices, sidebar navigation and the menu path for exporting
+  all boards across all 230 non-English locales. Thanks to xet7.
+
 - Translate account menu instructions in the member settings, administrator,
   login and dependency guides across all 230 non-English locales. Thanks to xet7.
 

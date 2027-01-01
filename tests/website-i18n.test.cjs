@@ -562,6 +562,12 @@ test('All non-English guides translate the archive menu and common instructions'
   const headings = [
     'In WeKan, go to', 'In WeKan, open the board, then',
     'On the import page, under', 'How long an import may take', 'The loss report',
+    'On the import page, choose', 'On the import page, choose the app under', ', then under',
+    ', open the sidebar and choose', 'All Boards → sidebar → Export all boards', 'sidebar',
+    'Open the board, its right sidebar, then', 'Open the sidebar and select',
+    "Open the board's right sidebar →",
+    'On the import page, select', ', open the page sidebar and choose',
+    'Open a board, its right sidebar, then', 'Open the right sidebar →',
     'Admin Panel → Problems → Recovery', 'Board Settings → Export',
     'The details of the format, what is kept and how it is tested are below.',
     'Read the loss report on the import page. It is also kept in',
@@ -588,6 +594,13 @@ test('All non-English guides translate the archive menu and common instructions'
         assert.notEqual(nodes[i].data, source, name + ' missing ' + source);
       }
     }
+    const rulesPrompt = "Open a board's right sidebar, click";
+    const rules = await render([tag], null, '/docs/Features/Rules/', [rulesPrompt, rulesPrompt]);
+    assert.notEqual(rules.nodes[0].data, rulesPrompt, name);
+    assert.equal(rules.nodes[1].data, rulesPrompt, name);
+    const route = nodes[headings.indexOf('All Boards → sidebar → Export all boards')].data;
+    assert.equal(route.split('→').filter(part => part.trim()).length, 3, name);
+    assert.ok(nodes[headings.indexOf("Open the board's right sidebar →")].data.endsWith('→'), name);
     assert.equal(nodes.at(-1).data, 'How to import');
   }
 });
