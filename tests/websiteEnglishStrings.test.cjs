@@ -1191,3 +1191,19 @@ test('Documentation index explains unresolved issues around the TODO.md link', a
     assert.equal(translator(dictionary, '/docs/API/Cards/')('The'), undefined, name);
   }
 });
+
+test('Documentation index introduces WeKan and compares spreadsheets with kanban in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const intro = 'wekan-fi-text-63488b76887ff03bcdf3';
+  const heading = 'wekan-fi-spreadsheet-vs-kanban';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const page = require('../i18n/docs/' + name + '.json')['/docs/'];
+    for (const key of [intro, heading]) {
+      const value = page[english[key]] ?? data[key];
+      assert.ok(value && value !== english[key], name + ' ' + key);
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+      if (key === intro) assert.match(value, /WeKan/u, name);
+    }
+  }
+});

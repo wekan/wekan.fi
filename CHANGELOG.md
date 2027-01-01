@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the introductory description of WeKan on the documentation
+  index in 229 locales and the spreadsheet comparison heading in the
+  remaining 47 locales. Thanks to xet7.
+
 - Translate the unresolved issue instructions on the documentation index
   in all 230 locales. Fill 34 missing explanations and keep punctuation
   and particles next to the TODO.md link. Thanks to xet7.
