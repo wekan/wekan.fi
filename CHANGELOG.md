@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the card-copy JSON audit note and import and export labels on
+  18 pages in all 230 locales. Thanks to xet7.
+
 - Translate prototype roadmaps, app labels and accessibility headings on
   35 pages in all 230 locales. Preserve repository URLs. Thanks to xet7.
 

@@ -710,6 +710,20 @@ try {
         check(label, localized, name, target);
       }
     }
+    for (const [target, jsonFields] of [
+      ['/docs/Features/Translations/Audit-Evidence/', ['The card-copy example is not valid JSON. Translate the sample prose while preserving JSON syntax and property names.']],
+      [formats + 'External-Tools/', ['GitLab issues JSON, with milestones', 'Trello board JSON', 'Project export (dump) JSON']],
+      [formats + 'Jira/', ['REST issue-search JSON']],
+      [formats + 'Kanboard/', ['JSON and ZIP export']],
+      [formats + 'Sync/', ['Board JSON']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of jsonFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

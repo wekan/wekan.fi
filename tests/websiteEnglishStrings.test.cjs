@@ -2475,3 +2475,67 @@ test('prototype, desktop and accessibility translations keep repository links an
     assert.equal(labels.get('Desktop:'), labels.get('Desktop') + ':', name);
   }
 });
+
+test('JSON audit instructions and transfer labels keep format and source names', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "The card-copy example is not valid JSON. Translate the sample prose while preserving JSON syntax and property names.",
+    "ZIP/JSON/CSV/Jira/Kanboard/ICS imports",
+    "GitLab issues JSON, with milestones",
+    "\"Download my data\" as JSON",
+    "Project export (dump) JSON",
+    "Backup JSON",
+    "Tasks.org backup JSON",
+    "Super Productivity backup JSON",
+    "Telegram Desktop's JSON export",
+    "Trello board JSON",
+    "Issue-search JSON (",
+    "Jira issues JSON",
+    "Tasks export JSON",
+    "Asana tasks JSON",
+    "List export JSON",
+    "Zenkit list JSON",
+    "Deck board JSON",
+    "Kanri board JSON",
+    "GitHub issues JSON",
+    "Gitea issues JSON",
+    "Forgejo issues JSON",
+    "Project JSON",
+    "WeKan JSON or .zip export",
+    "\"Download my data\" as JSON (",
+    "Export as JSON",
+    "REST issue-search JSON",
+    "Import JSON into Wekan",
+    "JSON and ZIP export",
+    "As a Trello JSON file",
+    "WeKan JSON export / import",
+    "Import from Wekan JSON.",
+    "Export JSON card",
+    "The JSON file",
+    "Dependencies JSON / SVG",
+    "WeKan rules JSON",
+    "JSONL import",
+    "JSON file",
+    "Board JSON",
+    "Generate JSON",
+    ": Generate JSON"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /JSONL?|ZIP|\.zip|CSV|Jira|Kanboard|ICS|GitLab|Tasks\.org|Super Productivity|Telegram Desktop|REST|Trello|Asana|Zenkit|Deck|Kanri|GitHub|Gitea|Forgejo|SVG/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('Project JSON'), labels.get('Board JSON'), name);
+    assert.notEqual(labels.get('Project export (dump) JSON'), labels.get('Project JSON'), name);
+    assert.equal(labels.get(': Generate JSON'), ': ' + labels.get('Generate JSON'), name);
+  }
+});
