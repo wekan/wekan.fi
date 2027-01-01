@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate award image descriptions and links and correct sponsor
+  credits across 161 locales. Thanks to xet7.
+
 - Translate outgoing webhook requests and address filtering in 133 more
   locales. Check all eight shared passages in every locale. Thanks to xet7.
 
