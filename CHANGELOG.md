@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate API request, response and text field limits in 133 more locales.
+  Verify search text across eight import guides in all regions. Thanks to xet7.
+
 - Correct Arabic activity messages for custom field creation and removal
   and the Blockly first occurrence label. Thanks to xet7.
 

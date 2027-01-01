@@ -1970,3 +1970,21 @@ test('file selection and clipboard steps retain import formats in every locale',
     }
   }
 });
+
+test('API import limits preserve the numbers and both source links in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const request = 'wekan-fi-text-9af4c9428edf1b86e728';
+  const field = 'wekan-fi-text-37a1d15d1d169171783c';
+  const digits = text => text.replace(/(\d)[.,\s](?=\d{3}\b)/gu, '$1').match(/\d+/gu).sort();
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of [request, field]) {
+      const value = data[key];
+      assert.notEqual(value, english[key], name);
+      assert.ok(value?.endsWith('('), name + ' ' + value);
+      assert.deepEqual(digits(value), digits(english[key]), name);
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+    }
+    assert.ok(data[field].startsWith(')'), name);
+  }
+});

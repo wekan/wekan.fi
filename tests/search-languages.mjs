@@ -437,6 +437,19 @@ try {
     assert.ok(files?.includes('Asana') && files.includes('JSON'), name);
     assert.match(files, /^(?:, | )/u, name);
     assert.ok(localized.get(asana).body.includes((guide('Import many boards') + files + ' .zip').replace(/\s+/gu, ' ')), name);
+    for (const tool of ['Basecamp', 'Google-Keep', 'Google-Tasks', 'KanbanFlow',
+      'Microsoft-OneNote', 'Microsoft-Teams', 'Microsoft-To-Do', 'Planka']) {
+      const page = formats + tool + '/';
+      const api = translator(dictionary, page);
+      const title = tool === 'Planka' ? 'Reading API metadata' : "Reading from the service's API";
+      const request = english['wekan-fi-text-9af4c9428edf1b86e728'];
+      const field = english['wekan-fi-text-37a1d15d1d169171783c'];
+      const body = localized.get(page).body;
+      assert.ok(api(title)?.includes('API') && body.includes(api(title) + api(request)), name + ' ' + page);
+      assert.ok(body.includes(api(field)), name + ' ' + page);
+      assert.deepEqual(sizeTokens(api(request)), sizeTokens(request), name);
+      assert.deepEqual(sizeTokens(api(field)), sizeTokens(field), name);
+    }
     const menuLabel = guide(menu);
     assert.ok(menuLabel?.endsWith(' → Asana'), 'Import path in ' + name);
     check(menuLabel, localized, name, asana);
@@ -1181,19 +1194,6 @@ try {
           check(heading, localized, name, page);
           check(source, localized, name, page);
         }
-      }
-      for (const tool of ['Basecamp', 'Google-Keep', 'Google-Tasks', 'KanbanFlow',
-        'Microsoft-OneNote', 'Microsoft-Teams', 'Microsoft-To-Do', 'Planka']) {
-        const page = formats + tool + '/';
-        const api = translator(dictionary, page);
-        const title = tool === 'Planka' ? 'Reading API metadata' : "Reading from the service's API";
-        const request = english['wekan-fi-text-9af4c9428edf1b86e728'];
-        const field = english['wekan-fi-text-37a1d15d1d169171783c'];
-        const body = localized.get(page).body;
-        assert.ok(api(title)?.includes('API') && body.includes(api(title) + api(request)), name + ' ' + page);
-        assert.ok(body.includes(api(field)), name + ' ' + page);
-        assert.deepEqual(sizeTokens(api(request)), sizeTokens(request), name);
-        assert.deepEqual(sizeTokens(api(field)), sizeTokens(field), name);
       }
       for (const service of ['Vikunja', 'Businessmap', 'Teamwork', 'Rules', 'Wrike']) {
         const target = formats + service + '/';
