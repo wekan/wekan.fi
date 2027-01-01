@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate menu actions, card watching and bookmarking headings, and the
+  accessibility audit’s menu icon labels in all 230 non-English locales.
+  Thanks to xet7.
+
 - Translate card, list and swimlane menu headings and show where to find
   the ☰ menu in board guides in all 230 non-English locales. Keep sidebar
   paths translated when a menu label such as Bots has the same spelling

@@ -27,7 +27,8 @@ export function translator(dictionary, page) {
   // The menu instructions split a command around two bold action names.
   // Keep the imperative form of "Click" out of labels and unrelated pages.
   const actionSteps = docs?.['@action-steps'] && [
-    'Cards/Watch-Star/', 'Cards/QR-Code/', 'Lists/Select-All-Cards/',
+    'Cards/Watch-Star/', 'Cards/QR-Code/', 'Cards/Create-Board-From-Card/',
+    'Cards/Link-To-Board/', 'Cards/More/', 'Cards/Move-To-Top-Bottom/', 'Lists/Select-All-Cards/',
     'Lists/Archive-All-Cards/', 'Lists/Sticky-List-Headers/', 'Lists/Star/', 'Swimlanes/Star/',
   ].some(path => page === '/docs/Features/' + path) && docs['@action-steps'];
   // API arguments and access requirements have a specific meaning in reference tables.
