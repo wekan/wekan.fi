@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the importer instructions for files, backups, outlines, Plane
+  exports and Sandstorm grains in all 230 non-English locales. Thanks to xet7.
+
 - Translate the general importer instructions and the text introducing the
   one-board-per-project option in 133 more locales. Thanks to xet7.
 
