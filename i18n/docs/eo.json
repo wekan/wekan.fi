@@ -160,5 +160,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Ni klopodas teni ĉi tiun paĝon ĝisdata. Se vi rimarkas eraron, bonvolu korekti ĝin por helpi aliajn homojn, kiuj dependas de niaj API-oj. Se vi preferas ne redakti la paĝon mem, sendu al ni",
     "issue": "problemraporton"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "La adreso de la servo kaj la ensalutiloj estas uzataj nur por ĉi tiu importo. WeKan nek konservas ilin nek skribas ilin en protokolon. La ensalutiloj iras nur al la agordita servo, eĉ se la eksportaĵo ligas al dosieroj aliloke. La kampo por la ĵetono malpleniĝas je la komenco de la importo."
   }
 }

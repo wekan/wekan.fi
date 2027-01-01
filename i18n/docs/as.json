@@ -161,5 +161,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "আমি এই পৃষ্ঠাটো সদায় শেহতীয়া কৰি ৰাখিবলৈ চেষ্টা কৰোঁ। ভুল দেখিলে আপুনি শুধৰাই আমাৰ API-ৰ ওপৰত নিৰ্ভৰ কৰা আনসকলক সহায় কৰিব পাৰে। নিজে সম্পাদনা কৰিব নুখুজিলে অনুগ্ৰহ কৰি",
     "issue": "সমস্যাটোৰ বিষয়ে আমাক জনাওক"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "সেৱাৰ ঠিকনা আৰু প্ৰৱেশৰ তথ্য কেৱল এই আমদানিৰ বাবেহে ব্যৱহাৰ কৰা হয়। WeKan-এ সেইবোৰ সংৰক্ষণ নকৰে বা লগত নিলিখে। ৰপ্তানি কৰা তথ্যত আন ঠাইৰ ফাইলৰ লিংক থাকিলেও প্ৰৱেশৰ তথ্য কেৱল নিৰ্ধাৰিত সেৱালৈহে পঠোৱা হয়। আমদানি আৰম্ভ হ’লে টোকেনৰ ক্ষেত্ৰখন খালী হয়।"
   }
 }

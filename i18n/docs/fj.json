@@ -160,5 +160,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Keimami saga me vakavoui tiko ga na tabana oqo. Ke o raica e dua na cala, o rawa ni vakadodonutaka mo vukei ira na tani era vakararavi ena neimami API. Ke o sega ni via veisautaka vakataki iko, yalovinaka",
     "issue": "tukuna vei keimami na leqa"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Na itikotiko ni veiqaravi kei na itukutuku ni curu e vakayagataki ga ena vakacurumi oqo. E sega ni maroroya se vola ena ivolatukutuku ni cakacaka na WeKan. E vakau ga na itukutuku ni curu ina veiqaravi sa vakarautaki, kevaka mada ga e tu ena itukutuku vakau na isema ina faile ena dua tale na vanua. Ni tekivu na vakacurumi e bokoci na ka e tiko ena vanua ni token."
   }
 }

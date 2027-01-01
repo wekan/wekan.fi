@@ -160,5 +160,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Sizama ukugcina leli khasi linolwazi lwakamuva. Uma ubona iphutha, ungalilungisa ukuze usize abanye abathembele kuma-API ethu. Uma ungafuni ukuhlela ikhasi ngokwakho, sicela",
     "issue": "usazise ngenkinga"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Ikheli lesevisi nemininingwane yokungena kusetshenziselwa lokhu kungenisa kuphela. I-WeKan ayikugcini futhi ayikubhali kurekhodi lemisebenzi. Imininingwane yokungena ithunyelwa kuphela kusevisi ehleliwe, ngisho noma idatha ekhishiwe inezixhumanisi zamafayela akwezinye izindawo. Lapho ukungenisa kuqala, ibhokisi lethokheni liyasulwa."
   }
 }

@@ -160,5 +160,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "我哋尽量令呢页嘅资料保持最新。如果见到有错，欢迎你直接改，帮下其他靠我哋嘅 API 做嘢嘅人。如果唔方便自己改，请向我哋",
     "issue": "报告问题"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "服务地址同登入资料净系用喺今次汇入。WeKan 唔会储存呢啲资料，亦唔会写入日志。就算汇出嘅资料有连结指向其他地方嘅档案，登入资料都只会传去设定好嘅服务。一开始汇入，权杖栏就会清空。"
   }
 }

@@ -161,5 +161,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "ಈ ಪುಟವನ್ನು ಸದಾ ನವೀಕೃತವಾಗಿಡಲು ಪ್ರಯತ್ನಿಸುತ್ತೇವೆ. ತಪ್ಪು ಕಂಡರೆ ಅದನ್ನು ಸರಿಪಡಿಸಿ ನಮ್ಮ APIಗಳನ್ನು ಅವಲಂಬಿಸಿರುವ ಇತರರಿಗೆ ನೆರವಾಗಬಹುದು. ನೀವೇ ಪುಟವನ್ನು ತಿದ್ದಲು ಇಷ್ಟವಿಲ್ಲದಿದ್ದರೆ ದಯವಿಟ್ಟು",
     "issue": "ಸಮಸ್ಯೆಯನ್ನು ನಮಗೆ ತಿಳಿಸಿ"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ಸೇವೆಯ ವಿಳಾಸ ಮತ್ತು ಲಾಗಿನ್ ವಿವರಗಳನ್ನು ಈ ಆಮದಿಗೆ ಮಾತ್ರ ಬಳಸಲಾಗುತ್ತದೆ. WeKan ಅವುಗಳನ್ನು ಉಳಿಸುವುದಿಲ್ಲ ಅಥವಾ ಲಾಗ್‌ನಲ್ಲಿ ದಾಖಲಿಸುವುದಿಲ್ಲ. ರಫ್ತು ಮಾಡಿದ ದತ್ತಾಂಶದಲ್ಲಿ ಬೇರೆಡೆ ಇರುವ ಕಡತಗಳ ಕೊಂಡಿಗಳಿದ್ದರೂ ಲಾಗಿನ್ ವಿವರಗಳನ್ನು ನಿಗದಿಪಡಿಸಿದ ಸೇವೆಗೆ ಮಾತ್ರ ಕಳುಹಿಸಲಾಗುತ್ತದೆ. ಆಮದು ಪ್ರಾರಂಭವಾದಾಗ ಟೋಕನ್ ಕ್ಷೇತ್ರ ಖಾಲಿಯಾಗುತ್ತದೆ."
   }
 }

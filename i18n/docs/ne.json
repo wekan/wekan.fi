@@ -161,5 +161,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "हामी यो पृष्ठ अद्यावधिक राख्ने प्रयास गर्छौँ। गल्ती देख्नुभयो भने त्यसलाई सच्याएर हाम्रो API मा निर्भर अन्य व्यक्तिहरूलाई सहयोग गर्न सक्नुहुन्छ। आफैँ सम्पादन गर्न चाहनुहुन्न भने कृपया",
     "issue": "हामीलाई समस्याबारे जानकारी दिनुहोस्"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "सेवाको ठेगाना र लगइन विवरण यो आयातका लागि मात्र प्रयोग हुन्छन्। WeKan ले ती विवरण सेभ गर्दैन र लगमा पनि लेख्दैन। निर्यात गरिएको डेटामा अन्यत्र रहेका फाइलका लिङ्क भए पनि लगइन विवरण तोकिएको सेवामा मात्र पठाइन्छ। आयात सुरु हुँदा टोकनको क्षेत्र खाली हुन्छ।"
   }
 }

@@ -160,5 +160,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "ང་བཅས་ཀྱིས་ཤོག་ལེབ་འདི་ཨ་རྟག་ར་དུས་མཐུན་བཟོ་ནི་ལུ་བརྩོན་ཤུགས་བསྐྱེདཔ་ཨིན། འཛོལ་བ་མཐོང་པ་ཅིན་དག་བཅོས་འབད་དེ་ང་བཅས་ཀྱི་ API ལུ་བརྟེན་མི་གཞན་ཚུ་ལུ་ཕན་ཐོགས་ཚུགས། རང་གིས་ཞུན་དག་འབད་ནི་མེད་པ་ཅིན་",
     "issue": "དཀའ་ངལ་ང་བཅས་ལུ་སླབ་གནང་"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ཞབས་ཏོག་གི་ཁ་བྱང་དང་ནང་བསྐྱོད་ཀྱི་བརྡ་དོན་ཚུ་ནང་འདྲེན་འདི་གི་དོན་ལུ་རྐྱངམ་ཅིག་ལག་ལེན་འཐབ་ཨིན། WeKan གྱིས་དེ་ཚུ་སྲུང་བཞག་མི་འབད་ལ་དྲན་དེབ་ནང་ཡང་མི་བཀོད། ཕྱིར་འདྲེན་ནང་ས་གནས་གཞན་གྱི་ཡིག་སྣོད་ལུ་འབྲེལ་ལམ་ཡོད་རུང་ནང་བསྐྱོད་ཀྱི་བརྡ་དོན་ཚུ་རིམ་སྒྲིག་འབད་མི་ཞབས་ཏོག་ལུ་རྐྱངམ་ཅིག་གཏངམ་ཨིན། ནང་འདྲེན་འགོ་བཙུགསཔ་ད་ཊོ་ཀེན་གྱི་ས་སྒོ་སྟོངམ་འགྱོཝ་ཨིན།"
   }
 }

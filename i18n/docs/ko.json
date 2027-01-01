@@ -193,5 +193,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "이 페이지를 항상 최신 상태로 유지하려고 노력합니다. 오류를 발견하면 직접 수정해 저희 API를 사용하는 다른 분들을 도와주세요. 직접 수정하기가 부담스러우시면 여기에서",
     "issue": "문제를 알려 주세요"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "서비스 주소와 인증 정보는 이번 가져오기에만 사용됩니다. WeKan은 이 정보를 저장하거나 로그에 기록하지 않습니다. 내보낸 데이터에 다른 위치의 파일로 연결되는 링크가 있어도 인증 정보는 설정한 서비스로만 전송됩니다. 가져오기를 시작하면 토큰 입력란이 비워집니다."
   }
 }

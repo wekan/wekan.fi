@@ -160,5 +160,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Kamoe meusaha peubaro halaman nyoe sabé. Meunyoë neukalon nyang salah, tulông peubeutôi mangat meuguna keu ureung laén nyang paké API kamoe. Meunyoë hana neukeumeung ubah keudroe, neukirém bak kamoe",
     "issue": "lapôran masalah"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Alamat layanan ngon data tamong geupaké keu impor nyoe mantong. WeKan hana keubah atawa catat data nyan lam log. Data tamong geukirém bak layanan nyang ka geuato mantong, bahpi lam ekspor na tautan bak beureukaih di teumpat laén. Watee impor geupeuphon, kolom token geupeusoh."
   }
 }

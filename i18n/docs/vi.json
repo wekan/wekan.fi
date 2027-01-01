@@ -160,5 +160,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Chúng tôi cố gắng cập nhật trang này thường xuyên. Nếu thấy lỗi, bạn có thể sửa để giúp những người khác cũng phụ thuộc vào các API của chúng tôi. Nếu không tiện tự chỉnh sửa, vui lòng",
     "issue": "báo lỗi cho chúng tôi"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Địa chỉ dịch vụ và thông tin đăng nhập chỉ dùng cho lần nhập này. WeKan không lưu hay ghi chúng vào nhật ký. Thông tin đăng nhập chỉ được gửi đến dịch vụ đã cấu hình, ngay cả khi dữ liệu xuất có liên kết đến các tệp ở nơi khác. Ô mã truy cập được xóa trắng khi bắt đầu nhập."
   }
 }

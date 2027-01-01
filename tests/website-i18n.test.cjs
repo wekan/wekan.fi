@@ -1665,7 +1665,7 @@ test('European import guides translate shared commit links and preserve product 
   }
 });
 
-test('European attachment import guides use the configured storage label and distinguish Deck redirects', async () => {
+test('Attachment import guides translate credential handling and distinguish Deck redirects', async () => {
   const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
   const {translator} = await import('../js/translate-text.mjs');
   const root = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
@@ -1692,12 +1692,14 @@ test('European attachment import guides use the configured storage label and dis
     return {page, credentials, redirects, storage, skip, deck, instruction: api[1]};
   });
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
-    if (region(name) !== 'Europe') continue;
     const dictionary = JSON.parse(read('i18n/' + name + '.json'));
     const catalog = require('../i18n/data/' + name + '.i18n.json');
     for (const {page, credentials, redirects, storage, skip, deck, instruction} of guides) {
       const t = translator(dictionary, page);
-      assert.match(t(credentials[0]), /WeKan/u, name);
+      const notice = t(credentials[0]);
+      assert.match(notice, /WeKan/u, name + page);
+      assert.notEqual(notice, credentials[0], name + page);
+      if (region(name) !== 'Europe') continue;
       assert.match(t(redirects[0]), deck ? /Nextcloud Deck/u : /SSRF/u, name);
       assert.match(t(storage[0]), /\S $/u, name);
       assert.equal(t(storage[1]).split(' → ').at(-1), catalog['default-save-storage'], name);

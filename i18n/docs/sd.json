@@ -161,5 +161,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "اسان هن صفحي کي تازو رکڻ جي ڪوشش ڪندا آهيون. جيڪڏهن ڪا غلطي ڏسو ته ان کي درست ڪري انهن ٻين ماڻهن جي مدد ڪري سگهو ٿا جيڪي اسان جي API تي ڀاڙين ٿا. جيڪڏهن پاڻ تبديلي ڪرڻ نٿا چاهيو ته مهرباني ڪري",
     "issue": "اسان کي مسئلي بابت ٻڌايو"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "سروس جو پتو ۽ لاگ ان جا تفصيل رڳو هن درآمد لاءِ استعمال ٿين ٿا. WeKan انهن کي نه محفوظ ڪري ٿو ۽ نه ئي لاگ ۾ لکي ٿو. برآمد ڪيل ڊيٽا ۾ ٻين هنڌن جي فائلن جون لنڪون هجن تڏهن به لاگ ان جا تفصيل رڳو مقرر ڪيل سروس ڏانهن موڪليا وڃن ٿا. درآمد شروع ٿيڻ سان ٽوڪن وارو خانو خالي ٿي وڃي ٿو."
   }
 }

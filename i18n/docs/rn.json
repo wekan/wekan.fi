@@ -160,5 +160,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Turagerageza kwama dushira amakuru mashasha kuri uru rupapuro. Ubonye ikosa, urashobora kurikosora kugira ngo ufashe abandi bizigira API zacu. Niba udashaka kwihindurira uru rupapuro, turagusavye",
     "issue": "utumenyeshe ingorane"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Aderese ya serivisi n’amakuru yo kwinjira bikoreshwa gusa muri uku kwinjiza amakuru. WeKan ntibibika kandi ntivyandika mu gitabu c’ibikorwa. Amakuru yo kwinjira arungikwa kuri serivisi yatunganijwe gusa, naho amakuru yasohowe yoba arimwo amahuza aja ku madosiye ari ahandi. Ukwinjiza amakuru gutanguye, ikibanza ca token gica gisigara ata kintu kirimwo."
   }
 }

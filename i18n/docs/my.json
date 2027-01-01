@@ -161,5 +161,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "ဤစာမျက်နှာကို အမြဲတမ်း နောက်ဆုံးအခြေအနေဖြစ်အောင် ကြိုးစားနေပါသည်။ အမှားတွေ့ပါက ပြင်ဆင်ပေးခြင်းဖြင့် ကျွန်ုပ်တို့၏ API များကို အားထားရသူများအား ကူညီနိုင်ပါသည်။ ကိုယ်တိုင် မပြင်ဆင်လိုပါက ကျေးဇူးပြု၍",
     "issue": "ပြဿနာကို ကျွန်ုပ်တို့ထံ အကြောင်းကြားပါ"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "ဝန်ဆောင်မှုလိပ်စာနှင့် အကောင့်ဝင်အချက်အလက်များကို ယခုတင်သွင်းမှုအတွက်သာ အသုံးပြုပါသည်။ WeKan သည် ထိုအချက်အလက်များကို သိမ်းဆည်းခြင်း၊ မှတ်တမ်းဖိုင်တွင် ရေးသွင်းခြင်း မပြုပါ။ ထုတ်ယူထားသောဒေတာတွင် အခြားနေရာရှိ ဖိုင်များသို့ လင့်ခ်များပါလျှင်ပင် အကောင့်ဝင်အချက်အလက်များကို သတ်မှတ်ထားသော ဝန်ဆောင်မှုထံသာ ပို့ပါသည်။ တင်သွင်းမှုစတင်သောအခါ တိုကင်အကွက်ကို ရှင်းပေးပါသည်။"
   }
 }

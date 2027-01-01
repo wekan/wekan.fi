@@ -161,5 +161,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "ఈ పేజీలోని సమాచారాన్ని ఎప్పటికప్పుడు నవీకరించడానికి ప్రయత్నిస్తాము. తప్పు కనిపిస్తే దాన్ని సరిచేసి మా APIలపై ఆధారపడే ఇతరులకు సహాయపడవచ్చు. మీరే మార్పులు చేయడం ఇష్టం లేకపోతే దయచేసి",
     "issue": "సమస్యను మాకు తెలియజేయండి"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "సేవ చిరునామా, లాగిన్ వివరాలు ఈ దిగుమతికి మాత్రమే ఉపయోగపడతాయి. WeKan వాటిని నిల్వ చేయదు, లాగ్‌లోనూ రాయదు. ఎగుమతి చేసిన డేటాలో వేరే చోట్ల ఉన్న ఫైళ్లకు లింకులు ఉన్నా, లాగిన్ వివరాలు నిర్దేశించిన సేవకు మాత్రమే పంపబడతాయి. దిగుమతి మొదలైనప్పుడు టోకెన్ ఫీల్డ్ ఖాళీ అవుతుంది."
   }
 }

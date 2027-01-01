@@ -160,5 +160,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Mifala i traem blong mekem se ol tok long pej ya oli stap stret wetem taem. Sipos yu luk wan samting i rong, yu save stretem blong givhan long ol narafala we oli dipen long ol API blong mifala. Sipos yu no wantem jenisim pej yu wan, plis",
     "issue": "talemaot problem long mifala"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Adres blong seves mo ol ditel blong saen in oli blong impoten data ya nomo. WeKan i no sevem olgeta mo i no raetem olgeta long log. Ol ditel blong saen in oli go nomo long seves we yu setemap, nating sipos ekspoten data i gat ol link i go long ol fael long narafala ples. Taem yu stat blong impoten data, bokis blong token i kam emti."
   }
 }

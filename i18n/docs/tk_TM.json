@@ -162,5 +162,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Bu sahypany hemişe täzeläp durmaga çalyşýarys. Ýalňyşlyk görseňiz, ony düzedip, API-lerimize bil baglaýan beýleki adamlara kömek edip bilersiňiz. Sahypany özüňiz üýtgetmek islemeseňiz, haýyş edýäris,",
     "issue": "mesele barada bize habar beriň"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Hyzmatyň salgysy we giriş maglumatlary diňe şu import üçin ulanylýar. WeKan olary saklamaýar we žurnala ýazmaýar. Eksport edilen maglumatlarda başga ýerdäki faýllara baglanyşyklar bar bolsa-da, giriş maglumatlary diňe sazlanan hyzmata iberilýär. Import başlananda token meýdany arassalanýar."
   }
 }

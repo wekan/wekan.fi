@@ -193,5 +193,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "このページはできる限り最新の状態に保つよう努めています。誤りを見つけたら、ぜひ修正して、同じようにこの API を利用する方々にお役立てください。ご自身での編集が難しい場合は、こちらから",
     "issue": "問題をご報告ください"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "サービスのアドレスと認証情報は今回のインポートにのみ使用します。WeKan はこれらを保存せず、ログにも記録しません。エクスポートしたデータに別の場所のファイルへのリンクがあっても、認証情報の送信先は設定したサービスだけです。インポートを開始するとトークン欄が空になります。"
   }
 }

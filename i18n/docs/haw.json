@@ -160,5 +160,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Hoʻāʻo mākou e mālama i kēia ʻaoʻao i mea e kū ai i ka wā. Inā ʻike ʻoe i kekahi hewa, hiki iā ʻoe ke hoʻoponopono i mea e kōkua ai i nā mea ʻē aʻe e hilinaʻi nei i kā mākou mau API. Inā ʻaʻole ʻoe makemake e hoʻoponopono iho, e ʻoluʻolu e",
     "issue": "hōʻike mai i ka pilikia"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "No kēia hoʻokomo wale nō ka helu wahi o ka lawelawe a me nā ʻike komo. ʻAʻole mālama ʻo WeKan iā lāua a ʻaʻole kākau iā lāua i loko o ka moʻolelo hana. Hoʻouna ʻia nā ʻike komo i ka lawelawe i hoʻonohonoho ʻia wale nō, ʻoiai he mau loulou ko ka ʻike i hoʻokuʻu ʻia i nā waihona ma kahi ʻē. I ka hoʻomaka ʻana o ka hoʻokomo, holoi ʻia ka ʻike ma ke kahua hōʻailona."
   }
 }

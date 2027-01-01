@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate how WeKan handles service addresses and credentials during
+  attachment imports from Asana, GitLab, Jira, Nextcloud Deck and OpenProject
+  in 133 more locales. Thanks to xet7.
+
 - Translate how to correct API documentation or report an issue on the
   Boards, Cards, Role, Swimlanes and User pages in 133 more locales.
   Thanks to xet7.

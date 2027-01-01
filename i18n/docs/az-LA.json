@@ -161,5 +161,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "Bu səhifəni daim aktual saxlamağa çalışırıq. Səhv görsəniz, onu düzəldərək API-lərimizdən asılı olan digər istifadəçilərə kömək edə bilərsiniz. Səhifəni özünüz dəyişmək istəmirsinizsə, lütfən,",
     "issue": "problemi bizə bildirin"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Xidmətin ünvanı və giriş məlumatları yalnız bu idxal üçün istifadə olunur. WeKan onları nə saxlayır, nə də jurnala yazır. İxrac faylında başqa yerlərdəki fayllara keçidlər olsa belə, giriş məlumatları yalnız təyin edilmiş xidmətə göndərilir. İdxal başlayanda token sahəsi təmizlənir."
   }
 }

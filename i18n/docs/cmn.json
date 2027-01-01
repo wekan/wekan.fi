@@ -192,5 +192,8 @@
   "@api": {
     "This page tries to be as up to date as possible. If you see something wrong here, feel free to update the page and help other people like you, that greatly depends on our APIs. If you don't feel comfortable doing this kind of changes, please contact us by creating an": "我们尽力让本页内容保持最新。如果发现错误，欢迎直接修改，帮助其他依赖我们 API 的用户。如果不方便自行修改，请向我们",
     "issue": "报告问题"
+  },
+  "@board-exports": {
+    "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "服务地址和登录凭据仅用于本次导入。WeKan 不会保存这些信息，也不会将其写入日志。即使导出的数据中包含指向其他位置的文件链接，凭据也只会发送给已配置的服务。开始导入时，令牌字段会清空。"
   }
 }
