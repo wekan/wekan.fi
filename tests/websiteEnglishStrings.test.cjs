@@ -2140,3 +2140,25 @@ test('project labels and swimlane import instructions preserve service names in 
     }
   }
 });
+
+test('Import guides in Europe and the Americas distinguish optional reports and Google Takeout omissions', async () => {
+  const { orderedCatalogs, region } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    'If anything could not be brought over, the import page shows it under',
+    'before it opens the board. The same report is kept in',
+    'Read the loss report on the import page, if there is one. It is also kept in',
+    ', and read the loss report.',
+    ', and read the loss report: it lists the products in the zip that have no place on a board.',
+  ];
+  const keys = phrases.map(phrase => Object.keys(english).find(key => english[key] === phrase));
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (!['Europe', 'Americas'].includes(region(name))) continue;
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      assert.ok(data[key]?.trim() && data[key] !== english[key], name + ' ' + key);
+      assert.deepEqual(translationTokens(data[key]), translationTokens(english[key]), name);
+    }
+    assert.doesNotMatch(data[keys[3]], /ZIP/u, name);
+    assert.match(data[keys[4]], /ZIP/u, name);
+  }
+});

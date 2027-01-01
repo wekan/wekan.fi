@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate import warnings and report locations for Europe and the Americas.
+  Check the instructions in seven import guides. Thanks to xet7.
+
 - Translate swimlane import instructions and project and folder labels in
   all 230 locales. Correct task labels in 37 locales. Thanks to xet7.
 
