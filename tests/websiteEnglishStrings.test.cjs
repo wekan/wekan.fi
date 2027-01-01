@@ -808,3 +808,23 @@ test('Audit inventories preserve remaining values, locale files and pending Tran
     assert.equal(translator({__docs: docs, [note]: 'Exact'}, page)(note), 'Exact');
   }
 });
+
+test('Full inventory audit paragraphs preserve the test totals and source identifiers', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const keys = Object.keys(english).filter(k => english[k].endsWith('A fresh full per-locale'));
+  assert.equal(keys.length, 7);
+  const required = new Set('fi de de-AT de-CH de_DE fr fr-BE fr-CA fr-CH fr-FR it pt pt-BR pt-PT es es-AR es-CL es-CO es-LA es-MX es-PE es-PY cmn zh zh-CN zh-GB zh-Hans zh_SG zh-HK zh-Hant zh-TW'.split(' '));
+  const tokens = text => text.match(/WEBHOOKS_ATTRIBUTES|GET \/workflows|Wrike|HTML|ZIP|Blockly|\d+/gu).sort();
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    if (!required.delete(name) && !keys.some(k => catalog[k])) continue;
+    for (const key of keys) {
+      const value = catalog[key];
+      assert.ok(value && value !== english[key], name + ' ' + key);
+      assert.deepEqual(tokens(value), tokens(english[key]), name + ' ' + key);
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+    }
+    assert.equal(new Set(keys.map(k => catalog[k])).size, keys.length, name);
+  }
+  assert.equal(required.size, 0);
+});

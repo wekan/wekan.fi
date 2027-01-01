@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the seven paragraphs preceding the per-locale inventory totals
+  in 31 locales. Preserve the differences between browser test discovery
+  and execution in the historical audit. Thanks to xet7.
+
 - Translate seven inventory notes in the translation audit for all 230
   non-English locales, preserving both counts and the inclusion of pending
   Transifex keys. Thanks to xet7.
