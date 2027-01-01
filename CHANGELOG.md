@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the private board and vulnerability reporting links on the
+  documentation index and correct password hashing labels. Thanks to xet7.
+
 - Translate the documentation links for fake companies and unrelated names
   across all 230 locales and fill missing warning headings. Thanks to xet7.
 

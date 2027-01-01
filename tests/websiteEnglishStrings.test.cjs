@@ -1368,3 +1368,24 @@ test('Documentation distinguishes fake companies from unrelated names in every l
     }
   }
 });
+
+test('Security links on the documentation index are localized', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const keys = [
+    'wekan-fi-text-e8a55427ccca5da86373',
+    'wekan-fi-text-6f136e16b1146e6e52c6',
+    'wekan-fi-password-hashing',
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const page = require('../i18n/docs/' + name + '.json')['/docs/'];
+    const values = keys.map(key => page[english[key]] ?? data[key]);
+    for (const [i, value] of values.entries()) {
+      const source = english[keys[i]];
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+    assert.match(values[1], /WeKan/u, name);
+    assert.doesNotMatch(values[2], /Password Hashing|Bẻ khóa mật khẩu|汉代 汉朝|Pagina dioecesis/iu, name);
+  }
+});
