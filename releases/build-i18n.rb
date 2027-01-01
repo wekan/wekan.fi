@@ -4,6 +4,7 @@ require "json"
 require "nokogiri"
 require "fileutils"
 require "set"
+require "strscan"
 
 def build_translations(output)
   locales = JSON.parse(File.read("i18n/locales.json"))
@@ -120,8 +121,24 @@ def build_translations(output)
   # names and dependency verbs from keyboard keys and Blockly blocks.
   label_lists = {}
   JSON.parse(File.read("i18n/label-lists.json")).each do |source, keys|
-    separators = source.scan(%r{, |: | / | → | — })
-    variants.fetch(source.downcase, []).each { |text| label_lists[text] = [keys, separators] }
+    # Consume each full label first. In "Drag and drop, collapse", for
+    # example, "and" belongs to the first label and only the comma joins them.
+    scanner = StringScanner.new(source)
+    prefix = scanner.scan(/[:;] /).to_s
+    separators = []
+    keys.each_with_index do |key, index|
+      if index.positive?
+        separator = scanner.scan(%r{, |: | / | → | — | and | or | & })
+        raise "Missing separator in #{source}" unless separator
+        separators << separator
+      end
+      raise "Unexpected #{key} in #{source}" unless scanner.skip(/#{Regexp.escape(english.fetch(key))}/i)
+    end
+    suffix = scanner.scan(/[.;]/).to_s
+    raise "Unmatched text in #{source}" unless scanner.eos?
+    variants.fetch(source.downcase, []).each do |text|
+      label_lists[text] = [keys, separators, prefix, suffix]
+    end
   end
 
   locales.values.map(&:first).uniq.each do |name|
@@ -151,13 +168,45 @@ def build_translations(output)
             when /\A(?:ar|fa|ur|ps|ckb|sd|ks|ug|uz-AR)/ then "، "
             else ", "
             end
-    label_lists.each do |text, (keys, separators)|
+    # Menu labels need a coordinating conjunction. Some locales use a
+    # different word for logical AND, or attach the conjunction to a label.
+    language = name.split(/[-_]/).first
+    conjunction = " #{catalog.fetch('blockly-LOGIC_OPERATION_AND')} "
+    alternative = " #{catalog.fetch('or')} "
+    case language
+    when "zh", "cmn" then conjunction, alternative = "和", "或"
+    when "yue" then conjunction, alternative = "同", "或者"
+    when "wuu" then conjunction, alternative = "搭", "或者"
+    when "ja" then conjunction, alternative = "と", "または"
+    when "th" then conjunction, alternative = "และ", "หรือ"
+    when "ar", "ary" then conjunction = " و"
+    when "he" then conjunction = " ו"
+    when "hi" then conjunction = " और "
+    when "br" then conjunction, alternative = " ha ", " pe "
+    when "bo", "dz" then conjunction, alternative = "་དང་", "་ཡང་ན་"
+    end
+    joiners = { ", " => comma, " and " => conjunction, " & " => conjunction, " or " => alternative }
+    period = case language
+             when "zh", "cmn", "yue", "wuu", "ja" then "。"
+             when "hi", "bn", "ne", "mr" then "।"
+             when "bo", "dz" then "།"
+             when "ur" then "۔"
+             else "."
+             end
+    label_lists.each do |text, (keys, separators, prefix, suffix)|
       next if dictionary.key?(text)
-      labels = catalog.values_at(*keys).map { |value| value.to_s.strip }
+      labels = catalog.values_at(*keys).map do |value|
+        label = value.to_s.strip.squeeze(" ")
+        # A standalone Tibetan or Dzongkha label may already end a sentence.
+        period == "།" ? label.sub(/[་།]+\z/, "") : label
+      end
       next if labels.any?(&:empty?)
-      dictionary[text] = labels.zip(separators).map do |label, separator|
-        label + (separator == ", " ? comma : separator.to_s)
+      body = labels.zip(separators).map do |label, separator|
+        label + joiners.fetch(separator, separator.to_s)
       end.join
+      ending = suffix == "." ? period : suffix
+      ending = "" if suffix == "." && body.match?(/[.。।།۔!?]\z/)
+      dictionary[text] = prefix + body + ending
     end
     # Reuse the board's action labels when a whole sync journal description
     # has no translation. Only emit complete descriptions found on the site.

@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate 78 more guide lists, including chart names and backup schedules,
+  with localized conjunctions. Correct Hindi labels for Discard and the
+  Admin Panel. Thanks to xet7.
+
 - Translate lists of chart names, fields and actions in the guides using
   the website’s localized menu labels. Correct the Collapse action in
   Chinese and Arabic menus. Restore localized attachment, storage,

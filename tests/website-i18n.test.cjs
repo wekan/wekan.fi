@@ -2946,17 +2946,46 @@ test('Guide lists use the correct UI labels in order and prefer complete transla
   const english = require('../i18n/data/en.i18n.json');
   const lists = require('../i18n/label-lists.json');
   const sourceKeys = new Map(Object.entries(english).map(([key, text]) => [text, key]));
-  const separator = /, |: | \/ | → | — /u;
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const patterns = new Map();
   for (const [source, keys] of Object.entries(lists)) {
-    assert.deepEqual(keys.map(key => english[key].toLowerCase()), source.toLowerCase().split(separator));
+    const prefix = source.match(/^[:;] /u)?.[0] || '';
+    let rest = source.slice(prefix.length);
+    const separators = [];
+    for (const key of keys) {
+      const label = english[key];
+      assert.equal(rest.slice(0, label.length).toLowerCase(), label.toLowerCase(), source);
+      rest = rest.slice(label.length);
+      const separator = rest.match(/^(?:, |: | \/ | → | — | and | or | & |[.;]$)/u)?.[0] || '';
+      separators.push(separator);
+      rest = rest.slice(separator.length);
+    }
+    assert.equal(rest, '', source);
+    patterns.set(source, {prefix, separators});
   }
-  assert.ok(lists[Object.keys(lists).find(s => s.startsWith('Dashboard, Burndown,'))]
+  assert.ok(lists[Object.keys(lists).find(s => s.includes('Cumulative Flow, Control,'))]
     .includes('board-view-control-chart'));
+  assert.ok(lists[Object.keys(lists).find(s => s.includes('Cumulative Flow, Control Chart,'))]
+    .includes('wekan-fi-control-chart'));
   assert.ok(lists[Object.keys(lists).find(s => s.startsWith('Dependencies: is blocked by'))]
     .includes('dependency-type-blocks'));
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const dictionary = JSON.parse(read('i18n/' + name + '.json'));
     const catalog = JSON.parse(fs.readFileSync('i18n/data/' + name + '.i18n.json', 'utf8'));
+    const labelFor = key => {
+      const label = catalog[key].trim().replace(/ +/gu, ' ');
+      return ['bo', 'dz'].includes(name) ? label.replace(/[་།]+$/u, '') : label;
+    };
+    const connector = source => {
+      const [first, last] = lists[source].map(labelFor);
+      const value = dictionary[source];
+      assert.ok(value.startsWith(first) && value.endsWith(last), name + ' ' + source);
+      return value.slice(first.length, -last.length);
+    };
+    const and = connector('Title and description');
+    const or = connector('Keep or discard');
+    assert.ok(and.trim() && or.trim() && and !== or, name);
+    assert.doesNotMatch(and + or, /\b(?:and|or)\b/iu, name);
     for (const [source, keys] of Object.entries(lists)) {
       const value = dictionary[source];
       const message = name + ' ' + source;
@@ -2967,15 +2996,27 @@ test('Guide lists use the correct UI labels in order and prefer complete transla
         assert.equal(value, full, message);
         continue;
       }
-      const labels = keys.map(key => catalog[key].trim());
+      const labels = keys.map(labelFor);
       assert.ok(labels.every(Boolean), message);
       const comma = value.includes('、') ? '、' : value.includes('، ') ? '، ' : ', ';
-      const separators = source.match(/, |: | \/ | → | — /gu);
-      const expected = labels.map((label, i) => {
-        const after = separators[i] || '';
-        return label + (after === ', ' ? comma : after);
+      const {prefix, separators} = patterns.get(source);
+      const joins = new Map([[' and ', and], [' & ', and], [' or ', or], [', ', comma]]);
+      const expected = prefix + labels.map((label, i) => {
+        const after = separators[i];
+        if (after === '.') {
+          assert.match(value, /[.。।།۔!?]$/u, message);
+          return /[.。।།۔!?]$/u.test(label) ? label : label + value.at(-1);
+        }
+        return label + (joins.get(after) ?? after);
       }).join('');
+      assert.deepEqual(translationTokens(value), translationTokens(source), message);
       assert.equal(value, expected, message);
+    }
+    if (['bo', 'dz'].includes(name)) {
+      assert.match(dictionary['Undo and redo.'], /།$/u);
+      for (const source of Object.keys(lists)) {
+        assert.doesNotMatch(dictionary[source], /[་།]་(?:དང་|ཡང་ན་)|།[།.]$/u);
+      }
     }
     assert.doesNotMatch(dictionary['Drag and drop, collapse'], /崩溃|坍塌|انهيار/u);
   }
@@ -2995,5 +3036,21 @@ test('Storage labels retain S3/MinIO as one product label in every locale', asyn
       'admin-people-currently-online', 'avatars', 'storage', 'collapse', 'board-view-collapse']) {
       assert.deepEqual(translationTokens(data[key]), translationTokens(english[key]), name + ' ' + key);
     }
+  }
+});
+
+test('Hindi discard and Admin Panel labels use Hindi throughout the guides', async () => {
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  for (const name of ['hi', 'hi-IN']) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    assert.equal(data.discard, 'छोड़ें');
+    assert.equal(data['admin-panel'], 'व्यवस्थापक पैनल');
+    for (const [key, value] of Object.entries(data)) {
+      if (value.includes(data['admin-panel']) || key === 'discard') {
+        assert.deepEqual(translationTokens(value), translationTokens(english[key]), key);
+      }
+    }
+    assert.doesNotMatch(read('i18n/' + name + '.json'), /व्यवस्थापक Panel|Disकार्ड/u);
   }
 });
