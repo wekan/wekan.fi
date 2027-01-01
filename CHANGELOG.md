@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the general importer instructions and the text introducing the
+  one-board-per-project option in 133 more locales. Thanks to xet7.
+
 - Translate 34 import and export guide titles in 133 more locales,
   preserving product names and file formats. Thanks to xet7.
 

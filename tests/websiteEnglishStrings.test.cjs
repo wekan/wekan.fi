@@ -259,6 +259,27 @@ test('sponsorship prices retain the currency, billing interval and distinct plat
   }
 });
 
+test('Generalized importer guides preserve source names and code delimiters in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const passages = Object.entries(english).filter(([, text]) =>
+    / is imported through (?:the|WeKan's) generalized importer(?: \($|, so (?:there is also a checkbox|the page also offers)$)|^\), so the page also has (?:a|the) checkbox$/u.test(text));
+  assert.ok(passages.length >= 45);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const [key, source] of passages) {
+      const label = catalog[key];
+      const id = name + ':' + key;
+      assert.ok(label && label !== source, id);
+      assert.equal(label.startsWith(')'), source.startsWith(')'), id);
+      assert.equal(label.endsWith('('), source.endsWith('('), id);
+      const product = source.split(' is imported through ')[0];
+      if (!source.startsWith(')') && product !== 'Mail') {
+        assert.ok(label.includes(product), id + ' missing ' + product);
+      }
+    }
+  }
+});
+
 test('Import and export guide titles retain product names and file formats in every locale', async () => {
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const prefix = 'Import and export';
