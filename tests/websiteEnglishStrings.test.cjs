@@ -133,7 +133,7 @@ test('documentation translations preserve formatting tokens in each scope', () =
 
 test('Audit validation notes preserve totals and distinguish the fixed 21 checks', async () => {
   const {translator} = await import('../js/translate-text.mjs');
-  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const page = '/docs/Features/Translations/Audit/';
   const notes = Object.values(english).filter(text =>
     /^Validation: \d+ tests passed; two existing catalog-wide tests still fail because catalogs lack$/u.test(text) ||
@@ -141,13 +141,14 @@ test('Audit validation notes preserve totals and distinguish the fixed 21 checks
   assert.ok(notes.length >= 58);
   const combined = notes.find(text => text.startsWith('The combined'));
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
-    if (!['Europe', 'Asia'].includes(region(name)) && !/^(?:ary$|es-|fr-CA|pt-BR)/u.test(name)) continue;
     const docs = require('../i18n/docs/' + name + '.json');
     const translate = translator({__docs: docs}, page);
     for (const note of notes) {
       const result = translate(note);
       assert.ok(result && result !== note, name + ' ' + note);
-      assert.deepEqual(result.match(/\d+/gu), note.match(/\d+/gu), name);
+      // Wolaytta uses 7 inside words such as nam77u and ha77ikka.
+      const numericText = name === 'wal' ? result.replace(/([a-z])7{1,2}(?=[a-z])/gu, '$1') : result;
+      assert.deepEqual(numericText.match(/\d+/gu), note.match(/\d+/gu), name);
       assert.deepEqual(translationTokens(result), [], name);
     }
     assert.equal(translate(combined.replace('All 21', 'All 20')), undefined);
