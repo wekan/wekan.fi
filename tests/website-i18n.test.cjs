@@ -2389,13 +2389,20 @@ test('Administrator notices translate consistently across reports, settings and 
   }
 });
 
-test('European advisory labels preserve version ranges, release candidates and scores', async () => {
-  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+test('All advisory labels preserve version ranges, release candidates and scores', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const english = require('../i18n/data/en.i18n.json');
   const labels = Object.values(english).filter(text => /^(?:CVSS: [\d.]+ — )?Affected WeKan v\d/u.test(text));
   assert.ok(labels.length >= 42);
+  const templates = Object.entries(english).filter(([, text]) => text.startsWith('Affected WeKan __version__'));
+  assert.equal(templates.length, 4);
   const versions = text => text.match(/CVSS: [\d.]+|v\d+(?:\.\d+)+(?:-rc\d+)?/gu);
-  for (const name of orderedCatalogs(require('../i18n/locales.json')).filter(n => region(n) === 'Europe')) {
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const catalog = JSON.parse(fs.readFileSync('i18n/data/' + name + '.i18n.json', 'utf8'));
+    for (const [key, source] of templates) {
+      assert.notEqual(catalog[key], source, name);
+      assert.equal(catalog[key].split('__version__').length, 2, name);
+    }
     const dict = JSON.parse(read('i18n/' + name + '.json'));
     for (const source of labels) {
       const value = dict[source];
@@ -2407,20 +2414,31 @@ test('European advisory labels preserve version ranges, release candidates and s
   }
 });
 
-test('European sync journals use translated actions and resolve the action placeholder', async () => {
-  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+test('All sync journals use translated actions and resolve the action placeholder', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
   const english = require('../i18n/data/en.i18n.json');
   const template = 'wekan-fi-text-c6c12fa14e4c051dd715';
   const journalKeys = new Map(Object.entries(english)
     .filter(([, text]) => text.startsWith('Durable, replay-safe journal of a Sync rule '))
     .map(([key, text]) => [text, key]));
-  for (const name of orderedCatalogs(require('../i18n/locales.json')).filter(n => region(n) === 'Europe')) {
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const catalog = JSON.parse(fs.readFileSync('i18n/data/' + name + '.i18n.json', 'utf8'));
     const dict = JSON.parse(read('i18n/' + name + '.json'));
+    const descriptions = [...journalKeys.keys()].map(source => dict[source]);
+    assert.equal(new Set(descriptions).size, journalKeys.size, name + ' distinct journal actions');
     assert.deepEqual(translationTokens(catalog[template]), translationTokens(english[template]), name);
     for (const [action, keys] of [
+      ['add-swimlane', ['add-swimlane']],
+      ['copy-card', ['copyCardPopup-title']],
+      ['create-card', ['add-card']],
+      ['link-card', ['linkCardPopup-title']],
+      ['sort-list', ['listsortPopup-title']],
+      ['checklist item', ['wekan-fi-text-f2525fa212f5b81eada3']],
       ['move-card', ['moveCardPopup-title']],
+      ['move-card-to-board', ['wekan-fi-text-2c43b5ac07d2244e6545']],
+      ['move-all-cards', ['wekan-fi-text-8a3c23af45bd25d9486d']],
+      ['move-all-cards-to-board', ['wekan-fi-text-5e90967798d28a63290a']],
       ['checklist add/remove', ['add-checklist', 'r-d-remove-checklist']],
       ['card field (members, assignees, labels, dates)',
         ['card-field-visibility', 'members', 'assignees', 'labels', 'notification-delivery-part-dates']],
@@ -2906,4 +2924,16 @@ test('site fragments reuse matching catalog labels and retain menu separators', 
     assert.equal(translate('Export all boards…'), catalog['export-all-boards'] + '…', name);
     assert.equal(translate('Board => ☰ => example'), undefined, name);
   }
+});
+
+test('Tagalog checklist messages preserve placeholders and avoid duplicated endings', async () => {
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const en = require('../i18n/data/en.i18n.json');
+  const tl = require('../i18n/data/tl.i18n.json');
+  const messages = Object.entries(tl).filter(([, value]) => /tseklist/iu.test(value));
+  assert.ok(messages.length >= 64);
+  for (const [key, value] of messages) {
+    assert.deepEqual(translationTokens(value), translationTokens(en[key]), key);
+  }
+  assert.doesNotMatch(JSON.stringify(tl), /tsek-listahanahan/iu);
 });

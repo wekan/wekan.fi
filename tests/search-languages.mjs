@@ -1042,6 +1042,34 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, versionLabels] of [
+      ['/hall-of-fame/userbleed/', ['Affected WeKan v0.11.1-rc2 - v1.03']],
+      ['/hall-of-fame/bflableed/', ['Affected WeKan v9.20-v9.22']],
+      ['/hall-of-fame/adminbleed/', ['Affected WeKan v6.85 and earlier']],
+      ['/hall-of-fame/snowbleed/', ['Affected WeKan v8.19']],
+      ['/hall-of-fame/dnsbleed/', ['Affected WeKan v8.36 and later']],
+      ['/hall-of-fame/scannerbleed/', ['Affected WeKan v9.06 and earlier through the current release']],
+      ['/docs/Features/Rules/Rules/', ['Move all cards in a list', 'move all cards']],
+      ['/docs/Features/Cards/', ['Move Card to Archive / Restore']],
+      ['/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Sync/', [
+        'WeKan → Google Tasks (Move Card to Archive, Restore)',
+        'WeKan → GitLab (Move Card to Archive, Restore)',
+        'WeKan → Todoist (Archive card, Restore)',
+      ]],
+      [inventory, journals],
+    ]) {
+      const translate = translator(dictionary, target);
+      const labels = versionLabels.map(text => translate(text));
+      assert.equal(new Set(labels).size, labels.length, name + ' distinct translations in ' + target);
+      for (const [index, label] of labels.entries()) {
+        const source = versionLabels[index];
+        assert.ok(label && label !== source && localized.get(target).body.includes(label), name + ' ' + source);
+        if (target !== inventory || index === 0) {
+          check(label, localized, name, target);
+          check(source, localized, name, target);
+        }
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';
@@ -1516,7 +1544,6 @@ try {
           check(list, localized, name, inventory);
         }
       }
-      assert.equal(new Set(journals.map(field)).size, journals.length, name + ' distinct journal actions');
       for (const { label, literals, cells } of storageNotes) {
         const note = field(label);
         assert.ok(note && note !== label, name + ' ' + label);
@@ -1624,12 +1651,6 @@ try {
       check(report(sourceLink), localized, name, reportPage);
       check(sourceLink, localized, name, reportPage);
       for (const [slug, source] of [
-        ['userbleed', 'Affected WeKan v0.11.1-rc2 - v1.03'],
-        ['bflableed', 'Affected WeKan v9.20-v9.22'],
-        ['adminbleed', 'Affected WeKan v6.85 and earlier'],
-        ['snowbleed', 'Affected WeKan v8.19'],
-        ['dnsbleed', 'Affected WeKan v8.36 and later'],
-        ['scannerbleed', 'Affected WeKan v9.06 and earlier through the current release'],
         ['subtaskdepositbleed', english['wekan-fi-text-5e390ae4cad8b1d23ecf']],
         ['subtaskdepositbleed', english['wekan-fi-text-a1f58b9c95aa83193dc3']],
         ['oidcinvitebleed', 'Regression tests are in'],

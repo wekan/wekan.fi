@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate affected versions and synchronization journal descriptions
+  for all locales and distinguish card actions. Correct Tagalog checklist
+  messages. Thanks to xet7.
+
 - Translate source verification notes in the issue audit and internal
   security review notes in the Hall of Fame. Thanks to xet7.
 
