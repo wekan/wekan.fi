@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate spreadsheet, CSV and Excel labels on 31 pages in all 230
+  locales. Check import and export directions. Thanks to xet7.
+
 - Translate the card-copy JSON audit note and import and export labels on
   18 pages in all 230 locales. Thanks to xet7.
 

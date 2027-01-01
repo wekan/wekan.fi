@@ -724,6 +724,21 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, spreadsheetFields] of [
+      [formats + 'CSV/', ['Import columns', 'Export columns', 'CSV / TSV column']],
+      [formats + 'Microsoft-Planner/', ['Export plan to Excel']],
+      [formats + 'Excel/', ['Excel Workbook (.xlsx)', 'Excel column']],
+      [formats + 'Redmine/', ['CSV export options', 'All Columns']],
+      [formats + 'Notion/', ['Yes/No column', 'Swimlane column', 'Number column']],
+      [formats + 'Rules/', ['WeKan CSV row']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of spreadsheetFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check(label, localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

@@ -2539,3 +2539,103 @@ test('JSON audit instructions and transfer labels keep format and source names',
     assert.equal(labels.get(': Generate JSON'), ': ' + labels.get('Generate JSON'), name);
   }
 });
+
+test('spreadsheet guides keep formats, application names and transfer directions distinct', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "Export board to Excel",
+    "Export board to CSV",
+    "Export CSV card",
+    "Export plan to Excel",
+    "Export as Excel",
+    "monday.com Excel import table (",
+    "Wrike Excel import template (",
+    "Planner Excel workbook (",
+    "Businessmap Excel workbook (",
+    "Issues CSV export",
+    "Notion database CSV",
+    "Redmine issues CSV",
+    "Quire Import CSV",
+    "Project template CSV",
+    "TickTick backup CSV",
+    "Project CSV",
+    "Backup CSV",
+    "Export from monday to Excel",
+    "Import files from Excel",
+    "Export a plan to Excel",
+    "Import CSV",
+    "The columns",
+    "Add: export board/cards/lists to CSV/TSV",
+    "Add: import board/cards/lists using CSV/TSV",
+    "Import columns",
+    "Export columns",
+    ": the CSV format",
+    "CSV / TSV column",
+    "the CSV import",
+    "Use the Spreadsheets importer",
+    ": the importer's columns",
+    "Spreadsheets importer",
+    "Spreadsheet",
+    "CSV import and export",
+    "Export to Excel from SharePoint or Lists",
+    "CSV / TSV import",
+    "Export Card to Excel. Part 2",
+    "Excel Workbook (.xlsx)",
+    "CSV page",
+    "Excel column",
+    "Excel export",
+    "CSV/TSV import",
+    "Importing an Excel (.xlsx) board",
+    "CSV/TSV Import/Export",
+    "spreadsheet:",
+    "Teamwork.com: Importing tasks from Excel",
+    "Excel task import template",
+    "Export as CSV",
+    "the 14 columns",
+    "Columns",
+    "the Board column",
+    "the Description column",
+    "Comment columns",
+    "WeKan rules CSV",
+    "WeKan CSV row",
+    "Table columns",
+    "Tasks, from Wrike's Excel export",
+    "Export this table to Excel",
+    "Export project to Excel",
+    "3. IPv4 and IPv6 columns",
+    "Export issues as CSV…",
+    "CSV export",
+    "CSV importer",
+    "Notion's Markdown & CSV export",
+    "Yes/No column",
+    "Notion CSV column",
+    "Swimlane column",
+    "Number column",
+    "⋯ → Export to CSV",
+    "Board Column",
+    "label/value columns",
+    "CSV export options",
+    "Redmine's issues CSV (",
+    "All Columns",
+    "Date columns"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /CSV|TSV|Excel|\.xlsx|IPv4|IPv6|Teamwork\.com|monday(?:\.com)?|Notion|Markdown|SharePoint|Wrike|Planner|Businessmap|TickTick|Quire|Redmine|WeKan/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('Import columns'), labels.get('Export columns'), name);
+    assert.notEqual(labels.get('Import CSV'), labels.get('Export as CSV'), name);
+    assert.notEqual(labels.get('Number column'), labels.get('Swimlane column'), name);
+    assert.notEqual(labels.get('Export board to Excel'), labels.get('Export plan to Excel'), name);
+  }
+});
