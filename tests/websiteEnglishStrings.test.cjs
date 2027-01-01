@@ -259,6 +259,28 @@ test('sponsorship prices retain the currency, billing interval and distinct plat
   }
 });
 
+test('Import and export guide titles retain product names and file formats in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const prefix = 'Import and export';
+  const titles = Object.entries(english).filter(([, text]) =>
+    text.startsWith(prefix + ' boards as ') ||
+    [prefix, prefix + ' formats', prefix + ' many boards at once'].includes(text) ||
+    /^Import and export (?:mail,|Azure DevOps|Rocket\.Chat|Sandstorm|Leo )/u.test(text));
+  assert.ok(titles.length >= 34);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const [key, source] of titles) {
+      const label = catalog[key];
+      assert.ok(label && label !== source, name + ':' + key);
+      const terms = source.slice(prefix.length).match(
+        /iCalendar|[A-Z][\w.]*\b|todo\.txt|monday\.com|mbox|\.(?:nbx|eml|leo)\b/gu);
+      for (const term of terms || []) {
+        assert.ok(label.includes(term), name + ':' + key + ' missing ' + term);
+      }
+    }
+  }
+});
+
 test('Webhook delivery limits keep the protocol, response class and numeric values', async () => {
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const tokens = value => value.match(/2xx|POST|[()]|\d+/gu);

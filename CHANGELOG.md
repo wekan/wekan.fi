@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate 34 import and export guide titles in 133 more locales,
+  preserving product names and file formats. Thanks to xet7.
+
 - Localize homepage task examples, privacy features and Trello download
   instructions in 80 locales. Check all 230 non-English catalogs for
   untranslated phrases. Thanks to xet7.
