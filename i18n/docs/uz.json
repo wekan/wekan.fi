@@ -169,6 +169,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API so‘rovida eksport qilingan ma’lumotlarni board, kirish ma’lumotlarini esa attachmentAuth maydoniga kiriting.",
     "Files go to": "Fayllar shu yerda belgilangan joyga saqlanadi",
     ". If a download fails, the loss report explains why and the import continues.": ". Yuklab olish amalga oshmasa, yo‘qotishlar hisobotida sababi ko‘rsatiladi va import davom etadi.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Taxtani fayllarsiz import qilish uchun kirish maydonlarini bo‘sh qoldiring yoki ushbu tanlov belgisini olib tashlang"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Taxtani fayllarsiz import qilish uchun kirish maydonlarini bo‘sh qoldiring yoki ushbu tanlov belgisini olib tashlang",
+    "One": "Quyidagi formatda bitta arxiv yuklab olinadi",
+    "in the": "arxiv ichida",
+    "with one": ". Bittadan fayl (",
+    "downloads, with one": ". Bittadan fayl (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") eksport qilishingiz mumkin bo‘lgan har bir taxta uchun yaratiladi. Faqat siz a’zo bo‘lgan taxtalar kiritiladi. Arxivlangan taxtalar va shablonlar kiritilmaydi.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") eksport qilishingiz mumkin bo‘lgan har bir taxta uchun yaratiladi. Faqat siz a’zo bo‘lgan taxtalar kiritiladi. Arxivlangan taxtalar va shablonlar kiritilmaydi.",
+    "file per board you can export.": ") eksport qilishingiz mumkin bo‘lgan har bir taxta uchun yaratiladi.",
+    "per board you can export.": ") eksport qilishingiz mumkin bo‘lgan har bir taxta uchun yaratiladi."
   }
 }

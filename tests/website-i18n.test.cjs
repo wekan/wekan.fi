@@ -406,6 +406,44 @@ test('board exports translate ZIP references and preserve file extension boundar
   assert.equal(translator(dictionary, '/docs/')(' with one ', '.csv'), undefined);
 });
 
+test('Board export instructions keep ZIP and file boundaries in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const root = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const plain = 'downloads, with one file per board you can export: boards you are a member of that are not archived and not templates.';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const t = translator(dictionary, root + 'Markdown/');
+    assert.ok(t(plain), name);
+    assert.ok(t('One ', {textContent: '.zip'})?.endsWith(' '), name);
+    assert.equal(t('One ', {textContent: '.zip'}), t('One ', 'One .zip', 4), name);
+    assert.equal(t('One ', 'owner_username'), undefined, name);
+    assert.equal(t(' with one ', 'member'), undefined, name);
+    for (const [guide, start, middle, extension, end] of [
+      ['Redmine', '. It downloads one ', ' with one CSV file per board you can export: boards you are a member of, that are not archived and are not templates.'],
+      ['ClickUp', '. This downloads one ', ' with one ', '.csv', ' file per board you can export.'],
+      ['Rocket-Chat', 'One ', ' downloads, with one Rocket.Chat ', '.zip', ' per board you can export.'],
+      ['Evernote', 'One ', ' downloads, with one ', '.enex', ' file per board you can export.'],
+    ]) {
+      const translate = translator(dictionary, root + guide + '/');
+      const first = translate(start, '.zip');
+      const next = translate(middle, extension);
+      assert.ok(first?.endsWith(' ') && next, name + guide);
+      if (extension) {
+        const last = translate(end);
+        assert.ok(last, name + guide);
+        const sentence = first + '.zip' + next + extension + last;
+        assert.equal(sentence.split('(').length, sentence.split(')').length, name + guide);
+        assert.ok(!sentence.includes('( ') && !sentence.includes(' )'), name + guide);
+      }
+    }
+    for (const product of ['Forgejo', 'GitLab', 'GitHub', 'Gitea']) {
+      const label = 'with one ' + product + ' issues file per board you can export (boards you are a member of, not archived, not templates).';
+      assert.ok(translator(dictionary, root + product + '/')(label)?.includes(product), name + product);
+    }
+  }
+});
+
 test('every import source keeps its name in all translated guides', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const prefix = 'All Boards → Add Board → Import → Import board → ';

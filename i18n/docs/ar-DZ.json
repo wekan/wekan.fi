@@ -197,6 +197,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "في طلب REST API، ضع البيانات المُصدّرة في board وبيانات الدخول في attachmentAuth.",
     "Files go to": "تُحفظ الملفات في الموقع المحدد ضمن",
     ". If a download fails, the loss report explains why and the import continues.": ". إذا تعذّر تنزيل ملف، يوضّح تقرير الفاقد السبب وتستمر عملية الاستيراد.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "لاستيراد اللوحة دون ملفات، اترك حقول تسجيل الدخول فارغة أو ألغِ تحديد"
+    "To import the board without files, leave the sign-in fields empty or deselect": "لاستيراد اللوحة دون ملفات، اترك حقول تسجيل الدخول فارغة أو ألغِ تحديد",
+    "One": "يُنزَّل أرشيف واحد بصيغة",
+    "in the": "في أرشيف",
+    "with one": ". يحتوي على ملف واحد (",
+    "downloads, with one": ". يحتوي على ملف واحد (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") لكل لوحة يمكنك تصديرها. تُدرج فقط اللوحات التي أنت عضو فيها، وتُستبعد اللوحات المؤرشفة والقوالب.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") لكل لوحة يمكنك تصديرها. تُدرج فقط اللوحات التي أنت عضو فيها، وتُستبعد اللوحات المؤرشفة والقوالب.",
+    "file per board you can export.": ") لكل لوحة يمكنك تصديرها.",
+    "per board you can export.": ") لكل لوحة يمكنك تصديرها."
   }
 }

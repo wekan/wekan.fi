@@ -169,6 +169,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API сурамында экспорттолгон маалыматтарды board талаасына, кирүү маалыматтарын attachmentAuth талаасына киргизиңиз.",
     "Files go to": "Файлдар бул жерде көрсөтүлгөн жерге сакталат",
     ". If a download fails, the loss report explains why and the import continues.": ". Жүктөп алуу ишке ашпаса, жоготуулар тууралуу отчётто себеби көрсөтүлүп, импорт уланат.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Тактаңызды файлдарсыз импорттоо үчүн кирүү талааларын бош калтырыңыз же бул белгини алып салыңыз"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Тактаңызды файлдарсыз импорттоо үчүн кирүү талааларын бош калтырыңыз же бул белгини алып салыңыз",
+    "One": "Бул форматта бир архив жүктөлөт",
+    "in the": "архивде",
+    "with one": ". Бирден файл (",
+    "downloads, with one": ". Бирден файл (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") экспорттой ала турган ар бир такта үчүн берилет. Сиз мүчө болгон такталар гана кошулат. Архивделген такталар жана калыптар кошулбайт.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") экспорттой ала турган ар бир такта үчүн берилет. Сиз мүчө болгон такталар гана кошулат. Архивделген такталар жана калыптар кошулбайт.",
+    "file per board you can export.": ") экспорттой ала турган ар бир такта үчүн берилет.",
+    "per board you can export.": ") экспорттой ала турган ар бир такта үчүн берилет."
   }
 }

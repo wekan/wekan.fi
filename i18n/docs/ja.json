@@ -201,6 +201,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API リクエストでは、エクスポートしたデータを board に、認証情報を attachmentAuth に入れます。",
     "Files go to": "ファイルの保存先は次の設定で決まります",
     ". If a download fails, the loss report explains why and the import continues.": ". ダウンロードに失敗した場合は、損失レポートに理由が表示され、インポートは続行されます。",
-    "To import the board without files, leave the sign-in fields empty or deselect": "ファイルなしでボードをインポートするには、ログイン欄を空にするか、次の項目のチェックを外します"
+    "To import the board without files, leave the sign-in fields empty or deselect": "ファイルなしでボードをインポートするには、ログイン欄を空にするか、次の項目のチェックを外します",
+    "One": "次の形式のアーカイブを1つダウンロードします",
+    "in the": "アーカイブ内",
+    "with one": ". ファイルが1つずつ (",
+    "downloads, with one": ". ファイルが1つずつ (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") エクスポートできる各ボードに対して作成されます。 対象は自分がメンバーのボードだけです。アーカイブ済みのボードとテンプレートは除外されます。",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") エクスポートできる各ボードに対して作成されます。 対象は自分がメンバーのボードだけです。アーカイブ済みのボードとテンプレートは除外されます。",
+    "file per board you can export.": ") エクスポートできる各ボードに対して作成されます。",
+    "per board you can export.": ") エクスポートできる各ボードに対して作成されます。"
   }
 }

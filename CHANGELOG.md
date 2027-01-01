@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate ZIP download instructions and board export eligibility in 133
+  more locales, including issue exports and backups. Cover the Redmine
+  download wording in all 230 non-English locales. Thanks to xet7.
+
 - Translate where imported files are saved, how failed downloads are
   reported and how to import boards without attachments in 133 more
   locales. Thanks to xet7.

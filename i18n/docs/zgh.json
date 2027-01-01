@@ -168,6 +168,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "ⴳ ⵓⵙⵓⵜⵔ ⵏ REST API، ⵙⵔⵙ ⵉⵙⴼⴽⴰ ⵉⵜⵜⵓⵙⵙⵓⴼⵖⵏ ⴳ board ⴷ ⵉⵙⴼⴽⴰ ⵏ ⵓⴽⵛⵛⵓⵎ ⴳ attachmentAuth.",
     "Files go to": "ⵉⴼⵓⵢⵍⴰ ⵜⵜⵓⵃⵟⵟⴰⵏ ⴳ ⵡⴰⵏⵙⴰ ⵉⵜⵜⵓⵙⵜⴰⵢⵏ ⴳ",
     ". If a download fails, the loss report explains why and the import continues.": ". ⵎⴽ ⵓⵔ ⵉⵎⵓⵔⵙ ⵓⵣⴷⴰⵎ، ⴰⵔ ⵉⵙⵙⴼⵔⵓ ⵓⵏⵇⵇⵉⵙ ⵏ ⵉⵙⴼⴽⴰ ⵉⵕⵥⴰⵏ ⵎⴰⵅ ⴷ ⵉⴽⵎⵎⵍ ⵓⵙⴽⵛⵎ.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "ⵉ ⵓⵙⴽⵛⵎ ⵏ ⵜⴼⵍⵡⵉⵜ ⴱⵍⴰ ⵉⴼⵓⵢⵍⴰ، ⴰⵊⵊ ⵓⵔⵜⴰⵏ ⵏ ⵓⴽⵛⵛⵓⵎ ⵅⵡⴰⵏ ⵏⵖ ⴽⴽⵙ ⵜⴰⵎⴰⵜⴰⵔⵜ ⵙⴳ"
+    "To import the board without files, leave the sign-in fields empty or deselect": "ⵉ ⵓⵙⴽⵛⵎ ⵏ ⵜⴼⵍⵡⵉⵜ ⴱⵍⴰ ⵉⴼⵓⵢⵍⴰ، ⴰⵊⵊ ⵓⵔⵜⴰⵏ ⵏ ⵓⴽⵛⵛⵓⵎ ⵅⵡⴰⵏ ⵏⵖ ⴽⴽⵙ ⵜⴰⵎⴰⵜⴰⵔⵜ ⵙⴳ",
+    "One": "ⴰⵔ ⵉⵜⵜⵓⵣⴷⴰⵎ ⵢⴰⵏ ⵓⵖⴱⴰⵍⵓ ⵙ ⵓⵎⴰⵙⴰⵍ",
+    "in the": "ⴳ ⵓⵖⴱⴰⵍⵓ",
+    "with one": ". ⵉⵍⵍⴰ ⵢⴰⵏ ⵓⴼⴰⵢⵍ (",
+    "downloads, with one": ". ⵉⵍⵍⴰ ⵢⴰⵏ ⵓⴼⴰⵢⵍ (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") ⵉ ⴽⵓ ⵜⴰⴼⵍⵡⵉⵜ ⵍⵍⵉ ⵜⵣⵎⵔⴷ ⴰⴷ ⵜⵙⵙⵓⴼⵖⴷ. ⵜⵜⵓⵙⴽⵛⴰⵎⵏⵜ ⵖⴰⵙ ⵜⵉⴼⵍⵡⵉⵏ ⵍⵍⵉ ⴳ ⵜⴳⵉⴷ ⴰⵎⴳⵎⴰⵎ. ⵜⵉⴼⵍⵡⵉⵏ ⵉⵜⵜⵓⵃⵟⵟⴰⵏ ⴷ ⵜⵏⵖⵔⵓⴱⵉⵏ ⵓⵔ ⵜⵜⵓⵙⴽⵛⴰⵎⵏⵜ.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") ⵉ ⴽⵓ ⵜⴰⴼⵍⵡⵉⵜ ⵍⵍⵉ ⵜⵣⵎⵔⴷ ⴰⴷ ⵜⵙⵙⵓⴼⵖⴷ. ⵜⵜⵓⵙⴽⵛⴰⵎⵏⵜ ⵖⴰⵙ ⵜⵉⴼⵍⵡⵉⵏ ⵍⵍⵉ ⴳ ⵜⴳⵉⴷ ⴰⵎⴳⵎⴰⵎ. ⵜⵉⴼⵍⵡⵉⵏ ⵉⵜⵜⵓⵃⵟⵟⴰⵏ ⴷ ⵜⵏⵖⵔⵓⴱⵉⵏ ⵓⵔ ⵜⵜⵓⵙⴽⵛⴰⵎⵏⵜ.",
+    "file per board you can export.": ") ⵉ ⴽⵓ ⵜⴰⴼⵍⵡⵉⵜ ⵍⵍⵉ ⵜⵣⵎⵔⴷ ⴰⴷ ⵜⵙⵙⵓⴼⵖⴷ.",
+    "per board you can export.": ") ⵉ ⴽⵓ ⵜⴰⴼⵍⵡⵉⵜ ⵍⵍⵉ ⵜⵣⵎⵔⴷ ⴰⴷ ⵜⵙⵙⵓⴼⵖⴷ."
   }
 }

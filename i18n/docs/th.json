@@ -168,6 +168,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "ในคำขอ REST API ให้ใส่ข้อมูลที่ส่งออกไว้ใน board และข้อมูลเข้าสู่ระบบไว้ใน attachmentAuth",
     "Files go to": "ไฟล์จะบันทึกไว้ในตำแหน่งที่กำหนดใน",
     ". If a download fails, the loss report explains why and the import continues.": ". หากดาวน์โหลดไม่สำเร็จ รายงานข้อมูลที่สูญหายจะอธิบายสาเหตุและการนำเข้าจะดำเนินต่อไป",
-    "To import the board without files, leave the sign-in fields empty or deselect": "หากต้องการนำเข้าบอร์ดโดยไม่มีไฟล์ ให้เว้นช่องเข้าสู่ระบบว่างไว้หรือเอาเครื่องหมายถูกออกจาก"
+    "To import the board without files, leave the sign-in fields empty or deselect": "หากต้องการนำเข้าบอร์ดโดยไม่มีไฟล์ ให้เว้นช่องเข้าสู่ระบบว่างไว้หรือเอาเครื่องหมายถูกออกจาก",
+    "One": "ระบบดาวน์โหลดไฟล์บีบอัดหนึ่งไฟล์ในรูปแบบ",
+    "in the": "ในไฟล์บีบอัด",
+    "with one": ". ภายในมีไฟล์หนึ่งไฟล์ (",
+    "downloads, with one": ". ภายในมีไฟล์หนึ่งไฟล์ (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") ต่อบอร์ดที่คุณส่งออกได้แต่ละบอร์ด รวมเฉพาะบอร์ดที่คุณเป็นสมาชิก ไม่รวมบอร์ดที่เก็บถาวรและแม่แบบ",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") ต่อบอร์ดที่คุณส่งออกได้แต่ละบอร์ด รวมเฉพาะบอร์ดที่คุณเป็นสมาชิก ไม่รวมบอร์ดที่เก็บถาวรและแม่แบบ",
+    "file per board you can export.": ") ต่อบอร์ดที่คุณส่งออกได้แต่ละบอร์ด",
+    "per board you can export.": ") ต่อบอร์ดที่คุณส่งออกได้แต่ละบอร์ด"
   }
 }

@@ -168,6 +168,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Trong yêu cầu REST API, đặt dữ liệu đã xuất vào board và thông tin đăng nhập vào attachmentAuth.",
     "Files go to": "Các tệp được lưu ở vị trí đã đặt trong",
     ". If a download fails, the loss report explains why and the import continues.": ". Nếu tải xuống thất bại, báo cáo mất dữ liệu sẽ giải thích lý do và quá trình nhập vẫn tiếp tục.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Để nhập bảng mà không kèm tệp, hãy để trống các trường đăng nhập hoặc bỏ chọn"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Để nhập bảng mà không kèm tệp, hãy để trống các trường đăng nhập hoặc bỏ chọn",
+    "One": "Bạn tải xuống một tệp nén có định dạng",
+    "in the": "trong tệp nén",
+    "with one": ". Trong đó có một tệp (",
+    "downloads, with one": ". Trong đó có một tệp (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") cho mỗi bảng bạn có thể xuất. Chỉ bao gồm các bảng bạn là thành viên. Các bảng đã lưu trữ và mẫu không được đưa vào.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") cho mỗi bảng bạn có thể xuất. Chỉ bao gồm các bảng bạn là thành viên. Các bảng đã lưu trữ và mẫu không được đưa vào.",
+    "file per board you can export.": ") cho mỗi bảng bạn có thể xuất.",
+    "per board you can export.": ") cho mỗi bảng bạn có thể xuất."
   }
 }

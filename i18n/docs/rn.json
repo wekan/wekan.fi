@@ -168,6 +168,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Mu gisabwa ca REST API, shira amakuru yasohowe muri board n’amakuru yo kwinjira muri attachmentAuth.",
     "Files go to": "Amadosiye abikwa ahantu hagenwe muri",
     ". If a download fails, the loss report explains why and the import continues.": ". Iyo gukurura dosiye bidakunze, icegeranyo c’ivyatakaye kirasigura igituma, kwinjiza amakuru bikabandanya.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Kugira ngo winjize ikibaho ata madosiye, siga ibibanza vyo kwinjira ata kintu kirimwo canke ukure akamenyetso kuri"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Kugira ngo winjize ikibaho ata madosiye, siga ibibanza vyo kwinjira ata kintu kirimwo canke ukure akamenyetso kuri",
+    "One": "Ukurura ububiko bumwe mu buryo bwa",
+    "in the": "mu bubiko bwa",
+    "with one": ". Harimwo idosiye imwe (",
+    "downloads, with one": ". Harimwo idosiye imwe (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") kuri buri kibaho ushobora gusohora. Harimwo gusa ibibaho urimwo nk’umunywanyi. Ibibaho vyashizwe mu bubiko n’ibigereranyo ntibirimwo.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") kuri buri kibaho ushobora gusohora. Harimwo gusa ibibaho urimwo nk’umunywanyi. Ibibaho vyashizwe mu bubiko n’ibigereranyo ntibirimwo.",
+    "file per board you can export.": ") kuri buri kibaho ushobora gusohora.",
+    "per board you can export.": ") kuri buri kibaho ushobora gusohora."
   }
 }

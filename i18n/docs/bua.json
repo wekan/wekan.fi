@@ -169,6 +169,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API эрилтэдэ экспортын мэдээе board соо, оролгын мэдээе attachmentAuth соо оруулагты.",
     "Files go to": "Файлнуудай хадагалагдаха газар эндэ заагдана",
     ". If a download fails, the loss report explains why and the import continues.": ". Татажа абаха үедэ алдуу гарабал, гарзын тайлан шалтагаанииень тайлбарилха, импорт үргэлжэлхэ.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Файлгүйгөөр самбар импортолхын тула оролгын талмайнуудые хооһон орхигты гү, али энэ тэмдэг абагты"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Файлгүйгөөр самбар импортолхын тула оролгын талмайнуудые хооһон орхигты гү, али энэ тэмдэг абагты",
+    "One": "Иимэ түхэлтэй нэгэ архив татагдана",
+    "in the": "архив соо",
+    "with one": ". Нэгэ файл (",
+    "downloads, with one": ". Нэгэ файл (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") экспортолжо болохо самбар бүхэндэ байна. Гансал танай гэшүүниинь байһан самбарнууд ороно. Архивлагдаһан самбарнууд болон загбарнууд орохогүй.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") экспортолжо болохо самбар бүхэндэ байна. Гансал танай гэшүүниинь байһан самбарнууд ороно. Архивлагдаһан самбарнууд болон загбарнууд орохогүй.",
+    "file per board you can export.": ") экспортолжо болохо самбар бүхэндэ байна.",
+    "per board you can export.": ") экспортолжо болохо самбар бүхэндэ байна."
   }
 }

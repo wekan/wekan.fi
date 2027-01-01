@@ -201,6 +201,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API 요청에서 내보낸 데이터는 board에, 인증 정보는 attachmentAuth에 넣으세요.",
     "Files go to": "파일은 다음 메뉴에서 지정한 위치에 저장됩니다",
     ". If a download fails, the loss report explains why and the import continues.": ". 다운로드에 실패하면 손실 보고서에 이유가 표시되고 가져오기는 계속됩니다.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "파일 없이 보드를 가져오려면 로그인 입력란을 비워 두거나 다음 항목의 선택을 해제하세요"
+    "To import the board without files, leave the sign-in fields empty or deselect": "파일 없이 보드를 가져오려면 로그인 입력란을 비워 두거나 다음 항목의 선택을 해제하세요",
+    "One": "다음 형식의 압축 파일 하나가 다운로드됩니다",
+    "in the": "압축 파일 안",
+    "with one": ". 파일 한 개씩이 (",
+    "downloads, with one": ". 파일 한 개씩이 (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") 내보낼 수 있는 보드마다 포함됩니다. 내가 멤버인 보드만 포함됩니다. 보관된 보드와 템플릿은 제외됩니다.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") 내보낼 수 있는 보드마다 포함됩니다. 내가 멤버인 보드만 포함됩니다. 보관된 보드와 템플릿은 제외됩니다.",
+    "file per board you can export.": ") 내보낼 수 있는 보드마다 포함됩니다.",
+    "per board you can export.": ") 내보낼 수 있는 보드마다 포함됩니다."
   }
 }

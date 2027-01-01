@@ -169,6 +169,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API хүсэлтэд экспортолсон өгөгдлийг board, нэвтрэх мэдээллийг attachmentAuth талбарт оруулна уу.",
     "Files go to": "Файлуудыг энд заасан байршилд хадгална",
     ". If a download fails, the loss report explains why and the import continues.": ". Файл татаж чадаагүй бол алдагдлын тайланд шалтгааныг нь тайлбарлаж, импорт үргэлжилнэ.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Самбарыг файлгүйгээр импортлохын тулд нэвтрэх талбаруудыг хоосон орхих эсвэл дараах сонголтын чагтыг арилгана уу"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Самбарыг файлгүйгээр импортлохын тулд нэвтрэх талбаруудыг хоосон орхих эсвэл дараах сонголтын чагтыг арилгана уу",
+    "One": "Дараах форматтай нэг архив татагдана",
+    "in the": "архив дотор",
+    "with one": ". Нэг файл (",
+    "downloads, with one": ". Нэг файл (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") экспортлох боломжтой самбар бүрд ногдоно. Зөвхөн таны гишүүнээр нь бүртгэгдсэн самбарууд орно. Архивласан самбар болон загварууд орохгүй.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") экспортлох боломжтой самбар бүрд ногдоно. Зөвхөн таны гишүүнээр нь бүртгэгдсэн самбарууд орно. Архивласан самбар болон загварууд орохгүй.",
+    "file per board you can export.": ") экспортлох боломжтой самбар бүрд ногдоно.",
+    "per board you can export.": ") экспортлох боломжтой самбар бүрд ногдоно."
   }
 }

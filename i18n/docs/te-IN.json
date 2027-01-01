@@ -169,6 +169,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API అభ్యర్థనలో ఎగుమతి చేసిన డేటాను board లో, లాగిన్ వివరాలను attachmentAuth లో పెట్టండి.",
     "Files go to": "ఫైళ్లు ఇక్కడ నిర్దేశించిన స్థానంలో నిల్వ అవుతాయి",
     ". If a download fails, the loss report explains why and the import continues.": ". డౌన్‌లోడ్ విఫలమైతే నష్ట నివేదిక కారణాన్ని వివరిస్తుంది, దిగుమతి కొనసాగుతుంది.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "ఫైళ్లు లేకుండా బోర్డును దిగుమతి చేయడానికి లాగిన్ ఫీల్డ్‌లను ఖాళీగా ఉంచండి లేదా ఈ ఎంపికను తీసివేయండి"
+    "To import the board without files, leave the sign-in fields empty or deselect": "ఫైళ్లు లేకుండా బోర్డును దిగుమతి చేయడానికి లాగిన్ ఫీల్డ్‌లను ఖాళీగా ఉంచండి లేదా ఈ ఎంపికను తీసివేయండి",
+    "One": "ఈ ఆకృతిలో ఒక ఆర్కైవ్ డౌన్‌లోడ్ అవుతుంది",
+    "in the": "ఆర్కైవ్‌లో",
+    "with one": ". ఒక్కో ఫైల్ (",
+    "downloads, with one": ". ఒక్కో ఫైల్ (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") మీరు ఎగుమతి చేయగల ప్రతి బోర్డుకు ఉంటుంది. మీరు సభ్యులుగా ఉన్న బోర్డులు మాత్రమే చేరతాయి. ఆర్కైవ్ చేసిన బోర్డులు, మూసలు చేరవు.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") మీరు ఎగుమతి చేయగల ప్రతి బోర్డుకు ఉంటుంది. మీరు సభ్యులుగా ఉన్న బోర్డులు మాత్రమే చేరతాయి. ఆర్కైవ్ చేసిన బోర్డులు, మూసలు చేరవు.",
+    "file per board you can export.": ") మీరు ఎగుమతి చేయగల ప్రతి బోర్డుకు ఉంటుంది.",
+    "per board you can export.": ") మీరు ఎగుమతి చేయగల ప్రతి బోర్డుకు ఉంటుంది."
   }
 }

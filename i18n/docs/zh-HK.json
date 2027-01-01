@@ -200,6 +200,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "在 REST API 請求中，將匯出的資料放入 board，並將憑證放入 attachmentAuth。",
     "Files go to": "檔案會儲存到以下設定指定的位置",
     ". If a download fails, the loss report explains why and the import continues.": ". 如果下載失敗，遺失報告會說明原因，匯入作業會繼續。",
-    "To import the board without files, leave the sign-in fields empty or deselect": "若要匯入看板而不含檔案，請將登入欄位留空，或取消勾選"
+    "To import the board without files, leave the sign-in fields empty or deselect": "若要匯入看板而不含檔案，請將登入欄位留空，或取消勾選",
+    "One": "下載一個壓縮檔，格式為",
+    "in the": "在壓縮檔中",
+    "with one": ". 其中包含一個檔案 (",
+    "downloads, with one": ". 其中包含一個檔案 (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") 對應每個可匯出的看板。 只包含你加入的看板，不包括已封存的看板和範本。",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") 對應每個可匯出的看板。 只包含你加入的看板，不包括已封存的看板和範本。",
+    "file per board you can export.": ") 對應每個可匯出的看板。",
+    "per board you can export.": ") 對應每個可匯出的看板。"
   }
 }

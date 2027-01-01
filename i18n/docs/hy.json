@@ -169,6 +169,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API հարցման մեջ արտահանված տվյալները տեղադրեք board դաշտում, իսկ մուտքի տվյալները՝ attachmentAuth դաշտում։",
     "Files go to": "Ֆայլերը պահպանվում են այստեղ նշված վայրում",
     ". If a download fails, the loss report explains why and the import continues.": ". Եթե ներբեռնումը ձախողվի, կորուստների հաշվետվությունը կբացատրի պատճառը, իսկ ներմուծումը կշարունակվի։",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Տախտակն առանց ֆայլերի ներմուծելու համար մուտքի դաշտերը դատարկ թողեք կամ հանեք այս ընտրանքի նշումը"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Տախտակն առանց ֆայլերի ներմուծելու համար մուտքի դաշտերը դատարկ թողեք կամ հանեք այս ընտրանքի նշումը",
+    "One": "Ներբեռնվում է մեկ արխիվ հետևյալ ձևաչափով",
+    "in the": "արխիվում",
+    "with one": ". Այն պարունակում է մեկ ֆայլ (",
+    "downloads, with one": ". Այն պարունակում է մեկ ֆայլ (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") յուրաքանչյուր արտահանելի տախտակի համար։ Ներառվում են միայն այն տախտակները, որոնց անդամ եք։ Արխիվացված տախտակներն ու ձևանմուշները չեն ներառվում։",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") յուրաքանչյուր արտահանելի տախտակի համար։ Ներառվում են միայն այն տախտակները, որոնց անդամ եք։ Արխիվացված տախտակներն ու ձևանմուշները չեն ներառվում։",
+    "file per board you can export.": ") յուրաքանչյուր արտահանելի տախտակի համար։",
+    "per board you can export.": ") յուրաքանչյուր արտահանելի տախտակի համար։"
   }
 }

@@ -168,6 +168,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API རེ་ཞུའི་ནང་ཕྱིར་འདྲེན་གཞི་གྲངས་ board ནང་དང་ནང་འཛུལ་གྱི་གནས་ཚུལ་ attachmentAuth ནང་འཇུག་རོགས།",
     "Files go to": "ཡིག་ཆ་ཉར་ས་འདིར་སྒྲིག་དགོས།",
     ". If a download fails, the loss report explains why and the import continues.": ". ཕབ་ལེན་མ་ཐུབ་ན་བརླགས་ཟིན་པའི་སྙན་ཐོར་རྒྱུ་མཚན་གསལ་བཤད་བྱེད་ཅིང་ནང་འདྲེན་མུ་མཐུད་བྱེད།",
-    "To import the board without files, leave the sign-in fields empty or deselect": "ཡིག་ཆ་མེད་པར་པང་ལེབ་ནང་འདྲེན་བྱེད་པར་ནང་འཛུལ་སྒྲོམ་སྟོང་པར་ཞོག ཡང་ན་གཤམ་གྱི་གདམ་ག་སེལ།"
+    "To import the board without files, leave the sign-in fields empty or deselect": "ཡིག་ཆ་མེད་པར་པང་ལེབ་ནང་འདྲེན་བྱེད་པར་ནང་འཛུལ་སྒྲོམ་སྟོང་པར་ཞོག ཡང་ན་གཤམ་གྱི་གདམ་ག་སེལ།",
+    "One": "རྣམ་གཞག་འདིའི་གཏུམ་ཡིག་གཅིག་ཕབ་ལེན་བྱེད།",
+    "in the": "གཏུམ་ཡིག་ནང་",
+    "with one": ". ཡིག་ཆ་རེ (",
+    "downloads, with one": ". ཡིག་ཆ་རེ (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") ཕྱིར་འདྲེན་བྱེད་ཐུབ་པའི་པང་ལེབ་རེ་རེར་ཡོད། རང་ཉིད་ཚོགས་མི་ཡིན་པའི་པང་ལེབ་ཁོ་ན་ཚུད། ཡིག་ཚགས་སུ་བཅུག་པའི་པང་ལེབ་དང་དཔེ་གཞི་མི་ཚུད།",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") ཕྱིར་འདྲེན་བྱེད་ཐུབ་པའི་པང་ལེབ་རེ་རེར་ཡོད། རང་ཉིད་ཚོགས་མི་ཡིན་པའི་པང་ལེབ་ཁོ་ན་ཚུད། ཡིག་ཚགས་སུ་བཅུག་པའི་པང་ལེབ་དང་དཔེ་གཞི་མི་ཚུད།",
+    "file per board you can export.": ") ཕྱིར་འདྲེན་བྱེད་ཐུབ་པའི་པང་ལེབ་རེ་རེར་ཡོད།",
+    "per board you can export.": ") ཕྱིར་འདྲེན་བྱེད་ཐུབ་པའི་པང་ལེབ་རེ་རེར་ཡོད།"
   }
 }

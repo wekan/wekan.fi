@@ -169,6 +169,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "در درخواست REST API داده‌های خروجی را در board و اطلاعات ورود را در attachmentAuth قرار دهید.",
     "Files go to": "فایل‌ها در محلی ذخیره می‌شوند که در این بخش تعیین شده است",
     ". If a download fails, the loss report explains why and the import continues.": ". اگر دریافت فایلی ناموفق باشد، گزارش موارد ازدست‌رفته دلیل آن را توضیح می‌دهد و واردسازی ادامه می‌یابد.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "برای وارد کردن تخته بدون فایل‌ها، فیلدهای ورود را خالی بگذارید یا علامت این گزینه را بردارید"
+    "To import the board without files, leave the sign-in fields empty or deselect": "برای وارد کردن تخته بدون فایل‌ها، فیلدهای ورود را خالی بگذارید یا علامت این گزینه را بردارید",
+    "One": "یک بایگانی با این قالب دریافت می‌شود",
+    "in the": "در بایگانی",
+    "with one": ". این بایگانی یک فایل (",
+    "downloads, with one": ". این بایگانی یک فایل (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") برای هر تختهٔ قابل صدور دارد. فقط تخته‌هایی که عضو آن‌ها هستید در خروجی می‌آیند. تخته‌های بایگانی‌شده و الگوها کنار گذاشته می‌شوند.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") برای هر تختهٔ قابل صدور دارد. فقط تخته‌هایی که عضو آن‌ها هستید در خروجی می‌آیند. تخته‌های بایگانی‌شده و الگوها کنار گذاشته می‌شوند.",
+    "file per board you can export.": ") برای هر تختهٔ قابل صدور دارد.",
+    "per board you can export.": ") برای هر تختهٔ قابل صدور دارد."
   }
 }

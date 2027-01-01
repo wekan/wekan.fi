@@ -169,6 +169,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "د REST API په غوښتنه کې صادر شوي معلومات په board او د ننوتلو معلومات په attachmentAuth کې واچوئ.",
     "Files go to": "فایلونه دلته په ټاکل شوي ځای کې خوندي کېږي",
     ". If a download fails, the loss report explains why and the import continues.": ". که د فایل ښکته کول ناکام شي، د ضایعاتو راپور یې لامل ښيي او واردول دوام کوي.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "له فایلونو پرته د بورډ د واردولو لپاره د ننوتلو ډګرونه تش پرېږدئ یا د دې ټاکنې نښه لرې کړئ"
+    "To import the board without files, leave the sign-in fields empty or deselect": "له فایلونو پرته د بورډ د واردولو لپاره د ننوتلو ډګرونه تش پرېږدئ یا د دې ټاکنې نښه لرې کړئ",
+    "One": "په دې بڼه یو ارشیف ښکته کېږي",
+    "in the": "په ارشیف کې",
+    "with one": ". یو فایل (",
+    "downloads, with one": ". یو فایل (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") د هر هغه بورډ لپاره وي چې تاسو یې صادرولای شئ. یوازې هغه بورډونه شاملېږي چې تاسو یې غړي یاست. ارشیف شوي بورډونه او کينډۍ نه شاملېږي.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") د هر هغه بورډ لپاره وي چې تاسو یې صادرولای شئ. یوازې هغه بورډونه شاملېږي چې تاسو یې غړي یاست. ارشیف شوي بورډونه او کينډۍ نه شاملېږي.",
+    "file per board you can export.": ") د هر هغه بورډ لپاره وي چې تاسو یې صادرولای شئ.",
+    "per board you can export.": ") د هر هغه بورډ لپاره وي چې تاسو یې صادرولای شئ."
   }
 }

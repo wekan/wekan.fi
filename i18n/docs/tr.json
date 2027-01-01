@@ -169,6 +169,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API isteğinde dışa aktarılan verileri board alanına, oturum açma bilgilerini ise attachmentAuth alanına koyun.",
     "Files go to": "Dosyalar şu menüde belirtilen konuma kaydedilir",
     ". If a download fails, the loss report explains why and the import continues.": ". İndirme başarısız olursa kayıp raporu nedenini açıklar ve içe aktarma devam eder.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "Panoyu dosyalar olmadan içe aktarmak için oturum açma alanlarını boş bırakın veya şu seçeneğin işaretini kaldırın"
+    "To import the board without files, leave the sign-in fields empty or deselect": "Panoyu dosyalar olmadan içe aktarmak için oturum açma alanlarını boş bırakın veya şu seçeneğin işaretini kaldırın",
+    "One": "Şu biçimde tek bir arşiv indirilir",
+    "in the": "arşivde",
+    "with one": ". Birer dosya (",
+    "downloads, with one": ". Birer dosya (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") dışa aktarabileceğiniz her pano için oluşturulur. Yalnızca üyesi olduğunuz panolar dahil edilir. Arşivlenmiş panolar ve şablonlar hariç tutulur.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") dışa aktarabileceğiniz her pano için oluşturulur. Yalnızca üyesi olduğunuz panolar dahil edilir. Arşivlenmiş panolar ve şablonlar hariç tutulur.",
+    "file per board you can export.": ") dışa aktarabileceğiniz her pano için oluşturulur.",
+    "per board you can export.": ") dışa aktarabileceğiniz her pano için oluşturulur."
   }
 }

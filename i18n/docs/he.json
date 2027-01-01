@@ -168,6 +168,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "בבקשת REST API יש לשים את הנתונים שיוצאו בשדה board ואת פרטי הכניסה בשדה attachmentAuth.",
     "Files go to": "הקבצים נשמרים במיקום שהוגדר תחת",
     ". If a download fails, the loss report explains why and the import continues.": ". אם הורדה נכשלת, דוח האובדן מסביר מדוע והייבוא ממשיך.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "כדי לייבא את הלוח ללא קבצים, השאירו את שדות הכניסה ריקים או בטלו את הסימון של"
+    "To import the board without files, leave the sign-in fields empty or deselect": "כדי לייבא את הלוח ללא קבצים, השאירו את שדות הכניסה ריקים או בטלו את הסימון של",
+    "One": "יורד קובץ ארכיון אחד בתבנית",
+    "in the": "בארכיון",
+    "with one": ". הוא מכיל קובץ אחד (",
+    "downloads, with one": ". הוא מכיל קובץ אחד (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") לכל לוח שבאפשרותכם לייצא. נכללים רק לוחות שאתם חברים בהם. לוחות שהועברו לארכיון ותבניות אינם נכללים.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") לכל לוח שבאפשרותכם לייצא. נכללים רק לוחות שאתם חברים בהם. לוחות שהועברו לארכיון ותבניות אינם נכללים.",
+    "file per board you can export.": ") לכל לוח שבאפשרותכם לייצא.",
+    "per board you can export.": ") לכל לוח שבאפשרותכם לייצא."
   }
 }

@@ -169,6 +169,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API கோரிக்கையில் ஏற்றுமதி செய்த தரவை board புலத்திலும் உள்நுழைவு விவரங்களை attachmentAuth புலத்திலும் இடவும்.",
     "Files go to": "கோப்புகள் இங்கே அமைத்த இடத்தில் சேமிக்கப்படும்",
     ". If a download fails, the loss report explains why and the import continues.": ". பதிவிறக்கம் தோல்வியடைந்தால் இழப்பு அறிக்கை காரணத்தை விளக்கும், இறக்குமதி தொடரும்.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "கோப்புகள் இல்லாமல் பலகையை இறக்குமதி செய்ய உள்நுழைவுப் புலங்களைக் காலியாக விடவும் அல்லது இந்தத் தேர்வை நீக்கவும்"
+    "To import the board without files, leave the sign-in fields empty or deselect": "கோப்புகள் இல்லாமல் பலகையை இறக்குமதி செய்ய உள்நுழைவுப் புலங்களைக் காலியாக விடவும் அல்லது இந்தத் தேர்வை நீக்கவும்",
+    "One": "இந்த வடிவத்தில் ஒரு காப்பகம் பதிவிறக்கப்படும்",
+    "in the": "காப்பகத்தில்",
+    "with one": ". ஒவ்வொரு கோப்பு வீதம் (",
+    "downloads, with one": ". ஒவ்வொரு கோப்பு வீதம் (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") நீங்கள் ஏற்றுமதி செய்யக்கூடிய ஒவ்வொரு பலகைக்கும் கிடைக்கும். நீங்கள் உறுப்பினராக உள்ள பலகைகள் மட்டுமே இடம்பெறும். காப்பகப்படுத்திய பலகைகளும் வார்ப்புருக்களும் இடம்பெறாது.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") நீங்கள் ஏற்றுமதி செய்யக்கூடிய ஒவ்வொரு பலகைக்கும் கிடைக்கும். நீங்கள் உறுப்பினராக உள்ள பலகைகள் மட்டுமே இடம்பெறும். காப்பகப்படுத்திய பலகைகளும் வார்ப்புருக்களும் இடம்பெறாது.",
+    "file per board you can export.": ") நீங்கள் ஏற்றுமதி செய்யக்கூடிய ஒவ்வொரு பலகைக்கும் கிடைக்கும்.",
+    "per board you can export.": ") நீங்கள் ஏற்றுமதி செய்யக்கூடிய ஒவ்வொரு பலகைக்கும் கிடைக்கும்."
   }
 }

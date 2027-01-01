@@ -169,6 +169,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API अनुरोध में निर्यात किया गया डेटा board में और लॉगिन की जानकारी attachmentAuth में डालें।",
     "Files go to": "फ़ाइलें यहाँ तय की गई जगह पर सहेजी जाती हैं",
     ". If a download fails, the loss report explains why and the import continues.": ". अगर कोई फ़ाइल डाउनलोड नहीं होती, तो हानि रिपोर्ट में कारण बताया जाता है और आयात जारी रहता है।",
-    "To import the board without files, leave the sign-in fields empty or deselect": "बिना फ़ाइलों के बोर्ड आयात करने के लिए लॉगिन के फ़ील्ड खाली छोड़ें या इस विकल्प का चयन हटाएँ"
+    "To import the board without files, leave the sign-in fields empty or deselect": "बिना फ़ाइलों के बोर्ड आयात करने के लिए लॉगिन के फ़ील्ड खाली छोड़ें या इस विकल्प का चयन हटाएँ",
+    "One": "इस फ़ॉर्मैट में एक संग्रह डाउनलोड होता है",
+    "in the": "संग्रह में",
+    "with one": ". इसमें एक फ़ाइल (",
+    "downloads, with one": ". इसमें एक फ़ाइल (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") हर उस बोर्ड के लिए होती है जिसे आप निर्यात कर सकते हैं। सिर्फ़ वे बोर्ड शामिल होते हैं जिनके आप सदस्य हैं। संग्रहित बोर्ड और टेम्पलेट शामिल नहीं होते।",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") हर उस बोर्ड के लिए होती है जिसे आप निर्यात कर सकते हैं। सिर्फ़ वे बोर्ड शामिल होते हैं जिनके आप सदस्य हैं। संग्रहित बोर्ड और टेम्पलेट शामिल नहीं होते।",
+    "file per board you can export.": ") हर उस बोर्ड के लिए होती है जिसे आप निर्यात कर सकते हैं।",
+    "per board you can export.": ") हर उस बोर्ड के लिए होती है जिसे आप निर्यात कर सकते हैं।"
   }
 }

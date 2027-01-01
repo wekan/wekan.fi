@@ -169,6 +169,14 @@
     "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API-ის მოთხოვნაში ექსპორტირებული მონაცემები ჩასვით ველში board, ხოლო შესვლის მონაცემები ველში attachmentAuth.",
     "Files go to": "ფაილები ინახება აქ მითითებულ ადგილას",
     ". If a download fails, the loss report explains why and the import continues.": ". თუ ჩამოტვირთვა ვერ მოხერხდა, დანაკარგების ანგარიშში აიხსნება მიზეზი და იმპორტი გაგრძელდება.",
-    "To import the board without files, leave the sign-in fields empty or deselect": "დაფის ფაილების გარეშე შემოსატანად შესვლის ველები ცარიელი დატოვეთ ან მოხსენით მონიშვნა ამ პარამეტრს"
+    "To import the board without files, leave the sign-in fields empty or deselect": "დაფის ფაილების გარეშე შემოსატანად შესვლის ველები ცარიელი დატოვეთ ან მოხსენით მონიშვნა ამ პარამეტრს",
+    "One": "ჩამოიტვირთება ერთი არქივი ამ ფორმატით",
+    "in the": "არქივში",
+    "with one": ". მასში თითო ფაილია (",
+    "downloads, with one": ". მასში თითო ფაილია (",
+    "file per board you can export: boards you are a member of, that are not archived and not templates.": ") ყოველი დაფისთვის, რომლის ექსპორტიც შეგიძლიათ. შედის მხოლოდ ის დაფები, რომელთა წევრიც ხართ. დაარქივებული დაფები და შაბლონები არ შედის.",
+    "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") ყოველი დაფისთვის, რომლის ექსპორტიც შეგიძლიათ. შედის მხოლოდ ის დაფები, რომელთა წევრიც ხართ. დაარქივებული დაფები და შაბლონები არ შედის.",
+    "file per board you can export.": ") ყოველი დაფისთვის, რომლის ექსპორტიც შეგიძლიათ.",
+    "per board you can export.": ") ყოველი დაფისთვის, რომლის ექსპორტიც შეგიძლიათ."
   }
 }
