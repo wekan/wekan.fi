@@ -1,6 +1,9 @@
 # Upcoming wekan.fi release
 
 - Add the OpenProject custom field sync rules to 12 more website catalogs,
+  including Armenian, Kazakh, Mongolian, Urdu and Uyghur. Thanks to xet7.
+
+- Add the OpenProject custom field sync rules to 12 more website catalogs,
   including Assamese, Bengali, Kannada, Odia and Tamil. Thanks to xet7.
 
 - Add the OpenProject custom field sync rules to 12 more website catalogs,
