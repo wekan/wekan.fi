@@ -1,6 +1,9 @@
 # Upcoming wekan.fi release
 
 - Add the OpenProject custom field sync rules to 12 more website catalogs,
+  including Akan, Chichewa, Luganda, Oromo and Wolof. Thanks to xet7.
+
+- Add the OpenProject custom field sync rules to 12 more website catalogs,
   including Bislama, Fijian, Hawaiian, Quechua and Tok Pisin. Thanks to xet7.
 
 - Add the OpenProject custom field sync rules to 11 more website catalogs,
