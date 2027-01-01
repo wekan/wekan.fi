@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the OpenProject custom field sync rules in 36 website catalogs,
+  including how to handle duplicate options and long text. Thanks to xet7.
+
 - Complete the nine human translation priority notes in the remaining 17
   catalogs and verify their counts in every non-English website locale.
   Thanks to xet7.
