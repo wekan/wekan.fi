@@ -138,13 +138,12 @@ function auditNumericText(name, result) {
 
 test('Trigger-variable audit reports keep both locale counts and the snapshot totals', async () => {
   const {translator} = await import('../js/translate-text.mjs');
-  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const page = '/docs/Features/Translations/Audit/';
   const notes = Object.values(english).filter(text =>
     /^The existing trigger-variable suite now checks \d+ recently filled locales for source order and exact brace\/underscore\/percent tokens\. Runtime matching, all-locale structural and human-preference checks pass\. Browser scenarios were not run; the app stack was unavailable\. \d+ locale paths still need this group\. The snapshot remains 51,575 ordinary missing values plus 181 pending keys; broader language-quality review remains open\.$/u.test(text));
   assert.ok(notes.length >= 26);
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
-    if (!['Europe', 'Asia'].includes(region(name)) && !/^(?:ary$|es-|fr-CA|pt-BR)/u.test(name)) continue;
     const docs = require('../i18n/docs/' + name + '.json');
     const translate = translator({__docs: docs}, page);
     for (const note of notes) {

@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the 26 reports on trigger variable tests in the remaining 53
+  locales and verify the counts in all 230 non-English locales. Thanks to xet7.
+
 - Translate the 26 reports on trigger variable tests in 80 more locales,
   including the Asia group and Moroccan Arabic. Thanks to xet7.
 
