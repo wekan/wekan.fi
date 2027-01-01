@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Complete import size and count warnings in 133 more locales. Preserve file
+  types, limits and the distinction between stopping and skipping excess data.
+  Thanks to xet7.
+
 - Complete the shared folder introductions and related page links in all 230
   locales. Check translated and English folder searches across regions. Thanks to xet7.
 

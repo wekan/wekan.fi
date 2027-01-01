@@ -298,6 +298,11 @@ try {
     const dictionary = read('_site/i18n/' + name + '.json');
     const translated = translator(dictionary, path)('What it is');
     assert.ok(translated, 'Missing heading in ' + name);
+    for (const source of sizeWarnings) {
+      const warning = dictionary[source];
+      assert.ok(warning?.endsWith('(') && warning !== source, name + ' missing ' + source);
+      assert.deepEqual(sizeTokens(warning), sizeTokens(source), name + ' ' + source);
+    }
     const localized = localize(db, dictionary);
     const folderPage = '/docs/Features/Date/';
     const folder = translator(dictionary, folderPage);
@@ -1185,11 +1190,6 @@ try {
         assert.ok(body.includes(api(field)), name + ' ' + page);
         assert.deepEqual(sizeTokens(api(request)), sizeTokens(request), name);
         assert.deepEqual(sizeTokens(api(field)), sizeTokens(field), name);
-      }
-      for (const source of sizeWarnings) {
-        const warning = dictionary[source];
-        assert.ok(warning?.endsWith('(') && warning !== source, name + ' missing ' + source);
-        assert.deepEqual(sizeTokens(warning), sizeTokens(source), name + ' ' + source);
       }
       for (const service of ['Vikunja', 'Businessmap', 'Teamwork', 'Rules', 'Wrike']) {
         const target = formats + service + '/';

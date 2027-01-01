@@ -1919,3 +1919,27 @@ test('folder guides translate both sides of inline paths and related page links'
     }
   }
 });
+
+test('import limits distinguish a failed import from a partial import in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const limits = Object.keys(english).filter(key =>
+    /(?:More stops the import with an error|Anything past it is left out)\. \($/u.test(english[key]) ||
+    /^The unpacked .* MB\. \($/u.test(english[key]) ||
+    /^At most [\d,]+ (?:API requests|messages|comments|tasks|lists)\. \($/u.test(english[key]) ||
+    /^One (?:Notion database CSV|Notion page|attachment of a \.msg file): at most \d+ MB\. \($/u.test(english[key])
+  );
+  assert.ok(limits.length >= 70);
+  const amounts = value => value.replace(/(\d)[.,\s](?=\d{3}\b)/gu, '$1').match(/\d+/gu).sort();
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of limits) {
+      const value = data[key];
+      assert.ok(value?.endsWith('('), name + ' ' + english[key]);
+      assert.notEqual(value, english[key], name + ' ' + key);
+      assert.deepEqual(amounts(value), amounts(english[key]), name + ' ' + key);
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+    }
+    // Both guides allow 50,000 items, but only one rejects larger inputs.
+    assert.notEqual(data['wekan-fi-text-e8ecd15ba89f6fa14a1f'], data['wekan-fi-text-f390bde55b01621d6370'], name);
+  }
+});
