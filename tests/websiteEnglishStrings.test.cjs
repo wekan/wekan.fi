@@ -1011,7 +1011,12 @@ test('Human translation priority notes preserve historical counts after inline c
 
 test('OpenProject custom field sync instructions preserve types and limits', async () => {
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
-  const required = new Set('fi de de-AT de-CH de_DE fr fr-BE fr-CA fr-CH fr-FR es es-AR es-CL es-CO es-LA es-MX es-PE es-PY it pt pt-PT nl nl-NL vl-SS pt-BR zh zh-CN zh-GB zh-Hans zh_SG cmn zh-HK zh-Hant zh-TW ja ja-JP'.split(' '));
+  const required = new Set([
+    ...'fi de de-AT de-CH de_DE fr fr-BE fr-CA fr-CH fr-FR es es-AR es-CL es-CO es-LA es-MX es-PE es-PY'.split(' '),
+    ...'it pt pt-PT nl nl-NL vl-SS pt-BR zh zh-CN zh-GB zh-Hans zh_SG cmn zh-HK zh-Hant zh-TW ja ja-JP'.split(' '),
+    ...'ru ru-RU ru-UA uk uk-UA pl pl-PL cs cs-CZ ro ro-RO ca ca_ES ca@valencia ar ar-DZ ar-EG ko ko-KR vi vi-VN'.split(' '),
+    ...'az az-AZ az-LA uz uz-LA uz-UZ'.split(' '),
+  ]);
   const keys = ['wekan-fi-text-0a3b242ac8913c7dcc9a', 'wekan-fi-text-3d97198a2e58bc26e3b5'];
   const terms = text => text.replace(/65[ ,]536/gu, '65536')
     .match(/OpenProject|WeKan|String|Formattable|HTTPS?|UTF-16|null|65536/gu).sort();
