@@ -131,6 +131,33 @@ test('documentation translations preserve formatting tokens in each scope', () =
   }
 });
 
+test('Audit placeholder totals retain both counts and the review scope', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const page = '/docs/Features/Translations/Audit/';
+  const notes = Object.values(english).filter(text =>
+    /^Ordinary placeholders decrease from \d{1,3},\d{3} to \d{1,3},\d{3} across 70 languages\. The 148 pending source keys and broader (?:translation\/)?semantic audit remain open\.$/u.test(text));
+  assert.ok(notes.length >= 32);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe' && !/^(?:es-|fr-CA|pt-BR)/u.test(name)) continue;
+    const docs = require('../i18n/docs/' + name + '.json');
+    const translate = translator({__docs: docs}, page);
+    for (const note of notes) {
+      const result = translate(note);
+      assert.ok(result && result !== note, name + ' ' + note);
+      assert.deepEqual(result.match(/\d{1,3},\d{3}/gu), note.match(/\d{1,3},\d{3}/gu), name);
+      assert.deepEqual(result.replace(/\d{1,3},\d{3}/gu, '').match(/\d+/gu)?.sort(), ['148', '70'], name);
+      assert.deepEqual(translationTokens(result), [], name);
+    }
+    const note = notes.find(text => text.includes('translation/'));
+    assert.notEqual(translate(note), translate(note.replace('translation/', '')), name);
+    assert.equal(translate(note.replace(/\d+,\d+/u, '1,2')), undefined);
+    assert.equal(translate(note + ' More text.'), undefined);
+    assert.equal(translator({__docs: docs}, '/')(note), undefined);
+    assert.equal(translator({__docs: docs, [note]: 'Exact'}, page)(note), 'Exact');
+  }
+});
+
 test('Audit validation notes preserve totals and distinguish the fixed 21 checks', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');

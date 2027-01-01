@@ -79,6 +79,12 @@ export function translator(dictionary, page) {
   // Match the entire note and preserve the original thousands separator.
   function auditCount(key) {
     if (page !== '/docs/Features/Translations/Audit/') return;
+    if (key.startsWith('Ordinary placeholders decrease from ')) {
+      const pair = key.match(/^Ordinary placeholders decrease from (\d{1,3},\d{3}) to (\d{1,3},\d{3}) across /u);
+      if (!pair) return;
+      const pattern = key.replace(pair[0], 'Ordinary placeholders decrease from __before__ to __after__ across ');
+      return docs?.[page]?.[pattern]?.replace('__before__', pair[1]).replace('__after__', pair[2]);
+    }
     const count = key.match(/^(?:There remain |Validation: |The combined translation run passes )(\d{1,3}(?:,\d{3})*) /u)?.[1];
     if (!count) return;
     const template = docs?.[page]?.[key.replace(count, '__count__')];
