@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate how to open the swimlane view and return to bookmarked
+  swimlanes in 133 more locales. Thanks to xet7.
+
 - Translate where to find starred cards and lists and explain that the header
   menu shows the five most recently starred cards in all 230 non-English
   locales. Thanks to xet7.

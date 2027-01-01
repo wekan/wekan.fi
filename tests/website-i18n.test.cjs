@@ -1185,7 +1185,7 @@ test('paired actions preserve exact translations and leave unknown actions alone
 });
 
 test('Translated action steps preserve the menu icon and scope commands to the relevant guides', async () => {
-  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const {translator} = await import('../js/translate-text.mjs');
   const root = '/docs/Features/';
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
@@ -1237,13 +1237,18 @@ test('Translated action steps preserve the menu icon and scope commands to the r
     const opens = card('), where a starred card opens in place.');
     const linked = card('), where a starred card opens in place. See');
     assert.ok(linked?.startsWith(opens + ' ') && linked.length > opens.length + 1, name);
-    if (region(name) !== 'Europe') continue;
     assert.equal(lane(' view.'), '.', name);
     assert.equal(lane(' page ('), ' (', name);
     for (const phrase of ['. Choose', 'to open the', '). You can also open', 'from the member menu.']) {
       assert.ok(lane(phrase), name + ' ' + phrase);
     }
     assert.ok(lane('Open the board in the'), name);
+    const color = translator(dictionary, root + 'Swimlanes/Select-Color/');
+    assert.equal(color('Open the board in the'), lane('Open the board in the'), name);
+    assert.equal(color(' view.'), '.', name);
+    const findLane = 'To reach the swimlane later, open the caret of the star group in the first header bar and look under';
+    assert.ok(lane(findLane), name);
+    assert.notEqual(color(' page ('), ' (', name);
   }
   const sample = {Click: 'Napsautus', __docs: {'@action-steps': {Click: 'Napsauta'}}};
   assert.equal(translator(sample, root + 'Cards/QR-Code/')('Click'), 'Napsauta');
