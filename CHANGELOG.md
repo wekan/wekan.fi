@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate email password resets, sign-in settings and related
+  account and mail labels on 36 pages in all 230 locales. Thanks to xet7.
+
 - Translate sign-in, registration and passkey instructions on 54 pages
   in all 230 locales. Correct login menu and troubleshooting labels.
   Thanks to xet7.

@@ -2958,3 +2958,78 @@ test('sign-in guides retain providers, URLs, steps and distinct account actions'
     assert.doesNotMatch(data['wekan-fi-login-problems'], /^(?:login problems)$|Google/i, name);
   }
 });
+
+test('password guides distinguish email submission, reset links and login settings', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "Reset your password by email",
+    "This requires working outgoing email.",
+    "Enter your email address and submit the form.",
+    "Open the link in the email and set a new password.",
+    "Then login to Wekan and change any users passwords at",
+    "Forgot password disabled",
+    "Password login disabled",
+    "People / Login: Forgot password unticked",
+    "Set password",
+    "To require a minimum length for new passwords, set",
+    ", password",
+    "Password and TOTP",
+    "forgot your password?",
+    "Admin Panel → Problems → Password length",
+    "Problems → Password length",
+    "People → Locked Users",
+    "Password length (",
+    "Email (",
+    "Locked Users (",
+    "REST password/LDAP",
+    "Password DDP",
+    "Password Security",
+    "Password Updates",
+    "Member Settings / Change Password",
+    "Forgotten your current password? See",
+    "Accounts Password",
+    "Change a WeKan password",
+    "It will ask you to change your password at first login.",
+    "Password wekan",
+    "Password ubuntu",
+    "Password: ubuntu",
+    "( password: wekan )",
+    "password: wekan",
+    "Password: securefassword",
+    "Enable below email settings",
+    "4) send email:",
+    "SMTP settings in Admin Panel",
+    "- email notifications.",
+    "Email attachment",
+    "Email → Once a day",
+    "Rules → Send email",
+    "Email integration",
+    "Email to card settings",
+    "Email from Wekan",
+    "Email.",
+    "send an email.",
+    "Change Email address",
+    "email domains",
+    "Email domain",
+    "Managing Locked Users"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /SMTP|LDAP|REST|DDP|TOTP|wekan|ubuntu|securefassword|^4\)/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('Enter your email address and submit the form.'),
+      labels.get('Open the link in the email and set a new password.'), name);
+    assert.notEqual(labels.get('Forgot password disabled'), labels.get('Password login disabled'), name);
+    assert.doesNotMatch(labels.get('This requires working outgoing email.'), /MAIL_URL|PASSWORDLESS_ENABLED/, name);
+  }
+});

@@ -795,6 +795,23 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, passwordFields] of [
+      ['/docs/Features/Login-Page/Forgot-Password/', [
+        'Reset your password by email', 'This requires working outgoing email.',
+        'Enter your email address and submit the form.',
+        'Open the link in the email and set a new password.',
+      ]],
+      ['/docs/Features/Member-Settings/Change-Password/', ['Member Settings / Change Password']],
+      ['/docs/Features/Email/Troubleshooting-Mail/', ['Enable below email settings']],
+      ['/docs/Features/Admin-Panel/Problems/Password-length/', ['Admin Panel → Problems → Password length']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of passwordFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';
