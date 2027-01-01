@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate attachment labels on 20 pages in all 230 locales. Distinguish
+  exports without files from exports without archived items. Thanks to xet7.
+
 - Translate comment fields in 14 import and export guides in all 230 locales.
   Check which formats preserve authors and dates. Thanks to xet7.
 

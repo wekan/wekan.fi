@@ -2214,3 +2214,37 @@ test('comment mappings distinguish dates, authors and available metadata in ever
     assert.ok(labels.get('Comments (').endsWith('('), name);
   }
 });
+
+test('attachment guides keep format names and distinguish the two JSON exclusions', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    'attachments (', 'card attachments', 'Jira attachment API', 'The attachment REST API (',
+    'OpenProject attachment API', 'Sandstorm Attachments', 'Trello .zip Attachments',
+    'As a Trello .zip, with the attachments', 'attachment storage', 'SVG attachment',
+    'Move Attachment (', 'Attachment API', 'Attachments —', 'Issue attachments',
+    "The card's attachments", 'WebDAV attachment storage', 'Attachments Import Export',
+    'Attachments + avatars', 'attachment limits', 'JSON (without attachments)',
+    '.zip (Attachments)', 'Admin Panel / Attachments.', 'Delete attachment',
+    'JSON (without archived items)', 'Export / JSON - without attachments',
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /JSON|SVG|\.zip|Trello|WebDAV|Jira|OpenProject|Sandstorm|REST API|API/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens), source.match(tokens), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      if (source.endsWith('(')) assert.ok(value.endsWith('('), name + ' ' + source);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('JSON (without attachments)'), labels.get('JSON (without archived items)'), name);
+    assert.doesNotMatch(data['wekan-fi-trello-zip-with-attachments'], /\battachments\b/i, name);
+    assert.doesNotMatch(data['export-board-without-attachments'], /\b(?:attachments|wikouka|neout)\b/i, name);
+  }
+  assert.equal(require('../i18n/data/cmn.i18n.json').attachment, '附件');
+});

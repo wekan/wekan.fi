@@ -650,6 +650,21 @@ try {
       assert.ok(localized.get(target).body.includes(query), name + ' ' + query);
       check(query, localized, name, target);
     }
+    for (const [service, attachmentFields] of [
+      ['WeKan', ['JSON (without attachments)', 'JSON (without archived items)', '.zip (Attachments)']],
+      ['Trello', ['Trello .zip Attachments', 'As a Trello .zip, with the attachments']],
+      ['Sync', ['Jira attachment API', 'OpenProject attachment API', 'Sandstorm Attachments']],
+      ['Jira', ['Issue attachments']],
+      ['Kanboard', ['attachment limits']],
+    ]) {
+      const target = formats + service + '/';
+      const translate = translator(dictionary, target);
+      for (const field of attachmentFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check(label, localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';
