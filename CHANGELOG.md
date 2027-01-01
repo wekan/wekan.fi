@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate comment fields in 14 import and export guides in all 230 locales.
+  Check which formats preserve authors and dates. Thanks to xet7.
+
 - Translate missing and embedded comment details in the GitHub, Gitea,
   Forgejo and GitLab import guides for all 230 locales. Thanks to xet7.
 

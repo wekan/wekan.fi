@@ -633,6 +633,23 @@ try {
         assert.ok(localized.get(target).body.includes(part), name + ' ' + service + ' ' + part);
       }
     }
+    for (const [service, commentField] of [
+      ['Kanboard', 'Comment text, author and date'],
+      ['Focalboard', 'Comments, with their date'],
+      ['Jira', 'Card comments with available author and date'],
+      ['Tasks-org', 'Comments (message, date)'],
+      ['KanbanFlow', 'Comments keep their author and date.'],
+      ['Vikunja', 'Comments as HTML'],
+      ['External-Tools', 'Jira comments (.rss)'],
+      ['Basecamp', 'Comments ('],
+    ]) {
+      const target = formats + service + '/';
+      const label = translator(dictionary, target)(commentField);
+      assert.ok(label, name + ' ' + service + ' ' + commentField);
+      const query = service === 'Basecamp' ? label + 'content, creator, created_at)' : label;
+      assert.ok(localized.get(target).body.includes(query), name + ' ' + query);
+      check(query, localized, name, target);
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

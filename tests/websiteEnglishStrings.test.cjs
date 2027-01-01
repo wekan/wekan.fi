@@ -2187,3 +2187,30 @@ test('issue imports distinguish omitted comments from embedded comments without 
     }
   }
 });
+
+test('comment mappings distinguish dates, authors and available metadata in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    'Comments, with their date', 'Comments, with author and date', 'Comment text, author and date',
+    'Card comments, with their author and date', 'Card comments with available author and date',
+    'Issue comments', 'Comments (message, date)', 'Comments keep their author and date.',
+    'Jira comments (.rss)', 'Jira comment RSS feed', 'Comments as HTML', 'Comments (',
+    ': the comments of an issue', ": an issue's comments",
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      assert.deepEqual(value.match(/Jira|RSS|\.rss|HTML/gu), source.match(/Jira|RSS|\.rss|HTML/gu), name);
+      labels.set(source, value);
+    }
+    assert.equal(new Set(phrases.slice(0, 7).map(source => labels.get(source))).size, 7, name);
+    assert.ok(labels.get('Comments (').endsWith('('), name);
+  }
+});
