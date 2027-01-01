@@ -16,6 +16,14 @@
     ", or": "କିମ୍ବା",
     "The fetched JSON can be imported like an export file:": "ଅଣାଯାଇଥିବା JSON କୁ ରପ୍ତାନି ଫାଇଲ ପରି ଆମଦାନି କରିହେବ:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP ପଥ",
+    "with the fetched JSON (": "– ଅଣାଯାଇଥିବା JSON (",
+    ") as": ") କ୍ଷେତ୍ରର ନାମ",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": "। REST API ଟୋକନ୍ ଗ୍ରହଣ କରେ ନାହିଁ। ପ୍ରଥମେ ତଥ୍ୟ ଆଣି ତା’ପରେ ପଠାନ୍ତୁ।",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "। ଆମଦାନି ପୃଷ୍ଠା Google ରୁ ଟିପ୍ପଣୀ ଆଣେ। REST API ବ୍ୟବହାର କଲେ ସେହି ଟୋକନ୍ ଦ୍ୱାରା ନିଜେ ଟିପ୍ପଣୀ ଆଣି ପଠାନ୍ତୁ।",
+    ". Fetch it yourself with the API calls above, or with the client.": "। ଉପରୋକ୍ତ API କଲ୍ କିମ୍ବା କ୍ଲାଏଣ୍ଟ ଦ୍ୱାରା ନିଜେ ଆଣନ୍ତୁ।"
+  },
   "*": {
     "How to import": "କିପରି ଆମଦାନି କରିବେ",
     "How to import many boards at once": "ଏକାଥରକେ ଅନେକ ବୋର୍ଡ କିପରି ଆମଦାନି କରିବେ",

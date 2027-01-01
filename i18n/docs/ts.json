@@ -16,6 +16,14 @@
     ", or": "kumbe",
     "The fetched JSON can be imported like an export file:": "U nga nghenisa JSON leyi kumiweke ku fana ni fayili leyi rhumeriweke ehandle:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Ndlela ya HTTP",
+    "with the fetched JSON (": "– Rhumela JSON leyi kumiweke (",
+    ") as": ") eka ndhawu ya",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API a yi amukeli thokheni. Rhanga u kuma data kutani u yi rhumela.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Pheji ro nghenisa ri teka tinotsi eka Google. Loko u tirhisa REST API, titekele tinotsi hi thokheni yoleyo kutani u ti rhumela.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Titekele hi swikombelo swa API swa laha henhla kumbe hi nongonoko wa khasimende."
+  },
   "*": {
     "How to import": "Ndlela yo nghenisa",
     "How to import many boards at once": "Ku nghenisa tibodo to tala hi nkarhi wun'we",

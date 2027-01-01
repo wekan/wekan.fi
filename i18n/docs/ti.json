@@ -16,6 +16,14 @@
     ", or": "ወይ",
     "The fetched JSON can be imported like an export file:": "ነቲ ዝተረኽበ JSON ከም ዝወጸ ፋይል ከተእትዎ ትኽእል:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "መንገዲ HTTP",
+    "with the fetched JSON (": "– ዝተረኽበ JSON (",
+    ") as": ") ኣብ ዓውዲ",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": "። REST API ቶከን ኣይቅበልን። ፈለማ ሓበሬታ ኣምጽእ ድሕሪኡ ስደድ።",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "። ገጽ ምእታው ካብ Google መዘኻኸሪታት የምጽእ። ብREST API ባዕልኻ በቲ ተመሳሳሊ ቶከን መዘኻኸሪታት ኣምጽእን ስደድን።",
+    ". Fetch it yourself with the API calls above, or with the client.": "። በቶም ኣብ ላዕሊ ዘለዉ ጻውዒታት API ወይ ብፕሮግራም ዓሚል ባዕልኻ ኣምጽእ።"
+  },
   "*": {
     "How to import": "ከመይ ጌርካ ተእቱ",
     "How to import many boards at once": "ብዙሓት ሰሌዳታት ብሓንሳብ ምእታው",

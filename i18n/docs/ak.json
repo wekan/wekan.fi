@@ -16,6 +16,14 @@
     ", or": "anaa",
     "The fetched JSON can be imported like an export file:": "Wubetumi de JSON a woanya no aba sɛ fael a woyii kɔɔ abɔnten:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP kwan",
+    "with the fetched JSON (": "– Fa JSON a woanya no mena (",
+    ") as": ") wɔ beae a wɔfrɛ no",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API nnye agyiraehyɛde. Di kan fa nsɛm no bra ansa na woamena.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Kratafa a wode nneɛma ba no gye nsɛm a woakyerɛw no fi Google. Sɛ wode REST API di dwuma a, fa agyiraehyɛde koro no ara gye nsɛm no w’ankasa na mena.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Fa API frɛ a ɛwɔ soro hɔ anaa dwumadi a ɛgye nsɛm no gye w’ankasa."
+  },
   "*": {
     "How to import": "Sɛnea wɔde ba mu",
     "How to import many boards at once": "Sɛnea wɔde bɔɔd pii ba mu prɛko pɛ",

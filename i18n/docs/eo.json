@@ -16,6 +16,14 @@
     ", or": "aŭ",
     "The fetched JSON can be imported like an export file:": "La ricevitan JSON oni povas importi kiel eksportitan dosieron:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP-vojo",
+    "with the fetched JSON (": "– Sendu la ricevitan JSON (",
+    ") as": ") en la kampo",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". La REST-API ne akceptas ĵetonon. Unue ricevu la datumojn, poste sendu ilin.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". La importpaĝo ricevas notojn de Google. Per la REST-API mem ricevu la notojn per la sama ĵetono kaj sendu ilin.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Mem ricevu la datumojn per la supraj API-vokoj aŭ per la kliento."
+  },
   "*": {
     "How to import": "Kiel importi",
     "How to import many boards at once": "Kiel importi plurajn tabulojn samtempe",

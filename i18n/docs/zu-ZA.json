@@ -16,6 +16,14 @@
     ", or": "noma",
     "The fetched JSON can be imported like an export file:": "Ungangenisa i-JSON elandiwe njengefayela elikhishiwe:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Umzila we-HTTP",
+    "with the fetched JSON (": "– Thumela i-JSON elandiwe (",
+    ") as": ") enkambini ethi",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". I-REST API ayamukeli ithokheni. Qala ulande idatha bese uyithumela.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ikhasi lokungenisa lilanda amanothi ku-Google. Uma usebenzisa i-REST API, zilandele amanothi ngethokheni efanayo bese uwathumela.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Zilandele ngokusebenzisa izicelo ze-API ezingenhla noma uhlelo lweklayenti."
+  },
   "*": {
     "How to import": "Indlela yokungenisa idatha",
     "How to import many boards at once": "Ukungenisa amabhodi amaningi ngesikhathi esisodwa",

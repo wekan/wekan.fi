@@ -16,6 +16,14 @@
     ", or": "或者",
     "The fetched JSON can be imported like an export file:": "获取的 JSON 可像导出文件一样导入："
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP 路由",
+    "with the fetched JSON (": "– 将获取的 JSON (",
+    ") as": ") 填入字段",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": "。REST API 不接受令牌。请先获取数据，再提交获取的内容。",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "。导入页面会从 Google 获取笔记。使用 REST API 时，请自行用同一令牌获取笔记并提交。",
+    ". Fetch it yourself with the API calls above, or with the client.": "。请使用上述 API 调用或客户端自行获取数据。"
+  },
   "*": {
     "How to import": "如何导入",
     "How to import many boards at once": "一次导入多个看板",

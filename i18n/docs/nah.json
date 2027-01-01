@@ -16,6 +16,14 @@
     ", or": "noso",
     "The fetched JSON can be imported like an export file:": "In JSON tlen omocuili huel mocalaquia iuhqui amatl tlen oquiz:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP ohtli",
+    "with the fetched JSON (": "– JSON tlen omocuili (",
+    ") as": ") ipan tlahcuilolcan",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API amo quicelia machiyotl. Achto xicui tlanonotzal huan zatepan xictitlani.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Calaquilizamatl quicui Google itech. Ica REST API tehhuatl xicui tlahcuilolli ica zan no yehuatl machiyotl huan xictitlani.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Tehhuatl xicui ica API tlatlaniliztli tlacpac ahnozo ica cliente."
+  },
   "*": {
     "How to import": "Quenin ticcalaquiz",
     "How to import many boards at once": "Quenin tiquincalaquiz miequintin huapaltin zan ceppa",

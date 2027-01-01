@@ -16,6 +16,14 @@
     ", or": "અથવા",
     "The fetched JSON can be imported like an export file:": "મેળવેલું JSON નિકાસ ફાઇલની જેમ આયાત કરી શકાય છે:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP માર્ગ",
+    "with the fetched JSON (": "– મેળવેલું JSON (",
+    ") as": ") ફીલ્ડનું નામ",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ટોકન સ્વીકારતું નથી. પહેલાં ડેટા મેળવો અને પછી મોકલો.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". આયાત પાનું Google માંથી નોંધો મેળવે છે. REST API માટે એ જ ટોકનથી જાતે નોંધો મેળવી મોકલો.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". ઉપરના API કૉલ અથવા ક્લાયન્ટથી જાતે મેળવો."
+  },
   "*": {
     "How to import": "આયાત કેવી રીતે કરવી",
     "How to import many boards at once": "એકસાથે ઘણાં બોર્ડની આયાત કેવી રીતે કરવી",

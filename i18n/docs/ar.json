@@ -16,6 +16,14 @@
     ", or": "أو",
     "The fetched JSON can be imported like an export file:": "يمكن استيراد بيانات JSON المجلوبة مثل ملف التصدير:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "مسار HTTP",
+    "with the fetched JSON (": "– أرسل بيانات JSON التي جلبتها (",
+    ") as": ") في الحقل",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". لا تقبل واجهة REST API رمز وصول. اجلب البيانات أولًا ثم أرسلها.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". تجلب صفحة الاستيراد الملاحظات من Google. عند استخدام REST API اجلب الملاحظات بنفسك برمز الوصول نفسه ثم أرسلها.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". اجلب البيانات بنفسك باستخدام استدعاءات API أعلاه أو برنامج العميل."
+  },
   "*": {
     "How to import": "كيفية الاستيراد",
     "How to import many boards at once": "استيراد عدة لوحات دفعة واحدة",

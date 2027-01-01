@@ -16,6 +16,14 @@
     ", or": "ਜਾਂ",
     "The fetched JSON can be imported like an export file:": "ਪ੍ਰਾਪਤ JSON ਨੂੰ ਬਰਾਮਦ ਫ਼ਾਈਲ ਵਾਂਗ ਦਰਾਮਦ ਕੀਤਾ ਜਾ ਸਕਦਾ ਹੈ:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP ਮਾਰਗ",
+    "with the fetched JSON (": "– ਪ੍ਰਾਪਤ JSON (",
+    ") as": ") ਖੇਤਰ ਦਾ ਨਾਂ",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": "। REST API ਟੋਕਨ ਸਵੀਕਾਰ ਨਹੀਂ ਕਰਦਾ। ਪਹਿਲਾਂ ਡਾਟਾ ਲਵੋ ਤੇ ਫਿਰ ਭੇਜੋ।",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "। ਦਰਾਮਦ ਸਫ਼ਾ Google ਤੋਂ ਨੋਟ ਲਿਆਉਂਦਾ ਹੈ। REST API ਵਰਤਦੇ ਸਮੇਂ ਉਸੇ ਟੋਕਨ ਨਾਲ ਆਪ ਨੋਟ ਲਿਆ ਕੇ ਭੇਜੋ।",
+    ". Fetch it yourself with the API calls above, or with the client.": "। ਉੱਪਰ ਦਿੱਤੀਆਂ API ਕਾਲਾਂ ਜਾਂ ਕਲਾਇੰਟ ਨਾਲ ਆਪ ਲਵੋ।"
+  },
   "*": {
     "How to import": "ਇੰਪੋਰਟ ਕਿਵੇਂ ਕਰੀਏ",
     "How to import many boards at once": "ਇੱਕੋ ਵਾਰ ਕਈ ਬੋਰਡ ਇੰਪੋਰਟ ਕਿਵੇਂ ਕਰੀਏ",

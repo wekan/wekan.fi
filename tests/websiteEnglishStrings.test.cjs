@@ -2061,3 +2061,28 @@ test('archive request translations apply only beside the corresponding code samp
     assert.equal(discord('for a', { textContent: '.tar' }), undefined, name);
   }
 });
+
+test('fetched JSON instructions stay within their three import guides', async () => {
+  const { translator } = await import('../js/translate-text.mjs');
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const docs = require('../i18n/docs/' + name + '.json');
+    const dictionary = { __docs: docs };
+    const labels = docs['@fetched-json'];
+    for (const [guide, key] of [
+      ['Google-Keep', 'wekan-fi-text-92facfb8bf38d721d900'],
+      ['Google-Tasks', 'wekan-fi-text-f69aa866836442010528'],
+      ['Microsoft-To-Do', 'wekan-fi-text-305c6832664dada3728e'],
+    ]) {
+      const t = translator(dictionary, base + guide + '/');
+      for (const source of ['The HTTP route is', 'with the fetched JSON (', ') as', english[key]]) {
+        const value = t(source);
+        assert.ok(value && value !== source, name + ' ' + source);
+        assert.equal(value, labels[source], name);
+      }
+    }
+    assert.equal(translator(dictionary, base + 'Microsoft-Teams/')(') as'), undefined, name);
+    assert.equal(translator(dictionary, '/docs/API/')('with the fetched JSON ('), undefined, name);
+  }
+});

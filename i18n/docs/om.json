@@ -16,6 +16,14 @@
     ", or": "yookaan",
     "The fetched JSON can be imported like an export file:": "JSON argame akkuma faayila alatti ergamee galchuu dandeessa:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Daandii HTTP",
+    "with the fetched JSON (": "– JSON argame ergi (",
+    ") as": ") dirree",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API mallattoo seensaa hin fudhatu. Dura daataa fidi, achiis ergi.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Fuulli galchuu yaadannoowwan Google irraa fida. REST API yoo fayyadamte, mallattoo seensaa sanuma fayyadamuun ofii keetii yaadannoowwan fidii ergi.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Waamicha API armaan olii ykn sagantaa maamilaatiin ofii keetii fidi."
+  },
   "*": {
     "How to import": "Akkaataa itti galchan",
     "How to import many boards at once": "Gabateewwan hedduu yeroo tokkotti galchuu",

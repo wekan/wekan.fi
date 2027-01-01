@@ -16,6 +16,14 @@
     ", or": "ýa-da",
     "The fetched JSON can be imported like an export file:": "Alnan JSON maglumatlaryny eksport faýly ýaly import edip bolýar:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP ugry",
+    "with the fetched JSON (": "– Alnan JSON (",
+    ") as": ") meýdanyň ady",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API token kabul etmeýär. Ilki maglumatlary alyň, soňra iberiň.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Import sahypasy bellikleri Google-dan alýar. REST API ulananyňyzda şol token bilen bellikleri özüňiz alyp iberiň.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Ýokardaky API çagyryşlary ýa-da müşderi programmasy arkaly özüňiz alyň."
+  },
   "*": {
     "How to import": "Import etmegiň usuly",
     "How to import many boards at once": "Birnäçe tagtany birbada import etmek",

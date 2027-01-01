@@ -16,6 +16,14 @@
     ", or": "pagh",
     "The fetched JSON can be imported like an export file:": "teywI' ngeHlu'pu'bogh rur JSON Suqlu'pu'bogh 'e' yIqel 'ej yIwoH:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP He",
+    "with the fetched JSON (": "– JSON Suqlu'pu'bogh yIngeH (",
+    ") as": ") De' ngaSwI' pong",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". chaw' lajbe' REST API. De' yISuq ghIq yIngeH.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Googlevo' QInmey Suq tamey qemmeH nav. REST API Dalo'chugh chaw' rap yIlo' 'ej QInmey tISuq 'ej tIngeH.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". SoH'e' Dung API tlhobmeH mIwmey pagh De'wI' pat yIlo' 'ej yISuq."
+  },
   "*": {
     "How to import": "chayʼ Deʼ DaSuq",
     "How to import many boards at once": "waʼlogh ʼechletmey lawʼ tISuq",

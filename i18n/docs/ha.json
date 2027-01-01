@@ -16,6 +16,14 @@
     ", or": "ko",
     "The fetched JSON can be imported like an export file:": "Za a iya shigo da JSON da aka samo kamar fayil ɗin da aka fitar:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Hanyar HTTP",
+    "with the fetched JSON (": "– Aika JSON da aka samo (",
+    ") as": ") a filin",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ba ya karɓar token. Fara ɗauko bayanan sannan ka aika su.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Shafin shigo da bayanai yana ɗauko bayanan rubutu daga Google. Idan kana amfani da REST API, ɗauko bayanan da kanka da wannan token ɗin sannan ka aika su.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Ɗauko bayanan da kanka ta kiran API da ke sama ko ta manhajar abokin ciniki."
+  },
   "*": {
     "How to import": "Yadda ake shigo da bayanai",
     "How to import many boards at once": "Yadda ake shigo da alluna da yawa lokaci guda",

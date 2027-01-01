@@ -16,6 +16,14 @@
     ", or": "または",
     "The fetched JSON can be imported like an export file:": "とりよせた JSON はえくすぽーとふぁいるとおなじようにいんぽーとできます："
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP るーと",
+    "with the fetched JSON (": "– しゅとくした JSON (",
+    ") as": ") おくりさきのふぃーるどめいは",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": "。REST API はとーくんをうけつけません。さきにでーたをしゅとくしてからおくってください。",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "。いんぽーとがめんでは Google からめもをとります。REST API をつかうときは、おなじとーくんでじぶんでめもをとっておくってください。",
+    ". Fetch it yourself with the API calls above, or with the client.": "。うえの API よびだしかくらいあんとでじぶんでとってください。"
+  },
   "*": {
     "How to import": "インポート方法",
     "How to import many boards at once": "複数のボードを一括でインポートする方法",

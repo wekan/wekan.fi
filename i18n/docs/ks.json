@@ -16,6 +16,14 @@
     ", or": "یا",
     "The fetched JSON can be imported like an export file:": "حٲصِل کٔرمُت JSON ہٮ۪کِو برآمد فایِل ہٕنٛدۍ پٲٹھۍ درآمد کٔرِتھ:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP وَتھ",
+    "with the fetched JSON (": "– حٲصِل کٔرمُت JSON (",
+    ") as": ") خانک ناو",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": "۔ REST API چھُ نہٕ ٹوکن قبول کران۔ گۄڈٕ ڈیٹا حٲصِل کریو پتہٕ سوزیو۔",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "۔ درآمد صفحہٕ چھُ Google پٮ۪ٹھٕ نوٹ انان۔ REST API سۭتۍ اَتھٕی ٹوکن سۭتۍ پٲنَے نوٹ أنِتھ سوزیو۔",
+    ". Fetch it yourself with the API calls above, or with the client.": "۔ ہٮ۪رمٮ۪ن API کالن یا کلایَنٹس سۭتۍ پٲنَے حٲصِل کریو۔"
+  },
   "*": {
     "How to import": "درآمد کرنُک طریقہٕ",
     "How to import many boards at once": "اکِس وقتس منٛز واریاہ بورڈ درآمد کرُن",

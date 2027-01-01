@@ -16,6 +16,14 @@
     ", or": "walla",
     "The fetched JSON can be imported like an export file:": "A waawi naatnude JSON keɓaaɗo no fiilde yaltinaaɗe:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Laawol HTTP",
+    "with the fetched JSON (": "– Neldu JSON keɓaaɗo (",
+    ") as": ") e nokkuure",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API jaɓataa maande. Heɓ humpito tawo, caggal ɗum neldu ɗum.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Hello naatnugol heɓata binndi iwde e Google. So a huutorii REST API, hoɗdu binndi ɗin a kanko e maande wootere ndee kisa neldaa ɗi.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Hoɗdu ɗum a kanko e noddaali API dow ɗii walla e kiliyaŋ."
+  },
   "*": {
     "How to import": "No naatnirtee",
     "How to import many boards at once": "Naatnu alluuje keewɗe laawol gootol",

@@ -16,6 +16,14 @@
     ", or": "կամ",
     "The fetched JSON can be imported like an export file:": "Ստացված JSON-ը կարելի է ներմուծել արտահանված ֆայլի պես:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP ուղին",
+    "with the fetched JSON (": "– Ստացված JSON-ը (",
+    ") as": ") դաշտի անունը",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": "։ REST API-ն նշան չի ընդունում։ Նախ ստացեք տվյալները, ապա ուղարկեք դրանք։",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "։ Ներմուծման էջը նշումները ստանում է Google-ից։ REST API-ի դեպքում նույն նշանով ինքներդ ստացեք նշումներն ու ուղարկեք դրանք։",
+    ". Fetch it yourself with the API calls above, or with the client.": "։ Ինքներդ ստացեք տվյալները վերևի API կանչերով կամ հաճախորդ ծրագրով։"
+  },
   "*": {
     "How to import": "Ինչպես ներմուծել",
     "How to import many boards at once": "Ինչպես միաժամանակ ներմուծել մի քանի տախտակ",

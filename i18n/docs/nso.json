@@ -16,6 +16,14 @@
     ", or": "goba",
     "The fetched JSON can be imported like an export file:": "JSON ye e hweditšwego e ka tsenywa bjalo ka faele ye e ntšhitšwego:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Tsela ya HTTP",
+    "with the fetched JSON (": "– Romela JSON ye e hweditšwego (",
+    ") as": ") lefelong la",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ga e amogele tokene. Thoma ka go tšea datha gomme o e romele.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Letlakala la go tsenya le tšea dintlha go Google. Ge o diriša REST API, itšeele dintlha ka tokene yona yeo gomme o di romele.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Itšeele tšona ka dikgopelo tša API tša ka godimo goba ka lenaneo la moreki."
+  },
   "*": {
     "How to import": "Mokgwa wa go tsenya",
     "How to import many boards at once": "Go tsenya dipoto tše dintši ka nako e tee",

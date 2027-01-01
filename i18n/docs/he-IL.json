@@ -16,6 +16,14 @@
     ", or": "או",
     "The fetched JSON can be imported like an export file:": "אפשר לייבא את נתוני ה־JSON שהתקבלו כמו קובץ ייצוא:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "נתיב HTTP",
+    "with the fetched JSON (": "– שלחו את נתוני ה־JSON שהתקבלו (",
+    ") as": ") בשדה",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". ממשק REST API אינו מקבל אסימון. תחילה אחזרו את הנתונים ואחר כך שלחו אותם.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". דף הייבוא מאחזר הערות מ־Google. בשימוש ב־REST API אחזרו בעצמכם את ההערות באותו אסימון ושלחו אותן.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". אחזרו בעצמכם את הנתונים בקריאות API שלעיל או באמצעות תוכנת הלקוח."
+  },
   "*": {
     "How to import": "איך מייבאים",
     "How to import many boards at once": "ייבוא של כמה לוחות בבת אחת",

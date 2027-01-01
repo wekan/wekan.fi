@@ -16,6 +16,14 @@
     ", or": "oba",
     "The fetched JSON can be imported like an export file:": "Osobola okuyingiza JSON efuniddwa nga fayiro eyafulumizibwa:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Ekkubo lya HTTP",
+    "with the fetched JSON (": "– Weereza JSON efuniddwa (",
+    ") as": ") mu kifo",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API tekkiriza tokini. Sooka ofune ebikwata ku nsonga, olyoke obiweereze.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Olupapula lw’okuyingiza lufuna ebiwandiiko okuva ku Google. Bw’okozesa REST API, funa ebiwandiiko ggwe kennyini ne tokini y’emu obiweereze.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Bifune ggwe kennyini ng’okozesa okuyita API waggulu oba pulogulaamu ya kasitoma."
+  },
   "*": {
     "How to import": "Engeri y'okuyingizaamu",
     "How to import many boards at once": "Okuyingiza embaawo nnyingi omulundi gumu",

@@ -16,6 +16,14 @@
     ", or": "a i ʻole",
     "The fetched JSON can be imported like an export file:": "Hiki ke hoʻokomo i ka JSON i kiʻi ʻia e like me ka waihona i hoʻokuʻu ʻia:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Ala HTTP",
+    "with the fetched JSON (": "– JSON i kiʻi ʻia (",
+    ") as": ") ma ke kahua",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". ʻAʻole ʻae ka REST API i ka hōʻailona komo. E kiʻi mua i ka ʻikepili, a laila e hoʻouna aku.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Na ka ʻaoʻao hoʻokomo e kiʻi mai Google. Me ka REST API, e kiʻi ʻoe i nā memo me ia hōʻailona komo hoʻokahi a hoʻouna aku.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". E kiʻi ʻoe me nā kāhea API ma luna a i ʻole ka polokalamu mea kūʻai."
+  },
   "*": {
     "How to import": "Pehea e hoʻokomo ai",
     "How to import many boards at once": "Pehea e hoʻokomo ai i nā papa he nui i ka manawa hoʻokahi",

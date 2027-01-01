@@ -16,6 +16,14 @@
     ", or": "cyangwa",
     "The fetched JSON can be imported like an export file:": "Ushobora kwinjiza JSON wabonye nka dosiye yoherejwe hanze:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Inzira ya HTTP",
+    "with the fetched JSON (": "– Ohereza JSON wabonye (",
+    ") as": ") mu mwanya",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ntiyemera ikimenyetso cyo kwinjira. Banza ushake amakuru hanyuma uyohereze.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Urupapuro rwo kwinjiza ruzana inyandiko zivuye kuri Google. Ukoresheje REST API, uzizane ubwawe ukoresheje cya kimenyetso kimwe hanyuma uzohereze.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Uzizane ubwawe ukoresheje ubusabe bwa API bwo hejuru cyangwa porogaramu y’umukiriya."
+  },
   "*": {
     "How to import": "Uko winjiza",
     "How to import many boards at once": "Kwinjiza ibibaho byinshi icyarimwe",

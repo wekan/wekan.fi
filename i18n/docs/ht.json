@@ -16,6 +16,14 @@
     ", or": "oswa",
     "The fetched JSON can be imported like an export file:": "Ou ka enpòte JSON ou jwenn nan tankou yon fichye ekspòtasyon:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Wout HTTP",
+    "with the fetched JSON (": "– JSON ou jwenn nan (",
+    ") as": ") nan chan",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". API REST la pa aksepte jeton. Ranmase done yo anvan, epi voye yo.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Paj enpòtasyon an pran nòt yo sou Google. Avèk API REST la, pran nòt yo ou menm ak menm jeton an epi voye yo.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Pran done yo ou menm ak apèl API ki anwo yo oswa ak kliyan an."
+  },
   "*": {
     "How to import": "Fason pou enpòte",
     "How to import many boards at once": "Fason pou enpòte plizyè tablo an menm tan",

@@ -16,6 +16,14 @@
     ", or": "ან",
     "The fetched JSON can be imported like an export file:": "მიღებული JSON შეგიძლიათ საექსპორტო ფაილივით შემოიტანოთ:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP მარშრუტი",
+    "with the fetched JSON (": "– მიღებული JSON (",
+    ") as": ") ველის სახელი",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ტოკენს არ იღებს. ჯერ მიიღეთ მონაცემები, შემდეგ გაგზავნეთ.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". იმპორტის გვერდი ჩანაწერებს Google-იდან იღებს. REST API-ის გამოყენებისას თავად მიიღეთ ჩანაწერები იმავე ტოკენით და გაგზავნეთ.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". თავად მიიღეთ მონაცემები ზემოთ მითითებული API გამოძახებებით ან კლიენტით."
+  },
   "*": {
     "How to import": "როგორ შემოვიტანოთ მონაცემები",
     "How to import many boards at once": "როგორ შემოვიტანოთ რამდენიმე დაფა ერთდროულად",

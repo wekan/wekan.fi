@@ -16,6 +16,14 @@
     ", or": "หรือ",
     "The fetched JSON can be imported like an export file:": "นำเข้า JSON ที่ดึงมาได้เช่นเดียวกับไฟล์ส่งออก:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "เส้นทาง HTTP",
+    "with the fetched JSON (": "– ส่ง JSON ที่ดึงมา (",
+    ") as": ") ในช่อง",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ไม่รับโทเค็น ให้ดึงข้อมูลก่อนแล้วจึงส่งข้อมูลนั้น.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". หน้านำเข้าจะดึงโน้ตจาก Google เมื่อใช้ REST API ให้ดึงโน้ตเองด้วยโทเค็นเดิมแล้วส่งไป.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". ดึงข้อมูลเองด้วยการเรียก API ข้างต้นหรือใช้ไคลเอนต์."
+  },
   "*": {
     "How to import": "วิธีนำเข้า",
     "How to import many boards at once": "วิธีนำเข้าหลายบอร์ดพร้อมกัน",

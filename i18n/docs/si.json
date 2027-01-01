@@ -16,6 +16,14 @@
     ", or": "හෝ",
     "The fetched JSON can be imported like an export file:": "ලබාගත් JSON නිර්යාත ගොනුවක් මෙන් ආයාත කළ හැක:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP මාර්ගය",
+    "with the fetched JSON (": "– ලබාගත් JSON (",
+    ") as": ") ක්ෂේත්‍රයේ නම",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ටෝකනයක් පිළිගන්නේ නැත. පළමුව දත්ත ලබාගෙන පසුව ඒවා යවන්න.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". ආයාත පිටුව Google වෙතින් සටහන් ගනී. REST API භාවිතා කරන විට එම ටෝකනයෙන්ම ඔබම සටහන් ලබාගෙන යවන්න.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". ඉහත API ඇමතුම් හෝ සේවාලාභියා භාවිතයෙන් ඔබම ලබාගන්න."
+  },
   "*": {
     "How to import": "ආයාත කරන ආකාරය",
     "How to import many boards at once": "පුවරු කිහිපයක් එකවර ආයාත කරන ආකාරය",

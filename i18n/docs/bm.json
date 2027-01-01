@@ -16,6 +16,14 @@
     ", or": "walima",
     "The fetched JSON can be imported like an export file:": "I bɛ se ka JSON sɔrɔlen ladon i n’a fɔ dosiye labɔlen:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP sira",
+    "with the fetched JSON (": "– JSON sɔrɔlen ci (",
+    ") as": ") sɛbɛnni yɔrɔ",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API tɛ token minɛ. Kunnafoniw sɔrɔ fɔlɔ, o kɔ u ci.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Donni ɲɛ bɛ sɛbɛnniw ta Google la. Ni i bɛ REST API baara la, i yɛrɛ ye sɛbɛnniw ta ni token kelen in ye ka u ci.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". I yɛrɛ ye a ta ni sanfɛ API weleliw ye walima ni kiliyan ye."
+  },
   "*": {
     "How to import": "Ka kunnafoni don cogo",
     "How to import many boards at once": "Ka walan caman don siɲɛ kelen",

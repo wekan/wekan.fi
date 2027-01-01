@@ -16,6 +16,14 @@
     ", or": "ዎክ ሀዬኒ",
     "The fetched JSON can be imported like an export file:": "JSON ለትረክበ ከም ፋይል ለወጽአ ለእተ ቀድር:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "ገበይ HTTP",
+    "with the fetched JSON (": "– JSON ለትረክበ (",
+    ") as": ") ዲብ መካን",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": "። REST API ቶከን ኢቀበል። ቀዳም መዕሉማት አምጸአ ወእግልኡ ስደድ።",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "። ገጽ መእተዊ ምን Google ክታበት ለመጽእ። ብREST API ብለሀይ ቶከን እንተ አምጸአ ወስደድ።",
+    ". Fetch it yourself with the API calls above, or with the client.": "። ብጠለብ API ላዕላይ አው ብበርናመጅ ዓሚል እንተ አምጸአ።"
+  },
   "*": {
     "How to import": "ከፎ ተምጽእ",
     "How to import many boards at once": "ብዙሕ ምዱዳት ዲብ ሓቴ እዋን አምጽአ",

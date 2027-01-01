@@ -16,6 +16,14 @@
     ", or": "ama",
     "The fetched JSON can be imported like an export file:": "JSON la helay waxaa loo soo dejin karaa sida fayl la dhoofiyey:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Jidka HTTP",
+    "with the fetched JSON (": "– Dir JSON la helay (",
+    ") as": ") goobta",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ma aqbalo summad gelitaan. Marka hore soo qaado xogta ka dibna dir.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Bogga soo dejintu qoraallada ayuu ka soo qaadaa Google. Marka aad adeegsato REST API, adigu soo qaado qoraallada adigoo isticmaalaya isla summadda ka dibna dir.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Adigu ku soo qaado wicitaannada API ee kore ama barnaamijka macmiilka."
+  },
   "*": {
     "How to import": "Sida xogta loo soo dejiyo",
     "How to import many boards at once": "Sida dhowr sabuuradood hal mar loo soo dejiyo",

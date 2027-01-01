@@ -16,6 +16,14 @@
     ", or": "térã",
     "The fetched JSON can be imported like an export file:": "JSON ojegueruva’ekue ikatu oñemoinge marandurenda oñeguenohẽvaicha:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP rape",
+    "with the fetched JSON (": "– JSON ojegueruva’ekue (",
+    ") as": ") pe tenda héravape",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API nomoneĩri token. Egueru raẽ marandu ha upéi emondo.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Kuatiarogue jeguerurã ogueru Google-gui. REST API reheve egueru nde voi umi jehaipy pe token peteĩchaguápe ha emondo.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Egueru nde voi umi API ñehenói yvategua térã programa cliente rupive."
+  },
   "*": {
     "How to import": "Mbaʼéichapa oñemboguahẽ",
     "How to import many boards at once": "Mbaʼéichapa oñemboguahẽ heta apyka haiha oñondive",

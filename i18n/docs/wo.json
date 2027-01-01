@@ -16,6 +16,14 @@
     ", or": "walla",
     "The fetched JSON can be imported like an export file:": "Mën nga dugal JSON bi nga jot ni dencukaay bi nga génne:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Yoonu HTTP",
+    "with the fetched JSON (": "– Yónnee JSON bi nga jot (",
+    ") as": ") ci barab bi",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API du nangu jeton. Jëkkal a jot njoxe yi, ba noppi yónnee leen.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Xëtu dugal bi moo jële karmat yi ci Google. Boo jëfandikoo REST API, yowal jot karmat yi ak jeton boobu te yónnee leen.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Yowal jot leen ak woote API yi ci kaw walla ak tëralinu kiliyaan bi."
+  },
   "*": {
     "How to import": "Naka lañuy dugal",
     "How to import many boards at once": "Dugal ay tablo yu bari ci benn yoon",

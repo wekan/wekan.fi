@@ -16,6 +16,14 @@
     ", or": "ma ọ bụ",
     "The fetched JSON can be imported like an export file:": "Ị nwere ike ibubata JSON e wetara dịka faịlụ e bupụrụ:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Ụzọ HTTP",
+    "with the fetched JSON (": "– Ziga JSON e wetara (",
+    ") as": ") n’ohere",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API anaghị anabata token. Buru ụzọ nweta data ahụ wee ziga ya.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ihu mbubata na-eweta ndetu site na Google. Na REST API, jiri otu token ahụ nwetara onwe gị ndetu ndị ahụ wee ziga ha.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Jiri oku API dị n’elu ma ọ bụ ngwa ahịa were ya n’onwe gị."
+  },
   "*": {
     "How to import": "Otu esi ebubata",
     "How to import many boards at once": "Otu esi ebubata ọtụtụ bọọdụ n'otu oge",

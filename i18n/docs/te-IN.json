@@ -16,6 +16,14 @@
     ", or": "లేదా",
     "The fetched JSON can be imported like an export file:": "తెచ్చిన JSON ను ఎగుమతి ఫైల్‌లా దిగుమతి చేయవచ్చు:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP మార్గం",
+    "with the fetched JSON (": "– తెచ్చిన JSON (",
+    ") as": ") క్షేత్రం పేరు",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API టోకెన్‌ను అంగీకరించదు. ముందుగా డేటా తెచ్చి తర్వాత పంపండి.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". దిగుమతి పేజీ Google నుండి గమనికలు తెస్తుంది. REST API వాడితే అదే టోకెన్‌తో మీరే గమనికలు తెచ్చి పంపండి.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". పైన ఉన్న API కాల్‌లతో లేదా క్లయింట్‌తో మీరే తెచ్చుకోండి."
+  },
   "*": {
     "How to import": "దిగుమతి చేసే విధానం",
     "How to import many boards at once": "ఒకేసారి అనేక బోర్డులను దిగుమతి చేసే విధానం",

@@ -16,6 +16,14 @@
     ", or": "يا",
     "The fetched JSON can be imported like an export file:": "حاصل ڪيل JSON برآمد واري فائل وانگر درآمد ڪري سگهجي ٿو:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP رستو",
+    "with the fetched JSON (": "– حاصل ڪيل JSON (",
+    ") as": ") خاني جو نالو",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ٽوڪن قبول نٿي ڪري. پهرين ڊيٽا وٺو، پوءِ موڪليو.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". درآمد جو صفحو Google مان نوٽ وٺي ٿو. REST API سان ساڳئي ٽوڪن وسيلي پاڻ نوٽ وٺي موڪليو.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". مٿين API ڪالن يا ڪلائنٽ سان پاڻ وٺو."
+  },
   "*": {
     "How to import": "درآمد ڪرڻ جو طريقو",
     "How to import many boards at once": "هڪ ئي وقت ڪيترائي بورڊ درآمد ڪرڻ",

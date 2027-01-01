@@ -16,6 +16,14 @@
     ", or": "veya",
     "The fetched JSON can be imported like an export file:": "Alınan JSON verileri dışa aktarılmış bir dosya gibi içe aktarılabilir:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP yolu",
+    "with the fetched JSON (": "– Alınan JSON verileri (",
+    ") as": ") alan adı",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API belirteç kabul etmez. Önce verileri alın, ardından gönderin.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". İçe aktarma sayfası notları Google’dan alır. REST API kullanıyorsanız aynı belirteçle notları kendiniz alıp gönderin.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Yukarıdaki API çağrılarıyla veya istemciyle verileri kendiniz alın."
+  },
   "*": {
     "How to import": "İçe aktarma yöntemi",
     "How to import many boards at once": "Birden fazla panoyu aynı anda içe aktarma",

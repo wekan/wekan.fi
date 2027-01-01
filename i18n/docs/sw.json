@@ -16,6 +16,14 @@
     ", or": "au",
     "The fetched JSON can be imported like an export file:": "Unaweza kuleta JSON iliyopatikana kama faili lililohamishwa:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Njia ya HTTP",
+    "with the fetched JSON (": "– Tuma JSON iliyopatikana (",
+    ") as": ") katika sehemu ya",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API haikubali tokeni. Pata data kwanza kisha uitume.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ukurasa wa kuleta huchukua madokezo kutoka Google. Ukitumia REST API, chukua madokezo mwenyewe kwa tokeni ileile kisha uyatume.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Chukua data mwenyewe kwa miito ya API iliyo hapo juu au kwa programu ya mteja."
+  },
   "*": {
     "How to import": "Jinsi ya kuingiza data",
     "How to import many boards at once": "Jinsi ya kuingiza ubao zaidi ya mmoja kwa wakati mmoja",

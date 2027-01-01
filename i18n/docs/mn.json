@@ -16,6 +16,14 @@
     ", or": "эсвэл",
     "The fetched JSON can be imported like an export file:": "Татаж авсан JSON-ийг экспортын файл шиг импортолж болно:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP зам",
+    "with the fetched JSON (": "– Татаж авсан JSON (",
+    ") as": ") талбарын нэр",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API токен хүлээж авахгүй. Эхлээд өгөгдлийг татаж аваад дараа нь илгээнэ үү.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Импортын хуудас Google-ээс тэмдэглэл татдаг. REST API ашиглахдаа ижил токеноор тэмдэглэлийг өөрөө татаж аваад илгээнэ үү.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Дээрх API дуудлагууд эсвэл клиент ашиглан өөрөө татаж авна уу."
+  },
   "*": {
     "How to import": "Хэрхэн импортлох вэ",
     "How to import many boards at once": "Хэд хэдэн самбарыг нэг дор хэрхэн импортлох вэ",

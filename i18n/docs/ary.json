@@ -16,6 +16,14 @@
     ", or": "ولا",
     "The fetched JSON can be imported like an export file:": "تقدر تستورد JSON اللي جبتي بحال فيشي ديال التصدير:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "المسار ديال HTTP",
+    "with the fetched JSON (": "– صيفط JSON اللي جبتي (",
+    ") as": ") فالخانة",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ما كيقبلش التوكن. جيب المعطيات اللول ومن بعد صيفطها.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". صفحة الاستيراد كتجيب الملاحظات من Google. إلا خدمتي بـ REST API جيب الملاحظات براسك بنفس التوكن وصيفطهم.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". جيب المعطيات براسك بنداءات API اللي الفوق ولا ببرنامج الكليان."
+  },
   "*": {
     "How to import": "كيفاش تستورد",
     "How to import many boards at once": "كيفاش تستورد بزاف ديال اللوحات دفعة وحدة",

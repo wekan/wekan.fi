@@ -16,6 +16,14 @@
     ", or": "वा",
     "The fetched JSON can be imported like an export file:": "आनल JSON केँ निर्यात फाइल जकाँ आयात कएल जा सकैत अछि:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP मार्ग",
+    "with the fetched JSON (": "– प्राप्त JSON (",
+    ") as": ") क्षेत्रक नाम",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": "। REST API टोकन स्वीकार नहि करैत अछि। पहिने डेटा लिअ आ तखन पठाउ।",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "। आयात पृष्ठ Google सँ नोट अनैत अछि। REST API लेल ओही टोकन सँ स्वयं नोट आनि पठाउ।",
+    ". Fetch it yourself with the API calls above, or with the client.": "। ऊपर देल API कॉल वा क्लाइंट सँ स्वयं डेटा लिअ।"
+  },
   "*": {
     "How to import": "आयात कोना करी",
     "How to import many boards at once": "एकहि बेरमे कतेको पट्ट आयात करब",

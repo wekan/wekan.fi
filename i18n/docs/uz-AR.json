@@ -16,6 +16,14 @@
     ", or": "یاکی",
     "The fetched JSON can be imported like an export file:": "آلینگن JSON معلوماتلرینی اکسپورت فایلی کبی ایمپورت قیلیش ممکن:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP یولی",
+    "with the fetched JSON (": "– آلینگن JSON (",
+    ") as": ") میدان نامی",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API توکېننی قبول قیلمەیدی. اول معلوماتلرنی آلیڭ، کېین یوباریڭ.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". ایمپورت صحیفه‌سی قیدلرنی Google دن آلەدی. REST API ایشلەتگنده اوشه توکېن بیلن قیدلرنی اوزینگیز آلیب یوباریڭ.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". یوقاریده‌گی API چاقیروولری یا مشتری دستوری آرقالی اوزینگیز آلیڭ."
+  },
   "*": {
     "How to import": "ایمپورت قیلیش اصولی",
     "How to import many boards at once": "بیر نېچه تخته‌نی بیر وقتده ایمپورت قیلیش",

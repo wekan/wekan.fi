@@ -16,6 +16,14 @@
     ", or": "of",
     "The fetched JSON can be imported like an export file:": "Die opgehaalde JSON kan soos ’n uitvoerlêer ingevoer word:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP-roete",
+    "with the fetched JSON (": "– Stuur die opgehaalde JSON (",
+    ") as": ") in die veld",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". Die REST API aanvaar geen token nie. Haal eers die data op en stuur dit dan.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Die invoerblad haal notas van Google af. Met die REST API moet jy self die notas met dieselfde token ophaal en stuur.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Haal die data self op met die API-oproepe hier bo of met die kliënt."
+  },
   "*": {
     "How to import": "Hoe om in te voer",
     "How to import many boards at once": "Hoe om verskeie borde tegelyk in te voer",

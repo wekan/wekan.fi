@@ -16,6 +16,14 @@
     ", or": "یان",
     "The fetched JSON can be imported like an export file:": "دەتوانیت JSONی وەرگیراو وەک پەڕگەی هەناردە هاوردە بکەیت:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "ڕێڕەوی HTTP",
+    "with the fetched JSON (": "– JSONی وەرگیراو (",
+    ") as": ") لە خانەی",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API تۆکن وەرناگرێت. سەرەتا داتا بهێنە و دواتر بینێرە.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". پەڕەی هاوردەکردن لە Google دەهێنێت. لەگەڵ REST API خۆت تێبینییەکان بە هەمان تۆکن بهێنە و بیاننێرە.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". بە بانگەکانی API لە سەرەوە یان بە کڕیارەکە خۆت داتاکان بهێنە."
+  },
   "*": {
     "How to import": "چۆنیەتی هاوردەکردن",
     "How to import many boards at once": "هاوردەکردنی چەند تەختەیەک بە یەکجار",

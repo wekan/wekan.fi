@@ -16,6 +16,14 @@
     ", or": "kana",
     "The fetched JSON can be imported like an export file:": "Unogona kupinza JSON yatorwa sefaira rakabudiswa:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Nzira yeHTTP",
+    "with the fetched JSON (": "– Tumira JSON yatorwa (",
+    ") as": ") mundima",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API haigamuchiri tokeni. Tanga watora data wozoritumira.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Peji rekupinza rinotora zvinyorwa kubva kuGoogle. NeREST API, tora zvinyorwa wega netokeni imwe chete wozvitumira.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Zvitore wega uchishandisa zvikumbiro zveAPI zviri pamusoro kana chirongwa chemutengi."
+  },
   "*": {
     "How to import": "Mapinzirwo emashoko",
     "How to import many boards at once": "Kupinza mabhodhi akawanda panguva imwe chete",

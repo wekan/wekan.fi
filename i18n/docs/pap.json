@@ -16,6 +16,14 @@
     ", or": "òf",
     "The fetched JSON can be imported like an export file:": "Bo por importá e JSON ku bo a haña meskos ku un fail di eksportashon:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Ruta HTTP",
+    "with the fetched JSON (": "– JSON ku bo a haña (",
+    ") as": ") den e kampo",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". API REST no ta aseptá token. Buska e datonan promé i despues manda nan.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". E página di importashon ta buska datonan di Google. Ku API REST, buska e notanan bo mes ku e mes token i manda nan.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Buska nan bo mes ku e yamadanan API ariba òf ku e kliente."
+  },
   "*": {
     "How to import": "Kon pa importá",
     "How to import many boards at once": "Kon pa importá varios tabla na mes momentu",

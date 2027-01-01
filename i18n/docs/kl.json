@@ -16,6 +16,14 @@
     ", or": "imaluunniit",
     "The fetched JSON can be imported like an export file:": "JSON pissarsiarisaq allakkatut anninneqartutut ilanngunneqarsinnaavoq:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP aqqut",
+    "with the fetched JSON (": "– JSON pissarsiarisaq (",
+    ") as": ") allaffissami",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API tokenimik tigusineq ajorpoq. Paasissutissat siulliullugit pissarsiarikkit taavalu nassiullugit.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ilanngussinermi qupperneq Google-mit aallertarpoq. REST API atorlugu nammineq tokeni taanna atorlugu allattukkat aakkit nassiullugillu.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Nammineq qulaani API qinnuteqaatit imaluunniit klienti atorlugit aakkit."
+  },
   "*": {
     "How to import": "Isertitseriaaseq",
     "How to import many boards at once": "Ilisarnaatinik arlalinnik ataatsikkut isertitsineq",

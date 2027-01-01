@@ -16,6 +16,14 @@
     ", or": "یا",
     "The fetched JSON can be imported like an export file:": "می‌توانید JSON دریافت‌شده را مانند فایل خروجی وارد کنید:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "مسیر HTTP",
+    "with the fetched JSON (": "– داده‌های JSON دریافت‌شده (",
+    ") as": ") در فیلد",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". رابط REST API توکن نمی‌پذیرد. ابتدا داده‌ها را بگیرید و سپس بفرستید.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". صفحهٔ ورود داده یادداشت‌ها را از Google می‌گیرد. با REST API خودتان یادداشت‌ها را با همان توکن بگیرید و بفرستید.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". با فراخوانی‌های API بالا یا برنامهٔ کارخواه خودتان داده‌ها را بگیرید."
+  },
   "*": {
     "How to import": "روش وارد کردن",
     "How to import many boards at once": "وارد کردن هم‌زمان چند تابلو",

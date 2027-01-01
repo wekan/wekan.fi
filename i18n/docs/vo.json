@@ -16,6 +16,14 @@
     ", or": "u",
     "The fetched JSON can be imported like an export file:": "Kanol nüveigön JSON pesuköl äs ragivi püseveigöl:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Veg HTTP",
+    "with the fetched JSON (": "– Sedol JSON pegetöl (",
+    ") as": ") in feld",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API no geton malätoki. Balido getol nünodis, täno sedol onis.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Pad nüveigama geton notis de Google. Ko REST API getol notis it me malätok ot e sedol onis.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Getol onis it me vokams API löpik u me program kliena."
+  },
   "*": {
     "How to import": "Lio inkavön",
     "How to import many boards at once": "Inkavön tabis mödik ünna",

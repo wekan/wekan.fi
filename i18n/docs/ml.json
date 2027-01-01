@@ -16,6 +16,14 @@
     ", or": "അല്ലെങ്കിൽ",
     "The fetched JSON can be imported like an export file:": "ലഭിച്ച JSON കയറ്റുമതി ചെയ്ത ഫയൽ പോലെ ഇറക്കുമതി ചെയ്യാം:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP പാത",
+    "with the fetched JSON (": "– ലഭിച്ച JSON (",
+    ") as": ") ഫീൽഡിന്റെ പേര്",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ടോക്കൺ സ്വീകരിക്കില്ല. ആദ്യം ഡാറ്റ എടുത്തശേഷം അയയ്ക്കുക.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". ഇറക്കുമതി പേജ് Google ൽ നിന്ന് കുറിപ്പുകൾ എടുക്കുന്നു. REST API ഉപയോഗിക്കുമ്പോൾ അതേ ടോക്കൺ ഉപയോഗിച്ച് കുറിപ്പുകൾ സ്വയം എടുത്ത് അയയ്ക്കുക.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". മുകളിലെ API കോളുകളോ ക്ലയന്റോ ഉപയോഗിച്ച് സ്വയം എടുക്കുക."
+  },
   "*": {
     "How to import": "ഇറക്കുമതി ചെയ്യുന്നതെങ്ങനെ",
     "How to import many boards at once": "ഒരേസമയം ഒന്നിലധികം ബോർഡുകൾ ഇറക്കുമതി ചെയ്യുന്നതെങ്ങനെ",

@@ -16,6 +16,14 @@
     ", or": "же",
     "The fetched JSON can be imported like an export file:": "Алынган JSON файлын экспорт файлы сыяктуу импорттосо болот:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP багыты",
+    "with the fetched JSON (": "– Алынган JSON (",
+    ") as": ") талаанын аты",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API токен кабыл албайт. Адегенде маалыматты алып, анан жөнөтүңүз.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Импорт бети Google кызматынан жазууларды алат. REST API менен ошол эле токенди колдонуп жазууларды өзүңүз алып жөнөтүңүз.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Жогорудагы API чакыруулары же кардар программасы аркылуу өзүңүз алыңыз."
+  },
   "*": {
     "How to import": "Импорттоо жолу",
     "How to import many boards at once": "Бир нече тактаны бир убакта импорттоо",

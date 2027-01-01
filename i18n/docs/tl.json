@@ -16,6 +16,14 @@
     ", or": "o",
     "The fetched JSON can be imported like an export file:": "Maaaring i-import ang nakuhang JSON gaya ng isang na-export na file:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Ruta ng HTTP",
+    "with the fetched JSON (": "– Ipadala ang nakuhang JSON (",
+    ") as": ") sa field na",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". Hindi tumatanggap ng token ang REST API. Kunin muna ang datos at saka ipadala ito.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ang pahina ng pag-import ang kumukuha ng mga tala mula sa Google. Sa REST API, ikaw ang kukuha ng mga tala gamit ang parehong token at magpapadala ng mga ito.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Kunin ito mismo gamit ang mga tawag sa API sa itaas o ang client."
+  },
   "*": {
     "How to import": "Paano mag-import",
     "How to import many boards at once": "Paano mag-import ng maraming board nang sabay-sabay",

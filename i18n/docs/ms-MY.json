@@ -16,6 +16,14 @@
     ", or": "atau",
     "The fetched JSON can be imported like an export file:": "JSON yang diambil boleh diimport seperti fail eksport:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Laluan HTTP",
+    "with the fetched JSON (": "– Hantar JSON yang diambil (",
+    ") as": ") dalam medan",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API tidak menerima token. Ambil data dahulu, kemudian hantarkannya.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Halaman import mengambil nota daripada Google. Dengan REST API, ambil nota sendiri menggunakan token yang sama dan hantarkannya.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Ambil sendiri menggunakan panggilan API di atas atau aplikasi klien."
+  },
   "*": {
     "How to import": "Cara mengimport",
     "How to import many boards at once": "Cara mengimport beberapa papan serentak",

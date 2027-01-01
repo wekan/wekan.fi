@@ -16,6 +16,14 @@
     ", or": "o",
     "The fetched JSON can be imported like an export file:": "Yu ken bringim JSON yu kisim i kam olsem wanpela fail yu bin salim i go aut:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Rot bilong HTTP",
+    "with the fetched JSON (": "– Salim JSON yu kisim (",
+    ") as": ") long bokis",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API i no kisim token. Kisim data pastaim na bihain salim.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Pes bilong bringim i kam i kisim ol not long Google. Long REST API yu yet mas kisim ol not long dispela wankain token na salim.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Yu yet kisim long ol singaut bilong API antap o long program bilong klaien."
+  },
   "*": {
     "How to import": "Rot bilong bringim i kam",
     "How to import many boards at once": "Bringim planti bot i kam long wanpela taim",

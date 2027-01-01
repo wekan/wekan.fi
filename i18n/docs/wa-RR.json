@@ -16,6 +16,14 @@
     ", or": "o",
     "The fetched JSON can be imported like an export file:": "Mahimo i-import an nakuha nga JSON sugad hin gin-eksport nga payl:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Ruta han HTTP",
+    "with the fetched JSON (": "– Ipadara an nakuha nga JSON (",
+    ") as": ") ha kahon nga",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". Diri nakarawat hin token an REST API. Kuhaa anay an datos ngan ipadara ito.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". An pahina han pag-import an nakuha han mga nota tikang ha Google. Ha REST API, ikaw an kuha han mga nota gamit an amo gihapon nga token ngan ipadara ito.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Kuhaa ini mismo gamit an mga tawag ha API ha igbaw o an kliyente."
+  },
   "*": {
     "How to import": "Paonan-o mag-import",
     "How to import many boards at once": "Pag-import hin damu nga board ha usa la ka higayon",

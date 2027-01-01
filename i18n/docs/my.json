@@ -16,6 +16,14 @@
     ", or": "သို့မဟုတ်",
     "The fetched JSON can be imported like an export file:": "ရယူထားသော JSON ကို ထုတ်ယူထားသည့်ဖိုင်ကဲ့သို့ တင်သွင်းနိုင်သည်:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP လမ်းကြောင်း",
+    "with the fetched JSON (": "– ရယူထားသော JSON (",
+    ") as": ") အကွက်အမည်",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": "။ REST API သည် တိုကင်ကို လက်မခံပါ။ ဒေတာကို အရင်ရယူပြီးမှ ပို့ပါ။",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "။ တင်သွင်းစာမျက်နှာက Google မှ မှတ်စုများကို ရယူသည်။ REST API သုံးလျှင် ထိုတိုကင်ဖြင့်ပင် မှတ်စုများကို ကိုယ်တိုင်ရယူပြီး ပို့ပါ။",
+    ". Fetch it yourself with the API calls above, or with the client.": "။ အထက်ပါ API ခေါ်ဆိုမှုများ သို့မဟုတ် ကလိုင်းယင့်ဖြင့် ကိုယ်တိုင်ရယူပါ။"
+  },
   "*": {
     "How to import": "တင်သွင်းနည်း",
     "How to import many boards at once": "ဘုတ်များစွာကို တစ်ပြိုင်နက် တင်သွင်းနည်း",

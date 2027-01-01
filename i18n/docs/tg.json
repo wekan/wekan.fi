@@ -16,6 +16,14 @@
     ", or": "ё",
     "The fetched JSON can be imported like an export file:": "JSON-и гирифташударо мисли файли содиротӣ ворид кардан мумкин аст:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Масири HTTP",
+    "with the fetched JSON (": "– JSON-и гирифташуда (",
+    ") as": ") номи майдон",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API токен қабул намекунад. Аввал маълумотро гиред, баъд фиристед.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Саҳифаи воридот ёддоштҳоро аз Google мегирад. Бо REST API худатон ёддоштҳоро бо ҳамон токен гиред ва фиристед.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Бо дархостҳои API дар боло ё барномаи муштарӣ худатон гиред."
+  },
   "*": {
     "How to import": "Тарзи ворид кардан",
     "How to import many boards at once": "Якбора ворид кардани чанд тахта",

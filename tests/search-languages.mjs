@@ -541,6 +541,25 @@ try {
     const fetched = english['wekan-fi-text-f11c35cf733608905955'];
     check(fetched, localized, name, todoImport);
     check(microsoft[fetched], localized, name, todoImport);
+    const fetchLabels = dictionary.__docs['@fetched-json'];
+    assert.equal(translator(dictionary, formats + 'Mail/')(') as'), undefined, name);
+    for (const [service, source, field, id] of [
+      ['Google-Keep', 'googlekeep', 'notes', '92facfb8bf38d721d900'],
+      ['Google-Tasks', 'googletasks', 'lists', 'f69aa866836442010528'],
+      ['Microsoft-To-Do', 'mstodo', 'lists', '305c6832664dada3728e'],
+    ]) {
+      const target = formats + service + '/';
+      const post = 'POST /api/boards/import/' + source;
+      const payload = '{ "' + source + '": true, "' + field + '": [...] }';
+      const help = english['wekan-fi-text-' + id];
+      const sentence = lookup => lookup('The HTTP route is') + ' ' + post + ' ' +
+        lookup('with the fetched JSON (') + payload + lookup(') as') + ' board' + lookup(help);
+      const translated = sentence(key => fetchLabels[key]);
+      assert.ok(translated.includes('HTTP') && translated.includes('JSON'), name);
+      assert.ok(fetchLabels[help].includes(service === 'Google-Tasks' ? 'API' : 'REST'), name);
+      check(translated, localized, name, target);
+      check(sentence(key => key), localized, name, target);
+    }
     const menuLabel = guide(menu);
     assert.ok(menuLabel?.endsWith(' → Asana'), 'Import path in ' + name);
     check(menuLabel, localized, name, asana);
@@ -1044,25 +1063,6 @@ try {
       check(field('until deleted (no retention)'), localized, name, inventory);
       check('until deleted (no retention)', localized, name, inventory);
       check(field('defined:') + ' models/actions.js', localized, name, inventory);
-      const fetchLabels = dictionary.__docs['@fetched-json'];
-      assert.equal(translator(dictionary, formats + 'Mail/')(') as'), undefined, name);
-      for (const [service, source, field, id] of [
-        ['Google-Keep', 'googlekeep', 'notes', '92facfb8bf38d721d900'],
-        ['Google-Tasks', 'googletasks', 'lists', 'f69aa866836442010528'],
-        ['Microsoft-To-Do', 'mstodo', 'lists', '305c6832664dada3728e'],
-      ]) {
-        const target = formats + service + '/';
-        const post = 'POST /api/boards/import/' + source;
-        const payload = '{ "' + source + '": true, "' + field + '": [...] }';
-        const help = english['wekan-fi-text-' + id];
-        const sentence = lookup => lookup('The HTTP route is') + ' ' + post + ' ' +
-          lookup('with the fetched JSON (') + payload + lookup(') as') + ' board' + lookup(help);
-        const translated = sentence(key => fetchLabels[key]);
-        assert.ok(translated.includes('HTTP') && translated.includes('JSON'), name);
-        assert.ok(fetchLabels[help].includes(service === 'Google-Tasks' ? 'API' : 'REST'), name);
-        check(translated, localized, name, target);
-        check(sentence(key => key), localized, name, target);
-      }
       const hall = '/hall-of-fame/';
       {
         const target = hall + 'loginmetadatableed/';

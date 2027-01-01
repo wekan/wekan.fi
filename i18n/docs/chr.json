@@ -16,6 +16,14 @@
     ", or": "ᎠᎴᏉ",
     "The fetched JSON can be imported like an export file:": "ᎦᏁᎸ JSON ᎠᏴᏍᏗ ᏗᎬᏩᎶᏒ ᎾᏍᎩᏯ ᎤᏅᏒ ᎪᏪᎵ:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP ᏅᏃᎯ",
+    "with the fetched JSON (": "– ᎦᏁᎸ JSON (",
+    ") as": ") ᎤᏙᏪᎸ",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ᎥᏝ ᎦᏁᎦ ᎠᎩᎠ. ᎢᎬᏱ ᎧᏃᎮᏓ ᎯᎩ ᎤᎶᏐᏅ ᏫᏅᏍᏓ.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". ᎠᏴᏍᏗ ᎪᏪᎵ Google ᎡᎳᏗ ᎧᏃᎮᏓ ᎠᎩᎠ. REST API ᎢᏣᏛᏂᏗ ᎾᏍᎩ ᎦᏁᎦ ᏨᏙᏗ ᏨᏒ ᎪᏪᎵ ᎯᎩ ᎠᎴ ᏫᏅᏍᏓ.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". ᏨᏒ ᎯᎩ ᎦᎸᎳᏗ API ᏗᏯᏅᏗ ᎠᎴᏉ ᎠᎵᏍᏕᎵᏍᎩ ᏨᏙᏗ."
+  },
   "*": {
     "How to import": "ᎢᏳᏍᏗ ᏗᎬᏴᏗ",
     "How to import many boards at once": "ᏧᏂᎪᏗ ᏗᏟᎶᏍᏙᏗ ᏌᏊ ᎢᏳᏩᎪᏗ ᏗᎬᏴᏗ",

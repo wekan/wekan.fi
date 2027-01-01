@@ -16,6 +16,14 @@
     ", or": "ಅಥವಾ",
     "The fetched JSON can be imported like an export file:": "ಪಡೆದ JSON ಅನ್ನು ರಫ್ತು ಕಡತದಂತೆ ಆಮದು ಮಾಡಬಹುದು:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP ಮಾರ್ಗ",
+    "with the fetched JSON (": "– ಪಡೆದ JSON (",
+    ") as": ") ಕ್ಷೇತ್ರದ ಹೆಸರು",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ಟೋಕನ್ ಸ್ವೀಕರಿಸುವುದಿಲ್ಲ. ಮೊದಲು ದತ್ತಾಂಶ ಪಡೆದು ನಂತರ ಕಳುಹಿಸಿ.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". ಆಮದು ಪುಟ Google ನಿಂದ ಟಿಪ್ಪಣಿಗಳನ್ನು ಪಡೆಯುತ್ತದೆ. REST API ಬಳಸುವಾಗ ಅದೇ ಟೋಕನ್ ಬಳಸಿ ನೀವೇ ಟಿಪ್ಪಣಿಗಳನ್ನು ಪಡೆದು ಕಳುಹಿಸಿ.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". ಮೇಲಿನ API ಕರೆಗಳು ಅಥವಾ ಕ್ಲೈಂಟ್ ಬಳಸಿ ನೀವೇ ಪಡೆಯಿರಿ."
+  },
   "*": {
     "How to import": "ಆಮದು ಮಾಡುವುದು ಹೇಗೆ",
     "How to import many boards at once": "ಹಲವು ಬೋರ್ಡ್‌ಗಳನ್ನು ಒಂದೇ ಬಾರಿಗೆ ಆಮದು ಮಾಡುವುದು ಹೇಗೆ",

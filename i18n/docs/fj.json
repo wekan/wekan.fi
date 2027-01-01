@@ -16,6 +16,14 @@
     ", or": "se",
     "The fetched JSON can be imported like an export file:": "E rawa ni vakacurumi na JSON e tauri me vaka na faili e vakau tani:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Sala ni HTTP",
+    "with the fetched JSON (": "– Vakauta na JSON e tauri (",
+    ") as": ") ena kato",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". E sega ni ciqoma na ivakatakilakila na REST API. Taura taumada na itukutuku qai vakauta.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Na tabana ni vakacuru e kauta mai na ivola lekaleka mai Google. Ni o vakayagataka na REST API, kauta ga mai o iko ena ivakatakilakila vata oya ka vakauta.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Kauta mai o iko ena veikacivi ni API e cake se ena porokaramu ni dauvakayagataka."
+  },
   "*": {
     "How to import": "Sala ni kau mai",
     "How to import many boards at once": "Kauta mai e vica na papa ena dua ga na gauna",

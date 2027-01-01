@@ -16,6 +16,14 @@
     ", or": "அல்லது",
     "The fetched JSON can be imported like an export file:": "பெற்ற JSON தரவை ஏற்றுமதிக் கோப்பைப் போல இறக்குமதி செய்யலாம்:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP வழித்தடம்",
+    "with the fetched JSON (": "– பெற்ற JSON தரவு (",
+    ") as": ") புலத்தின் பெயர்",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API டோக்கனை ஏற்காது. முதலில் தரவைப் பெற்று பிறகு அனுப்பவும்.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". இறக்குமதிப் பக்கம் Google இலிருந்து குறிப்புகளைப் பெறுகிறது. REST API பயன்படுத்தினால் அதே டோக்கனைக் கொண்டு நீங்களே குறிப்புகளைப் பெற்று அனுப்பவும்.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". மேலுள்ள API அழைப்புகள் அல்லது கிளையன்ட் மூலம் நீங்களே பெறவும்."
+  },
   "*": {
     "How to import": "இறக்குமதி செய்வது எப்படி",
     "How to import many boards at once": "பல பலகைகளை ஒரே நேரத்தில் இறக்குமதி செய்வது எப்படி",

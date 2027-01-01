@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the Google Keep, Google Tasks and Microsoft To Do instructions
+  for importing fetched JSON in 133 more locales. Thanks to xet7.
+
 - Translate ZIP and Microsoft import request examples in 133 more locales.
   Check that file extensions and payloads select the right wording. Thanks to xet7.
 

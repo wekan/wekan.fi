@@ -16,6 +16,14 @@
     ", or": "hoặc",
     "The fetched JSON can be imported like an export file:": "Có thể nhập JSON đã lấy giống như tệp xuất:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Đường dẫn HTTP",
+    "with the fetched JSON (": "– Gửi JSON đã lấy (",
+    ") as": ") trong trường",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API không nhận mã truy cập. Hãy lấy dữ liệu trước rồi gửi dữ liệu đó.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Trang nhập lấy ghi chú từ Google. Khi dùng REST API, hãy tự lấy ghi chú bằng cùng mã truy cập rồi gửi chúng.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Tự lấy dữ liệu bằng các lệnh gọi API ở trên hoặc bằng ứng dụng khách."
+  },
   "*": {
     "How to import": "Cách nhập",
     "How to import many boards at once": "Cách nhập nhiều bảng cùng lúc",

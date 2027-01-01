@@ -16,6 +16,14 @@
     ", or": "tabi",
     "The fetched JSON can be imported like an export file:": "O lè kó JSON tí o rí gbà wọlé bí fáìlì tí a kó jáde:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Ọ̀nà HTTP",
+    "with the fetched JSON (": "– Fi JSON tí o rí gbà ránṣẹ́ (",
+    ") as": ") ní ààyè",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API kò gba àmì ìwọlé. Kọ́kọ́ gba dátà náà, lẹ́yìn náà fi ránṣẹ́.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ojú ìwé ìkó wọlé ń gba àkọsílẹ̀ láti Google. Bí o bá lo REST API, fúnra rẹ lo àmì ìwọlé kan náà láti gba àwọn àkọsílẹ̀ kí o sì fi wọ́n ránṣẹ́.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Fúnra rẹ gba á nípasẹ̀ àwọn ìpè API lókè tàbí ètò oníbàárà."
+  },
   "*": {
     "How to import": "Bí a ṣe ń gbé wọlé",
     "How to import many boards at once": "Bí a ṣe ń gbé ọ̀pọ̀ pátákó wọlé lẹ́ẹ̀kan náà",

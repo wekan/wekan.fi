@@ -16,6 +16,14 @@
     ", or": "na",
     "The fetched JSON can be imported like an export file:": "Azo ampidirina toy ny rakitra naondrana ny JSON nalaina:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Lalan’ny HTTP",
+    "with the fetched JSON (": "– Alefaso ny JSON nalaina (",
+    ") as": ") ao amin’ny saha",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". Tsy mandray mari-pidirana ny REST API. Alao aloha ny angona, dia alefaso.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ny pejy fampidirana no maka ny naoty ao amin’ny Google. Raha REST API no ampiasaina, alao samirery amin’io mari-pidirana io ihany ny naoty dia alefaso.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Alao samirery amin’ny antso API etsy ambony na amin’ny rindranasa mpanjifa."
+  },
   "*": {
     "How to import": "Fomba fampidirana",
     "How to import many boards at once": "Fampidirana solaitra maromaro indray mandeha",

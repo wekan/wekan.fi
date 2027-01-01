@@ -16,6 +16,14 @@
     ", or": "woykko",
     "The fetched JSON can be imported like an export file:": "Ekkida JSON kessida fayiliyaa mala gelissana danddayasa:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP ogiyaa",
+    "with the fetched JSON (": "– Ekkida JSON kiitta (",
+    ") as": ") sohuwaa sunthay",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API geliyo malaataa ekkenna. Koyro daataa ekkada guyyeppe kiitta.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Gelissiyo sinttay Google-ppe xifetata ekkees. REST API goʼettida wode he malaatan neni xifetata ekkada kiitta.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Bollan deʼiya API xeesuwaan woy shammaanchchaa porogiraamiyan neni ekka."
+  },
   "*": {
     "How to import": "Gelissiyo ogiyaa",
     "How to import many boards at once": "Daro bookkiyata issi wode gelissaa",

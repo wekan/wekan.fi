@@ -16,6 +16,14 @@
     ", or": "یا",
     "The fetched JSON can be imported like an export file:": "ترلاسه شوی JSON د صادرې شوې دوتنې په څېر واردولی شئ:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "د HTTP لاره",
+    "with the fetched JSON (": "– ترلاسه شوی JSON (",
+    ") as": ") د ډګر نوم",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ټوکن نه مني. لومړی معلومات ترلاسه کړئ او بیا یې واستوئ.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". د واردولو پاڼه له Google څخه یادښتونه راوړي. د REST API په کارولو سره په هماغه ټوکن پخپله یادښتونه راوړئ او ویې لېږئ.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". د پورته API غوښتنو یا د پېرېدونکي پروګرام له لارې یې پخپله ترلاسه کړئ."
+  },
   "*": {
     "How to import": "د واردولو طریقه",
     "How to import many boards at once": "په یو ځل د څو تختو واردول",

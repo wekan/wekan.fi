@@ -16,6 +16,14 @@
     ", or": "ឬ",
     "The fetched JSON can be imported like an export file:": "អាចនាំចូល JSON ដែលទាញបានដូចឯកសារនាំចេញ:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "ផ្លូវ HTTP",
+    "with the fetched JSON (": "– JSON ដែលទាញបាន (",
+    ") as": ") ក្នុងប្រអប់",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": "។ REST API មិនទទួលថូខឹនទេ។ ទាញទិន្នន័យជាមុន រួចផ្ញើវា។",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "។ ទំព័រនាំចូលទាញកំណត់ត្រាពី Google។ ពេលប្រើ REST API សូមទាញកំណត់ត្រាដោយខ្លួនឯងជាមួយថូខឹនដដែល រួចផ្ញើវា។",
+    ". Fetch it yourself with the API calls above, or with the client.": "។ ទាញដោយខ្លួនឯងតាមការហៅ API ខាងលើ ឬកម្មវិធីភ្ញៀវ។"
+  },
   "*": {
     "How to import": "របៀបនាំចូល",
     "How to import many boards at once": "របៀបនាំចូលក្តារច្រើនក្នុងពេលតែមួយ",

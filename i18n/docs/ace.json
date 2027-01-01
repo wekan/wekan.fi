@@ -16,6 +16,14 @@
     ", or": "atau",
     "The fetched JSON can be imported like an export file:": "JSON nyang ka tacok jeuet taimpor lagee beureukaih èkspor:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Jalan HTTP",
+    "with the fetched JSON (": "– JSON nyang ka tacok (",
+    ") as": ") bak ruweuëng",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API hana jiteurimong token. Cok data dilèe barô kirém.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Laman impor jicok nibak Google. Meunyoe tapakek REST API, cok keudroe catatan ngön token nyang saban laju kirém.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Cok keudroe ngön panggilan API di ateueh atawa ngön klièn."
+  },
   "*": {
     "How to import": "Cara peumasok data",
     "How to import many boards at once": "Peumasok padum boh panel sigoe",

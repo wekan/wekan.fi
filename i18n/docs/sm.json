@@ -16,6 +16,14 @@
     ", or": "poo",
     "The fetched JSON can be imported like an export file:": "E mafai ona aumai le JSON na maua e pei o se faila na auina atu:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Auala HTTP",
+    "with the fetched JSON (": "– Auina le JSON na maua (",
+    ") as": ") i le avanoa",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". E lē talia e le REST API se faailoga ulufale. Aumai muamua faamatalaga ona auina atu lea.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". E aumai e le itulau o le faaulufalega faamaumauga mai Google. I le REST API, ia e aumai lava faamaumauga i lea lava faailoga ma auina atu.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Ia e aumai lava e ala i valaauga API i luga po o le polokalame a le tagata faaaogā."
+  },
   "*": {
     "How to import": "Auala e aumai ai i totonu",
     "How to import many boards at once": "Aumai laupapa e tele i le taimi e tasi",

@@ -16,6 +16,14 @@
     ", or": "an",
     "The fetched JSON can be imported like an export file:": "JSON-a wergirtî dikare wek pelekî hinardekirî bê îthalkirin:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Rêya HTTP",
+    "with the fetched JSON (": "– JSON-a wergirtî (",
+    ") as": ") di qada",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API tokenê qebûl nake. Pêşî daneyan bistîne paşê bişîne.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Rûpela îthalkirinê ji Google notan distîne. Bi REST API tu bixwe bi heman tokenê notan bistîne û bişîne.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Bi gaziyên API yên jor an bi bernameya xerîdar bixwe bistîne."
+  },
   "*": {
     "How to import": "Çawaniya têxistinê",
     "How to import many boards at once": "Têxistina gelek panelan bi carekê",

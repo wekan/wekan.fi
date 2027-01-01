@@ -16,6 +16,14 @@
     ", or": "utawa",
     "The fetched JSON can be imported like an export file:": "JSON sing dijupuk bisa diimpor kaya berkas ekspor:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "Rute HTTP",
+    "with the fetched JSON (": "– Kirim JSON sing dijupuk (",
+    ") as": ") ing kolom",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API ora nampa token. Jupuk data dhisik banjur kirim.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Kaca impor njupuk cathetan saka Google. Yèn nganggo REST API, jupuk dhéwé cathetan nganggo token sing padha banjur kirim.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Jupuk dhéwé nganggo panggilan API ing ndhuwur utawa klien."
+  },
   "*": {
     "How to import": "Carané ngimpor",
     "How to import many boards at once": "Carané ngimpor akèh papan bebarengan",

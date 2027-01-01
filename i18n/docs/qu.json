@@ -16,6 +16,14 @@
     ", or": "utaq",
     "The fetched JSON can be imported like an export file:": "Tarikusqa JSON nisqata lluqsichisqa kipuhinata apamuyta atinki:"
   },
+  "@fetched-json": {
+    "The HTTP route is": "HTTP ñan",
+    "with the fetched JSON (": "– Apamusqa JSON (",
+    ") as": ") kay pampapi",
+    ". The REST API does not take a token: fetch first, then post what was fetched.": ". REST API mana token nisqata chaskinchu. Ñawpaqta willakuyta apamuy, chaymanta kachay.",
+    ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Apamuna p’anqa Google nisqamanta apamun. REST API kaqwan kikin token nisqawan qam kikiypuni qillqakunata apamuy hinaspa kachay.",
+    ". Fetch it yourself with the API calls above, or with the client.": ". Hanaqpi API waqyachiykunawan utaq cliente nisqawan qam kikiypuni apamuy."
+  },
   "*": {
     "How to import": "Imayna yaykuchina",
     "How to import many boards at once": "Achka pirqakunata huk kutillapi yaykuchiy",
