@@ -1007,7 +1007,9 @@ test('Human translation priority notes preserve historical counts after inline c
     'se ve-PP yi csb hsb szl ba tt cv wa-RR ht pap haw mi sm',
     'to fj bi tpi jv ace ku tk_TM ha ig yo ak ee wo bm',
     'ff so om mg lg rw rn ny sn nd xh ss st tn nso',
-    'ts ve wal',
+    'ts ve wal ay qu gn nah kl tlh vo kk ky tg mn bua',
+    'sah ks sd ps ckb ug uz-AR hy ka bn as bho mai ne mr',
+    'kok gu-IN pa',
   ].join(' ').split(' '));
   const counts = text => text.match(/\d+(?:,\d{3})*/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
