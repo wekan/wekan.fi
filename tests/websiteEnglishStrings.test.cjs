@@ -1480,3 +1480,32 @@ test('Migration links retain source names, formats and tool groups in every loca
     }
   }
 });
+
+test('Backup and repair links preserve product names and identify the loading problem', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const links = [
+    ['wekan-fi-text-65b842b92b5c1563dcd4', 'Rclone', 'S3', 'MinIO'],
+    ['wekan-fi-text-d4bff72efaea566eb8af', 'Meteor', 'MongoDB'],
+    ['wekan-fi-repair-mongodb', 'MongoDB'],
+    ['wekan-fi-repair-docker', 'Docker'],
+    ['wekan-fi-if-board-does-not-open-and-keeps'],
+    ['wekan-fi-text-68c4fda3145298453f95'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const page = require('../i18n/docs/' + name + '.json')['/docs/'];
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const [key, ...terms] of links) {
+      const source = english[key];
+      const value = page[source] ?? data[key];
+      assert.ok(value && value !== source, name + ' ' + source);
+      for (const term of terms) assert.ok(value.includes(term), name + ' ' + term);
+      if (key.startsWith('wekan-fi-repair-')) {
+        assert.match(value.replace(terms[0], ''), /\p{L}/u, name);
+        assert.doesNotMatch(value, /\bRepair\b|en línea/iu, name);
+      }
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+    assert.equal(data['wekan-fi-text-68c4fda3145298453f95'],
+      data['wekan-fi-if-board-does-not-open-and-keeps'], name);
+  }
+});

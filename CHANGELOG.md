@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the Rclone and Meteor MongoDB repair links and the heading
+  for boards that keep loading. Correct missing repair actions and misleading
+  troubleshooting labels. Thanks to xet7.
+
 - Translate the migration section of the documentation index, including
   the tool groups and older Sandstorm backups. Thanks to xet7.
 
