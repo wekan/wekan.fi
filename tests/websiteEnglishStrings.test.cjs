@@ -824,6 +824,7 @@ test('Full inventory audit paragraphs preserve the test totals and source identi
     'an ast-ES co sc scn nap',
     'fur rm ve-CC lld wa wa-RR',
     'yue_CN wuu-Hans th jv tl sw ht pap',
+    'bn as mr ne gu-IN pa',
   ].join(' ').split(' '));
   const tokens = text => text.match(/WEBHOOKS_ATTRIBUTES|GET \/workflows|Wrike|HTML|ZIP|Blockly|\d+/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
@@ -884,4 +885,20 @@ test('Inventory paragraphs use Cantonese and Wu vocabulary and scripts', () => {
   const audit = require('../i18n/docs/yue_CN.json')['/docs/Features/Translations/Audit/'];
   const summary = Object.keys(audit).find(k => k.startsWith('inventory counts __'));
   assert.match(audit[summary], /所有語言嘅翻譯同意思核對/u);
+});
+
+test('Inventory audit paragraphs use local vocabulary for translation and tests', () => {
+  const keys = Object.keys(english).filter(k => english[k].endsWith('A fresh full per-locale'));
+  const words = {
+    bn: /অনুবাদ.*পরীক্ষা/u,
+    as: /অনুবাদ.*পৰীক্ষা/u,
+    mr: /भाषांतर.*चाचणी/u,
+    ne: /अनुवाद.*परीक्षण/u,
+    'gu-IN': /અનુવાદ.*પરીક્ષણ/u,
+    pa: /ਅਨੁਵਾਦ.*ਟੈਸਟ/u,
+  };
+  for (const [locale, pattern] of Object.entries(words)) {
+    const data = require('../i18n/data/' + locale + '.i18n.json');
+    for (const key of keys) assert.match(data[key], pattern, locale + ' ' + key);
+  }
 });
