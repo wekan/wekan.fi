@@ -2236,6 +2236,25 @@ test('API tables translate permissions and examples without changing routes or o
   assert.equal(translator(sample, '/api/')('Argument'), undefined);
 });
 
+test('Administrator notices translate consistently across reports, settings and the user API', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const admin = '/docs/Features/Admin-Panel/';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const report = translator(dictionary, admin + 'Problems/Boards-Report/');
+    const security = translator(dictionary, admin + 'Settings/Security/');
+    const user = translator(dictionary, '/docs/API/User/');
+    const restricted = 'Site administrators only.';
+    const notices = [report(restricted), report('Search is case-insensitive.'),
+      report('The pane is read-only.'), security('Off by default.')];
+    assert.ok(notices.every(Boolean), name);
+    assert.equal(new Set(notices).size, notices.length, name);
+    assert.equal(security(restricted), report(restricted), name);
+    assert.equal(user(restricted), report(restricted), name);
+  }
+});
+
 test('European advisory labels preserve version ranges, release candidates and scores', async () => {
   const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
   const english = require('../i18n/data/en.i18n.json');

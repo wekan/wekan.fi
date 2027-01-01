@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate notices about site administrator access, case-insensitive search,
+  read-only panels and settings that are off by default in 133 more locales.
+  Thanks to xet7.
+
 - Translate how to open the swimlane view and return to bookmarked
   swimlanes in 133 more locales. Thanks to xet7.
 
