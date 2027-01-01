@@ -1627,3 +1627,40 @@ test('Account guides and administration paths preserve labels and menu depth', a
     }
   }
 });
+
+test('Monitoring and integration headings retain tool names', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const labels = [
+    ['wekan-fi-metrics-logs-stats'],
+    ['wekan-fi-metrics'],
+    ['continuous-backup-logs'],
+    ['wekan-fi-stats'],
+    ['cleanup'],
+    ['wekan-fi-integrations'],
+    ['wekan-fi-text-2d0fcb7cf2e6324a186b'],
+    ['wekan-fi-text-9cf55750a6bc9209c4b5', 'n8n', 'WeKan'],
+    ['wekan-fi-text-05be9e156194554693d3', 'Prometheus'],
+    ['wekan-fi-text-2e3ea1116905aeeb6b31', 'Docker'],
+    ['wekan-fi-text-5428d7fe5929f8027064'],
+    ['wekan-fi-text-71709041886f6ddba764'],
+    ['wekan-fi-text-7414549f26199c9d8f1b', 'Nextcloud'],
+    ['wekan-fi-text-79ba824660efa628dc3b', '#1476'],
+    ['wekan-fi-text-7ffe99b1f65d1b85016f'],
+    ['wekan-fi-text-8334ed8e9d3ab6404e70', 'localStorage'],
+    ['wekan-fi-text-a843996bcca352dc4cee'],
+    ['wekan-fi-text-dc890375b8a5f32386df'],
+    ['wekan-fi-text-f34186f67a38a5980dc0'],
+    ['wekan-fi-text-0fcabfe6e097cd4064a0'],
+    ['wekan-fi-text-52b1dc4ff4b743b18bab'],
+    ['wekan-fi-text-25b84e4501eb4878434b'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const [key, ...terms] of labels) {
+      const value = data[key];
+      assert.ok(value && value !== english[key], name + ' ' + english[key]);
+      for (const term of terms) assert.ok(value.includes(term), name + ' ' + term);
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+    }
+  }
+});

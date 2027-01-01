@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate metrics, logs, statistics and integrations links, operating
+  system labels and navigation paths for board settings, imports and
+  administration. Thanks to xet7.
+
 - Translate account access and lockout guides and reuse localized menu
   labels for administration and login paths. Thanks to xet7.
 

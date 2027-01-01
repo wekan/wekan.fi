@@ -2847,3 +2847,24 @@ test('browser dictionaries distinguish calendar names from related-language voca
     assert.notEqual(dictionary[calendar], dictionary[vocabulary], name);
   }
 });
+
+test('menu paths retain import names and translate Problems outside guides', async () => {
+  const { translator } = await import('../js/translate-text.mjs');
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const prefix = 'All Boards → Add Board → Import → Import board → ';
+  const routes = Object.values(require('../i18n/data/en.i18n.json'))
+    .filter(source => source.startsWith(prefix));
+  assert.ok(routes.length >= 66);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const advisory = translator(dictionary, '/hall-of-fame/jambleed/');
+    assert.ok(advisory('Admin Panel → Problems'), name);
+    const translate = translator(dictionary, '/docs/');
+    for (const source of routes) {
+      const steps = translate(source)?.split(' → ');
+      assert.equal(steps?.length, 5, name + ' ' + source);
+      assert.equal(steps[4], source.slice(prefix.length), name + ' ' + source);
+      assert.notEqual(steps.slice(0, 4).join(' → ') + ' → ', prefix, name);
+    }
+  }
+});
