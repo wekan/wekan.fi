@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Kazakh, Kyrgyz,
+  Mongolian, Tajik, Tatar and Turkmen. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Tamil, Telugu,
   Kannada, Malayalam, Sinhala and Odia. Thanks to xet7.
 
