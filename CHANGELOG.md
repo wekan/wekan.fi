@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate where ZIP exports list skipped boards, how Vikunja packages
+  each board and how downloaded board files are named in 133 more locales.
+  Thanks to xet7.
+
 - Translate ZIP download instructions and board export eligibility in 133
   more locales, including issue exports and backups. Cover the Redmine
   download wording in all 230 non-English locales. Thanks to xet7.

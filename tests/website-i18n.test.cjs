@@ -444,6 +444,36 @@ test('Board export instructions keep ZIP and file boundaries in every locale', a
   }
 });
 
+test('Export notices retain product names and leave filenames in code elements', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const root = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const products = ['Asana', 'Jira', 'Kanboard', 'OpenProject', 'Trello', 'ZenKit',
+    'WeKan', 'Nextcloud-Deck', 'Vikunja'];
+  const cases = products.map(guide => {
+    const path = root + guide + '/';
+    const html = read(path.slice(1) + 'index.html');
+    const product = ({WeKan: 'WeKan JSON', ZenKit: 'Zenkit', 'Nextcloud-Deck': 'Deck'})[guide] || guide;
+    const match = html.match(/>\.zip<\/code>(\s+with\s+one\s+[^<]+?)<code\b[^>]*>([^<]+)<\/code>/u);
+    assert.ok(match, guide);
+    assert.equal(match[2], guide === 'Vikunja' ? '.zip' : 'skipped.txt', guide);
+    return {path, product, text: match[1], filename: match[2]};
+  });
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const {path, product, text, filename} of cases) {
+      const t = translator(dictionary, path);
+      const value = t(text, {textContent: filename});
+      assert.ok(value?.includes(product), name + path);
+      assert.equal(value.match(/\s+$/u)?.[0], text.match(/\s+$/u)[0], name + path);
+      assert.equal(value, t(text, text + filename, text.length), name + path);
+      assert.ok(!value.includes(filename), name + path);
+    }
+    const t = translator(dictionary, root + 'ClickUp/');
+    assert.ok(t('. The board downloads as ')?.endsWith(' '), name);
+  }
+});
+
 test('every import source keeps its name in all translated guides', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const prefix = 'All Boards → Add Board → Import → Import board → ';
