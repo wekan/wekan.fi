@@ -1077,6 +1077,10 @@ test('History recovery audit paragraphs retain test and backlog counts', async (
     ...'ba tt cv'.split(' '),
     ...'yi ve-PP mn'.split(' '),
     ...'bua sah tk_TM'.split(' '),
+    ...'as bho mai ne'.split(' '),
+    ...'gu-IN pa kok or_IN'.split(' '),
+    ...'kn ml ta te-IN'.split(' '),
+    ...'si sd ks'.split(' '),
   ]);
   const keys = Object.keys(english).filter(k => english[k].startsWith('Extended the translation/token regression'));
   assert.equal(keys.length, 20);
