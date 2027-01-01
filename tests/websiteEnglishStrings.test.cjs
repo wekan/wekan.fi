@@ -1072,3 +1072,17 @@ test('Documentation index preserves Node and Playwright counts in every locale',
     }
   }
 });
+
+test('Documentation index preserves the security test count and example names in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const key = 'wekan-fi-of-which-24-guard-security-behaviour-including';
+  const names = ['ChecklistBleed', 'CloneBleed', 'DnsBleed', 'ProxyBleed'];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const value = require('../i18n/data/' + name + '.i18n.json')[key];
+    assert.ok(value && value !== english[key], name);
+    assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+    assert.deepEqual(value.match(/[0-9]+/gu), ['24'], name);
+    for (const id of names) assert.equal(value.split(id).length, 2, name + ' ' + id);
+    assert.doesNotMatch(value, /guard security behavio[u]?r|including named ones|come back unnoticed|[@#%]/iu, name);
+  }
+});

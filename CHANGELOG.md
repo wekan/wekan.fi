@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate or correct the description of the 24 security tests on the
+  documentation index in 198 catalogs. Verify all four example test names
+  in every website locale. Thanks to xet7.
+
 - Correct the description of regression tests on the documentation index
   in 211 catalogs. Check the names Node and Playwright and their respective
   test counts in all 230 locales. Thanks to xet7.
