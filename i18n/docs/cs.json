@@ -724,6 +724,17 @@
     "and at": "a stránka",
     "Releases": "Vydání",
     "The": "Vedle souboru ChangeLog najdete seznam",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Každý problém, který byl prozkoumaný, ale nebyl opraven, je zde zaznamenán s důvodem — potřebuje infrastrukturu k reprodukci, potřebuje spuštěnou aplikaci, již je v aktuálním kódu správný, je to požadavek na funkci nebo potřebuje rozhodnutí — takže kdokoli, kdo se o to bude zajímat, bude vědět, kde to skončilo."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Každý problém, který byl prozkoumaný, ale nebyl opraven, je zde zaznamenán s důvodem — potřebuje infrastrukturu k reprodukci, potřebuje spuštěnou aplikaci, již je v aktuálním kódu správný, je to požadavek na funkci nebo potřebuje rozhodnutí — takže kdokoli, kdo se o to bude zajímat, bude vědět, kde to skončilo.",
+    "Wekan allows to create": "Ve WeKanu můžete vytvářet",
+    ", on which": ", na kterých lze",
+    "can be moved around between a number of": "přesouvat mezi několika",
+    "Columns": "sloupci",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Na nástěnku přidejte všechny, s nimiž spolupracujete. Pro snazší seskupování a filtrování přiřaďte kartám barevné",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": ". Ke kartě můžete přidat i členy, například když chcete někomu zadat úkol."
+  },
+  "@board-intro": {
+    "Boards": "nástěnky",
+    "Cards": "karty",
+    "Labels": "štítky"
   }
 }

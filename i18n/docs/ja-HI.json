@@ -277,6 +277,17 @@
     "and at": "と",
     "Releases": "リリース一覧",
     "The": "変更履歴の隣にある一覧",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "を参照してください。調査後も未解決の問題には理由が記されています。再現に特定の環境や実行中のアプリが必要な場合、現在のコードで既に正しく動作する場合、機能の要望である場合、判断待ちの場合などです。次の担当者はどこまで作業が進んだかを確認できます。"
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "を参照してください。調査後も未解決の問題には理由が記されています。再現に特定の環境や実行中のアプリが必要な場合、現在のコードで既に正しく動作する場合、機能の要望である場合、判断待ちの場合などです。次の担当者はどこまで作業が進んだかを確認できます。",
+    "Wekan allows to create": "WeKan では",
+    ", on which": "を作成し、",
+    "can be moved around between a number of": "を複数の",
+    "Columns": "列",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "の間で移動できます。一緒に作業する人を全員ボードに追加しましょう。カードに色付きの",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "を付けると、グループ分けや絞り込みが簡単になります。カードにメンバーを追加して、担当者を指定することもできます。"
+  },
+  "@board-intro": {
+    "Boards": "ボード",
+    "Cards": "カード",
+    "Labels": "ラベル"
   }
 }

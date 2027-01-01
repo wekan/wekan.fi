@@ -245,6 +245,17 @@
     "and at": "మరియు",
     "Releases": "విడుదలలు",
     "The": "చూడండి",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog పక్కన జాబితా. ప్రతి సమస్య చూసిన కానీ పరిష్కరించబడలేదు అక్కడ కారణంతో రికార్డు చేయబడింది - పునరావృతం చేయడానికి మౌలిక సదుపాయాలు అవసరం, నడుస్తున్న అనువర్తనాన్ని అవసరం, ప్రస్తుత కోడ్‌లో ఇప్పటికే సరిచేయబడింది, ఒక లక్షణ అభ్యర్థన లేదా ఒక నిర్ణయం అవసరం - కాబట్టి ఎవరైనా దానిని తరువాత తీసుకుంటే అది ఎక్కడ ఆగిపోయిందో తెలుసుకుంటారు."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog పక్కన జాబితా. ప్రతి సమస్య చూసిన కానీ పరిష్కరించబడలేదు అక్కడ కారణంతో రికార్డు చేయబడింది - పునరావృతం చేయడానికి మౌలిక సదుపాయాలు అవసరం, నడుస్తున్న అనువర్తనాన్ని అవసరం, ప్రస్తుత కోడ్‌లో ఇప్పటికే సరిచేయబడింది, ఒక లక్షణ అభ్యర్థన లేదా ఒక నిర్ణయం అవసరం - కాబట్టి ఎవరైనా దానిని తరువాత తీసుకుంటే అది ఎక్కడ ఆగిపోయిందో తెలుసుకుంటారు.",
+    "Wekan allows to create": "WeKanలో మీరు",
+    ", on which": "సృష్టించవచ్చు. వాటిపై",
+    "can be moved around between a number of": "అనేక",
+    "Columns": "నిలువు వరుసల",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "మధ్యకు తరలించవచ్చు. మీతో పని చేసే వారందరినీ బోర్డుకు జోడించండి. కార్డులను సమూహాలుగా విభజించి వడపోయడానికి రంగుల",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "వాడండి. ఎవరికైనా పని కేటాయించడానికి కార్డుకు సభ్యులను కూడా జోడించవచ్చు."
+  },
+  "@board-intro": {
+    "Boards": "బోర్డులను",
+    "Cards": "కార్డులను",
+    "Labels": "లేబుళ్లను"
   }
 }

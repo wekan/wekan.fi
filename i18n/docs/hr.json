@@ -722,6 +722,17 @@
     "and at": "i stranicu",
     "Releases": "Izdanja",
     "The": "Pogledajte popis uz ChangeLog u datoteci",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Svaki problem koji je pogledan, ali nije ispravljen, zabilježen je tamo s razlogom — treba infrastrukturu za reprodukciju, treba pokrenutu aplikaciju, već je ispravan u trenutnom kodu, zahtjev je za značajku ili treba odluku — tako da tko god ga slijedi zna gdje je stao."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Svaki problem koji je pogledan, ali nije ispravljen, zabilježen je tamo s razlogom — treba infrastrukturu za reprodukciju, treba pokrenutu aplikaciju, već je ispravan u trenutnom kodu, zahtjev je za značajku ili treba odluku — tako da tko god ga slijedi zna gdje je stao.",
+    "Wekan allows to create": "U WeKanu možete izraditi",
+    ", on which": "na kojima se",
+    "can be moved around between a number of": "mogu premještati između više",
+    "Columns": "stupaca",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Dodajte na ploču sve suradnike. Za lakše grupiranje i filtriranje karticama dodijelite",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "u boji. Na karticu možete dodati i članove, primjerice kako biste nekome dodijelili zadatak."
+  },
+  "@board-intro": {
+    "Boards": "ploče",
+    "Cards": "kartice",
+    "Labels": "oznake"
   }
 }

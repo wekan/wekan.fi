@@ -766,6 +766,17 @@
     "and at": "и страницу",
     "Releases": "Выпуски",
     "The": "См. список",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "рядом с журналом изменений. Для каждой рассмотренной, но нерешённой проблемы указана причина. Для воспроизведения ошибки нужна определённая инфраструктура или запущенное приложение, текущий код уже работает правильно, речь идёт о запросе новой функции или ещё предстоит принять решение. Так следующий участник знает, на чём остановилась работа."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "рядом с журналом изменений. Для каждой рассмотренной, но нерешённой проблемы указана причина. Для воспроизведения ошибки нужна определённая инфраструктура или запущенное приложение, текущий код уже работает правильно, речь идёт о запросе новой функции или ещё предстоит принять решение. Так следующий участник знает, на чём остановилась работа.",
+    "Wekan allows to create": "В WeKan можно создавать",
+    ", on which": ", на которых",
+    "can be moved around between a number of": "перемещаются между несколькими",
+    "Columns": "столбцами",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Добавьте на доску всех, с кем работаете. Цветные",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "помогают группировать и фильтровать карточки. В карточку можно добавлять участников, например чтобы поручить кому-то задачу."
+  },
+  "@board-intro": {
+    "Boards": "доски",
+    "Cards": "карточки",
+    "Labels": "метки"
   }
 }

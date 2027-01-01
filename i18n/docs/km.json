@@ -244,6 +244,17 @@
     "and at": "និង",
     "Releases": "កំណែចេញផ្សាយ",
     "The": "សូមមើល",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— បញ្ជី នៅ ក្បែរ ChangeLog. បញ្ហា ទាំងអស់ ដែល មើល ឃើញ ប៉ុន្តែ មិន បាន ជួសជុល ត្រូវ បាន ចុះ កំណត់ ហេតុ នៅ ទីនោះ ជាមួយ ហេតុផល - ត្រូវការ ហេដ្ឋារចនាសម្ព័ន្ធ ដើម្បី បង្កើត ឡើង វិញ, ត្រូវការ កម្មវិធី រត់, ត្រឹមត្រូវ រួច ទៅហើយ ក្នុង កូដ បច្ចុប្បន្ន, គឺជា ការ ស្នើ សុំ លក្ខណៈ ពិសេស ឬ ត្រូវការ ការ សម្រេចចិត្ត - ដូច្នេះ អ្នក ណា ម្នាក់ ចាប់ យក វា ឡើង បន្ទាប់ ដឹង ថាកន្លែង ដែល វា បាន ឈប់."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— បញ្ជី នៅ ក្បែរ ChangeLog. បញ្ហា ទាំងអស់ ដែល មើល ឃើញ ប៉ុន្តែ មិន បាន ជួសជុល ត្រូវ បាន ចុះ កំណត់ ហេតុ នៅ ទីនោះ ជាមួយ ហេតុផល - ត្រូវការ ហេដ្ឋារចនាសម្ព័ន្ធ ដើម្បី បង្កើត ឡើង វិញ, ត្រូវការ កម្មវិធី រត់, ត្រឹមត្រូវ រួច ទៅហើយ ក្នុង កូដ បច្ចុប្បន្ន, គឺជា ការ ស្នើ សុំ លក្ខណៈ ពិសេស ឬ ត្រូវការ ការ សម្រេចចិត្ត - ដូច្នេះ អ្នក ណា ម្នាក់ ចាប់ យក វា ឡើង បន្ទាប់ ដឹង ថាកន្លែង ដែល វា បាន ឈប់.",
+    "Wekan allows to create": "ក្នុង WeKan អ្នកអាចបង្កើត",
+    ", on which": "ដែលអាចផ្លាស់ទី",
+    "can be moved around between a number of": "រវាង",
+    "Columns": "ជួរឈរ",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "ជាច្រើន។ បន្ថែមអ្នករួមការងារទាំងអស់ទៅក្ដារ។ អ្នកអាចដាក់",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "ពណ៌លើកាត ដើម្បីងាយស្រួលដាក់ជាក្រុម និងត្រង។ អ្នកក៏អាចបន្ថែមសមាជិកទៅកាត ដើម្បីប្រគល់ភារកិច្ចឱ្យនរណាម្នាក់ដែរ។"
+  },
+  "@board-intro": {
+    "Boards": "ក្ដារ",
+    "Cards": "កាត",
+    "Labels": "ស្លាក"
   }
 }

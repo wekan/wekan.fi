@@ -722,6 +722,17 @@
     "and at": "и страницу",
     "Releases": "Издања",
     "The": "Погледајте списак поред ChangeLog у датотеци",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Сваки проблем који је погледан али није исправљен је записан тамо са разлогом - потребна је инфраструктура за репродукцију, потребна је покренута апликација, већ исправна у тренутном коду, захтев је за функцију, или је потребна одлука - тако да ко год да га подигне следећи зна где је заустављен."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Сваки проблем који је погледан али није исправљен је записан тамо са разлогом - потребна је инфраструктура за репродукцију, потребна је покренута апликација, већ исправна у тренутном коду, захтев је за функцију, или је потребна одлука - тако да ко год да га подигне следећи зна где је заустављен.",
+    "Wekan allows to create": "У WeKan-у можете да направите",
+    ", on which": "на којима се",
+    "can be moved around between a number of": "могу премештати између више",
+    "Columns": "колона",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Додајте на таблу све са којима радите. За лакше груписање и филтрирање картица додајте им",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "у боји. На картицу можете да додате и чланове, на пример да бисте некоме доделили задатак."
+  },
+  "@board-intro": {
+    "Boards": "табле",
+    "Cards": "картице",
+    "Labels": "ознаке"
   }
 }

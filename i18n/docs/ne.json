@@ -245,6 +245,17 @@
     "and at": "र",
     "Releases": "संस्करणहरू",
     "The": "हेर्नुहोस्",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog छेउमा सूची. हरेक मुद्दा मा हेरे तर निश्चित छैन कारण संग त्यहाँ रेकर्ड छ - पुन: उत्पन्न गर्न पूर्वाधार आवश्यकता, चलिरहेको अनुप्रयोग आवश्यकता, हालको कोड मा पहिले नै सही, एक सुविधा अनुरोध छ, वा एक निर्णय आवश्यकता - त्यसैले जो यसलाई अगली उठाउँछ यो रोकिएको कहाँ थाहा."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog छेउमा सूची. हरेक मुद्दा मा हेरे तर निश्चित छैन कारण संग त्यहाँ रेकर्ड छ - पुन: उत्पन्न गर्न पूर्वाधार आवश्यकता, चलिरहेको अनुप्रयोग आवश्यकता, हालको कोड मा पहिले नै सही, एक सुविधा अनुरोध छ, वा एक निर्णय आवश्यकता - त्यसैले जो यसलाई अगली उठाउँछ यो रोकिएको कहाँ थाहा.",
+    "Wekan allows to create": "WeKan मा तपाईं",
+    ", on which": "बनाउन सक्नुहुन्छ। त्यहाँ",
+    "can be moved around between a number of": "विभिन्न",
+    "Columns": "स्तम्भहरू",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "बीच सार्न सकिन्छ। तपाईंसँग काम गर्ने सबैलाई बोर्डमा थप्नुहोस्। कार्डहरूलाई समूहमा राख्न र छान्न सजिलो बनाउन रङ्गीन",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "लगाउनुहोस्। कसैलाई काम तोक्न कार्डमा सदस्यहरू पनि थप्न सक्नुहुन्छ।"
+  },
+  "@board-intro": {
+    "Boards": "बोर्डहरू",
+    "Cards": "कार्डहरू",
+    "Labels": "लेबलहरू"
   }
 }

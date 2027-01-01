@@ -718,6 +718,17 @@
     "and at": "i a",
     "Releases": "Versions",
     "The": "Consulteu la llista al costat del ChangeLog al fitxer",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Cada problema que s' ha mirat però no s' ha corregit s' hi registra amb la raó — necessita infraestructura per a reproduir-se, necessita l' aplicació en execució, ja està correcta en el codi actual, és una petició de característica, o necessita una decisió — de manera que qui sigui que el reculli a continuació sap on s' ha aturat."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Cada problema que s' ha mirat però no s' ha corregit s' hi registra amb la raó — necessita infraestructura per a reproduir-se, necessita l' aplicació en execució, ja està correcta en el codi actual, és una petició de característica, o necessita una decisió — de manera que qui sigui que el reculli a continuació sap on s' ha aturat.",
+    "Wekan allows to create": "Amb WeKan podeu crear",
+    ", on which": "on les",
+    "can be moved around between a number of": "es poden moure entre diverses",
+    "Columns": "columnes",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Afegiu al tauler totes les persones amb qui treballeu. Per agrupar i filtrar les targetes, podeu assignar-los",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "de colors. També podeu afegir membres a una targeta per assignar una tasca a algú."
+  },
+  "@board-intro": {
+    "Boards": "taulers",
+    "Cards": "targetes",
+    "Labels": "etiquetes"
   }
 }

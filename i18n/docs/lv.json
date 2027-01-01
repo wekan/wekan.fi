@@ -723,6 +723,17 @@
     "and at": "un lapu",
     "Releases": "Versijas",
     "The": "Skatiet sarakstu blakus ChangeLog failā",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Katrs jautājums, kas apskatīts, bet nav atrisināts, tiek reģistrēts ar iemeslu — nepieciešama infrastruktūra, lai to atveidotu, nepieciešama darbojošās lietotnes, jau ir pareiza pašreizējā kodā, ir līdzekļa pieprasījums vai nepieciešams lēmums — lai ikviens, kas to uzņem nākamais, zina, kur tas apstājās."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Katrs jautājums, kas apskatīts, bet nav atrisināts, tiek reģistrēts ar iemeslu — nepieciešama infrastruktūra, lai to atveidotu, nepieciešama darbojošās lietotnes, jau ir pareiza pašreizējā kodā, ir līdzekļa pieprasījums vai nepieciešams lēmums — lai ikviens, kas to uzņem nākamais, zina, kur tas apstājās.",
+    "Wekan allows to create": "WeKan ļauj veidot",
+    ", on which": ", kurās",
+    "can be moved around between a number of": "var pārvietot starp vairākām",
+    "Columns": "kolonnām",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Pievienojiet tāfelei visus, ar kuriem strādājat kopā. Krāsainas",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "atvieglo kartīšu grupēšanu un filtrēšanu. Kartītei var pievienot arī dalībniekus, piemēram, lai kādam uzticētu uzdevumu."
+  },
+  "@board-intro": {
+    "Boards": "tāfeles",
+    "Cards": "kartītes",
+    "Labels": "birkas"
   }
 }

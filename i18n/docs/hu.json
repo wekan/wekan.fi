@@ -723,6 +723,17 @@
     "and at": "és",
     "Releases": "Kiadások",
     "The": "A ChangeLog melletti lista fájlja a",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Minden megvizsgált, de nem javított probléma ott van rögzítve az okával együtt — infrastruktúra szükséges a reprodukáláshoz, a futó alkalmazásra van szükség, már helyes az aktuális kódban, egy funkciókérés, vagy döntésre van szükség — így aki a következő alkalommal felveszi, tudja, hol állt meg."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Minden megvizsgált, de nem javított probléma ott van rögzítve az okával együtt — infrastruktúra szükséges a reprodukáláshoz, a futó alkalmazásra van szükség, már helyes az aktuális kódban, egy funkciókérés, vagy döntésre van szükség — így aki a következő alkalommal felveszi, tudja, hol állt meg.",
+    "Wekan allows to create": "A WeKanban",
+    ", on which": "hozhat létre, amelyeken a",
+    "can be moved around between a number of": "több",
+    "Columns": "oszlop",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "között mozgathatja. Adja hozzá a táblához az összes munkatársát. A színes",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "megkönnyítik a kártyák csoportosítását és szűrését. A kártyához tagokat is hozzáadhat, például hogy valakit megbízzon egy feladattal."
+  },
+  "@board-intro": {
+    "Boards": "táblákat",
+    "Cards": "kártyákat",
+    "Labels": "címkék"
   }
 }

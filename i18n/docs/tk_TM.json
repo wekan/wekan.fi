@@ -246,6 +246,17 @@
     "and at": "we",
     "Releases": "neşirlere",
     "The": "Serediň",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog-yň ýanyndaky bir list. Her bir barlan ýöne düzelmedik mesele şol ýerde sebäp bilen ýazylýar - täzeden döremek üçin infrastruktura gerek, işleýän programma gerek, şu wagtky kodda dogry, bir aýratynlyk islegidir ýa-da karar gerek - şonuň üçin ony soňra alan kim bolsa ol nädip durandygyna düşüner."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog-yň ýanyndaky bir list. Her bir barlan ýöne düzelmedik mesele şol ýerde sebäp bilen ýazylýar - täzeden döremek üçin infrastruktura gerek, işleýän programma gerek, şu wagtky kodda dogry, bir aýratynlyk islegidir ýa-da karar gerek - şonuň üçin ony soňra alan kim bolsa ol nädip durandygyna düşüner.",
+    "Wekan allows to create": "WeKan arkaly",
+    ", on which": "döredip, olarda",
+    "can be moved around between a number of": "birnäçe",
+    "Columns": "sütüniň",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "arasynda geçirip bilersiňiz. Bile işleýän adamlaryňyzyň ählisini tagta goşuň. Reňkli",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "kartoçkalary toparlamagy we süzmegi aňsatlaşdyrýar. Birine ýumuş tabşyrmak üçin kartoçka agzalary hem goşup bilersiňiz."
+  },
+  "@board-intro": {
+    "Boards": "tagtalary",
+    "Cards": "kartoçkalary",
+    "Labels": "bellikler"
   }
 }

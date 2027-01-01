@@ -763,6 +763,17 @@
     "and at": "i stronę",
     "Releases": "Wydania",
     "The": "Zobacz listę obok ChangeLog w pliku",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Każdy problem, który został przejrzany, ale nie został naprawiony, jest tam zapisywany z powodem — potrzebuje infrastruktury do odtworzenia, potrzebuje uruchomionej aplikacji, jest już poprawny w bieżącym kodzie, jest prośbą o funkcję lub potrzebuje decyzji — więc ktokolwiek podniesie go następnym razem, wie, gdzie się zatrzymał."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Każdy problem, który został przejrzany, ale nie został naprawiony, jest tam zapisywany z powodem — potrzebuje infrastruktury do odtworzenia, potrzebuje uruchomionej aplikacji, jest już poprawny w bieżącym kodzie, jest prośbą o funkcję lub potrzebuje decyzji — więc ktokolwiek podniesie go następnym razem, wie, gdzie się zatrzymał.",
+    "Wekan allows to create": "W WeKan można tworzyć",
+    ", on which": ", na których",
+    "can be moved around between a number of": "można przenosić między wieloma",
+    "Columns": "kolumnami",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Dodaj do tablicy wszystkie osoby, z którymi pracujesz. Kolorowe",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "ułatwiają grupowanie i filtrowanie kart. Do karty możesz też dodać członków tablicy, na przykład aby przydzielić komuś zadanie."
+  },
+  "@board-intro": {
+    "Boards": "tablice",
+    "Cards": "karty",
+    "Labels": "etykiety"
   }
 }

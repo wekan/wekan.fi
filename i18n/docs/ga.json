@@ -722,6 +722,17 @@
     "and at": "agus ar an leathanach",
     "Releases": "Eisiúintí",
     "The": "Féach ar an liosta in aice le ChangeLog sa chomhad",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Gach saincheist breathnú ar ach nach bhfuil socraithe a thaifeadadh ann leis an gcúis — riachtanais bonneagar a atáirgeadh, riachtanais an app ag rith, ceart cheana féin i gcód reatha, tá sé ina iarratas gné, nó riachtanais cinneadh — mar sin, cibé a phiocadh suas é seo chugainn a fhios nuair a stop sé."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Gach saincheist breathnú ar ach nach bhfuil socraithe a thaifeadadh ann leis an gcúis — riachtanais bonneagar a atáirgeadh, riachtanais an app ag rith, ceart cheana féin i gcód reatha, tá sé ina iarratas gné, nó riachtanais cinneadh — mar sin, cibé a phiocadh suas é seo chugainn a fhios nuair a stop sé.",
+    "Wekan allows to create": "Le WeKan is féidir leat",
+    ", on which": "a chruthú agus",
+    "can be moved around between a number of": "a bhogadh idir roinnt",
+    "Columns": "colún",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "orthu. Cuir gach duine a oibríonn leat leis an gclár. Úsáid",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "dhaite chun cártaí a ghrúpáil agus a scagadh. Is féidir leat baill a chur le cárta freisin chun tasc a shannadh do dhuine."
+  },
+  "@board-intro": {
+    "Boards": "cláir",
+    "Cards": "cártaí",
+    "Labels": "lipéid"
   }
 }

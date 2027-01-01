@@ -245,6 +245,17 @@
     "and at": "жана",
     "Releases": "Чыгарылыштар",
     "The": "Караңыз",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLogдун жанында тизме. Ар бир текшерилген, бирок оңдолбогон көйгөйлөр себептери менен ошол жерде жазылат — бул инфраструктураны кайра жаратуу керек, иштелип жаткан тиркеме керек, учурдагы коддо туура, функцияны талап кылуу керек же чечим керек — ошондуктан кийинки ким болбосун аны кайда токтотконун билет."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLogдун жанында тизме. Ар бир текшерилген, бирок оңдолбогон көйгөйлөр себептери менен ошол жерде жазылат — бул инфраструктураны кайра жаратуу керек, иштелип жаткан тиркеме керек, учурдагы коддо туура, функцияны талап кылуу керек же чечим керек — ошондуктан кийинки ким болбосун аны кайда токтотконун билет.",
+    "Wekan allows to create": "WeKan аркылуу",
+    ", on which": "түзө аласыз. Анда",
+    "can be moved around between a number of": "бир нече",
+    "Columns": "мамычанын",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "ортосунда жылдырууга болот. Чогуу иштегендердин баарын тактага кошуңуз. Түстүү",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "карталарды топтоону жана чыпкалоону жеңилдетет. Бирөөгө тапшырма берүү үчүн картага мүчөлөрдү да кошо аласыз."
+  },
+  "@board-intro": {
+    "Boards": "такталарды",
+    "Cards": "карталарды",
+    "Labels": "белгилер"
   }
 }

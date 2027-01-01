@@ -244,6 +244,17 @@
     "and at": "และหน้า",
     "Releases": "รุ่นที่เผยแพร่",
     "The": "ดู",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— รายการด้านข้าง ChangeLog ทุกปัญหาที่ดูแล้วแต่ยังไม่ได้แก้ไข จะถูกบันทึกไว้ที่นี่พร้อมกับเหตุผล - ต้องการโครงสร้างพื้นฐานที่จะทำซ้ำ, ต้องการแอพพลิเคชันที่ทำงานอยู่, ถูกต้องแล้วในโค้ดปัจจุบัน, เป็นคำร้องขอฟีเจอร์, หรือต้องการการตัดสินใจ - ดังนั้น ใครก็ตามที่รับมันขึ้นมาอีกจะรู้ว่ามันหยุดอยู่ที่ไหน"
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— รายการด้านข้าง ChangeLog ทุกปัญหาที่ดูแล้วแต่ยังไม่ได้แก้ไข จะถูกบันทึกไว้ที่นี่พร้อมกับเหตุผล - ต้องการโครงสร้างพื้นฐานที่จะทำซ้ำ, ต้องการแอพพลิเคชันที่ทำงานอยู่, ถูกต้องแล้วในโค้ดปัจจุบัน, เป็นคำร้องขอฟีเจอร์, หรือต้องการการตัดสินใจ - ดังนั้น ใครก็ตามที่รับมันขึ้นมาอีกจะรู้ว่ามันหยุดอยู่ที่ไหน",
+    "Wekan allows to create": "ใน WeKan คุณสร้าง",
+    ", on which": "และย้าย",
+    "can be moved around between a number of": "ไปมาระหว่างหลาย",
+    "Columns": "คอลัมน์",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "ได้ เพิ่มทุกคนที่ทำงานร่วมกับคุณลงในบอร์ด ใช้",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "สีต่าง ๆ เพื่อจัดกลุ่มและกรองการ์ดได้ง่ายขึ้น คุณยังเพิ่มสมาชิกในการ์ดได้ เช่น เมื่อต้องการมอบหมายงานให้ใครสักคน"
+  },
+  "@board-intro": {
+    "Boards": "บอร์ด",
+    "Cards": "การ์ด",
+    "Labels": "ป้ายกำกับ"
   }
 }

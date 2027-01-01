@@ -1048,6 +1048,17 @@
     "and at": "und unter",
     "Releases": "Veröffentlichungen",
     "The": "Siehe die Datei",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "neben dem ChangeLog. Die Liste nennt für jedes untersuchte, aber ungelöste Problem den Grund. Zum Nachstellen fehlt die nötige Infrastruktur oder die laufende App, der aktuelle Code ist bereits korrekt, es handelt sich um einen Funktionswunsch oder eine Entscheidung steht aus. So weiß die nächste Person, wo die Arbeit unterbrochen wurde."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "neben dem ChangeLog. Die Liste nennt für jedes untersuchte, aber ungelöste Problem den Grund. Zum Nachstellen fehlt die nötige Infrastruktur oder die laufende App, der aktuelle Code ist bereits korrekt, es handelt sich um einen Funktionswunsch oder eine Entscheidung steht aus. So weiß die nächste Person, wo die Arbeit unterbrochen wurde.",
+    "Wekan allows to create": "In WeKan erstellen Sie",
+    ", on which": ", auf denen Sie",
+    "can be moved around between a number of": "zwischen mehreren",
+    "Columns": "Spalten",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "verschieben können. Fügen Sie der Tafel alle hinzu, mit denen Sie zusammenarbeiten. Farbige",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "erleichtern das Gruppieren und Filtern der Karten. Sie können einer Karte auch Mitglieder hinzufügen, etwa um jemandem eine Aufgabe zuzuweisen."
+  },
+  "@board-intro": {
+    "Boards": "Tafeln",
+    "Cards": "Karten",
+    "Labels": "Kennzeichnungen"
   }
 }

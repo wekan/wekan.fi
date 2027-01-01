@@ -244,6 +244,17 @@
     "and at": "na",
     "Releases": "vyasohowe",
     "The": "Raba urutonde iruhande ya ChangeLog muri",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". buri kibazo kibonetse ariko kitarabonetse gishyirwamo n’impamvu — ikeneye ingurane kugira ngo gihindurwe, ikeneye ikoreshwa ry’applikasiyo, isanzwe ikora neza mu kodesherezwa ryayo, ni ikibazo gisaba ko hafatwa icyemezo, cyangwa ikeneye gusuzumwa — kugira ngo uwo ariwe wese ugiye kugikurikirana amenye aho cyarahagaze."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". buri kibazo kibonetse ariko kitarabonetse gishyirwamo n’impamvu — ikeneye ingurane kugira ngo gihindurwe, ikeneye ikoreshwa ry’applikasiyo, isanzwe ikora neza mu kodesherezwa ryayo, ni ikibazo gisaba ko hafatwa icyemezo, cyangwa ikeneye gusuzumwa — kugira ngo uwo ariwe wese ugiye kugikurikirana amenye aho cyarahagaze.",
+    "Wekan allows to create": "Muri WeKan urashobora kurema",
+    ", on which": "no kwimura",
+    "can be moved around between a number of": "hagati y’",
+    "Columns": "inkingi",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "nyinshi. Shira ku kibaho abo mukorana bose. Koresha",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "vy’amabara kugira ngo ushobore gushira amakarata mu migwi no kuyayungurura. Urashobora kandi kwongera abanywanyi kw’ikarata kugira ngo uzeze umuntu igikorwa."
+  },
+  "@board-intro": {
+    "Boards": "ibibaho",
+    "Cards": "amakarata",
+    "Labels": "ibimenyetso"
   }
 }

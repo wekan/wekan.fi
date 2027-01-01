@@ -763,6 +763,17 @@
     "and at": "та сторінку",
     "Releases": "Випуски",
     "The": "Дивіться список",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "поруч із журналом змін. Для кожної розглянутої, але не вирішеної проблеми зазначено причину. Для відтворення помилки потрібна певна інфраструктура чи запущений застосунок, поточний код уже працює правильно, це запит на нову функцію або ще треба ухвалити рішення. Так наступний учасник знає, на чому зупинилася робота."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "поруч із журналом змін. Для кожної розглянутої, але не вирішеної проблеми зазначено причину. Для відтворення помилки потрібна певна інфраструктура чи запущений застосунок, поточний код уже працює правильно, це запит на нову функцію або ще треба ухвалити рішення. Так наступний учасник знає, на чому зупинилася робота.",
+    "Wekan allows to create": "У WeKan можна створювати",
+    ", on which": ", на яких",
+    "can be moved around between a number of": "можна переміщувати між кількома",
+    "Columns": "стовпцями",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Додайте на дошку всіх, з ким працюєте. Кольорові",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "полегшують групування та фільтрування карток. До картки можна також додати учасників, наприклад щоб доручити комусь завдання."
+  },
+  "@board-intro": {
+    "Boards": "дошки",
+    "Cards": "картки",
+    "Labels": "мітки"
   }
 }

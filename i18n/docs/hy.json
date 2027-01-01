@@ -245,6 +245,17 @@
     "and at": "և",
     "Releases": "թողարկումները",
     "The": "Տե՛ս",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog-ի կողքին գտնվող ցուցակը։ Յուրաքանչյուր խնդիր, որը դիտարկվել է, բայց չի լուծվել, գրանցվում է այստեղ պատճառի հետ՝ պահանջում է ինֆրակառուցվածք՝ վերարտադրելու համար, պահանջում է գործող ծրագրի, արդեն ճիշտ է ներկայիս կոդում, պահանջում է հատկություն կամ պահանջում է որոշում՝ այնպես որ, ով էլ հաջորդ անգամ վերցնի այն, գիտի, թե որտեղ է դա կանգ առել։"
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog-ի կողքին գտնվող ցուցակը։ Յուրաքանչյուր խնդիր, որը դիտարկվել է, բայց չի լուծվել, գրանցվում է այստեղ պատճառի հետ՝ պահանջում է ինֆրակառուցվածք՝ վերարտադրելու համար, պահանջում է գործող ծրագրի, արդեն ճիշտ է ներկայիս կոդում, պահանջում է հատկություն կամ պահանջում է որոշում՝ այնպես որ, ով էլ հաջորդ անգամ վերցնի այն, գիտի, թե որտեղ է դա կանգ առել։",
+    "Wekan allows to create": "WeKan-ում կարող եք ստեղծել",
+    ", on which": ", որոնց վրա",
+    "can be moved around between a number of": "կարող եք տեղափոխել մի քանի",
+    "Columns": "սյունակների",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "միջև։ Տախտակին ավելացրեք բոլոր նրանց, ում հետ աշխատում եք։ Գունավոր",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "հեշտացնում են քարտերի խմբավորումն ու զտումը։ Կարող եք նաև քարտին անդամներ ավելացնել, օրինակ՝ որևէ մեկին առաջադրանք հանձնարարելու համար։"
+  },
+  "@board-intro": {
+    "Boards": "տախտակներ",
+    "Cards": "քարտերը",
+    "Labels": "պիտակները"
   }
 }

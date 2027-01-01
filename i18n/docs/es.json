@@ -857,6 +857,17 @@
     "and at": "y la página de",
     "Releases": "Versiones",
     "The": "Consulta la lista",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "junto al ChangeLog. Allí se registra cada problema revisado y pendiente junto con el motivo. Puede que se necesite una infraestructura específica para reproducirlo o que la aplicación esté en ejecución, que el código actual ya sea correcto, que se solicite una función o que falte tomar una decisión. Así, quien retome el trabajo sabrá dónde se interrumpió."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "junto al ChangeLog. Allí se registra cada problema revisado y pendiente junto con el motivo. Puede que se necesite una infraestructura específica para reproducirlo o que la aplicación esté en ejecución, que el código actual ya sea correcto, que se solicite una función o que falte tomar una decisión. Así, quien retome el trabajo sabrá dónde se interrumpió.",
+    "Wekan allows to create": "En WeKan puedes crear",
+    ", on which": "en los que puedes mover las",
+    "can be moved around between a number of": "entre varias",
+    "Columns": "columnas",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Añade al tablero a todas las personas con las que trabajas. Puedes usar",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "de colores para agrupar y filtrar las tarjetas. También puedes añadir miembros a una tarjeta, por ejemplo para asignar una tarea a alguien."
+  },
+  "@board-intro": {
+    "Boards": "tableros",
+    "Cards": "tarjetas",
+    "Labels": "etiquetas"
   }
 }

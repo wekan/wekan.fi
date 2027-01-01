@@ -761,6 +761,17 @@
     "and at": "e a página de",
     "Releases": "versões",
     "The": "Consulte a lista ao lado do ChangeLog em",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Cada problema que foi analisado, mas não corrigido, é registrado lá com o motivo — precisa de infraestrutura para reproduzir, precisa do aplicativo em execução, já está correto no código atual, é uma solicitação de recurso ou precisa de uma decisão — para que quem o pegar em seguida saiba onde ele parou."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Cada problema que foi analisado, mas não corrigido, é registrado lá com o motivo — precisa de infraestrutura para reproduzir, precisa do aplicativo em execução, já está correto no código atual, é uma solicitação de recurso ou precisa de uma decisão — para que quem o pegar em seguida saiba onde ele parou.",
+    "Wekan allows to create": "No WeKan você pode criar",
+    ", on which": "e mover os",
+    "can be moved around between a number of": "entre várias",
+    "Columns": "colunas",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Adicione ao quadro todas as pessoas com quem você trabalha. Use",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "coloridas para agrupar e filtrar os cartões. Você também pode adicionar membros a um cartão, por exemplo para atribuir uma tarefa a alguém."
+  },
+  "@board-intro": {
+    "Boards": "quadros",
+    "Cards": "cartões",
+    "Labels": "etiquetas"
   }
 }

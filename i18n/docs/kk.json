@@ -245,6 +245,17 @@
     "and at": "және",
     "Releases": "Шығарылымдар",
     "The": "Қараңыз",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog-тың жанында тізім. Әрбір қаралып, бірақ түзелмеген мәселенің себебі осы тізімге жазылады: қайталану үшін инфрақұрылымы керек, жегілген қолданба қажет, коды дұрыс, мүмкіндік сұранысы немесе шешім керек - сондықтан келесі рет қарап шыққан адам не істеп жатқанын біледі."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog-тың жанында тізім. Әрбір қаралып, бірақ түзелмеген мәселенің себебі осы тізімге жазылады: қайталану үшін инфрақұрылымы керек, жегілген қолданба қажет, коды дұрыс, мүмкіндік сұранысы немесе шешім керек - сондықтан келесі рет қарап шыққан адам не істеп жатқанын біледі.",
+    "Wekan allows to create": "WeKan жүйесінде",
+    ", on which": "жасауға болады. Онда",
+    "can be moved around between a number of": "бірнеше",
+    "Columns": "баған",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "арасында жылжыта аласыз. Бірге жұмыс істейтін адамдардың бәрін тақтаға қосыңыз. Түрлі түсті",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "карточкаларды топтастыруды және сүзуді жеңілдетеді. Біреуге тапсырма беру үшін карточкаға қатысушыларды да қоса аласыз."
+  },
+  "@board-intro": {
+    "Boards": "тақталар",
+    "Cards": "карточкаларды",
+    "Labels": "белгілер"
   }
 }

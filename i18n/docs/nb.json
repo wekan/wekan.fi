@@ -720,6 +720,17 @@
     "and at": "og siden",
     "Releases": "Utgivelser",
     "The": "Se listen ved siden av ChangeLog i",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Hvert problem som er sett på, men ikke løst, er registrert der med årsaken — trenger infrastruktur for å reprodusere, trenger den kjørende appen, allerede korrekt i gjeldende kode, er en funksjonsforespørsel, eller trenger en beslutning — slik at den som plukker det opp neste gang vet hvor det stoppet."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Hvert problem som er sett på, men ikke løst, er registrert der med årsaken — trenger infrastruktur for å reprodusere, trenger den kjørende appen, allerede korrekt i gjeldende kode, er en funksjonsforespørsel, eller trenger en beslutning — slik at den som plukker det opp neste gang vet hvor det stoppet.",
+    "Wekan allows to create": "I WeKan kan du opprette",
+    ", on which": "der du kan flytte",
+    "can be moved around between a number of": "mellom flere",
+    "Columns": "kolonner",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Legg til alle du samarbeider med på tavlen. Bruk fargede",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "for å gruppere og filtrere kort. Du kan også legge til medlemmer på et kort for å gi noen en oppgave."
+  },
+  "@board-intro": {
+    "Boards": "tavler",
+    "Cards": "kort",
+    "Labels": "etiketter"
   }
 }

@@ -245,6 +245,17 @@
     "and at": "आ",
     "Releases": "संस्करणसभ",
     "The": "देखू",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog के बगल में सूची. हर मुद्दा जे देखल गेल ह लेकिन तय ना होलो, ओई कारण के साथे रिकॉर्ड करल जा ह - पुन: उत्पन्न करे के खातिर बुनियादी ढांचा के आवश्यकता हो, चल रहल ऐप के आवश्यकता हो, वर्तमान कोड में पहले से ही सही हो, एगो विशेषता अनुरोध हो, या एगो निर्णय के आवश्यकता हो - ताकि जेकरा भी एकरा अगला बार उठावे के चाही, ऊ जान सके कि ई कहाँ रुकल ह।"
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog के बगल में सूची. हर मुद्दा जे देखल गेल ह लेकिन तय ना होलो, ओई कारण के साथे रिकॉर्ड करल जा ह - पुन: उत्पन्न करे के खातिर बुनियादी ढांचा के आवश्यकता हो, चल रहल ऐप के आवश्यकता हो, वर्तमान कोड में पहले से ही सही हो, एगो विशेषता अनुरोध हो, या एगो निर्णय के आवश्यकता हो - ताकि जेकरा भी एकरा अगला बार उठावे के चाही, ऊ जान सके कि ई कहाँ रुकल ह।",
+    "Wekan allows to create": "WeKan मे अहाँ",
+    ", on which": "बना सकैत छी। ओहि पर",
+    "can be moved around between a number of": "कतेको",
+    "Columns": "कॉलमक",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "बीच लऽ जा सकैत छी। संग काज करयवला सभ गोटेकेँ पट्ट पर जोड़ू। कार्डक समूह बनेबा आ छाँटबा लेल रंगीन",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "लगाउ। ककरो काज सौंपबा लेल कार्ड पर सदस्य सेहो जोड़ि सकैत छी।"
+  },
+  "@board-intro": {
+    "Boards": "पट्ट",
+    "Cards": "कार्ड",
+    "Labels": "लेबल"
   }
 }

@@ -723,6 +723,17 @@
     "and at": "ir puslapį",
     "Releases": "Laidos",
     "The": "Žr. sąrašą šalia ChangeLog faile",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Kiekviena problema, kuri buvo peržiūrėta, bet nebuvo ištaisyta, yra įrašoma ten su priežastimi — reikia infrastruktūros atkurti, reikia veikiančios programos, jau yra teisinga dabartiniame kode, yra funkcijos prašymas arba reikia sprendimo — todėl kas nors, kas ją pasiima kitą kartą, žino, kur ji sustojo."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Kiekviena problema, kuri buvo peržiūrėta, bet nebuvo ištaisyta, yra įrašoma ten su priežastimi — reikia infrastruktūros atkurti, reikia veikiančios programos, jau yra teisinga dabartiniame kode, yra funkcijos prašymas arba reikia sprendimo — todėl kas nors, kas ją pasiima kitą kartą, žino, kur ji sustojo.",
+    "Wekan allows to create": "„WeKan“ galite kurti",
+    ", on which": ", kuriose",
+    "can be moved around between a number of": "galima perkelti iš vieno stulpelio į kitą. Lentoje gali būti keli",
+    "Columns": "stulpeliai",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Į lentą įtraukite visus, su kuriais dirbate. Spalvotos",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "padeda grupuoti ir filtruoti korteles. Į kortelę galite įtraukti ir narių, pavyzdžiui, norėdami kam nors paskirti užduotį."
+  },
+  "@board-intro": {
+    "Boards": "lentas",
+    "Cards": "korteles",
+    "Labels": "etiketės"
   }
 }

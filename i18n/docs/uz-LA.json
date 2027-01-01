@@ -245,6 +245,17 @@
     "and at": "va",
     "Releases": "Nashrlar",
     "The": "Qarang",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog yonidagi ro‘yxat. Har bir ko‘rib chiqilgan, ammo hal qilinmagan muammo sabab bilan yozib qo‘yiladi - qayta ishlash uchun infratuzilma kerak, ishlayotgan dastur kerak, hozirgi kodda to‘g‘ri, funktsiya talabi yoki qaror kerak - shuning uchun uni keyingi marta kim ko‘tarsa, u qayerda to‘xtaganini biladi."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog yonidagi ro‘yxat. Har bir ko‘rib chiqilgan, ammo hal qilinmagan muammo sabab bilan yozib qo‘yiladi - qayta ishlash uchun infratuzilma kerak, ishlayotgan dastur kerak, hozirgi kodda to‘g‘ri, funktsiya talabi yoki qaror kerak - shuning uchun uni keyingi marta kim ko‘tarsa, u qayerda to‘xtaganini biladi.",
+    "Wekan allows to create": "WeKan orqali",
+    ", on which": "yaratib, ularda",
+    "can be moved around between a number of": "bir nechta",
+    "Columns": "ustun",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "orasida koʻchirishingiz mumkin. Birga ishlaydigan barcha odamlarni taxtaga qoʻshing. Rangli",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "kartalarni guruhlash va filtrlashni osonlashtiradi. Birovga vazifa berish uchun kartaga aʼzolarni ham qoʻshishingiz mumkin."
+  },
+  "@board-intro": {
+    "Boards": "taxtalar",
+    "Cards": "kartalarni",
+    "Labels": "yorliqlar"
   }
 }

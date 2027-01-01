@@ -245,6 +245,17 @@
     "and at": "සහ",
     "Releases": "නිකුතු",
     "The": "බලන්න",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog අසල ලැයිස්තුව. සෑම ගැටලුවක් දෙස නමුත් ස්ථාවර නොවේ හේතුව සමඟ එහි වාර්තා කර ඇත - ප්රජනනය කිරීමට යටිතල පහසුකම් අවශ්ය, ධාවනය යෙදුම අවශ්ය, දැනටමත් වත්මන් කේතය නිවැරදි, විශේෂාංගය ඉල්ලීමක් වේ, හෝ තීරණයක් අවශ්ය - ඒ නිසා එය ඉහළට ඊළඟ ගන්නා ඕනෑම කෙනෙකුට එය නතර වූ තැන දන්නවා."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog අසල ලැයිස්තුව. සෑම ගැටලුවක් දෙස නමුත් ස්ථාවර නොවේ හේතුව සමඟ එහි වාර්තා කර ඇත - ප්රජනනය කිරීමට යටිතල පහසුකම් අවශ්ය, ධාවනය යෙදුම අවශ්ය, දැනටමත් වත්මන් කේතය නිවැරදි, විශේෂාංගය ඉල්ලීමක් වේ, හෝ තීරණයක් අවශ්ය - ඒ නිසා එය ඉහළට ඊළඟ ගන්නා ඕනෑම කෙනෙකුට එය නතර වූ තැන දන්නවා.",
+    "Wekan allows to create": "WeKan තුළ ඔබට",
+    ", on which": "සෑදිය හැකිය. එහි",
+    "can be moved around between a number of": "විවිධ",
+    "Columns": "තීරු",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "අතර ගෙන යා හැකිය. ඔබ සමඟ වැඩ කරන සියලු දෙනා පුවරුවට එක් කරන්න. කාඩ්පත් කාණ්ඩගත කිරීමට සහ පෙරීමට වර්ණ",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "යොදන්න. යමෙකුට කාර්යයක් පැවරීමට කාඩ්පතකට සාමාජිකයන් ද එක් කළ හැකිය."
+  },
+  "@board-intro": {
+    "Boards": "පුවරු",
+    "Cards": "කාඩ්පත්",
+    "Labels": "ලේබල"
   }
 }

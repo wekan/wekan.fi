@@ -276,6 +276,17 @@
     "and at": "和",
     "Releases": "发布页面",
     "The": "请参阅 ChangeLog 旁的清单",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "。每个已调查但尚未解决的问题都附有原因。可能需要特定环境或运行中的应用才能复现问题，也可能是现有代码已经正确、用户请求新增功能，或仍需做出决定。这样，接手的人就知道上次工作进行到了哪一步。"
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "。每个已调查但尚未解决的问题都附有原因。可能需要特定环境或运行中的应用才能复现问题，也可能是现有代码已经正确、用户请求新增功能，或仍需做出决定。这样，接手的人就知道上次工作进行到了哪一步。",
+    "Wekan allows to create": "在 WeKan 中，你可以创建",
+    ", on which": "，把",
+    "can be moved around between a number of": "移动到不同的",
+    "Columns": "列",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "。将所有协作者添加到看板，就能一起工作。为卡片添加彩色",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "，便于分组和筛选。你还可以在卡片上添加成员，例如将任务分配给某人。"
+  },
+  "@board-intro": {
+    "Boards": "看板",
+    "Cards": "卡片",
+    "Labels": "标签"
   }
 }

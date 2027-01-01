@@ -721,6 +721,17 @@
     "and at": "in stran",
     "Releases": "Izdaje",
     "The": "Oglejte si seznam poleg ChangeLog v datoteki",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Vsaka težava, ki je bila pregledana, vendar ni bila popravljena, je tam zabeležena z razlogom — potrebuje infrastrukturo za reprodukcijo, potrebuje tekočo aplikacijo, je že pravilna v trenutni kodi, je zahteva po funkciji ali potrebuje odločitev — tako da kdorkoli jo naslednjič pobere, ve, kje se je ustavila."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Vsaka težava, ki je bila pregledana, vendar ni bila popravljena, je tam zabeležena z razlogom — potrebuje infrastrukturo za reprodukcijo, potrebuje tekočo aplikacijo, je že pravilna v trenutni kodi, je zahteva po funkciji ali potrebuje odločitev — tako da kdorkoli jo naslednjič pobere, ve, kje se je ustavila.",
+    "Wekan allows to create": "V WeKanu lahko ustvarite",
+    ", on which": ", na katerih lahko",
+    "can be moved around between a number of": "premikate med več",
+    "Columns": "stolpci",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Na tablo dodajte vse, s katerimi sodelujete. Barvne",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "olajšajo združevanje in filtriranje kartic. Na kartico lahko dodate tudi člane, na primer če želite komu dodeliti nalogo."
+  },
+  "@board-intro": {
+    "Boards": "table",
+    "Cards": "kartice",
+    "Labels": "oznake"
   }
 }

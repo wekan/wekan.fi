@@ -244,6 +244,17 @@
     "and at": "وصفحة",
     "Releases": "الإصدارات",
     "The": "شوف اللائحة حدا ChangeLog فالملف",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". يتم تسجيل كل مشكلة تم النظر فيها ولكن لم يتم حلها هناك مع السبب - الحاجة إلى البنية التحتية لإعادة إنتاجها، أو الحاجة إلى التطبيق الجاري، أو أنها صحيحة بالفعل في الشفرة الحالية، أو أنها طلب خاصية، أو أنها تحتاج إلى قرار - حتى يعرف أي شخص يأخذها لاحقًا أين توقفت."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". يتم تسجيل كل مشكلة تم النظر فيها ولكن لم يتم حلها هناك مع السبب - الحاجة إلى البنية التحتية لإعادة إنتاجها، أو الحاجة إلى التطبيق الجاري، أو أنها صحيحة بالفعل في الشفرة الحالية، أو أنها طلب خاصية، أو أنها تحتاج إلى قرار - حتى يعرف أي شخص يأخذها لاحقًا أين توقفت.",
+    "Wekan allows to create": "فـ WeKan تقدر تصايب",
+    ", on which": "وتنقل فيها",
+    "can be moved around between a number of": "بين شحال من",
+    "Columns": "عمود",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". زيد للوحة كلشي اللي كيخدم معاك. دير",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "ملوّنة للبطاقات باش يسهال عليك تجمعها وتصفيها. وتقدر تزيد أعضاء للبطاقة، مثلا باش تكلّف شي واحد بمهمة."
+  },
+  "@board-intro": {
+    "Boards": "لوحات",
+    "Cards": "البطاقات",
+    "Labels": "علامات"
   }
 }

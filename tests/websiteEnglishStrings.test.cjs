@@ -108,7 +108,7 @@ test('documentation translations preserve formatting tokens in each scope', () =
   for (const file of fs.readdirSync(dir).filter(name => name.endsWith('.json'))) {
     const scopes = require(path.join(dir, file));
     for (const [scope, entries] of Object.entries(scopes)) {
-      assert.ok(['*', '@translation-reviews', '@api', '@archive-inputs', '@zip-request', '@microsoft-request', '@fetched-json', '@repository-sync', '@source-file', '@board-exports', '@report-menu', '@action-steps'].includes(scope) || /^\/docs\/(?:[^/]+\/)*$/.test(scope), file + ':' + scope);
+      assert.ok(['*', '@translation-reviews', '@api', '@archive-inputs', '@zip-request', '@microsoft-request', '@fetched-json', '@repository-sync', '@source-file', '@board-exports', '@report-menu', '@action-steps', '@board-intro'].includes(scope) || /^\/docs\/(?:[^/]+\/)*$/.test(scope), file + ':' + scope);
       if (['@api', '@zip-request', '@microsoft-request', '@fetched-json', '@repository-sync'].includes(scope)) {
         for (const key of Object.keys(entries)) assert.ok(sources.has(key), file + ':' + key);
       }
@@ -1204,6 +1204,44 @@ test('Documentation index introduces WeKan and compares spreadsheets with kanban
       assert.ok(value && value !== english[key], name + ' ' + key);
       assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
       if (key === intro) assert.match(value, /WeKan/u, name);
+    }
+  }
+});
+
+test('Board introduction uses local noun forms only inside the paragraph', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const text = id => english['wekan-fi-text-' + id];
+  const parts = [
+    text('730b10c7fcade97d8d4b') + ' ', 'Boards',
+    text('2b54b4d603c8c1547a18') + ' ', 'Cards',
+    ' ' + text('5eb7e7d55d35b6baf01b') + ' ', 'Columns',
+    text('668d5bbecabe80dfe9e5') + ' ', 'Labels',
+    ' ' + text('0e0302e1803edf151aa9'),
+  ];
+  const body = parts.join('');
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const docs = require('../i18n/docs/' + name + '.json');
+    const tr = translator({__docs: docs}, '/docs/');
+    let offset = 0;
+    const translated = parts.map((part, i) => {
+      offset += part.length;
+      const key = part.trim();
+      const page = tr(part, {textContent: parts[i + 1] || ''});
+      assert.ok(page && page.trim() !== key, name + ' ' + key);
+      assert.equal(tr(part, body, offset), page, name);
+      assert.equal(page.trim(), docs['@board-intro']?.[key] ?? docs['/docs/'][key], name);
+      assert.deepEqual(translationTokens(page), translationTokens(part), name);
+      return page;
+    }).join('');
+    assert.doesNotMatch(translated, / {2}| [,.。，]/u, name);
+    if (name === 'ja') assert.match(translated, /ボードを作成し、カードを複数の列/u);
+    if (name === 'de') assert.match(translated, /zwischen mehreren Spalten verschieben/u);
+    if (name === 'ko') assert.match(translated, /보드를 만들고 카드를/u);
+    if (docs['@board-intro']) {
+      const menu = {Boards: 'B', Cards: 'C', Labels: 'L'};
+      const lookup = translator({...menu, __docs: docs}, '/docs/');
+      for (const key of Object.keys(menu)) assert.equal(lookup(key), menu[key], name + key);
     }
   }
 });

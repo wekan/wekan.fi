@@ -722,6 +722,17 @@
     "and at": "et",
     "Releases": "editiones",
     "The": "Vide",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— List apud ChangeLog. Omnes res quae inspectantur sed non correctae sunt in hoc registru cum causa — infrastructuram reproducendam necessitat, programma in executione necessitat, in codici actuali correctum, est feature request, vel decisionem necessitat — ut quidam quae postquam incipit sciat ubi finit."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— List apud ChangeLog. Omnes res quae inspectantur sed non correctae sunt in hoc registru cum causa — infrastructuram reproducendam necessitat, programma in executione necessitat, in codici actuali correctum, est feature request, vel decisionem necessitat — ut quidam quae postquam incipit sciat ubi finit.",
+    "Wekan allows to create": "WeKan sinit te creare",
+    ", on which": ", in quibus",
+    "can be moved around between a number of": "moveri possunt inter plures",
+    "Columns": "columnas",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Omnes qui tecum laborant ad tabulam adde. Adhibe",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "variorum colorum ut schedulas facilius disponas et seligas. Etiam sodales schedulae addere potes, ut alicui opus mandes."
+  },
+  "@board-intro": {
+    "Boards": "tabulas",
+    "Cards": "schedulae",
+    "Labels": "titellos"
   }
 }

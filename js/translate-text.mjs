@@ -285,16 +285,39 @@ export function translator(dictionary, page) {
     return exports[key];
   }
 
+  // The documentation index also uses these nouns as standalone headings.
+  // Match the following words in the browser or in the search text buffer
+  // before using the inflected forms from the introductory paragraph.
+  const intro = page === '/docs/' && docs?.['@board-intro'];
+  function introLabel(key, next, offset) {
+    if (!intro || !Object.hasOwn(intro, key)) return;
+    const following = typeof next === 'string' ? next.slice(offset, offset + 64) : next?.textContent;
+    const lead = {Boards: ', on which', Cards: 'can be moved around between',
+      Labels: 'to cards to facilitate grouping'}[key];
+    if (lead && following?.trimStart().startsWith(lead)) return intro[key];
+  }
+
   return function translate(original, next, offset = 0, previous) {
     const key = original.trim().replace(/\s+/gu, ' ');
     if (!key) return;
-    const value = selectionLabel(key, previous, next, offset - original.length) ??
+    const value = introLabel(key, next, offset) ??
+      selectionLabel(key, previous, next, offset - original.length) ??
       commandInput(key, previous, next, offset - original.length) ?? lookup(key) ?? auditCount(key) ??
       sourceFileLabel(key, next, offset) ??
       zipRequestLabel(key, next, offset) ?? microsoftLabel(key, next, offset) ??
       exportLabel(key, next, offset) ??
       (isGuide ? guideLabel(key) : advisoryTitle(key));
     if (!value || value === key) return;
+    if (intro && (key === 'Wekan allows to create' || key === ', on which' ||
+        key === 'can be moved around between a number of' ||
+        key.startsWith('. Boards can have many members,') || key.startsWith('to cards to facilitate grouping'))) {
+      // Supply spaces where the translated prose meets the four bold nouns.
+      // Keep suffixes, punctuation and scripts without word spaces attached.
+      const compact = /[\p{Script=Han}\p{Script=Hiragana}\p{Script=Thai}\p{Script=Khmer}\p{Script=Tibetan}]/u.test(value);
+      const left = key !== 'Wekan allows to create' && !compact && !/^[.,،。，]|^[를을] /u.test(value);
+      const right = !key.startsWith('to cards') && !compact && !/[’'-]$/u.test(value);
+      return (left ? ' ' : '') + value + (right ? ' ' : '');
+    }
     // A guide translation may start a new sentence after an inline code
     // element, or add a comma after a link where English had only a space.
     // After an inline extension, the noun may move before it (French

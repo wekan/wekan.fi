@@ -244,6 +244,17 @@
     "and at": "me te whārangi",
     "Releases": "Ngā putanga",
     "The": "Tirohia te rārangi i te taha o ChangeLog i",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Ko ia take i kitea engari kāore i whakaotitia i reira me te take — e hiahiatia ana he hanganga hei whakaputa anō, e hiahiatia ana te taupānga e haere ana, kua tika kē i roto i te waehere o nāianei, he tono āhuahira, e hiahiatia ana rānei he whakataunga — kia mōhio ai te tangata e tango ana i muri mai i te wāhi i tū ai."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Ko ia take i kitea engari kāore i whakaotitia i reira me te take — e hiahiatia ana he hanganga hei whakaputa anō, e hiahiatia ana te taupānga e haere ana, kua tika kē i roto i te waehere o nāianei, he tono āhuahira, e hiahiatia ana rānei he whakataunga — kia mōhio ai te tangata e tango ana i muri mai i te wāhi i tū ai.",
+    "Wekan allows to create": "Mā WeKan koe e hanga",
+    ", on which": "e taea ai te neke i ngā",
+    "can be moved around between a number of": "i waenga i ngā",
+    "Columns": "tīwae",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "maha. Tāpirihia ngā tāngata katoa e mahi tahi ana me koe ki te papa. Whakamahia ngā",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "tae hei whakarōpū, hei tātari hoki i ngā kāri. Ka taea hoki te tāpiri mema ki tētahi kāri hei tuku mahi mā tētahi."
+  },
+  "@board-intro": {
+    "Boards": "papa",
+    "Cards": "kāri",
+    "Labels": "tapanga"
   }
 }

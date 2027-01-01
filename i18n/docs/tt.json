@@ -720,6 +720,17 @@
     "and at": "һәм",
     "Releases": "Чыгарылышлар",
     "The": "Карагыз",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog янындагы исемлек. Һәрбер каралган, ләкин төзәтелмәгән проблемалар монда сәбәпләре белән теркәлә - яңадан чыгару өчен инфраструктура кирәк, эшләп торган программа кирәк, хәзерге кодта инде дөрес, бу функция сорау яки карау кирәк - шуңа күрә аны алга таба кем генә алса да, ул кайда туктаганын белә."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog янындагы исемлек. Һәрбер каралган, ләкин төзәтелмәгән проблемалар монда сәбәпләре белән теркәлә - яңадан чыгару өчен инфраструктура кирәк, эшләп торган программа кирәк, хәзерге кодта инде дөрес, бу функция сорау яки карау кирәк - шуңа күрә аны алга таба кем генә алса да, ул кайда туктаганын белә.",
+    "Wekan allows to create": "WeKan аша",
+    ", on which": "төзеп була. Аларда",
+    "can be moved around between a number of": "күчереп йөртү өчен берничә",
+    "Columns": "багана",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "бар. Бергә эшләгән һәркемне тактага өстәгез. Карточкаларны төркемләү һәм сөзү өчен төсле",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "кулланыгыз. Кемгәдер эш кушу өчен аны карточкага да өсти аласыз."
+  },
+  "@board-intro": {
+    "Boards": "такталар",
+    "Cards": "карточкаларны",
+    "Labels": "билгеләр"
   }
 }

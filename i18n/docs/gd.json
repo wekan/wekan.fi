@@ -722,6 +722,17 @@
     "and at": "agus an duilleag",
     "Releases": "Tionndaidhean",
     "The": "Faic",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— Tha liosta ri taobh an ChangeLog. Tha gach duilgheadas a chaidh a sgrùdadh ach nach deach a shocrachadh air a chlàradh an sin leis an adhbhar - feum air bun-structair airson ath-chruthachadh, feum air an aplacaid a tha a' ruith, ceart mar-thà sa chòd làithreach, is e iarratas air feart a th' ann, no feum air cinneadh - mar sin tha fios aig an ath neach a bheir e air falbh càite an do stad e."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— Tha liosta ri taobh an ChangeLog. Tha gach duilgheadas a chaidh a sgrùdadh ach nach deach a shocrachadh air a chlàradh an sin leis an adhbhar - feum air bun-structair airson ath-chruthachadh, feum air an aplacaid a tha a' ruith, ceart mar-thà sa chòd làithreach, is e iarratas air feart a th' ann, no feum air cinneadh - mar sin tha fios aig an ath neach a bheir e air falbh càite an do stad e.",
+    "Wekan allows to create": "Le WeKan ’s urrainn dhut",
+    ", on which": "a chruthachadh agus",
+    "can be moved around between a number of": "a ghluasad eadar grunn",
+    "Columns": "cholbhan",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "orra. Cuir a h-uile duine a tha ag obair còmhla riut ris a’ bhòrd. Cleachd",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "dathte airson na cairtean a chur ann am buidhnean is an criathradh. Faodaidh tu buill a chur ri cairt cuideachd gus gnìomh a thoirt do chuideigin."
+  },
+  "@board-intro": {
+    "Boards": "bùird",
+    "Cards": "cairtean",
+    "Labels": "leubailean"
   }
 }

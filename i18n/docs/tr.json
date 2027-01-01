@@ -245,6 +245,17 @@
     "and at": "ve",
     "Releases": "Sürümler",
     "The": "Bakınız",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— Değişiklik Günlüğü'nün yanındaki bir liste. Görüldüğü ancak düzeltilmemiş her sorun burada nedeni ile kaydedilir — altyapının yeniden üretilmesi gerekiyor, çalıştırılan uygulamaya ihtiyaç var, mevcut kodta zaten doğru, bir özellik isteği, veya bir karar gerekiyor — böylece bir sonraki kimse nerede durduğunu biliyor."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— Değişiklik Günlüğü'nün yanındaki bir liste. Görüldüğü ancak düzeltilmemiş her sorun burada nedeni ile kaydedilir — altyapının yeniden üretilmesi gerekiyor, çalıştırılan uygulamaya ihtiyaç var, mevcut kodta zaten doğru, bir özellik isteği, veya bir karar gerekiyor — böylece bir sonraki kimse nerede durduğunu biliyor.",
+    "Wekan allows to create": "WeKan ile",
+    ", on which": "oluşturabilir ve",
+    "can be moved around between a number of": "birden fazla",
+    "Columns": "sütun",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "arasında taşıyabilirsiniz. Birlikte çalıştığınız herkesi panoya ekleyin. Renkli",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "kartları gruplamayı ve filtrelemeyi kolaylaştırır. Birine görev vermek için karta üye de ekleyebilirsiniz."
+  },
+  "@board-intro": {
+    "Boards": "panolar",
+    "Cards": "kartları",
+    "Labels": "etiketler"
   }
 }

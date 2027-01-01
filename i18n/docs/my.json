@@ -245,6 +245,17 @@
     "and at": "နှင့်",
     "Releases": "ဗားရှင်းများ",
     "The": "ChangeLog ဘေးရှိ စာရင်းကို ဤဖိုင်တွင် ကြည့်ပါ",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". အားလုံးပြဿနာကိုကြည့်ရှုပေမယ့်မပြင်ဆင်ကြောင်းအကြောင်းပြချက်နှင့်အတူမှတ်တမ်းတင်ထားပါတယ် - ပြန်လည်ထုတ်လုပ်ရန်လိုအပ်သောအခြေခံအဆောက်အအုံ, လျှောက်လွှာလိုအပ်ချက်, လက်ရှိကုဒ်မှာအရင်ကတည်းကမှန်ကန်, တစ်ခု feature ကိုတောင်းဆိုချက်ဖြစ်ပါသည်, သို့မဟုတ်ဆုံးဖြတ်ချက်လိုအပ်ပါတယ် - ဒါကြောင့်မည်သူမဆိုနောက်တစ်ကြိမ် picks it up it stopped where knows."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". အားလုံးပြဿနာကိုကြည့်ရှုပေမယ့်မပြင်ဆင်ကြောင်းအကြောင်းပြချက်နှင့်အတူမှတ်တမ်းတင်ထားပါတယ် - ပြန်လည်ထုတ်လုပ်ရန်လိုအပ်သောအခြေခံအဆောက်အအုံ, လျှောက်လွှာလိုအပ်ချက်, လက်ရှိကုဒ်မှာအရင်ကတည်းကမှန်ကန်, တစ်ခု feature ကိုတောင်းဆိုချက်ဖြစ်ပါသည်, သို့မဟုတ်ဆုံးဖြတ်ချက်လိုအပ်ပါတယ် - ဒါကြောင့်မည်သူမဆိုနောက်တစ်ကြိမ် picks it up it stopped where knows.",
+    "Wekan allows to create": "WeKan တွင်",
+    ", on which": "ဖန်တီးပြီး",
+    "can be moved around between a number of": "ကို",
+    "Columns": "ကော်လံများ",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "ကြား ရွှေ့နိုင်သည်။ အတူလုပ်ကိုင်မည့်သူအားလုံးကို ဘုတ်တွင် ထည့်ပါ။ ကတ်များကို အုပ်စုဖွဲ့ရန်နှင့် စစ်ထုတ်ရန် လွယ်ကူစေဖို့ ရောင်စုံ",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "တပ်နိုင်သည်။ တစ်ဦးဦးကို အလုပ်တာဝန်ပေးရန် ကတ်တွင် အဖွဲ့ဝင်များကိုလည်း ထည့်နိုင်သည်။"
+  },
+  "@board-intro": {
+    "Boards": "ဘုတ်များ",
+    "Cards": "ကတ်များ",
+    "Labels": "အညွှန်းများ"
   }
 }

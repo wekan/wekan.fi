@@ -722,6 +722,17 @@
     "and at": "и раздела",
     "Releases": "Версии",
     "The": "Вижте списъка до ChangeLog във файла",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Всеки проблем, който е разгледан, но не е фиксиран, се записва там с причината – нуждае се от инфраструктура, за да се възпроизведе, нуждае се от работещото приложение, вече е правилно в текущия код, е заявка за функция или се нуждае от решение – така че който и да го вземе следващият, знае къде е спрял."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Всеки проблем, който е разгледан, но не е фиксиран, се записва там с причината – нуждае се от инфраструктура, за да се възпроизведе, нуждае се от работещото приложение, вече е правилно в текущия код, е заявка за функция или се нуждае от решение – така че който и да го вземе следващият, знае къде е спрял.",
+    "Wekan allows to create": "В WeKan можете да създавате",
+    ", on which": ", на които",
+    "can be moved around between a number of": "се местят между различни",
+    "Columns": "колони",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Добавете към таблото всички, с които работите. За да групирате и филтрирате картите, добавете цветни",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": ". Можете да добавяте и участници към карта, например за да възложите задача на някого."
+  },
+  "@board-intro": {
+    "Boards": "табла",
+    "Cards": "картите",
+    "Labels": "етикети"
   }
 }

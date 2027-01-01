@@ -1,5 +1,10 @@
 # Upcoming wekan.fi release
 
+- Translate the README paragraph on creating boards, moving cards,
+  working together and using labels in the remaining 229 locales. Keep
+  inflected words separate from menu labels in search and on the page.
+  Thanks to xet7.
+
 - Translate the introductory description of WeKan on the documentation
   index in 229 locales and the spreadsheet comparison heading in the
   remaining 47 locales. Thanks to xet7.

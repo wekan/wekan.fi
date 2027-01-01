@@ -245,6 +245,17 @@
     "and at": "আৰু",
     "Releases": "সংস্কৰণসমূহ",
     "The": "চাওক",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog ৰ পাশে তালিকা। প্ৰতিটো সমস্যা যিটো দেখা গৈছে কিন্তু ঠিক কৰা নহয় সেইটো কাৰণৰ সৈতে তাত ৰেকৰ্ড কৰা হয় - পুনৰ সৃষ্টি কৰিবলৈ আন্তঃগাঁথনি প্ৰয়োজন, চলি থকা এপ্লিকেচনৰ প্ৰয়োজন, বৰ্তমান কোডে ইতিমধ্যে সঠিক, এটা বৈশিষ্ট্য অনুৰোধ, অথবা এটা সিদ্ধান্তৰ প্ৰয়োজন - গতিকে যিকোনো যিয়ে ইয়াক পৰবৰ্তী সময়ত তুলি ল'ব সেয়া জানে যে ইয়াক ক'ত বন্ধ কৰা হৈছে।"
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog ৰ পাশে তালিকা। প্ৰতিটো সমস্যা যিটো দেখা গৈছে কিন্তু ঠিক কৰা নহয় সেইটো কাৰণৰ সৈতে তাত ৰেকৰ্ড কৰা হয় - পুনৰ সৃষ্টি কৰিবলৈ আন্তঃগাঁথনি প্ৰয়োজন, চলি থকা এপ্লিকেচনৰ প্ৰয়োজন, বৰ্তমান কোডে ইতিমধ্যে সঠিক, এটা বৈশিষ্ট্য অনুৰোধ, অথবা এটা সিদ্ধান্তৰ প্ৰয়োজন - গতিকে যিকোনো যিয়ে ইয়াক পৰবৰ্তী সময়ত তুলি ল'ব সেয়া জানে যে ইয়াক ক'ত বন্ধ কৰা হৈছে।",
+    "Wekan allows to create": "WeKanত আপুনি",
+    ", on which": "সৃষ্টি কৰিব পাৰে। তাত",
+    "can be moved around between a number of": "কেইবাটাও",
+    "Columns": "স্তম্ভৰ",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "মাজত স্থানান্তৰ কৰিব পাৰি। একেলগে কাম কৰা সকলোকে ফলকত যোগ কৰক। কাৰ্ডসমূহ গোটাবলৈ আৰু বাছিবলৈ ৰঙীন",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "ব্যৱহাৰ কৰক। কাৰোবাক কাম দিবলৈ কাৰ্ডত সদস্যও যোগ কৰিব পাৰে।"
+  },
+  "@board-intro": {
+    "Boards": "ফলক",
+    "Cards": "কাৰ্ডসমূহ",
+    "Labels": "লেবেল"
   }
 }

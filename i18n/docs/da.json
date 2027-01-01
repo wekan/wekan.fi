@@ -720,6 +720,17 @@
     "and at": "og siden",
     "Releases": "Udgivelser",
     "The": "Se listen ved siden af ChangeLog i",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Hvert problem, der er blevet undersøgt, men ikke rettet, er registreret der med årsagen — kræver infrastruktur til at reproducere, kræver den kørende app, allerede korrekt i den aktuelle kode, er en funktionsanmodning, eller kræver en beslutning — så hvem der end tager det op næste gang, ved, hvor det stoppede."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Hvert problem, der er blevet undersøgt, men ikke rettet, er registreret der med årsagen — kræver infrastruktur til at reproducere, kræver den kørende app, allerede korrekt i den aktuelle kode, er en funktionsanmodning, eller kræver en beslutning — så hvem der end tager det op næste gang, ved, hvor det stoppede.",
+    "Wekan allows to create": "I WeKan kan du oprette",
+    ", on which": ", hvor du kan flytte",
+    "can be moved around between a number of": "mellem flere",
+    "Columns": "kolonner",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Føj alle, du arbejder sammen med, til tavlen. Du kan give kortene farvede",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": ", så de er nemmere at gruppere og filtrere. Du kan også føje medlemmer til et kort for at tildele nogen en opgave."
+  },
+  "@board-intro": {
+    "Boards": "tavler",
+    "Cards": "kort",
+    "Labels": "etiketter"
   }
 }

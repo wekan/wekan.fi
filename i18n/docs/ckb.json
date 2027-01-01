@@ -244,6 +244,17 @@
     "and at": "و",
     "Releases": "وەشانەکان",
     "The": "بڕوانە",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— لیستەکە لەلای ChangeLog. هەموو کێشەیەک کە سەیرکراوە بەڵام چارەسەرنەکراوە لەوێ تۆمار دەکرێت لەگەڵ هۆکارەکەی - پێویستی بە بنیاتنانی گەڕانەوەیە، پێویستی بە ئەپلیکەیشنی کارپێکراوە، لە ئێستادا لە کۆدی ئێستادا ڕاستە، داواکاری تایبەتمەندییە، یان پێویستی بە بڕیارێکە - بۆیە هەرکەسێک کە دواتر بیگرێتە دەست دەزانێت کە لە کوێدا وەستاوە."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— لیستەکە لەلای ChangeLog. هەموو کێشەیەک کە سەیرکراوە بەڵام چارەسەرنەکراوە لەوێ تۆمار دەکرێت لەگەڵ هۆکارەکەی - پێویستی بە بنیاتنانی گەڕانەوەیە، پێویستی بە ئەپلیکەیشنی کارپێکراوە، لە ئێستادا لە کۆدی ئێستادا ڕاستە، داواکاری تایبەتمەندییە، یان پێویستی بە بڕیارێکە - بۆیە هەرکەسێک کە دواتر بیگرێتە دەست دەزانێت کە لە کوێدا وەستاوە.",
+    "Wekan allows to create": "لە WeKan دەتوانیت",
+    ", on which": "دروست بکەیت و",
+    "can be moved around between a number of": "لە نێوان چەند",
+    "Columns": "ستوونێک",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "بگوازیتەوە. هەموو ئەوانەی لەگەڵت کار دەکەن زیاد بکە بۆ تەختەکە. بۆ گرووپکردن و پاڵاوتنی کارتەکان",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "ڕەنگاوڕەنگەکان بەکاربهێنە. دەتوانیت ئەندامیش بۆ کارتێک زیاد بکەیت بۆ ئەوەی ئەرکێک بە کەسێک بسپێریت."
+  },
+  "@board-intro": {
+    "Boards": "تەختە",
+    "Cards": "کارتەکان",
+    "Labels": "تاگە"
   }
 }

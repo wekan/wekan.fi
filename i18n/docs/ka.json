@@ -245,6 +245,17 @@
     "and at": "და",
     "Releases": "გამოშვებები",
     "The": "იხილეთ",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog-ის გვერდით. ყველა შესწავლილი, მაგრამ არ გამოსწორებული პრობლემა იქ არის აღწერილი მიზეზთან ერთად - საჭიროებს რეპროდუქციას, საჭიროებს პროგრამას, რომელიც უკვე მუშაობს, უკვე სწორია მიმდინარე კოდში, არის ფუნქციის მოთხოვნა ან საჭიროებს გადაწყვეტილებას - ასე რომ, ვინც შემდეგ იღებს მას იცის სად დასრულდა."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog-ის გვერდით. ყველა შესწავლილი, მაგრამ არ გამოსწორებული პრობლემა იქ არის აღწერილი მიზეზთან ერთად - საჭიროებს რეპროდუქციას, საჭიროებს პროგრამას, რომელიც უკვე მუშაობს, უკვე სწორია მიმდინარე კოდში, არის ფუნქციის მოთხოვნა ან საჭიროებს გადაწყვეტილებას - ასე რომ, ვინც შემდეგ იღებს მას იცის სად დასრულდა.",
+    "Wekan allows to create": "WeKan-ში შეგიძლიათ შექმნათ",
+    ", on which": ", რომლებზეც",
+    "can be moved around between a number of": "გადაადგილება შეგიძლიათ რამდენიმე",
+    "Columns": "სვეტს",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "შორის. დაფაზე დაამატეთ ყველა, ვისთანაც მუშაობთ. ფერადი",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "ბარათების დაჯგუფებასა და გაფილტვრას აადვილებს. შეგიძლიათ ბარათზეც დაამატოთ წევრები, მაგალითად, ვინმესთვის დავალების მისაცემად."
+  },
+  "@board-intro": {
+    "Boards": "დაფები",
+    "Cards": "ბარათების",
+    "Labels": "იარლიყები"
   }
 }

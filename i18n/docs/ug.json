@@ -245,6 +245,17 @@
     "and at": "ۋە",
     "Releases": "نەشرلەر",
     "The": "قاراڭ",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog نىڭ يېنىدا تىزىلىدۇ. ھەر بىر كۆزدىن كەچۈرۈلگەن، ئەمما تۈزەلمىگەن مەسىلە بۇ يەردە سەۋەبى بىلەن خاتىرىلىنىدۇ - قايتا ئىشلەش ئۈچۈن قۇرۇلما كېرەك، پروگرامما ئىشلەش كېرەك، ھازىرقى كودتا خاتالىق بار، ئىقتىدار تەلەپ قىلىنىدۇ ياكى قارار ئېلىنىدۇ - شۇڭا كېيىنكى قېتىم بۇ مەسىلىنى كۆتۈرۈپ چىققان ئادەم ئۇنىڭ قايسى يەردە توختىغانلىقىنى بىلىدۇ."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog نىڭ يېنىدا تىزىلىدۇ. ھەر بىر كۆزدىن كەچۈرۈلگەن، ئەمما تۈزەلمىگەن مەسىلە بۇ يەردە سەۋەبى بىلەن خاتىرىلىنىدۇ - قايتا ئىشلەش ئۈچۈن قۇرۇلما كېرەك، پروگرامما ئىشلەش كېرەك، ھازىرقى كودتا خاتالىق بار، ئىقتىدار تەلەپ قىلىنىدۇ ياكى قارار ئېلىنىدۇ - شۇڭا كېيىنكى قېتىم بۇ مەسىلىنى كۆتۈرۈپ چىققان ئادەم ئۇنىڭ قايسى يەردە توختىغانلىقىنى بىلىدۇ.",
+    "Wekan allows to create": "WeKan دا",
+    ", on which": "قۇرۇپ،",
+    "can be moved around between a number of": "بىر قانچە",
+    "Columns": "ستون",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "ئارىسىدا يۆتكىيەلەيسىز. بىللە ئىشلەيدىغانلارنىڭ ھەممىسىنى تاختايغا قوشۇڭ. رەڭلىك",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "كارتىلارنى گۇرۇپپىلاش ۋە سۈزۈشكە قولايلىق يارىتىدۇ. بىرەرسىگە ۋەزىپە تاپشۇرۇش ئۈچۈن كارتىغا ئەزا قوشسىڭىزمۇ بولىدۇ."
+  },
+  "@board-intro": {
+    "Boards": "تاختايلارنى",
+    "Cards": "كارتىلارنى",
+    "Labels": "بەلگىلەر"
   }
 }

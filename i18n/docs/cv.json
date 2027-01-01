@@ -723,6 +723,17 @@
     "and at": "тата",
     "Releases": "Версисем",
     "The": "ChangeLog умӗнчи списока пӑхӑр",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Çак списокра ӳкернĕ кашни ыйту, анчах та вăл татăлман, унта çакăн пек сăлтавпа çырăннă — ăна çырса кăларма инфратытăм кирлĕ, вăл ĕçлекен программăна кирлĕ, хальхи кодра çакă çирĕп, вăл ятарлăх ыйтăвĕ, е йышăну кирлĕ — çавăнпа ăна малашне епле тытса пынине пĕлĕр."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Çак списокра ӳкернĕ кашни ыйту, анчах та вăл татăлман, унта çакăн пек сăлтавпа çырăннă — ăна çырса кăларма инфратытăм кирлĕ, вăл ĕçлекен программăна кирлĕ, хальхи кодра çакă çирĕп, вăл ятарлăх ыйтăвĕ, е йышăну кирлĕ — çавăнпа ăна малашне епле тытса пынине пĕлĕр.",
+    "Wekan allows to create": "WeKan-ра",
+    ", on which": "тума пулать. Унта",
+    "can be moved around between a number of": "куҫарма пӗрниче",
+    "Columns": "юпа",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "пур. Пӗрле ӗҫлеме хӑма ҫине пур юлташӑрсене хушӑр. Карточкӑсене ушкӑнлама тата суйласа илме тӗрлӗ тӗслӗ",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "хушӑр. Камне те пулин ӗҫ памашкӑн ӑна карточкӑна хушма пулать."
+  },
+  "@board-intro": {
+    "Boards": "хӑмасем",
+    "Cards": "карточкӑсене",
+    "Labels": "паллӑсем"
   }
 }

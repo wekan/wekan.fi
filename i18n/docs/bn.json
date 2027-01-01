@@ -245,6 +245,17 @@
     "and at": "ও",
     "Releases": "সংস্করণসমূহ",
     "The": "দেখুন",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog এর পাশে একটি তালিকা। প্রতিটি সমস্যা যা দেখা হয়েছে কিন্তু ঠিক করা হয়নি সেগুলো সেখানে কারণসহ রেকর্ড করা হয়- পুনরাবৃত্তির জন্য অবকাঠামোর প্রয়োজন, চলমান অ্যাপটির প্রয়োজন, বর্তমান কোডে ইতিমধ্যেই সঠিক, একটি বৈশিষ্ট্য অনুরোধ, অথবা সিদ্ধান্তের প্রয়োজন-যাতে পরবর্তীতে যে কেউ এটি তুলে নেয় সে জানে যে কোথায় এটি থামেছে।"
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog এর পাশে একটি তালিকা। প্রতিটি সমস্যা যা দেখা হয়েছে কিন্তু ঠিক করা হয়নি সেগুলো সেখানে কারণসহ রেকর্ড করা হয়- পুনরাবৃত্তির জন্য অবকাঠামোর প্রয়োজন, চলমান অ্যাপটির প্রয়োজন, বর্তমান কোডে ইতিমধ্যেই সঠিক, একটি বৈশিষ্ট্য অনুরোধ, অথবা সিদ্ধান্তের প্রয়োজন-যাতে পরবর্তীতে যে কেউ এটি তুলে নেয় সে জানে যে কোথায় এটি থামেছে।",
+    "Wekan allows to create": "WeKan-এ আপনি",
+    ", on which": "তৈরি করতে পারেন। সেখানে",
+    "can be moved around between a number of": "একাধিক",
+    "Columns": "কলামের",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "মধ্যে সরানো যায়। যাঁরা আপনার সঙ্গে কাজ করেন তাঁদের সবাইকে বোর্ডে যোগ করুন। কার্ডের দল তৈরি ও বাছাই সহজ করতে রঙিন",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "লাগান। কাউকে কাজ দেওয়ার জন্য কার্ডে সদস্যও যোগ করতে পারেন।"
+  },
+  "@board-intro": {
+    "Boards": "বোর্ড",
+    "Cards": "কার্ডগুলো",
+    "Labels": "লেবেল"
   }
 }

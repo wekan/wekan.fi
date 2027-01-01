@@ -245,6 +245,17 @@
     "and at": "ಮತ್ತು",
     "Releases": "ಬಿಡುಗಡೆಗಳು",
     "The": "ನೋಡಿ",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog ನ ಪಕ್ಕದಲ್ಲಿರುವ ಪಟ್ಟಿಯನ್ನು ತೋರಿಸು. ಸರಿಪಡಿಸಲಾಗದ ಪ್ರತಿಯೊಂದು ಸಮಸ್ಯೆಯನ್ನು ಅಲ್ಲಿ ದಾಖಲಿಸಲಾಗುತ್ತದೆ - ಪುನರಾವರ್ತಿಸಲು ಮೂಲಸೌಕರ್ಯ ಅಗತ್ಯವಿದೆ, ಚಾಲನೆಯಲ್ಲಿರುವ ಅನ್ವಯಕ್ಕೆ ಅಗತ್ಯವಿದೆ, ಈಗಾಗಲೇ ಪ್ರಸ್ತುತ ಕೋಡಿನಲ್ಲಿ ಸರಿಯಾಗಿದೆ, ಒಂದು ವೈಶಿಷ್ಟ್ಯ ಕೋರಿಕೆಯಾಗಿದೆ, ಅಥವಾ ಒಂದು ನಿರ್ಧಾರಕ್ಕೆ ಅಗತ್ಯವಿದೆ - ಆದ್ದರಿಂದ ಅದನ್ನು ಮುಂದಿನ ಬಾರಿ ಯಾರಾದರೂ ಹಿಡಿದರೆ ಅದು ಎಲ್ಲಿ ನಿಂತಿದೆ ಎಂದು ತಿಳಿದುಕೊಳ್ಳಬಹುದು."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog ನ ಪಕ್ಕದಲ್ಲಿರುವ ಪಟ್ಟಿಯನ್ನು ತೋರಿಸು. ಸರಿಪಡಿಸಲಾಗದ ಪ್ರತಿಯೊಂದು ಸಮಸ್ಯೆಯನ್ನು ಅಲ್ಲಿ ದಾಖಲಿಸಲಾಗುತ್ತದೆ - ಪುನರಾವರ್ತಿಸಲು ಮೂಲಸೌಕರ್ಯ ಅಗತ್ಯವಿದೆ, ಚಾಲನೆಯಲ್ಲಿರುವ ಅನ್ವಯಕ್ಕೆ ಅಗತ್ಯವಿದೆ, ಈಗಾಗಲೇ ಪ್ರಸ್ತುತ ಕೋಡಿನಲ್ಲಿ ಸರಿಯಾಗಿದೆ, ಒಂದು ವೈಶಿಷ್ಟ್ಯ ಕೋರಿಕೆಯಾಗಿದೆ, ಅಥವಾ ಒಂದು ನಿರ್ಧಾರಕ್ಕೆ ಅಗತ್ಯವಿದೆ - ಆದ್ದರಿಂದ ಅದನ್ನು ಮುಂದಿನ ಬಾರಿ ಯಾರಾದರೂ ಹಿಡಿದರೆ ಅದು ಎಲ್ಲಿ ನಿಂತಿದೆ ಎಂದು ತಿಳಿದುಕೊಳ್ಳಬಹುದು.",
+    "Wekan allows to create": "WeKan ನಲ್ಲಿ ನೀವು",
+    ", on which": "ರಚಿಸಬಹುದು. ಅವುಗಳಲ್ಲಿ",
+    "can be moved around between a number of": "ಹಲವಾರು",
+    "Columns": "ಕಾಲಮ್‌ಗಳ",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "ನಡುವೆ ಸರಿಸಬಹುದು. ನಿಮ್ಮೊಂದಿಗೆ ಕೆಲಸ ಮಾಡುವ ಎಲ್ಲರನ್ನೂ ಫಲಕಕ್ಕೆ ಸೇರಿಸಿ. ಕಾರ್ಡ್‌ಗಳನ್ನು ಗುಂಪು ಮಾಡಲು ಮತ್ತು ಫಿಲ್ಟರ್ ಮಾಡಲು ಬಣ್ಣದ",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "ಬಳಸಿ. ಯಾರಿಗಾದರೂ ಕೆಲಸ ವಹಿಸಲು ಕಾರ್ಡ್‌ಗೆ ಸದಸ್ಯರನ್ನೂ ಸೇರಿಸಬಹುದು."
+  },
+  "@board-intro": {
+    "Boards": "ಫಲಕಗಳನ್ನು",
+    "Cards": "ಕಾರ್ಡ್‌ಗಳನ್ನು",
+    "Labels": "ಲೇಬಲ್‌ಗಳನ್ನು"
   }
 }

@@ -722,6 +722,17 @@
     "and at": "ja lehte",
     "Releases": "Väljalasked",
     "The": "Vaata ChangeLogi kõrval olevat loendit failis",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Iga probleem, mida vaadati, kuid ei lahendatud, on registreeritud seal koos põhjusega — vajab infrastruktuuri reprodutseerimiseks, vajab töötavat rakendust, on juba praeguses koodis õige, on funktsionaalsuse taotlus või vajab otsust — nii et kes iganes selle järgmisena üles võtab, teab, kuhu see jäi."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Iga probleem, mida vaadati, kuid ei lahendatud, on registreeritud seal koos põhjusega — vajab infrastruktuuri reprodutseerimiseks, vajab töötavat rakendust, on juba praeguses koodis õige, on funktsionaalsuse taotlus või vajab otsust — nii et kes iganes selle järgmisena üles võtab, teab, kuhu see jäi.",
+    "Wekan allows to create": "WeKanis saad luua",
+    ", on which": ", millel saab",
+    "can be moved around between a number of": "liigutada mitme",
+    "Columns": "veeru",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "vahel. Lisa tahvlile kõik, kellega koos töötad. Värvilised",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "aitavad kaarte rühmitada ja filtreerida. Kaardile saab lisada ka liikmeid, näiteks selleks, et kellelegi ülesanne määrata."
+  },
+  "@board-intro": {
+    "Boards": "tahvleid",
+    "Cards": "kaarte",
+    "Labels": "märgised"
   }
 }

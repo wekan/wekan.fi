@@ -720,6 +720,17 @@
     "and at": "eta",
     "Releases": "Argitalpenak",
     "The": "Ikusi",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— Aldaketa-egunkariaren ondoan dagoen zerrenda. Begiratu eta konpondu gabeko arazo bakoitza bertan erregistratzen da arrazoiarekin batera — azpiegitura behar du erreproduzitzeko, exekutatzen ari den aplikazioa behar du, uneko kodean dagoeneko zuzenduta dago, ezaugarri-eskaera da, edo erabaki bat behar du — hurrengoan hartzen duenak non gelditu den jakingo du."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— Aldaketa-egunkariaren ondoan dagoen zerrenda. Begiratu eta konpondu gabeko arazo bakoitza bertan erregistratzen da arrazoiarekin batera — azpiegitura behar du erreproduzitzeko, exekutatzen ari den aplikazioa behar du, uneko kodean dagoeneko zuzenduta dago, ezaugarri-eskaera da, edo erabaki bat behar du — hurrengoan hartzen duenak non gelditu den jakingo du.",
+    "Wekan allows to create": "WeKan erabiliz",
+    ", on which": "sor ditzakezu. Horietan",
+    "can be moved around between a number of": "mugi ditzakezu hainbat",
+    "Columns": "zutaberen",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "artean. Gehitu arbelera zurekin lan egiten duten guztiak. Erabili koloretako",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "txartelak errazago taldekatzeko eta iragazteko. Txartel batean kideak ere gehi ditzakezu, adibidez norbaiti zeregin bat esleitzeko."
+  },
+  "@board-intro": {
+    "Boards": "arbelak",
+    "Cards": "txartelak",
+    "Labels": "etiketak"
   }
 }

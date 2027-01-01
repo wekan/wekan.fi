@@ -245,6 +245,17 @@
     "and at": "və",
     "Releases": "buraxılışlara",
     "The": "Baxın",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog yanındakı siyahı. Hər bir baxılan amma düzəldilməyən problem səbəbi ilə orada qeyd edilir - təkrarlamaq üçün infrastruktura ehtiyacı var, işləyən tətbiqə ehtiyacı var, hazırkı kodda artıq düzdür, xüsusiyyət tələbidir, ya da qərara ehtiyacı var - buna görə də onu sonra götürən kimsə nə vaxt dayandığını bilir."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog yanındakı siyahı. Hər bir baxılan amma düzəldilməyən problem səbəbi ilə orada qeyd edilir - təkrarlamaq üçün infrastruktura ehtiyacı var, işləyən tətbiqə ehtiyacı var, hazırkı kodda artıq düzdür, xüsusiyyət tələbidir, ya da qərara ehtiyacı var - buna görə də onu sonra götürən kimsə nə vaxt dayandığını bilir.",
+    "Wekan allows to create": "WeKan vasitəsilə",
+    ", on which": "yarada bilərsiniz. Lövhədə",
+    "can be moved around between a number of": "bir neçə",
+    "Columns": "sütun",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "arasında daşımaq olar. Birlikdə işlədiyiniz hər kəsi lövhəyə əlavə edin. Rəngli",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "kartları qruplaşdırmağı və süzməyi asanlaşdırır. Kiməsə tapşırıq vermək üçün karta üzvlər də əlavə edə bilərsiniz."
+  },
+  "@board-intro": {
+    "Boards": "lövhələr",
+    "Cards": "kartları",
+    "Labels": "etiketlər"
   }
 }

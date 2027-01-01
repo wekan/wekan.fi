@@ -722,6 +722,17 @@
     "and at": "a stránku",
     "Releases": "Vydania",
     "The": "Vedľa súboru ChangeLog nájdete zoznam",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Každý problém, ktorý bol preskúmaný, ale nie je opravený, je tam zaznamenaný s dôvodom — potrebuje infraštruktúru na reprodukciu, potrebuje spustenú aplikáciu, už je správny v aktuálnom kóde, je to požiadavka na funkciu alebo potrebuje rozhodnutie — takže ktokoľvek, kto to ďalej vyzdvihne, vie, kde to skončilo."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Každý problém, ktorý bol preskúmaný, ale nie je opravený, je tam zaznamenaný s dôvodom — potrebuje infraštruktúru na reprodukciu, potrebuje spustenú aplikáciu, už je správny v aktuálnom kóde, je to požiadavka na funkciu alebo potrebuje rozhodnutie — takže ktokoľvek, kto to ďalej vyzdvihne, vie, kde to skončilo.",
+    "Wekan allows to create": "Vo WeKane môžete vytvárať",
+    ", on which": ", na ktorých sa dajú",
+    "can be moved around between a number of": "presúvať medzi viacerými",
+    "Columns": "stĺpcami",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Na tabuľu pridajte všetkých, s ktorými pracujete. Farebné",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "uľahčujú zoskupovanie a filtrovanie kariet. Na kartu môžete pridať aj členov, napríklad keď chcete niekomu prideliť úlohu."
+  },
+  "@board-intro": {
+    "Boards": "tabule",
+    "Cards": "karty",
+    "Labels": "štítky"
   }
 }

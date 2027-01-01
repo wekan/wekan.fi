@@ -244,6 +244,17 @@
     "and at": "搭",
     "Releases": "版本发布页面",
     "The": "请看 ChangeLog 边浪个清单",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "。查过仔还呒没解决个问题，侪写明仔啥个缘故。有辰光要有特定个环境或者开牢应用程序才好重现问题，也有可能是现在个代码已经对个，或者是要求加新功能，或者还要等决定。迭能下一个接手个人就晓得做到啥地方停下来个。"
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "。查过仔还呒没解决个问题，侪写明仔啥个缘故。有辰光要有特定个环境或者开牢应用程序才好重现问题，也有可能是现在个代码已经对个，或者是要求加新功能，或者还要等决定。迭能下一个接手个人就晓得做到啥地方停下来个。",
+    "Wekan allows to create": "用 WeKan 好建立",
+    ", on which": "，拿",
+    "can be moved around between a number of": "搬到勿同个",
+    "Columns": "列",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "里向。拿一道做事体个人侪加到看板浪向。拿彩色个",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "贴勒卡片浪，分组搭筛选就方便哉。也好拿成员加到卡片浪，譬如指定啥人来做一桩事体。"
+  },
+  "@board-intro": {
+    "Boards": "看板",
+    "Cards": "卡片",
+    "Labels": "标签"
   }
 }

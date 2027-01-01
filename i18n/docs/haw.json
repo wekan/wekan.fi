@@ -244,6 +244,17 @@
     "and at": "a me ka ʻaoʻao",
     "Releases": "Nā mana",
     "The": "E nānā i ka papa inoa ma ka ʻaoʻao o ChangeLog ma",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". ʻO kēlā me kēia pilikia i nānā ʻia akā ʻaʻole i hoʻoponopono ʻia e hoʻopaʻa ʻia ana me ka kumu - pono nā pono hana e hoʻokani hou, pono ka noi e hana nei, ua hoʻoponopono ʻia i ka kānāwai o kēia manawa, he noi hiʻohiʻona, a i ʻole pono kahi ʻae - no laila ʻo ka mea e hoʻokau ai iā ia e ʻike i kahi i pau ai."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". ʻO kēlā me kēia pilikia i nānā ʻia akā ʻaʻole i hoʻoponopono ʻia e hoʻopaʻa ʻia ana me ka kumu - pono nā pono hana e hoʻokani hou, pono ka noi e hana nei, ua hoʻoponopono ʻia i ka kānāwai o kēia manawa, he noi hiʻohiʻona, a i ʻole pono kahi ʻae - no laila ʻo ka mea e hoʻokau ai iā ia e ʻike i kahi i pau ai.",
+    "Wekan allows to create": "Ma WeKan hiki iā ʻoe ke hana i nā",
+    ", on which": "a hoʻoneʻe i nā",
+    "can be moved around between a number of": "ma waena o nā",
+    "Columns": "kolamu",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "like ʻole. E hoʻohui i nā kānaka a pau e hana pū ana me ʻoe i ka papa. E hoʻohana i nā",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "kala e hoʻākoakoa a kānana i nā kāleka. Hiki nō ke hoʻohui i nā lālā i kekahi kāleka i mea e hāʻawi ai i kekahi hana i kekahi kanaka."
+  },
+  "@board-intro": {
+    "Boards": "papa",
+    "Cards": "kāleka",
+    "Labels": "lepili"
   }
 }

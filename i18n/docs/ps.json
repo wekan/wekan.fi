@@ -245,6 +245,17 @@
     "and at": "او",
     "Releases": "نسخې",
     "The": "وګورئ",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— د ChangeLog سره یوځای لیست. هر مسله چې لیدل کیږي مګر نه ثابت کیږي د دې دلیل سره ثبت کیږي - د بیا تولید لپاره زیربنا ته اړتیا لري، د چلولو غوښتنلیک ته اړتیا لري، دمخه په اوسني کوډ کې سم دی، د ځانګړتیا غوښتنه ده، یا د پریکړې اړتیا لري - نو څوک چې دا پورته کوي نو پوهیږي چیرته چې دا ودریږي."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— د ChangeLog سره یوځای لیست. هر مسله چې لیدل کیږي مګر نه ثابت کیږي د دې دلیل سره ثبت کیږي - د بیا تولید لپاره زیربنا ته اړتیا لري، د چلولو غوښتنلیک ته اړتیا لري، دمخه په اوسني کوډ کې سم دی، د ځانګړتیا غوښتنه ده، یا د پریکړې اړتیا لري - نو څوک چې دا پورته کوي نو پوهیږي چیرته چې دا ودریږي.",
+    "Wekan allows to create": "په WeKan کې",
+    ", on which": "جوړولی شئ او",
+    "can be moved around between a number of": "د څو",
+    "Columns": "ستنو",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "ترمنځ لېږدولی شئ. ټول همکاران مو تختې ته ورزیات کړئ. د کارتونو د ډلبندۍ او چاڼ لپاره رنګینې",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "وکاروئ. د بېلګې په توګه، چا ته د دندې سپارلو لپاره کارت ته غړي هم ورزیاتولی شئ."
+  },
+  "@board-intro": {
+    "Boards": "تختې",
+    "Cards": "کارتونه",
+    "Labels": "نښې"
   }
 }

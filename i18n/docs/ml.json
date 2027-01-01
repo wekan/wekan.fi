@@ -245,6 +245,17 @@
     "and at": "കൂടാതെ",
     "Releases": "പതിപ്പുകൾ",
     "The": "കാണുക",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog-നടുത്തുള്ള പട്ടിക. നോക്കിയിട്ടും പരിഹരിക്കാത്ത എല്ലാ പ്രശ്നങ്ങളും കാരണം പറഞ്ഞ് അവിടെ രേഖപ്പെടുത്തുന്നു - പുനരുത്പാദിപ്പിക്കുവാന്‍ അടിസ്ഥാന സൗകര്യങ്ങള്‍ ആവശ്യമാണ്, പ്രവര്‍ത്തിക്കുന്ന പ്രയോഗം ആവശ്യമാണ്, നിലവിലുള്ള കോഡില്‍ നേരത്തെ തന്നെ ശരിയാണ്, ഒരു ഫീച്ചര്‍ ആവശ്യമാണ്, അല്ലെങ്കില്‍ ഒരു തീരുമാനം ആവശ്യമാണ് - അതിനാല്‍ അടുത്തയാളായി അത് എടുക്കുന്നവര്‍ക്ക് അത് എവിടെ നിര്‍ത്തിയെന്ന് അറിയാം."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog-നടുത്തുള്ള പട്ടിക. നോക്കിയിട്ടും പരിഹരിക്കാത്ത എല്ലാ പ്രശ്നങ്ങളും കാരണം പറഞ്ഞ് അവിടെ രേഖപ്പെടുത്തുന്നു - പുനരുത്പാദിപ്പിക്കുവാന്‍ അടിസ്ഥാന സൗകര്യങ്ങള്‍ ആവശ്യമാണ്, പ്രവര്‍ത്തിക്കുന്ന പ്രയോഗം ആവശ്യമാണ്, നിലവിലുള്ള കോഡില്‍ നേരത്തെ തന്നെ ശരിയാണ്, ഒരു ഫീച്ചര്‍ ആവശ്യമാണ്, അല്ലെങ്കില്‍ ഒരു തീരുമാനം ആവശ്യമാണ് - അതിനാല്‍ അടുത്തയാളായി അത് എടുക്കുന്നവര്‍ക്ക് അത് എവിടെ നിര്‍ത്തിയെന്ന് അറിയാം.",
+    "Wekan allows to create": "WeKan ഉപയോഗിച്ച്",
+    ", on which": "സൃഷ്ടിക്കാം. അവയിൽ",
+    "can be moved around between a number of": "വിവിധ",
+    "Columns": "നിരകൾക്കിടയിൽ",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "നീക്കാം. കൂടെ ജോലി ചെയ്യുന്ന എല്ലാവരെയും ബോർഡിൽ ചേർക്കുക. കാർഡുകൾ തരംതിരിക്കാനും അരിച്ചെടുക്കാനും നിറമുള്ള",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "ഉപയോഗിക്കുക. ഒരാൾക്ക് ജോലി ഏൽപ്പിക്കാൻ കാർഡിൽ അംഗങ്ങളെ ചേർക്കാനും കഴിയും."
+  },
+  "@board-intro": {
+    "Boards": "ബോർഡുകൾ",
+    "Cards": "കാർഡുകൾ",
+    "Labels": "ലേബലുകൾ"
   }
 }

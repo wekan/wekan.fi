@@ -245,6 +245,17 @@
     "and at": "እና",
     "Releases": "ስሪቶች",
     "The": "ይመልከቱ",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— የለውጥ መዝገብ በስተግራ ያለውን ዝርዝር ያሳያል. የተመለከተው ነገር ግን ያልተስተካከለው ነገር ሁሉ እዚህ ምክንያት ጋር ይመዝገባል - የመሰረተ ልማትን መፍጠር ያስፈልጋል፣ የሚሰራውን መተግበሪያ ያስፈልጋል፣ በቅርቡ በቅርብ ኮድ ውስጥ ትክክል ነው፣ የፍለጋ ባህሪ ነው፣ ወይም ውሳኔ ያስፈልጋል - ስለዚህ ማንም ቀጥሎ የሚወስደው ማንም የት እንደቆመ ያውቃል."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— የለውጥ መዝገብ በስተግራ ያለውን ዝርዝር ያሳያል. የተመለከተው ነገር ግን ያልተስተካከለው ነገር ሁሉ እዚህ ምክንያት ጋር ይመዝገባል - የመሰረተ ልማትን መፍጠር ያስፈልጋል፣ የሚሰራውን መተግበሪያ ያስፈልጋል፣ በቅርቡ በቅርብ ኮድ ውስጥ ትክክል ነው፣ የፍለጋ ባህሪ ነው፣ ወይም ውሳኔ ያስፈልጋል - ስለዚህ ማንም ቀጥሎ የሚወስደው ማንም የት እንደቆመ ያውቃል.",
+    "Wekan allows to create": "በWeKan ውስጥ",
+    ", on which": "መፍጠር እና",
+    "can be moved around between a number of": "በተለያዩ",
+    "Columns": "ዓምዶች",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "መካከል ማንቀሳቀስ ይችላሉ። አብረውዎት የሚሠሩትን ሁሉ ወደ ሰሌዳው ያክሉ። ካርዶችን በቀላሉ ለመመደብና ለማጣራት ባለቀለም",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "ይጠቀሙ። ለአንድ ሰው ሥራ ለመስጠት አባላትን ወደ ካርድ ማከልም ይችላሉ።"
+  },
+  "@board-intro": {
+    "Boards": "ሰሌዳዎችን",
+    "Cards": "ካርዶችን",
+    "Labels": "መለያዎችን"
   }
 }

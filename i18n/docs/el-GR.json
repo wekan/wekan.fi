@@ -722,6 +722,17 @@
     "and at": "και τη σελίδα",
     "Releases": "Εκδόσεις",
     "The": "Δείτε τη λίστα δίπλα στο ChangeLog στο αρχείο",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Κάθε ζήτημα που εξετάστηκε αλλά δεν διορθώθηκε καταγράφεται εκεί με τον λόγο — χρειάζεται υποδομή για αναπαραγωγή, χρειάζεται την εφαρμογή που τρέχει, είναι ήδη σωστό στον τρέχοντα κώδικα, είναι ένα αίτημα δυνατότητας ή χρειάζεται μια απόφαση — έτσι όποιος το πάρει στη συνέχεια ξέρει πού σταμάτησε."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Κάθε ζήτημα που εξετάστηκε αλλά δεν διορθώθηκε καταγράφεται εκεί με τον λόγο — χρειάζεται υποδομή για αναπαραγωγή, χρειάζεται την εφαρμογή που τρέχει, είναι ήδη σωστό στον τρέχοντα κώδικα, είναι ένα αίτημα δυνατότητας ή χρειάζεται μια απόφαση — έτσι όποιος το πάρει στη συνέχεια ξέρει πού σταμάτησε.",
+    "Wekan allows to create": "Στο WeKan μπορείτε να δημιουργείτε",
+    ", on which": "στους οποίους μετακινείτε",
+    "can be moved around between a number of": "ανάμεσα σε διάφορες",
+    "Columns": "στήλες",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Προσθέστε στον πίνακα όλα τα άτομα με τα οποία συνεργάζεστε. Βάλτε χρωματιστές",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "στις κάρτες για ευκολότερη ομαδοποίηση και φιλτράρισμα. Μπορείτε επίσης να προσθέσετε μέλη σε μια κάρτα για να αναθέσετε μια εργασία σε κάποιον."
+  },
+  "@board-intro": {
+    "Boards": "πίνακες",
+    "Cards": "κάρτες",
+    "Labels": "ετικέτες"
   }
 }

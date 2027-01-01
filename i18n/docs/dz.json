@@ -244,6 +244,17 @@
     "and at": "དང་",
     "Releases": "ཐོན་རིམ་ཚུ",
     "The": "གཟིགས་གནང་།",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— འགྱུར་བའི་ཐོ་གཞུང་གི་ཉེ་འདབས་ལུ་ ཐོ་བཀོད་འབད་དེ་ཡོདཔ་ཨིན། གནད་དོན་ག་ར་མཐོང་ཡོད་རུང་ བསལ་མ་ཐོབ་མི་ཚུ་ རྒྱུ་མཚན་དང་གཅིག་ཁར་ ཐོ་བཀོད་འབད་དེ་ཡོདཔ་ཨིན། བཟོ་བཀོད་འདི་ལོག་བཟོ་ནི་དང་ ལག་ལེན་འདི་ ལག་ལེན་འཐབ་ནི་དང་ ད་རེས་ནངས་པའི་ཀོཌ་ནང་ལུ་ ཐད་ཀར་དུ་བདེཝ་ཡོདཔ་དང་ ཁྱད་ཆོས་འདི་ ཞུ་དག་འབད་དགོཔ་དང་ ཡང་ན་ གྲོས་ཐག་བཅད་དགོཔ་ཨིན། འདི་འབདཝ་ལས་ ཤུལ་མའི་སྐབས་ལུ་ འཐུས་ཤོར་མི་འདི་གིས་ ག་དེ་འབད་ བཀག་ཆ་འབད་དེ་ཡོདཔ་ ཤེས་ཚུགས་ནི་ཨིན་མས།"
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— འགྱུར་བའི་ཐོ་གཞུང་གི་ཉེ་འདབས་ལུ་ ཐོ་བཀོད་འབད་དེ་ཡོདཔ་ཨིན། གནད་དོན་ག་ར་མཐོང་ཡོད་རུང་ བསལ་མ་ཐོབ་མི་ཚུ་ རྒྱུ་མཚན་དང་གཅིག་ཁར་ ཐོ་བཀོད་འབད་དེ་ཡོདཔ་ཨིན། བཟོ་བཀོད་འདི་ལོག་བཟོ་ནི་དང་ ལག་ལེན་འདི་ ལག་ལེན་འཐབ་ནི་དང་ ད་རེས་ནངས་པའི་ཀོཌ་ནང་ལུ་ ཐད་ཀར་དུ་བདེཝ་ཡོདཔ་དང་ ཁྱད་ཆོས་འདི་ ཞུ་དག་འབད་དགོཔ་དང་ ཡང་ན་ གྲོས་ཐག་བཅད་དགོཔ་ཨིན། འདི་འབདཝ་ལས་ ཤུལ་མའི་སྐབས་ལུ་ འཐུས་ཤོར་མི་འདི་གིས་ ག་དེ་འབད་ བཀག་ཆ་འབད་དེ་ཡོདཔ་ ཤེས་ཚུགས་ནི་ཨིན་མས།",
+    "Wekan allows to create": "WeKan ནང་",
+    ", on which": "བཟོ་ཚུགས། འདི་ནང་",
+    "can be moved around between a number of": "ཚུ་",
+    "Columns": "ཀེར་ཐིག་",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "ལེ་ཤ་གི་བར་ན་སྤོ་ཚུགས། ལཱ་གཅིག་ཁར་འབད་མི་ཆ་མཉམ་བྱང་ཤིང་ནང་ཁ་སྐོང་རྐྱབ། ཤོག་བྱང་ཚུ་སྡེ་ཚན་བཟོ་ནི་དང་བཙག་ནི་ལུ་ཚོས་གཞི་ཅན་གྱི་",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "བཀལ། མི་ཅིག་ལུ་ལཱ་སྤྲོད་ནི་ལུ་ཤོག་བྱང་ནང་འཐུས་མི་ཡང་ཁ་སྐོང་རྐྱབ་ཚུགས།"
+  },
+  "@board-intro": {
+    "Boards": "བྱང་ཤིང་",
+    "Cards": "ཤོག་བྱང་",
+    "Labels": "ཁ་ཡིག་"
   }
 }

@@ -722,6 +722,17 @@
     "and at": "și pagina",
     "Releases": "Versiuni",
     "The": "Vezi lista de lângă ChangeLog în fișierul",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Fiecare problemă analizată, dar nefixată este înregistrată acolo cu motivul — are nevoie de infrastructură pentru a se reproduce, are nevoie de aplicația care rulează, este deja corectă în codul curent, este o cerere de caracteristică sau are nevoie de o decizie — astfel încât oricine o ridică următorul știe unde a rămas."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Fiecare problemă analizată, dar nefixată este înregistrată acolo cu motivul — are nevoie de infrastructură pentru a se reproduce, are nevoie de aplicația care rulează, este deja corectă în codul curent, este o cerere de caracteristică sau are nevoie de o decizie — astfel încât oricine o ridică următorul știe unde a rămas.",
+    "Wekan allows to create": "În WeKan poți crea",
+    ", on which": "pe care poți muta",
+    "can be moved around between a number of": "între mai multe",
+    "Columns": "coloane",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": ". Adaugă pe panou toate persoanele cu care lucrezi. Folosește",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "colorate pentru a grupa și filtra mai ușor cardurile. Poți adăuga și membri pe un card, de exemplu pentru a atribui cuiva o sarcină."
+  },
+  "@board-intro": {
+    "Boards": "panouri",
+    "Cards": "cardurile",
+    "Labels": "etichete"
   }
 }

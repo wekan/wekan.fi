@@ -245,6 +245,17 @@
     "and at": "மற்றும்",
     "Releases": "வெளியீடுகள்",
     "The": "பார்க்கவும்",
-    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog பக்கத்தில் பட்டியலிடப்பட்டுள்ளது. சரி செய்யப்படாத ஒவ்வொரு பிரச்சனையும் காரணத்துடன் பதிவு செய்யப்பட்டுள்ளது - மீண்டும் உருவாக்க கட்டமைப்பு தேவை, இயங்கும் பயன்பாடு தேவை, தற்போதைய குறியீட்டில் சரி செய்யப்பட்டுள்ளது, ஒரு அம்ச கோரிக்கை அல்லது ஒரு முடிவு தேவை - எனவே யார் அதை அடுத்ததாக எடுத்துக் கொண்டாலும் அது எங்கே நிறுத்தப்பட்டது என்பதை அறிய முடியும்."
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— ChangeLog பக்கத்தில் பட்டியலிடப்பட்டுள்ளது. சரி செய்யப்படாத ஒவ்வொரு பிரச்சனையும் காரணத்துடன் பதிவு செய்யப்பட்டுள்ளது - மீண்டும் உருவாக்க கட்டமைப்பு தேவை, இயங்கும் பயன்பாடு தேவை, தற்போதைய குறியீட்டில் சரி செய்யப்பட்டுள்ளது, ஒரு அம்ச கோரிக்கை அல்லது ஒரு முடிவு தேவை - எனவே யார் அதை அடுத்ததாக எடுத்துக் கொண்டாலும் அது எங்கே நிறுத்தப்பட்டது என்பதை அறிய முடியும்.",
+    "Wekan allows to create": "WeKan இல்",
+    ", on which": "உருவாக்கலாம். அவற்றில்",
+    "can be moved around between a number of": "பல",
+    "Columns": "நெடுவரிசைகளுக்கு",
+    ". Boards can have many members, allowing for easy collaboration, just add everyone that should be able to work with you on the board to it, and you are good to go! You can assign colored": "இடையே நகர்த்தலாம். உங்களுடன் பணிபுரியும் அனைவரையும் பலகையில் சேர்க்கவும். அட்டைகளை எளிதாகத் தொகுக்கவும் வடிகட்டவும் வண்ண",
+    "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "பயன்படுத்தவும். ஒருவருக்குப் பணியை ஒதுக்க அட்டையில் உறுப்பினர்களையும் சேர்க்கலாம்."
+  },
+  "@board-intro": {
+    "Boards": "பலகைகளை",
+    "Cards": "அட்டைகளைப்",
+    "Labels": "லேபிள்களைப்"
   }
 }
