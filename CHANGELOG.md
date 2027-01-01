@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate missing and embedded comment details in the GitHub, Gitea,
+  Forgejo and GitLab import guides for all 230 locales. Thanks to xet7.
+
 - Translate import warnings and recovery instructions in 123 more locales.
   Fill eight missing click labels and check seven guides in every locale. Thanks to xet7.
 

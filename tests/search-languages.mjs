@@ -616,6 +616,23 @@ try {
       check(heading, localized, name, asana);
       check(timeout, localized, name, asana);
     }
+    for (const service of ['GitHub', 'Gitea', 'Forgejo', 'GitLab']) {
+      const target = formats + service + '/';
+      const translate = translator(dictionary, target);
+      const omitted = 'comments that exist on ' + service + ' but were not embedded in the file;';
+      const lost = translate(omitted);
+      assert.ok(lost?.includes(service), name + ' ' + service);
+      check(lost, localized, name, target);
+      check(omitted, localized, name, target);
+      if (service === 'GitLab') continue;
+      const embedded = translate('embedded comments without text.');
+      const field = 'comments_data ' + translate('(added by your script):') + ' body';
+      const testNote = service === 'GitHub' ? '(embedded comments),' : '(embedded comments, shared by the three),';
+      const reference = 'tests/kanboardLinksGithubComments.test.cjs ' + translate(testNote);
+      for (const part of [embedded, field, reference]) {
+        assert.ok(localized.get(target).body.includes(part), name + ' ' + service + ' ' + part);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

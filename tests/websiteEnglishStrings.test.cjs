@@ -2162,3 +2162,28 @@ test('Import guides in every locale distinguish optional reports and Google Take
     assert.match(data[keys[4]], /ZIP/u, name);
   }
 });
+
+test('issue imports distinguish omitted comments from embedded comments without text', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const services = ['GitHub', 'Gitea', 'Forgejo', 'GitLab'];
+  const phrases = [
+    ...services.map(service => 'comments that exist on ' + service + ' but were not embedded in the file;'),
+    'embedded comments without text.', '(embedded comments),',
+    '(embedded comments, shared by the three),', '(added by your script):',
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    assert.equal(new Set(keys.map(key => data[key])).size, keys.length, name);
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.doesNotMatch(value, /[@~]/u, name);
+      assert.deepEqual(value.match(/GitHub|Gitea|Forgejo|GitLab/gu), source.match(/GitHub|Gitea|Forgejo|GitLab/gu), name);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      if (source.startsWith('(')) assert.ok(value.startsWith('(') && value.endsWith(source.slice(-2)), name);
+    }
+  }
+});
