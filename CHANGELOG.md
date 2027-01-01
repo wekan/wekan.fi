@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate webhook timeouts, success responses, retry intervals and
+  internal host limits in 133 more locales. Thanks to xet7.
+
 - Translate webhook permissions, reply handling, certificate and settings
   labels across nine guides in 133 more locales. Thanks to xet7.
 

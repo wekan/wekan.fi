@@ -245,17 +245,18 @@ test('sponsorship prices retain the currency, billing interval and distinct plat
   }
 });
 
-test('European webhook delivery limits keep the protocol, response class and numeric values', async () => {
+test('Webhook delivery limits keep the protocol, response class and numeric values', async () => {
   const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
-  const tokens = value => value.match(/2xx|POST|\d+/gu).sort();
-  const ids = ['f9fda8736763c4a8bfd7', '2150238657fedd8129ae', '79faad9425b2902f74ed',
-    '01af9fa7431e621bd83e', '0bc3f2dce0eb5903bb99', '2f63a1faa5c7d093883e'];
+  const tokens = value => value.match(/2xx|POST|[()]|\d+/gu);
+  const limits = ['f9fda8736763c4a8bfd7', '2150238657fedd8129ae', '0bc3f2dce0eb5903bb99', '2f63a1faa5c7d093883e'];
+  const queue = ['79faad9425b2902f74ed', '01af9fa7431e621bd83e'];
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
-    if (region(name) !== 'Europe') continue;
+    const ids = region(name) === 'Europe' ? [...limits, ...queue] : limits;
     const catalog = require('../i18n/data/' + name + '.i18n.json');
+    assert.match(catalog['wekan-fi-text-2f63a1faa5c7d093883e'], /WeKan/u, name);
     for (const id of ids) {
       const key = 'wekan-fi-text-' + id;
-      assert.notEqual(catalog[key], english[key], name + ':' + key);
+      assert.ok(catalog[key] && catalog[key] !== english[key], name + ':' + key);
       assert.deepEqual(tokens(catalog[key]), tokens(english[key]), name + ':' + key);
     }
   }
