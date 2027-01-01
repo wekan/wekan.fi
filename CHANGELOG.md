@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate checklist fields and headings on 42 pages in all 230 locales.
+  Keep imported checklist names intact. Thanks to xet7.
+
 - Translate attachment labels on 20 pages in all 230 locales. Distinguish
   exports without files from exports without archived items. Thanks to xet7.
 

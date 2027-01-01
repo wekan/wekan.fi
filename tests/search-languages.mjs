@@ -665,6 +665,24 @@ try {
         check(label, localized, name, target);
       }
     }
+    for (const [service, checklistFields] of [
+      ['Markdown', ['Checklist item']],
+      ['Leo', ['Finished checklist item']],
+      ['Trello', ['Checklists and items']],
+      ['Planka', ['Checklists and completion']],
+      ['Kanboard', ['Checklist titles and completion']],
+      ['Kanri', ['Checklist "Tasks"']],
+      ['Obsidian-Kanban', ['Checklist "Checklist"']],
+      ['Google-Keep', ['Checklist "Items"']],
+    ]) {
+      const target = formats + service + '/';
+      const translate = translator(dictionary, target);
+      for (const field of checklistFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check(label, localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

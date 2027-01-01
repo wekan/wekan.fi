@@ -2248,3 +2248,73 @@ test('attachment guides keep format names and distinguish the two JSON exclusion
   }
   assert.equal(require('../i18n/data/cmn.i18n.json').attachment, '附件');
 });
+
+test('checklist labels retain import names, numbering and technical terms', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+      "Checklist Items",
+      "Completion",
+      "Progress Bar",
+      "Opened card",
+      "checklist's title",
+      "Checklist - Remove item",
+      "Checklist - Add item",
+      "SEO Checklist",
+      "Add checklist item",
+      "Finished checklist item",
+      "checklist;",
+      "Export and import checklists",
+      "Import and Export Checklists",
+      "Checklist import and export",
+      "Checklists REST API",
+      "Checklist deadlines",
+      "1.4 Checklists",
+      "1.5 Checklist Items",
+      "3.3 VERIFICATION CHECKLIST",
+      "Checklists (checklists.js) ✅",
+      "5. Testing Checklist",
+      "🔐 Security Checklist",
+      "📋 Implementation Checklist",
+      "Checklists on cards.",
+      "Items of card checklists.",
+      "Checklists and items",
+      "checklist + items",
+      "checklists and checklist items",
+      "Checklist titles and completion",
+      "Checklists and completion",
+      "Progress bar of checklist",
+      "Opened card, Checklists",
+      "From description in Checklists",
+      "Show on Card → Checklists Due:",
+      "Show on Card → Checklists Title:",
+      "Checklists (with checklist templates)",
+      "Checklist \"Checklist\"",
+      "Checklist \"Items\"",
+      "Checklist \"Tasks\"",
+      "9. Testing Checklist",
+      "Testing Checklist",
+      "Implementation Checklist",
+      "(Verification checklist)",
+      "Verification checklist",
+      "✅ Checklist",
+      "Checklist item"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /"[^"]+"|checklists\.js|REST API|SEO|^[0-9.]+/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens), source.match(tokens), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      if (source.endsWith('(')) assert.ok(value.endsWith('('), name + ' ' + source);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('Checklist - Add item'), labels.get('Checklist - Remove item'), name);
+    assert.notEqual(labels.get('Checklists and completion'), labels.get('Checklist titles and completion'), name);
+  }
+});
