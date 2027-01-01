@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate 58 validation notes in the translation audit for 97 locales.
+  Keep each test total and the separate count of 21 checks. Thanks to xet7.
+
 - Translate the 56 Latin review notes in the remaining 133 locales and
   check the recorded counts in all 230 non-English locales. Thanks to xet7.
 

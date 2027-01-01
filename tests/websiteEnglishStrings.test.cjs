@@ -131,6 +131,31 @@ test('documentation translations preserve formatting tokens in each scope', () =
   }
 });
 
+test('Audit validation notes preserve totals and distinguish the fixed 21 checks', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const page = '/docs/Features/Translations/Audit/';
+  const notes = Object.values(english).filter(text =>
+    /^Validation: \d+ tests passed; two existing catalog-wide tests still fail because catalogs lack$/u.test(text) ||
+    /^The combined translation run passes \d+ checks\. Two existing catalog checks fail on the missing due-date shortcut key\. All 21 human-preference checks pass\. Browser and screen-reader checks were not run\. The wider audit remains open\.$/u.test(text));
+  assert.ok(notes.length >= 58);
+  const combined = notes.find(text => text.startsWith('The combined'));
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    if (region(name) !== 'Europe' && !/^(?:es-|fr-CA|pt-BR)/u.test(name)) continue;
+    const docs = require('../i18n/docs/' + name + '.json');
+    const translate = translator({__docs: docs}, page);
+    for (const note of notes) {
+      const result = translate(note);
+      assert.ok(result && result !== note, name + ' ' + note);
+      assert.deepEqual(result.match(/\d+/gu), note.match(/\d+/gu), name);
+      assert.deepEqual(translationTokens(result), [], name);
+    }
+    assert.equal(translate(combined.replace('All 21', 'All 20')), undefined);
+    assert.equal(translator({__docs: docs}, '/')(combined), undefined);
+    assert.equal(translator({__docs: docs, [combined]: 'Exact'}, page)(combined), 'Exact');
+  }
+});
+
 test('Latin audit notes preserve counts, scope and exact translations', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');

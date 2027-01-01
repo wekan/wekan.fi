@@ -78,8 +78,8 @@ export function translator(dictionary, page) {
   // The audit repeats the same review notes with different historical counts.
   // Match the entire note and preserve the original thousands separator.
   function auditCount(key) {
-    if (page !== '/docs/Features/Translations/Audit/' || !key.startsWith('There remain ')) return;
-    const count = key.match(/^There remain (\d{1,3}(?:,\d{3})*) Latin values /u)?.[1];
+    if (page !== '/docs/Features/Translations/Audit/') return;
+    const count = key.match(/^(?:There remain |Validation: |The combined translation run passes )(\d{1,3}(?:,\d{3})*) /u)?.[1];
     if (!count) return;
     const template = docs?.[page]?.[key.replace(count, '__count__')];
     return template?.replace('__count__', count);
