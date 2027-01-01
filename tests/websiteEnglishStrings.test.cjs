@@ -259,6 +259,24 @@ test('sponsorship prices retain the currency, billing interval and distinct plat
   }
 });
 
+test('One-board-per-project instructions preserve each import source in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const passages = Object.entries(english).filter(([, text]) =>
+    text.startsWith(': each swimlane the import would create') &&
+    /(?:board\.|swimlane\.|the swimlane|issue in one swimlane,)$/u.test(text));
+  assert.ok(passages.length >= 19);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const [key, source] of passages) {
+      const label = catalog[key];
+      const id = name + ':' + key;
+      assert.ok(label && label !== source, id);
+      const product = source.match(/\. An? (.+?) import /u)?.[1];
+      if (product) assert.ok(label.includes(product), id + ' missing ' + product);
+    }
+  }
+});
+
 test('Generalized importer guides preserve source names and code delimiters in every locale', async () => {
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const passages = Object.entries(english).filter(([, text]) =>
