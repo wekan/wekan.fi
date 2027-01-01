@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate time tracking, date and calendar links and guide titles.
+  Use the localized chart names in the board report index and preserve
+  the Flowtime and Pomodoro names. Thanks to xet7.
+
 - Translate metrics, logs, statistics and integrations links, operating
   system labels and navigation paths for board settings, imports and
   administration. Thanks to xet7.

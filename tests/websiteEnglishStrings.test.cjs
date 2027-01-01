@@ -1664,3 +1664,53 @@ test('Monitoring and integration headings retain tool names', async () => {
     }
   }
 });
+
+test('time guides name both timers and list localized board reports in order', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const reports = [
+    'board-view-dashboard',
+    'board-view-burndown',
+    'board-view-burnup',
+    'board-view-cumulative-flow',
+    'wekan-fi-control-chart',
+    'board-view-cycle-time',
+    'board-view-flow-efficiency',
+    'board-view-lead-time',
+    'board-view-throughput-histogram',
+    'board-view-wip-run',
+    'board-view-pulse',
+  ];
+  const labels = [
+    'wekan-fi-time-tracking',
+    'wekan-fi-text-d2e9caa9cf71384e9e4b',
+    'wekan-fi-text-fa0e9778723364104032',
+    'wekan-fi-day-of-week-start',
+    'wekan-fi-text-0d3aa494cb4e6f327f1d',
+    'wekan-fi-text-06fde0489615a56099a1',
+    'wekan-fi-text-c2d8a6711dcc1b677011',
+    'wekan-fi-calendar-systems',
+    'wekan-fi-board-report-charts',
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of labels) {
+      assert.ok(data[key] && data[key] !== english[key], name + ' ' + english[key]);
+      assert.deepEqual(translationTokens(data[key]), translationTokens(english[key]), name);
+    }
+    const timers = data['wekan-fi-text-d2e9caa9cf71384e9e4b'];
+    assert.ok(timers.includes('Flowtime') && timers.includes('Pomodoro'), name);
+    const index = data['wekan-fi-text-06fde0489615a56099a1'];
+    // Finnish combines the two progress charts in one phrase in the guide.
+    if (name === 'fi') {
+      assert.equal(index, require('../i18n/docs/fi.json')['/docs/'][english['wekan-fi-text-06fde0489615a56099a1']]);
+      continue;
+    }
+    let start = 0;
+    for (const key of reports) {
+      const term = data[key].trim().replace(' -Diagramm', '-Diagramm');
+      const pos = index.indexOf(term, start);
+      assert.ok(pos >= start, name + ' ' + key);
+      start = pos + term.length;
+    }
+  }
+});
