@@ -1086,3 +1086,26 @@ test('Documentation index preserves the security test count and example names in
     assert.doesNotMatch(value, /guard security behavio[u]?r|including named ones|come back unnoticed|[@#%]/iu, name);
   }
 });
+
+test('Documentation index localizes the fixes table in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const keys = [
+    'wekan-fi-a-bug-that-is-not-fixed-yet',
+    'wekan-fi-security-fixes',
+    'wekan-fi-to-know-a-fix-stays-fixed',
+    'wekan-fi-to-report-a-bug',
+    'wekan-fi-what-changed-in-a-release',
+    'wekan-fi-where-fixes-are-recorded-and-what-happens',
+    'wekan-fi-where-to-look',
+    'wekan-fi-you-want',
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const value = catalog[key]?.trim();
+      assert.ok(value && value.toLowerCase() !== english[key].toLowerCase(), name + ' ' + key);
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name + ' ' + key);
+    }
+    assert.doesNotMatch(catalog['wekan-fi-to-know-a-fix-stays-fixed'], /fix stays fixed/iu, name);
+  }
+});

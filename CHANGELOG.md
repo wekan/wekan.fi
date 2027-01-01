@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Fill untranslated headings and instructions in the documentation index
+  table of fixes. Clarify how to check for recurring bugs and correct the
+  unrelated Bashkir introduction. Thanks to xet7.
+
 - Translate or correct the description of the 24 security tests on the
   documentation index in 198 catalogs. Verify all four example test names
   in every website locale. Thanks to xet7.
