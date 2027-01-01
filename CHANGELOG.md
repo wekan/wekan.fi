@@ -1,5 +1,10 @@
 # Upcoming wekan.fi release
 
+- Translate lists of chart names, fields and actions in the guides using
+  the website’s localized menu labels. Correct the Collapse action in
+  Chinese and Arabic menus. Restore localized attachment, storage,
+  checklist and account labels after a catalog merge. Thanks to xet7.
+
 - Allow the repository links and sign-in examples in the translated guides
   during the Pages build. Thanks to xet7.
 

@@ -2982,3 +2982,18 @@ test('Guide lists use the correct UI labels in order and prefer complete transla
   assert.match(JSON.parse(read('i18n/zh.json'))['Watch, Star'], /、/u);
   assert.match(JSON.parse(read('i18n/ar.json'))['Watch, Star'], /، /u);
 });
+
+test('Storage labels retain S3/MinIO as one product label in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = JSON.parse(fs.readFileSync('i18n/data/' + name + '.i18n.json', 'utf8'));
+    assert.ok(data['s3-minio-storage'].includes('S3/MinIO'), name);
+    for (const key of ['attachment', 'checklists', 'attachment-limits', 'export-board-without-archive',
+      'export-board-without-attachments', 'impersonate-user', 's3-minio-storage',
+      'admin-people-currently-online', 'avatars', 'storage', 'collapse', 'board-view-collapse']) {
+      assert.deepEqual(translationTokens(data[key]), translationTokens(english[key]), name + ' ' + key);
+    }
+  }
+});
