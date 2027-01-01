@@ -1853,3 +1853,36 @@ test('webhook delivery and developer guides preserve status codes and service na
     }
   }
 });
+
+test('directory guide and issue links cover every locale and retain key sequences', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const labels = [
+    ['wekan-fi-directory-structure'],
+    ['wekan-fi-text-f665b27ce34765f5f397'],
+    ['wekan-fi-text-49e48fafe4019ce21e80'],
+    ['wekan-fi-text-64ec5fe963fbc00621b4', 'Sandstorm'],
+    ['wekan-fi-text-c865ebb3052c863b4aea'],
+    ['wekan-fi-text-9afd1b0eafdf8ceb90ae'],
+    ['wekan-fi-text-ff7c5467ce496637e5ba'],
+    ['wekan-fi-text-caf3f69b1dd1e9a90314'],
+    ['wekan-fi-text-82f4e719a19ce7e57373'],
+    ['wekan-fi-text-7ef1d96bba986e615eaa'],
+    ['wekan-fi-text-567c24c1f14445d2a5b0'],
+    ['wekan-fi-text-f2d61e28031968587037', 'Ctrl+Z'],
+    ['wekan-fi-text-13872ce9d697b032a5fa', 'LDAP'],
+    ['wekan-fi-text-1664ccbfcc0efe1505b9', 'xet7', 'WeKan'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    if (name === 'mn') assert.match(data['wekan-fi-directory-structure'], /Хавтас/);
+    if (name === 'ha') assert.match(data['wekan-fi-directory-structure'], /fayiloli/);
+    for (const [key, ...terms] of labels) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value, name + ' ' + source);
+      assert.notEqual(value, source, name + ' ' + source);
+      for (const term of terms) assert.ok(value.includes(term), name + ' ' + term);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

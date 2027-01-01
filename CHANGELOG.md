@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate directory guide headings, issue categories, keyboard navigation
+  and maintainer links in all 230 locales. Thanks to xet7.
+
 - Translate webhook delivery instructions, destinations and developer guide
   links across all 230 locales. Keep Snap and HTTP 200 OK intact. Thanks to xet7.
 
