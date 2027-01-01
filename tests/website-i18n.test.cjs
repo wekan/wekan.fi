@@ -1225,18 +1225,25 @@ test('Translated action steps preserve the menu icon and scope commands to the r
     assert.ok(list('. The icon becomes a filled star and the entry reads'), name);
     assert.ok(lane('. The icon becomes a filled star and the entry now reads'), name);
     assert.ok(lane('To remove the star, open the menu again and click'), name);
-    if (region(name) !== 'Europe') continue;
     assert.equal(card(' page ('), ' (', name);
     assert.ok(card('), where a starred card opens in place.')?.startsWith('), '), name);
     assert.equal(list(' page ('), ' (', name);
+    assert.ok(list('), with starred boards, swimlanes and cards. See')?.startsWith('), '), name);
+    assert.notEqual(translator(dictionary, root + 'Lists/')(' page ('), ' (', name);
+    assert.ok(card("Find the card again in the header's bookmarks dropdown or on the"), name);
+    assert.ok(list("Open the starred list from the header's bookmarks dropdown, or from the"), name);
+    const recent = card("Starred cards appear in the header's bookmarks dropdown (the five most recently starred) and on the");
+    assert.deepEqual(recent?.match(/\d+/g), ['5'], name);
+    const opens = card('), where a starred card opens in place.');
+    const linked = card('), where a starred card opens in place. See');
+    assert.ok(linked?.startsWith(opens + ' ') && linked.length > opens.length + 1, name);
+    if (region(name) !== 'Europe') continue;
     assert.equal(lane(' view.'), '.', name);
     assert.equal(lane(' page ('), ' (', name);
     for (const phrase of ['. Choose', 'to open the', '). You can also open', 'from the member menu.']) {
       assert.ok(lane(phrase), name + ' ' + phrase);
     }
     assert.ok(lane('Open the board in the'), name);
-    assert.ok(list('), with starred boards, swimlanes and cards. See')?.startsWith('), '), name);
-    assert.notEqual(translator(dictionary, root + 'Lists/')(' page ('), ' (', name);
   }
   const sample = {Click: 'Napsautus', __docs: {'@action-steps': {Click: 'Napsauta'}}};
   assert.equal(translator(sample, root + 'Cards/QR-Code/')('Click'), 'Napsauta');

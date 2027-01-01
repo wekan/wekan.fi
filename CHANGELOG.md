@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate where to find starred cards and lists and explain that the header
+  menu shows the five most recently starred cards in all 230 non-English
+  locales. Thanks to xet7.
+
 - Translate the steps for stopping card notifications and removing list
   and swimlane bookmarks in 133 more locales, including how the star icon
   and menu labels change. Thanks to xet7.
