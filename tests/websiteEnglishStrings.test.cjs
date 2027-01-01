@@ -779,3 +779,32 @@ test('Ten-string audit notes retain locale names, counts and review scope', asyn
     assert.equal(translator({__docs: docs, [note]: 'Exact'}, page)(note), 'Exact');
   }
 });
+
+test('Audit inventories preserve remaining values, locale files and pending Transifex keys', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const page = '/docs/Features/Translations/Audit/';
+  const notes = Object.values(english).filter(text => text.startsWith('inventory counts '));
+  assert.ok(notes.length >= 7);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const docs = require('../i18n/docs/' + name + '.json');
+    const translate = translator({__docs: docs}, page);
+    for (const note of notes) {
+      const result = translate(note);
+      assert.ok(result && result !== note, name + ' ' + note);
+      const numbers = value => value.match(/\d{1,3},\d{3}|\d+/gu).sort();
+      assert.deepEqual(numbers(auditNumericText(name, result)), numbers(note), name);
+      assert.equal(result.split('Transifex').length, 2, name);
+      assert.deepEqual(translationTokens(result), [], name);
+      const changed = note.replace(/\d+,\d+/u, '12,345').replace(/across \d+/u, 'across 345');
+      assert.equal(translate(changed), result.replace(/\d+,\d+/u, '12,345')
+        .replace(note.match(/across (\d+)/u)[1], '345'), name);
+    }
+    const note = notes[0];
+    assert.equal(translate(note.replace('non-English', 'English')), undefined);
+    assert.equal(translate(note.replace('pending', 'completed')), undefined);
+    assert.equal(translate(note + ' Extra text.'), undefined);
+    assert.equal(translator({__docs: docs}, '/')(note), undefined);
+    assert.equal(translator({__docs: docs, [note]: 'Exact'}, page)(note), 'Exact');
+  }
+});

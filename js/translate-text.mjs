@@ -85,6 +85,13 @@ export function translator(dictionary, page) {
       const pattern = key.replace(pair[1], '__filled__').replace(pair[2], '__remaining__');
       return docs?.[page]?.[pattern]?.replace('__filled__', pair[1]).replace('__remaining__', pair[2]);
     }
+    if (key.startsWith('inventory counts ')) {
+      const match = key.match(/^inventory counts (\d{1,3},\d{3}) remaining values across (\d+) non-English locale files,/u);
+      if (!match) return;
+      const [, values, files] = match;
+      const pattern = key.replace(values, '__values__').replace(files, '__files__');
+      return docs?.[page]?.[pattern]?.replace('__values__', values).replace('__files__', files);
+    }
     if (key.startsWith('These ten ')) {
       const match = key.match(/^These ten (?:report )?strings remain English in ((\d+|six|seven) locales|Cherokee, Inuktitut and Tigre)\. Ordinary placeholders decrease from (\d{1,3},\d{3}) to (\d{1,3},\d{3}) across /u);
       if (!match) return;

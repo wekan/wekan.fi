@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate seven inventory notes in the translation audit for all 230
+  non-English locales, preserving both counts and the inclusion of pending
+  Transifex keys. Thanks to xet7.
+
 - Translate 17 audit notes about strings still in English across all 230
   non-English locales. Keep the historical counts and identify the final
   three languages by their native names. Thanks to xet7.
