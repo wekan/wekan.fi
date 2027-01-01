@@ -131,6 +131,29 @@ test('documentation translations preserve formatting tokens in each scope', () =
   }
 });
 
+test('Documentation history and code references preserve the wiki domain and inline code boundaries', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const keys = [
+    'Add the docs from the wekan.wiki, this page among them',
+    'From the current code (',
+    'What the export writes (',
+  ];
+  const sources = new Set(Object.values(english));
+  for (const key of keys) assert.ok(sources.has(key), key);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = {__docs: require('../i18n/docs/' + name + '.json')};
+    const tr = translator(dictionary, '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Kanri/');
+    for (const key of keys) {
+      const value = tr(key);
+      assert.ok(value && value !== key, name + ' ' + key);
+      if (key.endsWith('(')) assert.ok(value.endsWith(' (') && value.trim().length > 2, name);
+      else assert.equal(value.split('wekan.wiki').length, 2, name);
+      assert.equal(translator(dictionary, '/')(key), undefined);
+    }
+  }
+});
+
 test('Single file selection keeps the noun once around inline file extensions', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');

@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the wekan.wiki history link and introductions to code and
+  export details on 27 documentation pages in all 230 non-English locales.
+  Thanks to xet7.
+
 - Translate file selection for Google Takeout, Microsoft Outlook and
   monday.com in all 230 non-English locales. Thanks to xet7.
 
