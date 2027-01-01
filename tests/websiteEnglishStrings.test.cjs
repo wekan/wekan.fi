@@ -1145,3 +1145,21 @@ test('Documentation index preserves the changelog security heading in every loca
     assert.doesNotMatch(value, /for named vulnerabilities|at the top of a release|[@#%]/iu, name);
   }
 });
+
+test('Documentation index connects the changelog, feed and releases in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const lead = english['wekan-fi-every-release-lists-its-new-features-dependency'];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = {__docs: require('../i18n/docs/' + name + '.json')};
+    const tr = translator(dictionary, '/docs/');
+    for (const key of ['ChangeLog', lead, 'RSS feed', 'and at', 'Releases']) {
+      const value = tr(key);
+      assert.ok(value && value !== key, name + ' ' + key);
+      assert.deepEqual(translationTokens(value), translationTokens(key), name);
+    }
+    assert.match(tr('RSS feed'), /RSS/u, name);
+    assert.doesNotMatch(tr(lead), /every release lists|also as an/iu, name);
+    assert.equal(translator(dictionary, '/docs/API/Cards/')(lead), undefined, name);
+  }
+});

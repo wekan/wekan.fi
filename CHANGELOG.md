@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Localize the release notes row on the documentation index in all 230
+  locales, including the links to the changelog, RSS feed and releases.
+  Thanks to xet7.
+
 - Correct the directions to named vulnerabilities and security fixes on
   the documentation index in 211 catalogs. Keep the CRITICAL SECURITY
   heading searchable in all 230 locales. Thanks to xet7.
