@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Basque, Esperanto,
+  Luxembourgish, Occitan, Latin and Maltese. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Icelandic, Faroese,
   Irish and Scottish Gaelic. Thanks to xet7.
 
