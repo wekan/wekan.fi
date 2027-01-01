@@ -1943,3 +1943,30 @@ test('import limits distinguish a failed import from a partial import in every l
     assert.notEqual(data['wekan-fi-text-e8ecd15ba89f6fa14a1f'], data['wekan-fi-text-f390bde55b01621d6370'], name);
   }
 });
+
+test('file selection and clipboard steps retain import formats in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const steps = Object.keys(english).filter(key =>
+    /^,? ?choose several (?:.* )?files, or one$/iu.test(english[key]) ||
+    /^Paste the (?:JSON|text) into the (?:text )?box and click$/u.test(english[key]) ||
+    ['Open the CSV file in a text editor and copy all of it.',
+      'Paste the JSON into the text box. Tick the parts to import.',
+      'Tick the parts to import ('].includes(english[key])
+  );
+  assert.ok(steps.length >= 20);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of steps) {
+      const value = data[key];
+      const source = english[key];
+      assert.ok(value?.trim(), name + ' ' + source);
+      assert.notEqual(value, source, name + ' ' + source);
+      assert.doesNotMatch(value, /#|\.zip/iu, name + ' ' + source);
+      for (const token of source.match(/CSV|TSV|JSON|XML|RSS|Asana|Jira|Redmine|OpenProject|Trello|Kanboard|Zenkit|Quire/gu) || []) {
+        assert.ok(value.includes(token), name + ' ' + token);
+      }
+      if (source.endsWith('(')) assert.ok(value.endsWith('('), name);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

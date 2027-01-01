@@ -423,6 +423,20 @@ try {
     check(translated, localized, name);
     check('What it is', localized, name);
     const guide = translator(dictionary, asana);
+    const paste = 'Paste the JSON into the text box. Tick the parts to import.';
+    const kanboard = formats + 'Kanboard/';
+    const translatedPaste = translator(dictionary, kanboard)(paste);
+    assert.ok(translatedPaste?.includes('JSON'), name);
+    check(translatedPaste, localized, name, kanboard);
+    check(paste, localized, name, kanboard);
+    const csv = 'Open the CSV file in a text editor and copy all of it.';
+    const csvPage = formats + 'Todoist/';
+    const csvText = translator(dictionary, csvPage)(csv);
+    assert.ok(csvText?.includes('CSV') && localized.get(csvPage).body.includes(csvText), name + ' CSV');
+    const files = guide(bulkFiles);
+    assert.ok(files?.includes('Asana') && files.includes('JSON'), name);
+    assert.match(files, /^(?:, | )/u, name);
+    assert.ok(localized.get(asana).body.includes((guide('Import many boards') + files + ' .zip').replace(/\s+/gu, ' ')), name);
     const menuLabel = guide(menu);
     assert.ok(menuLabel?.endsWith(' → Asana'), 'Import path in ' + name);
     check(menuLabel, localized, name, asana);
@@ -729,12 +743,6 @@ try {
         const instructions = translate(split) + ' ' + translate('Default') + translate(files);
         assert.ok(localized.get(page).body.includes(instructions.replace(/\s+/gu, ' ')), name + ' ' + unit);
       }
-      const paste = 'Paste the JSON into the text box. Tick the parts to import.';
-      const kanboard = formats + 'Kanboard/';
-      const translatedPaste = translator(dictionary, kanboard)(paste);
-      assert.ok(translatedPaste?.includes('JSON'), name);
-      check(translatedPaste, localized, name, kanboard);
-      check(paste, localized, name, kanboard);
       const todoist = formats + 'Todoist/';
       const memberStep = translator(dictionary, todoist);
       const parts = ['Paste the text into the box and click ', 'Import', '. A ', 'Map members',
@@ -774,10 +782,6 @@ try {
       assert.ok(markdown(archived), name + ' missing archive exclusion');
       check(markdown(archived), localized, name, markdownPage);
       check(archived, localized, name, markdownPage);
-      const csv = 'Open the CSV file in a text editor and copy all of it.';
-      const csvPage = formats + 'Todoist/';
-      const csvText = translator(dictionary, csvPage)(csv);
-      assert.ok(csvText?.includes('CSV') && localized.get(csvPage).body.includes(csvText), name + ' CSV');
       assert.equal(guide('choose'), guide(', choose').replace(/^, /u, ''), name);
       assert.ok(localized.get(formats + 'Kanri/').body.includes('JSON ' + guide('choose') + ' Kanri'), name);
       const problems = '/docs/Features/Admin-Panel/Problems/';
@@ -1321,12 +1325,8 @@ try {
       assert.doesNotMatch(body, /importBoard [.,]|boardCreationGuard\.js [.,]/u, name);
       check(access[4], localized, name, asana);
       check(importAccess[4], localized, name, asana);
-      const files = guide(bulkFiles);
-      assert.ok(files?.includes('Asana') && files.includes('JSON'), name);
-      assert.match(files, /^(?:, | )/u, name);
       const members = guide(bulkMembers);
       assert.ok(members && members !== bulkMembers, name);
-      assert.ok(body.includes((guide('Import many boards') + files + ' .zip').replace(/\s+/gu, ' ')), name);
       check(members, localized, name, asana);
       check(bulkMembers, localized, name, asana);
       for (const [format, source] of selectionSteps) {

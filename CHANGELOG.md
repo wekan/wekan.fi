@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Complete file selection, CSV copying and JSON paste instructions in 133
+  more locales. Test translated searches across all regions. Thanks to xet7.
+
 - Complete import size and count warnings in 133 more locales. Preserve file
   types, limits and the distinction between stopping and skipping excess data.
   Thanks to xet7.
