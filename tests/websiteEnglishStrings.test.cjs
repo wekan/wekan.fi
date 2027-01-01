@@ -827,6 +827,7 @@ test('Full inventory audit paragraphs preserve the test totals and source identi
     'bn as mr ne gu-IN pa',
     'ta te-IN kn ml si or_IN',
     'kk ky mn tg tt tk_TM',
+    'ur ps sd ckb ku ary',
   ].join(' ').split(' '));
   const tokens = text => text.match(/WEBHOOKS_ATTRIBUTES|GET \/workflows|Wrike|HTML|ZIP|Blockly|\d+/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
@@ -910,9 +911,27 @@ test('Inventory audit paragraphs use local vocabulary for translation and tests'
     tg: /озмоишҳои тарҷума/u,
     tt: /Тәрҗемә.*сынау/u,
     tk_TM: /Terjime.*synag/u,
+    ur: /ترجمے.*آزمائش/u,
+    ps: /ژباړې.*ازموینو/u,
+    sd: /ترجمي.*آزمائشن/u,
+    ckb: /تاقیکردنەوەی وەرگێڕان/u,
+    ku: /ceribandinên wergerê/u,
+    ary: /ديال اختبارات الترجمة/u,
   };
   for (const [locale, pattern] of Object.entries(words)) {
     const data = require('../i18n/data/' + locale + '.i18n.json');
     for (const key of keys) assert.match(data[key], pattern, locale + ' ' + key);
+  }
+});
+
+test('Arabic commas follow --list without an extra space in audit summaries', () => {
+  const {translator} = require('../js/translate-text.mjs');
+  const page = '/docs/Features/Translations/Audit/';
+  for (const locale of ['ary', 'ckb', 'ur']) {
+    const docs = require('../i18n/docs/' + locale + '.json');
+    const template = Object.keys(docs[page]).find(key => key.startsWith('inventory counts __'));
+    const input = template.replace('__values__', '63,078').replace('__files__', '153');
+    const result = translator({__docs: docs}, page)(' ' + input);
+    assert.ok(result.startsWith(locale === 'ur' ? ' چلانے' : '، '), locale);
   }
 });
