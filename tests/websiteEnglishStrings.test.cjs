@@ -823,6 +823,7 @@ test('Full inventory audit paragraphs preserve the test totals and source identi
     'eu eo lb oc la mt',
     'an ast-ES co sc scn nap',
     'fur rm ve-CC lld wa wa-RR',
+    'yue_CN wuu-Hans th jv tl sw ht pap',
   ].join(' ').split(' '));
   const tokens = text => text.match(/WEBHOOKS_ATTRIBUTES|GET \/workflows|Wrike|HTML|ZIP|Blockly|\d+/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
@@ -870,4 +871,17 @@ test('Inventory audit translations distinguish Cyrillic alphabets and Baltic voc
   const key = keys.find(k => english[k].includes('Latvian vocabulary'));
   assert.match(require('../i18n/data/lv.i18n.json')[key], /latviešu.*lietuviešu/u);
   assert.match(require('../i18n/data/lt.i18n.json')[key], /latviški.*lietuviškų/u);
+});
+
+test('Inventory paragraphs use Cantonese and Wu vocabulary and scripts', () => {
+  const yue = require('../i18n/data/yue_CN.i18n.json');
+  const wuu = require('../i18n/data/wuu-Hans.i18n.json');
+  for (const [key, value] of Object.entries(english)) {
+    if (!value.endsWith('A fresh full per-locale')) continue;
+    assert.match(yue[key], /嘅.*翻譯/u);
+    assert.match(wuu[key], /呒没.*翻译/u);
+  }
+  const audit = require('../i18n/docs/yue_CN.json')['/docs/Features/Translations/Audit/'];
+  const summary = Object.keys(audit).find(k => k.startsWith('inventory counts __'));
+  assert.match(audit[summary], /所有語言嘅翻譯同意思核對/u);
 });

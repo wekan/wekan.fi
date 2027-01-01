@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Cantonese, Wu Chinese,
+  Thai, Javanese, Tagalog, Swahili, Haitian Creole and Papiamento.
+  Keep the Cantonese inventory summary in traditional characters. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Friulian, Romansh,
   Venetian, Ladin, Walloon and Waray. Thanks to xet7.
 
