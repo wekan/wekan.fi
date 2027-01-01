@@ -95,8 +95,8 @@ reports omit field values and email addresses.
 - **Batches**: cards and what hangs under them are streamed and looked up 1,000
   at a time (`CHUNK`), with a 100 ms pause between batches whenever the CPU is
   busy (`pauseIfBusy(100)`).
-- **Schedule**: an hourly timer runs the nightly scan when the server's local
-  hour is 1, 2, 3, 4 or 5 (so between 01:00 and 06:00), only when the last scan
+- [Scheduled Jobs](Scheduled-Jobs.md) runs the scan daily at 05:15 UTC by
+  default. A scheduled scan only runs when the previous scan
   is older than 20 hours (`EVERY_MS`), and only once the CPU is quiet
   (`runWhenCpuLow`, waiting at most 55 minutes for that).
 - **Claims**: a scan or repair claims the `scan` document of the `dataHealth`
@@ -108,7 +108,7 @@ reports omit field values and email addresses.
 
 ### When it runs
 
-- **At night**, as above, once a day, when the CPU is quiet, pausing whenever the
+- At the configured time, when the CPU is quiet, pausing whenever the
   machine gets busy.
 - **Start** under **Data health** in Problems / Summary runs it straight away,
   without waiting for a quiet CPU (it still slows down under load).
@@ -124,8 +124,7 @@ three-field projections. Memory grows with the number of boards, lists,
 swimlanes and custom fields, not with the number of cards: cards and what hangs
 under them are streamed and looked up a thousand at a time. Only `find`,
 `distinct` and, for duplicate card numbers, `aggregate` are used, so it also
-runs on FerretDB; where `aggregate` is missing that one check is skipped. There
-is no switch to turn it off: it only reads.
+runs on FerretDB; where `aggregate` is missing that one check is skipped. Pause the automatic scan by clearing its checkbox in Scheduled Jobs.
 
 ### What it shows
 

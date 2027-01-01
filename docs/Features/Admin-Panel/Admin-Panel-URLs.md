@@ -81,6 +81,8 @@ OAuth providers and Passwordless login each have their own menu entry.
 | URL | Pane | Pane id |
 | --- | --- | --- |
 | `/admin/problems/summary` | Summary | `report-summary` |
+| `/admin/problems/maintenance` | Scheduled Jobs | `report-maintenance` |
+| `/admin/problems/calendar` | Calendar | `report-calendar` |
 | `/admin/problems/compliance` | Compliance (a read-only checklist) | `report-compliance` |
 | `/admin/problems/backup` | Backup (status and history; settings stay in Attachments / Backup) | `features-backup` |
 | `/admin/problems/boards-without-admin` | Boards without BoardAdmin | `report-missing-admins` |

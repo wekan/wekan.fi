@@ -49,6 +49,8 @@ Admin Panel / Settings (see [The menu](#the-menu) below).
 | Menu path | URL slug | Page |
 | --- | --- | --- |
 | Problems / Summary | `summary` | [Summary.md](Summary.md) |
+| Problems / Scheduled Jobs | `maintenance` | [Scheduled Jobs](Scheduled-Jobs.md) |
+| Problems / Calendar | `calendar` | [Calendar](Calendar.md) |
 | Problems / Compliance | `compliance` | [Compliance.md](Compliance.md) |
 | Problems / Backup | `backup` | [Backup.md](../../../Backup/Backup.md#did-the-backup-work-history-health-and-monitoring) |
 | Problems / Boards without BoardAdmin | `boards-without-admin` | [Choose an administrator](Summary.md#boards-without-boardadmin) |
@@ -76,7 +78,7 @@ Admin Panel / Settings (see [The menu](#the-menu) below).
 | Problems / Filesystem integrity | `integrity` | [Filesystem-integrity.md](Filesystem-integrity.md) |
 | Problems / Email | `mail` | [Bounces.md](../../Email/Bounces.md#when-something-goes-wrong) |
 
-0 of these 25 panes has no page of its own: every pane above links one. A pane
+0 of these 29 panes has no page of its own: every pane above links one. A pane
 added to the menu without a page gets a dash here and is counted in this
 sentence.
 
@@ -85,8 +87,8 @@ metadata, detected types, storage references and available recovery evidence.
 
 ## The menu
 
-Admin Panel / Problems opens on **Summary**, then **Backup**, then the
-**Reports** group.
+Admin Panel / Problems opens on **Summary**, then **Scheduled Jobs**,
+**Calendar**, **Compliance**, **Backup** and the **Reports** group.
 
 **Security**, **Delete** and **Notifications** used to be a "Settings" group
 here. They are settings, not problems, and on 2026-11-19 they moved to Admin

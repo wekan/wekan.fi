@@ -116,8 +116,12 @@ are not reachable from the current Admin Panel menu. Current storage panes use
 | Pane / URL slug | Implementation | Behavior and limits |
 | --- | --- | --- |
 | Summary (`summary`) | [systemStatus.js](https://github.com/wekan/wekan/blob/main/server/methods/systemStatus.js) | Actual startup/login checks, active migrations and problem streams. |
+| Scheduled Jobs (`maintenance`) | [maintenance.js](https://github.com/wekan/wekan/blob/main/server/lib/maintenance.js) | Admin-only schedules, next starts and results. |
+| Calendar (`calendar`) | [problemCalendar.js](https://github.com/wekan/wekan/blob/main/server/lib/problemCalendar.js) | UTC event counts and day details, including maintenance and backups. |
 | Compliance (`compliance`) | [complianceChecks.js](https://github.com/wekan/wekan/blob/main/server/methods/complianceChecks.js) | Read-only checklist of the settings GDPR, HIPAA, NIS2, ISO 27001 and SOC 2 look for, each linking to its pane; changes nothing. |
 | Backup (`backup`) | [backup.js](https://github.com/wekan/wekan/blob/main/server/methods/backup.js) | Recorded backup runs, health of the instance backup and its history (backupHistory method); settings stay in Attachments / Backup. |
+| Boards without BoardAdmin (`boards-without-admin`) | [Summary](Problems/Summary.md) | Lists boards that need an administrator. |
+| All logs (`all-logs`) | [All logs](Problems/All-Logs.md) | Download problem reports. |
 | Security Report (`security-report`) | [eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js) | Recorded security events, search, detail and acknowledgement. |
 | Impersonation Report (`impersonation`) | [impersonationReport.js](https://github.com/wekan/wekan/blob/main/server/publications/impersonationReport.js) | Scoped event publication and counts. |
 | Password length (`password-length`) | [shortPasswordLogins.js](https://github.com/wekan/wekan/blob/main/server/lib/shortPasswordLogins.js) | The minimum password length and whether it is enforced, saved as Login settings; one row per account that signed in with a shorter password, reported by its browser, with the Too short / Fixed / All filter. |

@@ -101,11 +101,12 @@ only momentarily unreachable is not a crash (`isTransientDatabaseError` in
 The daily scan of stored files (same name, size, modification time, md5,
 sha256 and sha512, signed with ed25519;
 [server/lib/fileIntegrityScan.js](https://github.com/wekan/wekan/blob/main/server/lib/fileIntegrityScan.js))
-and the hourly change history audit
+and the change history audit
 ([server/lib/historyIntegrityScan.js](https://github.com/wekan/wekan/blob/main/server/lib/historyIntegrityScan.js))
 report what they find to the [Security Report](Security-Report.md), as
-**StorageBleed** and **HistoryIntegrity**, not to this stream. They can be
-turned off with `WEKAN_INTEGRITY_SCAN=false` and
+**StorageBleed** and **HistoryIntegrity**, not to this stream. Both run daily by default. Change their times or pause them in
+[Scheduled Jobs](Scheduled-Jobs.md). Server administrators can also disable
+them with `WEKAN_INTEGRITY_SCAN=false` and
 `WEKAN_HISTORY_INTEGRITY_SCAN=false`; `WEKAN_INTEGRITY_PRIVATE_KEY` supplies the
 signing key instead of one generated and kept in the database.
 
