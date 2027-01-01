@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate import warnings and recovery instructions in 123 more locales.
+  Fill eight missing click labels and check seven guides in every locale. Thanks to xet7.
+
 - Translate import warnings and report locations for Europe and the Americas.
   Check the instructions in seven import guides. Thanks to xet7.
 

@@ -616,31 +616,31 @@ try {
       check(heading, localized, name, asana);
       check(timeout, localized, name, asana);
     }
-    if (['Europe', 'Americas'].includes(region(name))) {
-      const reportLocation = 'Admin Panel → Problems → Recovery';
-      for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
-        const target = formats + service + '/';
-        const translate = translator(dictionary, target);
-        let instruction;
-        if (service === 'Mail' || service === 'Google-Takeout') {
-          const suffix = service === 'Mail' ? ', and read the loss report.' :
-            ', and read the loss report: it lists the products in the zip that have no place on a board.';
-          const ending = translate(suffix);
-          assert.match(ending, /^[ ,]/u, name + ' ' + service);
-          instruction = translate('Import') + ending;
-        } else {
-          const parts = service === 'WeKan' ? [
-            'Read the loss report on the import page, if there is one. It is also kept in',
-          ] : [
-            'If anything could not be brought over, the import page shows it under',
-            'Imported with warnings',
-            'before it opens the board. The same report is kept in',
-          ];
-          instruction = [...parts, reportLocation].map(part => translate(part)).join(' ');
-        }
-        assert.ok(localized.get(target).body.includes(instruction), name + ' ' + service + ' ' + instruction);
-        check(instruction, localized, name, target);
+    const reportLocation = 'Admin Panel → Problems → Recovery';
+    for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
+      const target = formats + service + '/';
+      const translate = translator(dictionary, target);
+      let instruction;
+      if (service === 'Mail' || service === 'Google-Takeout') {
+        const suffix = service === 'Mail' ? ', and read the loss report.' :
+          ', and read the loss report: it lists the products in the zip that have no place on a board.';
+        const ending = translate(suffix);
+        assert.match(ending, /^(?: |[,،] |[，、])/u, name + ' ' + service);
+        const click = translate('Click ');
+        assert.ok(click?.trim(), name + ' ' + service);
+        instruction = click + translate('Import') + ending;
+      } else {
+        const parts = service === 'WeKan' ? [
+          'Read the loss report on the import page, if there is one. It is also kept in',
+        ] : [
+          'If anything could not be brought over, the import page shows it under',
+          'Imported with warnings',
+          'before it opens the board. The same report is kept in',
+        ];
+        instruction = [...parts, reportLocation].map(part => translate(part)).join(' ');
       }
+      assert.ok(localized.get(target).body.includes(instruction), name + ' ' + service + ' ' + instruction);
+      check(instruction, localized, name, target);
     }
     if (region(name) === 'Europe') {
       for (const [guide, keys] of [
