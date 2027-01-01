@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add the OpenProject custom field sync rules to six more website catalogs,
+  covering Bambara, Ewe, Fulah, Greenlandic, Klingon and Volapük. Thanks to xet7.
+
 - Add the OpenProject custom field sync rules to 12 more website catalogs,
   including Bhojpuri, Kurdish, Maithili, Sakha and Sindhi. Thanks to xet7.
 
