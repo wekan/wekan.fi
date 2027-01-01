@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Kinyarwanda, Kirundi,
+  Luganda, Chichewa, Shona, Malagasy and Somali. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Xhosa, Northern Ndebele,
   Swati, Sesotho, Setswana, Sepedi, Xitsonga and Tshivenda. Thanks to xet7.
 
