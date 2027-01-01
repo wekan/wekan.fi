@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the Vikunja and Notion import notes about duplicate project
+  titles, the Swimlane column and lost links in all 230 non-English locales.
+  Thanks to xet7.
+
 - Translate instructions for importing issues from separate files and
   warnings about links lost across boards in 133 more locales. Thanks to xet7.
 

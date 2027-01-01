@@ -259,17 +259,16 @@ test('sponsorship prices retain the currency, billing interval and distinct plat
   }
 });
 
-test('Repository imports include the cross-board loss warning in every locale', async () => {
+test('Import guides include the cross-board loss warning in every locale', async () => {
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const warning = 'Links (parent cards, dependencies) between cards that end up on different boards are reported in the loss report rather than kept.';
   const passages = Object.entries(english).filter(([, text]) =>
-    text === warning || text === '. ' + warning ||
-    (text.includes('To get one board per') && text.endsWith(warning)) ||
+    text.endsWith(warning) || text === "A swimlane has the project's title, or" ||
     text.startsWith('Parent cards and dependencies between cards that end up on different boards') ||
     (text.startsWith('Links between cards that end up on different boards') &&
       /Kanri|OPML|Markdown|Leo/u.test(text)));
   const [warningKey] = passages.find(([, text]) => text === warning);
-  assert.ok(passages.length >= 11);
+  assert.ok(passages.length >= 14);
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const catalog = require('../i18n/data/' + name + '.i18n.json');
     for (const [key, source] of passages) {
@@ -278,7 +277,13 @@ test('Repository imports include the cross-board loss warning in every locale', 
       assert.ok(label && label !== source, id);
       const product = source.match(/GitHub|GitLab|Forgejo|Gitea|Kanri|OPML|Markdown|Leo/u)?.[0];
       if (product) assert.ok(label.includes(product), id + ' missing ' + product);
-      if (source.includes('To get one board per')) {
+      if (source.includes('Swimlane column')) {
+        assert.ok(label.includes('Swimlane'), id + ' missing literal column name');
+      }
+      if (source.endsWith(warning) && key !== warningKey) {
+        if (source !== '. ' + warning) {
+          assert.notEqual(label, catalog[warningKey], id + ' missing context');
+        }
         assert.ok(label.endsWith(catalog[warningKey]), id + ' missing loss warning');
       }
     }
