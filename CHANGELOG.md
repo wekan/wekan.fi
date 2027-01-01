@@ -1,5 +1,10 @@
 # Upcoming wekan.fi release
 
+- Translate card, list and swimlane menu headings and show where to find
+  the ☰ menu in board guides in all 230 non-English locales. Keep sidebar
+  paths translated when a menu label such as Bots has the same spelling
+  in English. Thanks to xet7.
+
 - Translate import choices, sidebar navigation and the menu path for exporting
   all boards across all 230 non-English locales. Thanks to xet7.
 

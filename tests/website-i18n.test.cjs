@@ -1130,8 +1130,8 @@ test('European guides translate shared link and test labels in their page contex
   }
 });
 
-test('European guides translate all card, list and swimlane menu headings and titles', async () => {
-  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+test('All non-English guides translate all card, list and swimlane menu headings and titles', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const {translator} = await import('../js/translate-text.mjs');
   const headings = [];
   for (const section of ['Cards', 'Lists', 'Swimlanes']) {
@@ -1143,7 +1143,6 @@ test('European guides translate all card, list and swimlane menu headings and ti
   }
   assert.ok(headings.length >= 19);
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
-    if (region(name) !== 'Europe') continue;
     const dictionary = JSON.parse(read('i18n/' + name + '.json'));
     for (const [path, title] of headings) {
       const t = translator(dictionary, path);
@@ -1151,6 +1150,18 @@ test('European guides translate all card, list and swimlane menu headings and ti
       assert.ok(label && t(title + ' · WeKan Docs')?.startsWith(label + ' · '), name + ' ' + title);
       if (title.includes(', ')) assert.ok(label.includes(', '), name + ' ' + title);
     }
+    const board = translator(dictionary, '/docs/Features/Board-Sidebar/Board-Settings/Card/');
+    const sidebar = board('Board sidebar (hamburger menu) →');
+    assert.ok(sidebar?.includes('☰') && sidebar.endsWith('→'), name);
+    assert.ok(board('Board sidebar (hamburger menu) → Board Settings → Card')?.startsWith(sidebar), name);
+    assert.ok(board('Board Settings →')?.endsWith('→'), name);
+    assert.ok(board('Board Settings /')?.endsWith('/'), name);
+    for (const label of ['Right sidebar', 'The right sidebar', 'The board sidebar',
+      'Board Settings / Bots', 'Right sidebar / Board Settings / Bots',
+      'Right sidebar / Board Settings / Rules', 'Right sidebar / Board Settings / Export']) {
+      assert.ok(board(label), name + ' ' + label);
+    }
+    assert.equal(board('Board Settings / Unknown action'), undefined, name);
     const card = translator(dictionary, '/docs/Features/Cards/Copy-Card/');
     assert.ok(card("Card menu (☰ in the opened card's header,")?.includes('☰'), name);
     for (const type of ['List', 'Swimlane']) {

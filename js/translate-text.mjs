@@ -75,7 +75,9 @@ export function translator(dictionary, page) {
       // The final item in an import path names the format or product.
       const importSource = label.startsWith('All Boards → Add Board → Import → Import board → ');
       const actionMenu = /^(?:Card|List|Swimlane) menu \/ /u.test(label);
-      const menu = (separator === ' → ' || actionMenu) && docs?.['@menu'];
+      // A translated board settings path can include an unchanged label such as Bots.
+      const boardMenu = /^(?:Right sidebar \/ )?Board Settings \/ /u.test(label);
+      const menu = (separator === ' → ' || actionMenu || boardMenu) && docs?.['@menu'];
       const item = name => /^[A-Z]{2,}$/.test(name) ? name : heading(name, menu);
       const parts = label.split(separator).map((part, index, path) => {
         if (importSource && index === 4 && path.length === 5) return part;
