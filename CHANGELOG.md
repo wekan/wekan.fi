@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add the 20 history recovery audit paragraphs to 15 more website catalogs,
+  including Afrikaans, Breton, Icelandic, Irish and Northern Sami. Thanks to xet7.
+
 - Add the 20 history recovery audit paragraphs to 16 more website catalogs,
   including Aragonese, Haitian Creole, Ladin, Romansh and Walloon. Thanks to xet7.
 
