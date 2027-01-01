@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Complete the shared folder introductions and related page links in all 230
+  locales. Check translated and English folder searches across regions. Thanks to xet7.
+
 - Translate directory guide headings, issue categories, keyboard navigation
   and maintainer links in all 230 locales. Thanks to xet7.
 

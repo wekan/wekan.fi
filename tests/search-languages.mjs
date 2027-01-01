@@ -299,6 +299,18 @@ try {
     const translated = translator(dictionary, path)('What it is');
     assert.ok(translated, 'Missing heading in ' + name);
     const localized = localize(db, dictionary);
+    const folderPage = '/docs/Features/Date/';
+    const folder = translator(dictionary, folderPage);
+    const start = folder('The main page of the ');
+    const end = folder(' folder: it lists what the folder holds.');
+    assert.ok(start && end, name + ' folder introduction');
+    check(start + 'docs/Features/Date' + end, localized, name, folderPage);
+    check('The main page of the docs/Features/Date folder', localized, name, folderPage);
+    for (const prompt of ['Open a page:', 'Files used by these pages:', 'This folder is part of']) {
+      const label = folder(prompt);
+      assert.ok(label, name + ' ' + prompt);
+      check(label, localized, name, folderPage);
+    }
     check(translator(dictionary, security)(lockout), localized, name, security);
     for (const [tool, key] of Object.entries(fileImports)) {
       const target = formats + tool + '/';
@@ -812,12 +824,6 @@ try {
       assert.notEqual(reportStep, englishStep, name);
       check(reportStep, localized, name, reportGuide);
       check(englishStep, localized, name, reportGuide);
-      const folderPage = '/docs/Features/Date/';
-      const folder = translator(dictionary, folderPage);
-      const folderIntro = folder('The main page of the ') + 'docs/Features/Date' +
-        folder(' folder: it lists what the folder holds.');
-      check(folderIntro, localized, name, folderPage);
-      check('The main page of the docs/Features/Date folder', localized, name, folderPage);
       const field = translator(dictionary, inventory);
       const inventoryText = localized.get(inventory).body;
       for (const source of numericRetention) {

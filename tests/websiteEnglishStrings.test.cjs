@@ -1886,3 +1886,36 @@ test('directory guide and issue links cover every locale and retain key sequence
     }
   }
 });
+
+test('folder guides translate both sides of inline paths and related page links', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const keys = [
+    'wekan-fi-text-fea0bf021ad297053dcb',
+    'wekan-fi-text-6b210d7c791b25a1f841',
+    'wekan-fi-text-d235f6a409492120a043',
+    'wekan-fi-text-e0b0e9c3924dbd96fadf',
+    'wekan-fi-text-82bccaa4898dca89eb07',
+    'wekan-fi-text-666cc0d398f5f62c072c',
+    'wekan-fi-text-2fa97693b70fa87b95b2',
+    'wekan-fi-text-734d9c6ef050403d0018',
+    'wekan-fi-text-74ba97f812e4521faceb',
+    'wekan-fi-text-757d56330c297e773413',
+    'wekan-fi-text-8eb0210e80e919652c86',
+    'wekan-fi-text-a2324f39abbde253a84f',
+    'wekan-fi-text-a3aae40a974e7f328033',
+    'wekan-fi-text-d08f4d5f1a0bd65ec72e',
+    'wekan-fi-text-e330f955c917b629b537',
+    'wekan-fi-text-fe979124e3f6a63d2f97',
+    'wekan-fi-text-0d31a97a4d873b939e7e',
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const value = data[key];
+      assert.ok(value?.trim(), name + ' ' + english[key]);
+      assert.notEqual(value, english[key], name + ' ' + key);
+      assert.doesNotMatch(value, /#|docs\/Features\//u, name);
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+    }
+  }
+});
