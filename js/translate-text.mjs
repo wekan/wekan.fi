@@ -200,7 +200,23 @@ export function translator(dictionary, page) {
   // Limit short fragments like "One" to guides with the matching ZIP sentence.
   const exports = docs?.['@board-exports'];
   const format = exports && page.startsWith(imports) ? page.slice(imports.length, -1) : '';
+  const selectFile = ['Google-Takeout', 'Microsoft-Outlook', 'monday-com'].includes(format);
+  function selectionLabel(key, previous, body, start) {
+    if (!selectFile) return;
+    if (key === 'Choose the') return exports[key];
+    if (format === 'Microsoft-Outlook' && key === 'or the') return lookup('or');
+    if (key !== 'file.') return;
+    // The monday.com introduction also ends in ".xlsx file." Keep its
+    // noun separate from the selection step, which may need only a period.
+    if (format === 'monday-com') {
+      if (typeof body === 'string') {
+        if (!/Choose the\s*\.xlsx\s*$/u.test(body.slice(Math.max(0, start - 40), start))) return;
+      } else if (previous?.previousSibling?.textContent.trim() !== exports['Choose the']) return;
+    }
+    return exports[key];
+  }
   function exportLabel(key, next, offset) {
+    if (key === 'file.') return;
     if (!format) return;
     // The noun can precede or follow the inline extension. Translate both
     // halves only in guides with the corresponding file selection step.
@@ -255,7 +271,8 @@ export function translator(dictionary, page) {
   return function translate(original, next, offset = 0, previous) {
     const key = original.trim().replace(/\s+/gu, ' ');
     if (!key) return;
-    const value = commandInput(key, previous, next, offset - original.length) ?? lookup(key) ?? auditCount(key) ??
+    const value = selectionLabel(key, previous, next, offset - original.length) ??
+      commandInput(key, previous, next, offset - original.length) ?? lookup(key) ?? auditCount(key) ??
       sourceFileLabel(key, next, offset) ??
       zipRequestLabel(key, next, offset) ?? microsoftLabel(key, next, offset) ??
       exportLabel(key, next, offset) ??
@@ -265,12 +282,13 @@ export function translator(dictionary, page) {
     // element, or add a comma after a link where English had only a space.
     // After an inline extension, the noun may move before it (French
     // "fichiers .zip.") or form a compound (Finnish ".zip-tiedostoja.").
-    const followsExtension = key === 'file, or paste its text.' || key === 'file and click' ||
+    const followsExtension = (selectFile && key === 'file.') ||
+      key === 'file, or paste its text.' || key === 'file and click' ||
       key === 'files.' || key === 'files).' ||
       (format === 'Excel' && (key === 'file downloads.' || key === 'workbook')) ||
       key === 'that holds them, under' ||
       key.startsWith('that is itself one export (');
-    const fileEnding = followsExtension && (value === '.' || value === ').' || /^-\p{L}/u.test(value));
+    const fileEnding = followsExtension && (/^[.។]$/u.test(value) || value === ').' || /^-\p{L}/u.test(value));
     const closingPeriod = value === '.' && ((reportMenu && key === 'tab.') ||
       (key === 'view.' && docs?.[page]?.[key] === value));
     // The short domains in the bookmark table can end a sentence or form

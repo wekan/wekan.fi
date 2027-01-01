@@ -131,6 +131,38 @@ test('documentation translations preserve formatting tokens in each scope', () =
   }
 });
 
+test('Single file selection keeps the noun once around inline file extensions', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const entries = require('../i18n/docs/' + name + '.json')['@board-exports'];
+    const dictionary = {__docs: {'@board-exports': entries}, 'file.': 'generic', or: 'alternative'};
+    const text = guide => translator(dictionary, base + guide + '/');
+    const lead = entries['Choose the'];
+    const end = entries['file.'];
+    assert.ok(end && end !== 'file.', name);
+    for (const guide of ['Google-Takeout', 'Microsoft-Outlook', 'monday-com']) {
+      const translate = text(guide);
+      const ext = guide === 'monday-com' ? '.xlsx' : '.zip';
+      const body = 'Choose the ' + ext + ' file.';
+      assert.equal(translate('Choose the'), lead, name);
+      assert.equal(translate('file.', body, body.length), end, name);
+      assert.equal(translate('file.', null, 0, {previousSibling: {textContent: lead + ' '}}), end, name);
+    }
+    assert.equal(text('Microsoft-Outlook')('or the'), 'alternative');
+    assert.equal(text('Google-Takeout')('or the'), undefined);
+    assert.equal(text('Discord')('file.'), 'generic');
+    const other = 'as an Excel .xlsx file.';
+    assert.equal(text('monday-com')('file.', other, other.length), 'generic');
+    assert.equal(text('monday-com')('file.', null, 0, {previousSibling: {textContent: 'Excel '}}), 'generic');
+    const expected = {fi: 'Valitse .zip-tiedosto.', fr: 'Choisissez le fichier .zip.',
+      lt: 'Pasirinkite .zip failą.', gn: 'Eiporavo vore .zip.'};
+    const tr = text('Google-Takeout');
+    if (expected[name]) assert.equal(tr('Choose the ') + '.zip' + tr(' file.'), expected[name]);
+  }
+});
+
 test('File selection instructions pair the extension with the correct import step', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');

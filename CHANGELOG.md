@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate file selection for Google Takeout, Microsoft Outlook and
+  monday.com in all 230 non-English locales. Thanks to xet7.
+
 - Translate file selection, pasting text and clicking Import in 11 import
   guides across all 230 non-English locales. Thanks to xet7.
 
