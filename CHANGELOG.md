@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add the 20 history recovery audit paragraphs to 7 more website catalogs,
+  including Hawaiian, Māori, Samoan, Tongan and Tok Pisin. Thanks to xet7.
+
 - Add the 20 history recovery audit paragraphs to 16 more website catalogs,
   including Kinyarwanda, Luganda, Swahili, Xhosa and Zulu. Thanks to xet7.
 
