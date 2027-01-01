@@ -2394,3 +2394,84 @@ test('compatibility and status labels preserve product names, symbols and counts
     assert.doesNotMatch(labels.get('MongoDB Compatibility Guide'), /Windows|Compatibility Guide/i, name);
   }
 });
+
+test('prototype, desktop and accessibility translations keep repository links and platform names', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "RAD/Mobile/Desktop App/Accessible/Voice/HTML4 prototypes that use WeKan API",
+    "Mobile and Desktop apps",
+    "Prototypes",
+    "Repo https://github.com/wekan/ferretdb/tree/main/node-deno-bun",
+    "Repo https://github.com/leonardoventurini/helene",
+    "Repo https://github.com/wekan/hx/tree/main/prototypes/code/webserver/works/freepascal-router",
+    "Repo https://github.com/wekan/wami",
+    "Repo https://github.com/wekan/hx/blob/main/prototypes/code/hello",
+    "Repo https://github.com/wekan/hx/tree/main/prototypes/ui/tinkweb",
+    "Repo https://github.com/wekan/php",
+    "Repo: https://github.com/wekan/minio-metadata",
+    "Repo https://github.com/wekan/hx/tree/main/prototypes/code/webserver/works/fullmoon",
+    "Repo https://github.com/wekan/hx/tree/main/prototypes/ui/gambas",
+    "Repo https://github.com/jaytaph/gosub-browser",
+    "Repo https://github.com/wekan/wedos",
+    "Repo https://github.com/SerenityOS/serenity/tree/master/Ladybird",
+    "Voice control",
+    "Desktop",
+    ": 90+ (mobile and desktop)",
+    ": 88+ (mobile and desktop)",
+    "Web accessibility",
+    "♿ Accessibility Features",
+    "Accessibility Testing",
+    "MDN Accessibility",
+    ": 90+ (Windows and mobile)",
+    "Repo",
+    "Repo: https://github.com/versotile-org/verso",
+    "Repo: https://github.com/servo/servo",
+    "Repo: https://github.com/LadybirdBrowser/ladybird",
+    "Desktop:",
+    "apps",
+    "(Android apps)",
+    "For Electron app?",
+    "Drag and Drop on Mobile and Desktop",
+    "Drag Drop at Desktop and Mobile:",
+    "Windows / macOS desktop:",
+    "(GUI apps).",
+    "Windows Microsoft Store App",
+    "Ubuntu Touch OpenStore App",
+    "Apps (Power-ups)",
+    "WeKan macOS app",
+    "Install app",
+    "web/Meteor app",
+    "The app",
+    ": the app",
+    "desktop projects",
+    "Accessibility page",
+    "Accessibility page (",
+    ", accessibility page",
+    "Accessibility (",
+    "Add accessible HTML4 rules export",
+    "Wekan repo",
+    "repo →",
+    "Wikipedia: Rocket.Chat, the chat app",
+    "Wikipedia: Discord, the chat app",
+    "Wikipedia: Mattermost, the chat app",
+    "Wikipedia: Slack, the chat app"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /https?:\/\/\S+|WeKan API|HTML4|RAD|MDN|Windows|macOS|Android|Electron|Microsoft Store|Ubuntu Touch|OpenStore|Power-ups|GUI|Meteor|Wikipedia|Rocket\.Chat|Discord|Mattermost|Slack|♿|\d+\+/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('Desktop'), labels.get('Voice control'), name);
+    assert.notEqual(labels.get('Accessibility Testing'), labels.get('Web accessibility'), name);
+    assert.equal(labels.get('Desktop:'), labels.get('Desktop') + ':', name);
+  }
+});

@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate prototype roadmaps, app labels and accessibility headings on
+  35 pages in all 230 locales. Preserve repository URLs. Thanks to xet7.
+
 - Translate compatibility headings and status labels on 30 pages in all
   230 locales. Correct mixed-language guide titles. Thanks to xet7.
 

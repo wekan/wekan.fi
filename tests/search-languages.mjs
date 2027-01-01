@@ -696,6 +696,20 @@ try {
         check(label, localized, name, target);
       }
     }
+    for (const [target, platformFields] of [
+      ['/docs/DeveloperDocs/Roadmap-Export-Audit/', ['RAD/Mobile/Desktop App/Accessible/Voice/HTML4 prototypes that use WeKan API', 'Mobile and Desktop apps']],
+      ['/docs/Design/Multiverse/WeKan-Multiverse-Roadmap/', ['Prototypes']],
+      ['/docs/Features/Accessibility/Accessibility-Improvements/', ['Voice control', '♿ Accessibility Features', 'Accessibility Testing']],
+      [formats + 'Slack/', ['Wikipedia: Slack, the chat app']],
+      [formats + 'Discord/', ['Wikipedia: Discord, the chat app']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of platformFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check(label, localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';
