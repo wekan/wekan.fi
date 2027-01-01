@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate how the export files are written and imported again, and how
+  the export links restrict access, in all 230 non-English locales. Thanks to xet7.
+
 - Translate the 26 reports on trigger variable tests in the remaining 53
   locales and verify the counts in all 230 non-English locales. Thanks to xet7.
 

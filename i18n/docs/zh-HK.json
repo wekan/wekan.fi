@@ -209,7 +209,10 @@
     "file per board you can export: boards you are a member of, that are not archived and not templates.": ") 對應每個可匯出的看板。 只包含你加入的看板，不包括已封存的看板和範本。",
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") 對應每個可匯出的看板。 只包含你加入的看板，不包括已封存的看板和範本。",
     "file per board you can export.": ") 對應每個可匯出的看板。",
-    "per board you can export.": ") 對應每個可匯出的看板。"
+    "per board you can export.": ") 對應每個可匯出的看板。",
+    "collect the board and write the export.": "收集看板資料並寫入匯出檔案。",
+    "runs the export back through the import.": "重新匯入已匯出的資料。",
+    "every external export menu link returns text and refuses an unrelated user": "外部匯出選單中的每個連結都會傳回文字，並拒絕無關使用者存取"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "指令接受檔案、包含檔案的目錄或",

@@ -131,6 +131,31 @@ test('documentation translations preserve formatting tokens in each scope', () =
   }
 });
 
+test('Export implementation and access checks stay in import and export guides', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const page = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Linear/';
+  const passages = [
+    'collect the board and write the export.',
+    'runs the export back through the import.',
+    'every external export menu link returns text and refuses an unrelated user',
+  ];
+  const sources = new Set(Object.values(english));
+  for (const key of passages) assert.ok(sources.has(key), key);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const entries = require('../i18n/docs/' + name + '.json')['@board-exports'];
+    const docs = {'@board-exports': entries};
+    const translate = translator({__docs: docs}, page);
+    for (const key of passages) {
+      const value = entries[key];
+      assert.ok(value && value !== key, name + ' ' + key);
+      assert.equal(translate(' ' + key), ' ' + value, name);
+      assert.equal(translator({__docs: docs}, '/docs/API/')(key), undefined);
+      assert.equal(translator({__docs: {...docs, [page]: {[key]: 'Exact'}}}, page)(key), 'Exact');
+    }
+  }
+});
+
 // In Wolaytta, 7 is also a letter in words such as de7iya and ha77ikka.
 function auditNumericText(name, result) {
   return name === 'wal' ? result.replace(/([a-z])7{1,2}(?=[a-z])/gu, '$1') : result;

@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Minden új tábla a saját úszósávja nevét kapja. Az alapértelmezett úszósáv megtartja a tábla eredeti nevét.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "A WeKan pontosan egyező felhasználónevű aktív fiókot keres. Ha nincs találat, számozott fiókot hoz létre, amellyel nem lehet bejelentkezni.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "A hozzá nem rendelt személyek helyőrzőként megőrzik a nevüket, de nem tudnak bejelentkezni.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Mentse az egyes projektek vagy tárolók hibajegyeit külön fájlba, majd válassza ki az összes fájlt."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Mentse az egyes projektek vagy tárolók hibajegyeit külön fájlba, majd válassza ki az összes fájlt.",
+    "collect the board and write the export.": "összegyűjtik a tábla adatait, és megírják az exportfájlt.",
+    "runs the export back through the import.": "visszaimportálja az exportált adatokat.",
+    "every external export menu link returns text and refuses an unrelated user": "a külső exportálás menüjének minden hivatkozása szöveget ad vissza, és megtagadja a hozzáférést egy kívülálló felhasználótól"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Itt:",

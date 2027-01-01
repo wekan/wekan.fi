@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Každá nová nástenka dostane názov svojej dráhy. Predvolená dráha si ponechá pôvodný názov nástenky.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan hľadá aktívne účty podľa presnej zhody používateľského mena. Ak nenájde zhodu, vytvorí očíslovaný účet bez možnosti prihlásenia.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Nepriradeným osobám zostanú ich mená v zástupných účtoch a nemôžu sa prihlásiť.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Uložte úlohy každého projektu alebo repozitára do samostatného súboru a potom vyberte všetky súbory."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Uložte úlohy každého projektu alebo repozitára do samostatného súboru a potom vyberte všetky súbory.",
+    "collect the board and write the export.": "zhromaždia údaje nástenky a zapíšu súbor exportu.",
+    "runs the export back through the import.": "znova importuje exportované údaje.",
+    "every external export menu link returns text and refuses an unrelated user": "každý odkaz v ponuke externého exportu vráti text a odmietne prístup nezúčastnenému používateľovi"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "V časti",

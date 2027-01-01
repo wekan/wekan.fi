@@ -158,7 +158,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Cada tauler nou pren el nom del seu carril. El carril predeterminat conserva el nom original del tauler.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan cerca comptes actius amb el mateix nom d’usuari exacte. Si no hi ha cap coincidència, crea un compte numerat que no permet iniciar sessió.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Les persones que no associeu conserven els noms com a usuaris provisionals i no poden iniciar sessió.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Deseu les incidències de cada projecte o repositori en un fitxer separat i després seleccioneu tots els fitxers."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Deseu les incidències de cada projecte o repositori en un fitxer separat i després seleccioneu tots els fitxers.",
+    "collect the board and write the export.": "recullen les dades del tauler i escriuen el fitxer d’exportació.",
+    "runs the export back through the import.": "torna a importar les dades exportades.",
+    "every external export menu link returns text and refuses an unrelated user": "cada enllaç del menú d’exportació externa retorna text i denega l’accés a un usuari aliè"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "A l’apartat",

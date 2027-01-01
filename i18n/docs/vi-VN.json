@@ -177,7 +177,10 @@
     "file per board you can export: boards you are a member of, that are not archived and not templates.": ") cho mỗi bảng bạn có thể xuất. Chỉ bao gồm các bảng bạn là thành viên. Các bảng đã lưu trữ và mẫu không được đưa vào.",
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") cho mỗi bảng bạn có thể xuất. Chỉ bao gồm các bảng bạn là thành viên. Các bảng đã lưu trữ và mẫu không được đưa vào.",
     "file per board you can export.": ") cho mỗi bảng bạn có thể xuất.",
-    "per board you can export.": ") cho mỗi bảng bạn có thể xuất."
+    "per board you can export.": ") cho mỗi bảng bạn có thể xuất.",
+    "collect the board and write the export.": "thu thập dữ liệu bảng và ghi tệp xuất.",
+    "runs the export back through the import.": "nhập lại dữ liệu đã xuất.",
+    "every external export menu link returns text and refuses an unrelated user": "mỗi liên kết trong trình đơn xuất ra ngoài đều trả về văn bản và từ chối quyền truy cập của người dùng không liên quan"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Lệnh này chấp nhận tệp, thư mục chứa tệp hoặc tệp có đuôi",

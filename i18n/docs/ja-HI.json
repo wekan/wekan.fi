@@ -210,7 +210,10 @@
     "file per board you can export: boards you are a member of, that are not archived and not templates.": ") エクスポートできる各ボードに対して作成されます。 対象は自分がメンバーのボードだけです。アーカイブ済みのボードとテンプレートは除外されます。",
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") エクスポートできる各ボードに対して作成されます。 対象は自分がメンバーのボードだけです。アーカイブ済みのボードとテンプレートは除外されます。",
     "file per board you can export.": ") エクスポートできる各ボードに対して作成されます。",
-    "per board you can export.": ") エクスポートできる各ボードに対して作成されます。"
+    "per board you can export.": ") エクスポートできる各ボードに対して作成されます。",
+    "collect the board and write the export.": "がボードのデータを集めてエクスポートファイルに書き込みます。",
+    "runs the export back through the import.": "がエクスポートしたデータを再びインポートします。",
+    "every external export menu link returns text and refuses an unrelated user": "外部エクスポートメニューの各リンクがテキストを返し、無関係なユーザーのアクセスを拒否する"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "このコマンドには、ファイル、ファイルを含むディレクトリ、または",

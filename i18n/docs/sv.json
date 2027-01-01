@@ -506,7 +506,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Varje ny tavla får namn efter sin simbana. Standardbanan behåller tavlans ursprungliga namn.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan söker efter aktiva konton med exakt samma användarnamn. Om inget konto matchar skapas ett numrerat konto som det inte går att logga in med.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Personer som du inte kopplar till ett konto behåller sina namn som platshållare och kan inte logga in.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Spara ärendena från varje projekt eller kodarkiv i en separat fil och välj sedan alla filer."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Spara ärendena från varje projekt eller kodarkiv i en separat fil och välj sedan alla filer.",
+    "collect the board and write the export.": "samlar in tavlans data och skriver exportfilen.",
+    "runs the export back through the import.": "importerar de exporterade uppgifterna igen.",
+    "every external export menu link returns text and refuses an unrelated user": "varje länk i menyn för extern export returnerar text och nekar en utomstående användare åtkomst"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Choose": "Välj",

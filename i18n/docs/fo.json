@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Hvør nýggj talva fær navnið á sínari breyt. Vanliga breytin varðveitir upprunaliga navnið á talvuni.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan leitar eftir virknum kontum við júst sama brúkaranavni. Er eingin, verður ein talmerkt konta stovnað, sum ikki kann rita inn.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Fólk, tú ikki knýtir at eini kontu, varðveita nøvnini sum fyribilsbrúkarar og kunnu ikki rita inn.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Goym málini hjá hvørjari verkætlan ella hvørjum keldusavni í eini serstakari fílu og vel síðan allar fílurnar."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Goym málini hjá hvørjari verkætlan ella hvørjum keldusavni í eini serstakari fílu og vel síðan allar fílurnar.",
+    "collect the board and write the export.": "savna dátur talvunnar og skriva útflutningsfíluna.",
+    "runs the export back through the import.": "flytur útfluttu dáturnar inn aftur.",
+    "every external export menu link returns text and refuses an unrelated user": "hvørt leinki í valmyndini fyri uttanhýsis útflutning gevur tekst aftur og noktar einum óviðkomandi brúkara atgongd"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Undir",

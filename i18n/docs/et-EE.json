@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Iga uus tahvel saab oma raja nime. Vaikerada säilitab tahvli algse nime.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan otsib täpselt sama kasutajanimega aktiivseid kontosid. Vaste puudumisel loob see nummerdatud konto, millega ei saa sisse logida.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Sidumata inimesed säilitavad oma nime kohatäitjatena ega saa sisse logida.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Salvesta iga projekti või hoidla probleemid eraldi faili ja vali seejärel kõik failid."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Salvesta iga projekti või hoidla probleemid eraldi faili ja vali seejärel kõik failid.",
+    "collect the board and write the export.": "koguvad tahvli andmed ja kirjutavad ekspordifaili.",
+    "runs the export back through the import.": "impordib eksporditud andmed uuesti.",
+    "every external export menu link returns text and refuses an unrelated user": "iga välise ekspordi menüü link tagastab teksti ja keelab kõrvalisel kasutajal juurdepääsu"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Jaotises",

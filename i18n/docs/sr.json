@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Свака нова табла добија назив свог поступка. Подразумевани поступак задржава изворни назив табле.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan тражи активне налоге са потпуно истим корисничким именом. Ако нема подударања, прави нумерисани налог без могућности пријаве.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Особе које не повежете задржавају своја имена као привремени корисници и не могу да се пријаве.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Сачувајте задатке сваког пројекта или складишта у засебну датотеку, а затим изаберите све датотеке."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Сачувајте задатке сваког пројекта или складишта у засебну датотеку, а затим изаберите све датотеке.",
+    "collect the board and write the export.": "прикупљају податке табле и уписују датотеку извоза.",
+    "runs the export back through the import.": "поново увози извезене податке.",
+    "every external export menu link returns text and refuses an unrelated user": "свака веза у менију за спољни извоз враћа текст и одбија приступ неповезаном кориснику"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "У одељку",

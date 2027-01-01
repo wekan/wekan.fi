@@ -202,7 +202,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Каждая новая доска получает имя своей дорожки. Дорожка по умолчанию сохраняет исходное имя доски.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan ищет активную учётную запись с точно таким же именем пользователя. Если совпадения нет, создаётся пронумерованная учётная запись без возможности входа.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Имена несопоставленных людей сохраняются во временных учётных записях, с которыми нельзя войти в систему.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Сохраните задачи каждого проекта или репозитория в отдельном файле, затем выберите все файлы."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Сохраните задачи каждого проекта или репозитория в отдельном файле, затем выберите все файлы.",
+    "collect the board and write the export.": "собирают данные доски и записывают файл экспорта.",
+    "runs the export back through the import.": "импортирует экспортированные данные обратно.",
+    "every external export menu link returns text and refuses an unrelated user": "каждая ссылка в меню внешнего экспорта возвращает текст и отказывает в доступе постороннему пользователю"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "В разделе",

@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Gheibh gach bòrd ùr ainm na slighe aige. Cumaidh an t-slighe bhunaiteach ainm tùsail a’ bhùird.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "Lorgaidh WeKan cunntasan gnìomhach leis an dearbh ainm-chleachdaiche. Mur lorg e gin, cruthaichidh e cunntas àireamhaichte nach gabh logadh a-steach leis.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Cumaidh daoine nach ceangail thu an ainmean mar luchd-cleachdaidh sealach agus chan urrainn dhaibh logadh a-steach.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sàbhail na cùisean aig gach pròiseact no ionad-tasgaidh ann am faidhle fa leth agus tagh a h-uile faidhle an uair sin."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sàbhail na cùisean aig gach pròiseact no ionad-tasgaidh ann am faidhle fa leth agus tagh a h-uile faidhle an uair sin.",
+    "collect the board and write the export.": "a’ cruinneachadh dàta a’ bhùird agus a’ sgrìobhadh faidhle an às-phortaidh.",
+    "runs the export back through the import.": "ag ion-phortadh an dàta às-phortaichte a-rithist.",
+    "every external export menu link returns text and refuses an unrelated user": "tillidh gach ceangal sa chlàr às-phortaidh a-muigh teacsa agus diùltaidh e inntrigeadh do chleachdaiche gun cheangal ris"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Fo",

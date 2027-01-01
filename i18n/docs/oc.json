@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Cada tablèu novèl pren lo nom de son corredor. Lo corredor per defaut garda lo nom d’origina del tablèu.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan cèrca de comptes actius amb exactament lo meteis nom d’utilizaire. Se ne tròba pas cap, crea un compte numerotat que permet pas de se connectar.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Las personas que ligatz pas gardan lor nom coma utilizaires provisòris e se pòdon pas connectar.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Enregistratz los problèmas de cada projècte o depaus dins un fichièr a despart, puèi seleccionatz totes los fichièrs."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Enregistratz los problèmas de cada projècte o depaus dins un fichièr a despart, puèi seleccionatz totes los fichièrs.",
+    "collect the board and write the export.": "recampan las donadas del tablèu e escrivon lo fichièr d’exportacion.",
+    "runs the export back through the import.": "tòrna importar las donadas exportadas.",
+    "every external export menu link returns text and refuses an unrelated user": "cada ligam del menú d’exportacion extèrna renvia de tèxte e refusa l’accès a un utilizaire exterior"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Dins",

@@ -177,7 +177,10 @@
     "file per board you can export: boards you are a member of, that are not archived and not templates.": ") 对应每只好导出个看板。 就包括侬参加个看板，归档个看板搭模板侪勿算。",
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") 对应每只好导出个看板。 就包括侬参加个看板，归档个看板搭模板侪勿算。",
     "file per board you can export.": ") 对应每只好导出个看板。",
-    "per board you can export.": ") 对应每只好导出个看板。"
+    "per board you can export.": ") 对应每只好导出个看板。",
+    "collect the board and write the export.": "收拢看板数据，写到导出文件里向。",
+    "runs the export back through the import.": "把导出个数据重新导入。",
+    "every external export menu link returns text and refuses an unrelated user": "外部导出菜单里向个每只链接侪返回文本，勿拨呒没关系个用户访问"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "搿条命令好接收文件、有文件个目录或者",

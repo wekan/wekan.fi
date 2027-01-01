@@ -158,7 +158,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Hver ný tafla fær nafn brautarinnar. Sjálfgefna brautin heldur upphaflegu nafni töflunnar.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan leitar að virkum reikningum með nákvæmlega sama notandanafn. Ef enginn finnst er stofnaður númeraður reikningur sem ekki er hægt að skrá sig inn á.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Þeir sem þú tengir ekki við reikning halda nöfnum sínum sem tímabundnir notendur og geta ekki skráð sig inn.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Vistaðu mál hvers verkefnis eða kóðasafns í sérstakri skrá og veldu síðan allar skrárnar."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Vistaðu mál hvers verkefnis eða kóðasafns í sérstakri skrá og veldu síðan allar skrárnar.",
+    "collect the board and write the export.": "safna gögnum töflunnar og skrifa útflutningsskrána.",
+    "runs the export back through the import.": "flytur útfluttu gögnin aftur inn.",
+    "every external export menu link returns text and refuses an unrelated user": "hver tengill í valmynd fyrir ytri útflutning skilar texta og synjar óviðkomandi notanda um aðgang"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Undir",

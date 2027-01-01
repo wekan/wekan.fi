@@ -158,7 +158,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Һәр яңа такта үз юлының исемен ала. Төп юл тактаның баштагы исемен саклый.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan кулланучы исеме төгәл туры килгән актив хисап язмасын эзли. Тапмаса, системага кереп булмый торган номерлы хисап язмасы булдыра.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Бәйләнмәгән кешеләр үз исемнәрен вакытлы кулланучылар буларак саклый һәм системага керә алмый.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Һәр проектның яки репозиторийның мәсьәләләрен аерым файлда саклагыз, аннары барлык файлларны сайлагыз."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Һәр проектның яки репозиторийның мәсьәләләрен аерым файлда саклагыз, аннары барлык файлларны сайлагыз.",
+    "collect the board and write the export.": "такта мәгълүматларын җыялар һәм экспорт файлын язалар.",
+    "runs the export back through the import.": "экспортланган мәгълүматны кире импортлый.",
+    "every external export menu link returns text and refuses an unrelated user": "тышкы экспорт менюсындагы һәр сылтама текст кайтара һәм чит кулланучыны кертми"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Монда:",

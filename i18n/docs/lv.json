@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Katrs jaunais dēlis iegūst savas joslas nosaukumu. Noklusējuma josla patur sākotnējo dēļa nosaukumu.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan meklē aktīvus kontus ar precīzi atbilstošu lietotājvārdu. Ja atbilstības nav, izveido numurētu kontu, ar kuru nevar pieteikties.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Nepiesaistīto personu vārdi saglabājas pagaidu kontos, ar kuriem nevar pieteikties.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Saglabājiet katra projekta vai repozitorija problēmas atsevišķā failā un pēc tam atlasiet visus failus."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Saglabājiet katra projekta vai repozitorija problēmas atsevišķā failā un pēc tam atlasiet visus failus.",
+    "collect the board and write the export.": "apkopo tāfeles datus un ieraksta eksporta failu.",
+    "runs the export back through the import.": "importē eksportētos datus atpakaļ.",
+    "every external export menu link returns text and refuses an unrelated user": "katra ārējā eksporta izvēlnes saite atgriež tekstu un liedz piekļuvi nepiederošam lietotājam"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sadaļā",

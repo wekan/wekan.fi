@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Κάθε νέος πίνακας παίρνει το όνομα του διαδρόμου του. Ο προεπιλεγμένος διάδρομος διατηρεί το αρχικό όνομα του πίνακα.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "Το WeKan αναζητά ενεργούς λογαριασμούς με ακριβώς το ίδιο όνομα χρήστη. Αν δεν βρεθεί αντιστοιχία, δημιουργεί αριθμημένο λογαριασμό χωρίς δυνατότητα σύνδεσης.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Τα άτομα που δεν αντιστοιχίζετε διατηρούν τα ονόματά τους ως προσωρινοί χρήστες και δεν μπορούν να συνδεθούν.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Αποθηκεύστε τα ζητήματα κάθε έργου ή αποθετηρίου σε ξεχωριστό αρχείο και μετά επιλέξτε όλα τα αρχεία."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Αποθηκεύστε τα ζητήματα κάθε έργου ή αποθετηρίου σε ξεχωριστό αρχείο και μετά επιλέξτε όλα τα αρχεία.",
+    "collect the board and write the export.": "συγκεντρώνουν τα δεδομένα του πίνακα και γράφουν το αρχείο εξαγωγής.",
+    "runs the export back through the import.": "εισάγει ξανά τα δεδομένα που εξήχθησαν.",
+    "every external export menu link returns text and refuses an unrelated user": "κάθε σύνδεσμος στο μενού εξωτερικής εξαγωγής επιστρέφει κείμενο και αρνείται την πρόσβαση σε άσχετο χρήστη"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Στην ενότητα",

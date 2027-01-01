@@ -177,7 +177,10 @@
     "file per board you can export: boards you are a member of, that are not archived and not templates.": ") ต่อบอร์ดที่คุณส่งออกได้แต่ละบอร์ด รวมเฉพาะบอร์ดที่คุณเป็นสมาชิก ไม่รวมบอร์ดที่เก็บถาวรและแม่แบบ",
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") ต่อบอร์ดที่คุณส่งออกได้แต่ละบอร์ด รวมเฉพาะบอร์ดที่คุณเป็นสมาชิก ไม่รวมบอร์ดที่เก็บถาวรและแม่แบบ",
     "file per board you can export.": ") ต่อบอร์ดที่คุณส่งออกได้แต่ละบอร์ด",
-    "per board you can export.": ") ต่อบอร์ดที่คุณส่งออกได้แต่ละบอร์ด"
+    "per board you can export.": ") ต่อบอร์ดที่คุณส่งออกได้แต่ละบอร์ด",
+    "collect the board and write the export.": "รวบรวมข้อมูลบอร์ดและเขียนไฟล์ส่งออก",
+    "runs the export back through the import.": "นำข้อมูลที่ส่งออกกลับเข้ามาอีกครั้ง",
+    "every external export menu link returns text and refuses an unrelated user": "ทุกลิงก์ในเมนูส่งออกภายนอกส่งข้อความกลับและปฏิเสธการเข้าถึงของผู้ใช้ที่ไม่เกี่ยวข้อง"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "คำสั่งนี้รับไฟล์ ไดเรกทอรีที่มีไฟล์ หรือไฟล์นามสกุล",

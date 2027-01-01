@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Fiecare panou nou primește numele culoarului său. Culoarul implicit păstrează numele inițial al panoului.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan caută conturi active cu exact același nume de utilizator. Dacă nu găsește niciunul, creează un cont numerotat care nu permite autentificarea.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Persoanele pe care nu le asociați își păstrează numele în conturi provizorii și nu se pot autentifica.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Salvați problemele fiecărui proiect sau depozit într-un fișier separat, apoi selectați toate fișierele."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Salvați problemele fiecărui proiect sau depozit într-un fișier separat, apoi selectați toate fișierele.",
+    "collect the board and write the export.": "colectează datele panoului și scriu fișierul de export.",
+    "runs the export back through the import.": "importă din nou datele exportate.",
+    "every external export menu link returns text and refuses an unrelated user": "fiecare legătură din meniul de export extern returnează text și refuză accesul unui utilizator fără legătură cu panoul"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "La",

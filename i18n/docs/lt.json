@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Kiekviena nauja lenta pavadinama pagal jos juostą. Numatytoji juosta išlaiko pradinį lentos pavadinimą.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan ieško aktyvios paskyros, kurios naudotojo vardas tiksliai sutampa. Jei neranda, sukuria numeruotą paskyrą, prie kurios negalima prisijungti.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Nesusietų asmenų vardai išlieka laikinosiose paskyrose, prie kurių negalima prisijungti.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Kiekvieno projekto ar saugyklos užduotis įrašykite į atskirą failą, tada pasirinkite visus failus."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Kiekvieno projekto ar saugyklos užduotis įrašykite į atskirą failą, tada pasirinkite visus failus.",
+    "collect the board and write the export.": "surenka lentos duomenis ir įrašo eksporto failą.",
+    "runs the export back through the import.": "vėl importuoja eksportuotus duomenis.",
+    "every external export menu link returns text and refuses an unrelated user": "kiekviena išorinio eksporto meniu nuoroda grąžina tekstą ir neleidžia pašaliniam naudotojui pasiekti duomenų"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Skiltyje",

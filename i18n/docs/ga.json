@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Faigheann gach clár nua ainm a lána. Coinníonn an lána réamhshocraithe bunainm an chláir.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "Lorgaíonn WeKan cuntais ghníomhacha a bhfuil an t-ainm úsáideora céanna go díreach orthu. Mura bhfuil a leithéid ann, cruthaíonn sé cuntas uimhrithe nach féidir logáil isteach leis.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Coinníonn daoine nach nascann tú a n-ainmneacha mar úsáideoirí sealadacha agus ní féidir leo logáil isteach.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sábháil saincheisteanna gach tionscadail nó stór i gcomhad ar leith agus ansin roghnaigh na comhaid go léir."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sábháil saincheisteanna gach tionscadail nó stór i gcomhad ar leith agus ansin roghnaigh na comhaid go léir.",
+    "collect the board and write the export.": "a bhailíonn sonraí an chláir agus a scríobhann an comhad easpórtála.",
+    "runs the export back through the import.": "a iompórtálann na sonraí easpórtáilte arís.",
+    "every external export menu link returns text and refuses an unrelated user": "seolann gach nasc sa roghchlár easpórtála seachtraí téacs ar ais agus diúltaíonn sé rochtain d’úsáideoir nach bhfuil bainteach leis"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Faoi",

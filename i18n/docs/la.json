@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Quaeque nova tabula nomen semitae suae accipit. Semita praefinita nomen pristinum tabulae servat.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan rationes activas quaerit quarum nomen usoris omnino congruit. Si nullam invenit, rationem numeratam creat qua intrari non potest.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Qui nondum coniuncti sunt nomina sua ut vicarii retinent neque intrare possunt.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Quaestiones cuiusque incepti vel repositorii in fasciculo separato serva, deinde omnes fasciculos elige."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Quaestiones cuiusque incepti vel repositorii in fasciculo separato serva, deinde omnes fasciculos elige.",
+    "collect the board and write the export.": "data tabulae colligunt et fasciculum exportatum scribunt.",
+    "runs the export back through the import.": "data exportata rursus importat.",
+    "every external export menu link returns text and refuses an unrelated user": "unumquodque vinculum in indice exportationis externae textum reddit et aditum usori extraneo negat"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sub titulo",

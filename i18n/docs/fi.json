@@ -950,7 +950,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Uusi taulu saa uimaradan nimen. Oletusuimaradan taulu säilyttää alkuperäisen taulun nimen.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan etsii aktiivista tiliä, jonka käyttäjätunnus täsmää tarkalleen. Jos tiliä ei löydy, WeKan luo numeroidun tilin, jolla ei voi kirjautua sisään.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Jos jätät henkilön yhdistämättä, hänen nimensä säilyy paikkamerkkitilillä, jolla ei voi kirjautua sisään.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Tallenna kunkin projektin tai koodivaraston ongelmat omaan tiedostoonsa ja valitse sitten kaikki tiedostot."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Tallenna kunkin projektin tai koodivaraston ongelmat omaan tiedostoonsa ja valitse sitten kaikki tiedostot.",
+    "collect the board and write the export.": "kokoavat taulun tiedot ja kirjoittavat vientitiedoston.",
+    "runs the export back through the import.": "tuo viedyt tiedot takaisin.",
+    "every external export menu link returns text and refuses an unrelated user": "jokainen ulkoisen viennin valikkolinkki palauttaa tekstiä ja estää ulkopuolisen käyttäjän pääsyn"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Kohdassa",

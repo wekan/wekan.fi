@@ -200,7 +200,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Cada novo quadro recebe o nome da respetiva raia. A raia predefinida mantém o nome original do quadro.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "O WeKan procura contas ativas com um nome de utilizador exatamente igual. Se não encontrar nenhuma, cria uma conta numerada que não permite iniciar sessão.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "As pessoas que não associar mantêm os seus nomes como utilizadores provisórios e não podem iniciar sessão.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Guarde as ocorrências de cada projeto ou repositório num ficheiro separado e depois selecione todos os ficheiros."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Guarde as ocorrências de cada projeto ou repositório num ficheiro separado e depois selecione todos os ficheiros.",
+    "collect the board and write the export.": "recolhem os dados do quadro e escrevem o ficheiro de exportação.",
+    "runs the export back through the import.": "volta a importar os dados exportados.",
+    "every external export menu link returns text and refuses an unrelated user": "cada ligação do menu de exportação externa devolve texto e recusa o acesso a um utilizador alheio"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Em",

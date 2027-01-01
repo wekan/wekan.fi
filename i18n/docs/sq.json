@@ -161,7 +161,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Çdo tabelë e re merr emrin e korsisë së saj. Korsia e parazgjedhur ruan emrin fillestar të tabelës.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan kërkon llogari aktive me emër përdoruesi saktësisht të njëjtë. Nëse nuk gjen përputhje, krijon një llogari të numërtuar që s’mund të përdoret për hyrje.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Personat që nuk i lidhni ruajnë emrat si përdorues të përkohshëm dhe nuk mund të hyjnë.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Ruani çështjet e çdo projekti ose depoje në një skedar më vete, pastaj përzgjidhni të gjithë skedarët."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Ruani çështjet e çdo projekti ose depoje në një skedar më vete, pastaj përzgjidhni të gjithë skedarët.",
+    "collect the board and write the export.": "mbledhin të dhënat e tabelës dhe shkruajnë skedarin e eksportit.",
+    "runs the export back through the import.": "i importon sërish të dhënat e eksportuara.",
+    "every external export menu link returns text and refuses an unrelated user": "çdo lidhje në menynë e eksportit të jashtëm kthen tekst dhe i mohon hyrjen një përdoruesi të palidhur"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Te",

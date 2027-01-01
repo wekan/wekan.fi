@@ -197,7 +197,10 @@
     "Each new board takes its swimlane’s name. The default swimlane keeps the original board name.": "Elk nieuw bord krijgt de naam van de bijbehorende baan. De standaardbaan behoudt de oorspronkelijke bordnaam.",
     "WeKan matches active accounts by exact username. If no match is found, it creates a numbered account that cannot sign in.": "WeKan zoekt actieve accounts met exact dezelfde gebruikersnaam. Als er geen overeenkomst is, maakt WeKan een genummerd account waarmee niemand kan inloggen.",
     "People you leave unmapped keep their names as placeholders and cannot sign in.": "Mensen die je niet koppelt, behouden hun naam als tijdelijke gebruikers en kunnen niet inloggen.",
-    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sla de meldingen van elk project of elke repository op in een apart bestand en selecteer daarna alle bestanden."
+    "Save each project’s or repository’s issues in a separate file, then select all the files.": "Sla de meldingen van elk project of elke repository op in een apart bestand en selecteer daarna alle bestanden.",
+    "collect the board and write the export.": "verzamelen de bordgegevens en schrijven het exportbestand.",
+    "runs the export back through the import.": "importeert de geëxporteerde gegevens opnieuw.",
+    "every external export menu link returns text and refuses an unrelated user": "elke link in het menu voor externe export geeft tekst terug en weigert een buitenstaander toegang"
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Onder",
