@@ -1988,3 +1988,27 @@ test('API import limits preserve the numbers and both source links in every loca
     assert.ok(data[field].startsWith(')'), name);
   }
 });
+
+test('import guide coverage, implementation and test labels are localized in every region', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    'What the current code does (', 'Unit tests:', 'Required import coverage:',
+    'The Playwright case is in', 'The HTTP routes:', 'What the import covers:',
+    'The Playwright cases are in', 'What the import must cover:',
+    'format coverage table', 'creates the board.',
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      for (const token of source.match(/Playwright|HTTP|\(/gu) || []) {
+        assert.ok(value.includes(token), name + ' ' + token);
+      }
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

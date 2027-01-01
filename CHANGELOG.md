@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate import requirements, code behavior and test labels in 133 more
+  locales. Check Playwright file references in search. Thanks to xet7.
+
 - Translate API request, response and text field limits in 133 more locales.
   Verify search text across eight import guides in all regions. Thanks to xet7.
 

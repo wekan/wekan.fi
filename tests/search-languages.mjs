@@ -450,6 +450,25 @@ try {
       assert.deepEqual(sizeTokens(api(request)), sizeTokens(request), name);
       assert.deepEqual(sizeTokens(api(field)), sizeTokens(field), name);
     }
+    const taiga = formats + 'Taiga/';
+    const taigaLabel = translator(dictionary, taiga);
+    for (const phrase of ['format coverage table', 'creates the board.']) {
+      const label = taigaLabel(phrase);
+      assert.ok(label && localized.get(taiga).body.includes(label), name + ' ' + phrase);
+      check(label, localized, name, taiga);
+      check(phrase, localized, name, taiga);
+    }
+    for (const [service, phrase, file] of [
+      ['ClickUp', 'The Playwright case is in', 'import-export-format-audit.e2e.js'],
+      ['Leo', 'The Playwright cases are in', 'leo-outline-import.e2e.js'],
+    ]) {
+      const target = formats + service + '/';
+      const label = translator(dictionary, target)(phrase);
+      assert.ok(label?.includes('Playwright'), name + ' ' + service);
+      const reference = label.replace(/\s+/gu, ' ') + ' tests/playwright/specs/' + file;
+      assert.ok(localized.get(target).body.includes(reference), name + ' ' + reference);
+      check(reference, localized, name, target);
+    }
     const menuLabel = guide(menu);
     assert.ok(menuLabel?.endsWith(' → Asana'), 'Import path in ' + name);
     check(menuLabel, localized, name, asana);
@@ -576,14 +595,6 @@ try {
         assert.ok(text && localized.get(watch).body.includes(text), name + ' ' + phrase);
         check(text, localized, name, watch);
         check(phrase, localized, name, watch);
-      }
-      const taiga = formats + 'Taiga/';
-      const taigaLabel = translator(dictionary, taiga);
-      for (const phrase of ['format coverage table', 'creates the board.']) {
-        const label = taigaLabel(phrase);
-        assert.ok(label && localized.get(taiga).body.includes(label), name + ' ' + phrase);
-        check(label, localized, name, taiga);
-        check(phrase, localized, name, taiga);
       }
       const views = '/docs/Features/Board-Header/Board-Views/';
       const overviewPage = views + 'Overview/';
