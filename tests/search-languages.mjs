@@ -739,6 +739,19 @@ try {
         check(label, localized, name, target);
       }
     }
+    for (const [target, printFields] of [
+      [formats + 'PDF/', ['. PDF is export only.', 'There is nothing to import: PDF has no import.', '. The PDF downloads.', 'Open it in any PDF reader, or print it.']],
+      [formats + 'Excel/One-Card-Layout/', ['Images in the PDF', 'attachments that are images']],
+      [formats + 'Wrike/', ['Exporting and Printing Table View']],
+      ['/docs/Design/Wekan-vs-Trello-vs-Restyaboard/', ['Print card', 'Print board']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of printFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

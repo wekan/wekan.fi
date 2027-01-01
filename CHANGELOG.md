@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate PDF export, download and printing instructions and related
+  labels on 11 pages in all 230 locales. Thanks to xet7.
+
 - Translate spreadsheet, CSV and Excel labels on 31 pages in all 230
   locales. Check import and export directions. Thanks to xet7.
 

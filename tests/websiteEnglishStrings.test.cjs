@@ -2639,3 +2639,49 @@ test('spreadsheet guides keep formats, application names and transfer directions
     assert.notEqual(labels.get('Export board to Excel'), labels.get('Export plan to Excel'), name);
   }
 });
+
+test('PDF instructions retain format names, font units and separate print targets', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    ". PDF is export only.",
+    "There is nothing to import: PDF has no import.",
+    ". The PDF downloads.",
+    "Open it in any PDF reader, or print it.",
+    "Layout and fonts",
+    "The font size, 10 points. (",
+    "Images and attachments",
+    "Description, comments, checklist items, custom fields",
+    "Board name, members, created and modified dates",
+    "Export Card to PDF. In Progress",
+    "Print card",
+    "Print board",
+    "PDF export",
+    "Export/Print",
+    "PDF page",
+    "Font, font size and text color",
+    "Font sizes",
+    "Images in the PDF",
+    "attachments that are images",
+    "Drag and drop / paste images",
+    "Sharp (images):",
+    "Exporting and Printing Table View"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /PDF|Sharp|10/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('Print card'), labels.get('Print board'), name);
+    assert.notEqual(labels.get('. The PDF downloads.'), labels.get('. PDF is export only.'), name);
+    assert.match(labels.get('The font size, 10 points. ('), /10 pt\. \($/u, name);
+  }
+});
