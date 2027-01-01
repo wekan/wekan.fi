@@ -834,6 +834,7 @@ test('Full inventory audit paragraphs preserve the test totals and source identi
     'rw rn lg ny sn mg so',
     'ha ig yo wo ak ee bm',
     'br gv kw se csb hsb szl',
+    'bho mai kok my',
   ].join(' ').split(' '));
   const tokens = text => text.match(/WEBHOOKS_ATTRIBUTES|GET \/workflows|Wrike|HTML|ZIP|Blockly|\d+/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
@@ -965,6 +966,10 @@ test('Inventory audit paragraphs use local vocabulary for translation and tests'
     csb: /testów dolmaczeniô/u,
     hsb: /testow přełožkow/u,
     szl: /testōw tōmaczynio/u,
+    bho: /अनुवाद आ Blockly के सगरी 306 गो जाँच समूह/u,
+    mai: /अनुवाद आ Blockly केर सभ 306 परीक्षण समूह/u,
+    kok: /भाशांतर आनी Blockly हांचे सगळे 306 चांचणी संच/u,
+    my: /ဘာသာပြန်ခြင်းနှင့် Blockly စမ်းသပ်မှုအစု/u,
   };
   for (const [locale, pattern] of Object.entries(words)) {
     const data = require('../i18n/data/' + locale + '.i18n.json');

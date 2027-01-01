@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Bhojpuri, Maithili,
+  Konkani and Burmese. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Breton, Manx,
   Cornish, Northern Sámi, Kashubian, Upper Sorbian and Silesian. Thanks to xet7.
 
