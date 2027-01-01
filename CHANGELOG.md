@@ -1,6 +1,9 @@
 # Upcoming wekan.fi release
 
 - Add the OpenProject custom field sync rules to 12 more website catalogs,
+  including Bhojpuri, Kurdish, Maithili, Sakha and Sindhi. Thanks to xet7.
+
+- Add the OpenProject custom field sync rules to 12 more website catalogs,
   including Breton, Cornish, Ladin, Manx and Yiddish. Thanks to xet7.
 
 - Add the OpenProject custom field sync rules to 12 more website catalogs,
