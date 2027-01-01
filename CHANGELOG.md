@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Correct Arabic activity messages for custom field creation and removal
+  and the Blockly first occurrence label. Thanks to xet7.
+
 - Complete file selection, CSV copying and JSON paste instructions in 133
   more locales. Test translated searches across all regions. Thanks to xet7.
 
