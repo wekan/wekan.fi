@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Tamil, Telugu,
+  Kannada, Malayalam, Sinhala and Odia. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Bengali, Assamese,
   Marathi, Nepali, Gujarati and Punjabi. Check vocabulary in languages
   that share a script. Thanks to xet7.
