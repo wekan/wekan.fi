@@ -2012,3 +2012,27 @@ test('import guide coverage, implementation and test labels are localized in eve
     }
   }
 });
+
+test('API import instructions keep the service names and connection requirements', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const keys = Object.keys(english).filter(key => [
+    'f5d345c544b551fcee28', '0785b232d028fc8946bd', '7c6294fee21ca04cb1d0',
+    '24cfe1b696a67974134a', 'f4393359590cf809865f', '139e57813305499bd646',
+    '3500b23c3ba8bdddbc6f', 'e2768a24c75f0951ceff', '40450aec5c8b28065a28',
+    '86cc7328326838502dd7', '6b5d7f4c54fbbb87d49a',
+  ].includes(key.slice('wekan-fi-text-'.length)));
+  assert.equal(keys.length, 11);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.doesNotMatch(value, /CloudFlare|undefined/iu, name);
+      for (const token of source.match(/URL|API|REST|Redmine|Taiga|Nextcloud|Boards|Plane|Planka|Microsoft To Do|KanbanFlow|Basecamp|Google Tasks|Google Keep/gu) || []) {
+        assert.ok(value.includes(token), name + ' ' + token);
+      }
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

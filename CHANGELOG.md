@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate API batch import steps for eight services in 133 more locales.
+  Check setup instructions and search results in every region. Thanks to xet7.
+
 - Translate import requirements, code behavior and test labels in 133 more
   locales. Check Playwright file references in search. Thanks to xet7.
 

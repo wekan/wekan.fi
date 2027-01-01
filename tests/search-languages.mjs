@@ -469,6 +469,31 @@ try {
       assert.ok(localized.get(target).body.includes(reference), name + ' ' + reference);
       check(reference, localized, name, target);
     }
+    const batchHeading = english['wekan-fi-text-6b8d13b6bbcd52ca2358'];
+    const batchAction = english['wekan-fi-text-6b5d7f4c54fbbb87d49a'];
+    for (const [service, id] of [
+      ['Fizzy', 'f5d345c544b551fcee28'], ['Focalboard', '0785b232d028fc8946bd'],
+      ['Nextcloud-Deck', '7c6294fee21ca04cb1d0'], ['OpenProject', '24cfe1b696a67974134a'],
+      ['Plane', 'f4393359590cf809865f'], ['Redmine', '139e57813305499bd646'],
+      ['Taiga', '3500b23c3ba8bdddbc6f'], ['Vikunja', 'e2768a24c75f0951ceff'],
+    ]) {
+      const target = formats + service + '/';
+      const t = translator(dictionary, target);
+      const body = localized.get(target).body;
+      assert.ok(t(batchHeading) && body.includes(t(batchHeading)), name + ' ' + service);
+      assert.ok(t(batchAction) && /^[, ،，、፣]/u.test(t(batchAction)), name);
+      const instruction = t('Import from API') + t(batchAction);
+      check(instruction, localized, name, target);
+      check('Import from API' + batchAction, localized, name, target);
+      const setup = english['wekan-fi-text-' + id];
+      const connection = t(setup);
+      assert.ok(connection && body.includes(connection + ' ' + instruction), name + ' ' + service);
+      for (const token of setup.match(/URL|API|REST|Redmine|Taiga|Nextcloud|Boards|Plane/gu)) {
+        assert.ok(connection.includes(token), name + ' ' + service + ' ' + token);
+      }
+      check(connection, localized, name, target);
+      check(setup, localized, name, target);
+    }
     const menuLabel = guide(menu);
     assert.ok(menuLabel?.endsWith(' → Asana'), 'Import path in ' + name);
     check(menuLabel, localized, name, asana);
@@ -972,31 +997,6 @@ try {
       check(field('until deleted (no retention)'), localized, name, inventory);
       check('until deleted (no retention)', localized, name, inventory);
       check(field('defined:') + ' models/actions.js', localized, name, inventory);
-      const batchHeading = english['wekan-fi-text-6b8d13b6bbcd52ca2358'];
-      const batchAction = english['wekan-fi-text-6b5d7f4c54fbbb87d49a'];
-      for (const [service, id] of [
-        ['Fizzy', 'f5d345c544b551fcee28'], ['Focalboard', '0785b232d028fc8946bd'],
-        ['Nextcloud-Deck', '7c6294fee21ca04cb1d0'], ['OpenProject', '24cfe1b696a67974134a'],
-        ['Plane', 'f4393359590cf809865f'], ['Redmine', '139e57813305499bd646'],
-        ['Taiga', '3500b23c3ba8bdddbc6f'], ['Vikunja', 'e2768a24c75f0951ceff'],
-      ]) {
-        const target = formats + service + '/';
-        const t = translator(dictionary, target);
-        const body = localized.get(target).body;
-        assert.ok(t(batchHeading) && body.includes(t(batchHeading)), name + ' ' + service);
-        assert.ok(t(batchAction) && /^[, ]/u.test(t(batchAction)), name);
-        const instruction = t('Import from API') + t(batchAction);
-        check(instruction, localized, name, target);
-        check('Import from API' + batchAction, localized, name, target);
-        const setup = english['wekan-fi-text-' + id];
-        const connection = t(setup);
-        assert.ok(connection && body.includes(connection + ' ' + instruction), name + ' ' + service);
-        for (const token of setup.match(/URL|API|REST|Redmine|Taiga|Nextcloud|Boards|Plane/gu)) {
-          assert.ok(connection.includes(token), name + ' ' + service + ' ' + token);
-        }
-        check(connection, localized, name, target);
-        check(setup, localized, name, target);
-      }
       const zipSuffix = english['wekan-fi-text-c9603a1adbac4e48a847'];
       const zipBody = '{ "zipBase64": "..." }';
       const zipWords = dictionary.__docs['@zip-request'];
