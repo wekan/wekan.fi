@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate API examples, request and response headings, and access
+  requirements in all 230 locales. Thanks to xet7.
+
 - Complete 15 board import and export instructions across 230 locales
   and correct seven mixed-language selection labels. Thanks to xet7.
 

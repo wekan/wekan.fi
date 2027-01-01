@@ -3219,3 +3219,47 @@ test('board import and export instructions cover all locales', async () => {
     assert.notEqual(labels.get('Creation date'), labels.get('Card title, description'), name);
   }
 });
+
+test('API examples and permissions retain protocol names and distinguish access levels', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "Requires Auth (Board admin)",
+    "Requires Auth (GlobalAdmin)",
+    "Example request (JSON)",
+    "Request body",
+    "Example",
+    "Required",
+    "HTTP Method",
+    "Result",
+    "Example request (Form data)",
+    "Example response",
+    "Requires Auth",
+    "Requires Auth (Board access)",
+    "Requires Auth (May edit the card)",
+    "Example request",
+    "Requires Admin Auth",
+    "Example:",
+    "Result:",
+    "Required.",
+    "Requires Auth (Board write access)"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /HTTP|JSON|GlobalAdmin/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const docs = require('../i18n/docs/' + name + '.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key] || docs['@api']?.[source] || docs['*']?.[source];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('Example request'), labels.get('Example response'), name);
+    const permissions = phrases.filter(source => source.startsWith('Requires'));
+    assert.equal(new Set(permissions.map(source => labels.get(source))).size, permissions.length, name);
+  }
+});
