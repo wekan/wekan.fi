@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate Hall of Fame headings and menu paths in the guides.
+  Correct translations of Contents in 36 locales. Thanks to xet7.
+
 - Translate notes about exporting cards one page at a time in
   the import and export guides. Thanks to xet7.
 

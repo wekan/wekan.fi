@@ -3881,3 +3881,41 @@ test('paged export notes preserve products, formats and the number of additional
     }
   }
 });
+
+test('Hall of Fame headings and guide menu paths retain identifiers in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "Board Settings / Export; Add Board / Import",
+    "Add Board / Import; Board Settings / Export",
+    "Board Settings / Card; Admin Panel / Settings / Features / Card fields",
+    "Board Settings / List and Scrum; Admin Panel / Settings / Features",
+    "Board header / Board View / Website; Board Settings / Board View",
+    "Board header / Board View / Shop; Board Settings / Shop",
+    "Add Board / Import, Sandstorm; Board Settings / Export, Sandstorm",
+    "Add Board / Import, Website; Board Settings / Export, Website",
+    "Add Board / Import, Microsoft; Board Settings / Export, Microsoft",
+    "Board Settings / Card: Attachments off",
+    "Settings / Features: SQRL, ActivityPub",
+    "Member Settings / Notifications /",
+    "Admin: Admin Panel → People → Notification Settings →",
+    "Board → View →",
+    "Import → GitHub →",
+    "Admin Panel / People (People, Organizations, Teams, Domains, Locked users, Roles, Templates)."
+  ];
+  const headings = Object.values(english).filter(text => text.startsWith('Contents / '));
+  assert.ok(headings.length >= 100);
+  phrases.push(...headings);
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      const tokens = /[A-Za-z0-9]+[Bb]leed|GitHub|Sandstorm|Microsoft|SQRL|ActivityPub|→|\//gu;
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});
