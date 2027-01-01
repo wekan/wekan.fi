@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Extend the nine human translation priority notes to 57 more catalogs,
+  including Arabic, Uzbek, Cantonese and Welsh. Thanks to xet7.
+
 - Translate nine audit notes about priority for human translations in 57
   website catalogs, preserving historical counts. Thanks to xet7.
 

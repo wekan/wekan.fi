@@ -994,7 +994,16 @@ test('Human translation priority notes preserve historical counts after inline c
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const keys = Object.keys(english).filter(k => english[k].startsWith('. Human-preference checks: 21 passed.'));
   assert.equal(keys.length, 9);
-  const required = new Set('fi de de-AT de_DE de-CH fr fr-BE fr-CA fr-CH fr-FR it es es-AR es-CL es-CO es-LA es-MX es-PE es-PY pt pt-PT pt-BR nl nl-NL vl-SS ru ru-RU ru-UA uk uk-UA pl pl-PL zh zh-CN zh-GB zh-Hans zh_SG cmn zh-HK zh-Hant zh-TW ja ja-JP ja-HI ko ko-KR ca ca_ES ca@valencia cs cs-CZ ro ro-RO tr sv da nb'.split(' '));
+  const required = new Set([
+    'fi de de-AT de_DE de-CH fr fr-BE fr-CA fr-CH fr-FR it es es-AR es-CL es-CO',
+    'es-LA es-MX es-PE es-PY pt pt-PT pt-BR nl nl-NL vl-SS ru ru-RU ru-UA uk uk-UA',
+    'pl pl-PL zh zh-CN zh-GB zh-Hans zh_SG cmn zh-HK zh-Hant zh-TW ja ja-JP ja-HI ko',
+    'ko-KR ca ca_ES ca@valencia cs cs-CZ ro ro-RO tr sv da nb ar ar-DZ ar-EG',
+    'ary he he-IL fa fa-IR hi hi-IN ur vi vi-VN id ms ms-MY uz uz-LA',
+    'uz-UZ az az-AZ az-LA yue_CN wuu-Hans be bg mk sr bs hr sl sl_SI sk',
+    'hu el el-GR et-EE lv lt sq gl gl-ES eu af af_ZA sw zu zu-ZA',
+    'cy cy-GB fy fy-NL eo is ga tl th',
+  ].join(' ').split(' '));
   const counts = text => text.match(/\d+(?:,\d{3})*/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const catalog = require('../i18n/data/' + name + '.i18n.json');
