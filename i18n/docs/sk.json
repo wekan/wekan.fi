@@ -743,7 +743,22 @@
     "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Balík Helm https://artifacthub.io/packages/helm/wekan/wekan",
     "Issues https://github.com/wekan/charts/issues": "Hlásenia https://github.com/wekan/charts/issues",
     "Pull Requests https://github.com/wekan/charts/pulls": "Žiadosti o zlúčenie https://github.com/wekan/charts/pulls",
-    "Scaling at Meteor forums": "Škálovanie na fórach Meteor"
+    "Scaling at Meteor forums": "Škálovanie na fórach Meteor",
+    "Migrating": "Migrácia údajov",
+    "From Previous Export, paste big WeKan JSON": "Prilepte veľký JSON z predchádzajúceho exportu WeKan",
+    "Progress: Import/Export/Sync": "Priebeh importu, exportu a synchronizácie",
+    "From CSV/TSV": "Z CSV/TSV",
+    "From Excel (.xlsx)": "Z aplikácie Excel (.xlsx)",
+    "From Trello": "Z aplikácie Trello",
+    "From / To Kanboard": "Import a export – Kanboard",
+    "From / To NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo": "Import a export – NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo",
+    "From Asana": "Z aplikácie Asana",
+    "From Zenkit": "Z aplikácie Zenkit",
+    "From old Wekan manually": "Ručný prenos zo starej verzie WeKan",
+    "From / To 78 other tools, under the same headings as the Import page": "Import a export – Ďalších 78 nástrojov zoskupených ako na stránke importu",
+    ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban and project tools, issue trackers, task apps, spreadsheets, outlines, mail, calendars, chats and notes": ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban a nástroje na projekty, Sledovanie problémov a správa verzií, Aplikácie na úlohy a zoznamy úloh, Tabuľkové procesory a tabuľky, Text a osnovy, Pošta, kalendáre, čety a poznámky",
+    "From / To Microsoft: Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote": "Import a export – Microsoft – Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote",
+    "From / To a Sandstorm grain backup .zip, including an old Sandstorm WeKan grain": "Import a export – Záloha inštancie Sandstorm (.zip) vrátane starej inštancie WeKan"
   },
   "@board-intro": {
     "Boards": "tabule",

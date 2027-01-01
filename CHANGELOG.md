@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the migration section of the documentation index, including
+  the tool groups and older Sandstorm backups. Thanks to xet7.
+
 - Translate the scaling section of the documentation index, including
   the Kubernetes package, issue and pull request links. Thanks to xet7.
 

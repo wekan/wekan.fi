@@ -744,7 +744,22 @@
     "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Helm pakotne https://artifacthub.io/packages/helm/wekan/wekan",
     "Issues https://github.com/wekan/charts/issues": "Problēmas https://github.com/wekan/charts/issues",
     "Pull Requests https://github.com/wekan/charts/pulls": "Apvienošanas pieprasījumi https://github.com/wekan/charts/pulls",
-    "Scaling at Meteor forums": "Mērogošana Meteor forumos"
+    "Scaling at Meteor forums": "Mērogošana Meteor forumos",
+    "Migrating": "Datu pārcelšana",
+    "From Previous Export, paste big WeKan JSON": "Ielīmējiet lielo JSON tekstu no iepriekšējā WeKan eksporta",
+    "Progress: Import/Export/Sync": "Importēšanas, eksportēšanas un sinhronizācijas norise",
+    "From CSV/TSV": "No CSV/TSV",
+    "From Excel (.xlsx)": "No Excel (.xlsx)",
+    "From Trello": "No Trello",
+    "From / To Kanboard": "Imports un eksports – Kanboard",
+    "From / To NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo": "Imports un eksports – NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo",
+    "From Asana": "No Asana",
+    "From Zenkit": "No Zenkit",
+    "From old Wekan manually": "Manuāla pārcelšana no vecas WeKan versijas",
+    "From / To 78 other tools, under the same headings as the Import page": "Imports un eksports – 78 citi rīki tādās pašās grupās kā importēšanas lapā",
+    ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban and project tools, issue trackers, task apps, spreadsheets, outlines, mail, calendars, chats and notes": ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban un projektu rīki, Problēmu izsekotāji un versiju kontrole, Uzdevumu un darāmo darbu lietotnes, Izklājlapas un tabulas, Teksts un struktūras, E-pasts, kalendāri, tērzēšana un piezīmes",
+    "From / To Microsoft: Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote": "Imports un eksports – Microsoft – Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote",
+    "From / To a Sandstorm grain backup .zip, including an old Sandstorm WeKan grain": "Imports un eksports – Sandstorm instances rezerves kopija (.zip), arī vecai WeKan instancei"
   },
   "@board-intro": {
     "Boards": "tāfeles",

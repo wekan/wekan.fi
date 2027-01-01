@@ -743,7 +743,22 @@
     "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Пакет за Helm https://artifacthub.io/packages/helm/wekan/wekan",
     "Issues https://github.com/wekan/charts/issues": "Проблеми https://github.com/wekan/charts/issues",
     "Pull Requests https://github.com/wekan/charts/pulls": "Захтеви за спајање https://github.com/wekan/charts/pulls",
-    "Scaling at Meteor forums": "Скалирање на форумима за Meteor"
+    "Scaling at Meteor forums": "Скалирање на форумима за Meteor",
+    "Migrating": "Пренос података",
+    "From Previous Export, paste big WeKan JSON": "Налепите велики JSON из претходног извоза из система WeKan",
+    "Progress: Import/Export/Sync": "Напредак увоза, извоза и синхронизације",
+    "From CSV/TSV": "Из CSV/TSV",
+    "From Excel (.xlsx)": "Из Excel (.xlsx)",
+    "From Trello": "Из Trello",
+    "From / To Kanboard": "Увоз и извоз – Kanboard",
+    "From / To NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo": "Увоз и извоз – NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo",
+    "From Asana": "Из Asana",
+    "From Zenkit": "Из Zenkit",
+    "From old Wekan manually": "Ручни пренос из старе верзије система WeKan",
+    "From / To 78 other tools, under the same headings as the Import page": "Увоз и извоз – Још 78 алата груписаних као на страници за увоз",
+    ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban and project tools, issue trackers, task apps, spreadsheets, outlines, mail, calendars, chats and notes": ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban и алати за пројекте, Праћење проблема и управљање верзијама, Апликације за задатке и обавезе, Табеле за прорачун и табеле, Текст и нацрти, Пошта, календари, ћаскања и белешке",
+    "From / To Microsoft: Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote": "Увоз и извоз – Microsoft – Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote",
+    "From / To a Sandstorm grain backup .zip, including an old Sandstorm WeKan grain": "Увоз и извоз – Резервна копија инстанце Sandstorm (.zip), укључујући стару инстанцу WeKan"
   },
   "@board-intro": {
     "Boards": "табле",

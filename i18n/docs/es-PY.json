@@ -878,7 +878,22 @@
     "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Paquete de Helm https://artifacthub.io/packages/helm/wekan/wekan",
     "Issues https://github.com/wekan/charts/issues": "Incidencias https://github.com/wekan/charts/issues",
     "Pull Requests https://github.com/wekan/charts/pulls": "Solicitudes de integración https://github.com/wekan/charts/pulls",
-    "Scaling at Meteor forums": "Escalabilidad en los foros de Meteor"
+    "Scaling at Meteor forums": "Escalabilidad en los foros de Meteor",
+    "Migrating": "Migración de datos",
+    "From Previous Export, paste big WeKan JSON": "Pegar el JSON de gran tamaño de una exportación anterior de WeKan",
+    "Progress: Import/Export/Sync": "Progreso de la importación, exportación y sincronización",
+    "From CSV/TSV": "Desde CSV/TSV",
+    "From Excel (.xlsx)": "Desde Excel (.xlsx)",
+    "From Trello": "Desde Trello",
+    "From / To Kanboard": "Importación y exportación – Kanboard",
+    "From / To NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo": "Importación y exportación – NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo",
+    "From Asana": "Desde Asana",
+    "From Zenkit": "Desde Zenkit",
+    "From old Wekan manually": "Migración manual desde una versión antigua de WeKan",
+    "From / To 78 other tools, under the same headings as the Import page": "Importación y exportación – Otras 78 herramientas agrupadas como en la página de importación",
+    ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban and project tools, issue trackers, task apps, spreadsheets, outlines, mail, calendars, chats and notes": ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Herramientas Kanban y de proyectos, Seguimiento de incidencias y control de versiones, Aplicaciones de tareas y pendientes, Hojas de cálculo y tablas, Texto y esquemas, Correo, calendarios, chats y notas",
+    "From / To Microsoft: Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote": "Importación y exportación – Microsoft – Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote",
+    "From / To a Sandstorm grain backup .zip, including an old Sandstorm WeKan grain": "Importación y exportación – Copia de seguridad de un grain de Sandstorm (.zip), incluidos los grains antiguos de WeKan"
   },
   "@board-intro": {
     "Boards": "tableros",

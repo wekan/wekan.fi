@@ -783,7 +783,22 @@
     "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Пакет Helm https://artifacthub.io/packages/helm/wekan/wekan",
     "Issues https://github.com/wekan/charts/issues": "Задачі https://github.com/wekan/charts/issues",
     "Pull Requests https://github.com/wekan/charts/pulls": "Запити на злиття https://github.com/wekan/charts/pulls",
-    "Scaling at Meteor forums": "Масштабування на форумах Meteor"
+    "Scaling at Meteor forums": "Масштабування на форумах Meteor",
+    "Migrating": "Перенесення даних",
+    "From Previous Export, paste big WeKan JSON": "Вставте великий JSON із попереднього експорту WeKan",
+    "Progress: Import/Export/Sync": "Перебіг імпорту, експорту й синхронізації",
+    "From CSV/TSV": "З CSV/TSV",
+    "From Excel (.xlsx)": "З Excel (.xlsx)",
+    "From Trello": "З Trello",
+    "From / To Kanboard": "Імпорт та експорт – Kanboard",
+    "From / To NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo": "Імпорт та експорт – NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo",
+    "From Asana": "З Asana",
+    "From Zenkit": "З Zenkit",
+    "From old Wekan manually": "Ручне перенесення зі старої версії WeKan",
+    "From / To 78 other tools, under the same headings as the Import page": "Імпорт та експорт – Ще 78 інструментів, згрупованих як на сторінці імпорту",
+    ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban and project tools, issue trackers, task apps, spreadsheets, outlines, mail, calendars, chats and notes": ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban та інструменти для проєктів, Трекери завдань і контроль версій, Застосунки завдань і справ, Електронні таблиці та таблиці, Текст і структури, Пошта, календарі, чати та нотатки",
+    "From / To Microsoft: Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote": "Імпорт та експорт – Microsoft – Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote",
+    "From / To a Sandstorm grain backup .zip, including an old Sandstorm WeKan grain": "Імпорт та експорт – Резервна копія екземпляра Sandstorm (.zip), зокрема старого екземпляра WeKan"
   },
   "@board-intro": {
     "Boards": "дошки",

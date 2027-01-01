@@ -1068,7 +1068,22 @@
     "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Helm-paket https://artifacthub.io/packages/helm/wekan/wekan",
     "Issues https://github.com/wekan/charts/issues": "Ärenden https://github.com/wekan/charts/issues",
     "Pull Requests https://github.com/wekan/charts/pulls": "Begäranden om sammanslagning https://github.com/wekan/charts/pulls",
-    "Scaling at Meteor forums": "Skalning på Meteor-forumen"
+    "Scaling at Meteor forums": "Skalning på Meteor-forumen",
+    "Migrating": "Datamigrering",
+    "From Previous Export, paste big WeKan JSON": "Klistra in den stora JSON-texten från en tidigare WeKan-export",
+    "Progress: Import/Export/Sync": "Förlopp för import, export och synkronisering",
+    "From CSV/TSV": "Från CSV/TSV",
+    "From Excel (.xlsx)": "Från Excel (.xlsx)",
+    "From Trello": "Från Trello",
+    "From / To Kanboard": "Import och export – Kanboard",
+    "From / To NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo": "Import och export – NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo",
+    "From Asana": "Från Asana",
+    "From Zenkit": "Från Zenkit",
+    "From old Wekan manually": "Manuell flytt från en äldre version av WeKan",
+    "From / To 78 other tools, under the same headings as the Import page": "Import och export – 78 andra verktyg grupperade som på importsidan",
+    ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban and project tools, issue trackers, task apps, spreadsheets, outlines, mail, calendars, chats and notes": ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban och projektverktyg, Ärendehantering och versionshantering, Uppgifts- och att göra-appar, Kalkylblad och tabeller, Text och dispositioner, E-post, kalendrar, chattar och anteckningar",
+    "From / To Microsoft: Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote": "Import och export – Microsoft – Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote",
+    "From / To a Sandstorm grain backup .zip, including an old Sandstorm WeKan grain": "Import och export – Säkerhetskopia av en Sandstorm-instans (.zip), även en äldre WeKan-instans"
   },
   "@board-intro": {
     "Boards": "tavlor",

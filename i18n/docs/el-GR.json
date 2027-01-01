@@ -743,7 +743,22 @@
     "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Πακέτο Helm https://artifacthub.io/packages/helm/wekan/wekan",
     "Issues https://github.com/wekan/charts/issues": "Ζητήματα https://github.com/wekan/charts/issues",
     "Pull Requests https://github.com/wekan/charts/pulls": "Αιτήματα συγχώνευσης https://github.com/wekan/charts/pulls",
-    "Scaling at Meteor forums": "Κλιμάκωση στα φόρουμ του Meteor"
+    "Scaling at Meteor forums": "Κλιμάκωση στα φόρουμ του Meteor",
+    "Migrating": "Μεταφορά δεδομένων",
+    "From Previous Export, paste big WeKan JSON": "Επικολλήστε το μεγάλο JSON από προηγούμενη εξαγωγή του WeKan",
+    "Progress: Import/Export/Sync": "Πρόοδος εισαγωγής, εξαγωγής και συγχρονισμού",
+    "From CSV/TSV": "Από CSV/TSV",
+    "From Excel (.xlsx)": "Από Excel (.xlsx)",
+    "From Trello": "Από Trello",
+    "From / To Kanboard": "Εισαγωγή και εξαγωγή – Kanboard",
+    "From / To NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo": "Εισαγωγή και εξαγωγή – NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo",
+    "From Asana": "Από Asana",
+    "From Zenkit": "Από Zenkit",
+    "From old Wekan manually": "Χειροκίνητη μεταφορά από παλιά έκδοση του WeKan",
+    "From / To 78 other tools, under the same headings as the Import page": "Εισαγωγή και εξαγωγή – 78 άλλα εργαλεία στις ίδιες ενότητες με τη σελίδα εισαγωγής",
+    ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban and project tools, issue trackers, task apps, spreadsheets, outlines, mail, calendars, chats and notes": ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Εργαλεία Kanban και έργων, Παρακολούθηση ζητημάτων και έλεγχος εκδόσεων, Εφαρμογές εργασιών και λιστών υποχρεώσεων, Υπολογιστικά φύλλα και πίνακες, Κείμενο και διαγράμματα, Αλληλογραφία, ημερολόγια, συνομιλίες και σημειώσεις",
+    "From / To Microsoft: Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote": "Εισαγωγή και εξαγωγή – Microsoft – Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote",
+    "From / To a Sandstorm grain backup .zip, including an old Sandstorm WeKan grain": "Εισαγωγή και εξαγωγή – Αντίγραφο ασφαλείας grain του Sandstorm (.zip), ακόμη και παλιού grain του WeKan"
   },
   "@board-intro": {
     "Boards": "πίνακες",

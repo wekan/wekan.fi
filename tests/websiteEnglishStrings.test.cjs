@@ -1442,3 +1442,41 @@ test('Scaling links keep the software names and Kubernetes URLs in every locale'
     }
   }
 });
+
+test('Migration links retain source names, formats and tool groups in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const links = [
+    ['Migrating'],
+    ['From Previous Export, paste big WeKan JSON', 'WeKan', 'JSON'],
+    ['Progress: Import/Export/Sync'],
+    ['From CSV/TSV', 'CSV', 'TSV'],
+    ['From Excel (.xlsx)', 'Excel', '.xlsx'],
+    ['From Trello', 'Trello'],
+    ['From Jira'],
+    ['From / To Kanboard', 'Kanboard'],
+    ['From / To NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo', 'Nextcloud Deck', 'OpenProject', 'GitHub', 'GitLab', 'Gitea', 'Forgejo'],
+    ['From Asana', 'Asana'],
+    ['From Zenkit', 'Zenkit'],
+    ['From old Wekan manually', 'WeKan'],
+    ['From / To 78 other tools, under the same headings as the Import page', '78'],
+    [': 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban and project tools, issue trackers, task apps, spreadsheets, outlines, mail, calendars, chats and notes', '37signals', 'Atlassian', 'Google', 'Microsoft', 'Sandstorm'],
+    ['From / To Microsoft: Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote', 'Microsoft', 'Azure DevOps Boards', 'Lists', 'Project', 'Outlook', 'Teams', 'OneNote'],
+    ['From / To a Sandstorm grain backup .zip, including an old Sandstorm WeKan grain', 'Sandstorm', 'WeKan', '.zip'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const docs = require('../i18n/docs/' + name + '.json');
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const fallback = {
+      Migrating: data['wekan-fi-migrating'],
+      'From Jira': data['wekan-fi-text-08b6cbd8018502a2f02f'],
+    };
+    for (const [source, ...terms] of links) {
+      const value = docs['/docs/'][source] ?? docs['*'][source] ?? fallback[source];
+      assert.ok(value && value !== source, name + ' ' + source);
+      for (const term of terms) {
+        assert.ok(value.toLowerCase().includes(term.toLowerCase()), name + ' ' + term);
+      }
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

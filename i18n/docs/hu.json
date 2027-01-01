@@ -743,7 +743,22 @@
     "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Helm-csomag https://artifacthub.io/packages/helm/wekan/wekan",
     "Issues https://github.com/wekan/charts/issues": "Jegyek https://github.com/wekan/charts/issues",
     "Pull Requests https://github.com/wekan/charts/pulls": "Egyesítési kérelmek https://github.com/wekan/charts/pulls",
-    "Scaling at Meteor forums": "Méretezés a Meteor fórumain"
+    "Scaling at Meteor forums": "Méretezés a Meteor fórumain",
+    "Migrating": "Adatköltöztetés",
+    "From Previous Export, paste big WeKan JSON": "Illessze be a korábbi WeKan-export nagy méretű JSON-tartalmát",
+    "Progress: Import/Export/Sync": "Az importálás, exportálás és szinkronizálás folyamata",
+    "From CSV/TSV": "Forrás – CSV/TSV",
+    "From Excel (.xlsx)": "Forrás – Excel (.xlsx)",
+    "From Trello": "Forrás – Trello",
+    "From / To Kanboard": "Importálás és exportálás – Kanboard",
+    "From / To NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo": "Importálás és exportálás – NextCloud Deck, OpenProject, GitHub, GitLab, Gitea, Forgejo",
+    "From Asana": "Forrás – Asana",
+    "From Zenkit": "Forrás – Zenkit",
+    "From old Wekan manually": "Kézi átvitel a WeKan korábbi verziójából",
+    "From / To 78 other tools, under the same headings as the Import page": "Importálás és exportálás – 78 további eszköz az importálási oldal szerinti csoportosításban",
+    ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban and project tools, issue trackers, task apps, spreadsheets, outlines, mail, calendars, chats and notes": ": 37signals, Atlassian, Google, Microsoft, Sandstorm, Kanban- és projekteszközök, Hibakövetők és verziókezelés, Feladat- és teendőalkalmazások, Táblázatkezelők és táblázatok, Szöveg és vázlatok, E-mail, naptárak, csevegések és jegyzetek",
+    "From / To Microsoft: Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote": "Importálás és exportálás – Microsoft – Azure DevOps Boards, Lists, Project, Outlook, Teams, OneNote",
+    "From / To a Sandstorm grain backup .zip, including an old Sandstorm WeKan grain": "Importálás és exportálás – Sandstorm-példány biztonsági mentése (.zip), akár egy régi WeKan-példányé is"
   },
   "@board-intro": {
     "Boards": "táblákat",
