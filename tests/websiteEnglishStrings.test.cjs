@@ -818,6 +818,7 @@ test('Full inventory audit paragraphs preserve the test totals and source identi
     'ru ru-RU ru-UA uk uk-UA pl pl-PL nl nl-NL vl-SS ca ca_ES ca@valencia ja ja-JP ja-HI ko ko-KR cs cs-CZ ro ro-RO ar ar-EG ar-DZ',
     'az az-AZ az-LA uz uz-LA uz-UZ tr gl gl-ES af af_ZA vi vi-VN ms ms-MY id sl sl_SI hr bs',
     'cy cy-GB fy fy-NL da nb sv fa fa-IR he he-IL hi hi-IN el el-GR zu zu-ZA km km-KH',
+    'bg mk sr be sk lt lv et-EE sq hu',
   ].join(' ').split(' '));
   const tokens = text => text.match(/WEBHOOKS_ATTRIBUTES|GET \/workflows|Wrike|HTML|ZIP|Blockly|\d+/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
@@ -844,4 +845,25 @@ test('Hiragana inventory audit text uses phonetic readings on both sides of --li
     assert.match(text, /\p{Script=Hiragana}/u);
     assert.doesNotMatch(text, /[\p{Script=Han}\p{Script=Katakana}]/u);
   }
+});
+
+test('Inventory audit translations distinguish Cyrillic alphabets and Baltic vocabulary', () => {
+  const keys = Object.keys(english).filter(k => english[k].endsWith('A fresh full per-locale'));
+  const alphabets = {
+    bg: 'абвгдежзийклмнопрстуфхцчшщъьюяѝ',
+    mk: 'абвгдѓежзѕијклљмнњопрстќуфхцчџшѐѝ',
+    sr: 'абвгдђежзијклљмнњопрстћуфхцчџш',
+    be: 'абвгдеёжзійклмнопрстуўфхцчшыьэюя',
+  };
+  for (const [locale, alphabet] of Object.entries(alphabets)) {
+    const data = require('../i18n/data/' + locale + '.i18n.json');
+    for (const key of keys) {
+      const letters = data[key].toLowerCase().match(/\p{Script=Cyrillic}/gu);
+      assert.ok(letters?.length, locale);
+      for (const letter of new Set(letters)) assert.ok(alphabet.includes(letter), locale + ' ' + letter);
+    }
+  }
+  const key = keys.find(k => english[k].includes('Latvian vocabulary'));
+  assert.match(require('../i18n/data/lv.i18n.json')[key], /latviešu.*lietuviešu/u);
+  assert.match(require('../i18n/data/lt.i18n.json')[key], /latviški.*lietuviškų/u);
 });
