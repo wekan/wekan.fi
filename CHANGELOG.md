@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate database requirements and historical guide notices in all
+  locales. Restore invitation, checklist and menu translations lost in
+  the catalog refresh. Thanks to xet7.
+
 - Translate 78 more guide lists, including chart names and backup schedules,
   with localized conjunctions. Correct Hindi labels for Discard and the
   Admin Panel. Thanks to xet7.
