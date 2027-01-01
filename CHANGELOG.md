@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate source verification notes in the issue audit and internal
+  security review notes in the Hall of Fame. Thanks to xet7.
+
 - Translate attachment sizes, import and export options, character limits
   and table pagination. Fill missing background image labels. Thanks to xet7.
 

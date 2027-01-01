@@ -1028,6 +1028,20 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, sourceReviewNotes] of [
+      ['/docs/DeveloperDocs/Open-Issue-Completion-Audit-2026-09/', [
+        'The first listed regression suite entered the repository in',
+        '; the present source was rechecked, rather than assuming that old coverage still proves the current behavior.',
+      ]],
+      ['/hall-of-fame/', ['. Targeted tests pass; live browser execution remains pending. CVE requested.']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of sourceReviewNotes) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

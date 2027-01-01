@@ -4083,3 +4083,33 @@ test('file and table limits preserve sizes, counts and product names in every lo
     }
   }
 });
+
+test('source review and browser verification notes preserve CVE and WeKan references in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "The first listed regression suite entered the repository in",
+    "; the present source was rechecked, rather than assuming that old coverage still proves the current behavior.",
+    "Found and fixed during an internal security review.",
+    "Found and fixed during an internal security review, confirmed against the current source. Fixed at the",
+    "the upcoming WeKan release",
+    "; fixed at the upcoming WeKan release",
+    ". Targeted tests pass; live browser execution remains pending. CVE requested.",
+    "Fixed at the",
+    ". Fixed at the",
+    "Fixed at the upcoming WeKan release",
+    "Fixed at the upcoming WeKan release."
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      const tokens = /CVE|WeKan/gu;
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});
