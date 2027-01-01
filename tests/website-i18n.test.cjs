@@ -854,6 +854,37 @@ test('Chuvash Excel worksheet instructions use Cyrillic letters', () => {
   }
 });
 
+test('data inventory preserves the erasure mode, collection and retention setting', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const page = '/docs/Compliance/Data-Inventory/';
+  const compact = english['wekan-fi-text-08771b15adaafab8d9d8'];
+  const activity = english['wekan-fi-text-50e726f6537f2c83a6cf'];
+  const labels = ['defined:', '; retention:', '; erasure:', '; erasure: n/a', 'keep-pseudonymous',
+    'contract', 'legitimate interest', 'board lifetime', 'until deleted', 'until deleted (no retention)',
+    compact, activity, 'Retention', 'Erasure', 'n/a'];
+  for (const locale of ['ja', 'ar', 'ro']) {
+    const {nodes} = await render([locale], null, page, [...labels, 'models/actions.js']);
+    const translate = translator(JSON.parse(read('i18n/' + locale + '.json')), page);
+    assert.deepEqual(nodes.map(node => node.data), [...labels.map(label => translate(label)), 'models/actions.js']);
+  }
+  for (const name of names) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    for (const label of labels) {
+      const value = translate(label);
+      assert.ok(value && value.trim() && value.trim() !== label, name + ' ' + label);
+    }
+    assert.notEqual(translate('; erasure:'), translate('; erasure: n/a'), name);
+    assert.notEqual(translate('contract'), translate('legitimate interest'), name);
+    assert.ok(translate('keep-pseudonymous').includes('keep-pseudonymous'), name);
+    assert.ok(translate(activity).includes('activities'), name);
+    assert.ok(translate(compact).includes('SYNC_RECEIPT_METADATA_DAYS'), name);
+    assert.ok(translate(compact).includes('90'), name);
+  }
+});
+
 test('the location heading in data inventory does not translate a condition in prose', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const dictionary = JSON.parse(read('i18n/fi.json'));

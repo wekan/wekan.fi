@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate data inventory retention and erasure labels, legal basis hints,
+  and notes on activity records and sync metadata in 133 more locales.
+  Clarify the contractual basis in Romanian and Romansh. Thanks to xet7.
+
 - Translate commit references, confidence labels and evidence in translation
   reviews, along with fix, detection and verification headings and unresolved
   menu audit results, in 133 more locales. Thanks to xet7.
