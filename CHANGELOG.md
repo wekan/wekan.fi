@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the introductions to lists of omitted data in 42 import guides
+  across all 230 non-English catalogs. Thanks to xet7.
+
 - Translate the data inventory’s attachment cleanup rules, sign-in history
   limits and billing record exceptions in 133 more locales. Thanks to xet7.
 

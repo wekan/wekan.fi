@@ -565,6 +565,10 @@ test('All non-English guides translate the archive menu and common instructions'
     'Admin Panel → Problems → Recovery', 'Board Settings → Export',
     'The details of the format, what is kept and how it is tested are below.',
     'Read the loss report on the import page. It is also kept in',
+    'The loss report lists:',
+    'The import reports these in the loss report:',
+    'The import reports these on the loss report:',
+    'The import reports these on the loss report, rather than dropping them silently:',
     'Many boards at once', 'From a script:', 'In WeKan:', 'The tests that pin it:',
     'The limits and conversions of this format, from its own code:', 'on Wikipedia.',
   ];
