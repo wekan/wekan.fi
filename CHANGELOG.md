@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate API import choices and List Sync instructions, distinguishing
+  API keys, API tokens and access tokens. Thanks to xet7.
+
 - Translate import-only calendar labels and explain export limits for
   chat services and Google Takeout in each locale. Thanks to xet7.
 

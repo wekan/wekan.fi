@@ -3796,3 +3796,61 @@ test('import-only guides preserve destination names and calendar identifiers in 
     }
   }
 });
+
+test('API import instructions distinguish credentials and preserve service names', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "API and List Sync",
+    "API import and List Sync",
+    "API token",
+    "Businessmap API import and List Sync",
+    "Choose a board using its account URL and access token",
+    "Choose a board with an API key",
+    "Choose a list with an API token",
+    "Choose a project with an API key",
+    "Choose a project with an API token",
+    "Choose a project with an access token",
+    "Choose a team with a personal API key",
+    "For Asana, select",
+    "For Basecamp, select",
+    "For ClickUp, Asana, Linear and Planka, select",
+    "For Jira Service Management, select",
+    "For Jira and OpenProject, select",
+    "For Jira, Linear and OpenProject, select",
+    "For Jira, OpenProject, ClickUp, Linear and Todoist, select",
+    "For Jira, select",
+    "For KanbanFlow, select",
+    "For Linear and Redmine, select",
+    "For Nextcloud Deck, select",
+    "For OpenProject, select",
+    "For Redmine, select",
+    "For Taiga and Kanboard, select",
+    "For Todoist, select",
+    "For Trello, select",
+    "Import from the API",
+    "Personal access tokens",
+    "personal access token"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const label = phrase => data[keys.find(key => english[key] === phrase)];
+    const project = ['an API key', 'an API token', 'an access token'].map(type => label('Choose a project with ' + type));
+    assert.equal(new Set(project).size, 3, name);
+    assert.ok(project[1].includes(label('API token')), name);
+    assert.ok(label('Choose a list with an API token').includes(label('API token')), name);
+    assert.notEqual(label('Choose a list with an API token'), project[1], name);
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      for (const token of source.match(/API|URL|Businessmap/g) || []) assert.ok(value.includes(token), name + ' ' + source);
+      if (source.startsWith('For ')) {
+        const services = source.slice(4, -8).split(/, | and /);
+        for (const service of services) assert.ok(value.includes(service), name + ' ' + source);
+      }
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

@@ -956,6 +956,17 @@ try {
       assert.equal(localized.get(target).body.split(notice).length - 1, 2, name + ' ' + service);
       check([...notice].slice(0, 60).join(''), localized, name, target);
     }
+    for (const [target, importSteps] of [
+      [formats + 'External-Tools/', ['Choose a project with an API key', 'Choose a list with an API token']],
+      [formats + 'Sync/', ['For Jira, Linear and OpenProject, select', 'For KanbanFlow, select']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of importSteps) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';
