@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Breton, Manx,
+  Cornish, Northern Sámi, Kashubian, Upper Sorbian and Silesian. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Hausa, Igbo, Yoruba,
   Wolof, Akan, Ewe and Bambara. Thanks to xet7.
 
