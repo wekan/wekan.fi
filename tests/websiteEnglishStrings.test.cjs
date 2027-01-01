@@ -3428,3 +3428,76 @@ test('Hall of Fame disclosures preserve reporters, versions and advisory identif
     }
   }
 });
+
+test('browser and integration test labels preserve timings, counts and identifiers in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "Browser",
+    "4 tests pass (Chromium)",
+    "43 tests pass (Chromium)",
+    "7 tests pass",
+    "Browser test.",
+    "Browser test",
+    "The tests",
+    "The browser test is",
+    "Browser verification",
+    "1 passed (4.1s)",
+    "1 passed (3.5s)",
+    "1 passed (3.8s)",
+    "1 passed (3.6s)",
+    "1 passed (3.1s)",
+    "Integration tests",
+    "Integration Tests Status",
+    "Unit Tests Status",
+    "Integration Tests Needed:",
+    "Unit Tests Needed:",
+    "Node tests",
+    "Node tests.",
+    "Tests.",
+    "and the browser test",
+    "; SMTP tests",
+    "UI tests:",
+    "RTL tests:",
+    "Unit and UI Tests (PF-2209)",
+    "GitLab integration",
+    ". Tests:",
+    "). Tests:",
+    "5. Tests",
+    "11. Tests",
+    "7. Test",
+    "Unit tests for userPositionHistory",
+    "Integration tests with UI",
+    "Browser UI",
+    "Node regression suites",
+    "10 tests passed",
+    "527 tests passed",
+    "Regression suites:",
+    "Passed:",
+    "Passed",
+    "(CVE requested)",
+    "(CVE requested) and",
+    "(CVE requested), reported by",
+    "TokenBleed CVE requested",
+    "Matomo Web Analytics integration",
+    "Sandstorm integration",
+    "Meteor Integration",
+    "Magento integration",
+    "Nextcloud integration",
+    "Gogs Integration",
+    "CDN Integration",
+    "Node test"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      const tokens = /Chromium|CVE|TokenBleed|PF-2209|userPositionHistory|GitLab|Gogs|Nextcloud|Matomo|Sandstorm|Meteor|Magento|CDN|SMTP|RTL|Node|[0-9]+(?:[.][0-9]+s)?/gu;
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

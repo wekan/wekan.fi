@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate browser checks, integration headings and test results
+  across the website locales. Thanks to xet7.
+
 - Translate Hall of Fame disclosure reports, fix summaries and test
   labels across the website locales. Thanks to xet7.
 

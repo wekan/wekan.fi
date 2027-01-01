@@ -901,6 +901,17 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, testFields] of [
+      ['/docs/Features/Accessibility/Audit/', ['4 tests pass (Chromium)', '7 tests pass']],
+      ['/docs/Features/Translations/Audit-Evidence/', ['Browser verification', '1 passed (3.8s)']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of testFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';
