@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the bug reporting instructions on the documentation index in
+  the remaining 229 locales. Keep the link for private vulnerability reports
+  distinct from the public GitHub issue tracker. Thanks to xet7.
+
 - Fill untranslated headings and instructions in the documentation index
   table of fixes. Clarify how to check for recurring bugs and correct the
   unrelated Bashkir introduction. Thanks to xet7.

@@ -1109,3 +1109,27 @@ test('Documentation index localizes the fixes table in every locale', async () =
     assert.doesNotMatch(catalog['wekan-fi-to-know-a-fix-stays-fixed'], /fix stays fixed/iu, name);
   }
 });
+
+test('Documentation index distinguishes public issues from private vulnerability reports', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const parts = ['GitHub issues', '. For a vulnerability use', 'private disclosure', 'instead.'];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = {__docs: require('../i18n/docs/' + name + '.json')};
+    const tr = translator(dictionary, '/docs/');
+    for (const part of parts) {
+      const value = tr(part);
+      assert.ok(value && value.toLowerCase() !== part.toLowerCase(), name + ' ' + part);
+      assert.doesNotMatch(value, /private disclosure|for a vulnerability use/iu, name);
+    }
+    assert.match(tr(parts[0]), /GitHub/u, name);
+    const sentence = tr(parts[0]) + tr(parts[1] + ' ') + tr(parts[2]) + tr(' ' + parts[3]);
+    assert.doesNotMatch(sentence, /\s，|、\s非公開|절차 를|နည်း ကို/u, name);
+    if (name === 'es') assert.equal(sentence,
+      'Incidencias en GitHub. Si se trata de una vulnerabilidad, comunícala en privado en lugar de abrir una incidencia pública.');
+    if (name === 'ja') assert.equal(sentence,
+      'GitHub での不具合報告。脆弱性を見つけた場合は、公開の課題を作成せず、非公開の報告手順に従ってください。');
+    assert.equal(translator(dictionary, '/docs/API/Cards/')(parts[1]), undefined, name);
+  }
+  assert.equal(translator({'instead.': 'instead here'}, '/docs/API/Cards/')(' instead.'), ' instead here');
+});

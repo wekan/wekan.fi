@@ -314,7 +314,14 @@ export function translator(dictionary, page) {
       (value === '.' || /^-\p{L}/u.test(value));
     // The Hall of Fame articles also put the method name in inline code.
     const methodEnding = key === 'Meteor method in' && /^[.,،፣]\s/u.test(value);
-    const joinsPrevious = methodEnding ||
+    // The vulnerability reporting instructions wrap the SECURITY.md link.
+    // Keep CJK punctuation and the Japanese and Korean particles attached.
+    if (page === '/docs/' && key === '. For a vulnerability use' && value.startsWith('。')) {
+      return value;
+    }
+    const disclosureEnding = page === '/docs/' && key === 'instead.' &&
+      /^(?:，|に|를|ကို)/u.test(value);
+    const joinsPrevious = disclosureEnding || methodEnding ||
       (isGuide && (domainEnding || fileEnding || closingPeriod || /^[.,،፣]\s/u.test(value)));
     // When the translation drops a comma after an inline label, retain
     // the space that separated the next word from the English comma.
