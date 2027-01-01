@@ -2642,7 +2642,7 @@ test('the sentence after the Trello download link keeps its punctuation and name
     tested.add(name);
     const {nodes} = await render([tag], null, '/', [source, source]);
     const sentence = nodes[0].data;
-    assert.notEqual(sentence, source.replace('\n', ' '), name);
+    assert.notEqual(sentence, source.replaceAll('\n', ' '), name);
     assert.match(sentence, /^(?:\. |。)/u, name);
     for (const token of ['xet7', 'WeKan']) assert.equal(sentence.split(token).length, 2, name);
     assert.equal(nodes[1].data, source, name);
