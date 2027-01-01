@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Allow the webhook example URL in translation catalogs and check all
+  line breaks in the Trello translation test. Thanks to xet7.
+
 - Translate repository sync and bulk issue exports for Forgejo, Gitea and
   GitLab in 133 more locales. Test all three guides across regions. Thanks to xet7.
 
