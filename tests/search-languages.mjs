@@ -828,6 +828,18 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, scopeFields] of [
+      [formats + 'CSV/', ['Select what to include']],
+      [formats + 'Focalboard/', ['This format is available only for whole boards.']],
+      [formats + 'Asana/', ['all formats']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of scopeFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

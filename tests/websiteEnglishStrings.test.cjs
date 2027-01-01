@@ -3181,3 +3181,41 @@ test('registration, role permissions and invitation actions stay distinct', asyn
       .startsWith(labels.get('Admin Panel → People → Roles') + ' → '), name);
   }
 });
+
+test('board import and export instructions cover all locales', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "Archived cards and archived lists are not exported.",
+    "Every card goes to the swimlane Default.",
+    "all formats",
+    "Choose what to include, then under",
+    "This format is available only for whole boards.",
+    "Creation date",
+    "Card title, description",
+    "WeKan imports boards from",
+    ", tick the parts to export.",
+    "Select what to include",
+    ", choose what to export, then click",
+    "In WeKan, open the menu of what to export:",
+    ", tick the sections you want. Keep",
+    ", tick the parts you want. Description, labels and dates are the parts this format has a place for.",
+    ", tick the parts to export. Tick"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /WeKan/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const docs = require('../i18n/docs/' + name + '.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key] || docs['@board-exports']?.[source] || docs['*']?.[source];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('Creation date'), labels.get('Card title, description'), name);
+  }
+});

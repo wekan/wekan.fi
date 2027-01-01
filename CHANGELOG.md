@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Complete 15 board import and export instructions across 230 locales
+  and correct seven mixed-language selection labels. Thanks to xet7.
+
 - Translate invitations, registration, member menus and role permissions
   on 82 pages in all 230 locales. Correct mixed-language and misleading
   account labels. Thanks to xet7.
