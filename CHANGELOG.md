@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate import-only calendar labels and explain export limits for
+  chat services and Google Takeout in each locale. Thanks to xet7.
+
 - Translate board and card instructions, settings paths and menu entries
   across the website locales. Thanks to xet7.
 

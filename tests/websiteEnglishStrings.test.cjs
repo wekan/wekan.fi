@@ -3768,3 +3768,31 @@ test('board and card instructions retain menu paths and distinguish their target
     }
   }
 });
+
+test('import-only guides preserve destination names and calendar identifiers in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "Discord has no import of its own for a file WeKan could write, so WeKan does not export to it. Export the board in another format, for example",
+    "Google Takeout has no import of its own for a file WeKan could write, so WeKan does not export to it. Export the board in another format, for example",
+    "ICS / Google Calendar Import (MVP, import-only)",
+    "Slack has no import of its own for a file WeKan could write, so WeKan does not export to it. Export the board in another format, for example",
+    "Telegram has no import of its own for a file WeKan could write, so WeKan does not export to it. Export the board in another format, for example",
+    "WhatsApp has no import of its own for a file WeKan could write, so WeKan does not export to it. Export the board in another format, for example",
+    "import-only",
+    "— (import only)"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      const tokens = /WeKan|Discord|Google Takeout|Slack|Telegram|WhatsApp|ICS|Google Calendar|MVP/gu;
+      assert.doesNotMatch(value, /@|has no import of its own/u, name);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

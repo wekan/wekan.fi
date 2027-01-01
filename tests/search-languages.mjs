@@ -947,6 +947,15 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const service of ['Discord', 'Google Takeout', 'Slack', 'Telegram', 'WhatsApp']) {
+      const target = formats + service.replace(' ', '-') + '/';
+      const source = service + ' has no import of its own for a file WeKan could write, so WeKan does not export to it. ' +
+        'Export the board in another format, for example';
+      const notice = translator(dictionary, target)(source);
+      assert.ok(notice && notice !== source, name + ' ' + service);
+      assert.equal(localized.get(target).body.split(notice).length - 1, 2, name + ' ' + service);
+      check([...notice].slice(0, 60).join(''), localized, name, target);
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';
