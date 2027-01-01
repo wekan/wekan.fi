@@ -166,6 +166,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Ko e tuʻasila ʻo e ngāué mo e fakamatala hū ki lotó ʻoku ngāueʻaki pē ki he fakahū ko ʻení. ʻOku ʻikai tauhi pe hiki ʻe WeKan ʻi he lekooti ngāué. ʻOku ʻave pē e fakamatala hū ki lotó ki he ngāue kuo fokotuʻú, neongo ʻoku ʻi ai ha ngaahi fehokotakiʻanga ki ha ngaahi faile ʻi ha feituʻu kehe ʻi he fakamatala naʻe ʻave ki tuʻá. ʻI he kamata ʻa e fakahū, ʻoku tamateʻi ʻa e meʻa ʻi he puha token.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "ʻOku taʻofi ʻe he maluʻi SSRF ʻa e ngaahi tuʻasila fakataautahá, vakaiʻi ʻa e liliuʻanga kotoa pē pea toʻo ʻa e fakamatala hū ki lotó ʻi he liliu ʻa e host.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "ʻOku vakaiʻi ʻe he meʻangāue fakahū Nextcloud Deck ʻa e host pea fakafisi ki he ngaahi tuʻasila fakataautahá mo e ngaahi liliuʻanga kotoa pē.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "ʻI he kole REST API, tuku ʻa e fakamatala naʻe ʻave ki tuʻá ʻi he board mo e fakamatala hū ki lotó ʻi he attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "ʻI he kole REST API, tuku ʻa e fakamatala naʻe ʻave ki tuʻá ʻi he board mo e fakamatala hū ki lotó ʻi he attachmentAuth.",
+    "Files go to": "ʻOku tauhi e ngaahi failé ʻi he feituʻu kuo fili ʻi he",
+    ". If a download fails, the loss report explains why and the import continues.": ". Kapau he ʻikai lava ʻo hiki mai ha faile, ʻe fakamatalaʻi ʻe he lipooti ʻo e meʻa naʻe molé ʻa e ʻuhingá pea hoko atu pē ʻa e fakahū.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Ke fakahū e palakipoé taʻe kau ai e ngaahi failé, tuku ke ʻatā e ngaahi puha hū ki lotó pe toʻo e fakaʻilonga mei he"
   }
 }

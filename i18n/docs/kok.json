@@ -167,6 +167,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "सेवेचो नामो आनी लॉगिनाची म्हायती फकत ह्या आयाती खातीर वापरतात. WeKan ती सांठयना आनी लॉगांतय नोंद करना. निर्यात केल्ल्या म्हायतींत हेर सुवातेरच्या फायलींच्यो जोडण्यो आसल्यो तरी लॉगिनाची म्हायती फकत मांडावळ केल्ल्या सेवेक धाडटात. आयात सुरू जातकच टोकनाचें घर रिकामें जाता.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF सुरक्षा खाजगी नामे आडयता, दरेक पुनर्निर्देशन तपासता आनी होस्ट बदलता तेन्ना लॉगिनाची म्हायती काडून उडयता.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck आयात साधन होस्ट तपासता आनी खाजगी नामे तशेंच सगळीं पुनर्निर्देशनां न्हयकारता.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API विनंतींत निर्यात केल्ली म्हायती board मदीं आनी लॉगिनाची म्हायती attachmentAuth मदीं घालात."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API विनंतींत निर्यात केल्ली म्हायती board मदीं आनी लॉगिनाची म्हायती attachmentAuth मदीं घालात.",
+    "Files go to": "फायली हांगा थारायिल्ल्या सुवातेर सांठयतात",
+    ". If a download fails, the loss report explains why and the import continues.": ". डावनलोड जावंक ना जाल्यार लुकसाणाच्या अहवालांत कारण दाखयता आनी आयात चालू उरता.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "फायलीं बगर बोर्ड आयात करपाक लॉगिनाचीं घरां रिकामीं दवरात वा ह्या पर्यायाचेरली खूण काडात"
   }
 }

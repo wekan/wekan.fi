@@ -1666,7 +1666,7 @@ test('European import guides translate shared commit links and preserve product 
 });
 
 test('Attachment import guides translate credential handling and distinguish Deck redirects', async () => {
-  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const {translator} = await import('../js/translate-text.mjs');
   const root = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
   const guides = ['Asana', 'GitLab', 'Jira', 'OpenProject', 'Nextcloud-Deck'].map(format => {
@@ -1703,10 +1703,10 @@ test('Attachment import guides translate credential handling and distinguish Dec
       const translated = t(instruction);
       assert.ok(translated && translated !== instruction, name);
       assert.deepEqual(translated.match(/attachmentAuth|board/gu), ['board', 'attachmentAuth'], name);
-      if (region(name) !== 'Europe') continue;
       assert.match(t(storage[0]), /\S $/u, name);
       assert.equal(t(storage[1]).split(' → ').at(-1), catalog['default-save-storage'], name);
       assert.match(t(storage[2]), /^\. \S/u, name);
+      assert.equal(t(storage[2]), t(storage[2].replace(/\s+/gu, ' ')), name + page);
       assert.match(t(skip[0]), /\S $/u, name);
       assert.ok(t(skip[1]), name);
     }

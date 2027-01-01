@@ -166,6 +166,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Adireshin sabis da bayanan shiga na wannan shigo da bayanai kaɗai ne. WeKan ba ya adana su ko rubuta su a kundin ayyuka. Ana aika bayanan shiga zuwa sabis ɗin da aka saita kawai, ko da bayanan da aka fitar suna da hanyoyin zuwa fayiloli a wani wuri. Da zarar an fara shigo da bayanai, filin token zai zama fanko.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Kariyar SSRF tana toshe adiresoshin sirri, tana duba duk wata karkatarwa kuma tana cire bayanan shiga idan uwar garken ta canza.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Mai shigo da bayanai daga Nextcloud Deck yana duba uwar garken kuma yana ƙin adiresoshin sirri da duk wata karkatarwa.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "A buƙatar REST API, saka bayanan da aka fitar a board da bayanan shiga a attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "A buƙatar REST API, saka bayanan da aka fitar a board da bayanan shiga a attachmentAuth.",
+    "Files go to": "Ana ajiye fayiloli a wurin da aka saita a",
+    ". If a download fails, the loss report explains why and the import continues.": ". Idan sauke fayil ya gaza, rahoton abin da ya ɓace zai bayyana dalilin kuma shigo da bayanai zai ci gaba.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Don shigo da allo ba tare da fayiloli ba, bar filayen shiga babu komai ko cire alamar zaɓi daga"
   }
 }

@@ -165,6 +165,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Alamat layanan dan kredensial hanya digunakan untuk impor ini. WeKan tidak menyimpannya atau mencatatnya dalam log. Kredensial hanya dikirim ke layanan yang dikonfigurasi, meskipun data ekspor berisi tautan ke berkas di tempat lain. Kolom token dikosongkan saat impor dimulai.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Perlindungan SSRF memblokir alamat privat, memeriksa setiap pengalihan, dan menghapus kredensial dari permintaan saat host berubah.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Pengimpor Nextcloud Deck memeriksa host dan menolak alamat privat serta semua pengalihan.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Dalam permintaan REST API, masukkan data ekspor ke board dan kredensial ke attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Dalam permintaan REST API, masukkan data ekspor ke board dan kredensial ke attachmentAuth.",
+    "Files go to": "Berkas disimpan di lokasi yang diatur di",
+    ". If a download fails, the loss report explains why and the import continues.": ". Jika unduhan gagal, laporan kehilangan menjelaskan alasannya dan impor tetap berlanjut.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Untuk mengimpor papan tanpa berkas, kosongkan kolom masuk atau hapus centang pada"
   }
 }

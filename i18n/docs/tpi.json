@@ -166,6 +166,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Adres bilong sevis na ol detal bilong sain in em bilong dispela wok bilong bringim data i kam insait tasol. WeKan i no sevim ol o raitim ol long log. Ol detal bilong sain in i go long sevis yu bin makim tasol, maski data yu bin salim i go ausait i gat ol link i go long ol fail long narapela hap. Taim yu stat long bringim data i kam insait, bokis bilong token i kam nating.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Gat bilong SSRF i blokim ol praivet adres, sekim olgeta taim wanpela askim i go long narapela adres na rausim ol detal bilong sain in taim host i senis.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Tul bilong bringim data i kam long Nextcloud Deck i sekim host na i no larim ol praivet adres o wanpela rot bilong salim askim i go long narapela adres.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Long askim bilong REST API, putim data yu bin salim i go ausait long board na ol detal bilong sain in long attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Long askim bilong REST API, putim data yu bin salim i go ausait long board na ol detal bilong sain in long attachmentAuth.",
+    "Files go to": "Ol fail i go long ples yu makim long",
+    ". If a download fails, the loss report explains why and the import continues.": ". Sapos wanpela daunlod i no wok, ripot bilong ol samting i lus i tokaut long as bilong dispela na wok bilong bringim data i kam insait i go het.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Bilong bringim bod i kam insait na lusim ol fail, larim ol bokis bilong sain in i stap nating o rausim mak long"
   }
 }

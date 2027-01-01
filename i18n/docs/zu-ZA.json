@@ -165,6 +165,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Ikheli lesevisi nemininingwane yokungena kusetshenziselwa lokhu kungenisa kuphela. I-WeKan ayikugcini futhi ayikubhali kurekhodi lemisebenzi. Imininingwane yokungena ithunyelwa kuphela kusevisi ehleliwe, ngisho noma idatha ekhishiwe inezixhumanisi zamafayela akwezinye izindawo. Lapho ukungenisa kuqala, ibhokisi lethokheni liyasulwa.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Isivikelo se-SSRF sivimba amakheli ayimfihlo, sihlola ukuqondisa kabusha ngakunye futhi sisusa imininingwane yokungena lapho umsingathi eshintsha.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Ithuluzi lokungenisa le-Nextcloud Deck lihlola umsingathi futhi lenqaba amakheli ayimfihlo nakho konke ukuqondisa kabusha.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Esicelweni se-REST API, faka idatha ekhishiwe ku-board nemininingwane yokungena ku-attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Esicelweni se-REST API, faka idatha ekhishiwe ku-board nemininingwane yokungena ku-attachmentAuth.",
+    "Files go to": "Amafayela agcinwa endaweni emiswe ku",
+    ". If a download fails, the loss report explains why and the import continues.": ". Uma ukulanda kwehluleka, umbiko wokulahlekile uchaza isizathu bese ukungenisa kuqhubeka.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Ukuze ungenise ibhodi ngaphandle kwamafayela, shiya izikhala zokungena zingenalutho noma ususe uphawu ku"
   }
 }

@@ -166,6 +166,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "सेवाक पता आ लॉगिनक जानकारी केवल एहि आयात लेल उपयोग कएल जाइत अछि। WeKan एकरा सहेजैत नहि अछि आ ने लॉगमे लिखैत अछि। निर्यात कएल डाटामे आन ठामक फाइलक लिंक रहितो लॉगिनक जानकारी केवल निर्धारित सेवाकेँ पठाओल जाइत अछि। आयात शुरू होइतहि टोकनक खाना खाली भऽ जाइत अछि।",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF सुरक्षा निजी पता रोकैत अछि, प्रत्येक पुनर्निर्देशन जाँचैत अछि आ होस्ट बदलला पर लॉगिनक जानकारी हटा दैत अछि।",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck आयात उपकरण होस्ट जाँचैत अछि आ निजी पता तथा सभ पुनर्निर्देशन अस्वीकार करैत अछि।",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API अनुरोधमे निर्यात कएल डाटा board मे आ लॉगिनक जानकारी attachmentAuth मे राखू।"
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API अनुरोधमे निर्यात कएल डाटा board मे आ लॉगिनक जानकारी attachmentAuth मे राखू।",
+    "Files go to": "फाइल एतय निर्धारित स्थान पर सहेजल जाइत अछि",
+    ". If a download fails, the loss report explains why and the import continues.": ". डाउनलोड विफल भेलापर हानिक रिपोर्टमे कारण देल जाइत अछि आ आयात जारी रहैत अछि।",
+    "To import the board without files, leave the sign-in fields empty or deselect": "बिना फाइलक बोर्ड आयात करबा लेल लॉगिनक खाना खाली छोड़ू वा एहि विकल्पक चिह्न हटाउ"
   }
 }

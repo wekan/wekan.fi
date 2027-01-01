@@ -197,6 +197,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "服務位址和登入憑證僅用於本次匯入。WeKan 不會儲存這些資訊，也不會將其寫入日誌。即使匯出的資料中有指向其他位置的檔案連結，憑證也只會傳送至已設定的服務。開始匯入時，權杖欄位會清空。",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF 防護機制會封鎖私人位址、檢查每次重新導向，並在主機變更時移除請求中的憑證。",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck 匯入工具會檢查主機，並拒絕私人位址和所有重新導向。",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "在 REST API 請求中，將匯出的資料放入 board，並將憑證放入 attachmentAuth。"
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "在 REST API 請求中，將匯出的資料放入 board，並將憑證放入 attachmentAuth。",
+    "Files go to": "檔案會儲存到以下設定指定的位置",
+    ". If a download fails, the loss report explains why and the import continues.": ". 如果下載失敗，遺失報告會說明原因，匯入作業會繼續。",
+    "To import the board without files, leave the sign-in fields empty or deselect": "若要匯入看板而不含檔案，請將登入欄位留空，或取消勾選"
   }
 }

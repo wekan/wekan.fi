@@ -165,6 +165,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Yo itilize adrès sèvis la ak enfòmasyon pou konekte yo sèlman pou enpòtasyon sa a. WeKan pa sove yo ni ekri yo nan jounal aktivite a. Enfòmasyon pou konekte yo ale sèlman nan sèvis ou konfigire a, menm si done ekspòte yo gen lyen ki mennen nan fichye lòt kote. Lè enpòtasyon an kòmanse, chan jeton an vin vid.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Pwoteksyon SSRF bloke adrès prive yo, verifye chak redireksyon epi retire enfòmasyon pou konekte yo lè sèvè a chanje.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Zouti enpòtasyon Nextcloud Deck la verifye sèvè a epi li refize adrès prive yo ak tout redireksyon yo.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Nan demann REST API a, mete done ekspòte yo nan board ak enfòmasyon pou konekte yo nan attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Nan demann REST API a, mete done ekspòte yo nan board ak enfòmasyon pou konekte yo nan attachmentAuth.",
+    "Files go to": "Fichye yo ale kote ou mete nan",
+    ". If a download fails, the loss report explains why and the import continues.": ". Si yon telechajman echwe, rapò sou pèt yo esplike poukisa epi enpòtasyon an kontinye.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Pou enpòte tablo a san fichye, kite chan pou konekte yo vid oswa retire mak sou"
   }
 }

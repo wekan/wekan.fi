@@ -165,6 +165,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Aterese ya tirelo le dintlha tsa go tsena di dirisediwa go tsenya mo fela. WeKan ga e di boloke e bile ga e di kwale mo bukeng ya ditiragalo. Dintlha tsa go tsena di romelwa fela kwa tirelong e e rulagantsweng, le fa tshedimosetso e e rometsweng ntle e na le dikgokagano tsa difaele tse di kwa mafelong a mangwe. Fa go tsenya go simolola, lebokoso la tokene le a phimolwa.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Tshireletso ya SSRF e thibela diaterese tsa poraefete, e sekaseka phetogo nngwe le nngwe ya tsela e bile e tlosa dintlha tsa go tsena fa motshwari a fetoga.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Sediriswa sa go tsenya sa Nextcloud Deck se sekaseka motshwari mme se gana diaterese tsa poraefete le diphetogo tsotlhe tsa tsela.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Mo kopong ya REST API, tsenya tshedimosetso e e rometsweng ntle mo board le dintlha tsa go tsena mo attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Mo kopong ya REST API, tsenya tshedimosetso e e rometsweng ntle mo board le dintlha tsa go tsena mo attachmentAuth.",
+    "Files go to": "Difaele di bolokwa mo lefelong le le tlhomilweng mo",
+    ". If a download fails, the loss report explains why and the import continues.": ". Fa go kopolola go palelwa, pego ya tatlhegelo e tlhalosa lebaka mme go tsenya go tswelela.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Go tsenya boto ntle le difaele, tlogela mafelo a go tsena a se na sepe kgotsa o tlose letshwao mo"
   }
 }

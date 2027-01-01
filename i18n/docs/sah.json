@@ -166,6 +166,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Өҥө аадырыһа уонна киирии дааннайдара бу импортка эрэ туһаныллаллар. WeKan кинилэри уурбат уонна сурунаалга суруйбат. Экспорттаммыт дааннайдарга атын сирдээҕи билэлэргэ сигэлэр баар буоллахтарына да, киирии дааннайдара туруоруллубут өҥөҕө эрэ ыытыллаллар. Импорт саҕаланнаҕына токен хонуута ыраастанар.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF көмүскэл тус аадырыстары хаайар, хас биирдии утаарыыны бэрэбиэркэлиир, хост уларыйдаҕына киирии дааннайдарын сотторор.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck импорт тэрили хосту бэрэбиэркэлиир, тус аадырыстары уонна бары утаарыылары ылыммат.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API көрдөбүлүгэр экспорттаммыт дааннайдары board хонуутугар, киирии дааннайдарын attachmentAuth хонуутугар киллэр."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API көрдөбүлүгэр экспорттаммыт дааннайдары board хонуутугар, киирии дааннайдарын attachmentAuth хонуутугар киллэр.",
+    "Files go to": "Билэлэр манна ыйыллыбыт сиргэ ууруллаллар",
+    ". If a download fails, the loss report explains why and the import continues.": ". Хачайдааһын ситиһиллибэтэҕинэ, сүтүк туһунан отчуот төрүөтүн быһаарар, импорт салҕанар.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Хаптаһыны билэлэрэ суох импорттуурга киирии хонуулара кураанах хааллыннар эбэтэр бу талбыт бэлиэни сот"
   }
 }

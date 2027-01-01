@@ -166,6 +166,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Serviciopa maypi kasqanwan yaykunapaq willakuykunaqa kay apamuyllapaqmi. WeKan mana chaykunata waqaychanchu nitaq ruray qillqanapipas qillqanchu. Urqusqapi huk chiqaspi kaq willañiqikunaman t'inkikuna kaptinpas, yaykuna willakuykunaqa akllasqa serviciollamanmi kachakun. Apamuy qallariqtinqa token k'iti ch'usaqmi qipan.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF amachaqa sapaq tiyaykunata hark'an, sapa kutichiyta qhawan, chaski waqaychaq tikrakuptinqa yaykunapaq willakuykunata qichun.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck apamuqqa chaski waqaychaqta qhawan, sapaq tiyaykunatawan llapa kutichiykunata mana chaskinchu.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API mañakuypi, urqusqa willakuyta board ukhuman, yaykunapaq willakuykunatataq attachmentAuth ukhuman churay."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API mañakuypi, urqusqa willakuyta board ukhuman, yaykunapaq willakuykunatataq attachmentAuth ukhuman churay.",
+    "Files go to": "Willañiqikunaqa kaypi akllasqa chiqapim waqaychakun",
+    ". If a download fails, the loss report explains why and the import continues.": ". Urayachiy mana atikuptinqa, chinkasqakunamanta willakuy imaraykuta riqsichin, apamuytaq qatillan.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Mana willañiqikunawan pirqata apamunaykipaq, yaykunapaq k’itikunata ch’usaqta saqiy utaq kay akllanap chimpunta qichuy"
   }
 }

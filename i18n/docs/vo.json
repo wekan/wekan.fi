@@ -166,6 +166,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Ladet dünoda e nünods nülikama pagebons te pro inkav at. WeKan no dakipon onis e no penon onis ini jenotalised. Nünods nülikama pasapons te dünode pevälöl, ifi sekav labon yüms lü ragivs in plad votik. Ün prim inkava feil märka pavakükon.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Jelöm SSRF neleton ladetis klänik, vestigon votavegami alik e moükon nünodis nülikama ven dünan votikon.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Inkavöm Nextcloud Deck vestigon dünani e refudon ladetis klänik e votavegamis valik.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "In beg REST API pladolös sekavi ini board e nünodis nülikama ini attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "In beg REST API pladolös sekavi ini board e nünodis nülikama ini attachmentAuth.",
+    "Files go to": "Ragivs pastibons in top pevälöl in",
+    ". If a download fails, the loss report explains why and the import continues.": ". If donükam no plöpon, nunod tefü per blinon kodi e inkav fovon.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Ad inkavön tabi nen ragivs, leavolös feilis nülikama vagik u moükolös mali de"
   }
 }

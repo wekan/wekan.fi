@@ -165,6 +165,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Ñiiɓirde carwol ngol e humpito naatirgol kuutortee ko e ndee naatnugol tan. WeKan mooftataa ɗum, winndataa ɗum kadi e deftere golle. Humpito naatirgol neldete ko to carwol teeltaangol tan, hay so jokkirɗe e bayyinatgol ngol njahata ko to piilanɗe gonɗe nokku goɗɗo. So naatnugol fuɗɗii, gallol token ngol ɓoldata.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Deenoowo SSRF haɗa ñiiɓirɗe keeriiɗe, ƴeewta kala waylugol laawol, tee so koɗo waylii o momta humpito naatirgol.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Naatnoowo Nextcloud Deck ƴeewta koɗo tee saloo ñiiɓirɗe keeriiɗe e bayle laabi ɗee fof.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "E ɗaɓɓitannde REST API ndee, naatnu ko bayyinaa koo e board, humpito naatirgol e attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "E ɗaɓɓitannde REST API ndee, naatnu ko bayyinaa koo e board, humpito naatirgol e attachmentAuth.",
+    "Files go to": "Piilanɗe ɗee mooftete ko nokku toƴƴaaɗo e",
+    ". If a download fails, the loss report explains why and the import continues.": ". So aawtagol piilannde moƴƴaani, jaŋtol ko majji hollata ko waɗi ɗum, naatnugol jokki.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Ngam naatnude alluwal ngal tawa piilanɗe alaa, acca galli naatirgol ɗii ɓolɗi walla momtu maande e"
   }
 }

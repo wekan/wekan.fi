@@ -166,6 +166,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Teessoon tajaajilaa fi odeeffannoon seensaa galchuu kana qofaaf fayyadu. WeKan isaan hin kuusu, galmee gochaattis hin barreessu. Daataan alergame geessituu faayiloota bakka biraa yoo qabaatellee, odeeffannoon seensaa gara tajaajila qindaaʼe qofaatti ergama. Galchuun yeroo jalqabu dirreen tookinii duwwaa taʼa.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Eegumsi SSRF teessoo dhuunfaa dhorka, kallattii jijjiiramu hunda sakatta'a, akkasumas keessummeessaan yoo jijjiirame odeeffannoo seensaa haqa.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Meeshaan galchaa Nextcloud Deck keessummeessaa sakatta'ee teessoo dhuunfaa fi jijjiirama kallattii hunda dida.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Gaaffii REST API keessatti daataa alergame board keessa, odeeffannoo seensaa immoo attachmentAuth keessa kaa'i."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Gaaffii REST API keessatti daataa alergame board keessa, odeeffannoo seensaa immoo attachmentAuth keessa kaa'i.",
+    "Files go to": "Faayiloonni bakka asitti qindaaʼetti kuufamu",
+    ". If a download fails, the loss report explains why and the import continues.": ". Buusuun yoo hin milkoofne, gabaasni wantoota hafanii sababaa ibsa, galchuunis itti fufa.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Gabatee faayila malee galchuuf dirreewwan seensaa duwwaa dhiisi yookaan mallattoo filannoo kanaa haqi"
   }
 }

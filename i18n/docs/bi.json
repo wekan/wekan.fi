@@ -165,6 +165,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Adres blong seves mo ol ditel blong saen in oli blong impoten data ya nomo. WeKan i no sevem olgeta mo i no raetem olgeta long log. Ol ditel blong saen in oli go nomo long seves we yu setemap, nating sipos ekspoten data i gat ol link i go long ol fael long narafala ples. Taem yu stat blong impoten data, bokis blong token i kam emti.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Gad blong SSRF i blokem ol praevet adres, i jekem evri taem we rikwes i go long narafala adres mo i tekemaot ol ditel blong saen in taem hos i jenis.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Tul blong impoten data blong Nextcloud Deck i jekem hos mo i no letem ol praevet adres o eni jenis blong rod i go long narafala adres.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Long rikwes blong REST API, putum data we yu ekspotem long board mo ol ditel blong saen in long attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Long rikwes blong REST API, putum data we yu ekspotem long board mo ol ditel blong saen in long attachmentAuth.",
+    "Files go to": "Oli sevem ol fael long ples we yu jusum long",
+    ". If a download fails, the loss report explains why and the import continues.": ". Sipos wan daonlod i no wok, ripot blong ol samting we oli lus i talem from wanem mo wok blong impoten data i gohed.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Blong impoten bod we i no gat fael, livim ol bokis blong saen in oli emti o tekemaot tik long"
   }
 }

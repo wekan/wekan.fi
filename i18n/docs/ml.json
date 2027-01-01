@@ -166,6 +166,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "സേവനത്തിന്റെ വിലാസവും ലോഗിൻ വിവരങ്ങളും ഈ ഇറക്കുമതിക്ക് മാത്രമാണ് ഉപയോഗിക്കുന്നത്. WeKan അവ സൂക്ഷിക്കുകയോ ലോഗിൽ രേഖപ്പെടുത്തുകയോ ചെയ്യുന്നില്ല. കയറ്റുമതി ചെയ്ത ഡാറ്റയിൽ മറ്റ് സ്ഥലങ്ങളിലെ ഫയലുകളിലേക്കുള്ള ലിങ്കുകൾ ഉണ്ടെങ്കിലും ക്രമീകരിച്ച സേവനത്തിലേക്ക് മാത്രമേ ലോഗിൻ വിവരങ്ങൾ അയയ്ക്കൂ. ഇറക്കുമതി തുടങ്ങുമ്പോൾ ടോക്കൺ ഫീൽഡ് ശൂന്യമാകും.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF സംരക്ഷണം സ്വകാര്യ വിലാസങ്ങൾ തടയുന്നു, ഓരോ വഴിതിരിച്ചുവിടലും പരിശോധിക്കുന്നു, ഹോസ്റ്റ് മാറുമ്പോൾ ലോഗിൻ വിവരങ്ങൾ നീക്കംചെയ്യുന്നു.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck ഇറക്കുമതി സംവിധാനം ഹോസ്റ്റ് പരിശോധിച്ച് സ്വകാര്യ വിലാസങ്ങളും എല്ലാ വഴിതിരിച്ചുവിടലുകളും നിരസിക്കുന്നു.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API അഭ്യർത്ഥനയിൽ കയറ്റുമതി ചെയ്ത ഡാറ്റ board എന്ന ഫീൽഡിലും ലോഗിൻ വിവരങ്ങൾ attachmentAuth എന്ന ഫീൽഡിലും നൽകുക."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API അഭ്യർത്ഥനയിൽ കയറ്റുമതി ചെയ്ത ഡാറ്റ board എന്ന ഫീൽഡിലും ലോഗിൻ വിവരങ്ങൾ attachmentAuth എന്ന ഫീൽഡിലും നൽകുക.",
+    "Files go to": "ഫയലുകൾ ഇവിടെ ക്രമീകരിച്ച സ്ഥലത്ത് സൂക്ഷിക്കും",
+    ". If a download fails, the loss report explains why and the import continues.": ". ഡൗൺലോഡ് പരാജയപ്പെട്ടാൽ നഷ്ട റിപ്പോർട്ടിൽ കാരണം കാണിക്കും, ഇറക്കുമതി തുടരും.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "ഫയലുകളില്ലാതെ ബോർഡ് ഇറക്കുമതി ചെയ്യാൻ ലോഗിൻ ഫീൽഡുകൾ ഒഴിച്ചിടുക അല്ലെങ്കിൽ ഈ ഓപ്ഷനിലെ ടിക്ക് നീക്കുക"
   }
 }

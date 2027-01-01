@@ -165,6 +165,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Adirese ya vukorhokeri ni vuxokoxoko byo nghena swi tirhisiwa ntsena eka ku nghenisa loku. WeKan a yi swi hlayisi kumbe ku swi tsala eka rhekhodo ya migingiriko. Vuxokoxoko byo nghena byi rhumeriwa ntsena eka vukorhokeri leri hleriweke, hambiloko rungula leri humesiweke ri ri ni swihlanganisi swa tifayili leti nga kun’wana. Loko ku nghenisa ku sungula, ndhawu ya thokheni ya basisiwa.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Nsirhelelo wa SSRF wu sivela tiadirese ta phurayivhete, wu kambela ku kongomisiwa kun’wana kun’wana naswona wu susa vuxokoxoko byo nghena loko muamukeri a cinca.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Xitirhisiwa xo nghenisa xa Nextcloud Deck xi kambela muamukeri kutani xi ala tiadirese ta phurayivhete ni ku kongomisiwa kun’wana hinkwako.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Eka xikombelo xa REST API, nghenisa rungula leri humesiweke eka board ni vuxokoxoko byo nghena eka attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Eka xikombelo xa REST API, nghenisa rungula leri humesiweke eka board ni vuxokoxoko byo nghena eka attachmentAuth.",
+    "Files go to": "Tifayili ti hlayisiwa endhawini leyi hlawuriweke eka",
+    ". If a download fails, the loss report explains why and the import continues.": ". Loko ku dawuniloda ku tsandzeka, xiviko xa leswi lahlekeke xi hlamusela xivangelo kutani ku nghenisa ku ya mahlweni.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Ku nghenisa bodo handle ka tifayili, siya tindhawu to nghena ti ri hava kumbe u susa mfungho eka"
   }
 }

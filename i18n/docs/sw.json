@@ -165,6 +165,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Anwani ya huduma na maelezo ya kuingia hutumiwa kwa uagizaji huu pekee. WeKan haiyahifadhi wala kuyaandika kwenye kumbukumbu za shughuli. Maelezo ya kuingia hutumwa kwa huduma iliyosanidiwa tu, hata kama data iliyohamishwa ina viungo vya faili zilizo kwingine. Uagizaji unapoanza, kisanduku cha tokeni huondolewa yaliyomo.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Kinga ya SSRF huzuia anwani za faragha, hukagua kila uelekezaji upya na kuondoa maelezo ya kuingia wakati seva mwenyeji inabadilika.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Zana ya kuagiza kutoka Nextcloud Deck hukagua seva mwenyeji na kukataa anwani za faragha na uelekezaji upya wote.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Katika ombi la REST API, weka data iliyohamishwa kwenye board na maelezo ya kuingia kwenye attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Katika ombi la REST API, weka data iliyohamishwa kwenye board na maelezo ya kuingia kwenye attachmentAuth.",
+    "Files go to": "Faili huhifadhiwa katika mahali palipowekwa kwenye",
+    ". If a download fails, the loss report explains why and the import continues.": ". Upakuaji ukishindikana, ripoti ya hasara hueleza sababu na uagizaji huendelea.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Ili kuagiza ubao bila faili, acha visanduku vya kuingia wazi au ondoa alama ya uteuzi kwenye"
   }
 }

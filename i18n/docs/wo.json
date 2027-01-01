@@ -166,6 +166,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Màkkaanu sarwiis bi ak xibaar yi ngay jëfandikoo ngir dugg dañu leen di jëfandikoo ci dugal gi rekk. WeKan du leen denc te du leen bind ci téereb jaar-jaaru liggéey bi. Xibaar yi ngay duggale dañu leen di yónnee ci sarwiis bi nga tabb rekk, doonte li nga génne am na ay lëkkalekaay yuy jëm ci dencukaay yu nekk feneen. Bu dugal gi tàmbalee, pàccu jeton bi dina neen.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Kaarange SSRF day tere màkkaani biir, seet bépp soppi yoon te dindi xibaari dugg yi bu dalalkat bi soppeekoo.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Jumtuwaayu dugal bu Nextcloud Deck day seet dalalkat bi te bañ màkkaani biir ak bépp soppi yoon.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Ci laaju REST API, defal li nga génne ci board ak xibaari dugg yi ci attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Ci laaju REST API, defal li nga génne ci board ak xibaari dugg yi ci attachmentAuth.",
+    "Files go to": "Dencukaay yi dañu leen di denc ci bérab bi nga tànn ci",
+    ". If a download fails, the loss report explains why and the import continues.": ". Su wàcceg dencukaay jaarul yoon, raapooru li réer day leeral li ko waral te dugal gi wéy.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Ngir dugal àlluwa bi te àndul ak dencukaay yi, bàyyil àll yi ngay duggale ñu féex walla dindi màndarga bi ci"
   }
 }

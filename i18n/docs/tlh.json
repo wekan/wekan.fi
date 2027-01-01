@@ -167,6 +167,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Deʼvam luqemluʼmeH neH toyʼwIʼ Quv ʼelmeH Deʼ je loʼluʼ. ngaSbeʼ WeKan, qonbeʼ je. latlh DaqDaq ta puS nguʼchugh je Deʼ luHIjluʼpuʼbogh, toyʼwIʼ luwuqluʼpuʼbogh neHvaD ʼelmeH Deʼ ngeHluʼ. Deʼ qemchoHluʼDIʼ chImchoH chawʼ ngoq yotlh.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "peghbogh Quvmey bot SSRF yoD, He choHmey Hoch nuD, ʼej choHDIʼ jabwIʼ ʼelmeH Deʼ teq.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "jabwIʼ nuD Nextcloud Deck Deʼ qemwIʼ. peghbogh Quvmey He choHmey Hoch je lajbeʼ.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API bItlhobDIʼ board-Daq Deʼ DaHIjpuʼbogh yIlan, attachmentAuth-Daq ʼelmeH Deʼ yIlan."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API bItlhobDIʼ board-Daq Deʼ DaHIjpuʼbogh yIlan, attachmentAuth-Daq ʼelmeH Deʼ yIlan.",
+    "Files go to": "naDev ta polmeH Daq wIvluʼ",
+    ". If a download fails, the loss report explains why and the import continues.": ". ta SuqlaHbeʼluʼchugh meq Del chIlpuʼghach jaʼmeH Deʼ, ʼej Deʼ qemtaHluʼ.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "ta Hutlhbogh ʼechlet DaqemmeH ʼelmeH Deʼ yotlhmey tIchImmoH pagh wIvvam yImev"
   }
 }

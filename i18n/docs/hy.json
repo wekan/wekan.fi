@@ -166,6 +166,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Ծառայության հասցեն և մուտքի տվյալներն օգտագործվում են միայն այս ներմուծման համար։ WeKan-ը դրանք չի պահպանում և չի գրանցում մատյաններում։ Մուտքի տվյալներն ուղարկվում են միայն կարգավորված ծառայությանը, նույնիսկ եթե արտահանված տվյալներում կան այլ վայրերում գտնվող ֆայլերի հղումներ։ Ներմուծումը սկսելիս նշանի դաշտը մաքրվում է։",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "SSRF պաշտպանությունն արգելափակում է մասնավոր հասցեները, ստուգում յուրաքանչյուր վերահղում և հոսթի փոփոխության դեպքում հեռացնում մուտքի տվյալները։",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Nextcloud Deck-ի ներմուծման գործիքը ստուգում է հոսթը և մերժում մասնավոր հասցեներն ու բոլոր վերահղումները։",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API հարցման մեջ արտահանված տվյալները տեղադրեք board դաշտում, իսկ մուտքի տվյալները՝ attachmentAuth դաշտում։"
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "REST API հարցման մեջ արտահանված տվյալները տեղադրեք board դաշտում, իսկ մուտքի տվյալները՝ attachmentAuth դաշտում։",
+    "Files go to": "Ֆայլերը պահպանվում են այստեղ նշված վայրում",
+    ". If a download fails, the loss report explains why and the import continues.": ". Եթե ներբեռնումը ձախողվի, կորուստների հաշվետվությունը կբացատրի պատճառը, իսկ ներմուծումը կշարունակվի։",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Տախտակն առանց ֆայլերի ներմուծելու համար մուտքի դաշտերը դատարկ թողեք կամ հանեք այս ընտրանքի նշումը"
   }
 }

@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate where imported files are saved, how failed downloads are
+  reported and how to import boards without attachments in 133 more
+  locales. Thanks to xet7.
+
 - Translate the redirect rules and REST API instructions for attachment
   imports in 133 more locales, including the separate rules for Nextcloud
   Deck. Thanks to xet7.

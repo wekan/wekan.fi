@@ -165,6 +165,9 @@
     "The service address and credentials are used only for this import. WeKan neither saves nor logs them. Credentials go only to the configured service, even if the export links to files elsewhere. Starting the import clears the token field.": "Aderese ya serivisi n’amakuru yo kwinjira bikoreshwa gusa muri uku kwinjiza amakuru. WeKan ntibibika kandi ntivyandika mu gitabu c’ibikorwa. Amakuru yo kwinjira arungikwa kuri serivisi yatunganijwe gusa, naho amakuru yasohowe yoba arimwo amahuza aja ku madosiye ari ahandi. Ukwinjiza amakuru gutanguye, ikibanza ca token gica gisigara ata kintu kirimwo.",
     "The SSRF guard blocks private addresses, checks each redirect and removes credentials when the host changes.": "Uburinzi bwa SSRF burabuza aderese z’ibanga, bugasuzuma igihe cose igisabwa kirungitswe ahandi kandi bugakuramwo amakuru yo kwinjira iyo seriveri ihindutse.",
     "The Nextcloud Deck importer checks the host and rejects private addresses and all redirects.": "Igikoresho co kwinjiza amakuru ya Nextcloud Deck kirasuzuma seriveri kikanka aderese z’ibanga n’ukurungika igisabwa ahandi kwose.",
-    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Mu gisabwa ca REST API, shira amakuru yasohowe muri board n’amakuru yo kwinjira muri attachmentAuth."
+    "In the REST API request, put the export in board and the credentials in attachmentAuth.": "Mu gisabwa ca REST API, shira amakuru yasohowe muri board n’amakuru yo kwinjira muri attachmentAuth.",
+    "Files go to": "Amadosiye abikwa ahantu hagenwe muri",
+    ". If a download fails, the loss report explains why and the import continues.": ". Iyo gukurura dosiye bidakunze, icegeranyo c’ivyatakaye kirasigura igituma, kwinjiza amakuru bikabandanya.",
+    "To import the board without files, leave the sign-in fields empty or deselect": "Kugira ngo winjize ikibaho ata madosiye, siga ibibanza vyo kwinjira ata kintu kirimwo canke ukure akamenyetso kuri"
   }
 }
