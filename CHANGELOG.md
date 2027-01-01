@@ -1,6 +1,9 @@
 # Upcoming wekan.fi release
 
 - Add the OpenProject custom field sync rules to 12 more website catalogs,
+  including Aragonese, Friulian, Latin, Romansh and Venetian. Thanks to xet7.
+
+- Add the OpenProject custom field sync rules to 12 more website catalogs,
   including Estonian, Hungarian, Irish, Maltese and Turkish. Thanks to xet7.
 
 - Add the OpenProject custom field sync rules to 15 more website catalogs,
