@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Hausa, Igbo, Yoruba,
+  Wolof, Akan, Ewe and Bambara. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Kinyarwanda, Kirundi,
   Luganda, Chichewa, Shona, Malagasy and Somali. Thanks to xet7.
 

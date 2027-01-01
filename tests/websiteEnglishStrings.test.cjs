@@ -832,6 +832,7 @@ test('Full inventory audit paragraphs preserve the test totals and source identi
     'mi haw sm to fj tpi bi',
     'xh nd ss st tn nso ts ve',
     'rw rn lg ny sn mg so',
+    'ha ig yo wo ak ee bm',
   ].join(' ').split(' '));
   const tokens = text => text.match(/WEBHOOKS_ATTRIBUTES|GET \/workflows|Wrike|HTML|ZIP|Blockly|\d+/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
@@ -949,6 +950,13 @@ test('Inventory audit paragraphs use local vocabulary for translation and tests'
     sn: /emiedzo yeshanduro/u,
     mg: /vondron’andrana.*dikanteny/u,
     so: /tijaabooyinka tarjumaadda/u,
+    ha: /gwaje-gwajen fassara/u,
+    ig: /nnwale ntụgharị asụsụ/u,
+    yo: /àyẹ̀wò ìtumọ̀/u,
+    wo: /nattuy tekki/u,
+    ak: /Nkyerɛase ne Blockly sɔhwɛ/u,
+    ee: /Gɔmeɖeɖe kple Blockly ƒe dodokpɔ/u,
+    bm: /Bayɛlɛmani ni Blockly kɔrɔbɔli/u,
   };
   for (const [locale, pattern] of Object.entries(words)) {
     const data = require('../i18n/data/' + locale + '.i18n.json');
@@ -956,14 +964,15 @@ test('Inventory audit paragraphs use local vocabulary for translation and tests'
   }
 });
 
-test('Arabic commas follow --list without an extra space in audit summaries', () => {
+test('Audit summaries preserve spacing after --list before words and Arabic commas', () => {
   const {translator} = require('../js/translate-text.mjs');
   const page = '/docs/Features/Translations/Audit/';
-  for (const locale of ['ary', 'ckb', 'ur']) {
+  const prefixes = {ary: '، ', ckb: '، ', ur: ' چلانے', ak: ' so no, ', bm: ' ye, ', ee: ' dzi la, '};
+  for (const [locale, prefix] of Object.entries(prefixes)) {
     const docs = require('../i18n/docs/' + locale + '.json');
     const template = Object.keys(docs[page]).find(key => key.startsWith('inventory counts __'));
     const input = template.replace('__values__', '63,078').replace('__files__', '153');
     const result = translator({__docs: docs}, page)(' ' + input);
-    assert.ok(result.startsWith(locale === 'ur' ? ' چلانے' : '، '), locale);
+    assert.ok(result.startsWith(prefix), locale);
   }
 });
