@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate notes about exporting cards one page at a time in
+  the import and export guides. Thanks to xet7.
+
 - Translate API import choices and List Sync instructions, distinguishing
   API keys, API tokens and access tokens. Thanks to xet7.
 

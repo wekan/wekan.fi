@@ -967,6 +967,18 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, exportNotes] of [
+      [formats + 'Asana/', ["JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub"]],
+      [formats + 'Quire/', ["Ten more exports are written a page of cards at a time, their references read in a light first pass"]],
+      [formats + 'Notion/', ["The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time"]],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of exportNotes) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

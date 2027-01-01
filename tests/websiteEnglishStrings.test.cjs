@@ -3854,3 +3854,30 @@ test('API import instructions distinguish credentials and preserve service names
     }
   }
 });
+
+test('paged export notes preserve products, formats and the number of additional exports', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "JSON exports whose cards are one array are written a page at a time: Trello, Jira, Asana, Zenkit, OpenProject, GitHub",
+    "Ten more exports are written a page of cards at a time, their references read in a light first pass",
+    "The Markdown, Obsidian, OPML and Org mode outlines and the Notion CSV are written a page of cards at a time",
+    "Focalboard and Mattermost exports are written a page of cards at a time",
+    "Super Productivity export is written a page of cards at a time",
+    "Leo outlines are written a page of cards at a time too",
+    "Taiga export is written a page of cards at a time; every export is now paged"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      const tokens = /JSON|Trello|Jira|Asana|Zenkit|OpenProject|GitHub|Markdown|Obsidian|OPML|Org mode|Notion|CSV|Focalboard|Mattermost|Super Productivity|Leo|Taiga/gu;
+      if (source.startsWith('Ten more exports')) assert.match(value, /(^|\D)10(\D|$)/u, name);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});
