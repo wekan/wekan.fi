@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Extend the nine human translation priority notes to 38 more catalogs,
+  including Māori, Javanese, Hausa and Kinyarwanda. Thanks to xet7.
+
 - Extend the nine human translation priority notes to 31 more catalogs,
   including Bashkir, Tatar, Walloon and Waray. Thanks to xet7.
 
