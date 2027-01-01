@@ -885,6 +885,39 @@ test('data inventory translates column labels, totals and split category lists',
   }
 });
 
+test('data inventory keeps retention intervals, settings and expiry fields intact', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const page = '/docs/Compliance/Data-Inventory/';
+  const labels = [
+    'until changed', 'until migrated or deleted', 'card lifetime', 'instance lifetime',
+    'attachment lifetime', 'list lifetime', 'until deleted (no TTL by design)', 'TTL at expiresAt',
+    'one row, overwritten', 'not stored', 'single document', 'permanent', '1 day',
+    '365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)', '400 days (HISTORY_DAYS)',
+    '2 days (collectionTTL 172800 s)', 'as the audit log: 365 days (0 keeps it) (ADMIN_AUDIT_RETENTION_DAYS)',
+    '30 days (TTL on at)', '90 days (EVENTLOG_RETENTION_DAYS)', '30 days (TTL on startedAt)',
+    '365 days (LOGIN_ADDRESS_RETENTION_DAYS)', 'compacted after 30 days (EMAIL_RECEIPT_METADATA_DAYS)',
+    'until account erasure', 'until the board is deleted', 'until deleted (not removed with the board)',
+    'until deleted (no cleanup found)',
+  ];
+  for (const name of names) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), page);
+    for (const label of labels) {
+      const value = translate(label);
+      assert.ok(value && value.trim() && value !== label, name + ' ' + label);
+      for (const token of label.match(/collectionTTL|expiresAt|startedAt|(?<=on )at|[A-Z_]{3,}/g) || []) {
+        assert.ok(value.includes(token), name + ' ' + token);
+      }
+      if (/\d/.test(label)) {
+        assert.deepEqual(value.match(/\d+/g).sort(), label.match(/\d+/g).sort(), name + ' ' + label);
+      }
+    }
+    assert.notEqual(translate('until the board is deleted'),
+      translate('until deleted (not removed with the board)'), name);
+  }
+});
+
 test('data inventory preserves the erasure mode, collection and retention setting', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const english = require('../i18n/data/en.i18n.json');
