@@ -923,6 +923,18 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, adminInstructions] of [
+      ['/docs/Features/Admin-Panel/Problems/Speed/',
+        ['Log in as a site administrator.', 'In the left menu, under']],
+      ['/docs/Features/Admin-Panel/Problems/Compliance/', ['Sign in as a site administrator and open']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of adminInstructions) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

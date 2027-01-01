@@ -3615,3 +3615,66 @@ test('translation audit reports preserve counts and distinguish totals from per-
     }
   }
 });
+
+test('admin instructions preserve menu paths and navigation actions in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    ", and choose",
+    ", and choose the",
+    ", and click",
+    ", choose a",
+    ", choose the",
+    ", click",
+    ", click:",
+    ", open",
+    ", open the",
+    ", or click",
+    ", select",
+    ". Choose",
+    ". Click",
+    "; or click",
+    "Admin Panel / People — People, Organizations, Teams, Domains",
+    "Admin Panel / Teams /",
+    "Admin Panel / Translation.",
+    "Admin Panel → Reports →",
+    "Admin Panel → Version →",
+    "Admin Panel: Translation",
+    "Choose the",
+    "Click a",
+    "Click the",
+    "In the left menu, under",
+    "Log in as a site administrator.",
+    "Open Admin Panel / Settings /",
+    "Open Admin Panel / Settings / Feature profiles.",
+    "Open Admin Panel →",
+    "Open Problems →",
+    "Open a",
+    "Select",
+    "Sign in as a site administrator and open",
+    "Sign in as a site administrator.",
+    "Site admin",
+    "Site admin (Admin Panel)",
+    "Site administrators",
+    "What it does",
+    "What it does:",
+    "and choose",
+    "and click",
+    "and select",
+    "in the left menu (",
+    "in the left menu."
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      const pathMarkers = /[→/()]/gu;
+      assert.deepEqual(value.match(pathMarkers), source.match(pathMarkers), name + ' ' + source);
+      if (source.includes('Admin Panel')) assert.ok(value.includes(data['admin-panel']), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

@@ -432,11 +432,17 @@ test('board exports translate ZIP references and preserve file extension boundar
   const clickUp = translator(dictionary, base + 'ClickUp/');
   const azure = translator(dictionary, base + 'Azure-DevOps/');
   const asana = translator(dictionary, base + 'Asana/');
+  const french = JSON.parse(read('i18n/fr.json'));
+  assert.equal(translator(french, base + 'Wrike/')('Choose the'), french.__docs['@board-exports']['Choose the']);
+  assert.equal(translator(french, base + 'ClickUp/')('Choose the'), french['Choose the']);
   assert.equal(azure('One ', {textContent: '.zip'}), 'Saat yhden arkiston muodossa ');
   assert.equal(azure('One ', 'owner_username'), undefined);
   assert.equal(clickUp('In ', {textContent: 'All Boards'}), 'Siirry WeKanissa kohtaan ');
   assert.equal(clickUp('In ', {textContent: 'ClickUp'}), undefined);
-  assert.equal(clickUp(' and choose ', 'other text'), undefined);
+  assert.equal(clickUp(' and choose ', 'other text'), ' ja valitse ');
+  const withStep = { ...dictionary, ', choose': 'valitse sitten' };
+  assert.equal(translator(withStep, base + 'Taiga/')(' and choose '), ' valitse sitten ');
+  assert.equal(translator(withStep, base + 'ClickUp/')(' and choose '), ' ja valitse ');
   assert.equal(asana(' in the ', '.zip.'), ' arkistossa ');
   assert.equal(asana(' in the ', 'sidebar'), undefined);
   assert.equal(clickUp(' with one ', '.csv') + '.csv' + clickUp(' file per board you can export.'),
@@ -1139,8 +1145,8 @@ test('report instructions join bold labels without changing unrelated scan contr
   assert.equal(sentence('In the left menu, under ', 'Reports', ', click ', 'API'),
     'Valitse vasemman reunan valikosta kohta Raportit ja napsauta kohtaa API');
   const scan = translator(dictionary, root + 'Data-Health/');
-  assert.equal(scan(', click '), undefined);
-  assert.equal(scan('Click the '), undefined);
+  assert.equal(scan(', click ') + 'Aloita', ', napsauta Aloita');
+  assert.equal(scan('Click the '), 'Napsauta ');
 });
 
 test('Venetian and Veps use distinct administrator instructions despite the shared ve prefix', async () => {

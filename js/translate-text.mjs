@@ -219,7 +219,15 @@ export function translator(dictionary, page) {
   const format = exports && page.startsWith(imports) ? page.slice(imports.length, -1) : '';
   const selectFile = ['Google-Takeout', 'Microsoft-Outlook', 'monday-com'].includes(format);
   function selectionLabel(key, previous, body, start) {
-    if (!selectFile) return;
+    // Shared navigation commands must not hide the file noun or the
+    // punctuation supplied by a guide's selection step.
+    if (key === 'and choose' && ['monday-com', 'Quire', 'Vikunja', 'Taiga'].includes(format)) {
+      return lookup(', choose');
+    }
+    if (!selectFile) {
+      if (key === 'Choose the') return exportLabel(key);
+      return;
+    }
     if (key === 'Choose the') return exports[key];
     if (format === 'Microsoft-Outlook' && key === 'or the') return lookup('or');
     if (key !== 'file.') return;
@@ -271,9 +279,6 @@ export function translator(dictionary, page) {
       const following = typeof next === 'string' ? next.slice(offset, offset + 20) : next?.textContent;
       if (/^All Boards\b/u.test(following)) return lookup('In WeKan, go to');
       return;
-    }
-    if (key === 'and choose' && ['monday-com', 'Quire', 'Vikunja', 'Taiga'].includes(format)) {
-      return lookup(', choose');
     }
     if (!Object.hasOwn(exports, key)) return;
     if (key === 'One' || key === 'in the' || key.endsWith('one')) {
