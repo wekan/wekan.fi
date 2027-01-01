@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Tibetan, Dzongkha,
+  Cherokee and Inuktitut. Check these paragraphs in every supported
+  non-English website catalog. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Greenlandic, Klingon,
   Volapük and Standard Moroccan Tamazight. Thanks to xet7.
 

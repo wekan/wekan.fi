@@ -813,38 +813,9 @@ test('Full inventory audit paragraphs preserve the test totals and source identi
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const keys = Object.keys(english).filter(k => english[k].endsWith('A fresh full per-locale'));
   assert.equal(keys.length, 7);
-  const required = new Set([
-    'fi de de-AT de-CH de_DE fr fr-BE fr-CA fr-CH fr-FR it pt pt-BR pt-PT es es-AR es-CL es-CO es-LA es-MX es-PE es-PY cmn zh zh-CN zh-GB zh-Hans zh_SG zh-HK zh-Hant zh-TW',
-    'ru ru-RU ru-UA uk uk-UA pl pl-PL nl nl-NL vl-SS ca ca_ES ca@valencia ja ja-JP ja-HI ko ko-KR cs cs-CZ ro ro-RO ar ar-EG ar-DZ',
-    'az az-AZ az-LA uz uz-LA uz-UZ tr gl gl-ES af af_ZA vi vi-VN ms ms-MY id sl sl_SI hr bs',
-    'cy cy-GB fy fy-NL da nb sv fa fa-IR he he-IL hi hi-IN el el-GR zu zu-ZA km km-KH',
-    'bg mk sr be sk lt lv et-EE sq hu',
-    'is fo ga gd',
-    'eu eo lb oc la mt',
-    'an ast-ES co sc scn nap',
-    'fur rm ve-CC lld wa wa-RR',
-    'yue_CN wuu-Hans th jv tl sw ht pap',
-    'bn as mr ne gu-IN pa',
-    'ta te-IN kn ml si or_IN',
-    'kk ky mn tg tt tk_TM',
-    'ur ps sd ckb ku ary',
-    'hy ka yi ug uz-AR ks',
-    'mi haw sm to fj tpi bi',
-    'xh nd ss st tn nso ts ve',
-    'rw rn lg ny sn mg so',
-    'ha ig yo wo ak ee bm',
-    'br gv kw se csb hsb szl',
-    'bho mai kok my',
-    'ba bua cv sah',
-    'ay qu gn nah',
-    'rup ve-PP ace om ff',
-    'am ti tig wal',
-    'kl tlh vo zgh',
-  ].join(' ').split(' '));
   const tokens = text => text.match(/WEBHOOKS_ATTRIBUTES|GET \/workflows|Wrike|HTML|ZIP|Blockly|\d+/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const catalog = require('../i18n/data/' + name + '.i18n.json');
-    if (!required.delete(name) && !keys.some(k => catalog[k])) continue;
     for (const key of keys) {
       const value = catalog[key];
       assert.ok(value && value !== english[key], name + ' ' + key);
@@ -853,7 +824,6 @@ test('Full inventory audit paragraphs preserve the test totals and source identi
     }
     assert.equal(new Set(keys.map(k => catalog[k])).size, keys.length, name);
   }
-  assert.equal(required.size, 0);
 });
 
 test('Hiragana inventory audit text uses phonetic readings on both sides of --list', () => {
@@ -996,6 +966,10 @@ test('Inventory audit paragraphs use local vocabulary for translation and tests'
     tlh: /mughmeH mIw Blockly je waHmeH ghom/u,
     vo: /eksädas tradutama e Blockly/u,
     zgh: /ⵉⵔⵉⵎⵏ ⵏ ⵓⵙⵓⵖⵍ ⴷ Blockly/u,
+    bo: /ཡིག་སྒྱུར་དང་ Blockly ཚོད་ལྟའི་ཚོགས/u,
+    dz: /སྐད་སྒྱུར་དང་ Blockly བརྟག་ཞིབ་སྡེ་ཚན/u,
+    chr: /ᎠᏁᎶᏗ ᎠᎴ Blockly ᏗᏓᎪᎵᏰᏗ/u,
+    iu: /ᓄᒃᑎᕆᓂᕐᒧᑦ Blockly-ᒧᓪᓗ ᖃᐅᔨᓴᐅᑎᑦ/u,
   };
   for (const [locale, pattern] of Object.entries(words)) {
     const data = require('../i18n/data/' + locale + '.i18n.json');
