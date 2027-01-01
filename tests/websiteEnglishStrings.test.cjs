@@ -1320,3 +1320,27 @@ test('Documentation feature and roadmap links keep the right names and versions 
     }
   }
 });
+
+test('Documentation links identify IRC, the survey and all three compared products', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const references = [
+    ['wekan-fi-text-844ef4f3cad75108c2cb', /IRC/u],
+    ['wekan-fi-text-aff15d707416f3430b98', /2020/u],
+    ['wekan-fi-text-4edd7309763bc595fdaf', /WeKan/u],
+    ['wekan-fi-faq'],
+    ['wekan-fi-irc-faq', /IRC/u],
+    ['wekan-fi-blog'],
+    ['wekan-fi-wekan-vs-trello-vs-restyaboard', /WeKan/iu, /Trello/u, /Restyaboard/u],
+    ['blockly-SHORTCUTS_GENERAL'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const page = require('../i18n/docs/' + name + '.json')['/docs/'];
+    for (const [key, ...terms] of references) {
+      const value = page[english[key]] ?? data[key];
+      assert.ok(value && value !== english[key], name + ' ' + key);
+      for (const term of terms) assert.match(value, term, name);
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+    }
+  }
+});

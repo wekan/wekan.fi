@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the remaining General links on the documentation index,
+  including the IRC answers, survey results and news. Restore the names
+  of all three boards in comparison links. Thanks to xet7.
+
 - Translate feature, runtime, roadmap, prototype and design references on
   the documentation index in 229 locales. Fill 51 missing links to the
   technical overview. Thanks to xet7.
