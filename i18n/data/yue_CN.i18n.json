@@ -8045,5 +8045,7 @@
   "wekan-fi-text-2f63a1faa5c7d093883e": ": 喺管理面板入面，可以准许 webhook 存取 WeKan 自己个网络上最多 50 部主机 (",
   "wekan-fi-text-f9fda8736763c4a8bfd7": ": 每个请求最多可以用 30 秒 (",
   "wekan-fi-text-01af9fa7431e621bd83e": "). 每隔 5 秒检查一次队列，每次最多处理 100 个工作。请求内容最大系 1 MB。如果工作失败，重试之前要等几耐就用以下公式计算",
-  "wekan-fi-text-79faad9425b2902f74ed": ": 用预设设定嗰阵，webhook 会即刻经 POST 发出。分咗组或者定咗时嘅通知会经过持久化队列 ("
+  "wekan-fi-text-79faad9425b2902f74ed": ": 用预设设定嗰阵，webhook 会即刻经 POST 发出。分咗组或者定咗时嘅通知会经过持久化队列 (",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan 会将每个 webhook 当成一份文件储存喺以下集合入面 ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). 文件记录咗看板、webhook 类型、名、URL、可选嘅令牌同埋要发送嘅事件。全局 webhook 用呢个看板识别码 ·"
 }

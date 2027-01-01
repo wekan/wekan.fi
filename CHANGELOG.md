@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the webhook collection, document fields and global board
+  identifier in 133 more locales. Thanks to xet7.
+
 - Translate immediate and queued webhook delivery, queue scans and
   retry timing in 133 more locales. Thanks to xet7.
 

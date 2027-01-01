@@ -8030,5 +8030,7 @@
   "wekan-fi-text-2f63a1faa5c7d093883e": ": yönetim panelinde webhook’ların WeKan’ın kendi ağındaki en fazla 50 ana bilgisayara erişmesine izin verilebilir (",
   "wekan-fi-text-f9fda8736763c4a8bfd7": ": bir istek en fazla 30 saniye sürebilir (",
   "wekan-fi-text-01af9fa7431e621bd83e": "). Kuyruk her 5 saniyede bir taranır ve her turda en fazla 100 iş işlenir. İstek gövdesi 1 MB’ı aşamaz. Başarısız bir işi yeniden denemeden önce beklenecek süre şu formülle hesaplanır",
-  "wekan-fi-text-79faad9425b2902f74ed": ": varsayılan ayarlarda webhook hemen POST ile gönderilir. Gruplanan veya zamanlanan bildirimler kalıcı kuyruktan geçer ("
+  "wekan-fi-text-79faad9425b2902f74ed": ": varsayılan ayarlarda webhook hemen POST ile gönderilir. Gruplanan veya zamanlanan bildirimler kalıcı kuyruktan geçer (",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan her webhook’u aşağıdaki koleksiyonda bir belge olarak saklar ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Belgede pano, webhook türü, ad, URL, isteğe bağlı belirteç ve gönderilecek olaylar kaydedilir. Genel webhook’lar şu pano kimliğini kullanır ·"
 }

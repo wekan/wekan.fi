@@ -7970,5 +7970,7 @@
   "wekan-fi-text-2f63a1faa5c7d093883e": ": dalam panel pentadbir, webhook boleh dibenarkan mengakses sehingga 50 hos pada rangkaian WeKan sendiri (",
   "wekan-fi-text-f9fda8736763c4a8bfd7": ": satu permintaan boleh mengambil masa sehingga 30 saat (",
   "wekan-fi-text-01af9fa7431e621bd83e": "). Baris gilir diperiksa setiap 5 saat dan sehingga 100 tugas diproses setiap pusingan. Saiz kandungan permintaan tidak boleh melebihi 1 MB. Tugas yang gagal dicuba semula selepas",
-  "wekan-fi-text-79faad9425b2902f74ed": ": dengan tetapan lalai, webhook dihantar serta-merta melalui POST. Pemberitahuan yang dikumpulkan atau dijadualkan melalui baris gilir yang disimpan secara kekal ("
+  "wekan-fi-text-79faad9425b2902f74ed": ": dengan tetapan lalai, webhook dihantar serta-merta melalui POST. Pemberitahuan yang dikumpulkan atau dijadualkan melalui baris gilir yang disimpan secara kekal (",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan menyimpan setiap webhook sebagai dokumen dalam koleksi berikut ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). Dokumen merekodkan papan, jenis webhook, nama, URL, token pilihan dan peristiwa yang akan dihantar. Webhook global menggunakan pengecam papan ini ·"
 }

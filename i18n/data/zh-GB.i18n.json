@@ -8043,5 +8043,7 @@
   "wekan-fi-text-2f63a1faa5c7d093883e": ": 在管理面板中，最多可允许 Webhook 访问 WeKan 自身网络上的 50 台主机 (",
   "wekan-fi-text-f9fda8736763c4a8bfd7": ": 每个请求最长可用 30 秒 (",
   "wekan-fi-text-01af9fa7431e621bd83e": "). 每 5 秒扫描一次队列，每次最多处理 100 个任务。请求体最大为 1 MB。任务失败后，按以下公式计算重试前的等待时间",
-  "wekan-fi-text-79faad9425b2902f74ed": ": 默认设置下，Webhook 会立即通过 POST 发送。分组或定时发送的通知会进入持久化队列 ("
+  "wekan-fi-text-79faad9425b2902f74ed": ": 默认设置下，Webhook 会立即通过 POST 发送。分组或定时发送的通知会进入持久化队列 (",
+  "wekan-fi-text-2a85b77cae64f0a66e62": "WeKan 将每个 Webhook 作为一份文档存储在以下集合中 ·",
+  "wekan-fi-text-7d4ddd9daafbf6298f87": "). 文档记录了看板、Webhook 类型、名称、URL、可选令牌和要发送的事件。全局 Webhook 使用以下看板标识符 ·"
 }
