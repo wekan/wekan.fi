@@ -115,7 +115,7 @@ globalThis.wekanTranslation = (async () => {
   for (let node = walker.nextNode(); node; node = walker.nextNode()) {
     const parent = node.parentElement;
     if (parent.closest(skip)) continue;
-    const value = translate(node.data, node.nextSibling);
+    const value = translate(node.data, node.nextSibling, 0, node.previousSibling);
     if (!value) continue;
     node.data = value;
     if (!parent.childElementCount) parent.lang = tag;

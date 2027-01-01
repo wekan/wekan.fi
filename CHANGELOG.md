@@ -1,5 +1,10 @@
 # Upcoming wekan.fi release
 
+- Translate command-line import arguments across 41 guides in all 230
+  non-English locales. Keep the ZIP instructions for importing several
+  boards separate from command syntax in Notion, WeKan, Plane and Vikunja.
+  Thanks to xet7.
+
 - Translate where ZIP exports list skipped boards, how Vikunja packages
   each board and how downloaded board files are named in 133 more locales.
   Thanks to xet7.

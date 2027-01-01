@@ -210,5 +210,19 @@
     "file per board you can export: boards you are a member of, that are not archived and are not templates.": ") 对应每个可导出的看板。 仅包含你加入的看板，不包括已归档的看板和模板。",
     "file per board you can export.": ") 对应每个可导出的看板。",
     "per board you can export.": ") 对应每个可导出的看板。"
+  },
+  "@archive-inputs": {
+    "It takes files, directories of files, or": "命令接受文件、包含文件的目录或",
+    "files.": "文件.",
+    "The arguments are files, directories of files, or": "命令接受文件、包含文件的目录或",
+    "takes files, directories of files, or": ". 命令接受文件、包含文件的目录或",
+    "(files, directories of files, or": "(命令接受文件、包含文件的目录或",
+    "files).": "文件)."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Plane/": {
+    "files.": "."
+  },
+  "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Vikunja/": {
+    "files.": "."
   }
 }

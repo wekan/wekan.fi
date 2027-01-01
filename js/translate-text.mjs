@@ -16,6 +16,28 @@ export function translator(dictionary, page) {
     'Kanri/', 'Leo/', 'Markdown/', 'Nullboard/', 'OPML/', 'Obsidian-Kanban/',
     'Org-mode/', 'Tasks-org/', 'Taskwarrior/', 'Todo-txt/',
   ].includes(page.slice(imports.length));
+  // These guides also say "choose several of those .zip files." The ending
+  // may only disappear when the command already supplies the word for files.
+  const mixedArchive = archive && ['Notion/', 'WeKan/', 'Plane/', 'Vikunja/']
+    .some(guide => page === imports + guide);
+  function commandInput(key, previous, body, start) {
+    if (!mixedArchive) return;
+    const lead = page === imports + 'WeKan/' ? 'takes files, directories of files, or' :
+      'It takes files, directories of files, or';
+    if (key === lead) return archive[lead];
+    if (key !== 'files.') return;
+    // Search reads the English buffer. The browser has translated the lead
+    // by the time its tree walker reaches the text after the code element.
+    if (typeof body === 'string') {
+      if (body.slice(Math.max(0, start - 80), start).trimEnd().endsWith(lead + ' .zip')) {
+        return archive[key];
+      }
+    } else if (previous?.textContent === '.zip' &&
+        previous.previousSibling?.textContent.trim() === archive[lead]) {
+      return archive[key];
+    }
+  }
+
   // The report guides split the same two steps around bold menu labels.
   // Other Problems pages use ", click" for unrelated actions such as starting a scan.
   const reports = '/docs/Features/Admin-Panel/Problems/';
@@ -197,10 +219,11 @@ export function translator(dictionary, page) {
     return exports[key];
   }
 
-  return function translate(original, next, offset = 0) {
+  return function translate(original, next, offset = 0, previous) {
     const key = original.trim().replace(/\s+/gu, ' ');
     if (!key) return;
-    const value = lookup(key) ?? sourceFileLabel(key, next, offset) ??
+    const value = commandInput(key, previous, next, offset - original.length) ?? lookup(key) ??
+      sourceFileLabel(key, next, offset) ??
       zipRequestLabel(key, next, offset) ?? microsoftLabel(key, next, offset) ??
       exportLabel(key, next, offset) ??
       (isGuide ? guideLabel(key) : advisoryTitle(key));

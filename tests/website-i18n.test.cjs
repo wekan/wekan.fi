@@ -307,6 +307,45 @@ test('archive extensions join translated endings only in the relevant guides', a
   }
 });
 
+test('Archive arguments and multi-board ZIP instructions use the right file endings', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const args = 'files, directories of files, or';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const archive = dictionary.__docs['@archive-inputs'];
+    for (const guide of ['Notion', 'WeKan', 'Plane', 'Vikunja', 'ClickUp', 'Redmine']) {
+      const t = translator(dictionary, base + guide + '/');
+      const prefix = ({WeKan: 'takes ', ClickUp: 'The arguments are ', Redmine: '('})[guide] || 'It takes ';
+      const lead = prefix + args;
+      const ending = guide === 'Redmine' ? ' files).' : ' files.';
+      const context = lead + ' .zip' + ending;
+      const first = t(lead + ' ', {textContent: '.zip'});
+      assert.equal(first, archive[lead] + ' ', name + guide);
+      const previous = {textContent: '.zip', previousSibling: {textContent: first}};
+      const last = t(ending, null, 0, previous);
+      assert.equal(last?.trim(), archive[ending.trim()], name + guide);
+      assert.equal(t(ending, context, context.length), last, name + guide);
+      const sentence = first + '.zip' + last;
+      assert.equal(sentence.split('(').length, sentence.split(')').length, name + guide);
+      if (guide === 'ClickUp' || guide === 'Redmine') continue;
+      const other = 'choose several of those .zip files.';
+      const otherEnd = t(' files.', other, other.length);
+      previous.previousSibling.textContent = 'choose several of those ';
+      assert.equal(t(' files.', null, 0, previous), otherEnd, name + guide);
+      if (guide === 'Notion' || guide === 'WeKan') {
+        assert.equal(otherEnd, undefined, name + guide);
+      } else {
+        const separator = guide === 'Plane' ? ': to' : '. To';
+        assert.ok(t('is itself one export, so it is one board' + separator +
+          ' import several, choose several of those'), name + guide);
+        assert.ok(otherEnd, name + guide);
+      }
+    }
+  }
+});
+
 test('bulk import summaries join both inline archive extensions', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const page = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/External-Tools/';
