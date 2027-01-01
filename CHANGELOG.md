@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add the 20 history recovery audit paragraphs to 30 more website catalogs,
+  including Catalan, Czech, Polish, Romanian and Welsh. Thanks to xet7.
+
 - Translate 20 history recovery audit paragraphs in 47 website catalogs,
   preserving the recorded test and backlog counts. Thanks to xet7.
 
