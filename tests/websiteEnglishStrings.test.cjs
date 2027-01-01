@@ -3678,3 +3678,93 @@ test('admin instructions preserve menu paths and navigation actions in every loc
     }
   }
 });
+
+test('board and card instructions retain menu paths and distinguish their targets', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "(the board's hamburger menu) →",
+    "(the menu entry).",
+    ", the menu entry",
+    "- Board Settings / Notifications /",
+    ": the opened card's menu →",
+    "Attachments menu",
+    "Board Settings / Change Color —",
+    "Board Settings / Swimlane or List",
+    "Board Settings / Swimlane, List, Card",
+    "Board View menu (top bar) →",
+    "Board header →",
+    "Board menu (hamburger)",
+    "Board menu →",
+    "Board menu → Rules",
+    "Board menu → Since your last visit",
+    "Board menu → Summary",
+    "Card / hamburger menu / History",
+    "Card hamburger menu → Drawing",
+    "Click a board to open it.",
+    "Click a card to open it.",
+    "Click a card's title to open it.",
+    "Click any card title to open that card.",
+    "Custom Fields in the card menu",
+    "Member settings menu",
+    "Menu entry",
+    "Menu entry:",
+    "Open a board by its title.",
+    "Open a board, click",
+    "Open a board.",
+    "Open a card to its detail view.",
+    "Open a card's labels.",
+    "Open a card, click",
+    "Open a card, open its menu and choose",
+    "Open a card.",
+    "Open a card. In its comments, click",
+    "Open a list's menu, select",
+    "Open any board.",
+    "Open the board and choose",
+    "Open the board's cog menu,",
+    "Open the card and click",
+    "Open the card's hamburger menu (",
+    "Open the card. In its dates, click the",
+    "Open the list's menu, select",
+    "People menu",
+    "Settings menu",
+    "Subtasks heading menu",
+    "The Board View menu",
+    "The board menu",
+    "The menu",
+    "The menu: build.sh",
+    "The view menu",
+    "User menu / Budget and billing",
+    "WeKan: Board Settings → Swimlane →",
+    "card menu's Watch and Star",
+    "list menu's Star",
+    "menu entry.",
+    "menu. Choose",
+    "the list menu",
+    "the menu entry,",
+    "three-dot menu",
+    "→ the view menu → Table"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const label = phrase => data[keys.find(key => english[key] === phrase)];
+    assert.notEqual(label('Open a board.'), label('Open a card.'), name);
+    assert.notEqual(label('Click a board to open it.'), label('Click a card to open it.'), name);
+    for (const [source, target] of [['Summary', 'summary'], ['Rules', 'rules'], ['Since your last visit', 'since-last-visit']]) {
+      const hiragana = {summary: 'がいよう', rules: 'るーる', 'since-last-visit': 'ぜんかいのほうもんいこう'};
+      const text = name === 'ja-HI' ? hiragana[target] : data[target];
+      assert.equal(label('Board menu → ' + source), label('Board menu →') + ' ' + text, name);
+    }
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      const markers = /WeKan|build\.sh|→|\//gu;
+      for (const token of source.match(markers) || []) assert.ok(value.includes(token), name + ' ' + source);
+      assert.doesNotMatch(value, /Header Bar/i, name);
+      if (name === 'ja-HI') assert.doesNotMatch(value, /[ァ-ヶ一-龠]/u, source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

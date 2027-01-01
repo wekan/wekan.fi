@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate board and card instructions, settings paths and menu entries
+  across the website locales. Thanks to xet7.
+
 - Translate site administrator sign-in instructions, menu paths and
   navigation actions across website locales. Thanks to xet7.
 
