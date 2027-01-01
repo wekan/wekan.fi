@@ -2868,3 +2868,36 @@ test('menu paths retain import names and translate Problems outside guides', asy
     }
   }
 });
+
+test('site fragments reuse matching catalog labels and retain menu separators', async () => {
+  const { translator } = await import('../js/translate-text.mjs');
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const labels = require('../i18n/label-variants.json');
+  const words = text => text.toLowerCase().match(/[\p{L}\p{N}]+/gu);
+  for (const [source, [key, pattern]] of Object.entries(labels)) {
+    assert.deepEqual(words(source), words(english[key]), source);
+    assert.deepEqual(pattern.match(/%s/g), ['%s'], source);
+    assert.doesNotMatch(pattern.replace('%s', ''), /[\p{L}\p{N}]/u, source);
+  }
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const catalog = JSON.parse(fs.readFileSync('i18n/data/' + name + '.i18n.json', 'utf8'));
+    const translate = translator(dictionary, '/docs/');
+    for (const [source, [key]] of Object.entries(labels)) {
+      const label = catalog[key]?.trim();
+      assert.ok(label, name + ' ' + key);
+      if (label.toLowerCase() === english[key].toLowerCase()) continue;
+      const translated = translate(source);
+      assert.ok(translated && translated !== source, name + ' ' + source);
+      assert.doesNotMatch(translated, /%s|[།。।።۔.][.:!]$/u, name + ' ' + source);
+    }
+    const advisory = translator(dictionary, '/hall-of-fame/');
+    assert.equal(advisory('Normal, assigned only'), catalog[labels['Normal, assigned only'][0]], name);
+    const override = translator({...dictionary, __docs: {'/docs/': {'Files (': 'Fichiers ('}}}, '/docs/');
+    assert.equal(override('Files ('), 'Fichiers (');
+    assert.equal(translate('Board => ☰ =>'), catalog.board + ' => ☰ =>', name);
+    assert.equal(translate('Export all boards…'), catalog['export-all-boards'] + '…', name);
+    assert.equal(translate('Board => ☰ => example'), undefined, name);
+  }
+});

@@ -112,6 +112,10 @@ def build_translations(output)
     end
   end
 
+  # Inline links and emphasis leave punctuation on adjacent label text nodes.
+  label_variants = JSON.parse(File.read("i18n/label-variants.json"))
+  label_variants.select! { |text, _| variants.fetch(text.downcase, []).include?(text) }
+
   locales.values.map(&:first).uniq.each do |name|
     next if name.match?(/\Aen(?:[-_]|$)/)
     catalog = JSON.parse(File.read("i18n/data/#{name}.i18n.json"))
@@ -379,6 +383,24 @@ def build_translations(output)
       %w[Android iOS].product(%w[Yes Newest]).each do |system, status|
         matrix["#{system} #{status}"] ||= "#{system}: #{dictionary[status]}" if dictionary[status]
       end
+    end
+    # Reuse only reviewed label variants. Never strip punctuation from arbitrary
+    # page text or override an existing translation of the exact fragment.
+    label_variants.each do |text, (key, pattern)|
+      next if dictionary.key?(text)
+      label = catalog[key]&.strip
+      next if !label || label.empty? || label.casecmp?(english.fetch(key))
+      next if label.match?(%r{</?\w|__\S+__|%(?:\d+\$)?[a-zA-Z]})
+      # Some source labels end in a colon, period or opening parenthesis
+      # where the guide instead uses a link or a different separator.
+      label = label.sub(/\s*[:：.。।።۔(（]\z/, "") if english[key].rstrip.end_with?(":", ".", "(") &&
+        !text.end_with?(".", '."', '(')
+      if pattern.end_with?(".") && label.match?(/[.。।።۔།။។!?]\z/)
+        pattern = pattern.delete_suffix(".")
+      elsif pattern.end_with?(":", "!") && label.match?(/[:：!！།]\z/)
+        label = label.chop
+      end
+      dictionary[text] = pattern.sub("%s") { label }
     end
     File.write("#{output}/i18n/#{name}.json", JSON.generate(dictionary))
   end

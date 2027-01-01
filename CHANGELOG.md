@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Reuse translated labels in 277 more fragments across guides and
+  advisory pages. Correct file, subtask and webhook labels in four
+  locales. Thanks to xet7.
+
 - Translate API examples, request and response headings, and access
   requirements in all 230 locales. Thanks to xet7.
 

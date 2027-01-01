@@ -852,6 +852,18 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, guideFields] of [
+      ['/docs/Features/Admin-Panel/Validation/', ['Files (', 'Global Webhooks (']],
+      [formats + 'Google-Tasks/', ['subtasks (']],
+      [formats + 'Nullboard/', ['Export all boards…']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of guideFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';
