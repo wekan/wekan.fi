@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate 26 reports on trigger variable tests in 97 locales. Keep the
+  recorded counts of completed and remaining locales. Thanks to xet7.
+
 - Translate the 32 placeholder reports in the remaining 133 locales and
   check both totals across all 230 non-English locales. Thanks to xet7.
 
