@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate board view labels, feature switches, assigned-card read access
+  and location headings across 24 guides in all 230 non-English locales.
+  Thanks to xet7.
+
 - Translate the wekan.wiki history link and introductions to code and
   export details on 27 documentation pages in all 230 non-English locales.
   Thanks to xet7.

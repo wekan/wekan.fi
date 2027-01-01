@@ -131,6 +131,27 @@ test('documentation translations preserve formatting tokens in each scope', () =
   }
 });
 
+test('Board view and permission labels keep their punctuation across documentation locales', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const keys = ['Menu and feature switch', ', feature', 'Which cards', 'Read assigned only', 'Where to find it.'];
+  const sources = new Set(Object.values(english));
+  for (const key of keys) assert.ok(sources.has(key), key);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = {__docs: require('../i18n/docs/' + name + '.json')};
+    const view = translator(dictionary, '/docs/Features/Board-Header/Board-Views/Map-View/');
+    const card = translator(dictionary, '/docs/Features/Cards/Move-Card/');
+    for (const key of keys) {
+      const value = key === 'Read assigned only' ? card(key) : view(key);
+      assert.ok(value && value !== key, name + ' ' + key);
+      assert.equal(translator(dictionary, '/')(key), undefined);
+    }
+    assert.match(view(', feature '), /^(?:[,،] |，).+ $/u, name);
+    assert.match(view('Where to find it.'), /[^.。।።։۔།။។][.。।።։۔།။។]$/u, name);
+    if (name === 'fi') assert.equal(view(', feature ') + 'views-map', ', toiminto views-map');
+  }
+});
+
 test('Documentation history and code references preserve the wiki domain and inline code boundaries', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
