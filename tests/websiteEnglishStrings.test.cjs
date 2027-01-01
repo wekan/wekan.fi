@@ -994,27 +994,9 @@ test('Human translation priority notes preserve historical counts after inline c
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const keys = Object.keys(english).filter(k => english[k].startsWith('. Human-preference checks: 21 passed.'));
   assert.equal(keys.length, 9);
-  const required = new Set([
-    'fi de de-AT de_DE de-CH fr fr-BE fr-CA fr-CH fr-FR it es es-AR es-CL es-CO',
-    'es-LA es-MX es-PE es-PY pt pt-PT pt-BR nl nl-NL vl-SS ru ru-RU ru-UA uk uk-UA',
-    'pl pl-PL zh zh-CN zh-GB zh-Hans zh_SG cmn zh-HK zh-Hant zh-TW ja ja-JP ja-HI ko',
-    'ko-KR ca ca_ES ca@valencia cs cs-CZ ro ro-RO tr sv da nb ar ar-DZ ar-EG',
-    'ary he he-IL fa fa-IR hi hi-IN ur vi vi-VN id ms ms-MY uz uz-LA',
-    'uz-UZ az az-AZ az-LA yue_CN wuu-Hans be bg mk sr bs hr sl sl_SI sk',
-    'hu el el-GR et-EE lv lt sq gl gl-ES eu af af_ZA sw zu zu-ZA',
-    'cy cy-GB fy fy-NL eo is ga tl th an ast-ES oc co sc scn',
-    'nap ve-CC fur lld rm rup la mt wa lb fo gd gv br kw',
-    'se ve-PP yi csb hsb szl ba tt cv wa-RR ht pap haw mi sm',
-    'to fj bi tpi jv ace ku tk_TM ha ig yo ak ee wo bm',
-    'ff so om mg lg rw rn ny sn nd xh ss st tn nso',
-    'ts ve wal ay qu gn nah kl tlh vo kk ky tg mn bua',
-    'sah ks sd ps ckb ug uz-AR hy ka bn as bho mai ne mr',
-    'kok gu-IN pa',
-  ].join(' ').split(' '));
   const counts = text => text.match(/\d+(?:,\d{3})*/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const catalog = require('../i18n/data/' + name + '.i18n.json');
-    if (!required.delete(name) && !keys.some(k => catalog[k])) continue;
     for (const key of keys) {
       const value = catalog[key];
       assert.ok(value && value !== english[key], name + ' ' + key);
@@ -1025,5 +1007,4 @@ test('Human translation priority notes preserve historical counts after inline c
     }
     assert.equal(new Set(keys.map(k => catalog[k])).size, keys.length, name);
   }
-  assert.equal(required.size, 0);
 });

@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Complete the nine human translation priority notes in the remaining 17
+  catalogs and verify their counts in every non-English website locale.
+  Thanks to xet7.
+
 - Extend the nine human translation priority notes to 30 more catalogs,
   including Quechua, Kazakh, Uyghur and Bengali. Thanks to xet7.
 
