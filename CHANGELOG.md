@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add the OpenProject custom field sync rules to 12 more website catalogs,
+  including Bislama, Fijian, Hawaiian, Quechua and Tok Pisin. Thanks to xet7.
+
 - Add the OpenProject custom field sync rules to 11 more website catalogs,
   including Burmese, Cantonese, Khmer, Tagalog and Thai. Thanks to xet7.
 
