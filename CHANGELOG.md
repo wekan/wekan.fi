@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate how to correct API documentation or report an issue on the
+  Boards, Cards, Role, Swimlanes and User pages in 133 more locales.
+  Thanks to xet7.
+
 - Translate notices about site administrator access, case-insensitive search,
   read-only panels and settings that are off by default in 133 more locales.
   Thanks to xet7.

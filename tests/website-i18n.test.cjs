@@ -2197,6 +2197,25 @@ test('Snap examples keep their literal arguments and leave the following documen
   }
 });
 
+test('API correction instructions and the linked issue label translate together', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const pages = ['Boards', 'Cards', 'Role', 'Swimlanes', 'User'].map(guide => '/docs/API/' + guide + '/');
+  const link = '<a href="https://github.com/wekan/wekan/issues/new">issue</a>.';
+  const introduction = read('docs/API/Boards/index.html').match(/<p>(This page tries [^<]+)/u)[1];
+  for (const page of pages) assert.ok(read(page.slice(1) + 'index.html').includes(introduction + link), page);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const api = dictionary.__docs['@api'];
+    for (const page of pages) {
+      const t = translator(dictionary, page);
+      assert.ok(t(introduction) && t('issue'), name + page);
+      assert.equal(t(introduction), api[introduction.trim()] + ' ', name + page);
+      assert.equal(t('issue'), api.issue, name + page);
+    }
+  }
+});
+
 test('API tables translate permissions and examples without changing routes or other guides', async () => {
   const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
   const {translator} = await import('../js/translate-text.mjs');
