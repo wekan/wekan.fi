@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". An pahina han pag-import an nakuha han mga nota tikang ha Google. Ha REST API, ikaw an kuha han mga nota gamit an amo gihapon nga token ngan ipadara ito.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Kuhaa ini mismo gamit an mga tawag ha API ha igbaw o an kliyente."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Pag-sync han repository ngan dinamo nga payl",
+    "Use": "Pilia",
+    "with the server URL, an access token and": "– Serber URL · Token han pagsulod · Dalan",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Pilia – Titulo, Deskripsyon. Paandara an mga detalye han isyu para hini – Mga Label, Kahimtang, Mga Komento. An pagparis nagkikinahanglan han angay nga datos ngan pagtugot – Pagbanabana, Yugto nga sprint, Pagpagawas, Mga Membro. Bulag an pagkonektar ha repository ngan an pag-import hin payl.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Pilia – Titulo, Deskripsyon. Paandara an mga detalye han isyu para hini – Mga Label, Kahimtang, Mga Komento. An pagparis nagkikinahanglan han angay nga datos ngan pagtugot – Pagpagawas, Mga Membro. Bulag an pagkonektar ha repository ngan an pag-import hin payl.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Dungan nga i-import an mga JSON nga payl han isyu tikang ha pipira nga repository. An dinamo nga pag-eksport nagda-download hin ZIP han mga payl han isyu. Diri ini naghihimo hin repository o nagkukopya han kasaysayan han Git. Duha ka beses namon gin-sync an pribado nga repository ha Docker, ginsiguro nga makausa la nakita an isyu ngan komento hito ngan nakita an ulohan ha ZIP. Kitaa an",
+    "test coverage": "sakop han pagsari"
+  },
   "*": {
     "How to import": "Paonan-o mag-import",
     "How to import many boards at once": "Pag-import hin damu nga board ha usa la ka higayon",

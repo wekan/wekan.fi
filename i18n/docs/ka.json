@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". იმპორტის გვერდი ჩანაწერებს Google-იდან იღებს. REST API-ის გამოყენებისას თავად მიიღეთ ჩანაწერები იმავე ტოკენით და გაგზავნეთ.",
     ". Fetch it yourself with the API calls above, or with the client.": ". თავად მიიღეთ მონაცემები ზემოთ მითითებული API გამოძახებებით ან კლიენტით."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "საცავის სინქრონიზაცია და ფაილების ჯგუფური დამუშავება",
+    "Use": "აირჩიეთ",
+    "with the server URL, an access token and": "– სერვერი URL · წვდომის ტოკენი · გზა",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". აირჩიეთ – სათაური, აღწერა. ჩართეთ საკითხის დეტალები შემდეგი ველებისთვის – ნიშნები, სტატუსი, კომენტარები. დაკავშირებისთვის საჭიროა შესაბამისი მონაცემები და უფლებები – შეფასება, სპრინტი, გამოშვება, წევრები. საცავთან დაკავშირება ფაილის იმპორტისგან დამოუკიდებელია.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". აირჩიეთ – სათაური, აღწერა. ჩართეთ საკითხის დეტალები შემდეგი ველებისთვის – ნიშნები, სტატუსი, კომენტარები. დაკავშირებისთვის საჭიროა შესაბამისი მონაცემები და უფლებები – გამოშვება, წევრები. საცავთან დაკავშირება ფაილის იმპორტისგან დამოუკიდებელია.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "ერთად შემოიტანეთ რამდენიმე საცავის საკითხების JSON ფაილები. ჯგუფური ექსპორტით ჩამოიტვირთება საკითხების ფაილების ZIP არქივი. საცავები არ იქმნება და Git-ის ისტორია არ კოპირდება. Docker-ში კერძო საცავის სინქრონიზაცია ორჯერ გავუშვით, შევამოწმეთ, რომ საკითხი და კომენტარი მხოლოდ ერთხელ გამოჩნდა და სათაური ZIP არქივში ვიპოვეთ. იხილეთ",
+    "test coverage": "ტესტებით დაფარვა"
+  },
   "*": {
     "How to import": "როგორ შემოვიტანოთ მონაცემები",
     "How to import many boards at once": "როგორ შემოვიტანოთ რამდენიმე დაფა ერთდროულად",

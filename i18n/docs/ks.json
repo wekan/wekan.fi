@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "۔ درآمد صفحہٕ چھُ Google پٮ۪ٹھٕ نوٹ انان۔ REST API سۭتۍ اَتھٕی ٹوکن سۭتۍ پٲنَے نوٹ أنِتھ سوزیو۔",
     ". Fetch it yourself with the API calls above, or with the client.": "۔ ہٮ۪رمٮ۪ن API کالن یا کلایَنٹس سۭتۍ پٲنَے حٲصِل کریو۔"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "رِپازٹری سنک تہٕ اکھ أکس سۭتۍ فایِلہٕ",
+    "Use": "ژاریو",
+    "with the server URL, an access token and": "– سرور URL · رسٲیی ٹوکن · پتہٕ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "۔ ژاریو – عنوان، تفصیل۔ یِمن خٲطرٕ مَسلہٕ ہُنٛد تفصیل چالو کریو – لیبل، حالت، تبصرے۔ ملٲونہٕ خٲطرٕ متعلقہ ڈیٹا تہٕ اجازت چھےٚ ضروٗری – سائز، سپرنٹ، ریلیز، ممبر۔ رِپازٹری سۭتۍ رابطہٕ چھُ فایِل درآمد کرنہٕ نِش الگ۔",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "۔ ژاریو – عنوان، تفصیل۔ یِمن خٲطرٕ مَسلہٕ ہُنٛد تفصیل چالو کریو – لیبل، حالت، تبصرے۔ ملٲونہٕ خٲطرٕ متعلقہ ڈیٹا تہٕ اجازت چھےٚ ضروٗری – ریلیز، ممبر۔ رِپازٹری سۭتۍ رابطہٕ چھُ فایِل درآمد کرنہٕ نِش الگ۔",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "واریاہ رِپازٹرین ہٕنٛزٕ مَسلن ہٕنٛزٕ JSON فایِلہٕ اکھ أکس سۭتۍ درآمد کریو۔ اجتماعی برآمد چھُ مَسلن ہُنٛد ZIP ڈاونلوڈ کران۔ یہِ چھُ نہٕ رِپازٹری بناوان تہٕ نہٕ Git تاریخ نقل کران۔ Docker منز نجی رِپازٹری دوٚن لٹن سنک کٔرِتھ وُچھ اَسۍ زِ مسلہٕ تہٕ تبصرٕ آو اَکِس لٹِ تہٕ ZIP منز میول عنوان۔ ؤچھِو",
+    "test coverage": "ٹیسٹ دایرٕ"
+  },
   "*": {
     "How to import": "درآمد کرنُک طریقہٕ",
     "How to import many boards at once": "اکِس وقتس منٛز واریاہ بورڈ درآمد کرُن",

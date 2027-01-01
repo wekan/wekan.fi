@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". İdxal səhifəsi qeydləri Google-dan alır. REST API ilə işləyərkən qeydləri eyni tokenlə özünüz alın və göndərin.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Yuxarıdakı API çağırışları və ya müştəri proqramı ilə məlumatı özünüz alın."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Repozitoriyanın sinxronlaşdırılması və toplu fayllar",
+    "Use": "Seçin",
+    "with the server URL, an access token and": "– Xidmət serveri URL · Giriş tokeni · Yol",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Seçin – Başlıq, Təsvir. Bunlar üçün məsələ təfərrüatlarını aktivləşdirin – Etiketlər, Vəziyyət, Şərhlər. Uyğunlaşdırma üçün müvafiq məlumat və icazələr lazımdır – Qiymətləndirmə, Sprint, Buraxılış, Üzvlər. Repozitoriyaya qoşulmaq fayl idxalından ayrıdır.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Seçin – Başlıq, Təsvir. Bunlar üçün məsələ təfərrüatlarını aktivləşdirin – Etiketlər, Vəziyyət, Şərhlər. Uyğunlaşdırma üçün müvafiq məlumat və icazələr lazımdır – Buraxılış, Üzvlər. Repozitoriyaya qoşulmaq fayl idxalından ayrıdır.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Bir neçə repozitoriyanın məsələlərini saxlayan JSON fayllarını birlikdə idxal edin. Toplu ixrac məsələ fayllarını ZIP kimi endirir. Repozitoriya yaratmır və Git tarixçəsini köçürmür. Docker-də özəl repozitoriyanı iki dəfə sinxronlaşdırdıq, məsələnin və şərhinin yalnız bir dəfə göründüyünü yoxladıq və başlığı toplu ZIP-də tapdıq. Baxın",
+    "test coverage": "test əhatəsi"
+  },
   "*": {
     "How to import": "İdxal qaydası",
     "How to import many boards at once": "Bir neçə lövhənin eyni anda idxalı",

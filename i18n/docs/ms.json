@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Halaman import mengambil nota daripada Google. Dengan REST API, ambil nota sendiri menggunakan token yang sama dan hantarkannya.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Ambil sendiri menggunakan panggilan API di atas atau aplikasi klien."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Penyegerakan repositori dan fail pukal",
+    "Use": "Pilih",
+    "with the server URL, an access token and": "– Pelayan URL · Token akses · Laluan",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Pilih – Tajuk, Penerangan. Dayakan butiran isu untuk – Label, Keadaan, Komen. Pemetaan berikut memerlukan data dan kebenaran yang berkaitan – Anggaran, Pecutan, Keluaran, Ahli. Sambungan repositori berasingan daripada import fail.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Pilih – Tajuk, Penerangan. Dayakan butiran isu untuk – Label, Keadaan, Komen. Pemetaan berikut memerlukan data dan kebenaran yang berkaitan – Keluaran, Ahli. Sambungan repositori berasingan daripada import fail.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Import fail JSON isu daripada beberapa repositori serentak. Eksport pukal memuat turun ZIP fail isu tanpa mencipta repositori atau menyalin sejarah Git. Kami menyegerakkan repositori peribadi dalam Docker dua kali, mengesahkan isu dan ulasannya muncul sekali sahaja dan menemui tajuk isu dalam ZIP pukal. Lihat",
+    "test coverage": "liputan ujian"
+  },
   "*": {
     "How to import": "Cara mengimport",
     "How to import many boards at once": "Cara mengimport beberapa papan serentak",

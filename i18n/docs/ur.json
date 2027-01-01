@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "۔ درآمد کا صفحہ Google سے نوٹس لاتا ہے۔ REST API استعمال کرتے وقت اسی ٹوکن سے خود نوٹس لے کر بھیجیں۔",
     ". Fetch it yourself with the API calls above, or with the client.": "۔ اوپر دی گئی API کالوں یا کلائنٹ کے ذریعے خود حاصل کریں۔"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "ریپوزٹری کی ہم وقت سازی اور متعدد فائلیں",
+    "Use": "منتخب کریں",
+    "with the server URL, an access token and": "– سرور URL · رسائی ٹوکن · راستہ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "۔ منتخب کریں – عنوان، تفصیل۔ ان کے لیے مسئلے کی تفصیلات فعال کریں – لیبل، حالت، تبصرے۔ مطابقت کے لیے متعلقہ ڈیٹا اور اجازتیں درکار ہیں – تخمینہ، اسپرنٹ، اجرا، ارکان۔ ریپوزٹری سے رابطہ اور فائل درآمد الگ کام ہیں۔",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "۔ منتخب کریں – عنوان، تفصیل۔ ان کے لیے مسئلے کی تفصیلات فعال کریں – لیبل، حالت، تبصرے۔ مطابقت کے لیے متعلقہ ڈیٹا اور اجازتیں درکار ہیں – اجرا، ارکان۔ ریپوزٹری سے رابطہ اور فائل درآمد الگ کام ہیں۔",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "کئی ریپوزٹریوں کے مسائل کی JSON فائلیں ایک ساتھ درآمد کریں۔ اجتماعی برآمد سے مسائل کی فائلوں کی ZIP ڈاؤن لوڈ ہوتی ہے۔ یہ ریپوزٹری نہیں بناتی اور نہ ہی Git کی تاریخ نقل کرتی ہے۔ ہم نے Docker میں نجی ریپوزٹری دو بار ہم وقت کی، تصدیق کی کہ مسئلہ اور تبصرہ صرف ایک بار ظاہر ہوئے اور ZIP میں مسئلے کا عنوان پایا۔ دیکھیں",
+    "test coverage": "جانچ کا دائرہ"
+  },
   "*": {
     "How to import": "درآمد کرنے کا طریقہ",
     "How to import many boards at once": "ایک ساتھ کئی بورڈ درآمد کرنے کا طریقہ",

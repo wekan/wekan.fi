@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Саҳифаи воридот ёддоштҳоро аз Google мегирад. Бо REST API худатон ёддоштҳоро бо ҳамон токен гиред ва фиристед.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Бо дархостҳои API дар боло ё барномаи муштарӣ худатон гиред."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Ҳамоҳангсозии анбор ва кор бо гурӯҳи файлҳо",
+    "Use": "Интихоб кунед",
+    "with the server URL, an access token and": "– Сервер URL · Токени дастрасӣ · Роҳ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Интихоб кунед – Сарлавҳа, Тавсиф. Барои инҳо тафсилоти масъаларо фаъол кунед – Нишонаҳо, Вазъ, Шарҳҳо. Мутобиқсозӣ маълумот ва иҷозатҳои дахлдорро талаб мекунад – Баҳодиҳӣ, Спринт, Нашр, Аъзоён. Пайвастшавӣ ба анбор аз воридоти файл ҷудост.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Интихоб кунед – Сарлавҳа, Тавсиф. Барои инҳо тафсилоти масъаларо фаъол кунед – Нишонаҳо, Вазъ, Шарҳҳо. Мутобиқсозӣ маълумот ва иҷозатҳои дахлдорро талаб мекунад – Нашр, Аъзоён. Пайвастшавӣ ба анбор аз воридоти файл ҷудост.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Файлҳои JSON-и масъалаҳои чанд анборро якҷоя ворид кунед. Содироти гурӯҳӣ ZIP-и файлҳои масъаларо боргирӣ мекунад. Он анбор намесозад ва таърихи Git-ро нусха намекунад. Анбори хусусиро дар Docker ду бор ҳамоҳанг кардем, санҷидем, ки масъала ва шарҳаш як бор пайдо шуданд ва сарлавҳаро дар ZIP ёфтем. Нигаред ба",
+    "test coverage": "фарогирии санҷиш"
+  },
   "*": {
     "How to import": "Тарзи ворид кардан",
     "How to import many boards at once": "Якбора ворид кардани чанд тахта",

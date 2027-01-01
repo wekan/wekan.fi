@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "। ਦਰਾਮਦ ਸਫ਼ਾ Google ਤੋਂ ਨੋਟ ਲਿਆਉਂਦਾ ਹੈ। REST API ਵਰਤਦੇ ਸਮੇਂ ਉਸੇ ਟੋਕਨ ਨਾਲ ਆਪ ਨੋਟ ਲਿਆ ਕੇ ਭੇਜੋ।",
     ". Fetch it yourself with the API calls above, or with the client.": "। ਉੱਪਰ ਦਿੱਤੀਆਂ API ਕਾਲਾਂ ਜਾਂ ਕਲਾਇੰਟ ਨਾਲ ਆਪ ਲਵੋ।"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "ਰਿਪੋਜ਼ਟਰੀ ਸਿੰਕ ਅਤੇ ਇਕੱਠੀਆਂ ਫ਼ਾਈਲਾਂ",
+    "Use": "ਚੁਣੋ",
+    "with the server URL, an access token and": "– ਸਰਵਰ URL · ਪਹੁੰਚ ਟੋਕਨ · ਮਾਰਗ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। ਚੁਣੋ – ਸਿਰਲੇਖ, ਵਰਣਨ। ਇਹਨਾਂ ਲਈ ਮਸਲੇ ਦੇ ਵੇਰਵੇ ਚਾਲੂ ਕਰੋ – ਲੇਬਲ, ਸਥਿਤੀ, ਟਿੱਪਣੀਆਂ। ਮਿਲਾਨ ਲਈ ਸਬੰਧਤ ਡਾਟਾ ਅਤੇ ਇਜਾਜ਼ਤਾਂ ਚਾਹੀਦੀਆਂ ਹਨ – ਅਨੁਮਾਨ, ਸਪ੍ਰਿੰਟ, ਰੀਲੀਜ਼, ਮੈਂਬਰ। ਰਿਪੋਜ਼ਟਰੀ ਨਾਲ ਜੁੜਨਾ ਤੇ ਫ਼ਾਈਲ ਦਰਾਮਦ ਕਰਨਾ ਵੱਖਰੇ ਕੰਮ ਹਨ।",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। ਚੁਣੋ – ਸਿਰਲੇਖ, ਵਰਣਨ। ਇਹਨਾਂ ਲਈ ਮਸਲੇ ਦੇ ਵੇਰਵੇ ਚਾਲੂ ਕਰੋ – ਲੇਬਲ, ਸਥਿਤੀ, ਟਿੱਪਣੀਆਂ। ਮਿਲਾਨ ਲਈ ਸਬੰਧਤ ਡਾਟਾ ਅਤੇ ਇਜਾਜ਼ਤਾਂ ਚਾਹੀਦੀਆਂ ਹਨ – ਰੀਲੀਜ਼, ਮੈਂਬਰ। ਰਿਪੋਜ਼ਟਰੀ ਨਾਲ ਜੁੜਨਾ ਤੇ ਫ਼ਾਈਲ ਦਰਾਮਦ ਕਰਨਾ ਵੱਖਰੇ ਕੰਮ ਹਨ।",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "ਕਈ ਰਿਪੋਜ਼ਟਰੀਆਂ ਦੇ ਮਸਲਿਆਂ ਦੀਆਂ JSON ਫ਼ਾਈਲਾਂ ਇਕੱਠੀਆਂ ਦਰਾਮਦ ਕਰੋ। ਸਮੂਹਿਕ ਬਰਾਮਦ ਮਸਲਿਆਂ ਦੀਆਂ ਫ਼ਾਈਲਾਂ ਦੀ ZIP ਡਾਊਨਲੋਡ ਕਰਦੀ ਹੈ। ਇਹ ਰਿਪੋਜ਼ਟਰੀ ਨਹੀਂ ਬਣਾਉਂਦੀ ਤੇ ਨਾ ਹੀ Git ਇਤਿਹਾਸ ਨਕਲ ਕਰਦੀ ਹੈ। ਅਸੀਂ Docker ਵਿੱਚ ਨਿੱਜੀ ਰਿਪੋਜ਼ਟਰੀ ਦੋ ਵਾਰ ਸਿੰਕ ਕਰਕੇ ਜਾਂਚਿਆ ਕਿ ਮਸਲਾ ਅਤੇ ਉਸ ਦੀ ਟਿੱਪਣੀ ਸਿਰਫ਼ ਇੱਕ ਵਾਰ ਦਿਸੇ ਅਤੇ ZIP ਵਿੱਚ ਸਿਰਲੇਖ ਲੱਭਿਆ। ਵੇਖੋ",
+    "test coverage": "ਟੈਸਟ ਦਾ ਘੇਰਾ"
+  },
   "*": {
     "How to import": "ਇੰਪੋਰਟ ਕਿਵੇਂ ਕਰੀਏ",
     "How to import many boards at once": "ਇੱਕੋ ਵਾਰ ਕਈ ਬੋਰਡ ਇੰਪੋਰਟ ਕਿਵੇਂ ਕਰੀਏ",

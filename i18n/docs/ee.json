@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Axa si dzi wotsɔa nu gena ɖo la xɔa nuŋɔŋlɔwo tso Google. Ne èzã REST API la, tsɔ dzesi ma ke xɔ nuŋɔŋlɔwo ŋutɔ eye nàɖo wo ɖa.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Zã API yɔyɔ siwo le dzi la alo asiƒoxɔla la xɔe ŋutɔ."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Dzraɖoƒe ƒe nuwo wɔwɔ ɖekae kple faɛl geɖewo",
+    "Use": "Tia",
+    "with the server URL, an access token and": "– Dɔdzikpɔla URL · Mɔnukpɔkpɔ token · Mɔ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tia – Tanya, Numeɖeɖe. Ʋu kuxia ŋuti nyatakakawo na esiawo – Dzesiwo, Nɔnɔme, Nuŋɔŋlɔwo. Wɔwɔ ɖekae bia nyatakaka kple mɔɖeɖe siwo sɔ – Lolome, Dɔ ƒe duƒuƒu, Ðeɖe, Hametɔwo. Dzraɖoƒe kadodo le vovo tso faɛl gegeme gbɔ.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tia – Tanya, Numeɖeɖe. Ʋu kuxia ŋuti nyatakakawo na esiawo – Dzesiwo, Nɔnɔme, Nuŋɔŋlɔwo. Wɔwɔ ɖekae bia nyatakaka kple mɔɖeɖe siwo sɔ – Ðeɖe, Hametɔwo. Dzraɖoƒe kadodo le vovo tso faɛl gegeme gbɔ.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Tsɔ dzraɖoƒe geɖewo ƒe kuxi JSON faɛlwo ge eme ɖekae. Nu geɖe ɖeɖeɖa tsɔa kuxi faɛlwo vana le ZIP me. Mewɔa dzraɖoƒe alo Git ŋutinya ƒe kɔpi o. Míwɔ nuwo ɖekae zi eve le Docker dzraɖoƒe ɣaɣla aɖe me. Míkpɔ be kuxia kple eŋuti nya ɖe fia zi ɖeka ko eye míke ɖe tanya la ŋu le ZIP me. Kpɔ",
+    "test coverage": "nu siwo wodo kpɔ"
+  },
   "*": {
     "How to import": "Ale si woatsɔe va eme",
     "How to import many boards at once": "Tsɔ ŋɔŋlɔkpe geɖewo va eme ɣeyiɣi ɖeka me",

@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "। ଆମଦାନି ପୃଷ୍ଠା Google ରୁ ଟିପ୍ପଣୀ ଆଣେ। REST API ବ୍ୟବହାର କଲେ ସେହି ଟୋକନ୍ ଦ୍ୱାରା ନିଜେ ଟିପ୍ପଣୀ ଆଣି ପଠାନ୍ତୁ।",
     ". Fetch it yourself with the API calls above, or with the client.": "। ଉପରୋକ୍ତ API କଲ୍ କିମ୍ବା କ୍ଲାଏଣ୍ଟ ଦ୍ୱାରା ନିଜେ ଆଣନ୍ତୁ।"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "ରିପୋଜିଟୋରି ସିଙ୍କ ଓ ଏକାଧିକ ଫାଇଲ୍",
+    "Use": "ବାଛନ୍ତୁ",
+    "with the server URL, an access token and": "– ସର୍ଭର URL · ପ୍ରବେଶ ଟୋକେନ୍ · ପଥ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। ବାଛନ୍ତୁ – ଆଖ୍ୟା, ବର୍ଣ୍ଣନା। ଏଗୁଡ଼ିକ ପାଇଁ ସମସ୍ୟାର ବିବରଣୀ ସକ୍ରିୟ କରନ୍ତୁ – ଲେବଲ୍, ସ୍ଥିତି, ମନ୍ତବ୍ୟଗୁଡିକ। ମେଳ ପାଇଁ ସମ୍ବନ୍ଧିତ ତଥ୍ୟ ଓ ଅନୁମତି ଆବଶ୍ୟକ – ଆକଳନ, ସ୍ପ୍ରିଣ୍ଟ, ରିଲିଜ୍, ସଦସ୍ୟମାନେ। ରିପୋଜିଟୋରି ସଂଯୋଗ ଓ ଫାଇଲ୍ ଆମଦାନି ଅଲଗା କାମ।",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। ବାଛନ୍ତୁ – ଆଖ୍ୟା, ବର୍ଣ୍ଣନା। ଏଗୁଡ଼ିକ ପାଇଁ ସମସ୍ୟାର ବିବରଣୀ ସକ୍ରିୟ କରନ୍ତୁ – ଲେବଲ୍, ସ୍ଥିତି, ମନ୍ତବ୍ୟଗୁଡିକ। ମେଳ ପାଇଁ ସମ୍ବନ୍ଧିତ ତଥ୍ୟ ଓ ଅନୁମତି ଆବଶ୍ୟକ – ରିଲିଜ୍, ସଦସ୍ୟମାନେ। ରିପୋଜିଟୋରି ସଂଯୋଗ ଓ ଫାଇଲ୍ ଆମଦାନି ଅଲଗା କାମ।",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "ଏକାଧିକ ରିପୋଜିଟୋରିର ସମସ୍ୟା JSON ଫାଇଲ୍ ଏକାଠି ଆମଦାନି କରନ୍ତୁ। ସାମୂହିକ ରପ୍ତାନି ସମସ୍ୟା ଫାଇଲର ZIP ଡାଉନଲୋଡ୍ କରେ। ଏହା ରିପୋଜିଟୋରି ତିଆରି କରେନି କି Git ଇତିହାସ ନକଲ କରେନି। ଆମେ Docker ର ଏକ ଘରୋଇ ରିପୋଜିଟୋରିକୁ ଦୁଇଥର ସିଙ୍କ କରି ସମସ୍ୟା ଓ ମନ୍ତବ୍ୟ ଥରେ ମାତ୍ର ଦେଖାଯିବା ଯାଞ୍ଚ କଲୁ ଓ ZIP ରେ ଶୀର୍ଷକ ପାଇଲୁ। ଦେଖନ୍ତୁ",
+    "test coverage": "ପରୀକ୍ଷା ପରିସର"
+  },
   "*": {
     "How to import": "କିପରି ଆମଦାନି କରିବେ",
     "How to import many boards at once": "ଏକାଥରକେ ଅନେକ ବୋର୍ଡ କିପରି ଆମଦାନି କରିବେ",

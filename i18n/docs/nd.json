@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ikhasi lokungenisa lithatha amanothi ku-Google. Nge-REST API zithathele amanothi ngethokheni efanayo ubusuwathumela.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Zithathele ngokusebenzisa izingcingo ze-API ezingaphezulu kumbe uhlelo lweklayenti."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Ukuvumelanisa inqolobane lamafayela amanengi",
+    "Use": "Khetha",
+    "with the server URL, an access token and": "– Iseva URL · I-token yokungena · Umzila",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Khetha – Isihloko, Incazelo. Vula imininingwane yodaba ukuze uthole – Amalebula, Isimo, Imibono. Ukumatanisa kudinga idatha lezimvumo ezifaneleyo – Ubukhulu, I-sprint, Ukukhutshwa, Amalunga. Ukuxhuma inqolobane kwehlukile ekungeniseni ifayela.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Khetha – Isihloko, Incazelo. Vula imininingwane yodaba ukuze uthole – Amalebula, Isimo, Imibono. Ukumatanisa kudinga idatha lezimvumo ezifaneleyo – Ukukhutshwa, Amalunga. Ukuxhuma inqolobane kwehlukile ekungeniseni ifayela.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Ngenisa ndawonye amafayela e-JSON ezindaba avela ezinqolobaneni ezinengi. Ukukhipha ndawonye kulanda i-ZIP yamafayela ezindaba. Akudali zinqolobane loba kukopishe imbali ye-Git. Savumelanisa kabili enqolobaneni yangasese ku-Docker, sahlola ukuthi udaba lombono walo kuvele kanye kuphela sathola lesihloko ku-ZIP. Bona",
+    "test coverage": "okuhlolwayo"
+  },
   "*": {
     "How to import": "Indlela yokungenisa",
     "How to import many boards at once": "Ukungenisa amabhodi amanengi ngasikhathi sinye",

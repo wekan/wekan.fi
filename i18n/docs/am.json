@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "። የማስገቢያ ገጹ ማስታወሻዎችን ከGoogle ያመጣል። REST API ሲጠቀሙ በዚያው ቶከን ማስታወሻዎቹን ራስዎ አምጥተው ይላኩ።",
     ". Fetch it yourself with the API calls above, or with the client.": "። ከላይ ባሉት የAPI ጥሪዎች ወይም በደንበኛ ፕሮግራም ራስዎ ያምጡ።"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "የማከማቻ ማመሳሰል እና የፋይሎች ጥቅል",
+    "Use": "ይምረጡ",
+    "with the server URL, an access token and": "– አገልጋይ URL · የመዳረሻ ቶከን · ዱካ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "። ይምረጡ – ርዕስ, መግለጫ። ለሚከተሉት የችግር ዝርዝሮችን ያንቁ – መለያዎች, ሁኔታ, አስተያየቶች። ለማዛመድ ተገቢው ውሂብና ፈቃድ ያስፈልጋል – ግምት, ስፕሪንት, ልቀት, አባላት። ማከማቻን ማገናኘት ፋይል ከማስገባት የተለየ ነው።",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "። ይምረጡ – ርዕስ, መግለጫ። ለሚከተሉት የችግር ዝርዝሮችን ያንቁ – መለያዎች, ሁኔታ, አስተያየቶች። ለማዛመድ ተገቢው ውሂብና ፈቃድ ያስፈልጋል – ልቀት, አባላት። ማከማቻን ማገናኘት ፋይል ከማስገባት የተለየ ነው።",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "የበርካታ ማከማቻዎችን የችግር JSON ፋይሎች አብረው ያስገቡ። ጥቅል ማውጣት የችግር ፋይሎችን በZIP ያወርዳል። ማከማቻ አይፈጥርም፣ የGit ታሪክም አይቀዳም። በDocker ውስጥ የግል ማከማቻን ሁለት ጊዜ አመሳስለን ችግሩና አስተያየቱ አንድ ጊዜ ብቻ መታየታቸውን አረጋገጥን። ርዕሱንም በZIP ውስጥ አገኘን። ይመልከቱ",
+    "test coverage": "የሙከራ ሽፋን"
+  },
   "*": {
     "How to import": "እንዴት ማስመጣት ይቻላል",
     "How to import many boards at once": "ብዙ ሰሌዳዎችን በአንድ ጊዜ ማስመጣት",

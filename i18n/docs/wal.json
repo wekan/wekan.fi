@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Gelissiyo sinttay Google-ppe xifetata ekkees. REST API goʼettida wode he malaatan neni xifetata ekkada kiitta.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Bollan deʼiya API xeesuwaan woy shammaanchchaa porogiraamiyan neni ekka."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Maraxaa issippe oottiyaa nne daro fayileta",
+    "Use": "Doora",
+    "with the server URL, an access token and": "– Serveriyaa URL · Geliya tookeniyaa · Ogee",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Doora – Huuphe sunttaa, Qonccissuwaa. Ha miishshatas metuwaa qonccissuwaa dooya – Malaatata, Hanotaa, Qofata. Dabboyanaassi deʼiya daataanne shene kossees – Gidiyo keenaa qoodaa, Eesuwa woxoo (Sprint), Kessuwaa, Yaraata. Maraxaa dabboyiyaaba fayiliyaa gelissiyaabappe dumma.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Doora – Huuphe sunttaa, Qonccissuwaa. Ha miishshatas metuwaa qonccissuwaa dooya – Malaatata, Hanotaa, Qofata. Dabboyanaassi deʼiya daataanne shene kossees – Kessuwaa, Yaraata. Maraxaa dabboyiyaaba fayiliyaa gelissiyaabappe dumma.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Daro maraxatappe metuwaa JSON fayileta issippe gelissa. Issippe kessiyooge metuwaa fayileta ZIP gidon wothees. Maraxaa medhdhenna woy Git taariikiyaa gujjenna. Docker xuuraa maraxan naaʼu toho issippe oottidi metoynne dentseti issi toho xalaala beettidobaa paacidos, ZIP giddo huuphe qofaa demmidos. Beʼa",
+    "test coverage": "paacettida miishshata"
+  },
   "*": {
     "How to import": "Gelissiyo ogiyaa",
     "How to import many boards at once": "Daro bookkiyata issi wode gelissaa",

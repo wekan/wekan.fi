@@ -2086,3 +2086,30 @@ test('fetched JSON instructions stay within their three import guides', async ()
     assert.equal(translator(dictionary, '/docs/API/')('with the fetched JSON ('), undefined, name);
   }
 });
+
+test('repository sync keeps distinct mapping requirements and export terminology', async () => {
+  const { translator } = await import('../js/translate-text.mjs');
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const heading = english['wekan-fi-text-c6fab14b72d21a19be1d'];
+  const bulk = english['wekan-fi-text-88e43c123d2ede4ef1f3'];
+  const gitlab = english['wekan-fi-text-0fe7509419b2b142bf91'];
+  const gitea = english['wekan-fi-text-4fa3c5c057132c7afa1b'];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = { __docs: require('../i18n/docs/' + name + '.json') };
+    const sync = dictionary.__docs['@repository-sync'];
+    assert.notEqual(sync[gitlab], sync[gitea], name);
+    for (const term of ['JSON', 'ZIP', 'Git', 'Docker']) {
+      assert.ok(sync[bulk].includes(term), name + ' ' + term);
+    }
+    for (const service of ['Forgejo', 'Gitea', 'GitLab']) {
+      const t = translator(dictionary, base + service + '/');
+      const details = service === 'GitLab' ? gitlab : gitea;
+      for (const phrase of [heading, details, bulk, 'test coverage', 'Use', 'with the server URL, an access token and']) {
+        assert.ok(sync[phrase] && sync[phrase] !== phrase, name + ' ' + phrase);
+        assert.equal(t(phrase), sync[phrase], name + ' ' + service);
+      }
+    }
+    assert.equal(translator(dictionary, base + 'GitHub/')(heading), undefined, name);
+  }
+});

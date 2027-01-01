@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". దిగుమతి పేజీ Google నుండి గమనికలు తెస్తుంది. REST API వాడితే అదే టోకెన్‌తో మీరే గమనికలు తెచ్చి పంపండి.",
     ". Fetch it yourself with the API calls above, or with the client.": ". పైన ఉన్న API కాల్‌లతో లేదా క్లయింట్‌తో మీరే తెచ్చుకోండి."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "రిపోజిటరీ సమకాలీకరణ, ఫైళ్ల సమూహాలు",
+    "Use": "ఎంచుకోండి",
+    "with the server URL, an access token and": "– సర్వర్ URL · యాక్సెస్ టోకెన్ · మార్గం",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". ఎంచుకోండి – శీర్షిక, వివరణ. వీటి కోసం సమస్య వివరాలను ప్రారంభించండి – లేబుల్స్, స్థితి, వ్యాఖ్యలు. సరిపోల్చడానికి సంబంధిత డేటా, అనుమతులు అవసరం – అంచనా, స్ప్రింట్, విడుదల, సభ్యులు. రిపోజిటరీకి అనుసంధానం, ఫైల్ దిగుమతి వేర్వేరు పనులు.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". ఎంచుకోండి – శీర్షిక, వివరణ. వీటి కోసం సమస్య వివరాలను ప్రారంభించండి – లేబుల్స్, స్థితి, వ్యాఖ్యలు. సరిపోల్చడానికి సంబంధిత డేటా, అనుమతులు అవసరం – విడుదల, సభ్యులు. రిపోజిటరీకి అనుసంధానం, ఫైల్ దిగుమతి వేర్వేరు పనులు.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "అనేక రిపోజిటరీల సమస్యల JSON ఫైళ్లను కలిపి దిగుమతి చేయండి. సమూహ ఎగుమతి సమస్యల ఫైళ్ల ZIP ను డౌన్‌లోడ్ చేస్తుంది. ఇది రిపోజిటరీలను సృష్టించదు, Git చరిత్రను కాపీ చేయదు. Docker లో ప్రైవేట్ రిపోజిటరీని రెండుసార్లు సమకాలీకరించి సమస్య, దాని వ్యాఖ్య ఒకేసారి కనిపించాయని నిర్ధారించి ZIP లో శీర్షికను కనుగొన్నాం. చూడండి",
+    "test coverage": "పరీక్ష పరిధి"
+  },
   "*": {
     "How to import": "దిగుమతి చేసే విధానం",
     "How to import many boards at once": "ఒకేసారి అనేక బోర్డులను దిగుమతి చేసే విధానం",

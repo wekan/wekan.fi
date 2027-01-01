@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Letlakala la go tsenya le tšea dintlha go Google. Ge o diriša REST API, itšeele dintlha ka tokene yona yeo gomme o di romele.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Itšeele tšona ka dikgopelo tša API tša ka godimo goba ka lenaneo la moreki."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Go nyalanya polokelo le difaele tše dintši",
+    "Use": "Kgetha",
+    "with the server URL, an access token and": "– Sebara URL · Token ya phihlelelo · Tsela",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Kgetha – Sehlogo, Tlhalošo. Bulela dintlha tša bothata bakeng sa – Diswayo, Boemo, Ditshwaotshwao. Go nyalanya go nyaka datha le ditumelelo tša maleba – Tekanyetšo, Potologo ya mošomo, Tokollo, Maloko. Go kgokaganya polokelo go fapana le go tsenya faele.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Kgetha – Sehlogo, Tlhalošo. Bulela dintlha tša bothata bakeng sa – Diswayo, Boemo, Ditshwaotshwao. Go nyalanya go nyaka datha le ditumelelo tša maleba – Tokollo, Maloko. Go kgokaganya polokelo go fapana le go tsenya faele.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Tsenya difaele tša JSON tša mathata a dipolokelo tše dintši mmogo. Go ntšha ka bontši go laolla ZIP ya difaele tša mathata. Ga go hlame dipolokelo goba go kopiša histori ya Git. Re nyalantše polokelo ya poraebete go Docker gabedi, ra kgonthiša gore bothata le tshwaelo di tšweletše gatee fela gomme ra hwetša hlogo go ZIP. Bona",
+    "test coverage": "se se lekilwego"
+  },
   "*": {
     "How to import": "Mokgwa wa go tsenya",
     "How to import many boards at once": "Go tsenya dipoto tše dintši ka nako e tee",

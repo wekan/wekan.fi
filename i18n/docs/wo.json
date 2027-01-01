@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Xëtu dugal bi moo jële karmat yi ci Google. Boo jëfandikoo REST API, yowal jot karmat yi ak jeton boobu te yónnee leen.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Yowal jot leen ak woote API yi ci kaw walla ak tëralinu kiliyaan bi."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Jokkal dencukaay bi ak say dencukaay yu bari",
+    "Use": "Tànnal",
+    "with the server URL, an access token and": "– Serwëër URL · Token bu dugg · Yoonu",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tànnal – Bopp, Melokaan. Ubbi leeral yi ci jafe-jafe ngir – Etiket yi, Naka la mel, Xalaat yi. Lëkkale bi soxla na njoxe yi ak ndigal yi war – Dayo, Daw gaaw (Sprint), Génne, Bokkkat yi. Jokkal dencukaay bi ak dugal dencukaay ab mbir yu wuute lañu.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tànnal – Bopp, Melokaan. Ubbi leeral yi ci jafe-jafe ngir – Etiket yi, Naka la mel, Xalaat yi. Lëkkale bi soxla na njoxe yi ak ndigal yi war – Génne, Bokkkat yi. Jokkal dencukaay bi ak dugal dencukaay ab mbir yu wuute lañu.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Dugal benn yoon dencukaayi JSON yu jafe-jafe yi jóge ci ay dencukaay yu bari. Génne lépp benn yoon day yebbi ZIP bu dencukaayi jafe-jafe yi. Du sos dencukaay te du koppi jaar-jaaru Git. Nu jokkal ñaari yoon dencukaay bu sutura ci Docker, seet ba wóor ne jafe-jafe bi ak tontu bi feeñ nañu benn yoon rekk te gis boppam ci ZIP. Seetal",
+    "test coverage": "li ñu nattu"
+  },
   "*": {
     "How to import": "Naka lañuy dugal",
     "How to import many boards at once": "Dugal ay tablo yu bari ci benn yoon",

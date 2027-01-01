@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Calaquilizamatl quicui Google itech. Ica REST API tehhuatl xicui tlahcuilolli ica zan no yehuatl machiyotl huan xictitlani.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Tehhuatl xicui ica API tlatlaniliztli tlacpac ahnozo ica cliente."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Tlanepantla nechikolli huan miac amatl",
+    "Use": "Xikpehpena",
+    "with the server URL, an access token and": "– Teposcalli URL · Token ic calaquiz · Ohtli",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Xikpehpena – Tzontecomatl, Tlahtolli. Xictlapo tlatzacuiltiliztli itlanonotzal ipampa – Machiotl, Nemiliztli, Tlahtolpehualiztin. Tlanepantla monequi tlanonotzal huan tlanahuatilli – Hueyiliztli, Sprint tequitl, Tlaquixtiliztli, Tlacameh. Nechikolli tlanamictiliztli huan amatl calaquiliztli occe tlamantli.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Xikpehpena – Tzontecomatl, Tlahtolli. Xictlapo tlatzacuiltiliztli itlanonotzal ipampa – Machiotl, Nemiliztli, Tlahtolpehualiztin. Tlanepantla monequi tlanonotzal huan tlanahuatilli – Tlaquixtiliztli, Tlacameh. Nechikolli tlanamictiliztli huan amatl calaquiliztli occe tlamantli.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Xiquincalaqui san secni miac nechikolli intlatzacuiltiliz JSON amatl. Quizaliztli quinquetza amatl ipan ZIP. Amo quichihua nechikolli nion quixcopina Git itlahtol. Omeppa oticnepantlali ipan ichtaca Docker nechikolli. Oticittaque ce tlatzacuiltiliztli huan itlahtol san ceppa, huan oticahsique itoca ipan ZIP. Xiquitta",
+    "test coverage": "tlatemoliztli"
+  },
   "*": {
     "How to import": "Quenin ticcalaquiz",
     "How to import many boards at once": "Quenin tiquincalaquiz miequintin huapaltin zan ceppa",

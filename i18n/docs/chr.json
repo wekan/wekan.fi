@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". ᎠᏴᏍᏗ ᎪᏪᎵ Google ᎡᎳᏗ ᎧᏃᎮᏓ ᎠᎩᎠ. REST API ᎢᏣᏛᏂᏗ ᎾᏍᎩ ᎦᏁᎦ ᏨᏙᏗ ᏨᏒ ᎪᏪᎵ ᎯᎩ ᎠᎴ ᏫᏅᏍᏓ.",
     ". Fetch it yourself with the API calls above, or with the client.": ". ᏨᏒ ᎯᎩ ᎦᎸᎳᏗ API ᏗᏯᏅᏗ ᎠᎴᏉ ᎠᎵᏍᏕᎵᏍᎩ ᏨᏙᏗ."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "ᎠᏍᏆᏂᎪᏙᏗ ᎢᏧᎳᎭ ᏗᏱᎬᏙᏗ ᎠᎴ ᎤᎪᏗ ᎪᏪᎵ",
+    "Use": "ᎯᏑᏰᏍᏓ",
+    "with the server URL, an access token and": "– ᎠᏯᏙᎯᎯ URL · ᎦᏁᎦ ᎠᏴᏍᏗ · ᏅᏃᏓ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". ᎯᏑᏰᏍᏓ – ᏓᎬᏔᏂ, ᎧᏃᎮᏗ. ᏗᎦᎭᏓ ᎧᏃᎮᏓ ᎯᏍᏚᎢᏍᏓ – ᏗᎪᏪᎳᏅᎯ, ᎨᏒ, ᏗᎯᏬᏂᎯᏍᏗ. ᎢᏧᎳᎭ ᏗᎬᏙᏗ ᎧᏃᎮᏓ ᎠᎴ ᎠᎵᏍᏆᏂᎪᏙᏗ ᎤᏚᎸᏗ – ᎢᎦᎢ, ᎤᎵᏍᏗ ᎦᎸᏫᏍᏓᏁᏗ, ᎤᏄᎪᏫᏒ, ᎠᏂᎳᏫᏍᎩ. ᎠᏍᏆᏂᎪᏙᏗ ᎠᏓᏟᏌᎲᏍᏗ ᏅᏩᎵ ᎪᏪᎵ ᎠᏴᏍᏗ.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". ᎯᏑᏰᏍᏓ – ᏓᎬᏔᏂ, ᎧᏃᎮᏗ. ᏗᎦᎭᏓ ᎧᏃᎮᏓ ᎯᏍᏚᎢᏍᏓ – ᏗᎪᏪᎳᏅᎯ, ᎨᏒ, ᏗᎯᏬᏂᎯᏍᏗ. ᎢᏧᎳᎭ ᏗᎬᏙᏗ ᎧᏃᎮᏓ ᎠᎴ ᎠᎵᏍᏆᏂᎪᏙᏗ ᎤᏚᎸᏗ – ᎤᏄᎪᏫᏒ, ᎠᏂᎳᏫᏍᎩ. ᎠᏍᏆᏂᎪᏙᏗ ᎠᏓᏟᏌᎲᏍᏗ ᏅᏩᎵ ᎪᏪᎵ ᎠᏴᏍᏗ.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "ᎤᎪᏗ ᏗᏍᏆᏂᎪᏙᏗ ᏗᎦᎭᏓ JSON ᎪᏪᎵ ᎢᏧᎳᎭ ᏘᏴᏔᏅ. ᎤᎪᏗ ᎠᏅᏍᏗ ᏗᎦᎭᏓ ᎪᏪᎵ ZIP ᎠᎩᎠ. ᎥᏝ ᎠᏍᏆᏂᎪᏙᏗ ᎪᏢᎭ ᎠᎴ Git ᎧᏃᎮᏓ ᎠᏟᎶᏍᏗ. ᎤᏕᎵᏛ Docker ᎠᏍᏆᏂᎪᏙᏗ ᏔᎵᏁ ᎢᏧᎳᎭ ᎢᏗᎬᏔᏅ. ᏌᏉ ᎠᎦᎭᏓ ᎠᎴ ᎤᏬᏂᏒ ᏌᏉ ᎤᏓᏂᎸ, ZIP ᎾᎿ ᏚᏙᎥ ᎣᎦᏔᎲ. ᎯᎪᏩᏔ",
+    "test coverage": "ᏗᏍᎪᎵᏙᏗ ᏂᎬᎢ"
+  },
   "*": {
     "How to import": "ᎢᏳᏍᏗ ᏗᎬᏴᏗ",
     "How to import many boards at once": "ᏧᏂᎪᏗ ᏗᏟᎶᏍᏙᏗ ᏌᏊ ᎢᏳᏩᎪᏗ ᏗᎬᏴᏗ",

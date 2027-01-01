@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Halaman impor mengambil catatan dari Google. Jika memakai REST API, ambil sendiri catatan dengan token yang sama lalu kirimkan.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Ambil sendiri data dengan panggilan API di atas atau aplikasi klien."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sinkronisasi repositori dan berkas massal",
+    "Use": "Pilih",
+    "with the server URL, an access token and": "– Peladen URL · Token akses · Laluan",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Pilih – Judul, Deskripsi. Aktifkan detail isu untuk menyertakan – Daftar Label, Keadaan, Komentar. Pemetaan berikut memerlukan data dan izin terkait – Estimasi, Sprint, Rilis, Daftar Anggota. Koneksi ke repositori terpisah dari impor berkas.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Pilih – Judul, Deskripsi. Aktifkan detail isu untuk menyertakan – Daftar Label, Keadaan, Komentar. Pemetaan berikut memerlukan data dan izin terkait – Rilis, Daftar Anggota. Koneksi ke repositori terpisah dari impor berkas.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Impor berkas JSON isu dari beberapa repositori sekaligus. Ekspor massal mengunduh ZIP berisi berkas isu tanpa membuat repositori atau menyalin riwayat Git. Kami menjalankan sinkronisasi dua kali di repositori privat dalam Docker, memastikan satu isu dan komentarnya hanya muncul sekali, dan menemukan judul isu dalam ZIP ekspor massal. Lihat",
+    "test coverage": "cakupan pengujian"
+  },
   "*": {
     "How to import": "Cara mengimpor",
     "How to import many boards at once": "Cara mengimpor beberapa papan sekaligus",

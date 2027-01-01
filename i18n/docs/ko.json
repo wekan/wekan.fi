@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". 가져오기 페이지는 Google에서 메모를 가져옵니다. REST API를 사용할 때는 같은 토큰으로 직접 메모를 가져와 전송하세요.",
     ". Fetch it yourself with the API calls above, or with the client.": ". 위의 API 호출이나 클라이언트를 사용해 직접 가져오세요."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "저장소 동기화와 파일 일괄 처리",
+    "Use": "선택",
+    "with the server URL, an access token and": "– 서버 URL · 액세스 토큰 · 경로",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". 선택 – 제목, 설명. 다음 항목을 포함하려면 이슈 세부 정보를 켜세요 – 라벨, 상태, 댓글. 다음 항목을 매핑하려면 관련 데이터와 권한이 필요합니다 – 추정값, 스프린트, 릴리스, 멤버. 저장소 연결과 파일 가져오기는 별개입니다.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". 선택 – 제목, 설명. 다음 항목을 포함하려면 이슈 세부 정보를 켜세요 – 라벨, 상태, 댓글. 다음 항목을 매핑하려면 관련 데이터와 권한이 필요합니다 – 릴리스, 멤버. 저장소 연결과 파일 가져오기는 별개입니다.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "여러 저장소의 이슈 JSON 파일을 함께 가져오세요. 일괄 내보내기는 이슈 파일을 ZIP으로 다운로드하며 저장소를 만들거나 Git 기록을 복사하지 않습니다. Docker의 비공개 저장소에서 동기화를 두 번 실행하고 이슈와 댓글이 한 번만 표시되는지 확인했으며 일괄 ZIP에서 이슈 제목을 찾았습니다. 참고 항목",
+    "test coverage": "테스트 범위"
+  },
   "*": {
     "How to import": "가져오는 방법",
     "How to import many boards at once": "여러 보드를 한 번에 가져오기",

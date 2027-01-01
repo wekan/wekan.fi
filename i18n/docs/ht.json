@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Paj enpòtasyon an pran nòt yo sou Google. Avèk API REST la, pran nòt yo ou menm ak menm jeton an epi voye yo.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Pran done yo ou menm ak apèl API ki anwo yo oswa ak kliyan an."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Senkronizasyon depo ak gwoup fichye",
+    "Use": "Chwazi",
+    "with the server URL, an access token and": "– Sèvè URL · Jeton aksè · Chemen",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Chwazi – Tit, Deskripsyon. Aktive detay pwoblèm yo pou – Etikèt, Estati, Kòmantè yo. Pou fè korespondans sa yo, ou bezwen done ak otorizasyon ki apwopriye yo – Estimasyon, Sprint la, Vèsyon, Manm. Konekte yon depo ak enpòte fichye se de operasyon separe.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Chwazi – Tit, Deskripsyon. Aktive detay pwoblèm yo pou – Etikèt, Estati, Kòmantè yo. Pou fè korespondans sa yo, ou bezwen done ak otorizasyon ki apwopriye yo – Vèsyon, Manm. Konekte yon depo ak enpòte fichye se de operasyon separe.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Enpòte fichye JSON pwoblèm plizyè depo ansanm. Ekspòtasyon an gwoup telechaje yon ZIP ki gen fichye pwoblèm yo. Li pa kreye depo ni kopye istorik Git. Nou te senkronize yon depo prive nan Docker de fwa. Nou verifye pwoblèm nan ak kòmantè li te parèt yon sèl fwa epi nou jwenn tit li nan ZIP la. Gade",
+    "test coverage": "sa tès yo kouvri"
+  },
   "*": {
     "How to import": "Fason pou enpòte",
     "How to import many boards at once": "Fason pou enpòte plizyè tablo an menm tan",

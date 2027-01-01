@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ny pejy fampidirana no maka ny naoty ao amin’ny Google. Raha REST API no ampiasaina, alao samirery amin’io mari-pidirana io ihany ny naoty dia alefaso.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Alao samirery amin’ny antso API etsy ambony na amin’ny rindranasa mpanjifa."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Fampitoviana tahiry sy rakitra maromaro",
+    "Use": "Fidio",
+    "with the server URL, an access token and": "– Lohamilina URL · Token fidirana · Lalana",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Fidio – Lohateny, Famaritana. Alefaso ny antsipirian’ny olana ho an’ireto – Marika, Sata, Fanamarihana. Mila angona sy alalana mifanaraka aminy ny fampifandraisana – Tombana, Tsingerin'asa, Famoahana, Mpikambana. Misaraka ny fifandraisana amin’ny tahiry sy ny fampidirana rakitra.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Fidio – Lohateny, Famaritana. Alefaso ny antsipirian’ny olana ho an’ireto – Marika, Sata, Fanamarihana. Mila angona sy alalana mifanaraka aminy ny fampifandraisana – Famoahana, Mpikambana. Misaraka ny fifandraisana amin’ny tahiry sy ny fampidirana rakitra.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Ampidiro miaraka ny rakitra JSON misy ny olan’ny tahiry maro. Misintona ZIP misy rakitry ny olana ny fanondranana miaraka. Tsy mamorona tahiry na mandika ny tantaran’ny Git izany. Nampitovianay indroa ny tahiry manokana tao amin’ny Docker, nohamarinay fa indray mandeha ihany no niseho ny olana sy ny hevitra ary hitanay tao amin’ny ZIP ny lohateny. Jereo",
+    "test coverage": "ny sahan’ny fitsapana"
+  },
   "*": {
     "How to import": "Fomba fampidirana",
     "How to import many boards at once": "Fampidirana solaitra maromaro indray mandeha",

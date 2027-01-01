@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "। आयात पान Google वरून नोंदी आणते. REST API वापरताना त्याच टोकनने नोंदी स्वतः आणा आणि पाठवा।",
     ". Fetch it yourself with the API calls above, or with the client.": "। वरील API कॉल किंवा क्लायंट वापरून स्वतः डेटा मिळवा।"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "रिपॉझिटरी सिंक आणि एकत्रित फाइल प्रक्रिया",
+    "Use": "निवडा",
+    "with the server URL, an access token and": "– सर्व्हर URL · प्रवेश टोकन · पथ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। निवडा – शीर्षक, वर्णन। यांसाठी समस्येचे तपशील सुरू करा – लेबल, स्थिती, टिप्पण्या। जुळवणीसाठी संबंधित डेटा आणि परवानग्या आवश्यक आहेत – अंदाज, स्प्रिंट, प्रकाशन, सदस्य। रिपॉझिटरीशी जोडणी आणि फाइल आयात या स्वतंत्र क्रिया आहेत।",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। निवडा – शीर्षक, वर्णन। यांसाठी समस्येचे तपशील सुरू करा – लेबल, स्थिती, टिप्पण्या। जुळवणीसाठी संबंधित डेटा आणि परवानग्या आवश्यक आहेत – प्रकाशन, सदस्य। रिपॉझिटरीशी जोडणी आणि फाइल आयात या स्वतंत्र क्रिया आहेत।",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "अनेक रिपॉझिटरींतील समस्यांच्या JSON फाइल एकत्र आयात करा. सामूहिक निर्यात समस्यांच्या फाइलचे ZIP डाउनलोड करते. ती रिपॉझिटरी तयार करत नाही किंवा Git इतिहासाची प्रत बनवत नाही. आम्ही Docker मधील खाजगी रिपॉझिटरी दोनदा सिंक केली, समस्या व तिची टिप्पणी एकदाच दिसल्याचे तपासले आणि ZIP मध्ये समस्येचे शीर्षक शोधले. पाहा",
+    "test coverage": "चाचणीची व्याप्ती"
+  },
   "*": {
     "How to import": "आयात कशी करावी",
     "How to import many boards at once": "एकाच वेळी अनेक बोर्ड कसे आयात करावेत",

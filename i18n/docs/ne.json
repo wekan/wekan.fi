@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "। आयात पृष्ठले Google बाट नोटहरू ल्याउँछ। REST API प्रयोग गर्दा उही टोकनले आफैँ नोटहरू ल्याएर पठाउनुहोस्।",
     ". Fetch it yourself with the API calls above, or with the client.": "। माथिका API कल वा क्लाइन्टबाट आफैँ ल्याउनुहोस्।"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "रिपोजिटरी सिङ्क र सामूहिक फाइलहरू",
+    "Use": "छान्नुहोस्",
+    "with the server URL, an access token and": "– सर्भर URL · पहुँच टोकन · मार्ग",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। छान्नुहोस् – शीर्षक, विवरण। यिनका लागि मुद्दाको विवरण खोल्नुहोस् – लेबलहरू, स्थिति, टिप्पणीहरू। मिलान गर्न सम्बन्धित डेटा र अनुमति चाहिन्छ – अनुमान, स्प्रिन्ट, प्रकाशन, सदस्यहरू। रिपोजिटरी जडान र फाइल आयात अलग काम हुन्।",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। छान्नुहोस् – शीर्षक, विवरण। यिनका लागि मुद्दाको विवरण खोल्नुहोस् – लेबलहरू, स्थिति, टिप्पणीहरू। मिलान गर्न सम्बन्धित डेटा र अनुमति चाहिन्छ – प्रकाशन, सदस्यहरू। रिपोजिटरी जडान र फाइल आयात अलग काम हुन्।",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "धेरै रिपोजिटरीका मुद्दाका JSON फाइल सँगै आयात गर्नुहोस्। सामूहिक निर्यातले मुद्दाका फाइलको ZIP डाउनलोड गर्छ। यसले रिपोजिटरी बनाउँदैन वा Git इतिहास प्रतिलिपि गर्दैन। हामीले Docker मा निजी रिपोजिटरी दुई पटक सिङ्क गरेर मुद्दा र त्यसको टिप्पणी एक पटक मात्र देखिएको जाँच्यौँ र ZIP मा मुद्दाको शीर्षक भेट्यौँ। हेर्नुहोस्",
+    "test coverage": "परीक्षणको दायरा"
+  },
   "*": {
     "How to import": "आयात गर्ने तरिका",
     "How to import many boards at once": "एकै पटक धेरै बोर्ड आयात गर्ने तरिका",

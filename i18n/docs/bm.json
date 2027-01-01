@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Donni ɲɛ bɛ sɛbɛnniw ta Google la. Ni i bɛ REST API baara la, i yɛrɛ ye sɛbɛnniw ta ni token kelen in ye ka u ci.",
     ". Fetch it yourself with the API calls above, or with the client.": ". I yɛrɛ ye a ta ni sanfɛ API weleliw ye walima ni kiliyan ye."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Marayɔrɔw bɛnni ani dosiye caman",
+    "Use": "Sugandi",
+    "with the server URL, an access token and": "– Jɔyɔrɔ-masina URL · Donni token · Sira",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sugandi – Kunnafoni kuntigi, Ɲɛfɔli. Gɛlɛya kunnafoniw dayɛlɛ ninnu kama – Taamasiyɛnw, Cogoya, Hakilinaw. Bɛnni mago bɛ kunnafoni ni yamaruya bɛnnenw la – Bonya, Sipirinti, Bɔli, Tɔnden. Marayɔrɔ siri ka dan a ma dosiye donni la.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sugandi – Kunnafoni kuntigi, Ɲɛfɔli. Gɛlɛya kunnafoniw dayɛlɛ ninnu kama – Taamasiyɛnw, Cogoya, Hakilinaw. Bɛnni mago bɛ kunnafoni ni yamaruya bɛnnenw la – Bɔli, Tɔnden. Marayɔrɔ siri ka dan a ma dosiye donni la.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Marayɔrɔ caman gɛlɛya JSON dosiyew ladon ɲɔgɔn fɛ. Labɔli kulu bɛ gɛlɛya dosiyew jigin ZIP kɔnɔ. A tɛ marayɔrɔ da, a tɛ Git tariku kɔpi. An ye Docker marayɔrɔ suturalen bɛn siɲɛ fila, an ye a lajɛ ko gɛlɛya ni a ka hakilina bɔra siɲɛ kelen, an ye a kunsɛbɛn sɔrɔ ZIP kɔnɔ. Aw ye a lajɛ",
+    "test coverage": "kɔrɔbɔli bɛ minɛ minnu"
+  },
   "*": {
     "How to import": "Ka kunnafoni don cogo",
     "How to import many boards at once": "Ka walan caman don siɲɛ kelen",

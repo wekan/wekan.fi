@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Apantañ pankax Google ukat apani. REST API apnaqasaxa, pachpa token ukampiw qillqatanaka jumapachpa apanma ukat apayam.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Patankir API jawsañanakampi jan ukax cliente ukampiw jumapachpa apanma."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Yatiyäw imañ utar mayachaña ukat walja wayaqanaka",
+    "Use": "Ajllim",
+    "with the server URL, an access token and": "– Yanapiri URL · Mantaña token · Thakhi",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Ajllim – P'iqi suti, Qhananchawi. Jan walt’äwin qhananchäwinakap jist’aram akanakataki – Unanchanaka, kunjamasa, Arxatanaka. Mayachañatakix yatiyäwinaka ukat permisos munasi – jachʼa tupu, Sprint pacha, Mistuwi, Masinaka. Imañ utar mantäwimp wayaq apantañampix mayjt’i.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Ajllim – P'iqi suti, Qhananchawi. Jan walt’äwin qhananchäwinakap jist’aram akanakataki – Unanchanaka, kunjamasa, Arxatanaka. Mayachañatakix yatiyäwinaka ukat permisos munasi – Mistuwi, Masinaka. Imañ utar mantäwimp wayaq apantañampix mayjt’i.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Walja imañ utanakan jan walt’äwi JSON wayaqanakap mayak apantam. Taqpach apsuñax uka wayaqanak ZIP ukar apaqi. Janiw imañ utanak lurkiti ni Git saräwi copiakiti. Docker privado imañ utan pä kuti mayacht’apxta. Jan walt’äwimp arst’äwipampix mayak uñstäna, sutipax ZIP ukankänwa. Uñjam",
+    "test coverage": "yant’awinakan puritapa"
+  },
   "*": {
     "How to import": "Kunjamsa mantayaña",
     "How to import many boards at once": "Walja pirqanaka mä kutina mantayaña",

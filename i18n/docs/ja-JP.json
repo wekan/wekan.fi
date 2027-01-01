@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "。インポート画面では Google からメモを取得します。REST API を使う場合は、同じトークンで自分でメモを取得して送信してください。",
     ". Fetch it yourself with the API calls above, or with the client.": "。上記の API 呼び出しまたはクライアントで自分で取得してください。"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "リポジトリの同期とファイルの一括処理",
+    "Use": "選択",
+    "with the server URL, an access token and": "– サーバー URL · アクセストークン · パス",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "。選択 – タイトル、詳細。次の項目を取り込むには課題の詳細を有効にします – ラベル、ステータス、コメント。次の項目の対応付けには該当するデータと権限が必要です – 見積もり、スプリント、リリース、メンバー。リポジトリへの接続とファイルのインポートは別の操作です。",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "。選択 – タイトル、詳細。次の項目を取り込むには課題の詳細を有効にします – ラベル、ステータス、コメント。次の項目の対応付けには該当するデータと権限が必要です – リリース、メンバー。リポジトリへの接続とファイルのインポートは別の操作です。",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "複数のリポジトリの課題 JSON ファイルをまとめてインポートします。一括エクスポートでは課題ファイルの ZIP をダウンロードします。リポジトリの作成や Git 履歴のコピーは行いません。Docker 内の非公開リポジトリで同期を2回実行し、課題とそのコメントが1回だけ表示され、一括 ZIP に課題のタイトルが含まれることを確認しました。参照先",
+    "test coverage": "テスト範囲"
+  },
   "*": {
     "How to import": "インポート方法",
     "How to import many boards at once": "複数のボードを一括でインポートする方法",

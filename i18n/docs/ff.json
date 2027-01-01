@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Hello naatnugol heɓata binndi iwde e Google. So a huutorii REST API, hoɗdu binndi ɗin a kanko e maande wootere ndee kisa neldaa ɗi.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Hoɗdu ɗum a kanko e noddaali API dow ɗii walla e kiliyaŋ."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Jokkitinal mooftorde e piille keewɗe",
+    "Use": "Suɓo",
+    "with the server URL, an access token and": "– Sarworde URL · Token naatirgal · Laawol",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Suɓo – Tiitoonde, Sifaa. Uddit humpito caɗeele ngam ɗee – Maandeeji, Ngonka, Yowe. Jokkindirgol ɗee ena sokli keɓe e jamirooje potɗe – Mawneendi, Sipiriŋ, Yaltinol, Terɗe. Jokkondiral mooftorde seerti e naatnugol fiilde.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Suɓo – Tiitoonde, Sifaa. Uddit humpito caɗeele ngam ɗee – Maandeeji, Ngonka, Yowe. Jokkindirgol ɗee ena sokli keɓe e jamirooje potɗe – Yaltinol, Terɗe. Jokkondiral mooftorde seerti e naatnugol fiilde.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Naatnu piille JSON caɗeele mooftorɗe keewɗe e gootal. Yaltinal denndungal aawata ZIP piille caɗeele. Ngal sosataa mooftorɗe, ngal nattataa daartol Git. Min jokkitini mooftorde suturo e Docker nde ɗiɗi, min ƴeewti caɗeele e miijo mum njalti nde wootere tan, min tawi tiitoonde nde e ZIP. Ƴeew",
+    "test coverage": "ko ƴeewndam waɗi"
+  },
   "*": {
     "How to import": "No naatnirtee",
     "How to import many boards at once": "Naatnu alluuje keewɗe laawol gootol",

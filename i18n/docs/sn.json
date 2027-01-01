@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Peji rekupinza rinotora zvinyorwa kubva kuGoogle. NeREST API, tora zvinyorwa wega netokeni imwe chete wozvitumira.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Zvitore wega uchishandisa zvikumbiro zveAPI zviri pamusoro kana chirongwa chemutengi."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Kuwiriranisa dura nemafaira akawanda",
+    "Use": "Sarudza",
+    "with the server URL, an access token and": "– sevha URL · Token yekupinda · Nzira",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sarudza – Musoro, Tsanangudzo. Batidza tsananguro dzenyaya kuti uwane – Mareberu, mamiriro, Mhinduro. Kufananidza kunoda data nemvumo zvakakodzera – Fungidziro, Nguva pfupi yebasa, Chaburitswa, Nhengo. Kubatanidza dura kwakasiyana nekupinza faira.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sarudza – Musoro, Tsanangudzo. Batidza tsananguro dzenyaya kuti uwane – Mareberu, mamiriro, Mhinduro. Kufananidza kunoda data nemvumo zvakakodzera – Chaburitswa, Nhengo. Kubatanidza dura kwakasiyana nekupinza faira.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Pinza pamwe chete mafaira eJSON enyaya ematura akawanda. Kubudisa pamwe chete kunodhaunirodha ZIP yemafaira enyaya. Hakugadziri matura kana kukopa nhoroondo yeGit. Takawiriranisa dura rakavanzika muDocker kaviri, tikaona kuti nyaya nemhinduro yayo zvakabuda kamwe chete uye tikawana musoro muZIP. Ona",
+    "test coverage": "zvinoongororwa nebvunzo"
+  },
   "*": {
     "How to import": "Mapinzirwo emashoko",
     "How to import many boards at once": "Kupinza mabhodhi akawanda panguva imwe chete",

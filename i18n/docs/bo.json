@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "། ནང་འདྲེན་ཤོག་ངོས་ཀྱིས་ Google ནས་ལེན། REST API བཀོལ་ན་རྟགས་དེ་ག་རང་གིས་ཟིན་བྲིས་རང་གིས་ལེན་ནས་སྐུར།",
     ". Fetch it yourself with the API calls above, or with the client.": "། གོང་གི་ API འབོད་པའམ་མཁོ་མཁན་མཉེན་ཆས་ཀྱིས་རང་གིས་ལེན།"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "མཛོད་ཀྱི་མཉམ་སྦྲེལ་དང་ཡིག་ཆ་མང་པོ",
+    "Use": "འདེམས་རོགས",
+    "with the server URL, an access token and": "– ཞབས་ཞུ་ཆས། URL · འཛུལ་སྤྱོད་ཊོཀ་ཀེན། · ལམ།",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "། འདེམས་རོགས – མཚན་བྱང་།, འགྲེལ་བཤད།། གཤམ་གསལ་གྱི་ཆེད་དུ་གནད་དོན་ཞིབ་ཆ་སྒོ་ཕྱེ – ཁ་བྱང་།, གནས་སྟངས།, བསམ་ཚུལ།། སྦྲེལ་བར་འབྲེལ་ཡོད་གཞི་གྲངས་དང་ཆོག་མཆན་དགོས – ཆེ་ཆུང་།, མགྱོགས་རྒྱུག, འགྲེམས་སྤེལ།, ཚོགས་མི།། མཛོད་སྦྲེལ་བ་དང་ཡིག་ཆ་ནང་འདྲེན་ཐ་དད་ཡིན།",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "། འདེམས་རོགས – མཚན་བྱང་།, འགྲེལ་བཤད།། གཤམ་གསལ་གྱི་ཆེད་དུ་གནད་དོན་ཞིབ་ཆ་སྒོ་ཕྱེ – ཁ་བྱང་།, གནས་སྟངས།, བསམ་ཚུལ།། སྦྲེལ་བར་འབྲེལ་ཡོད་གཞི་གྲངས་དང་ཆོག་མཆན་དགོས – འགྲེམས་སྤེལ།, ཚོགས་མི།། མཛོད་སྦྲེལ་བ་དང་ཡིག་ཆ་ནང་འདྲེན་ཐ་དད་ཡིན།",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "མཛོད་མང་པོའི་གནད་དོན་ JSON ཡིག་ཆ་མཉམ་དུ་ནང་འདྲེན་བྱོས། སྡེབ་ཕྱིར་འདྲེན་གྱིས་ཡིག་ཆ་རྣམས་ ZIP ནང་ཕབ་ལེན་བྱེད། མཛོད་མི་བཟོ་ལ་ Git ལོ་རྒྱུས་ངོ་བཤུས་མི་བྱེད། Docker གྱི་སྒེར་མཛོད་ནང་མཉམ་སྦྲེལ་ཐེངས་གཉིས་བྱས། གནད་དོན་དང་མཆན་ཐེངས་གཅིག་ལས་མ་མཐོང་བ་ཞིབ་བཤེར་བྱས་ཤིང་ ZIP ནང་ཁ་བྱང་རྙེད། གཟིགས",
+    "test coverage": "ཚོད་ལྟའི་ཁྱབ་ཁོངས"
+  },
   "*": {
     "How to import": "ནང་འདྲེན་བྱེད་སྟངས།",
     "How to import many boards at once": "བྱང་བུ་མང་པོ་དུས་གཅིག་ཏུ་ནང་འདྲེན་བྱེད་སྟངས།",

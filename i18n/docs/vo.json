@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Pad nüveigama geton notis de Google. Ko REST API getol notis it me malätok ot e sedol onis.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Getol onis it me vokams API löpik u me program kliena."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Leigülam nünodastoka e ragivs mödik",
+    "Use": "Välolöd",
+    "with the server URL, an access token and": "– Dünan URL · Malet nüduga · Veg",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Välolöd – Tiäd, Bepenam. Dälol patis säkäda pro – Ninädapenäds, Stad, Küpets. Leigülam zesüdon nünodis e dälis teföl – Gretot, Vifagolot, Dabükot, Limans. Yüm nünodastoka sefon de nüveigam ragiva.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Välolöd – Tiäd, Bepenam. Dälol patis säkäda pro – Ninädapenäds, Stad, Küpets. Leigülam zesüdon nünodis e dälis teföl – Dabükot, Limans. Yüm nünodastoka sefon de nüveigam ragiva.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Nüveigol kobü ragivis JSON säkädas de nünodastoks mödik. Seveigam kobädik donüveigon ZIP ragivas säkäda. No jafon nünodastokis ni kopiedon jenotemi Git. Ileigülobs telna in nünodastok pösodik in Docker, ikontrolobs, das säkäd e küpet ona pubons balikna, ed ituvobs tiädi in ZIP. Logolöd",
+    "test coverage": "stäänodi blufamas"
+  },
   "*": {
     "How to import": "Lio inkavön",
     "How to import many boards at once": "Inkavön tabis mödik ünna",

@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Olupapula lw’okuyingiza lufuna ebiwandiiko okuva ku Google. Bw’okozesa REST API, funa ebiwandiiko ggwe kennyini ne tokini y’emu obiweereze.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Bifune ggwe kennyini ng’okozesa okuyita API waggulu oba pulogulaamu ya kasitoma."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Okukwataganya etterekero ne fayiro nnyingi",
+    "Use": "Londa",
+    "with the server URL, an access token and": "– Seva URL · Token y'okuyingira · Ekkubo",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Londa – Omutwe, Ennyonyola. Ggulawo ebikwata ku kizibu ku bino – Obubonero, Mbeera, Endowooza. Okugeraageranya bino kwetaaga data n’olukusa ebituufu – Bunene, Embiro (Sprint), Ekifulumizibwa, Abamemba. Okuyunga etterekero kyawukana ku kuyingiza fayiro.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Londa – Omutwe, Ennyonyola. Ggulawo ebikwata ku kizibu ku bino – Obubonero, Mbeera, Endowooza. Okugeraageranya bino kwetaaga data n’olukusa ebituufu – Ekifulumizibwa, Abamemba. Okuyunga etterekero kyawukana ku kuyingiza fayiro.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Yingiza fayiro za JSON ez’ebizibu okuva mu materekero agawerako wamu. Okufulumya awamu kuwanula ZIP ya fayiro z’ebizibu. Tekukola materekero era tekukoppa byafaayo bya Git. Twakwataganya emirundi ebiri mu tterekero ery’ekyama mu Docker, ne tukakasa nti ekizibu n’endowooza yaakyo byalabika omulundi gumu gwokka ne tusanga omutwe mu ZIP. Laba",
+    "test coverage": "ebikebereddwa"
+  },
   "*": {
     "How to import": "Engeri y'okuyingizaamu",
     "How to import many boards at once": "Okuyingiza embaawo nnyingi omulundi gumu",

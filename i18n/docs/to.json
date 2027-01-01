@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". ʻOku ʻomai ʻe he peesi fakahū ʻa e ngaahi nouti mei Google. ʻI he REST API, ke ke ʻomai pē ʻa e ngaahi nouti ʻaki ʻa e fakaʻilonga tatau pea ʻave.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Ke ke ʻomai pē ʻaki ʻa e ngaahi ui API ʻi ʻolungá pe polokalama ʻa e tokotaha ngāue."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Fakatatau ʻo e tukuʻanga mo e ngaahi faile fakakulupu",
+    "Use": "Fili",
+    "with the server URL, an access token and": "– Sēvea URL · Token hū · Hala faile",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Fili – Kaveinga, Fakamatala. Fakaʻatā ʻa e fakaikiiki ʻo e palopalema ki he – Ngaahi fakaʻilonga, Tuʻunga, Ngaahi fakamatala. ʻOku fiemaʻu ʻa e fakamatala mo e ngofua totonu ke fakatauhoa – Fakafuofua, Lele vave (Sprint), Tukuange, Kau mēmipa. ʻOku kehekehe ʻa e fakafehokotaki tukuʻanga mo e fakahū faile.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Fili – Kaveinga, Fakamatala. Fakaʻatā ʻa e fakaikiiki ʻo e palopalema ki he – Ngaahi fakaʻilonga, Tuʻunga, Ngaahi fakamatala. ʻOku fiemaʻu ʻa e fakamatala mo e ngofua totonu ke fakatauhoa – Tukuange, Kau mēmipa. ʻOku kehekehe ʻa e fakafehokotaki tukuʻanga mo e fakahū faile.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Fakahū fakataha ʻa e ngaahi faile JSON ʻo e palopalema mei he ngaahi tukuʻanga kehekehe. ʻOku hiki mai ha ZIP ʻo e ngaahi faile palopalema ʻi he ʻave fakakulupu. ʻOku ʻikai faʻu ha tukuʻanga pe hiki e hisitōlia Git. Naʻa mau fakatatau tuʻo ua ʻi ha tukuʻanga fakataautaha ʻi Docker, fakapapauʻi naʻe hā tuʻo taha pē ʻa e palopalema mo hono fakamatala pea maʻu hono hingoa ʻi he ZIP. Vakai ki he",
+    "test coverage": "ngaahi konga naʻe siviʻi"
+  },
   "*": {
     "How to import": "Founga hono ʻomi ki loto",
     "How to import many boards at once": "ʻOmi ha ngaahi papa lahi ki loto ʻi he taimi pē taha",

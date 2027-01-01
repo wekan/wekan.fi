@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "। আমদানি পৃষ্ঠাই Google ৰ পৰা তথ্য আনে। REST API ব্যৱহাৰ কৰিলে একেটা টোকেনেৰে নিজে টোকাবোৰ আনি পঠিয়াওক।",
     ". Fetch it yourself with the API calls above, or with the client.": "। ওপৰৰ API কল বা ক্লায়েণ্টেৰে নিজে তথ্য আহৰণ কৰক।"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "ভঁৰাল সমলয় আৰু একেলগে বহু ফাইল",
+    "Use": "বাছক",
+    "with the server URL, an access token and": "– ছাৰ্ভাৰ URL · প্ৰৱেশ টোকেন · পথ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। বাছক – শিৰোনাম, বিৱৰণ। এইবোৰৰ বাবে সমস্যাৰ বিৱৰণ সক্ৰিয় কৰক – লেবেল, অৱস্থা, মন্তব্যসমূহ। মিলাবলৈ সংশ্লিষ্ট তথ্য আৰু অনুমতি লাগে – অনুমান, স্প্ৰিণ্ট, মুক্তি, সদস্যসকল। ভঁৰালৰ সৈতে সংযোগ আৰু ফাইল আমদানি পৃথক কাম।",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। বাছক – শিৰোনাম, বিৱৰণ। এইবোৰৰ বাবে সমস্যাৰ বিৱৰণ সক্ৰিয় কৰক – লেবেল, অৱস্থা, মন্তব্যসমূহ। মিলাবলৈ সংশ্লিষ্ট তথ্য আৰু অনুমতি লাগে – মুক্তি, সদস্যসকল। ভঁৰালৰ সৈতে সংযোগ আৰু ফাইল আমদানি পৃথক কাম।",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "একাধিক ভঁৰালৰ সমস্যাৰ JSON ফাইলবোৰ একেলগে আমদানি কৰক। একেলগে ৰপ্তানি কৰিলে সমস্যাৰ ফাইলৰ ZIP ডাউনলোড হয়। ই ভঁৰাল সৃষ্টি নকৰে বা Git ইতিহাস নকল নকৰে। আমি Docker ৰ এটা ব্যক্তিগত ভঁৰালত দুবাৰ সমলয় কৰি সমস্যা আৰু ইয়াৰ মন্তব্য এবাৰহে দেখা পোৱাটো নিশ্চিত কৰিলোঁ আৰু ZIP ত সমস্যাৰ শিৰোনাম পালোঁ। চাওক",
+    "test coverage": "পৰীক্ষাৰ পৰিসৰ"
+  },
   "*": {
     "How to import": "কেনেকৈ আমদানি কৰিব",
     "How to import many boards at once": "একে সময়তে কেইবাখনো ফলক কেনেকৈ আমদানি কৰিব",

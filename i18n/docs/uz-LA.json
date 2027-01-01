@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Import sahifasi qaydlarni Google’dan oladi. REST API ishlatganda oʻsha token bilan qaydlarni oʻzingiz olib yuboring.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Yuqoridagi API chaqiruvlari yoki mijoz dasturi orqali oʻzingiz oling."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Repozitoriyni sinxronlash va fayllarni guruhlab ishlash",
+    "Use": "Tanlang",
+    "with the server URL, an access token and": "– Xizmat ko‘rsatuvchi server URL · Kirish tokeni · Yo'l",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tanlang – Sarlavha, Tavsif. Quyidagilar uchun masala tafsilotlarini yoqing – Yorliqlar, Holat, Fikrlar. Moslash uchun tegishli maʼlumotlar va ruxsatlar kerak – Baho, Ish sprinti, Reliz, A'zolar. Repozitoriyga ulanish va fayl importi alohida amallardir.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Tanlang – Sarlavha, Tavsif. Quyidagilar uchun masala tafsilotlarini yoqing – Yorliqlar, Holat, Fikrlar. Moslash uchun tegishli maʼlumotlar va ruxsatlar kerak – Reliz, A'zolar. Repozitoriyga ulanish va fayl importi alohida amallardir.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Bir nechta repozitoriydagi masalalarning JSON fayllarini birga import qiling. Guruhli eksport masala fayllarini ZIP shaklida yuklab oladi. U repozitoriy yaratmaydi va Git tarixini nusxalamaydi. Docker ichidagi yopiq repozitoriyni ikki marta sinxronladik, masala va izohi bir marta chiqqanini tekshirdik va ZIP ichidan sarlavhani topdik. Qarang",
+    "test coverage": "sinov qamrovi"
+  },
   "*": {
     "How to import": "Import qilish usuli",
     "How to import many boards at once": "Bir nechta taxtani bir vaqtda import qilish",

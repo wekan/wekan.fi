@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Trang nhập lấy ghi chú từ Google. Khi dùng REST API, hãy tự lấy ghi chú bằng cùng mã truy cập rồi gửi chúng.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Tự lấy dữ liệu bằng các lệnh gọi API ở trên hoặc bằng ứng dụng khách."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Đồng bộ kho mã và xử lý tệp hàng loạt",
+    "Use": "Chọn",
+    "with the server URL, an access token and": "– Máy chủ URL · Mã truy cập · Đường dẫn",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Chọn – Tiêu đề, Mô tả. Bật chi tiết vấn đề để lấy các mục sau – Nhãn, Trạng thái, Bình luận. Việc ánh xạ cần dữ liệu và quyền tương ứng – Ước lượng, Đợt phát triển, Bản phát hành, Thành Viên. Kết nối kho mã và nhập tệp là hai thao tác riêng.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Chọn – Tiêu đề, Mô tả. Bật chi tiết vấn đề để lấy các mục sau – Nhãn, Trạng thái, Bình luận. Việc ánh xạ cần dữ liệu và quyền tương ứng – Bản phát hành, Thành Viên. Kết nối kho mã và nhập tệp là hai thao tác riêng.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Nhập cùng lúc các tệp JSON chứa vấn đề của nhiều kho mã. Xuất hàng loạt sẽ tải về tệp ZIP chứa các tệp vấn đề mà không tạo kho mã hay sao chép lịch sử Git. Chúng tôi đã đồng bộ hai lần trên một kho mã riêng trong Docker, kiểm tra rằng vấn đề và bình luận chỉ xuất hiện một lần và tìm thấy tiêu đề vấn đề trong tệp ZIP. Xem",
+    "test coverage": "phạm vi kiểm thử"
+  },
   "*": {
     "How to import": "Cách nhập",
     "How to import many boards at once": "Cách nhập nhiều bảng cùng lúc",

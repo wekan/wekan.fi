@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "。匯入頁面會由 Google 攞筆記。用 REST API 嗰陣，請自己用同一個權杖攞筆記再傳送。",
     ". Fetch it yourself with the API calls above, or with the client.": "。請用上面嘅 API 呼叫或者用戶端自己攞資料。"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "儲存庫同步同批量處理檔案",
+    "Use": "揀",
+    "with the server URL, an access token and": "– 伺服器 URL · 存取權杖 · 小路",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "。揀 – 標題、描述。開啟議題詳情嚟包括以下項目 – 標籤、地位、評論。配對要有相關資料同權限 – 估算、衝刺、發佈、會員。連接儲存庫同匯入檔案係兩個獨立操作。",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "。揀 – 標題、描述。開啟議題詳情嚟包括以下項目 – 標籤、地位、評論。配對要有相關資料同權限 – 發佈、會員。連接儲存庫同匯入檔案係兩個獨立操作。",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "可以一次過匯入幾個儲存庫嘅議題 JSON 檔案。批量匯出會下載包含議題檔案嘅 ZIP，唔會建立儲存庫或者複製 Git 歷史。我哋喺 Docker 私人儲存庫同步咗兩次，確認議題同留言只出現一次，亦喺 ZIP 入面搵到議題標題。請睇",
+    "test coverage": "測試涵蓋範圍"
+  },
   "*": {
     "How to import": "點样汇入",
     "How to import many boards at once": "點样一次过汇入多个看板",

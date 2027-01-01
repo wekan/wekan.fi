@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". د واردولو پاڼه له Google څخه یادښتونه راوړي. د REST API په کارولو سره په هماغه ټوکن پخپله یادښتونه راوړئ او ویې لېږئ.",
     ". Fetch it yourself with the API calls above, or with the client.": ". د پورته API غوښتنو یا د پېرېدونکي پروګرام له لارې یې پخپله ترلاسه کړئ."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "د زېرمتون همغږي او ډله‌ییزې دوتنې",
+    "Use": "غوره کړئ",
+    "with the server URL, an access token and": "– پالنګر URL · د لاسرسي ټوکن · لار",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". غوره کړئ – سرليک، تشريح. د دې لپاره د ستونزې جزیات فعال کړئ – نښې، حالت، تبصرې. د سمون لپاره اړوند معلومات او اجازې پکار دي – اټکل، سپرېنټ، خپرونه، غړي. زېرمتون سره نښلېدل د دوتنې له واردولو جلا دي.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". غوره کړئ – سرليک، تشريح. د دې لپاره د ستونزې جزیات فعال کړئ – نښې، حالت، تبصرې. د سمون لپاره اړوند معلومات او اجازې پکار دي – خپرونه، غړي. زېرمتون سره نښلېدل د دوتنې له واردولو جلا دي.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "د څو زېرمتونونو د ستونزو JSON دوتنې یوځای واردې کړئ. ډله‌ییز صادرول د ستونزو دوتنې د ZIP په توګه ښکته کوي. زېرمتون نه جوړوي او د Git تاریخ نه کاپي کوي. په Docker کې مو شخصي زېرمتون دوه ځله همغږی کړ، ډاډ مو ترلاسه کړ چې ستونزه او تبصره یې یوازې یو ځل ښکاره شوې او په ZIP کې مو سرلیک وموند. وګورئ",
+    "test coverage": "د ازموینې پوښښ"
+  },
   "*": {
     "How to import": "د واردولو طریقه",
     "How to import many boards at once": "په یو ځل د څو تختو واردول",

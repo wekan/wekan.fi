@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Apamuna p’anqa Google nisqamanta apamun. REST API kaqwan kikin token nisqawan qam kikiypuni qillqakunata apamuy hinaspa kachay.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Hanaqpi API waqyachiykunawan utaq cliente nisqawan qam kikiypuni apamuy."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Waqaychana tinkuchiy chaymanta achka kipukuna",
+    "Use": "Akllay",
+    "with the server URL, an access token and": "– Servidor URL · Yaykuy token · Ñan",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Akllay – Uma suti, Willakuy. Kaykunapaq sasachakuypa willakuyninta kichay – Unanchakuna, Kaynin, Rimaykuna. Tinkuchinapaq chay willakuykuna saqisqa atiyninkunapas kanan – Chaninchay, Sprint pacha, Lluqsiy, Ayllumasikuna. Waqaychanaman t’inkiyqa kipu apamuymanta hukmi.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Akllay – Uma suti, Willakuy. Kaykunapaq sasachakuypa willakuyninta kichay – Unanchakuna, Kaynin, Rimaykuna. Tinkuchinapaq chay willakuykuna saqisqa atiyninkunapas kanan – Lluqsiy, Ayllumasikuna. Waqaychanaman t’inkiyqa kipu apamuymanta hukmi.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Achka waqaychanakunamanta sasachakuy JSON kipukunata kuskata apamuy. Achka lluqsichiyqa kipukunata ZIP ukhupi urayachin. Mana waqaychanakunata ruwanchu nitaq Git ñawpa kawsayninta copianchu. Docker ukhupi sapanchasqa waqaychanata iskay kuti tinkuchirqaniku. Sasachakuy rimayninwan huk kutilla rikhurirqan, sutintapas ZIP ukhupi tarirqaniku. Qhaway",
+    "test coverage": "malliykunapa chayasqan"
+  },
   "*": {
     "How to import": "Imayna yaykuchina",
     "How to import many boards at once": "Achka pirqakunata huk kutillapi yaykuchiy",

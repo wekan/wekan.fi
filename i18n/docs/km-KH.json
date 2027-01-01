@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "។ ទំព័រនាំចូលទាញកំណត់ត្រាពី Google។ ពេលប្រើ REST API សូមទាញកំណត់ត្រាដោយខ្លួនឯងជាមួយថូខឹនដដែល រួចផ្ញើវា។",
     ". Fetch it yourself with the API calls above, or with the client.": "។ ទាញដោយខ្លួនឯងតាមការហៅ API ខាងលើ ឬកម្មវិធីភ្ញៀវ។"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "សមកាលកម្មឃ្លាំង និងឯកសារជាក្រុម",
+    "Use": "ជ្រើសរើស",
+    "with the server URL, an access token and": "– ម៉ាស៊ីនមេ URL · ថូខឹនចូលប្រើ · ផ្លូវ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "។ ជ្រើសរើស – ចំណងជើង, ការពិពណ៌នា។ បើកព័ត៌មានលម្អិតនៃបញ្ហាសម្រាប់ – ស្លាក, ស្ថានភាព, មតិយោបល់។ ការផ្គូផ្គងត្រូវការទិន្នន័យនិងសិទ្ធិពាក់ព័ន្ធ – ការប៉ាន់ប្រមាណ, ស្ព្រីន, ការចេញផ្សាយ, សមាជិក។ ការភ្ជាប់ឃ្លាំងនិងការនាំចូលឯកសារជាកិច្ចការដាច់ដោយឡែក។",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "។ ជ្រើសរើស – ចំណងជើង, ការពិពណ៌នា។ បើកព័ត៌មានលម្អិតនៃបញ្ហាសម្រាប់ – ស្លាក, ស្ថានភាព, មតិយោបល់។ ការផ្គូផ្គងត្រូវការទិន្នន័យនិងសិទ្ធិពាក់ព័ន្ធ – ការចេញផ្សាយ, សមាជិក។ ការភ្ជាប់ឃ្លាំងនិងការនាំចូលឯកសារជាកិច្ចការដាច់ដោយឡែក។",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "នាំចូលឯកសារ JSON នៃបញ្ហាពីឃ្លាំងច្រើនជាមួយគ្នា។ ការនាំចេញជាក្រុមទាញយក ZIP នៃឯកសារបញ្ហា។ វាមិនបង្កើតឃ្លាំងឬចម្លងប្រវត្តិ Git ទេ។ យើងបានធ្វើសមកាលកម្មពីរដងក្នុងឃ្លាំងឯកជនលើ Docker ហើយផ្ទៀងផ្ទាត់ថាបញ្ហានិងមតិវាបង្ហាញតែម្តង និងឃើញចំណងជើងបញ្ហាក្នុង ZIP។ មើល",
+    "test coverage": "វិសាលភាពតេស្ត"
+  },
   "*": {
     "How to import": "របៀបនាំចូល",
     "How to import many boards at once": "របៀបនាំចូលក្តារច្រើនក្នុងពេលតែមួយ",

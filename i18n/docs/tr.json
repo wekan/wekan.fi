@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". İçe aktarma sayfası notları Google’dan alır. REST API kullanıyorsanız aynı belirteçle notları kendiniz alıp gönderin.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Yukarıdaki API çağrılarıyla veya istemciyle verileri kendiniz alın."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Depo eşitleme ve toplu dosya işlemleri",
+    "Use": "Seçin",
+    "with the server URL, an access token and": "– Sunucu URL · Erişim belirteci · Yol",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Seçin – Başlık, Açıklama. Şunlar için sorun ayrıntılarını etkinleştirin – Etiketler, Durum, Yorumlar. Eşleme için ilgili veriler ve izinler gerekir – Tahmin, Sprint, Sürüm, Üyeler. Depoya bağlanma ve dosya içe aktarma ayrı işlemlerdir.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Seçin – Başlık, Açıklama. Şunlar için sorun ayrıntılarını etkinleştirin – Etiketler, Durum, Yorumlar. Eşleme için ilgili veriler ve izinler gerekir – Sürüm, Üyeler. Depoya bağlanma ve dosya içe aktarma ayrı işlemlerdir.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Birden fazla deponun sorun JSON dosyalarını birlikte içe aktarın. Toplu dışa aktarma, sorun dosyalarını ZIP olarak indirir. Depo oluşturmaz veya Git geçmişini kopyalamaz. Docker’daki özel depoyu iki kez eşitledik, sorunun ve yorumunun yalnızca bir kez göründüğünü doğruladık ve sorun başlığını toplu ZIP dosyasında bulduk. Bkz.",
+    "test coverage": "test kapsamı"
+  },
   "*": {
     "How to import": "İçe aktarma yöntemi",
     "How to import many boards at once": "Birden fazla panoyu aynı anda içe aktarma",

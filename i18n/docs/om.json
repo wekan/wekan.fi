@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Fuulli galchuu yaadannoowwan Google irraa fida. REST API yoo fayyadamte, mallattoo seensaa sanuma fayyadamuun ofii keetii yaadannoowwan fidii ergi.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Waamicha API armaan olii ykn sagantaa maamilaatiin ofii keetii fidi."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Walqabsiisa kuusaa fi faayiloota hedduu",
+    "Use": "Filadhu",
+    "with the server URL, an access token and": "– Sarvara URL · Tookana seensaa · Daandii",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Filadhu – Mata-duree, Ibsa. Isaaniif bal’ina rakkoo bani – Mallattoowwan, Haala, Yaadota. Walsimsiisuuf daataa fi hayyama barbaachisu argachuun dirqama – Hammamtaa, Sipiriintii, Gadhiifama, Miseensota. Kuusaa walqunnamsiisuu fi faayila galchuun hojii adda addaati.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Filadhu – Mata-duree, Ibsa. Isaaniif bal’ina rakkoo bani – Mallattoowwan, Haala, Yaadota. Walsimsiisuuf daataa fi hayyama barbaachisu argachuun dirqama – Gadhiifama, Miseensota. Kuusaa walqunnamsiisuu fi faayila galchuun hojii adda addaati.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Faayiloota JSON rakkoolee kuusaawwan hedduu waliin galchi. Alatti erguun garee ZIP faayiloota rakkoo buusa. Kuusaa hin uumu, seenaa Git hin garagalchu. Kuusaa dhuunfaa Docker keessa jiru yeroo lama walqabsiisnee rakkoo fi yaadni isaa al tokko qofa akka mul’atan mirkaneessine, mata durees ZIP keessatti argine. Ilaali",
+    "test coverage": "hammata qorannoo"
+  },
   "*": {
     "How to import": "Akkaataa itti galchan",
     "How to import many boards at once": "Gabateewwan hedduu yeroo tokkotti galchuu",

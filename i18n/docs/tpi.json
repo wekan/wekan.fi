@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Pes bilong bringim i kam i kisim ol not long Google. Long REST API yu yet mas kisim ol not long dispela wankain token na salim.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Yu yet kisim long ol singaut bilong API antap o long program bilong klaien."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Mekim ples bilong seivim kod i wankain na wok wantaim planti fail",
+    "Use": "Makim",
+    "with the server URL, an access token and": "– Seva URL · Token bilong go insait · Rot",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Makim – Het tok, Stori. Opim ol ditel bilong hevi bilong kisim – Ol mak, Stetus, Ol tok. Bilong makim wanem i go wantaim wanem yu nidim stretpela data na tok orait – Skelim, Taim sprint, Rilisim, Ol memba. Pasim ples bilong seivim kod na bringim fail i kam em tupela narapela wok.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Makim – Het tok, Stori. Opim ol ditel bilong hevi bilong kisim – Ol mak, Stetus, Ol tok. Bilong makim wanem i go wantaim wanem yu nidim stretpela data na tok orait – Rilisim, Ol memba. Pasim ples bilong seivim kod na bringim fail i kam em tupela narapela wok.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Bringim ol JSON fail bilong hevi long planti ples bilong seivim kod i kam wantaim. Salim olgeta i go aut bai daunlodim ZIP bilong ol fail bilong hevi. Em i no wokim ol ples bilong seivim kod o kopim histori bilong Git. Mipela i mekim sink tupela taim long wanpela praivet ples long Docker na sekim olsem wanpela hevi na tok bilong en i kamap wanpela taim tasol. Mipela i lukim het tok long ZIP. Lukim",
+    "test coverage": "ol samting mipela i traim"
+  },
   "*": {
     "How to import": "Rot bilong bringim i kam",
     "How to import many boards at once": "Bringim planti bot i kam long wanpela taim",

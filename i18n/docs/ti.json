@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "። ገጽ ምእታው ካብ Google መዘኻኸሪታት የምጽእ። ብREST API ባዕልኻ በቲ ተመሳሳሊ ቶከን መዘኻኸሪታት ኣምጽእን ስደድን።",
     ". Fetch it yourself with the API calls above, or with the client.": "። በቶም ኣብ ላዕሊ ዘለዉ ጻውዒታት API ወይ ብፕሮግራም ዓሚል ባዕልኻ ኣምጽእ።"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "ምውህሃድ መኽዘንን ብዙሓት ፋይላትን",
+    "Use": "ምረጽ",
+    "with the server URL, an access token and": "– ሰርቨር URL · ቶከን መእተዊ · መንገዲ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "። ምረጽ – ኣርእስቲ, መግለጺ። ነዚኦም ዝርዝር ጉዳይ ኣንቅሕ – ምልክታት, ኩነታት, ርእይቶታት። ንምዝማድ ዝምልከት ሓበሬታን ፍቓድን የድሊ – ዓቐን, ስፕሪንት, ሕታም, ኣባላት። ምስ መኽዘን ምትእስሳርን ፋይል ምእታውን ዝተፈላለዩ እዮም።",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "። ምረጽ – ኣርእስቲ, መግለጺ። ነዚኦም ዝርዝር ጉዳይ ኣንቅሕ – ምልክታት, ኩነታት, ርእይቶታት። ንምዝማድ ዝምልከት ሓበሬታን ፍቓድን የድሊ – ሕታም, ኣባላት። ምስ መኽዘን ምትእስሳርን ፋይል ምእታውን ዝተፈላለዩ እዮም።",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "ፋይላት JSON ናይ ጉዳያት ብዙሓት መኽዘናት ብሓባር ኣእቱ። ብጉጅለ ምውጻእ ZIP ፋይላት ጉዳያት የውርድ። መኽዘን ኣይፈጥርን ታሪኽ Git ኣይቀድሕን። ኣብ Docker ብሕታዊ መኽዘን ክልተ ግዜ ኣወሃሂድና ጉዳይን ርእይቶን ሓደ ግዜ ጥራይ ከም ዝተራእዩ ኣረጋጊጽና። ኣብ ZIP ኣርእስቲ ረኺብና። ርአ",
+    "test coverage": "ወሰን ፈተና"
+  },
   "*": {
     "How to import": "ከመይ ጌርካ ተእቱ",
     "How to import many boards at once": "ብዙሓት ሰሌዳታት ብሓንሳብ ምእታው",

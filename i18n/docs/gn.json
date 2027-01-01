@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Kuatiarogue jeguerurã ogueru Google-gui. REST API reheve egueru nde voi umi jehaipy pe token peteĩchaguápe ha emondo.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Egueru nde voi umi API ñehenói yvategua térã programa cliente rupive."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Ñongatuha ñembojuehe ha marandurenda aty",
+    "Use": "Eiporavo",
+    "with the server URL, an access token and": "– Mohendahavusu URL · Token jeikerã · Tape",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Eiporavo – Myakãha, Ñemombe'u. Emyandy apañuãi rehegua marandu ko’ã mba’épe g̃uarã – Techaukaha, Tekotee, Je'ekuéra. Ñembojoaju oikotevẽ marandu ha ñemoneĩ hekopete – Tuichakue, Ñani pya'e (Sprint), Ñemosẽ, Ñemoirũha. Ñongatuha joaju ha marandurenda jegueru ha’e mokõi tembiapo.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Eiporavo – Myakãha, Ñemombe'u. Emyandy apañuãi rehegua marandu ko’ã mba’épe g̃uarã – Techaukaha, Tekotee, Je'ekuéra. Ñembojoaju oikotevẽ marandu ha ñemoneĩ hekopete – Ñemosẽ, Ñemoirũha. Ñongatuha joaju ha marandurenda jegueru ha’e mokõi tembiapo.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Egueru oñondive heta ñongatuhágui apañuãi marandurenda JSON. Ñeguenohẽ atýpe oñemboguejy ZIP oguerekóva umi marandurenda. Ndojapói ñongatuha ha nombokopiái Git rembiasakue. Ñongatuha ñemigua Docker-pe rombojuehe mokõi jey. Rohecha peteĩ apañuãi ha iñe’ẽjoapy osẽ peteĩ jeýnte ha héra oĩ ZIP-pe. Ehecha",
+    "test coverage": "ñeha’ã ohupytýva"
+  },
   "*": {
     "How to import": "Mbaʼéichapa oñemboguahẽ",
     "How to import many boards at once": "Mbaʼéichapa oñemboguahẽ heta apyka haiha oñondive",

@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". صفحهٔ ورود داده یادداشت‌ها را از Google می‌گیرد. با REST API خودتان یادداشت‌ها را با همان توکن بگیرید و بفرستید.",
     ". Fetch it yourself with the API calls above, or with the client.": ". با فراخوانی‌های API بالا یا برنامهٔ کارخواه خودتان داده‌ها را بگیرید."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "همگام‌سازی مخزن و پردازش گروهی فایل‌ها",
+    "Use": "انتخاب کنید",
+    "with the server URL, an access token and": "– سرور URL · توکن دسترسی · مسیر",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". انتخاب کنید – عنوان، توضیحات. برای این موارد جزئیات مسئله را فعال کنید – لیبل ها، وضعیت، نظرها. نگاشت موارد زیر به داده‌ها و مجوزهای مربوط نیاز دارد – برآورد، اسپرینت، انتشار، اعضا. اتصال به مخزن از وارد کردن فایل جداست.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". انتخاب کنید – عنوان، توضیحات. برای این موارد جزئیات مسئله را فعال کنید – لیبل ها، وضعیت، نظرها. نگاشت موارد زیر به داده‌ها و مجوزهای مربوط نیاز دارد – انتشار، اعضا. اتصال به مخزن از وارد کردن فایل جداست.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "فایل‌های JSON مسائل چند مخزن را با هم وارد کنید. خروجی گروهی یک ZIP از فایل‌های مسائل را دانلود می‌کند و مخزنی نمی‌سازد یا تاریخچهٔ Git را کپی نمی‌کند. در یک مخزن خصوصی در Docker دو بار همگام‌سازی کردیم، بررسی کردیم که مسئله و نظرش فقط یک بار ظاهر شدند و عنوان مسئله را در ZIP گروهی یافتیم. ببینید",
+    "test coverage": "پوشش آزمون‌ها"
+  },
   "*": {
     "How to import": "روش وارد کردن",
     "How to import many boards at once": "وارد کردن هم‌زمان چند تابلو",

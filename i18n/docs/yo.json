@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ojú ìwé ìkó wọlé ń gba àkọsílẹ̀ láti Google. Bí o bá lo REST API, fúnra rẹ lo àmì ìwọlé kan náà láti gba àwọn àkọsílẹ̀ kí o sì fi wọ́n ránṣẹ́.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Fúnra rẹ gba á nípasẹ̀ àwọn ìpè API lókè tàbí ètò oníbàárà."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Ìmúbádọ́gba ibi ìpamọ́ àti ọ̀pọ̀ fáìlì",
+    "Use": "Yan",
+    "with the server URL, an access token and": "– Olupin URL · Token iwọle · Ona",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Yan – Akọle, Apejuwe. Tan àlàyé ìṣòro fún àwọn wọ̀nyí – Awọn akole, Ipo, Awọn ọrọìwòye. Ìsopọ̀ nílò dátà àti àṣẹ tó yẹ – Ìṣírò iye iṣẹ́, Àkókò iṣẹ́ kúkúrú, Àtẹ̀jáde, Awọn ọmọ ẹgbẹ. Sísopọ̀ mọ́ ibi ìpamọ́ yàtọ̀ sí kíkó fáìlì wọlé.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Yan – Akọle, Apejuwe. Tan àlàyé ìṣòro fún àwọn wọ̀nyí – Awọn akole, Ipo, Awọn ọrọìwòye. Ìsopọ̀ nílò dátà àti àṣẹ tó yẹ – Àtẹ̀jáde, Awọn ọmọ ẹgbẹ. Sísopọ̀ mọ́ ibi ìpamọ́ yàtọ̀ sí kíkó fáìlì wọlé.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Kó àwọn fáìlì JSON ìṣòro láti ọ̀pọ̀ ibi ìpamọ́ wọlé lẹ́ẹ̀kan. Kíkó jáde papọ̀ ń ṣe ìgbàsílẹ̀ ZIP fáìlì ìṣòro. Kò dá ibi ìpamọ́ tàbí ṣe ẹ̀dà ìtàn Git. A ṣe ìmúbádọ́gba lẹ́ẹ̀mejì ní ibi ìpamọ́ àdáni nínú Docker, a yẹ̀ ẹ́ wò pé ìṣòro àti ọ̀rọ̀ rẹ̀ hàn lẹ́ẹ̀kan ṣoṣo, a sì rí àkọlé nínú ZIP. Wo",
+    "test coverage": "ààlà ìdánwò"
+  },
   "*": {
     "How to import": "Bí a ṣe ń gbé wọlé",
     "How to import many boards at once": "Bí a ṣe ń gbé ọ̀pọ̀ pátákó wọlé lẹ́ẹ̀kan náà",

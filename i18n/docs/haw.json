@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Na ka ʻaoʻao hoʻokomo e kiʻi mai Google. Me ka REST API, e kiʻi ʻoe i nā memo me ia hōʻailona komo hoʻokahi a hoʻouna aku.",
     ". Fetch it yourself with the API calls above, or with the client.": ". E kiʻi ʻoe me nā kāhea API ma luna a i ʻole ka polokalamu mea kūʻai."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Ka lōkahi waihona kuhi a me nā pūʻulu waihona",
+    "Use": "E koho",
+    "with the server URL, an access token and": "– kikowaena URL · Hōʻailona komo · paka",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". E koho – Poʻo inoa, Wehewehe. Hoʻā i nā kikoʻī pilikia no kēia mau mea – Nā lepili, kūlana, Nā manaʻo. Pono ka ʻikepili a me nā ʻae kūpono e hoʻohālikelike i kēia mau mea – Kuhi, Pōʻai hana, Hoʻokuʻu, Nā lālā. He hana kaʻawale ka hoʻopili ʻana i ka waihona kuhi a me ka hoʻokomo waihona.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". E koho – Poʻo inoa, Wehewehe. Hoʻā i nā kikoʻī pilikia no kēia mau mea – Nā lepili, kūlana, Nā manaʻo. Pono ka ʻikepili a me nā ʻae kūpono e hoʻohālikelike i kēia mau mea – Hoʻokuʻu, Nā lālā. He hana kaʻawale ka hoʻopili ʻana i ka waihona kuhi a me ka hoʻokomo waihona.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Hoʻokomo pū i nā waihona JSON pilikia o nā waihona kuhi he nui. Hoʻoiho ka hoʻokuʻu pū ʻana i kahi ZIP me ia mau waihona. ʻAʻohe waihona kuhi hou a ʻaʻohe kope o ka moʻolelo Git. Ua lōkahi ʻelua manawa mākou ma kahi waihona pilikino Docker. Hoʻokahi wale nō hōʻike ʻana o ka pilikia me kona manaʻo, a ʻike mākou i kona poʻo inoa ma ka ZIP. E nānā i",
+    "test coverage": "ka laulā o nā hoʻāʻo"
+  },
   "*": {
     "How to import": "Pehea e hoʻokomo ai",
     "How to import many boards at once": "Pehea e hoʻokomo ai i nā papa he nui i ka manawa hoʻokahi",

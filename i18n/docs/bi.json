@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Pej blong impòt i tekem ol not long Google. Wetem REST API, yu wan yu tekem ol not wetem sem token mo sanem olgeta.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Yu wan yu tekem wetem ol kol blong API antap o wetem klaen."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Mekem repositori i semtaem mo ol fael long wan grup",
+    "Use": "Jusum",
+    "with the server URL, an access token and": "– Seva URL · Akses token · Rod",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Jusum – Taetol, Stori. Onem ditel blong trabol blong luk ol samting ya – Ol mak, Stet, Ol toktok. Blong joenem ol samting ya yu nidim stret data mo raet – Estimet, Wan sprint, Rilisim, Ol memba. Joenem repositori mo karem fael i kam insaed i tufala defren wok.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Jusum – Taetol, Stori. Onem ditel blong trabol blong luk ol samting ya – Ol mak, Stet, Ol toktok. Blong joenem ol samting ya yu nidim stret data mo raet – Rilisim, Ol memba. Joenem repositori mo karem fael i kam insaed i tufala defren wok.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Karem ol JSON fael blong trabol long plante repositori i kam insaed wanples. Ekspòt blong wan grup i daonlod wan ZIP blong ol fael blong trabol. Hem i no mekem repositori o kopi histri blong Git. Mifala i mekem sink tu taem long wan praevet repositori long Docker, jekem se trabol mo komen blong hem i kamaot wan taem nomo mo faenem taetol long ZIP. Luk",
+    "test coverage": "ol samting we tes i kavremap"
+  },
   "*": {
     "How to import": "Olsem wanem blong tekem i kam",
     "How to import many boards at once": "Tekem plante bod i kam long semtaem",

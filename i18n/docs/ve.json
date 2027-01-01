@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Siaṱari ḽa u dzhenisa ḽi wana notsi kha Google. Nga REST API, wanani notsi inwi muṋe nga tshiga tshenetsho ni dzi rumele.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Zwi waneni inwi muṋe nga khumbelo dza API dzi re afho nṱha kana nga mbekanyamushumo ya murengi."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "U livhanya vhufaragwama na faela nnzhi",
+    "Use": "Nangani",
+    "with the server URL, an access token and": "– Seva URL · Token ya u swikelela · Nḓila",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Nangani – Ṱhoho, Ṱhaluso. Vulani zwidodombedzwa zwa thaidzo u itela – Dziḽeibuḽu, Tshiimo, Mahumbulwa. U livhanya zwi ṱoḓa data na thendelo dzo teaho – Nyanganyelo, Tshipirinti, Khanḓiso, Miraḓo. U ṱumanya vhufaragwama zwo fhambana na u dzhenisa faela.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Nangani – Ṱhoho, Ṱhaluso. Vulani zwidodombedzwa zwa thaidzo u itela – Dziḽeibuḽu, Tshiimo, Mahumbulwa. U livhanya zwi ṱoḓa data na thendelo dzo teaho – Khanḓiso, Miraḓo. U ṱumanya vhufaragwama zwo fhambana na u dzhenisa faela.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Dzhenisani khathihi faela dza JSON dza thaidzo dza vhufaragwama vhunzhi. U bvisa khathihi zwi dzhenisa ZIP ya faela dza thaidzo. A zwi siki vhufaragwama kana u kopa ḓivhazwakale ya Git. Ro livhanya luvhili vhufaragwama ha tshiphiri kha Docker, ra vhona uri thaidzo na muhumbulo wayo zwo bvelela luthihi fhedzi ra wana ṱhoho kha ZIP. Sedzani",
+    "test coverage": "zwo lingiwaho"
+  },
   "*": {
     "How to import": "Nḓila ya u dzhenisa",
     "How to import many boards at once": "U dzhenisa bodo nnzhi nga tshifhinga tshithihi",

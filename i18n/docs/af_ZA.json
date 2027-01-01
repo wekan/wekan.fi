@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Die invoerblad haal notas van Google af. Met die REST API moet jy self die notas met dieselfde token ophaal en stuur.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Haal die data self op met die API-oproepe hier bo of met die kliënt."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Bewaarpleksinkronisasie en lêers in grootmaat",
+    "Use": "Kies",
+    "with the server URL, an access token and": "– Bediener URL · Toegangstoken · Pad",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Kies – Titel, Beskrywing. Skakel kwessiebesonderhede aan vir – Etikette, Toestand, Kommentaar. Die volgende koppeling vereis toepaslike data en toestemmings – Raming, Naelloop, Vrystelling, Lede. Die verbinding met ’n bewaarplek staan los van lêerinvoer.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Kies – Titel, Beskrywing. Skakel kwessiebesonderhede aan vir – Etikette, Toestand, Kommentaar. Die volgende koppeling vereis toepaslike data en toestemmings – Vrystelling, Lede. Die verbinding met ’n bewaarplek staan los van lêerinvoer.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Voer die JSON-kwessielêers van verskeie bewaarplekke saam in. Grootmaatuitvoer laai die lêers as ’n ZIP af. Dit skep geen bewaarplekke en kopieer geen Git-geskiedenis nie. Ons het ’n private bewaarplek in Docker twee keer gesinkroniseer, bevestig dat die kwessie en sy opmerking net een keer verskyn en die titel in die ZIP gevind. Sien",
+    "test coverage": "toetsdekking"
+  },
   "*": {
     "How to import": "Hoe om in te voer",
     "How to import many boards at once": "Hoe om verskeie borde tegelyk in te voer",

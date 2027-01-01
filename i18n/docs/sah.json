@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Киллэрии сирэйэ Google-тан бэлиэтээһиннэри ылар. REST API туттаргар ол туокенынан бэлиэтээһиннэри бэйэҥ ылан ыыт.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Үөһээ баар API ыҥырыыларынан эбэтэр килийиэн нөҥүө бэйэҥ ыл."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Угуллар сири синхроннааһын уонна элбэх билэ",
+    "Use": "Тал",
+    "with the server URL, an access token and": "– Сиэрбэр URL · Киирии токена · Суол",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Тал – Баһа, Быһаарыы. Бу сыалларга кыһалҕа сиһилии дааннайын холбоо – Бэлиэлэр, Турук, Быһаарыылар. Дөп түбэһиннэрэргэ сөптөөх дааннай уонна көҥүл наада – Кээмэй, Спринт, Таһаарыы, Кыттыылаахтар. Угуллар сиргэ холбонууну уонна билэ киллэриитини тус туһунан оҥороллор.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Тал – Баһа, Быһаарыы. Бу сыалларга кыһалҕа сиһилии дааннайын холбоо – Бэлиэлэр, Турук, Быһаарыылар. Дөп түбэһиннэрэргэ сөптөөх дааннай уонна көҥүл наада – Таһаарыы, Кыттыылаахтар. Угуллар сиргэ холбонууну уонна билэ киллэриитини тус туһунан оҥороллор.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Хас да угуллар сир кыһалҕаларын JSON билэлэрин бииргэ киллэр. Бөлөҕүнэн таһаарыы кыһалҕа билэлэрин ZIP гынан түһэрэр. Угуллар сири оҥорбот, Git устуоруйатын төгүллээбэт. Docker иһигэр тус сиргэ икки төгүл синхроннаатыбыт, кыһалҕа уонна ырытыыта биирдэ эрэ көстүбүтүн тургуттубут, ZIP иһигэр аатын буллубут. Көр",
+    "test coverage": "тургутуу хабара"
+  },
   "*": {
     "How to import": "Хайдах киллэрэргэ",
     "How to import many boards at once": "Хас да дуосканы биирдэ киллэрии",

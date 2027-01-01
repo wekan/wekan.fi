@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". இறக்குமதிப் பக்கம் Google இலிருந்து குறிப்புகளைப் பெறுகிறது. REST API பயன்படுத்தினால் அதே டோக்கனைக் கொண்டு நீங்களே குறிப்புகளைப் பெற்று அனுப்பவும்.",
     ". Fetch it yourself with the API calls above, or with the client.": ". மேலுள்ள API அழைப்புகள் அல்லது கிளையன்ட் மூலம் நீங்களே பெறவும்."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "களஞ்சிய ஒத்திசைவும் கோப்புத் தொகுதிகளும்",
+    "Use": "தேர்ந்தெடுக்கவும்",
+    "with the server URL, an access token and": "– சேவையகம் URL · அணுகல் டோக்கன் · பாதை",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". தேர்ந்தெடுக்கவும் – தலைப்பு, விவரம். இவற்றுக்காகச் சிக்கல் விவரங்களை இயக்கவும் – லேபிள்கள், நிலை, கருத்துகள். பொருத்துவதற்குத் தொடர்புடைய தரவும் அனுமதிகளும் தேவை – மதிப்பீடு, ஸ்பிரிண்ட், வெளியீடு, உறுப்பினர்கள். களஞ்சிய இணைப்பும் கோப்பு இறக்குமதியும் தனித்தனி செயல்கள்.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". தேர்ந்தெடுக்கவும் – தலைப்பு, விவரம். இவற்றுக்காகச் சிக்கல் விவரங்களை இயக்கவும் – லேபிள்கள், நிலை, கருத்துகள். பொருத்துவதற்குத் தொடர்புடைய தரவும் அனுமதிகளும் தேவை – வெளியீடு, உறுப்பினர்கள். களஞ்சிய இணைப்பும் கோப்பு இறக்குமதியும் தனித்தனி செயல்கள்.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "பல களஞ்சியங்களின் சிக்கல் JSON கோப்புகளை ஒன்றாக இறக்குமதி செய்யவும். தொகுதி ஏற்றுமதி சிக்கல் கோப்புகளின் ZIP காப்பகத்தைப் பதிவிறக்கும். அது களஞ்சியங்களை உருவாக்கவோ Git வரலாற்றை நகலெடுக்கவோ செய்யாது. Docker இல் தனிப்பட்ட களஞ்சியத்தை இருமுறை ஒத்திசைத்து சிக்கலும் அதன் கருத்தும் ஒரே முறை தோன்றியதைச் சரிபார்த்தோம். ZIP இல் சிக்கலின் தலைப்பையும் கண்டோம். பார்க்க",
+    "test coverage": "சோதனைப் பரப்பு"
+  },
   "*": {
     "How to import": "இறக்குமதி செய்வது எப்படி",
     "How to import many boards at once": "பல பலகைகளை ஒரே நேரத்தில் இறக்குமதி செய்வது எப்படி",

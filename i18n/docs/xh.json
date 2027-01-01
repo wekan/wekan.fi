@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Iphepha lokungenisa lifumana amanqaku kuGoogle. Xa usebenzisa i-REST API, zithathele amanqaku ngethokheni efanayo uze uwathumele.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Zithathele ngokusebenzisa izicelo ze-API ezingentla okanye inkqubo yomxhasi."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Ungqamaniso lovimba neefayile ezininzi",
+    "Use": "Khetha",
+    "with the server URL, an access token and": "– Iseva URL · Ithokheni yokufikelela · Indlela",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Khetha – Isihloko, Inkcazo. Vula iinkcukacha zomba ukuze ufumane – Iileyibhile, Ubume, Amagqabantshintshi. Ukuthelekisa kufuna idatha neemvume ezifanelekileyo – Uqikelelo, I-sprint, Ukukhutshwa, Amalungu. Ukudibanisa uvimba kwahlukile ekungeniseni ifayile.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Khetha – Isihloko, Inkcazo. Vula iinkcukacha zomba ukuze ufumane – Iileyibhile, Ubume, Amagqabantshintshi. Ukuthelekisa kufuna idatha neemvume ezifanelekileyo – Ukukhutshwa, Amalungu. Ukudibanisa uvimba kwahlukile ekungeniseni ifayile.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Ngenisa kunye iifayile zeJSON zemiba yoovimba abaninzi. Ukuthumela ezininzi ngaphandle kukhuphela iZIP yeefayile zemiba. Akudali oovimba okanye kukope imbali yeGit. Sangqamanisa kabini uvimba wabucala kwiDocker, saqinisekisa ukuba umba nezimvo zawo zivele kanye kuphela saza safumana isihloko kwiZIP. Jonga",
+    "test coverage": "oko kuvavanyiweyo"
+  },
   "*": {
     "How to import": "Indlela yokungenisa idatha",
     "How to import many boards at once": "Ukungenisa iibhodi ezininzi ngaxeshanye",

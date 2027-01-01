@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". صفحة الاستيراد كتجيب الملاحظات من Google. إلا خدمتي بـ REST API جيب الملاحظات براسك بنفس التوكن وصيفطهم.",
     ". Fetch it yourself with the API calls above, or with the client.": ". جيب المعطيات براسك بنداءات API اللي الفوق ولا ببرنامج الكليان."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "مزامنة المستودع وفيشيات دفعة وحدة",
+    "Use": "اختار",
+    "with the server URL, an access token and": "– الخادم URL · رمز الوصول · المسار",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". اختار – عنوان، وصف. فعّل تفاصيل المشكل باش يبان هادشي – علامات، الحالة، تعليقات. باش تربط هاد العناصر خاصك المعطيات والصلاحيات ديالها – التقدير، السبرينت، الإصدار، أعضاء. الربط بالمستودع والاستيراد من فيشي جوج عمليات مفروقين.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". اختار – عنوان، وصف. فعّل تفاصيل المشكل باش يبان هادشي – علامات، الحالة، تعليقات. باش تربط هاد العناصر خاصك المعطيات والصلاحيات ديالها – الإصدار، أعضاء. الربط بالمستودع والاستيراد من فيشي جوج عمليات مفروقين.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "استورد فيشيات JSON ديال المشاكل من بزاف ديال المستودعات مجموعين. التصدير الجماعي كيهبّط ZIP فيه فيشيات المشاكل. ما كينشئش مستودعات وما كينسخش تاريخ Git. درنا المزامنة جوج مرات فمستودع خاص فـ Docker وتأكدنا باللي المشكل والتعليق ديالو بانو غير مرة وحدة ولقينا العنوان فـ ZIP. شوف",
+    "test coverage": "شنو كيغطي التيست"
+  },
   "*": {
     "How to import": "كيفاش تستورد",
     "How to import many boards at once": "كيفاش تستورد بزاف ديال اللوحات دفعة وحدة",

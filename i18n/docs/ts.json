@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Pheji ro nghenisa ri teka tinotsi eka Google. Loko u tirhisa REST API, titekele tinotsi hi thokheni yoleyo kutani u ti rhumela.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Titekele hi swikombelo swa API swa laha henhla kumbe hi nongonoko wa khasimende."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Ku fambisanisa vuhlayiselo ni tifayili to tala",
+    "Use": "Hlawula",
+    "with the server URL, an access token and": "– Sevha URL · Token ya ku nghena · Ndlela",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Hlawula – Nhloko-mhaka, Nhlamuselo. Pfula vuxokoxoko bya mhaka leswaku u kuma – Swikombiso, xiyimo, Mimbulavulo. Ku ringanisa swi lava data ni mpfumelelo lowu faneleke – Ringanyeta, Xipirinti, Ku humesiwa, Swirho. Ku hlanganisa vuhlayiselo swi hambanile ni ku nghenisa fayili.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Hlawula – Nhloko-mhaka, Nhlamuselo. Pfula vuxokoxoko bya mhaka leswaku u kuma – Swikombiso, xiyimo, Mimbulavulo. Ku ringanisa swi lava data ni mpfumelelo lowu faneleke – Ku humesiwa, Swirho. Ku hlanganisa vuhlayiselo swi hambanile ni ku nghenisa fayili.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Nghenisa swin’we tifayili ta JSON ta timhaka ta tindhawu to hlayisa to tala. Ku rhumela swin’we swi dawuniloda ZIP ya tifayili ta timhaka. A swi endli vuhlayiselo kumbe ku kopa matimu ya Git. Hi fambisanise vuhlayiselo bya xihundla eka Docker kambirhi, hi tiyisisa leswaku mhaka ni nhlamuselo ya yona swi humile kan’we ntsena kutani hi kuma nhlokomhaka eka ZIP. Vona",
+    "test coverage": "leswi kamberiweke"
+  },
   "*": {
     "How to import": "Ndlela yo nghenisa",
     "How to import many boards at once": "Ku nghenisa tibodo to tala hi nkarhi wun'we",

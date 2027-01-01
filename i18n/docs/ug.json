@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". ئەكىرىش بېتى Google دىن خاتىرىلەرنى ئالىدۇ. REST API ئىشلەتكەندە ئوخشاش توكېن بىلەن خاتىرىلەرنى ئۆزىڭىز ئېلىپ يوللاڭ.",
     ". Fetch it yourself with the API calls above, or with the client.": ". يۇقىرىدىكى API چاقىرىشلىرى ياكى خېرىدار ئارقىلىق ئۆزىڭىز ئېلىڭ."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "ئامبار ماسقەدەملەش ۋە توپ ھۆججەتلەر",
+    "Use": "تاللاڭ",
+    "with the server URL, an access token and": "– مۇلازىمېتىر URL · زىيارەت توكېنى · يول",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". تاللاڭ – ماۋزۇ، چۈشەندۈرۈش. بۇلار ئۈچۈن مەسىلە تەپسىلاتىنى قوزغىتىڭ – بەلگىلەر، ھالەت، باھا. ماسلاشتۇرۇشقا مۇناسىۋەتلىك سانلىق مەلۇمات ۋە ئىجازەت كېرەك – مۆلچەر، سپرېنت، نەشر، ئەزالار. ئامبارغا ئۇلىنىش ھۆججەت ئەكىرىشتىن ئايرىم.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". تاللاڭ – ماۋزۇ، چۈشەندۈرۈش. بۇلار ئۈچۈن مەسىلە تەپسىلاتىنى قوزغىتىڭ – بەلگىلەر، ھالەت، باھا. ماسلاشتۇرۇشقا مۇناسىۋەتلىك سانلىق مەلۇمات ۋە ئىجازەت كېرەك – نەشر، ئەزالار. ئامبارغا ئۇلىنىش ھۆججەت ئەكىرىشتىن ئايرىم.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "بىر قانچە ئامبارنىڭ مەسىلە JSON ھۆججەتلىرىنى بىللە ئەكىرىڭ. توپ چىقىرىش مەسىلە ھۆججەتلىرىنى ZIP شەكلىدە چۈشۈرىدۇ. ئامبار قۇرمايدۇ ياكى Git تارىخىنى كۆچۈرمەيدۇ. Docker دىكى شەخسىي ئامبارنى ئىككى قېتىم ماسقەدەملەپ، مەسىلە ۋە ئىزاھاتنىڭ بىرلا قېتىم كۆرۈنگەنلىكىنى تەكشۈردۇق ۋە ZIP تىن ماۋزۇنى تاپتۇق. قاراڭ",
+    "test coverage": "سىناق دائىرىسى"
+  },
   "*": {
     "How to import": "ئەكىرىش ئۇسۇلى",
     "How to import many boards at once": "بىر قېتىمدا كۆپ تاختاينى ئەكىرىش",

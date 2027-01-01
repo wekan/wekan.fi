@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". پەڕەی هاوردەکردن لە Google دەهێنێت. لەگەڵ REST API خۆت تێبینییەکان بە هەمان تۆکن بهێنە و بیاننێرە.",
     ". Fetch it yourself with the API calls above, or with the client.": ". بە بانگەکانی API لە سەرەوە یان بە کڕیارەکە خۆت داتاکان بهێنە."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "هاوکاتکردنی کۆگا و کۆمەڵە پەڕگە",
+    "Use": "هەڵبژێرە",
+    "with the server URL, an access token and": "– ڕاژەکار URL · تۆکنی دەستگەیشتن · ڕێڕەو",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". هەڵبژێرە – سەردێڕ، وەسف. وردەکاری کێشە چالاک بکە بۆ – پێناسەکان، دۆخ، لێدوانەکان. هاوتاکردن پێویستی بە داتا و مۆڵەتی پەیوەندیدار هەیە – خەمڵاندن، سپرینت، وەشان، ئەندامان. پەیوەستبوون بە کۆگا لە هاوردەکردنی پەڕگە جیاوازە.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". هەڵبژێرە – سەردێڕ، وەسف. وردەکاری کێشە چالاک بکە بۆ – پێناسەکان، دۆخ، لێدوانەکان. هاوتاکردن پێویستی بە داتا و مۆڵەتی پەیوەندیدار هەیە – وەشان، ئەندامان. پەیوەستبوون بە کۆگا لە هاوردەکردنی پەڕگە جیاوازە.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "پەڕگەکانی JSONی کێشەکانی چەند کۆگایەک پێکەوە هاوردە بکە. هەناردەکردنی بەکۆمەڵ پەڕگەکانی کێشە لە ZIP دادەبەزێنێت. کۆگا دروست ناکات و مێژووی Git کۆپی ناکات. لە کۆگایەکی تایبەتی Docker دوو جار هاوکاتمان کرد و دڵنیا بووینەوە کە کێشە و لێدوانەکەی تەنها جارێک دەرکەوتن. ناونیشانەکەمان لە ZIP دۆزییەوە. ببینە",
+    "test coverage": "مەودای تاقیکردنەوە"
+  },
   "*": {
     "How to import": "چۆنیەتی هاوردەکردن",
     "How to import many boards at once": "هاوردەکردنی چەند تەختەیەک بە یەکجار",

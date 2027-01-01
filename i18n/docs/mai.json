@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "। आयात पृष्ठ Google सँ नोट अनैत अछि। REST API लेल ओही टोकन सँ स्वयं नोट आनि पठाउ।",
     ". Fetch it yourself with the API calls above, or with the client.": "। ऊपर देल API कॉल वा क्लाइंट सँ स्वयं डेटा लिअ।"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "रिपॉजिटरी सिंक आ एकसाथ अनेक फाइल",
+    "Use": "चुनू",
+    "with the server URL, an access token and": "– सर्वर URL · पहुँच टोकन · पथ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। चुनू – शीर्षक, विवरण। एहि लेल मुद्दाक विवरण चालू करू – लेबल, स्थिति, टिप्पणी। मिलान लेल संबंधित डेटा आ अनुमति चाही – अनुमान, स्प्रिंट, रिलीज, सदस्य। रिपॉजिटरी सँ जुड़ब आ फाइल आयात अलग-अलग काज अछि।",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। चुनू – शीर्षक, विवरण। एहि लेल मुद्दाक विवरण चालू करू – लेबल, स्थिति, टिप्पणी। मिलान लेल संबंधित डेटा आ अनुमति चाही – रिलीज, सदस्य। रिपॉजिटरी सँ जुड़ब आ फाइल आयात अलग-अलग काज अछि।",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "अनेक रिपॉजिटरीक मुद्दाक JSON फाइल एकसाथ आयात करू। सामूहिक निर्यात मुद्दा फाइलक ZIP डाउनलोड करैत अछि। ई रिपॉजिटरी नहि बनबैत अछि आ ने Git इतिहासक नकल करैत अछि। Docker मे निजी रिपॉजिटरी दू बेर सिंक कए जँचलहुँ जे मुद्दा आ ओकर टिप्पणी एके बेर देखायल आ ZIP मे शीर्षक भेटल। देखू",
+    "test coverage": "परीक्षणक परिधि"
+  },
   "*": {
     "How to import": "आयात कोना करी",
     "How to import many boards at once": "एकहि बेरमे कतेको पट्ट आयात करब",

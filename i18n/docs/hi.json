@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "। आयात पृष्ठ Google से नोट लाता है। REST API का उपयोग करते समय उसी टोकन से स्वयं नोट प्राप्त करके भेजें।",
     ". Fetch it yourself with the API calls above, or with the client.": "। ऊपर दिए गए API कॉल या क्लाइंट से स्वयं डेटा प्राप्त करें।"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "रिपॉज़िटरी सिंक और एक साथ कई फ़ाइलें",
+    "Use": "चुनें",
+    "with the server URL, an access token and": "– सर्वर URL · एक्सेस टोकन · पथ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। चुनें – शीर्षक, विवरण। इनके लिए इश्यू का विवरण चालू करें – नामपत्र, स्थिति, टिप्पणियाँ। मैपिंग के लिए संबंधित डेटा और अनुमतियाँ चाहिए – अनुमान, स्प्रिंट, रिलीज़, सदस्य। रिपॉज़िटरी से जुड़ना और फ़ाइल आयात करना अलग काम हैं।",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। चुनें – शीर्षक, विवरण। इनके लिए इश्यू का विवरण चालू करें – नामपत्र, स्थिति, टिप्पणियाँ। मैपिंग के लिए संबंधित डेटा और अनुमतियाँ चाहिए – रिलीज़, सदस्य। रिपॉज़िटरी से जुड़ना और फ़ाइल आयात करना अलग काम हैं।",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "कई रिपॉज़िटरी की इश्यू JSON फ़ाइलें एक साथ आयात करें। सामूहिक निर्यात से इश्यू फ़ाइलों का ZIP डाउनलोड होता है। इससे रिपॉज़िटरी नहीं बनती और Git इतिहास की कॉपी नहीं होती। हमने Docker में निजी रिपॉज़िटरी को दो बार सिंक करके जाँचा कि इश्यू और उसकी टिप्पणी केवल एक बार दिखे। इश्यू का शीर्षक ZIP में भी मिला। देखें",
+    "test coverage": "परीक्षण का दायरा"
+  },
   "*": {
     "How to import": "आयात कैसे करें",
     "How to import many boards at once": "एक साथ कई बोर्ड आयात कैसे करें",

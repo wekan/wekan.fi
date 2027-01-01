@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Googlevo' QInmey Suq tamey qemmeH nav. REST API Dalo'chugh chaw' rap yIlo' 'ej QInmey tISuq 'ej tIngeH.",
     ". Fetch it yourself with the API calls above, or with the client.": ". SoH'e' Dung API tlhobmeH mIwmey pagh De'wI' pat yIlo' 'ej yISuq."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "De' polmeH Daqmey rurmoHlu' 'ej teywI'mey law' lo'lu'",
+    "Use": "yIwIv",
+    "with the server URL, an access token and": "– QumwI' URL · 'el token · He",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". yIwIv – pong, QIjmeH De'. DochmeyvamvaD qay'bogh ghu' De' yIchu' – permey, Dotlh, QInHommey. Dochmeyvam rarmeH De' chaw' je poQlu' – tInqu'ghach, Qu' poH, nob, chuDpu'. De' polmeH Daq rarghach pIm, teywI' Suqghach pIm.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". yIwIv – pong, QIjmeH De'. DochmeyvamvaD qay'bogh ghu' De' yIchu' – permey, Dotlh, QInHommey. Dochmeyvam rarmeH De' chaw' je poQlu' – nob, chuDpu'. De' polmeH Daq rarghach pIm, teywI' Suqghach pIm.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "De' polmeH Daqmey law'vo' qay'bogh ghu'mey JSON teywI'mey tISuq tay'taHvIS. law' ngeHlu'DI' teywI'mey ZIP Suqlu'. Daq chenmoHbe' 'ej Git qun velqa' chenmoHbe'. Docker Daq peghDaq cha'logh marurmoH. wa'logh neH ghu' QIn je nargh 'e' wI'ol 'ej ZIPDaq pong wItu'. yIlegh",
+    "test coverage": "toblu'bogh 'ay'mey"
+  },
   "*": {
     "How to import": "chayʼ Deʼ DaSuq",
     "How to import many boards at once": "waʼlogh ʼechletmey lawʼ tISuq",

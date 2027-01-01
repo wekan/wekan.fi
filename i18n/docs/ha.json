@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Shafin shigo da bayanai yana ɗauko bayanan rubutu daga Google. Idan kana amfani da REST API, ɗauko bayanan da kanka da wannan token ɗin sannan ka aika su.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Ɗauko bayanan da kanka ta kiran API da ke sama ko ta manhajar abokin ciniki."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Daidaita ma’aji da sarrafa fayiloli da yawa",
+    "Use": "Zaɓi",
+    "with the server URL, an access token and": "– Saba URL · Alamar shiga · Hanya",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Zaɓi – Take, Bayani. Kunna cikakkun bayanan matsala don – Alamomi, Matsayi, Sharhuna. Daidaita waɗannan yana buƙatar bayanai da izinin da suka dace – Kiyasi, Zangon aiki, Sigar da aka fitar, Mambobi. Haɗa ma’aji ya bambanta da shigo da fayil.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Zaɓi – Take, Bayani. Kunna cikakkun bayanan matsala don – Alamomi, Matsayi, Sharhuna. Daidaita waɗannan yana buƙatar bayanai da izinin da suka dace – Sigar da aka fitar, Mambobi. Haɗa ma’aji ya bambanta da shigo da fayil.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Shigo da fayilolin JSON na matsalolin ma’aji da yawa tare. Fitarwa a dunƙule tana sauke ZIP na fayilolin matsaloli. Ba ta ƙirƙirar ma’aji ko kwafin tarihin Git. Mun daidaita ma’aji na sirri a Docker sau biyu, mun tabbatar matsala da sharhinta sun bayyana sau ɗaya kawai kuma mun sami take a ZIP. Duba",
+    "test coverage": "abin da gwaje-gwaje suka ƙunsa"
+  },
   "*": {
     "How to import": "Yadda ake shigo da bayanai",
     "How to import many boards at once": "Yadda ake shigo da alluna da yawa lokaci guda",

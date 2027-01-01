@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Urupapuro rwo kwinjiza ruzana ivyanditswe bivuye kuri Google. Ukoresheje REST API, bizane ubwawe ukoresheje ca kimenyetso nyene uheze ubirungike.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Bizane ubwawe ukoresheje amahamagara ya API yo hejuru canke porogarama y’umukiriya."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Guhuza ububiko n’amadosiye menshi",
+    "Use": "Hitamwo",
+    "with the server URL, an access token and": "– Seriveri URL · Token yo kwinjira · Inzira",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Hitamwo – Umutwe, Insiguro. Fungura ido n’ido ry’ikibazo kuri ibi – Ibimenyetso, Uko bimeze, Ivyiyumviro. Guhuza bisaba amakuru n’impusha bijanye – Ubunini, Isipurinti, Isohorwa, Abanywanyi. Guhuza ububiko no kwinjiza dosiye ni ibikorwa bitandukanye.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Hitamwo – Umutwe, Insiguro. Fungura ido n’ido ry’ikibazo kuri ibi – Ibimenyetso, Uko bimeze, Ivyiyumviro. Guhuza bisaba amakuru n’impusha bijanye – Isohorwa, Abanywanyi. Guhuza ububiko no kwinjiza dosiye ni ibikorwa bitandukanye.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Injiza hamwe amadosiye JSON y’ibibazo vyo mu bubiko bwinshi. Gusohorera hamwe bikurura ZIP y’amadosiye y’ibibazo. Ntibirema ububiko canke ngo bikoporore kahise ka Git. Twahuje kabiri ububiko bw’ibanga muri Docker, dusuzuma ko ikibazo n’iciyumviro caco vyabonetse rimwe gusa, dusanga umutwe muri ZIP. Raba",
+    "test coverage": "ivyo ibigeragezo bigerageza"
+  },
   "*": {
     "How to import": "Ingene winjiza",
     "How to import many boards at once": "Kwinjiza ibicapa vyinshi icarimwe",

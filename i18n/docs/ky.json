@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Импорт бети Google кызматынан жазууларды алат. REST API менен ошол эле токенди колдонуп жазууларды өзүңүз алып жөнөтүңүз.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Жогорудагы API чакыруулары же кардар программасы аркылуу өзүңүз алыңыз."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Репозиторийди шайкештирүү жана файлдарды топтоп иштетүү",
+    "Use": "Тандаңыз",
+    "with the server URL, an access token and": "– Сервер URL · Кирүү токени · Жол",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Тандаңыз – Аталышы, Сүрөттөмө. Булар үчүн маселенин чоо-жайын күйгүзүңүз – Белгилер, Абалы, Комментарийлер. Дал келтирүү үчүн тиешелүү маалымат жана уруксаттар керек – Баалоо, Спринт, Чыгарылыш, Мүчөлөр. Репозиторийге туташуу файл импортунан өзүнчө.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Тандаңыз – Аталышы, Сүрөттөмө. Булар үчүн маселенин чоо-жайын күйгүзүңүз – Белгилер, Абалы, Комментарийлер. Дал келтирүү үчүн тиешелүү маалымат жана уруксаттар керек – Чыгарылыш, Мүчөлөр. Репозиторийге туташуу файл импортунан өзүнчө.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Бир нече репозиторийдин маселе JSON файлдарын чогуу импорттоңуз. Топтук экспорт маселе файлдарынын ZIP архивин жүктөйт. Ал репозиторий түзбөйт жана Git тарыхын көчүрбөйт. Docker ичиндеги жеке репозиторийди эки жолу шайкештирип, маселе менен пикири бир гана жолу чыкканын текшердик жана ZIP ичинен аталышын таптык. Караңыз",
+    "test coverage": "сыноо камтуусу"
+  },
   "*": {
     "How to import": "Импорттоо жолу",
     "How to import many boards at once": "Бир нече тактаны бир убакта импорттоо",

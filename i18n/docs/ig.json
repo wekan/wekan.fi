@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ihu mbubata na-eweta ndetu site na Google. Na REST API, jiri otu token ahụ nwetara onwe gị ndetu ndị ahụ wee ziga ha.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Jiri oku API dị n’elu ma ọ bụ ngwa ahịa were ya n’onwe gị."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Mmekọrịta ebe nchekwa na faịlụ n’otu",
+    "Use": "Họrọ",
+    "with the server URL, an access token and": "– Ihe nkesa URL · Token nnweta · Ụzọ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Họrọ – Aha, Nkọwa. Gbanye nkọwa nsogbu maka – Aha, Ọnọdụ, Okwu. Njikọ ndị a chọrọ data na ikike dabara adaba – Atụmatụ ọnụọgụ ọrụ, Otu oge ọrụ dị mkpirikpi, Mwepụta, Ndị otu. Ijikọ ebe nchekwa dị iche na ibubata faịlụ.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Họrọ – Aha, Nkọwa. Gbanye nkọwa nsogbu maka – Aha, Ọnọdụ, Okwu. Njikọ ndị a chọrọ data na ikike dabara adaba – Mwepụta, Ndị otu. Ijikọ ebe nchekwa dị iche na ibubata faịlụ.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Bubata faịlụ JSON nke nsogbu sitere n’ọtụtụ ebe nchekwa ọnụ. Mbupụ n’otu na-ebudata ZIP nke faịlụ nsogbu. Ọ naghị emepụta ebe nchekwa ma ọ bụ depụta akụkọ Git. Anyị mekọrịtara ebe nchekwa nzuzo na Docker ugboro abụọ, hụ na nsogbu na nkọwa ya pụtara naanị otu ugboro ma chọta aha ya na ZIP. Lee",
+    "test coverage": "ihe nnwale kpuchiri"
+  },
   "*": {
     "How to import": "Otu esi ebubata",
     "How to import many boards at once": "Otu esi ebubata ọtụtụ bọọdụ n'otu oge",

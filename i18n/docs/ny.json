@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Tsamba lolowetsa limatenga zolemba ku Google. Mukamagwiritsa ntchito REST API, tengani nokha zolemba ndi tokeni yomweyo ndi kuzitumiza.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Tengani nokha pogwiritsa ntchito maitanidwe a API pamwambapa kapena pulogalamu ya kasitomala."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Kulunzanitsa nkhokwe ndi mafayilo ambiri",
+    "Use": "Sankhani",
+    "with the server URL, an access token and": "– Seva URL · Token yolowera · Njira",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sankhani – Mutu, Kufotokoza. Yatsani mfundo za vuto pa izi – Zilembo, Mkhalidwe, Ndemanga. Kufananitsa kumafuna deta ndi zilolezo zoyenera – Kukula, Nthawi ya ntchito, Chotulutsidwa, Mamembala. Kulumikiza nkhokwe n’kosiyana ndi kulowetsa fayilo.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Sankhani – Mutu, Kufotokoza. Yatsani mfundo za vuto pa izi – Zilembo, Mkhalidwe, Ndemanga. Kufananitsa kumafuna deta ndi zilolezo zoyenera – Chotulutsidwa, Mamembala. Kulumikiza nkhokwe n’kosiyana ndi kulowetsa fayilo.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Lowetsani pamodzi mafayilo a JSON a mavuto a nkhokwe zambiri. Kutulutsa pamodzi kumatsitsa ZIP ya mafayilo a mavuto. Sikupanga nkhokwe kapena kukopera mbiri ya Git. Tinalunzanitsa nkhokwe yachinsinsi mu Docker kawiri, tinatsimikiza kuti vuto ndi ndemanga yake zinaonekera kamodzi kokha ndipo tinapeza mutuwo mu ZIP. Onani",
+    "test coverage": "zimene mayeso amafufuza"
+  },
   "*": {
     "How to import": "Mmene mungalowetsere",
     "How to import many boards at once": "Kulowetsa mabolodi ambiri nthawi imodzi",

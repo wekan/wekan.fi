@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". หน้านำเข้าจะดึงโน้ตจาก Google เมื่อใช้ REST API ให้ดึงโน้ตเองด้วยโทเค็นเดิมแล้วส่งไป.",
     ". Fetch it yourself with the API calls above, or with the client.": ". ดึงข้อมูลเองด้วยการเรียก API ข้างต้นหรือใช้ไคลเอนต์."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "การซิงค์ที่เก็บและการจัดการไฟล์เป็นชุด",
+    "Use": "เลือก",
+    "with the server URL, an access token and": "– เซิร์ฟเวอร์ URL · โทเค็นการเข้าถึง · เส้นทาง",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". เลือก – หัวข้อ, คำอธิบาย. เปิดรายละเอียดปัญหาเพื่อรวมรายการต่อไปนี้ – ป้ายกำกับ, สถานะ, ความคิดเห็น. การจับคู่ต้องใช้ข้อมูลและสิทธิ์ที่เกี่ยวข้อง – ค่าประมาณ, สปรินต์, รุ่นเผยแพร่, สมาชิก. การเชื่อมต่อที่เก็บแยกจากการนำเข้าไฟล์.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". เลือก – หัวข้อ, คำอธิบาย. เปิดรายละเอียดปัญหาเพื่อรวมรายการต่อไปนี้ – ป้ายกำกับ, สถานะ, ความคิดเห็น. การจับคู่ต้องใช้ข้อมูลและสิทธิ์ที่เกี่ยวข้อง – รุ่นเผยแพร่, สมาชิก. การเชื่อมต่อที่เก็บแยกจากการนำเข้าไฟล์.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "นำเข้าไฟล์ JSON ของปัญหาจากหลายที่เก็บพร้อมกัน การส่งออกเป็นชุดจะดาวน์โหลด ZIP ของไฟล์ปัญหา ไม่สร้างที่เก็บหรือคัดลอกประวัติ Git เราซิงค์ที่เก็บส่วนตัวใน Docker สองครั้ง ตรวจสอบว่าปัญหาและความคิดเห็นปรากฏเพียงครั้งเดียว และพบชื่อปัญหาใน ZIP ที่ส่งออก ดู",
+    "test coverage": "ขอบเขตการทดสอบ"
+  },
   "*": {
     "How to import": "วิธีนำเข้า",
     "How to import many boards at once": "วิธีนำเข้าหลายบอร์ดพร้อมกัน",

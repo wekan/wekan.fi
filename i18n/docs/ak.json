@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Kratafa a wode nneɛma ba no gye nsɛm a woakyerɛw no fi Google. Sɛ wode REST API di dwuma a, fa agyiraehyɛde koro no ara gye nsɛm no w’ankasa na mena.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Fa API frɛ a ɛwɔ soro hɔ anaa dwumadi a ɛgye nsɛm no gye w’ankasa."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Korabea ahorow a wɔka bom ne fael pii",
+    "Use": "Paw",
+    "with the server URL, an access token and": "– Som afiri URL · Access token a wɔde kɔ mu · Ɔkwan",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Paw – Asɛmti, Nkyerɛkyerɛmu. Bue asɛm no ho nsɛm ma eyinom – Nsɛnkyerɛnne, Tebea, Nsusuiɛ. Sɛ wobɛfa abɔ ho a, wuhia nsɛm ne kwan a ɛfata – Akontaa a wɔbu, Adwuma bere tiawa, Nea wɔayi adi, Amanfoɔ. Korabea a wobɛka ho ne fael a wode ba yɛ nnwuma abien.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Paw – Asɛmti, Nkyerɛkyerɛmu. Bue asɛm no ho nsɛm ma eyinom – Nsɛnkyerɛnne, Tebea, Nsusuiɛ. Sɛ wobɛfa abɔ ho a, wuhia nsɛm ne kwan a ɛfata – Nea wɔayi adi, Amanfoɔ. Korabea a wobɛka ho ne fael a wode ba yɛ nnwuma abien.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Fa nsɛm a ɛwɔ korabea pii no JSON fael ba mu prɛko. Sɛ wuyi pii adi a, wunya nsɛm no fael wɔ ZIP mu. Ɛnyɛ korabea foforo anaa Git abakɔsɛm no sɛso. Yɛkaa korabea kokoam bi wɔ Docker mu bom mprenu, yɛhwɛɛ sɛ asɛm no ne ho adwene puei pɛnkoro na yehuu asɛm no ti wɔ ZIP mu. Hwɛ",
+    "test coverage": "nea sɔhwɛ no ka"
+  },
   "*": {
     "How to import": "Sɛnea wɔde ba mu",
     "How to import many boards at once": "Sɛnea wɔde bɔɔd pii ba mu prɛko pɛ",

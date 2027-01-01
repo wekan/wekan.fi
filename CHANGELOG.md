@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate repository sync and bulk issue exports for Forgejo, Gitea and
+  GitLab in 133 more locales. Test all three guides across regions. Thanks to xet7.
+
 - Translate the Google Keep, Google Tasks and Microsoft To Do instructions
   for importing fetched JSON in 133 more locales. Thanks to xet7.
 

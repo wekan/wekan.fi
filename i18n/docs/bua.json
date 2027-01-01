@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Оруулгын хуудаһан Google-һээ абадаг. REST API хэрэглэбэл, адли токеноор тэмдэглэлнүүдые өөрөө абаад эльгээгты.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Дээрэхи API дуудалгануудаар гү, али клиентээр өөрөө абагты."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Хадгаламжын синхрончлол ба багса файлууд",
+    "Use": "Шэлэгты",
+    "with the server URL, an access token and": "– Сервер URL · Хандалгын токен · Зам",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Шэлэгты – Гаршаг, Тайлбари. Эдээндэ асуудалай дэлгэрэнгы мэдээ нээгты – Тэмдэгүүд, Түлэб, Һанамжанууд. Тааруулхада зохихо мэдээ болон зүбшөөл хэрэгтэй – Хэмжээн, Спринт, Гаргалта, Гэшүүд. Хадгаламжатай холболго ба файл оруулга тусхай үйлэнүүд.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Шэлэгты – Гаршаг, Тайлбари. Эдээндэ асуудалай дэлгэрэнгы мэдээ нээгты – Тэмдэгүүд, Түлэб, Һанамжанууд. Тааруулхада зохихо мэдээ болон зүбшөөл хэрэгтэй – Гаргалта, Гэшүүд. Хадгаламжатай холболго ба файл оруулга тусхай үйлэнүүд.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Хэдэн хадгаламжын асуудалнуудай JSON файлнуудые суг оруулыт. Багсаар гаргахада асуудалнуудай файлнуудтай ZIP бууна. Хадгаламжа байгуулнагүй, Git түүхэ буулганагүй. Docker соохи хубиин хадгаламжые хоёр дахин синхрончилоод, асуудал ба тайлбаринь нэгэл дахин харагдаа гэжэ шалгаабди. ZIP соо асуудалай гаршаг олообди. Харагты",
+    "test coverage": "шалгалтын хамарса"
+  },
   "*": {
     "How to import": "Яажа оруулхаб",
     "How to import many boards at once": "Хэдэн самбар нэгэ доро оруулха",

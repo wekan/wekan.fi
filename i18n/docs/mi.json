@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ka tiki te whārangi kawemai i ngā tuhipoka mai i Google. Ki te whakamahi i te REST API, māu tonu ngā tuhipoka e tiki mā taua tohu uru anō, ka tuku ai.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Māu tonu e tiki mā ngā karanga API o runga, mā te papatono kiritaki rānei."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Tukutahi pātaka me ngā kōnae maha",
+    "Use": "Kōwhiria",
+    "with the server URL, an access token and": "– Tūmau URL · Tohu urunga · Ara",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Kōwhiria – Taitara, Whakaahuatanga. Whakakāngia ngā taipitopito take mō ēnei – Ngā tapanga, Tūnga, Ngā kōrero. Me whai raraunga me ngā whakaaetanga e tika ana hei whakaōrite – Whakatau tata, Wā mahi poto, Tukunga, Ngā mema. He mahi wehe te hono pātaka me te kawemai kōnae.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Kōwhiria – Taitara, Whakaahuatanga. Whakakāngia ngā taipitopito take mō ēnei – Ngā tapanga, Tūnga, Ngā kōrero. Me whai raraunga me ngā whakaaetanga e tika ana hei whakaōrite – Tukunga, Ngā mema. He mahi wehe te hono pātaka me te kawemai kōnae.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Kawemai ngātahitia ngā kōnae take JSON o ngā pātaka maha. Ka tikiake te kaweake ā-rōpū i tētahi ZIP o ngā kōnae take. Kāore e hanga pātaka, e tārua rānei i te hītori Git. E rua ngā tukutahitanga i tētahi pātaka tūmataiti i Docker. I whakaū mātou kotahi noa te putanga o te take me tana kōrero, ā, i kitea te taitara i te ZIP. Tirohia",
+    "test coverage": "te whānuitanga whakamātautau"
+  },
   "*": {
     "How to import": "Me pēhea te kawemai",
     "How to import many boards at once": "Te kawemai i ngā papa maha i te wā kotahi",

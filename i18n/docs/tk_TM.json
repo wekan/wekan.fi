@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Import sahypasy bellikleri Google-dan alýar. REST API ulananyňyzda şol token bilen bellikleri özüňiz alyp iberiň.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Ýokardaky API çagyryşlary ýa-da müşderi programmasy arkaly özüňiz alyň."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Ammary sinhronlamak we köpçülikleýin faýllar",
+    "Use": "Saýlaň",
+    "with the server URL, an access token and": "– Serwer URL · Giriş tokeni · .Ol",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Saýlaň – Ady, Düşündiriş. Şular üçin meseläniň jikme-jikliklerini işlediň – Bellikler, .Agdaý, Teswirler. Gabat getirmek üçin degişli maglumatlar we rugsatlar gerek – Çaklama, Sprint döwri, Neşir, Agzalar. Ammara birikmek faýl importyndan aýrydyr.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Saýlaň – Ady, Düşündiriş. Şular üçin meseläniň jikme-jikliklerini işlediň – Bellikler, .Agdaý, Teswirler. Gabat getirmek üçin degişli maglumatlar we rugsatlar gerek – Neşir, Agzalar. Ammara birikmek faýl importyndan aýrydyr.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Birnäçe ammaryň mesele JSON faýllaryny bile import ediň. Köpçülikleýin eksport mesele faýllaryny ZIP görnüşinde göçürip alýar. Ammar döretmeýär we Git taryhyny göçürmeýär. Docker-de hususy ammary iki gezek sinhronlap, meseläniň we teswiriniň diňe bir gezek görünendigini barladyk we adyny ZIP içinde tapdyk. Serediň",
+    "test coverage": "synagyň gerimi"
+  },
   "*": {
     "How to import": "Import etmegiň usuly",
     "How to import many boards at once": "Birnäçe tagtany birbada import etmek",

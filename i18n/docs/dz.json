@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "། ནང་འདྲེན་ཤོག་ལེབ་ཀྱིས་ Google ལས་ལེནམ་ཨིན། REST API ལག་ལེན་འཐབ་ད་ཊོ་ཀེན་དེ་གིས་རང་དྲན་ཐོ་ལེན་ཏེ་གཏང།",
     ". Fetch it yourself with the API calls above, or with the client.": "། ལྟག་གི་ API འབོད་བརྡ་ཡང་ན་ཞབས་ཏོག་སྤྱོད་མི་གིས་རང་གིས་ལེན།"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "མཛོད་མཉམ་མཐུན་དང་ཡིག་སྣོད་སྡེབ",
+    "Use": "གདམ་ཁ་རྐྱབས",
+    "with the server URL, an access token and": "– ཞབས་ཞུ་ཆས། URL · འཛུལ་སྤྱོད་ཊོཀ་ཀེན། · ལམ།",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "། གདམ་ཁ་རྐྱབས – མགོ་མིང་།, འགྲེལ་བཤད།། འདི་ཚུ་གི་དོན་ལུ་གནད་དོན་ཁ་གསལ་ལྕོགས་ཅན་བཟོ – ཁ་ཡིག, གནས་ཚད།, བསམ་འཆར།། མཐུན་སྒྲིག་ལུ་འབྲེལ་ཡོད་གནས་སྡུད་དང་གནང་བ་དགོ – ཆེ་ཆུང་།, མགྱོགས་རྒྱུག, གསར་བཏོན།, འཐུས་མི།། མཛོད་མཐུད་ནི་དང་ཡིག་སྣོད་ནང་འདྲེན་སོ་སོ་ཨིན།",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "། གདམ་ཁ་རྐྱབས – མགོ་མིང་།, འགྲེལ་བཤད།། འདི་ཚུ་གི་དོན་ལུ་གནད་དོན་ཁ་གསལ་ལྕོགས་ཅན་བཟོ – ཁ་ཡིག, གནས་ཚད།, བསམ་འཆར།། མཐུན་སྒྲིག་ལུ་འབྲེལ་ཡོད་གནས་སྡུད་དང་གནང་བ་དགོ – གསར་བཏོན།, འཐུས་མི།། མཛོད་མཐུད་ནི་དང་ཡིག་སྣོད་ནང་འདྲེན་སོ་སོ་ཨིན།",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "མཛོད་ལེ་ཤ་གི་གནད་དོན་ JSON ཡིག་སྣོད་གཅིག་ཁར་ནང་འདྲེན་འབད། སྡེབ་ཕྱིར་འདྲེན་གྱིས་གནད་དོན་ཡིག་སྣོད་ ZIP ཕབ་ལེན་འབདཝ་ཨིན། མཛོད་མི་བཟོ་ལ་ Git ལོ་རྒྱུས་འདྲ་བཤུས་མི་འབད། Docker ནང་སྒེར་གྱི་མཛོད་ལུ་མཉམ་མཐུན་ཚར་གཉིས་འབད་དེ་གནད་དོན་དང་བསམ་བཀོད་ཚར་གཅིག་རྐྱངམ་ཅིག་འཐོན་མི་ཞིབ་དཔྱད་འབད་ཡི། ZIP ནང་མགོ་མིང་ཐོབ་ཅི། བལྟ",
+    "test coverage": "བརྟག་ཞིབ་ཁྱབ་ཚད"
+  },
   "*": {
     "How to import": "ནང་འདྲེན་འབད་ཐངས།",
     "How to import many boards at once": "པད་ཤིང་ལེ་ཤ་ཅིག་ཚར་གཅིག་ནང་འདྲེན་འབད་ཐངས།",

@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". درآمد جو صفحو Google مان نوٽ وٺي ٿو. REST API سان ساڳئي ٽوڪن وسيلي پاڻ نوٽ وٺي موڪليو.",
     ". Fetch it yourself with the API calls above, or with the client.": ". مٿين API ڪالن يا ڪلائنٽ سان پاڻ وٺو."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "مخزن جي هم وقتي ۽ گڏيل فائلون",
+    "Use": "چونڊيو",
+    "with the server URL, an access token and": "– سرور URL · رسائي ٽوڪن · رستو",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". چونڊيو – عنوان، تفصيل. هنن لاءِ مسئلي جا تفصيل چالو ڪريو – ليبل، حالت، تبصرا. ملائڻ لاءِ لاڳاپيل ڊيٽا ۽ اجازتون گهرجن – ڪاٿو، اسپرنٽ، رليز، ميمبر. مخزن سان ڳانڍاپو فائل درآمد کان الڳ آهي.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". چونڊيو – عنوان، تفصيل. هنن لاءِ مسئلي جا تفصيل چالو ڪريو – ليبل، حالت، تبصرا. ملائڻ لاءِ لاڳاپيل ڊيٽا ۽ اجازتون گهرجن – رليز، ميمبر. مخزن سان ڳانڍاپو فائل درآمد کان الڳ آهي.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "ڪيترن مخزنن جي مسئلن جون JSON فائلون گڏ درآمد ڪريو. گڏيل برآمد مسئلن جي فائلن جي ZIP ڊائونلوڊ ڪري ٿي. اهو مخزن نٿو ٺاهي ۽ Git تاريخ نقل نٿو ڪري. Docker ۾ نجي مخزن ٻه ڀيرا هم وقت ڪيوسين، ڏٺوسين ته مسئلو ۽ ان جو تبصرو رڳو هڪ ڀيرو ظاهر ٿيا ۽ عنوان ZIP ۾ مليو. ڏسو",
+    "test coverage": "جاچ جو دائرو"
+  },
   "*": {
     "How to import": "درآمد ڪرڻ جو طريقو",
     "How to import many boards at once": "هڪ ئي وقت ڪيترائي بورڊ درآمد ڪرڻ",

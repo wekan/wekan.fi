@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Bogga soo dejintu qoraallada ayuu ka soo qaadaa Google. Marka aad adeegsato REST API, adigu soo qaado qoraallada adigoo isticmaalaya isla summadda ka dibna dir.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Adigu ku soo qaado wicitaannada API ee kore ama barnaamijka macmiilka."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Isku waafajinta kaydka iyo faylal badan",
+    "Use": "Dooro",
+    "with the server URL, an access token and": "– Adeege URL · Token gelitaan · Jidka",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Dooro – Cinwaan, Sharaxaad. Daar faahfaahinta arrinta si aad u hesho – Calaamado, Xaalad, Faallooyin. Isku aaddintu waxay u baahan tahay xogta iyo oggolaanshaha ku habboon – Qiyaas, Wareegga shaqada, Sii-deyn, Xubnaha. Ku xidhidda kaydku waa hawl ka duwan soo dejinta faylka.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Dooro – Cinwaan, Sharaxaad. Daar faahfaahinta arrinta si aad u hesho – Calaamado, Xaalad, Faallooyin. Isku aaddintu waxay u baahan tahay xogta iyo oggolaanshaha ku habboon – Sii-deyn, Xubnaha. Ku xidhidda kaydku waa hawl ka duwan soo dejinta faylka.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Wada soo deji faylasha JSON ee arrimaha kaydad badan. Dhoofinta wadarta ahi waxay soo dejisaa ZIP faylasha arrimaha ah. Ma samayso kayd mana koobiyeyso taariikhda Git. Laba jeer ayaan isku waafajinnay kayd gaar ah oo Docker ku jira, waxaan hubinnay in arrinta iyo faalladu hal mar muuqdeen, cinwaankana waxaan ka helnay ZIP. Eeg",
+    "test coverage": "baaxadda tijaabada"
+  },
   "*": {
     "How to import": "Sida xogta loo soo dejiyo",
     "How to import many boards at once": "Sida dhowr sabuuradood hal mar loo soo dejiyo",

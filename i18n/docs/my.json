@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "။ တင်သွင်းစာမျက်နှာက Google မှ မှတ်စုများကို ရယူသည်။ REST API သုံးလျှင် ထိုတိုကင်ဖြင့်ပင် မှတ်စုများကို ကိုယ်တိုင်ရယူပြီး ပို့ပါ။",
     ". Fetch it yourself with the API calls above, or with the client.": "။ အထက်ပါ API ခေါ်ဆိုမှုများ သို့မဟုတ် ကလိုင်းယင့်ဖြင့် ကိုယ်တိုင်ရယူပါ။"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "သိုလှောင်ရုံ စင့်ခ်လုပ်ခြင်းနှင့် ဖိုင်အစုလိုက်လုပ်ဆောင်ခြင်း",
+    "Use": "ရွေးပါ",
+    "with the server URL, an access token and": "– ဆာဗာ URL · ဝင်ရောက်ခွင့်တိုကင် · လမ်းကြောင်း",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "။ ရွေးပါ – ခေါင်းစဉ်, ဖော်ပြချက်။ အောက်ပါအချက်များအတွက် ပြဿနာအသေးစိတ်ကို ဖွင့်ပါ – အညွှန်းများ, အခြေအနေ, မှတ်ချက်များ။ ချိတ်ဆက်သတ်မှတ်ရန် သက်ဆိုင်ရာဒေတာနှင့် ခွင့်ပြုချက်လိုသည် – ခန့်မှန်းချက်, စပရင့်, ထုတ်ဝေမှု, အဖွဲ့ဝင်များ။ သိုလှောင်ရုံချိတ်ဆက်ခြင်းနှင့် ဖိုင်တင်သွင်းခြင်း သီးခြားဖြစ်သည်။",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "။ ရွေးပါ – ခေါင်းစဉ်, ဖော်ပြချက်။ အောက်ပါအချက်များအတွက် ပြဿနာအသေးစိတ်ကို ဖွင့်ပါ – အညွှန်းများ, အခြေအနေ, မှတ်ချက်များ။ ချိတ်ဆက်သတ်မှတ်ရန် သက်ဆိုင်ရာဒေတာနှင့် ခွင့်ပြုချက်လိုသည် – ထုတ်ဝေမှု, အဖွဲ့ဝင်များ။ သိုလှောင်ရုံချိတ်ဆက်ခြင်းနှင့် ဖိုင်တင်သွင်းခြင်း သီးခြားဖြစ်သည်။",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "သိုလှောင်ရုံများမှ ပြဿနာ JSON ဖိုင်များကို အတူတင်သွင်းပါ။ အစုလိုက်ထုတ်လျှင် ပြဿနာဖိုင်များ၏ ZIP ကို ဒေါင်းလုဒ်လုပ်သည်။ သိုလှောင်ရုံမဖန်တီးသလို Git မှတ်တမ်းလည်း မကူးပါ။ Docker ထဲက သီးသန့်သိုလှောင်ရုံကို နှစ်ကြိမ်စင့်ခ်လုပ်ပြီး ပြဿနာနှင့်မှတ်ချက် တစ်ကြိမ်သာပေါ်ကြောင်း စစ်ဆေးကာ ZIP ထဲတွင် ခေါင်းစဉ်တွေ့ခဲ့သည်။ ကြည့်ရန်",
+    "test coverage": "စမ်းသပ်မှုအတိုင်းအတာ"
+  },
   "*": {
     "How to import": "တင်သွင်းနည်း",
     "How to import many boards at once": "ဘုတ်များစွာကို တစ်ပြိုင်နက် တင်သွင်းနည်း",

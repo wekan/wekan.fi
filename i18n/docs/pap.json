@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". E página di importashon ta buska datonan di Google. Ku API REST, buska e notanan bo mes ku e mes token i manda nan.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Buska nan bo mes ku e yamadanan API ariba òf ku e kliente."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Sinkronisashon di repositorio i grupo di fail",
+    "Use": "Skohe",
+    "with the server URL, an access token and": "– Sirbidó URL · Token di akseso · Ruta",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Skohe – Título, Deskripshon. Aktivá detayenan di problema pa – Etiketanan, Estado, Komentarionan. Pa hasi e korespondensianan aki mester tin e dato i pèrmisunan adekuá – Estimashon, Periodo di sprint, Vershon, Miembronan. Konekshon ku un repositorio i importashon di fail ta dos operashon separá.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Skohe – Título, Deskripshon. Aktivá detayenan di problema pa – Etiketanan, Estado, Komentarionan. Pa hasi e korespondensianan aki mester tin e dato i pèrmisunan adekuá – Vershon, Miembronan. Konekshon ku un repositorio i importashon di fail ta dos operashon separá.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Importá huntu e failnan JSON di problema di varios repositorio. Eksportashon masivo ta baha un ZIP ku e failnan. E no ta krea repositorio ni kopia historia di Git. Nos a sinkronisá un repositorio privá den Docker dos biaha. Nos a kontrolá ku un problema i su komentario a aparesé un solo biaha i a haña su título den e ZIP. Wak",
+    "test coverage": "kobertura di tèst"
+  },
   "*": {
     "How to import": "Kon pa importá",
     "How to import many boards at once": "Kon pa importá varios tabla na mes momentu",

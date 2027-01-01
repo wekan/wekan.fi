@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Na tabana ni vakacuru e kauta mai na ivola lekaleka mai Google. Ni o vakayagataka na REST API, kauta ga mai o iko ena ivakatakilakila vata oya ka vakauta.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Kauta mai o iko ena veikacivi ni API e cake se ena porokaramu ni dauvakayagataka."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Veisemati ni ikovukovu kei na vuqa na faili",
+    "Use": "Digitaka",
+    "with the server URL, an access token and": "– Seva URL · Token ni curu · Sala",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Digitaka – Ulutaga, Vakamacala. Dolava na matailalai ni leqa me baleta – Ivakatakilakila, iTuvaki, Vakasama. Na veisemati e gadreva na itukutuku kei na veivakadonui veiganiti – Levu, Cici totolo, Tabaki, Lewe ni soqosoqo. E duidui na sema ki na ikovukovu kei na vakacuru faili.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Digitaka – Ulutaga, Vakamacala. Dolava na matailalai ni leqa me baleta – Ivakatakilakila, iTuvaki, Vakasama. Na veisemati e gadreva na itukutuku kei na veivakadonui veiganiti – Tabaki, Lewe ni soqosoqo. E duidui na sema ki na ikovukovu kei na vakacuru faili.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Vakacuruma vata na faili JSON ni leqa mai na vica na ikovukovu. Na vakau vakayauyau e lavetaka na ZIP ni faili ni leqa. E sega ni bulia na ikovukovu se lavetaka na itukutuku makawa ni Git. Keitou a veisemati vakarua ena dua na ikovukovu taqomaki ena Docker, raica ni dua ga na gauna e basika kina na leqa kei na kena ivakamacala ka kunea na ulutaga ena ZIP. Raica",
+    "test coverage": "na ka e vakatovolei"
+  },
   "*": {
     "How to import": "Sala ni kau mai",
     "How to import many boards at once": "Kauta mai e vica na papa ena dua ga na gauna",

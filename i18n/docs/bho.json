@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": "। आयात पन्ना Google से नोट ले आवेला। REST API खातिर ओही टोकन से खुद नोट मँगाईं आ भेजीं।",
     ". Fetch it yourself with the API calls above, or with the client.": "। ऊपर दिहल API कॉल भा क्लाइंट से खुद मँगाईं।"
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "रिपॉजिटरी सिंक आ एक साथ कई फाइल",
+    "Use": "चुनीं",
+    "with the server URL, an access token and": "– सर्वर URL · एक्सेस टोकन · पथ",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। चुनीं – शीर्षक, विवरण। एह खातिर मुद्दा के विवरण चालू करीं – लेबल, स्थिति, टिप्पणी। मिलान खातिर संबंधित डेटा आ अनुमति जरूरी बा – अनुमान, स्प्रिंट, रिलीज, सदस्य। रिपॉजिटरी से जुड़ल आ फाइल आयात अलग काम हवे।",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": "। चुनीं – शीर्षक, विवरण। एह खातिर मुद्दा के विवरण चालू करीं – लेबल, स्थिति, टिप्पणी। मिलान खातिर संबंधित डेटा आ अनुमति जरूरी बा – रिलीज, सदस्य। रिपॉजिटरी से जुड़ल आ फाइल आयात अलग काम हवे।",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "कई रिपॉजिटरी के मुद्दा वाली JSON फाइल एक साथ आयात करीं। सामूहिक निर्यात मुद्दा के फाइल के ZIP डाउनलोड करेला। ई रिपॉजिटरी ना बनावेला आ ना Git इतिहास के नकल करेला। हमनी के Docker में निजी रिपॉजिटरी दू बेर सिंक कइनी जा। जाँच में मुद्दा आ ओकर टिप्पणी खाली एक बेर दिखल आ शीर्षक ZIP में मिलल। देखीं",
+    "test coverage": "जाँच के दायरा"
+  },
   "*": {
     "How to import": "आयात कइसे करीं",
     "How to import many boards at once": "एके बेर में कई गो बोर्ड आयात कइसे करीं",

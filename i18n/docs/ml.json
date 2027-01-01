@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". ഇറക്കുമതി പേജ് Google ൽ നിന്ന് കുറിപ്പുകൾ എടുക്കുന്നു. REST API ഉപയോഗിക്കുമ്പോൾ അതേ ടോക്കൺ ഉപയോഗിച്ച് കുറിപ്പുകൾ സ്വയം എടുത്ത് അയയ്ക്കുക.",
     ". Fetch it yourself with the API calls above, or with the client.": ". മുകളിലെ API കോളുകളോ ക്ലയന്റോ ഉപയോഗിച്ച് സ്വയം എടുക്കുക."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "ശേഖര സമന്വയവും കൂട്ടമായുള്ള ഫയൽ കൈകാര്യം ചെയ്യലും",
+    "Use": "തിരഞ്ഞെടുക്കുക",
+    "with the server URL, an access token and": "– സെർവർ URL · ആക്സസ് ടോക്കൺ · പാത",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". തിരഞ്ഞെടുക്കുക – തലക്കെട്ട്, വിവരണം. ഇവയ്ക്കായി പ്രശ്നത്തിന്റെ വിശദാംശങ്ങൾ പ്രവർത്തനക്ഷമമാക്കുക – ലേബലുകൾ, നില, അഭിപ്രായങ്ങൾ. പൊരുത്തപ്പെടുത്താൻ ബന്ധപ്പെട്ട ഡാറ്റയും അനുമതികളും വേണം – കണക്കാക്കൽ, സ്പ്രിന്റ്, റിലീസ്, അംഗങ്ങൾ. ശേഖരവുമായി ബന്ധിപ്പിക്കുന്നതും ഫയൽ ഇറക്കുമതിയും വെവ്വേറെയാണ്.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". തിരഞ്ഞെടുക്കുക – തലക്കെട്ട്, വിവരണം. ഇവയ്ക്കായി പ്രശ്നത്തിന്റെ വിശദാംശങ്ങൾ പ്രവർത്തനക്ഷമമാക്കുക – ലേബലുകൾ, നില, അഭിപ്രായങ്ങൾ. പൊരുത്തപ്പെടുത്താൻ ബന്ധപ്പെട്ട ഡാറ്റയും അനുമതികളും വേണം – റിലീസ്, അംഗങ്ങൾ. ശേഖരവുമായി ബന്ധിപ്പിക്കുന്നതും ഫയൽ ഇറക്കുമതിയും വെവ്വേറെയാണ്.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "പല ശേഖരങ്ങളിലെ പ്രശ്നങ്ങളുടെ JSON ഫയലുകൾ ഒരുമിച്ച് ഇറക്കുമതി ചെയ്യുക. കൂട്ടമായി കയറ്റുമതി ചെയ്യുമ്പോൾ പ്രശ്ന ഫയലുകളുടെ ZIP ലഭിക്കും. ശേഖരങ്ങൾ സൃഷ്ടിക്കുകയോ Git ചരിത്രം പകർത്തുകയോ ഇല്ല. Docker ലെ സ്വകാര്യ ശേഖരം രണ്ടുതവണ സമന്വയിപ്പിച്ച് പ്രശ്നവും അതിന്റെ അഭിപ്രായവും ഒരിക്കൽ മാത്രമാണ് വന്നതെന്ന് ഉറപ്പാക്കി. ZIP ൽ പ്രശ്നത്തിന്റെ തലക്കെട്ടും കണ്ടു. കാണുക",
+    "test coverage": "പരിശോധനയുടെ പരിധി"
+  },
   "*": {
     "How to import": "ഇറക്കുമതി ചെയ്യുന്നതെങ്ങനെ",
     "How to import many boards at once": "ഒരേസമയം ഒന്നിലധികം ബോർഡുകൾ ഇറക്കുമതി ചെയ്യുന്നതെങ്ങനെ",

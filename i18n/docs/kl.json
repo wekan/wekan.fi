@@ -24,6 +24,15 @@
     ". Fetching from Google is the import page's step; with the REST API, fetch the notes yourself with the same token and send them.": ". Ilanngussinermi qupperneq Google-mit aallertarpoq. REST API atorlugu nammineq tokeni taanna atorlugu allattukkat aakkit nassiullugillu.",
     ". Fetch it yourself with the API calls above, or with the client.": ". Nammineq qulaani API qinnuteqaatit imaluunniit klienti atorlugit aakkit."
   },
+  "@repository-sync": {
+    "Repository Sync and bulk files": "Toqqorsiviup ataqatigiissinnera filillu arlallit",
+    "Use": "Toqqaruk",
+    "with the server URL, an access token and": "– Serveri URL · Iserfissamut token · Aqqut",
+    ". Select title and description, and enable issue details for labels, status and comments. Estimate, sprint, release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Toqqaruk – Qulequtaq, Nassuiaat. Suliassap paasissutissartai makkununnga ikikkit – Nalunaaqutsersuutit, Killiffik, Oqaaseqaatit. Atassusiinissamut paasissutissat akuersissutillu pisariaqartinneqarput – Angissuseq, Sprinti, Saqqummersitaq, Ilaasortat. Toqqorsivimmut attaveqarneq filinik ilanngussinermit allaavoq.",
+    ". Select title and description, and enable issue details for labels, status and comments. Release and member mapping require the relevant data and permissions. A repository connection is separate from file import.": ". Toqqaruk – Qulequtaq, Nassuiaat. Suliassap paasissutissartai makkununnga ikikkit – Nalunaaqutsersuutit, Killiffik, Oqaaseqaatit. Atassusiinissamut paasissutissat akuersissutillu pisariaqartinneqarput – Saqqummersitaq, Ilaasortat. Toqqorsivimmut attaveqarneq filinik ilanngussinermit allaavoq.",
+    "For multiple repositories, import their issue JSON files together. Bulk export downloads a ZIP of issue files. It does not create repositories or copy Git history. In a private Docker repository we ran Sync twice, checked that one issue and its comment appeared once, and found the issue title in the bulk ZIP. See": "Toqqorsiviit arlallit suliassaasa JSON filii ataatsikkut ilanngukkit. Ataatsikkut annissinermi suliassat filii ZIP-inngorlugit aaneqartarput. Toqqorsivinnik pilersitsisanngilaq Git-illu oqaluttuassartaa assilineqarneq ajorpoq. Docker-imi toqqorsivik matoqqasoq marloriarluta ataqatigiissipparput. Suliassaq oqaaseqaataalu ataasiaannarlutik takkuttut takuarput, taaguutaalu ZIP-imi nassaaralugu. Takuuk",
+    "test coverage": "misilinneqartut"
+  },
   "*": {
     "How to import": "Isertitseriaaseq",
     "How to import many boards at once": "Ilisarnaatinik arlalinnik ataatsikkut isertitsineq",
