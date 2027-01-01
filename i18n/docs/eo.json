@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– Teksto de la dosiero aŭ",
+    "with the file's text, the JSON, or a": "– Teksto de la dosiero, JSON aŭ",
+    "with one card's": "– Datumoj de unu karto en formato",
+    "with one room's": "– Datumoj de unu ĉambro en formato",
+    "text, or a": "Teksto aŭ",
+    "as": "en la formo"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON aŭ",
+    "with the JSON,": "– JSON,",
+    "with": "– Sendi",
+    "for a": "por dosiero de tipo",
+    "for the": "por dosiero de tipo",
+    ", or": "aŭ",
+    "The fetched JSON can be imported like an export file:": "La ricevitan JSON oni povas importi kiel eksportitan dosieron:"
+  },
   "*": {
     "How to import": "Kiel importi",
     "How to import many boards at once": "Kiel importi plurajn tabulojn samtempe",

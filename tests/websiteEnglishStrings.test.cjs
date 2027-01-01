@@ -2036,3 +2036,28 @@ test('API import instructions keep the service names and connection requirements
     }
   }
 });
+
+test('archive request translations apply only beside the corresponding code samples', async () => {
+  const { translator } = await import('../js/translate-text.mjs');
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const zip = '{ "zipBase64": "..." }';
+  const binary = '{ "binaryBase64": "..." }';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const docs = require('../i18n/docs/' + name + '.json');
+    const discord = translator({ __docs: docs }, base + 'Discord/');
+    const teams = translator({ __docs: docs }, base + 'Microsoft-Teams/');
+    for (const [translate, scope, source, match, other] of [
+      [discord, '@zip-request', 'as', zip, binary],
+      [discord, '@zip-request', "with the file's text, or a", '.zip', '.msg'],
+      [teams, '@microsoft-request', 'with the JSON,', binary, zip],
+      [teams, '@microsoft-request', 'for a', '.tar', '.txt'],
+    ]) {
+      const expected = docs[scope][source];
+      assert.ok(expected && expected !== source, name + ' ' + source);
+      assert.equal(translate(source, { textContent: match }), expected, name);
+      assert.equal(translate(source, { textContent: other }), undefined, name);
+    }
+    assert.equal(discord('for a', { textContent: '.tar' }), undefined, name);
+  }
+});

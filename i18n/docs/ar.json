@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– نص الملف أو",
+    "with the file's text, the JSON, or a": "– نص الملف، JSON أو",
+    "with one card's": "– بيانات بطاقة واحدة بتنسيق",
+    "with one room's": "– بيانات غرفة واحدة بتنسيق",
+    "text, or a": "نص أو",
+    "as": "بالصيغة"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON أو",
+    "with the JSON,": "– JSON،",
+    "with": "– إرسال",
+    "for a": "لملف بامتداد",
+    "for the": "لملف بامتداد",
+    ", or": "أو",
+    "The fetched JSON can be imported like an export file:": "يمكن استيراد بيانات JSON المجلوبة مثل ملف التصدير:"
+  },
   "*": {
     "How to import": "كيفية الاستيراد",
     "How to import many boards at once": "استيراد عدة لوحات دفعة واحدة",

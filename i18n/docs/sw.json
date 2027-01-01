@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– Maandishi ya faili au",
+    "with the file's text, the JSON, or a": "– Maandishi ya faili, JSON au",
+    "with one card's": "– Data ya kadi moja katika umbizo",
+    "with one room's": "– Data ya chumba kimoja katika umbizo",
+    "text, or a": "Maandishi au",
+    "as": "kwa namna hii"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON au",
+    "with the JSON,": "– JSON,",
+    "with": "– Tuma",
+    "for a": "kwa faili la aina",
+    "for the": "kwa faili la aina",
+    ", or": "au",
+    "The fetched JSON can be imported like an export file:": "Unaweza kuleta JSON iliyopatikana kama faili lililohamishwa:"
+  },
   "*": {
     "How to import": "Jinsi ya kuingiza data",
     "How to import many boards at once": "Jinsi ya kuingiza ubao zaidi ya mmoja kwa wakati mmoja",

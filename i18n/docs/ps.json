@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– د دوتنې متن یا",
+    "with the file's text, the JSON, or a": "– د دوتنې متن، JSON یا",
+    "with one card's": "– د یوه کارت معلومات",
+    "with one room's": "– د یوې خونې معلومات",
+    "text, or a": "متن یا",
+    "as": "په دې بڼه"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON یا",
+    "with the JSON,": "– JSON،",
+    "with": "– ولېږئ",
+    "for a": "د دوتنې ډول",
+    "for the": "د دوتنې ډول",
+    ", or": "یا",
+    "The fetched JSON can be imported like an export file:": "ترلاسه شوی JSON د صادرې شوې دوتنې په څېر واردولی شئ:"
+  },
   "*": {
     "How to import": "د واردولو طریقه",
     "How to import many boards at once": "په یو ځل د څو تختو واردول",

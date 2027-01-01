@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– ข้อความในไฟล์ หรือ",
+    "with the file's text, the JSON, or a": "– ข้อความในไฟล์, JSON หรือ",
+    "with one card's": "– ข้อมูลการ์ดหนึ่งใบในรูปแบบ",
+    "with one room's": "– ข้อมูลห้องหนึ่งห้องในรูปแบบ",
+    "text, or a": "ข้อความ หรือ",
+    "as": "ในรูปแบบ"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON หรือ",
+    "with the JSON,": "– JSON,",
+    "with": "– ส่ง",
+    "for a": "สำหรับไฟล์",
+    "for the": "สำหรับไฟล์",
+    ", or": "หรือ",
+    "The fetched JSON can be imported like an export file:": "นำเข้า JSON ที่ดึงมาได้เช่นเดียวกับไฟล์ส่งออก:"
+  },
   "*": {
     "How to import": "วิธีนำเข้า",
     "How to import many boards at once": "วิธีนำเข้าหลายบอร์ดพร้อมกัน",

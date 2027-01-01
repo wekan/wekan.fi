@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– 文件文本 或",
+    "with the file's text, the JSON, or a": "– 文件文本，JSON 或",
+    "with one card's": "– 单张卡片的",
+    "with one room's": "– 单个聊天室的",
+    "text, or a": "文本 或",
+    "as": "格式为"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON 或",
+    "with the JSON,": "– JSON，",
+    "with": "– 发送",
+    "for a": "适用于",
+    "for the": "适用于",
+    ", or": "或",
+    "The fetched JSON can be imported like an export file:": "获取的 JSON 可像导出文件一样导入："
+  },
   "*": {
     "How to import": "如何导入",
     "How to import many boards at once": "一次导入多个看板",

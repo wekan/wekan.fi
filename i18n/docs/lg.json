@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– Ebiwandiiko bya fayiro oba",
+    "with the file's text, the JSON, or a": "– Ebiwandiiko bya fayiro, JSON oba",
+    "with one card's": "– Ebikwata ku kaadi emu mu nsengeka",
+    "with one room's": "– Ebikwata ku kisenge kimu mu nsengeka",
+    "text, or a": "Ebiwandiiko oba",
+    "as": "mu ngeri eno"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON oba",
+    "with the JSON,": "– JSON,",
+    "with": "– Weereza",
+    "for a": "ku fayiro ey’ekika",
+    "for the": "ku fayiro ey’ekika",
+    ", or": "oba",
+    "The fetched JSON can be imported like an export file:": "Osobola okuyingiza JSON efuniddwa nga fayiro eyafulumizibwa:"
+  },
   "*": {
     "How to import": "Engeri y'okuyingizaamu",
     "How to import many boards at once": "Okuyingiza embaawo nnyingi omulundi gumu",

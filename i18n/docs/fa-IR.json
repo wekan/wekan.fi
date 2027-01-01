@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– متن فایل یا",
+    "with the file's text, the JSON, or a": "– متن فایل، JSON یا",
+    "with one card's": "– داده‌های یک کارت با قالب",
+    "with one room's": "– داده‌های یک اتاق با قالب",
+    "text, or a": "متن یا",
+    "as": "به صورت"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON یا",
+    "with the JSON,": "– JSON،",
+    "with": "– ارسال",
+    "for a": "برای فایل",
+    "for the": "برای فایل",
+    ", or": "یا",
+    "The fetched JSON can be imported like an export file:": "می‌توانید JSON دریافت‌شده را مانند فایل خروجی وارد کنید:"
+  },
   "*": {
     "How to import": "روش وارد کردن",
     "How to import many boards at once": "وارد کردن هم‌زمان چند تابلو",

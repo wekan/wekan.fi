@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate ZIP and Microsoft import request examples in 133 more locales.
+  Check that file extensions and payloads select the right wording. Thanks to xet7.
+
 - Translate API batch import steps for eight services in 133 more locales.
   Check setup instructions and search results in every region. Thanks to xet7.
 

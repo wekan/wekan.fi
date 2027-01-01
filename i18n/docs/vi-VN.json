@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– Văn bản trong tệp hoặc",
+    "with the file's text, the JSON, or a": "– Văn bản trong tệp, JSON hoặc",
+    "with one card's": "– Dữ liệu một thẻ ở định dạng",
+    "with one room's": "– Dữ liệu một phòng ở định dạng",
+    "text, or a": "Văn bản hoặc",
+    "as": "dưới dạng"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON hoặc",
+    "with the JSON,": "– JSON,",
+    "with": "– Gửi",
+    "for a": "cho tệp",
+    "for the": "cho tệp",
+    ", or": "hoặc",
+    "The fetched JSON can be imported like an export file:": "Có thể nhập JSON đã lấy giống như tệp xuất:"
+  },
   "*": {
     "How to import": "Cách nhập",
     "How to import many boards at once": "Cách nhập nhiều bảng cùng lúc",

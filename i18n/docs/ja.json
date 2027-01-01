@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– ファイルのテキスト または",
+    "with the file's text, the JSON, or a": "– ファイルのテキスト，JSON または",
+    "with one card's": "– カード1枚の",
+    "with one room's": "– ルーム1つの",
+    "text, or a": "テキスト または",
+    "as": "送信形式"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON または",
+    "with the JSON,": "– JSON，",
+    "with": "– 送信",
+    "for a": "対象ファイル",
+    "for the": "対象ファイル",
+    ", or": "または",
+    "The fetched JSON can be imported like an export file:": "取得した JSON はエクスポートファイルと同じようにインポートできます："
+  },
   "*": {
     "How to import": "インポート方法",
     "How to import many boards at once": "複数のボードを一括でインポートする方法",

@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– Файлын текст эсвэл",
+    "with the file's text, the JSON, or a": "– Файлын текст, JSON эсвэл",
+    "with one card's": "– Нэг картын өгөгдөл",
+    "with one room's": "– Нэг өрөөний өгөгдөл",
+    "text, or a": "Текст эсвэл",
+    "as": "ийм хэлбэрээр"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON эсвэл",
+    "with the JSON,": "– JSON,",
+    "with": "– Илгээх",
+    "for a": "файлын төрөл",
+    "for the": "файлын төрөл",
+    ", or": "эсвэл",
+    "The fetched JSON can be imported like an export file:": "Татаж авсан JSON-ийг экспортын файл шиг импортолж болно:"
+  },
   "*": {
     "How to import": "Хэрхэн импортлох вэ",
     "How to import many boards at once": "Хэд хэдэн самбарыг нэг дор хэрхэн импортлох вэ",

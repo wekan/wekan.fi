@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– Fayl matni yoki",
+    "with the file's text, the JSON, or a": "– Fayl matni, JSON yoki",
+    "with one card's": "– Bitta kartaning",
+    "with one room's": "– Bitta xonaning",
+    "text, or a": "matni yoki",
+    "as": "quyidagi shaklda"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON yoki",
+    "with the JSON,": "– JSON,",
+    "with": "– Yuborish",
+    "for a": "fayl turi",
+    "for the": "fayl turi",
+    ", or": "yoki",
+    "The fetched JSON can be imported like an export file:": "Olingan JSON maʼlumotlarini eksport fayli kabi import qilish mumkin:"
+  },
   "*": {
     "How to import": "Import qilish usuli",
     "How to import many boards at once": "Bir nechta taxtani bir vaqtda import qilish",

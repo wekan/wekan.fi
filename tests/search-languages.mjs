@@ -494,6 +494,53 @@ try {
       check(connection, localized, name, target);
       check(setup, localized, name, target);
     }
+    const zipSuffix = english['wekan-fi-text-c9603a1adbac4e48a847'];
+    const zipBody = '{ "zipBase64": "..." }';
+    const zipWords = dictionary.__docs['@zip-request'];
+    for (const service of ['Discord', 'Evernote', 'Google-Takeout', 'Mail', 'Mattermost', 'Slack',
+      'Telegram', 'WhatsApp', 'Fizzy', 'Rocket-Chat', 'Website']) {
+      const target = formats + service + '/';
+      const t = translator(dictionary, target);
+      const item = service === 'Fizzy' ? "with one card's" : service === 'Rocket-Chat' ? "with one room's" : null;
+      const file = service === 'Website' ? "with the file's text, the JSON, or a" : "with the file's text, or a";
+      const lead = item ? item + ' .json text, or a' : file;
+      const translated = item ? zipWords[item] + ' .json ' + zipWords['text, or a'] : zipWords[file];
+      assert.ok(translated && translated !== lead, name + ' ' + service);
+      assert.equal(t(' as ', { textContent: zipBody }), ' ' + zipWords.as + ' ', name);
+      assert.equal(t(' as ', { textContent: '{ "binaryBase64": "..." }' }), undefined, name);
+      check(translated + ' .zip ' + zipWords.as + ' ' + zipBody, localized, name, target);
+      check(lead + ' .zip as ' + zipBody, localized, name, target);
+      if (!item && service !== 'Website') {
+        const suffix = t(zipSuffix);
+        assert.ok(suffix && /^(?:[,،፣]\s|，)/u.test(suffix), name);
+        check(suffix, localized, name, target);
+        check(zipSuffix, localized, name, target);
+      }
+    }
+    const microsoft = dictionary.__docs['@microsoft-request'];
+    const binaryBody = '{ "binaryBase64": "..." }';
+    for (const [service, first, ext] of [
+      ['OneNote', 'with the JSON, or', null],
+      ['Outlook', 'with', '.msg'],
+      ['Teams', 'with the JSON,', '.tar'],
+    ]) {
+      const target = formats + 'Microsoft-' + service + '/';
+      const t = translator(dictionary, target);
+      const route = 'POST /api/boards/import/' + service.toLowerCase();
+      const original = ext ? first + ' ' + binaryBody + ' for a ' + ext + ', or ' + zipBody + ' for a .zip' :
+        first + ' ' + zipBody + ' for the .zip';
+      const localizedRequest = ext ?
+        [microsoft[first], binaryBody, microsoft['for a'], ext, microsoft[', or'], zipBody, microsoft['for a'], '.zip'] :
+        [microsoft[first], zipBody, microsoft['for the'], '.zip'];
+      check(route + ' ' + original, localized, name, target);
+      check(route + ' ' + localizedRequest.join(' '), localized, name, target);
+      assert.equal(t('with', {textContent: zipBody}), undefined, name);
+      assert.equal(t('for a', {textContent: '.txt'}), undefined, name);
+    }
+    const todoImport = formats + 'Microsoft-To-Do/';
+    const fetched = english['wekan-fi-text-f11c35cf733608905955'];
+    check(fetched, localized, name, todoImport);
+    check(microsoft[fetched], localized, name, todoImport);
     const menuLabel = guide(menu);
     assert.ok(menuLabel?.endsWith(' → Asana'), 'Import path in ' + name);
     check(menuLabel, localized, name, asana);
@@ -997,53 +1044,6 @@ try {
       check(field('until deleted (no retention)'), localized, name, inventory);
       check('until deleted (no retention)', localized, name, inventory);
       check(field('defined:') + ' models/actions.js', localized, name, inventory);
-      const zipSuffix = english['wekan-fi-text-c9603a1adbac4e48a847'];
-      const zipBody = '{ "zipBase64": "..." }';
-      const zipWords = dictionary.__docs['@zip-request'];
-      for (const service of ['Discord', 'Evernote', 'Google-Takeout', 'Mail', 'Mattermost', 'Slack',
-        'Telegram', 'WhatsApp', 'Fizzy', 'Rocket-Chat', 'Website']) {
-        const target = formats + service + '/';
-        const t = translator(dictionary, target);
-        const item = service === 'Fizzy' ? "with one card's" : service === 'Rocket-Chat' ? "with one room's" : null;
-        const file = service === 'Website' ? "with the file's text, the JSON, or a" : "with the file's text, or a";
-        const lead = item ? item + ' .json text, or a' : file;
-        const translated = item ? zipWords[item] + ' .json ' + zipWords['text, or a'] : zipWords[file];
-        assert.ok(translated && translated !== lead, name + ' ' + service);
-        assert.equal(t(' as ', { textContent: zipBody }), ' ' + zipWords.as + ' ', name);
-        assert.equal(t(' as ', { textContent: '{ "binaryBase64": "..." }' }), undefined, name);
-        check(translated + ' .zip ' + zipWords.as + ' ' + zipBody, localized, name, target);
-        check(lead + ' .zip as ' + zipBody, localized, name, target);
-        if (!item && service !== 'Website') {
-          const suffix = t(zipSuffix);
-          assert.ok(suffix && suffix.startsWith(', '), name);
-          check(suffix, localized, name, target);
-          check(zipSuffix, localized, name, target);
-        }
-      }
-      const microsoft = dictionary.__docs['@microsoft-request'];
-      const binaryBody = '{ "binaryBase64": "..." }';
-      for (const [service, first, ext] of [
-        ['OneNote', 'with the JSON, or', null],
-        ['Outlook', 'with', '.msg'],
-        ['Teams', 'with the JSON,', '.tar'],
-      ]) {
-        const target = formats + 'Microsoft-' + service + '/';
-        const t = translator(dictionary, target);
-        const route = 'POST /api/boards/import/' + service.toLowerCase();
-        const original = ext ? first + ' ' + binaryBody + ' for a ' + ext + ', or ' + zipBody + ' for a .zip' :
-          first + ' ' + zipBody + ' for the .zip';
-        const localizedRequest = ext ?
-          [microsoft[first], binaryBody, microsoft['for a'], ext, microsoft[', or'], zipBody, microsoft['for a'], '.zip'] :
-          [microsoft[first], zipBody, microsoft['for the'], '.zip'];
-        check(route + ' ' + original, localized, name, target);
-        check(route + ' ' + localizedRequest.join(' '), localized, name, target);
-        assert.equal(t('with', {textContent: zipBody}), undefined, name);
-        assert.equal(t('for a', {textContent: '.txt'}), undefined, name);
-      }
-      const todoImport = formats + 'Microsoft-To-Do/';
-      const fetched = english['wekan-fi-text-f11c35cf733608905955'];
-      check(fetched, localized, name, todoImport);
-      check(microsoft[fetched], localized, name, todoImport);
       const fetchLabels = dictionary.__docs['@fetched-json'];
       assert.equal(translator(dictionary, formats + 'Mail/')(') as'), undefined, name);
       for (const [service, source, field, id] of [

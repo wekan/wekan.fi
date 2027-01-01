@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– Inyandiko ya dosiye cyangwa",
+    "with the file's text, the JSON, or a": "– Inyandiko ya dosiye, JSON cyangwa",
+    "with one card's": "– Amakuru y’ikarita imwe mu miterere",
+    "with one room's": "– Amakuru y’icyumba kimwe mu miterere",
+    "text, or a": "Umwandiko cyangwa",
+    "as": "muri ubu buryo"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON cyangwa",
+    "with the JSON,": "– JSON,",
+    "with": "– Ohereza",
+    "for a": "kuri dosiye ya",
+    "for the": "kuri dosiye ya",
+    ", or": "cyangwa",
+    "The fetched JSON can be imported like an export file:": "Ushobora kwinjiza JSON wabonye nka dosiye yoherejwe hanze:"
+  },
   "*": {
     "How to import": "Uko winjiza",
     "How to import many boards at once": "Kwinjiza ibibaho byinshi icyarimwe",

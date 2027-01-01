@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– טקסט הקובץ או",
+    "with the file's text, the JSON, or a": "– טקסט הקובץ, JSON או",
+    "with one card's": "– נתוני כרטיס אחד בתבנית",
+    "with one room's": "– נתוני חדר אחד בתבנית",
+    "text, or a": "טקסט או",
+    "as": "בצורה"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON או",
+    "with the JSON,": "– JSON,",
+    "with": "– שליחה",
+    "for a": "לקובץ מסוג",
+    "for the": "לקובץ מסוג",
+    ", or": "או",
+    "The fetched JSON can be imported like an export file:": "אפשר לייבא את נתוני ה־JSON שהתקבלו כמו קובץ ייצוא:"
+  },
   "*": {
     "How to import": "איך מייבאים",
     "How to import many boards at once": "ייבוא של כמה לוחות בבת אחת",

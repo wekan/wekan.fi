@@ -1,4 +1,21 @@
 {
+  "@zip-request": {
+    "with the file's text, or a": "– ཡིག་སྣོད་ཀྱི་ཚིག་ཡིག ཡང་ན།",
+    "with the file's text, the JSON, or a": "– ཡིག་སྣོད་ཀྱི་ཚིག་ཡིག, JSON ཡང་ན།",
+    "with one card's": "– ཤོག་བྱང་གཅིག་གི་གནས་སྡུད",
+    "with one room's": "– ཁང་མིག་གཅིག་གི་གནས་སྡུད",
+    "text, or a": "ཚིག་ཡིག ཡང་ན།",
+    "as": "འདི་བཟུམ་སྦེ"
+  },
+  "@microsoft-request": {
+    "with the JSON, or": "– JSON ཡང་ན།",
+    "with the JSON,": "– JSON,",
+    "with": "– གཏང་།",
+    "for a": "ཡིག་སྣོད་དབྱེ་བ",
+    "for the": "ཡིག་སྣོད་དབྱེ་བ",
+    ", or": "ཡང་ན།",
+    "The fetched JSON can be imported like an export file:": "ལེན་མི་ JSON འདི་ཕྱིར་འདྲེན་ཡིག་སྣོད་བཟུམ་སྦེ་ནང་འདྲེན་འབད་ཚུགས:"
+  },
   "*": {
     "How to import": "ནང་འདྲེན་འབད་ཐངས།",
     "How to import many boards at once": "པད་ཤིང་ལེ་ཤ་ཅིག་ཚར་གཅིག་ནང་འདྲེན་འབད་ཐངས།",
