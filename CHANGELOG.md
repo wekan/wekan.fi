@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Armenian, Georgian,
+  Yiddish, Uyghur, Arabic-script Uzbek and Kashmiri. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Urdu, Pashto, Sindhi,
   Sorani Kurdish, Kurmanji and Moroccan Arabic. Keep Arabic commas next to
   inline commands in guides and search results. Thanks to xet7.

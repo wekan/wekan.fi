@@ -828,6 +828,7 @@ test('Full inventory audit paragraphs preserve the test totals and source identi
     'ta te-IN kn ml si or_IN',
     'kk ky mn tg tt tk_TM',
     'ur ps sd ckb ku ary',
+    'hy ka yi ug uz-AR ks',
   ].join(' ').split(' '));
   const tokens = text => text.match(/WEBHOOKS_ATTRIBUTES|GET \/workflows|Wrike|HTML|ZIP|Blockly|\d+/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
@@ -917,6 +918,12 @@ test('Inventory audit paragraphs use local vocabulary for translation and tests'
     ckb: /تاقیکردنەوەی وەرگێڕان/u,
     ku: /ceribandinên wergerê/u,
     ary: /ديال اختبارات الترجمة/u,
+    hy: /Թարգմանության.*թեստերի/u,
+    ka: /თარგმანისა.*ტესტების/u,
+    yi: /טעסט־סעריעס פֿאַר איבערזעצונג/u,
+    ug: /تەرجىمە.*سىناق/u,
+    'uz-AR': /ترجمه.*سیناو/u,
+    ks: /ترجمہ تہٕ Blockly ہنزن آزمایشن/u,
   };
   for (const [locale, pattern] of Object.entries(words)) {
     const data = require('../i18n/data/' + locale + '.i18n.json');
