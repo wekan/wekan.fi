@@ -17,23 +17,14 @@ address of its own, `/admin/people/<slug>`; a bare `/admin/people` opens
 3. Choose a pane in the left menu, or open its URL slug directly. Each pane's
    own page is linked in the table below.
 
-The table lists the panes in the order `models/lib/adminUrls.js` declares them.
-The left menu draws them in a different order: E-mail, Notifications, Domains,
-Organizations, Teams, People, Locked Users, Audit log, Roles, Shared templates,
-and then the login panes from Login to Passwordless login. There is no Cloud
-pane here: the [Cloud Panel](../Cloud-Panel.md) is turned on only by the
-server's `CLOUD` environment variable, and is Admin Panel / Cloud there.
+The **E-mail** group contains delivery, notifications and domains.
+In E-mail, switch between mail settings, bounces, templates and account
+invitations. **People** groups memberships, access, the audit log and roles.
+**Login** groups sign-in methods. The [Cloud Panel](../Cloud-Panel.md)
+appears separately on servers with the `CLOUD` environment variable enabled.
 
 | Menu path | URL slug | Page | What it is |
 | --- | --- | --- | --- |
-| People / Login | `login` | [Login.md](Login.md) | What is allowed at sign-in, and the authentication method. |
-| People / SAML | `saml` | [Login.md](Login.md#provider-settings) | SAML provider overrides and service URLs. |
-| People / LDAP | `ldap` | [Login.md](Login.md#provider-settings) | Every LDAP_* setting, and a connection test. |
-| People / OAuth2 | `oidc` | [Login.md](Login.md#provider-settings) | Every OAUTH2_* (OpenID Connect) setting, Oracle OIM included. |
-| People / CAS | `cas` | [Login.md](Login.md#provider-settings) | Every CAS_* setting. |
-| People / Header login | `header-login` | [Login.md](Login.md#provider-settings) | Every HEADER_LOGIN_* setting, read-only: header login is environment-only. |
-| People / OAuth login providers | `oauth` | [Login.md](Login.md#provider-settings) | OAuth provider configuration. |
-| People / Passwordless login | `passwordless` | [Login.md](Login.md#provider-settings) | Passwordless authentication settings. |
 | People / E-mail | `email` | [E-mail.md](E-mail.md) | SMTP, the invite domain, and whether users may change their address. |
 | People / Notifications | `notifications` | [Notifications.md](Notifications.md) | The site-wide notification default, overridable per board and per member. |
 | People / Domains | `domains` | [Domains.md](Domains.md) | The e-mail domains in use, with a user count each. |
@@ -44,6 +35,14 @@ server's `CLOUD` environment variable, and is Admin Panel / Cloud there.
 | People / Audit log | `audit-log` | [Audit-Log.md](Audit-Log.md) | What site administrators did, newest first; kept for a year. |
 | People / Roles | `roles` | [Roles.md](Roles.md) | Which board roles may invite people to a board, and custom roles. |
 | People / Shared templates | `shared-templates` | [Shared-Templates.md](Shared-Templates.md) | Which scopes may share template boards. |
+| People / Login | `login` | [Login.md](Login.md) | What is allowed at sign-in, and the authentication method. |
+| People / SAML | `saml` | [Login.md](Login.md#provider-settings) | SAML provider overrides and service URLs. |
+| People / LDAP | `ldap` | [Login.md](Login.md#provider-settings) | Every LDAP_* setting, and a connection test. |
+| People / OAuth2 | `oidc` | [Login.md](Login.md#provider-settings) | Every OAUTH2_* (OpenID Connect) setting, Oracle OIM included. |
+| People / CAS | `cas` | [Login.md](Login.md#provider-settings) | Every CAS_* setting. |
+| People / Header login | `header-login` | [Login.md](Login.md#provider-settings) | Every HEADER_LOGIN_* setting, read-only: header login is environment-only. |
+| People / OAuth login providers | `oauth` | [Login.md](Login.md#provider-settings) | OAuth provider configuration. |
+| People / Passwordless login | `passwordless` | [Login.md](Login.md#provider-settings) | Passwordless authentication settings. |
 
 Domains, Organizations, Teams and People are [table pages](../../Table.md):
 search on Enter, a total, `page X / N`, prev/next, and one page of rows fetched at a

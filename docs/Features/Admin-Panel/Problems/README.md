@@ -51,13 +51,12 @@ Admin Panel / Settings (see [The menu](#the-menu) below).
 | Problems / Summary | `summary` | [Summary.md](Summary.md) |
 | Problems / Scheduled Jobs | `maintenance` | [Scheduled Jobs](Scheduled-Jobs.md) |
 | Problems / Calendar | `calendar` | [Calendar](Calendar.md) |
-| Problems / Compliance | `compliance` | [Compliance.md](Compliance.md) |
 | Problems / Backup | `backup` | [Backup.md](../../../Backup/Backup.md#did-the-backup-work-history-health-and-monitoring) |
-| Problems / Boards without BoardAdmin | `boards-without-admin` | [Choose an administrator](Summary.md#boards-without-boardadmin) |
-| Problems / All logs | `all-logs` | [All logs](All-Logs.md) |
+| Problems / Compliance | `compliance` | [Compliance.md](Compliance.md) |
 | Problems / Security Report | `security-report` | [Security-Report.md](Security-Report.md) |
 | Problems / Impersonation Report | `impersonation` | [Impersonation-Report.md](Impersonation-Report.md) |
 | Problems / Password length | `password-length` | [Password-length.md](Password-length.md) |
+| Problems / Offices | `office` | [Offices.md](Offices.md) |
 | Problems / Performance | `performance` | [Performance.md](Performance.md) |
 | Problems / Speed | `speed` | [Speed.md](Speed.md) |
 | Problems / Tests | `tests` | [Tests.md](Tests.md) |
@@ -65,18 +64,19 @@ Admin Panel / Settings (see [The menu](#the-menu) below).
 | Problems / Memory usage | `ram` | [RAM-usage.md](RAM-usage.md) |
 | Problems / Disk usage | `disk` | [Disk-usage.md](Disk-usage.md) |
 | Problems / Instrumentation | `instrumentation` | [Instrumentation.md](Instrumentation.md) |
-| Problems / Broken Cards | `broken-cards` | [Broken-Cards.md](Broken-Cards.md) |
-| Problems / Files Report | `files` | [File-status.md](File-status.md) |
-| Problems / Rules Report | `rules` | [Rules-Report.md](Rules-Report.md) |
-| Problems / All webhooks | `webhooks` | [Webhooks.md](Webhooks.md) |
-| Problems / Boards Report | `boards` | [Boards-Report.md](Boards-Report.md) |
-| Problems / Cards Report | `cards` | [Cards-Report.md](Cards-Report.md) |
-| Problems / Recovery | `recovery` | [Recovery.md](Recovery.md) |
-| Problems / Offices | `office` | [Offices.md](Offices.md) |
-| Problems / API | `api` | [API.md](API.md) |
 | Problems / Database problems | `database` | [Database-problems.md](Database-problems.md) |
 | Problems / Filesystem integrity | `integrity` | [Filesystem-integrity.md](Filesystem-integrity.md) |
+| Problems / Broken Cards | `broken-cards` | [Broken-Cards.md](Broken-Cards.md) |
+| Problems / Files Report | `files` | [File-status.md](File-status.md) |
+| Problems / Recovery | `recovery` | [Recovery.md](Recovery.md) |
+| Problems / Boards without BoardAdmin | `boards-without-admin` | [Choose an administrator](Summary.md#boards-without-boardadmin) |
+| Problems / Boards Report | `boards` | [Boards-Report.md](Boards-Report.md) |
+| Problems / Cards Report | `cards` | [Cards-Report.md](Cards-Report.md) |
+| Problems / Rules Report | `rules` | [Rules-Report.md](Rules-Report.md) |
+| Problems / All webhooks | `webhooks` | [Webhooks.md](Webhooks.md) |
+| Problems / API | `api` | [API.md](API.md) |
 | Problems / Email | `mail` | [Bounces.md](../../Email/Bounces.md#when-something-goes-wrong) |
+| Problems / All logs | `all-logs` | [All logs](All-Logs.md) |
 
 0 of these 29 panes has no page of its own: every pane above links one. A pane
 added to the menu without a page gets a dash here and is counted in this
@@ -87,8 +87,12 @@ metadata, detected types, storage references and available recovery evidence.
 
 ## The menu
 
-Admin Panel / Problems opens on **Summary**, then **Scheduled Jobs**,
-**Calendar**, **Compliance**, **Backup** and the **Reports** group.
+**Status** opens on **Summary**, followed by **Scheduled Jobs**,
+**Calendar** and **Backup**. **Security** groups compliance, security
+reports, impersonation, password length and offices. **Performance** covers
+tests, CPU, memory, disk and instrumentation. **Data health** covers database
+and file integrity, broken cards, recovery and boards without administrators.
+**Reports** groups board and card reports, rules, webhooks, API use, mail and logs.
 
 **Security**, **Delete** and **Notifications** used to be a "Settings" group
 here. They are settings, not problems, and on 2026-11-19 they moved to Admin

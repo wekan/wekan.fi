@@ -6,7 +6,25 @@ Security holds server-wide switches for what rich text may do and what may be im
 
 **Site administrators only.** `/admin/settings/security`
 
-Off by default.
+### Import / Export
+
+Open the **Import / Export** tab. Select a permission in each row and save
+that row. **All** keeps the existing access checks. **Admin** restricts the
+operation to site administrators. **Users** accepts a comma-separated list
+of existing usernames and saves account IDs so a rename keeps the grant.
+**Nobody** blocks the operation, including for administrators.
+
+Import and Export are the broad rules. Narrow them for calendar imports,
+calendar downloads, calendar feeds, exporting all boards and exporting
+reports. A feed requires both calendar export and feed permission.
+The Problems calendar also requires report export permission and site
+administrator access. The switches to disable all imports or exports take
+precedence. These rules cannot grant access to another person's private board.
+
+To check a change, download a calendar with an allowed account and then try
+an excluded account. An existing subscription must pass the rules on every
+refresh. See [Calendar](../Problems/Calendar.md) for per-feed IP restrictions,
+credentials and how to review access.
 
 Until 2026-11-19 this pane was Admin Panel / Problems / Security;
 `/admin/problems/security` redirects here. It is a setting, not a report.

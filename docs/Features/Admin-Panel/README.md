@@ -52,6 +52,23 @@ Which setting decides whether somebody sees or may use something - the instance,
 a feature profile, the board, a role - is explained in one place:
 [Who sees and can do what](Who-Sees-What.md).
 
+### Finding a setting
+
+The left menu groups related panes under headings. In **Appearance**,
+**Features**, **Security** and **E-mail**, select a tab above the options to
+narrow the list. **All** brings the whole pane back. Switching tabs keeps
+unsaved edits in place. Save them before leaving the pane.
+
+| To do this | Open |
+| --- | --- |
+| Change dates, colours or logos | Settings → Appearance |
+| Choose visible card fields or optional APIs | Settings → Features |
+| Limit imports, exports and subscriptions | [Settings → Security → Import / Export](Settings/Security.md) |
+| Check bounces or edit mail templates | People → E-mail |
+| Change which jobs run and when | [Problems → Scheduled Jobs](Problems/Scheduled-Jobs.md) |
+| Review transfers and incidents by date | [Problems → Calendar](Problems/Calendar.md) |
+| Configure backups or check the last run | Attachments → Backup or Problems → Backup |
+
 ### Settings
 
 Opens on **Version**, so the first thing an admin sees is what this instance is
@@ -61,17 +78,17 @@ running. [Section index](Settings/README.md).
 | --- | --- |
 | Admin Panel / Settings / Version | [Version.md](Settings/Version.md) |
 | Admin Panel / Settings / Appearance | [Appearance.md](Settings/Appearance.md) |
-| Admin Panel / Settings / Features | [Features.md](Settings/Features.md) |
-| Admin Panel / Settings / Feature profiles | [Feature-Profiles.md](Settings/Feature-Profiles.md) |
-| Admin Panel / Settings / Security | [Security.md](Settings/Security.md) |
-| Admin Panel / Settings / Activities and notifications | [Activities-and-Notifications.md](Settings/Activities-and-Notifications.md) |
-| Admin Panel / Settings / Delete | [Delete.md](Settings/Delete.md) |
-| Admin Panel / Settings / Announcement | [Announcement.md](Settings/Announcement.md) |
 | Admin Panel / Settings / Accessibility | [Accessibility.md](../Accessibility/Admin-Panel-Settings.md) |
 | Admin Panel / Settings / Translation | [Translation.md](Settings/Translation.md) |
 | Admin Panel / Settings / PWA | [PWA.md](Settings/PWA.md) |
-| Admin Panel / Settings / Global Webhooks | [Global-Webhooks.md](Settings/Global-Webhooks.md) |
+| Admin Panel / Settings / Features | [Features.md](Settings/Features.md) |
+| Admin Panel / Settings / Feature profiles | [Feature-Profiles.md](Settings/Feature-Profiles.md) |
 | Admin Panel / Settings / Shared labels | [Shared-Labels.md](Settings/Shared-Labels.md) |
+| Admin Panel / Settings / Security | [Security.md](Settings/Security.md) |
+| Admin Panel / Settings / Delete | [Delete.md](Settings/Delete.md) |
+| Admin Panel / Settings / Activities and notifications | [Activities-and-Notifications.md](Settings/Activities-and-Notifications.md) |
+| Admin Panel / Settings / Announcement | [Announcement.md](Settings/Announcement.md) |
+| Admin Panel / Settings / Global Webhooks | [Global-Webhooks.md](Settings/Global-Webhooks.md) |
 
 ### People
 
@@ -107,13 +124,10 @@ in menu order, starting with **Backup**, which is also the pane that opens.
 Instance health: what is broken, what is running, and the paginated report tables.
 [Section index](Problems/README.md).
 
-**Summary** first, then **Backup** (did the backup work), then the **Reports**
-group: Security Report, Impersonation Report, Password length, Performance, Speed,
-Tests, CPU usage, Memory usage, Disk usage, Instrumentation, Broken Cards, Files
-Report, Rules Report, Boards Report, Cards Report, Recovery, Offices, API,
-Database problems, Filesystem integrity and Email. Every report is one shared
-[table page](../Table.md): a search box, a total, `page X / N` and
-prev/next.
+The **Status** group opens on **Summary**. Scheduled Jobs, Calendar and
+Backup follow it. The other headings group security checks, performance
+measurements, data health and reports. Choose a day in Calendar to investigate
+a spike or find out which account downloaded a file.
 
 ### Sandstorm
 

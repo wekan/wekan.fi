@@ -4,9 +4,17 @@
 
 Board header → **Board View** → **Calendar Mode** (#3194, the calendar of
 Trello). Each card sits on the day of its **due date**, with its labels and its
-whole title, in a month or a week grid. It is read-only: to change a date, open
+whole title, in Day, Week or Month. Year shows the count for each day. It is read-only: to change a date, open
 the card. For dragging cards to new dates, and for the start, end and received
 dates, use the [Calendar](Calendar.md) view.
+
+## Export or subscribe
+
+Select Day, Week, Month or Year, then choose CSV, Excel, PDF, ICS or VCS
+and click **Export**. Dates and times in the file use UTC. **Calendar feed
+(iCal)** creates a read-only subscription across dates and ignores temporary
+filters. Keep its credentials private. See the [subscription instructions
+and IP restrictions](../../Admin-Panel/Problems/Calendar.md#subscribe-to-a-read-only-calendar).
 
 ## Read more
 
@@ -21,15 +29,16 @@ dates, use the [Calendar](Calendar.md) view.
 
 ## How to use it
 
-Use Today, Previous and Next to move by a month or a week, and Week or Month to switch the grid; the choice is remembered in this browser. Click a card to open it. Archived cards are left out and the sidebar Filter applies. To change dates by dragging, use the Calendar view instead.
+Use Today, Previous and Next to navigate. Click a date in Year for the
+cards due that day or a month name to open Month. Click a card to open it.
+Archived cards are left out and the sidebar Filter applies.
 
 1. Open a board.
 2. Click **Board View** in the header bar → **Calendar Mode** (in the
    **Calendar and time** group).
 3. The current month is shown, each card on the day it is due.
-4. Use **Today**, **Previous** and **Next** to move by a month, or by a week
-   in the week grid.
-5. Click **Week** or **Month** to switch the grid. The choice is remembered in
+4. Use **Today**, **Previous** and **Next** to move by the selected period.
+5. Click **Day**, **Week**, **Month** or **Year** to switch views. The choice is remembered in
    this browser.
 6. Click a card to open it.
 
@@ -72,7 +81,7 @@ All in [models/lib/calendarMode.js](https://github.com/wekan/wekan/blob/main/mod
 - **Order within a day** (`cardsByDueDay`): by the `sort` of the card's list,
   then the card's own `sort`, then the title in alphabetical order. A card whose
   list or sort is unknown goes last.
-- **The title** is the month and year (`Intl.DateTimeFormat`, `month: 'long'`),
+- **The title** shows the date for Day, the year for Year, the month and year for Month (`Intl.DateTimeFormat`, `month: 'long'`),
   or in a week the first and the last day of it, in your language.
 
 ## How it works in WeKan

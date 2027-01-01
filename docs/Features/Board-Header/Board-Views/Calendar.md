@@ -9,6 +9,14 @@ You can drag a card to give it a new due date, stretch it to change its end
 date, and click a day to create a new card due on that day. It is drawn with
 the [FullCalendar](https://fullcalendar.io/docs) library.
 
+## Export or subscribe
+
+Select Day, Week, Month or Year, then choose CSV, Excel, PDF, ICS or VCS
+and click **Export**. Dates and times in the file use UTC. **Calendar feed
+(iCal)** creates a read-only subscription across dates and ignores temporary
+filters. Keep its credentials private. See the [subscription instructions
+and IP restrictions](../../Admin-Panel/Problems/Calendar.md#subscribe-to-a-read-only-calendar).
+
 ## Read more
 
 - [Calendar](https://en.wikipedia.org/wiki/Calendar),

@@ -56,31 +56,23 @@ are not reachable from the current Admin Panel menu. Current storage panes use
 | --- | --- | --- |
 | Version (`version`) | [informationBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/informationBody.js) | Live version/runtime information; read-only. |
 | Appearance (`appearance`) | [tableVisibilityModeSettings.js](https://github.com/wekan/wekan/blob/main/models/tableVisibilityModeSettings.js) | Saved All Boards visibility, branding and date defaults; server permissions apply. Was Visibility (2026-11-19). |
-| Features (`features`) | [instanceFeatures.js](https://github.com/wekan/wekan/blob/main/server/methods/instanceFeatures.js) | Instance features, card fields, pilot users, SQRL, ActivityPub, Rules and Optional APIs; site-admin-only methods. |
-| Feature profiles (`feature-profiles`) | [featureProfiles.js](https://github.com/wekan/wekan/blob/main/models/lib/featureProfiles.js) | Opt-in profiles hiding features from users, teams and organizations; saved by the site-admin-only saveFeatureProfiles. |
-| Security (`security`) | [settings.js](https://github.com/wekan/wekan/blob/main/models/settings.js) | Rich-text and import/export policies, enforced by renderers and server guards. Was Problems / Security. |
-| Activities and notifications (`activities`) | [settings.js](https://github.com/wekan/wekan/blob/main/models/settings.js) | Activity, notification and watching switches; separate from delivery preferences. Was Problems / Notifications. |
-| Delete (`delete`) | [settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js) | Explicit administrator permanent-delete setting; purge remains a separate action. Was Problems / Delete. |
-| Announcement (`announcement`) | [announcements.js](https://github.com/wekan/wekan/blob/main/models/announcements.js) | Saved banner content and visibility; rendered through announcement controls. |
 | Accessibility (`accessibility`) | [accessibilitySettings.js](https://github.com/wekan/wekan/blob/main/models/accessibilitySettings.js) | Saved accessibility content and configuration. |
-| Legal pages (`privacy`) | [legalPages.js](https://github.com/wekan/wekan/blob/main/server/methods/legalPages.js) | Published pages and contacts, saved only by a site administrator, audited. |
 | Translation (`translation`) | [translation.js](https://github.com/wekan/wekan/blob/main/server/models/translation.js) | Add/edit/delete custom translation records with administrator checks. |
 | PWA (`pwa`) | [settingBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/settingBody.js) | Saved head/manifest/assetlinks configuration; device installation requires a device check. |
-| Global Webhooks (`global-webhooks`) | [outgoing.js](https://github.com/wekan/wekan/blob/main/server/notifications/outgoing.js) | Global integration configuration and event delivery; endpoint delivery requires a configured receiver. |
+| Features (`features`) | [instanceFeatures.js](https://github.com/wekan/wekan/blob/main/server/methods/instanceFeatures.js) | Instance features, card fields, pilot users, SQRL, ActivityPub, Rules and Optional APIs; site-admin-only methods. |
+| Feature profiles (`feature-profiles`) | [featureProfiles.js](https://github.com/wekan/wekan/blob/main/models/lib/featureProfiles.js) | Opt-in profiles hiding features from users, teams and organizations; saved by the site-admin-only saveFeatureProfiles. |
 | Shared labels (`labels`) | [sharedLabels.js](https://github.com/wekan/wekan/blob/main/server/sharedLabels.js) | Site-admin catalog edits reach every board copy; `tests/sharedLabels.test.cjs` and its runtime suite. |
+| Security (`security`) | [settings.js](https://github.com/wekan/wekan/blob/main/models/settings.js) | Rich-text and import/export policies, enforced by renderers and server guards. Was Problems / Security. |
+| Delete (`delete`) | [settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js) | Explicit administrator permanent-delete setting; purge remains a separate action. Was Problems / Delete. |
+| Legal pages (`privacy`) | [legalPages.js](https://github.com/wekan/wekan/blob/main/server/methods/legalPages.js) | Published pages and contacts, saved only by a site administrator, audited. |
+| Activities and notifications (`activities`) | [settings.js](https://github.com/wekan/wekan/blob/main/models/settings.js) | Activity, notification and watching switches; separate from delivery preferences. Was Problems / Notifications. |
+| Announcement (`announcement`) | [announcements.js](https://github.com/wekan/wekan/blob/main/models/announcements.js) | Saved banner content and visibility; rendered through announcement controls. |
+| Global Webhooks (`global-webhooks`) | [outgoing.js](https://github.com/wekan/wekan/blob/main/server/notifications/outgoing.js) | Global integration configuration and event delivery; endpoint delivery requires a configured receiver. |
 
 ## People
 
 | Pane / URL slug | Implementation | Behavior and limits |
 | --- | --- | --- |
-| Login (`login`) | [settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js) | General sign-in and registration controls. |
-| SAML (`saml`) | [saml.js](https://github.com/wekan/wekan/blob/main/server/saml.js) | Provider overrides and configuration-source/service-URL reporting; external IdP sign-in needs a configured provider. |
-| LDAP (`ldap`) | [authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js) | Every LDAP_* setting from the login settings catalog, Admin Panel value first; secret never sent to the browser; connection test. Directory integration needs a test directory. |
-| OAuth2 (`oidc`) | [authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js) | Every OAUTH2_* setting (OpenID Connect, Oracle OIM); the service configuration is rewritten on save. Live-provider flows need credentials. |
-| CAS (`cas`) | [authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js) | Every CAS_* setting; the service configuration is rewritten on save. Live CAS sign-in needs a CAS server. |
-| Header login (`header-login`) | [authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js) | Every HEADER_LOGIN_* setting, read per request; still fails closed without trusted IPs. Needs a trusted reverse proxy to exercise. |
-| OAuth (`oauth`) | [peopleBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.js) | OAuth provider settings; live-provider flows need credentials. |
-| Passwordless (`passwordless`) | [peopleBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.js) | Passwordless authentication settings, separate from the Login pane. |
 | E-mail (`email`) | [settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js) | Mail service settings, secret masking and test-email method; delivery needs a configured SMTP/provider account. |
 | Notifications (`notifications`) | [settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js) | Site defaults through setAdminNotifyDefault; used by notification resolution. |
 | Domains (`domains`) | [peopleBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.js) | Server-backed domain membership counts, search and pagination. |
@@ -91,6 +83,14 @@ are not reachable from the current Admin Panel menu. Current storage panes use
 | Audit log (`audit-log`) | [adminAudit.js](https://github.com/wekan/wekan/blob/main/server/adminAudit.js) | New: every administrative method a site administrator calls, one document each for a year, secrets redacted; site administrators only. Real wrapper in [adminAudit.test.cjs](https://github.com/wekan/wekan/blob/main/tests/adminAudit.test.cjs). |
 | Roles (`roles`) | [inviteToBoardRolesSettings.js](https://github.com/wekan/wekan/blob/main/models/inviteToBoardRolesSettings.js) | Invitation-role defaults and per-role settings. |
 | Shared Templates (`shared-templates`) | [users.js](https://github.com/wekan/wekan/blob/main/server/models/users.js) | Shared-template administration with tenant boundaries. |
+| Login (`login`) | [settings.js](https://github.com/wekan/wekan/blob/main/server/models/settings.js) | General sign-in and registration controls. |
+| SAML (`saml`) | [saml.js](https://github.com/wekan/wekan/blob/main/server/saml.js) | Provider overrides and configuration-source/service-URL reporting; external IdP sign-in needs a configured provider. |
+| LDAP (`ldap`) | [authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js) | Every LDAP_* setting from the login settings catalog, Admin Panel value first; secret never sent to the browser; connection test. Directory integration needs a test directory. |
+| OAuth2 (`oidc`) | [authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js) | Every OAUTH2_* setting (OpenID Connect, Oracle OIM); the service configuration is rewritten on save. Live-provider flows need credentials. |
+| CAS (`cas`) | [authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js) | Every CAS_* setting; the service configuration is rewritten on save. Live CAS sign-in needs a CAS server. |
+| Header login (`header-login`) | [authConfig.js](https://github.com/wekan/wekan/blob/main/server/lib/authConfig.js) | Every HEADER_LOGIN_* setting, read per request; still fails closed without trusted IPs. Needs a trusted reverse proxy to exercise. |
+| OAuth (`oauth`) | [peopleBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.js) | OAuth provider settings; live-provider flows need credentials. |
+| Passwordless (`passwordless`) | [peopleBody.js](https://github.com/wekan/wekan/blob/main/client/components/settings/peopleBody.js) | Passwordless authentication settings, separate from the Login pane. |
 
 ## Attachments
 
@@ -118,13 +118,12 @@ are not reachable from the current Admin Panel menu. Current storage panes use
 | Summary (`summary`) | [systemStatus.js](https://github.com/wekan/wekan/blob/main/server/methods/systemStatus.js) | Actual startup/login checks, active migrations and problem streams. |
 | Scheduled Jobs (`maintenance`) | [maintenance.js](https://github.com/wekan/wekan/blob/main/server/lib/maintenance.js) | Admin-only schedules, next starts and results. |
 | Calendar (`calendar`) | [problemCalendar.js](https://github.com/wekan/wekan/blob/main/server/lib/problemCalendar.js) | UTC event counts and day details, including maintenance and backups. |
-| Compliance (`compliance`) | [complianceChecks.js](https://github.com/wekan/wekan/blob/main/server/methods/complianceChecks.js) | Read-only checklist of the settings GDPR, HIPAA, NIS2, ISO 27001 and SOC 2 look for, each linking to its pane; changes nothing. |
 | Backup (`backup`) | [backup.js](https://github.com/wekan/wekan/blob/main/server/methods/backup.js) | Recorded backup runs, health of the instance backup and its history (backupHistory method); settings stay in Attachments / Backup. |
-| Boards without BoardAdmin (`boards-without-admin`) | [Summary](Problems/Summary.md) | Lists boards that need an administrator. |
-| All logs (`all-logs`) | [All logs](Problems/All-Logs.md) | Download problem reports. |
+| Compliance (`compliance`) | [complianceChecks.js](https://github.com/wekan/wekan/blob/main/server/methods/complianceChecks.js) | Read-only checklist of the settings GDPR, HIPAA, NIS2, ISO 27001 and SOC 2 look for, each linking to its pane; changes nothing. |
 | Security Report (`security-report`) | [eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js) | Recorded security events, search, detail and acknowledgement. |
 | Impersonation Report (`impersonation`) | [impersonationReport.js](https://github.com/wekan/wekan/blob/main/server/publications/impersonationReport.js) | Scoped event publication and counts. |
 | Password length (`password-length`) | [shortPasswordLogins.js](https://github.com/wekan/wekan/blob/main/server/lib/shortPasswordLogins.js) | The minimum password length and whether it is enforced, saved as Login settings; one row per account that signed in with a shorter password, reported by its browser, with the Too short / Fixed / All filter. |
+| Offices (`office`) | [loginOffices.js](https://github.com/wekan/wekan/blob/main/server/methods/loginOffices.js) | People/address counts, location summaries and IPv4/IPv6 evidence. |
 | Performance (`performance`) | [adminProblems.js](https://github.com/wekan/wekan/blob/main/client/components/settings/adminProblems.js) | Persisted performance options; card loading uses the active loading policy. |
 | Speed (`speed`) | [eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js) | Recorded speed events; no events is a valid empty report. |
 | Tests (`tests`) | [eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js) | Recorded test results; opening the pane does not run every repository test. |
@@ -132,18 +131,19 @@ are not reachable from the current Admin Panel menu. Current storage panes use
 | Memory usage (`ram`) | [ramMonitor.js](https://github.com/wekan/wekan/blob/main/server/lib/ramMonitor.js) | Live RAM and swap, and recorded high-memory periods. |
 | Disk usage (`disk`) | [diskMonitor.js](https://github.com/wekan/wekan/blob/main/server/lib/diskMonitor.js) | Live use of each filesystem WeKan writes to, and recorded high-usage periods. |
 | Instrumentation (`instrumentation`) | [instrumentationReport.js](https://github.com/wekan/wekan/blob/main/server/methods/instrumentationReport.js) | Local Meteor operation counters; no external telemetry upload. |
-| Broken Cards (`broken-cards`) | [repairBrokenCards.js](https://github.com/wekan/wekan/blob/main/server/methods/repairBrokenCards.js) | Broken-card repair and reports, with administrator checks. |
-| Files (`files`) | [fileStatusAudit.js](https://github.com/wekan/wekan/blob/main/server/methods/fileStatusAudit.js) | Read-only file/status/type/history scans and report data. |
-| Rules (`rules`) | [rules.js](https://github.com/wekan/wekan/blob/main/server/publications/rules.js) | Rules report subscriptions, search and pagination. |
-| All webhooks (`webhooks`) | [webhooksSwitch.js](https://github.com/wekan/wekan/blob/main/server/webhooksSwitch.js) | Every integration through the site-admin method webhooksReportPage: board or Global, owner, type, status, activities, whether a token is set (never the token), with the On / Off filter, search and pagination. |
-| Boards (`boards`) | [boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js) | Board report with server-side visibility filtering. |
-| Cards (`cards`) | [cards.js](https://github.com/wekan/wekan/blob/main/server/publications/cards.js) | Card report with server-side counts and pagination. |
-| Recovery (`recovery`) | [recovery.js](https://github.com/wekan/wekan/blob/main/server/recovery.js) | Recorded maintenance/recovery events and actions; actual corruption recovery is a separate destructive scenario. |
-| Offices (`office`) | [loginOffices.js](https://github.com/wekan/wekan/blob/main/server/methods/loginOffices.js) | People/address counts, location summaries and IPv4/IPv6 evidence. |
-| API (`api`) | [eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js) | Recorded REST endpoint usage and actors. |
 | Database problems (`database`) | [databaseProblems.js](https://github.com/wekan/wekan/blob/main/server/lib/databaseProblems.js) | Database event ingestion/classification and problem reporting. |
 | Filesystem integrity (`integrity`) | [fileIntegrityScan.js](https://github.com/wekan/wekan/blob/main/server/lib/fileIntegrityScan.js) | Integrity scans/baselines plus file-status audit; scans report their coverage limits. |
+| Broken Cards (`broken-cards`) | [repairBrokenCards.js](https://github.com/wekan/wekan/blob/main/server/methods/repairBrokenCards.js) | Broken-card repair and reports, with administrator checks. |
+| Files (`files`) | [fileStatusAudit.js](https://github.com/wekan/wekan/blob/main/server/methods/fileStatusAudit.js) | Read-only file/status/type/history scans and report data. |
+| Recovery (`recovery`) | [recovery.js](https://github.com/wekan/wekan/blob/main/server/recovery.js) | Recorded maintenance/recovery events and actions; actual corruption recovery is a separate destructive scenario. |
+| Boards without BoardAdmin (`boards-without-admin`) | [Summary](Problems/Summary.md) | Lists boards that need an administrator. |
+| Boards (`boards`) | [boards.js](https://github.com/wekan/wekan/blob/main/server/publications/boards.js) | Board report with server-side visibility filtering. |
+| Cards (`cards`) | [cards.js](https://github.com/wekan/wekan/blob/main/server/publications/cards.js) | Card report with server-side counts and pagination. |
+| Rules (`rules`) | [rules.js](https://github.com/wekan/wekan/blob/main/server/publications/rules.js) | Rules report subscriptions, search and pagination. |
+| All webhooks (`webhooks`) | [webhooksSwitch.js](https://github.com/wekan/wekan/blob/main/server/webhooksSwitch.js) | Every integration through the site-admin method webhooksReportPage: board or Global, owner, type, status, activities, whether a token is set (never the token), with the On / Off filter, search and pagination. |
+| API (`api`) | [eventLog.js](https://github.com/wekan/wekan/blob/main/models/eventLog.js) | Recorded REST endpoint usage and actors. |
 | Email (`mail`) | [mailProblems.js](https://github.com/wekan/wekan/blob/main/models/lib/mailProblems.js) | Sends the mail server refused, IMAP mailboxes that cannot be read, unreadable email and email for a board that no longer takes it - one folded row per kind; runtime-tested against local SMTP and IMAP servers. |
+| All logs (`all-logs`) | [All logs](Problems/All-Logs.md) | Download problem reports. |
 
 ## Cloud
 

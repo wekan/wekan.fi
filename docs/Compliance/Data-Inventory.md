@@ -11,7 +11,7 @@ the operator of an instance completes: the legal basis column is a hint, the
 operator decides it, and the recipients depend on what the instance has
 enabled (mail server, file storage, webhooks, integrations).
 
-- **205 collections**, 140 of them with personal data.
+- **206 collections**, 141 of them with personal data.
 - **Health data** ([GDPR] Art. 9 special category): `workloadAbsences`.
 - **Financial data**: `billingBudgets`, `billingExpenses`, `billingFees`, `billingInvoices`, `billingProfiles`, `billingQuotes`, `billingRates`, `cloudDomains`, `cloudInvoices`, `shopOrders`, `timeEntries`.
 - **Erasure gaps** (delete or anonymise required, no implementation found):
@@ -65,6 +65,7 @@ keep-pseudonymous (kept, linked only by an id) or n/a.
 | `bot_runs` | content, usage | - | One row per time a card is handed to a bot, with what the bot runner reported. | legitimate interest | until deleted (no cleanup found) | n/a | defined: `models/botRuns.js`; erasure: n/a | Holds the bot's text, questions and the card comments sent to it, which can contain personal data; not keyed by userId. Not removed with the board. |
 | `caldavLinks` | auth | - | Per-board CalDAV calendar link: URL, username and password for pushing due dates. | contract | until a board admin changes it | n/a | defined: `server/caldavSync.js`; erasure: n/a | Board-scoped third-party credentials (stored in plain text), not linked to a WeKan user id. Not removed with the board. |
 | `caldavState` | none | - | Which card due dates were pushed to the CalDAV calendar. | n/a | until the card loses its due date | n/a | defined: `server/caldavSync.js`; retention: `server/caldavSync.js`; erasure: n/a | Card id, board id and due date only. |
+| `calendarFeeds` | identity, network | `userId` | Revocable calendar subscriptions and permitted client networks. | user request | until revoked or account erasure | delete | defined: `server/lib/calendarDelivery.js`; retention: `server/lib/calendarDelivery.js`; erasure: `models/lib/userErasure.js` | Only a digest of the subscription secret is stored. |
 | `card_comment_reactions` | usage | `reactions.userIds` | Emoji reactions on card comments and who gave them. | contract | board lifetime | anonymize | defined: `models/cardCommentReactions.js`; erasure: `models/lib/userErasure.js` | The user id should be pulled from reactions.userIds on deletion; nothing does it. |
 | `card_comments` | content | `userId` | Comments written on cards. | contract | card lifetime | keep-pseudonymous | defined: `models/cardComments.js`; retention: `models/cards.js`; erasure: n/a | Kept on user deletion by design (#1289); free text can contain any personal data, @mentions of usernames are not rewritten. |
 | `card_text_notes` | content | `userId` | Extra markdown text notes on a card. | contract | card lifetime | keep-pseudonymous | defined: `models/cardTextNotes.js`; erasure: n/a | Authored content kept like comments. |

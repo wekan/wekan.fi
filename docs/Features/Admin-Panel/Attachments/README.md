@@ -1,5 +1,10 @@
 # Admin Panel / Attachments
 
+The **Backup** group contains scheduled and continuous backups.
+**Attachments** groups moving files, default storage, limits, retention and
+encryption. **Storage** groups storage providers and database migration.
+Check backup history in [Problems → Backup](../../../Backup/Backup.md).
+
 ## Compacting the database
 
 **Site administrators only.** `/admin/attachments/gridfs`

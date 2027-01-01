@@ -37,18 +37,18 @@ The bare `/admin/settings` still resolves; it *redirects* to
 | --- | --- | --- |
 | `/admin/settings/version` | Version | `version-setting` |
 | `/admin/settings/appearance` | Appearance | `tableVisibilityMode-setting` |
-| `/admin/settings/features` | Features | `features-setting` |
-| `/admin/settings/feature-profiles` | Feature profiles | `feature-profiles-setting` |
-| `/admin/settings/security` | Security | `privacy-security-setting` |
-| `/admin/settings/activities` | Activities and notifications | `activities-setting` |
-| `/admin/settings/delete` | Delete | `delete-setting` |
-| `/admin/settings/announcement` | Announcement | `announcement-setting` |
 | `/admin/settings/accessibility` | Accessibility | `accessibility-setting` |
-| `/admin/settings/privacy` | Legal pages | `legal-pages-setting` |
 | `/admin/settings/translation` | Translation | `translation-setting` |
 | `/admin/settings/pwa` | PWA | `layout-setting` |
-| `/admin/settings/global-webhooks` | Global Webhooks | `webhook-setting` |
+| `/admin/settings/features` | Features | `features-setting` |
+| `/admin/settings/feature-profiles` | Feature profiles | `feature-profiles-setting` |
 | `/admin/settings/labels` | Shared labels | `shared-labels-setting` |
+| `/admin/settings/security` | Security | `privacy-security-setting` |
+| `/admin/settings/delete` | Delete | `delete-setting` |
+| `/admin/settings/privacy` | Legal pages | `legal-pages-setting` |
+| `/admin/settings/activities` | Activities and notifications | `activities-setting` |
+| `/admin/settings/announcement` | Announcement | `announcement-setting` |
+| `/admin/settings/global-webhooks` | Global Webhooks | `webhook-setting` |
 
 ## People — `/admin/people`
 
@@ -57,12 +57,12 @@ OAuth providers and Passwordless login each have their own menu entry.
 
 | URL | Pane | Pane id |
 | --- | --- | --- |
-| `/admin/people/people` | People | `people-setting` |
 | `/admin/people/email` | Email | `email-setting` |
 | `/admin/people/notifications` | Notifications | `notify-setting` |
 | `/admin/people/domains` | Domains | `domains-setting` |
 | `/admin/people/organizations` | Organizations | `org-setting` |
 | `/admin/people/teams` | Teams | `team-setting` |
+| `/admin/people/people` | People | `people-setting` |
 | `/admin/people/locked-users` | Locked Users | `locked-users-setting` |
 | `/admin/people/audit-log` | Audit log | `audit-log-setting` |
 | `/admin/people/roles` | Roles | `roles-setting` |
@@ -83,13 +83,12 @@ OAuth providers and Passwordless login each have their own menu entry.
 | `/admin/problems/summary` | Summary | `report-summary` |
 | `/admin/problems/maintenance` | Scheduled Jobs | `report-maintenance` |
 | `/admin/problems/calendar` | Calendar | `report-calendar` |
-| `/admin/problems/compliance` | Compliance (a read-only checklist) | `report-compliance` |
 | `/admin/problems/backup` | Backup (status and history; settings stay in Attachments / Backup) | `features-backup` |
-| `/admin/problems/boards-without-admin` | Boards without BoardAdmin | `report-missing-admins` |
-| `/admin/problems/all-logs` | All logs | `report-all-logs` |
+| `/admin/problems/compliance` | Compliance (a read-only checklist) | `report-compliance` |
 | `/admin/problems/security-report` | Security Report | `report-security` |
 | `/admin/problems/impersonation` | Impersonation Report | `report-impersonation` |
 | `/admin/problems/password-length` | Password length | `report-password-length` |
+| `/admin/problems/office` | Offices | `report-office` |
 | `/admin/problems/performance` | Performance | `features-performance` |
 | `/admin/problems/speed` | Speed | `report-speed` |
 | `/admin/problems/tests` | Tests | `report-tests` |
@@ -97,18 +96,19 @@ OAuth providers and Passwordless login each have their own menu entry.
 | `/admin/problems/ram` | Memory usage | `report-ram` |
 | `/admin/problems/disk` | Disk usage | `report-disk` |
 | `/admin/problems/instrumentation` | Instrumentation | `report-instrumentation` |
-| `/admin/problems/broken-cards` | Broken Cards | `report-broken` |
-| `/admin/problems/files` | Files Report | `report-files` |
-| `/admin/problems/rules` | Rules Report | `report-rules` |
-| `/admin/problems/webhooks` | All webhooks | `report-webhooks` |
-| `/admin/problems/boards` | Boards Report | `report-boards` |
-| `/admin/problems/cards` | Cards Report | `report-cards` |
-| `/admin/problems/recovery` | Recovery | `report-recovery` |
-| `/admin/problems/office` | Offices | `report-office` |
-| `/admin/problems/api` | API | `report-api` |
 | `/admin/problems/database` | Database problems | `report-database` |
 | `/admin/problems/integrity` | Filesystem integrity | `report-integrity` |
+| `/admin/problems/broken-cards` | Broken Cards | `report-broken` |
+| `/admin/problems/files` | Files Report | `report-files` |
+| `/admin/problems/recovery` | Recovery | `report-recovery` |
+| `/admin/problems/boards-without-admin` | Boards without BoardAdmin | `report-missing-admins` |
+| `/admin/problems/boards` | Boards Report | `report-boards` |
+| `/admin/problems/cards` | Cards Report | `report-cards` |
+| `/admin/problems/rules` | Rules Report | `report-rules` |
+| `/admin/problems/webhooks` | All webhooks | `report-webhooks` |
+| `/admin/problems/api` | API | `report-api` |
 | `/admin/problems/mail` | Email | `report-mail` |
+| `/admin/problems/all-logs` | All logs | `report-all-logs` |
 
 Two panes are called Security, and they are different things: the *settings*
 pane and the *report*. `security` is the settings one, in Settings beside
