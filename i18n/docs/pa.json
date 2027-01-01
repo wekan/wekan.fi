@@ -257,7 +257,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": "ਅਧੀਨ ਵੰਡਿਆ ਜਾਂਦਾ ਹੈ। ਕੋਈ ਵੀ ਇਸ ਨੂੰ ਸੌਖਿਆਂ ਵਰਤ ਤੇ ਬਦਲ ਸਕਦਾ ਹੈ। ਜੇ ਤੁਸੀਂ ਆਪਣੇ ਕਾਬੂ ਤੋਂ ਬਾਹਰ ਦੀਆਂ ਸੇਵਾਵਾਂ ਉੱਤੇ ਨਿਰਭਰ ਹੋਏ ਬਿਨਾਂ ਸੁਖਾਲਾ ਕਾਨਬਾਨ ਬੋਰਡ ਚਾਹੁੰਦੇ ਹੋ ਤਾਂ ਆਪਣੇ ਸਰਵਰ ਉੱਤੇ WeKan ਸੌਖਿਆਂ ਚਲਾ ਸਕਦੇ ਹੋ। ਤੁਹਾਡੇ ਡਾਟੇ ਉੱਤੇ ਹਮੇਸ਼ਾਂ ਤੁਹਾਡਾ ਪੂਰਾ ਕਾਬੂ ਰਹਿੰਦਾ ਹੈ ਤੇ ਤੁਸੀਂ ਤੈਅ ਕਰਦੇ ਹੋ ਕਿ ਕੌਣ ਇਸ ਤੱਕ ਪਹੁੰਚ ਸਕਦਾ ਹੈ। ਡਾਟਾ ਅਚਾਨਕ ਗੁਆਉਣ ਤੋਂ ਬਚਣ ਲਈ ਬੈਕਅੱਪ ਰੱਖੋ।",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "ਕਾਨੂੰਨ ਅਤੇ ਮਿਆਰ (GDPR, NIS2, ISO 27001, HIPAA, CRA ਅਤੇ ਹੋਰ) – WeKan ਵਿੱਚ ਕੀ ਹੈ ਅਤੇ ਕੀ ਘਾਟ ਹੈ",
     ", with the": "ਅਤੇ",
-    "official sources": "ਅਧਿਕਾਰਤ ਸਰੋਤ"
+    "official sources": "ਅਧਿਕਾਰਤ ਸਰੋਤ",
+    "Cron: Hourly restart WeKan, because of memory leaks": "ਮੈਮਰੀ ਲੀਕ ਕਾਰਨ Cron ਨਾਲ ਹਰ ਘੰਟੇ WeKan ਮੁੜ ਚਲਾਓ",
+    "Maybe: Add more RAM to Node.js to prevent crash": "ਕ੍ਰੈਸ਼ ਰੋਕਣ ਲਈ Node.js ਨੂੰ ਵੱਧ RAM ਦੇ ਕੇ ਵੇਖੋ",
+    "Clustering AWS etc": "AWS ਅਤੇ ਹੋਰ ਥਾਵਾਂ ਉੱਤੇ ਕਲੱਸਟਰ",
+    "Scaling": "ਸਮਰੱਥਾ ਵਧਾਉਣਾ",
+    "Multitenancy: one server per tenant, and the alternatives": "ਹਰੇਕ ਗਾਹਕ ਲਈ ਇੱਕ ਸਰਵਰ ਅਤੇ ਹੋਰ ਚੋਣਾਂ",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Helm ਪੈਕੇਜ https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "ਮਸਲੇ https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "ਤਬਦੀਲੀਆਂ ਰਲਾਉਣ ਦੀਆਂ ਬੇਨਤੀਆਂ https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "ਸਮਰੱਥਾ ਵਧਾਉਣਾ Meteor ਫੋਰਮਾਂ ਉੱਤੇ"
   },
   "@board-intro": {
     "Boards": "ਬੋਰਡ",

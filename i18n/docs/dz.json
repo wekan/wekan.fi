@@ -256,7 +256,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": "དང་འཁྲིལ་ཏེ་བཀྲམ་ཨིན། ག་གིས་ཡང་འཇམ་ཏོང་ཏོ་སྦེ་ལག་ལེན་འཐབ་ནི་དང་བསྒྱུར་བཅོས་འབད་ཚུགས། རང་གི་དབང་ལུ་མེད་པའི་གཞན་གྱི་ཞབས་ཏོག་མ་དགོ་པར་ kanban བྱང་ཤིང་འཇམ་ཏོང་ཏོ་ཅིག་དགོ་པ་ཅིན་ WeKan རང་གི་སར་བར་ནང་འཇམ་ཏོང་ཏོ་སྦེ་བཙུགས་ཚུགས། གནད་སྡུད་དང་ག་གིས་བལྟ་ཆོག་ག་རང་གིས་རྟག་བུ་ཐག་བཅད་ཚུགས། གློ་བུར་དུ་མ་བརླག་ནི་ལུ་རྒྱབ་ཐག་བཞག།",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "ཁྲིམས་ལུགས་དང་ཚད་གཞི་ (GDPR, NIS2, ISO 27001, HIPAA, CRA ལ་སོགས་པ་) ཚུ་ལས་ WeKan ནང་ག་ཅི་ཡོདཔ་དང་ག་ཅི་མེདཔ་ཨིན་ན།",
     ", with the": "དེ་ལས་",
-    "official sources": "གཞུང་འབྲེལ་འབྱུང་ཁུངས་ཚུ།"
+    "official sources": "གཞུང་འབྲེལ་འབྱུང་ཁུངས་ཚུ།",
+    "Cron: Hourly restart WeKan, because of memory leaks": "དྲན་ཚད་འཛག་པ་ལས་ Cron གྱིས་ཆུ་ཚོད་རེ་རེ་ལུ་ WeKan ལོག་འགོ་བཙུགས།",
+    "Maybe: Add more RAM to Node.js to prevent crash": "ལཱ་མཚམས་མི་འཆད་ནི་ལུ་ Node.js ལུ་ RAM མངམ་བྱིན་ཏེ་བལྟ།",
+    "Clustering AWS etc": "AWS ལ་སོགས་པའི་སར་བར་སྡེ་ཚན།",
+    "Scaling": "ལྕོགས་གྲུབ་ཡར་སེང་།",
+    "Multitenancy: one server per tenant, and the alternatives": "ཚོང་མགྲོན་རེ་ལུ་སར་བར་རེ་དང་ཐབས་ལམ་གཞན།",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Helm ཐུམ་སྒྲིལ། https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "དཀའ་ངལ། https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "མཉམ་སྒྲིལ་ཞུ་བ། https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "ལྕོགས་གྲུབ་ཡར་སེང་། Meteor གྲོས་གནས་ནང་།"
   },
   "@board-intro": {
     "Boards": "བྱང་ཤིང་",

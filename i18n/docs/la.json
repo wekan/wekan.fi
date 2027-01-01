@@ -734,7 +734,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ", qua cuique licet eo facile uti atque id mutare. Si tabulam kanban commodam cupis neque officiis alienis quae regere non potes uti vis, WeKan in proprio ministro retiali parvo labore instituere potes. Sic data tua semper in potestate tua sunt et statuis quis ad ea accedat. Exemplaria subsidiaria fac ne data subito perdas.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Leges et normae (GDPR, NIS2, ISO 27001, HIPAA, CRA et aliae) – quae WeKan praebeat et quae desint",
     ", with the": "et",
-    "official sources": "fontes publici"
+    "official sources": "fontes publici",
+    "Cron: Hourly restart WeKan, because of memory leaks": "WeKan singulis horis per Cron denuo incipere ob memoriam amissam",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Conare plus memoriae RAM tribuere Node.js ne corruat",
+    "Clustering AWS etc": "Greges ministrorum in AWS et alibi",
+    "Scaling": "Amplificatio",
+    "Multitenancy: one server per tenant, and the alternatives": "Singuli ministri singulis clientibus et aliae rationes",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Fasciculus Helm https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Quaestiones https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Petitiones coniungendi https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Amplificatio in foris Meteor"
   },
   "@board-intro": {
     "Boards": "tabulas",

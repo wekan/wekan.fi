@@ -255,7 +255,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ". Noma ubani angayisebenzisa futhi ayishintshe kalula. Uma ufuna ibhodi le-kanban elisebenziseka kalula ngaphandle kokuncika emasevisini abanye ongawalawuli, kulula ukufaka i-WeKan kuseva yakho. Uhlala uyilawula ngokuphelele idatha yakho futhi unqume ukuthi ubani ongayifinyelela. Gcina amakhophi ayisipele ukuze idatha ingalahleki kungazelelwe.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Imithetho namazinga (GDPR, NIS2, ISO 27001, HIPAA, CRA nokunye) – okukhona ku-WeKan nokushodayo",
     ", with the": "kanye",
-    "official sources": "nemithombo esemthethweni"
+    "official sources": "nemithombo esemthethweni",
+    "Cron: Hourly restart WeKan, because of memory leaks": "Qalisa kabusha i-WeKan njalo ngehora nge-Cron ngenxa yokuvuza kwememori",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Zama ukunikeza i-Node.js i-RAM eyengeziwe ukuze ingami",
+    "Clustering AWS etc": "Amaqoqo amaseva ku-AWS nakwezinye izinkundla",
+    "Scaling": "Ukwandisa umthamo",
+    "Multitenancy: one server per tenant, and the alternatives": "Iseva eyodwa ngekhasimende ngalinye nezinye izindlela",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Iphakheji ye-Helm https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Izinkinga https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Izicelo zokuhlanganisa izinguquko https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Ukwandisa umthamo ezinkundleni ze-Meteor"
   },
   "@board-intro": {
     "Boards": "amabhodi",

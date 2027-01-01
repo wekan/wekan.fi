@@ -257,7 +257,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": "کے تحت تقسیم کیا جاتا ہے۔ کوئی بھی اسے آسانی سے استعمال اور تبدیل کر سکتا ہے۔ اگر آپ اپنے اختیار سے باہر کی خدمات پر انحصار کیے بغیر ایک سہل کانبان بورڈ چاہتے ہیں تو اپنے سرور پر WeKan آسانی سے چلا سکتے ہیں۔ ڈیٹا ہمیشہ آپ کے مکمل اختیار میں رہتا ہے اور آپ طے کرتے ہیں کہ کس کو رسائی ملے۔ اچانک ڈیٹا ضائع ہونے سے بچنے کے لیے بیک اپ رکھیں۔",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "قوانین اور معیارات (GDPR، NIS2، ISO 27001، HIPAA، CRA اور دیگر) – WeKan میں کیا ہے اور کیا کمی ہے",
     ", with the": "اور",
-    "official sources": "سرکاری ذرائع"
+    "official sources": "سرکاری ذرائع",
+    "Cron: Hourly restart WeKan, because of memory leaks": "میموری لیک ہونے کی وجہ سے Cron کے ذریعے ہر گھنٹے WeKan کو دوبارہ چلائیں",
+    "Maybe: Add more RAM to Node.js to prevent crash": "کریش سے بچنے کے لیے Node.js کو زیادہ RAM دے کر دیکھیں",
+    "Clustering AWS etc": "AWS اور دوسرے پلیٹ فارم پر کلسٹر",
+    "Scaling": "گنجائش بڑھانا",
+    "Multitenancy: one server per tenant, and the alternatives": "ہر صارف کے لیے ایک سرور اور دیگر متبادل",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Helm پیکیج https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "ایشوز https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "تبدیلیاں ضم کرنے کی درخواستیں https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "گنجائش بڑھانا Meteor فورمز پر"
   },
   "@board-intro": {
     "Boards": "بورڈ",

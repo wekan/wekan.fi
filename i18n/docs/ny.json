@@ -256,7 +256,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ". Aliyense akhoza kuigwiritsa ntchito ndi kuisintha mosavuta. Ngati mukufuna bolodi la kanban losavuta kugwiritsa ntchito popanda kudalira ntchito za ena zomwe simungathe kuzilamulira, mutha kuika WeKan pa seva yanu mosavuta. Nthawi zonse mumalamulira deta yanu ndi kusankha amene angaipeze. Sungani makope ena kuti deta isatayike mwadzidzidzi.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Malamulo ndi miyezo (GDPR, NIS2, ISO 27001, HIPAA, CRA ndi zina) – zomwe WeKan ili nazo ndi zomwe zikusowa",
     ", with the": "ndi",
-    "official sources": "magwero ovomerezeka"
+    "official sources": "magwero ovomerezeka",
+    "Cron: Hourly restart WeKan, because of memory leaks": "Yambitsaninso WeKan ola lililonse ndi Cron chifukwa cha kutayika kwa memori",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Yesani kupatsa Node.js RAM yambiri kuti isaimiretu",
+    "Clustering AWS etc": "Magulu a maseva pa AWS ndi kwina",
+    "Scaling": "Kukulitsa mphamvu",
+    "Multitenancy: one server per tenant, and the alternatives": "Seva imodzi kwa kasitomala aliyense ndi njira zina",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Phukusi la Helm https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Mavuto https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Zopempha zophatikiza zosintha https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Kukulitsa mphamvu m’mabwalo a Meteor"
   },
   "@board-intro": {
     "Boards": "mabolodi",

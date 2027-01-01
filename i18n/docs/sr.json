@@ -734,7 +734,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ". Свако може лако да га користи и мења. Ако желите практичну канбан таблу без ослањања на туђе услуге које не контролишете, WeKan лако можете поставити на свој сервер. Тако увек имате потпуну контролу над подацима и одлучујете ко им може приступити. Правите резервне копије да податке не бисте изгубили преко ноћи.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Закони и стандарди (GDPR, NIS2, ISO 27001, HIPAA, CRA и други) – шта WeKan нуди и шта недостаје",
     ", with the": "и",
-    "official sources": "званични извори"
+    "official sources": "званични извори",
+    "Cron: Hourly restart WeKan, because of memory leaks": "Поновно покретање WeKan сваког сата помоћу Cron-а због цурења меморије",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Покушајте да доделите више RAM за Node.js да бисте спречили пад",
+    "Clustering AWS etc": "Кластери на AWS и другим платформама",
+    "Scaling": "Скалирање",
+    "Multitenancy: one server per tenant, and the alternatives": "Посебан сервер за сваког клијента и друге могућности",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Пакет за Helm https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Проблеми https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Захтеви за спајање https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Скалирање на форумима за Meteor"
   },
   "@board-intro": {
     "Boards": "табле",

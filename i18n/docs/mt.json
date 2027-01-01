@@ -733,7 +733,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ", li tippermetti lil kulħadd jużah u jimmodifikah faċilment. Jekk trid bord kanban prattiku mingħajr ma tiddependi fuq servizzi ta’ ħaddieħor li ma tikkontrollax, tista’ faċilment tħaddem WeKan fuq is-server tiegħek. B’hekk dejjem tikkontrolla d-data tiegħek u tiddeċiedi min jista’ jaċċessaha. Agħmel kopji ta’ riżerva biex ma titlifhiex ħabta u sabta.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Liġijiet u standards (GDPR, NIS2, ISO 27001, HIPAA, CRA u oħrajn) – x’joffri WeKan u x’inhu nieqes",
     ", with the": "u",
-    "official sources": "sorsi uffiċjali"
+    "official sources": "sorsi uffiċjali",
+    "Cron: Hourly restart WeKan, because of memory leaks": "Erġa’ ħaddem WeKan kull siegħa bi Cron minħabba tnixxijiet tal-memorja",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Ipprova agħti aktar RAM lil Node.js biex tevita ħabta",
+    "Clustering AWS etc": "Raggruppament fuq AWS u pjattaformi oħra",
+    "Scaling": "Żieda fil-kapaċità",
+    "Multitenancy: one server per tenant, and the alternatives": "Server għal kull klijent u għażliet oħra",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Pakkett Helm https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Kwistjonijiet https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Talbiet għall-għaqda https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Żieda fil-kapaċità fuq il-fora ta’ Meteor"
   },
   "@board-intro": {
     "Boards": "bordijiet",

@@ -256,7 +256,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ". He māmā mā te tangata te whakamahi me te whakarerekē. Ki te hiahia koe ki tētahi papa kanban ngāwari te whakamahi me te kore e whirinaki ki ngā ratonga a ētahi atu kāore e taea e koe te whakahaere, he māmā te whakatū i a WeKan ki tō ake tūmau. Māu tonu ō raraunga e whakahaere, māu hoki e whakatau ko wai ka uru atu. Hangaia he tārua pūrua kei ngaro ohorere ngā raraunga.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Ngā ture me ngā paerewa (GDPR, NIS2, ISO 27001, HIPAA, CRA me ētahi atu) – ngā mea kei a WeKan me ngā mea e hapa ana",
     ", with the": "me",
-    "official sources": "ngā puna mana"
+    "official sources": "ngā puna mana",
+    "Cron: Hourly restart WeKan, because of memory leaks": "Tīmatahia anō a WeKan ia haora mā Cron nā te turuturu pūmahara",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Whakamātauria te hoatu RAM anō ki Node.js kia kore e hinga",
+    "Clustering AWS etc": "Ngā kāhui tūmau i AWS me ētahi atu wāhi",
+    "Scaling": "Whakawhānui i te kaha",
+    "Multitenancy: one server per tenant, and the alternatives": "Kotahi te tūmau mā ia kiritaki me ētahi atu kōwhiringa",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Mōkī Helm https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Ngā take https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Ngā tono hanumi https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Whakawhānui i te kaha i ngā huinga kōrero Meteor"
   },
   "@board-intro": {
     "Boards": "papa",

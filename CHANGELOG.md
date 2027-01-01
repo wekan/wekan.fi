@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the scaling section of the documentation index, including
+  the Kubernetes package, issue and pull request links. Thanks to xet7.
+
 - Translate the compliance guide and official sources links on the docs
   index and the matching sources heading in all 230 locales. Thanks to xet7.
 

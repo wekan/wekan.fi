@@ -257,7 +257,15 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": "бойынша таратылады. Кез келген адам оны оңай пайдаланып, өзгерте алады. Өзіңіз басқара алмайтын бөгде қызметтерге тәуелсіз ыңғайлы канбан тақтасы қажет болса, WeKan қолданбасын өз серверіңізге оңай орната аласыз. Деректеріңізді әрдайым толық бақылап, кімге рұқсат беруді өзіңіз шешесіз. Деректерді кенет жоғалтпау үшін сақтық көшірмелерін жасаңыз.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Заңдар мен стандарттар (GDPR, NIS2, ISO 27001, HIPAA, CRA және басқалары) – WeKan жүйесінде не бар және не жетіспейді",
     ", with the": "және",
-    "official sources": "ресми дереккөздер"
+    "official sources": "ресми дереккөздер",
+    "Cron: Hourly restart WeKan, because of memory leaks": "Жадтың кемуіне байланысты WeKan жүйесін Cron арқылы сағат сайын қайта іске қосу",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Істен шығуды болдырмау үшін Node.js ортасына көбірек RAM бөліп көріңіз",
+    "Clustering AWS etc": "AWS және басқа орталардағы кластерлер",
+    "Multitenancy: one server per tenant, and the alternatives": "Әр клиентке жеке сервер және басқа нұсқалар",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Helm пакеті https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Мәселелер https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Біріктіру сұраулары https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Масштабтау Meteor форумдарында"
   },
   "@board-intro": {
     "Boards": "тақталар",

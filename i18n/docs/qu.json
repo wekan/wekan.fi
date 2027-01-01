@@ -256,7 +256,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": "nisqaman hina rakikun. Pipas mana sasachakuspa llamk’achiyta, tikraytapas atin. Sumaq kanban pirqata munaspa, mana kamachisqayki huk runakunap yanapayninpi mana hap’ipakunaykipaq, WeKan nisqata kikin servidorniykipi mana sasachakuspa churawaq. Qanpuni willakuyniykita kamachinki, pitaq rikuyta atin chaytapas akllanki. Mana qunqayllamanta chinkanankupaq waqaychana kikinchaskunata ruway.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Kamachikuykuna, kamachina tupukuna (GDPR, NIS2, ISO 27001, HIPAA, CRA hukkunapas) – imakunam WeKanpi kan, imakunam pisin",
     ", with the": "hinaspa",
-    "official sources": "kamachiqkunapa willakuy pukyunkuna"
+    "official sources": "kamachiqkunapa willakuy pukyunkuna",
+    "Cron: Hourly restart WeKan, because of memory leaks": "Yuyana chinkasqanrayku Cronwan sapa hora WeKan wakmanta qallariy",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Ama sayananpaq Node.js-man aswan RAM quyta yanay",
+    "Clustering AWS etc": "AWS hinaspa hukkunapi servidor huñukuna",
+    "Scaling": "Atiyninta hatunyachiy",
+    "Multitenancy: one server per tenant, and the alternatives": "Sapa rantikuqpaq huk servidor hinaspa huk ñankuna",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Helm q’ipi https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Sasachakuykuna https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Huñunapaq mañakuykuna https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Atiyninta hatunyachiy Meteor rimanakunapi"
   },
   "@board-intro": {
     "Boards": "pirqakunata",

@@ -256,7 +256,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": "，啥人侪好方便个用搭仔修改。侬要一块顺手个看板，又勿想靠自家管勿着个第三方服务，就好轻松拿 WeKan 装勒自家个服务器浪。数据一直归侬自家管，啥人好看也是侬讲了算。记牢做好备份，免得数据一下子呒没脱。",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "法律搭标准（GDPR、NIS2、ISO 27001、HIPAA、CRA 等）——WeKan 有啥功能、还缺啥功能",
     ", with the": "，另看",
-    "official sources": "官方来源"
+    "official sources": "官方来源",
+    "Cron: Hourly restart WeKan, because of memory leaks": "因为内存泄漏，用 Cron 每钟头重启一趟 WeKan",
+    "Maybe: Add more RAM to Node.js to prevent crash": "试试看拨 Node.js 多分配点内存（RAM），防止崩溃",
+    "Clustering AWS etc": "勒 AWS 等平台搭集群",
+    "Scaling": "扩容",
+    "Multitenancy: one server per tenant, and the alternatives": "一个租户一台服务器搭别个方案",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Helm 部署包 https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "问题 https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "拉取请求 https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Meteor 论坛浪个扩容讨论"
   },
   "@board-intro": {
     "Boards": "看板",

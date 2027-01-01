@@ -735,7 +735,15 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ". Pep hini a c’hall e implijout hag e gemmañ aes. Ma fell deoc’h kaout ur banell kanban pleustrek hep bezañ diouzh servijoù diavaez n’ho peus ket mestroni warno, ez eo aes staliañ WeKan war ho servijer. Mistri e chomit war ho roadennoù ha war ar re a c’hall o lenn. Grit eiladoù savete evit chom hep o c’holl a-daol-trumm.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Lezennoù ha skouerioù (GDPR, NIS2, ISO 27001, HIPAA, CRA ha re all) – ar pezh a zo e WeKan hag ar pezh a vank",
     ", with the": "ha",
-    "official sources": "mammennoù ofisiel"
+    "official sources": "mammennoù ofisiel",
+    "Cron: Hourly restart WeKan, because of memory leaks": "Adloc’hañ WeKan bep eur gant Cron abalamour da ziveradennoù memor",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Klask reiñ muioc’h a RAM da Node.js evit mirout ouzh ur sac’hadenn",
+    "Clustering AWS etc": "Klusterioù war AWS hag e lec’h all",
+    "Multitenancy: one server per tenant, and the alternatives": "Ur servijer dre arval ha dibarzhioù all",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Pakad Helm https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Kudennoù https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Goulennoù kendeuziñ https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Skeulaat war foromoù Meteor"
   },
   "@board-intro": {
     "Boards": "panelloù",

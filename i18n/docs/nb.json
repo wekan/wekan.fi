@@ -732,7 +732,15 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ", som gjør det enkelt for alle å bruke og endre programmet. Vil du ha en praktisk kanbantavle uten å være avhengig av tredjepartstjenester du ikke kontrollerer, kan du enkelt kjøre WeKan på din egen server. Da har du alltid full kontroll over dataene og bestemmer hvem som har tilgang. Ta sikkerhetskopier så du ikke plutselig mister dataene.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Lover og standarder (GDPR, NIS2, ISO 27001, HIPAA, CRA m.fl.) – hva WeKan tilbyr og hva som mangler",
     ", with the": "og",
-    "official sources": "offisielle kilder"
+    "official sources": "offisielle kilder",
+    "Cron: Hourly restart WeKan, because of memory leaks": "Start WeKan på nytt hver time med Cron på grunn av minnelekkasjer",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Prøv å gi Node.js mer RAM for å unngå krasj",
+    "Clustering AWS etc": "Klynger på AWS og andre plattformer",
+    "Multitenancy: one server per tenant, and the alternatives": "Én server per kunde og andre alternativer",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Helm-pakke https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Saker https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Forespørsler om sammenslåing https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Skalering på Meteor-forumene"
   },
   "@board-intro": {
     "Boards": "tavler",

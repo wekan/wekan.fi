@@ -257,7 +257,15 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ", რომელიც ყველას აძლევს პროგრამის მარტივად გამოყენებისა და შეცვლის უფლებას. თუ გსურთ მოსახერხებელი კანბანის დაფა და არ გინდათ დამოკიდებული იყოთ სხვის სერვისებზე, რომლებსაც ვერ აკონტროლებთ, WeKan მარტივად შეგიძლიათ განათავსოთ საკუთარ სერვერზე. ასე ყოველთვის თავად აკონტროლებთ მონაცემებს და წყვეტთ, ვის ჰქონდეს მათზე წვდომა. შექმენით სარეზერვო ასლები, რათა მონაცემები მოულოდნელად არ დაკარგოთ.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "კანონები და სტანდარტები (GDPR, NIS2, ISO 27001, HIPAA, CRA და სხვა) – რა აქვს WeKan-ს და რა აკლია",
     ", with the": "და",
-    "official sources": "ოფიციალური წყაროები"
+    "official sources": "ოფიციალური წყაროები",
+    "Cron: Hourly restart WeKan, because of memory leaks": "მეხსიერების გაჟონვის გამო WeKan-ის ყოველ საათში გადატვირთვა Cron-ით",
+    "Maybe: Add more RAM to Node.js to prevent crash": "ავარიული გაჩერების თავიდან ასაცილებლად სცადეთ Node.js-ისთვის მეტი RAM-ის გამოყოფა",
+    "Clustering AWS etc": "კლასტერები AWS-სა და სხვა გარემოებში",
+    "Multitenancy: one server per tenant, and the alternatives": "ცალკე სერვერი თითოეული კლიენტისთვის და ალტერნატივები",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Helm პაკეტი https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "პრობლემები https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "შერწყმის მოთხოვნები https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "მასშტაბირება Meteor ფორუმებზე"
   },
   "@board-intro": {
     "Boards": "დაფები",

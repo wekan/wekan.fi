@@ -731,7 +731,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ". Hver sem er getur auðveldlega notað forritið og breytt því. Ef þú vilt þægilega kanbantöflu án þess að treysta á þjónustu annarra sem þú stjórnar ekki geturðu auðveldlega hýst WeKan á eigin þjóni. Þú ræður þá alltaf yfir gögnunum og hver hefur aðgang að þeim. Taktu öryggisafrit svo að gögnin glatist ekki skyndilega.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Lög og staðlar (GDPR, NIS2, ISO 27001, HIPAA, CRA o.fl.) – hvað WeKan býður upp á og hvað vantar",
     ", with the": "og",
-    "official sources": "opinberar heimildir"
+    "official sources": "opinberar heimildir",
+    "Cron: Hourly restart WeKan, because of memory leaks": "Endurræsa WeKan á klukkustundar fresti með Cron vegna minnisleka",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Prófaðu að veita Node.js meira vinnsluminni (RAM) til að koma í veg fyrir hrun",
+    "Clustering AWS etc": "Klasar í AWS og öðrum kerfum",
+    "Scaling": "Stækkun afkastagetu",
+    "Multitenancy: one server per tenant, and the alternatives": "Einn þjónn fyrir hvern viðskiptavin og aðrir kostir",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Helm-pakki https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Verkbeiðnir https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Beiðnir um sameiningu https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Stækkun afkastagetu á umræðusvæðum Meteor"
   },
   "@board-intro": {
     "Boards": "töflur",

@@ -256,7 +256,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": "ይዝርጋሕ። ዝኾነ ሰብ ብቐሊሉ ክጥቀመሉን ከመሓይሾን ይኽእል። ኣብ ዘይትቆጻጸሮ ኣገልግሎት ካልኦት ከይተመርኮስካ ምቹእ ሰሌዳ ካንባን እንተ ደሊኻ፣ WeKan ኣብ ናትካ ኣገልጋሊ ብቐሊሉ ክትተኽሎ ትኽእል። ኩሉ ግዜ ንሓበሬታኻ ትቆጻጸርን መን ክርእዮ ከም ዝኽእል ትውስንን። ሃንደበት ከይጠፍእ መጠባበቒ ቅዳሕ ዓቅብ።",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "ሕግታትን መዐቀኒታትን (GDPR, NIS2, ISO 27001, HIPAA, CRA ካልእን) – ኣብ WeKan ዘሎን ዝጎድልን",
     ", with the": "ከምኡውን",
-    "official sources": "ወግዓዊ ምንጭታት"
+    "official sources": "ወግዓዊ ምንጭታት",
+    "Cron: Hourly restart WeKan, because of memory leaks": "ብሰንኪ ምፍሳስ መዘክር ንWeKan በብሰዓቱ ብCron ዳግማይ ምጅማር",
+    "Maybe: Add more RAM to Node.js to prevent crash": "ከይቋረጽ ንNode.js ተወሳኺ RAM ክትህብ ፈትን",
+    "Clustering AWS etc": "ጉጅለ ሰርቨራት ኣብ AWSን ካልእን",
+    "Scaling": "ምዕባይ ዓቕሚ",
+    "Multitenancy: one server per tenant, and the alternatives": "ሓደ ሰርቨር ንነፍሲ ወከፍ ዓሚልን ካልኦት ኣማራጺታትን",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "ጥቕላል Helm https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "ጉዳያት https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "ሕቶታት ምውህሃድ https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "ምዕባይ ዓቕሚ ኣብ መድረኻት Meteor"
   },
   "@board-intro": {
     "Boards": "ሰሌዳታት",

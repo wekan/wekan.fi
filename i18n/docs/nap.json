@@ -733,7 +733,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ". Chiunque ’o pò ausà e cagnà senza difficultà. Si vuó ’na lavagna kanban commoda senza dipènnere ’a servizze ’e ll’ate ca nun puó cuntrullà, puó mettere WeKan ncopp’ô server tujo cu poca fatica. Accussì tiene sempe ’o cuntrollo d’’e date e decidi chi ce pò trasì. Fa’ copie ’e sicurezza pe’ nun perderle ’a nu juorno a n’ato.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Legge e norme (GDPR, NIS2, ISO 27001, HIPAA, CRA e aute) – che tene WeKan e che manca",
     ", with the": "e",
-    "official sources": "fonte ufficiale"
+    "official sources": "fonte ufficiale",
+    "Cron: Hourly restart WeKan, because of memory leaks": "Fa’ partì n’ata vota WeKan ogne ora cu Cron pe’ ’e perdite ’e memoria",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Pruvà a dà cchiù RAM a Node.js pe’ nun ’o fà fermà",
+    "Clustering AWS etc": "Cluster ncopp’a AWS e ati piattaforme",
+    "Scaling": "Aumento d’ ’a capacità",
+    "Multitenancy: one server per tenant, and the alternatives": "Nu server pe cliente e ate pussibbilità",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Pacchetto Helm https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Prubleme https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Richieste d’unione https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Aumento d’ ’a capacità dint’ ’e forum ’e Meteor"
   },
   "@board-intro": {
     "Boards": "tavule",

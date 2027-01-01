@@ -256,7 +256,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": "بڵاو دەکرێتەوە. هەر کەسێک دەتوانێت بە ئاسانی بەکاری بهێنێت و دەستکاری بکات. ئەگەر تەختەیەکی کانبانی ئاسان بەکارهێنانت دەوێت بەبێ پشتبەستن بە خزمەتگوزارییەکانی کەسانی تر کە لە ژێر دەسەڵاتتدا نین، بە ئاسانی دەتوانیت WeKan لە سێرڤەری خۆت دابنێیت. هەمیشە داتاکانت لە ژێر دەسەڵاتتدان و خۆت بڕیار دەدەیت کێ دەستیان پێ بگات. کۆپیی پاشەکەوت هەڵبگرە بۆ ئەوەی لەناکاو لەدەستیان نەدەیت.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "یاسا و پێوەرەکان (GDPR، NIS2، ISO 27001، HIPAA، CRA و هی تر) – WeKan چی هەیە و چی کەمە",
     ", with the": "، هەروەها",
-    "official sources": "سەرچاوە فەرمییەکان"
+    "official sources": "سەرچاوە فەرمییەکان",
+    "Cron: Hourly restart WeKan, because of memory leaks": "دەستپێکردنەوەی WeKan هەموو کاتژمێرێک بە Cron بەهۆی دزەکردنی بیرگە",
+    "Maybe: Add more RAM to Node.js to prevent crash": "بۆ ڕێگرتن لە وەستان هەوڵ بدە RAM ی زیاتر بدەیت بە Node.js",
+    "Clustering AWS etc": "کڵاستەر لە AWS و ژینگەکانی تر",
+    "Scaling": "فراوانکردنی توانست",
+    "Multitenancy: one server per tenant, and the alternatives": "ڕاژەکارێک بۆ هەر کڕیارێک و بژاردەکانی تر",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "پاکێجی Helm https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "کێشەکان https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "داواکارییەکانی تێکەڵکردن https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "فراوانکردنی توانست لە مەکۆکانی Meteor"
   },
   "@board-intro": {
     "Boards": "تەختە",

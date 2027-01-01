@@ -734,7 +734,16 @@
     ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ". Cafi om poati s’lu ufiliseascã shi s’lu alaxã lishor. Ma vrei unã tablã kanban practicã shenã s’ti ari di sirvitsli a altor cari nu li poţ controla, poţ s’baţ WeKan pi serverlu a tãu cu puţãn lucru. Totna ai controlu pi datili a tali shi spuni cari poati s’li veadã. Fa copii di asigurari ta s’nu li cherzi di nã oarã.",
     "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Leghi shi standardi (GDPR, NIS2, ISO 27001, HIPAA, CRA shi alti) – ți ari WeKan shi ți lipseashti",
     ", with the": "shi",
-    "official sources": "izvoari ofițiali"
+    "official sources": "izvoari ofițiali",
+    "Cron: Hourly restart WeKan, because of memory leaks": "Pornirea din nãu a WeKan cada oarã cu Cron dit cauza a cherderilor di memorie",
+    "Maybe: Add more RAM to Node.js to prevent crash": "Pruveadzã sã dai ma multu RAM a Node.js tra s-nu s-ascapã",
+    "Clustering AWS etc": "Clusteri pi AWS shi alti platformi",
+    "Scaling": "Crishtearea a capacitãtiljei",
+    "Multitenancy: one server per tenant, and the alternatives": "Unu server di cada clientu shi alti posibilitãts",
+    "Helm Chart https://artifacthub.io/packages/helm/wekan/wekan": "Pachetu Helm https://artifacthub.io/packages/helm/wekan/wekan",
+    "Issues https://github.com/wekan/charts/issues": "Probleme https://github.com/wekan/charts/issues",
+    "Pull Requests https://github.com/wekan/charts/pulls": "Tseariri di uniri https://github.com/wekan/charts/pulls",
+    "Scaling at Meteor forums": "Crishtearea a capacitãtiljei tu forumili di Meteor"
   },
   "@board-intro": {
     "Boards": "tabeli",

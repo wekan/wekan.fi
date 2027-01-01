@@ -1414,3 +1414,31 @@ test('Compliance links retain the standards and join correctly on the docs index
     if (name === 'lg') assert.equal(values[1], ' n’');
   }
 });
+
+test('Scaling links keep the software names and Kubernetes URLs in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const links = [
+    ['wekan-fi-text-c040b21c3b1307521c79', /Cron/iu, /WeKan/u],
+    ['wekan-fi-text-8ffc7cba735aa8067008', /Node\.js/u],
+    ['wekan-fi-text-b6cc5d488308a7a36bba', /AWS/u],
+    ['wekan-fi-scaling'],
+    ['wekan-fi-text-efe8abfe09374a5aac54'],
+    ['wekan-fi-text-58d350ed7c17fe53b505', /Helm/u],
+    ['wekan-fi-text-ea1726516c92aa648a98'],
+    ['wekan-fi-text-a2c7ef1986c9560d5201'],
+    ['wekan-fi-text-f4b84feefef4b53c2421', /Meteor/u],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const page = require('../i18n/docs/' + name + '.json')['/docs/'];
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const [key, ...terms] of links) {
+      const source = english[key];
+      const value = page[source] ?? data[key];
+      assert.ok(value && value !== source, name + ' ' + key);
+      for (const term of terms) assert.match(value, term, name);
+      if (key === 'wekan-fi-text-8ffc7cba735aa8067008' && name !== 'fi') assert.match(value, /RAM/u, name);
+      assert.deepEqual(value.match(/https:\/\/\S+/gu), source.match(/https:\/\/\S+/gu), name);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});
