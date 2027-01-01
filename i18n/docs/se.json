@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "API geavaha seamma vuoigatvuođaid ja historjjá go koarta. Sihkkun čiehká mildosa ja váldá dan eret olggošgovvan. Fiilla máhcaheapmi ii máhcat olggošgova. API bokte ii sáhte sihkkut ovtta mildosa áibbas.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Hálddašanpanela heivehusat mannet birasrievddiid ovddabeallái. Guođe gietti guorusin jus háliidat geavahit rievddi. Idjabargu lohká rievdadusaid ođđasit álggahaga.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Dušše bistevaš sihkkun luoitá saji. Dat guoská fiillaide mat leat sihkkojuvvon gieđain dahje automáhtalaččat. Álgge geahččalanvuojimiin dárkkistit fiillaid logu ja sturrodaga.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "DELETE geardduheapmi ii rievdat vuosttaš sihkkuma áiggi."
+    "Repeating DELETE leaves the original deletion time unchanged.": "DELETE geardduheapmi ii rievdat vuosttaš sihkkuma áiggi.",
+    "Click your username or avatar at the top right.": "Deaddil iežat profiilagova dahje geavaheaddjinama olgeš bajit čiegas.",
+    "Click your avatar and open": "Deaddil iežat profiilagova vai sáhtát rahpat",
+    "Click your avatar, open": "Deaddil iežat profiilagova vai sáhtát rahpat"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Sáhtát addit fiillaid, máhpaid main leat fiillat dahje máŋga",

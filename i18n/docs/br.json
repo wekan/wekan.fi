@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "Ar memes aotreoù hag istor hag ar gartenn a vez implijet gant an API. Dilemel a guz ar restr stag hag a denn he skeudenn eus ar golo. Assav ar restr ne adlak ket ar golo. N’hall ket an API dilemel da vat ur restr stag hec’h-unan.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Arventennoù ar banell verañ a zo trec’h war argemmennoù an endro. Laoskit ur vaezienn goullo evit implijout hec’h argemmenn. Lenn a ra trevell an noz ar c’hemmoù hep adloc’hañ.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Dilemel da vat hepken a zieub plas. Talvezout a ra evit ar restroù dilamet dre zorn pe ent emgefreek. Krogit gant un taol-arnod evit gwiriañ niver ha ment ar restroù.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Adober DELETE ne gemm ket eur an dilamadur kentañ."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Adober DELETE ne gemm ket eur an dilamadur kentañ.",
+    "Click your username or avatar at the top right.": "Klikit war ho avatar pe hoc’h anv arveriad a-us a-zehou.",
+    "Click your avatar and open": "Klikit war hoc’h avatar evit digeriñ",
+    "Click your avatar, open": "Klikit war hoc’h avatar evit digeriñ"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Degemer a ra restroù, kavlec’hioù restroù pe restroù",

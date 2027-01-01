@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "API wužiwa samsne prawa a historiju kaž karta. Zhašenje přiwěšk schowa a jón z wobalu wotstroni. Wobnowjenje dataje wobalk njewobnowi. API njemóže jednotliwy přiwěšk na přeco zhašeć.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Nastajenja administraciskeho pola maja přednosć před wokolinowymi wariablemi. Wostajće polo prózdne, zo byšće jeho wariablu wužiwali. Nócny nadawk čita změny bjez noweho starta.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Jenož trajne zhašenje rum wuswobodźa. To płaći za manuelnje abo awtomatisce zhašene dataje. Započńće z próbnym běhom, zo byšće ličbu a wulkosć datajow přepruwowali.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Wospjetowanje DELETE čas prěnjeho zhašenja njezměni."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Wospjetowanje DELETE čas prěnjeho zhašenja njezměni.",
+    "Click your username or avatar at the top right.": "Klikńće horjeka naprawo na swój awatar abo swoje wužiwarske mjeno.",
+    "Click your avatar and open": "Klikńće na swój awatar, zo byšće wočinili",
+    "Click your avatar, open": "Klikńće na swój awatar, zo byšće wočinili"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Přijimuje dataje, zapisy z datajemi abo",

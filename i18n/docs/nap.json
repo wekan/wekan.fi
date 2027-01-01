@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "L’API usa ’e stesse permisse e ’a stessa storia d’ ’a scheda. Quanno scancielle, ll’allegato se nasconne e se leva d’ ’a cupertina. Si ripiglie ’o file nun torna ’a cupertina. L’API nun pò scancellà pe sempe n’allegato sulo.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Ll’impostazzione d’ ’o pannello d’amministrazzione veneno primma d’ ’e variabile d’ambiente. Lassa nu campo vacante pe usà ’a variabile soja. ’O lavoro ’e notte legge ’e cagnamente senza riavvià.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Sulo ’a cancellazzione definitiva libera spazio. Vale pe ’e file scancellate a mano o automaticamente. Accummincia cu na prova pe cuntrullà ’o nummero e ’a grandezza d’ ’e file.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Ripetere DELETE nun cagna ll’ora d’ ’a primma cancellazzione."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Ripetere DELETE nun cagna ll’ora d’ ’a primma cancellazzione.",
+    "Click your username or avatar at the top right.": "Faje clic ncopp’ô tuojo avatar o ô nomme utente ’ncoppa a deritta.",
+    "Click your avatar and open": "Clicca ncopp’ô avatar tuo pe arapì",
+    "Click your avatar, open": "Clicca ncopp’ô avatar tuo pe arapì"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accetta file, cartelle cu file o file",

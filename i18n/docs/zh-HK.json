@@ -56,7 +56,13 @@
     ": at most 200 boards from one file (": "：每個檔案最多可匯入 200 個看板 (",
     "Every document": "每份文件",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "在匯入和匯出時都受相同限制。巢狀深度最多 40 層，值的總數最多 4 000 000 個，每個陣列最多 100 000 個元素，每個字串最大 4 MB (",
-    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "統計未匯入的項目和警告，列出前 20 筆，每筆最多顯示 200 個字元，接著顯示「另有 N 筆」 ("
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "統計未匯入的項目和警告，列出前 20 筆，每筆最多顯示 200 個字元，接著顯示「另有 N 筆」 (",
+    "Click your avatar or username at the top right and choose": "按一下右上角的頭像或使用者名稱。然後選擇",
+    "Click your username or avatar at the top right, then": "按一下右上角的頭像或使用者名稱。然後選擇",
+    "Click your username or avatar at the top right.": "按一下右上角的頭像或使用者名稱。",
+    "Click your avatar to open": "按一下頭像，開啟",
+    "Click your avatar and open": "按一下頭像，開啟",
+    "Click your avatar, open": "按一下頭像，開啟"
   },
   "/docs/Features/Features/": {
     "and": "和"

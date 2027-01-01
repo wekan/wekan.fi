@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "Úsáideann an API na ceadanna agus an stair chéanna leis an gcárta. Folaíonn scriosadh an ceangaltán agus baineann den chlúdach é. Ní chuireann athchóiriú an chomhaid an clúdach ar ais. Ní féidir leis an API ceangaltán aonair a scriosadh go buan.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Bíonn tús áite ag socruithe an phainéil riaracháin ar athróga timpeallachta. Fág réimse folamh chun a athróg a úsáid. Léann an tasc oíche athruithe gan atosú.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Ní shaortar spás ach le scriosadh buan. Baineann sé le comhaid a scriosadh de láimh nó go huathoibríoch. Tosaigh le triail chun líon agus méid na gcomhad a sheiceáil.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Ní athraíonn athdhéanamh DELETE am an chéad scriosta."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Ní athraíonn athdhéanamh DELETE am an chéad scriosta.",
+    "Click your username or avatar at the top right.": "Cliceáil ar d’abhatár nó ar d’ainm úsáideora ag barr an leathanaigh ar dheis.",
+    "Click your avatar and open": "Cliceáil d’abhatár chun é seo a oscailt:",
+    "Click your avatar, open": "Cliceáil d’abhatár chun é seo a oscailt:"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Glacann sé le comhaid, comhadlanna ina bhfuil comhaid nó comhaid",

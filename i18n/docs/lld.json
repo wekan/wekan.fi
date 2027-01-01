@@ -100,7 +100,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "L’API adora i medemi permësc y la medema cronologia dla scheda. Scancelé sconn l alegat y l tira jö dala cuertina. Recuperé l file ne recupera nia la cuertina. L’API ne po nia scancelé por tres n alegat soul.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Les impostaziuns dl panel de aministraziun à la precedënza sön les variables d’ambiënt. Lascia n ciamp vöde per adoré sia variabla. Le laur da nöt lié les mudaziuns zënza inviè indô.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Ma scancelé por tres libera spazie. Chësc vel por i files scancelá a man o en automatic. Mët man cun na proa per controlé l numer y la grandëza di files.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Repete DELETE ne müda nia l’ora dla pröma scancelaziun."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Repete DELETE ne müda nia l’ora dla pröma scancelaziun.",
+    "Click your username or avatar at the top right.": "Fai clic sun ti avatar o ti inuem utënt lassù a dreta.",
+    "Click your avatar and open": "Frachede sön le vöst avatar por daurì",
+    "Click your avatar, open": "Frachede sön le vöst avatar por daurì"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Al tol sö files, carteles cun files o files",

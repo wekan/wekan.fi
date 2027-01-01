@@ -129,7 +129,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "De API gebruikt dezelfde rechten en geschiedenis als de kaart. Bij verwijderen wordt de bijlage verborgen en als omslag verwijderd. De omslag komt niet terug als je het bestand herstelt. Via de API kun je geen afzonderlijke bijlage definitief verwijderen.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Instellingen in het beheerpaneel hebben voorrang op omgevingsvariabelen. Laat een veld leeg om de variabele te gebruiken. De nachtelijke taak leest wijzigingen zonder herstart.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Alleen definitief verwijderen maakt ruimte vrij. Dit geldt voor handmatig en automatisch verwijderde bestanden. Begin met een proefrun om het aantal en de grootte van de bestanden te controleren.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Herhaling van DELETE verandert het oorspronkelijke verwijdertijdstip niet."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Herhaling van DELETE verandert het oorspronkelijke verwijdertijdstip niet.",
+    "Click your username or avatar at the top right.": "Klik rechtsboven op je profielfoto of gebruikersnaam.",
+    "Click your avatar and open": "Klik op je avatar om dit te openen:",
+    "Click your avatar, open": "Klik op je avatar om dit te openen:"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Open de regels via het menu",

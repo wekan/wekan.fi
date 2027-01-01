@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "API eisdem iuribus eademque historia ac schedula utitur. Deletio adnexum occultat et e tegumento removet. Fasciculo restituto tegumentum non restituitur. API singulum adnexum in perpetuum delere non potest.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Optiones tabulae administrationis variabilibus ambitus praevalent. Campum vacuum relinque ut variabili utaris. Opus nocturnum mutationes sine novo initio legit.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Sola deletio perpetua spatium liberat. Ad fasciculos manu vel automatice deletos pertinet. Primum experimentum fac ut numerum et magnitudinem fasciculorum examines.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Repetitio DELETE tempus primae deletionis non mutat."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Repetitio DELETE tempus primae deletionis non mutat.",
+    "Click your username or avatar at the top right.": "Imaginem tuam aut nomen usoris in angulo dextro superiore preme.",
+    "Click your avatar and open": "Preme imaginem tuam ut aperias",
+    "Click your avatar, open": "Preme imaginem tuam ut aperias"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accipit fasciculos, directoria fasciculorum aut fasciculos",

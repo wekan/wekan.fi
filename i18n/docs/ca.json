@@ -100,7 +100,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "L’API utilitza els mateixos permisos i historial que la targeta. La supressió amaga l’adjunt i el treu de la portada. Restaurar el fitxer no restaura la portada. L’API no pot suprimir definitivament un sol adjunt.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Els paràmetres del tauler d’administració tenen prioritat sobre les variables d’entorn. Deixeu un camp buit per utilitzar la seva variable. La tasca nocturna llegeix els canvis sense reiniciar el servei.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Només la supressió definitiva allibera espai. S’aplica als fitxers suprimits manualment o automàticament. Comenceu amb una simulació per comprovar el nombre i la mida dels fitxers.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Repetir DELETE no canvia l’hora de la supressió original."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Repetir DELETE no canvia l’hora de la supressió original.",
+    "Click your username or avatar at the top right.": "Feu clic a l’avatar o al nom d’usuari de dalt a la dreta.",
+    "Click your avatar and open": "Feu clic a l’avatar per obrir",
+    "Click your avatar, open": "Feu clic a l’avatar per obrir"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Admet fitxers, directoris amb fitxers o fitxers",

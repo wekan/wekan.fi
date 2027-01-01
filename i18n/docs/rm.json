@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "L’API dovra las medemas autorisaziuns e la medema cronologia sco la carta. Stizzar zuppa l’agiunta e la prenda davent da la cuverta. Restabilir la datoteca na restabilescha betg la cuverta. L’API na po betg stizzar definitivamain ina singula agiunta.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Las configuraziuns dal panel d’administraziun han prioritad envers las variablas d’ambient. Lascha in champ vid per duvrar sia variabla. La lavur da notg legia las midadas senza restarta.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Mo stizzar definitivamain deliberescha spazi. Quai vala per datotecas stizzadas a maun u automaticamain. Cumenzà cun in test per controllar il dumber e la grondezza da las datotecas.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Repeter DELETE na mida betg il temp da l’emprima stizzada."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Repeter DELETE na mida betg il temp da l’emprima stizzada.",
+    "Click your username or avatar at the top right.": "Cliccai sin Voss avatar u num d’utilisader sisum a dretga.",
+    "Click your avatar and open": "Clicca sin tes avatar per avrir",
+    "Click your avatar, open": "Clicca sin tes avatar per avrir"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Il cumond accepta datotecas, ordinaturs cun datotecas u datotecas",

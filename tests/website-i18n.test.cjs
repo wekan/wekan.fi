@@ -1977,7 +1977,7 @@ test('Two-factor setup matches the login forms and identifies password-only enfo
 });
 
 test('Member Settings guides use translated application help and the matching menu entry', async () => {
-  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const {translator} = await import('../js/translate-text.mjs');
   const en = require('../i18n/data/en.i18n.json');
   const menu = {
@@ -1988,6 +1988,13 @@ test('Member Settings guides use translated application help and the matching me
     Passkeys: 'passkeysPopup-title', SQRL: 'sqrlPopup-title', Date: 'date',
   };
   const action = 'Click your avatar or username at the top right and choose';
+  const prompts = [
+    ['Member-Settings/Log-Out-Everywhere/', 'Click your username or avatar at the top right, then'],
+    ['Member-Settings/Support/', 'Click your username or avatar at the top right.'],
+    ['Login-Page/Passkeys/', 'Click your avatar to open'],
+    ['Editor/RedStrings/Board-And-My-Dependencies/', 'Click your avatar and open'],
+    ['Editor/RedStrings/', 'Click your avatar, open'],
+  ];
   const guides = Object.entries(menu).map(([name, label]) => {
     const page = '/docs/Features/Member-Settings/' + (name ? name + '/' : '');
     const article = read(page.slice(1) + 'index.html').split('<article class="documentation">')[1];
@@ -2000,6 +2007,11 @@ test('Member Settings guides use translated application help and the matching me
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const dictionary = JSON.parse(read('i18n/' + name + '.json'));
     const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const [path, prompt] of prompts) {
+      const t = translator(dictionary, '/docs/Features/' + path);
+      assert.ok(t(prompt), name + ' ' + prompt);
+      if (!prompt.endsWith('.')) assert.equal(t(prompt + ' '), t(prompt) + ' ', name);
+    }
     for (const guide of guides) {
       const t = translator(dictionary, guide.page);
       for (const key of guide.keys) {
@@ -2008,7 +2020,7 @@ test('Member Settings guides use translated application help and the matching me
       }
       if (!guide.name) continue;
       assert.equal(t(en[guide.label]) || en[guide.label], catalog[guide.label], name + ' ' + guide.label);
-      if (region(name) === 'Europe') assert.ok(t(action), name + ' ' + guide.page);
+      assert.ok(t(action), name + ' ' + guide.page);
     }
   }
 });

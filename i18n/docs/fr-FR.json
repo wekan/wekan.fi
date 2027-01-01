@@ -142,7 +142,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "L’API utilise les mêmes droits et le même historique que la carte. La suppression masque la pièce jointe et la retire de la couverture. Restaurer le fichier ne rétablit pas la couverture. L’API ne permet pas de supprimer définitivement une pièce jointe isolée.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Les paramètres du panneau d’administration priment sur les variables d’environnement. Laissez un champ vide pour utiliser la variable correspondante. La tâche nocturne prend en compte les modifications sans redémarrage.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Seule la suppression définitive libère de l’espace. Elle concerne les fichiers supprimés manuellement ou automatiquement. Commencez par une simulation pour vérifier le nombre et la taille des fichiers.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Répéter DELETE ne modifie pas l’heure de la suppression initiale."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Répéter DELETE ne modifie pas l’heure de la suppression initiale.",
+    "Click your username or avatar at the top right.": "Cliquez sur votre avatar ou votre nom d’utilisateur en haut à droite.",
+    "Click your avatar and open": "Cliquez sur votre avatar pour ouvrir",
+    "Click your avatar, open": "Cliquez sur votre avatar pour ouvrir"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Ouvrir les règles depuis le menu",

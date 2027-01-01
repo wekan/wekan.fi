@@ -189,7 +189,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "API:et använder samma behörigheter och historik som kortet. Borttagning döljer bilagan och tar bort den som omslagsbild. Omslagsbilden återställs inte när filen återställs. Det går inte att radera en enskild bilaga permanent via API:et.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Inställningarna i administrationspanelen har företräde framför miljövariablerna. Lämna ett fält tomt för att använda motsvarande variabel. Nattjobbet läser in ändringarna utan omstart.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Först när filer raderas permanent frigörs utrymme. Det gäller filer som tagits bort manuellt eller automatiskt. Börja med en provkörning för att kontrollera filernas antal och storlek.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "En upprepad DELETE-begäran ändrar inte den ursprungliga tidpunkten för borttagningen."
+    "Repeating DELETE leaves the original deletion time unchanged.": "En upprepad DELETE-begäran ändrar inte den ursprungliga tidpunkten för borttagningen.",
+    "Click your username or avatar at the top right.": "Klicka på din profilbild eller ditt användarnamn uppe till höger.",
+    "Click your avatar and open": "Klicka på din profilbild för att öppna",
+    "Click your avatar, open": "Klicka på din profilbild för att öppna"
   },
   "/docs/Features/Rules/IFTTT/": {
     "1) Click: Menu item for the rules": "1) Öppna reglerna i menyn",

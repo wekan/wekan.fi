@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "API-et bruker de samme rettighetene og den samme historikken som kortet. Sletting skjuler vedlegget og fjerner det som forsidebilde. Gjenoppretting av filen gjenoppretter ikke forsidebildet. API-et kan ikke slette ett enkelt vedlegg permanent.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Innstillinger i administrasjonspanelet har forrang foran miljøvariabler. La feltet stå tomt for å bruke variabelen. Nattjobben leser endringene uten omstart.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Bare permanent sletting frigjør plass. Dette gjelder filer som er slettet manuelt eller automatisk. Start med en prøvekjøring for å kontrollere antall filer og størrelser.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Gjentatt DELETE endrer ikke det opprinnelige slettetidspunktet."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Gjentatt DELETE endrer ikke det opprinnelige slettetidspunktet.",
+    "Click your username or avatar at the top right.": "Klikk på profilbildet eller brukernavnet ditt øverst til høyre.",
+    "Click your avatar and open": "Klikk på profilbildet ditt for å åpne",
+    "Click your avatar, open": "Klikk på profilbildet ditt for å åpne"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Kommandoen tar imot filer, mapper med filer eller",

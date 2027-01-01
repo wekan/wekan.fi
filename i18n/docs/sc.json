@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "S’API impreat sos matessi permissos e sa matessi cronologia de s’ischeda. S’eliminatzione cuat s’allegadu e lu bogat dae sa cobertina. Ripristinare s’archìviu non ripristinat sa cobertina. S’API non podet eliminare pro semper un’allegadu solu.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Sas impostatziones de su pannellu de amministratzione tenent sa precedèntzia subra sas variàbiles de ambiente. Lassa unu campu bòidu pro impreare sa variàbile sua. Su traballu de notte leghit sas modìficas chene torrare a aviare.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Isceti s’eliminatzione definitiva lìberat ispàtziu. Balet pro sos archìvios eliminados a manu o in automàticu. Incumintza cun una proa pro controllare su nùmeru e sa mannària de sos archìvios.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Repìtere DELETE non càmbiat s’ora de s’eliminatzione originale."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Repìtere DELETE non càmbiat s’ora de s’eliminatzione originale.",
+    "Click your username or avatar at the top right.": "Incarca in s’avatar tuo o in su nùmene de utente in artu a dereta.",
+    "Click your avatar and open": "Incarca s’avatar tuo pro abèrrere",
+    "Click your avatar, open": "Incarca s’avatar tuo pro abèrrere"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Atzetat archìvios, cartellas cun archìvios o archìvios",

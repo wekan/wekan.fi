@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "Cleachdaidh an API na h-aon cheadan is eachdraidh ris a’ chairt. Falaichidh sguabadh às an ceanglachan agus bheir e far a’ chòmhdaich e. Cha till an còmhdach nuair a dh’aisigeas tu am faidhle. Chan urrainn dhan API ceanglachan fa leth a sguabadh às gu buan.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Tha prìomhachas aig roghainnean a’ phanail rianachd air caochladairean na h-àrainneachd. Fàg raon bàn airson a chaochladair a chleachdadh. Leughaidh obair na h-oidhche na h-atharrachaidhean gun ath-thòiseachadh.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Cha tèid rùm a shaoradh ach le sguabadh às buan. Tha seo a’ buntainn ri faidhlichean a sguabadh às a làimh no gu fèin-obrachail. Tòisich le deuchainn airson àireamh is meud nam faidhlichean a dhearbhadh.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Cha atharraich ath-aithris DELETE àm a’ chiad sguabaidh às."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Cha atharraich ath-aithris DELETE àm a’ chiad sguabaidh às.",
+    "Click your username or avatar at the top right.": "Briog air an avatar no an t-ainm-cleachdaiche agad gu h-àrd air an làimh dheis.",
+    "Click your avatar and open": "Briog air an avatar agad gus seo fhosgladh:",
+    "Click your avatar, open": "Briog air an avatar agad gus seo fhosgladh:"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Gabhaidh e ri faidhlichean, pasganan fhaidhlichean no faidhlichean",

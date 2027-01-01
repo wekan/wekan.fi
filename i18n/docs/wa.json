@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "L’ API eploye les minmes droets et l’ minme istwere ki l’ cåte. Disfacer catche li documint adjoint et l’ oistêye del coviete. Rimete li fitchî ni rimet nén l’ coviete. L’ API ni pout nén disfacer po tofer on seu documint adjoint.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Les apontiaedjes do panea d’ manaedjmint passèt dvant les variåves d’ evironmint. Leyîz on tchamp vude po eployî s’ variåve. Li bouye al nute lét les candjmints sins renonder.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "I gn a ki l’ disfacaedje po tofer ki libere del plaece. Ça våt po les fitchîs disfacés al mwin ou otomaticmint. Cmincîz pa on saye po verifyî l’ nombe et l’ grandeu des fitchîs.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Rifé DELETE ni candje nén l’ eure do prumî disfacaedje."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Rifé DELETE ni candje nén l’ eure do prumî disfacaedje.",
+    "Click your username or avatar at the top right.": "Clitchîz so voste avatar ou vosse no d’ uzeu al copete a droete.",
+    "Click your avatar and open": "Clitchîz so voste avatar po drovi",
+    "Click your avatar, open": "Clitchîz so voste avatar po drovi"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "I prind des fitchîs, des ridants avou des fitchîs ou des fitchîs",

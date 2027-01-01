@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "API выкарыстоўвае тыя ж дазволы і гісторыю, што і картка. Выдаленне хавае далучэнне і прыбірае яго з вокладкі. Аднаўленне файла не вяртае вокладку. Праз API нельга назаўсёды выдаліць асобнае далучэнне.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Налады панэлі адміністратара маюць прыярытэт над зменнымі асяроддзя. Пакіньце поле пустым, каб выкарыстаць зменную. Начное заданне чытае змены без перазапуску.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Месца вызваляе толькі канчатковае выдаленне. Гэта датычыцца файлаў, выдаленых уручную або аўтаматычна. Пачніце з пробнага запуску, каб праверыць колькасць і памеры файлаў.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Паўторны DELETE не змяняе час першапачатковага выдалення."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Паўторны DELETE не змяняе час першапачатковага выдалення.",
+    "Click your username or avatar at the top right.": "Націсніце на свой аватар ці імя карыстальніка ўверсе справа.",
+    "Click your avatar and open": "Націсніце на свой аватар, каб адкрыць",
+    "Click your avatar, open": "Націсніце на свой аватар, каб адкрыць"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Можна перадаць файлы, каталогі з файламі або некалькі",

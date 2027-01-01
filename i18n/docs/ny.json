@@ -37,7 +37,13 @@
     ": at most 200 boards from one file (": ": mabolodi osapitirira 200 kuchokera mufayilo imodzi (",
     "Every document": "Chikalata chilichonse",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "chimayesedwa ndi malire ofanana polowetsa ndi potumiza kunja. Kuzama kosapitirira milingo 40, miyeso 4 000 000, zinthu 100 000 pamndandanda umodzi ndi 4 MB pa mzera umodzi wa zilembo (",
-    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "limawerenga zomwe sizinalowe ndi machenjezo. Limasonyeza zoyamba 20, chilichonse chofupikitsidwa mpaka zilembo 200, kenako “ndi zina N” ("
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "limawerenga zomwe sizinalowe ndi machenjezo. Limasonyeza zoyamba 20, chilichonse chofupikitsidwa mpaka zilembo 200, kenako “ndi zina N” (",
+    "Click your avatar or username at the top right and choose": "Dinani chithunzi chanu kapena dzina lanu lolowera pamwamba kumanja. Kenako sankhani",
+    "Click your username or avatar at the top right, then": "Dinani chithunzi chanu kapena dzina lanu lolowera pamwamba kumanja. Kenako sankhani",
+    "Click your username or avatar at the top right.": "Dinani chithunzi chanu kapena dzina lanu lolowera pamwamba kumanja.",
+    "Click your avatar to open": "Dinani chithunzi chanu ndi kutsegula",
+    "Click your avatar and open": "Dinani chithunzi chanu ndi kutsegula",
+    "Click your avatar, open": "Dinani chithunzi chanu ndi kutsegula"
   },
   "@source-file": {
     "in": "mu fayilo",

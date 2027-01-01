@@ -37,7 +37,13 @@
     ": at most 200 boards from one file (": ": ไม่เกิน 200 บอร์ดจากไฟล์เดียว (",
     "Every document": "เอกสารทุกฉบับ",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "ใช้ขีดจำกัดเดียวกันทั้งการนำเข้าและส่งออก ซ้อนกันได้ลึกไม่เกิน 40 ระดับ มีค่าได้ไม่เกิน 4 000 000 ค่า แต่ละอาร์เรย์มีได้ไม่เกิน 100 000 รายการ และแต่ละสตริงมีขนาดไม่เกิน 4 MB (",
-    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "นับรายการที่ไม่ได้นำเข้าและคำเตือน แสดง 20 รายการแรกโดยตัดให้เหลือไม่เกินรายการละ 200 อักขระ แล้วตามด้วย “และอีก N รายการ” ("
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "นับรายการที่ไม่ได้นำเข้าและคำเตือน แสดง 20 รายการแรกโดยตัดให้เหลือไม่เกินรายการละ 200 อักขระ แล้วตามด้วย “และอีก N รายการ” (",
+    "Click your avatar or username at the top right and choose": "คลิกรูปโปรไฟล์หรือชื่อผู้ใช้ของคุณที่มุมขวาบนแล้วเลือก",
+    "Click your username or avatar at the top right, then": "คลิกรูปโปรไฟล์หรือชื่อผู้ใช้ของคุณที่มุมขวาบนแล้วเลือก",
+    "Click your username or avatar at the top right.": "คลิกรูปโปรไฟล์หรือชื่อผู้ใช้ของคุณที่มุมขวาบน",
+    "Click your avatar to open": "คลิกรูปโปรไฟล์ของคุณแล้วเปิด",
+    "Click your avatar and open": "คลิกรูปโปรไฟล์ของคุณแล้วเปิด",
+    "Click your avatar, open": "คลิกรูปโปรไฟล์ของคุณแล้วเปิด"
   },
   "@source-file": {
     "in": "ในไฟล์",

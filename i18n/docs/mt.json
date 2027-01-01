@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "L-API tuża l-istess permessi u storja bħall-karta. It-tħassir jaħbi l-anness u jneħħih mill-qoxra. Meta tirrestawra l-fajl ma terġax tikseb il-qoxra. L-API ma tistax tħassar anness wieħed għal dejjem.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Is-settings tal-pannell tal-amministrazzjoni jieħdu prijorità fuq il-varjabbli tal-ambjent. Ħalli qasam vojt biex tuża l-varjabbli tiegħu. Il-kompitu ta’ billejl jaqra l-bidliet mingħajr bidu mill-ġdid.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "It-tħassir permanenti biss jeħles spazju. Dan japplika għal fajls imħassra bl-idejn jew awtomatikament. Ibda bi prova biex tiċċekkja l-għadd u d-daqs tal-fajls.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Jekk tirrepeti DELETE il-ħin tat-tħassir oriġinali ma jinbidilx."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Jekk tirrepeti DELETE il-ħin tat-tħassir oriġinali ma jinbidilx.",
+    "Click your username or avatar at the top right.": "Ikklikkja fuq l-avatar jew l-isem tal-utent tiegħek fuq il-lemin fin-naħa ta’ fuq.",
+    "Click your avatar and open": "Ikklikkja l-avatar tiegħek biex tiftaħ",
+    "Click your avatar, open": "Ikklikkja l-avatar tiegħek biex tiftaħ"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Jaċċetta fajls, direttorji bil-fajls jew fajls",

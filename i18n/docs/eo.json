@@ -37,7 +37,13 @@
     ": at most 200 boards from one file (": ": maksimume 200 tabuloj el unu dosiero (",
     "Every document": "Ĉiu dokumento",
     "passes the one import and export boundary: at most 40 levels deep, 4,000,000 values, 100,000 items in one array and 4 MB in one string (": "estas kontrolata laŭ la samaj limoj dum importo kaj eksporto. Maksimume 40 niveloj de profundo, 4 000 000 valoroj, 100 000 elementoj en unu tabelo kaj 4 MB en unu ĉeno (",
-    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "nombras la neimportitajn erojn kaj la avertojn. Ĝi listigas la unuajn 20, ĉiun mallongigitan al 200 signoj, kaj poste montras «kaj N pliaj» ("
+    "counts what was not imported and the warnings, and lists the first 20 of them, each cut to 200 characters, then \"and N more\" (": "nombras la neimportitajn erojn kaj la avertojn. Ĝi listigas la unuajn 20, ĉiun mallongigitan al 200 signoj, kaj poste montras «kaj N pliaj» (",
+    "Click your avatar or username at the top right and choose": "Alklaku vian avataron aŭ uzantnomon supre dekstre. Poste elektu",
+    "Click your username or avatar at the top right, then": "Alklaku vian avataron aŭ uzantnomon supre dekstre. Poste elektu",
+    "Click your username or avatar at the top right.": "Alklaku vian avataron aŭ uzantnomon supre dekstre.",
+    "Click your avatar to open": "Alklaku vian avataron kaj malfermu",
+    "Click your avatar and open": "Alklaku vian avataron kaj malfermu",
+    "Click your avatar, open": "Alklaku vian avataron kaj malfermu"
   },
   "@source-file": {
     "in": "en la dosiero",

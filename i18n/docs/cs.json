@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "API používá stejná oprávnění a historii jako karta. Smazáním se příloha skryje a odebere z obálky. Obnovení souboru neobnoví obálku. Přes API nelze trvale smazat jednotlivou přílohu.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Nastavení v panelu správce mají přednost před proměnnými prostředí. Chcete-li použít proměnnou, nechte pole prázdné. Noční úloha načte změny bez restartu.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Místo uvolní pouze trvalé smazání. Týká se souborů smazaných ručně i automaticky. Nejprve spusťte zkušební běh a zkontrolujte počty a velikosti souborů.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Opakování DELETE nezmění čas původního smazání."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Opakování DELETE nezmění čas původního smazání.",
+    "Click your username or avatar at the top right.": "Vpravo nahoře klikněte na svůj avatar nebo uživatelské jméno.",
+    "Click your avatar and open": "Kliknutím na svůj avatar otevřete",
+    "Click your avatar, open": "Kliknutím na svůj avatar otevřete"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Přijímá soubory, adresáře se soubory nebo soubory",

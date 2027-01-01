@@ -103,7 +103,10 @@
     "The API uses the same permissions and history as the card. Deleting hides the attachment and clears its cover. Restoring the file does not restore the cover. The API cannot permanently delete a single attachment.": "L’API usa li stissi pirmissi e la stissa crunuluggìa dâ scheda. La cancillazzioni ammuccia l’allegatu e lu leva dâ cupertina. Ripristinari lu file nun riprìstina la cupertina. L’API nun pò cancillari pi sempri un sulu allegatu.",
     "Admin Panel settings override environment variables. Leave a field empty to use its variable. The nightly job reads changes without a restart.": "Li mpustazzioni dû pannellu d’amministrazzioni vennu prima dî variàbbili d’ambienti. Lassa un campu vacanti pi usari la so variàbbili. Lu travagghiu di notti leggi li canciamenti senza riavviari.",
     "Only permanent removal frees storage. It applies to files deleted manually or automatically. Start with a dry run to check file counts and sizes.": "Sulu la cancillazzioni difinitiva lìbbira spazziu. Vali pi li file cancillati a manu o autumaticamenti. Accumenza cu na prova pi cuntrullari lu nùmmaru e la grannizza dî file.",
-    "Repeating DELETE leaves the original deletion time unchanged.": "Ripètiri DELETE nun cancia l’ura dâ prima cancillazzioni."
+    "Repeating DELETE leaves the original deletion time unchanged.": "Ripètiri DELETE nun cancia l’ura dâ prima cancillazzioni.",
+    "Click your username or avatar at the top right.": "Fai clic supra l’avatar o lu nomu utenti ’n àutu a dritta.",
+    "Click your avatar and open": "Clicca supra lu tò avatar pi gràpiri",
+    "Click your avatar, open": "Clicca supra lu tò avatar pi gràpiri"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Accetta file, cartelli cu file o file",

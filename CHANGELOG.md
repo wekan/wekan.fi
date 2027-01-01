@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate account menu instructions in the member settings, administrator,
+  login and dependency guides across all 230 non-English locales. Thanks to xet7.
+
 - Translate the introductions to lists of omitted data in 42 import guides
   across all 230 non-English catalogs. Thanks to xet7.
 
