@@ -3033,3 +3033,151 @@ test('password guides distinguish email submission, reset links and login settin
     assert.doesNotMatch(labels.get('This requires working outgoing email.'), /MAIL_URL|PASSWORDLESS_ENABLED/, name);
   }
 });
+
+test('registration, role permissions and invitation actions stay distinct', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "12.2 Create new user to Standalone Wekan",
+    "Invitations",
+    "Changing the role",
+    "Which role a member has",
+    "Deleting the role",
+    "Board roles — what each one may and may not do",
+    "Setting a role",
+    "Board settings, members, roles",
+    "Admin Panel → People → Roles",
+    "Admin Panel → People → Roles → Custom roles",
+    "Member Settings / Invite People",
+    "Send invitations",
+    "(registration disabled,",
+    "The invitation code",
+    "- which board roles may invite.",
+    "A login and registration webhook, off by default (#2290)",
+    "People / Login: Self delete user account unticked",
+    "People / Login: Self-Registration unticked",
+    "People / Login: Username Change unticked",
+    "Which board roles may invite members.",
+    "Custom board roles and their capabilities.",
+    "Here is how to add users:",
+    "Which board roles may invite people to a board, and custom roles.",
+    "Register new user for administrator",
+    "Email of a new account",
+    "Sign up",
+    "Sign up (",
+    "3) Create new user:",
+    "Username wekan",
+    "Username ubuntu",
+    "Username: ubuntu",
+    "General sign-in and registration controls.",
+    "Roles (",
+    "Invite people while self-registration is off",
+    "Invite people by e-mail",
+    "First user is admin",
+    "(Login: Allow, Invite People)",
+    "Click on top right your username /",
+    "Which board roles may invite people to a board.",
+    "Board role",
+    "Custom board roles",
+    "role.",
+    "Who may invite to a board",
+    "Everything a role may do",
+    "Build a custom role",
+    "Click a username to open the Edit user popup for that account.",
+    "Register at /sign-up",
+    "Add user",
+    "— edit user /",
+    "auto add users with domain name",
+    "Change Role with API",
+    "Change Role at Web UI",
+    "Add New Board Member with Role",
+    "REST API Role",
+    "Members and assignees",
+    "User Profile / localStorage",
+    "User Profile / Cookie",
+    "Add a member by username (",
+    "The members panel",
+    "Open your username at the top right, then",
+    "Permissions.",
+    "Organizations - Remove members",
+    "Roles management",
+    "Board - Remove members",
+    "Card - Remove members",
+    "Username menu",
+    "User id check:",
+    "the WeKan user id",
+    "the WeKan username",
+    "Add/Remove Board Member and Change Role",
+    "Click your username at the top right, then",
+    "\"Add board members only from the same Organization\"",
+    "Boards, members, lists, swimlanes",
+    "Cards, custom fields, descriptions, members",
+    "Check Permissions",
+    "Roles in an organization",
+    "User management",
+    "Add/remove team members",
+    "roles per board",
+    "Dashboard permissions",
+    "Permissions for lists",
+    "Card members & description",
+    "Assignees, Members, Labels",
+    "Members, Assignee",
+    "your username / All Boards / Add Board / Import / From CSV/TSV",
+    "Chat Username",
+    "GitHub Username",
+    "Comment permissions",
+    "Permissions: the board roles",
+    "Click your username/avatar in the top right corner to open your member settings.",
+    "Username: fadmin",
+    "Card → Members / Rules",
+    "Admin Panel → Permissions",
+    "Board Settings → Members",
+    "Card → Members",
+    "Username: root",
+    "username: wekan",
+    "The username",
+    "User profile",
+    "Modify permissions",
+    "Board admin, Normal",
+    "Meteor Roles:",
+    "🔒 Security & Permissions",
+    "History and permissions",
+    "At top right username menu:",
+    "Members / Assignees",
+    "member menu",
+    "Open your member menu (top right) and choose",
+    "from the member menu.",
+    "in the member menu.",
+    "Open the member menu (your avatar in the header bar) and choose",
+    "Open your member menu (top right) →",
+    "Click top right menu",
+    "at the top right, choose",
+    "The member menu",
+    ": Member menu →",
+    "in the member menu, and",
+    "Member menu / Workload and capacity, Budget and billing",
+    "A: Yes. Click right top your username / My Cards.",
+    "Open your member menu (your avatar at the top right) and click"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /REST API|API|Web UI|localStorage|Cookie|GitHub|Meteor|#2290|\/sign-up|CSV\/TSV|wekan|ubuntu|fadmin|root|^3\)|^12\.2/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.set(source, value);
+    }
+    assert.notEqual(labels.get('Send invitations'), labels.get('The invitation code'), name);
+    assert.notEqual(labels.get('Invitations'), labels.get('Who may invite to a board'), name);
+    assert.notEqual(labels.get('Changing the role'), labels.get('Deleting the role'), name);
+    assert.notEqual(labels.get('Board - Remove members'), labels.get('Card - Remove members'), name);
+    assert.equal(labels.get('Sign up ('), labels.get('Sign up') + ' (', name);
+    assert.ok(labels.get('Admin Panel → People → Roles → Custom roles')
+      .startsWith(labels.get('Admin Panel → People → Roles') + ' → '), name);
+  }
+});

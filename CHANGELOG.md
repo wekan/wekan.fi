@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate invitations, registration, member menus and role permissions
+  on 82 pages in all 230 locales. Correct mixed-language and misleading
+  account labels. Thanks to xet7.
+
 - Translate email password resets, sign-in settings and related
   account and mail labels on 36 pages in all 230 locales. Thanks to xet7.
 

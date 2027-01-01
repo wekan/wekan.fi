@@ -812,6 +812,22 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, invitationFields] of [
+      ['/docs/Features/Member-Settings/Invite-People/', [
+        'Member Settings / Invite People', 'Send invitations', 'The invitation code',
+      ]],
+      ['/docs/Features/Admin-Panel/People/Roles/', ['Who may invite to a board', 'Build a custom role']],
+      ['/docs/Features/Board-Sidebar/Members/Roles/', ['Invitations', 'Changing the role']],
+      ['/docs/Features/Login-Page/Adding-users/', ['First user is admin']],
+      ['/docs/Features/Admin-Panel/Problems/API/', ['Open your member menu (your avatar at the top right) and click']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of invitationFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';
