@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the ClickUp, TickTick and Linear examples of links lost when
+  cards move to different boards in all 230 non-English locales. Thanks to xet7.
+
 - Translate the Vikunja and Notion import notes about duplicate project
   titles, the Swimlane column and lost links in all 230 non-English locales.
   Thanks to xet7.
