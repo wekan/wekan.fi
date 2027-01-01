@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate 20 history recovery audit paragraphs in 47 website catalogs,
+  preserving the recorded test and backlog counts. Thanks to xet7.
+
 - Translate the note explaining Persian wording in the Arabic audit rows
   in all 230 non-English website catalogs. Thanks to xet7.
 

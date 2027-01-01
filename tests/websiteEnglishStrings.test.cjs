@@ -1037,3 +1037,43 @@ test('Arabic audit evidence keeps both Persian examples in every translation', a
     assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
   }
 });
+
+test('History recovery audit paragraphs retain test and backlog counts', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const required = new Set([
+    ...'fi'.split(' '),
+    ...'de de-AT de_DE de-CH'.split(' '),
+    ...'fr fr-FR fr-CA fr-BE fr-CH'.split(' '),
+    ...'es es-AR es-CL es-CO es-LA es-MX es-PE es-PY'.split(' '),
+    ...'it'.split(' '),
+    ...'pt pt-PT'.split(' '),
+    ...'pt-BR'.split(' '),
+    ...'nl nl-NL vl-SS'.split(' '),
+    ...'sv'.split(' '),
+    ...'nb'.split(' '),
+    ...'da'.split(' '),
+    ...'ru ru-RU ru-UA'.split(' '),
+    ...'uk uk-UA'.split(' '),
+    ...'zh zh_SG zh-CN zh-GB zh-Hans cmn'.split(' '),
+    ...'zh-Hant zh-TW zh-HK'.split(' '),
+    ...'ja ja-JP ja-HI'.split(' '),
+    ...'ko ko-KR'.split(' '),
+  ]);
+  const keys = Object.keys(english).filter(k => english[k].startsWith('Extended the translation/token regression'));
+  assert.equal(keys.length, 20);
+  const counts = text => text.replace(/51 575/gu, '51,575').match(/\d+(?:,\d{3})*/gu).sort();
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    if (!required.delete(name) && !keys.some(key => catalog[key])) continue;
+    for (const key of keys) {
+      const value = catalog[key];
+      assert.ok(value && value !== english[key], name + ' ' + key);
+      assert.match(value, /Playwright/u, name);
+      assert.doesNotMatch(value, /Extended the translation|Browser cases|broader backlog|[@#%]/u, name);
+      assert.deepEqual(counts(value), counts(english[key]), name + ' ' + key);
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+    }
+    assert.equal(new Set(keys.map(k => catalog[k])).size, keys.length, name);
+  }
+  assert.equal(required.size, 0);
+});
