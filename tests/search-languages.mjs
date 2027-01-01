@@ -1016,6 +1016,18 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, limitLabels] of [
+      ['/docs/Platforms/Webserver/Nginx/', ['Attachment file size']],
+      ['/docs/Features/Help-Button/', ['At most 600 characters']],
+      ['/docs/Features/Admin-Panel/Problems/Impersonation-Report/', ['Rows per page:']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of limitLabels) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check([...label].slice(0, 60).join(''), localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

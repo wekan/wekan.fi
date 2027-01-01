@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate attachment sizes, import and export options, character limits
+  and table pagination. Fill missing background image labels. Thanks to xet7.
+
 - Translate recurring task imports and card schedules in all 230 locales.
   Thanks to xet7.
 

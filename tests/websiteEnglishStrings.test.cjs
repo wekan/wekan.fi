@@ -4005,3 +4005,81 @@ test('recurrence guides preserve tool names, import columns and schedule options
     }
   }
 });
+
+test('file and table limits preserve sizes, counts and product names in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "At most",
+    ": at most",
+    ": PNG, JPEG, GIF or WebP, at most",
+    "; at most",
+    "at most 1000",
+    ", at most 100).",
+    "may be at most 256 MB (",
+    "Import size",
+    "Up to 64 KiB",
+    "and at most",
+    "Up to",
+    ": up to",
+    "rows",
+    "rows per page (",
+    "… up to",
+    "and up to",
+    "up to 100",
+    "ms, at most 32 s).",
+    "Large files",
+    "Large files and background images",
+    "large attachments",
+    "Attachment file size",
+    ": at most 60 characters.",
+    "512 characters at most",
+    "6 characters",
+    "At most 600 characters",
+    ": at most 1000 characters (",
+    ": at most 2000 characters (",
+    "is at most 2,000 characters.",
+    "(up to 40 characters).",
+    ": 10 characters (",
+    "30 characters",
+    ": 2 to 10 characters.",
+    "Rows.",
+    ": 10 rows (",
+    "Rows per page:",
+    "Rows per page.",
+    ". 25 rows per page.",
+    "25 rows a page",
+    "25 rows a page (",
+    "Upload size",
+    "Import: attachment files of Jira, Nextcloud Deck, OpenProject, Asana and GitLab",
+    "Importing attachments from Trello",
+    "Migrated attachment files",
+    ": migrated attachment files.",
+    "(default 256 MiB)",
+    ": Navigate to Settings → Attachment Settings",
+    "Export board to Wekan JSON, includes attachments",
+    "Export and import attachments as base64 encoded files",
+    "Storage Limits",
+    "at most 200 accounts (",
+    "At most 1000 hidden boards.",
+    "At most 20,000 rows.",
+    "One exported attachment: at most 256 MB. (",
+    "At most 5,000 projects. (",
+    "A file may hold at most 20,000 rows.",
+    "background images"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      const tokens = /MiB|MB|KiB|PNG|JPEG|GIF|WebP|Wekan|JSON|base64|Trello|Jira|Nextcloud Deck|Asana|GitLab|OpenProject|[0-9]+/gu;
+      const normalize = text => text.replace(/(\d)[ ,.\u00a0\u202f](?=\d{3}(?!\d))/gu, '$1')
+        .replace(/256\s*(?:Mo|Mt)\b/gu, '256 MB');
+      assert.deepEqual(normalize(value).match(tokens)?.sort(), normalize(source).match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});
