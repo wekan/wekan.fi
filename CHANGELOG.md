@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in 19 more locales,
+  including Khmer, Persian, Welsh and Zulu. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in 20 more locales,
   including the Latin-script Uzbek variants. Thanks to xet7.
 

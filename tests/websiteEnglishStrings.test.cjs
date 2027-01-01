@@ -817,6 +817,7 @@ test('Full inventory audit paragraphs preserve the test totals and source identi
     'fi de de-AT de-CH de_DE fr fr-BE fr-CA fr-CH fr-FR it pt pt-BR pt-PT es es-AR es-CL es-CO es-LA es-MX es-PE es-PY cmn zh zh-CN zh-GB zh-Hans zh_SG zh-HK zh-Hant zh-TW',
     'ru ru-RU ru-UA uk uk-UA pl pl-PL nl nl-NL vl-SS ca ca_ES ca@valencia ja ja-JP ja-HI ko ko-KR cs cs-CZ ro ro-RO ar ar-EG ar-DZ',
     'az az-AZ az-LA uz uz-LA uz-UZ tr gl gl-ES af af_ZA vi vi-VN ms ms-MY id sl sl_SI hr bs',
+    'cy cy-GB fy fy-NL da nb sv fa fa-IR he he-IL hi hi-IN el el-GR zu zu-ZA km km-KH',
   ].join(' ').split(' '));
   const tokens = text => text.match(/WEBHOOKS_ATTRIBUTES|GET \/workflows|Wrike|HTML|ZIP|Blockly|\d+/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
