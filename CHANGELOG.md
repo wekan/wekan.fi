@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the steps for stopping card notifications and removing list
+  and swimlane bookmarks in 133 more locales, including how the star icon
+  and menu labels change. Thanks to xet7.
+
 - Translate menu actions, card watching and bookmarking headings, and the
   accessibility audit’s menu icon labels in all 230 non-English locales.
   Thanks to xet7.

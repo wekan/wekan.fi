@@ -1215,6 +1215,16 @@ test('Translated action steps preserve the menu icon and scope commands to the r
     const icons = ['Card', 'List', 'Swimlane'].map(type => audit(type + ' menu icon'));
     assert.ok(icons.every(Boolean), name);
     assert.equal(new Set(icons).size, 3, name);
+    const stopWatching = card('the same way to stop.');
+    const removeBookmark = list('to remove the bookmark.');
+    assert.ok(stopWatching && removeBookmark, name);
+    assert.notEqual(stopWatching, removeBookmark, name);
+    assert.ok(card('. The menu closes; the entry now reads'), name);
+    assert.ok(card('; it now reads'), name);
+    assert.ok(list('while the list is starred.'), name);
+    assert.ok(list('. The icon becomes a filled star and the entry reads'), name);
+    assert.ok(lane('. The icon becomes a filled star and the entry now reads'), name);
+    assert.ok(lane('To remove the star, open the menu again and click'), name);
     if (region(name) !== 'Europe') continue;
     assert.equal(card(' page ('), ' (', name);
     assert.ok(card('), where a starred card opens in place.')?.startsWith('), '), name);
@@ -1225,8 +1235,6 @@ test('Translated action steps preserve the menu icon and scope commands to the r
       assert.ok(lane(phrase), name + ' ' + phrase);
     }
     assert.ok(lane('Open the board in the'), name);
-    assert.ok(list('to remove the bookmark.'), name);
-    assert.ok(list('while the list is starred.'), name);
     assert.ok(list('), with starred boards, swimlanes and cards. See')?.startsWith('), '), name);
     assert.notEqual(translator(dictionary, root + 'Lists/')(' page ('), ' (', name);
   }
