@@ -721,6 +721,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Minden kiadásnál szerepelnek az új funkciók, a függőségek frissítései és a hibajavítások. Minden tétel a megfelelő Git-változtatásra mutat. Lásd még az alábbiakat",
     "RSS feed": "RSS-hírcsatorna",
     "and at": "és",
-    "Releases": "Kiadások"
+    "Releases": "Kiadások",
+    "The": "A ChangeLog melletti lista fájlja a",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Minden megvizsgált, de nem javított probléma ott van rögzítve az okával együtt — infrastruktúra szükséges a reprodukáláshoz, a futó alkalmazásra van szükség, már helyes az aktuális kódban, egy funkciókérés, vagy döntésre van szükség — így aki a következő alkalommal felveszi, tudja, hol állt meg."
   }
 }

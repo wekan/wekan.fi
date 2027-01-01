@@ -1163,3 +1163,31 @@ test('Documentation index connects the changelog, feed and releases in every loc
     assert.equal(translator(dictionary, '/docs/API/Cards/')(lead), undefined, name);
   }
 });
+
+test('Documentation index explains unresolved issues around the TODO.md link', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const key = 'wekan-fi-list-beside-the-changelog-every-issue-looked';
+  const heading = 'wekan-fi-a-bug-that-is-not-fixed-yet';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const dictionary = {
+      __docs: require('../i18n/docs/' + name + '.json'),
+      [english[key]]: data[key],
+      [english[heading]]: data[heading],
+    };
+    const tr = translator(dictionary, '/docs/');
+    assert.notEqual(data[key], english[key], name);
+    for (const part of ['The', english[heading], english[key]]) {
+      const value = tr(part);
+      assert.ok(value && value !== part, name + ' ' + part);
+      assert.deepEqual(translationTokens(value), translationTokens(part), name);
+    }
+    const after = tr(' ' + english[key]);
+    assert.doesNotMatch(after, /^ [。を을.]|every issue looked at/iu, name);
+    if (name === 'ja') assert.match(after, /^を/u);
+    if (name === 'ko') assert.match(after, /^을/u);
+    if (name === 'zh') assert.match(after, /^。/u);
+    assert.equal(translator(dictionary, '/docs/API/Cards/')('The'), undefined, name);
+  }
+});

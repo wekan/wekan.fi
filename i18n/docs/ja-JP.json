@@ -275,6 +275,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— 各リリースの新機能、依存関係の更新、不具合の修正を一覧で確認できます。各項目には該当するコミットへのリンクがあります。ほかの参照先は",
     "RSS feed": "RSS フィード",
     "and at": "と",
-    "Releases": "リリース一覧"
+    "Releases": "リリース一覧",
+    "The": "変更履歴の隣にある一覧",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "を参照してください。調査後も未解決の問題には理由が記されています。再現に特定の環境や実行中のアプリが必要な場合、現在のコードで既に正しく動作する場合、機能の要望である場合、判断待ちの場合などです。次の担当者はどこまで作業が進んだかを確認できます。"
   }
 }

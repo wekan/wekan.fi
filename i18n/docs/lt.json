@@ -721,6 +721,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Prie kiekvienos laidos pateikiamos naujos funkcijos, priklausomybių naujiniai ir klaidų pataisos. Kiekvienas įrašas susietas su atitinkamu „Git“ pakeitimu. Taip pat žr.",
     "RSS feed": "RSS kanalą",
     "and at": "ir puslapį",
-    "Releases": "Laidos"
+    "Releases": "Laidos",
+    "The": "Žr. sąrašą šalia ChangeLog faile",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Kiekviena problema, kuri buvo peržiūrėta, bet nebuvo ištaisyta, yra įrašoma ten su priežastimi — reikia infrastruktūros atkurti, reikia veikiančios programos, jau yra teisinga dabartiniame kode, yra funkcijos prašymas arba reikia sprendimo — todėl kas nors, kas ją pasiima kitą kartą, žino, kur ji sustojo."
   }
 }

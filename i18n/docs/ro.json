@@ -720,6 +720,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Pentru fiecare versiune sunt enumerate funcțiile noi, actualizările dependențelor și erorile remediate. Fiecare intrare trimite la modificarea corespunzătoare din Git. Consultați și",
     "RSS feed": "fluxul RSS",
     "and at": "și pagina",
-    "Releases": "Versiuni"
+    "Releases": "Versiuni",
+    "The": "Vezi lista de lângă ChangeLog în fișierul",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Fiecare problemă analizată, dar nefixată este înregistrată acolo cu motivul — are nevoie de infrastructură pentru a se reproduce, are nevoie de aplicația care rulează, este deja corectă în codul curent, este o cerere de caracteristică sau are nevoie de o decizie — astfel încât oricine o ridică următorul știe unde a rămas."
   }
 }

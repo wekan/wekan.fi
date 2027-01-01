@@ -243,6 +243,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— ဗားရှင်းတိုင်းတွင် လုပ်ဆောင်ချက်အသစ်များ၊ မှီခိုရသော ပက်ကေ့ချ်များ၏ အပ်ဒိတ်များနှင့် ပြင်ဆင်ထားသော အမှားများကို ဖော်ပြထားသည်။ တစ်ခုစီမှ သက်ဆိုင်ရာ Git ပြင်ဆင်ချက်သို့ လင့်ခ်ရှိသည်။ ထပ်မံကြည့်ရှုရန်",
     "RSS feed": "RSS သတင်းစီးကြောင်း",
     "and at": "နှင့်",
-    "Releases": "ဗားရှင်းများ"
+    "Releases": "ဗားရှင်းများ",
+    "The": "ChangeLog ဘေးရှိ စာရင်းကို ဤဖိုင်တွင် ကြည့်ပါ",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". အားလုံးပြဿနာကိုကြည့်ရှုပေမယ့်မပြင်ဆင်ကြောင်းအကြောင်းပြချက်နှင့်အတူမှတ်တမ်းတင်ထားပါတယ် - ပြန်လည်ထုတ်လုပ်ရန်လိုအပ်သောအခြေခံအဆောက်အအုံ, လျှောက်လွှာလိုအပ်ချက်, လက်ရှိကုဒ်မှာအရင်ကတည်းကမှန်ကန်, တစ်ခု feature ကိုတောင်းဆိုချက်ဖြစ်ပါသည်, သို့မဟုတ်ဆုံးဖြတ်ချက်လိုအပ်ပါတယ် - ဒါကြောင့်မည်သူမဆိုနောက်တစ်ကြိမ် picks it up it stopped where knows."
   }
 }

@@ -274,6 +274,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— 每個版本都會列出新功能、相依套件更新及錯誤修正，每一項都連結至對應的程式碼提交。另請參閱",
     "RSS feed": "RSS 訂閱來源",
     "and at": "及",
-    "Releases": "版本發布頁面"
+    "Releases": "版本發布頁面",
+    "The": "請參閱 ChangeLog 旁的清單",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "。每個已調查但尚未解決的問題都附有原因。可能需要特定環境或執行中的應用程式才能重現問題，也可能是現有程式碼已經正確、使用者要求新增功能，或仍需做出決定。這樣，接手的人就知道上次工作進行到哪一步。"
   }
 }

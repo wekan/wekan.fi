@@ -243,6 +243,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— برای هر نسخه، امکانات جدید، به‌روزرسانی وابستگی‌ها و رفع خطاها فهرست می‌شوند. هر مورد به کامیت مربوط در Git پیوند دارد. همچنین ببینید",
     "RSS feed": "خوراک RSS",
     "and at": "و",
-    "Releases": "نسخه‌ها"
+    "Releases": "نسخه‌ها",
+    "The": "فهرست کنار ChangeLog را در این پرونده ببینید",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". هر مشکلی که بررسی شده اما حل نشده است با دلیلی در آن ثبت می‌شود — نیاز به زیرساخت برای تولید مجدد، نیاز به برنامه در حال اجرا، از قبل در کد فعلی درست است، یک درخواست ویژگی است، یا نیاز به تصمیم — بنابراین هر کسی که بعداً آن را برمی‌دارد می‌داند که کجا متوقف شده است."
   }
 }

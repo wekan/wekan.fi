@@ -720,6 +720,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— За всяка версия са изброени новите функции, обновените зависимости и поправените грешки с връзка към съответния комит. Вижте също",
     "RSS feed": "RSS емисията",
     "and at": "и раздела",
-    "Releases": "Версии"
+    "Releases": "Версии",
+    "The": "Вижте списъка до ChangeLog във файла",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Всеки проблем, който е разгледан, но не е фиксиран, се записва там с причината – нуждае се от инфраструктура, за да се възпроизведе, нуждае се от работещото приложение, вече е правилно в текущия код, е заявка за функция или се нуждае от решение – така че който и да го вземе следващият, знае къде е спрял."
   }
 }

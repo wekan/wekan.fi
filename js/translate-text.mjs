@@ -321,7 +321,10 @@ export function translator(dictionary, page) {
     }
     const disclosureEnding = page === '/docs/' && key === 'instead.' &&
       /^(?:，|に|를|ကို)/u.test(value);
-    const joinsPrevious = disclosureEnding || methodEnding ||
+    // The TODO.md link can end a sentence or take a Japanese or Korean particle.
+    const todoEnding = page === '/docs/' && key.startsWith('list beside the ChangeLog.') &&
+      /^(?:。|を|을)/u.test(value);
+    const joinsPrevious = todoEnding || disclosureEnding || methodEnding ||
       (isGuide && (domainEnding || fileEnding || closingPeriod || /^[.,،፣]\s/u.test(value)));
     // When the translation drops a comma after an inline label, retain
     // the space that separated the next word from the English comma.

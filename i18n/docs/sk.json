@@ -720,6 +720,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Pri každom vydaní sú uvedené nové funkcie, aktualizácie závislostí a opravy chýb. Každá položka odkazuje na príslušný commit. Pozrite si aj",
     "RSS feed": "kanál RSS",
     "and at": "a stránku",
-    "Releases": "Vydania"
+    "Releases": "Vydania",
+    "The": "Vedľa súboru ChangeLog nájdete zoznam",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Každý problém, ktorý bol preskúmaný, ale nie je opravený, je tam zaznamenaný s dôvodom — potrebuje infraštruktúru na reprodukciu, potrebuje spustenú aplikáciu, už je správny v aktuálnom kóde, je to požiadavka na funkciu alebo potrebuje rozhodnutie — takže ktokoľvek, kto to ďalej vyzdvihne, vie, kde to skončilo."
   }
 }

@@ -761,6 +761,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Для кожного випуску наведено нові функції, оновлення залежностей і виправлення помилок. Кожен пункт містить посилання на відповідний коміт. Дивіться також",
     "RSS feed": "RSS-стрічку",
     "and at": "та сторінку",
-    "Releases": "Випуски"
+    "Releases": "Випуски",
+    "The": "Дивіться список",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "поруч із журналом змін. Для кожної розглянутої, але не вирішеної проблеми зазначено причину. Для відтворення помилки потрібна певна інфраструктура чи запущений застосунок, поточний код уже працює правильно, це запит на нову функцію або ще треба ухвалити рішення. Так наступний учасник знає, на чому зупинилася робота."
   }
 }

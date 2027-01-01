@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the unresolved issue instructions on the documentation index
+  in all 230 locales. Fill 34 missing explanations and keep punctuation
+  and particles next to the TODO.md link. Thanks to xet7.
+
 - Localize the release notes row on the documentation index in all 230
   locales, including the links to the changelog, RSS feed and releases.
   Thanks to xet7.

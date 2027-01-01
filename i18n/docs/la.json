@@ -720,6 +720,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Cuique editioni adscribuntur munera nova, renovationes programmatum quibus nititur et emendationes vitiorum. Singula nexum habent ad mutationem in Git factam. Vide etiam",
     "RSS feed": "nuntios RSS",
     "and at": "et",
-    "Releases": "editiones"
+    "Releases": "editiones",
+    "The": "Vide",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— List apud ChangeLog. Omnes res quae inspectantur sed non correctae sunt in hoc registru cum causa — infrastructuram reproducendam necessitat, programma in executione necessitat, in codici actuali correctum, est feature request, vel decisionem necessitat — ut quidam quae postquam incipit sciat ubi finit."
   }
 }

@@ -602,7 +602,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Kunkin julkaisun kohdalla luetellaan uudet ominaisuudet, riippuvuuspäivitykset ja virheenkorjaukset. Jokaisesta kohdasta on linkki vastaavaan Git-muutokseen. Katso myös",
     "RSS feed": "RSS-syöte",
     "and at": "ja",
-    "Releases": "Julkaisut"
+    "Releases": "Julkaisut",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "— luettelo on muutoslokin vieressä. Siihen kirjataan jokainen tutkittu mutta ratkaisematta jäänyt ongelma ja syy siihen. Ongelman toistaminen voi edellyttää tiettyä ympäristöä tai käynnissä olevaa sovellusta, nykyinen koodi toimii jo oikein, kyse on ominaisuustoiveesta tai asia odottaa päätöstä. Näin seuraava tekijä tietää, mihin työ jäi."
   },
   "/docs/Features/Features/": {
     "WeKan features by menu · WeKan Docs": "WeKanin ominaisuudet valikoittain · WeKanin ohjeet",

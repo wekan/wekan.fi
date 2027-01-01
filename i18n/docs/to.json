@@ -243,6 +243,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— ʻOku lisi ʻi he pulusinga takitaha ʻa e ngaahi ngāue foʻou, fakatonutonu ʻo e polokalama ʻoku fiemaʻu mo e ngaahi fehālaaki kuo fakatonutonu. ʻOku fakafehokotaki ʻa e meʻa takitaha ki hono liliu ʻi he Git. Vakai foki ki he",
     "RSS feed": "ongoongo RSS",
     "and at": "mo e peesi",
-    "Releases": "Ngaahi pulusinga"
+    "Releases": "Ngaahi pulusinga",
+    "The": "Vakai ki he lisi ʻi he tafaʻaki ʻo e ChangeLog ʻi he",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Ko ia issue vakai ki ai ka 'oku 'ikai faka'aonga'i ia ki ai mo e 'uhinga - e lava ke faka'aonga'i e ngaahi me'a faka'aonga'i ke faka'aonga'i, e lava ke faka'aonga'i e polokalama ke ngaue, kuo faka'aonga'i ia ki he'ene ngaahi me'a faka'aonga'i, ko ha'ane 'a e ngaahi me'a faka'aonga'i, pe e lava ke fai ha'ane 'a e ngaahi me'a faka'aonga'i - koe'uhi ko ia 'oku ne faka'aonga'i ia pea mo e 'ikai ke nau faka'aonga'i ia."
   }
 }

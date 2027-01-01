@@ -719,6 +719,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Pri vsaki izdaji so navedene nove funkcije, posodobitve odvisnosti in popravki napak. Vsaka postavka vodi do ustrezne spremembe v Gitu. Glejte tudi",
     "RSS feed": "vir RSS",
     "and at": "in stran",
-    "Releases": "Izdaje"
+    "Releases": "Izdaje",
+    "The": "Oglejte si seznam poleg ChangeLog v datoteki",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Vsaka težava, ki je bila pregledana, vendar ni bila popravljena, je tam zabeležena z razlogom — potrebuje infrastrukturo za reprodukcijo, potrebuje tekočo aplikacijo, je že pravilna v trenutni kodi, je zahteva po funkciji ali potrebuje odločitev — tako da kdorkoli jo naslednjič pobere, ve, kje se je ustavila."
   }
 }

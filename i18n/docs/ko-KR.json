@@ -275,6 +275,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— 각 릴리스의 새 기능, 의존성 업데이트, 버그 수정 목록에서 각 항목에 해당하는 커밋으로 이동할 수 있습니다. 다른 참조 링크는",
     "RSS feed": "RSS 피드",
     "and at": "및",
-    "Releases": "릴리스 목록"
+    "Releases": "릴리스 목록",
+    "The": "변경 기록 옆의 목록 파일",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "을 참조하세요. 검토했지만 해결하지 못한 문제마다 그 이유가 기록되어 있습니다. 문제를 재현하려면 특정 환경이나 실행 중인 앱이 필요하거나, 현재 코드가 이미 올바르거나, 기능 요청이거나, 결정을 기다리는 경우입니다. 다음 담당자는 어디까지 작업했는지 알 수 있습니다."
   }
 }

@@ -720,6 +720,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Liostaítear gnéithe nua, nuashonruithe ar spleáchais agus ceartúcháin fabhtanna do gach eisiúint. Tá nasc ag gach mír leis an athrú cuí in Git. Féach freisin ar an",
     "RSS feed": "bhfotha RSS",
     "and at": "agus ar an leathanach",
-    "Releases": "Eisiúintí"
+    "Releases": "Eisiúintí",
+    "The": "Féach ar an liosta in aice le ChangeLog sa chomhad",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Gach saincheist breathnú ar ach nach bhfuil socraithe a thaifeadadh ann leis an gcúis — riachtanais bonneagar a atáirgeadh, riachtanais an app ag rith, ceart cheana féin i gcód reatha, tá sé ina iarratas gné, nó riachtanais cinneadh — mar sin, cibé a phiocadh suas é seo chugainn a fhios nuair a stop sé."
   }
 }

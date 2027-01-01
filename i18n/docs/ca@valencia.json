@@ -716,6 +716,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Cada versió enumera les funcions noves, les actualitzacions de dependències i les correccions d’errors, amb un enllaç al canvi corresponent al Git. També es pot consultar al",
     "RSS feed": "canal RSS",
     "and at": "i a",
-    "Releases": "Versions"
+    "Releases": "Versions",
+    "The": "Consulteu la llista al costat del ChangeLog al fitxer",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Cada problema que s' ha mirat però no s' ha corregit s' hi registra amb la raó — necessita infraestructura per a reproduir-se, necessita l' aplicació en execució, ja està correcta en el codi actual, és una petició de característica, o necessita una decisió — de manera que qui sigui que el reculli a continuació sap on s' ha aturat."
   }
 }

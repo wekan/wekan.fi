@@ -242,6 +242,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Kgatiso nngwe le nngwe e bontsha ditiro tse disha, ditlhabololo tsa mananeo a e ikaegileng ka one le diphoso tse di baakantsweng. Ntlha nngwe le nngwe e golagantswe le phetogo ya yone mo Git. Bona gape",
     "RSS feed": "dikgang tsa RSS",
     "and at": "le tsebe ya",
-    "Releases": "Dikgatiso"
+    "Releases": "Dikgatiso",
+    "The": "Bona lenaane le le fa thoko ga ChangeLog mo go",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Fa o bona bothata jono, o tla bona le lekwalo le le latelang la ChangeLog. Ka jalo, fa o bona bothata jono, o tla bona le lekwalo le le latelang la ChangeLog. Ka jalo, fa o bona bothata jono, o tla bona le lekwalo le le latelang la ChangeLog."
   }
 }

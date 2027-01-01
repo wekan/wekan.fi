@@ -855,6 +855,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Cada versión enumera las funciones nuevas, las actualizaciones de dependencias y las correcciones de errores. Cada entrada enlaza al commit correspondiente. También puedes consultar el",
     "RSS feed": "canal RSS",
     "and at": "y la página de",
-    "Releases": "Versiones"
+    "Releases": "Versiones",
+    "The": "Consulta la lista",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "junto al ChangeLog. Allí se registra cada problema revisado y pendiente junto con el motivo. Puede que se necesite una infraestructura específica para reproducirlo o que la aplicación esté en ejecución, que el código actual ya sea correcto, que se solicite una función o que falte tomar una decisión. Así, quien retome el trabajo sabrá dónde se interrumpió."
   }
 }

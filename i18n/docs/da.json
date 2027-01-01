@@ -718,6 +718,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— For hver udgivelse er der en liste over nye funktioner, opdaterede afhængigheder og fejlrettelser med et link til den tilhørende commit for hvert punkt. Se også",
     "RSS feed": "RSS-strømmen",
     "and at": "og siden",
-    "Releases": "Udgivelser"
+    "Releases": "Udgivelser",
+    "The": "Se listen ved siden af ChangeLog i",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Hvert problem, der er blevet undersøgt, men ikke rettet, er registreret der med årsagen — kræver infrastruktur til at reproducere, kræver den kørende app, allerede korrekt i den aktuelle kode, er en funktionsanmodning, eller kræver en beslutning — så hvem der end tager det op næste gang, ved, hvor det stoppede."
   }
 }

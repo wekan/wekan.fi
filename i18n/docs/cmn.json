@@ -274,6 +274,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— 每个版本都会列出新增功能、依赖项更新和错误修复，每一项都链接到相应的代码提交。另见",
     "RSS feed": "RSS 订阅源",
     "and at": "和",
-    "Releases": "发布页面"
+    "Releases": "发布页面",
+    "The": "请参阅 ChangeLog 旁的清单",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "。每个已调查但尚未解决的问题都附有原因。可能需要特定环境或运行中的应用才能复现问题，也可能是现有代码已经正确、用户请求新增功能，或仍需做出决定。这样，接手的人就知道上次工作进行到了哪一步。"
   }
 }

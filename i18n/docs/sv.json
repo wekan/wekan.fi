@@ -1046,6 +1046,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— För varje version listas nya funktioner, uppdaterade beroenden och felrättningar. Varje punkt länkar till motsvarande ändring i Git. Se även",
     "RSS feed": "RSS-flödet",
     "and at": "och sidan",
-    "Releases": "Utgåvor"
+    "Releases": "Utgåvor",
+    "The": "Se listan bredvid ChangeLog i",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Varje problem som tittat på men inte fixat registreras där med orsaken — behöver infrastruktur för att reproducera, behöver den körande appen, redan korrekt i aktuell kod, är en funktionsförfrågan, eller behöver ett beslut — så att vem som än tar upp det nästa vet var det slutade."
   }
 }

@@ -271,6 +271,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— يسرد كل إصدار الميزات الجديدة وتحديثات التبعيات وإصلاحات الأخطاء، ويرتبط كل بند بالتغيير المقابل في Git. راجع أيضًا",
     "RSS feed": "خلاصة RSS",
     "and at": "وصفحة",
-    "Releases": "الإصدارات"
+    "Releases": "الإصدارات",
+    "The": "راجع قائمة",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": "بجوار سجل التغييرات. يُذكر سبب بقاء كل مشكلة دون حل بعد فحصها. فقد يتطلب تكرار المشكلة بنية تحتية خاصة أو تشغيل التطبيق، أو يكون الكود الحالي صحيحًا بالفعل، أو يكون البلاغ طلب ميزة، أو يتطلب الأمر اتخاذ قرار. هكذا يعرف من يتابع العمل أين توقف سابقًا."
   }
 }

@@ -242,6 +242,8 @@
     "— every release lists its new features, dependency updates and bug fixes, each linked to the commit that made the change. Also as an": "— Pou chak vèsyon gen yon lis nouvo fonksyon, mizajou depandans ak koreksyon erè. Chak eleman gen yon lyen ki mennen nan chanjman ki koresponn lan nan Git. Gade tou",
     "RSS feed": "fil RSS la",
     "and at": "ak paj",
-    "Releases": "Vèsyon yo"
+    "Releases": "Vèsyon yo",
+    "The": "Gade lis ki bò kote ChangeLog nan fichye",
+    "list beside the ChangeLog. Every issue looked at but not fixed is recorded there with the reason — needs infrastructure to reproduce, needs the running app, already correct in current code, is a feature request, or needs a decision — so whoever picks it up next knows where it stopped.": ". Tout pwoblèm ki te gade men ki pa fikse yo te enskri la a ak rezon an — bezwen enfrastrikti pou reproduire, bezwen aplikasyon an ap kouri, deja kòrèk nan kòd la kounye a, se yon demann karakteristik, oswa bezwen yon desizyon — se konsa nenpòt moun ki pran li nan pwochen konnen kote li te rete."
   }
 }
