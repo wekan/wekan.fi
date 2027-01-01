@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate required settings, email troubleshooting, web server configuration
+  and REST API guide links across all 230 locales. Thanks to xet7.
+
 - Translate feature links and guide titles for board settings, cards,
   dependencies and notifications. Correct misleading references to
   multiline titles and loading indicators. Thanks to xet7.

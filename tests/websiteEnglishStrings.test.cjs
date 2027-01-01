@@ -1776,3 +1776,45 @@ test('feature index and linked guides preserve names and notification levels', a
     }
   }
 });
+
+test('email, web server and API guides retain technical names and URLs', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const labels = [
+    ['wekan-fi-required-settings'],
+    ['wekan-fi-requirements'],
+    ['wekan-fi-text-2443606505c2f033d2b4', 'hosts'],
+    ['wekan-fi-text-66b73232e555f8388d15', 'ROOT_URL'],
+    ['wekan-fi-webservers'],
+    ['wekan-fi-local-self-signed-tls', 'TLS'],
+    ['wekan-fi-let-s-encrypt-and-google-auth', 'Google'],
+    ['wekan-fi-text-47f3d86c5db3ff08c195', 'Node.js', 'TLS'],
+    ['wekan-fi-text-0fd12908b99aa6a32a63', 'Traefik', 'SSL'],
+    ['wekan-fi-troubleshooting-mail'],
+    ['wekan-fi-traefik-and-self-signed-ssl-certs', 'Traefik', 'SSL'],
+    ['wekan-fi-text-72b37821c53dd6c7cc0e'],
+    ['wekan-fi-text-1ee3d909411939416e40'],
+    ['wekan-fi-rest-api-docs'],
+    ['wekan-fi-text-35c69da7267a0f2b1778'],
+    ['wekan-fi-text-3e961f071b60ec71ce73'],
+    ['wekan-fi-text-ac409a83282b36211222', 'Python'],
+    ['wekan-fi-text-f1aa1999efccf04c8a38'],
+    ['wekan-fi-lets-encrypt-and-google-auth', 'Google'],
+    ['wekan-fi-text-70adf5a14899b19d3247', 'https://wekan.fi/docs/'],
+    ['wekan-fi-text-9cce02c1a351253890fc', 'https://wekan.fi/install/'],
+    ['wekan-fi-text-f168e8b2703c4460c957', 'PHP', 'WeKan', 'Python', 'https://github.com/wekan/webhook/blob/main/public/index.php#L46'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const [key, ...terms] of labels) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value, name + ' ' + source);
+      if (source !== 'Webservers' || !['nl', 'nl-NL', 'vl-SS'].includes(name)) {
+        assert.notEqual(value, source, name + ' ' + source);
+      }
+      if (source.includes('Encrypt')) assert.match(value, /Let['’]s Encrypt/u, name);
+      for (const term of terms) assert.ok(value.includes(term), name + ' ' + term);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});
