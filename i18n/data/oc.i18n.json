@@ -1490,7 +1490,7 @@
   "registration": "Inscripcion",
   "self-registration": "Auto-inscripcion",
   "invite": "Convidar",
-  "invite-people": "Convidat",
+  "invite-people": "Convidar de mond",
   "to-boards": "Cap a lo(s) tablèu(s)",
   "email-addresses": "Adreças de corrièl",
   "smtp-host-description": "L’adreça del servidor SMTP que gerís vòstres corrièls.",
@@ -7192,7 +7192,7 @@
   "wekan-fi-the-review-process-should-confirm-that-a": "Lo procès de referéncia DÒU confirmar que la contribucion es conforme als estandards, arquitectura e decisions establits dins la basa de còde per passar la referéncia.",
   "wekan-fi-the-roadmap-should-be-influenced-by-the": "La carta de rota DÈU èsser influenciada pels besonhs de divèrsas partidas.",
   "wekan-fi-the-sap-hana-express-docker-test-is": "Lo tèst Docker SAP HANA Express es opcional. Direct MongoDB 6, 7, 8 e 9 e FerretDB v2 amb PostgreSQL 17/DocumentDB passèron de verificacions separadas.",
-  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "The SAP HANA Express Docker test is opt-in.",
+  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "Lo tèst de SAP HANA Express Docker es facultatiu.",
   "wekan-fi-the-scrum-kanban-flow-and-overview-charts": "; los diagramas Scrum, Kanban e de vista d' ensemble aicí jos; e",
   "wekan-fi-the-software-and-services-are-provided-as": "Lo logicial e los servicis son provesit \"tal qual\", sens cap de garantia, explícita o implicita, en comprenent mas sens s'i limitar, las garantias de comerciabilitat, d'apropriacion a un objectiu particular, e de non contravencion.",
   "wekan-fi-the-software-should-not-require-services-or": "Lo logicial deu pas necessitar de servicis o de plataformas disponibles d'un sol vendeire.",
@@ -10248,5 +10248,13 @@
   "wekan-fi-text-ff538e7ee4e341477b48": "Exportar lo tablèu (Wekan JSON) + pèças jonchas",
   "wekan-fi-text-ff7c5467ce496637e5ba": "Errors de logicial",
   "wekan-fi-text-ff85ef018bd70d93a5c9": "MongoDB – Guia de compatibilitat",
-  "wekan-fi-text-ff9216d250cb5017e29a": "Problèmas / Longor del senhal"
+  "wekan-fi-text-ff9216d250cb5017e29a": "Problèmas / Longor del senhal",
+  "wekan-fi-text-0054c90b44b178d819bd": "Lo tèst de SAP HANA Express Docker es facultatiu. Las connexions dirèctas necessitan",
+  "wekan-fi-text-20b18f81bdd19087d72a": "Guida istoric.",
+  "wekan-fi-text-22dda1742e7d0b000889": "FerretDB o MongoDB 4.4 o una version mai recenta",
+  "wekan-fi-text-394f82197fcb3e89bce6": "WeKan 14.20 o una version mai recenta — Las connexions dirèctas necessitan MongoDB 4.4 o una version mai recenta.",
+  "wekan-fi-text-4c80cd41ee8201c52484": "Las connexions dirèctas necessitan",
+  "wekan-fi-text-61798ab762fcfcf64314": "MongoDB 4.4 o una version mai recenta",
+  "wekan-fi-text-c6511242868eed4d1295": "Per la version actuala de WeKan, utilizatz",
+  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 o una version mai recenta"
 }

@@ -7192,7 +7192,7 @@
   "wekan-fi-the-review-process-should-confirm-that-a": "Proces pregleda mora potvrditi da je doprinos u skladu sa standardima, arhitekturom i odlukama navedenim u bazi koda kako bi prošao pregled.",
   "wekan-fi-the-roadmap-should-be-influenced-by-the": "Plan bi trebao biti pod utjecajem potreba više strana.",
   "wekan-fi-the-sap-hana-express-docker-test-is": "SAP HANA Express Docker test je opt-in. Direct MongoDB 6, 7, 8 i 9 i FerretDB v2 sa PostgreSQL 17/DocumentDB prošli su odvojene provjere.",
-  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "The SAP HANA Express Docker test is opt-in.",
+  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "Test za SAP HANA Express Docker pokreće se samo na zahtjev.",
   "wekan-fi-the-scrum-kanban-flow-and-overview-charts": "; Scrum, Kanban tok i pregled grafikona ispod; i",
   "wekan-fi-the-software-and-services-are-provided-as": "SOFTVERI I USLUGE PRUŽAJU SE \"KAKVI JEST\", BEZ JAMSTVA NIKAKVOG VRSTA, IZRIČITA ILI PREDUSLUGA, UKLJUČUJUĆI, ALI NE Ograničavajući SE NA JAMSTVA PRODAJNOSTI, PRIKLJUČNOSTI ZA ODREDENU SVRHU I NEKRŠENJA.",
   "wekan-fi-the-software-should-not-require-services-or": "Softver ne bi trebao zahtijevati usluge ili platforme dostupne samo od jednog prodavca.",
@@ -10424,5 +10424,13 @@
   "wekan-fi-text-ff538e7ee4e341477b48": "Izvezi tablu (Wekan JSON) + prilozi",
   "wekan-fi-text-ff7c5467ce496637e5ba": "Greške",
   "wekan-fi-text-ff85ef018bd70d93a5c9": "MongoDB – Vodič za kompatibilnost",
-  "wekan-fi-text-ff9216d250cb5017e29a": "Problemi / Dužina lozinke"
+  "wekan-fi-text-ff9216d250cb5017e29a": "Problemi / Dužina lozinke",
+  "wekan-fi-text-0054c90b44b178d819bd": "Test za SAP HANA Express Docker pokreće se samo na zahtjev. Za direktne veze potreban je",
+  "wekan-fi-text-20b18f81bdd19087d72a": "Stari vodič.",
+  "wekan-fi-text-22dda1742e7d0b000889": "FerretDB ili MongoDB 4.4 ili novija verzija",
+  "wekan-fi-text-394f82197fcb3e89bce6": "WeKan 14.20 ili novija verzija — Za direktne veze potreban je MongoDB 4.4 ili novija verzija.",
+  "wekan-fi-text-4c80cd41ee8201c52484": "Za direktne veze potreban je",
+  "wekan-fi-text-61798ab762fcfcf64314": "MongoDB 4.4 ili novija verzija",
+  "wekan-fi-text-c6511242868eed4d1295": "Za trenutnu verziju aplikacije WeKan koristite",
+  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 ili novija verzija"
 }

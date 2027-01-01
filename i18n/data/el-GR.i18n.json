@@ -1490,7 +1490,7 @@
   "registration": "Εγγραφή",
   "self-registration": "Αυτόματη εγγραφή",
   "invite": "Πρόσκληση",
-  "invite-people": "Πρόσκάλεσε Ανθρώπους",
+  "invite-people": "Προσκαλέστε άτομα",
   "to-boards": "Στον πίνακα(ες)",
   "email-addresses": "Email Διευθύνσεις",
   "smtp-host-description": "Η διεύθυνση του SMTP server που διαχειρίζεται τα emails σας.",
@@ -7192,7 +7192,7 @@
   "wekan-fi-the-review-process-should-confirm-that-a": "Η διαδικασία αναθεώρησης ΠΡΕΠΕΙ να επιβεβαιώσει ότι μια συνεισφορά συμμορφώνεται με τα πρότυπα, την αρχιτεκτονική και τις αποφάσεις που ορίζονται στην κωδικοβάση για να περάσει την αναθεώρηση.",
   "wekan-fi-the-roadmap-should-be-influenced-by-the": "Ο χάρτης πορείας ΠΡΕΠΕΙ να επηρεάζεται από τις ανάγκες πολλών μερών.",
   "wekan-fi-the-sap-hana-express-docker-test-is": "The SAP HANA Express Docker test is opt-in. Direct MongoDB 6, 7, 8 and 9 and FerretDB v2 with PostgreSQL 17/DocumentDB passed separate checks.",
-  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "The SAP HANA Express Docker test is opt-in.",
+  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "Η δοκιμή SAP HANA Express Docker εκτελείται μόνο κατόπιν επιλογής.",
   "wekan-fi-the-scrum-kanban-flow-and-overview-charts": "; τα διαγράμματα ροής και επισκόπησης παρακάτω? και",
   "wekan-fi-the-software-and-services-are-provided-as": "ΤΟ ΛΟΓΙΣΜΙΚΟ ΚΑΙ ΟΙ ΥΠΗΡΕΣΙΕΣ ΠΑΡΕΧΟΝΤΑΙ \"ΩΣ ΕΧΟΥΝ\", ΧΩΡΙΣ ΕΓΓΥΗΣΗ ΟΠΟΙΟΥΔΗΠΟΤΕ ΕΙΔΟΥΣ, ΡΗΤΗ Ή ΣΙΩΠΗΡΗ, ΣΥΜΠΕΡΙΛΑΜΒΑΝΟΜΕΝΩΝ, ΕΝΔΕΙΚΤΙΚΑ, ΤΩΝ ΕΓΓΥΗΣΕΩΝ ΕΜΠΟΡΕΥΣΙΜΟΤΗΤΑΣ, ΚΑΤΑΛΛΗΛΟΤΗΤΑΣ ΓΙΑ ΣΥΓΚΕΚΡΙΜΕΝΟ ΣΚΟΠΟ ΚΑΙ ΜΗ ΠΑΡΑΒΙΑΣΗΣ.",
   "wekan-fi-the-software-should-not-require-services-or": "Το λογισμικό ΔΕΝ ΠΡΕΠΕΙ να απαιτεί υπηρεσίες ή πλατφόρμες που διατίθενται από έναν μόνο προμηθευτή.",
@@ -10425,5 +10425,13 @@
   "wekan-fi-text-ff538e7ee4e341477b48": "Εξαγωγή πίνακα (Wekan JSON) + συνημμένα",
   "wekan-fi-text-ff7c5467ce496637e5ba": "Σφάλματα",
   "wekan-fi-text-ff85ef018bd70d93a5c9": "MongoDB – Οδηγός συμβατότητας",
-  "wekan-fi-text-ff9216d250cb5017e29a": "Προβλήματα / Μήκος κωδικού"
+  "wekan-fi-text-ff9216d250cb5017e29a": "Προβλήματα / Μήκος κωδικού",
+  "wekan-fi-text-0054c90b44b178d819bd": "Η δοκιμή SAP HANA Express Docker εκτελείται μόνο κατόπιν επιλογής. Οι απευθείας συνδέσεις απαιτούν",
+  "wekan-fi-text-20b18f81bdd19087d72a": "Παλαιός οδηγός.",
+  "wekan-fi-text-22dda1742e7d0b000889": "FerretDB ή MongoDB 4.4 ή νεότερη έκδοση",
+  "wekan-fi-text-394f82197fcb3e89bce6": "WeKan 14.20 ή νεότερη έκδοση — Οι απευθείας συνδέσεις απαιτούν MongoDB 4.4 ή νεότερη έκδοση.",
+  "wekan-fi-text-4c80cd41ee8201c52484": "Οι απευθείας συνδέσεις απαιτούν",
+  "wekan-fi-text-61798ab762fcfcf64314": "MongoDB 4.4 ή νεότερη έκδοση",
+  "wekan-fi-text-c6511242868eed4d1295": "Για την τρέχουσα έκδοση του WeKan χρησιμοποιήστε",
+  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 ή νεότερη έκδοση"
 }

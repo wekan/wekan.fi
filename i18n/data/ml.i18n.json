@@ -7192,7 +7192,7 @@
   "wekan-fi-the-review-process-should-confirm-that-a": "റിവ്യൂ പാസാകുന്നതിന് ഒരു സംഭാവന കോഡ്ബേസിൽ നിർവചിച്ചിട്ടുള്ള നിലവാരങ്ങൾ, ആർക്കിടെക്ചർ, തീരുമാനങ്ങൾ എന്നിവയുമായി പൊരുത്തപ്പെടുന്നുണ്ടോ എന്ന് പരിശോധന പ്രക്രിയ ഉറപ്പുവരുത്തണം.",
   "wekan-fi-the-roadmap-should-be-influenced-by-the": "പല പാര്‍ടികളുടെയും ആവശ്യങ്ങള്‍ വഴി റോഡ് മാപ്പ് രൂപീകരിക്കപ്പെടണം.",
   "wekan-fi-the-sap-hana-express-docker-test-is": "The SAP HANA Express Docker test is opt-in. Direct MongoDB 6, 7, 8 and 9 and FerretDB v2 with PostgreSQL 17/DocumentDB passed separate checks.",
-  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "The SAP HANA Express Docker test is opt-in.",
+  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "SAP HANA Express Docker പരിശോധന തിരഞ്ഞെടുത്താൽ മാത്രം നടക്കും.",
   "wekan-fi-the-scrum-kanban-flow-and-overview-charts": "; സ്‌ക്രാം, കാന്‍ബാന്‍ ഫ്ലൂയിഡ്, റിപ്പോര്‍ട്ട് ചാര്‍ട്ടുകള്‍",
   "wekan-fi-the-software-and-services-are-provided-as": "സോഫ്റ്റ്‌വെയറുകളും സേവനങ്ങളും \"അങ്ങനെയുണ്ട്\" എന്ന നിലയിൽ, ഏതെങ്കിലും തരത്തിലുള്ള വാറന്റില്ലാതെ, വ്യക്തമായോ അർത്ഥവത്തായതോ ആയ, വാണിജ്യയോഗ്യതയുടെ വാറന്റുകൾ ഉൾപ്പെടെ, ഒരു പ്രത്യേക ഉദ്ദേശ്യത്തിന് അനുയോജ്യത, ലംഘനമില്ലായ്മ എന്നിവയിൽ പരിമിതപ്പെടാതെ ലഭ്യമാക്കുന്നു.",
   "wekan-fi-the-software-should-not-require-services-or": "ഒരു സോഫ്റ്റ്‌വെയറിന് ഒരു വിതരണക്കാരിൽ നിന്ന് മാത്രമായി ലഭ്യമായ സേവനങ്ങൾ അല്ലെങ്കിൽ പ്ലാറ്റ്ഫോമുകൾ ആവശ്യമില്ല.",
@@ -10263,5 +10263,13 @@
   "wekan-fi-text-ff7c5467ce496637e5ba": "പിഴവുകൾ",
   "wekan-fi-text-ff85ef018bd70d93a5c9": "MongoDB – യോജിപ്പിന്റെ വഴികാട്ടി",
   "wekan-fi-text-ff9216d250cb5017e29a": "പ്രശ്നങ്ങൾ / പാസ്‌വേഡ് നീളം",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "യൂണിറ്റ് പരിശോധനകൾ:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "യൂണിറ്റ് പരിശോധനകൾ:",
+  "wekan-fi-text-0054c90b44b178d819bd": "SAP HANA Express Docker പരിശോധന തിരഞ്ഞെടുത്താൽ മാത്രം നടക്കും. നേരിട്ടുള്ള കണക്ഷനുകൾക്ക് ആവശ്യം:",
+  "wekan-fi-text-20b18f81bdd19087d72a": "പഴയ മാർഗ്ഗനിർദ്ദേശം.",
+  "wekan-fi-text-22dda1742e7d0b000889": "FerretDB അല്ലെങ്കിൽ MongoDB 4.4 അല്ലെങ്കിൽ പുതിയ പതിപ്പ്",
+  "wekan-fi-text-394f82197fcb3e89bce6": "WeKan 14.20 അല്ലെങ്കിൽ പുതിയ പതിപ്പ് — നേരിട്ടുള്ള കണക്ഷനുകൾക്ക് ആവശ്യം: MongoDB 4.4 അല്ലെങ്കിൽ പുതിയ പതിപ്പ്.",
+  "wekan-fi-text-4c80cd41ee8201c52484": "നേരിട്ടുള്ള കണക്ഷനുകൾക്ക് ആവശ്യം:",
+  "wekan-fi-text-61798ab762fcfcf64314": "MongoDB 4.4 അല്ലെങ്കിൽ പുതിയ പതിപ്പ്",
+  "wekan-fi-text-c6511242868eed4d1295": "നിലവിലെ WeKan പതിപ്പിനായി ഉപയോഗിക്കുക:",
+  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 അല്ലെങ്കിൽ പുതിയ പതിപ്പ്"
 }

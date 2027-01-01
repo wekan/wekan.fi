@@ -3054,3 +3054,39 @@ test('Hindi discard and Admin Panel labels use Hindi throughout the guides', asy
     assert.doesNotMatch(read('i18n/' + name + '.json'), /व्यवस्थापक Panel|Disकार्ड/u);
   }
 });
+
+test('Database guides keep both minimum versions and the FerretDB alternative in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const fragments = [
+    'Historical guide.',
+    'For current WeKan, use',
+    'The SAP HANA Express Docker test is opt-in. Direct connections require',
+    'MongoDB 4.4 or newer',
+    'FerretDB or MongoDB 4.4 or newer',
+    'WeKan 14.20 or later',
+    'WeKan 14.20 and later require MongoDB 4.4 or newer for direct connections.',
+    'Direct connections require'
+  ];
+  const names = value => value.match(/WeKan 14\.20|WeKan|MongoDB 4\.4|FerretDB|SAP HANA Express|Docker/gu)?.sort();
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const source of fragments) {
+      const value = dictionary[source];
+      const message = name + ' ' + source;
+      assert.ok(value && value !== source, message);
+      assert.deepEqual(names(value), names(source), message);
+      assert.deepEqual(translationTokens(value), translationTokens(source), message);
+    }
+    const mongo = dictionary['MongoDB 4.4 or newer'];
+    for (const path of ['/install/', '/upgrade/', '/docs/', '/docs/Databases/', '/docs/Databases/MongoDB/']) {
+      assert.equal(translator(dictionary, path)('MongoDB 4.4 or newer'), mongo, name + ' ' + path);
+    }
+    for (const guide of ['Compatibility-Guide', 'Driver-System', 'Version-Management']) {
+      const translate = translator(dictionary, '/docs/Databases/MongoDB/' + guide + '/');
+      const choice = translate('FerretDB or MongoDB 4.4 or newer');
+      assert.ok(choice.includes('FerretDB') && choice.includes(mongo), name + ' ' + guide);
+    }
+  }
+});

@@ -7192,7 +7192,7 @@
   "wekan-fi-the-review-process-should-confirm-that-a": "ସମୀକ୍ଷା ପ୍ରକ୍ରିୟା ଅନୁଯାୟୀ, ସମୀକ୍ଷା ପାସ କରିବା ପାଇଁ ଯୋଗଦାନଗୁଡ଼ିକ କୋଡବେସରେ ନିର୍ଦ୍ଧାରିତ ମାନକ, ଢାଂଚା ଏବଂ ନିଷ୍ପତ୍ତି ଅନୁଯାୟୀ ରହିଛି କି ନାହିଁ ତାହା ନିଶ୍ଚିତ କରିବା ଉଚିତ ।",
   "wekan-fi-the-roadmap-should-be-influenced-by-the": "ଏହି ରେଖାଚିତ୍ରକୁ ବହୁପକ୍ଷୀୟ ଆବଶ୍ୟକତା ଦ୍ୱାରା ପ୍ରଭାବିତ ହେବା ଉଚିତ ।",
   "wekan-fi-the-sap-hana-express-docker-test-is": "The SAP HANA Express Docker test is opt-in. Direct MongoDB 6, 7, 8 and 9 and FerretDB v2 with PostgreSQL 17/DocumentDB passed separate checks.",
-  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "The SAP HANA Express Docker test is opt-in.",
+  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "SAP HANA Express Docker ପରୀକ୍ଷା ବାଛିଲେ ହିଁ ଚାଲେ।",
   "wekan-fi-the-scrum-kanban-flow-and-overview-charts": "; ସ୍କ୍ରମ, କାନ୍ବାନ ପ୍ରବାହ ଏବଂ ତଳେ ଉଲ୍ଲେଖିତ ସମୀକ୍ଷା ସାରଣୀ",
   "wekan-fi-the-software-and-services-are-provided-as": "ସଫ୍ଟୱେର ଏବଂ ସେବାଗୁଡ଼ିକୁ \"ଯେପରି ଅଛି\" ଭାବରେ ପ୍ରଦାନ କରାଯାଏ, କୌଣସି ପ୍ରକାରର ୱାରେଣ୍ଟି ବିନା, ନିର୍ଦ୍ଦିଷ୍ଟ କିମ୍ବା ଅନ୍ତର୍ନିହିତ, ଅନ୍ତର୍ଗତ କିନ୍ତୁ ବାଣିଜ୍ୟିକତା, ଗୋଟିଏ ନିର୍ଦ୍ଦିଷ୍ଟ ଉଦ୍ଦେଶ୍ୟ ପାଇଁ ଉପଯୁକ୍ତତା ଏବଂ ଅବମାନନା ବିନା ୱାରେଣ୍ଟିକୁ ସୀମିତ ନକରି।",
   "wekan-fi-the-software-should-not-require-services-or": "ସଫ୍ଟୱେର ପାଇଁ କେବଳ ଗୋଟିଏ ବିକ୍ରେତାଠାରୁ ଉପଲବ୍ଧ ସେବା କିମ୍ବା ପ୍ଲାଟଫର୍ମର ଆବଶ୍ୟକତା ନ ହେବା ଉଚିତ ।",
@@ -10262,5 +10262,13 @@
   "wekan-fi-text-ff7c5467ce496637e5ba": "ତ୍ରୁଟିଗୁଡ଼ିକ",
   "wekan-fi-text-ff85ef018bd70d93a5c9": "MongoDB – ସୁସଂଗତି ପଥପ୍ରଦର୍ଶକ",
   "wekan-fi-text-ff9216d250cb5017e29a": "ସମସ୍ୟାଗୁଡ଼ିକ / ପାସୱାର୍ଡ ଦୈର୍ଘ୍ୟ",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "ଏକକ ପରୀକ୍ଷା:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "ଏକକ ପରୀକ୍ଷା:",
+  "wekan-fi-text-0054c90b44b178d819bd": "SAP HANA Express Docker ପରୀକ୍ଷା ବାଛିଲେ ହିଁ ଚାଲେ। ସିଧାସଳଖ ସଂଯୋଗ ପାଇଁ ଆବଶ୍ୟକ:",
+  "wekan-fi-text-20b18f81bdd19087d72a": "ପୁରୁଣା ମାର୍ଗଦର୍ଶିକା।",
+  "wekan-fi-text-22dda1742e7d0b000889": "FerretDB କିମ୍ବା MongoDB 4.4 କିମ୍ବା ନୂଆ ସଂସ୍କରଣ",
+  "wekan-fi-text-394f82197fcb3e89bce6": "WeKan 14.20 କିମ୍ବା ନୂଆ ସଂସ୍କରଣ — ସିଧାସଳଖ ସଂଯୋଗ ପାଇଁ ଆବଶ୍ୟକ: MongoDB 4.4 କିମ୍ବା ନୂଆ ସଂସ୍କରଣ।",
+  "wekan-fi-text-4c80cd41ee8201c52484": "ସିଧାସଳଖ ସଂଯୋଗ ପାଇଁ ଆବଶ୍ୟକ:",
+  "wekan-fi-text-61798ab762fcfcf64314": "MongoDB 4.4 କିମ୍ବା ନୂଆ ସଂସ୍କରଣ",
+  "wekan-fi-text-c6511242868eed4d1295": "WeKan ର ବର୍ତ୍ତମାନ ସଂସ୍କରଣ ପାଇଁ ବ୍ୟବହାର କରନ୍ତୁ:",
+  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 କିମ୍ବା ନୂଆ ସଂସ୍କରଣ"
 }

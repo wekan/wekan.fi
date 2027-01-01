@@ -1985,7 +1985,7 @@
   "r-d-uncheck-one": "आइटम का चेक हटाएँ",
   "r-d-check-of-list": "चेकलिस्ट का",
   "r-d-add-checklist": "जोड़ें checklist",
-  "r-d-remove-checklist": "हटाएँ  checklist",
+  "r-d-remove-checklist": "चिह्नांकन-सूची हटाएँ",
   "r-by": "द्वारा",
   "r-add-checklist": "जोड़ें checklist",
   "r-with-items": "आइटम सहित",
@@ -7192,7 +7192,7 @@
   "wekan-fi-the-review-process-should-confirm-that-a": "समीक्षा प्रक्रिया यह पुष्टि करनी चाहिए कि एक योगदान कोडबेस में निर्धारित मानकों, वास्तुकला और निर्णयों के अनुरूप है ताकि समीक्षा पास हो सके।",
   "wekan-fi-the-roadmap-should-be-influenced-by-the": "इसका उद्देश्य विभिन्न प्रकार के यात्रियों की आवश्यकताओं को पूरा करना है।",
   "wekan-fi-the-sap-hana-express-docker-test-is": "The SAP HANA Express Docker test is opt-in. Direct MongoDB 6, 7, 8 and 9 and FerretDB v2 with PostgreSQL 17/DocumentDB passed separate checks.",
-  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "The SAP HANA Express Docker test is opt-in.",
+  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "SAP HANA Express Docker की जाँच केवल इसे चुनने पर होती है।",
   "wekan-fi-the-scrum-kanban-flow-and-overview-charts": "; नीचे स्क्रूम, कान्‍बन प्रवाह और समग्र चार्ट; और",
   "wekan-fi-the-software-and-services-are-provided-as": "सॉफ्टवेयर और सेवाएं \"जैसी हैं\" प्रदान की जाती हैं, किसी भी प्रकार की गारंटी के बिना, स्पष्ट या अप्रत्यक्ष, जिसमें व्यापारिक गारंटी, किसी विशेष उद्देश्य के लिए उपयुक्तता और गैर-उल्लंघन की गारंटी शामिल है, लेकिन इसकी सीमा नहीं है।",
   "wekan-fi-the-software-should-not-require-services-or": "सॉफ्टवेयर को केवल एक विक्रेता से उपलब्ध सेवाओं या प्लेटफार्मों की आवश्यकता नहीं होनी चाहिए।",
@@ -10262,5 +10262,13 @@
   "wekan-fi-text-ff7c5467ce496637e5ba": "त्रुटियाँ",
   "wekan-fi-text-ff85ef018bd70d93a5c9": "MongoDB – कम्पेटिबिलिटी गाइड",
   "wekan-fi-text-ff9216d250cb5017e29a": "समस्याएँ / पासवर्ड की लंबाई",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "इकाई परीक्षण:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "इकाई परीक्षण:",
+  "wekan-fi-text-0054c90b44b178d819bd": "SAP HANA Express Docker की जाँच केवल इसे चुनने पर होती है। सीधे कनेक्शन के लिए ज़रूरी है:",
+  "wekan-fi-text-20b18f81bdd19087d72a": "पुरानी मार्गदर्शिका।",
+  "wekan-fi-text-22dda1742e7d0b000889": "FerretDB या MongoDB 4.4 या नया संस्करण",
+  "wekan-fi-text-394f82197fcb3e89bce6": "WeKan 14.20 या नया संस्करण — सीधे कनेक्शन के लिए ज़रूरी है: MongoDB 4.4 या नया संस्करण।",
+  "wekan-fi-text-4c80cd41ee8201c52484": "सीधे कनेक्शन के लिए ज़रूरी है:",
+  "wekan-fi-text-61798ab762fcfcf64314": "MongoDB 4.4 या नया संस्करण",
+  "wekan-fi-text-c6511242868eed4d1295": "WeKan के मौजूदा संस्करण के लिए इस्तेमाल करें:",
+  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 या नया संस्करण"
 }

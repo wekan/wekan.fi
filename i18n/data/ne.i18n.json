@@ -7192,7 +7192,7 @@
   "wekan-fi-the-review-process-should-confirm-that-a": "समीक्षा प्रक्रिया एक योगदान समीक्षा पास गर्न को लागि codebase मा सेट मा मानक, वास्तुकला र निर्णय अनुरूप छ भनेर पुष्टि गर्नुपर्छ।",
   "wekan-fi-the-roadmap-should-be-influenced-by-the": "यो रोडम्याप धेरै पक्षहरूको आवश्यकता द्वारा प्रभावित हुनुपर्छ।",
   "wekan-fi-the-sap-hana-express-docker-test-is": "The SAP HANA Express Docker test is opt-in. Direct MongoDB 6, 7, 8 and 9 and FerretDB v2 with PostgreSQL 17/DocumentDB passed separate checks.",
-  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "The SAP HANA Express Docker test is opt-in.",
+  "wekan-fi-the-sap-hana-express-docker-test-is-ed5072eeab": "SAP HANA Express Docker परीक्षण रोजेपछि मात्र चल्छ।",
   "wekan-fi-the-scrum-kanban-flow-and-overview-charts": "; स्क्रम, Kanban प्रवाह र तल सारांश चार्ट; र",
   "wekan-fi-the-software-and-services-are-provided-as": "सफ्टवेयर र सेवाहरू \"जस्तो छ\" प्रदान गरिन्छ, कुनै पनि प्रकारको वारेन्टी बिना, स्पष्ट वा अस्पष्ट, व्यापारिकता, विशेष उद्देश्यको लागि फिटनेस र गैर-उल्लङ्घनको वारेन्टीहरू समावेश तर सीमित छैन।",
   "wekan-fi-the-software-should-not-require-services-or": "सफ्टवेयर सेवाहरू वा प्लेटफार्महरू मात्र एक एकल विक्रेता देखि उपलब्ध आवश्यक हुँदैन.",
@@ -10263,5 +10263,13 @@
   "wekan-fi-text-ff7c5467ce496637e5ba": "त्रुटिहरू",
   "wekan-fi-text-ff85ef018bd70d93a5c9": "MongoDB – मिल्दोपना मार्गदर्शक",
   "wekan-fi-text-ff9216d250cb5017e29a": "समस्याहरू / पासवर्डको लम्बाइ",
-  "wekan-fi-text-ffd2c3654201553bfb8c": "एकाइ परीक्षणहरू:"
+  "wekan-fi-text-ffd2c3654201553bfb8c": "एकाइ परीक्षणहरू:",
+  "wekan-fi-text-0054c90b44b178d819bd": "SAP HANA Express Docker परीक्षण रोजेपछि मात्र चल्छ। प्रत्यक्ष जडानका लागि आवश्यक छ:",
+  "wekan-fi-text-20b18f81bdd19087d72a": "पुरानो निर्देशिका।",
+  "wekan-fi-text-22dda1742e7d0b000889": "FerretDB वा MongoDB 4.4 वा त्यसपछिको संस्करण",
+  "wekan-fi-text-394f82197fcb3e89bce6": "WeKan 14.20 वा त्यसपछिको संस्करण — प्रत्यक्ष जडानका लागि आवश्यक छ: MongoDB 4.4 वा त्यसपछिको संस्करण।",
+  "wekan-fi-text-4c80cd41ee8201c52484": "प्रत्यक्ष जडानका लागि आवश्यक छ:",
+  "wekan-fi-text-61798ab762fcfcf64314": "MongoDB 4.4 वा त्यसपछिको संस्करण",
+  "wekan-fi-text-c6511242868eed4d1295": "WeKan को हालको संस्करणका लागि प्रयोग गर्नुहोस्:",
+  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 वा त्यसपछिको संस्करण"
 }
