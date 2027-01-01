@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Aymara, Quechua,
+  Guaraní and Nahuatl. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Bashkir, Buryat,
   Chuvash and Sakha. Thanks to xet7.
 
