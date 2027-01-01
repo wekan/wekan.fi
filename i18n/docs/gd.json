@@ -731,11 +731,17 @@
     "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "dathte airson na cairtean a chur ann am buidhnean is an criathradh. Faodaidh tu buill a chur ri cairt cuideachd gus gnìomh a thoirt do chuideigin.",
     "Wekan is distributed under the": "Tha WeKan ga sgaoileadh fo",
     "MIT License": "cheadachas MIT",
-    ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ". Faodaidh duine sam bith a chleachdadh is atharrachadh gu furasta. Ma tha thu ag iarraidh bòrd kanban goireasach gun a bhith an eisimeil sheirbheisean nach eil fo do smachd, tha e furasta WeKan a chumail air an fhrithealaiche agad fhèin. Bidh làn-smachd agad air an dàta agad agus air cò gheibh cothrom air. Dèan lethbhreacan-glèidhidh gus nach caill thu e gu h-obann."
+    ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ". Faodaidh duine sam bith a chleachdadh is atharrachadh gu furasta. Ma tha thu ag iarraidh bòrd kanban goireasach gun a bhith an eisimeil sheirbheisean nach eil fo do smachd, tha e furasta WeKan a chumail air an fhrithealaiche agad fhèin. Bidh làn-smachd agad air an dàta agad agus air cò gheibh cothrom air. Dèan lethbhreacan-glèidhidh gus nach caill thu e gu h-obann.",
+    "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Laghan is inbhean (GDPR, NIS2, ISO 27001, HIPAA, CRA is eile) – na tha aig WeKan agus na tha a dhìth",
+    ", with the": "agus",
+    "official sources": "tùsan oifigeil"
   },
   "@board-intro": {
     "Boards": "bùird",
     "Cards": "cairtean",
     "Labels": "leubailean"
+  },
+  "/docs/Compliance/": {
+    "Official sources": "Tùsan oifigeil"
   }
 }

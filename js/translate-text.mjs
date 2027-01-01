@@ -337,6 +337,11 @@ export function translator(dictionary, page) {
       (value === '.' || /^-\p{L}/u.test(value));
     // The Hall of Fame articles also put the method name in inline code.
     const methodEnding = key === 'Meteor method in' && /^[.,،፣]\s/u.test(value);
+    // The compliance links surround a connector with an English trailing space.
+    if (page === '/docs/' && key === ', with the') {
+      if (/^(?:，|[\p{Script=Hiragana}\p{Script=Katakana}])/u.test(value)) return value;
+      if (/[’་]$/u.test(value) || /^[\p{Script=Khmer}\p{Script=Thai}]/u.test(value)) return ' ' + value;
+    }
     // The vulnerability reporting instructions wrap the SECURITY.md link.
     // Keep CJK punctuation and the Japanese and Korean particles attached.
     if (page === '/docs/' && key === '. For a vulnerability use' && value.startsWith('。')) {

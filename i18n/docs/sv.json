@@ -1057,11 +1057,17 @@
     "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "för att gruppera och filtrera kort. Du kan också lägga till medlemmar på ett kort, till exempel för att ge någon en uppgift.",
     "Wekan is distributed under the": "WeKan distribueras under",
     "MIT License": "MIT-licensen",
-    ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ", så alla kan enkelt använda och ändra programmet. Om du vill ha en smidig kanbantavla utan att vara beroende av externa tjänster som du inte styr över kan du enkelt köra WeKan på din egen server. Då har du alltid full kontroll över dina data och bestämmer vem som får tillgång till dem. Säkerhetskopiera så att du inte plötsligt förlorar dina data."
+    ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": ", så alla kan enkelt använda och ändra programmet. Om du vill ha en smidig kanbantavla utan att vara beroende av externa tjänster som du inte styr över kan du enkelt köra WeKan på din egen server. Då har du alltid full kontroll över dina data och bestämmer vem som får tillgång till dem. Säkerhetskopiera så att du inte plötsligt förlorar dina data.",
+    "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "Lagar och standarder (GDPR, NIS2, ISO 27001, HIPAA, CRA med flera) – vad WeKan erbjuder och vad som saknas",
+    ", with the": "samt",
+    "official sources": "officiella källor"
   },
   "@board-intro": {
     "Boards": "tavlor",
     "Cards": "kort",
     "Labels": "etiketter"
+  },
+  "/docs/Compliance/": {
+    "Official sources": "Officiella källor"
   }
 }

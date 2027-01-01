@@ -1389,3 +1389,28 @@ test('Security links on the documentation index are localized', async () => {
     assert.doesNotMatch(values[2], /Password Hashing|Bẻ khóa mật khẩu|汉代 汉朝|Pagina dioecesis/iu, name);
   }
 });
+
+test('Compliance links retain the standards and join correctly on the docs index', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const title = english['wekan-fi-text-4b2a793cefb11cb1da29'];
+  const parts = [title, ', with the ', 'official sources'];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const docs = require('../i18n/docs/' + name + '.json');
+    const translate = translator({ __docs: docs }, '/docs/');
+    const values = parts.map(part => translate(part));
+    for (const [i, value] of values.entries()) {
+      assert.ok(value && value.trim() !== parts[i].trim(), name + ' ' + parts[i]);
+      assert.deepEqual(translationTokens(value), translationTokens(parts[i]), name);
+    }
+    for (const id of ['GDPR', 'NIS2', 'ISO 27001', 'HIPAA', 'CRA', 'WeKan']) {
+      assert.equal(values[0].split(id).length, 2, name + ' ' + id);
+    }
+    const heading = docs['/docs/Compliance/']['Official sources'];
+    assert.ok(heading && heading !== 'Official sources', name);
+    assert.deepEqual(translationTokens(heading), [], name);
+    if (/^(ja|zh|cmn|wuu|yue)/u.test(name)) assert.equal(values[1], values[1].trim(), name);
+    if (name === 'fr') assert.equal(values[1], ' et ');
+    if (name === 'lg') assert.equal(values[1], ' n’');
+  }
+});

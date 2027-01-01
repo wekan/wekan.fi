@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the compliance guide and official sources links on the docs
+  index and the matching sources heading in all 230 locales. Thanks to xet7.
+
 - Translate the private board and vulnerability reporting links on the
   documentation index and correct password hashing labels. Thanks to xet7.
 

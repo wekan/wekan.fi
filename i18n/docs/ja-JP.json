@@ -286,11 +286,17 @@
     "to cards to facilitate grouping and filtering, additionally you can add members to a card, for example to assign a task to someone.": "を付けると、グループ分けや絞り込みが簡単になります。カードにメンバーを追加して、担当者を指定することもできます。",
     "Wekan is distributed under the": "WeKan は",
     "MIT License": "MITライセンス",
-    ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": "の下で配布されており、誰でも簡単に利用、改変できます。自分で管理できない外部サービスに頼らず、使いやすいカンバンボードを利用したい場合は、自分のサーバーで WeKan を手軽に運用できます。データを常に自分で管理し、誰にアクセスを許可するかも決められます。突然データを失わないよう、バックアップを取っておきましょう。"
+    ", allowing anyone to easily work with it and modify it. It is perfect for anyone that needs a slick kanban board but doesn't want to use third party services, which are out of user control. Wekan can be hosted on your own server with very little effort, guaranteeing that you have all the time full control over your data and can make sure no one else has access to it and that it won't just vanish from one day to another, that is, if you do backups.": "の下で配布されており、誰でも簡単に利用、改変できます。自分で管理できない外部サービスに頼らず、使いやすいカンバンボードを利用したい場合は、自分のサーバーで WeKan を手軽に運用できます。データを常に自分で管理し、誰にアクセスを許可するかも決められます。突然データを失わないよう、バックアップを取っておきましょう。",
+    "Laws and standards: GDPR, NIS2, ISO 27001, HIPAA, CRA and others - what WeKan has and what is missing": "法令と規格（GDPR、NIS2、ISO 27001、HIPAA、CRA など）に関して WeKan が備えている機能と不足している機能",
+    ", with the": "および",
+    "official sources": "公式資料"
   },
   "@board-intro": {
     "Boards": "ボード",
     "Cards": "カード",
     "Labels": "ラベル"
+  },
+  "/docs/Compliance/": {
+    "Official sources": "公式資料"
   }
 }
