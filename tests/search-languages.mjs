@@ -574,6 +574,36 @@ try {
         check(t(bulk) + ' ' + t('test coverage'), localized, name, page);
       }
     }
+    for (const service of ['Forgejo', 'Gitea', 'GitHub', 'GitLab']) {
+      const page = formats + service + '/';
+      const translate = translator(dictionary, page);
+      const unit = service === 'GitLab' ? 'project' : 'repository';
+      const split = ': each swimlane the import would create becomes its own board, named after that swimlane.' +
+        ' A ' + service + ' import always puts every issue in one swimlane,';
+      const files = ', so for ' + service + ' this option makes no difference. To get one board per ' +
+        unit + ', save each ' + unit + "'s issues to its own file and choose all the files. " +
+        'Links (parent cards, dependencies) between cards that end up on different boards are reported in the loss report rather than kept.';
+      assert.ok(translate(split)?.includes(service) && translate(files)?.includes(service), name + ' ' + service);
+      const instructions = translate(split) + ' ' + translate('Default') + translate(files);
+      assert.ok(localized.get(page).body.includes(instructions.replace(/\s+/gu, ' ')), name + ' ' + unit);
+    }
+    for (const [service, key] of [
+      ['Wrike', 'wekan-fi-text-1e305fa8ee00ed493110'],
+      ['Plane', 'wekan-fi-text-39c78fe17ad03cc6551e'],
+      ['Taiga', 'wekan-fi-text-71e55fb42ab4bd3149ad'],
+      ['Businessmap', 'wekan-fi-text-c9011aca2638f43e9534'],
+      ['monday-com', 'wekan-fi-text-d9a43c642ce67ca8f33d'],
+      ['Vikunja', 'wekan-fi-text-5137645fa40319ba2414'],
+      ['Teamwork', 'wekan-fi-text-b75e4b8179878b076f4d'],
+      ['Org-mode', 'wekan-fi-text-4cd969cf99acef568db5'],
+    ]) {
+      const target = formats + service + '/';
+      const source = english[key];
+      const instruction = translator(dictionary, target)(source);
+      assert.ok(instruction && localized.get(target).body.includes(instruction), name + ' ' + service);
+      check(instruction, localized, name, target);
+      check(source, localized, name, target);
+    }
     const menuLabel = guide(menu);
     assert.ok(menuLabel?.endsWith(' → Asana'), 'Import path in ' + name);
     check(menuLabel, localized, name, asana);
@@ -847,19 +877,6 @@ try {
       const selection = english['wekan-fi-text-8d182ba24d46e25ed92b'];
       check(translator(dictionary, mattermost)(selection), localized, name, mattermost);
       check(selection, localized, name, mattermost);
-      for (const service of ['Forgejo', 'Gitea', 'GitHub', 'GitLab']) {
-        const page = formats + service + '/';
-        const translate = translator(dictionary, page);
-        const unit = service === 'GitLab' ? 'project' : 'repository';
-        const split = ': each swimlane the import would create becomes its own board, named after that swimlane.' +
-          ' A ' + service + ' import always puts every issue in one swimlane,';
-        const files = ', so for ' + service + ' this option makes no difference. To get one board per ' +
-          unit + ', save each ' + unit + "'s issues to its own file and choose all the files. " +
-          'Links (parent cards, dependencies) between cards that end up on different boards are reported in the loss report rather than kept.';
-        assert.ok(translate(split)?.includes(service) && translate(files)?.includes(service), name + ' ' + service);
-        const instructions = translate(split) + ' ' + translate('Default') + translate(files);
-        assert.ok(localized.get(page).body.includes(instructions.replace(/\s+/gu, ' ')), name + ' ' + unit);
-      }
       const todoist = formats + 'Todoist/';
       const memberStep = translator(dictionary, todoist);
       const parts = ['Paste the text into the box and click ', 'Import', '. A ', 'Map members',

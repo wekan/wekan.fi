@@ -2113,3 +2113,30 @@ test('repository sync keeps distinct mapping requirements and export terminology
     assert.equal(translator(dictionary, base + 'GitHub/')(heading), undefined, name);
   }
 });
+
+test('project labels and swimlane import instructions preserve service names in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    'projects', 'folders and projects', 'Projects and tasks', 'Folders', 'Folders:',
+    'List projects', 'Related projects:', 'Top Level Projects', 'Tasks',
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const services = /Wrike|Plane\b|Businessmap|Taiga|monday\.com|Vikunja|Teamwork\.com|Org mode/u;
+  const instructions = Object.keys(english).filter(key =>
+    services.test(english[key]) && (/^\. .*?each swimlane the import would create/iu.test(english[key]) ||
+      english[key].includes('The Org mode import makes no links')));
+  assert.equal(instructions.length, 8);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of [...keys, ...instructions]) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      for (const token of source.match(services) || []) {
+        assert.ok(value.includes(token), name + ' ' + token);
+      }
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});

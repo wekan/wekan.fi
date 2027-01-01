@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate swimlane import instructions and project and folder labels in
+  all 230 locales. Correct task labels in 37 locales. Thanks to xet7.
+
 - Allow the webhook example URL in translation catalogs and check all
   line breaks in the Trello translation test. Thanks to xet7.
 
