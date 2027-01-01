@@ -298,7 +298,11 @@
     "Save each project’s or repository’s issues in a separate file, then select all the files.": "Enregistrez les tickets de chaque projet ou dépôt dans un fichier distinct, puis sélectionnez tous les fichiers.",
     "collect the board and write the export.": "rassemblent les données du tableau et écrivent le fichier d’exportation.",
     "runs the export back through the import.": "réimporte les données exportées.",
-    "every external export menu link returns text and refuses an unrelated user": "chaque lien du menu d’exportation externe renvoie du texte et refuse l’accès à un utilisateur non concerné"
+    "every external export menu link returns text and refuses an unrelated user": "chaque lien du menu d’exportation externe renvoie du texte et refuse l’accès à un utilisateur non concerné",
+    "Map the authors to WeKan members, or leave them as they are.": "Associez les auteurs aux membres de WeKan ou laissez-les tels quels.",
+    "Map the senders to WeKan members, or leave them as they are.": "Associez les expéditeurs aux membres de WeKan ou laissez-les tels quels.",
+    "Map the users to WeKan members, or leave them as they are.": "Associez les utilisateurs aux membres de WeKan ou laissez-les tels quels.",
+    "Map the Slack users to WeKan members, or leave them as they are.": "Associez les utilisateurs de Slack aux membres de WeKan ou laissez-les tels quels."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Sous",

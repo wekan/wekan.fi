@@ -212,7 +212,12 @@
     "per board you can export.": ") 对应每个可导出的看板。",
     "collect the board and write the export.": "收集看板数据并写入导出文件。",
     "runs the export back through the import.": "重新导入已导出的数据。",
-    "every external export menu link returns text and refuses an unrelated user": "外部导出菜单中的每个链接都返回文本，并拒绝无关用户访问"
+    "every external export menu link returns text and refuses an unrelated user": "外部导出菜单中的每个链接都返回文本，并拒绝无关用户访问",
+    "Map the people to WeKan members, or leave them as they are.": "将人员与 WeKan 成员匹配，或保持原样。",
+    "Map the authors to WeKan members, or leave them as they are.": "将作者与 WeKan 成员匹配，或保持原样。",
+    "Map the senders to WeKan members, or leave them as they are.": "将发件人与 WeKan 成员匹配，或保持原样。",
+    "Map the users to WeKan members, or leave them as they are.": "将用户与 WeKan 成员匹配，或保持原样。",
+    "Map the Slack users to WeKan members, or leave them as they are.": "将 Slack 用户与 WeKan 成员匹配，或保持原样。"
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "命令接受文件、包含文件的目录或",

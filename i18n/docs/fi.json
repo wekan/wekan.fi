@@ -953,7 +953,11 @@
     "Save each project’s or repository’s issues in a separate file, then select all the files.": "Tallenna kunkin projektin tai koodivaraston ongelmat omaan tiedostoonsa ja valitse sitten kaikki tiedostot.",
     "collect the board and write the export.": "kokoavat taulun tiedot ja kirjoittavat vientitiedoston.",
     "runs the export back through the import.": "tuo viedyt tiedot takaisin.",
-    "every external export menu link returns text and refuses an unrelated user": "jokainen ulkoisen viennin valikkolinkki palauttaa tekstiä ja estää ulkopuolisen käyttäjän pääsyn"
+    "every external export menu link returns text and refuses an unrelated user": "jokainen ulkoisen viennin valikkolinkki palauttaa tekstiä ja estää ulkopuolisen käyttäjän pääsyn",
+    "Map the authors to WeKan members, or leave them as they are.": "Yhdistä kirjoittajat WeKanin jäseniin tai jätä tiedot ennalleen.",
+    "Map the senders to WeKan members, or leave them as they are.": "Yhdistä lähettäjät WeKanin jäseniin tai jätä tiedot ennalleen.",
+    "Map the users to WeKan members, or leave them as they are.": "Yhdistä käyttäjät WeKanin jäseniin tai jätä tiedot ennalleen.",
+    "Map the Slack users to WeKan members, or leave them as they are.": "Yhdistä Slack-käyttäjät WeKanin jäseniin tai jätä tiedot ennalleen."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "Kohdassa",

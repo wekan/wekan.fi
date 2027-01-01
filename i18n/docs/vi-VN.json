@@ -180,7 +180,12 @@
     "per board you can export.": ") cho mỗi bảng bạn có thể xuất.",
     "collect the board and write the export.": "thu thập dữ liệu bảng và ghi tệp xuất.",
     "runs the export back through the import.": "nhập lại dữ liệu đã xuất.",
-    "every external export menu link returns text and refuses an unrelated user": "mỗi liên kết trong trình đơn xuất ra ngoài đều trả về văn bản và từ chối quyền truy cập của người dùng không liên quan"
+    "every external export menu link returns text and refuses an unrelated user": "mỗi liên kết trong trình đơn xuất ra ngoài đều trả về văn bản và từ chối quyền truy cập của người dùng không liên quan",
+    "Map the people to WeKan members, or leave them as they are.": "Ghép từng người với thành viên WeKan hoặc giữ nguyên.",
+    "Map the authors to WeKan members, or leave them as they are.": "Ghép tác giả với thành viên WeKan hoặc giữ nguyên.",
+    "Map the senders to WeKan members, or leave them as they are.": "Ghép người gửi với thành viên WeKan hoặc giữ nguyên.",
+    "Map the users to WeKan members, or leave them as they are.": "Ghép người dùng với thành viên WeKan hoặc giữ nguyên.",
+    "Map the Slack users to WeKan members, or leave them as they are.": "Ghép người dùng Slack với thành viên WeKan hoặc giữ nguyên."
   },
   "@archive-inputs": {
     "It takes files, directories of files, or": "Lệnh này chấp nhận tệp, thư mục chứa tệp hoặc tệp có đuôi",

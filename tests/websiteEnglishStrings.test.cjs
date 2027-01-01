@@ -131,6 +131,31 @@ test('documentation translations preserve formatting tokens in each scope', () =
   }
 });
 
+test('Import guides distinguish people, authors, senders, users and Slack users', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const guides = ['Azure-DevOps', 'Discord', 'WhatsApp', 'Mattermost', 'Slack'];
+  const roles = ['people', 'authors', 'senders', 'users', 'Slack users'];
+  const keys = roles.map(role => 'Map the ' + role + ' to WeKan members, or leave them as they are.');
+  const sources = new Set(Object.values(english));
+  for (const key of keys) assert.ok(sources.has(key), key);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const docs = require('../i18n/docs/' + name + '.json');
+    const original = require('../i18n/data/' + name + '.i18n.json')['wekan-fi-text-b8105be63b3cb51f3c44'];
+    const dictionary = {__docs: docs, [keys[0]]: original};
+    if (original) assert.ok(!Object.hasOwn(docs['@board-exports'], keys[0]), name);
+    const results = keys.map((key, index) => {
+      const result = translator(dictionary, base + guides[index] + '/')(key);
+      assert.ok(result && result !== key && result.includes('WeKan'), name + ' ' + key);
+      assert.equal(result.includes('Slack'), key.includes('Slack'), name);
+      if (original && index === 0) assert.equal(result, original, name);
+      return result;
+    });
+    assert.equal(new Set(results).size, keys.length, name);
+  }
+});
+
 test('Tasks.org and Quire keep the export test title and format name', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');

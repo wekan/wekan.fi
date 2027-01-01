@@ -205,7 +205,11 @@
     "Save each project’s or repository’s issues in a separate file, then select all the files.": "Сохраните задачи каждого проекта или репозитория в отдельном файле, затем выберите все файлы.",
     "collect the board and write the export.": "собирают данные доски и записывают файл экспорта.",
     "runs the export back through the import.": "импортирует экспортированные данные обратно.",
-    "every external export menu link returns text and refuses an unrelated user": "каждая ссылка в меню внешнего экспорта возвращает текст и отказывает в доступе постороннему пользователю"
+    "every external export menu link returns text and refuses an unrelated user": "каждая ссылка в меню внешнего экспорта возвращает текст и отказывает в доступе постороннему пользователю",
+    "Map the authors to WeKan members, or leave them as they are.": "Сопоставьте авторов с участниками WeKan или оставьте их без изменений.",
+    "Map the senders to WeKan members, or leave them as they are.": "Сопоставьте отправителей с участниками WeKan или оставьте их без изменений.",
+    "Map the users to WeKan members, or leave them as they are.": "Сопоставьте пользователей с участниками WeKan или оставьте их без изменений.",
+    "Map the Slack users to WeKan members, or leave them as they are.": "Сопоставьте пользователей Slack с участниками WeKan или оставьте их без изменений."
   },
   "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Excel/": {
     "Under": "В разделе",
