@@ -144,8 +144,8 @@ test('audit labels preserve native names and identify historical WeKan language 
   }
 });
 
-test('European homepage paragraphs include localized task examples and import instructions', async () => {
-  const {orderedCatalogs, region} = await import('../releases/translation-regions.mjs');
+test('All locales translate homepage task examples and import instructions', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const locales = require('../i18n/locales.json');
   const keys = [
     'wekan-fi-you-can-make-many-boards-for-different',
@@ -159,12 +159,21 @@ test('European homepage paragraphs include localized task examples and import in
     'wekan-fi-at-2024-04-08-trello-will-limit',
     'wekan-fi-experience-efficient-task-management-with-wekan-the',
   ];
-  for (const locale of orderedCatalogs(locales).filter(name => region(name) === 'Europe')) {
+  const fragments = [
+    /\b(?:Doing|To Do|Add a list|checklists|projects or tasks)\b/iu,
+    /\b(?:privacy-focused|customizable|customized|customization|access controls|has several features|an open[ -]source project)\b/iu,
+    /\b(?:xet7 recommends|free users|all Trello JSON and attachments)\b/iu,
+  ];
+  for (const locale of orderedCatalogs(locales)) {
     const catalog = require('../i18n/data/' + locale + '.i18n.json');
     for (const key of keys) {
       const text = catalog[key];
       assert.ok(text && text !== english[key], locale + ':' + key);
-      assert.doesNotMatch(text, /\b(?:Doing|To Do|Done|privacy-focused|customizable|xet7 recommends)\b/i, locale + ':' + key);
+      for (const fragment of fragments) assert.doesNotMatch(text, fragment, locale + ':' + key);
+      // Lowercase "done" means data in Haitian Creole.
+      if (key === keys[0] || key === keys[1]) {
+        assert.doesNotMatch(text, /\bDone\b/u, locale + ':' + key);
+      }
     }
     const trello = catalog['wekan-fi-at-2024-04-08-trello-will-limit'];
     for (const term of ['Trello', 'JSON', 'xet7']) assert.ok(trello.includes(term), locale + ':' + term);

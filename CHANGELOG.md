@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Localize homepage task examples, privacy features and Trello download
+  instructions in 80 locales. Check all 230 non-English catalogs for
+  untranslated phrases. Thanks to xet7.
+
 - Translate award image descriptions and links and correct sponsor
   credits across 161 locales. Thanks to xet7.
 
