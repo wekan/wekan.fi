@@ -229,6 +229,34 @@ test('translation reviews distinguish sentence case and keep Git labels scoped',
   }
 });
 
+test('translation review labels preserve dates and stay within the review guides', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const names = new Set(Object.values(require('../i18n/locales.json')).map(([name]) => name));
+  const review = '/docs/Features/Translations/Audit-Evidence/';
+  const fields = ['Commit', ', local commit', 'Low confidence:', 'low confidence', 'Low confidence',
+    'Earlier translation fix:', 'Vocabulary references:', 'Vocabulary references', 'Evidence',
+    'Dated unflagged repair, 2026-09-14, local commit', 'Dated review, 2026-09-14, local commit'];
+  for (const name of names) {
+    if (/^en(?:[-_]|$)/.test(name)) continue;
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const translate = translator(dictionary, review);
+    for (const key of fields) {
+      const value = translate(key);
+      assert.ok(value && value.trim() !== key, name + ' ' + key);
+      if (key.startsWith('Dated ')) assert.ok(value.includes('2026-09-14'), name + ' ' + key);
+    }
+    assert.equal(translator(dictionary, '/docs/API/')('Commit'), undefined, name);
+    const article = translator(dictionary, '/hall-of-fame/adminfieldbleed/');
+    const detection = article('Detection');
+    const verification = article('Verification');
+    assert.ok(detection && verification, name);
+    assert.notEqual(detection, verification, name);
+    assert.ok(translator(dictionary, '/hall-of-fame/assignedbleed/')('Fix:'), name);
+    assert.ok(translator(dictionary, '/docs/Features/Menu-Audit-Results/')(
+      'Unresolved; individual reproduction required.'), name);
+  }
+});
+
 test('guide punctuation attaches to inline code and links in both page and search text', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const page = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/';

@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate commit references, confidence labels and evidence in translation
+  reviews, along with fix, detection and verification headings and unresolved
+  menu audit results, in 133 more locales. Thanks to xet7.
+
 - Explain which parts of a board can be exported and how to export only
   selected boards using the sidebar or URL in 133 more locales. Thanks to xet7.
 
