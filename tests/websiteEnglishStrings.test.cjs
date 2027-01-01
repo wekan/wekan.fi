@@ -131,6 +131,44 @@ test('documentation translations preserve formatting tokens in each scope', () =
   }
 });
 
+test('File selection instructions pair the extension with the correct import step', async () => {
+  const {translator} = await import('../js/translate-text.mjs');
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const base = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/';
+  const lead = 'Choose the';
+  const paste = 'file, or paste its text.';
+  const click = 'file and click';
+  const sources = new Set(Object.values(english));
+  for (const key of [lead, paste, click]) assert.ok(sources.has(key), key);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const entries = require('../i18n/docs/' + name + '.json')['@board-exports'];
+    const dictionary = {__docs: {'@board-exports': entries}};
+    const text = guide => translator(dictionary, base + guide + '/');
+    for (const key of [lead, paste, click]) {
+      assert.ok(entries[key] && entries[key] !== key, name + ' ' + key);
+      assert.equal(text('Discord')(key), undefined, name);
+    }
+    for (const guide of ['Azure-DevOps', 'Evernote', 'Mail', 'Mattermost', 'Microsoft-Lists',
+      'Microsoft-Project', 'WhatsApp']) {
+      const translate = text(guide);
+      assert.equal(translate(lead), entries[lead], name);
+      assert.equal(translate(paste), entries[paste], name);
+      assert.equal(translate(click), undefined, name);
+    }
+    for (const guide of ['Businessmap', 'Microsoft-Planner', 'Teamwork', 'Wrike']) {
+      const translate = text(guide);
+      assert.equal(translate(lead), entries[lead], name);
+      assert.equal(translate(click), entries[click], name);
+      assert.equal(translate(paste), undefined, name);
+    }
+    if (name === 'fi') {
+      const translate = text('WhatsApp');
+      assert.equal(translate(lead + ' ') + '.txt' + translate(' ' + paste),
+        'Valitse .txt-tiedosto tai liitä sen teksti.');
+    }
+  }
+});
+
 test('Import guides distinguish people, authors, senders, users and Slack users', async () => {
   const {translator} = await import('../js/translate-text.mjs');
   const {orderedCatalogs} = await import('../releases/translation-regions.mjs');

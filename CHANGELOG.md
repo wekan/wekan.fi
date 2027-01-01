@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate file selection, pasting text and clicking Import in 11 import
+  guides across all 230 non-English locales. Thanks to xet7.
+
 - Translate the instructions for matching imported people, authors, senders,
   users and Slack users to WeKan members in 13 guides across all 230
   non-English locales. Thanks to xet7.

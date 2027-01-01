@@ -202,6 +202,17 @@ export function translator(dictionary, page) {
   const format = exports && page.startsWith(imports) ? page.slice(imports.length, -1) : '';
   function exportLabel(key, next, offset) {
     if (!format) return;
+    // The noun can precede or follow the inline extension. Translate both
+    // halves only in guides with the corresponding file selection step.
+    if (key === 'Choose the' || key === 'file, or paste its text.' || key === 'file and click') {
+      const paste = ['Azure-DevOps', 'Evernote', 'Mail', 'Mattermost', 'Microsoft-Lists',
+        'Microsoft-Project', 'WhatsApp'].includes(format);
+      const click = ['Businessmap', 'Microsoft-Planner', 'Teamwork', 'Wrike'].includes(format);
+      if ((paste && key !== 'file and click') || (click && key !== 'file, or paste its text.')) {
+        return exports[key];
+      }
+      return;
+    }
     if (key === 'Request body') return docs['@api']?.[key];
     if (key === '. Choose') {
       const action = lookup('Choose');
@@ -254,7 +265,8 @@ export function translator(dictionary, page) {
     // element, or add a comma after a link where English had only a space.
     // After an inline extension, the noun may move before it (French
     // "fichiers .zip.") or form a compound (Finnish ".zip-tiedostoja.").
-    const followsExtension = key === 'files.' || key === 'files).' ||
+    const followsExtension = key === 'file, or paste its text.' || key === 'file and click' ||
+      key === 'files.' || key === 'files).' ||
       (format === 'Excel' && (key === 'file downloads.' || key === 'workbook')) ||
       key === 'that holds them, under' ||
       key.startsWith('that is itself one export (');
