@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Correct the description of regression tests on the documentation index
+  in 211 catalogs. Check the names Node and Playwright and their respective
+  test counts in all 230 locales. Thanks to xet7.
+
 - Complete the 20 history recovery audit paragraphs in all 230 website catalogs
   with translations for the remaining 11 locales. Correct the documentation
   index description of Node and Playwright tests in nine catalogs. Thanks to xet7.

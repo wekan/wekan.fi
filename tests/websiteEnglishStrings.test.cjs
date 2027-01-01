@@ -1057,12 +1057,18 @@ test('History recovery audit paragraphs retain test and backlog counts', async (
   }
 });
 
-test('Documentation index preserves Node and Playwright counts in translated descriptions', () => {
+test('Documentation index preserves Node and Playwright counts in every locale', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
   const key = 'wekan-fi-fixes-are-landed-with-regression-tests-207';
-  for (const name of ['ay', 'qu', 'gn', 'nah', 'chr', 'ak', 'am', 'bm', 'ee', 'ti', 'tig', 'tlh', 'vo', 'wal']) {
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const value = require('../i18n/data/' + name + '.i18n.json')[key];
+    assert.ok(value && value !== english[key], name);
+    assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
     assert.deepEqual(value.match(/[0-9]+/gu), ['207', '45'], name);
     assert.deepEqual(value.match(/Node|Playwright/gu), ['Node', 'Playwright'], name);
-    assert.doesNotMatch(value, /Fixes are landed|test suites|browser specs|pruebas?|especificación/iu, name);
+    assert.doesNotMatch(value, /Fixes are landed|test suites|browser specs/iu, name);
+    if (['ay', 'qu', 'gn', 'nah', 'chr'].includes(name)) {
+      assert.doesNotMatch(value, /pruebas?|especificación/iu, name);
+    }
   }
 });
