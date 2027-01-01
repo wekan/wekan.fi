@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate themes, Markdown and numbered text links, preserve the names
+  of Stylus and Mermaid, and localize the Mermaid removal notice and
+  heading. Thanks to xet7.
+
 - Translate the Rclone and Meteor MongoDB repair links and the heading
   for boards that keep loading. Correct missing repair actions and misleading
   troubleshooting labels. Thanks to xet7.

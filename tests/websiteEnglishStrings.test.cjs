@@ -1509,3 +1509,31 @@ test('Backup and repair links preserve product names and identify the loading pr
       data['wekan-fi-if-board-does-not-open-and-keeps'], name);
   }
 });
+
+test('Theme and Markdown guides retain software names and the Mermaid removal version', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const labels = [
+    ['wekan-fi-themes'],
+    ['wekan-fi-dark-mode'],
+    ['wekan-fi-converting-meteor-stylus-to-css', 'Meteor', 'Stylus', 'CSS'],
+    ['wekan-fi-markdown-syntax', 'Markdown'],
+    ['wekan-fi-text-0e445b07d0705f210e57', 'WeKan', 'Markdown'],
+    ['wekan-fi-emoji'],
+    ['wekan-fi-mermaid-diagram', 'Mermaid'],
+    ['wekan-fi-text-d2d48abcf8d13604e4ad'],
+    ['wekan-fi-numbered-text'],
+    ['wekan-fi-text-05e98aa4be67a0ea6368', 'Mermaid'],
+    ['wekan-fi-text-eb79b0f991b3b5ac3445', 'WeKan v6.76'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const page = require('../i18n/docs/' + name + '.json')['/docs/'];
+    for (const [key, ...terms] of labels) {
+      const source = english[key];
+      const value = page[source] ?? data[key];
+      assert.ok(value && value !== source, name + ' ' + source);
+      for (const term of terms) assert.ok(value.includes(term), name + ' ' + term);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});
