@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate container operations and Docker Compose profiles in all 230
+  locales. Distinguish Docker images from pictures. Thanks to xet7.
+
 - Translate PDF export, download and printing instructions and related
   labels on 11 pages in all 230 locales. Thanks to xet7.
 

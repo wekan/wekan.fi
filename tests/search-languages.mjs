@@ -752,6 +752,20 @@ try {
         check([...label].slice(0, 60).join(''), localized, name, target);
       }
     }
+    for (const [target, containerFields] of [
+      ['/docs/Features/Accessibility/', ['Images']],
+      ['/docs/Platforms/FOSS/Container/Docker/', ['Images', 'Docker Containers']],
+      ['/docs/Platforms/FOSS/Container/Snap/Many-Snaps-on-LXC/', ['New Debian container', 'Start new lxc container']],
+      ['/docs/Platforms/Propietary/Cloud/AWS/', ['Removing images:', 'Removing containers:']],
+      ['/docs/Databases/FerretDB/1/SpeedTest/', ['docker-compose.yml mysql profile', 'docker-compose.yml postgresql profile']],
+    ]) {
+      const translate = translator(dictionary, target);
+      for (const field of containerFields) {
+        const label = translate(field);
+        assert.ok(label && localized.get(target).body.includes(label), name + ' ' + field);
+        check(label, localized, name, target);
+      }
+    }
     const reportLocation = 'Admin Panel → Problems → Recovery';
     for (const service of ['GitHub', 'GitLab', 'Forgejo', 'Gitea', 'WeKan', 'Mail', 'Google-Takeout']) {
       const target = formats + service + '/';

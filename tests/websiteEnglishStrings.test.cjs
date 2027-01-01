@@ -2685,3 +2685,80 @@ test('PDF instructions retain format names, font units and separate print target
     assert.match(labels.get('The font size, 10 points. ('), /10 pt\. \($/u, name);
   }
 });
+
+test('Docker image names stay separate from accessibility images and container actions', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const phrases = [
+    "Images",
+    "Docker Containers",
+    "Docker Backup and Restore",
+    "MongoDB, Snap, Docker or Sandstorm backup",
+    "Docker MongoDB export",
+    "Wekan Docker Upgrade",
+    "Backup Docker",
+    "Restore Docker",
+    "Docker verification",
+    "Edit docker-compose.yml-arm64",
+    "Update docker-compose.yml:",
+    "Install Docker for Windows",
+    "Backup/Restore Snap/Docker",
+    "Repair Docker WeKan",
+    "Docker restore settings",
+    "List containers",
+    "2) New LXC container",
+    "New Ubuntu container",
+    "New Debian container",
+    "New CentOS 7 container",
+    "Stop and delete container",
+    "Start new lxc container",
+    "Removing containers:",
+    "Removing images:",
+    "Seeing what Docker containers are running:",
+    "2) Install Ubuntu Container",
+    "Shutdown Ubuntu container:",
+    "5) Restart Docker container:",
+    "Install Docker",
+    "Install Docker-Compose",
+    "Docker website",
+    "1) Install docker-compose.",
+    "Adding SVG image",
+    "Attachments: images and files",
+    "Your profile image",
+    "Color and image",
+    "Background image from flickr",
+    "Board color, background image",
+    ", background image",
+    "The map image.",
+    "(S3/GridFS), board background images",
+    "docker-compose.yml mongodb profile",
+    "docker-compose.yml ferretdb2 profile",
+    "docker-compose.yml postgresql profile",
+    "docker-compose.yml mysql profile",
+    "docker-compose.yml mariadb profile"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  const tokens = /docker-compose\.yml(?:-arm64)?|mongodb|mysql|postgresql|ferretdb2|mariadb|CentOS 7|Debian|Ubuntu|SVG|Windows|GridFS|S3/gu;
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const labels = new Map();
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      labels.set(source, value);
+    }
+    const dictionary = { Images: labels.get('Images'), __docs: require('../i18n/docs/' + name + '.json') };
+    const pictures = translator(dictionary, '/docs/Features/Accessibility/')('Images');
+    const images = translator(dictionary, '/docs/Platforms/FOSS/Container/Docker/')('Images');
+    assert.equal(pictures, labels.get('Images'), name);
+    assert.ok(images?.includes('Docker'), name);
+    assert.notEqual(images, pictures, name);
+    assert.notEqual(labels.get('Removing images:'), labels.get('Removing containers:'), name);
+    assert.notEqual(labels.get('Backup Docker'), labels.get('Restore Docker'), name);
+    for (const value of labels.values()) assert.doesNotMatch(value, /Azure/, name);
+  }
+});
