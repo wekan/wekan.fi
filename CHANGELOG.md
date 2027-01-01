@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the 56 Latin review notes in the remaining 133 locales and
+  check the recorded counts in all 230 non-English locales. Thanks to xet7.
+
 - Translate 56 Latin review notes in the translation audit for 97 locales.
   Preserve each recorded count in the page and search results. Thanks to xet7.
 
