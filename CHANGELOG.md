@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate account access and lockout guides and reuse localized menu
+  labels for administration and login paths. Thanks to xet7.
+
 - Translate login provider links, passwordless email codes and authentication
   guide headings across the website catalogs. Thanks to xet7.
 

@@ -1576,3 +1576,54 @@ test('Authentication links and headings retain provider and protocol names', asy
     }
   }
 });
+
+test('Account guides and administration paths preserve labels and menu depth', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const labels = [
+    ['wekan-fi-disable-password-login'],
+    ['forgot-password'],
+    ['wekan-fi-adding-users'],
+    ['wekan-fi-text-059b6e98308bef90f27b'],
+    ['wekan-fi-text-6f8c621c4b1c153bf31e'],
+    ['wekan-fi-text-a6496031f038a8158d29'],
+    ['wekan-fi-text-a6dfe059c61dc6dabcd4'],
+    ['wekan-fi-text-3aba7b1ee3000fd89fa4'],
+    ['wekan-fi-text-4cd030d9892f4c27d271'],
+    ['wekan-fi-text-00eab15c34bed0643a29', 'WeKan'],
+    ['wekan-fi-text-f83e629df734f37201fe'],
+    ['wekan-fi-text-a8da0449c775fec4ce4b'],
+    ['wekan-fi-text-5ea3bbbe79d0694a2fe5'],
+    ['wekan-fi-text-affa7aa76b92463899b7'],
+  ];
+  const menuLabels = new Set(Object.entries(english)
+    .filter(([key]) => !key.startsWith('wekan-fi-text-'))
+    .map(([, label]) => label.toLowerCase()));
+  const paths = Object.entries(english).filter(([key, source]) =>
+    key.startsWith('wekan-fi-text-') &&
+    /^(Admin Panel|Login Page|People|Problems|Settings|Attachments) \/ /.test(source) &&
+    source.split(' / ').every(part =>
+      menuLabels.has(part.toLowerCase())),
+  );
+  assert.ok(paths.length >= 164);
+  const names = ['WebDAV', 'Nextcloud', 'S3/MinIO', 'SAML', 'OAuth2', 'SQRL', 'LDAP', 'CAS', 'PWA'];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    const page = require('../i18n/docs/' + name + '.json')['/docs/'];
+    for (const [key, source] of paths) {
+      const value = data[key];
+      assert.ok(value && value !== source, name + ' ' + source);
+      for (const term of names) {
+        if (source.includes(term)) assert.ok(value.includes(term), name + ' ' + source);
+      }
+      assert.equal(value.split(' / ').length, source.split(' / ').length, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+    for (const [key, ...terms] of labels) {
+      const source = english[key];
+      const value = page[source] ?? data[key];
+      assert.ok(value && value !== source, name + ' ' + source);
+      for (const term of terms) assert.ok(value.includes(term), name + ' ' + term);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});
