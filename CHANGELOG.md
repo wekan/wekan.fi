@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate severity ratings, CVE status and release information in
+  the Hall of Fame and related guides. Thanks to xet7.
+
 - Translate Hall of Fame headings and menu paths in the guides.
   Correct translations of Contents in 36 locales. Thanks to xet7.
 

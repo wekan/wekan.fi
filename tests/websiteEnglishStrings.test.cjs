@@ -3919,3 +3919,46 @@ test('Hall of Fame headings and guide menu paths retain identifiers in every loc
     }
   }
 });
+
+test('severity and release notes preserve CVE and CWE identifiers, scores and versions in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const phrases = [
+    "CWE-863. Moderate severity. CVE requested. Fix prepared for the Upcoming release.",
+    "CWE-367. Moderate severity. CVE requested. Fix prepared for the Upcoming release.",
+    "CWE-863. Low severity. CVE requested. Fix prepared for the Upcoming release.",
+    "CWE-863. Low severity. No CVE assigned yet. Fix prepared for the Upcoming release.",
+    "CWE-863. High severity. No CVE assigned. Fix prepared for the Upcoming release.",
+    "CWE-639. High severity. No CVE assigned. Fix prepared locally for the Upcoming release; not yet released.",
+    "CWE-915. High severity. No CVE assigned. Fix prepared locally for the Upcoming release; not yet released.",
+    "CWE-863. High severity. CVE requested. Fix prepared locally for the Upcoming release; not yet released.",
+    "CWE-918, CWE-284. High severity. Fix prepared locally for the Upcoming release; not yet released.",
+    "CWE-346. Medium severity (CVSS 4.3). CVE requested. Fix prepared locally for the Upcoming release; not yet released.",
+    "Moderate severity (CVSS 6.5). CWE-862, CWE-863. Fix prepared for the upcoming release.",
+    "CWE-639 and CWE-863. Moderate severity. CVE-2026-136622. Fix prepared for the Upcoming release.",
+    "CVE requested. CWE-287 and CWE-613. Fix prepared for the Upcoming release.",
+    "High severity. Fixed in WeKan v13.52.",
+    "Medium (CWE-862) severity. Fixed in WeKan v13.52.",
+    ", severity Medium",
+    "(coordinated disclosure) and",
+    "Fix prepared for the Upcoming release.",
+    ", severity High",
+    "Fixed in WeKan 13.91.",
+    "Severity: Medium",
+    ", severity High.",
+    ", severity",
+    "and severity"
+  ];
+  const keys = Object.keys(english).filter(key => phrases.includes(english[key]));
+  assert.equal(keys.length, phrases.length);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const data = require('../i18n/data/' + name + '.i18n.json');
+    for (const key of keys) {
+      const source = english[key];
+      const value = data[key];
+      assert.ok(value?.trim() && value !== source, name + ' ' + source);
+      const tokens = /CWE-[0-9]+|CVE(?:-[0-9]+-[0-9]+)?|CVSS|WeKan|v?[0-9]+[.][0-9]+/gu;
+      assert.deepEqual(value.match(tokens)?.sort(), source.match(tokens)?.sort(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});
