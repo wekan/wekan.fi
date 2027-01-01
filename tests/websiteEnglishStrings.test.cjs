@@ -989,3 +989,25 @@ test('Audit summaries preserve spacing after --list before words, Arabic commas 
     assert.ok(result.startsWith(prefix), locale);
   }
 });
+
+test('Human translation priority notes preserve historical counts after inline code', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const keys = Object.keys(english).filter(k => english[k].startsWith('. Human-preference checks: 21 passed.'));
+  assert.equal(keys.length, 9);
+  const required = new Set('fi de de-AT de_DE de-CH fr fr-BE fr-CA fr-CH fr-FR it es es-AR es-CL es-CO es-LA es-MX es-PE es-PY pt pt-PT pt-BR nl nl-NL vl-SS ru ru-RU ru-UA uk uk-UA pl pl-PL zh zh-CN zh-GB zh-Hans zh_SG cmn zh-HK zh-Hant zh-TW ja ja-JP ja-HI ko ko-KR ca ca_ES ca@valencia cs cs-CZ ro ro-RO tr sv da nb'.split(' '));
+  const counts = text => text.match(/\d+(?:,\d{3})*/gu).sort();
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    if (!required.delete(name) && !keys.some(k => catalog[k])) continue;
+    for (const key of keys) {
+      const value = catalog[key];
+      assert.ok(value && value !== english[key], name + ' ' + key);
+      assert.match(value, /^(?:\. |。)/u, name);
+      assert.doesNotMatch(value, /Human-preference checks|Remaining inventory|English-placeholder|#/u, name);
+      assert.deepEqual(counts(value), counts(english[key]), name + ' ' + key);
+      assert.deepEqual(translationTokens(value), translationTokens(english[key]), name);
+    }
+    assert.equal(new Set(keys.map(k => catalog[k])).size, keys.length, name);
+  }
+  assert.equal(required.size, 0);
+});

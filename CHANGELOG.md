@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate nine audit notes about priority for human translations in 57
+  website catalogs, preserving historical counts. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Tibetan, Dzongkha,
   Cherokee and Inuktitut. Check these paragraphs in every supported
   non-English website catalog. Thanks to xet7.
