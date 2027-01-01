@@ -8041,5 +8041,7 @@
   "wekan-fi-text-0bc3f2dce0eb5903bb99": "– 30 s, 1 min, 2 min, 4 min … – tối đa 10 lần thử.",
   "wekan-fi-text-2150238657fedd8129ae": "). Phản hồi 2xx cho biết yêu cầu đã thành công.",
   "wekan-fi-text-2f63a1faa5c7d093883e": ": trong bảng quản trị, bạn có thể cho phép webhook truy cập tối đa 50 máy chủ trên mạng riêng của WeKan (",
-  "wekan-fi-text-f9fda8736763c4a8bfd7": ": mỗi yêu cầu có thể mất tối đa 30 giây ("
+  "wekan-fi-text-f9fda8736763c4a8bfd7": ": mỗi yêu cầu có thể mất tối đa 30 giây (",
+  "wekan-fi-text-01af9fa7431e621bd83e": "). Hàng đợi được quét mỗi 5 giây, mỗi lượt xử lý tối đa 100 tác vụ. Phần thân yêu cầu không vượt quá 1 MB. Nếu tác vụ thất bại, thời gian chờ trước khi thử lại được tính theo công thức",
+  "wekan-fi-text-79faad9425b2902f74ed": ": với thiết lập mặc định, webhook được gửi ngay bằng POST. Các thông báo được nhóm hoặc lên lịch sẽ đi qua hàng đợi được lưu bền vững ("
 }

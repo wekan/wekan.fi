@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate immediate and queued webhook delivery, queue scans and
+  retry timing in 133 more locales. Thanks to xet7.
+
 - Translate webhook timeouts, success responses, retry intervals and
   internal host limits in 133 more locales. Thanks to xet7.
 
