@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in Greenlandic, Klingon,
+  Volapük and Standard Moroccan Tamazight. Thanks to xet7.
+
 - Translate the seven inventory audit paragraphs in Amharic, Tigrinya,
   Tigre and Wolaytta. Keep Ethiopic commas next to inline code in guides.
   Thanks to xet7.
