@@ -1094,6 +1094,7 @@ test('History recovery audit paragraphs retain test and backlog counts', async (
     ...'ku ckb ary'.split(' '),
     ...'ps ug uz-AR'.split(' '),
     ...'km km-KH my bo dz'.split(' '),
+    ...'ay qu gn nah kl iu chr'.split(' '),
   ]);
   const keys = Object.keys(english).filter(k => english[k].startsWith('Extended the translation/token regression'));
   assert.equal(keys.length, 20);
@@ -1112,4 +1113,13 @@ test('History recovery audit paragraphs retain test and backlog counts', async (
     assert.equal(new Set(keys.map(k => catalog[k])).size, keys.length, name);
   }
   assert.equal(required.size, 0);
+});
+
+test('Documentation index preserves Node and Playwright counts in the Americas', () => {
+  const key = 'wekan-fi-fixes-are-landed-with-regression-tests-207';
+  for (const name of ['ay', 'qu', 'gn', 'nah', 'chr']) {
+    const value = require('../i18n/data/' + name + '.i18n.json')[key];
+    assert.deepEqual(value.match(/[0-9]+|Node|Playwright/gu), ['207', 'Node', '45', 'Playwright'], name);
+    assert.doesNotMatch(value, /Fixes are landed|test suites|browser specs|pruebas?|especificación/iu, name);
+  }
 });
