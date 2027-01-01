@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Add the OpenProject custom field sync rules to 15 more website catalogs,
+  including Bosnian, Faroese, Slovak, Swedish and Welsh. Thanks to xet7.
+
 - Add the OpenProject custom field sync rules to 17 more website catalogs,
   including Afrikaans, Greek, Hebrew, Hindi and Malay. Thanks to xet7.
 
