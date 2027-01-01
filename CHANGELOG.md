@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the seven inventory audit paragraphs in 25 more locales and
+  use hiragana for the Japanese phonetic version of the inventory results.
+  Thanks to xet7.
+
 - Translate the seven paragraphs preceding the per-locale inventory totals
   in 31 locales. Preserve the differences between browser test discovery
   and execution in the historical audit. Thanks to xet7.
