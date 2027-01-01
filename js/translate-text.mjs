@@ -315,7 +315,7 @@ export function translator(dictionary, page) {
     // The Hall of Fame articles also put the method name in inline code.
     const methodEnding = key === 'Meteor method in' && /^[.,،፣]\s/u.test(value);
     const joinsPrevious = methodEnding ||
-      (isGuide && (domainEnding || fileEnding || closingPeriod || /^[.,،]\s/u.test(value)));
+      (isGuide && (domainEnding || fileEnding || closingPeriod || /^[.,،፣]\s/u.test(value)));
     // When the translation drops a comma after an inline label, retain
     // the space that separated the next word from the English comma.
     // A Neapolitan sentence can begin with an elided article such as ’O.

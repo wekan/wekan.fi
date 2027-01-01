@@ -838,6 +838,7 @@ test('Full inventory audit paragraphs preserve the test totals and source identi
     'ba bua cv sah',
     'ay qu gn nah',
     'rup ve-PP ace om ff',
+    'am ti tig wal',
   ].join(' ').split(' '));
   const tokens = text => text.match(/WEBHOOKS_ATTRIBUTES|GET \/workflows|Wrike|HTML|ZIP|Blockly|\d+/gu).sort();
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
@@ -986,6 +987,10 @@ test('Inventory audit paragraphs use local vocabulary for translation and tests'
     ace: /keulompok uji teureujemahan/u,
     om: /Tuuta qormaataa hiikaa/u,
     ff: /Dente ƴeewndeeji firgol/u,
+    am: /የትርጉምና የBlockly ሙከራ ስብስቦች/u,
+    ti: /ጉጅለታት ፈተና ትርጉምን Blocklyን/u,
+    tig: /ጅማዓት ኢምቲሓን ተርጀመት ወBlockly/u,
+    wal: /Birshshethaanna Blockly paacotu/u,
   };
   for (const [locale, pattern] of Object.entries(words)) {
     const data = require('../i18n/data/' + locale + '.i18n.json');
@@ -993,10 +998,10 @@ test('Inventory audit paragraphs use local vocabulary for translation and tests'
   }
 });
 
-test('Audit summaries preserve spacing after --list before words and Arabic commas', () => {
+test('Audit summaries preserve spacing after --list before words, Arabic commas and Ethiopic commas', () => {
   const {translator} = require('../js/translate-text.mjs');
   const page = '/docs/Features/Translations/Audit/';
-  const prefixes = {ary: '، ', ckb: '، ', ur: ' چلانے', ak: ' so no, ', bm: ' ye, ', ee: ' dzi la, '};
+  const prefixes = {ti: '፣ ', ary: '، ', ckb: '، ', ur: ' چلانے', ak: ' so no, ', bm: ' ye, ', ee: ' dzi la, '};
   for (const [locale, prefix] of Object.entries(prefixes)) {
     const docs = require('../i18n/docs/' + locale + '.json');
     const template = Object.keys(docs[page]).find(key => key.startsWith('inventory counts __'));
