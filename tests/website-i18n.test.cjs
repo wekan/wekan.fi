@@ -4084,3 +4084,28 @@ test('sponsor payment, receipts and annual support are translated across inline 
     if (name === 'fr') assert.match(values[3], /Justificatif/u);
   }
 });
+
+test('homepage transfer links and program filter have localized labels in every catalog', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const sources = [
+    'Explore recent features', 'Import, export and sync', 'Mass Import/Export/Sync',
+    'Find a program or group', 'No matching programs', 'Program', 'Rule transfers',
+  ];
+  const home = read('index.html');
+  for (const source of sources) assert.ok(home.includes('>' + source + '<'), source);
+  assert.ok(read('docs/Features/index.html').includes('>Compare programs<'));
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const labels = new Set();
+    for (const source of [...sources, 'Compare programs']) {
+      const path = source === 'Compare programs' ? '/docs/Features/' : '/';
+      const value = translator(dictionary, path)(source);
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      assert.ok(!labels.has(value), name + ' ' + value);
+      labels.add(value);
+    }
+  }
+});

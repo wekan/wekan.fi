@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the homepage feature links, program filter and transfer
+  headings, including the comparison link in the feature guide.
+  Thanks to xet7.
+
 - Translate sponsor payment and annual support instructions and clarify
   that sponsors should attach proof of payment. Thanks to xet7.
 
