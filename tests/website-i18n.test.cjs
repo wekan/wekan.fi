@@ -3751,3 +3751,34 @@ test('SaaS TLS defaults and linked compliance standards form a sentence in every
     if (name === 'ja') assert.match(standards + ending, /NISTの準拠要件を満たしています。 $/u);
   }
 });
+
+test('SaaS cloud headings, Finnish server location and FAQ kanban link are localized', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const saas = translator(dictionary, '/saas/');
+    function localized(source, translate = saas) {
+      const value = translate(source);
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      return value;
+    }
+    assert.match(localized('SaaS Hosting'), /SaaS/u, name);
+    const about = localized('About WeKan Cloud');
+    const status = localized('WeKan Cloud Status');
+    assert.match(about, /WeKan Cloud/u, name);
+    assert.match(status, /WeKan Cloud/u, name);
+    assert.notEqual(about, status, name);
+    assert.equal(translator(dictionary, '/status/')('About WeKan Cloud'), about, name);
+    const location = localized('Servers at EU Finland');
+    assert.doesNotMatch(location, /Danmark|भारत में वायुसेना|Wikipedia|Wikimedia/iu, name);
+    if (name === 'fi') assert.equal(location, 'Palvelimet Suomessa (EU)');
+    if (name === 'hi') assert.match(location, /फ़िनलैंड.*यूरोपीय संघ/u);
+    if (name === 'kl') assert.match(location, /Finlandimi/u);
+    const product = localized('WeKan FLOSS kanban.');
+    assert.ok(product.includes('WeKan') && product.includes('FLOSS'), name);
+    localized('kanban board', translator(dictionary, '/docs/FAQ/FAQ/'));
+  }
+});
