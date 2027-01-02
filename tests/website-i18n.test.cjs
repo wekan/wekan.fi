@@ -4058,3 +4058,29 @@ test('Wu Chinese, Papiamento and Tigrinya keep website subjects and locations', 
     }
   }
 });
+
+test('sponsor payment, receipts and annual support are translated across inline links', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const sources = [
+    'payment', 'after-payment-please-send-email-to', 'with-these-included',
+    'receipt-of-payment', 'b-yearly-commercial-support', 'if-you-have-already-paid-for',
+    'it-already-includes-possibility-to-be-added', 'for-any-questions-please-email',
+  ].map(key => english['wekan-fi-' + key]);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/sponsor/');
+    const values = sources.map(source => translate(source));
+    for (const [i, source] of sources.entries()) {
+      const value = values[i];
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      assert.doesNotMatch(value, /commercial support|please send email|paid amount|\u00e2\u0080/iu, name);
+    }
+    assert.notEqual(values[0], values[3], name);
+    if (name === 'ja') assert.match(values[3], /領収書/u);
+    if (name === 'de') assert.match(values[3], /Zahlungsbeleg/u);
+    if (name === 'fr') assert.match(values[3], /Justificatif/u);
+  }
+});
