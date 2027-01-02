@@ -3884,3 +3884,37 @@ test('SaaS plans and sponsor payment links retain their price and destination in
     if (name === 'fi') assert.match(saas(free), /ilman hallintapaneelia/u);
   }
 });
+
+test('SaaS comparisons, server locations and deployment links are translated in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const sources = [
+    'wekan-fi-there-are-many-outdated-comparison-webpages-at',
+    'wekan-fi-compliant-with-gdpr-and-many-other-requlations',
+    'wekan-fi-strict-security-sandbox-container',
+    'wekan-fi-parallel-install',
+    'wekan-fi-used-for-website-etc-hosting',
+    'wekan-fi-8m-lines-of-code',
+    'wekan-fi-changed',
+  ].map(key => english[key]);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/saas/');
+    const values = sources.map(source => {
+      const value = translate(source);
+      assert.ok(value && value.toLowerCase() !== source.toLowerCase(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      assert.doesNotMatch(value, /requlat|servers only|etc hosting|lines of code|strict security|�/iu, name);
+      return value;
+    });
+    const [comparison, location, , , , count] = values;
+    assert.match(comparison, /WeKan/u, name);
+    assert.match(count, /8/u, name);
+    if (name === 'el') assert.match(count, /εκατομμύρια/u);
+    if (name === 'bua') assert.match(location, /гансал Финляндада/u);
+    if (name === 'ti') assert.match(location, /ፊንላንድ/u);
+    if (name === 'vi') assert.match(location, /GDPR.*Phần Lan/u);
+    if (name === 'ar') assert.match(location, /الخوادم في فنلندا/u);
+  }
+});

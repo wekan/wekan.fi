@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the SaaS comparison notice, hosting details and installation
+  links. Correct the server location and code count where translations
+  changed or omitted them. Thanks to xet7.
+
 - Translate free and paid WeKan plans, support for development and
   payment links on the SaaS and sponsor pages. Correct misleading
   payment instructions and commercial support labels. Thanks to xet7.
