@@ -3621,3 +3621,47 @@ test('Translation audit headings preserve dates and distinguish the language gro
     }
   }
 });
+
+test('Commercial support preserves euro prices, the contact prompt and the contribution history', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const dates = {
+    fi: 'joulukuusta 2016 lähtien',
+    de: 'seit Dezember 2016',
+    fr: 'depuis décembre 2016',
+    es: 'desde diciembre de 2016',
+    mi: 'mai i te Hakihea 2016',
+    rw: 'kuva mu Kuboza 2016',
+    sm: 'talu mai Tesema 2016',
+    zh: '自2016年12月起',
+  };
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const translate = translator(dictionary, '/commercial-support/');
+    function localized(source) {
+      const value = translate(source);
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      return value;
+    }
+    for (const amount of [10, 100, 1000]) {
+      const price = localized(amount + ' euro');
+      assert.match(price, /€/u, name);
+      assert.equal(price.replace(/\D/gu, ''), String(amount), name);
+    }
+    const price = localized('.- 1 Support Case: 100 euro');
+    assert.ok(price.includes(localized('100 euro')), name);
+    const instructions = localized('One Support Case: What to do in that support case, and total euro');
+    assert.doesNotMatch(instructions, /support case|and total euro|դոլար|\$/iu, name);
+    if (name === 'hy') assert.match(instructions, /եվրո/u);
+    assert.match(localized('For any WeKan questions, please send email to'), /WeKan/u, name);
+    const changes = localized('over 9 million code changes');
+    assert.match(changes, /9/u, name);
+    assert.doesNotMatch(changes, /code changes/iu, name);
+    const since = localized('since December 2016');
+    assert.match(since, /2016/u, name);
+    assert.doesNotMatch(since, /member since|miembro desde|membre depuis|mitglied seit|jäsen /iu, name);
+    if (dates[name]) assert.equal(since, dates[name], name);
+  }
+});

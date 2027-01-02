@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Localize the euro amounts and single support case price on the commercial
+  support page. Correct the contact instructions, code change count and
+  December 2016 contribution date. Thanks to xet7.
+
 - Translate fields and variables in the guides and 60 more headings
   in the translation audit. Preserve the historical counts for all 234
   locale files in that audit. Thanks to xet7.
