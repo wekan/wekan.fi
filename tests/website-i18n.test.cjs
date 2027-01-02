@@ -3705,3 +3705,25 @@ test('Commercial support identifies the Finnish business and describes its fundi
     assert.doesNotMatch(label, /languages|фәнни хеҙмәт|dinaga|lyver|focklyn/iu, name);
   }
 });
+
+test('SaaS identifies the .FI registrar and the Snap Candidate channel in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/saas/');
+    function localized(source) {
+      const value = translate(source);
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      return value;
+    }
+    assert.doesNotMatch(localized('is also'), /is also/iu, name);
+    const registrar = localized('.FI domain registrar');
+    assert.match(registrar, /\.FI/u, name);
+    assert.doesNotMatch(registrar, /domain registrar/iu, name);
+    const channel = localized('WeKan Snap Candidate channel');
+    for (const term of ['WeKan', 'Snap', 'Candidate']) assert.ok(channel.includes(term), name);
+    assert.doesNotMatch(channel, /президенты|候选人|候選人|Sljedeći Članak/iu, name);
+  }
+});

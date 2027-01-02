@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the .FI domain registrar link on the SaaS page in all 230
+  locales. Correct the adjoining phrase and keep the Candidate release
+  channel name in the WeKan Snap link. Thanks to xet7.
+
 - Translate the commercial support paragraph about open code, language
   availability and public development progress in 117 more locales. Fix
   the translated language count link on the SaaS page in 41 locales.
