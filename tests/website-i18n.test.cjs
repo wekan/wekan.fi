@@ -3665,3 +3665,35 @@ test('Commercial support preserves euro prices, the contact prompt and the contr
     if (dates[name]) assert.equal(since, dates[name], name);
   }
 });
+
+test('Commercial support describes a Finnish business after the VAT number', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const passages = [
+    '7ab6f617dc2a0772a133', 'd26dad8ecf69c35e25a0', '4e797ace9c95215d4c0c',
+    '61f6c6b9745d4c9a81ee', '012e6284f88615d04e44',
+  ].map(id => english['wekan-fi-text-' + id]);
+  const translated = new Set('fi de de-AT de_DE de-CH fr fr-FR fr-BE fr-CH fr-CA es es-AR es-CL es-CO es-LA es-MX es-PE es-PY pt pt-PT pt-BR it nl nl-NL sv da nb ru ru-RU ru-UA uk uk-UA pl pl-PL ja ja-HI ja-JP zh zh-CN zh-Hans zh-GB zh_SG cmn zh-Hant zh-HK zh-TW ko ko-KR ar ar-DZ ar-EG tr'.split(' '));
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/commercial-support/');
+    const lead = translate(') is a Finnish');
+    const business = translate('Sole Proprietorship');
+    assert.match(lead, /^\).+/u, name);
+    assert.ok(business && business !== 'Sole Proprietorship', name);
+    assert.doesNotMatch(lead + ' ' + business,
+      /is a Finnish|acteur|actrice|escritor|futbolaria|glumac|herec|skuespiller|aktorem|forfatter|музыкант|音乐家|芬[兰蘭]人|음악가|単身|单身/iu, name);
+    if (name === 'fi') assert.equal(lead + ' ' + business, ') on suomalainen toiminimi');
+    if (!translated.has(name)) continue;
+    const values = passages.map(source => {
+      const value = translate(source);
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      return value;
+    });
+    for (const value of values.slice(0, 3)) assert.match(value, /WeKan/u, name);
+    assert.match(values[1], /200/u, name);
+    assert.equal(new Set(values).size, passages.length, name);
+  }
+});

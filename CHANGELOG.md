@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Correct the description of WeKan as a Finnish sole proprietorship in
+  all 230 translated catalogs. Translate five commercial support passages
+  in 52 locales, including funding and development timelines. Thanks to xet7.
+
 - Localize the euro amounts and single support case price on the commercial
   support page. Correct the contact instructions, code change count and
   December 2016 contribution date. Thanks to xet7.
