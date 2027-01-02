@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Correct Wu Chinese, Papiamento and Tigrinya translations for guide
+  titles, hosting credits, status updates and sponsor instructions.
+  Thanks to xet7.
+
 - Translate sponsor credits for development grants, servers, testing and
   hosting, and the link to success stories. Thanks to xet7.
 

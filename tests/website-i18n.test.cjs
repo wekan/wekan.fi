@@ -4042,3 +4042,34 @@ test('sponsor credits distinguish grants and services and retain technical names
     }
   }
 });
+
+test('Wu Chinese, Papiamento and Tigrinya keep website subjects and locations', async () => {
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const unrelated = {
+    'wuu-Hans': /维基共享资源|电路板/u,
+    pap: /\bAruba(?:anse)?\b/iu,
+    ti: /ኤርትራ/u,
+  };
+  for (const [name, pattern] of Object.entries(unrelated)) {
+    const catalog = require('../i18n/data/' + name + '.i18n.json');
+    for (const [key, value] of Object.entries(catalog)) {
+      if (!key.startsWith('wekan-fi-') || /Wikimedia Commons|circuit board|Aruba|Eritrea/i.test(english[key])) continue;
+      assert.doesNotMatch(value, pattern, name + ' ' + key);
+    }
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const [key, term] of [
+      ['install-windows', /Windows/u],
+      ['wekan-cloud-status-at-finland-time', /芬兰|Finlandia|ፊንላንድ/u],
+      ['turso-database-go-bindings', /Go/u],
+      ['webm-video-104-mb', /104 MB/u],
+      ['webm-video-591-mb', /591 MB/u],
+    ]) {
+      const source = english['wekan-fi-' + key];
+      const value = dictionary[source];
+      assert.notEqual(value, source, name);
+      assert.match(value, term, name);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+    }
+  }
+});
