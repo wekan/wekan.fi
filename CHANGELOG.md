@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate 13 more guide phrases using the website labels. Correct file
+  terminology in the import, attachment and backup guides, identify LDAP
+  synchronization and clarify sprint reports. Thanks to xet7.
+
 - Translate guide examples for notifications, imports, settings, and mail
   delivery. Restore the maintainer’s name on the commercial support page
   and correct mixed-language interface labels. Thanks to xet7.

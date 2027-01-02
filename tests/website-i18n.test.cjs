@@ -3456,3 +3456,37 @@ test('Guide examples use localized labels with literal counts, package names and
     assert.match(author, /^(?:I-)?(?:Lauri Ojansivu|Ojansivu Lauri|Лаури Оянсиву|લારી ઓજાન્સિવુ|ลาริ โอยานสิวู|ላሪ ኦጃንሲቭ) \($/u, name);
   }
 });
+
+test('File guides distinguish files from rows and preserve LDAP and sprint terminology', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const imports = 'Board-Sidebar/Board-Settings/Import-Export/';
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    function translated(page, source) {
+      const value = translator(dictionary, '/docs/Features/' + page)(source);
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      return value;
+    }
+    const limit = translated(imports + 'Sandstorm/', 'At most 5,000 files. Anything past it is left out. (');
+    const excel = translated(imports + 'monday-com/', 'Import files from Excel');
+    assert.match(limit, /5[.,\s]?000/u, name);
+    assert.match(excel, /Excel/iu, name);
+    const files = [
+      limit, excel, translated('Cards/', 'Attachments: images and files'),
+      translated('Cards/Attachments/', 'Admin Panel / Files'),
+      translated('Email/Troubleshooting-Mail/', 'Log Files'),
+    ];
+    const word = { zh: /文件/u, 'zh-Hant': /檔案/u, 'fr-CA': /fichiers/iu };
+    if (word[name]) {
+      for (const value of files) assert.match(value, word[name], name + ' ' + value);
+    }
+    for (const source of ['ldap sync', 'Login Page / ldap sync']) {
+      assert.match(translated('Login-Page/ldap-sync/', source), /LDAP/iu, name);
+    }
+    const sprint = translated('Board-Header/Board-Views/Scrum/Sprint-Reports/', 'Sprint Reports');
+    assert.doesNotMatch(sprint, /短跑|Springfield/iu, name);
+  }
+});
