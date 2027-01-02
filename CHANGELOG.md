@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate guide examples for notifications, imports, settings, and mail
+  delivery. Restore the maintainer’s name on the commercial support page
+  and correct mixed-language interface labels. Thanks to xet7.
+
 - Translate the keep and discard instructions for interrupted board
   imports, including the warning about losing later additions. Use the
   recovery dialog labels in the guide. Thanks to xet7.

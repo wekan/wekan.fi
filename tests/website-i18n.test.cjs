@@ -3355,3 +3355,104 @@ test('The recovery guide uses the interrupted import actions and warns about lat
     }
   }
 });
+
+test('Guide examples use localized labels with literal counts, package names and SMTP codes', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const pages = {
+    '/docs/Design/Wekan-vs-Trello-vs-Restyaboard/': [
+      'Notifications settings',
+    ],
+    '/docs/Features/Admin-Panel/People/Notifications/': [
+      'Member Settings notifications',
+    ],
+    '/docs/Features/Admin-Panel/People/': [
+      'The number of people is',
+    ],
+    '/docs/Features/Admin-Panel/Problems/Compliance/': [
+      'Idle sessions signed out',
+      'Sign-in addresses kept a limited time',
+    ],
+    '/docs/Features/Admin-Panel/Settings/Feature-Profiles/': [
+      'Your feature profile Newcomers hides 3 features. Ask an administrator if you need one of them.',
+    ],
+    '/docs/Features/Board-Header/Visibility/': [
+      '. Signed-in users who are not members can then add, edit, move and comment on cards, and become Normal members when they do.',
+    ],
+    '/docs/Features/Board-Header/Watch/': [
+      'You will be notified of changes to the cards you are involved in as creator or member.',
+    ],
+    '/docs/Features/Board-Header/': [
+      'Burndown-and-Velocity-Chart',
+    ],
+    '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Asana/': [
+      'not in the file',
+    ],
+    '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Jira/': [
+      'not in the file',
+    ],
+    '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/HTML/': [
+      'There is nothing to import: HTML has no import.',
+    ],
+    '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/': [
+      'Import into the board:',
+    ],
+    '/docs/Features/Board-Sidebar/Board-Settings/Shop/': [
+      'The shop is closed',
+    ],
+    '/docs/Features/Board-Sidebar/Board-Settings/': [
+      'Import into the board',
+    ],
+    '/docs/Features/Cards/Dates/Due-Date/': [
+      '"Due date changed N times"',
+    ],
+    '/docs/Features/Editor/Markdown/': [
+      'Always show all code as plain text option',
+    ],
+    '/docs/Features/Email/Bounces/': [
+      'The address does not exist (SMTP 5.x.x): a typo, a deleted account, an unknown domain',
+      'Not delivered for now (SMTP 4.x.x): mailbox full, server busy',
+    ],
+    '/docs/Features/Login-Page/OAuth-Providers/': [
+      'Meteor accounts documentation',
+    ],
+    '/docs/Features/Login-Page/Password-Hashing/': [
+      'Meteor accounts documentation',
+    ],
+    '/docs/Features/Login-Page/Session-Cookies/': [
+      'Meteor accounts-base documentation',
+    ],
+    '/docs/Features/Member-Settings/Notifications/': [
+      'untick a kind of card activity to stop its notifications in the bell and by e-mail. Due-date reminders and @mentions always arrive.',
+    ],
+    '/docs/Features/Member-Settings/': [
+      'Your feature profile … hides N features. Ask an administrator if you need one of them.',
+    ],
+    '/docs/Features/Rules/Rule-Suggestions/': [
+      'Done by hand on N cards in the last 30 days',
+    ],
+    '/docs/Features/Rules/Rules/Blocks/': [
+      'Edit trigger and action',
+    ],
+  };
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const [page, sources] of Object.entries(pages)) {
+      const translate = translator(dictionary, page);
+      for (const source of sources) {
+        const value = translate(source);
+        const message = name + ' ' + source;
+        assert.ok(value && value !== source, message);
+        assert.deepEqual(translationTokens(value), translationTokens(source), message);
+        for (const literal of source.match(/SMTP [45]\.x\.x|Meteor accounts(?:-base)?|HTML|Newcomers|30?|\bN\b|@/gu) || []) {
+          assert.ok(value.includes(literal), message + ' missing ' + literal);
+        }
+        assert.doesNotMatch(value, /accounts-2fa|\bPDF\b|\bnotified\b|\btimes\b/u, message);
+      }
+    }
+    const support = translator(dictionary, '/commercial-support/');
+    const author = support('Lauri Ojansivu (') || 'Lauri Ojansivu (';
+    assert.match(author, /^(?:I-)?(?:Lauri Ojansivu|Ojansivu Lauri|Лаури Оянсиву|લારી ઓજાન્સિવુ|ลาริ โอยานสิวู|ላሪ ኦጃንሲቭ) \($/u, name);
+  }
+});
