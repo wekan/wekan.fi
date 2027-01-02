@@ -2907,20 +2907,26 @@ test('site fragments reuse matching catalog labels and retain menu separators', 
   const labels = require('../i18n/label-variants.json');
   const words = text => text.toLowerCase().match(/[\p{L}\p{N}]+/gu);
   for (const [source, [key, pattern]] of Object.entries(labels)) {
-    assert.deepEqual(words(source), words(english[key]), source);
+    // Numbered steps, issue links and dated headings keep their literal
+    // numbers outside the label. Only the label itself can change wording.
     assert.deepEqual(pattern.match(/%s/g), ['%s'], source);
-    assert.doesNotMatch(pattern.replace('%s', ''), /[\p{L}\p{N}]/u, source);
+    assert.doesNotMatch(pattern.replace('%s', ''), /\p{L}/u, source);
+    assert.deepEqual(words(source), words(pattern.replace('%s', () => english[key])), source);
   }
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const dictionary = JSON.parse(read('i18n/' + name + '.json'));
     const catalog = JSON.parse(fs.readFileSync('i18n/data/' + name + '.i18n.json', 'utf8'));
     const translate = translator(dictionary, '/docs/');
-    for (const [source, [key]] of Object.entries(labels)) {
+    for (const [source, [key, pattern]] of Object.entries(labels)) {
       const label = catalog[key]?.trim();
       assert.ok(label, name + ' ' + key);
       if (label.toLowerCase() === english[key].toLowerCase()) continue;
       const translated = translate(source);
       assert.ok(translated && translated !== source, name + ' ' + source);
+      if (/\d/u.test(pattern)) {
+        const [prefix, suffix] = pattern.split('%s');
+        assert.ok(translated.startsWith(prefix) && translated.endsWith(suffix), name + ' ' + source);
+      }
       assert.doesNotMatch(translated, /%s|[།。।።۔.][.:!]$/u, name + ' ' + source);
     }
     const advisory = translator(dictionary, '/hall-of-fame/');

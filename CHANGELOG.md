@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate 131 more guide fragments using existing website labels,
+  including numbered steps, dated headings and settings with default
+  values. Keep issue numbers, dates and percentages intact. Thanks to xet7.
+
 - Translate the default full-page login redirect headings and redirect
   labels in all 230 locales, including the CAS, OAuth2/OIDC and Google
   instructions. Thanks to xet7.
