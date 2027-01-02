@@ -18,9 +18,10 @@ Dir.mktmpdir("pages-test-") do |dir|
     File.write("i18n/locales.json", '{"fi":["fi",false]}')
     FileUtils.mkdir_p(%w[api blog css donated featured font-awesome hall-of-fame standard-for-public-code store docs/Group])
     File.write("docs/index.md", "---\ntitle: Docs\n---\n\n## Overview\n")
-    File.write("docs/README.md", "[Guide](Group/Guide.md#test)\n\n🌍 **Home** and `Example`")
+    File.write("docs/README.md", "[Guide](Group/Guide.md#test)\n\n🌍 **Home** and `Example`\n\n`view` in `header.jade` in `Node.js`")
     FileUtils.mkdir_p("i18n/docs")
     File.write("i18n/docs/fi.json", JSON.generate({
+      "@source-file" => { "in" => "tiedostossa" },
       "*" => { "Example" => "Esimerkki" },
       "/docs/" => { "Home" => "Kotisivu", "and" => "ja" }
     }))
@@ -38,6 +39,12 @@ Dir.mktmpdir("pages-test-") do |dir|
     end
     build.call(3, 3)
     check_search.call("/docs/Group/Guide/", "Original", "Updated")
+    # The same text node introduces a filename and a runtime name.
+    # Only the filename should use the Finnish file reference translation.
+    output, status = Open3.capture2e("node", File.join(root, "releases/translation-coverage.mjs"), "fi", "/docs/", "100")
+    abort output unless status.success?
+    gaps = output.lines.drop(2).map { |line| JSON.parse(line) }
+    abort "Wrong coverage for file references" unless gaps.find { |gap| gap["key"] == "in" }&.fetch("words") == 1
     require "nokogiri"
     table = Nokogiri::HTML5(File.read("_site/docs/Group/Guide/index.html")).at_css("table")
     abort "Bad table wrapping" unless table.at_css("span[translate=no] wbr") && table.at_css("code wbr") &&

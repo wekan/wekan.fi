@@ -179,7 +179,13 @@ export function translator(dictionary, page) {
       if (/^EXTERNAL_PARSERS\b/u.test(following)) return labels[key];
     } else if (key === '), which') {
       if (following?.startsWith('models/kanboardCreator.js')) return labels[key];
-    } else if (/^(?:models|server|client|tests)\/[\w./-]+\.(?:js|mjs|cjs)\b/u.test(following)) {
+    } else {
+      // Match repository paths and bare source filenames. A product name
+      // such as Node.js or a longer extension such as .js.map is not a file reference.
+      const file = following?.match(/^[\w./-]+/u)?.[0].replace(/\.+$/u, '');
+      if (!file || /^node\.js$/iu.test(file)) return;
+      if (!/\.(?:[cm]?js|jade|css|sh|py)$/u.test(file)) return;
+      if (file.includes('/') && !/^(?:models|server|client|tests|imports|packages|config|releases|snap-src)\//u.test(file)) return;
       return labels[key];
     }
   }

@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Localize more source file references in guides and check each occurrence
+  in context when measuring translation coverage. Present Snap links
+  independently on the SaaS page. Thanks to xet7.
+
 - Translate the SaaS comparison notice, hosting details and installation
   links. Correct the server location and code count where translations
   changed or omitted them. Thanks to xet7.

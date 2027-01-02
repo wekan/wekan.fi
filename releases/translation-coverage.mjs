@@ -20,17 +20,17 @@ db.exec({
   rowMode: 'array',
   callback([path, ranges, body]) {
     if (!path.startsWith(prefix)) return;
-    const entries = new Map();
+    const entries = [];
     const lengths = JSON.parse(ranges);
     let end = 0;
     for (let i = 0; i < lengths.length; i += 2) {
       const start = end + lengths[i];
       end = start + lengths[i + 1];
-      const key = body.slice(start, end).trim();
-      const words = key.replace(/https?:\/\/\S+/g, '').match(/\p{L}{2,}/gu)?.length;
-      if (words) entries.set(key, (entries.get(key) || 0) + words);
+      const original = body.slice(start, end);
+      const words = original.replace(/https?:\/\/\S+/g, '').match(/\p{L}{2,}/gu)?.length;
+      if (words) entries.push({ original, end, words });
     }
-    if (entries.size) pages.push({ path, entries });
+    if (entries.length) pages.push({ path, body, entries });
   }
 });
 db.close();
@@ -40,13 +40,16 @@ for (const name of selected) {
   const dictionary = read('_site/i18n/' + name + '.json');
   const gaps = new Map();
   let total = 0, translated = 0, majority = 0;
-  for (const { path, entries } of pages) {
+  for (const { path, body, entries } of pages) {
     const translate = translator(dictionary, encodeURI(path));
     let count = 0, changed = 0;
-    for (const [key, words] of entries) {
+    // The same fragment can be translated before a source path but
+    // left alone before a product name. Match the search worker's offsets.
+    for (const { original, end, words } of entries) {
       count += words;
-      if (translate(key)) changed += words;
+      if (translate(original, body, end)) changed += words;
       else if (+limit > 0) {
+        const key = original.trim();
         const gap = gaps.get(key) || { path, key, words: 0 };
         gap.words += words;
         gaps.set(key, gap);

@@ -392,7 +392,9 @@ test('file reference translations use the following path in both HTML and search
   assert.equal(translate('), which ', {textContent: creator}), '), jonka ');
   assert.equal(translate('), which ', creator + ' writes'), '), jonka ');
   assert.equal(translate('in', {textContent: 'Sync'}), undefined);
-  assert.equal(translate('in', 'models/boards.json'), undefined);
+  for (const other of ['models/boards.json', 'Node.js', 'bundle.js.map', 'client/header.jade.html', 'https://example.org/a.js']) {
+    assert.equal(translate('in', other), undefined, other);
+  }
   assert.equal(translate('), which ', {textContent: 'other text'}), undefined);
   assert.equal(translator(dictionary, '/')(' in ', file), undefined);
 });
@@ -415,6 +417,8 @@ test('import guides preserve parser links and collection names in every language
       assert.ok(saved?.includes(term), name + ' missing ' + term);
     }
     for (const [key, next] of [['in', 'models/lib/externalParsers.js'],
+      ['in', 'client/components/boards/chartPlaceholderViews.jade'], ['in', 'imports/i18n/tap.js'],
+      ['in', 'settingBody.jade'], ['in', 'build.sh'], ['in', 'api.py'], ['in', 'client/components/main/popup.css'],
       ['), which', 'models/kanboardCreator.js'], [', through', 'EXTERNAL_PARSERS']]) {
       const translate = key === ', through' ? translator(dictionary, base + 'Markdown/') : guide;
       const value = translate(key, {textContent: next});
@@ -3917,4 +3921,10 @@ test('SaaS comparisons, server locations and deployment links are translated in 
     if (name === 'vi') assert.match(location, /GDPR.*Phần Lan/u);
     if (name === 'ar') assert.match(location, /الخوادم في فنلندا/u);
   }
+});
+
+test('SaaS Snap links can be translated independently without English connecting words', () => {
+  const item = read('saas/index.html').split('<li>').find(line => line.includes('>Parallel Install</a>'));
+  const labels = item.split('</li>')[0].replace(/<[^>]+>/gu, '');
+  assert.equal(labels, 'Snap. Parallel Install. Strict Security Sandbox Container. WeKan Snap Candidate channel. Source Code');
 });
