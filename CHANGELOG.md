@@ -1,5 +1,10 @@
 # Upcoming wekan.fi release
 
+- Translate commercial support funding, licensing, customer regions,
+  security and development timelines in 61 more locales. Localize missing
+  license and status links in Faroese, Moroccan Arabic and Wu Chinese.
+  Thanks to xet7.
+
 - Correct the description of WeKan as a Finnish sole proprietorship in
   all 230 translated catalogs. Translate five commercial support passages
   in 52 locales, including funding and development timelines. Thanks to xet7.

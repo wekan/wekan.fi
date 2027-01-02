@@ -3666,7 +3666,7 @@ test('Commercial support preserves euro prices, the contact prompt and the contr
   }
 });
 
-test('Commercial support describes a Finnish business after the VAT number', async () => {
+test('Commercial support identifies the Finnish business and describes its funding and services', async () => {
   const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
   const { translator } = await import('../js/translate-text.mjs');
   const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
@@ -3675,7 +3675,15 @@ test('Commercial support describes a Finnish business after the VAT number', asy
     '7ab6f617dc2a0772a133', 'd26dad8ecf69c35e25a0', '4e797ace9c95215d4c0c',
     '61f6c6b9745d4c9a81ee', '012e6284f88615d04e44',
   ].map(id => english['wekan-fi-text-' + id]);
-  const translated = new Set('fi de de-AT de_DE de-CH fr fr-FR fr-BE fr-CH fr-CA es es-AR es-CL es-CO es-LA es-MX es-PE es-PY pt pt-PT pt-BR it nl nl-NL sv da nb ru ru-RU ru-UA uk uk-UA pl pl-PL ja ja-HI ja-JP zh zh-CN zh-Hans zh-GB zh_SG cmn zh-Hant zh-HK zh-TW ko ko-KR ar ar-DZ ar-EG tr'.split(' '));
+  const translated = new Set([
+    'af af_ZA an ar ar-DZ ar-EG ary ast-ES az az-AZ az-LA be bg bn bs ca ca@valencia ca_ES',
+    'cmn cs cs-CZ cy cy-GB da de de-AT de-CH de_DE el el-GR eo es es-AR es-CL es-CO es-LA',
+    'es-MX es-PE es-PY et-EE eu fa fa-IR fi fo fr fr-BE fr-CA fr-CH fr-FR fy fy-NL ga gd gl',
+    'gl-ES he he-IL hi hi-IN hr hu id is it ja ja-HI ja-JP ko ko-KR lt lv ms ms-MY nb nl nl-NL',
+    'pl pl-PL pt pt-BR pt-PT ro ro-RO ru ru-RU ru-UA sk sl sl_SI sq sr sv th tr uk uk-UA uz',
+    'uz-LA uz-UZ vi vi-VN vl-SS wuu-Hans yue_CN zh zh-CN zh-GB zh-HK zh-Hans zh-Hant zh-TW',
+    'zh_SG',
+  ].join(' ').split(' '));
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/commercial-support/');
     const lead = translate(') is a Finnish');
@@ -3686,6 +3694,10 @@ test('Commercial support describes a Finnish business after the VAT number', asy
       /is a Finnish|acteur|actrice|escritor|futbolaria|glumac|herec|skuespiller|aktorem|forfatter|музыкант|音乐家|芬[兰蘭]人|음악가|単身|单身/iu, name);
     if (name === 'fi') assert.equal(lead + ' ' + business, ') on suomalainen toiminimi');
     if (!translated.has(name)) continue;
+    if (['ary', 'fo', 'wuu-Hans'].includes(name)) {
+      assert.match(translate('MIT license'), /MIT/u, name);
+      assert.ok(translate('Status page'), name);
+    }
     const values = passages.map(source => {
       const value = translate(source);
       assert.ok(value && value !== source, name + ' ' + source);
