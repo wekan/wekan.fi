@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the default full-page login redirect headings and redirect
+  labels in all 230 locales, including the CAS, OAuth2/OIDC and Google
+  instructions. Thanks to xet7.
+
 - Translate 13 more guide phrases using the website labels. Correct file
   terminology in the import, attachment and backup guides, identify LDAP
   synchronization and clarify sprint reports. Thanks to xet7.

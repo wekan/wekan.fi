@@ -3490,3 +3490,33 @@ test('File guides distinguish files from rows and preserve LDAP and sprint termi
     assert.doesNotMatch(sprint, /短跑|Springfield/iu, name);
   }
 });
+
+test('Login guides translate full-page redirects and keep each provider name', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const heading = 'Log in by full-page redirect by default';
+  const pages = {
+    'Admin-Panel/Settings/Version': ['Redirect'],
+    'Admin-Panel/People/Login': [heading],
+    'Login-Page/SAML': [heading, 'full-page redirect'],
+    'Login-Page/CAS': [heading + ', CAS included'],
+    'Login-Page/Google-login': [heading + ' with OAuth2/OIDC and Google'],
+    'Login-Page/Zitadel': [heading + ' with OAuth2/OIDC'],
+  };
+  const providers = text => text.match(/CAS|OAuth2\/OIDC|Google/gu) || [];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const [path, sources] of Object.entries(pages)) {
+      const translate = translator(dictionary, '/docs/Features/' + path + '/');
+      for (const source of sources) {
+        const value = translate(source);
+        const message = name + ' ' + source;
+        assert.ok(value && value !== source, message);
+        assert.deepEqual(providers(value).sort(), providers(source).sort(), message);
+        assert.deepEqual(translationTokens(value), translationTokens(source), message);
+        assert.doesNotMatch(value, /full-page redirect|by default/iu, message);
+      }
+    }
+  }
+});
