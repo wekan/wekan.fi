@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Restore the reviewed website labels overwritten during the v14.32
+  release. Check translated search results with the same whitespace
+  handling as the search index. Thanks to xet7.
+
 - Translate the commercial support funding and licensing statement and
   the customer regions in the remaining 117 locales. Check that the WeKan
   name is preserved in all 230 translated catalogs. Thanks to xet7.
