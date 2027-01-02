@@ -3928,3 +3928,47 @@ test('SaaS Snap links can be translated independently without English connecting
   const labels = item.split('</li>')[0].replace(/<[^>]+>/gu, '');
   assert.equal(labels, 'Snap. Parallel Install. Strict Security Sandbox Container. WeKan Snap Candidate channel. Source Code');
 });
+
+test('sponsor tiers, signup links and logo instructions stay distinct in each language', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const levels = ['Platinum', 'Gold', 'Silver', 'Bronze'];
+  const prices = [400, 200, 100, 50];
+  const html = read('sponsor/index.html');
+  for (const [i, level] of levels.entries()) {
+    const section = html.split('>' + level + ' Sponsor</h3>')[1].split('</p>')[0];
+    assert.ok(section.includes(english['wekan-fi-sponsorship-' + prices[i]]), level);
+  }
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const page = JSON.parse(read('i18n/' + name + '.json'));
+    const sponsor = translator(page, '/sponsor/');
+    const sponsors = translator(page, '/sponsors/');
+    const localized = (translate, source) => {
+      const value = translate(source);
+      assert.ok(value && value.toLowerCase() !== source.toLowerCase(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      return value;
+    };
+    const singular = levels.map(level => localized(sponsor, level + ' Sponsor'));
+    const plural = levels.map(level => localized(sponsors, level + ' Sponsors'));
+    const links = levels.slice(0, 3).map(level => localized(sponsors, 'Become a ' + level + ' Sponsor'));
+    for (const group of [singular, plural, links]) {
+      assert.equal(new Set(group.map(value => value.toLowerCase())).size, group.length, name);
+    }
+    for (const price of prices) {
+      const value = localized(sponsor, english['wekan-fi-sponsorship-' + price]);
+      assert.deepEqual(value.match(/[0-9]+/gu), [String(price)], name);
+      assert.ok(value.includes('€'), name);
+    }
+    assert.match(localized(sponsor, 'Sponsor Development of WeKan'), /WeKan/u, name);
+    localized(sponsor, 'Your company logo');
+    const tooltip = localized(sponsor, 'Logo text tooltip alt text when mouse pointer is over logo');
+    assert.equal(sponsor('Logo Text tooltip alt text when mouse pointer is over logo'), tooltip, name);
+    assert.doesNotMatch(tooltip, /when mouse pointer|tooltip alt text/iu, name);
+    if (name === 'kn') assert.match(singular[2], /ಬೆಳ್ಳಿ/u);
+    if (name === 'th') assert.match(links[1], /ทอง/u);
+    if (name === 'yue_CN') assert.match(plural[3], /銅/u);
+  }
+});

@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate sponsorship tiers and signup links. Distinguish the four
+  levels on both sponsor pages and clarify the logo and alternative text
+  instructions. Thanks to xet7.
+
 - Localize more source file references in guides and check each occurrence
   in context when measuring translation coverage. Present Snap links
   independently on the SaaS page. Thanks to xet7.
