@@ -91,7 +91,7 @@ choke point every guard (and the test reporter) funnels through — the same way
 ## 3. Storage — the existing WeKan database (NO new files/DBs)
 
 Events are stored **in the existing WeKan database** as documents in one Meteor collection —
-**no new files, no new `.sqlite`, nothing extra under `WRITABLE_PATH/files/`**. WeKan's database
+**no new files, no new `.sqlite`, nothing extra under `WRITABLE_PATH/`**. WeKan's database
 is MongoDB or FerretDB (whose engine is the existing `wekan.sqlite`); either way it is reached the
 normal Meteor way (`Mongo.Collection`), so this is exactly how the other Admin Reports already
 work.
@@ -346,7 +346,7 @@ test". It uses the same `events` schema and the same disk-space discipline, in t
   scope here; no runtime code imports Playwright (asserted by `tests/securityLog.test.cjs`).
 - **Runtime self-checks (`server/lib/selfChecks.js`):** at startup (and via an admin-only
   `runSelfChecks` method) WeKan runs cheap invariants that a unit test would assert — a database
-  round-trip, `WRITABLE_PATH/files` writable — and records any failure to the Tests stream. These
+  round-trip, `WRITABLE_PATH` writable — and records any failure to the Tests stream. These
   need no browser, so an admin sees real problems in Problems → Tests without any test run.
 - **What is a "test event":** every **failing** self-check, plus (when the non-Playwright unit/
   mocha suites run) each failing test. Passing checks are not logged (only failures, so the report

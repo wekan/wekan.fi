@@ -77,25 +77,55 @@ restart. Verified versions are kept under `upgrades` in the data directory.
 If a release has no matching artifact for your platform, the installed version
 continues to run.
 
-## Where its files are: wekan-files
+## Where its files are
 
-Everything WeKan writes goes in **one directory beside the executable**,
-`wekan-files`. To move or copy WeKan, move or copy the executable and
-`wekan-files` together.
+Set `WRITABLE_PATH` to the **files directory itself**, for example
+`/srv/wekan_14.32/files` or `C:\WeKan\files`. A portable release has this layout
+(the actual folder name follows the archive name).
 
-| Directory | What is in it |
+```text
+wekan_VERSION/
+  WeKanDesktop            (WeKanDesktop.exe on Windows)
+  README.txt
+  scripts/                command-line launchers
+  bundle/                 application and runtime
+  files/                  WRITABLE_PATH
+    db/                   local FerretDB SQLite database
+    attachments/          card files
+    avatars/              profile pictures
+    private/              import recovery key
+    backup/               local snapshots
+    logs/                 application logs
+    run/                  process state
+    cache/                reusable runtime files
+    tmp/                  temporary uploads and exports
+```
+
+Only create data under `WRITABLE_PATH`. Keep the program and scripts usable
+on a read-only volume. Create subdirectories as needed. Standalone binaries
+can embed the program and scripts. They use the same data layout and may
+also create `bin/`, `versions/` and `wekan.env` inside `files/`.
+
+Snap uses `$SNAP_COMMON/files` and Sandstorm uses `/var/files`. Older
+configurations that specify a parent such as `/data` use `/data/files`.
+Portable launchers reuse an existing `wekan-files/` beside the program
+unless you set `WRITABLE_PATH` explicitly. Stop WeKan before moving data.
+Keep the entire data directory together, including private keys. Never
+append another `files/` to a path that already ends in `files`.
+
+| Path | Contents |
 | --- | --- |
-| `wekan-files/attachments` | card attachments |
-| `wekan-files/avatars` | profile pictures |
-| `wekan-files/db` | the database (FerretDB with SQLite) |
-| `wekan-files/bin` | verified FerretDB and Caddy executables copied from the package as needed |
-| `wekan-files/backup` | backups, one directory each: `YYYY-MM-DD_HH-MM-SS` |
-| `wekan-files/logs` | `wekan.log`, when WeKan runs in the background |
-| `wekan-files/versions` | earlier versions, kept when you change version |
-| `wekan-files/run` | `wekan.pid` while WeKan runs |
-| `wekan-files/wekan.env` | settings |
+| `files/attachments` | card attachments |
+| `files/avatars` | profile pictures |
+| `files/db` | the database (FerretDB with SQLite) |
+| `files/bin` | verified FerretDB and Caddy executables copied from the package as needed |
+| `files/backup` | backups, one directory each: `YYYY-MM-DD_HH-MM-SS` |
+| `files/logs` | `wekan.log`, when WeKan runs in the background |
+| `files/versions` | earlier versions, kept when you change version |
+| `files/run` | `wekan.pid` while WeKan runs |
+| `files/wekan.env` | settings |
 
-`WRITABLE_PATH` points at `wekan-files`. Set `WRITABLE_PATH` yourself to keep
+`WRITABLE_PATH` points at `files`. Set `WRITABLE_PATH` yourself to keep
 the data somewhere else, as on every other platform.
 
 ## What is extracted
@@ -105,7 +135,7 @@ as a virtual file system, without unpacking it. About 30,000 files stay inside
 the executable, and nothing is written to `/tmp`.
 
 - **FerretDB** is a separate program, and an operating system can start a program
-  only from a real file. It is copied once to `wekan-files/bin`, checked against
+  only from a real file. It is copied once to `files/bin`, checked against
   the SHA-256 recorded when the executable was built, and reused after that.
 - **Native modules** (image handling, password hashing) are loaded by Node.js
   itself from a private in-memory copy (a memfd on Linux), and never written next
@@ -115,7 +145,7 @@ the executable, and nothing is written to `/tmp`.
 
 ```
 WeKan 12.40 (amd64) - running at http://localhost:8080
-Files: /home/me/wekan/wekan-files
+Files: /home/me/wekan/files
 
   1) Start WeKan (in the background)
   2) Stop WeKan
@@ -134,13 +164,13 @@ Files: /home/me/wekan/wekan-files
 
 | Entry | What it does |
 | --- | --- |
-| Start WeKan (in the background) | starts FerretDB and WeKan, logging to `wekan-files/logs/wekan.log`. If WeKan exits, both are restarted 3 seconds later, as `start-wekan.sh` does |
+| Start WeKan (in the background) | starts FerretDB and WeKan, logging to `files/logs/wekan.log`. If WeKan exits, both are restarted 3 seconds later, as `start-wekan.sh` does |
 | Stop WeKan | stops both |
 | Status | running or stopped, since when, at which address and whether it answers, whether it starts at boot, how many backups there are |
 | Version info | what Admin Panel → Settings → Version shows, as text lines: WeKan, OS, CPUs, memory, Node.js, Meteor, FerretDB, database size, attachments. It works even when WeKan is stopped |
 | Update to the newest version | downloads the newest release's single file for this platform, checks its SHA-256, backs up, and replaces the executable. A WeKan that was running is started again with the new version |
-| Change to another version (newer or older) | lists the versions that have a single file for this platform, and the ones kept in `wekan-files/versions`, then does the same as Update with the version you choose. Going back to an older version is possible, but a database the newer version has already upgraded may not work in the older one. That is why a backup is always made first |
-| Backup now | copies `db`, `attachments`, `avatars` and `wekan.env` to `wekan-files/backup/YYYY-MM-DD_HH-MM-SS`. A running WeKan is stopped for the copy and started again, because a database copied while it is being written is not a backup |
+| Change to another version (newer or older) | lists the versions that have a single file for this platform, and the ones kept in `files/versions`, then does the same as Update with the version you choose. Going back to an older version is possible, but a database the newer version has already upgraded may not work in the older one. That is why a backup is always made first |
+| Backup now | copies `db`, `attachments`, `avatars` and `wekan.env` to `files/backup/YYYY-MM-DD_HH-MM-SS`. A running WeKan is stopped for the copy and started again, because a database copied while it is being written is not a backup |
 | Run automatically at boot: install | see below |
 | Run automatically at boot: remove | undoes it |
 | Show the log | the last lines of `wekan.log` |
@@ -149,10 +179,10 @@ Files: /home/me/wekan/wekan-files
 | Quit | leaves the menu. A WeKan running in the background keeps running |
 
 The executable you started is replaced in place when you change version. The
-previous one is kept as `wekan-files/versions/wekan-<version>`.
+previous one is kept as `files/versions/wekan-<version>`.
 
 To restore a backup: stop WeKan, then copy the backup's `db`, `attachments` and
-`avatars` back into `wekan-files`.
+`avatars` back into `files`.
 
 ### The same without the menu
 
@@ -166,12 +196,12 @@ wekan update                # the newest version
 wekan use 12.38             # another version
 wekan backup
 wekan autostart install | remove | status
-wekan set PORT 3000         # any setting, in wekan-files/wekan.env
+wekan set PORT 3000         # any setting, in files/wekan.env
 ```
 
 ## Settings: wekan.env
 
-`wekan-files/wekan.env` holds one `KEY=VALUE` per line. It is read every time
+`files/wekan.env` holds one `KEY=VALUE` per line. It is read every time
 WeKan starts, from the menu, from a terminal or at boot. Anything WeKan
 understands can go there, such as `MAIL_URL`, `MAIL_FROM` or `ROOT_URL`.
 A variable set in the real environment takes precedence over the file.
@@ -264,7 +294,7 @@ node releases/single-file/build.mjs --bundle bundle --target amd64 \
 | `lib/releases.cjs` | versions, downloads and checksums, replacing the executable |
 | `lib/backup.cjs`, `lib/autostart.cjs`, `lib/info.cjs`, `lib/status.cjs`, `lib/cli.cjs` | the menu entries |
 | `lib/vfsWorkarounds.cjs` | Node.js 26.11.1 breaks `fs.writev` and `fs.readv` for every file while a virtual file system is mounted, and with them every multi-chunk file write. They are rebuilt here on `fs.write` and `fs.read`. `tests/singleFile.test.cjs` reports when Node.js has fixed this |
-| `models/lib/filesRoot.js` | lets WeKan treat a `WRITABLE_PATH` named `wekan-files` as the files directory itself |
+| `models/lib/filesRoot.js` | lets WeKan treat a `WRITABLE_PATH` named `files` as the files directory itself |
 
 Tests:
 
@@ -297,15 +327,8 @@ MONGO_URL=mongodb://127.0.0.1:27017/wekan ROOT_URL=http://localhost:3000 ./wekan
 `PORT` is 3000 unless set. `--version` prints what it is, and
 `--extract-only` only unpacks and prints where.
 
-The first start unpacks the bundle into a cache directory, and every later
-start uses it, so only the first one waits:
-
-| OS | Cache |
-| --- | --- |
-| Linux and other Unix | `$XDG_CACHE_HOME/wekan/single-file`, else `~/.cache/wekan/single-file` |
-| macOS | `~/Library/Caches/wekan/single-file` |
-| Windows | `%LOCALAPPDATA%\wekan\single-file` |
-| any | `WEKAN_SINGLE_FILE_CACHE`, when set |
+The first start unpacks the bundle into `files/cache/single-file/`.
+Later starts reuse the extracted copy.
 
 Each version gets its own directory there, named after the bundle's SHA-256,
 so an old one can be deleted at any time. The single file never writes

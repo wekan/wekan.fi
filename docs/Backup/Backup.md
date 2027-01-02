@@ -22,23 +22,41 @@ September 2026 interface; labels and available formats can change with releases.
 
 ## Copy a FerretDB/SQLite installation
 
-Find the actual `WRITABLE_PATH` in your startup configuration. A common layout is:
+Set `WRITABLE_PATH` to the **files directory itself**, for example
+`/srv/wekan_14.32/files` or `C:\WeKan\files`. A portable release has this layout
+(the actual folder name follows the archive name).
 
 ```text
-<WRITABLE_PATH>/
-  files/
-    attachments/
-    avatars/
-    db/
-      wekan.sqlite
-    app/
-    tmp/
+wekan_VERSION/
+  WeKanDesktop            (WeKanDesktop.exe on Windows)
+  README.txt
+  scripts/                command-line launchers
+  bundle/                 application and runtime
+  files/                  WRITABLE_PATH
+    db/                   local FerretDB SQLite database
+    attachments/          card files
+    avatars/              profile pictures
+    private/              import recovery key
+    backup/               local snapshots
+    logs/                 application logs
+    run/                  process state
+    cache/                reusable runtime files
+    tmp/                  temporary uploads and exports
 ```
 
-Some installations set `WRITABLE_PATH` directly to the `files` directory,
-including Snap. In that case, do not append another `files`. Database names and
-locations can differ: check FerretDB's SQLite URL too. Copy the whole database
-directory, not just the example `wekan.sqlite` file.
+Only create data under `WRITABLE_PATH`. Keep the program and scripts usable
+on a read-only volume. Create subdirectories as needed. Standalone binaries
+can embed the program and scripts. They use the same data layout and may
+also create `bin/`, `versions/` and `wekan.env` inside `files/`.
+
+Snap uses `$SNAP_COMMON/files` and Sandstorm uses `/var/files`. Older
+configurations that specify a parent such as `/data` use `/data/files`.
+Portable launchers reuse an existing `wekan-files/` beside the program
+unless you set `WRITABLE_PATH` explicitly. Stop WeKan before moving data.
+Keep the entire data directory together, including private keys. Never
+append another `files/` to a path that already ends in `files`.
+
+Check the configured SQLite URL before copying the database directory.
 
 1. Stop WeKan, FerretDB and any other processes writing to these directories.
    For raw SQLite copies, stopping only the web application is insufficient.
@@ -161,7 +179,7 @@ period of failures never leaves you without one. Unset or `0` keeps every
 backup, as before. Archives in S3/MinIO, Azure or Google Cloud Storage are not
 deleted by WeKan; use the provider's lifecycle rules.
 
-Filesystem backups are written to `<WRITABLE_PATH>/files/backup`. To keep them
+Filesystem backups are written to `<WRITABLE_PATH>/backup`. To keep them
 on NFS, SMB or another share, mount it at that path (in Kubernetes: a volume
 mounted at `/data/files/backup`).
 

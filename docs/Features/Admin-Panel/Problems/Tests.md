@@ -75,7 +75,7 @@ writes nothing.
 | Check (Source column) | Fails when |
 | --- | --- |
 | `self-check:database-roundtrip` | a one-document query to the database fails |
-| `self-check:writable-path` | a probe file cannot be written and removed in `WRITABLE_PATH/files` (or in `WRITABLE_PATH` itself when it already is the files directory) |
+| `self-check:writable-path` | a probe file cannot be written and removed in `WRITABLE_PATH` (the files directory) |
 | `self-check:heap-headroom` | the V8 heap uses 90 % or more of its limit |
 | `self-check:free-disk-space` | the files filesystem has less free space than `WEKAN_MIN_FREE_DISK_MB` (default 256 MiB) |
 

@@ -3,6 +3,9 @@
 - Translate sponsor payment and annual support instructions and clarify
   that sponsors should attach proof of payment. Thanks to xet7.
 
+- Show the portable directory layout and where to point WRITABLE_PATH
+  for new and existing installations. Thanks to xet7.
+
 - Correct Wu Chinese, Papiamento and Tigrinya translations for guide
   titles, hosting credits, status updates and sponsor instructions.
   Thanks to xet7.

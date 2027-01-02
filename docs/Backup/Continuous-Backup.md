@@ -93,6 +93,11 @@ server method checks the same rule again.
 | Upload to | nowhere, S3/MinIO, Azure, GCS | nowhere | Mirror the target to a storage configured in Admin Panel / Attachments (see "Cloud upload") |
 | Folder in the bucket | path of letters, digits, `.`, `_`, `-` | `wekan-continuous-backup` | Where in the bucket the mirror lives |
 
+Choose a subdirectory of the files directory as the target. For a separate
+disk or network share, mount it there. If a previous target is outside this
+directory, pause the stream, mount the existing backup there and update
+the target in the Admin Panel before resuming.
+
 The target directory is refused when it is inside, or contains, a directory the
 stream reads: attachments, avatars, logs or the SQLite directory. Such a target
 would back up its own output without end. It is also refused when it is not
@@ -155,8 +160,8 @@ remains the alternative for a page-level stream.
 ## Files and logs
 
 Attachments and avatars stored on the **filesystem** are streamed from
-`<WRITABLE_PATH>/files/attachments` and `<WRITABLE_PATH>/files/avatars`, or the
-same directories without `files/` when `WRITABLE_PATH` already ends in `files`.
+`<WRITABLE_PATH>/attachments` and `<WRITABLE_PATH>/avatars` when
+`WRITABLE_PATH` points to the `files` directory.
 Versions in GridFS are database documents, and the database engine streams
 them. Versions in S3, Azure or GCS are already in another service, so this
 feature does not copy them.

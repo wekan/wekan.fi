@@ -85,7 +85,7 @@ Administrators can change another user's avatar from
 - **Storage:** the `avatars` files collection (ostrio:files) of
   [models/avatars.js](https://github.com/wekan/wekan/blob/main/models/avatars.js) and
   [models/avatars.server.js](https://github.com/wekan/wekan/blob/main/models/avatars.server.js); files are kept
-  under `WRITABLE_PATH/files/avatars` (or GridFS / S3 by the storage strategy).
+  under `WRITABLE_PATH/avatars` (or GridFS / S3 by the storage strategy).
   The URL in use is `profile.avatarUrl` of the user.
 - **Permissions:** only `setAvatarUrl` may change `profile.avatarUrl`; a direct
   client write that it would refuse is denied and recorded in Admin Panel /

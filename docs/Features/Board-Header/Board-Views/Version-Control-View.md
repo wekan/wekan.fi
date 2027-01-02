@@ -208,10 +208,10 @@ for GitHub to allow more requests before resuming.
 
 WeKan removes temporary pages and the encrypted token when the job ends
 or pauses. Recovery data expires after 24 hours, with the token expiry
-renewed while the worker is active. The encryption key lives in
-`$SNAP_COMMON/.wekan` on Snap or `~/.wekan` for the server account.
-For containers and replicas, set `WEKAN_IMPORT_KEY_DIR` to a persistent
-private directory shared by all workers and outside any web root.
+renewed while the worker is active. All workers must share
+`files/private/github-import.key` on a persistent volume outside the web
+root. WeKan reads an existing key from the former `WEKAN_IMPORT_KEY_DIR`,
+Snap or service account location when first creating this file.
 
 ### Public boards
 
