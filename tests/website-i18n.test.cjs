@@ -3698,17 +3698,15 @@ test('Commercial support identifies the Finnish business and describes its fundi
     assert.ok(license && status, name);
     assert.doesNotMatch(license, /^MIT license$|Msimbo wa posta/iu, name);
     assert.doesNotMatch(status, /^(?:status page|page)$/iu, name);
-    const sources = translated.has(name) ? passages : passages.slice(3);
+    const sources = passages.filter(source => !source.includes('200+') || translated.has(name));
     const values = sources.map(source => {
       const value = translate(source);
       assert.ok(value && value !== source, name + ' ' + source);
       assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      if (source.includes('WeKan')) assert.match(value, /WeKan/u, name);
+      if (source.includes('200+')) assert.match(value, /200/u, name);
       return value;
     });
-    if (translated.has(name)) {
-      for (const value of values.slice(0, 3)) assert.match(value, /WeKan/u, name);
-      assert.match(values[1], /200/u, name);
-    }
     assert.equal(new Set(values).size, sources.length, name);
   }
 });

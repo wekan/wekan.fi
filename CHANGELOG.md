@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the commercial support funding and licensing statement and
+  the customer regions in the remaining 117 locales. Check that the WeKan
+  name is preserved in all 230 translated catalogs. Thanks to xet7.
+
 - Translate the security and implementation time notes on the commercial
   support page in the remaining 117 locales. Correct license and status
   link labels and check both notes and links in all 230 locales.
