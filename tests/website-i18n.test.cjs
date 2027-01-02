@@ -3693,19 +3693,22 @@ test('Commercial support identifies the Finnish business and describes its fundi
     assert.doesNotMatch(lead + ' ' + business,
       /is a Finnish|acteur|actrice|escritor|futbolaria|glumac|herec|skuespiller|aktorem|forfatter|музыкант|音乐家|芬[兰蘭]人|음악가|単身|单身/iu, name);
     if (name === 'fi') assert.equal(lead + ' ' + business, ') on suomalainen toiminimi');
-    if (!translated.has(name)) continue;
-    if (['ary', 'fo', 'wuu-Hans'].includes(name)) {
-      assert.match(translate('MIT license'), /MIT/u, name);
-      assert.ok(translate('Status page'), name);
-    }
-    const values = passages.map(source => {
+    const license = translate('MIT license');
+    const status = translate('Status page');
+    assert.ok(license && status, name);
+    assert.doesNotMatch(license, /^MIT license$|Msimbo wa posta/iu, name);
+    assert.doesNotMatch(status, /^(?:status page|page)$/iu, name);
+    const sources = translated.has(name) ? passages : passages.slice(3);
+    const values = sources.map(source => {
       const value = translate(source);
       assert.ok(value && value !== source, name + ' ' + source);
       assert.deepEqual(translationTokens(value), translationTokens(source), name);
       return value;
     });
-    for (const value of values.slice(0, 3)) assert.match(value, /WeKan/u, name);
-    assert.match(values[1], /200/u, name);
-    assert.equal(new Set(values).size, passages.length, name);
+    if (translated.has(name)) {
+      for (const value of values.slice(0, 3)) assert.match(value, /WeKan/u, name);
+      assert.match(values[1], /200/u, name);
+    }
+    assert.equal(new Set(values).size, sources.length, name);
   }
 });

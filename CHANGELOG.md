@@ -1,5 +1,10 @@
 # Upcoming wekan.fi release
 
+- Translate the security and implementation time notes on the commercial
+  support page in the remaining 117 locales. Correct license and status
+  link labels and check both notes and links in all 230 locales.
+  Thanks to xet7.
+
 - Translate commercial support funding, licensing, customer regions,
   security and development timelines in 61 more locales. Localize missing
   license and status links in Faroese, Moroccan Arabic and Wu Chinese.
