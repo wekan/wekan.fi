@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate free and paid WeKan plans, support for development and
+  payment links on the SaaS and sponsor pages. Correct misleading
+  payment instructions and commercial support labels. Thanks to xet7.
+
 - Translate the WeKan Cloud platform description and worldwide SaaS
   availability. Correct mixed-language text and the hiragana version.
   Thanks to xet7.

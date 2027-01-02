@@ -3851,3 +3851,36 @@ test('WeKan Cloud platform and worldwide SaaS availability are localized in ever
     if (name === 'ar') assert.match(translate(customers), /أي شخص في أي بلد/u);
   }
 });
+
+test('SaaS plans and sponsor payment links retain their price and destination in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const free = english['wekan-fi-free-wekan-app-no-admin-panel'];
+  const paid = english['wekan-fi-wekan-with-admin-panel-and-unlimited-everything'];
+  const support = english['wekan-fi-supports-maintaining-and-developing-wekan-floss-kanban'];
+  const link = english['wekan-fi-commercial-support-page'];
+  const methods = english['wekan-fi-payment-methods-are-at'];
+  assert.ok(read('saas/index.html').includes(paid + ' <a href="https://wekan.fi/commercial-support/#paypal">' + link));
+  assert.ok(read('commercial-support/index.html').includes('id="paypal"'));
+  assert.ok(read('sponsor/index.html').includes(methods + ' <a href="/commercial-support/">' + link));
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dict = JSON.parse(read('i18n/' + name + '.json'));
+    const saas = translator(dict, '/saas/');
+    const sponsor = translator(dict, '/sponsor/');
+    for (const [translate, sources] of [[saas, [free, paid, support, link]], [sponsor, [methods, link]]]) {
+      for (const source of sources) {
+        const value = translate(source);
+        assert.ok(value && value !== source, name + ' ' + source);
+        assert.deepEqual(translationTokens(value), translationTokens(source), name);
+        assert.doesNotMatch(value, /no admin panel|payment at|commercial support page|payment methods are at|Amnesty International|dobírku|dobierku/iu, name);
+      }
+    }
+    for (const source of [free, paid, support]) assert.match(saas(source), /WeKan/u, name);
+    assert.deepEqual(saas(paid).match(/[0-9]+/gu), ['50'], name);
+    assert.doesNotMatch(saas(free), /50/u, name);
+    assert.match(saas(support), /FLOSS/u, name);
+    if (name === 'fi') assert.match(saas(free), /ilman hallintapaneelia/u);
+  }
+});
