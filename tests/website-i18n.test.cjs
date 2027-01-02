@@ -3234,3 +3234,36 @@ test('Translation audit status notes identify the reviewed language in every cat
     if (name === 'mn') assert.equal(translate('Translations'), 'Орчуулгууд');
   }
 });
+
+test('Import and notification audit headings retain dates, language names and group order', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const locales = require('../i18n/locales.json');
+  const headings = Object.values(require('../i18n/data/en.i18n.json')).filter(text =>
+    /(?:notification preferences|import instructions(?:, (?:first|middle|final|remaining|second) (?:group|batch))?) — 2026-10-(?:07|08|09|13)$/iu.test(text)
+    && !/^(?:Xhosa|Southern Sotho) /u.test(text));
+  assert.equal(headings.length, 98);
+  const groups = {first: 1, remaining: 2, middle: 2, final: 3};
+  for (const name of orderedCatalogs(locales)) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/docs/Features/Translations/Audit/');
+    const results = new Set();
+    for (const source of headings) {
+      const value = translate(source);
+      const message = name + ' ' + source;
+      assert.ok(value && value !== source, message);
+      assert.ok(value.endsWith(source.slice(-10)), message);
+      assert.deepEqual(translationTokens(value), translationTokens(source), message);
+      const group = source.match(/, (\w+) group —/u)?.[1];
+      if (group) {
+        const total = /^(Zulu|Afrikaans|Galician) /u.test(source) ? 3 : 2;
+        assert.ok(value.includes(groups[group] + '/' + total), message);
+      }
+      if (source.startsWith('Hiragana ')) assert.ok(value.includes(locales['ja-hira'][2]), message);
+      if (source.startsWith('Catalan and Valencian ')) assert.ok(value.includes(locales['ca-valencia'][2]), message);
+      if (source.startsWith('Tasks.org ')) assert.match(value, /Tasks\.org.*monday\.com/u, message);
+      results.add(value);
+    }
+    assert.equal(results.size, headings.length, name);
+  }
+});

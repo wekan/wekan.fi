@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate 98 import and notification audit headings in all website
+  locales, preserving dates and group order. Thanks to xet7.
+
 - Translate outstanding language review notes in the translation audit
   and correct mislabeled translation and feature links. Thanks to xet7.
 
