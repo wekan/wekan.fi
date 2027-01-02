@@ -3267,3 +3267,42 @@ test('Import and notification audit headings retain dates, language names and gr
     assert.equal(results.size, headings.length, name);
   }
 });
+
+test('Planning, import recovery and translation audit headings retain dates and regional variants', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const locales = require('../i18n/locales.json');
+  const topics = [
+    'current fills', 'planning and recovery', 'planning and reports', 'List Sync recovery',
+    'interrupted board imports', 'planning and settings', 'settings and planning',
+    'archiving/date filters', 'interrupted import recovery', 'planning and import recovery messages',
+    'planning and recovery messages', 'planning and import recovery', 'planning imports and history recovery',
+    'interrupted imports and history recovery', 'interrupted-import and history recovery',
+    'Scrum planning, import and recovery', 'imports and Scrum planning', 'Scrum import and recovery',
+    'planning settings', 'import guidance, first batch', 'import guidance, second batch',
+    'planning sync and recovery',
+  ];
+  const headings = Object.values(require('../i18n/data/en.i18n.json')).filter(text =>
+    / — 2026-10-(07|08|09|10|13|14)$/u.test(text) &&
+    topics.some(topic => text.slice(0, -13).endsWith(' ' + topic)));
+  assert.equal(headings.length, 139);
+  for (const name of orderedCatalogs(locales)) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const audit = translator(dictionary, '/docs/Features/Translations/Audit/');
+    const guide = translator(dictionary, '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Import-Run-Recovery/');
+    const seen = new Set();
+    for (const source of [...headings, 'Recover an interrupted board import', 'Recover an interrupted Scrum import']) {
+      const isGuide = source.startsWith('Recover an interrupted');
+      const value = (isGuide ? guide : audit)(source);
+      const message = name + ' ' + source;
+      assert.ok(value && value !== source, message);
+      assert.deepEqual(translationTokens(value), translationTokens(source), message);
+      if (!isGuide) assert.ok(value.endsWith(source.slice(-10)), message);
+      if (source.startsWith('German base and regional')) assert.match(value, /de-AT.*de-CH.*de_DE/u, message);
+      if (source.startsWith('Scottish Gaelic ')) assert.ok(value.includes(locales.gd[2]), message);
+      assert.ok(!seen.has(value), message);
+      seen.add(value);
+    }
+  }
+});

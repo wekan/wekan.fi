@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate 139 planning, synchronization and translation audit headings
+  and fill missing board and Scrum import recovery titles. Thanks to xet7.
+
 - Translate 98 import and notification audit headings in all website
   locales, preserving dates and group order. Thanks to xet7.
 
