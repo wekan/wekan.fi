@@ -221,7 +221,7 @@ const advisoryTitle = 'WeKan — Hall of Fame / AdminBleed';
 const audit = '/docs/Features/Translations/Audit-Evidence/';
 const boardTerminology = english['wekan-fi-text-db64a99d46b55149dc11'];
 const evidence = 'Detailed translation audit evidence';
-const homeImport = '. xet7 is adding a way to import from those files to WeKan.';
+const homeImport = 'Mass Import/Export/Sync';
 const timeout = 'How long an import may take';
 const exactMatch = 'The phrase exactly matches the same key in French in a locale with an observed seed problem. ' +
   'Equality alone is not proof: verify language and legitimate shared terminology.';
@@ -254,6 +254,7 @@ function check(query, localized, locale, target = path) {
 }
 try {
   check('What it is', undefined, 'en');
+  check(homeImport, undefined, 'en', '/');
   const menu = 'All Boards → Add Board → Import → Import board → Asana';
   check(menu, undefined, 'en', asana);
   const bulkImport = 'How to import many boards at once';
@@ -1902,7 +1903,8 @@ try {
       assert.ok(bulkHeading, 'Missing bulk import heading in ' + name);
       check(bulkHeading, localized, name, asana);
       const translatedImport = translator(dictionary, '/')(homeImport);
-      assert.ok(translatedImport?.includes('xet7') && translatedImport.includes('WeKan'), name);
+      assert.ok(translatedImport && translatedImport !== homeImport,
+        name + ' missing homepage translation for ' + homeImport);
       check(translatedImport, localized, name, '/');
       check(homeImport, localized, name, '/');
       for (const section of ['Checklists', 'Integrations', 'Custom-Fields', 'Lists']) {

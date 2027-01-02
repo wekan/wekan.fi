@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Fix the Pages build by testing homepage search for Mass Import/Export/Sync
+  in English and each translated catalog. The previous check searched for
+  a retired Trello announcement. Thanks to xet7.
+
 - Translate the remaining homepage feature headings, from timelines and
   maps to backups and cloud administration. Thanks to xet7.
 
