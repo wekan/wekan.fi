@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the official WeKan Cloud hosting heading and correct
+  translations that mistook the platform name for a verb. Thanks to xet7.
+
 - Translate third-party SaaS warnings and correct wording about who
   provides the service, support for WeKan development and possible hosting
   outside the EU. Thanks to xet7.

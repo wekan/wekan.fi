@@ -3809,3 +3809,22 @@ test('SaaS warnings distinguish third-party providers from WeKan maintenance', a
     if (name === 'sv') assert.match(values[2], /kan finnas utanför EU/u);
   }
 });
+
+test('official hosting heading identifies WeKan Cloud and the maintainer in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const source = require('../i18n/data/en.i18n.json')['wekan-fi-the-only-official-wekan-saas-at-wekan'];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/saas/');
+    const heading = translate(source);
+    assert.ok(heading && heading !== source, name);
+    assert.deepEqual(translationTokens(heading), translationTokens(source), name);
+    for (const term of ['WeKan Cloud', 'WeKan SaaS', 'xet7']) {
+      assert.ok(heading.includes(term), name + ' ' + term);
+    }
+    assert.doesNotMatch(heading, /Could|Maintaintainer|The Only Official|with Admin Panel/iu, name);
+    if (name === 'fi') assert.match(heading, /hallintapaneel.*Suomessa/u);
+    if (name === 'ja-HI') assert.match(heading, /ふぃんらんど.*かんりぱねる/u);
+  }
+});
