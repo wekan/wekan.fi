@@ -4135,3 +4135,31 @@ test('feature headings and workflow directions are translated without losing pro
     }
   }
 });
+
+test('homepage feature links have distinct localized titles in every catalog', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const sources = [
+    'Timelines and dependencies', 'Maps and routes', 'Search and filters',
+    'Drawing and whiteboards', 'Chat and email', 'Dashboards and reports',
+    'Flow and forecasts', 'Feeds and podcasts', 'REST API and webhooks',
+    'Suggestions', 'Help and accessibility', 'People and permissions',
+    'Storage and backups', 'Maintenance and monitoring', 'Installation and desktop',
+    'Cloud administration',
+  ];
+  const home = read('index.html');
+  for (const source of sources) assert.ok(home.includes('>' + source + '</a>'), source);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/');
+    const titles = new Set();
+    for (const source of sources) {
+      const title = translate(source);
+      assert.ok(title && title !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(title), translationTokens(source), name);
+      if (source.includes('REST')) assert.match(title, /REST/u, name);
+      assert.ok(!titles.has(title), name + ' ' + title);
+      titles.add(title);
+    }
+  }
+});

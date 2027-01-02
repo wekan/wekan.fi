@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate the remaining homepage feature headings, from timelines and
+  maps to backups and cloud administration. Thanks to xet7.
+
 - Translate the homepage feature sections and rule transfer instructions.
   Keep the separator outside the translated sentence so both the website
   and search can display the translation. Thanks to xet7.
