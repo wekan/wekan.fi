@@ -1,5 +1,10 @@
 # Upcoming wekan.fi release
 
+- Translate the commercial support paragraph about open code, language
+  availability and public development progress in 117 more locales. Fix
+  the translated language count link on the SaaS page in 41 locales.
+  Thanks to xet7.
+
 - Restore the reviewed website labels overwritten during the v14.32
   release. Check translated search results with the same whitespace
   handling as the search index. Thanks to xet7.

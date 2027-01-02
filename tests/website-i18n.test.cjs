@@ -3675,17 +3675,9 @@ test('Commercial support identifies the Finnish business and describes its fundi
     '7ab6f617dc2a0772a133', 'd26dad8ecf69c35e25a0', '4e797ace9c95215d4c0c',
     '61f6c6b9745d4c9a81ee', '012e6284f88615d04e44',
   ].map(id => english['wekan-fi-text-' + id]);
-  const translated = new Set([
-    'af af_ZA an ar ar-DZ ar-EG ary ast-ES az az-AZ az-LA be bg bn bs ca ca@valencia ca_ES',
-    'cmn cs cs-CZ cy cy-GB da de de-AT de-CH de_DE el el-GR eo es es-AR es-CL es-CO es-LA',
-    'es-MX es-PE es-PY et-EE eu fa fa-IR fi fo fr fr-BE fr-CA fr-CH fr-FR fy fy-NL ga gd gl',
-    'gl-ES he he-IL hi hi-IN hr hu id is it ja ja-HI ja-JP ko ko-KR lt lv ms ms-MY nb nl nl-NL',
-    'pl pl-PL pt pt-BR pt-PT ro ro-RO ru ru-RU ru-UA sk sl sl_SI sq sr sv th tr uk uk-UA uz',
-    'uz-LA uz-UZ vi vi-VN vl-SS wuu-Hans yue_CN zh zh-CN zh-GB zh-HK zh-Hans zh-Hant zh-TW',
-    'zh_SG',
-  ].join(' ').split(' '));
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
-    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/commercial-support/');
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const translate = translator(dictionary, '/commercial-support/');
     const lead = translate(') is a Finnish');
     const business = translate('Sole Proprietorship');
     assert.match(lead, /^\).+/u, name);
@@ -3698,8 +3690,7 @@ test('Commercial support identifies the Finnish business and describes its fundi
     assert.ok(license && status, name);
     assert.doesNotMatch(license, /^MIT license$|Msimbo wa posta/iu, name);
     assert.doesNotMatch(status, /^(?:status page|page)$/iu, name);
-    const sources = passages.filter(source => !source.includes('200+') || translated.has(name));
-    const values = sources.map(source => {
+    const values = passages.map(source => {
       const value = translate(source);
       assert.ok(value && value !== source, name + ' ' + source);
       assert.deepEqual(translationTokens(value), translationTokens(source), name);
@@ -3707,6 +3698,10 @@ test('Commercial support identifies the Finnish business and describes its fundi
       if (source.includes('200+')) assert.match(value, /200/u, name);
       return value;
     });
-    assert.equal(new Set(values).size, sources.length, name);
+    assert.equal(new Set(values).size, passages.length, name);
+    const saas = translator(dictionary, '/saas/');
+    const label = saas('Translated to 200+ languages');
+    assert.match(label, /200/u, name);
+    assert.doesNotMatch(label, /languages|фәнни хеҙмәт|dinaga|lyver|focklyn/iu, name);
   }
 });
