@@ -3828,3 +3828,26 @@ test('official hosting heading identifies WeKan Cloud and the maintainer in ever
     if (name === 'ja-HI') assert.match(heading, /ふぃんらんど.*かんりぱねる/u);
   }
 });
+
+test('WeKan Cloud platform and worldwide SaaS availability are localized in every catalog', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const platform = english['wekan-fi-wekan-cloud-is-floss-platform-that-is'];
+  const customers = english['wekan-fi-saas-customers-can-be-anyone-at-any'];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/saas/');
+    for (const source of [platform, customers]) {
+      const value = translate(source);
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      assert.doesNotMatch(value, /customers can be|country of the world|developed and maintained|[.。][:：]/iu, name);
+    }
+    assert.match(translate(platform), /WeKan Cloud/u, name);
+    assert.match(translate(platform), /Lauri Ojansivu|Лаури Оянсиву|Լաուրի Օջանսիվու/u, name);
+    assert.match(translate(customers), /SaaS/u, name);
+    if (name === 'ja-HI') assert.doesNotMatch(translate(platform) + translate(customers), /\p{Script=Han}/u);
+    if (name === 'ar') assert.match(translate(customers), /أي شخص في أي بلد/u);
+  }
+});

@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the WeKan Cloud platform description and worldwide SaaS
+  availability. Correct mixed-language text and the hiragana version.
+  Thanks to xet7.
+
 - Translate the official WeKan Cloud hosting heading and correct
   translations that mistook the platform name for a verb. Thanks to xet7.
 
