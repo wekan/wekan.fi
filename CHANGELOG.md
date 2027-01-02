@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate sponsor logo links and explain how to plan an optional joint
+  marketing video. Thanks to xet7.
+
 - Translate optional sponsor meeting invitations and correct the available
   days and hours in Finnish time. Thanks to xet7.
 

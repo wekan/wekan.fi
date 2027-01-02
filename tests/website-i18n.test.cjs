@@ -3991,3 +3991,25 @@ test('sponsor meeting invitations preserve the Finnish time window', async () =>
     if (name === 'vi') assert.match(value, /thứ Tư đến thứ Sáu/u);
   }
 });
+
+test('sponsor logo links and joint video instructions are localized', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const sources = [
+    english['wekan-fi-logo-link-to-your-website-wekan-install-d6ea854e8e'],
+    english['wekan-fi-logo-link-to-your-website-wekan-install'],
+    english['wekan-fi-about-planning-of-recording-co-marketing-video'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/sponsor/');
+    for (const source of sources) {
+      const value = translate(source);
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      assert.equal(value.match(/WeKan/g)?.length, source.match(/WeKan/g).length, name);
+      assert.doesNotMatch(value, /your website|install page|how to use|for example|at your platform|optional co-marketing/iu, name);
+    }
+  }
+});
