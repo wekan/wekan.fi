@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate fields and variables in the guides and 60 more headings
+  in the translation audit. Preserve the historical counts for all 234
+  locale files in that audit. Thanks to xet7.
+
 - Translate the URL schemes label in Appearance and 100 additional
   audit headings in all 230 locales. Identify language groups from the
   audit notes and retain dates and locale counts. Thanks to xet7.

@@ -3573,15 +3573,18 @@ test('Translation audit headings preserve dates and distinguish the language gro
     'Rule email report labels', 'Board drag-permission label', 'Duplicate-card relationship labels',
     'Multiple-parent controls', 'SAML browser-tab error', 'Leo import instruction',
     'Move-position labels', 'Custom URL scheme hint', 'URL scheme hint',
+    'Blockly movement announcements', 'Blockly comment and accessibility controls',
+    'Blockly field-type labels', 'String Template context hint', 'Rule variable picker',
+    'Missing due-date shortcut', 'Due-date shortcut inventory repair',
   ];
   const headings = Object.values(english).filter(text =>
-    topics.some(topic => text.startsWith(topic + ': ') || text.startsWith(topic + ' \u2014 ')) &&
-    !/coverage|reconciliation|all-locale|repairs|correction/u.test(text)
+    topics.some(topic => text.startsWith(topic + ': ') || text.startsWith(topic + ' \u2014 '))
   );
-  assert.ok(headings.length >= 228);
+  assert.ok(headings.length >= 288);
   const counts = {
     three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10,
-    twelve: 12, thirteen: 13, fifteen: 15, nineteen: 19,
+    eleven: 11, twelve: 12, thirteen: 13, fifteen: 15, eighteen: 18, nineteen: 19,
+    twenty: 20, 'twenty-three': 23,
   };
   const dates = text => text.match(/\d{4}-\d\d-\d\d/gu) || [];
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
@@ -3594,9 +3597,15 @@ test('Translation audit headings preserve dates and distinguish the language gro
       assert.ok(value && value !== heading, message);
       assert.deepEqual(dates(value), dates(heading), message);
       assert.deepEqual(translationTokens(value), translationTokens(heading), message);
-      const count = heading.match(/(?:^|: | \u2014 )(?:final )?(\w+) (?:further|more|placeholder|locales|southern|Pacific|African)\b/u)?.[1];
-      if (counts[count]) assert.match(value, new RegExp('\\b' + counts[count] + '\\b'), message);
-      for (const token of ['SAML', 'Leo', 'URL']) {
+      const count = heading.match(/(?:^|: | \u2014 )(?:(?:first|final) )?([\w-]+) (?:further|additional|more|placeholder|locales|southern|Pacific|African|Asian|American|languages|regional)\b/u)?.[1];
+      const expected = counts[count] || Number(count);
+      if (expected) assert.match(value, new RegExp('\\b' + expected + '\\b'), message);
+      if (/all-locale|catalog coverage|complete placeholder|reconciliation/u.test(heading)) {
+        // The historical audit counted 234 locale files, including aliases.
+        assert.ok(value.includes('234/234'), message);
+      }
+      if (heading.includes('five menu repairs')) assert.match(value, /\b5\b/u, message);
+      for (const token of ['SAML', 'Leo', 'URL', 'Blockly']) {
         if (heading.includes(token)) assert.ok(value.includes(token), message);
       }
       if (heading.includes('ten southern African locale files')) assert.match(value, /zu-ZA/u, message);
