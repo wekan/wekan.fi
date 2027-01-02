@@ -10439,5 +10439,22 @@
   "wekan-fi-text-7804c7744ec7a40661e0": ". Se si utilizza già FerretDB, questa modifica non richiede alcuna migrazione.",
   "wekan-fi-text-8f2e4b7f494a2c755949": ". Le versioni precedenti di MongoDB possono servire solo come origini della migrazione. Le informazioni seguenti sui driver e sulle versioni riguardano le versioni precedenti di WeKan.",
   "wekan-fi-text-916e2deee60736ffb837": "un database supportato tramite FerretDB",
-  "wekan-fi-text-ebdbcb12055289b9ec0b": "solo come origini della migrazione"
+  "wekan-fi-text-ebdbcb12055289b9ec0b": "solo come origini della migrazione",
+  "wekan-fi-text-571527339d0e3e34a6fd": "Confronto",
+  "wekan-fi-text-99434b8d1691deb28cb5": "FerretDB 2 — PostgreSQL + estensione DocumentDB",
+  "wekan-fi-text-a4b9ec0333d6c55582b3": "Versioni testate (FerretDB v1 + WeKan)",
+  "wekan-fi-text-aa314b47f9071c956f8e": "Verifica rapida — Superato",
+  "wekan-fi-text-b26e7677f5c35cc0e8e3": "Verifica separata — Confronto (FerretDB 2)",
+  "wekan-fi-text-b59b72be37f30c7aa30c": "Alternativa",
+  "wekan-fi-text-27abcce59ebbff0dc9fb": "(applicazione e oplog facoltativo). Le versioni precedenti di MongoDB possono servire solo come origini della migrazione. Migrare i dati su un server MongoDB più recente o in un database supportato tramite FerretDB.",
+  "wekan-fi-text-4740faf092f6727f0fae": ". Server meno recenti — solo come origini della migrazione. Alternativa: database supportato da FerretDB. Verifiche dei database (MongoDB 6, 7, 8 e 9) — Superato. Verifica separata (FerretDB v2 + PostgreSQL 17/DocumentDB) — Superato.",
+  "wekan-fi-text-1100b6b6656accd1f2e0": "(applicazione e oplog facoltativo). Le versioni precedenti di MongoDB possono servire solo come origini della migrazione. Vedi anche",
+  "wekan-fi-text-b7ba63970dc83f59e975": "(applicazione e oplog facoltativo). Server meno recenti —",
+  "wekan-fi-text-89d7897fdb2ed0eca68b": ". Alternativa: database supportato da FerretDB v1.",
+  "wekan-fi-text-df25a31409c5d0342e96": "database supportato da FerretDB v1",
+  "wekan-fi-text-995153fe99762af97800": "solo come origini della migrazione",
+  "wekan-fi-text-4a8e884dd0295ce1d3ab": "WeKan — Le connessioni dirette richiedono",
+  "wekan-fi-text-2af998616f6f96f9311e": "(Versioni testate).",
+  "wekan-fi-text-a0f199274c624bb740e5": "— Verifiche dei database (MongoDB 6, 7, 8 e 9)",
+  "wekan-fi-text-a48ebcbdbeec3cf5e010": "esegue MongoDB 7. Alternativa:"
 }

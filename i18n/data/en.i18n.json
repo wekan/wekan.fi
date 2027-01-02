@@ -86759,5 +86759,16 @@
   "wekan-fi-text-7804c7744ec7a40661e0": ". If you already use FerretDB, this change requires no migration.",
   "wekan-fi-text-8f2e4b7f494a2c755949": ". Older MongoDB versions are migration sources only. The driver and version information below describes earlier WeKan releases.",
   "wekan-fi-text-916e2deee60736ffb837": "supported database through FerretDB",
-  "wekan-fi-text-ebdbcb12055289b9ec0b": "Migration sources only"
+  "wekan-fi-text-ebdbcb12055289b9ec0b": "Migration sources only",
+  "wekan-fi-text-1100b6b6656accd1f2e0": "for direct application and oplog connections. Use older MongoDB versions only as migration sources. See",
+  "wekan-fi-text-27abcce59ebbff0dc9fb": "for the application and the optional oplog. Use older servers only as migration sources. You can migrate to a newer MongoDB server or a supported database through FerretDB.",
+  "wekan-fi-text-2af998616f6f96f9311e": "for the versions tested.",
+  "wekan-fi-text-4740faf092f6727f0fae": ". Use older servers only as migration sources. Alternatively, use a supported database through FerretDB. Database checks passed for MongoDB 6, 7, 8 and 9. FerretDB v2 with PostgreSQL 17/DocumentDB passed a separate check.",
+  "wekan-fi-text-4a8e884dd0295ce1d3ab": "WeKan requires",
+  "wekan-fi-text-89d7897fdb2ed0eca68b": ". Alternatively, use one of the databases supported by FerretDB v1.",
+  "wekan-fi-text-995153fe99762af97800": "migration sources",
+  "wekan-fi-text-a0f199274c624bb740e5": "— database checks for MongoDB 6, 7, 8 and 9",
+  "wekan-fi-text-a48ebcbdbeec3cf5e010": "runs MongoDB 7. Alternatively, use",
+  "wekan-fi-text-b7ba63970dc83f59e975": "for both the application and the optional oplog. Use older servers only as",
+  "wekan-fi-text-df25a31409c5d0342e96": "database supported by FerretDB v1"
 }

@@ -10279,5 +10279,22 @@
   "wekan-fi-text-7804c7744ec7a40661e0": ". 이미 FerretDB를 사용 중이면 이 변경 사항으로 인해 데이터를 이전할 필요가 없습니다.",
   "wekan-fi-text-8f2e4b7f494a2c755949": ". 이전 MongoDB 버전은 마이그레이션 원본으로만 사용할 수 있습니다. 아래 드라이버 및 버전 정보는 이전 WeKan 릴리스에 관한 것입니다.",
   "wekan-fi-text-916e2deee60736ffb837": "FerretDB를 통해 지원되는 데이터베이스입니다",
-  "wekan-fi-text-ebdbcb12055289b9ec0b": "마이그레이션 원본으로만 사용 가능"
+  "wekan-fi-text-ebdbcb12055289b9ec0b": "마이그레이션 원본으로만 사용 가능",
+  "wekan-fi-text-571527339d0e3e34a6fd": "비교",
+  "wekan-fi-text-99434b8d1691deb28cb5": "FerretDB 2 — PostgreSQL + 확장 기능 DocumentDB",
+  "wekan-fi-text-a4b9ec0333d6c55582b3": "테스트한 버전 (FerretDB v1 + WeKan)",
+  "wekan-fi-text-aa314b47f9071c956f8e": "빠른 검사 — 통과",
+  "wekan-fi-text-b26e7677f5c35cc0e8e3": "별도 검사 — 비교 (FerretDB 2)",
+  "wekan-fi-text-b59b72be37f30c7aa30c": "다른 방법",
+  "wekan-fi-text-27abcce59ebbff0dc9fb": "(애플리케이션과 선택 사항인 oplog). 이전 MongoDB 버전은 마이그레이션 원본으로만 사용할 수 있습니다. 데이터 이전 대상은 최신 MongoDB 서버 또는 FerretDB를 통해 지원되는 데이터베이스입니다.",
+  "wekan-fi-text-4740faf092f6727f0fae": ". 이전 서버 — 마이그레이션 원본으로만 사용 가능. 다른 방법: FerretDB에서 지원하는 데이터베이스. 데이터베이스 검사 (MongoDB 6, 7, 8 및 9) — 통과. 별도 검사 (FerretDB v2 + PostgreSQL 17/DocumentDB) — 통과.",
+  "wekan-fi-text-1100b6b6656accd1f2e0": "(애플리케이션과 선택 사항인 oplog). 이전 MongoDB 버전은 마이그레이션 원본으로만 사용할 수 있습니다. 함께 보기",
+  "wekan-fi-text-b7ba63970dc83f59e975": "(애플리케이션과 선택 사항인 oplog). 이전 서버 —",
+  "wekan-fi-text-89d7897fdb2ed0eca68b": ". 다른 방법: FerretDB v1에서 지원하는 데이터베이스.",
+  "wekan-fi-text-df25a31409c5d0342e96": "FerretDB v1에서 지원하는 데이터베이스",
+  "wekan-fi-text-995153fe99762af97800": "마이그레이션 원본으로만 사용 가능",
+  "wekan-fi-text-4a8e884dd0295ce1d3ab": "WeKan — 직접 연결 요구 사항:",
+  "wekan-fi-text-2af998616f6f96f9311e": "(테스트한 버전).",
+  "wekan-fi-text-a0f199274c624bb740e5": "— 데이터베이스 검사 (MongoDB 6, 7, 8 및 9)",
+  "wekan-fi-text-a48ebcbdbeec3cf5e010": "은 MongoDB 7을 실행합니다. 다른 방법:"
 }

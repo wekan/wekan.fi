@@ -10276,5 +10276,22 @@
   "wekan-fi-text-7804c7744ec7a40661e0": "। ਜੇ ਤੁਸੀਂ ਪਹਿਲਾਂ ਹੀ FerretDB ਵਰਤਦੇ ਹੋ ਤਾਂ ਇਸ ਤਬਦੀਲੀ ਲਈ ਡਾਟਾ ਭੇਜਣ ਦੀ ਲੋੜ ਨਹੀਂ।",
   "wekan-fi-text-8f2e4b7f494a2c755949": "। MongoDB ਦੇ ਪੁਰਾਣੇ ਵਰਜਨ — ਸਿਰਫ਼ ਡਾਟਾ ਲਿਆਉਣ ਦੇ ਸਰੋਤ। ਹੇਠਾਂ ਦਿੱਤੀ ਡਰਾਈਵਰ ਅਤੇ ਵਰਜਨ ਦੀ ਜਾਣਕਾਰੀ WeKan ਦੀਆਂ ਪਿਛਲੀਆਂ ਰਿਲੀਜ਼ਾਂ ਬਾਰੇ ਹੈ।",
   "wekan-fi-text-916e2deee60736ffb837": "FerretDB ਰਾਹੀਂ ਸਮਰਥਿਤ ਡਾਟਾਬੇਸ ਵਿੱਚ",
-  "wekan-fi-text-ebdbcb12055289b9ec0b": "ਸਿਰਫ਼ ਡਾਟਾ ਲਿਆਉਣ ਦੇ ਸਰੋਤ"
+  "wekan-fi-text-ebdbcb12055289b9ec0b": "ਸਿਰਫ਼ ਡਾਟਾ ਲਿਆਉਣ ਦੇ ਸਰੋਤ",
+  "wekan-fi-text-571527339d0e3e34a6fd": "ਤੁਲਨਾ",
+  "wekan-fi-text-99434b8d1691deb28cb5": "FerretDB 2 — PostgreSQL + ਇਕਸਟੈਨਸ਼ਨ DocumentDB",
+  "wekan-fi-text-a4b9ec0333d6c55582b3": "ਜਾਂਚੇ ਵਰਜਨ (FerretDB v1 + WeKan)",
+  "wekan-fi-text-aa314b47f9071c956f8e": "ਫੌਰੀ ਜਾਂਚ — ਸਫਲ",
+  "wekan-fi-text-b26e7677f5c35cc0e8e3": "ਵੱਖਰੀ ਜਾਂਚ — ਤੁਲਨਾ (FerretDB 2)",
+  "wekan-fi-text-b59b72be37f30c7aa30c": "ਦੂਜੀ ਚੋਣ",
+  "wekan-fi-text-27abcce59ebbff0dc9fb": "(ਐਪ ਅਤੇ ਚੋਣਵਾਂ oplog)। MongoDB ਦੇ ਪੁਰਾਣੇ ਵਰਜਨ — ਸਿਰਫ਼ ਡਾਟਾ ਲਿਆਉਣ ਦੇ ਸਰੋਤ। ਡਾਟਾ ਨਵੇਂ MongoDB ਸਰਵਰ ਜਾਂ ਇੱਥੇ ਭੇਜੋ: FerretDB ਰਾਹੀਂ ਸਮਰਥਿਤ ਡਾਟਾਬੇਸ ਵਿੱਚ।",
+  "wekan-fi-text-4740faf092f6727f0fae": "। ਪੁਰਾਣੇ ਸਰਵਰ — ਸਿਰਫ਼ ਡਾਟਾ ਲਿਆਉਣ ਦੇ ਸਰੋਤ। ਦੂਜੀ ਚੋਣ: FerretDB ਵੱਲੋਂ ਸਮਰਥਿਤ ਡਾਟਾਬੇਸ। ਡਾਟਾਬੇਸ ਜਾਂਚਾਂ (MongoDB 6, 7, 8 ਅਤੇ 9) — ਸਫਲ। ਵੱਖਰੀ ਜਾਂਚ (FerretDB v2 + PostgreSQL 17/DocumentDB) — ਸਫਲ।",
+  "wekan-fi-text-1100b6b6656accd1f2e0": "(ਐਪ ਅਤੇ ਚੋਣਵਾਂ oplog)। MongoDB ਦੇ ਪੁਰਾਣੇ ਵਰਜਨ — ਸਿਰਫ਼ ਡਾਟਾ ਲਿਆਉਣ ਦੇ ਸਰੋਤ। ਇਹ ਵੀ ਵੇਖੋ",
+  "wekan-fi-text-b7ba63970dc83f59e975": "(ਐਪ ਅਤੇ ਚੋਣਵਾਂ oplog)। ਪੁਰਾਣੇ ਸਰਵਰ —",
+  "wekan-fi-text-89d7897fdb2ed0eca68b": "। ਦੂਜੀ ਚੋਣ: FerretDB v1 ਵੱਲੋਂ ਸਮਰਥਿਤ ਡਾਟਾਬੇਸ।",
+  "wekan-fi-text-df25a31409c5d0342e96": "FerretDB v1 ਵੱਲੋਂ ਸਮਰਥਿਤ ਡਾਟਾਬੇਸ",
+  "wekan-fi-text-995153fe99762af97800": "ਸਿਰਫ਼ ਡਾਟਾ ਲਿਆਉਣ ਦੇ ਸਰੋਤ",
+  "wekan-fi-text-4a8e884dd0295ce1d3ab": "WeKan — ਸਿੱਧੇ ਕਨੈਕਸ਼ਨ ਲਈ ਲੋੜ ਹੈ:",
+  "wekan-fi-text-2af998616f6f96f9311e": "(ਜਾਂਚੇ ਵਰਜਨ)।",
+  "wekan-fi-text-a0f199274c624bb740e5": "— ਡਾਟਾਬੇਸ ਜਾਂਚਾਂ (MongoDB 6, 7, 8 ਅਤੇ 9)",
+  "wekan-fi-text-a48ebcbdbeec3cf5e010": "MongoDB 7 ਚਲਾਉਂਦਾ ਹੈ। ਦੂਜੀ ਚੋਣ:"
 }

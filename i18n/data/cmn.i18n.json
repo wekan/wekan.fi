@@ -10279,5 +10279,22 @@
   "wekan-fi-text-7804c7744ec7a40661e0": "。如果已在使用 FerretDB，此次变更无需迁移数据。",
   "wekan-fi-text-8f2e4b7f494a2c755949": "。旧版 MongoDB 仅可用作迁移数据的来源。以下驱动程序和版本信息适用于早期的 WeKan 版本。",
   "wekan-fi-text-916e2deee60736ffb837": "通过 FerretDB 支持的数据库",
-  "wekan-fi-text-ebdbcb12055289b9ec0b": "仅可用作迁移数据的来源"
+  "wekan-fi-text-ebdbcb12055289b9ec0b": "仅可用作迁移数据的来源",
+  "wekan-fi-text-571527339d0e3e34a6fd": "对比",
+  "wekan-fi-text-99434b8d1691deb28cb5": "FerretDB 2 — PostgreSQL + DocumentDB (扩展)",
+  "wekan-fi-text-a4b9ec0333d6c55582b3": "已测试的版本 (FerretDB v1 + WeKan)",
+  "wekan-fi-text-aa314b47f9071c956f8e": "快速检查 — 通过",
+  "wekan-fi-text-b26e7677f5c35cc0e8e3": "单独检查 — 对比 (FerretDB 2)",
+  "wekan-fi-text-b59b72be37f30c7aa30c": "另一种选择",
+  "wekan-fi-text-27abcce59ebbff0dc9fb": "(应用程序和可选的 oplog)。旧版 MongoDB 仅可用作迁移数据的来源。请将数据迁移到较新的 MongoDB 服务器或通过 FerretDB 支持的数据库。",
+  "wekan-fi-text-4740faf092f6727f0fae": "。旧服务器 — 仅可用作迁移数据的来源。另一种选择：FerretDB 支持的数据库。数据库检查 (MongoDB 6、7、8和9版本) — 通过。单独检查 (FerretDB v2 + PostgreSQL 17/DocumentDB) — 通过。",
+  "wekan-fi-text-1100b6b6656accd1f2e0": "(应用程序和可选的 oplog)。旧版 MongoDB 仅可用作迁移数据的来源。另请参阅",
+  "wekan-fi-text-b7ba63970dc83f59e975": "(应用程序和可选的 oplog)。旧服务器 —",
+  "wekan-fi-text-89d7897fdb2ed0eca68b": "。另一种选择：FerretDB v1 支持的数据库。",
+  "wekan-fi-text-df25a31409c5d0342e96": "FerretDB v1 支持的数据库",
+  "wekan-fi-text-995153fe99762af97800": "仅可用作迁移数据的来源",
+  "wekan-fi-text-4a8e884dd0295ce1d3ab": "WeKan — 直接连接需要",
+  "wekan-fi-text-2af998616f6f96f9311e": "(已测试的版本)。",
+  "wekan-fi-text-a0f199274c624bb740e5": "— 数据库检查 (MongoDB 6、7、8和9版本)",
+  "wekan-fi-text-a48ebcbdbeec3cf5e010": "运行 MongoDB 7。另一种选择："
 }

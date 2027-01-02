@@ -10399,5 +10399,22 @@
   "wekan-fi-text-7804c7744ec7a40661e0": ". Om du redan använder FerretDB kräver den här ändringen ingen migrering.",
   "wekan-fi-text-8f2e4b7f494a2c755949": ". Äldre versioner av MongoDB kan bara användas som källor för migrering. Uppgifterna nedan om drivrutiner och versioner gäller tidigare utgåvor av WeKan.",
   "wekan-fi-text-916e2deee60736ffb837": "en databas som stöds via FerretDB",
-  "wekan-fi-text-ebdbcb12055289b9ec0b": "endast som källor för migrering"
+  "wekan-fi-text-ebdbcb12055289b9ec0b": "endast som källor för migrering",
+  "wekan-fi-text-571527339d0e3e34a6fd": "Jämförelse",
+  "wekan-fi-text-99434b8d1691deb28cb5": "FerretDB 2 — PostgreSQL + DocumentDB (tillägg)",
+  "wekan-fi-text-a4b9ec0333d6c55582b3": "Testade versioner (FerretDB v1 + WeKan)",
+  "wekan-fi-text-aa314b47f9071c956f8e": "Snabbkontroll — Godkänt",
+  "wekan-fi-text-b26e7677f5c35cc0e8e3": "Separat kontroll — Jämförelse (FerretDB 2)",
+  "wekan-fi-text-b59b72be37f30c7aa30c": "Alternativ",
+  "wekan-fi-text-27abcce59ebbff0dc9fb": "(programmet och valfri oplog). Äldre versioner av MongoDB kan bara användas som källor för migrering. Flytta uppgifterna till en nyare MongoDB‑server eller till en databas som stöds via FerretDB.",
+  "wekan-fi-text-4740faf092f6727f0fae": ". Äldre servrar — endast som källor för migrering. Alternativ: databas som stöds av FerretDB. Databaskontroller (MongoDB 6, 7, 8 och 9) — Godkänt. Separat kontroll (FerretDB v2 + PostgreSQL 17/DocumentDB) — Godkänt.",
+  "wekan-fi-text-1100b6b6656accd1f2e0": "(programmet och valfri oplog). Äldre versioner av MongoDB kan bara användas som källor för migrering. Se även",
+  "wekan-fi-text-b7ba63970dc83f59e975": "(programmet och valfri oplog). Äldre servrar —",
+  "wekan-fi-text-89d7897fdb2ed0eca68b": ". Alternativ: databas som stöds av FerretDB v1.",
+  "wekan-fi-text-df25a31409c5d0342e96": "databas som stöds av FerretDB v1",
+  "wekan-fi-text-995153fe99762af97800": "endast som källor för migrering",
+  "wekan-fi-text-4a8e884dd0295ce1d3ab": "WeKan — Direktanslutningar kräver",
+  "wekan-fi-text-2af998616f6f96f9311e": "(Testade versioner).",
+  "wekan-fi-text-a0f199274c624bb740e5": "— Databaskontroller (MongoDB 6, 7, 8 och 9)",
+  "wekan-fi-text-a48ebcbdbeec3cf5e010": "kör MongoDB 7. Alternativ:"
 }

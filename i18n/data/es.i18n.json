@@ -10436,5 +10436,22 @@
   "wekan-fi-text-7804c7744ec7a40661e0": ". Si ya usa FerretDB, este cambio no requiere migración.",
   "wekan-fi-text-8f2e4b7f494a2c755949": ". Las versiones anteriores de MongoDB solo pueden usarse como origen de la migración. La información sobre controladores y versiones que aparece a continuación corresponde a versiones anteriores de WeKan.",
   "wekan-fi-text-916e2deee60736ffb837": "una base de datos compatible a través de FerretDB",
-  "wekan-fi-text-ebdbcb12055289b9ec0b": "solo como origen de la migración"
+  "wekan-fi-text-ebdbcb12055289b9ec0b": "solo como origen de la migración",
+  "wekan-fi-text-571527339d0e3e34a6fd": "Comparación",
+  "wekan-fi-text-99434b8d1691deb28cb5": "FerretDB 2 — PostgreSQL + extensión DocumentDB",
+  "wekan-fi-text-a4b9ec0333d6c55582b3": "Versiones probadas (FerretDB v1 + WeKan)",
+  "wekan-fi-text-aa314b47f9071c956f8e": "Comprobación rápida — Superada",
+  "wekan-fi-text-b26e7677f5c35cc0e8e3": "Comprobación independiente — Comparación (FerretDB 2)",
+  "wekan-fi-text-b59b72be37f30c7aa30c": "Alternativa",
+  "wekan-fi-text-27abcce59ebbff0dc9fb": "(aplicación y oplog opcional). Las versiones anteriores de MongoDB solo pueden usarse como origen de la migración. Migre los datos a un servidor MongoDB más reciente o a una base de datos compatible a través de FerretDB.",
+  "wekan-fi-text-4740faf092f6727f0fae": ". Servidores antiguos — solo como origen de la migración. Alternativa: base de datos compatible con FerretDB. Comprobaciones de bases de datos (MongoDB 6, 7, 8 y 9) — Superada. Comprobación independiente (FerretDB v2 + PostgreSQL 17/DocumentDB) — Superada.",
+  "wekan-fi-text-1100b6b6656accd1f2e0": "(aplicación y oplog opcional). Las versiones anteriores de MongoDB solo pueden usarse como origen de la migración. Véase también",
+  "wekan-fi-text-b7ba63970dc83f59e975": "(aplicación y oplog opcional). Servidores antiguos —",
+  "wekan-fi-text-89d7897fdb2ed0eca68b": ". Alternativa: base de datos compatible con FerretDB v1.",
+  "wekan-fi-text-df25a31409c5d0342e96": "base de datos compatible con FerretDB v1",
+  "wekan-fi-text-995153fe99762af97800": "solo como origen de la migración",
+  "wekan-fi-text-4a8e884dd0295ce1d3ab": "WeKan — Las conexiones directas requieren",
+  "wekan-fi-text-2af998616f6f96f9311e": "(Versiones probadas).",
+  "wekan-fi-text-a0f199274c624bb740e5": "— Comprobaciones de bases de datos (MongoDB 6, 7, 8 y 9)",
+  "wekan-fi-text-a48ebcbdbeec3cf5e010": "ejecuta MongoDB 7. Alternativa:"
 }

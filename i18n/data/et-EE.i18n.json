@@ -10442,5 +10442,22 @@
   "wekan-fi-text-7804c7744ec7a40661e0": ". Kui kasutad juba FerretDB-d, pole selle muudatuse jaoks vaja andmeid üle viia.",
   "wekan-fi-text-8f2e4b7f494a2c755949": ". MongoDB vanemad versioonid — ainult andmete üleviimise lähteallikad. Allolev draiverite ja versioonide teave puudutab rakenduse WeKan varasemaid väljalaskeid.",
   "wekan-fi-text-916e2deee60736ffb837": "toetatud andmebaasi FerretDB kaudu",
-  "wekan-fi-text-ebdbcb12055289b9ec0b": "ainult andmete üleviimise lähteallikad"
+  "wekan-fi-text-ebdbcb12055289b9ec0b": "ainult andmete üleviimise lähteallikad",
+  "wekan-fi-text-571527339d0e3e34a6fd": "Võrdlus",
+  "wekan-fi-text-99434b8d1691deb28cb5": "FerretDB 2 — PostgreSQL + laiendus DocumentDB",
+  "wekan-fi-text-a4b9ec0333d6c55582b3": "Testitud versioonid (FerretDB v1 + WeKan)",
+  "wekan-fi-text-aa314b47f9071c956f8e": "Kiirkontroll — Läbitud",
+  "wekan-fi-text-b26e7677f5c35cc0e8e3": "Eraldi kontroll — Võrdlus (FerretDB 2)",
+  "wekan-fi-text-b59b72be37f30c7aa30c": "Teine võimalus",
+  "wekan-fi-text-27abcce59ebbff0dc9fb": "(rakendus ja valikuline oplog). MongoDB vanemad versioonid — ainult andmete üleviimise lähteallikad. Vii andmed üle uuemasse MongoDB serverisse või toetatud andmebaasi FerretDB kaudu.",
+  "wekan-fi-text-4740faf092f6727f0fae": ". Vanemad serverid — ainult andmete üleviimise lähteallikad. Teine võimalus: andmebaas, mida toetab FerretDB. Andmebaasikontrollid (MongoDB 6, 7, 8 ja 9) — Läbitud. Eraldi kontroll (FerretDB v2 + PostgreSQL 17/DocumentDB) — Läbitud.",
+  "wekan-fi-text-1100b6b6656accd1f2e0": "(rakendus ja valikuline oplog). MongoDB vanemad versioonid — ainult andmete üleviimise lähteallikad. Vaata ka",
+  "wekan-fi-text-b7ba63970dc83f59e975": "(rakendus ja valikuline oplog). Vanemad serverid —",
+  "wekan-fi-text-89d7897fdb2ed0eca68b": ". Teine võimalus: andmebaas, mida toetab FerretDB v1.",
+  "wekan-fi-text-df25a31409c5d0342e96": "andmebaas, mida toetab FerretDB v1",
+  "wekan-fi-text-995153fe99762af97800": "ainult andmete üleviimise lähteallikad",
+  "wekan-fi-text-4a8e884dd0295ce1d3ab": "WeKan — Otseühenduse jaoks on vaja",
+  "wekan-fi-text-2af998616f6f96f9311e": "(Testitud versioonid).",
+  "wekan-fi-text-a0f199274c624bb740e5": "— Andmebaasikontrollid (MongoDB 6, 7, 8 ja 9)",
+  "wekan-fi-text-a48ebcbdbeec3cf5e010": "käivitab MongoDB 7. Teine võimalus:"
 }

@@ -3135,3 +3135,70 @@ test('Migration warnings distinguish old servers from supported targets across d
     verify(upgrade, move, ['MongoDB', 'MongoDB']);
   }
 });
+
+test('Installation and database guides preserve the tested versions and separate FerretDB results', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const pages = {
+    '/docs/Backup/Backup/': [
+      'Alternative',
+    ],
+    '/docs/Databases/MongoDB/': [
+      'WeKan requires',
+      'for direct application and oplog connections. Use older MongoDB versions only as migration sources. See',
+      'supported databases',
+      'for the versions tested.',
+      'runs MongoDB 7. Alternatively, use',
+    ],
+    '/docs/Databases/Supported/': [
+      'Supported databases',
+      'database supported by FerretDB v1',
+      'FerretDB v1 versions tested with WeKan',
+      'Quick check passed',
+      'Separate FerretDB 2 comparison',
+    ],
+    '/docs/Databases/': [
+      'Supported databases',
+      'FerretDB 2 — PostgreSQL with the DocumentDB extension',
+      'for the application and the optional oplog. Use older servers only as migration sources. You can migrate to a newer MongoDB server or a supported database through FerretDB.',
+      '— database checks for MongoDB 6, 7, 8 and 9',
+    ],
+    '/docs/Features/Admin-Panel/Problems/Database-problems/': [
+      'Supported databases',
+    ],
+    '/docs/Design/Multiverse/Alternative-Architectures/': [
+      'Comparison',
+    ],
+    '/docs/': [
+      'WeKan database checks',
+      '. Use older servers only as migration sources. Alternatively, use a supported database through FerretDB. Database checks passed for MongoDB 6, 7, 8 and 9. FerretDB v2 with PostgreSQL 17/DocumentDB passed a separate check.',
+    ],
+    '/install/': [
+      'WeKan database checks',
+      'for both the application and the optional oplog. Use older servers only as',
+      'migration sources',
+      '. Alternatively, use one of the databases supported by FerretDB v1.',
+      'MongoDB 6, 7, 8 and 9',
+    ],
+  };
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const [path, sources] of Object.entries(pages)) {
+      const translate = translator(dictionary, path);
+      for (const source of sources) {
+        const value = translate(source);
+        const message = name + ' ' + path + ' ' + source;
+        assert.ok(value && value.toLowerCase() !== source.toLowerCase(), message);
+        assert.deepEqual(translationTokens(value), translationTokens(source), message);
+        for (const term of source.match(/FerretDB(?: v?[12])?|PostgreSQL(?: 17)?|DocumentDB|oplog|WeKan|MongoDB(?: 7)?/gu) || []) {
+          assert.ok(value.includes(term), message + ' missing ' + term);
+        }
+        if (source.includes('MongoDB 6')) {
+          assert.match(value, /6.*7.*8.*9/u, message);
+          assert.doesNotMatch(value, /サポート終了/u, message);
+        }
+      }
+    }
+  }
+});
