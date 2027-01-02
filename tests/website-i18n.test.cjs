@@ -3202,3 +3202,35 @@ test('Installation and database guides preserve the tested versions and separate
     }
   }
 });
+
+test('Translation audit status notes identify the reviewed language in every catalog', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const locales = require('../i18n/locales.json');
+  const notes = [
+    ['Malagasy and all-language semantic review remain unfinished.', 'mg'],
+    ['Irish and all-language semantic review remain unfinished.', 'ga'],
+    ['Full semantic and all-language verification remain unfinished.', ''],
+    ['Haitian semantic review and the all-language objective remain unfinished.', 'ht'],
+    ['Further Malagasy translations and all-language semantic review remain unfinished.', 'mg'],
+    ['Scottish Gaelic and all-language translation and semantic review are unfinished.', 'gd'],
+    ['Malagasy semantic review and the all-language objective remain unfinished.', 'mg'],
+    ['Remaining Irish feature text and all-language semantic review are unfinished.', 'ga'],
+  ];
+  for (const name of orderedCatalogs(locales)) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const translate = translator(dictionary, '/docs/Features/Translations/Audit/');
+    const results = new Set();
+    for (const [source, language] of notes) {
+      const value = translate(source);
+      const message = name + ' ' + source;
+      assert.ok(value && value !== source, message);
+      assert.deepEqual(translationTokens(value), translationTokens(source), message);
+      if (language) assert.ok(value.includes(locales[language][2]), message);
+      results.add(value);
+    }
+    assert.equal(results.size, notes.length, name);
+    if (name === 'mn') assert.equal(translate('Translations'), 'Орчуулгууд');
+  }
+});

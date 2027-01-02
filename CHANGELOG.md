@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate outstanding language review notes in the translation audit
+  and correct mislabeled translation and feature links. Thanks to xet7.
+
 - Translate installation and database checks across all website locales.
   Correct the Japanese labels for tested MongoDB versions. Thanks to xet7.
 
