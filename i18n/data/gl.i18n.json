@@ -10429,5 +10429,13 @@
   "wekan-fi-text-4c80cd41ee8201c52484": "As conexións directas requiren",
   "wekan-fi-text-61798ab762fcfcf64314": "MongoDB 4.4 ou posterior",
   "wekan-fi-text-c6511242868eed4d1295": "Para a versión actual de WeKan, use",
-  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 ou posterior"
+  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 ou posterior",
+  "wekan-fi-text-4f53602f9e0014dfa57d": "Antes de actualizar a",
+  "wekan-fi-text-6093c173553d241c90e8": ". As versións antigas de MongoDB só se poden usar como fontes de migración. Migre os datos a un servidor MongoDB máis recente ou a",
+  "wekan-fi-text-6ac46566c901c8103873": ". As versións antigas de MongoDB só se poden usar como fontes de migración. Antes de actualizar WeKan, migre os datos a un servidor MongoDB máis recente ou a unha base de datos compatible a través de FerretDB. Se xa usa FerretDB, este cambio non require migración.",
+  "wekan-fi-text-6ea8698eebe80c444123": ", comprobe o servidor externo de MongoDB. Tanto a aplicación como o oplog opcional precisan",
+  "wekan-fi-text-7804c7744ec7a40661e0": ". Se xa usa FerretDB, este cambio non require migración.",
+  "wekan-fi-text-8f2e4b7f494a2c755949": ". As versións antigas de MongoDB só se poden usar como fontes de migración. A información sobre controladores e versións que segue corresponde a versións anteriores de WeKan.",
+  "wekan-fi-text-916e2deee60736ffb837": "unha base de datos compatible a través de FerretDB",
+  "wekan-fi-text-ebdbcb12055289b9ec0b": "só como fontes de migración"
 }

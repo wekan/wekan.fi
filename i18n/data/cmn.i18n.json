@@ -10271,5 +10271,13 @@
   "wekan-fi-text-4c80cd41ee8201c52484": "直接连接需要",
   "wekan-fi-text-61798ab762fcfcf64314": "MongoDB 4.4 或更高版本",
   "wekan-fi-text-c6511242868eed4d1295": "当前版本的 WeKan 请使用",
-  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 或更高版本"
+  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 或更高版本",
+  "wekan-fi-text-4f53602f9e0014dfa57d": "在升级到",
+  "wekan-fi-text-6093c173553d241c90e8": "。旧版 MongoDB 仅可用作迁移数据的来源。请将数据迁移到较新的 MongoDB 服务器或",
+  "wekan-fi-text-6ac46566c901c8103873": "。旧版 MongoDB 仅可用作迁移数据的来源。升级 WeKan 前，请将数据迁移到较新的 MongoDB 服务器或通过 FerretDB 支持的数据库。如果已在使用 FerretDB，此次变更无需迁移数据。",
+  "wekan-fi-text-6ea8698eebe80c444123": "前，请检查外部 MongoDB 服务器。应用程序和可选的 oplog 均要求使用",
+  "wekan-fi-text-7804c7744ec7a40661e0": "。如果已在使用 FerretDB，此次变更无需迁移数据。",
+  "wekan-fi-text-8f2e4b7f494a2c755949": "。旧版 MongoDB 仅可用作迁移数据的来源。以下驱动程序和版本信息适用于早期的 WeKan 版本。",
+  "wekan-fi-text-916e2deee60736ffb837": "通过 FerretDB 支持的数据库",
+  "wekan-fi-text-ebdbcb12055289b9ec0b": "仅可用作迁移数据的来源"
 }

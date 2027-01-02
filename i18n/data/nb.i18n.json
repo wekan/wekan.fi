@@ -10440,5 +10440,13 @@
   "wekan-fi-text-4c80cd41ee8201c52484": "Direkte tilkoblinger krever",
   "wekan-fi-text-61798ab762fcfcf64314": "MongoDB 4.4 eller nyere",
   "wekan-fi-text-c6511242868eed4d1295": "Bruk følgende for gjeldende versjon av WeKan:",
-  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 eller nyere"
+  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 eller nyere",
+  "wekan-fi-text-4f53602f9e0014dfa57d": "Før du oppgraderer til",
+  "wekan-fi-text-6093c173553d241c90e8": ". Eldre versjoner av MongoDB kan bare brukes som kilder for migrering. Flytt dataene til en nyere MongoDB‑server eller til",
+  "wekan-fi-text-6ac46566c901c8103873": ". Eldre versjoner av MongoDB kan bare brukes som kilder for migrering. Før du oppgraderer WeKan, må du flytte dataene til en nyere MongoDB‑server eller til en støttet database via FerretDB. Hvis du allerede bruker FerretDB, krever denne endringen ingen migrering.",
+  "wekan-fi-text-6ea8698eebe80c444123": ", må du kontrollere den eksterne MongoDB‑serveren. Både programmet og den valgfrie oplog krever",
+  "wekan-fi-text-7804c7744ec7a40661e0": ". Hvis du allerede bruker FerretDB, krever denne endringen ingen migrering.",
+  "wekan-fi-text-8f2e4b7f494a2c755949": ". Eldre versjoner av MongoDB kan bare brukes som kilder for migrering. Opplysningene nedenfor om drivere og versjoner gjelder tidligere utgaver av WeKan.",
+  "wekan-fi-text-916e2deee60736ffb837": "en støttet database via FerretDB",
+  "wekan-fi-text-ebdbcb12055289b9ec0b": "bare som kilder for migrering"
 }

@@ -10271,5 +10271,13 @@
   "wekan-fi-text-4c80cd41ee8201c52484": "직접 연결 요구 사항:",
   "wekan-fi-text-61798ab762fcfcf64314": "MongoDB 4.4 이상",
   "wekan-fi-text-c6511242868eed4d1295": "현재 WeKan 버전에서 사용할 데이터베이스:",
-  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 이상"
+  "wekan-fi-text-dc04a25465a39f07f30e": "WeKan 14.20 이상",
+  "wekan-fi-text-4f53602f9e0014dfa57d": "업그레이드 전 확인 사항:",
+  "wekan-fi-text-6093c173553d241c90e8": ". 이전 MongoDB 버전은 마이그레이션 원본으로만 사용할 수 있습니다. 데이터 이전 대상은 최신 MongoDB 서버 또는",
+  "wekan-fi-text-6ac46566c901c8103873": ". 이전 MongoDB 버전은 마이그레이션 원본으로만 사용할 수 있습니다. WeKan을 업그레이드하기 전에 더 새로운 MongoDB 서버나 FerretDB를 통해 지원되는 데이터베이스로 데이터를 이전하세요. 이미 FerretDB를 사용 중이면 이 변경 사항으로 인해 데이터를 이전할 필요가 없습니다.",
+  "wekan-fi-text-6ea8698eebe80c444123": ". 외부 MongoDB 서버를 확인하세요. 애플리케이션과 선택 사항인 oplog에 모두 필요한 버전은 다음과 같습니다.",
+  "wekan-fi-text-7804c7744ec7a40661e0": ". 이미 FerretDB를 사용 중이면 이 변경 사항으로 인해 데이터를 이전할 필요가 없습니다.",
+  "wekan-fi-text-8f2e4b7f494a2c755949": ". 이전 MongoDB 버전은 마이그레이션 원본으로만 사용할 수 있습니다. 아래 드라이버 및 버전 정보는 이전 WeKan 릴리스에 관한 것입니다.",
+  "wekan-fi-text-916e2deee60736ffb837": "FerretDB를 통해 지원되는 데이터베이스입니다",
+  "wekan-fi-text-ebdbcb12055289b9ec0b": "마이그레이션 원본으로만 사용 가능"
 }

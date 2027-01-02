@@ -3090,3 +3090,44 @@ test('Database guides keep both minimum versions and the FerretDB alternative in
     }
   }
 });
+
+test('Migration warnings distinguish old servers from supported targets across database and upgrade guides', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const [history, sources, before, move, destination, exemption, warning, check] = [
+    '. Older MongoDB versions are migration sources only. The driver and version information below describes earlier WeKan releases.',
+    'Migration sources only',
+    'Before upgrading to',
+    '. Older versions are migration sources only. Migrate your data to a newer MongoDB server or to a',
+    'supported database through FerretDB',
+    '. If you already use FerretDB, this change requires no migration.',
+    '. Older MongoDB versions can only serve as migration sources. Before upgrading WeKan, migrate the data to a newer MongoDB server or to a supported database through FerretDB. Installations already using FerretDB need no migration for this change.',
+    ', check your external MongoDB server. Both the application and the optional oplog require'
+  ];
+  const products = text => (text.match(/MongoDB|FerretDB|WeKan|oplog/gu) || []).sort();
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const verify = (path, source, expected = products(source)) => {
+      const value = translator(dictionary, path)(source);
+      const message = name + ' ' + path + ' ' + source;
+      assert.ok(value && value !== source, message);
+      assert.deepEqual(products(value), expected, message);
+      assert.deepEqual(translationTokens(value), translationTokens(source), message);
+      assert.doesNotMatch(value, /[#$@]|  |[.。]{2}/u, message);
+      return value;
+    };
+    for (const guide of ['Compatibility-Guide', 'Driver-System', 'Version-Management']) {
+      verify('/docs/Databases/MongoDB/' + guide + '/', history);
+    }
+    const supported = '/docs/Databases/Supported/';
+    verify(supported, sources);
+    verify(supported, warning);
+    const upgrade = '/upgrade/';
+    for (const source of [before, 'WeKan 14.20 or later', check, 'MongoDB 4.4 or newer', destination, exemption]) {
+      verify(upgrade, source);
+    }
+    // The upgrade page explicitly names MongoDB in both the warning and the destination.
+    verify(upgrade, move, ['MongoDB', 'MongoDB']);
+  }
+});
