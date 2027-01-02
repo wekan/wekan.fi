@@ -3972,3 +3972,22 @@ test('sponsor tiers, signup links and logo instructions stay distinct in each la
     if (name === 'yue_CN') assert.match(plural[3], /銅/u);
   }
 });
+
+test('sponsor meeting invitations preserve the Finnish time window', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const invite = english['wekan-fi-optionally-send-meeting-calendar-invitation-mon-or'];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/sponsor/');
+    const value = translate(invite);
+    assert.notEqual(value, invite, name);
+    assert.deepEqual(translationTokens(value), translationTokens(invite), name);
+    assert.match(value, /16.*20|4.*8/u, name);
+    assert.doesNotMatch(value, /Wed-Fri|meeting calendar|Finland time/iu, name);
+    if (name === 'sl') assert.match(value, /po finskem času/u);
+    if (name === 'am') assert.match(value, /ፊንላንድ/u);
+    if (name === 'vi') assert.match(value, /thứ Tư đến thứ Sáu/u);
+  }
+});

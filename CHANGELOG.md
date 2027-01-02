@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate optional sponsor meeting invitations and correct the available
+  days and hours in Finnish time. Thanks to xet7.
+
 - Translate sponsorship tiers and signup links. Distinguish the four
   levels on both sponsor pages and clarify the logo and alternative text
   instructions. Thanks to xet7.
