@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate 128 headings in the translation audit for all 230 locales.
+  Keep audit dates and use the language picker names when a localized
+  language name is unavailable. Thanks to xet7.
+
 - Translate the notices on eight historical guides in all 230 locales.
   Explain that the old migration system was removed and direct readers
   of older API examples to the current implementation. Thanks to xet7.
