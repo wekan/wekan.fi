@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the notices on eight historical guides in all 230 locales.
+  Explain that the old migration system was removed and direct readers
+  of older API examples to the current implementation. Thanks to xet7.
+
 - Translate 131 more guide fragments using existing website labels,
   including numbered steps, dated headings and settings with default
   values. Keep issue numbers, dates and percentages intact. Thanks to xet7.

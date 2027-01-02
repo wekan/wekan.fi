@@ -3526,3 +3526,37 @@ test('Login guides translate full-page redirects and keep each provider name', a
     }
   }
 });
+
+test('Historical guides distinguish the removed migration system from older API examples', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const notices = [
+    {
+      text: 'This system has been removed. These notes describe how it used to work.',
+      root: '/docs/Databases/Migrations/',
+      pages: ['CODE_CHANGES_SUMMARY', 'MIGRATION_SYSTEM_IMPROVEMENTS', 'MIGRATION_SYSTEM_REVIEW_COMPLETE', 'SESSION_SUMMARY'],
+    },
+    {
+      text: 'These examples show an older API. See the current implementation below.',
+      root: '/docs/API/',
+      pages: ['Checklists', 'Custom-Fields', 'Integrations', 'Lists'],
+    },
+  ];
+  for (const { text, root, pages } of notices) {
+    for (const page of pages) assert.ok(read(root.slice(1) + page + '/index.html').includes(text), page);
+  }
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const { text, root, pages } of notices) {
+      for (const page of pages) {
+        const value = translator(dictionary, root + page + '/')(text);
+        const message = name + ' ' + page;
+        assert.ok(value && value !== text, message);
+        assert.deepEqual(value.match(/API/g), text.match(/API/g), message);
+        assert.deepEqual(translationTokens(value), translationTokens(text), message);
+        assert.doesNotMatch(value, /This system has been removed|These notes describe|These examples show|See the current implementation/iu, message);
+      }
+    }
+  }
+});
