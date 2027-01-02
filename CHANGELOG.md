@@ -1,5 +1,8 @@
 # Upcoming wekan.fi release
 
+- Translate sponsor credits for development grants, servers, testing and
+  hosting, and the link to success stories. Thanks to xet7.
+
 - Translate sponsor logo links and explain how to plan an optional joint
   marketing video. Thanks to xet7.
 

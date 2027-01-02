@@ -4013,3 +4013,32 @@ test('sponsor logo links and joint video instructions are localized', async () =
     }
   }
 });
+
+test('sponsor credits distinguish grants and services and retain technical names', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const sources = [
+    english['wekan-fi-docker-container-registry-hosting-donated-by'],
+    english['wekan-fi-foss-dev-grants-by'],
+    english['wekan-fi-foss-dev-servers-donated-by'],
+    english['wekan-fi-browser-testing-donated-by'],
+    english['wekan-fi-git-repo-ci-cd-and-downloads-hosting'],
+    english['wekan-fi-success-stories'],
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/sponsors/');
+    const values = sources.map(source => translate(source));
+    assert.equal(new Set(values).size, sources.length, name);
+    for (const [i, source] of sources.entries()) {
+      const value = values[i];
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      for (const term of ['Docker', 'Git', 'CI/CD']) {
+        if (source.includes(term)) assert.ok(value.includes(term), name + ' ' + value);
+      }
+      assert.doesNotMatch(value, /donated by|dev grants|dev servers|registry hosting|维基共享资源|Aruba/iu, name);
+    }
+  }
+});
