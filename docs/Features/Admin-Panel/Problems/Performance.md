@@ -49,8 +49,7 @@ From [models/lib/cardsLoading.js](https://github.com/wekan/wekan/blob/main/model
   (`effectiveBoardCardsMode`).
 - The threshold is `CARDS_LOADING_LAZY_THRESHOLD` parsed as a whole number;
   unset, invalid or negative gives 500 (`cardsLoadingLazyThreshold`).
-- A lazy list shows 10 cards at first and 10 more each time it is scrolled to
-  the end ([client/components/lists/listBody.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.js)).
+- In the upcoming release, a regular list loads up to 30 cards at a time. The window moves in steps of ten as you scroll. See [large board measurements](Large-Boards.md#scrolling-through-one-long-list).
 
 ## How it works in WeKan
 

@@ -24,6 +24,8 @@ Settings / Features ("Table view").
 
 ## How to use it
 
+Columns fit the contents of the current page. Board and site administrators can drag a column header edge or a row divider to save a size for everyone on the board. Double-click the divider to restore automatic sizing. A row keeps its height when you sort the table.
+
 Click a column header to sort, and click it again to reverse the order. Type in the search box to match card titles, lists, swimlanes and labels, and use Previous and Next to page through 25 rows at a time. The Edit button opens a card over the table. Wrap titles and Group by swimlane change the layout and are remembered in this browser. Archived cards are left out, and the sidebar Filter narrows the rows.
 
 **Open it.** Board header → **Board View** → **Table** (in the menu's **Board**

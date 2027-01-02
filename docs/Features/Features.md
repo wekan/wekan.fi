@@ -31,8 +31,7 @@ visibility depends on your role, the board and the site's settings.
 
 ### Newest features
 
-[Newest features](Newest-Features.md) links the November and September 2026
-additions, including the Upcoming release, to their instructions. For release status,
+[Newest features](Newest-Features.md) links recent additions to their instructions. For release status,
 fixes and version details, use the [changelog](https://github.com/wekan/wekan/blob/main/CHANGELOG.md).
 
 ### Shared topics

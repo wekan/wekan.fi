@@ -108,7 +108,7 @@ test('documentation translations preserve formatting tokens in each scope', () =
   for (const file of fs.readdirSync(dir).filter(name => name.endsWith('.json'))) {
     const scopes = require(path.join(dir, file));
     for (const [scope, entries] of Object.entries(scopes)) {
-      assert.ok(['*', '@translation-reviews', '@api', '@archive-inputs', '@zip-request', '@microsoft-request', '@fetched-json', '@repository-sync', '@source-file', '@board-exports', '@report-menu', '@action-steps', '@board-intro'].includes(scope) || /^\/docs\/(?:[^/]+\/)*$/.test(scope), file + ':' + scope);
+      assert.ok(['/', '*', '@translation-reviews', '@api', '@archive-inputs', '@zip-request', '@microsoft-request', '@fetched-json', '@repository-sync', '@source-file', '@board-exports', '@report-menu', '@action-steps', '@board-intro'].includes(scope) || /^\/docs\/(?:[^/]+\/)*$/.test(scope), file + ':' + scope);
       if (['@api', '@zip-request', '@microsoft-request', '@fetched-json', '@repository-sync'].includes(scope)) {
         for (const key of Object.keys(entries)) assert.ok(sources.has(key), file + ':' + key);
       }

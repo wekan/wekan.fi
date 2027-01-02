@@ -1,9 +1,31 @@
 # Newest features
 
-This guide follows the current menus and the
-[changelog](https://github.com/wekan/wekan/blob/main/CHANGELOG.md). The November 2026 features are in the
-**Upcoming** release until it is published; check your installed release
-before expecting the newest UI. For all menus, use [Features](Features.md).
+[Release notes](https://github.com/wekan/wekan/blob/main/CHANGELOG-big.md) · [All features by menu](Features.md)
+
+## Upcoming release
+
+On large desktop boards, WeKan loads columns and swimlanes near the screen. Each regular list fetches cards ahead of the visible rows and releases older rows as the window moves. You can drag the scrollbar straight to the end of a long list.
+
+[Large board settings and measurements](Admin-Panel/Problems/Large-Boards.md)
+
+## January 2027
+
+| Release | What you can do |
+| --- | --- |
+| 14.32 | Check WeKanDesktop logs for failed starts and exit codes. Find storage paths and folder buttons on Windows. |
+| 14.29 | [Save table column widths and row heights](Board-Header/Board-Views/Table-View.md) · [Reorder route stops on a card](Board-Header/Board-Views/Geographic-Map.md) |
+| 14.29 | Follow Markdown links and see emoji in History. Choose a language and find storage paths in WeKanDesktop. |
+| 14.28 | [Open the year view, export dates or subscribe to a private calendar feed](Board-Header/Board-Views/Calendar.md) |
+| 14.28 | In Admin Panel → Problems, schedule or pause individual jobs and check the calendar for incidents, backups and maintenance. |
+
+## December 2026
+
+| Release | What you can do |
+| --- | --- |
+| 14.24 | Create cards from RSS and Atom feeds, download podcast episodes, receive notifications and export a list as RSS. |
+| 14.23 | [Edit Apple Freeform and Confluence Whiteboard PDFs](Cards/Whiteboard.md) · [Import Confluence Cloud pages and database entries](Board-Sidebar/Board-Settings/Import-Export/Confluence/README.md) · [Read Hacker News discussions with nested replies](Board-Sidebar/Board-Settings/Import-Export/Hacker-News/README.md) |
+| 14.22 | Choose a workspace for a batch of boards. Import several GitHub repositories together and repeat the import to add missing items while keeping local changes. |
+| 14.21 | See custom field names and values in Version Control history. |
 
 ## November 2026
 

@@ -4,11 +4,20 @@
   titles, hosting credits, status updates and sponsor instructions.
   Thanks to xet7.
 
+- Group the homepage features by task and link each card to its guide.
+  Replace the old Trello notice with a searchable comparison of import,
+  export and sync support in the order of the import menu. Include
+  Finnish descriptions and table headings. Thanks to xet7.
+
 - Translate sponsor credits for development grants, servers, testing and
   hosting, and the link to success stories. Thanks to xet7.
 
 - Translate sponsor logo links and explain how to plan an optional joint
   marketing video. Thanks to xet7.
+
+- Explain large board scrolling and publish local Chromium measurements
+  for lists of up to 100,000 cards. Update the homepage and feature guides
+  with recent board, calendar, import and administration tools. Thanks to xet7.
 
 - Translate optional sponsor meeting invitations and correct the available
   days and hours in Finnish time. Thanks to xet7.

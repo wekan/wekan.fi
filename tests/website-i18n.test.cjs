@@ -2668,20 +2668,14 @@ test('the footer translates the Finnish trademark link and the following sentenc
   }
 });
 
-test('the sentence after the Trello download link keeps its punctuation and names', async () => {
-  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
-  const source = '.\nxet7 is adding a way to import from those files to WeKan.';
-  const tested = new Set();
-  for (const [tag, [name]] of Object.entries(locales)) {
-    if (/^en(?:[-_]|$)/.test(name) || tested.has(name)) continue;
-    tested.add(name);
-    const {nodes} = await render([tag], null, '/', [source, source]);
-    const sentence = nodes[0].data;
-    assert.notEqual(sentence, source.replaceAll('\n', ' '), name);
-    assert.match(sentence, /^(?:\. |。)/u, name);
-    for (const token of ['xet7', 'WeKan']) assert.equal(sentence.split(token).length, 2, name);
-    assert.equal(nodes[1].data, source, name);
-  }
+test('the homepage compares programs in import menu groups', () => {
+  const page = read('index.html');
+  assert.doesNotMatch(page, /Trello Attachments Downloader/);
+  assert.match(page, /id="mass-import-export-sync"/);
+  assert.equal((page.match(/data-group="/g) || []).length, 13);
+  assert.equal((page.match(/data-program="/g) || []).length, 88);
+  assert.match(page, /data-program="trello".*?>Trello<.*?✓.*?✓.*?✓/);
+  assert.match(page, /data-program="slack".*?>Slack<.*?✓.*?—.*?—/);
 });
 
 test('home page feature headings, security link and license are localized', () => {
@@ -2719,23 +2713,14 @@ test('the public code assessment keeps the year and both criterion counts after 
   }
 });
 
-test('the Trello download instructions retain the limit and separation from the link', async () => {
-  const locales = JSON.parse(fs.readFileSync('i18n/locales.json', 'utf8'));
-  const key = 'wekan-fi-at-2024-04-08-trello-will-limit';
-  const source = JSON.parse(fs.readFileSync('i18n/data/en.i18n.json', 'utf8'))[key];
-  const tested = new Set();
-  for (const [tag, [name]] of Object.entries(locales)) {
-    if (/^en(?:[-_]|$)/.test(name) || tested.has(name)) continue;
-    tested.add(name);
-    const {nodes} = await render([tag], null, '/', [source.replace('download all', 'download\nall') + ' ', source]);
-    const sentence = nodes[0].data;
-    assert.notEqual(sentence.trim().replace(/\s+/g, ' '), source, name);
-    assert.ok(sentence.endsWith(' '), name);
-    for (const token of ['2024', 'Trello', 'xet7', 'JSON', name === 'la' ? 'decem' : '10']) {
-      assert.ok(sentence.includes(token), name + ' missing ' + token);
-    }
-    assert.equal(nodes[1].data, source);
-  }
+test('Finnish program table headings use nouns only on the homepage', async () => {
+  const { translator } = await import('../js/translate-text.mjs');
+  const dictionary = JSON.parse(read('i18n/fi.json'));
+  const home = translator(dictionary, '/');
+  assert.deepEqual(['Program', 'Import', 'Export', 'Sync'].map(label => home(label) ?? label),
+    ['Ohjelma', 'Tuonti', 'Vienti', 'Sync']);
+  assert.equal(translator(dictionary, '/install/')('Import'), dictionary.Import);
+  assert.equal(home('IFTTT Rules'), 'IFTTT-säännöt');
 });
 
 test('the Boards overview is translated in every non-English browser catalog', async () => {

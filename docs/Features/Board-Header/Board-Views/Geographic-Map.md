@@ -39,7 +39,7 @@ A site Permissions Policy can also restrict geolocation.
 
 ## Plan a route
 
-For just one card, open its **Location** section and press **Route**.
+For one card, drag locations in its **Location** section to set the order of the stops. Press **Route** to check the result.
 The button appears when at least two locations have coordinates. The map
 numbers the stops in saved order. Close it to return to the same card.
 For a route across cards use the board's geographic map.

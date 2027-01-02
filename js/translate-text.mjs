@@ -67,7 +67,10 @@ export function translator(dictionary, page) {
   // A commit refers to a recorded change in the translation reviews.
   // Keep this wording out of unrelated actions and menu labels.
   const review = page?.startsWith('/docs/Features/Translations/') && docs?.['@translation-reviews'];
-  const sources = [docs?.[page], review, api, archivePage && archive, reportMenu, actionSteps, fetched, repositorySync, docs?.['*'], dictionary].filter(Boolean);
+  // The homepage table uses nouns for Import and Export. Keep these
+  // page-specific labels separate from action verbs in other menus.
+  const pageLabels = page === '/' ? dictionary.__docs?.['/'] : docs?.[page];
+  const sources = [pageLabels, review, api, archivePage && archive, reportMenu, actionSteps, fetched, repositorySync, docs?.['*'], dictionary].filter(Boolean);
 
   function lookup(key) {
     const source = sources.find(entries => Object.hasOwn(entries, key));

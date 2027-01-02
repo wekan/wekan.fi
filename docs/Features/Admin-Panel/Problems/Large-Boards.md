@@ -2,15 +2,12 @@
 
 ## What it is
 
-A board with thousands of cards opens, and its cards open and close, without
-loading the whole board into the browser or into server memory. This page says
-what is sent when, and what a server with 8 GB of RAM can expect.
-[#6745](https://github.com/wekan/wekan/issues/6745) is where it was measured.
+By default, WeKan loads cards on demand when you open a board with more than 500 active cards. The server counts matching cards so the list total can include rows outside the browser window.
 
-A board with more cards than the threshold is loaded lazily: each list sends
-only the cards that are visible and more as it is scrolled, and the counts are
-made on the server, so memory grows with what people look at, not with how big
-the board is.
+**Upcoming release**
+On desktop, scrolling sideways loads nearby columns. Scrolling down the board loads nearby swimlanes. WeKan keeps their places in the layout and closes subscriptions for list contents that leave the buffered area. Board information such as list names and swimlane order stays available.
+
+Inside a regular list, the browser displays up to 30 cards at a time. It fetches cards ahead of the visible rows and keeps overlapping rows in place while the next batch arrives. You can drag the scrollbar directly to a distant card. Open cards and search results can keep additional data loaded.
 
 ## Read more
 
@@ -35,24 +32,18 @@ the board is.
 | Mode | What the board sends |
 | --- | --- |
 | `auto` | Up to `CARDS_LOADING_LAZY_THRESHOLD` (default 500) cards: the whole board, as `all` does. Above that: `lazy`. |
-| `lazy` | No cards with the board. Each list in each swimlane sends its first window of 10 cards, and 10 more as it is scrolled. |
+| `lazy` | Load cards separately as you scroll. The upcoming release uses a moving window for each regular list. |
 | `all` | Every card, comment, checklist and attachment record of the board. Only for small boards. |
 
 **Size a server for 8 GB of RAM**
 
-With lazy loading, server memory grows with the number of open board **views**
-and the windows they have scrolled through, not with board size. 4 cores and
-8 GB of RAM are enough for WeKan, FerretDB (SQLite) and the operating system,
-with these settings:
+On a server with four cores and 8 GB of RAM, measure memory and CPU usage with your usual number of people working at once. The server tracks matching card IDs and sort keys, so board size still affects the work it does.
 
 1. Keep `cards-loading` at `auto`, or use `lazy` for every board.
 2. Use the filesystem as attachment storage (Admin Panel → Attachments) and
    move existing attachments out of MongoDB or GridFS, so files are not in the
    database.
-3. Swap usage that stays high (Admin Panel → Problems →
-   [RAM usage](RAM-usage.md)) points at something other than board size. A
-   **ferretdb** process using a full CPU core is shown under
-   [CPU usage](CPU-usage.md).
+3. Check sustained swap usage under [RAM usage](RAM-usage.md) and database activity under [CPU usage](CPU-usage.md).
 
 ## How the numbers are calculated
 
@@ -61,18 +52,14 @@ with these settings:
   `all`. `0` makes every `auto` board lazy; an invalid or negative value is the
   default (`effectiveBoardCardsMode` and `cardsLoadingLazyThreshold` in
   [models/lib/cardsLoading.js](https://github.com/wekan/wekan/blob/main/models/lib/cardsLoading.js)).
-- **Window:** 10 cards per list and swimlane at first, and 10 more each time
-  the list is scrolled to its end while it has more cards
-  (`InfiniteScrollIter` in
-  [client/components/lists/listBody.js](https://github.com/wekan/wekan/blob/main/client/components/lists/listBody.js)).
+- In the upcoming release, the [card window](https://github.com/wekan/wekan/blob/main/models/lib/cardViewport.js) normally advances by ten cards and stops at the last full window. Linked lists use a separate subscription. The compact mobile layout retains its list picker.
 - **Counts** that cover more than the window, such as list totals, WIP limits
   and the board's Status, are counted on the server (the
   `boardListCardCount` publication, read by
   [client/lib/lazyCards.js](https://github.com/wekan/wekan/blob/main/client/lib/lazyCards.js)).
 - **Downloads:** a `Range` request gets `206 Partial Content` with only the
   bytes asked for.
-- **The measurements** below are wall-clock times and sizes measured on one
-  test board, before and after #6745.
+- The two tests below use different databases and board layouts. Compare timings only within the same test.
 
 ## How it works in WeKan
 
@@ -117,7 +104,21 @@ mode to the browser as `Meteor.settings.public.cardsLoading`.
 
 Admin Panel → Attachments limits (`getAttachmentUploadMaxBytes`) still apply.
 
-**Measured: a 4,000-card board**
+## Scrolling through one long list
+
+[The Chromium test](https://github.com/wekan/wekan/blob/main/tests/playwright/specs/large-board-viewport.e2e.js) opens a board with one list, jumps to its last card and returns to the first. After each jump the browser held 30 card records, even with 100,000 cards in the list.
+
+| Cards | Open board (ms) | Jump to end (ms) | Return to start (ms) |
+| ---: | ---: | ---: | ---: |
+| 1,000 | 618 | 267 | 233 |
+| 5,000 | 880 | 245 | 233 |
+| 10,000 | 714 | 258 | 233 |
+| 50,000 | 1,648 | 281 | 267 |
+| 100,000 | 2,655 | 605 | 382 |
+
+These are elapsed times from one local run on 2 January 2027 with MongoDB and the upcoming release. Opening includes waiting for the first window and the scrollbar. Network latency, hardware, filters and card contents can change the results. This run did not measure FerretDB or concurrent users.
+
+## Earlier test with 4,000 cards on FerretDB
 
 The test board had 4 swimlanes, 12 lists, 12,000 comments, 20,000 checklist
 items, 4,000 attachment records and 32,000 activities. The database was FerretDB

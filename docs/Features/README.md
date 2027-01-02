@@ -8,7 +8,7 @@ page, filed under the menu where it is used.
 ## How to use it
 
 Start with [Features](Features.md), the menu-based documentation index.
-See [September 2026 additions](Newest-Features.md) for the newest guides.
+See [Newest features](Newest-Features.md) for the newest guides.
 
 See [menu implementation audit](Menu-Implementation-Audit.md) for test evidence
 and known implementation gaps.
@@ -70,14 +70,9 @@ attackers.
 See [more about security](https://github.com/wekan/wekan/blob/main/SECURITY.md) and the
 [CVE Hall of Fame](https://wekan.fi/hall-of-fame).
 
-### Trello Attachments Downloader
+### Mass Import/Export/Sync
 
-At 2024-04-08, Trello will limit free users to 10 members. xet7 recommends to
-download all Trello JSON and attachments with
-[Trello Attachments Downloader](https://github.com/wekan/trello-attachments-downloader).
-xet7 is adding a way to import from those files to WeKan.
-
-See [Trello import](Board-Sidebar/Board-Settings/Import-Export/Trello/README.md).
+[Compare programs](https://wekan.fi/#mass-import-export-sync) · [Import and export formats](Board-Sidebar/Board-Settings/Import-Export/External-Tools.md) · [List Sync](Board-Sidebar/Board-Settings/Import-Export/Sync.md)
 
 ### Standard for Public Code
 
