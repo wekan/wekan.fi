@@ -3782,3 +3782,30 @@ test('SaaS cloud headings, Finnish server location and FAQ kanban link are local
     localized('kanban board', translator(dictionary, '/docs/FAQ/FAQ/'));
   }
 });
+
+test('SaaS warnings distinguish third-party providers from WeKan maintenance', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const english = require('../i18n/data/en.i18n.json');
+  const sources = [
+    'wekan-fi-warning-about-3rd-party-wekan-saas',
+    'wekan-fi-using-3rd-party-wekan-saas-does-not',
+    'wekan-fi-3rd-party-saas-is-not-from-wekan',
+  ].map(key => english[key]);
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/saas/');
+    const values = sources.map(source => {
+      const value = translate(source);
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      assert.ok(value.includes('WeKan') && value.includes('SaaS'), name);
+      assert.doesNotMatch(value, /3rd|party SaaS|WeKan maintainer|development of WeKan/iu, name);
+      return value;
+    });
+    assert.equal(new Set(values).size, sources.length, name);
+    if (name === 'es') assert.match(values[1], /no contribuye/u);
+    if (name === 'kn') assert.match(values[1], /ಸಿಗುವುದಿಲ್ಲ/u);
+    if (name === 'sv') assert.match(values[2], /kan finnas utanför EU/u);
+  }
+});

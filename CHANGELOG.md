@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate third-party SaaS warnings and correct wording about who
+  provides the service, support for WeKan development and possible hosting
+  outside the EU. Thanks to xet7.
+
 - Translate the .FI domain registrar link on the SaaS page in all 230
   locales. Correct the adjoining phrase and keep the Candidate release
   channel name in the WeKan Snap link. Thanks to xet7.
