@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the keep and discard instructions for interrupted board
+  imports, including the warning about losing later additions. Use the
+  recovery dialog labels in the guide. Thanks to xet7.
+
 - Translate 139 planning, synchronization and translation audit headings
   and fill missing board and Scrum import recovery titles. Thanks to xet7.
 

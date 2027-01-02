@@ -442,6 +442,16 @@ def build_translations(output)
         entries["Admin Panel / People / People"] ||= [catalog["admin-panel"], catalog["people"], catalog["people"]].join(" / ")
       end
     end
+    # The recovery guide refers to the interrupted import dialog. Other
+    # Discard actions can mean moving an item to the trash.
+    recovery = "/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Import-Run-Recovery/"
+    if File.file?("#{output}#{recovery}index.html")
+      entries = ((dictionary["__docs"] ||= {})[recovery] ||= {})
+      %w[interrupted-import-keep interrupted-import-discard].each do |key|
+        label = catalog[key]
+        entries[english.fetch(key)] ||= label unless label.to_s.strip.empty?
+      end
+    end
     # Use the same label as the folder button in favoriteBookmarks.
     if (folder = catalog["webdav-folder"]) && !folder.empty?
       scopes = dictionary["__docs"] ||= {}

@@ -3306,3 +3306,52 @@ test('Planning, import recovery and translation audit headings retain dates and 
     }
   }
 });
+
+test('The recovery guide uses the interrupted import actions and warns about later additions', async () => {
+  const {orderedCatalogs} = await import('../releases/translation-regions.mjs');
+  const {translator} = await import('../js/translate-text.mjs');
+  const {translationTokens} = await import('../releases/placeholder-tokens.mjs');
+  const page = '/docs/Features/Board-Sidebar/Board-Settings/Import-Export/Import-Run-Recovery/';
+  const sources = [
+    'Discarding removes everything on the board, including anything somebody added to it after the import stopped. The board id is the run\'s own, so nothing of another board can be selected, but the import cannot tell its own cards from a card a person added later. If the board has been used since, keep it.',
+    'leaves the board exactly as it is and closes the run. Use it when the partial board is useful, or when people have started working on it.',
+    'removes the board the run created and everything on it, then closes the run. Then import the file again.',
+    'discard the partial board and import the file again',
+    'an administrator\'s keep or discard',
+    'Keep or discard',
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    const catalog = JSON.parse(fs.readFileSync('i18n/data/' + name + '.i18n.json', 'utf8'));
+    const translate = translator(dictionary, page);
+    const keep = catalog['interrupted-import-keep'];
+    const discard = catalog['interrupted-import-discard'];
+    assert.equal(translate('Keep'), keep, name);
+    assert.equal(translate('Discard'), discard, name);
+    assert.notEqual(keep, discard, name);
+    const [warning, kept, discarded, retry, decision, heading] = sources.map(source => {
+      const value = translate(source);
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      return value;
+    });
+    for (const label of [keep, discard]) {
+      const stem = label.replace(/[་།]+$/u, '');
+      assert.ok(heading.includes(stem) && decision.includes(stem), name);
+    }
+    assert.ok(retry.includes(discard.replace(/[་།]+$/u, '')), name);
+    assert.notEqual(kept, discarded, name);
+    assert.doesNotMatch(kept, /[?？؟]/u, name);
+    const description = catalog['interrupted-import-description'];
+    const deletion = name === 'th' ? description.slice(description.indexOf('การละทิ้งจะ'))
+      : name === 'bo' ? description.slice(description.indexOf('འདོར་ན་ནང་'))
+        : description.trim().split(/(?<=[.。։۔။।።។།!?？！؟])/u).at(-1).trim();
+    assert.ok(deletion.length > 10 && warning.startsWith(deletion), name);
+    assert.ok(discarded.includes(deletion) && !kept.includes(deletion), name);
+    if (name === 'fr') {
+      assert.match(warning, /ajoutés depuis/u);
+      assert.equal(discard, 'Supprimer');
+      assert.equal(translator(dictionary, '/')('Discard'), dictionary.Discard);
+    }
+  }
+});
