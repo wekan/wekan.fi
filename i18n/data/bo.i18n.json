@@ -6199,7 +6199,7 @@
   "wekan-fi-compatibility-guide": "མཐུན་སྒྲིགའི་ལམ་སྟོན་",
   "wekan-fi-compatible-webbrowsers": "མཐུན་སྒྲིག་ཡོད་པའི་ཝེ་བཱརའུ་ཛར།",
   "wekan-fi-completion-summary": "COMPLETION_SUMMARY",
-  "wekan-fi-compliance-requirements": "ཁྲིམས་ལུགས་དང་མཐུན་པའི་དགོས་མཁོ།",
+  "wekan-fi-compliance-requirements": "གི་ཆ་རྐྱེན་དང་མཐུན།",
   "wekan-fi-compliance-statement-age-restricted-services-and-children": "ཁྲིམས་མཐུན་གྱི་གསལ་བསྒྲགས་: ལོ་ཚད་བཀག་ཆ་ཡོད་པའི་ཞབས་ཏོག་དང་ ཨ་ལུ་གི་ངོ་མ་རང་",
   "wekan-fi-compliant-with-gdpr-and-many-other-requlations": "སྤྱིར་བཏང་གི་གནས་སྡུད་སྲུང་སྐྱོབ་ཁྲིམས་ལུགས་དང་གཞན་མི་ཁྲིམས་ལུགས་མང་ཤོས་ཅིག་དང་བསྟུན་པའི་ ཕིན་ལེནཌ་རྒྱལ་ཁབ་ནང་ལས་རྐྱངམ་གཅིག་གི་ཞབས་ཞུ་ཞབས་ཞུ་",
   "wekan-fi-configuration-should-be-used-to-make-source": "བཟོ་བཀོད་ འདི་ ཐོན་ཁུངས་ཀྱི་ ཀོཌ་ འདི་ དམིགས་བསལ་ དགོས་མཁོ ཚུ་ལུ་ མཐུན་སྒྲིག་འབད་ནི་ གི་དོན་ལུ་ ལག་ལེན་འཐབ་དགོཔ་ཨིན།",
@@ -6844,7 +6844,7 @@
   "wekan-fi-passwordless": "གསང་ཚིག་མེད་པ།",
   "wekan-fi-payment": "དངུལ་འབོར་",
   "wekan-fi-payment-methods-are-at": "དངུལ་བསྡུའི་ཐབས་ལམ་འདི།",
-  "wekan-fi-pci-hipaa-and-nist": "PCI, HIPAA, དང་ NIST གི་དོན་ཚན་ཚུ།",
+  "wekan-fi-pci-hipaa-and-nist": "PCI, HIPAA དང་ NIST",
   "wekan-fi-pdf": "PDF",
   "wekan-fi-per-board-filter-advanced-filter": "ལས་སྡེ་རེ་རེའི་ནང་ནས་ཕལ་ཁ་བཏོན། གོང་འཕེལ་གྱི་ཕལ་ཁ་བཏོན།",
   "wekan-fi-per-board-outgoing-webhooks": "ནང་འཁོད་ནང་ནས་འཐོན་པའི་ webhooks",
@@ -7079,7 +7079,7 @@
   "wekan-fi-sprint-reports": "Sprint སྙན་ཞུ།",
   "wekan-fi-sqlite-3-54-1-embedded": "SQLite: 3.54.1 (ནང་འཇུག).",
   "wekan-fi-ssl-tls": "SSL/TLS",
-  "wekan-fi-ssl-tls-provided-by": "དྲ་རྒྱའི་ཉེན་ཁ་དང་འབྲེལ་བའི་ཞབས་ཞུ་",
+  "wekan-fi-ssl-tls-provided-by": "SSL/TLS མཁོ་འདོན་པ།",
   "wekan-fi-standalone-wekan": "རང་ཚུགས་ཀྱི་ WeKan",
   "wekan-fi-standard-for-public-code": "གཞུང་འབྲེལ་ཁྲིམས་ལུགས་ཀྱི་གནས་ཚད་",
   "wekan-fi-stars": "སྐར་མ།",
@@ -10717,5 +10717,6 @@
   "wekan-fi-text-7ab6f617dc2a0772a133": "། རོགས་དངུལ་དང་ཡོང་འབབ་ཚང་མ་ WeKan བདག་སྐྱོང་དང་ FLOSS སུ་གོང་འཕེལ་གཏོང་བར་ཐད་ཀར་སྤྱོད། ཨང་རྟགས་ཚང་མ་ཆོག་མཆན་འདིའི་འོག་ཏུ་སྤེལ:",
   "wekan-fi-text-4e797ace9c95215d4c0c": "། ད་ལྟ་ WeKan གྱིས་ཡོ་རོབ་དང་ཨ་མེ་རི་ཀ་བྱང་ལྷོ། ཨེ་ཤེ་ཡ་བཅས་ཀྱི་མཁོ་མཁན་རྣམས་ལ་ཞབས་ཞུ་སྒྲུབ་ཀྱི་ཡོད།",
   "wekan-fi-text-d26dad8ecf69c35e25a0": "། སྒེར་བདག་གི་ཨང་རྟགས་མེད། WeKan སྐད་ཡིག་200 ལྷག་ཏུ་བསྒྱུར་ཟིན་ཞིང་འཛམ་གླིང་གི་རྒྱལ་ཁབ་མང་ཆེ་བར་སྤྱོད་ཀྱི་ཡོད། གོང་འཕེལ་གྱི་གནས་ཚུལ་ཚང་མ་ཚང་མས་འདིར་གཟིགས་ཐུབ:",
-  "wekan-fi-text-6b5bb9b31ffcacba476e": ".FI ཁོངས་མིང་ཐོ་འགོད་པ་ཡིན།"
+  "wekan-fi-text-6b5bb9b31ffcacba476e": ".FI ཁོངས་མིང་ཐོ་འགོད་པ་ཡིན།",
+  "wekan-fi-text-190dbc86b89e3056707e": "། Caddy ཡི་ TLS སྔོན་སྒྲིག་བདེ་འཇགས་ཡིན་ཞིང་"
 }

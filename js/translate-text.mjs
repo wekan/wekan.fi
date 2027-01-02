@@ -357,7 +357,11 @@ export function translator(dictionary, page) {
     // The TODO.md link can end a sentence or take a Japanese or Korean particle.
     const todoEnding = page === '/docs/' && key.startsWith('list beside the ChangeLog.') &&
       /^(?:。|を|을)/u.test(value);
-    const joinsPrevious = todoEnding || disclosureEnding || methodEnding ||
+    // Some languages put the compliance requirements before the standards
+    // link, leaving only punctuation or a suffix after it.
+    const standardsEnding = page === '/saas/' && key === 'compliance requirements.' &&
+      /^(?:[.።។]|の|的|嘅|个|ৰ |ની |ର )/u.test(value);
+    const joinsPrevious = standardsEnding || todoEnding || disclosureEnding || methodEnding ||
       (isGuide && (domainEnding || fileEnding || closingPeriod || /^[.,،፣]\s/u.test(value)));
     // When the translation drops a comma after an inline label, retain
     // the space that separated the next word from the English comma.

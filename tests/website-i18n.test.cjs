@@ -3727,3 +3727,27 @@ test('SaaS identifies the .FI registrar and the Snap Candidate channel in every 
     assert.doesNotMatch(channel, /президенты|候选人|候選人|Sljedeći Članak/iu, name);
   }
 });
+
+test('SaaS TLS defaults and linked compliance standards form a sentence in every locale', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const parts = ['SSL/TLS provided by ', ". Caddy's TLS defaults are secure and pass ",
+    'PCI, HIPAA, and NIST', ' compliance requirements. '];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const translate = translator(JSON.parse(read('i18n/' + name + '.json')), '/saas/');
+    const [provider, defaults, standards, ending] = parts.map(source => {
+      const value = translate(source);
+      assert.ok(value && value.trim() !== source.trim(), name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      return value;
+    });
+    assert.match(provider, /SSL\/TLS/u, name);
+    assert.ok(defaults.includes('Caddy') && defaults.includes('TLS'), name);
+    assert.match(standards, /PCI.*HIPAA.*NIST/u, name);
+    assert.doesNotMatch(standards + ending, /\s[.።។。]/u, name);
+    assert.ok(ending.endsWith(' '), name);
+    if (name === 'de') assert.equal(standards + ending, 'PCI, HIPAA und NIST. ');
+    if (name === 'ja') assert.match(standards + ending, /NISTの準拠要件を満たしています。 $/u);
+  }
+});
