@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the URL schemes label in Appearance and 100 additional
+  audit headings in all 230 locales. Identify language groups from the
+  audit notes and retain dates and locale counts. Thanks to xet7.
+
 - Translate 128 headings in the translation audit for all 230 locales.
   Keep audit dates and use the language picker names when a localized
   language name is unavailable. Thanks to xet7.

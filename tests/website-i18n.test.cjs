@@ -3567,11 +3567,22 @@ test('Translation audit headings preserve dates and distinguish the language gro
   const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
   const english = require('../i18n/data/en.i18n.json');
   const path = '/docs/Features/Translations/Audit/';
+  const topics = [
+    'Rule-builder instructions', 'Due reminders', 'History recovery', 'Map view',
+    'Signed-in board visibility', 'Import warning report', 'Saved filter labels',
+    'Rule email report labels', 'Board drag-permission label', 'Duplicate-card relationship labels',
+    'Multiple-parent controls', 'SAML browser-tab error', 'Leo import instruction',
+    'Move-position labels', 'Custom URL scheme hint', 'URL scheme hint',
+  ];
   const headings = Object.values(english).filter(text =>
-    /^(?:Rule-builder instructions — |Due reminders — |History recovery: |Map view: |Signed-in board visibility: |Import warning report: )[A-Z]/u.test(text) &&
-    !/coverage|reconciliation|all-locale| through /u.test(text)
+    topics.some(topic => text.startsWith(topic + ': ') || text.startsWith(topic + ' \u2014 ')) &&
+    !/coverage|reconciliation|all-locale|repairs|correction/u.test(text)
   );
-  assert.ok(headings.length >= 128);
+  assert.ok(headings.length >= 228);
+  const counts = {
+    three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10,
+    twelve: 12, thirteen: 13, fifteen: 15, nineteen: 19,
+  };
   const dates = text => text.match(/\d{4}-\d\d-\d\d/gu) || [];
   for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
     const dictionary = JSON.parse(read('i18n/' + name + '.json'));
@@ -3583,9 +3594,18 @@ test('Translation audit headings preserve dates and distinguish the language gro
       assert.ok(value && value !== heading, message);
       assert.deepEqual(dates(value), dates(heading), message);
       assert.deepEqual(translationTokens(value), translationTokens(heading), message);
+      const count = heading.match(/(?:^|: | \u2014 )(?:final )?(\w+) (?:further|more|placeholder|locales|southern|Pacific|African)\b/u)?.[1];
+      if (counts[count]) assert.match(value, new RegExp('\\b' + counts[count] + '\\b'), message);
+      for (const token of ['SAML', 'Leo', 'URL']) {
+        if (heading.includes(token)) assert.ok(value.includes(token), message);
+      }
+      if (heading.includes('ten southern African locale files')) assert.match(value, /zu-ZA/u, message);
       assert.ok(!seen.has(value), message);
       seen.add(value);
     }
+    const appearance = translator(dictionary, '/docs/Features/Admin-Panel/Settings/Appearance/');
+    const schemes = appearance('URL schemes');
+    assert.ok(schemes && schemes !== 'URL schemes' && schemes.includes('URL'), name);
     if (name === 'fi') {
       assert.match(translate('History recovery: Tigre'), /tigre$/iu);
       assert.match(translate('Signed-in board visibility: Tigrinya and Klingon'), /tigrinja.*klingon/iu);
