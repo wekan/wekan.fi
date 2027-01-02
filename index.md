@@ -507,7 +507,7 @@ Experience efficient task management with WeKan - the Open-Source, customizable,
       </table>
     </div>
     <p class="mt-3">Some exports apply to one board or list. Freeform drawings export as PNG, Confluence creates pages via API and RSS subscriptions check feeds on a schedule.</p>
-    <p><a href="docs/Features/Board-Sidebar/Board-Settings/Import-Export/Rules/">Rule transfers</a> · Import Trello Butler, n8n and Node-RED workflows. Import and export WeKan rules and Wrike workflows.</p>
+    <p><a href="docs/Features/Board-Sidebar/Board-Settings/Import-Export/Rules/">Rule transfers</a> · <span>Import Trello Butler, n8n and Node-RED workflows. Import and export WeKan rules and Wrike workflows.</span></p>
   </div>
 </section>
 <script>

@@ -1,5 +1,9 @@
 # Upcoming wekan.fi release
 
+- Translate the homepage feature sections and rule transfer instructions.
+  Keep the separator outside the translated sentence so both the website
+  and search can display the translation. Thanks to xet7.
+
 - Translate the homepage feature links, program filter and transfer
   headings, including the comparison link in the feature guide.
   Thanks to xet7.

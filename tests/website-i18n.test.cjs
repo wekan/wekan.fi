@@ -4109,3 +4109,29 @@ test('homepage transfer links and program filter have localized labels in every 
     }
   }
 });
+
+test('feature headings and workflow directions are translated without losing product names', async () => {
+  const { orderedCatalogs } = await import('../releases/translation-regions.mjs');
+  const { translator } = await import('../js/translate-text.mjs');
+  const { translationTokens } = await import('../releases/placeholder-tokens.mjs');
+  const workflow = 'Import Trello Butler, n8n and Node-RED workflows. Import and export WeKan rules and Wrike workflows.';
+  const home = read('index.html');
+  assert.ok(home.includes('Rule transfers</a> · <span>' + workflow + '</span>'));
+  const sources = [
+    'Working on a board', 'Views and planning', 'Finding and sharing information',
+    'Reports and time', 'Connections and publishing', 'Everyday tools',
+    'Hosting and administration', 'IFTTT Rules', workflow, 'What you can do',
+  ];
+  for (const name of orderedCatalogs(require('../i18n/locales.json'))) {
+    const dictionary = JSON.parse(read('i18n/' + name + '.json'));
+    for (const source of sources) {
+      const path = source === 'What you can do' ? '/docs/Features/Newest-Features/' : '/';
+      const value = translator(dictionary, path)(source);
+      assert.ok(value && value !== source, name + ' ' + source);
+      assert.deepEqual(translationTokens(value), translationTokens(source), name);
+      for (const term of ['IFTTT', 'Trello Butler', 'n8n', 'Node-RED', 'WeKan', 'Wrike']) {
+        if (source.includes(term)) assert.equal(value.split(term).length, 2, name + ' ' + term);
+      }
+    }
+  }
+});
