@@ -1063,7 +1063,8 @@ try {
       assert.equal(new Set(labels).size, labels.length, name + ' distinct translations in ' + target);
       for (const [index, label] of labels.entries()) {
         const source = versionLabels[index];
-        assert.ok(label && label !== source && localized.get(target).body.includes(label), name + ' ' + source);
+        assert.ok(label && label !== source && localized.get(target).body.includes(label.replace(/\s+/gu, ' ')),
+          name + ' ' + source);
         if (target !== inventory || index === 0) {
           check(label, localized, name, target);
           check(source, localized, name, target);
