@@ -105,6 +105,11 @@ def build_translations(output)
   # Bold health and financial categories split some comma-separated cells
   # into several text nodes. Keep the separators on their original sides.
   inventory = "/docs/Compliance/Data-Inventory/"
+  # Reuse the translated count phrases when the generated inventory grows.
+  summary = "#{output}#{inventory}index.html"
+  totals = File.file?(summary) && File.read(summary).match(
+    %r{<strong>(\d+ collections)</strong>(, \d+ of them with personal data\.)}
+  )
   category_lists = {}
   variants.each_value do |spellings|
     spellings.each do |text|
@@ -262,6 +267,13 @@ def build_translations(output)
     if File.file?(guide)
       dictionary["__docs"] = JSON.parse(File.read(guide))
       if (fields = dictionary["__docs"][inventory])
+        if totals
+          totals.captures.each do |text|
+            next if fields.key?(text)
+            template = fields.keys.find { |label| label.sub(/\d+/, "#") == text.sub(/\d+/, "#") }
+            fields[text] = fields[template].sub(template[/\d+/], text[/\d+/]) if template
+          end
+        end
         category_lists.each do |text, parts|
           next unless parts.all? { |part| fields.key?(part) }
           fields[text] ||= text.gsub(/[a-z]+/) { |part| fields.fetch(part) }

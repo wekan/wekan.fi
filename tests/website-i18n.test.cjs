@@ -991,7 +991,10 @@ test('data inventory translates column labels, totals and split category lists',
   const columns = ['Collection', 'Categories', 'Subject field', 'Purpose', 'Legal basis hint',
     'Retention', 'Erasure', 'Where', 'Notes'];
   const categories = ['identity', 'contact', 'network', 'usage', 'content', 'health', 'financial', 'auth', 'none'];
-  const totals = ['202 collections', ', 139 of them with personal data.'];
+  const summary = read(page.slice(1) + 'index.html').match(
+    /<strong>(\d+ collections)<\/strong>(, \d+ of them with personal data\.)/u);
+  assert.ok(summary, 'Missing data inventory totals');
+  const totals = summary.slice(1);
   const lists = ['usage, content', 'identity, contact, network, auth, usage', ', identity, contact', 'usage,'];
   for (const name of names) {
     if (/^en(?:[-_]|$)/.test(name)) continue;
@@ -1001,8 +1004,9 @@ test('data inventory translates column labels, totals and split category lists',
       const value = translate(label);
       assert.ok(value && value.trim() && value.trim() !== label, name + ' ' + label);
     }
-    assert.ok(translate(totals[0]).includes('202'), name);
-    assert.ok(translate(totals[1]).includes('139'), name);
+    for (const total of totals) {
+      assert.deepEqual(translate(total).match(/\d+/gu), total.match(/\d+/gu), name);
+    }
     for (const list of lists) {
       assert.equal(translate(list), list.replace(/[a-z]+/g, part => translate(part)), name + ' ' + list);
     }

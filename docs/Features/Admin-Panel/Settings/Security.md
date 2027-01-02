@@ -50,6 +50,8 @@ Tick a switch and it is saved at once; the largest import size is saved when you
 
 **Rich text**
 
+Off by default.
+
 - **Render links as plain text** - every link, both markdown links and raw HTML
   `<a href>` tags, is shown as plain, non-clickable text in every rich text
   field (board and card titles, descriptions, comments, checklists, ...). This

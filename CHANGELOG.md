@@ -3,6 +3,13 @@
 - Translate MongoDB migration instructions on the upgrade page, the list
   of supported databases and the three historical guides. Thanks to xet7.
 
+- Fix the incremental build test that blocked GitHub Pages deployment by
+  including the label maps and catalogs in its sample site. Restore the
+  translated Calendar Mode instructions and the default setting label in
+  the Security guide. Keep translated collection counts in sync with the
+  data inventory and check both install page version fields against
+  version.txt. Thanks to xet7.
+
 - Translate database requirements and historical guide notices in all
   locales. Restore invitation, checklist and menu translations lost in
   the catalog refresh. Thanks to xet7.

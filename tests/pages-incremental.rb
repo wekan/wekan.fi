@@ -11,9 +11,11 @@ Dir.mktmpdir("pages-test-") do |dir|
     FileUtils.cp_r(File.join(root, "_layouts"), ".")
     FileUtils.cp_r(File.join(root, "js"), ".")
     FileUtils.mkdir_p("i18n/data")
+    # Keep the real label maps and their catalog keys together in the test site.
+    %w[label-variants.json label-lists.json data/en.i18n.json data/fi.i18n.json].each do |file|
+      FileUtils.cp(File.join(root, "i18n", file), "i18n/#{file}")
+    end
     File.write("i18n/locales.json", '{"fi":["fi",false]}')
-    File.write("i18n/data/en.i18n.json", '{"home":"Home"}')
-    File.write("i18n/data/fi.i18n.json", '{"home":"Koti"}')
     FileUtils.mkdir_p(%w[api blog css donated featured font-awesome hall-of-fame standard-for-public-code store docs/Group])
     File.write("docs/index.md", "---\ntitle: Docs\n---\n\n## Overview\n")
     File.write("docs/README.md", "[Guide](Group/Guide.md#test)\n\n🌍 **Home** and `Example`")
@@ -41,9 +43,11 @@ Dir.mktmpdir("pages-test-") do |dir|
     abort "Bad table wrapping" unless table.at_css("span[translate=no] wbr") && table.at_css("code wbr") &&
       table.css("td").map(&:text) == [url, code] && !table.at_css("th wbr")
     build.call(0, 0)
-    File.write("i18n/data/fi.i18n.json", '{"home":"Etusivu"}')
+    finnish = JSON.parse(File.read("i18n/data/fi.i18n.json"))
+    finnish["home"] = "Etusivu"
+    File.write("i18n/data/fi.i18n.json", JSON.generate(finnish))
     build.call(0, 0)
-    abort "Stale translation" unless File.read("_site/i18n/fi.json").include?("Etusivu")
+    abort "Stale translation" unless JSON.parse(File.read("_site/i18n/fi.json"))["Home"] == "Etusivu"
     File.write(file, "# Test\n\nUpdated")
     build.call(1, 1)
     check_search.call("/docs/Group/Guide/", "Updated", "Original")

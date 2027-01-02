@@ -183,7 +183,10 @@ check("docs/", 'href="/docs/Features/Features/"', 'id="spreadsheet-vs-kanban"', 
 check("docs/Features/Features/", 'href="/docs/Features/Board-Sidebar/Board-Settings/"', 'href="#shared-topics"', "<table>")
 check("docs/Features/Cards/Subtasks/", "A subtask is a card", 'src="/docs/Features/Cards/Subtasks/subtask-workaround-part1.png"', 'href="/docs/Features/Cards/Subtasks/files/"')
 check("docs/Features/Cards/Subtasks/files/", 'href="/docs/Features/Cards/Subtasks/subtask-workaround-part1.png"')
-check("install/", '<pre id="version-info">WeKan ', '<span class="version-number">')
+version = File.read("version.txt").lines.first.chomp
+abort "Invalid WeKan version" unless version.match?(/\AWeKan \d+(?:\.\d+)+\z/)
+check("install/", %(<pre id="version-info">#{version}\n),
+      %(<span class="version-number">v#{version.delete_prefix("WeKan ")}</span>))
 check("commercial-support/", "paypal.HostedButtons", "paypal.com/sdk/js")
 check("hall-of-fame/", "Hall of Fame")
 # A translated credit must include the preposition in the same text node.
